@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 54 generated artifacts and twenty-six archived optional audits.
+hashes of 54 generated artifacts and twenty-seven archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -157,6 +157,13 @@ contiguous excerpt under four fixed character normalizations, including
 paratext. All 152 prefix-supported first-trio assignments fail the corrected
 suffix equalities. This finite rejection depends on its character and common
 reset premises and supplies no source identification or Eye plaintext.
+
+A [local fragment screen](notes/ADJACENT_LOCAL_GRAMS.md) instead compares
+the deck rule's directly generated repeat pattern with eight-character
+fragments from all 3,706 game English records. Both frozen normalizations
+give zero matches under the literal numeric map. Default replay verifies
+the archived evidence and controls; optional local verification recounts
+the source pool. This supplies no plaintext or general language exclusion.
 
 The [path-failure certificates](notes/ADJACENT_NOGOOD_SUPPORT.md) allow an
 [online candidate filter](notes/ADJACENT_NOGOOD_SEARCH.md) to omit previously

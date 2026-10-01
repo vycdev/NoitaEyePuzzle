@@ -641,3 +641,24 @@ remain empty. The 469.209566-second measurement overlaps other work and gives
 no isolated speed ratio. Offline replay verifies the recipe, source bindings
 and raw output without compiling or repeating the search. It supplies no
 full-size key recovery, cipher exclusion or Eye plaintext.
+
+Checkpoint `9eaf74d` was pushed and fully rebuilt from a fresh remote clone.
+The full pipeline and committed-blob verification return 0; 54 generated
+artifacts, 26 optional audits, 27 raw snapshots and 28 tests pass, with a clean
+checkout. The new native archive replay requires no ignored executable,
+compiler or local game installation. Capture:
+`scratch/fresh-9eaf74d-pipeline.log`.
+
+The [local eight-character fragment test](notes/ADJACENT_LOCAL_GRAMS.md)
+uses the exact adjacent rule and space0/A33..Z58 map to generate the raw
+first-family nine-output equality pattern. Card relabeling and arbitrary
+first-rank invariance allow this local test without a common reset or shared
+motif-plaintext premise. All 3,706 frozen English CSV records contribute
+61,511 letters-only offsets and 75,432 collapsed-space offsets; both pools
+give zero matches. An independent absolute-slot simulator reconstructs every
+count and digest. The compact optional archive preserves the original frozen
+source, recipe, result and independent audit. Default replay checks those
+bytes, the public target and 2,936 entry-state controls without game access;
+it explicitly does not regenerate the source zero. Optional read-only local
+verification reproduces the same pools. Other rank maps, sources, units and
+mechanisms remain unresolved; no fragment, key or language is identified.

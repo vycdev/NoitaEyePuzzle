@@ -706,3 +706,45 @@ raw/generated/optional files and passes the existing 28 tests. The native
 100-million-node evidence is replayed without a compiler or search rerun.
 Capture: `scratch/checkpoint-54-pipeline.log`. The all-nine solve remains
 active, with no recovered Eye key or plaintext.
+
+Checkpoint `9eaf74d` was pushed and fully rebuilt in a fresh remote clone.
+The complete pipeline and Git-snapshot verification both return 0: all
+54 generated, 26 optional and 27 raw evidence files match, all 28 tests pass,
+and the checkout remains clean. Capture:
+`scratch/fresh-9eaf74d-pipeline.log`. No compiler, ignored native executable,
+solver dependency or installed game is required by these new replay commands.
+
+## 2026-10-01: direct local-fragment pattern test
+
+A known rank word induces a fixed output equality pattern independently of
+entry card labels. The first emitted card ends at slot1, so its numeric rank
+can be omitted under an arbitrary entry deck: virtual rank0 followed by an
+eight-character fragment gives the exact canonical nine-output pattern.
+That virtual rank does not assert the omitted character is a space. The
+frozen target is E1 full[40:49]/body[39:48], rebuilt from raw and derived
+transcriptions as [0,1,2,3,4,2,5,0,4]. No reset or common motif phrase is used.
+
+The existing English CSV snapshot, all 3,706 separate records and duplicates,
+two uppercase ASCII normalizations, literal backslash-n handling, all offsets
+and the numeric map space0/A33..Z58 were frozen before counting. Letters-only
+gives 61,511 offsets/39,775 distinct fragments; collapsed nonletter runs give
+75,432 offsets/41,675 distinct fragments. Both match zero times. The independent
+character-loop/absolute-ring audit imports no producer and verifies all counts,
+metadata hashes and ordered-offset digests, with 415 additional entry controls.
+
+The optional archive preserves exact original source/recipe/count bytes and
+hashes, including both pre-count peer approvals. The standalone default
+replay parses, hashes and checks those saved counts, rebuilds the public Eye
+target, and verifies 200 randomized plus 2,736 tiny entry controls. A guarded
+peer replay prohibits all game-path and local-scan calls and passes. Default
+replay does not independently regenerate the corpus zero. The explicit
+read-only local mode checks the same installation/version/CSV/WAK bindings,
+regenerates only those two pools, matches every field and leaves the archive
+unchanged. No source snippets, rank words, guessed phrase or key is exported.
+This adds one optional audit, bringing the inventory to 54 generated and
+27 optional artifacts; the all-nine solve remains active.
+
+The complete 54-generated/27-optional pipeline returns 0, verifies all 108
+raw/generated/optional files and passes all 28 existing tests. Capture:
+`scratch/checkpoint-localgram-pipeline.log`. Its new default replay requires
+no installed game or corpus recount. No Eye plaintext or key was recovered.
