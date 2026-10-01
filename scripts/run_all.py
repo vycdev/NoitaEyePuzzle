@@ -43,6 +43,8 @@ REBUILT_FILES = [
     "results/adjacent_nogood_search.json",
     "results/wheel_piecewise_probe.json", "results/collision_sparse_trio_probe.json",
     "results/adjacent_prefix_state.json",
+    "results/adjacent_hit_budget.json", "results/adjacent_second_anchor.json",
+    "results/whole_finnish_source_probe.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
                    "results/native_initializer_emulation.json", "results/mechanism_probe.json",
@@ -56,7 +58,11 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "results/adjacent_nogood_support_attempts.json",
                    "results/adjacent_nogood_search_attempts.json",
                    "results/adjacent_lazy_native_attempts.json",
-                   "results/adjacent_prefix_state_attempts.json"]
+                   "results/adjacent_prefix_state_attempts.json",
+                   "results/adjacent_hit_budget_attempts.json",
+                   "results/adjacent_second_anchor_attempts.json",
+                   "results/adjacent_native_long_recipe.json",
+                   "results/adjacent_native_long_attempts.json"]
 
 
 def main() -> None:
@@ -100,6 +106,12 @@ def main() -> None:
                 ["scripts/wheel_piecewise_probe.py"], ["scripts/collision_sparse_trio_probe.py"],
                 ["scripts/adjacent_prefix_state.py"], ["scripts/adjacent_lazy_native.py"],
                 ["scripts/adjacent_prefix_search.py"],
+                ["scripts/adjacent_hit_budget.py"],
+                ["scripts/adjacent_hit_budget.py", "--replay-result", "results/adjacent_hit_budget_attempts.json"],
+                ["scripts/adjacent_second_anchor.py"],
+                ["scripts/adjacent_second_anchor.py", "--replay-result", "results/adjacent_second_anchor_attempts.json"],
+                ["scripts/whole_finnish_source_probe.py"],
+                ["scripts/adjacent_native_long.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]

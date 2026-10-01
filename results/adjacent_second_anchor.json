@@ -1,0 +1,729 @@
+{
+  "source_sha256": "8f1187d6b2f0a7dc033d5bbefb0e7014fa95430f941366ce3795c2253257de22",
+  "baseline_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c",
+  "operation": "Emit selected rank, rotate left to selected, swap top/successor",
+  "derivation": {
+    "old_cycle": "K anchors original c0 at0",
+    "new_cycle": "R=rotate_left(swap01(K),p1), anchors c1 at0",
+    "omitted_selector": "p1=(1-token_R(c0)) modN",
+    "inverse": "K=swap01(rotate_right(R,p1))",
+    "original_head": "Any p0 in frozen Q; physical key=rotate_right(K,p0)"
+  },
+  "all_cycle_controls": {
+    "all_tiny_cycle_bijections": 116,
+    "all_first_head_and_tail_replays": 7962,
+    "first_rank1_and_priors_without_rank0_included": true
+  },
+  "complete_key_controls": [
+    {
+      "size": 4,
+      "fixture": 0,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 1,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 2,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 3,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 4,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 5,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 6,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 7,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 8,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 9,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 10,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 4,
+      "fixture": 11,
+      "declared_allowed_ranks": [
+        0,
+        1,
+        2
+      ],
+      "literal_physical_keys_enumerated": 24,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 0,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 1,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 2,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 3,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 3,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 5,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 4,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 5,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 6,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 7,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 2,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 8,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 2,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 9,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 10,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 4,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 5,
+      "fixture": 11,
+      "declared_allowed_ranks": [
+        0,
+        2,
+        3
+      ],
+      "literal_physical_keys_enumerated": 120,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 0,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 1,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 5,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 2,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 3,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 4,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 4,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 5,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 3,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 6,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 7,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 7,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 8,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 1,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 9,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 1,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 10,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 0,
+        "empty_c0_unary_rejections": 0
+      }
+    },
+    {
+      "size": 6,
+      "fixture": 11,
+      "declared_allowed_ranks": [
+        2,
+        3,
+        4
+      ],
+      "literal_physical_keys_enumerated": 720,
+      "surviving_original_physical_keys": 3,
+      "old_and_new_complete_key_sets_equal_literal_enumeration": true,
+      "new_search_exhausted": true,
+      "all_public_inverses_and_original_training_replay_pass": true,
+      "second_anchor_unary_statistics": {
+        "c0_candidate_tokens_removed": 0,
+        "unexposed_c0_unary_frontiers_added": 8,
+        "empty_c0_unary_rejections": 0
+      }
+    }
+  ],
+  "known83_inverse_control": {
+    "seed": 8305102,
+    "public_first_outputs": [
+      69,
+      61
+    ],
+    "known_state_supplied_for_control_only": true,
+    "original_events": 914,
+    "rebased_events": 906,
+    "retained_paired_columns": 122,
+    "second_selector": 36,
+    "c0_initial_token": 48,
+    "all_27_original_heads_and_exact_inverse_verified": true,
+    "ninth_not_evaluated": true,
+    "unknown_key_search_run": false
+  },
+  "unary_scope": "Actual global card variable c0; no fake event or selector",
+  "traversal_scope": "Base MRV/Hall/degree scores and ascending token order; c0 unary can be exposed early",
+  "model_scope": "Equivalent frozen-Q framing; no stronger model assumption or decoder claim",
+  "support_cardinality_scope": "Explicit Q only; unknown-support palette would need omitted p1 counted",
+  "two_gap_scope": "Original event2 redundant arc is absent; exact concrete decks still impose it",
+  "hit_budget_filter_enabled": false,
+  "native_attempted": false,
+  "eye_attempted": false,
+  "optional_search_reexecuted": false,
+  "timing_fields": false
+}

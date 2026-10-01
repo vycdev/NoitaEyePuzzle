@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 51 generated artifacts and twenty-two archived optional audits.
+hashes of 54 generated artifacts and twenty-six archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -152,6 +152,12 @@ and increase runtime. The [corrected Lumikki source proof](notes/LUMIKKI_ALIGNME
 uses only14 retained character equalities and no reset/prefix premise; its
 frozen Finnish story excerpts fail that condition. None recovers Eye text.
 
+The [whole Finnish archive screen](notes/WHOLE_FINNISH_SOURCE.md) tests every
+contiguous excerpt under four fixed character normalizations, including
+paratext. All 152 prefix-supported first-trio assignments fail the corrected
+suffix equalities. This finite rejection depends on its character and common
+reset premises and supplies no source identification or Eye plaintext.
+
 The [path-failure certificates](notes/ADJACENT_NOGOOD_SUPPORT.md) allow an
 [online candidate filter](notes/ADJACENT_NOGOOD_SEARCH.md) to omit previously
 disproved assignments under a frozen rank prior. Independent literal-key
@@ -167,12 +173,25 @@ calibration still finds no state or key; the default replays the archive without
 a compiler. These changes improve the available tools without establishing
 83-card recovery or an Eye decoder.
 
+The separate [100-million-node full-training calibration](notes/ADJACENT_NATIVE_LONG.md)
+also remains unknown, with no candidate and at most 51 assigned cards. Its
+unchanged engine, frozen public input and final output replay offline. This
+bounded failure leaves the full-size recovery gate unresolved.
+
 Two finite proofs narrow other declared models. The
 [piecewise wheel test](notes/WHEEL_PIECEWISE.md) rejects all 436 choices with
 zero, one or two interior action-error boundaries under its aligned-window
 premise. The [sparse collision-trio proof](notes/COLLISION_SPARSE_TRIO.md)
 rejects the specified numeric collision rule for Q={0,33,...,58}, without
 repeated-plaintext assumptions. Neither proof identifies the actual cipher.
+
+The [future-card move bound](notes/ADJACENT_HIT_BUDGET.md) passes independent
+complete-key checks, but its 83-card calibration remains unknown and costs
+about 3.2 times the baseline. Its joint budget contributes no rejections in
+that run. An [equivalent second-output anchor](notes/ADJACENT_SECOND_ANCHOR.md)
+retains all training equalities and also finds no key at its fixed 100k-node
+cap. Their proof controls and saved attempts replay in the default rebuild;
+neither establishes an Eye decoder.
 
 ## Workspace
 

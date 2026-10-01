@@ -585,3 +585,59 @@ comparison. The known-state validator control establishes capacity only;
 independent literal enumeration verifies its actual public-filter code.
 No Eye state, key or plaintext has been recovered. The all-nine solve remains
 active.
+
+Checkpoint `804b6bd` was pushed and rebuilt from a fresh remote clone. The
+full pipeline and Git-snapshot verification return 0; 51 generated artifacts,
+22 optional audits, 27 raw snapshots and 28 tests pass. The checkout is clean,
+and compiler-free native/archive replays require no local build products.
+Capture: `scratch/fresh-804b6bd-pipeline.log`.
+
+The [future-card hit bound](notes/ADJACENT_HIT_BUDGET.md) connects known
+coordinates to future selector domains before causal replay reaches them.
+Each event moves exactly one successor backward. A card cannot receive two
+consecutive such moves unless the second selected rank is N-1, which the
+frozen prior excludes. This gives a per-card half-hit bound and a shared
+24-event budget. Separate path budgets and ambiguous domain-hole directions
+remain explicit. Independent complete key sets, partial states and literal
+events verify that genuine keys survive; strict controls show a joint
+contradiction beyond individual bounds.
+
+On the unchanged 83-card plant, the filtered 100k-node run takes 23.459976
+seconds versus 7.294457 for the isolated sequential baseline. Both remain
+unknown. All 75,218 filter failures are individual displacement contradictions;
+none uses the joint budget. Maximum assigned cards are 33 versus 51, with
+different traversal extents at the same visited-node cap. The proof supplies
+no measured recovery benefit or Eye key.
+
+The [second-output framing](notes/ADJACENT_SECOND_ANCHOR.md) replaces the
+omitted second selector with an exact unary initial-token domain on the first
+ciphertext card. This real variable can participate in Hall/MRV before it is
+exposed. No fictitious emission is added. The input retains 906 of the original
+914 training events and all 122 equality columns; the inverse restores every
+allowed original first head. Complete tiny old/new key sets match literal
+enumeration. Its single 100k-node 83-card attempt remains unknown, reaching
+29 assigned cards and no candidate. The separately measured 5.332957 seconds
+is optional telemetry, not an isolated speed comparison. Neither new attempt
+uses Eye inference, hidden key input, native code or an extended search cap.
+
+The [whole Finnish anthology screen](notes/WHOLE_FINNISH_SOURCE.md) tests
+every contiguous excerpt offset in the frozen archive under four declared
+character normalizations, including Gutenberg paratext. A common 24-character
+prefix and three distinct following characters retain 152 ordered first-trio
+assignments. Every assignment fails each of the five corrected suffix-window
+tests. The E1 self-repeat test alone supplies a covering certificate for every
+participating E1 offset. An independent implementation reconstructs the raw
+CSV patterns, all normalized pools, all 152 assignments and 6,080 character
+comparisons. This rejects that finite source pool under the stated character,
+reset and motif premises; it identifies no plaintext or source key.
+
+The [frozen full-training native calibration](notes/ADJACENT_NATIVE_LONG.md)
+uses the unchanged verified engine and original eight planted streams. Only
+the node cap changes from 100,000 to 100,000,000, frozen and independently
+reviewed before execution. The sole run ends UNKNOWN at that cap, with 51
+maximum assigned cards, 122,547,305 processed trie edges and no candidate or
+terminal permutation. Candidate validation and withheld-stream comparisons
+remain empty. The 469.209566-second measurement overlaps other work and gives
+no isolated speed ratio. Offline replay verifies the recipe, source bindings
+and raw output without compiling or repeating the search. It supplies no
+full-size key recovery, cipher exclusion or Eye plaintext.

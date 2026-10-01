@@ -88,6 +88,12 @@ Eye author. The [corrected source proof](LUMIKKI_ALIGNMENT.md) tests the
 literal Lumikki heading-to-next-story span under declared character framing.
 It uses only14 conditional character equalities and no reset/prefix premise;
 it does not turn the retrospective CRC word association into a cipher key.
+The later [whole-archive screen](WHOLE_FINNISH_SOURCE.md) covers every
+contiguous source offset under four fixed normalizations, including paratext.
+Its separate common-reset/prefix premise and forty corrected suffix character
+equalities reject all 152 initially supported first-trio assignments. This
+finite result supplies neither an author-selected source nor a general
+Finnish-language exclusion.
 
 ## Readable creator testimony, checked2026-10-01
 

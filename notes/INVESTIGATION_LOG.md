@@ -591,3 +591,118 @@ controls. The full 51-artifact pipeline returns 0 with all 28 tests passing;
 filesystem verification covers all 100 raw/generated/optional files. Capture:
 `scratch/checkpoint-51-pipeline.log`. Native archives replay without compiling
 or repeating their large timed searches.
+
+Checkpoint `804b6bd` was pushed and fully rebuilt from a fresh remote clone.
+Both subprocesses return 0, all 51 generated/22 optional/27 raw hashes match
+the committed blobs, all 28 tests pass, and the checkout remains clean.
+Capture: `scratch/fresh-804b6bd-pipeline.log`. This verifies the new replay
+commands without a compiler, ignored executable or local game installation.
+
+## 2026-10-01: shared future-move proof and equivalent second-output framing
+
+The future-hit filter freezes pre-event horizon 24, inspecting at most 25
+selectors after an exact post-emission checkpoint. Every future emission
+contributes to E, each path gets a separate budget, and unknown coordinates
+are skipped. A card ends at rank0 after being hit as successor; another hit
+at the next step requires rank N-1. Thus the frozen prior permits at most
+ceil(i/2) hits per card. A current-domain internal hole can still admit both
+correction directions, so the code leaves that OR unforced. The prior guard
+is essential: Q={0,82} has a positive three-consecutive-hit counterexample.
+
+The joint negative control forces two hits on each of three distinct cards
+before event5, exceeding the total budget although every individual bound
+passes. All 720 outside completions of its N11 analogue fail. Owner defaults
+match 36 complete tiny fixtures; an independent absolute-slot oracle checks
+72 fixtures/20,736 physical keys, including priors excluding N-1, and all
+403 surviving keys agree. It also checks 4,990 visited partial states,
+181,656 partial-coordinate/domain-hole cases and 120 ASCII true witnesses.
+Another reviewer reconstructs both strict certificates and all three saved
+actual failure certificates without importing the producer.
+
+The one isolated sequential 100k-node comparison remains unknown in both
+variants. Baseline/filter timings are 7.294457/23.459976 seconds. The filtered
+run reaches 33 assigned cards versus 51 and rejects 75,218 states individually;
+there are ZERO actual global-budget rejections. It examines 11,386,561 future
+events. No native port, Eye run, timing-based tuning or larger cap follows.
+Source/result/archive remain frozen before and after the measurement.
+
+The second-anchor proof preserves the same key family by mapping omitted
+p1 to the first ciphertext card's token j=(1-p1) modN. Both first labels are
+derived from public training data; the planted labels are 69/61. The engine
+adds the actual unexposed card and its unused unary tokens to Hall/MRV,
+with no fake event or selector. Its public scope requires that card to recur
+later, preventing terminal completion from leaving its domain unchecked.
+All 122 original columns survive rebasing; 914 events become 906. First-head
+freedom remains explicit, and unknown-support palette models are outside scope.
+
+The owner's 116 cycle bijections, 7,962 head/tail replays and 36 complete
+fixtures/10,368 physical keys all pass, with 108 survivors and 61 latent unary
+additions. The supplied 83-card inverse control is capacity only. The single
+alternate 100k-node attempt is unknown/max29/no candidates, with six latent
+additions and zero candidate-token removals. It reuses the archived baseline
+counters and reruns no baseline. Its 5.332957-second telemetry is a separate
+measurement, so no isolated speed ratio is claimed. Public original-training
+validation precedes any ninth/truth comparison; neither ran on this unknown.
+
+An independent second-anchor implementation checks 596 cycle bijections,
+2,448 physical heads and 154,728 literal events. Its 24 exhaustive tiny
+fixtures cover 6,912 keys; all 72 survivors match, including 26 latent unary
+additions. It also verifies the referenced baseline archive hash and all
+13 counters. The full 53-generated/24-optional pipeline returns 0, verifies
+all 104 raw/generated/optional files and passes the existing 28 tests.
+Capture: `scratch/checkpoint-53-pipeline.log`.
+
+## 2026-10-01: whole Finnish archive and fixed full-training native calibration
+
+The Finnish source pool includes the complete frozen anthology, Gutenberg
+markers and paratext. Uppercase A-Z plus Finnish Å/Ä/Ö, and one-character
+Å/Ä/Ö folds to A/A/O, are each tested with letters alone and collapsed spaces.
+No excerpt, title or story crop is selected after seeing a match. E2's minimal
+seven-character repeat retains 39/62/40/70 excerpts; the exact prefix24 and
+three-way next-character premise retains 28/48/28/48 ordered triples.
+
+The predeclared next filter uses only the five first-trio one-entry-trim
+windows, forty paired characters. All 152 triples fail every map separately;
+map0 covers all six/nine/six/nine participating E1 offsets. Root's separate
+implementation imports no producer, reconstructs the six raw CSV patterns,
+all four normalizations, every source pool and ordered assignment, and all
+6,080 comparisons/mismatch hashes. It verifies the raw snapshot hash and
+8,791 CRLFs. No source text or guessed plaintext is exported; the exclusion
+depends on the explicit character, reset and motif premises.
+
+The separate original-first-eight native recipe fixes 914 events, 825 trie
+edges, 83 labels, 122 equality columns and Q={0,33,...,58}. Independent
+pre-execution parsing finds that only the node cap differs from the verified
+native baseline. The existing executable and all engine/wrapper/base hashes
+match; no compilation, engine change, pilot, baseline rerun or key input is
+used. Persistent start/output guards protect the single 100-million-node run.
+
+That run finishes normally as UNKNOWN at exactly 100,000,000 visited nodes,
+max51 assigned cards, 11,949,441 branches and 88,050,557 pruned states. It
+processes 122,547,305 trie edges and checks zero terminal permutations.
+No candidate reaches public validation or truth/ninth comparison. Optional
+469.209566-second elapsed telemetry is nonisolated and supplies no speed ratio.
+Root independently parses all thirteen raw counters and bindings without
+importing the producer, verifies the prior input's sole cap difference, and
+checks the empty validation arrays. Default replay runs no search and requires
+no compiler or executable. Full-size blind recovery remains unproven;
+this run justifies no Eye key search or automatic cap extension.
+
+A separate local scratch diagnostic projects nonconsecutive successor hits
+onto initial post-anchor coordinate differences. Its hit upper bound is the
+sum of ceil(run_length/2) over prior nonemission runs for each card. Exact
+cyclic-difference closure and anchored matching remain necessary relaxations,
+without motif equalities or key search. Both first-eight inputs pass, with
+83-card matchings. Closure removes only 72 supported residues in the plant
+and 48 in Eye; no key or exclusion follows. An independent ordinary-set
+implementation rebuilds every direct bound and checks both fixed points.
+The modest narrowing is retained locally in
+`scratch/static_coordinate_assess.py` and its JSON, outside the default
+pipeline and archived evidence inventory; no per-node filter or benchmark
+is added. Initial key tokens and post-anchor coordinates differ by swap01.
+
+The full 54-generated/26-optional pipeline returns 0, verifies all 107
+raw/generated/optional files and passes the existing 28 tests. The native
+100-million-node evidence is replayed without a compiler or search rerun.
+Capture: `scratch/checkpoint-54-pipeline.log`. The all-nine solve remains
+active, with no recovered Eye key or plaintext.

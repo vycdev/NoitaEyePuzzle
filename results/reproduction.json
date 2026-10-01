@@ -181,6 +181,28 @@
       "scripts/adjacent_prefix_search.py"
     ],
     [
+      "scripts/adjacent_hit_budget.py"
+    ],
+    [
+      "scripts/adjacent_hit_budget.py",
+      "--replay-result",
+      "results/adjacent_hit_budget_attempts.json"
+    ],
+    [
+      "scripts/adjacent_second_anchor.py"
+    ],
+    [
+      "scripts/adjacent_second_anchor.py",
+      "--replay-result",
+      "results/adjacent_second_anchor_attempts.json"
+    ],
+    [
+      "scripts/whole_finnish_source_probe.py"
+    ],
+    [
+      "scripts/adjacent_native_long.py"
+    ],
+    [
       "-m",
       "unittest",
       "discover",
@@ -240,7 +262,10 @@
     "results/adjacent_nogood_search.json": "88664de1ddd2c25f798d4f56f48b91445189d41c12e8b4b431ae31bae9e14e9f",
     "results/wheel_piecewise_probe.json": "4bb41a33e8f6fadfb153d5c88c4a41119fdce7e32feb68568aabd45deee00e59",
     "results/collision_sparse_trio_probe.json": "e003d9f56f0c9793daaeffc1cb0743dd0b22f332f88abcd164ef174b63a6f2e0",
-    "results/adjacent_prefix_state.json": "853ff91ac3aa7fa6c67fd8efaefacdb48fec345ff961ce44179a19d3999d59b2"
+    "results/adjacent_prefix_state.json": "853ff91ac3aa7fa6c67fd8efaefacdb48fec345ff961ce44179a19d3999d59b2",
+    "results/adjacent_hit_budget.json": "3cccbf6a6bf430d8d6188bc59cbf6861565415859678c1d63a4c17a4af56c856",
+    "results/adjacent_second_anchor.json": "906f861315bfd62fa5551d9b88bd24779da14a70a7b3e712a48a9b7107cb15c8",
+    "results/whole_finnish_source_probe.json": "7be2946f1d1ceefc25a336aa36120f0fa448b31f74660e7fe74de63a6c82ca7f"
   },
   "archived_optional_audit_sha256": {
     "results/game_assets.json": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
@@ -264,7 +289,11 @@
     "results/adjacent_nogood_support_attempts.json": "2c4163f29891b7909decbd60828d51e24a1def75e1407612293f66b507cdb297",
     "results/adjacent_nogood_search_attempts.json": "35ca93037d1bb14d38e6f32b1908806f6cad62707e0a8f2cde71839709145670",
     "results/adjacent_lazy_native_attempts.json": "4338411fffcdd645793297e367417cfa9541e42b08b50eceb5721da1f7767782",
-    "results/adjacent_prefix_state_attempts.json": "4e4f76b120bfd4faf56860da8122e84abc169941cfca7dfc82e049324abf89b7"
+    "results/adjacent_prefix_state_attempts.json": "4e4f76b120bfd4faf56860da8122e84abc169941cfca7dfc82e049324abf89b7",
+    "results/adjacent_hit_budget_attempts.json": "4af1d1714cce681851645baa04b18c89a3cea285c52f136f5d592dc5a55a3582",
+    "results/adjacent_second_anchor_attempts.json": "59a584f5755eaae8482a5fb6534fb669de9444d5dd4564b46200b186f7b8dce3",
+    "results/adjacent_native_long_recipe.json": "550722be5e5c54bf8cad894e2b5bcc0ec853c65d29511c27386598924e6012b9",
+    "results/adjacent_native_long_attempts.json": "82fb7d374d1047c44b3543793a58b041a47f4ee4d8812bf9df0e1f217bfd2473"
   },
   "optional_audit_scope": "Audits excluded from the default rebuild; regeneration requirements are documented per artifact. Offline verification checks their archived bytes only."
 }
