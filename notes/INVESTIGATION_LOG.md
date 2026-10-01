@@ -439,3 +439,40 @@ premise. Root independently reproduced108 binary counts,27 pool sizes and
 the six triple certificates from the CSV with separate normalizations.
 The new producer's240 Cartesian triple controls and full second byte-identical
 run pass. This optional source audit adds no Eye key or plaintext.
+
+## 2026-10-01: higher returns, delayed constraints and corrected Finnish source proof
+
+Checkpoint `939f54b` was pushed and independently rebuilt from a fresh remote
+clone. Both the full pipeline and Git-snapshot verification return0;
+43 generated artifacts,17 optional audits,26 raw inputs and28 tests pass.
+The checkout remains clean; capture is `scratch/fresh-939f54b-pipeline.log`.
+
+The right-reversal filter adds469 consecutive-return words to1,009 exact
+two-step rows. All six rank/reset/equality policies retain nonempty domains;
+the all-ranks cases add no higher-return narrowing. Independent scalar
+replay verifies1,434 reductions, and root's position-dictionary simulation
+matches360 domain cases and6,979 literal words. No key is recovered.
+
+Exact latent-child token relations and injective matching strengthen the
+lazy adjacent search. Independent complete tiny-key searches and interval
+images preserve every genuine key. The frozen83-card plant still gives
+unknown; the controlled100k-node run costs about5.4 times the baseline.
+Its two saved unique11-card keys replay all withheld ranks. Timed records
+remain optional and no Eye search or exclusion is inferred.
+
+The older Lumikki source fingerprint included full-entry constraints beyond
+the corrected177-character premise. A new finite proof instead uses14
+retained equalities from maps3/4 and requires E2 body46..52=body81..87.
+All eight frozen title/diacritic/space framings of the Finnish story have
+zero qualifying length117 excerpts, without prefix/reset/deck assumptions.
+Root's first terminal-based check corrupted Finnish literals; its replacement
+file-based review uses explicit Unicode codepoints and reproduces every
+normalized hash/length and E1/W1/E2 count. No published result uses that
+invalid terminal check. The exact public Gutenberg source is now snapshot27;
+original sources stay unchanged and raw CRLF bytes are preserved by -text.
+
+The expanded46-artifact offline pipeline completes with process exit0 and
+all28 tests passing, captured in `scratch/checkpoint-46-pipeline.log`.
+Eighteen optional audits remain separate; saved SAT keys replay with stdlib.
+The27-entry source registry matches the manifest exactly, and generation
+reads the archived Finnish source without a cache, game or network dependency.

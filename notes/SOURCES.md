@@ -76,3 +76,14 @@ sections prevent cryptographic provenance claims. Public manifest history
 agrees on identity/date but does not independently supply file hashes.
 Petri's MemoBinTester and CombinatorialsAbstractGame implementations were
 also inspected as operation leads; neither selects an Eye-facing cipher.
+
+The [primary Finnish Grimm anthology](https://www.gutenberg.org/ebooks/45046)
+is now archived as `gutenberg_45046_finnish.txt`. Its literal title page names
+J. A. Hahnsson's Finnish translation and Helsinki1876; Gutenberg lists its
+release as2014-03-01 and current update as2024-10-24. The539,923-byte current
+snapshot has SHA256 `b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2`.
+Its exact bytes are not asserted to predate2020 or to have been used by the
+Eye author. The [corrected source proof](LUMIKKI_ALIGNMENT.md) tests the
+literal Lumikki heading-to-next-story span under declared character framing.
+It uses only14 conditional character equalities and no reset/prefix premise;
+it does not turn the retrospective CRC word association into a cipher key.

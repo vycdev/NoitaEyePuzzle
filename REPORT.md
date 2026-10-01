@@ -139,8 +139,8 @@ confirmation or complete all-game interaction audit was verified here.
 Run `python scripts/run_all.py`, then
 `python scripts/verify_reproduction.py --git-snapshot`, offline from the
 repository root. Python3.12.10 is the reference. All 28 tests pass. JSON
-records seeds, nulls, bounds, certificates and 41 rebuilt artifact hashes;
-fourteen optional audits are hashed as archived evidence. All26 raw
+records seeds, nulls, bounds, certificates and 46 rebuilt artifact hashes;
+eighteen optional audits are hashed as archived evidence. All27 raw
 sources have provenance. See [the detailed log](notes/INVESTIGATION_LOG.md).
 
 A fresh clone from GitHub at research commit `244d8ce` ran the full pipeline,
@@ -489,3 +489,35 @@ injective-character/common-reset premise. Root independently recomputed
 all108 pair counts,27 pool sizes and six three-way certificates directly
 from the CSV, without importing either producer. This closes the finite
 all-cell excerpt lane under its premise; other sources/framing remain open.
+
+Checkpoint `939f54b` was pushed and rebuilt from a fresh remote clone.
+All43 generated artifacts,17 optional audits and26 raw snapshots match the
+committed blobs;28 tests pass; both subprocesses return0 and the checkout
+is clean. Capture: `scratch/fresh-939f54b-pipeline.log`.
+
+The [higher right-reversal return filter](notes/PREFIX_RIGHT_RETURNS.md)
+adds469 consecutive-return words to the1,009 two-step rows. All six frozen
+rank/reset/equality policies retain nonempty necessary domains. Independent
+scalar replay checks all1,434 reductions, and a separate position-dictionary
+control matches360 domain cases and6,979 literal words. No complete key or
+simultaneous plaintext-rank assignment follows.
+
+The [latent-child adjacent constraints](notes/ADJACENT_LOOKAHEAD.md) connect
+ready-card token choices to immediate future-card tokens and apply exact
+injective matching. Independent complete tiny-key enumeration validates
+the pruning. Two saved blind11-card keys decode their withheld ranks, but
+all83-card calibration runs remain unknown. At the same100k-node bound,
+the controlled variant costs about5.4 times the baseline on this host.
+This is a measured stronger condition, with no Eye exclusion or key.
+
+The [Lumikki alignment audit](notes/LUMIKKI_ALIGNMENT.md) identifies an
+overstrong full-entry assumption in the older source fingerprint. A new
+proof uses only map3/map4 relative columns2..8: fourteen conditional
+character equalities force E2 body46..52 to equal body81..87. Every valid
+length117 excerpt of the frozen Finnish story fails that seven-character
+self-equality under all eight declared title/diacritic/space framings.
+No reset, deck, codebook or copied-prefix premise is used. Root independently
+recomputed all normalized hashes and E1/W1/E2 support counts with correct
+Finnish codepoints. The public Gutenberg text is archived byte-for-byte;
+its exact current bytes are not asserted to predate2020. The retrospective
+`lumikki` CRC association remains a lead rather than an identified key.

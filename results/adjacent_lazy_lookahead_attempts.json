@@ -1,0 +1,1175 @@
+{
+  "kind": "Optional exact latent-child algorithm measurements; limits are not exclusions.",
+  "current_source_sha256": "7d218aa995a875f08bb99ec3f4d2b69c592c21793c0c8be386829659c752d22b",
+  "original_records_and_source_hashes_preserved": true,
+  "original_timings_not_regenerated": true,
+  "timing_provenance": "Elapsed values transcribed from the original command stdout; JSON records and SHA256 preserved separately.",
+  "N83_key_recovered": false,
+  "eye_attempted": false,
+  "attempts": [
+    {
+      "label": "N11_latent_filtered_MRV",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_lazy_child_small.json",
+      "original_tempfile_sha256": "3fcb9f5e139a29b2117f2af28c8d651c846b09b227f52be51cbecbc630bc4344",
+      "elapsed_seconds_observed_in_original_stdout": 1.204,
+      "recipe": "python scripts/adjacent_lazy_lookahead.py --mode search --case small --output SEPARATE.json",
+      "record": {
+        "case": "small",
+        "seed": 8304101,
+        "inference": {
+          "status": "sat",
+          "search_exhausted": true,
+          "stop_reason": null,
+          "statistics": {
+            "search_nodes": 6911,
+            "assigned_card_branches": 1606,
+            "singleton_card_assignments": 93,
+            "processed_trie_edges": 9982,
+            "domain_reductions": 127139,
+            "pruned_states": 5211,
+            "maximum_assigned_cards": 11,
+            "maximum_frontier": 4,
+            "hall_reductions": 1058,
+            "hall_rejections": 23,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 1
+          },
+          "solutions": [
+            {
+              "initial_token_order": [
+                4,
+                2,
+                10,
+                3,
+                9,
+                7,
+                0,
+                1,
+                6,
+                5,
+                8
+              ],
+              "used_training_ranks": [
+                0,
+                3,
+                5,
+                6
+              ],
+              "unobserved_cards_at_completion": [],
+              "completion_fixed_by_bijection": true
+            }
+          ],
+          "size": 11,
+          "training_events": 146,
+          "training_trie_edges": 146,
+          "rank_classes": 127,
+          "training_message_names": [
+            "train_a",
+            "train_b",
+            "train_c",
+            "train_d"
+          ],
+          "training_window_specs": [
+            {
+              "family": "small_word8",
+              "reference": [
+                "train_a",
+                4
+              ],
+              "other": [
+                "train_b",
+                6
+              ],
+              "length": 7
+            },
+            {
+              "family": "small_word4",
+              "reference": [
+                "train_a",
+                11
+              ],
+              "other": [
+                "train_b",
+                15
+              ],
+              "length": 3
+            },
+            {
+              "family": "small_extra6",
+              "reference": [
+                "train_a",
+                12
+              ],
+              "other": [
+                "train_c",
+                9
+              ],
+              "length": 5
+            },
+            {
+              "family": "small_extra5",
+              "reference": [
+                "train_a",
+                14
+              ],
+              "other": [
+                "train_d",
+                7
+              ],
+              "length": 4
+            }
+          ],
+          "paired_window_columns": 19,
+          "two_gap_relations": 123,
+          "support_bound": 4,
+          "declared_allowed_ranks": null,
+          "normalized_common_first_card": null,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity.",
+          "latent_child_arc_consistency": true,
+          "latent_injective_matching": true,
+          "lookahead_work": {
+            "consistency_calls": 2371,
+            "conditional_token_rank_pairs": 411603,
+            "matrices_built": 9484,
+            "arc_applications": 7879,
+            "arc_token_tests": 40939,
+            "arc_token_removals": 299,
+            "matching_calls": 877,
+            "matching_domain_edges": 19085,
+            "latent_rejections": 671,
+            "matching_rejections": 1,
+            "exposed_candidate_tokens_removed": 35,
+            "maximum_constraint_cards": 7
+          },
+          "failure_reasons": {
+            "base_ready_equality_or_Hall": 23,
+            "known_card_rank_outside_propagated_domain": 731,
+            "latent_child_arc_inconsistent": 671,
+            "latent_initial_token_matching_impossible": 1,
+            "rank_fixing_breaks_domain_relations": 2511,
+            "ready_card_has_no_initial_token": 1274
+          },
+          "failure_assigned_card_depths": {
+            "4": 3679,
+            "5": 1532
+          }
+        },
+        "validation": [
+          {
+            "training_literal_replay": true,
+            "training_prior_and_equalities_exact": true,
+            "true_cyclic_initial_order_recovered": true,
+            "true_relative_initial_order_among_heads": true,
+            "compatible_initial_heads": [
+              0
+            ],
+            "wholly_withheld": [
+              {
+                "name": "withheld",
+                "events": 31,
+                "all_compatible_heads_predict_tail_correctly": true,
+                "all_compatible_heads_predict_full_sequence_correctly": true,
+                "candidate_first_ranks": [
+                  3
+                ],
+                "true_first_rank": 3
+              }
+            ]
+          }
+        ],
+        "heldout_scope": [
+          {
+            "name": "withheld",
+            "entire_ciphertext_absent_from_inference": true,
+            "events": 31,
+            "longest_prefix_shared_with_training": 1,
+            "events_beyond_shared_prefix": 30,
+            "tail_events_beyond_shared_prefix": 30,
+            "all_comparisons_involving_this_message_omitted_from_inference": true
+          }
+        ],
+        "known_plaintext_or_true_key_supplied": false,
+        "eye_attempted": false,
+        "source_sha256": "82266cf679d5243d678f04efce71030e158dc66805c8c70e73d2fc92073f7948",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    },
+    {
+      "label": "N83_instrumented_baseline_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_lazy_child_baseline100k.json",
+      "original_tempfile_sha256": "6706231b05784eba2d5688819245b7b8303c379a454ae830292f240c53bc5941",
+      "elapsed_seconds_observed_in_original_stdout": 7.512,
+      "recipe": "python scripts/adjacent_lazy_lookahead.py --mode search --case plant --node-limit 100000 --no-lookahead --output SEPARATE.json",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 10546,
+            "singleton_card_assignments": 2,
+            "processed_trie_edges": 122331,
+            "domain_reductions": 96472,
+            "pruned_states": 89452,
+            "maximum_assigned_cards": 51,
+            "maximum_frontier": 5,
+            "hall_reductions": 5,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "training_message_names": [
+            "east1",
+            "west1",
+            "east2",
+            "west2",
+            "east3",
+            "west3",
+            "east4",
+            "west4"
+          ],
+          "training_window_specs": [
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east1",
+                68
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                40
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                70
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                45
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                80
+              ],
+              "length": 8
+            },
+            {
+              "family": "last_group_core",
+              "reference": [
+                "east4",
+                51
+              ],
+              "other": [
+                "west4",
+                53
+              ],
+              "length": 11
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "east4",
+                84
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "west4",
+                87
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_phase1_17",
+              "reference": [
+                "east4",
+                48
+              ],
+              "other": [
+                "west4",
+                50
+              ],
+              "length": 16
+            },
+            {
+              "family": "last_phase2_30",
+              "reference": [
+                "east4",
+                68
+              ],
+              "other": [
+                "west4",
+                71
+              ],
+              "length": 29
+            }
+          ],
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity.",
+          "latent_child_arc_consistency": false,
+          "latent_injective_matching": true,
+          "lookahead_work": {
+            "consistency_calls": 0,
+            "conditional_token_rank_pairs": 0,
+            "matrices_built": 0,
+            "arc_applications": 0,
+            "arc_token_tests": 0,
+            "arc_token_removals": 0,
+            "matching_calls": 0,
+            "matching_domain_edges": 0,
+            "latent_rejections": 0,
+            "matching_rejections": 0,
+            "exposed_candidate_tokens_removed": 0,
+            "maximum_constraint_cards": 0
+          },
+          "failure_reasons": {
+            "known_card_rank_outside_frozen_prior": 89452
+          },
+          "failure_assigned_card_depths": {
+            "8": 7,
+            "21": 8,
+            "24": 144,
+            "25": 270,
+            "28": 11,
+            "37": 768,
+            "38": 13782,
+            "39": 9960,
+            "41": 74,
+            "42": 1736,
+            "43": 4760,
+            "44": 2149,
+            "45": 30,
+            "46": 577,
+            "47": 258,
+            "49": 944,
+            "50": 17432,
+            "51": 36542
+          }
+        },
+        "validation": [],
+        "heldout_scope": [
+          {
+            "name": "east5",
+            "entire_ciphertext_absent_from_inference": true,
+            "events": 113,
+            "longest_prefix_shared_with_training": 20,
+            "events_beyond_shared_prefix": 93,
+            "tail_events_beyond_shared_prefix": 93,
+            "all_comparisons_involving_this_message_omitted_from_inference": true
+          }
+        ],
+        "known_plaintext_or_true_key_supplied": false,
+        "eye_attempted": false,
+        "source_sha256": "82266cf679d5243d678f04efce71030e158dc66805c8c70e73d2fc92073f7948",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    },
+    {
+      "label": "N83_original_unoptimized_filtered_MRV_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_lazy_child_latent100k.json",
+      "original_tempfile_sha256": "7ff7ba4ac14b1c741eea6ffb548fb770d69d74ebaac87f3b54be9a1cd2a370c5",
+      "elapsed_seconds_observed_in_original_stdout": 104.601,
+      "recipe": "Original pre-interval-mask source, same flags as: python scripts/adjacent_lazy_lookahead.py --mode search --case plant --node-limit 100000",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 13696,
+            "singleton_card_assignments": 12622,
+            "processed_trie_edges": 173005,
+            "domain_reductions": 138911,
+            "pruned_states": 73682,
+            "maximum_assigned_cards": 30,
+            "maximum_frontier": 5,
+            "hall_reductions": 3866,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "training_message_names": [
+            "east1",
+            "west1",
+            "east2",
+            "west2",
+            "east3",
+            "west3",
+            "east4",
+            "west4"
+          ],
+          "training_window_specs": [
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east1",
+                68
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                40
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                70
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                45
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                80
+              ],
+              "length": 8
+            },
+            {
+              "family": "last_group_core",
+              "reference": [
+                "east4",
+                51
+              ],
+              "other": [
+                "west4",
+                53
+              ],
+              "length": 11
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "east4",
+                84
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "west4",
+                87
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_phase1_17",
+              "reference": [
+                "east4",
+                48
+              ],
+              "other": [
+                "west4",
+                50
+              ],
+              "length": 16
+            },
+            {
+              "family": "last_phase2_30",
+              "reference": [
+                "east4",
+                68
+              ],
+              "other": [
+                "west4",
+                71
+              ],
+              "length": 29
+            }
+          ],
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity.",
+          "latent_child_arc_consistency": true,
+          "latent_injective_matching": true,
+          "lookahead_work": {
+            "consistency_calls": 66670,
+            "conditional_token_rank_pairs": 162280530,
+            "matrices_built": 333330,
+            "arc_applications": 395222,
+            "arc_token_tests": 6389628,
+            "arc_token_removals": 2463717,
+            "matching_calls": 22610,
+            "matching_domain_edges": 4081711,
+            "latent_rejections": 40352,
+            "matching_rejections": 0,
+            "exposed_candidate_tokens_removed": 424867,
+            "maximum_constraint_cards": 9
+          },
+          "failure_reasons": {
+            "known_card_rank_outside_frozen_prior": 31864,
+            "latent_child_arc_inconsistent": 40352,
+            "ready_card_has_no_initial_token": 1466
+          },
+          "failure_assigned_card_depths": {
+            "21": 5,
+            "24": 2218,
+            "28": 22792,
+            "29": 47995,
+            "30": 672
+          }
+        },
+        "validation": [],
+        "heldout_scope": [
+          {
+            "name": "east5",
+            "entire_ciphertext_absent_from_inference": true,
+            "events": 113,
+            "longest_prefix_shared_with_training": 20,
+            "events_beyond_shared_prefix": 93,
+            "tail_events_beyond_shared_prefix": 93,
+            "all_comparisons_involving_this_message_omitted_from_inference": true
+          }
+        ],
+        "known_plaintext_or_true_key_supplied": false,
+        "eye_attempted": false,
+        "source_sha256": "82266cf679d5243d678f04efce71030e158dc66805c8c70e73d2fc92073f7948",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    },
+    {
+      "label": "N11_optimized_baseline_MRV",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_lazy_child_small_baseline_mrv.json",
+      "original_tempfile_sha256": "773fc754340045f0b7682ad06caddf54c73bad44eef9165f0524ac28dee740e6",
+      "elapsed_seconds_observed_in_original_stdout": 1.04,
+      "recipe": "python scripts/adjacent_lazy_lookahead.py --mode search --case small --baseline-mrv --output SEPARATE.json",
+      "record": {
+        "case": "small",
+        "seed": 8304101,
+        "inference": {
+          "status": "sat",
+          "search_exhausted": true,
+          "stop_reason": null,
+          "statistics": {
+            "search_nodes": 6914,
+            "assigned_card_branches": 1607,
+            "singleton_card_assignments": 94,
+            "processed_trie_edges": 9988,
+            "domain_reductions": 127144,
+            "pruned_states": 5212,
+            "maximum_assigned_cards": 11,
+            "maximum_frontier": 4,
+            "hall_reductions": 1062,
+            "hall_rejections": 23,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 1
+          },
+          "solutions": [
+            {
+              "initial_token_order": [
+                4,
+                2,
+                10,
+                3,
+                9,
+                7,
+                0,
+                1,
+                6,
+                5,
+                8
+              ],
+              "used_training_ranks": [
+                0,
+                3,
+                5,
+                6
+              ],
+              "unobserved_cards_at_completion": [],
+              "completion_fixed_by_bijection": true
+            }
+          ],
+          "size": 11,
+          "training_events": 146,
+          "training_trie_edges": 146,
+          "rank_classes": 127,
+          "training_message_names": [
+            "train_a",
+            "train_b",
+            "train_c",
+            "train_d"
+          ],
+          "training_window_specs": [
+            {
+              "family": "small_word8",
+              "reference": [
+                "train_a",
+                4
+              ],
+              "other": [
+                "train_b",
+                6
+              ],
+              "length": 7
+            },
+            {
+              "family": "small_word4",
+              "reference": [
+                "train_a",
+                11
+              ],
+              "other": [
+                "train_b",
+                15
+              ],
+              "length": 3
+            },
+            {
+              "family": "small_extra6",
+              "reference": [
+                "train_a",
+                12
+              ],
+              "other": [
+                "train_c",
+                9
+              ],
+              "length": 5
+            },
+            {
+              "family": "small_extra5",
+              "reference": [
+                "train_a",
+                14
+              ],
+              "other": [
+                "train_d",
+                7
+              ],
+              "length": 4
+            }
+          ],
+          "paired_window_columns": 19,
+          "two_gap_relations": 123,
+          "support_bound": 4,
+          "declared_allowed_ranks": null,
+          "normalized_common_first_card": null,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity.",
+          "latent_child_arc_consistency": true,
+          "latent_injective_matching": true,
+          "baseline_exposed_MRV_scores_preserved": true,
+          "lookahead_work": {
+            "consistency_calls": 2373,
+            "conditional_token_rank_pairs": 411618,
+            "matrices_built": 9492,
+            "arc_applications": 7891,
+            "arc_token_tests": 40953,
+            "arc_token_removals": 303,
+            "matching_calls": 879,
+            "matching_domain_edges": 19090,
+            "latent_rejections": 671,
+            "matching_rejections": 1,
+            "exposed_candidate_tokens_removed": 41,
+            "maximum_constraint_cards": 7,
+            "interval_XOR_queries": 91332
+          },
+          "failure_reasons": {
+            "base_ready_equality_or_Hall": 23,
+            "known_card_rank_outside_propagated_domain": 732,
+            "latent_child_arc_inconsistent": 671,
+            "latent_initial_token_matching_impossible": 1,
+            "rank_fixing_breaks_domain_relations": 2511,
+            "ready_card_has_no_initial_token": 1274
+          },
+          "failure_assigned_card_depths": {
+            "4": 3679,
+            "5": 1532,
+            "9": 1
+          }
+        },
+        "validation": [
+          {
+            "training_literal_replay": true,
+            "training_prior_and_equalities_exact": true,
+            "true_cyclic_initial_order_recovered": true,
+            "true_relative_initial_order_among_heads": true,
+            "compatible_initial_heads": [
+              0
+            ],
+            "wholly_withheld": [
+              {
+                "name": "withheld",
+                "events": 31,
+                "all_compatible_heads_predict_tail_correctly": true,
+                "all_compatible_heads_predict_full_sequence_correctly": true,
+                "candidate_first_ranks": [
+                  3
+                ],
+                "true_first_rank": 3
+              }
+            ]
+          }
+        ],
+        "heldout_scope": [
+          {
+            "name": "withheld",
+            "entire_ciphertext_absent_from_inference": true,
+            "events": 31,
+            "longest_prefix_shared_with_training": 1,
+            "events_beyond_shared_prefix": 30,
+            "tail_events_beyond_shared_prefix": 30,
+            "all_comparisons_involving_this_message_omitted_from_inference": true
+          }
+        ],
+        "known_plaintext_or_true_key_supplied": false,
+        "eye_attempted": false,
+        "source_sha256": "693a4c1daadb5d5ef16c42288be376c363de320a803d9e684665a078c5c359c3",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    },
+    {
+      "label": "N83_optimized_baseline_MRV_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_lazy_child_baseline_mrv100k.json",
+      "original_tempfile_sha256": "c7a57713cd557e7f7fc2d79391458f3aab2b207a11ca3535dfcf8ada37f5eeb3",
+      "elapsed_seconds_observed_in_original_stdout": 40.566,
+      "recipe": "python scripts/adjacent_lazy_lookahead.py --mode search --case plant --node-limit 100000 --baseline-mrv --output SEPARATE.json",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 13902,
+            "singleton_card_assignments": 29508,
+            "processed_trie_edges": 210307,
+            "domain_reductions": 147354,
+            "pruned_states": 56590,
+            "maximum_assigned_cards": 51,
+            "maximum_frontier": 5,
+            "hall_reductions": 5,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "training_message_names": [
+            "east1",
+            "west1",
+            "east2",
+            "west2",
+            "east3",
+            "west3",
+            "east4",
+            "west4"
+          ],
+          "training_window_specs": [
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east1",
+                68
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                40
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                70
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                45
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                80
+              ],
+              "length": 8
+            },
+            {
+              "family": "last_group_core",
+              "reference": [
+                "east4",
+                51
+              ],
+              "other": [
+                "west4",
+                53
+              ],
+              "length": 11
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "east4",
+                84
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "west4",
+                87
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_phase1_17",
+              "reference": [
+                "east4",
+                48
+              ],
+              "other": [
+                "west4",
+                50
+              ],
+              "length": 16
+            },
+            {
+              "family": "last_phase2_30",
+              "reference": [
+                "east4",
+                68
+              ],
+              "other": [
+                "west4",
+                71
+              ],
+              "length": 29
+            }
+          ],
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity.",
+          "latent_child_arc_consistency": true,
+          "latent_injective_matching": true,
+          "baseline_exposed_MRV_scores_preserved": true,
+          "lookahead_work": {
+            "consistency_calls": 61718,
+            "conditional_token_rank_pairs": 146277122,
+            "matrices_built": 370226,
+            "arc_applications": 601001,
+            "arc_token_tests": 4159210,
+            "arc_token_removals": 5154391,
+            "matching_calls": 44361,
+            "matching_domain_edges": 2551318,
+            "latent_rejections": 17338,
+            "matching_rejections": 970,
+            "exposed_candidate_tokens_removed": 1654258,
+            "maximum_constraint_cards": 10,
+            "interval_XOR_queries": 10835402
+          },
+          "failure_reasons": {
+            "known_card_rank_outside_frozen_prior": 38282,
+            "latent_child_arc_inconsistent": 17338,
+            "latent_initial_token_matching_impossible": 970
+          },
+          "failure_assigned_card_depths": {
+            "24": 25,
+            "25": 18,
+            "37": 21,
+            "38": 965,
+            "39": 595,
+            "42": 246,
+            "43": 744,
+            "44": 421,
+            "45": 376,
+            "46": 3130,
+            "47": 4063,
+            "49": 7923,
+            "50": 15728,
+            "51": 22335
+          }
+        },
+        "validation": [],
+        "heldout_scope": [
+          {
+            "name": "east5",
+            "entire_ciphertext_absent_from_inference": true,
+            "events": 113,
+            "longest_prefix_shared_with_training": 20,
+            "events_beyond_shared_prefix": 93,
+            "tail_events_beyond_shared_prefix": 93,
+            "all_comparisons_involving_this_message_omitted_from_inference": true
+          }
+        ],
+        "known_plaintext_or_true_key_supplied": false,
+        "eye_attempted": false,
+        "source_sha256": "693a4c1daadb5d5ef16c42288be376c363de320a803d9e684665a078c5c359c3",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    }
+  ]
+}

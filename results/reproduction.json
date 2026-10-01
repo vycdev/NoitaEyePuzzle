@@ -134,6 +134,20 @@
       "results/adjacent_lazy_attempts.json"
     ],
     [
+      "scripts/prefix_right_returns.py"
+    ],
+    [
+      "scripts/adjacent_lazy_lookahead.py"
+    ],
+    [
+      "scripts/adjacent_lazy_lookahead.py",
+      "--replay-result",
+      "results/adjacent_lazy_lookahead_attempts.json"
+    ],
+    [
+      "scripts/lumikki_alignment_probe.py"
+    ],
+    [
       "-m",
       "unittest",
       "discover",
@@ -185,7 +199,10 @@
     "results/prefix_history_probe.json": "e7fd214273d5758b85223e80eac01f6304fec0cefd9c56a29788765e358db4a6",
     "results/adjacent_return_domains.json": "edb97f8520a9326f851dbee56666e09220adf564551aa61e3199d0efa342eb04",
     "results/prefix_right_probe.json": "617e4b6730cedd135c74cb4c12daf136bb50dc79f709665d62d378f2ae7fc583",
-    "results/adjacent_lazy_decoder.json": "4ea10eaf7d7ffbbcf004b6ae64442c16c5a37da15d28e7df56fc3958b4c35cdf"
+    "results/adjacent_lazy_decoder.json": "4ea10eaf7d7ffbbcf004b6ae64442c16c5a37da15d28e7df56fc3958b4c35cdf",
+    "results/prefix_right_returns.json": "076dcd9fea7c5d507de1461ca8c1b7d4b992ba5ae07bfcf1ccb01fbcedd835d2",
+    "results/adjacent_lazy_lookahead.json": "bcdd51dad0c2ffa510d679c850a56b8161ca70c62e7661916e2570aa7df64a0b",
+    "results/lumikki_alignment_probe.json": "e62805bde4167aa748d6a95f642652555c45edc596562b2da23dc6eb76e8fafc"
   },
   "archived_optional_audit_sha256": {
     "results/game_assets.json": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
@@ -204,7 +221,8 @@
     "results/prefix_reverse_solver.json": "0884c5e6e4341c33c4ae4a184a3be89e01bcb4376e914f0b64e03a1353ed3666",
     "results/adjacent_lazy_attempts.json": "63de62416bc6f2b49cf966baebab9810de7ea10705910dbf74fca4ead01e1734",
     "results/lore_crib_probe.json": "fb03b2aab7bea4fcfd3f0801f338a05b69679f13ffa1fcac7658b3feb2255a25",
-    "results/lore_all_text_probe.json": "613faa0086a548bfa3390d93ecdc9fc0c5258dbfdcaba273092a096cf0939475"
+    "results/lore_all_text_probe.json": "613faa0086a548bfa3390d93ecdc9fc0c5258dbfdcaba273092a096cf0939475",
+    "results/adjacent_lazy_lookahead_attempts.json": "4aba8fe5bcb4246d4bd54d0b030902e7a0d94c74b8fa3fc8732aecbaa1478775"
   },
   "optional_audit_scope": "Audits excluded from the default rebuild; regeneration requirements are documented per artifact. Offline verification checks their archived bytes only."
 }

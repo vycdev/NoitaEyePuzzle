@@ -40,6 +40,7 @@ SOURCES = [
     ("mvelzel_factoradic_headers.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/discord-factoradic-audit-2026-07-22.md", MVELZEL, "first-party finite header-group claim for independent reproduction"),
     ("mvelzel_marker_bwt.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/twenty-seventh-three-plane-locale-results-2026-07-24.md", MVELZEL, "first-party locale-header hypothesis; retrospective selection"),
     ("mvelzel_final_row_record.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/twenty-fourth-row-record-transfer-results-2026-07-24.md", MVELZEL, "first-party body-landmark record claim; not a plaintext"),
+    ("gutenberg_45046_finnish.txt", "https://www.gutenberg.org/cache/epub/45046/pg45046.txt", None, "Primary public-domain Finnish Grimm anthology; literal Lumikki source proof under declared character framing"),
 ]
 
 

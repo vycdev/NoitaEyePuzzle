@@ -7,7 +7,7 @@ nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
-game constants, preserves 26 source snapshots, and tests spatial readings,
+game constants, preserves 27 source snapshots, and tests spatial readings,
 statistics, numeric ciphers, cyclic-wheel constraints, storage packing and
 construction clues. All tools run headlessly with the Python standard library.
 
@@ -33,7 +33,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 43 generated artifacts and seventeen archived optional audits.
+hashes of 46 generated artifacts and eighteen archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -143,6 +143,13 @@ It supplies no Eye plaintext and does not rule out other source material.
 The broader [all-English-cell pool](notes/LORE_ALL_TEXT.md) retains some
 binary prefix matches, but lacks the three distinct next characters needed
 by each required three-message branch under the same cipher premise.
+
+The [longer right-reversal returns](notes/PREFIX_RIGHT_RETURNS.md) retain
+nonempty necessary domains. [Latent child constraints](notes/ADJACENT_LOOKAHEAD.md)
+pass independent small-key controls but leave the83-card plant unresolved
+and increase runtime. The [corrected Lumikki source proof](notes/LUMIKKI_ALIGNMENT.md)
+uses only14 retained character equalities and no reset/prefix premise; its
+frozen Finnish story excerpts fail that condition. None recovers Eye text.
 
 ## Workspace
 
