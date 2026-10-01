@@ -8,10 +8,18 @@ The exported documents are dated snapshots, not immutable published versions.
 Do not execute downloaded PHP, Lua, or Python files.
 
 Primary evidence available here means a researcher's original observations
-or extraction. We do **not** have an authenticated Noita executable or a
-fresh disassembly. Xkeeper's integer constants are reported game data.
+or extraction. We do **not** have an authenticated stock Noita executable.
+Continued research now includes a fresh static audit and isolated CPU
+emulation of the user's installed executable. Its file hash, version metadata,
+disassembly and scope are recorded in `results/game_assets.json` and
+`results/native_initializer_emulation.json`; installed `.detour` sections
+make stock-build claims inappropriate. Xkeeper's original constants remain
+reported game data.
 Agreement with ngraham's transcription verifies consistency, not independent
 provenance: both may descend from the same reverse-engineering work.
+The local initializer independently constructs all150 of these words, across
+nine branches and three coordinate inputs. This strengthens the corpus check
+without authenticating every game version or finding a body decoder.
 
 `python scripts/corpus.py` validates every archived file's hash and derives:
 

@@ -123,3 +123,48 @@ The investigation meets the original objective's unsolved-case deliverables:
 organized evidence, reproducible experiments, bounded exclusions, promising
 leads, limits and prioritized next steps. No full decoder is claimed. Final
 documentation is committed and pushed without rewriting shared history.
+
+## 2026-10-01: full-solve stopping condition resumed
+
+The user rejected the earlier fallback completion and explicitly required
+a full solution. The active goal is now a verified decoder for all nine
+messages. `COMPLETION_AUDIT.md` is marked historical; no research milestone
+will satisfy the active stopping condition. See `SOLVE_GOAL.md`.
+
+New independent header work reproduces the factoradic2/12,096 survivor
+count, the East5-first graph trail, prefix-cluster collation and candidate
+cyclic-BWT text `!Fi`. The common fixed centre is automatic for ranks<120.
+The finite enumeration does not correct all retrospective representation
+and semantic choices. No body decoding follows.
+
+Final-row gap11 anchors75/81/48 reproduce their marker differences27/77/33.
+A clean loop means11 distinct values then a return to the first. Exactly
+two occurrences in the full trimmed body fails E4, and an unqualified
+"unique gap11 pair" fails W4. The simple-loop qualifier selects the reported
+records; this selection and trim21 remain retrospective. Their bridges
+have lengths20/21/20 and equal first17 signatures; the late phase has a
+shared30-symbol equality signature.
+
+Local installed-game evidence now checks the raw constants directly:
+all150 low words and146 nonzero high pairs match in the compiled initializer.
+An isolated Unicorn emulator runs allnine constructor branches with three
+coordinate inputs, substituting only vector append and stopping before
+unpacking/rendering. All150 full words match in every relevant branch.
+Noita is never launched. The installed EXE has `.detour` sections and is
+not authenticated stock; the developer EXE lacks almost all payload words.
+
+The next test broadened straight feedback to arbitrary lookup F rather
+than linear coefficients. It checks mod83/101, lags1..4, raw and arbitrary
+injective ciphertext coordinates. All raw combinations are inconsistent
+under the registered same-plaintext correspondences. All combined mixed
+versions force collisions, even after omitting the first lag positions of
+every window to allow entry resets. Boundary-policy sensitivity is preserved.
+Independently of motif correspondences, raw consecutive-alphabet bounds are
+71..72 for a common F and54..56 for message-specific F (mod83); mod101 bounds
+are80..83 and66..68. Large/nonconsecutive alphabets and hidden multi-symbol
+state remain outside scope. Both fields pass raw/mixed planted controls.
+Twenty-four tests now pass, including corpus-based certificate reconstruction.
+
+The previous goal turn is progress: it changed authoritative source/data/code
+state, added direct native-array evidence and narrowed body models. The
+decoder remains unknown. The goal remains active.

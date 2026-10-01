@@ -7,6 +7,11 @@ patterns support a designed encoding; they do not uniquely identify a cipher
 or prove its units are letters. A mod-101 construction/checksum lead survives
 a substantial explicit search correction and deserves further work.
 
+**Active objective:** the user subsequently required a complete decoder for
+all nine messages. The earlier unsolved-case research milestone is historical;
+the goal is active. New evidence from the resumed investigation is recorded
+below and in [the solve log](notes/SOLVE_GOAL.md).
+
 ## How the displayed messages are generated
 
 The [original decompiled function](https://paste.wuffs.org/210324.183539.aez2chwf)
@@ -133,14 +138,16 @@ confirmation or complete all-game interaction audit was verified here.
 
 Run `python scripts/run_all.py`, then
 `python scripts/verify_reproduction.py --git-snapshot`, offline from the
-repository root. Python3.12.10 is the reference. All 18 tests pass. JSON
-records seeds, nulls, bounds, certificates and 13 artifact hashes; 21 raw
+repository root. Python3.12.10 is the reference. All 24 tests pass. JSON
+records seeds, nulls, bounds, certificates and 15 rebuilt artifact hashes;
+three optional local-build audits are hashed as archived evidence. All26 raw
 sources have provenance. See [the detailed log](notes/INVESTIGATION_LOG.md).
 
 A fresh clone from GitHub at research commit `244d8ce` ran the full pipeline,
 passed all 18 tests, matched every archived-source and generated-artifact hash
 against the committed Git blobs, and left the checkout clean. The
-[completion audit](notes/COMPLETION_AUDIT.md) maps the objective to deliverables.
+[historical completion audit](notes/COMPLETION_AUDIT.md) maps the original
+fallback objective to deliverables, not the active full-solve requirement.
 
 Prioritize a frozen mod101 construction rule before new data acquisition;
 verify payload/initial markers against authenticated game builds; use the
@@ -149,3 +156,51 @@ and test compact permutation actions against **all** headers,
 resynchronizations and equality patterns with matched controls. Obtain a
 justified crib or action assignment before an unconstrained language-driven
 key search. A solve must reproducibly explain and decode all nine messages.
+
+## Continued full-solve investigation
+
+An independent implementation now reproduces the candidate factoradic header
+reading, the graph-selected East5-first order and cyclic-BWT output `!Fi`.
+The finite header predicate has2 survivors among12,096 graph-conditioned
+assignments. One-cycle BWT has2,520/22,680 observed-multiset orderings;
+1,031 also recover three in-range triplets, and one gives the retrospectively
+chosen text. Centre fixing is automatic below rank120. These exact counts
+calibrate the declared conditional calculations, not the history of chosen
+representations or country/language semantics. The bodies are not decoded.
+
+The final-row clean gap11 loops have anchors75/81/48 at trimmed starts16/18/17.
+Their differences recover headers27/77/33. A clean loop requires11 distinct
+values followed by its first value; exactly two total body occurrences is
+incorrect for E4. W4 also has a nonsimple gap11 pair. The reported phase1
+bridge lengths20/21/20 and equal first17 signatures, and the phase2 shared30
+signature, are reproduced. Selecting these records remains retrospective.
+
+Direct installed-file evidence strengthens the raw corpus audit. All150
+constant lows and146 nonzero high pairs match the compiled initializer.
+An isolated CPU emulator constructs every word in allnine branches under
+three coordinate controls (27 runs), stopping before base7 unpacking/rendering.
+Only vector append is substituted; unexpected external targets abort.
+This does not execute Noita. The executable includes `.detour` sections and
+has not been authenticated against stock depot bytes. The native audit is
+optional and cannot be regenerated without a local game installation.
+
+New exact feedback tests permit an **arbitrary lookup table** F rather than
+a polynomial: `c_i=a*p_i+F(c_(i-d))`, d1..4, mod83/101. All raw models fail
+the registered equal-plaintext correspondences. Allowing arbitrary injective
+ciphertext coordinates also forces collisions in the combined contexts.
+Omitting the first d positions of every window to allow entry resets leaves
+one forced pair for each lag:6=25,21=25,41=57,19=49. These are conditional
+exclusions; the correspondence assumption remains material.
+
+A separate bound uses all transitions and requires no motif correspondence:
+raw consecutive-letter codes need at least71..72 symbols for a shared F,
+54..56 for message-specific F (mod83). Mod101 minima are80..83 and66..68.
+Both fields pass nonlinear raw/mixed planted controls; certificate tests
+reconstruct each equation from the actual corpus. Unknown mixed-coordinate
+small alphabets, multiple-predecessor/deck state and non-text units are not
+rejected by this bound. They remain decoder targets, not identified answers.
+
+The full offline pipeline now runs24 tests and rebuilds15 artifacts from26
+source snapshots. Three optional local-build audit artifacts are hashed as
+archived evidence rather than claimed as offline-regenerated outputs. No
+full decoder or verified body plaintext has been recovered.

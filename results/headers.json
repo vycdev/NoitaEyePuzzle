@@ -1,0 +1,528 @@
+{
+  "status": "STRUCTURAL HEADER AUDIT; bodies remain undecoded",
+  "hypothesis_source": "data/raw/mvelzel_factoradic_headers.md; new independent implementation",
+  "headers": {
+    "east1": {
+      "rank": 50,
+      "digits": [
+        2,
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "order": 4,
+      "newline_preimage": 5
+    },
+    "west1": {
+      "rank": 80,
+      "digits": [
+        3,
+        1,
+        0
+      ],
+      "permutation": [
+        0,
+        4,
+        2,
+        3,
+        1,
+        5
+      ],
+      "order": 2,
+      "newline_preimage": 5
+    },
+    "east2": {
+      "rank": 36,
+      "digits": [
+        1,
+        2,
+        1
+      ],
+      "permutation": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "order": 4,
+      "newline_preimage": 5
+    },
+    "west2": {
+      "rank": 76,
+      "digits": [
+        3,
+        0,
+        1
+      ],
+      "permutation": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      "order": 6,
+      "newline_preimage": 3
+    },
+    "east3": {
+      "rank": 63,
+      "digits": [
+        2,
+        2,
+        3
+      ],
+      "permutation": [
+        0,
+        3,
+        4,
+        2,
+        5,
+        1
+      ],
+      "order": 5,
+      "newline_preimage": 4
+    },
+    "west3": {
+      "rank": 34,
+      "digits": [
+        1,
+        1,
+        4
+      ],
+      "permutation": [
+        0,
+        2,
+        3,
+        5,
+        1,
+        4
+      ],
+      "order": 5,
+      "newline_preimage": 3
+    },
+    "east4": {
+      "rank": 27,
+      "digits": [
+        1,
+        0,
+        2
+      ],
+      "permutation": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "order": 6,
+      "newline_preimage": 4
+    },
+    "west4": {
+      "rank": 77,
+      "digits": [
+        3,
+        0,
+        2
+      ],
+      "permutation": [
+        0,
+        4,
+        1,
+        5,
+        3,
+        2
+      ],
+      "order": 5,
+      "newline_preimage": 3
+    },
+    "east5": {
+      "rank": 33,
+      "digits": [
+        1,
+        1,
+        3
+      ],
+      "permutation": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "order": 5,
+      "newline_preimage": 4
+    }
+  },
+  "conditional_universe": {
+    "multiset_assignments": 22680,
+    "in_range": 15120,
+    "distinct": 12096
+  },
+  "factoradic_survivors": [
+    {
+      "third_digits": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        4,
+        2,
+        2,
+        3
+      ],
+      "ranks": [
+        50,
+        80,
+        36,
+        76,
+        63,
+        34,
+        27,
+        77,
+        33
+      ]
+    },
+    {
+      "third_digits": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        2,
+        1,
+        3
+      ],
+      "ranks": [
+        50,
+        80,
+        36,
+        77,
+        63,
+        34,
+        27,
+        76,
+        33
+      ]
+    }
+  ],
+  "observed_factoradic_predicate": true,
+  "graph": {
+    "edge_definition": "middle -> first-1",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "perfect_linear_trail_cyclic_starts": [
+      "east5"
+    ],
+    "selected_trail": [
+      "east5",
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ]
+  },
+  "bwt": {
+    "last": [
+      3,
+      0,
+      0,
+      1,
+      1,
+      3,
+      4,
+      2,
+      2
+    ],
+    "lf": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      7,
+      8,
+      4,
+      5
+    ],
+    "lf_cycle_count": 1,
+    "restored": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      2,
+      4,
+      3
+    ],
+    "base5_triplets": [
+      1,
+      38,
+      73
+    ],
+    "ascii_plus32": "!Fi",
+    "conditional_ordering_counts": {
+      "orderings": 22680,
+      "one_cycle": 2520,
+      "values_in_range": 1031,
+      "exact_chosen_text": 1
+    }
+  },
+  "prefix_tree": {
+    "clusters": [
+      [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      [
+        "east1",
+        "west1",
+        "east2",
+        "west2",
+        "east3",
+        "west3",
+        "east4",
+        "west4",
+        "east5"
+      ],
+      [
+        "west2",
+        "east3",
+        "west3",
+        "east4",
+        "west4",
+        "east5"
+      ],
+      [
+        "east3",
+        "east4",
+        "west4",
+        "east5"
+      ],
+      [
+        "east4",
+        "west4",
+        "east5"
+      ]
+    ],
+    "third_first_sort": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east4",
+      "west4",
+      "east5",
+      "east3",
+      "west3"
+    ],
+    "all_clusters_contiguous": true
+  },
+  "final_landmarks": {
+    "records": {
+      "east4": {
+        "trim": 21,
+        "all_gap11_pairs": [
+          {
+            "global_start": 37,
+            "trimmed_start": 16,
+            "anchor": 75,
+            "body_occurrences": 3,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ],
+        "exactly_two_occurrences": [],
+        "simple_loops": [
+          {
+            "global_start": 37,
+            "trimmed_start": 16,
+            "anchor": 75,
+            "body_occurrences": 3,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ]
+      },
+      "west4": {
+        "trim": 21,
+        "all_gap11_pairs": [
+          {
+            "global_start": 39,
+            "trimmed_start": 18,
+            "anchor": 81,
+            "body_occurrences": 2,
+            "first_occurrence": true,
+            "simple_loop": true
+          },
+          {
+            "global_start": 108,
+            "trimmed_start": 87,
+            "anchor": 30,
+            "body_occurrences": 3,
+            "first_occurrence": false,
+            "simple_loop": false
+          }
+        ],
+        "exactly_two_occurrences": [
+          {
+            "global_start": 39,
+            "trimmed_start": 18,
+            "anchor": 81,
+            "body_occurrences": 2,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ],
+        "simple_loops": [
+          {
+            "global_start": 39,
+            "trimmed_start": 18,
+            "anchor": 81,
+            "body_occurrences": 2,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ]
+      },
+      "east5": {
+        "trim": 21,
+        "all_gap11_pairs": [
+          {
+            "global_start": 38,
+            "trimmed_start": 17,
+            "anchor": 48,
+            "body_occurrences": 2,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ],
+        "exactly_two_occurrences": [
+          {
+            "global_start": 38,
+            "trimmed_start": 17,
+            "anchor": 48,
+            "body_occurrences": 2,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ],
+        "simple_loops": [
+          {
+            "global_start": 38,
+            "trimmed_start": 17,
+            "anchor": 48,
+            "body_occurrences": 2,
+            "first_occurrence": true,
+            "simple_loop": true
+          }
+        ]
+      }
+    },
+    "one_clean_record_each": true,
+    "anchors": [
+      75,
+      81,
+      48
+    ],
+    "starts": [
+      16,
+      18,
+      17
+    ],
+    "headers": [
+      27,
+      77,
+      33
+    ],
+    "differences": [
+      27,
+      77,
+      33
+    ],
+    "limitations": "Clean=11 distinct values followed by a repeat of the first. Exactly two occurrences in the whole body is NOT required and fails E4. Gap11 and trim21 were learned retrospectively; W4 has another nonsimple gap11 pair.",
+    "phase_signatures": {
+      "phase2_starts": {
+        "east4": 68,
+        "west4": 71,
+        "east5": 69
+      },
+      "phase2_first30_equal": true,
+      "phase1_starts": {
+        "east4": 48,
+        "west4": 50,
+        "east5": 49
+      },
+      "phase1_lengths": [
+        20,
+        21,
+        20
+      ],
+      "phase1_first17_equal": true
+    }
+  },
+  "interpretation_limits": [
+    "The centre-fixed property is automatic for ranks below120.",
+    "Enumeration is conditional on known first-two-digit graph and observed third-digit multiset.",
+    "Graph convention, representation, BWT serialization, ASCII+32 and semantic country reading were selected retrospectively.",
+    "Exact finite counts do not measure discovery probability and do not establish author intent.",
+    "No generating body update or plaintext follows from these fields."
+  ]
+}

@@ -21,6 +21,7 @@ def main() -> None:
     reproduction = json.loads((ROOT / "results/reproduction.json").read_text("utf-8"))
     expected = {"data/raw/" + s["file"]: s["sha256"] for s in manifest["sources"] if "sha256" in s}
     expected.update(reproduction["output_sha256"])
+    expected.update(reproduction.get("archived_optional_audit_sha256", {}))
     for name, digest in expected.items():
         assert sha((ROOT / name).read_bytes()) == digest, f"filesystem mismatch: {name}"
         if args.git_snapshot:
@@ -28,6 +29,7 @@ def main() -> None:
             assert sha(data) == digest, f"Git blob mismatch: {name}"
     print(json.dumps({"raw_sources_verified": len(manifest["sources"]),
                       "generated_artifacts_verified": len(reproduction["output_sha256"]),
+                      "archived_optional_audits_verified": len(reproduction.get("archived_optional_audit_sha256", {})),
                       "git_snapshot_verified": args.git_snapshot, "full_resolution": not reproduction["quick"]}, indent=2))
 
 

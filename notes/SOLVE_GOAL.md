@@ -1,0 +1,51 @@
+# Active stopping condition
+
+The user rejected the unsolved-case investigation milestone and instructed:
+
+> the goal is to solve the eye messages, dont stop until you solve the eye messages
+
+The active objective is to recover a concrete mechanism and encoded content
+that consistently explains all nine messages, implement a reproducible
+decoder, and independently verify it. Research progress, statistical leads,
+partial header interpretations and a clean repository do not satisfy this
+stopping condition. No solution is claimed. The goal remains active.
+
+The original no-GUI/no-computer-use restriction and repository preservation,
+periodic commit/push, reproducibility and evidence requirements still apply.
+
+## Restart, 2026-10-01
+
+Archived five additional pinned primary researcher reports, then implemented
+the header-group and cyclic-BWT calculations independently. The finite
+counts reproduce. A candidate `!Fi` header reading still has retrospective
+selection and does not decode the bodies. The final-row pointer proposal
+requires a simple loop (11 distinct values then its first value), rather
+than exactly two occurrences in the whole body; the latter fails E4.
+
+Found a local Noita install and audited it read-only. Native CPU emulation
+verifies all150 constructed words across nine branches and three coordinate
+controls without running the game. This replaces one source-lineage concern
+with direct installed-file evidence, not stock-build authentication. Noita's
+installed executable has `.detour` sections; version metadata alone cannot
+authenticate it. The developer executable lacks almost all Eye constant words.
+
+## Next finite body test, frozen before execution
+
+Test an arbitrary predecessor feedback lookup, without restricting it to a
+linear/polynomial function. For each modulus83/101 and lag1..4, solve exact
+equations for a common lookup table F using the already registered repeated
+contexts: first core, last core, last long-gap, 17-position bridge and
+30-position late phase. Test straight visible numerical outputs and a
+pairwise-distinct unknown ciphertext coordinate table. Preserve algebraic
+certificates for contradictions; passing is only necessary.
+
+Independently bound the plaintext consecutive alphabet by grouping all
+successor values by predecessor. Every group, after one common affine scale,
+must fit a cyclic interval with size K. Test shared and message-specific F;
+this bound needs no equal-plaintext window assumption. Controls must accept
+a planted arbitrary nonlinear table, accept a mixed-label version, and verify
+a known contradiction certificate before interpreting Eye results.
+
+These tests do not cover hidden multi-symbol state, position/deck memory,
+homophony or arbitrary nonconsecutive plaintext codes. They are an attempt
+to narrow the actual decoder, not a replacement success criterion.

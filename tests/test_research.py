@@ -9,6 +9,8 @@ import sys
 import unittest
 from collections import Counter
 from pathlib import Path
+from itertools import permutations
+import struct
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -19,6 +21,9 @@ from cipher_models import circular_cover, controls, plaintext_memory
 from deck_model import actions, encrypt, decrypt
 from structure import equality_pattern, lag_counts, markov_no_repeat, stats
 from wheel_constraints import audit, equations, control, find_windows, PATTERNS
+from headers import unrank, compose, inverse, group, inverse_cyclic_bwt, forward_cyclic_bwt, landmarks
+from game_assets import wak_index
+from nonlinear_feedback import controls as nonlinear_controls
 
 
 class CorpusTests(unittest.TestCase):
@@ -82,6 +87,92 @@ class CorpusTests(unittest.TestCase):
         tree = prefix_trie_counts([m["values"][1:] for m in load().values()])
         self.assertEqual(sum(tree.values()), 918)
         self.assertEqual(sum(v * n for v, n in tree.items()), 37774)
+
+
+class ContinuedSolveTests(unittest.TestCase):
+    def test_factoradic_against_brute_permutations(self):
+        for rank, p in enumerate(permutations(range(6))):
+            self.assertEqual(unrank(rank), p)
+            self.assertEqual(compose(p, inverse(p)), tuple(range(6)))
+        self.assertEqual(len(group([unrank(50), unrank(80), unrank(36)])), 8)
+        with self.assertRaises(ValueError):
+            unrank(720)
+
+    def test_cyclic_bwt_independent_rotation_roundtrip(self):
+        rng = random.Random(13583)
+        for n in range(1, 30):
+            seq = [rng.randrange(5) for _ in range(n)]
+            last, row = forward_cyclic_bwt(seq)
+            recovered, lf, cycles = inverse_cyclic_bwt(last, row)
+            self.assertEqual(recovered, seq)
+        recovered, lf, cycles = inverse_cyclic_bwt([3, 0, 0, 1, 1, 3, 4, 2, 2])
+        self.assertEqual(recovered, [0, 0, 1, 1, 2, 3, 2, 4, 3])
+        self.assertEqual(cycles, 1)
+
+    def test_simple_loop_selector_qualification(self):
+        result = landmarks(load())
+        self.assertTrue(result["one_clean_record_each"])
+        self.assertEqual(result["anchors"], [75, 81, 48])
+        self.assertEqual(result["differences"], result["headers"])
+        self.assertEqual(len(result["records"]["west4"]["all_gap11_pairs"]), 2)
+        self.assertEqual(result["records"]["east4"]["exactly_two_occurrences"], [])
+        self.assertTrue(result["phase_signatures"]["phase1_first17_equal"])
+        self.assertTrue(result["phase_signatures"]["phase2_first30_equal"])
+
+    def test_wak_reader_synthetic_and_bounds(self):
+        name, payload = b"data/a.txt", b"bounded-test"
+        first = 16 + 12 + len(name)
+        archive = struct.pack("<4I", 0, 1, first, 0) + struct.pack("<3I", first, len(payload), len(name)) + name + payload
+        self.assertEqual(wak_index(archive), {"data/a.txt": (first, len(payload))})
+        with self.assertRaises(ValueError):
+            wak_index(archive[:-1])
+        with self.assertRaises(ValueError):
+            wak_index(b"short")
+
+    def test_arbitrary_feedback_positive_controls(self):
+        result = nonlinear_controls()
+        self.assertTrue(result["arbitrary_nonlinear_table_passes"])
+        self.assertTrue(result["mixed_label_control_passes"])
+        self.assertTrue(result["field101_raw_and_mixed_controls_pass"])
+
+    def test_feedback_certificates_refer_to_actual_corpus(self):
+        data = load()
+        result = json.loads((ROOT / "results/nonlinear_feedback.json").read_text("utf-8"))
+        checked = 0
+        for record in result["correspondence_audits"] + result["entry_reset_sensitivity"]:
+            cert = record["audit"].get("certificate")
+            if not cert:
+                continue
+            mixed, lag, modulus = record["mixed_ciphertext_coordinates"], record["lag"], record["modulus"]
+            nvars = 166 if mixed else 83
+            combined = [0] * (nvars + 1)
+            for term in cert["terms"]:
+                source = term["source"]
+                an, ai = source["reference"]
+                bn, bi = source["other"]
+                a, b = data[an]["values"], data[bn]["values"]
+                ap, bp, ac, bc = a[ai - lag], b[bi - lag], a[ai], b[bi]
+                self.assertEqual(source["previous_symbols"], [ap, bp])
+                self.assertEqual(source["current_symbols"], [ac, bc])
+                row = [0] * (nvars + 1)
+                if mixed:
+                    for index, coefficient in [(ac, 1), (bc, -1), (83 + ap, -1), (83 + bp, 1)]:
+                        row[index] = (row[index] + coefficient) % modulus
+                else:
+                    row[ap] += 1
+                    row[bp] -= 1
+                    row[-1] = ac - bc
+                row = [v % modulus for v in row]
+                self.assertEqual(row, term["equation"])
+                combined = [(s + term["multiplier"] * v) % modulus for s, v in zip(combined, row)]
+            self.assertEqual(combined, cert["linear_combination"])
+            if record["audit"]["inconsistent"]:
+                self.assertEqual(combined, [0] * nvars + [1])
+            else:
+                self.assertEqual(sum(v != 0 for v in combined[:-1]), 2)
+                self.assertEqual(combined[-1], 0)
+            checked += 1
+        self.assertGreater(checked, 20)
 
 
 class StatisticalTests(unittest.TestCase):

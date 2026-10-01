@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 NGRAHAM = "901123781c8af9a164bd71bda082391933611162"
 GIST = "ce0bde0e455a91c1f441800ab98fcfe25bdacb92"
+MVELZEL = "0ba8ca9ed4660d74f68abafa3e4743935222e885"
 SOURCES = [
     ("ngraham_eyes.json", f"https://raw.githubusercontent.com/ngraham20/NoitaCryptographyResearch/{NGRAHAM}/eye/eyes.json", NGRAHAM, "community transcription"),
     ("ngraham_trigrams.csv", f"https://raw.githubusercontent.com/ngraham20/NoitaCryptographyResearch/{NGRAHAM}/eye/reference/noita_eye_data_trigrams.csv", NGRAHAM, "community numeric transcription"),
@@ -34,6 +35,11 @@ SOURCES = [
     ("crc_catalogue.html", "https://reveng.sourceforge.io/crc-catalogue/17plus.htm", None, "CRC parameter catalogue; source for standard check vector"),
     ("glyph_lore_wiki.html", "https://noita.wiki.gg/wiki/Glyphs", None, "community transcription of game lore; not authenticated game assets"),
     ("emerald_tablet_wiki.html", "https://noita.wiki.gg/wiki/Emerald_Tablet", None, "community transcription of related lore and candidate phrases"),
+    ("mvelzel_current_state.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/working-set/current-state.md", MVELZEL, "first-party research state; claims to audit, not a verified decoder"),
+    ("mvelzel_next_actions.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/working-set/next-actions.md", MVELZEL, "first-party unsolved model inventory"),
+    ("mvelzel_factoradic_headers.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/discord-factoradic-audit-2026-07-22.md", MVELZEL, "first-party finite header-group claim for independent reproduction"),
+    ("mvelzel_marker_bwt.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/twenty-seventh-three-plane-locale-results-2026-07-24.md", MVELZEL, "first-party locale-header hypothesis; retrospective selection"),
+    ("mvelzel_final_row_record.md", f"https://raw.githubusercontent.com/mvelzel/eye-vibe/{MVELZEL}/docs/twenty-fourth-row-record-transfer-results-2026-07-24.md", MVELZEL, "first-party body-landmark record claim; not a plaintext"),
 ]
 
 

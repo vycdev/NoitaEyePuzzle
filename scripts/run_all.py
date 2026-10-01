@@ -10,6 +10,17 @@ import sys
 
 from corpus import ROOT
 
+REBUILT_FILES = [
+    "data/derived/messages.json", "data/derived/ninji_render_function.c",
+    "data/derived/source_audit.json", "data/derived/trigrams.csv",
+    "results/cipher_models.json", "results/construction.json", "results/direction_paths.csv",
+    "results/eye_coordinates.csv", "results/spatial.json", "results/structure.json",
+    "results/toy_deck_model.json", "results/transitions.csv", "results/wheel_constraints.json",
+    "results/headers.json", "results/nonlinear_feedback.json",
+]
+OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
+                   "results/native_initializer_emulation.json"]
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
@@ -18,6 +29,7 @@ def main() -> None:
     commands = [["scripts/corpus.py"], ["scripts/spatial.py"], ["scripts/structure.py"],
                 ["scripts/cipher_models.py"], ["scripts/wheel_constraints.py"], ["scripts/deck_model.py"],
                 ["scripts/construction.py"],
+                ["scripts/headers.py"], ["scripts/nonlinear_feedback.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]
@@ -25,11 +37,13 @@ def main() -> None:
     for command in commands:
         print("Running: " + " ".join([sys.executable, *command]), flush=True)
         subprocess.run([sys.executable, "-X", "utf8", *command], cwd=ROOT, check=True)
-    outputs = sorted((ROOT / "results").glob("*")) + sorted((ROOT / "data/derived").glob("*"))
-    hashes = {str(p.relative_to(ROOT)).replace("\\", "/"): hashlib.sha256(p.read_bytes()).hexdigest()
-              for p in outputs if p.is_file() and p.name != "reproduction.json"}
+    hashes = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest() for name in REBUILT_FILES}
+    optional = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
+                for name in OPTIONAL_AUDITS if (ROOT / name).is_file()}
     reproduction = {"python": platform.python_version(), "quick": args.quick,
-                    "commands": commands, "output_sha256": hashes}
+                    "commands": commands, "output_sha256": hashes,
+                    "archived_optional_audit_sha256": optional,
+                    "optional_audit_scope": "Local game/dependencies required to regenerate; offline pipeline verifies archived bytes only."}
     (ROOT / "results/reproduction.json").write_text(json.dumps(reproduction, indent=2) + "\n", "utf-8", newline="\n")
     print("All experiments and verification passed.")
 

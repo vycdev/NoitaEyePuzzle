@@ -1,5 +1,10 @@
 # Objective completion audit
 
+**Historical milestone only.** The user subsequently required a full solve
+and asked work to continue until all nine messages are decoded. The earlier
+fallback completion described below does not meet the active stopping
+condition. No solution has been found, and the full-solve goal is active.
+
 The original [objective](OBJECTIVE.md) permits an unsolved outcome when the
 repository contains substantial, reproducible progress and an honest report.
 That is the outcome of this investigation. No full solution was found.

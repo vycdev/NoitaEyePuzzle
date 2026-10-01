@@ -30,3 +30,38 @@ record has yet been verified here. We do not infer either that meaningful
 plaintext is guaranteed or that the puzzle is a hoax. The reported disassembly
 concerns the rendering function; it does not constitute a full audit of all
 game mechanics or all versions.
+
+## Continued full-solve sources and local evidence
+
+Five further reports from the same pinned mvelzel commit are archived:
+`mvelzel_current_state.md`, `mvelzel_next_actions.md`,
+`mvelzel_factoradic_headers.md`, `mvelzel_marker_bwt.md` and
+`mvelzel_final_row_record.md`. Their factoradic finite counts, cyclic BWT
+output, clean-loop anchors and two-phase equality signatures were recomputed
+with new code here. The interpretations remain hypotheses; their discovery
+selection is not calibrated by the finite conditional enumeration.
+The GitHub commits API confirmed this repository's current head is still
+`0ba8ca9ed4660d74f68abafa3e4743935222e885`, dated2026-07-31.
+
+Local installation version metadata is
+`9dbd52ced019a643169a2db02f46c77f8766c6e5`, branch `master`.
+The installed executable contains `.detour` sections and has not been matched
+to authenticated stock depot bytes. Its SHA-256 is
+`808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd`.
+Fresh static audit locates all150 low-word instructions in canonical order
+and all146 explicit nonzero high/low pairs. CPU-only emulation of the
+constant-construction region reproduces all150 complete words in27 runs.
+The sole substituted function is bounded `std::vector::push_back`; all other
+external targets abort. The game process is never started.
+
+The local WAK has14,745 entries, SHA-256
+`c95a0c01a55ec29267afef6bbec8a0cae0ba2b350638e2203674ed4dfb9227c3`.
+The seven literal keyword misses are narrowly scoped. Of146 unique packed
+words, only integer140 occurs (twice); no nonzero-high full payload word hits.
+Neither result proves there are no encoded or indirect clues.
+
+Implementation references: [original WAK reader](https://github.com/zatherz/wpak/blob/master/wak.lua),
+[Capstone API](https://www.capstone-engine.org/lang_python.html),
+[Unicorn API](https://www.unicorn-engine.org/docs/tutorial.html).
+Installed distributions: Capstone5.0.9 (binding API reports5.0.7), Unicorn2.1.4.
+No game executable or archive is distributed with this repository.

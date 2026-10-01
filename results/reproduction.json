@@ -24,6 +24,12 @@
       "scripts/construction.py"
     ],
     [
+      "scripts/headers.py"
+    ],
+    [
+      "scripts/nonlinear_feedback.py"
+    ],
+    [
       "-m",
       "unittest",
       "discover",
@@ -33,6 +39,10 @@
     ]
   ],
   "output_sha256": {
+    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "data/derived/ninji_render_function.c": "b305c69a527f68f353c7eb06424a20a430c5c17aaa6de5371a2a339bba589d40",
+    "data/derived/source_audit.json": "60b62a3bcfeeb1038dbe0e2f43fc2cb46419623ae4da73553dbfd2a153bad335",
+    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466",
     "results/cipher_models.json": "e640b190430aa94a441a3db2cf95d464d14afac0843e8d2d7b34b84f0f2ba52b",
     "results/construction.json": "c28e9fd7634fb748a8c2d88fe995ef077bd9ce281b8a1bd4d791babceaa61515",
     "results/direction_paths.csv": "ce35d523d342a7094a8b14d781c595550f8ebd1710c8036fd2b7b50a4d0a458d",
@@ -42,9 +52,13 @@
     "results/toy_deck_model.json": "d2d446683bd1c903e8817c9d0396d2b54f2bceb2e4b858345916bf3d0a82436c",
     "results/transitions.csv": "deb3defaa19ec884f96fefeface44ecbcf03fc2dca44809c2dc9d0ea33f2c82e",
     "results/wheel_constraints.json": "9105837767f471d9b1ca99bba1733e9f8c4018a2610b3bc1c671205b8620c334",
-    "data/derived/messages.json": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
-    "data/derived/ninji_render_function.c": "b305c69a527f68f353c7eb06424a20a430c5c17aaa6de5371a2a339bba589d40",
-    "data/derived/source_audit.json": "60b62a3bcfeeb1038dbe0e2f43fc2cb46419623ae4da73553dbfd2a153bad335",
-    "data/derived/trigrams.csv": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
-  }
+    "results/headers.json": "c24c5bc2e7337986e519906517e7e066c945c47ab00149f2d6c23415214a615c",
+    "results/nonlinear_feedback.json": "d9686d6eadcce289e998495c5a853aed79db4aef8ea97772258929137d6bfe1d"
+  },
+  "archived_optional_audit_sha256": {
+    "results/game_assets.json": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
+    "results/noita_eye_initializer.asm": "49730280f5212e36fcd67787cc54642b99af238e074ba19943a72010ac8aa5fe",
+    "results/native_initializer_emulation.json": "450096a5c940912996c4b23e8b0ff82288625a648f94601c6eb3b423077340e8"
+  },
+  "optional_audit_scope": "Local game/dependencies required to regenerate; offline pipeline verifies archived bytes only."
 }

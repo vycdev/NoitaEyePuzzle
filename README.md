@@ -2,8 +2,12 @@
 
 Reproducible research into the nine Eye Messages. **No solution is claimed.**
 
+The active goal is now a complete, independently verified decoder for all
+nine messages. The earlier investigation milestone did not meet that stricter
+stopping condition; research continues from the archived experiments.
+
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
-game constants, preserves 21 source snapshots, and tests spatial readings,
+game constants, preserves 26 source snapshots, and tests spatial readings,
 statistics, numeric ciphers, cyclic-wheel constraints, storage packing and
 construction clues. All tools run headlessly with the Python standard library.
 
@@ -25,12 +29,14 @@ python scripts/run_all.py
 python scripts/verify_reproduction.py --git-snapshot
 ```
 
-The first command rebuilds derived data and results offline and runs 18 tests.
+The first command rebuilds derived data and results offline and runs 24 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 13 generated artifacts. The second command checks filesystem bytes
-and committed Git blobs.
+hashes of 15 generated artifacts and three archived optional build audits.
+The second command checks filesystem bytes and committed Git blobs. The
+optional build audits are preserved evidence; reproducing them requires a
+local game installation and the isolated dependencies documented below.
 
 `python scripts/run_all.py --quick` is a smoke run and **replaces statistical
 results with lower-resolution results**. Use a disposable checkout or rerun
@@ -41,6 +47,26 @@ snapshots stay unchanged unless `--refresh` is explicitly requested.
 `data/raw/manifest.json` records URLs, revisions, retrieval times and hashes.
 `.gitattributes` preserves raw bytes and gives generated text LF newlines.
 Source refreshes change evidence and require a new investigation.
+
+## Continued decoder work
+
+The active [solve goal](notes/SOLVE_GOAL.md) adds an independent factoradic
+header/BWT audit, exact nonlinear-feedback certificates and a local-build
+audit. The candidate header reading `!Fi` does not decode the bodies. Arbitrary
+predecessor-feedback tables still fail the registered correspondences under
+explicit assumptions. Unknown multi-symbol/deck state remains under study.
+
+Optional local build checks (never start Noita):
+
+```text
+python scripts/game_assets.py "PATH/TO/Noita" --disassemble --deps scratch/research-deps
+python scripts/emulate_initializer.py "PATH/TO/Noita/noita.exe" --deps scratch/research-deps
+```
+
+The isolated dependencies are `capstone==5.0.9` and `unicorn==2.1.4`.
+The initializer emulation verifies every constructed word in all nine
+branches with three coordinate inputs, stopping before unpacking/rendering.
+Installed-file hashes are recorded; these do not authenticate a stock build.
 
 ## Workspace
 
