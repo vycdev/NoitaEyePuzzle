@@ -137,6 +137,11 @@ repository root. Python3.12.10 is the reference. All 18 tests pass. JSON
 records seeds, nulls, bounds, certificates and 13 artifact hashes; 21 raw
 sources have provenance. See [the detailed log](notes/INVESTIGATION_LOG.md).
 
+A fresh clone from GitHub at research commit `244d8ce` ran the full pipeline,
+passed all 18 tests, matched every archived-source and generated-artifact hash
+against the committed Git blobs, and left the checkout clean. The
+[completion audit](notes/COMPLETION_AUDIT.md) maps the objective to deliverables.
+
 Prioritize a frozen mod101 construction rule before new data acquisition;
 verify payload/initial markers against authenticated game builds; use the
 x26/x58 certificate to validate or relax precise motif correspondences;

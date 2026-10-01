@@ -107,3 +107,19 @@ and tablet cribs do not establish the language of these messages.
 Added LF-stable generated files and a Git-blob hash verifier. Full pipeline
 passes all18 tests. The remaining release gate is fresh-checkout reproduction
 and remote synchronization verification; its result will be recorded below.
+
+## 2026-10-01: fresh-checkout release verification
+
+Pushed research commit `244d8ce`, then cloned the configured GitHub remote
+into ignored `scratch/reproduction-checkout`. Ran the complete offline
+`scripts/run_all.py` pipeline there with Python3.12.10: all18 tests passed.
+`scripts/verify_reproduction.py --git-snapshot` verified all21 source files
+and all13 generated artifacts against their SHA-256 records and Git blobs.
+The fresh checkout stayed clean after regeneration. The scratch transcript
+is local diagnostic output; the permanent checks are the committed scripts,
+hash manifest, test suite and this record.
+
+The investigation meets the original objective's unsolved-case deliverables:
+organized evidence, reproducible experiments, bounded exclusions, promising
+leads, limits and prioritized next steps. No full decoder is claimed. Final
+documentation is committed and pushed without rewriting shared history.
