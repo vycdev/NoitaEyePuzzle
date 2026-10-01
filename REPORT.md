@@ -201,8 +201,8 @@ reconstruct each equation from the actual corpus. Unknown mixed-coordinate
 small alphabets, multiple-predecessor/deck state and non-text units are not
 rejected by this bound. They remain decoder targets, not identified answers.
 
-The full offline pipeline now runs28 tests and rebuilds23 artifacts from26
-source snapshots. Six optional audit artifacts are hashed as
+The full offline pipeline now runs28 tests and rebuilds30 artifacts from26
+source snapshots. Seven optional audit artifacts are hashed as
 archived evidence rather than claimed as offline-regenerated outputs. No
 full decoder or verified body plaintext has been recovered.
 
@@ -292,3 +292,59 @@ safe union bound. A27-code shuffled-cycle positive passes all1027 outputs and
 the bound. Its ciphertext-only cardinality fit fails a withheld plaintext
 prediction and is explicitly unpromoted. Other cycle partitions, separate
 resets and larger alphabets remain open.
+
+The [arbitrary fixed-base orbit relaxation](notes/GENERAL_ORBITS.md) assigns
+four heavily observed frame labels to every possible cycle partition. Exact
+translated unions and nonheavy residue-count quantiles supply sound lower
+costs, while a finite DP optimizes the relaxation. Every valid hold needs at
+least18 common plaintext coordinates. The specified partitions41+41,
+27+27+28 and20+20+21+21 need36,35,35 respectively. The general18-code floor
+does not reject a27-code arbitrary base. A known-key27-code positive observes
+every nonhold coordinate and passes1027 frame checks;126 explicit small union
+comparisons and20 independent partition enumerations pass.
+
+The [affine-window necessary-condition probe](notes/AFFINE_ACTION.md) uses
+one injective ciphertext-coordinate map and14 independent affine window maps.
+The bounded word search finds no contradiction through depth6. Timed unknown
+coordinate searches also time out on matched plants; their Eye outcomes give
+no exclusion. An [independent verifier](notes/AFFINE_ACTION_VERIFY.md) exhausts
+all16906 field83/101 affine permutations, checks the group facts and bounded
+arithmetic, rebuilds all14 window maps, and replays both complete planted
+streams through materialized decks and the working affine-action decoder.
+Coordinate recovery remains separate from actual action-key/plaintext recovery.
+
+A later [exact propagation](notes/AFFINE_COORDINATES.md) supplies a stronger
+conditional affine exclusion: map12 sends the E4 late30 window to W4, map13
+sends it to E5, and map6 compares the E4/E5 last12 core. Gauging the moved
+edge79->63 to0->1 leaves exactly82/100 nonzero multipliers. The reference
+chain fixes enough coordinates to derive other actions from two points.
+Every branch forces two distinct labels to one coordinate. An
+[independent implementation](notes/AFFINE_ALGEBRA.md) replays all182 traces
+from the original edges. It requires those three equal-plaintext assumptions
+and a shared injective lookup, covering common/affine-related resets. It
+does not cover unrelated per-message decks or identify the actual cipher.
+Dense hidden-coordinate controls recover all83 labels and verify a wholly
+withheld fourth affine map; sparse Eye-matched positives survive but remain
+underdetermined. The direct commutator matrix has rank4, so its passing result
+alone would have missed this exclusion.
+
+The [rotate-to-selected/fixed-shuffle screen](notes/ROTATION_SHUFFLE.md)
+decodes all1027 body events for2022 finite cases: six declared source orders
+and337 fixed shuffles. Every case needs at least81 arbitrary common numeric
+plaintext positions, even omitting first events and permitting initial cyclic
+rotations. Independent inverse-position replay checks every case. Three
+known-key positives recover all3081 positions; arbitrary initial orders and
+arbitrary fixed permutations remain outside scope.
+
+The [rank-deletion byte decoder](notes/TRIANGULAR_DECODER.md) converts the
+repeat-free83-symbol stream to radix82 by omitting the previous symbol from
+the next alphabet. None of672 fixed order/traversal/framing settings yields
+complete printable UTF-8, directly or after validated compression, across all
+nine Eyes. Four full byte-recovery controls pass, including compressed data
+and withheld ninth streams. This excludes that declared representation family,
+not an unknown shuffled order, encrypted bytes or every binary payload.
+
+A fresh GitHub clone of checkpoint `1b93732` ran the complete23-artifact offline
+pipeline and all28 tests with exit0, verified26 raw snapshots and six optional
+audit hashes against the committed blobs, and remained clean. Subsequent
+deterministic probes are recorded separately before the next checkpoint.

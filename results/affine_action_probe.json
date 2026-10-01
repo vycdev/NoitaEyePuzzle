@@ -1,0 +1,1302 @@
+{
+  "status": "CONDITIONAL AFFINE ACTION COORDINATE PROBE; no plaintext",
+  "model": "One injective x[0..82] in Fq; for each registered window pair, x[target]=a_j*x[reference]+b_j with a_j!=0.",
+  "gauge": "Only a global affine normalization of two distinct labels to 0 and 1. Plants use labels 0/1; SMT records its selected largest-window anchors. Arbitrary label permutation to identity is invalid for the affine physical action group.",
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "conditional_specs": [
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "east1",
+        68
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "west1",
+        40
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "west1",
+        70
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "east2",
+        45
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "east2",
+        80
+      ],
+      "length": 9
+    },
+    {
+      "family": "last_group_core",
+      "reference": [
+        "east4",
+        51
+      ],
+      "other": [
+        "west4",
+        53
+      ],
+      "length": 12
+    },
+    {
+      "family": "last_group_core",
+      "reference": [
+        "east4",
+        51
+      ],
+      "other": [
+        "east5",
+        52
+      ],
+      "length": 12
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        75
+      ],
+      "other": [
+        "east4",
+        84
+      ],
+      "length": 14
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        75
+      ],
+      "other": [
+        "west4",
+        87
+      ],
+      "length": 14
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        75
+      ],
+      "other": [
+        "east5",
+        85
+      ],
+      "length": 14
+    },
+    {
+      "family": "last_phase1_17",
+      "reference": [
+        "east4",
+        48
+      ],
+      "other": [
+        "west4",
+        50
+      ],
+      "length": 17
+    },
+    {
+      "family": "last_phase1_17",
+      "reference": [
+        "east4",
+        48
+      ],
+      "other": [
+        "east5",
+        49
+      ],
+      "length": 17
+    },
+    {
+      "family": "last_phase2_30",
+      "reference": [
+        "east4",
+        68
+      ],
+      "other": [
+        "west4",
+        71
+      ],
+      "length": 30
+    },
+    {
+      "family": "last_phase2_30",
+      "reference": [
+        "east4",
+        68
+      ],
+      "other": [
+        "east5",
+        69
+      ],
+      "length": 30
+    }
+  ],
+  "partial_map_sizes": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    9,
+    9,
+    12,
+    12,
+    12,
+    14,
+    14,
+    25,
+    25
+  ],
+  "action_aliases": {
+    "root_by_action": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      5,
+      6,
+      12,
+      13
+    ],
+    "groups": {
+      "0": [
+        0
+      ],
+      "1": [
+        1
+      ],
+      "2": [
+        2
+      ],
+      "3": [
+        3
+      ],
+      "4": [
+        4
+      ],
+      "5": [
+        5,
+        10
+      ],
+      "6": [
+        6,
+        11
+      ],
+      "7": [
+        7
+      ],
+      "8": [
+        8
+      ],
+      "9": [
+        9
+      ],
+      "12": [
+        12
+      ],
+      "13": [
+        13
+      ]
+    },
+    "identity_roots": [
+      1
+    ],
+    "two_point_proofs": [
+      {
+        "actions": [
+          5,
+          10
+        ],
+        "agreeing_pairs": [
+          [
+            47,
+            50
+          ],
+          [
+            45,
+            57
+          ]
+        ]
+      },
+      {
+        "actions": [
+          6,
+          11
+        ],
+        "agreeing_pairs": [
+          [
+            47,
+            7
+          ],
+          [
+            45,
+            34
+          ]
+        ]
+      }
+    ],
+    "identity_two_point_proofs": [
+      {
+        "root": 1,
+        "action": 1,
+        "fixed_labels": [
+          47,
+          44
+        ]
+      }
+    ]
+  },
+  "finite_audits": [
+    {
+      "modulus": 83,
+      "max_depth": 6,
+      "max_records": 20000,
+      "partial_words_tested": 6759,
+      "distinct_partial_maps": 4060,
+      "deepest_word_tested": 6,
+      "record_cap_reached": false,
+      "conditional_exclusion": false,
+      "certificate": null,
+      "pass_scope": "No certificate in this bounded search is not proof of affine extendability."
+    },
+    {
+      "modulus": 101,
+      "max_depth": 6,
+      "max_records": 20000,
+      "partial_words_tested": 6759,
+      "distinct_partial_maps": 4060,
+      "deepest_word_tested": 6,
+      "record_cap_reached": false,
+      "conditional_exclusion": false,
+      "certificate": null,
+      "pass_scope": "No certificate in this bounded search is not proof of affine extendability."
+    }
+  ],
+  "planted_controls": [
+    {
+      "modulus": 83,
+      "seed": 8310183,
+      "observed_label_count": 83,
+      "total_label_coordinates": 83,
+      "matched_event_lengths": true,
+      "matched_plaintext_correspondence_graph": true,
+      "true_coordinate_map_verified": true,
+      "global_affine_gauge_verified": true,
+      "action_scope": "general affine actions; nonzero distinct displacement from top0",
+      "true_actions": [
+        [
+          5,
+          21
+        ],
+        [
+          34,
+          48
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          71,
+          59
+        ],
+        [
+          51,
+          65
+        ],
+        [
+          79,
+          19
+        ],
+        [
+          3,
+          79
+        ],
+        [
+          42,
+          51
+        ],
+        [
+          41,
+          71
+        ],
+        [
+          11,
+          70
+        ],
+        [
+          30,
+          53
+        ],
+        [
+          55,
+          80
+        ],
+        [
+          69,
+          46
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          13,
+          50
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          52,
+          38
+        ],
+        [
+          50,
+          56
+        ],
+        [
+          24,
+          81
+        ],
+        [
+          28,
+          54
+        ],
+        [
+          63,
+          11
+        ],
+        [
+          45,
+          34
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          54,
+          8
+        ],
+        [
+          49,
+          39
+        ],
+        [
+          52,
+          10
+        ]
+      ],
+      "initial_top": 0,
+      "true_normalized_coordinates": [
+        0,
+        1,
+        74,
+        43,
+        82,
+        32,
+        3,
+        77,
+        38,
+        68,
+        57,
+        17,
+        40,
+        72,
+        50,
+        12,
+        79,
+        67,
+        37,
+        14,
+        75,
+        34,
+        30,
+        61,
+        25,
+        69,
+        62,
+        27,
+        58,
+        28,
+        24,
+        39,
+        33,
+        16,
+        71,
+        15,
+        23,
+        70,
+        35,
+        42,
+        26,
+        44,
+        2,
+        8,
+        45,
+        11,
+        9,
+        55,
+        80,
+        56,
+        41,
+        60,
+        52,
+        49,
+        46,
+        65,
+        48,
+        18,
+        31,
+        76,
+        47,
+        63,
+        66,
+        53,
+        10,
+        13,
+        4,
+        5,
+        36,
+        51,
+        78,
+        81,
+        6,
+        73,
+        22,
+        64,
+        54,
+        21,
+        59,
+        20,
+        19,
+        7,
+        29
+      ],
+      "finite_word_search": {
+        "modulus": 83,
+        "max_depth": 6,
+        "max_records": 20000,
+        "partial_words_tested": 30569,
+        "distinct_partial_maps": 20000,
+        "deepest_word_tested": 6,
+        "record_cap_reached": true,
+        "conditional_exclusion": false,
+        "certificate": null,
+        "pass_scope": "No certificate in this bounded search is not proof of affine extendability."
+      }
+    },
+    {
+      "modulus": 101,
+      "seed": 8310201,
+      "observed_label_count": 50,
+      "total_label_coordinates": 83,
+      "matched_event_lengths": true,
+      "matched_plaintext_correspondence_graph": true,
+      "true_coordinate_map_verified": true,
+      "global_affine_gauge_verified": true,
+      "action_scope": "multiplicative square-subgroup actions to keep observed labels within83; not generic affine calibration",
+      "true_actions": [
+        [
+          16,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          85,
+          0
+        ],
+        [
+          37,
+          0
+        ],
+        [
+          92,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          87,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          43,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          77,
+          0
+        ],
+        [
+          70,
+          0
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "initial_top": 1,
+      "true_normalized_coordinates": [
+        0,
+        1,
+        10,
+        58,
+        35,
+        22,
+        11,
+        13,
+        87,
+        21,
+        54,
+        50,
+        32,
+        53,
+        49,
+        88,
+        63,
+        68,
+        64,
+        89,
+        72,
+        93,
+        6,
+        20,
+        73,
+        33,
+        17,
+        4,
+        27,
+        34,
+        8,
+        100,
+        69,
+        2,
+        43,
+        71,
+        29,
+        79,
+        51,
+        90,
+        15,
+        99,
+        26,
+        23,
+        96,
+        95,
+        59,
+        46,
+        19,
+        76,
+        67,
+        85,
+        39,
+        55,
+        66,
+        28,
+        65,
+        94,
+        7,
+        61,
+        16,
+        92,
+        44,
+        3,
+        45,
+        36,
+        98,
+        31,
+        9,
+        91,
+        24,
+        47,
+        41,
+        83,
+        82,
+        48,
+        56,
+        75,
+        37,
+        70,
+        38,
+        78,
+        14
+      ],
+      "finite_word_search": {
+        "modulus": 101,
+        "max_depth": 6,
+        "max_records": 20000,
+        "partial_words_tested": 43284,
+        "distinct_partial_maps": 20000,
+        "deepest_word_tested": 6,
+        "record_cap_reached": true,
+        "conditional_exclusion": false,
+        "certificate": null,
+        "pass_scope": "No certificate in this bounded search is not proof of affine extendability."
+      }
+    }
+  ],
+  "certificate_verifier_controls": [
+    {
+      "modulus": 83,
+      "certificate": {
+        "type": "two_fixed_points_and_moved_point",
+        "word": [
+          1
+        ],
+        "paths": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 83,
+      "certificate": {
+        "type": "impossible_affine_orbit_length",
+        "word": [
+          1
+        ],
+        "cycle": [
+          0,
+          1,
+          2
+        ],
+        "cycle_length": 3,
+        "modulus": 83,
+        "paths": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 83,
+      "certificate": {
+        "type": "translation_fixes_one_and_moves_another",
+        "word": [
+          1,
+          2,
+          -1,
+          -2
+        ],
+        "paths": [
+          [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "generator_exponent_sums": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "modulus": 83,
+      "certificate": {
+        "type": "different_nontrivial_orbit_lengths",
+        "word": [
+          1
+        ],
+        "cycles": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        ],
+        "modulus": 83,
+        "paths": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            32
+          ],
+          [
+            32,
+            33
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            34,
+            35
+          ],
+          [
+            35,
+            36
+          ],
+          [
+            36,
+            37
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            38,
+            39
+          ],
+          [
+            39,
+            40
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            41,
+            42
+          ],
+          [
+            42,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 83,
+      "certificate": {
+        "type": "same_two_points_disagree_on_third",
+        "words": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "paths": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 101,
+      "certificate": {
+        "type": "two_fixed_points_and_moved_point",
+        "word": [
+          1
+        ],
+        "paths": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 101,
+      "certificate": {
+        "type": "impossible_affine_orbit_length",
+        "word": [
+          1
+        ],
+        "cycle": [
+          0,
+          1,
+          2
+        ],
+        "cycle_length": 3,
+        "modulus": 101,
+        "paths": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 101,
+      "certificate": {
+        "type": "translation_fixes_one_and_moves_another",
+        "word": [
+          1,
+          2,
+          -1,
+          -2
+        ],
+        "paths": [
+          [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "generator_exponent_sums": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "modulus": 101,
+      "certificate": {
+        "type": "different_nontrivial_orbit_lengths",
+        "word": [
+          1
+        ],
+        "cycles": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "modulus": 101,
+        "paths": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "modulus": 101,
+      "certificate": {
+        "type": "same_two_points_disagree_on_third",
+        "words": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "paths": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "Equal-plaintext correspondence is conditional and does not follow from output equality patterns.",
+    "A passing finite word search does not establish affine extendability; signature deduplication can discard words with different exponent sums.",
+    "A shared-coordinate necessary-condition pass is neither recovered action updates nor plaintext.",
+    "Field 101 control uses a multiplicative subgroup to stay within 83 observed labels and is weaker than a generic affine-action calibration."
+  ]
+}

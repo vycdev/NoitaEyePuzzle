@@ -24,10 +24,16 @@ REBUILT_FILES = [
     "results/reverse_pair_probe.json",
     "results/affine_gak.json",
     "results/cycle82_probe.json",
+    "results/affine_action_probe.json", "results/affine_action_verify.json",
+    "results/general_orbit_probe.json",
+    "results/rotation_shuffle_probe.json",
+    "results/affine_coordinate_search.json", "results/affine_algebra_probe.json",
+    "results/triangular_decoder_probe.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
                    "results/native_initializer_emulation.json", "results/mechanism_probe.json",
-                   "results/holdswap_solver_attempt.json", "results/reverse_pair_solver.json"]
+                   "results/holdswap_solver_attempt.json", "results/reverse_pair_solver.json",
+                   "results/affine_action_solver.json"]
 
 
 def main() -> None:
@@ -45,6 +51,11 @@ def main() -> None:
                 ["scripts/reverse_pair_probe.py"],
                 ["scripts/affine_gak.py"],
                 ["scripts/cycle82_probe.py"],
+                ["scripts/affine_action_probe.py"], ["scripts/affine_action_verify.py"],
+                ["scripts/general_orbit_probe.py"],
+                ["scripts/rotation_shuffle_probe.py"],
+                ["scripts/affine_coordinate_search.py"], ["scripts/affine_algebra_probe.py"],
+                ["scripts/triangular_decoder_probe.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]

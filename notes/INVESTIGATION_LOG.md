@@ -253,3 +253,53 @@ cardinality fit fails held-out plaintext, so it is not promoted as recovery.
 The offline pipeline remains headless. New writers
 explicitly use LF; normalized JSON objects are unchanged, and dependent source
 hashes are regenerated before committing. The all-nine solve goal stays active.
+
+## 2026-10-01: remote checkpoint and finite affine recovery work
+
+Checkpoint `1b93732` was pushed to GitHub and cloned into a fresh disposable
+checkout. Its full offline pipeline exited0, passed all28 tests, regenerated
+23 artifacts, and verified26 raw snapshots plus six optional archived audits
+against the committed Git blobs. The fresh checkout remained clean. The
+captured run is `scratch/fresh-1b93732-pipeline.log` in the working repository;
+the ignored disposable clone is preserved for comparison.
+
+The shared-coordinate affine-window formulation was independently audited
+against all16906 affine permutations over fields83/101 and two fully
+materialized nine-stream positives. Bounded word search finds no certificate
+through depth6. Known-coordinate SMT plants pass; hidden-coordinate plants
+and the Eyes time out, so their timings supply no exclusion or recovery.
+Six named optional trials and their original file hashes are archived apart
+from the deterministic output. A new reference-action elimination search is
+being checked against matched unknown-coordinate controls.
+
+The arbitrary fixed-base four-heavy-label DP has a common support floor18
+over all82 allowed holds. Specific41+41,27+27+28,20+20+21+21 cycle partitions
+need36,35,35 codes. This necessary relaxation deliberately permits reused
+nonheavy labels across cycles; its18-code optimizing assignment is not a
+realizable key. An independent mathematical review confirms the relaxation
+direction, and explicit small union/partition controls pass. No plaintext is
+recovered, and the complete all-nine solve goal remains active.
+
+The follow-up coordinate propagation strengthens the earlier affine pass to
+an exact conditional exclusion. Only original maps12/13/6 are needed.
+All82 F83 and100 F101 nonzero multipliers cause injection collisions; a
+separate implementation replays every original edge and field operation.
+Sparse matched positives retain their true branch without recovering the
+whole map. Richer controls at both fields recover all83 hidden coordinates
+and verify a wholly withheld fourth action map. The direct signed-commutator
+linear system has rank4 for the Eyes and is independently marked incomplete.
+
+A new rotate-to-selected then common fixed-shuffle decoder tests2022 cases
+with337 declared fixed shuffles and six source orders. All1027 body ranks
+are decoded in each case, and the minimum common support is81 even after
+dropping every first body event. A separate card-to-position implementation
+checks every support count and proves initial cyclic-rotation invariance.
+All3081 positions of three known-key positives and all337 shuffle roundtrips
+pass. Unknown initial shuffled order remains an active recovery target.
+
+The enumerative rank-deletion channel also has a complete numeric/byte
+roundtrip. Across672 frozen framings it yields no full-nine printable UTF-8
+or validated decompressed text. Four byte controls recover complete payloads
+and reencryption; the one zlib-looking Eye header fails actual decompression.
+All outputs remain headless, source hashes are frozen, and no full Eye decoder
+or plaintext has been recovered. The solve goal remains active.

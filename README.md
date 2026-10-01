@@ -33,7 +33,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 23 generated artifacts and six archived optional audits.
+hashes of 30 generated artifacts and seven archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional build audits are preserved evidence; reproducing them requires a
 local game installation and the isolated dependencies documented below.
@@ -59,8 +59,10 @@ specified small-codebook deck model without motif assumptions. The
 fixed-hold model has exact conditional orbit certificates and a separate
 small-alphabet solver probe. Its [one82-cycle restriction](notes/CYCLE82.md)
 needs at least36 arbitrary common code coordinates without motif assumptions.
-Unknown multi-symbol/deck state remains under
-study; no passing fitted table is a recovered cipher.
+The [arbitrary-cycle relaxation](notes/GENERAL_ORBITS.md) gives a weaker
+general bound of 18 codes and stronger bounds for selected cycle partitions.
+Unknown multi-symbol/deck state remains under study; no passing fitted table
+is a recovered cipher.
 
 Optional local build checks (never start Noita):
 
@@ -82,9 +84,20 @@ mode and its key-recovery controls need no third-party dependency.
 An [affine-action decoder](notes/AFFINE_GAK.md) now recovers full action keys
 and wholly withheld ninth streams in planted controls over fields83/101.
 Its shuffled83-label translation-orbit control also recovers the coordinate
-map. The Eye coordinate map and action codebook remain unknown. These controls
-provide a tested recovery path if the independent affine-window probe yields
-a justified candidate.
+map. The Eye action codebook and plaintext remain unknown.
+
+The [shared affine-coordinate formulation](notes/AFFINE_ACTION.md) tests
+whether one hidden label map makes the aligned windows affine. A later
+[exact propagation search](notes/AFFINE_COORDINATES.md) and an
+[independent algebra implementation](notes/AFFINE_ALGEBRA.md) now reject all
+182 multiplier branches over fields83/101, using three conditional plaintext
+correspondences. This excludes the model under those assumptions. Dense
+controls recover hidden coordinates; sparse matched controls remain incomplete.
+
+Separate [rotate/fixed-shuffle](notes/ROTATION_SHUFFLE.md) and
+[repeat-free byte-channel](notes/TRIANGULAR_DECODER.md) screens supply complete
+reversible decoders for their specified families and planted controls. Neither
+produces an Eye plaintext. An unknown-order adjacent-swap deck remains under study.
 
 ## Workspace
 

@@ -1,0 +1,279 @@
+{
+  "status": "BOUNDED ENUMERATIVE CHANNEL/BYTE DECODER TEST; no Eye plaintext claimed",
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "mechanism": "ordered83 alphabet minus previous symbol gives radix82 digit; then byte packing",
+  "controls": {
+    "primitive_explicit_deleted_alphabet_cases": 6806,
+    "recovery_cases": [
+      {
+        "kind": "whole_forward",
+        "training_messages": 8,
+        "withheld_messages": 1,
+        "selected_order": "numeric",
+        "selected_direction": "forward",
+        "selected_seed_policy": "whole_first_seed",
+        "selected_packing": {
+          "kind": "whole_integer",
+          "byte_order": "big"
+        },
+        "full_plaintext_recovery": true,
+        "withheld_plaintext_exact_match": true,
+        "reencrypted_symbol_count": 874,
+        "plaintext_messages": {
+          "east1": "THE FIRST EYE WATCHES THE QUIET LAKE. THIS IS A FROZEN BYTE RECOVERY CONTROL.",
+          "west1": "FOLLOW THE SECOND PATH UNTIL THE STONE DOOR OPENS AND THE NIGHT BECOMES STILL.",
+          "east2": "A SMALL LANTERN SHOWS THE THIRD MARK. EACH MESSAGE USES THE SAME FIXED RULE.",
+          "west2": "WRITE EVERY SYMBOL IN ORDER AND KEEP THE SEED. THE FOURTH MESSAGE IS COMPLETE.",
+          "east3": "COUNT THE FIVE LIGHTS ABOVE THE WATER. THE FULL BYTE PAYLOAD MUST ROUND TRIP.",
+          "west3": "THE SIXTH WINDOW LOOKS TOWARD THE HILL. NO WORD OR LETTER TABLE IS SUPPLIED.",
+          "east4": "READ THE SEVENTH NOTE FROM START TO END. ALL CHARACTER BYTES ARE PRESERVED.",
+          "west4": "THE EIGHTH VOICE DESCRIBES A SIMPLE CHANNEL WITH EIGHTY TWO DIGIT CHOICES.",
+          "east5": "THE NINTH MESSAGE IS WITHHELD FROM PARAMETER SELECTION AND DECODED IN FULL."
+        }
+      },
+      {
+        "kind": "block_forward",
+        "training_messages": 8,
+        "withheld_messages": 1,
+        "selected_order": "numeric",
+        "selected_direction": "forward",
+        "selected_seed_policy": "whole_first_seed",
+        "selected_packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 3,
+          "radix_digits_per_block": 4,
+          "phase": 0,
+          "byte_order": "big"
+        },
+        "full_plaintext_recovery": true,
+        "withheld_plaintext_exact_match": true,
+        "reencrypted_symbol_count": 933,
+        "plaintext_messages": {
+          "east1": "THE FIRST EYE WATCHES THE QUIET LAKE. THIS IS A FROZEN BYTE RECOVERY CONTROL. ",
+          "west1": "FOLLOW THE SECOND PATH UNTIL THE STONE DOOR OPENS AND THE NIGHT BECOMES STILL.",
+          "east2": "A SMALL LANTERN SHOWS THE THIRD MARK. EACH MESSAGE USES THE SAME FIXED RULE.  ",
+          "west2": "WRITE EVERY SYMBOL IN ORDER AND KEEP THE SEED. THE FOURTH MESSAGE IS COMPLETE.",
+          "east3": "COUNT THE FIVE LIGHTS ABOVE THE WATER. THE FULL BYTE PAYLOAD MUST ROUND TRIP. ",
+          "west3": "THE SIXTH WINDOW LOOKS TOWARD THE HILL. NO WORD OR LETTER TABLE IS SUPPLIED.  ",
+          "east4": "READ THE SEVENTH NOTE FROM START TO END. ALL CHARACTER BYTES ARE PRESERVED.",
+          "west4": "THE EIGHTH VOICE DESCRIBES A SIMPLE CHANNEL WITH EIGHTY TWO DIGIT CHOICES. ",
+          "east5": "THE NINTH MESSAGE IS WITHHELD FROM PARAMETER SELECTION AND DECODED IN FULL."
+        }
+      },
+      {
+        "kind": "whole_reverse_complement",
+        "training_messages": 8,
+        "withheld_messages": 1,
+        "selected_order": "complement",
+        "selected_direction": "reverse",
+        "selected_seed_policy": "body_first_seed",
+        "selected_packing": {
+          "kind": "whole_integer",
+          "byte_order": "little"
+        },
+        "full_plaintext_recovery": true,
+        "withheld_plaintext_exact_match": true,
+        "reencrypted_symbol_count": 881,
+        "plaintext_messages": {
+          "east1": "THE FIRST EYE WATCHES THE QUIET LAKE. THIS IS A FROZEN BYTE RECOVERY CONTROL.",
+          "west1": "FOLLOW THE SECOND PATH UNTIL THE STONE DOOR OPENS AND THE NIGHT BECOMES STILL.",
+          "east2": "A SMALL LANTERN SHOWS THE THIRD MARK. EACH MESSAGE USES THE SAME FIXED RULE.",
+          "west2": "WRITE EVERY SYMBOL IN ORDER AND KEEP THE SEED. THE FOURTH MESSAGE IS COMPLETE.",
+          "east3": "COUNT THE FIVE LIGHTS ABOVE THE WATER. THE FULL BYTE PAYLOAD MUST ROUND TRIP.",
+          "west3": "THE SIXTH WINDOW LOOKS TOWARD THE HILL. NO WORD OR LETTER TABLE IS SUPPLIED.",
+          "east4": "READ THE SEVENTH NOTE FROM START TO END. ALL CHARACTER BYTES ARE PRESERVED.",
+          "west4": "THE EIGHTH VOICE DESCRIBES A SIMPLE CHANNEL WITH EIGHTY TWO DIGIT CHOICES.",
+          "east5": "THE NINTH MESSAGE IS WITHHELD FROM PARAMETER SELECTION AND DECODED IN FULL."
+        }
+      },
+      {
+        "kind": "stored_gzip_whole_forward",
+        "training_messages": 8,
+        "withheld_messages": 1,
+        "selected_order": "numeric",
+        "selected_direction": "forward",
+        "selected_seed_policy": "whole_first_seed",
+        "selected_packing": {
+          "kind": "whole_integer",
+          "byte_order": "big"
+        },
+        "full_plaintext_recovery": true,
+        "withheld_plaintext_exact_match": true,
+        "reencrypted_symbol_count": 1133,
+        "plaintext_messages": {
+          "east1": "THE FIRST EYE WATCHES THE QUIET LAKE. THIS IS A FROZEN BYTE RECOVERY CONTROL.",
+          "west1": "FOLLOW THE SECOND PATH UNTIL THE STONE DOOR OPENS AND THE NIGHT BECOMES STILL.",
+          "east2": "A SMALL LANTERN SHOWS THE THIRD MARK. EACH MESSAGE USES THE SAME FIXED RULE.",
+          "west2": "WRITE EVERY SYMBOL IN ORDER AND KEEP THE SEED. THE FOURTH MESSAGE IS COMPLETE.",
+          "east3": "COUNT THE FIVE LIGHTS ABOVE THE WATER. THE FULL BYTE PAYLOAD MUST ROUND TRIP.",
+          "west3": "THE SIXTH WINDOW LOOKS TOWARD THE HILL. NO WORD OR LETTER TABLE IS SUPPLIED.",
+          "east4": "READ THE SEVENTH NOTE FROM START TO END. ALL CHARACTER BYTES ARE PRESERVED.",
+          "west4": "THE EIGHTH VOICE DESCRIBES A SIMPLE CHANNEL WITH EIGHTY TWO DIGIT CHOICES.",
+          "east5": "THE NINTH MESSAGE IS WITHHELD FROM PARAMETER SELECTION AND DECODED IN FULL."
+        }
+      }
+    ]
+  },
+  "eye": {
+    "message_count": 9,
+    "frozen_setting_count": 672,
+    "payload_paths_examined": 2760,
+    "packing_overflow_paths": 600,
+    "full_message_set_text_candidates": [],
+    "full_message_set_text_candidate_count": 0,
+    "compression_header_hits": [
+      {
+        "message": "west3",
+        "order": "complement",
+        "direction": "reverse",
+        "seed_policy": "unknown_external_seed",
+        "packing": {
+          "kind": "whole_integer",
+          "byte_order": "big"
+        },
+        "header": "zlib",
+        "validated": null
+      }
+    ],
+    "top_ascii_ratios": [
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "body_first_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 1,
+          "byte_order": "big"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.435724
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "body_first_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 1,
+          "byte_order": "little"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.435724
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "unknown_external_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 2,
+          "byte_order": "big"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.430916
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "unknown_external_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 2,
+          "byte_order": "little"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.430916
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "whole_first_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 2,
+          "byte_order": "big"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.427048
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "whole_first_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 2,
+          "byte_order": "little"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.427048
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "marker_external_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 2,
+          "byte_order": "big"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.427048
+      },
+      {
+        "order": "complement",
+        "direction": "forward",
+        "seed_policy": "marker_external_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 2,
+          "byte_order": "little"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.427048
+      },
+      {
+        "order": "numeric",
+        "direction": "reverse",
+        "seed_policy": "unknown_external_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 4,
+          "byte_order": "big"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.418251
+      },
+      {
+        "order": "numeric",
+        "direction": "reverse",
+        "seed_policy": "unknown_external_seed",
+        "packing": {
+          "kind": "fixed_blocks",
+          "bytes_per_block": 4,
+          "radix_digits_per_block": 5,
+          "phase": 4,
+          "byte_order": "little"
+        },
+        "maximum_choice_mean_ascii_ratio": 0.418251
+      }
+    ]
+  },
+  "limits": [
+    "Numeric and complemented numeric orders only; no arbitrary shuffled alphabet order fitted.",
+    "Four explicit seed/marker policies, two directions, frozen radix/byte blocks and phases only.",
+    "Every tested digit is represented; block-prefix and block-tail widths are explicit framing choices.",
+    "Text candidate means fully printable UTF8, not established language or developer intent.",
+    "Unknown encryption/compression layers and other byte framings remain untested.",
+    "No decoded seed/marker semantics is inferred from a reversible payload channel."
+  ]
+}

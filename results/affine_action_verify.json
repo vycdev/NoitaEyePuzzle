@@ -1,0 +1,223 @@
+{
+  "status": "INDEPENDENT AFFINE ACTION FORMULATION AUDIT; no Eye coordinate map or plaintext",
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "affine_action_probe_sha256": "57a45ee39d5f20c1c5168c32eb461b351675caa12b8b765076ee9eeccd7d6d7b",
+  "field_theorems": [
+    {
+      "modulus": 83,
+      "all_affine_permutations": 6806,
+      "two_point_images_uniquely_determine_map": true,
+      "two_fixed_points_force_identity": true,
+      "translation_with_fixed_point_is_identity": true,
+      "all_nontrivial_orbits_have_same_length": true,
+      "orbit_length_q_or_divides_q_minus_1": true,
+      "map_categories": {
+        "identity": 1,
+        "nonidentity_translation": 82,
+        "nontranslation": 6723
+      },
+      "nontrivial_orbit_lengths_by_map": {
+        "2": 83,
+        "41": 3320,
+        "82": 3320,
+        "83": 82
+      },
+      "bv_value_bits": 7,
+      "bv_product_bits": 14,
+      "maximum_product_plus_offset": 6806,
+      "overflow_free_product_cases": 564898
+    },
+    {
+      "modulus": 101,
+      "all_affine_permutations": 10100,
+      "two_point_images_uniquely_determine_map": true,
+      "two_fixed_points_force_identity": true,
+      "translation_with_fixed_point_is_identity": true,
+      "all_nontrivial_orbits_have_same_length": true,
+      "orbit_length_q_or_divides_q_minus_1": true,
+      "map_categories": {
+        "identity": 1,
+        "nonidentity_translation": 100,
+        "nontranslation": 9999
+      },
+      "nontrivial_orbit_lengths_by_map": {
+        "2": 101,
+        "4": 202,
+        "5": 404,
+        "10": 404,
+        "20": 808,
+        "25": 2020,
+        "50": 2020,
+        "100": 4040,
+        "101": 100
+      },
+      "bv_value_bits": 7,
+      "bv_product_bits": 14,
+      "maximum_product_plus_offset": 10100,
+      "overflow_free_product_cases": 1020100
+    }
+  ],
+  "conditional_partial_maps_rebuilt": 14,
+  "reported_finite_certificates": [
+    "No certificate reported; bounded non-exclusion only",
+    "No certificate reported; bounded non-exclusion only"
+  ],
+  "tiny_reported_certificate_controls_verified": 10,
+  "materialized_control_replays": [
+    {
+      "modulus": 83,
+      "seed": 8310183,
+      "messages_replayed": 9,
+      "symbols_replayed": 1036,
+      "observed_labels": 83,
+      "materialized_deck_replay": true,
+      "stored_coefficients_are_inverse_physical_actions": true,
+      "complete_affine_gak_compatibility_verified": true,
+      "normalized_map_reproduced_exactly": true,
+      "all_conditional_affine_windows_verified": true,
+      "window_coefficients": [
+        [
+          8,
+          80
+        ],
+        [
+          75,
+          59
+        ],
+        [
+          50,
+          82
+        ],
+        [
+          48,
+          26
+        ],
+        [
+          54,
+          0
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          41,
+          49
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          47,
+          75
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          41,
+          49
+        ],
+        [
+          9,
+          75
+        ],
+        [
+          37,
+          4
+        ]
+      ],
+      "calibration_limit": "Generic affine actions for 83; square-subgroup-only and 50 observed labels for 101; no unknown-map recovery calibration."
+    },
+    {
+      "modulus": 101,
+      "seed": 8310201,
+      "messages_replayed": 9,
+      "symbols_replayed": 1036,
+      "observed_labels": 50,
+      "materialized_deck_replay": true,
+      "stored_coefficients_are_inverse_physical_actions": true,
+      "complete_affine_gak_compatibility_verified": true,
+      "normalized_map_reproduced_exactly": true,
+      "all_conditional_affine_windows_verified": true,
+      "window_coefficients": [
+        [
+          37,
+          26
+        ],
+        [
+          77,
+          10
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          30,
+          49
+        ],
+        [
+          13,
+          76
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          21,
+          93
+        ],
+        [
+          92,
+          4
+        ],
+        [
+          30,
+          49
+        ],
+        [
+          13,
+          76
+        ],
+        [
+          23,
+          72
+        ],
+        [
+          19,
+          13
+        ]
+      ],
+      "calibration_limit": "Generic affine actions for 83; square-subgroup-only and 50 observed labels for 101; no unknown-map recovery calibration."
+    }
+  ],
+  "smt_formulation_review": {
+    "coordinate_injectivity": "83 bounded distinct variables in F83/F101; valid",
+    "gauge": "Two distinct unknown physical coordinates can be normalized to 0/1 by a global affine transform; initial top must remain unconstrained",
+    "products": "ZeroExt from 7 to 14 before multiply/add and URem14; exact maximum 10100 below 16384",
+    "aliases": "Two agreeing points force equal affine maps; two fixed points force identity. Valid derived background constraints",
+    "core_limit": "Tracked-window UNSAT cores are relative to all derived alias/identity background proofs; not standalone minimal-subset certificates"
+  },
+  "limits": [
+    "Partial map signatures deduplicate formal words; different exponent histories can be lost. Passing the bounded word search is incomplete.",
+    "Independent per-window maps are necessary conditions, weaker than a common action codebook and actual state evolution.",
+    "Coordinate SAT would require direct replay of every window but would not constitute an Eye action key or decoder.",
+    "No legitimate Eye plaintext supervision exists in this audit; no arbitrary code classes are fed to action recovery."
+  ]
+}
