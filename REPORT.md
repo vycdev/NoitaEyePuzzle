@@ -139,8 +139,8 @@ confirmation or complete all-game interaction audit was verified here.
 Run `python scripts/run_all.py`, then
 `python scripts/verify_reproduction.py --git-snapshot`, offline from the
 repository root. Python3.12.10 is the reference. All 28 tests pass. JSON
-records seeds, nulls, bounds, certificates and 23 rebuilt artifact hashes;
-six optional audits are hashed as archived evidence. All26 raw
+records seeds, nulls, bounds, certificates and 41 rebuilt artifact hashes;
+fourteen optional audits are hashed as archived evidence. All26 raw
 sources have provenance. See [the detailed log](notes/INVESTIGATION_LOG.md).
 
 A fresh clone from GitHub at research commit `244d8ce` ran the full pipeline,
@@ -201,8 +201,8 @@ reconstruct each equation from the actual corpus. Unknown mixed-coordinate
 small alphabets, multiple-predecessor/deck state and non-text units are not
 rejected by this bound. They remain decoder targets, not identified answers.
 
-The full offline pipeline now runs28 tests and rebuilds36 artifacts from26
-source snapshots. Ten optional audit artifacts are hashed as
+The full offline pipeline now runs28 tests and rebuilds41 artifacts from26
+source snapshots. Fourteen optional audit artifacts are hashed as
 archived evidence rather than claimed as offline-regenerated outputs. No
 full decoder or verified body plaintext has been recovered.
 
@@ -400,3 +400,52 @@ excludes a fixed contiguous0..26 rank alphabet using an observed gap3 return,
 with no order or motif assumptions. Contiguous0..29 and two declared ASCII
 uppercase/space alphabets pass its necessary reachability test. No passing
 graph recovers a deck order or explains the Eye plaintext.
+
+Checkpoint `09ae09e` was pushed and fully rebuilt in a fresh remote clone.
+Its36 generated artifacts,26 raw sources and ten optional audits match the
+committed blobs;28 tests pass; the checkout remains clean. The captured
+run is `scratch/fresh-09ae09e-pipeline.log` in the primary workspace.
+
+The [pure bit-vector adjacent model](notes/ADJACENT_BV.md) now recovers the
+unknown11-card initial key and all31 wholly withheld ranks without supplying
+the key or plaintext positions. Independent eager cvc5 modes also recover
+the same key. Z3 and cvc5 both time out on the83-card prefix-matched positive;
+the [stochastic search](notes/ADJACENT_ORDER_SEARCH.md) fails its planted
+calibrations. None provides an Eye solver result, key or exclusion. Their
+timed evidence is optional; saved successful keys replay with stdlib only.
+
+The [linked adjacent-return filter](notes/ADJACENT_RETURN_DOMAINS.md) covers
+every consecutive same-card return with exact local domain supports.
+Repeated global variables within a local path are safely relaxed. The
+contiguous0..26 alphabet still fails; three other declared alphabets retain
+nonempty domains under both independent-reset/no-motif and common-reset/
+suffix policies. These are necessary domains, not decoded positions.
+
+The [marker/reset fixed-hold alternatives](notes/HEADER_PHASE_HOLDSWAP.md)
+test the marker as cipher output and two literal header phase rules,
+`+raw_marker` and `-raw_marker`. All249 hold certificates reject under162
+training suffix columns, with no numerical alphabet bound or offset scan.
+Three actual nine-stream positives replay3,090 physical emissions and signed
+frame powers before any Eye inference; each retains its unique true hold.
+
+A [prefix reversal/left-one rule](notes/PREFIX_REVERSE.md) recovers a blind
+11-card key and31 withheld ranks. Its declared83-card ASCII-minus-32
+alphabet has maximum rank58, hence cannot return an emitted card sooner
+than25 events. The Eye gap2 witness therefore excludes that declared
+alphabet without a key or motif assumption. A separate
+[distinct-suffix proof](notes/PREFIX_HISTORY.md) covers any rule that moves
+the selected card to the last slot and preserves younger tail order.
+E1 body43 has forced rank70 while body71 has rank at most63; one retained
+equal-rank hypothesis cannot hold. A second single-equality witness forces
+rank77 versus at most69. Both survive omission of the first two entry
+actions (177 retained columns). These conditional contradictions allow
+independent initial decks and arbitrary rank alphabets. They do not show
+that the assumed matching actions are the actual Eye plaintext.
+
+The user supplied FuryForged's
+[The Unsolved Mysteries of Noita](https://www.youtube.com/watch?v=RI9DDwTVcBI)
+as broader context. Its public metadata identifies a40-minute video discussing
+the Eyes, cauldron, background art and hermeticism. The available caption
+endpoints returned no text and the transcript request failed its precondition;
+the spoken content has not been reviewed. No clue or mechanism is attributed
+to the video on that basis. The full all-nine decoder goal remains active.

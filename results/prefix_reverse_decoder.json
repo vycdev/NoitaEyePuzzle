@@ -1,0 +1,367 @@
+{
+  "status": "FROZEN ASCII32 RULE UNCONDITIONALLY EXCLUDED; GENERAL RULE CONDITIONALLY EXCLUDED IN SEPARATE PREFIX_HISTORY CERTIFICATE",
+  "rule": "Emitselectedcard atp; reverse0..p; cyclicleftrotate1",
+  "authored_eye_cipher_attribution": false,
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "marker_policy": "Leading marker separate; zero-based body indices",
+  "initial_key": "One full physical position permutation; origin0 is fixed; no cyclic/card0 gauge and no pointer",
+  "position_update": "u=p-Y[x] ifY[x]<=p elseY[x]; Ynext[x]=N-1 ifu0 elseu-1; p=Y[emittedlabel]",
+  "reversible_controls": [
+    {
+      "size": 5,
+      "random_keys": 30,
+      "events": 4410,
+      "first_rank_last_instances": 24,
+      "consecutive_returns_checked": 3960,
+      "last_and_previous_slot_proof_replayed": true,
+      "exact_lag2_rank_checks": 3315,
+      "conditional_lag3_rank_checks": 1852,
+      "literal_inverse_position_future_live_replays_agree": true
+    },
+    {
+      "size": 11,
+      "random_keys": 30,
+      "events": 4410,
+      "first_rank_last_instances": 3,
+      "consecutive_returns_checked": 3426,
+      "last_and_previous_slot_proof_replayed": true,
+      "exact_lag2_rank_checks": 3842,
+      "conditional_lag3_rank_checks": 3079,
+      "literal_inverse_position_future_live_replays_agree": true
+    },
+    {
+      "size": 83,
+      "random_keys": 30,
+      "events": 4410,
+      "first_rank_last_instances": 3,
+      "consecutive_returns_checked": 1022,
+      "last_and_previous_slot_proof_replayed": true,
+      "exact_lag2_rank_checks": 4183,
+      "conditional_lag3_rank_checks": 4010,
+      "literal_inverse_position_future_live_replays_agree": true
+    }
+  ],
+  "maximum_rank_bound_controls": {
+    "exhaustive_sizes": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "exhaustive_rank_words_length5": 18235,
+    "consecutive_returns_checked": 15040,
+    "attained_minimum_gap_controls": 20,
+    "random83_events": 700,
+    "random83_consecutive_returns": 617,
+    "frozen83_minimum_gap": 25,
+    "all_bounds_pass": true
+  },
+  "two_anchor_different_entry_controls": {
+    "independent_entry_deck_controls": 100,
+    "different_first_two_actions": true,
+    "whole_window_two_anchor_patterns_match": 100,
+    "external_predecessor_patterns_can_differ": 100,
+    "scope": "Only finalL-2 action codes are equal. These true controls forbid importing the external predecessor into the necessary whole-window mapping."
+  },
+  "tiny_exact_keyblind_control": {
+    "size": 5,
+    "seed": 8311005,
+    "frozen_rank_set": [
+      0,
+      1,
+      3
+    ],
+    "all_initial_permutations_checked": 120,
+    "surviving_keys": [
+      [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      [
+        1,
+        0,
+        3,
+        4,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      [
+        4,
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        4,
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "true_initial_key": [
+      0,
+      1,
+      3,
+      4,
+      2
+    ],
+    "true_key_survives": true,
+    "all_survivors_predict_wholly_withheld_ranks_exactly": false,
+    "whole_withheld_events": 17,
+    "known_plaintext_positions_supplied": false,
+    "initial_order_supplied": false,
+    "scope": "Exhaustive key-blind finite enumeration at N5; all survivors need not predict the withheld stream."
+  },
+  "common_prefix_entry_key_ambiguity_controls": [
+    {
+      "size": 11,
+      "frozen_rank_set": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "distinct_initial_keys": 16,
+      "same_post_two_output_deck": true,
+      "same_complete_ciphertext": true,
+      "same_tail_ranks": true,
+      "tail_events_checked_per_key": 30,
+      "all_first_two_rank_choices_verified": true,
+      "scope": "Constructive entry-key ambiguity given a compatible post-prefix state; no universal coordinate gauge and no compatible Eye state asserted."
+    },
+    {
+      "size": 83,
+      "frozen_rank_set": [
+        0,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "distinct_initial_keys": 729,
+      "same_post_two_output_deck": true,
+      "same_complete_ciphertext": true,
+      "same_tail_ranks": true,
+      "tail_events_checked_per_key": 30,
+      "all_first_two_rank_choices_verified": true,
+      "scope": "Constructive entry-key ambiguity given a compatible post-prefix state; no universal coordinate gauge and no compatible Eye state asserted."
+    }
+  ],
+  "frozen83_matched_graph_materialized_control": {
+    "seed": 8311083,
+    "events": 1027,
+    "rank_set_fixed_before_generation": [
+      0,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "actual_ciphertext_prefix_topology_matched": true,
+    "entry_actions_omitted": 2,
+    "conditional_comparison_pairs": 14,
+    "conditional_paired_action_columns": 177,
+    "scope": "Matches action class graph and pairwise prefix lengths; does not preserve Eye within-stream repeat patterns."
+  },
+  "eye_repeat_certificate": {
+    "status": "EXACT FROZEN ASCII32 RANK-PRIOR EXCLUSION; NO WORD-WINDOW ASSUMPTIONS",
+    "size": 83,
+    "frozen_rank_set": [
+      0,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "maximum_allowed_rank": 58,
+    "minimum_consecutive_return_gap": 25,
+    "short_return_witness": {
+      "message": "west2",
+      "earlier_body_index": 20,
+      "later_body_index": 22,
+      "card": 12,
+      "intervening_ciphertext": [
+        21
+      ],
+      "observed_gap": 2
+    },
+    "gap2_witness_forces_generic_rank81": {
+      "message": "west2",
+      "earlier_body_index": 20,
+      "later_body_index": 22,
+      "card": 12,
+      "intervening_ciphertext": [
+        21
+      ],
+      "observed_gap": 2
+    },
+    "gap3_witness_forces_generic_rank80": {
+      "message": "east1",
+      "earlier_body_index": 41,
+      "later_body_index": 44,
+      "card": 48,
+      "intervening_ciphertext": [
+        42,
+        19
+      ],
+      "observed_gap": 3
+    },
+    "generic_forced_position_codes": {
+      "81": [
+        [
+          "west2",
+          22
+        ],
+        [
+          "east3",
+          28
+        ],
+        [
+          "west3",
+          27
+        ],
+        [
+          "west3",
+          77
+        ],
+        [
+          "west3",
+          95
+        ]
+      ],
+      "80": [
+        [
+          "east1",
+          44
+        ],
+        [
+          "east1",
+          72
+        ],
+        [
+          "west1",
+          44
+        ],
+        [
+          "west1",
+          74
+        ],
+        [
+          "east2",
+          49
+        ],
+        [
+          "east2",
+          84
+        ],
+        [
+          "west2",
+          98
+        ],
+        [
+          "east3",
+          105
+        ],
+        [
+          "west3",
+          121
+        ]
+      ]
+    },
+    "exact_local_constraints": "For i>=2,p[i]=N-2 iffct[i]=ct[i-2]. For i>=3 withct[i-1]!=ct[i-3],p[i]=N-3 iffct[i]=ct[i-3]. Corpus no-immediate-repeat is required.",
+    "generic_rule_scope": "This alphabet-bound certificate does not exclude a broader unknown rank alphabet. A separate prefix_history_probe certificate excludes the registered177-action equality hypothesis independently of the alphabet.",
+    "reset_scope": "Independent initial deck permutations and resets between messages are permitted.",
+    "proof": "After emission target slot isN-1. While targetslot>M every allowed reversal leaves it untouched and left1 decrements it. At next same-card emission aftergapd, d<N-M would require rankN-d>M."
+  },
+  "separate_conditional_certificate": {
+    "script": "scripts/prefix_history_probe.py",
+    "result": "results/prefix_history_probe.json",
+    "note": "notes/PREFIX_HISTORY.md",
+    "scope": "Assumes registered equal plaintext ranks only after omitting firsttwo entryactions (177columns); independent initial/reset decks and no alphabet prior."
+  },
+  "default_execution": "Stdlib only; no solver, no timing result reads; optionaltelemetry saved in temp.",
+  "limits": [
+    "Frozen ASCII32 rankprior excluded independently of motifs, initialkey, or plaintext interpretation.",
+    "Generic unknownrankalphabet must contain81 dueobservedgap2; consecutivegap3requires80.",
+    "Two omitted entryactions permitsdifferent firsttwo; full originalctwindow is the necessary two-anchor mapping.",
+    "No Eye SMT search. Tiny positive does not imply83hiddenkey tractability."
+  ]
+}

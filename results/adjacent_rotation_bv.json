@@ -1,0 +1,545 @@
+{
+  "status": "PURE BV ADJACENT-ROTATION FORMULATION AND EXACT TINY CALIBRATION; NO EYE KEY",
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "marker_policy": "Leading marker separate; body indices in constraints",
+  "window_policy": "suffix",
+  "all_registered_window_pairs": 14,
+  "all_registered_paired_columns": 191,
+  "plaintext_comparison_policy": "Omit first column of every registered comparison; equal suffix actions permit different entry actions.",
+  "registered_training_comparisons": [
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "east1",
+        68
+      ],
+      "length": 8
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "west1",
+        40
+      ],
+      "length": 8
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "west1",
+        70
+      ],
+      "length": 8
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "east2",
+        45
+      ],
+      "length": 8
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        40
+      ],
+      "other": [
+        "east2",
+        80
+      ],
+      "length": 8
+    },
+    {
+      "family": "last_group_core",
+      "reference": [
+        "east4",
+        51
+      ],
+      "other": [
+        "west4",
+        53
+      ],
+      "length": 11
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        75
+      ],
+      "other": [
+        "east4",
+        84
+      ],
+      "length": 13
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        75
+      ],
+      "other": [
+        "west4",
+        87
+      ],
+      "length": 13
+    },
+    {
+      "family": "last_phase1_17",
+      "reference": [
+        "east4",
+        48
+      ],
+      "other": [
+        "west4",
+        50
+      ],
+      "length": 16
+    },
+    {
+      "family": "last_phase2_30",
+      "reference": [
+        "east4",
+        68
+      ],
+      "other": [
+        "west4",
+        71
+      ],
+      "length": 29
+    }
+  ],
+  "two_gap_iff": "For i>=2, c[i]=c[i-2] iff p[i]=F(p[i-1]); F(0)=0, F(q)=N+1-q for 2<=q<N.",
+  "return_gap_necessity": "After an emission put target z=1; at each non-target intermediate rank q, q!=z, u=(z-q)%N!=0, then z=0 if u=1 else u; at the next same-card emission p=z.",
+  "initial_gauge": "All N shared initial coordinates distinct and canonical, X0[label0]=0, T0 free; initial cyclic frame is not the key's relative head.",
+  "flat_update": "r=Y[c]; s=(r+1)%N; Ynext[c]=s; Ynext[x!=c]=If(Y[x]==s,r,Y[x]); Tnext=r",
+  "arithmetic_checks": [
+    {
+      "size": 5,
+      "bits": 3,
+      "all_canonical_rank_pairs_checked": 25
+    },
+    {
+      "size": 11,
+      "bits": 4,
+      "all_canonical_rank_pairs_checked": 121
+    },
+    {
+      "size": 83,
+      "bits": 7,
+      "all_canonical_rank_pairs_checked": 6889
+    }
+  ],
+  "tiny_keyblind_exact_control": {
+    "size": 5,
+    "seed": 8304005,
+    "exhaustive_relative_orders": 120,
+    "gauge_parameterizations": "(N-1)! card0-normalized coordinate permutations times N free pointers = N! relative orders",
+    "training_events": 39,
+    "support_bound": 3,
+    "training_specs": [
+      {
+        "family": "small_word8",
+        "reference": [
+          "train_a",
+          4
+        ],
+        "other": [
+          "train_b",
+          6
+        ],
+        "length": 7
+      },
+      {
+        "family": "small_word4",
+        "reference": [
+          "train_a",
+          11
+        ],
+        "other": [
+          "train_b",
+          15
+        ],
+        "length": 3
+      }
+    ],
+    "surviving_orders": [
+      [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "true_order": [
+      0,
+      2,
+      3,
+      4,
+      1
+    ],
+    "true_order_survives": true,
+    "head_coverage_generation_policy": false,
+    "window_policy": "suffix",
+    "unique_cyclic_order_recovered": true,
+    "all_survivors_predict_withheld_after_first_correctly": true,
+    "wholly_withheld_message": "withheld",
+    "withheld_ciphertext": [
+      1,
+      3,
+      1,
+      3,
+      1,
+      4,
+      1,
+      4,
+      3,
+      2,
+      4,
+      2,
+      1,
+      4,
+      0,
+      2,
+      0
+    ],
+    "withheld_expected_positions": [
+      4,
+      3,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      4,
+      3,
+      3
+    ],
+    "all_survivors_predict_withheld_correctly": false,
+    "full_unknown_key_recovered": false,
+    "scope": "Key-blind exhaustive finite recovery at N5; not evidence of tractability at N83."
+  },
+  "live_state_controls": [
+    {
+      "size": 5,
+      "random_keys": 30,
+      "body_events_crosschecked": 4575,
+      "full_trie_state_entries": 18830,
+      "future_live_entries": 16956,
+      "shared_prefix_and_dropped_neighbor_crosscheck": true,
+      "two_gap_iff_crosschecked": true,
+      "return_gap_max": 12,
+      "consecutive_return_constraints_crosschecked": 2895,
+      "allowed_first_rank1_instances_checked": 21
+    },
+    {
+      "size": 11,
+      "random_keys": 30,
+      "body_events_crosschecked": 4575,
+      "full_trie_state_entries": 41624,
+      "future_live_entries": 31768,
+      "shared_prefix_and_dropped_neighbor_crosscheck": true,
+      "two_gap_iff_crosschecked": true,
+      "return_gap_max": 12,
+      "consecutive_return_constraints_crosschecked": 2315,
+      "allowed_first_rank1_instances_checked": 9
+    },
+    {
+      "size": 83,
+      "random_keys": 30,
+      "body_events_crosschecked": 4575,
+      "full_trie_state_entries": 314902,
+      "future_live_entries": 79871,
+      "shared_prefix_and_dropped_neighbor_crosscheck": true,
+      "two_gap_iff_crosschecked": true,
+      "return_gap_max": 12,
+      "consecutive_return_constraints_crosschecked": 466,
+      "allowed_first_rank1_instances_checked": 0
+    }
+  ],
+  "first_rank1_boundary_controls": [
+    {
+      "size": 5,
+      "events": 61,
+      "first_position": 1,
+      "later_rank1_forbidden": true,
+      "no_immediate_cipher_repeat": true,
+      "materialized_flat_future_live_replays_agree": true
+    },
+    {
+      "size": 11,
+      "events": 61,
+      "first_position": 1,
+      "later_rank1_forbidden": true,
+      "no_immediate_cipher_repeat": true,
+      "materialized_flat_future_live_replays_agree": true
+    },
+    {
+      "size": 83,
+      "events": 61,
+      "first_position": 1,
+      "later_rank1_forbidden": true,
+      "no_immediate_cipher_repeat": true,
+      "materialized_flat_future_live_replays_agree": true
+    }
+  ],
+  "tiny_head_covered_exact_control": {
+    "size": 5,
+    "seed": 8304005,
+    "exhaustive_relative_orders": 120,
+    "gauge_parameterizations": "(N-1)! card0-normalized coordinate permutations times N free pointers = N! relative orders",
+    "training_events": 59,
+    "support_bound": 3,
+    "training_specs": [
+      {
+        "family": "small_word8",
+        "reference": [
+          "train_a",
+          4
+        ],
+        "other": [
+          "train_b",
+          6
+        ],
+        "length": 7
+      },
+      {
+        "family": "small_word4",
+        "reference": [
+          "train_a",
+          11
+        ],
+        "other": [
+          "train_b",
+          15
+        ],
+        "length": 3
+      },
+      {
+        "family": "small_extra6",
+        "reference": [
+          "train_a",
+          12
+        ],
+        "other": [
+          "train_c",
+          9
+        ],
+        "length": 5
+      }
+    ],
+    "surviving_orders": [
+      [
+        0,
+        2,
+        3,
+        4,
+        1
+      ]
+    ],
+    "true_order": [
+      0,
+      2,
+      3,
+      4,
+      1
+    ],
+    "true_order_survives": true,
+    "head_coverage_generation_policy": true,
+    "window_policy": "suffix",
+    "unique_cyclic_order_recovered": true,
+    "all_survivors_predict_withheld_after_first_correctly": true,
+    "wholly_withheld_message": "withheld",
+    "withheld_ciphertext": [
+      4,
+      2,
+      0,
+      1,
+      2,
+      4,
+      3,
+      4,
+      3,
+      2,
+      4,
+      2,
+      1,
+      4,
+      3,
+      1,
+      3
+    ],
+    "withheld_expected_positions": [
+      3,
+      3,
+      4,
+      3,
+      4,
+      0,
+      3,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      3
+    ],
+    "all_survivors_predict_withheld_correctly": true,
+    "full_unknown_key_recovered": true,
+    "scope": "Key-blind exhaustive finite recovery at N5; not evidence of tractability at N83."
+  },
+  "matched83_materialized_flat_crosscheck": {
+    "seed": 8303101,
+    "all_body_events_checked": 1027,
+    "full_true_initial_key_supplied_for_simulation_only": true
+  },
+  "frozen_rank_prior_materialized_crosscheck": {
+    "prior": "ascii32-upper-space",
+    "declared_rank_set": [
+      0,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "seed": 8305101,
+    "events_checked": 1027,
+    "policy": "Rank set fixed before generating ciphertext; not selected from the random-codebook plant or fitted to Eye."
+  },
+  "frozen_prefix_matched_materialized_crosscheck": {
+    "prior": "ascii32-upper-space",
+    "seed": 8305102,
+    "events_checked": 1027,
+    "all_pairwise_literal_prefix_lengths_match": true,
+    "generation_policy": "Unify plaintext events at the actual ciphertext prefix-trie nodes and require sibling action codes distinct.",
+    "first8_model_size": {
+      "training_events": 914,
+      "raw_full_card_state_entries": 75862,
+      "shared_prefix_edges": 825,
+      "future_live_state_entries": 29973,
+      "bits_per_position": 7,
+      "initial_position_variables": 83,
+      "initial_pointer_variables": 1,
+      "codebook_booleans": 0,
+      "training_window_pairs": 10,
+      "training_paired_columns": 122,
+      "two_gap_iff_constraints": 898,
+      "return_gap_max": 0,
+      "consecutive_return_constraints": 0,
+      "consecutive_return_intermediate_steps": 0,
+      "array_variables": 0
+    }
+  },
+  "full_first8_model_size": {
+    "training_events": 914,
+    "raw_full_card_state_entries": 75862,
+    "shared_prefix_edges": 914,
+    "future_live_state_entries": 33404,
+    "bits_per_position": 7,
+    "initial_position_variables": 83,
+    "initial_pointer_variables": 1,
+    "codebook_booleans": 83,
+    "training_window_pairs": 10,
+    "training_paired_columns": 122,
+    "two_gap_iff_constraints": 898,
+    "return_gap_max": 0,
+    "consecutive_return_constraints": 0,
+    "consecutive_return_intermediate_steps": 0,
+    "array_variables": 0,
+    "wholly_withheld_messages": [
+      "east5"
+    ]
+  },
+  "eye_first8_model_size_only": {
+    "training_events": 914,
+    "raw_full_card_state_entries": 75862,
+    "shared_prefix_edges": 825,
+    "future_live_state_entries": 30577,
+    "bits_per_position": 7,
+    "initial_position_variables": 83,
+    "initial_pointer_variables": 1,
+    "codebook_booleans": 83,
+    "training_window_pairs": 10,
+    "training_paired_columns": 122,
+    "two_gap_iff_constraints": 898,
+    "return_gap_max": 0,
+    "consecutive_return_constraints": 0,
+    "consecutive_return_intermediate_steps": 0,
+    "array_variables": 0
+  },
+  "execution_policy": "Default stdlib checks only, no solver or temp-result reads; optional Z3 timed evidence is outside this deterministic result.",
+  "limits": [
+    "Tiny exact recovery does not establish fullN83 solver tractability.",
+    "Rank1 is permitted at first events and in the codebook; no-repeat only forbids it after the first event.",
+    "Hidden positions remain unconstrained except model support/equalities; no true key or p is supplied.",
+    "A mechanism capacity candidate is not a language codebook or Eye solution.",
+    "Timed-out calibration never excludes Eye."
+  ]
+}

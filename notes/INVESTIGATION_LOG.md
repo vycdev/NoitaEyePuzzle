@@ -351,3 +351,52 @@ English27 numeric-rank family, using the east1 gap3 card48 return. It leaves
 three other declared codebooks possible. Its240 exhaustive endpoint checks,
 364 literal tiny witnesses and6576 actual full-deck return paths agree.
 Blind83-card key recovery and full Eye content are still unresolved.
+
+## 2026-10-01: calibrated backends, reset phases and tail-history proofs
+
+Checkpoint `09ae09e` was pushed and rebuilt from a fresh remote clone.
+All36 generated artifacts,26 raw inputs and ten optional audits match the
+committed hashes;28 tests pass and the clone remains clean. The full
+capture is `scratch/fresh-09ae09e-pipeline.log`.
+
+The pure-BV adjacent formulation recovers a blind11-card key and31 wholly
+withheld ranks; independent cvc5 eager backends also recover it. Both full83
+matched-positive backend attempts time out. The stochastic optimizer fails
+its11- and83-card calibrations. Saved successful keys replay without a
+solver; timed attempts remain optional archived evidence. No Eye candidate
+or exclusion is inferred from failed calibration.
+
+The linked adjacent-return filter propagates domains through all consecutive
+returns. It adds no exclusion beyond the fixed0..26 rank family. An
+independent reviewer found a generic proof-log replay boundary bug on a
+repeated-variable tiny case; each saved reduction now records its explicit
+pass. That three-pass contradiction is a literal enumerated regression
+control. Eye outcomes are unchanged. Nonempty domains remain incomplete.
+
+Three frozen marker/reset alternatives for fixed-hold rules reject all249
+holds under162 training suffix columns. Actual matched positives verify all
+3,090 physical outputs and signed reset-frame powers before Eye inference.
+Neither arbitrary independent reset phases nor arbitrary header encodings
+are swept into that finite exclusion.
+
+The new prefix-reversal/left-one decoder has proper blind11-card recovery.
+Its83-card frozen ASCII alphabet fails the exact minimum-return bound25,
+independent of motifs or initial keys. The generic selected-to-last,
+tail-preserving family has a key-free distinct-suffix invariant. Two direct
+single retained equalities force rank70 versus at most63 and rank77 versus
+at most69. Both survive two omitted entry actions (177 columns total), and
+each works with independent initial decks and unrestricted rank codes.
+Literal controls and two independent implementations replay the proofs.
+The equal-action premise remains conditional, and no Eye text is recovered.
+
+The user supplied FuryForged's40-minute video `RI9DDwTVcBI` and described
+the whole video as interesting. Public title/author/description were read;
+direct captions returned empty text and the transcript precondition failed.
+The spoken claims have not been inspected. Its broad Eyes/cauldron/background/
+hermeticism framing prompts a primary-source lore check, not a new cipher
+assumption. The all-nine solve goal stays active.
+
+The expanded41-artifact full offline pipeline completed with exit0 and all
+28 tests passing. Its captured output is `scratch/checkpoint-41-pipeline.log`.
+Fourteen optional audits are preserved separately; successful backend and
+prefix keys replay through stdlib-only commands in the normal pipeline.

@@ -33,7 +33,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 36 generated artifacts and ten archived optional audits.
+hashes of 41 generated artifacts and fourteen archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -113,6 +113,24 @@ common-reset model after removing the entry-action equalities. An independent
 [return-graph check](notes/ADJACENT_CODEBOOKS.md) excludes the adjacent-swap
 model's contiguous0..26 rank alphabet; the specified ASCII alternatives remain
 possible under this necessary test.
+
+The [pure bit-vector adjacent model](notes/ADJACENT_BV.md) and
+[alternate backend](notes/ADJACENT_BACKENDS.md) recover a blind11-card key
+and wholly withheld ranks. Both time out on the83-card matched positive;
+the [stochastic search](notes/ADJACENT_ORDER_SEARCH.md) also fails its
+calibration. These results justify no Eye key or cipher exclusion.
+The [linked return filter](notes/ADJACENT_RETURN_DOMAINS.md) retains the
+other declared alphabets even after linking all observed consecutive returns.
+
+Three [fixed-hold marker/reset alternatives](notes/HEADER_PHASE_HOLDSWAP.md)
+still reject every hold under the162 training suffix equalities. A separate
+[prefix-reversal decoder](notes/PREFIX_REVERSE.md) has a blind11-card positive
+and an unconditional short-return exclusion of its declared ASCII alphabet.
+Its [history invariant](notes/PREFIX_HISTORY.md) gives two single-equality
+contradictions for the broader selected-to-last, tail-preserving family,
+allowing independent reset decks and arbitrary rank alphabets. These latter
+contradictions require the stated matching-action hypotheses; matching
+ciphertext patterns alone do not prove them.
 
 ## Workspace
 

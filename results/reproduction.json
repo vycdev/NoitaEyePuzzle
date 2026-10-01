@@ -98,6 +98,31 @@
       "scripts/adjacent_codebook_probe.py"
     ],
     [
+      "scripts/adjacent_rotation_bv.py"
+    ],
+    [
+      "scripts/adjacent_backend_benchmark.py",
+      "--replay-result",
+      "results/adjacent_backend_benchmark.json"
+    ],
+    [
+      "scripts/header_phase_holdswap.py"
+    ],
+    [
+      "scripts/prefix_reverse_decoder.py"
+    ],
+    [
+      "scripts/prefix_reverse_decoder.py",
+      "--replay-solver",
+      "results/prefix_reverse_solver.json"
+    ],
+    [
+      "scripts/prefix_history_probe.py"
+    ],
+    [
+      "scripts/adjacent_return_domains.py"
+    ],
+    [
       "-m",
       "unittest",
       "discover",
@@ -142,7 +167,12 @@
     "results/projective_coordinate_probe.json": "fd18a28b87253d2d5aae7ae0a2fcd0cff0cfc5308ddf78d8fc35b72a6fe0a572",
     "results/predecessor_anchor_probe.json": "d90ccb9475a46d2f7637c8f0c6506fe46d8f8ca2a71cfacf7a21d9ecddd21e8a",
     "results/shifted_holdswap_probe.json": "e26a09975689dc0c333e353a3899ab7cbcd070ff8ee0e49e8df09481ef17bbbd",
-    "results/adjacent_codebook_probe.json": "053e71227018e494563ca9dfb1760d28513c416e9ab9a0c7c43f54376232eea6"
+    "results/adjacent_codebook_probe.json": "053e71227018e494563ca9dfb1760d28513c416e9ab9a0c7c43f54376232eea6",
+    "results/adjacent_rotation_bv.json": "4018725e0fbe879042658dfee4fd2f61232179d984baef7afebf1bba37c2d0ab",
+    "results/header_phase_holdswap.json": "0ca82838a5545d6db34b7a47220a9dbf2830d64bcc0372bddef31b356b71a646",
+    "results/prefix_reverse_decoder.json": "b73e64f7ea151abe2edefa3e48876bbbf94262d0cd3c58e10e63679719086064",
+    "results/prefix_history_probe.json": "e7fd214273d5758b85223e80eac01f6304fec0cefd9c56a29788765e358db4a6",
+    "results/adjacent_return_domains.json": "edb97f8520a9326f851dbee56666e09220adf564551aa61e3199d0efa342eb04"
   },
   "archived_optional_audit_sha256": {
     "results/game_assets.json": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
@@ -154,7 +184,11 @@
     "results/affine_action_solver.json": "5055db444c1622a9d93d82d72aa9ca46058b8aa66fea62c6442bac1470594a5e",
     "results/affine_coordinate_solver.json": "7c0717daa3f401c85e5edd5927f2714a9a8673d627f4cd8d998e1adae538aafc",
     "results/adjacent_rotation_solver.json": "e70389844895fb69ab003c96d00f7bf981b13e536889bd56b3b85bea70de865d",
-    "results/projective_coordinate_third.json": "41bb53bffe05b5a84e79b7a7c07e865bc5f2fb44be22b6206c6471a00a827a49"
+    "results/projective_coordinate_third.json": "41bb53bffe05b5a84e79b7a7c07e865bc5f2fb44be22b6206c6471a00a827a49",
+    "results/adjacent_rotation_bv_solver.json": "e4d5aff3e2e47b759b88c17727fce96e9778a34d765f88b49ec9eea6aa26fba3",
+    "results/adjacent_backend_benchmark.json": "3120bfc6a3fed6935846619377428177ad064cbc038b45a6fa421b6b2fb4a210",
+    "results/adjacent_order_search.json": "d056f0c97d61ce4afa4dbf7b4e1e6b89e230b43aa4619c1b3b3ee541735a6847",
+    "results/prefix_reverse_solver.json": "0884c5e6e4341c33c4ae4a184a3be89e01bcb4376e914f0b64e03a1353ed3666"
   },
   "optional_audit_scope": "Audits excluded from the default rebuild; regeneration requirements are documented per artifact. Offline verification checks their archived bytes only."
 }

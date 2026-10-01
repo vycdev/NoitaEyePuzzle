@@ -33,12 +33,17 @@ REBUILT_FILES = [
     "results/collision_period_probe.json", "results/projective_coordinate_probe.json",
     "results/predecessor_anchor_probe.json",
     "results/shifted_holdswap_probe.json", "results/adjacent_codebook_probe.json",
+    "results/adjacent_rotation_bv.json",
+    "results/header_phase_holdswap.json", "results/prefix_reverse_decoder.json",
+    "results/prefix_history_probe.json", "results/adjacent_return_domains.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
                    "results/native_initializer_emulation.json", "results/mechanism_probe.json",
                    "results/holdswap_solver_attempt.json", "results/reverse_pair_solver.json",
                    "results/affine_action_solver.json", "results/affine_coordinate_solver.json",
-                   "results/adjacent_rotation_solver.json", "results/projective_coordinate_third.json"]
+                   "results/adjacent_rotation_solver.json", "results/projective_coordinate_third.json",
+                   "results/adjacent_rotation_bv_solver.json", "results/adjacent_backend_benchmark.json",
+                   "results/adjacent_order_search.json", "results/prefix_reverse_solver.json"]
 
 
 def main() -> None:
@@ -65,6 +70,11 @@ def main() -> None:
                 ["scripts/collision_period_probe.py"], ["scripts/projective_coordinate_probe.py"],
                 ["scripts/predecessor_anchor_probe.py"],
                 ["scripts/shifted_holdswap_probe.py"], ["scripts/adjacent_codebook_probe.py"],
+                ["scripts/adjacent_rotation_bv.py"],
+                ["scripts/adjacent_backend_benchmark.py", "--replay-result", "results/adjacent_backend_benchmark.json"],
+                ["scripts/header_phase_holdswap.py"], ["scripts/prefix_reverse_decoder.py"],
+                ["scripts/prefix_reverse_decoder.py", "--replay-solver", "results/prefix_reverse_solver.json"],
+                ["scripts/prefix_history_probe.py"], ["scripts/adjacent_return_domains.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]
