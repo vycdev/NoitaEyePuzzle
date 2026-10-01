@@ -527,3 +527,67 @@ conjunction cases,448 physical replays of the eight archived examples and
 354 saved-key events, including withheld streams, against the frozen hashes.
 Readable creator testimony is now linked in `SOURCES.md`; it supplies no
 generator, key or solvability guarantee.
+
+## 2026-10-01: exact prefix-state inversion, native calibration and two finite exclusions
+
+Checkpoint `77018c8` was pushed and fully rebuilt from a fresh remote clone.
+Both subprocesses return 0; 48 generated artifacts, 20 optional audits,
+27 raw snapshots and 28 tests pass, leaving the checkout clean. Capture:
+`scratch/fresh-77018c8-pipeline.log`.
+
+The piecewise wheel probe gives independent offsets to each segment after an
+aligned erroneous action. All 436 zero/one/two-boundary choices retain signed
+injectivity contradictions. The boundary is before the changed output;
+entry actions remain free and final-action errors are excluded. Original
+families and ciphertext are unchanged. Tiny permutations and 10,152 literal
+plant emissions validate arithmetic and timing; a separate no-import replay
+reconstructs all 2,037 certificate terms directly from the corpus.
+
+The sparse collision probe freezes Q={0,33,...,58} before controls. Its pair
+difference sets are all Z83, so the old binary test cannot reject this prior.
+All 82 scales and 83^2 independent trio offsets nevertheless fail the relaxed
+common-center condition. The archive contains a covering empty-intersection
+witness for every one of 564,898 candidates. Root separately reconstructs all
+center sets from the corpus and verifies every witness without importing the
+producer. Another reviewer checks 6,312,267 earlier nonempty intersections;
+four actual encodings retain their true phase pairs across 4,108 outputs.
+No repeated-plaintext premise enters this exact numeric-family exclusion.
+
+The portable C++17 baseline receives only a public ASCII instance. Its 37 tiny
+and boundary controls match all Python metadata, counters and key sets; 35
+exhausted cases also match literal permutation enumeration. An isolated
+sequential 100k-node 83-card comparison has identical counters and unknown
+status, with 7.200862/0.448964-second Python/native measurements. The already
+installed compiler was used; no dependency was installed. Default archive
+replay is compiler-free and does not reproduce elapsed timing.
+
+Prefix-state inversion proves 81,630 exhaustive tiny cases, 244,890 inverse
+events and 401,034 compatible initial-head replays, plus 3,200 larger random
+events. Supplied-state positives are calibration inputs, not recovered keys.
+The first-trio suffix projection retains 248 events and 40 equalities, observes
+79 labels, and loses 151 original equality columns. Its 100k and one fixed
+10m-node native attempts both remain unknown with maximum assignment depth
+30. The latter processes 12,102,276 edges in 37.742815 seconds. No candidate,
+long Python rerun or Eye search occurred.
+
+The stable public validator checks all 24 unseen-identity completions, allowed
+heads, prefix ranks and original first-eight/122-column constraints before
+truth or the wholly withheld ninth stream. A supplied true-state control
+retains one cyclic key and 27 physical heads; this is neither inference nor
+global uniqueness. Independent actual-code enumeration matches 400 tiny
+templates/3,750 keys and 12 multiple-unobserved templates/5,880 keys, including
+672 completions. The original 100k recipe's unused all-nine evaluator is
+preserved and disclosed: its run had no candidate, so it never evaluated one.
+The subsequent 10m archive uses only the corrected public-training filter.
+
+These additions bring the inventory to 51 generated artifacts and 22 optional
+audits, with 27 raw snapshots and the existing 28 tests. Unknown remains
+unknown; no Eye decoding or full-solve completion is claimed.
+
+The independent wheel reviewer reconstructs all frozen windows directly from
+the raw CSV, verifies all 436 certificates/2,037 terms and every dense rank,
+and checks separate physical changed-action/final-action/transposition
+controls. The full 51-artifact pipeline returns 0 with all 28 tests passing;
+filesystem verification covers all 100 raw/generated/optional files. Capture:
+`scratch/checkpoint-51-pipeline.log`. Native archives replay without compiling
+or repeating their large timed searches.

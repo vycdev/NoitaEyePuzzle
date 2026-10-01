@@ -545,3 +545,43 @@ decoder matches48 additional complete tiny searches across5,220 physical
 keys and105 clauses across403 matching completions. The concurrent wall
 measurements establish no isolated speed ratio. Both saved fixed-prior
 11-card keys replay their31 held-out ranks; neither is an Eye key.
+
+Checkpoint `77018c8` was pushed and rebuilt in a fresh remote clone. The full
+pipeline and committed-blob verification return 0; all 48 generated artifacts,
+20 optional audits and 27 raw snapshots match, 28 tests pass, and the checkout
+is clean. Capture: `scratch/fresh-77018c8-pipeline.log`.
+
+The [piecewise additive-wheel audit](notes/WHEEL_PIECEWISE.md) correctly
+models an aligned wrong action as a changed offset for following outputs.
+Independent signed certificates reject all 436 choices of zero, one or two
+interior boundaries across the three frozen window families. The entry action
+is unrestricted; final-action errors, insertions/deletions and different
+state-action groups are outside this result. Literal controls verify 10,152
+emissions, including a transposition whose cumulative shift cancels.
+
+The [sparse numeric collision-trio proof](notes/COLLISION_SPARSE_TRIO.md)
+uses the frozen Q={0,33,...,58}, all 82 nonzero scales, and independent message
+initial states. Binary relaxations are uninformative for this Q, but all
+564,898 first-trio phase pairs have a replayable empty triple-intersection
+witness. A separate implementation reconstructs every witness directly from
+the corpus. This excludes the specified numeric collision rule without motif
+assumptions; it supplies no general codebook or Eye cipher.
+
+The [C++17 lazy-search port](notes/ADJACENT_NATIVE.md) matches Python's
+solutions, traversal and every counter in its declared fixed-prior family.
+Its isolated 100k-node 83-card comparison takes 0.448964 seconds native and
+7.200862 seconds Python, about 16 times faster on this host. The result remains
+unknown. The normal rebuild replays its archived evidence without compiling.
+
+An [exact ciphertext-only prefix inverse](notes/ADJACENT_PREFIX_STATE.md)
+reconstructs interior ranks and the initial relative cycle from a supplied
+post-prefix state, leaving the first head free. Reframing the matched 83-card
+plant at the end of its 24-event prefix exposes three suffix branches, but
+both 100k-node and 10m-node calibrations remain unknown, reaching at most 30
+assigned cards. The larger run takes 37.742815 seconds and produces no
+candidate. A candidate would need all unseen-identity completions, prefix
+reversal and original first-eight checks before any ninth-stream or truth
+comparison. The known-state validator control establishes capacity only;
+independent literal enumeration verifies its actual public-filter code.
+No Eye state, key or plaintext has been recovered. The all-nine solve remains
+active.

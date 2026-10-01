@@ -9,7 +9,8 @@ stopping condition; research continues from the archived experiments.
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,
 statistics, numeric ciphers, cyclic-wheel constraints, storage packing and
-construction clues. All tools run headlessly with the Python standard library.
+construction clues. The default rebuild runs headlessly with the Python standard
+library. An optional C++17 search port requires an existing compiler.
 
 Read [the research report](REPORT.md), [experiment log](notes/INVESTIGATION_LOG.md),
 [source inventory](notes/SOURCES.md), and [data conventions](data/README.md).
@@ -33,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 48 generated artifacts and twenty archived optional audits.
+hashes of 51 generated artifacts and twenty-two archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -157,6 +158,21 @@ disproved assignments under a frozen rank prior. Independent literal-key
 enumeration verifies the filtering. Its bounded83-card calibration still
 finds no key; skipped recursions change how far the visited-node budget reaches,
 and the concurrent timings do not establish a throughput improvement.
+
+A [native fixed-prior port](notes/ADJACENT_NATIVE.md) reproduces the Python
+search and its counters, with about 16 times lower elapsed time in one isolated
+83-card comparison. An [exact prefix-state inverse](notes/ADJACENT_PREFIX_STATE.md)
+allows inference to begin where a copied prefix ends. Its separate10-million-node
+calibration still finds no state or key; the default replays the archive without
+a compiler. These changes improve the available tools without establishing
+83-card recovery or an Eye decoder.
+
+Two finite proofs narrow other declared models. The
+[piecewise wheel test](notes/WHEEL_PIECEWISE.md) rejects all 436 choices with
+zero, one or two interior action-error boundaries under its aligned-window
+premise. The [sparse collision-trio proof](notes/COLLISION_SPARSE_TRIO.md)
+rejects the specified numeric collision rule for Q={0,33,...,58}, without
+repeated-plaintext assumptions. Neither proof identifies the actual cipher.
 
 ## Workspace
 
