@@ -476,3 +476,54 @@ all28 tests passing, captured in `scratch/checkpoint-46-pipeline.log`.
 Eighteen optional audits remain separate; saved SAT keys replay with stdlib.
 The27-entry source registry matches the manifest exactly, and generation
 reads the archived Finnish source without a cache, game or network dependency.
+
+## 2026-10-01: exact path failures and online reuse
+
+Checkpoint `1681f3f` was pushed and fully rebuilt from a fresh remote clone.
+The pipeline and committed-blob verification each return0;46 generated
+artifacts,18 optional audits,27 raw sources and28 tests pass, leaving the
+checkout clean. Capture: `scratch/fresh-1681f3f-pipeline.log`.
+
+The support-only adjacent probe preserves the existing100k-node traversal
+and outcome exactly. Of89,452 frozen-Q failures,67,719 repeat an exact
+path-token conjunction under different off-path decisions. The projection
+is sufficient, not proved minimal; every failure retains its latest decision
+and allows no immediate backjump. Unknown-codebook, propagated-domain and
+equality failures are outside this certificate rule.
+
+Independent review checks all16 tiny complete survivor sets against1,152
+physical keys,120 additional failures against392 outside completions and
+551 initial heads, and all26 archived83-card certificates through5,616
+physical replays. The fixed token0 anchor preserves numeric first-rank
+freedom. Root reruns the deterministic default and26-certificate stdlib
+replay with exit0; all four producer/archive hashes match the frozen review.
+The normal pipeline now includes these controls and certificate replay.
+No Eye key, plaintext or cache-performance claim follows from projection.
+
+The online fixed-prior cache groups only failures discovered in the current
+search. It filters token candidates after unchanged baseline card scoring;
+no archive frequency, true key or numeric plaintext enters inference. At100k
+visited83-card nodes it skips154,314 candidate calls and processes134,807
+trie edges but still finds no candidate. Skips are not visited nodes, so this
+is not the same raw traversal extent; concurrent21.666/11.200-second values
+do not establish an isolated speed ratio. All70,229 unique original83-card
+clauses are path-replayed before insertion. Only saved examples are exported
+and covered by offline replay; the full dictionary is not archived.
+
+The separately frozen fixed-Q11 fixture exhausts uniquely with learning
+on/off in51/53 nodes and correctly predicts all31 withheld ranks. It is an
+easier known-prior fixture, not the previous unknown-K4 calibration. Root's
+independent literal encoder/decoder matches48 additional full tiny searches,
+5,220 physical keys,105 learned clauses and403 matching completions. Default
+and archive replay return0 with the frozen source/result/note/archive hashes.
+Their normal-pipeline commands preserve the timed observations without
+rerunning large searches. The expanded inventory is48 generated artifacts,
+20 optional audits and27 raw snapshots; the all-nine solve remains open.
+
+The full48-artifact pipeline completes with process exit0 and28 tests pass;
+filesystem verification covers all95 raw/generated/optional files. Capture:
+`scratch/checkpoint-48-pipeline.log`. A separate reviewer verifies800 cache
+conjunction cases,448 physical replays of the eight archived examples and
+354 saved-key events, including withheld streams, against the frozen hashes.
+Readable creator testimony is now linked in `SOURCES.md`; it supplies no
+generator, key or solvability guarantee.

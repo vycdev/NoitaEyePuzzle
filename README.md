@@ -33,7 +33,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 46 generated artifacts and eighteen archived optional audits.
+hashes of 48 generated artifacts and twenty archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -150,6 +150,13 @@ pass independent small-key controls but leave the83-card plant unresolved
 and increase runtime. The [corrected Lumikki source proof](notes/LUMIKKI_ALIGNMENT.md)
 uses only14 retained character equalities and no reset/prefix premise; its
 frozen Finnish story excerpts fail that condition. None recovers Eye text.
+
+The [path-failure certificates](notes/ADJACENT_NOGOOD_SUPPORT.md) allow an
+[online candidate filter](notes/ADJACENT_NOGOOD_SEARCH.md) to omit previously
+disproved assignments under a frozen rank prior. Independent literal-key
+enumeration verifies the filtering. Its bounded83-card calibration still
+finds no key; skipped recursions change how far the visited-node budget reaches,
+and the concurrent timings do not establish a throughput improvement.
 
 ## Workspace
 

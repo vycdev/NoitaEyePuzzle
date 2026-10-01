@@ -1,0 +1,6016 @@
+{
+  "kind": "Optional support-only baseline measurements; no pruning or learned inference.",
+  "current_source_sha256": "d5cdf5f7b5c72005e03213b836e7f42b85ca073c85e9bc28785e670e557d9017",
+  "original_records_and_hashes_preserved": true,
+  "timings_not_regenerated": true,
+  "eye_attempted": false,
+  "recipe": "python scripts/adjacent_nogood_support.py --mode plant --node-limit 100000 --output SEPARATE.json",
+  "attempts": [
+    {
+      "label": "initial_support100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_nogood_support100k.json",
+      "original_tempfile_sha256": "f4587d27930453d40f9e9716116de8ffd8c5fd0b57a22070364c6426dd2a443e",
+      "elapsed_seconds_observed_in_original_stdout": 9.737,
+      "record": {
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 10546,
+            "singleton_card_assignments": 2,
+            "processed_trie_edges": 122331,
+            "domain_reductions": 96472,
+            "pruned_states": 89452,
+            "maximum_assigned_cards": 51,
+            "maximum_frontier": 5,
+            "hall_reductions": 5,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "training_message_names": [
+            "east1",
+            "west1",
+            "east2",
+            "west2",
+            "east3",
+            "west3",
+            "east4",
+            "west4"
+          ],
+          "training_window_specs": [
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east1",
+                68
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                40
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                70
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                45
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                80
+              ],
+              "length": 8
+            },
+            {
+              "family": "last_group_core",
+              "reference": [
+                "east4",
+                51
+              ],
+              "other": [
+                "west4",
+                53
+              ],
+              "length": 11
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "east4",
+                84
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "west4",
+                87
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_phase1_17",
+              "reference": [
+                "east4",
+                48
+              ],
+              "other": [
+                "west4",
+                50
+              ],
+              "length": 16
+            },
+            {
+              "family": "last_phase2_30",
+              "reference": [
+                "east4",
+                68
+              ],
+              "other": [
+                "west4",
+                71
+              ],
+              "length": 29
+            }
+          ],
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "support_measurement": {
+          "frozen_rank_failures": 89452,
+          "unique_projected_clauses": 21733,
+          "repeated_projected_clauses": 67719,
+          "repeats_with_changed_off_path_context": 67719,
+          "repeats_with_different_failed_path_node": 0,
+          "current_decision_in_support": 89452,
+          "current_decision_outside_support": 0,
+          "mean_path_support_literals": 16.51757367079551,
+          "mean_off_path_decisions_omitted": 28.853753968608864,
+          "maximum_off_path_decisions_omitted": 38,
+          "support_size_histogram": {
+            "5": 7,
+            "8": 372,
+            "9": 50,
+            "11": 4260,
+            "12": 11,
+            "13": 55089,
+            "14": 5068,
+            "15": 3200,
+            "21": 74,
+            "27": 6574,
+            "28": 14747
+          },
+          "off_path_omission_histogram": {
+            "2": 7,
+            "12": 8,
+            "14": 18,
+            "15": 169,
+            "16": 238,
+            "22": 21321,
+            "23": 960,
+            "24": 13109,
+            "25": 10001,
+            "26": 514,
+            "27": 121,
+            "28": 1784,
+            "29": 4549,
+            "30": 2185,
+            "31": 125,
+            "32": 464,
+            "33": 680,
+            "34": 2802,
+            "35": 544,
+            "36": 7588,
+            "37": 20225,
+            "38": 2040
+          },
+          "failure_decision_depth_histogram": {
+            "7": 7,
+            "20": 8,
+            "23": 144,
+            "24": 270,
+            "27": 11,
+            "36": 768,
+            "37": 13782,
+            "38": 9960,
+            "40": 74,
+            "41": 1736,
+            "42": 4760,
+            "43": 2149,
+            "44": 30,
+            "45": 577,
+            "46": 258,
+            "48": 944,
+            "49": 17432,
+            "50": 36542
+          },
+          "immediate_backjump_distance_histogram": {
+            "0": 89452
+          },
+          "clause_occurrence_count_histogram": {
+            "1": 21555,
+            "10": 1,
+            "16": 2,
+            "24": 1,
+            "25": 8,
+            "26": 5,
+            "134": 1,
+            "145": 1,
+            "159": 1,
+            "168": 3,
+            "169": 7,
+            "186": 1,
+            "197": 2,
+            "201": 2,
+            "211": 1,
+            "220": 3,
+            "221": 7,
+            "222": 11,
+            "223": 9,
+            "236": 3,
+            "237": 1,
+            "238": 5,
+            "366": 1,
+            "367": 1,
+            "369": 1,
+            "370": 1,
+            "388": 1,
+            "389": 1,
+            "409": 1,
+            "410": 1,
+            "427": 1,
+            "428": 1,
+            "431": 2,
+            "432": 2,
+            "434": 1,
+            "435": 1,
+            "436": 1,
+            "437": 1,
+            "485": 2,
+            "487": 1,
+            "488": 4,
+            "519": 2,
+            "521": 1,
+            "522": 4,
+            "526": 2,
+            "528": 1,
+            "529": 5,
+            "530": 3,
+            "532": 1,
+            "533": 4,
+            "543": 2,
+            "545": 1,
+            "546": 4,
+            "559": 2,
+            "561": 1,
+            "562": 4,
+            "564": 2,
+            "566": 1,
+            "567": 8,
+            "569": 2,
+            "570": 8,
+            "571": 1,
+            "577": 2,
+            "579": 1,
+            "580": 4,
+            "582": 1,
+            "613": 1,
+            "655": 1,
+            "697": 1,
+            "701": 2,
+            "703": 1,
+            "704": 5
+          },
+          "minimal_supports_proved": false,
+          "clause_learning_or_backjumping_used": false,
+          "scope": "Sufficient direct path-dependency supports only; no pruning or traversal change."
+        },
+        "example_certificates": [
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east1",
+              6
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              8,
+              40,
+              63,
+              21,
+              61
+            ],
+            "failed_rank": 80,
+            "support_literals": [
+              [
+                8,
+                33
+              ],
+              [
+                21,
+                4
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                3,
+                3
+              ],
+              [
+                35,
+                34
+              ]
+            ],
+            "current_decision_card": 21,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": false,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east1",
+              6
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              8,
+              40,
+              63,
+              21,
+              61
+            ],
+            "failed_rank": 79,
+            "support_literals": [
+              [
+                8,
+                33
+              ],
+              [
+                21,
+                5
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                3,
+                3
+              ],
+              [
+                35,
+                34
+              ]
+            ],
+            "current_decision_card": 21,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": false,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east1",
+              6
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              8,
+              40,
+              63,
+              21,
+              61
+            ],
+            "failed_rank": 78,
+            "support_literals": [
+              [
+                8,
+                33
+              ],
+              [
+                21,
+                6
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                3,
+                3
+              ],
+              [
+                35,
+                34
+              ]
+            ],
+            "current_decision_card": 21,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": false,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east4",
+              10
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              23,
+              69
+            ],
+            "failed_rank": 71,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                23,
+                12
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                4,
+                4
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                16,
+                11
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                67,
+                43
+              ]
+            ],
+            "current_decision_card": 23,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east4",
+              10
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              23,
+              69
+            ],
+            "failed_rank": 73,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                23,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                4,
+                4
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                16,
+                19
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                32,
+                52
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                67,
+                43
+              ]
+            ],
+            "current_decision_card": 23,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 67,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                50
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                15
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                51
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                29,
+                52
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                67,
+                43
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 64,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                53
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                52
+              ],
+              [
+                76,
+                15
+              ],
+              [
+                78,
+                51
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                15
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                53
+              ],
+              [
+                76,
+                54
+              ],
+              [
+                78,
+                51
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                25
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                20,
+                63
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                30
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                20,
+                66
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                50,
+                67
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                54,
+                15
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                58,
+                71
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                30
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                20,
+                66
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                50,
+                67
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                54,
+                75
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                58,
+                71
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                75,
+                24
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                30
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          }
+        ],
+        "largest_projection_certificate": {
+          "size": 83,
+          "frozen_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "fixed_common_first_anchor": 69,
+          "failed_location": [
+            "east3",
+            12
+          ],
+          "ciphertext_prefix": [
+            69,
+            61,
+            35,
+            3,
+            38,
+            61,
+            64,
+            10,
+            0,
+            16,
+            32,
+            37,
+            63
+          ],
+          "failed_rank": 65,
+          "support_literals": [
+            [
+              0,
+              44
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              16,
+              45
+            ],
+            [
+              32,
+              10
+            ],
+            [
+              35,
+              34
+            ],
+            [
+              37,
+              52
+            ],
+            [
+              38,
+              38
+            ],
+            [
+              61,
+              1
+            ],
+            [
+              63,
+              35
+            ],
+            [
+              64,
+              39
+            ]
+          ],
+          "outside_path_literals": [
+            [
+              1,
+              74
+            ],
+            [
+              2,
+              79
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              56
+            ],
+            [
+              8,
+              33
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              13,
+              42
+            ],
+            [
+              14,
+              48
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              19,
+              37
+            ],
+            [
+              20,
+              66
+            ],
+            [
+              21,
+              36
+            ],
+            [
+              23,
+              82
+            ],
+            [
+              26,
+              18
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              31,
+              41
+            ],
+            [
+              33,
+              69
+            ],
+            [
+              34,
+              47
+            ],
+            [
+              39,
+              12
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              44,
+              40
+            ],
+            [
+              45,
+              13
+            ],
+            [
+              50,
+              67
+            ],
+            [
+              53,
+              8
+            ],
+            [
+              54,
+              75
+            ],
+            [
+              55,
+              46
+            ],
+            [
+              56,
+              49
+            ],
+            [
+              58,
+              71
+            ],
+            [
+              60,
+              9
+            ],
+            [
+              66,
+              50
+            ],
+            [
+              67,
+              43
+            ],
+            [
+              73,
+              68
+            ],
+            [
+              75,
+              24
+            ],
+            [
+              76,
+              32
+            ],
+            [
+              78,
+              51
+            ],
+            [
+              80,
+              30
+            ]
+          ],
+          "current_decision_card": 37,
+          "current_decision_is_in_support": true,
+          "repeated_with_changed_off_path": true,
+          "support_is_sufficient_not_proven_minimal": true
+        },
+        "case": "plant",
+        "seed": 8305102,
+        "eye_attempted": false,
+        "known_plaintext_or_true_key_supplied": false,
+        "validation": [],
+        "source_sha256": "6ef227fb7c9c8d33081ddbff38e7d6dbb90983e59f1c520bf7773d4af64df377",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    },
+    {
+      "label": "support_groups100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_nogood_support_groups100k.json",
+      "original_tempfile_sha256": "367939266691006ad42e25616c0568635d410437f2a176099131247fec1b7b3f",
+      "elapsed_seconds_observed_in_original_stdout": 9.641,
+      "record": {
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 10546,
+            "singleton_card_assignments": 2,
+            "processed_trie_edges": 122331,
+            "domain_reductions": 96472,
+            "pruned_states": 89452,
+            "maximum_assigned_cards": 51,
+            "maximum_frontier": 5,
+            "hall_reductions": 5,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 0,
+            "terminal_permutations_checked": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "training_message_names": [
+            "east1",
+            "west1",
+            "east2",
+            "west2",
+            "east3",
+            "west3",
+            "east4",
+            "west4"
+          ],
+          "training_window_specs": [
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east1",
+                68
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                40
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "west1",
+                70
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                45
+              ],
+              "length": 8
+            },
+            {
+              "family": "first_group_core",
+              "reference": [
+                "east1",
+                40
+              ],
+              "other": [
+                "east2",
+                80
+              ],
+              "length": 8
+            },
+            {
+              "family": "last_group_core",
+              "reference": [
+                "east4",
+                51
+              ],
+              "other": [
+                "west4",
+                53
+              ],
+              "length": 11
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "east4",
+                84
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_group_long_gap",
+              "reference": [
+                "east3",
+                75
+              ],
+              "other": [
+                "west4",
+                87
+              ],
+              "length": 13
+            },
+            {
+              "family": "last_phase1_17",
+              "reference": [
+                "east4",
+                48
+              ],
+              "other": [
+                "west4",
+                50
+              ],
+              "length": 16
+            },
+            {
+              "family": "last_phase2_30",
+              "reference": [
+                "east4",
+                68
+              ],
+              "other": [
+                "west4",
+                71
+              ],
+              "length": 29
+            }
+          ],
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 0,
+          "consecutive_return_words": 0,
+          "terminal_permutation_limit": 100000,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "support_measurement": {
+          "frozen_rank_failures": 89452,
+          "unique_projected_clauses": 21733,
+          "distinct_support_card_sets": 13,
+          "distinct_failed_path_nodes": 14,
+          "repeated_projected_clauses": 67719,
+          "repeats_with_changed_off_path_context": 67719,
+          "repeats_with_different_failed_path_node": 0,
+          "current_decision_in_support": 89452,
+          "current_decision_outside_support": 0,
+          "mean_path_support_literals": 16.51757367079551,
+          "mean_off_path_decisions_omitted": 28.853753968608864,
+          "maximum_off_path_decisions_omitted": 38,
+          "support_size_histogram": {
+            "5": 7,
+            "8": 372,
+            "9": 50,
+            "11": 4260,
+            "12": 11,
+            "13": 55089,
+            "14": 5068,
+            "15": 3200,
+            "21": 74,
+            "27": 6574,
+            "28": 14747
+          },
+          "off_path_omission_histogram": {
+            "2": 7,
+            "12": 8,
+            "14": 18,
+            "15": 169,
+            "16": 238,
+            "22": 21321,
+            "23": 960,
+            "24": 13109,
+            "25": 10001,
+            "26": 514,
+            "27": 121,
+            "28": 1784,
+            "29": 4549,
+            "30": 2185,
+            "31": 125,
+            "32": 464,
+            "33": 680,
+            "34": 2802,
+            "35": 544,
+            "36": 7588,
+            "37": 20225,
+            "38": 2040
+          },
+          "failure_decision_depth_histogram": {
+            "7": 7,
+            "20": 8,
+            "23": 144,
+            "24": 270,
+            "27": 11,
+            "36": 768,
+            "37": 13782,
+            "38": 9960,
+            "40": 74,
+            "41": 1736,
+            "42": 4760,
+            "43": 2149,
+            "44": 30,
+            "45": 577,
+            "46": 258,
+            "48": 944,
+            "49": 17432,
+            "50": 36542
+          },
+          "immediate_backjump_distance_histogram": {
+            "0": 89452
+          },
+          "clause_occurrence_count_histogram": {
+            "1": 21555,
+            "10": 1,
+            "16": 2,
+            "24": 1,
+            "25": 8,
+            "26": 5,
+            "134": 1,
+            "145": 1,
+            "159": 1,
+            "168": 3,
+            "169": 7,
+            "186": 1,
+            "197": 2,
+            "201": 2,
+            "211": 1,
+            "220": 3,
+            "221": 7,
+            "222": 11,
+            "223": 9,
+            "236": 3,
+            "237": 1,
+            "238": 5,
+            "366": 1,
+            "367": 1,
+            "369": 1,
+            "370": 1,
+            "388": 1,
+            "389": 1,
+            "409": 1,
+            "410": 1,
+            "427": 1,
+            "428": 1,
+            "431": 2,
+            "432": 2,
+            "434": 1,
+            "435": 1,
+            "436": 1,
+            "437": 1,
+            "485": 2,
+            "487": 1,
+            "488": 4,
+            "519": 2,
+            "521": 1,
+            "522": 4,
+            "526": 2,
+            "528": 1,
+            "529": 5,
+            "530": 3,
+            "532": 1,
+            "533": 4,
+            "543": 2,
+            "545": 1,
+            "546": 4,
+            "559": 2,
+            "561": 1,
+            "562": 4,
+            "564": 2,
+            "566": 1,
+            "567": 8,
+            "569": 2,
+            "570": 8,
+            "571": 1,
+            "577": 2,
+            "579": 1,
+            "580": 4,
+            "582": 1,
+            "613": 1,
+            "655": 1,
+            "697": 1,
+            "701": 2,
+            "703": 1,
+            "704": 5
+          },
+          "failure_path_groups": [
+            {
+              "failed_location": [
+                "east3",
+                14
+              ],
+              "failures": 54973,
+              "support_cards": [
+                0,
+                2,
+                3,
+                10,
+                16,
+                32,
+                35,
+                37,
+                38,
+                61,
+                63,
+                64,
+                74
+              ],
+              "support_literals": 13
+            },
+            {
+              "failed_location": [
+                "west2",
+                33
+              ],
+              "failures": 11125,
+              "support_cards": [
+                1,
+                3,
+                6,
+                12,
+                13,
+                16,
+                17,
+                20,
+                26,
+                29,
+                31,
+                32,
+                33,
+                35,
+                38,
+                50,
+                54,
+                56,
+                58,
+                60,
+                61,
+                62,
+                66,
+                73,
+                75,
+                76,
+                78,
+                80
+              ],
+              "support_literals": 28
+            },
+            {
+              "failed_location": [
+                "west2",
+                31
+              ],
+              "failures": 6574,
+              "support_cards": [
+                1,
+                3,
+                6,
+                12,
+                13,
+                16,
+                17,
+                20,
+                26,
+                29,
+                31,
+                32,
+                33,
+                35,
+                38,
+                50,
+                54,
+                56,
+                58,
+                60,
+                61,
+                66,
+                73,
+                75,
+                76,
+                78,
+                80
+              ],
+              "support_literals": 27
+            },
+            {
+              "failed_location": [
+                "east3",
+                16
+              ],
+              "failures": 5068,
+              "support_cards": [
+                0,
+                2,
+                3,
+                8,
+                10,
+                16,
+                32,
+                35,
+                37,
+                38,
+                61,
+                63,
+                64,
+                74
+              ],
+              "support_literals": 14
+            },
+            {
+              "failed_location": [
+                "east3",
+                12
+              ],
+              "failures": 4260,
+              "support_cards": [
+                0,
+                3,
+                10,
+                16,
+                32,
+                35,
+                37,
+                38,
+                61,
+                63,
+                64
+              ],
+              "support_literals": 11
+            },
+            {
+              "failed_location": [
+                "west2",
+                34
+              ],
+              "failures": 3622,
+              "support_cards": [
+                1,
+                3,
+                6,
+                12,
+                13,
+                16,
+                17,
+                20,
+                26,
+                29,
+                31,
+                32,
+                33,
+                35,
+                38,
+                50,
+                54,
+                56,
+                58,
+                60,
+                61,
+                62,
+                66,
+                73,
+                75,
+                76,
+                78,
+                80
+              ],
+              "support_literals": 28
+            },
+            {
+              "failed_location": [
+                "west3",
+                15
+              ],
+              "failures": 3200,
+              "support_cards": [
+                2,
+                3,
+                5,
+                13,
+                15,
+                16,
+                32,
+                35,
+                38,
+                39,
+                55,
+                60,
+                61,
+                64,
+                67
+              ],
+              "support_literals": 15
+            },
+            {
+              "failed_location": [
+                "east4",
+                10
+              ],
+              "failures": 364,
+              "support_cards": [
+                0,
+                3,
+                10,
+                23,
+                35,
+                38,
+                61,
+                64
+              ],
+              "support_literals": 8
+            },
+            {
+              "failed_location": [
+                "west2",
+                14
+              ],
+              "failures": 116,
+              "support_cards": [
+                1,
+                3,
+                6,
+                17,
+                29,
+                31,
+                32,
+                35,
+                38,
+                56,
+                60,
+                61,
+                66
+              ],
+              "support_literals": 13
+            },
+            {
+              "failed_location": [
+                "west2",
+                25
+              ],
+              "failures": 74,
+              "support_cards": [
+                1,
+                3,
+                6,
+                17,
+                20,
+                26,
+                29,
+                31,
+                32,
+                33,
+                35,
+                38,
+                50,
+                56,
+                60,
+                61,
+                66,
+                73,
+                76,
+                78,
+                80
+              ],
+              "support_literals": 21
+            },
+            {
+              "failed_location": [
+                "east4",
+                11
+              ],
+              "failures": 50,
+              "support_cards": [
+                0,
+                3,
+                10,
+                16,
+                23,
+                35,
+                38,
+                61,
+                64
+              ],
+              "support_literals": 9
+            },
+            {
+              "failed_location": [
+                "west3",
+                12
+              ],
+              "failures": 11,
+              "support_cards": [
+                2,
+                3,
+                13,
+                15,
+                32,
+                35,
+                38,
+                55,
+                60,
+                61,
+                64,
+                67
+              ],
+              "support_literals": 12
+            },
+            {
+              "failed_location": [
+                "west3",
+                8
+              ],
+              "failures": 8,
+              "support_cards": [
+                3,
+                13,
+                15,
+                35,
+                38,
+                60,
+                61,
+                67
+              ],
+              "support_literals": 8
+            },
+            {
+              "failed_location": [
+                "east1",
+                6
+              ],
+              "failures": 7,
+              "support_cards": [
+                8,
+                21,
+                40,
+                61,
+                63
+              ],
+              "support_literals": 5
+            }
+          ],
+          "minimal_supports_proved": false,
+          "clause_learning_or_backjumping_used": false,
+          "scope": "Sufficient direct path-dependency supports only; no pruning or traversal change."
+        },
+        "example_certificates": [
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east1",
+              6
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              8,
+              40,
+              63,
+              21,
+              61
+            ],
+            "failed_rank": 80,
+            "support_literals": [
+              [
+                8,
+                33
+              ],
+              [
+                21,
+                4
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                3,
+                3
+              ],
+              [
+                35,
+                34
+              ]
+            ],
+            "current_decision_card": 21,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": false,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east1",
+              6
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              8,
+              40,
+              63,
+              21,
+              61
+            ],
+            "failed_rank": 79,
+            "support_literals": [
+              [
+                8,
+                33
+              ],
+              [
+                21,
+                5
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                3,
+                3
+              ],
+              [
+                35,
+                34
+              ]
+            ],
+            "current_decision_card": 21,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": false,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east1",
+              6
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              8,
+              40,
+              63,
+              21,
+              61
+            ],
+            "failed_rank": 78,
+            "support_literals": [
+              [
+                8,
+                33
+              ],
+              [
+                21,
+                6
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                3,
+                3
+              ],
+              [
+                35,
+                34
+              ]
+            ],
+            "current_decision_card": 21,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": false,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east4",
+              10
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              23,
+              69
+            ],
+            "failed_rank": 71,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                23,
+                12
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                4,
+                4
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                16,
+                11
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                67,
+                43
+              ]
+            ],
+            "current_decision_card": 23,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east4",
+              10
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              23,
+              69
+            ],
+            "failed_rank": 73,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                23,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                4,
+                4
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                16,
+                19
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                32,
+                52
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                67,
+                43
+              ]
+            ],
+            "current_decision_card": 23,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 67,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                50
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                15
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                51
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                29,
+                52
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                67,
+                43
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 64,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                53
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                52
+              ],
+              [
+                76,
+                15
+              ],
+              [
+                78,
+                51
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                15
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                53
+              ],
+              [
+                76,
+                54
+              ],
+              [
+                78,
+                51
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                25
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                20,
+                63
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                30
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                20,
+                66
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                50,
+                67
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                54,
+                15
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                58,
+                71
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                30
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          },
+          {
+            "size": 83,
+            "frozen_allowed_ranks": [
+              0,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58
+            ],
+            "fixed_common_first_anchor": 69,
+            "failed_location": [
+              "east3",
+              12
+            ],
+            "ciphertext_prefix": [
+              69,
+              61,
+              35,
+              3,
+              38,
+              61,
+              64,
+              10,
+              0,
+              16,
+              32,
+              37,
+              63
+            ],
+            "failed_rank": 65,
+            "support_literals": [
+              [
+                0,
+                44
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                16,
+                45
+              ],
+              [
+                32,
+                10
+              ],
+              [
+                35,
+                34
+              ],
+              [
+                37,
+                52
+              ],
+              [
+                38,
+                38
+              ],
+              [
+                61,
+                1
+              ],
+              [
+                63,
+                35
+              ],
+              [
+                64,
+                39
+              ]
+            ],
+            "outside_path_literals": [
+              [
+                1,
+                74
+              ],
+              [
+                2,
+                79
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                6,
+                56
+              ],
+              [
+                8,
+                33
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                13,
+                42
+              ],
+              [
+                14,
+                48
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                19,
+                37
+              ],
+              [
+                20,
+                66
+              ],
+              [
+                21,
+                36
+              ],
+              [
+                23,
+                82
+              ],
+              [
+                26,
+                18
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                31,
+                41
+              ],
+              [
+                33,
+                69
+              ],
+              [
+                34,
+                47
+              ],
+              [
+                39,
+                12
+              ],
+              [
+                40,
+                2
+              ],
+              [
+                44,
+                40
+              ],
+              [
+                45,
+                13
+              ],
+              [
+                50,
+                67
+              ],
+              [
+                53,
+                8
+              ],
+              [
+                54,
+                75
+              ],
+              [
+                55,
+                46
+              ],
+              [
+                56,
+                49
+              ],
+              [
+                58,
+                71
+              ],
+              [
+                60,
+                9
+              ],
+              [
+                66,
+                50
+              ],
+              [
+                67,
+                43
+              ],
+              [
+                73,
+                68
+              ],
+              [
+                75,
+                24
+              ],
+              [
+                76,
+                32
+              ],
+              [
+                78,
+                51
+              ],
+              [
+                80,
+                30
+              ]
+            ],
+            "current_decision_card": 37,
+            "current_decision_is_in_support": true,
+            "repeated_with_changed_off_path": true,
+            "support_is_sufficient_not_proven_minimal": true
+          }
+        ],
+        "largest_projection_certificate": {
+          "size": 83,
+          "frozen_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "fixed_common_first_anchor": 69,
+          "failed_location": [
+            "east3",
+            12
+          ],
+          "ciphertext_prefix": [
+            69,
+            61,
+            35,
+            3,
+            38,
+            61,
+            64,
+            10,
+            0,
+            16,
+            32,
+            37,
+            63
+          ],
+          "failed_rank": 65,
+          "support_literals": [
+            [
+              0,
+              44
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              16,
+              45
+            ],
+            [
+              32,
+              10
+            ],
+            [
+              35,
+              34
+            ],
+            [
+              37,
+              52
+            ],
+            [
+              38,
+              38
+            ],
+            [
+              61,
+              1
+            ],
+            [
+              63,
+              35
+            ],
+            [
+              64,
+              39
+            ]
+          ],
+          "outside_path_literals": [
+            [
+              1,
+              74
+            ],
+            [
+              2,
+              79
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              56
+            ],
+            [
+              8,
+              33
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              13,
+              42
+            ],
+            [
+              14,
+              48
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              19,
+              37
+            ],
+            [
+              20,
+              66
+            ],
+            [
+              21,
+              36
+            ],
+            [
+              23,
+              82
+            ],
+            [
+              26,
+              18
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              31,
+              41
+            ],
+            [
+              33,
+              69
+            ],
+            [
+              34,
+              47
+            ],
+            [
+              39,
+              12
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              44,
+              40
+            ],
+            [
+              45,
+              13
+            ],
+            [
+              50,
+              67
+            ],
+            [
+              53,
+              8
+            ],
+            [
+              54,
+              75
+            ],
+            [
+              55,
+              46
+            ],
+            [
+              56,
+              49
+            ],
+            [
+              58,
+              71
+            ],
+            [
+              60,
+              9
+            ],
+            [
+              66,
+              50
+            ],
+            [
+              67,
+              43
+            ],
+            [
+              73,
+              68
+            ],
+            [
+              75,
+              24
+            ],
+            [
+              76,
+              32
+            ],
+            [
+              78,
+              51
+            ],
+            [
+              80,
+              30
+            ]
+          ],
+          "current_decision_card": 37,
+          "current_decision_is_in_support": true,
+          "repeated_with_changed_off_path": true,
+          "support_is_sufficient_not_proven_minimal": true
+        },
+        "case": "plant",
+        "seed": 8305102,
+        "eye_attempted": false,
+        "known_plaintext_or_true_key_supplied": false,
+        "validation": [],
+        "source_sha256": "02c68748012c6e0a12906643b8a3ad310a9567eab22a2cbf0cc9ee338cc89784",
+        "base_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+      }
+    }
+  ]
+}

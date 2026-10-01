@@ -39,6 +39,8 @@ REBUILT_FILES = [
     "results/prefix_right_probe.json", "results/adjacent_lazy_decoder.json",
     "results/prefix_right_returns.json", "results/adjacent_lazy_lookahead.json",
     "results/lumikki_alignment_probe.json",
+    "results/adjacent_nogood_support.json",
+    "results/adjacent_nogood_search.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
                    "results/native_initializer_emulation.json", "results/mechanism_probe.json",
@@ -48,7 +50,9 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "results/adjacent_rotation_bv_solver.json", "results/adjacent_backend_benchmark.json",
                    "results/adjacent_order_search.json", "results/prefix_reverse_solver.json",
                    "results/adjacent_lazy_attempts.json", "results/lore_crib_probe.json",
-                   "results/lore_all_text_probe.json", "results/adjacent_lazy_lookahead_attempts.json"]
+                   "results/lore_all_text_probe.json", "results/adjacent_lazy_lookahead_attempts.json",
+                   "results/adjacent_nogood_support_attempts.json",
+                   "results/adjacent_nogood_search_attempts.json"]
 
 
 def main() -> None:
@@ -85,6 +89,10 @@ def main() -> None:
                 ["scripts/prefix_right_returns.py"], ["scripts/adjacent_lazy_lookahead.py"],
                 ["scripts/adjacent_lazy_lookahead.py", "--replay-result", "results/adjacent_lazy_lookahead_attempts.json"],
                 ["scripts/lumikki_alignment_probe.py"],
+                ["scripts/adjacent_nogood_support.py"],
+                ["scripts/adjacent_nogood_support.py", "--mode", "replay", "--input", "results/adjacent_nogood_support_attempts.json"],
+                ["scripts/adjacent_nogood_search.py"],
+                ["scripts/adjacent_nogood_search.py", "--replay-result", "results/adjacent_nogood_search_attempts.json"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]

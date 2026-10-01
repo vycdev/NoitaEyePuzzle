@@ -521,3 +521,27 @@ recomputed all normalized hashes and E1/W1/E2 support counts with correct
 Finnish codepoints. The public Gutenberg text is archived byte-for-byte;
 its exact current bytes are not asserted to predate2020. The retrospective
 `lumikki` CRC association remains a lead rather than an identified key.
+
+Checkpoint `1681f3f` was pushed and rebuilt from a fresh remote clone.
+The full pipeline and Git-snapshot verification return0; all46 generated
+artifacts,18 optional audits and27 raw snapshots match,28 tests pass, and
+the checkout remains clean. Capture: `scratch/fresh-1681f3f-pipeline.log`.
+
+The [path-failure projection](notes/ADJACENT_NOGOOD_SUPPORT.md) gives exact
+local certificates for the adjacent model with a frozen rank alphabet.
+Only assignments of cards emitted along a failed prefix are needed to
+reproduce its forbidden rank. Independent enumeration verifies all1,152
+tiny physical keys;26 archived certificates survive5,616 physical replays
+with changed outside-card assignments and every compatible initial head.
+At the existing100k-node bound,75.7% of failures repeat a previous projected
+conjunction, but every failure includes the latest decision. This supplies
+no immediate backjump or recovered key; it motivates testing an online cache.
+
+The [online fixed-prior filter](notes/ADJACENT_NOGOOD_SEARCH.md) skips154,314
+certified bad candidate recursions within100,000 visited83-card states, but
+still returns unknown. Every unique learned conjunction is replayed before
+insertion; only frozen-alphabet violations qualify. Root's separate literal
+decoder matches48 additional complete tiny searches across5,220 physical
+keys and105 clauses across403 matching completions. The concurrent wall
+measurements establish no isolated speed ratio. Both saved fixed-prior
+11-card keys replay their31 held-out ranks; neither is an Eye key.

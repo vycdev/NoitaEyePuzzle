@@ -25,8 +25,9 @@ In particular, zero doubled ciphertext does not prove a unique state machine,
 and an absent symbol-to-letter table in a game decoder does not prove
 cryptanalysis impossible. No reproducible public decryption was located.
 
-Developer-confirmation claims conflict among secondary sources. No primary
-record has yet been verified here. We do not infer either that meaningful
+Developer-confirmation claims about plaintext or solvability conflict among
+secondary sources. No primary record establishing either has been verified
+here. We do not infer either that meaningful
 plaintext is guaranteed or that the puzzle is a hoax. The reported disassembly
 concerns the rendering function; it does not constitute a full audit of all
 game mechanics or all versions.
@@ -87,3 +88,20 @@ Eye author. The [corrected source proof](LUMIKKI_ALIGNMENT.md) tests the
 literal Lumikki heading-to-next-story span under declared character framing.
 It uses only14 conditional character equalities and no reset/prefix premise;
 it does not turn the retrospective CRC word association into a cipher key.
+
+## Readable creator testimony, checked2026-10-01
+
+On23 February2024, the [Hempuli forum account](https://forums.somethingawful.com/showthread.php?goto=post&postid=537966622)
+described independently added developer secrets. He assigned the Sun quest
+to himself and the Metal Egg quest to Antti; the two programmers added the
+Cauldron and Eyes. He said he did not know the Eye method or content. The
+post does not identify either programmer's individual puzzle. A
+[follow-up](https://forums.somethingawful.com/showthread.php?goto=post&postid=537979767)
+discourages expecting disclosure. The same account
+[previously identified itself as Baba Is You's creator and linked hempuli.com](https://forums.somethingawful.com/showthread.php?goto=post&postid=533634155).
+This is longstanding creator self-identification, rather than independent
+platform authentication. The testimony supplies no generator, key or
+solvability guarantee, and is independent of the unreviewed video narration.
+Root independently reads the ownership and follow-up posts on
+[thread page190](https://forums.somethingawful.com/showthread.php?noseen=0&pagenumber=190&perpage=40&threadid=3899511);
+the reviewer checks all three stable post IDs against public HTML.
