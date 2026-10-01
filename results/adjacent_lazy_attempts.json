@@ -1,0 +1,845 @@
+{
+  "kind": "Optional archived custom-backtracking measurements; neither time nor node limits exclude Eye.",
+  "current_source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c",
+  "original_source_hashes_preserved_per_record": true,
+  "original_measurements_not_regenerated": true,
+  "offline_replay_recipe": "python scripts/adjacent_lazy_decoder.py --replay-result results/adjacent_lazy_attempts.json",
+  "N83_candidate_found": false,
+  "eye_attempted": false,
+  "attempts": [
+    {
+      "label": "N11_original_first_SAT",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_small.json",
+      "original_tempfile_sha256": "64f4eb428d1ac36d41f00409eaf6bc84226c7e3d78f09d8563f7e20b30890f21",
+      "scope": "Before Hall and degree tie-break.",
+      "record": {
+        "case": "small",
+        "seed": 8304101,
+        "inference": {
+          "status": "sat",
+          "search_exhausted": false,
+          "stop_reason": "solution_limit",
+          "statistics": {
+            "search_nodes": 17717,
+            "assigned_card_branches": 2792,
+            "singleton_card_assignments": 2220,
+            "processed_trie_edges": 18078,
+            "domain_reductions": 294159,
+            "pruned_states": 12704,
+            "maximum_assigned_cards": 11,
+            "maximum_frontier": 4
+          },
+          "solutions": [
+            {
+              "initial_token_order": [
+                4,
+                2,
+                10,
+                3,
+                9,
+                7,
+                0,
+                1,
+                6,
+                5,
+                8
+              ],
+              "used_training_ranks": [
+                0,
+                3,
+                5,
+                6
+              ],
+              "unobserved_cards_at_completion": [],
+              "completion_fixed_by_bijection": true
+            }
+          ],
+          "size": 11,
+          "training_events": 146,
+          "training_trie_edges": 146,
+          "rank_classes": 127,
+          "paired_window_columns": 19,
+          "two_gap_relations": 123,
+          "support_bound": 4,
+          "declared_allowed_ranks": null,
+          "normalized_common_first_card": null,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [
+          {
+            "training_literal_replay": true,
+            "training_prior_and_equalities_exact": true,
+            "true_cyclic_initial_order_recovered": true,
+            "true_relative_initial_order_among_heads": true,
+            "compatible_initial_heads": [
+              0
+            ],
+            "wholly_withheld": [
+              {
+                "name": "withheld",
+                "events": 31,
+                "all_compatible_heads_predict_tail_correctly": true,
+                "all_compatible_heads_predict_full_sequence_correctly": true,
+                "candidate_first_ranks": [
+                  3
+                ],
+                "true_first_rank": 3
+              }
+            ]
+          }
+        ],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": null,
+        "wholly_withheld_messages": [
+          "withheld"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 1000000,
+          "seconds": 30.0,
+          "solution_limit": 1,
+          "two_gap": true
+        },
+        "source_sha256": "aaaa016bff4f465ed533c65bb483f27aa777056f25d18a8e608531d7b672a25b",
+        "elapsed_seconds_optional_telemetry": 2.8902639999287203
+      }
+    },
+    {
+      "label": "N83_original_30s",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_83.json",
+      "original_tempfile_sha256": "f225d2e0e214d8dafab41f6ede89ddc1108002283189bed9185b1b7639aced1c",
+      "scope": "Before Hall and degree tie-break; time-limited unknown.",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "time_limit",
+          "statistics": {
+            "search_nodes": 577561,
+            "assigned_card_branches": 48308,
+            "singleton_card_assignments": 8,
+            "processed_trie_edges": 631723,
+            "domain_reductions": 797044,
+            "pruned_states": 529245,
+            "maximum_assigned_cards": 45,
+            "maximum_frontier": 7
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": "ascii32-upper-space",
+        "wholly_withheld_messages": [
+          "east5"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 10000000,
+          "seconds": 30.0,
+          "solution_limit": 1,
+          "two_gap": true
+        },
+        "source_sha256": "aaaa016bff4f465ed533c65bb483f27aa777056f25d18a8e608531d7b672a25b",
+        "elapsed_seconds_optional_telemetry": 30.03313330002129
+      }
+    },
+    {
+      "label": "N83_baseline_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_baseline100k.json",
+      "original_tempfile_sha256": "4d41e0318a971af3ed396611ef96fa197b6d7a1355c763b74e6b3557b4a1a5b1",
+      "scope": "Hall and degree disabled.",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 8656,
+            "singleton_card_assignments": 8,
+            "processed_trie_edges": 116217,
+            "domain_reductions": 112758,
+            "pruned_states": 91336,
+            "maximum_assigned_cards": 45,
+            "maximum_frontier": 7,
+            "hall_reductions": 0,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": false,
+          "constraint_degree_card_tiebreak": false,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": "ascii32-upper-space",
+        "wholly_withheld_messages": [
+          "east5"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 100000,
+          "seconds": null,
+          "solution_limit": 1,
+          "two_gap": true,
+          "hall_filter": false,
+          "degree_order": false
+        },
+        "source_sha256": "959b59eabdb8e060d4282860c51a7407c3df2472a4b09725f00679dde54fb1c8"
+      }
+    },
+    {
+      "label": "N83_Hall_degree_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_hall_degree100k.json",
+      "original_tempfile_sha256": "ee1c85211fa5b99dc623b402d514a6c2e4011b886a9e4619e49585fc6bc665e5",
+      "scope": "Hall and degree enabled.",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 10546,
+            "singleton_card_assignments": 2,
+            "processed_trie_edges": 122331,
+            "domain_reductions": 96472,
+            "pruned_states": 89452,
+            "maximum_assigned_cards": 51,
+            "maximum_frontier": 5,
+            "hall_reductions": 5,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": "ascii32-upper-space",
+        "wholly_withheld_messages": [
+          "east5"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 100000,
+          "seconds": null,
+          "solution_limit": 1,
+          "two_gap": true,
+          "hall_filter": true,
+          "degree_order": true
+        },
+        "source_sha256": "959b59eabdb8e060d4282860c51a7407c3df2472a4b09725f00679dde54fb1c8"
+      }
+    },
+    {
+      "label": "N83_Hall_only_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_hall100k.json",
+      "original_tempfile_sha256": "ce3630ec5893e6ed08e2a87cfd2e867aafd24951717c7df843cd3331cb8397b6",
+      "scope": "Hall enabled, degree disabled.",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 8656,
+            "singleton_card_assignments": 8,
+            "processed_trie_edges": 116217,
+            "domain_reductions": 112758,
+            "pruned_states": 91336,
+            "maximum_assigned_cards": 45,
+            "maximum_frontier": 7,
+            "hall_reductions": 24,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": false,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": "ascii32-upper-space",
+        "wholly_withheld_messages": [
+          "east5"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 100000,
+          "seconds": null,
+          "solution_limit": 1,
+          "two_gap": true,
+          "hall_filter": true,
+          "degree_order": false
+        },
+        "source_sha256": "959b59eabdb8e060d4282860c51a7407c3df2472a4b09725f00679dde54fb1c8"
+      }
+    },
+    {
+      "label": "N83_degree_only_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_degree100k.json",
+      "original_tempfile_sha256": "ee8feb1dbaddcf5c14e36ceebe48afae2b5d4a8c18d0f6e35584901f188670ff",
+      "scope": "Degree enabled, Hall disabled.",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 10546,
+            "singleton_card_assignments": 2,
+            "processed_trie_edges": 122331,
+            "domain_reductions": 96472,
+            "pruned_states": 89452,
+            "maximum_assigned_cards": 51,
+            "maximum_frontier": 5,
+            "hall_reductions": 0,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": false,
+          "constraint_degree_card_tiebreak": true,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": "ascii32-upper-space",
+        "wholly_withheld_messages": [
+          "east5"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 100000,
+          "seconds": null,
+          "solution_limit": 1,
+          "two_gap": true,
+          "hall_filter": false,
+          "degree_order": true
+        },
+        "source_sha256": "959b59eabdb8e060d4282860c51a7407c3df2472a4b09725f00679dde54fb1c8"
+      }
+    },
+    {
+      "label": "N11_unique_exhaustion",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_small_exhaust.json",
+      "original_tempfile_sha256": "d8cc867b3f0466a130c489d09db11c7db9513f38675111cf3620b88c67da47a6",
+      "scope": "Enhanced exact search exhausted and found one key.",
+      "record": {
+        "case": "small",
+        "seed": 8304101,
+        "inference": {
+          "status": "sat",
+          "search_exhausted": true,
+          "stop_reason": null,
+          "statistics": {
+            "search_nodes": 7629,
+            "assigned_card_branches": 1616,
+            "singleton_card_assignments": 791,
+            "processed_trie_edges": 11006,
+            "domain_reductions": 127731,
+            "pruned_states": 5221,
+            "maximum_assigned_cards": 11,
+            "maximum_frontier": 4,
+            "hall_reductions": 1117,
+            "hall_rejections": 31,
+            "ready_class_reductions": 0
+          },
+          "solutions": [
+            {
+              "initial_token_order": [
+                4,
+                2,
+                10,
+                3,
+                9,
+                7,
+                0,
+                1,
+                6,
+                5,
+                8
+              ],
+              "used_training_ranks": [
+                0,
+                3,
+                5,
+                6
+              ],
+              "unobserved_cards_at_completion": [],
+              "completion_fixed_by_bijection": true
+            }
+          ],
+          "size": 11,
+          "training_events": 146,
+          "training_trie_edges": 146,
+          "rank_classes": 127,
+          "paired_window_columns": 19,
+          "two_gap_relations": 123,
+          "support_bound": 4,
+          "declared_allowed_ranks": null,
+          "normalized_common_first_card": null,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [
+          {
+            "training_literal_replay": true,
+            "training_prior_and_equalities_exact": true,
+            "true_cyclic_initial_order_recovered": true,
+            "true_relative_initial_order_among_heads": true,
+            "compatible_initial_heads": [
+              0
+            ],
+            "wholly_withheld": [
+              {
+                "name": "withheld",
+                "events": 31,
+                "all_compatible_heads_predict_tail_correctly": true,
+                "all_compatible_heads_predict_full_sequence_correctly": true,
+                "candidate_first_ranks": [
+                  3
+                ],
+                "true_first_rank": 3
+              }
+            ]
+          }
+        ],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": null,
+        "wholly_withheld_messages": [
+          "withheld"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 1000000,
+          "seconds": 30.0,
+          "solution_limit": 1000000,
+          "two_gap": true,
+          "hall_filter": true,
+          "degree_order": true
+        },
+        "source_sha256": "959b59eabdb8e060d4282860c51a7407c3df2472a4b09725f00679dde54fb1c8",
+        "elapsed_seconds_optional_telemetry": 0.8163696000119671
+      }
+    },
+    {
+      "label": "N83_return4_100k",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_return4_100k.json",
+      "original_tempfile_sha256": "295ba5f16bbcf6ef3fa911a6a25532a35cd2d6a15bc25c4394a0d468166639e2",
+      "scope": "Optional return-gap4 propagation also affects degree heuristic.",
+      "record": {
+        "case": "plant",
+        "seed": 8305102,
+        "inference": {
+          "status": "unknown",
+          "search_exhausted": false,
+          "stop_reason": "node_limit",
+          "statistics": {
+            "search_nodes": 100000,
+            "assigned_card_branches": 11334,
+            "singleton_card_assignments": 3617,
+            "processed_trie_edges": 105826,
+            "domain_reductions": 90728,
+            "pruned_states": 85049,
+            "maximum_assigned_cards": 31,
+            "maximum_frontier": 6,
+            "hall_reductions": 5156,
+            "hall_rejections": 0,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 3
+          },
+          "solutions": [],
+          "size": 83,
+          "training_events": 914,
+          "training_trie_edges": 825,
+          "rank_classes": 727,
+          "paired_window_columns": 122,
+          "two_gap_relations": 733,
+          "support_bound": null,
+          "declared_allowed_ranks": [
+            0,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "normalized_common_first_card": 69,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 4,
+          "consecutive_return_words": 17,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": "ascii32-upper-space",
+        "wholly_withheld_messages": [
+          "east5"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 100000,
+          "seconds": null,
+          "solution_limit": 1,
+          "two_gap": true,
+          "hall_filter": true,
+          "degree_order": true,
+          "return_gap_max": 4
+        },
+        "source_sha256": "5d6de717fa173043e549254c6a270c4854e1b983b77422783c53e4d719ce00c0"
+      }
+    },
+    {
+      "label": "N11_return4_unique_exhaustion",
+      "original_tempfile": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\noita_adjacent_lazy_small_return4_exhaust.json",
+      "original_tempfile_sha256": "c67937461f7c524d3419eb2125470c8abe1a6ada4b9b312910677be49fadd359",
+      "scope": "Optional return-gap4 enhanced search exhausted.",
+      "record": {
+        "case": "small",
+        "seed": 8304101,
+        "inference": {
+          "status": "sat",
+          "search_exhausted": true,
+          "stop_reason": null,
+          "statistics": {
+            "search_nodes": 7223,
+            "assigned_card_branches": 1612,
+            "singleton_card_assignments": 393,
+            "processed_trie_edges": 8571,
+            "domain_reductions": 171813,
+            "pruned_states": 5217,
+            "maximum_assigned_cards": 11,
+            "maximum_frontier": 4,
+            "hall_reductions": 575,
+            "hall_rejections": 20,
+            "ready_class_reductions": 0,
+            "return_domain_reductions": 62310
+          },
+          "solutions": [
+            {
+              "initial_token_order": [
+                4,
+                2,
+                10,
+                3,
+                9,
+                7,
+                0,
+                1,
+                6,
+                5,
+                8
+              ],
+              "used_training_ranks": [
+                0,
+                3,
+                5,
+                6
+              ],
+              "unobserved_cards_at_completion": [],
+              "completion_fixed_by_bijection": true
+            }
+          ],
+          "size": 11,
+          "training_events": 146,
+          "training_trie_edges": 146,
+          "rank_classes": 127,
+          "paired_window_columns": 19,
+          "two_gap_relations": 123,
+          "support_bound": 4,
+          "declared_allowed_ranks": null,
+          "normalized_common_first_card": null,
+          "ready_hall_filter": true,
+          "constraint_degree_card_tiebreak": true,
+          "return_gap_max": 4,
+          "consecutive_return_words": 21,
+          "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+        },
+        "validation": [
+          {
+            "training_literal_replay": true,
+            "training_prior_and_equalities_exact": true,
+            "true_cyclic_initial_order_recovered": true,
+            "true_relative_initial_order_among_heads": true,
+            "compatible_initial_heads": [
+              0
+            ],
+            "wholly_withheld": [
+              {
+                "name": "withheld",
+                "events": 31,
+                "all_compatible_heads_predict_tail_correctly": true,
+                "all_compatible_heads_predict_full_sequence_correctly": true,
+                "candidate_first_ranks": [
+                  3
+                ],
+                "true_first_rank": 3
+              }
+            ]
+          }
+        ],
+        "unknown_key": true,
+        "known_plaintext_sequence_supplied_to_inference": false,
+        "true_codebook_values_supplied_to_inference": false,
+        "frozen_prior": null,
+        "wholly_withheld_messages": [
+          "withheld"
+        ],
+        "eye_attempted": false,
+        "recipe": {
+          "node_limit": 100000,
+          "seconds": null,
+          "solution_limit": 1000000,
+          "two_gap": true,
+          "hall_filter": true,
+          "degree_order": true,
+          "return_gap_max": 4
+        },
+        "source_sha256": "5d6de717fa173043e549254c6a270c4854e1b983b77422783c53e4d719ce00c0"
+      }
+    }
+  ]
+}

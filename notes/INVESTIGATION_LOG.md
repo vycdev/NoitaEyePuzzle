@@ -400,3 +400,42 @@ The expanded41-artifact full offline pipeline completed with exit0 and all
 28 tests passing. Its captured output is `scratch/checkpoint-41-pipeline.log`.
 Fourteen optional audits are preserved separately; successful backend and
 prefix keys replay through stdlib-only commands in the normal pipeline.
+
+## 2026-10-01: lazy-key calibration and finite local-text sources
+
+Checkpoint `29a5920` was pushed and fully reproduced from a fresh remote
+clone:41 generated artifacts,14 optional audits,26 raw snapshots and28
+tests all pass; the checkout remains clean. The captured run is
+`scratch/fresh-29a5920-pipeline.log`.
+
+Lazy adjacent-rotation key search exhausts its proper blind11-card fixture
+in7,629 nodes and recovers exactly one complete relative key. All31 held-out
+ranks match. Equal100k-node diagnostics reach at most51 assigned83-card
+labels but remain unknown; the earlier30-second run also remains unknown.
+No Eye search or exclusion follows. Nine timed attempts remain optional;
+three saved SAT keys replay without solver dependencies.
+
+Prefix reversal/right-one passes its necessary two-return rank screen.
+All32 all-rank branches and one frozen-ASCII branch survive each declared
+policy. Explicit six-rank witnesses are capacity assignments, not physical
+deck keys. Independent literal controls replay4,108 planted emissions.
+
+The optional local English-book pool contains41 CSV records, including
+duplicate keys retained as separate records. Three normalizations and all
+contiguous exact-body-length excerpts fail the stated selected-rank,
+injective-character/common-reset prefix test, already at the E1/W1
+24-character divergence. A separate177-character conditional motif lane
+empties all first-group domains. Root independently parsed the raw CSV,
+recomputed all108 prefix counts, and reproduced the final AC3 domains.
+The CSV has no Finnish column. No source excerpts or video spoken claims
+are exported, and the full Eye solve remains open.
+
+The separate all-English-cell assessment includes3,706 cells (3,686
+nonempty) and preserves every duplicate record. Binary prefix support
+appears under two policies, but no shared prefix supplies three distinct
+next characters for either required24/20 three-message branch. All six
+exact triple supports are zero under the selected-rank/injective/common-reset
+premise. Root independently reproduced108 binary counts,27 pool sizes and
+the six triple certificates from the CSV with separate normalizations.
+The new producer's240 Cartesian triple controls and full second byte-identical
+run pass. This optional source audit adds no Eye key or plaintext.

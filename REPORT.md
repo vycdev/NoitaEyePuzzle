@@ -449,3 +449,43 @@ the Eyes, cauldron, background art and hermeticism. The available caption
 endpoints returned no text and the transcript request failed its precondition;
 the spoken content has not been reviewed. No clue or mechanism is attributed
 to the video on that basis. The full all-nine decoder goal remains active.
+
+Checkpoint `29a5920` was pushed and fully rebuilt in a fresh remote clone.
+All41 generated artifacts,14 optional audits and26 raw snapshots match the
+committed blobs;28 tests pass and the checkout is clean. The captured run
+is `scratch/fresh-29a5920-pipeline.log` in the primary workspace.
+
+The [lazy adjacent-key search](notes/ADJACENT_LAZY.md) now exhausts its
+blind11-card calibration in7,629 nodes, finds exactly one full relative
+initial key, and correctly decodes all31 ranks of the withheld stream.
+Only the training ciphertext, registered equal-rank windows and support
+bound4 enter inference. Six bounded83-card attempts remain unknown; no
+Eye search ran. Archived successful keys replay with stdlib alone.
+
+The [prefix reversal/right-one probe](notes/PREFIX_RIGHT.md) retains all32
+unrestricted two-return branches under both declared reset policies; the
+frozen ASCII family retains one. Six-rank assignments satisfy every
+necessary row but are not complete deck models or recovered plaintext.
+Independent checks replay all128 branches and4,108 planted emissions.
+
+The [local book/tablet assessment](notes/LORE_CRIBS.md) reads41 English
+description records under three frozen normalizations. Whole descriptions
+do not cover all nine body lengths. Every contiguous exact-length excerpt
+also fails the selected-rank, injective-character, common-reset prefix
+premise: E1/W1 require divergence after24 characters, but every shared
+24-character prefix has a unique next character in this finite pool.
+A separate177-character conditional-equality lane empties the first-group
+domains. Independent source parsing and AC3 reproduce these outcomes.
+The installed translation CSV has no Finnish column; no Finnish text or
+spoken video clue is assumed. Full copyrighted excerpts stay in memory.
+
+The separately frozen [all-English-cell pool](notes/LORE_ALL_TEXT.md)
+includes all3,706 English translation cells, retaining duplicate records.
+Under two normalizations it supplies some binary prefix matches. However,
+both E1/W1/E2 at24 characters and E4/W4/E5 at20 require three different next
+characters, while every common prefix group in this pool has at most two.
+All six three-way supports are exactly zero under the same selected-rank,
+injective-character/common-reset premise. Root independently recomputed
+all108 pair counts,27 pool sizes and six three-way certificates directly
+from the CSV, without importing either producer. This closes the finite
+all-cell excerpt lane under its premise; other sources/framing remain open.

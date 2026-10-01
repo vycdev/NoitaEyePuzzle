@@ -1,0 +1,603 @@
+{
+  "model": "emit selected rank, rotate selected to top, swap top and its successor",
+  "controls": [
+    {
+      "size": 5,
+      "random_initial_keys": 30,
+      "literal_token_events": 2400,
+      "materialized_tokens_match_every_card": true
+    },
+    {
+      "size": 11,
+      "random_initial_keys": 30,
+      "literal_token_events": 2400,
+      "materialized_tokens_match_every_card": true
+    },
+    {
+      "size": 83,
+      "random_initial_keys": 30,
+      "literal_token_events": 2400,
+      "materialized_tokens_match_every_card": true
+    }
+  ],
+  "exhaustive_controls": [
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "hidden-support3",
+      "two_gap_propagation": false,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 3,
+      "search_statistics": {
+        "search_nodes": 145,
+        "assigned_card_branches": 44,
+        "singleton_card_assignments": 29,
+        "processed_trie_edges": 433,
+        "domain_reductions": 0,
+        "pruned_states": 69,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 15,
+        "hall_rejections": 6,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 3
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "hidden-support3",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 3,
+      "search_statistics": {
+        "search_nodes": 142,
+        "assigned_card_branches": 44,
+        "singleton_card_assignments": 26,
+        "processed_trie_edges": 390,
+        "domain_reductions": 654,
+        "pruned_states": 69,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 14,
+        "hall_rejections": 4,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 3
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "hidden-support3",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 4,
+      "surviving_keys": 3,
+      "search_statistics": {
+        "search_nodes": 100,
+        "assigned_card_branches": 25,
+        "singleton_card_assignments": 22,
+        "processed_trie_edges": 282,
+        "domain_reductions": 873,
+        "pruned_states": 50,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 5,
+        "hall_rejections": 9,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 356,
+        "terminal_permutations_checked": 3
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "hidden-support3",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 8,
+      "surviving_keys": 3,
+      "search_statistics": {
+        "search_nodes": 86,
+        "assigned_card_branches": 25,
+        "singleton_card_assignments": 8,
+        "processed_trie_edges": 184,
+        "domain_reductions": 487,
+        "pruned_states": 50,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 4,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 250,
+        "terminal_permutations_checked": 3
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "declared-ranks",
+      "two_gap_propagation": false,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 4,
+      "search_statistics": {
+        "search_nodes": 189,
+        "assigned_card_branches": 69,
+        "singleton_card_assignments": 24,
+        "processed_trie_edges": 896,
+        "domain_reductions": 0,
+        "pruned_states": 92,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 0,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 4
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "declared-ranks",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 4,
+      "search_statistics": {
+        "search_nodes": 189,
+        "assigned_card_branches": 69,
+        "singleton_card_assignments": 24,
+        "processed_trie_edges": 836,
+        "domain_reductions": 964,
+        "pruned_states": 92,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 0,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 4
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "declared-ranks",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 4,
+      "surviving_keys": 4,
+      "search_statistics": {
+        "search_nodes": 133,
+        "assigned_card_branches": 29,
+        "singleton_card_assignments": 48,
+        "processed_trie_edges": 672,
+        "domain_reductions": 1180,
+        "pruned_states": 52,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 20,
+        "hall_rejections": 12,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 460,
+        "terminal_permutations_checked": 4
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": false,
+      "prior": "declared-ranks",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 8,
+      "surviving_keys": 4,
+      "search_statistics": {
+        "search_nodes": 109,
+        "assigned_card_branches": 29,
+        "singleton_card_assignments": 24,
+        "processed_trie_edges": 236,
+        "domain_reductions": 800,
+        "pruned_states": 52,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 2,
+        "hall_reductions": 20,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 532,
+        "terminal_permutations_checked": 4
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "hidden-support3",
+      "two_gap_propagation": false,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 1,
+      "search_statistics": {
+        "search_nodes": 65,
+        "assigned_card_branches": 11,
+        "singleton_card_assignments": 26,
+        "processed_trie_edges": 258,
+        "domain_reductions": 0,
+        "pruned_states": 27,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 19,
+        "hall_rejections": 2,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 1
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "hidden-support3",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 1,
+      "search_statistics": {
+        "search_nodes": 54,
+        "assigned_card_branches": 11,
+        "singleton_card_assignments": 15,
+        "processed_trie_edges": 189,
+        "domain_reductions": 541,
+        "pruned_states": 27,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 9,
+        "hall_rejections": 2,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 1
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "hidden-support3",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 4,
+      "surviving_keys": 1,
+      "search_statistics": {
+        "search_nodes": 48,
+        "assigned_card_branches": 11,
+        "singleton_card_assignments": 9,
+        "processed_trie_edges": 137,
+        "domain_reductions": 804,
+        "pruned_states": 27,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 4,
+        "hall_rejections": 2,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 241,
+        "terminal_permutations_checked": 1
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "hidden-support3",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 8,
+      "surviving_keys": 1,
+      "search_statistics": {
+        "search_nodes": 43,
+        "assigned_card_branches": 11,
+        "singleton_card_assignments": 4,
+        "processed_trie_edges": 98,
+        "domain_reductions": 612,
+        "pruned_states": 27,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 2,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 235,
+        "terminal_permutations_checked": 1
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "declared-ranks",
+      "two_gap_propagation": false,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 2,
+      "search_statistics": {
+        "search_nodes": 137,
+        "assigned_card_branches": 41,
+        "singleton_card_assignments": 48,
+        "processed_trie_edges": 1492,
+        "domain_reductions": 0,
+        "pruned_states": 46,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 0,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 2
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "declared-ranks",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 0,
+      "surviving_keys": 2,
+      "search_statistics": {
+        "search_nodes": 113,
+        "assigned_card_branches": 41,
+        "singleton_card_assignments": 24,
+        "processed_trie_edges": 1108,
+        "domain_reductions": 1672,
+        "pruned_states": 46,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 0,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 2
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "declared-ranks",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 4,
+      "surviving_keys": 2,
+      "search_statistics": {
+        "search_nodes": 113,
+        "assigned_card_branches": 41,
+        "singleton_card_assignments": 24,
+        "processed_trie_edges": 958,
+        "domain_reductions": 1778,
+        "pruned_states": 46,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 0,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 462,
+        "terminal_permutations_checked": 2
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "head_coverage_fixture": true,
+      "prior": "declared-ranks",
+      "two_gap_propagation": true,
+      "exhaustive_keys": 120,
+      "return_gap_max": 8,
+      "surviving_keys": 2,
+      "search_statistics": {
+        "search_nodes": 91,
+        "assigned_card_branches": 41,
+        "singleton_card_assignments": 2,
+        "processed_trie_edges": 216,
+        "domain_reductions": 1418,
+        "pruned_states": 46,
+        "maximum_assigned_cards": 5,
+        "maximum_frontier": 3,
+        "hall_reductions": 0,
+        "hall_rejections": 0,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 928,
+        "terminal_permutations_checked": 2
+      },
+      "matches_complete_literal_key_enumeration": true
+    },
+    {
+      "size": 5,
+      "normalization_control": true,
+      "anchor": 4,
+      "full_relative_orders_checked": 120,
+      "cyclic_candidates": 1,
+      "compatible_head_choices_per_cycle": 3,
+      "expanded_keys": 3,
+      "matches_complete_literal_key_enumeration": true
+    }
+  ],
+  "pruning_controls": {
+    "Hall_reserved_pair_domain_checked": true,
+    "Hall_three_cards_two_tokens_reject_checked": true,
+    "return_automaton_domain_cases": 60,
+    "literal_rank_words_checked": 611,
+    "all_relaxed_occurrence_supports_equal_literal_enumeration": true
+  },
+  "blind_N11_recovery": {
+    "seed": 8304101,
+    "inference": {
+      "status": "sat",
+      "search_exhausted": true,
+      "stop_reason": null,
+      "statistics": {
+        "search_nodes": 7629,
+        "assigned_card_branches": 1616,
+        "singleton_card_assignments": 791,
+        "processed_trie_edges": 11006,
+        "domain_reductions": 127731,
+        "pruned_states": 5221,
+        "maximum_assigned_cards": 11,
+        "maximum_frontier": 4,
+        "hall_reductions": 1117,
+        "hall_rejections": 31,
+        "ready_class_reductions": 0,
+        "return_domain_reductions": 0,
+        "terminal_permutations_checked": 1
+      },
+      "solutions": [
+        {
+          "initial_token_order": [
+            4,
+            2,
+            10,
+            3,
+            9,
+            7,
+            0,
+            1,
+            6,
+            5,
+            8
+          ],
+          "used_training_ranks": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "unobserved_cards_at_completion": [],
+          "completion_fixed_by_bijection": true
+        }
+      ],
+      "size": 11,
+      "training_events": 146,
+      "training_trie_edges": 146,
+      "rank_classes": 127,
+      "training_message_names": [
+        "train_a",
+        "train_b",
+        "train_c",
+        "train_d"
+      ],
+      "training_window_specs": [
+        {
+          "family": "small_word8",
+          "reference": [
+            "train_a",
+            4
+          ],
+          "other": [
+            "train_b",
+            6
+          ],
+          "length": 7
+        },
+        {
+          "family": "small_word4",
+          "reference": [
+            "train_a",
+            11
+          ],
+          "other": [
+            "train_b",
+            15
+          ],
+          "length": 3
+        },
+        {
+          "family": "small_extra6",
+          "reference": [
+            "train_a",
+            12
+          ],
+          "other": [
+            "train_c",
+            9
+          ],
+          "length": 5
+        },
+        {
+          "family": "small_extra5",
+          "reference": [
+            "train_a",
+            14
+          ],
+          "other": [
+            "train_d",
+            7
+          ],
+          "length": 4
+        }
+      ],
+      "paired_window_columns": 19,
+      "two_gap_relations": 123,
+      "support_bound": 4,
+      "declared_allowed_ranks": null,
+      "normalized_common_first_card": null,
+      "ready_hall_filter": true,
+      "constraint_degree_card_tiebreak": true,
+      "return_gap_max": 0,
+      "consecutive_return_words": 0,
+      "terminal_permutation_limit": 100000,
+      "scope": "Exact initial-token permutation search; a limit is unknown, and SAT alone is capacity."
+    },
+    "validation": [
+      {
+        "training_literal_replay": true,
+        "training_prior_and_equalities_exact": true,
+        "true_cyclic_initial_order_recovered": true,
+        "true_relative_initial_order_among_heads": true,
+        "compatible_initial_heads": [
+          0
+        ],
+        "wholly_withheld": [
+          {
+            "name": "withheld",
+            "events": 31,
+            "all_compatible_heads_predict_tail_correctly": true,
+            "all_compatible_heads_predict_full_sequence_correctly": true,
+            "candidate_first_ranks": [
+              3
+            ],
+            "true_first_rank": 3
+          }
+        ]
+      }
+    ],
+    "heldout_scope": [
+      {
+        "name": "withheld",
+        "entire_ciphertext_absent_from_inference": true,
+        "events": 31,
+        "longest_prefix_shared_with_training": 1,
+        "events_beyond_shared_prefix": 30,
+        "tail_events_beyond_shared_prefix": 30,
+        "all_comparisons_involving_this_message_omitted_from_inference": true
+      }
+    ],
+    "unknown_initial_order": true,
+    "known_numeric_plaintext_supplied": false,
+    "true_codebook_values_supplied": false,
+    "scope": "Unique hidden-key recovery for a richer N11 fixture; no tractability claim for N83."
+  },
+  "solver_dependencies": [],
+  "eye_attempted": false,
+  "status": "Exact small controls; no 83-card recovery demonstrated by the default.",
+  "source_sha256": "20a65b303a85d505cb5eba4cc2bb370f1806083b569efca62ec36fcea464e86c"
+}

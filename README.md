@@ -33,7 +33,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 41 generated artifacts and fourteen archived optional audits.
+hashes of 43 generated artifacts and seventeen archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -131,6 +131,18 @@ contradictions for the broader selected-to-last, tail-preserving family,
 allowing independent reset decks and arbitrary rank alphabets. These latter
 contradictions require the stated matching-action hypotheses; matching
 ciphertext patterns alone do not prove them.
+
+The [lazy adjacent-key search](notes/ADJACENT_LAZY.md) exhausts its blind
+11-card calibration and identifies one complete relative key, correctly
+decoding all31 held-out ranks. Bounded83-card calibration searches remain
+unknown. The [prefix reversal/right-one screen](notes/PREFIX_RIGHT.md)
+retains necessary rank assignments; these do not recover any deck key.
+An optional [local book-text assessment](notes/LORE_CRIBS.md) rejects its
+frozen English excerpt pool under the stated character/prefix assumptions.
+It supplies no Eye plaintext and does not rule out other source material.
+The broader [all-English-cell pool](notes/LORE_ALL_TEXT.md) retains some
+binary prefix matches, but lacks the three distinct next characters needed
+by each required three-message branch under the same cipher premise.
 
 ## Workspace
 
