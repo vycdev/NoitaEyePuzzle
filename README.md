@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 54 generated artifacts and twenty-seven archived optional audits.
+hashes of 54 generated artifacts and twenty-eight archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -164,6 +164,13 @@ fragments from all 3,706 game English records. Both frozen normalizations
 give zero matches under the literal numeric map. Default replay verifies
 the archived evidence and controls; optional local verification recounts
 the source pool. This supplies no plaintext or general language exclusion.
+
+The separate [local map-family archive](notes/ADJACENT_LOCAL_FAMILY.md)
+tests 114 ordered maps against those same pools. Fourteen compatible pairs
+occur at twenty offsets. Fixed maximal context rejects nineteen occurrences;
+the remaining short record adds only three distinct outputs and has no left
+context. Its offline replay and optional exact-source regeneration preserve
+that limited capacity result; no intended phrase or global key is selected.
 
 The [path-failure certificates](notes/ADJACENT_NOGOOD_SUPPORT.md) allow an
 [online candidate filter](notes/ADJACENT_NOGOOD_SEARCH.md) to omit previously

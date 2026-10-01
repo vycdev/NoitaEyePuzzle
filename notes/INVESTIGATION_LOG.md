@@ -748,3 +748,58 @@ The complete 54-generated/27-optional pipeline returns 0, verifies all 108
 raw/generated/optional files and passes all 28 existing tests. Capture:
 `scratch/checkpoint-localgram-pipeline.log`. Its new default replay requires
 no installed game or corpus recount. No Eye plaintext or key was recovered.
+
+## 2026-10-01: finite rank-map family and context checks
+
+A separate frozen family sets space=0 and letter ordinal j to
+(b+sign*j) mod83, requiring 27 distinct character ranks. It includes exactly
+114 ordered maps (57 unordered codebooks), both orders for every support,
+with no preemptive rank1/rank82 exclusion. The original two English pools,
+all offsets and nine-output target remain fixed. All 9,285,300 distinct
+map/fragment cases complete; an independent complete-deck implementation
+imports no producer and matches every count, digest and candidate reference.
+Letters give 3 map/fragment pairs at 4 offsets; spaces give 11 pairs across
+10 maps at 16 offsets. These are 14 pairs and 20 occurrences, not 14
+independent plaintext words. The original +33 map still yields zero.
+
+The next separately frozen test retains all 20 occurrences and checks one
+character on either side plus the fixed maximal source/E1 bounded context.
+Right: 17 pass/3 fail. Left: 17 pass/2 fail/1 missing. Maximal: 1 pass/19 fail.
+Every plan extends beyond its eight-character core. Independent literal
+recount matches all 60 outcomes, exact first mismatches and boundary metadata.
+The sole maximal pass uses minus_b70 and the biome_robobase record at offset0,
+source[0,11) against E1 full[40,52). It adds only three right characters with
+new distinct output classes and has no left source context. It establishes
+local capacity only; it selects no intended text, source or global key.
+
+## 2026-10-01: six-card partial-crib recovery calibration
+
+A bidirectional exact token engine can root inside the public ciphertext
+prefix tree. It infers reverse edge ranks from the parent card's required
+post-event slot1, constrains the original child event's class, and stops at
+the real common-first node with its physical first rank free. The 64 tiny
+fixtures match all 2,432 directly enumerated relative keys and 41 surviving
+cycles; independent absolute-slot controls also pass. A synthetic eight-rank
+certificate [0,33,33,50,0,49,0,34] realizes the exact six-card local pattern.
+It uses no game text. A new fixed seed8307102 plant preserves all nine
+lengths, prefix branches and 191 equality columns. Only the first eight
+ciphertexts, 122 training columns, Q and eight local ranks enter inference;
+the key, remaining rank streams, seed and ninth are absent from that input.
+
+Both independent reviews pass before the single fixed 100,000-node attempt.
+It stops UNKNOWN: 32 maximum assigned cards, 161,691 processed edges (3,738
+reverse), no terminal permutation or complete candidate. Public and private
+evaluation arrays remain empty, and the private fixture is not read during
+the run. The 8.595421-second telemetry is nonisolated. The attempt is retained
+in scratch/adjacent_matched_crib/attempt.json, SHA256
+6bb38590425f0244417d4988c7be515201d571631cc97aec76ecddda380cb41d.
+This partially supervised recovery gate has not passed. No Eye key search
+follows this result, and the all-nine solve remains active.
+
+The stable map/context package passes its default and guarded no-game replay,
+and the exact-source optional mode regenerates every row, offset reference
+and context outcome without changing the archive. The full 54-generated /
+28-optional pipeline returns 0, verifies all 109 evidence files and passes
+all 28 tests. Capture: scratch/checkpoint-localfamily-pipeline.log. The
+partially supervised calibration sources and attempt remain local scratch
+evidence, outside this durable map/context artifact inventory.

@@ -662,3 +662,23 @@ bytes, the public target and 2,936 entry-state controls without game access;
 it explicitly does not regenerate the source zero. Optional read-only local
 verification reproduces the same pools. Other rank maps, sources, units and
 mechanisms remain unresolved; no fragment, key or language is identified.
+
+The separate [114-map and context archive](notes/ADJACENT_LOCAL_FAMILY.md)
+keeps the same English pools and tests both consecutive letter orders with
+space0. All 9,285,300 map/fragment cases yield 14 local pairs at 20 offsets;
+independent complete-deck counting agrees exactly. Fixed maximal context
+rejects 19 occurrences and retains one eleven-character record under
+minus_b70. That short record adds only three distinct outputs and has no left
+context, so it supplies weak local capacity. Default replay checks archived
+bytes, targets and controls; optional exact-source regeneration matches all
+counts, references and 60 context outcomes. No key or plaintext is recovered.
+
+A new bidirectional scratch decoder roots at a possible local crib and
+traverses the full prefix tree in either direction. Tiny exhaustive sets and
+independent absolute-slot controls agree. Its matched six-card planted
+calibration supplies only eight local ranks, first-eight ciphertext and
+122 training columns; the ninth is withheld. The sole 100,000-node run stops
+UNKNOWN with 32 maximum assigned cards and no complete candidate. The private
+fixture is not read during that run, and held-out evaluation remains empty.
+This partial-crib recovery test has not passed; the actual Eye key remains
+unrecovered. The frozen trial is retained in the local scratch directory.

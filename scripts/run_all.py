@@ -63,7 +63,8 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "results/adjacent_second_anchor_attempts.json",
                    "results/adjacent_native_long_recipe.json",
                    "results/adjacent_native_long_attempts.json",
-                   "results/adjacent_local_gram_attempt.json"]
+                   "results/adjacent_local_gram_attempt.json",
+                   "results/adjacent_local_family_attempt.json"]
 
 
 def main() -> None:
@@ -114,6 +115,7 @@ def main() -> None:
                 ["scripts/whole_finnish_source_probe.py"],
                 ["scripts/adjacent_native_long.py"],
                 ["scripts/adjacent_local_gram_probe.py"],
+                ["scripts/adjacent_local_family_probe.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]
