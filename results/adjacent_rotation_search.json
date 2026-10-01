@@ -1,0 +1,1476 @@
+{
+  "status": "ADJACENT ROTATION ACTUAL DECODER / SUPERVISED UNKNOWN ORDER RECOVERY; NO EYE KEY",
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "marker_policy": "Leading symbol separate; decode every body event.",
+  "model": "emit deck[p]; rotate selected to top; swap top with successor; common initial order/reset.",
+  "forbidden_repeat_position": 1,
+  "conditional_body_index_specs": [
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        39
+      ],
+      "other": [
+        "east1",
+        67
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        39
+      ],
+      "other": [
+        "west1",
+        39
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        39
+      ],
+      "other": [
+        "west1",
+        69
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        39
+      ],
+      "other": [
+        "east2",
+        44
+      ],
+      "length": 9
+    },
+    {
+      "family": "first_group_core",
+      "reference": [
+        "east1",
+        39
+      ],
+      "other": [
+        "east2",
+        79
+      ],
+      "length": 9
+    },
+    {
+      "family": "last_group_core",
+      "reference": [
+        "east4",
+        50
+      ],
+      "other": [
+        "west4",
+        52
+      ],
+      "length": 12
+    },
+    {
+      "family": "last_group_core",
+      "reference": [
+        "east4",
+        50
+      ],
+      "other": [
+        "east5",
+        51
+      ],
+      "length": 12
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        74
+      ],
+      "other": [
+        "east4",
+        83
+      ],
+      "length": 14
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        74
+      ],
+      "other": [
+        "west4",
+        86
+      ],
+      "length": 14
+    },
+    {
+      "family": "last_group_long_gap",
+      "reference": [
+        "east3",
+        74
+      ],
+      "other": [
+        "east5",
+        84
+      ],
+      "length": 14
+    },
+    {
+      "family": "last_phase1_17",
+      "reference": [
+        "east4",
+        47
+      ],
+      "other": [
+        "west4",
+        49
+      ],
+      "length": 17
+    },
+    {
+      "family": "last_phase1_17",
+      "reference": [
+        "east4",
+        47
+      ],
+      "other": [
+        "east5",
+        48
+      ],
+      "length": 17
+    },
+    {
+      "family": "last_phase2_30",
+      "reference": [
+        "east4",
+        67
+      ],
+      "other": [
+        "west4",
+        70
+      ],
+      "length": 30
+    },
+    {
+      "family": "last_phase2_30",
+      "reference": [
+        "east4",
+        67
+      ],
+      "other": [
+        "east5",
+        68
+      ],
+      "length": 30
+    }
+  ],
+  "known_position_unknown_order_control": {
+    "seed": 8303101,
+    "training_messages": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "wholly_withheld_message": "east5",
+    "supervision": "Known numeric position codes for first eight messages; no initial order supplied to recovery.",
+    "matched_body_lengths": {
+      "east1": 98,
+      "west1": 102,
+      "east2": 117,
+      "west2": 101,
+      "east3": 136,
+      "west3": 123,
+      "east4": 118,
+      "west4": 119,
+      "east5": 113
+    },
+    "matched_registered_equality_graph": true,
+    "position_codebook": [
+      0,
+      2,
+      7,
+      9,
+      11,
+      14,
+      19,
+      22,
+      26,
+      27,
+      28,
+      30,
+      37,
+      42,
+      44,
+      47,
+      48,
+      49,
+      53,
+      54,
+      60,
+      64,
+      68,
+      73,
+      74,
+      76,
+      77
+    ],
+    "recovered": {
+      "complete": true,
+      "identified_initial_positions": 83,
+      "initial_order": [
+        67,
+        64,
+        4,
+        36,
+        23,
+        34,
+        61,
+        16,
+        60,
+        2,
+        14,
+        62,
+        15,
+        58,
+        3,
+        30,
+        11,
+        29,
+        17,
+        33,
+        57,
+        39,
+        31,
+        38,
+        80,
+        47,
+        22,
+        35,
+        7,
+        26,
+        79,
+        54,
+        32,
+        40,
+        27,
+        77,
+        73,
+        55,
+        68,
+        53,
+        6,
+        37,
+        1,
+        44,
+        76,
+        70,
+        28,
+        13,
+        5,
+        69,
+        46,
+        50,
+        12,
+        9,
+        78,
+        81,
+        71,
+        18,
+        51,
+        45,
+        10,
+        75,
+        24,
+        56,
+        21,
+        82,
+        20,
+        52,
+        66,
+        19,
+        63,
+        49,
+        42,
+        72,
+        43,
+        8,
+        41,
+        65,
+        48,
+        0,
+        25,
+        59,
+        74
+      ],
+      "first_identification_witnesses": [
+        {
+          "message": "east1",
+          "event": 0,
+          "position": 76,
+          "initial_index": 76,
+          "card": 41
+        },
+        {
+          "message": "east1",
+          "event": 1,
+          "position": 11,
+          "initial_index": 4,
+          "card": 23
+        },
+        {
+          "message": "east1",
+          "event": 2,
+          "position": 22,
+          "initial_index": 26,
+          "card": 22
+        },
+        {
+          "message": "east1",
+          "event": 3,
+          "position": 48,
+          "initial_index": 74,
+          "card": 43
+        },
+        {
+          "message": "east1",
+          "event": 4,
+          "position": 11,
+          "initial_index": 2,
+          "card": 4
+        },
+        {
+          "message": "east1",
+          "event": 5,
+          "position": 77,
+          "initial_index": 79,
+          "card": 0
+        },
+        {
+          "message": "east1",
+          "event": 6,
+          "position": 64,
+          "initial_index": 60,
+          "card": 10
+        },
+        {
+          "message": "east1",
+          "event": 7,
+          "position": 37,
+          "initial_index": 14,
+          "card": 3
+        },
+        {
+          "message": "east1",
+          "event": 8,
+          "position": 76,
+          "initial_index": 7,
+          "card": 16
+        },
+        {
+          "message": "east1",
+          "event": 10,
+          "position": 77,
+          "initial_index": 75,
+          "card": 8
+        },
+        {
+          "message": "east1",
+          "event": 11,
+          "position": 47,
+          "initial_index": 38,
+          "card": 68
+        },
+        {
+          "message": "east1",
+          "event": 12,
+          "position": 11,
+          "initial_index": 49,
+          "card": 69
+        },
+        {
+          "message": "east1",
+          "event": 13,
+          "position": 27,
+          "initial_index": 77,
+          "card": 65
+        },
+        {
+          "message": "east1",
+          "event": 14,
+          "position": 77,
+          "initial_index": 70,
+          "card": 63
+        },
+        {
+          "message": "east1",
+          "event": 16,
+          "position": 11,
+          "initial_index": 72,
+          "card": 42
+        },
+        {
+          "message": "east1",
+          "event": 17,
+          "position": 0,
+          "initial_index": 73,
+          "card": 72
+        },
+        {
+          "message": "east1",
+          "event": 18,
+          "position": 47,
+          "initial_index": 36,
+          "card": 73
+        },
+        {
+          "message": "east1",
+          "event": 20,
+          "position": 27,
+          "initial_index": 17,
+          "card": 29
+        },
+        {
+          "message": "east1",
+          "event": 21,
+          "position": 53,
+          "initial_index": 71,
+          "card": 49
+        },
+        {
+          "message": "east1",
+          "event": 22,
+          "position": 9,
+          "initial_index": 80,
+          "card": 25
+        },
+        {
+          "message": "east1",
+          "event": 23,
+          "position": 26,
+          "initial_index": 22,
+          "card": 31
+        },
+        {
+          "message": "east1",
+          "event": 24,
+          "position": 44,
+          "initial_index": 66,
+          "card": 20
+        },
+        {
+          "message": "east1",
+          "event": 25,
+          "position": 2,
+          "initial_index": 68,
+          "card": 66
+        },
+        {
+          "message": "east1",
+          "event": 26,
+          "position": 73,
+          "initial_index": 58,
+          "card": 51
+        },
+        {
+          "message": "east1",
+          "event": 27,
+          "position": 2,
+          "initial_index": 61,
+          "card": 75
+        },
+        {
+          "message": "east1",
+          "event": 30,
+          "position": 44,
+          "initial_index": 50,
+          "card": 46
+        },
+        {
+          "message": "east1",
+          "event": 31,
+          "position": 9,
+          "initial_index": 59,
+          "card": 45
+        },
+        {
+          "message": "east1",
+          "event": 33,
+          "position": 0,
+          "initial_index": 69,
+          "card": 19
+        },
+        {
+          "message": "east1",
+          "event": 34,
+          "position": 37,
+          "initial_index": 21,
+          "card": 39
+        },
+        {
+          "message": "east1",
+          "event": 35,
+          "position": 11,
+          "initial_index": 32,
+          "card": 32
+        },
+        {
+          "message": "east1",
+          "event": 36,
+          "position": 19,
+          "initial_index": 51,
+          "card": 50
+        },
+        {
+          "message": "east1",
+          "event": 37,
+          "position": 37,
+          "initial_index": 6,
+          "card": 61
+        },
+        {
+          "message": "east1",
+          "event": 39,
+          "position": 73,
+          "initial_index": 78,
+          "card": 48
+        },
+        {
+          "message": "east1",
+          "event": 40,
+          "position": 0,
+          "initial_index": 81,
+          "card": 59
+        },
+        {
+          "message": "east1",
+          "event": 41,
+          "position": 49,
+          "initial_index": 44,
+          "card": 76
+        },
+        {
+          "message": "east1",
+          "event": 44,
+          "position": 73,
+          "initial_index": 29,
+          "card": 26
+        },
+        {
+          "message": "east1",
+          "event": 47,
+          "position": 44,
+          "initial_index": 31,
+          "card": 54
+        },
+        {
+          "message": "east1",
+          "event": 48,
+          "position": 22,
+          "initial_index": 53,
+          "card": 9
+        },
+        {
+          "message": "east1",
+          "event": 49,
+          "position": 74,
+          "initial_index": 45,
+          "card": 70
+        },
+        {
+          "message": "east1",
+          "event": 52,
+          "position": 47,
+          "initial_index": 63,
+          "card": 56
+        },
+        {
+          "message": "east1",
+          "event": 53,
+          "position": 28,
+          "initial_index": 8,
+          "card": 60
+        },
+        {
+          "message": "east1",
+          "event": 54,
+          "position": 22,
+          "initial_index": 30,
+          "card": 79
+        },
+        {
+          "message": "east1",
+          "event": 55,
+          "position": 11,
+          "initial_index": 41,
+          "card": 37
+        },
+        {
+          "message": "east1",
+          "event": 56,
+          "position": 68,
+          "initial_index": 25,
+          "card": 47
+        },
+        {
+          "message": "east1",
+          "event": 61,
+          "position": 77,
+          "initial_index": 55,
+          "card": 81
+        },
+        {
+          "message": "east1",
+          "event": 63,
+          "position": 73,
+          "initial_index": 40,
+          "card": 6
+        },
+        {
+          "message": "east1",
+          "event": 65,
+          "position": 68,
+          "initial_index": 15,
+          "card": 30
+        },
+        {
+          "message": "east1",
+          "event": 66,
+          "position": 22,
+          "initial_index": 37,
+          "card": 55
+        },
+        {
+          "message": "east1",
+          "event": 76,
+          "position": 2,
+          "initial_index": 64,
+          "card": 21
+        },
+        {
+          "message": "east1",
+          "event": 78,
+          "position": 28,
+          "initial_index": 35,
+          "card": 77
+        },
+        {
+          "message": "east1",
+          "event": 80,
+          "position": 48,
+          "initial_index": 9,
+          "card": 2
+        },
+        {
+          "message": "east1",
+          "event": 82,
+          "position": 49,
+          "initial_index": 24,
+          "card": 80
+        },
+        {
+          "message": "east1",
+          "event": 83,
+          "position": 42,
+          "initial_index": 67,
+          "card": 52
+        },
+        {
+          "message": "east1",
+          "event": 92,
+          "position": 49,
+          "initial_index": 1,
+          "card": 64
+        },
+        {
+          "message": "east1",
+          "event": 95,
+          "position": 49,
+          "initial_index": 46,
+          "card": 28
+        },
+        {
+          "message": "west1",
+          "event": 0,
+          "position": 27,
+          "initial_index": 27,
+          "card": 35
+        },
+        {
+          "message": "west1",
+          "event": 9,
+          "position": 73,
+          "initial_index": 56,
+          "card": 71
+        },
+        {
+          "message": "west1",
+          "event": 10,
+          "position": 47,
+          "initial_index": 20,
+          "card": 57
+        },
+        {
+          "message": "west1",
+          "event": 11,
+          "position": 76,
+          "initial_index": 13,
+          "card": 58
+        },
+        {
+          "message": "west1",
+          "event": 15,
+          "position": 49,
+          "initial_index": 10,
+          "card": 14
+        },
+        {
+          "message": "west1",
+          "event": 16,
+          "position": 0,
+          "initial_index": 11,
+          "card": 62
+        },
+        {
+          "message": "west1",
+          "event": 18,
+          "position": 26,
+          "initial_index": 62,
+          "card": 24
+        },
+        {
+          "message": "west1",
+          "event": 19,
+          "position": 48,
+          "initial_index": 28,
+          "card": 7
+        },
+        {
+          "message": "west1",
+          "event": 23,
+          "position": 19,
+          "initial_index": 5,
+          "card": 34
+        },
+        {
+          "message": "west1",
+          "event": 24,
+          "position": 48,
+          "initial_index": 54,
+          "card": 78
+        },
+        {
+          "message": "west1",
+          "event": 35,
+          "position": 2,
+          "initial_index": 43,
+          "card": 44
+        },
+        {
+          "message": "west1",
+          "event": 36,
+          "position": 74,
+          "initial_index": 34,
+          "card": 27
+        },
+        {
+          "message": "west1",
+          "event": 37,
+          "position": 49,
+          "initial_index": 0,
+          "card": 67
+        },
+        {
+          "message": "west1",
+          "event": 39,
+          "position": 73,
+          "initial_index": 12,
+          "card": 15
+        },
+        {
+          "message": "west1",
+          "event": 43,
+          "position": 64,
+          "initial_index": 57,
+          "card": 18
+        },
+        {
+          "message": "west1",
+          "event": 44,
+          "position": 73,
+          "initial_index": 47,
+          "card": 13
+        },
+        {
+          "message": "west1",
+          "event": 51,
+          "position": 54,
+          "initial_index": 18,
+          "card": 17
+        },
+        {
+          "message": "west1",
+          "event": 69,
+          "position": 73,
+          "initial_index": 23,
+          "card": 38
+        },
+        {
+          "message": "west1",
+          "event": 72,
+          "position": 14,
+          "initial_index": 3,
+          "card": 36
+        },
+        {
+          "message": "west1",
+          "event": 86,
+          "position": 47,
+          "initial_index": 52,
+          "card": 12
+        },
+        {
+          "message": "west1",
+          "event": 95,
+          "position": 9,
+          "initial_index": 48,
+          "card": 5
+        },
+        {
+          "message": "west1",
+          "event": 100,
+          "position": 28,
+          "initial_index": 19,
+          "card": 33
+        },
+        {
+          "message": "east2",
+          "event": 3,
+          "position": 44,
+          "initial_index": 42,
+          "card": 1
+        },
+        {
+          "message": "east2",
+          "event": 41,
+          "position": 14,
+          "initial_index": 82,
+          "card": 74
+        },
+        {
+          "message": "east2",
+          "event": 81,
+          "position": 49,
+          "initial_index": 16,
+          "card": 11
+        },
+        {
+          "message": "east2",
+          "event": 91,
+          "position": 9,
+          "initial_index": 65,
+          "card": 82
+        },
+        {
+          "message": "east2",
+          "event": 92,
+          "position": 53,
+          "initial_index": 33,
+          "card": 40
+        },
+        {
+          "message": "east2",
+          "event": 95,
+          "position": 77,
+          "initial_index": 39,
+          "card": 53
+        }
+      ]
+    },
+    "true_initial_order": [
+      67,
+      64,
+      4,
+      36,
+      23,
+      34,
+      61,
+      16,
+      60,
+      2,
+      14,
+      62,
+      15,
+      58,
+      3,
+      30,
+      11,
+      29,
+      17,
+      33,
+      57,
+      39,
+      31,
+      38,
+      80,
+      47,
+      22,
+      35,
+      7,
+      26,
+      79,
+      54,
+      32,
+      40,
+      27,
+      77,
+      73,
+      55,
+      68,
+      53,
+      6,
+      37,
+      1,
+      44,
+      76,
+      70,
+      28,
+      13,
+      5,
+      69,
+      46,
+      50,
+      12,
+      9,
+      78,
+      81,
+      71,
+      18,
+      51,
+      45,
+      10,
+      75,
+      24,
+      56,
+      21,
+      82,
+      20,
+      52,
+      66,
+      19,
+      63,
+      49,
+      42,
+      72,
+      43,
+      8,
+      41,
+      65,
+      48,
+      0,
+      25,
+      59,
+      74
+    ],
+    "absolute_label0_coordinate": 0,
+    "absolute_initial_pointer": 4,
+    "free_pointer_gauge_verified": true,
+    "all83_absolute_frame_rotations_verified": true,
+    "withheld_ciphertext": [
+      3,
+      6,
+      27,
+      34,
+      33,
+      52,
+      22,
+      16,
+      49,
+      48,
+      29,
+      60,
+      27,
+      11,
+      28,
+      13,
+      82,
+      45,
+      33,
+      26,
+      10,
+      27,
+      4,
+      0,
+      1,
+      19,
+      38,
+      10,
+      35,
+      9,
+      80,
+      75,
+      9,
+      47,
+      14,
+      11,
+      65,
+      48,
+      68,
+      52,
+      69,
+      65,
+      58,
+      80,
+      12,
+      56,
+      77,
+      3,
+      6,
+      78,
+      25,
+      59,
+      23,
+      65,
+      1,
+      52,
+      7,
+      6,
+      38,
+      29,
+      56,
+      8,
+      41,
+      56,
+      28,
+      72,
+      74,
+      8,
+      19,
+      24,
+      71,
+      13,
+      9,
+      20,
+      79,
+      57,
+      75,
+      76,
+      64,
+      20,
+      66,
+      53,
+      32,
+      4,
+      23,
+      78,
+      75,
+      53,
+      59,
+      7,
+      26,
+      54,
+      72,
+      45,
+      22,
+      74,
+      81,
+      45,
+      78,
+      82,
+      16,
+      74,
+      57,
+      7,
+      5,
+      10,
+      21,
+      33,
+      34,
+      60,
+      45,
+      6,
+      16
+    ],
+    "withheld_expected_positions": [
+      14,
+      26,
+      77,
+      54,
+      14,
+      48,
+      42,
+      64,
+      64,
+      7,
+      22,
+      73,
+      28,
+      64,
+      30,
+      0,
+      19,
+      77,
+      44,
+      9,
+      30,
+      60,
+      49,
+      76,
+      47,
+      27,
+      37,
+      37,
+      49,
+      27,
+      53,
+      37,
+      77,
+      54,
+      68,
+      7,
+      60,
+      0,
+      44,
+      30,
+      64,
+      28,
+      19,
+      11,
+      28,
+      11,
+      54,
+      64,
+      26,
+      11,
+      28,
+      0,
+      7,
+      74,
+      48,
+      26,
+      42,
+      14,
+      64,
+      77,
+      47,
+      11,
+      0,
+      73,
+      64,
+      27,
+      9,
+      76,
+      77,
+      76,
+      77,
+      73,
+      9,
+      9,
+      47,
+      74,
+      42,
+      64,
+      42,
+      64,
+      2,
+      54,
+      77,
+      54,
+      2,
+      48,
+      9,
+      60,
+      42,
+      30,
+      2,
+      0,
+      44,
+      68,
+      47,
+      60,
+      53,
+      7,
+      76,
+      11,
+      26,
+      77,
+      19,
+      9,
+      19,
+      11,
+      0,
+      44,
+      68,
+      2,
+      54,
+      64,
+      48
+    ],
+    "withheld_decoded_positions": [
+      14,
+      26,
+      77,
+      54,
+      14,
+      48,
+      42,
+      64,
+      64,
+      7,
+      22,
+      73,
+      28,
+      64,
+      30,
+      0,
+      19,
+      77,
+      44,
+      9,
+      30,
+      60,
+      49,
+      76,
+      47,
+      27,
+      37,
+      37,
+      49,
+      27,
+      53,
+      37,
+      77,
+      54,
+      68,
+      7,
+      60,
+      0,
+      44,
+      30,
+      64,
+      28,
+      19,
+      11,
+      28,
+      11,
+      54,
+      64,
+      26,
+      11,
+      28,
+      0,
+      7,
+      74,
+      48,
+      26,
+      42,
+      14,
+      64,
+      77,
+      47,
+      11,
+      0,
+      73,
+      64,
+      27,
+      9,
+      76,
+      77,
+      76,
+      77,
+      73,
+      9,
+      9,
+      47,
+      74,
+      42,
+      64,
+      42,
+      64,
+      2,
+      54,
+      77,
+      54,
+      2,
+      48,
+      9,
+      60,
+      42,
+      30,
+      2,
+      0,
+      44,
+      68,
+      47,
+      60,
+      53,
+      7,
+      76,
+      11,
+      26,
+      77,
+      19,
+      9,
+      19,
+      11,
+      0,
+      44,
+      68,
+      2,
+      54,
+      64,
+      48
+    ],
+    "withheld_exact_positions_recovered": 113,
+    "full_unknown_initial_order_recovered": true,
+    "scope": "Supervised actual decoder recovery; not generic hidden-position or Eye recovery."
+  },
+  "additional_known_position_stress_controls": {
+    "controls": [
+      {
+        "seed": 8303200,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303201,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303202,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303203,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303204,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303205,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303206,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303207,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303208,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303209,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303210,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303211,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303212,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303213,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303214,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303215,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303216,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303217,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303218,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      },
+      {
+        "seed": 8303219,
+        "identified_initial_positions": 83,
+        "complete": true,
+        "withheld_exactly_decoded": true
+      }
+    ],
+    "all_identified_order_entries_match_truth": true,
+    "all_relative_absolute_simulator_roundtrips_pass": true,
+    "scope": "Known-position training, shuffled unknown initial orders; incomplete coverage is not rejected."
+  },
+  "eye_status": "Unknown initial order/hidden positions not solved; no exclusion from fixed-order screens.",
+  "limits": [
+    "Known position codes supervise first eight streams for initial-order recovery.",
+    "Registered plaintext equality is conditional and does not follow from ciphertext patterns.",
+    "Optional solver timeout never excludes a cipher or supplies plaintext.",
+    "A low-support numeric position sequence still requires a language codebook and full validation."
+  ]
+}

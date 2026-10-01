@@ -201,8 +201,8 @@ reconstruct each equation from the actual corpus. Unknown mixed-coordinate
 small alphabets, multiple-predecessor/deck state and non-text units are not
 rejected by this bound. They remain decoder targets, not identified answers.
 
-The full offline pipeline now runs28 tests and rebuilds30 artifacts from26
-source snapshots. Seven optional audit artifacts are hashed as
+The full offline pipeline now runs28 tests and rebuilds36 artifacts from26
+source snapshots. Ten optional audit artifacts are hashed as
 archived evidence rather than claimed as offline-regenerated outputs. No
 full decoder or verified body plaintext has been recovered.
 
@@ -348,3 +348,55 @@ A fresh GitHub clone of checkpoint `1b93732` ran the complete23-artifact offline
 pipeline and all28 tests with exit0, verified26 raw snapshots and six optional
 audit hashes against the committed blobs, and remained clean. Subsequent
 deterministic probes are recorded separately before the next checkpoint.
+
+Checkpoint `32e3bfd` was also pushed and reproduced from a fresh GitHub clone.
+The full pipeline regenerated30 artifacts, passed28 tests with exit0,
+verified26 raw snapshots and seven optional audits against committed Git
+blobs, and left the checkout clean. Its captured run is
+`scratch/fresh-32e3bfd-pipeline.log` in the primary workspace.
+
+The [adjacent-rotation decoder](notes/ADJACENT_ROTATION.md) now recovers an
+unknown shuffled83-card initial order from known numeric positions in the
+first eight planted streams, then decodes all113 positions of the wholly
+withheld ninth. Twenty further shuffled-key controls pass. Independent
+absolute-position simulation confirms the gauge must leave the initial
+pointer free. Hidden-position/hidden-order searches time out on the matched
+positive, so no Eye exclusion is inferred. Optional solver records are
+preserved separately, and a pure bit-vector formulation is being evaluated.
+
+The [predecessor-anchor audit](notes/PREDECESSOR_ANCHORS.md) identifies an
+alignment correction. In fixed-slot permutation emission, identical full
+plaintext words would require matching equality patterns after prepending
+the preceding ciphertext. Only late comparisons12/13 fail this check. Their
+first plaintext actions must therefore be unconstrained in that model.
+All14 comparisons pass the necessary check for shared suffix actions,
+giving191 conditional action-equality columns. Three hundred actual random
+deck/action controls verify the timing rule and its different-entry variant.
+
+The first ciphertext output still anchors the matching suffix. Thus every
+original affine/projective window equation remains necessary under the weaker
+suffix hypothesis. The [projective extension](notes/PROJECTIVE_COORDINATES.md)
+exhausts297086 F83 and597700 F101 third-parameter branches under all14
+window relations; each ends in a replayed contradiction. Its longer finite
+audit is optional archived evidence. Unknown unrelated deck lookups and
+incorrect suffix matches remain outside the exclusion; no cipher is identified.
+
+The [revised fixed-hold proof](notes/SHIFTED_HOLDSWAP.md) drops every entry
+plaintext equality and withholds map13. Its162 remaining action equalities
+still reject all83 common-reset hold candidates. A matched literal positive
+with distinct late-window entry actions accepts the true hold and reconstructs
+62 correct base entries. The older independent-reset two-event argument uses
+an omitted entry equality and does not transfer to this weaker hypothesis.
+
+A [collision-feedback relaxation](notes/COLLISION_PERIOD.md) rejects all82
+scales for consecutive numeric codebooks of width27 and39, using164 exact
+empty-difference certificates. It covers the source's period-four additive
+key through a larger arbitrary-position-key family, without plaintext motifs.
+Actual positive ciphers and exhaustive tiny CSPs verify the sign/collision
+handling. Mixed symbol coordinates and arbitrary sparse alphabets remain open.
+
+The [adjacent-swap return graph](notes/ADJACENT_CODEBOOKS.md) independently
+excludes a fixed contiguous0..26 rank alphabet using an observed gap3 return,
+with no order or motif assumptions. Contiguous0..29 and two declared ASCII
+uppercase/space alphabets pass its necessary reachability test. No passing
+graph recovers a deck order or explains the Eye plaintext.

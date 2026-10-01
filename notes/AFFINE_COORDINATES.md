@@ -2,6 +2,14 @@
 
 Three registered equal-plaintext window assumptions exclude a shared injective ciphertext-label coordinate map into F83 and F101. This is an exact finite certificate, independent of SMT. It excludes the common-deck affine action model under those assumptions; it does not identify the Eye cipher or decrypt any message. Unrelated arbitrary per-message initial decks and incorrectly matched plaintext windows remain outside the certificate.
 
+The [predecessor-anchor audit](PREDECESSOR_ANCHORS.md) gives a weaker sufficient
+alignment hypothesis: only the final L-1 actions of each L-symbol window need
+match. The first ciphertext symbol anchors the entry state of that suffix,
+so the same affine map still applies to all original L ciphertext pairs.
+The arithmetic certificates therefore remain unchanged under this weaker
+hypothesis. Equal first plaintext actions in the two late windows would
+contradict the generic fixed-slot emission invariant and are unnecessary here.
+
 `python scripts/affine_coordinate_search.py` regenerates the deterministic LF result in `results/affine_coordinate_search.json`. Runtime is about 0.25 seconds. The result contains every branch and a separate trace replay checker validates every recorded operation. No elapsed times or solver telemetry enter that file. The earlier bounded word search in `notes/AFFINE_ACTION.md` remains a passing incomplete search; this later coordinate propagation supplies the stronger field-specific certificate.
 
 ## Hypothesis and three correspondence pairs
@@ -64,7 +72,7 @@ The script also solves each reference edge symbolically after fixing A. Each coo
 
 The optional SMT path removes those reference equations, constrains every remaining used label to a distinct coordinate, and fills completely unconstrained labels with unused coordinates after SAT. An arbitrary unconstrained label permutation is not used as gauge. It retains bounded nonzero affine multipliers and offsets for the remaining training maps. Bit-vector products are widened to 14 bits before field reduction; maximum product plus offset is 10,100. The bounded-integer variant is also available.
 
-Two original matched hidden-coordinate BV attempts used 1 second per multiplier and a 90-second total budget. Both ended unknown without a candidate. The true multipliers were included in the tested order and timed out, so this SMT calibration supplies no exclusion or recovery claim. Timed evidence is saved in the system temporary `noita_affine_coordinates` directory, outside the deterministic result. For reproduction:
+Two original matched hidden-coordinate BV attempts used 1 second per multiplier and a 90-second total budget. Both ended unknown without a candidate. The true multipliers were included in the tested order and timed out, so this SMT calibration supplies no exclusion or recovery claim. Timed evidence is saved in the system temporary `noita_affine_coordinates` directory, outside the deterministic result. The two named records and their original hashes are also preserved in `results/affine_coordinate_solver.json`. For reproduction:
 
 ```
 python scripts/affine_coordinate_search.py --solver-case plant83 --per-multiplier-ms 1000 --total-ms 90000

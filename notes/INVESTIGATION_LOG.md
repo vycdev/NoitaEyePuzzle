@@ -303,3 +303,51 @@ or validated decompressed text. Four byte controls recover complete payloads
 and reencryption; the one zlib-looking Eye header fails actual decompression.
 All outputs remain headless, source hashes are frozen, and no full Eye decoder
 or plaintext has been recovered. The solve goal remains active.
+
+Research checkpoint `32e3bfd` was pushed and fully rebuilt in a fresh remote
+clone. All30 generated artifacts,26 raw snapshots and seven optional audits
+match the committed blobs;28 tests pass; pipeline exit is0 and Git remains
+clean. The captured full run is `scratch/fresh-32e3bfd-pipeline.log`.
+
+The adjacent rotation rule has genuine supervised initial-order recovery:
+known numeric positions for only the first eight streams identify all83
+initial slots and predict all113 positions of the wholly withheld ninth.
+Twenty shuffled-order stress controls pass, with relative and absolute
+simulators agreeing. Both hidden-position matched calibrations time out.
+The optional records (two affine-coordinate and four adjacent-deck trials)
+are now archived with original hashes. Blind key recovery and an actual
+all-nine Eye plaintext remain unresolved.
+
+An independent predecessor-anchor check found the full-word timing assumptions
+in late maps12/13 inconsistent with fixed-slot permutation emission. The
+east4 predecessor26 returns at window-relative22/26, while neither comparison
+has those predecessor returns. Allowing a different first action removes
+the conflict and leaves191 suffix-action equalities. All14 ordinary ciphertext
+maps remain valid necessary group relations, with their first output serving
+as the suffix predecessor anchor. Three hundred random actual-deck controls
+and a separate projective derivation verify this weaker interpretation.
+
+Under those suffix assumptions, the revised common-reset fixed-hold graph
+still excludes all83 holds with162 equality columns from maps0..12 only.
+The withheld map13 contains16 new and13 already implied suffix columns.
+Its matched true-key positive accepts the correct hold and62 forced base
+entries, without promoting those partial entries to a recovered full key.
+The old separate-reset two-event certificate does not survive the entry trim.
+
+The projective F83/F101 extension exhausts894786 third-parameter branches;
+all reject with independent trace replays. Dense controls recover hidden
+coordinates and withheld maps. Sparse/partial controls stay incomplete.
+The long finite search is a separately archived optional audit, while the
+fast two-parameter/default checks rebuild offline.
+
+The source-selected collision rule with adjacent plaintext memory and a
+period-four key is rejected for consecutive numeric widths27/39 by164 exact
+empty-difference certificates, without motif assumptions. The safe relaxation
+allows arbitrary common position keys and independently relaxed collision
+prefix paths. Actual nine-stream positives and exhaustive tiny cases pass.
+
+An independent adjacent-swap return graph excludes only the frozen contiguous
+English27 numeric-rank family, using the east1 gap3 card48 return. It leaves
+three other declared codebooks possible. Its240 exhaustive endpoint checks,
+364 literal tiny witnesses and6576 actual full-deck return paths agree.
+Blind83-card key recovery and full Eye content are still unresolved.

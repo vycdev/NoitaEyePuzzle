@@ -33,10 +33,10 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 30 generated artifacts and seven archived optional audits.
+hashes of 36 generated artifacts and ten archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
-optional build audits are preserved evidence; reproducing them requires a
-local game installation and the isolated dependencies documented below.
+optional audits are preserved evidence; their notes document the required
+local game files, isolated solver dependencies, or longer finite searches.
 
 `python scripts/run_all.py --quick` is a smoke run and **replaces statistical
 results with lower-resolution results**. Use a disposable checkout or rerun
@@ -97,7 +97,22 @@ controls recover hidden coordinates; sparse matched controls remain incomplete.
 Separate [rotate/fixed-shuffle](notes/ROTATION_SHUFFLE.md) and
 [repeat-free byte-channel](notes/TRIANGULAR_DECODER.md) screens supply complete
 reversible decoders for their specified families and planted controls. Neither
-produces an Eye plaintext. An unknown-order adjacent-swap deck remains under study.
+produces an Eye plaintext. The [adjacent-swap decoder](notes/ADJACENT_ROTATION.md)
+recovers unknown initial orders with known position-code supervision; blind
+recovery remains under study.
+
+The [predecessor-anchor audit](notes/PREDECESSOR_ANCHORS.md) corrects the
+plaintext alignment assumptions: two late motifs require an unconstrained
+first action under fixed-slot permutation emission. Matching suffixes still
+imply all original affine/projective ciphertext correspondences. The broader
+[projective test](notes/PROJECTIVE_COORDINATES.md) rejects its declared fields
+under that weaker hypothesis. A separate [collision-feedback certificate](notes/COLLISION_PERIOD.md)
+excludes its numeric consecutive-code family without motif assumptions.
+The [shifted fixed-hold proof](notes/SHIFTED_HOLDSWAP.md) still rejects its
+common-reset model after removing the entry-action equalities. An independent
+[return-graph check](notes/ADJACENT_CODEBOOKS.md) excludes the adjacent-swap
+model's contiguous0..26 rank alphabet; the specified ASCII alternatives remain
+possible under this necessary test.
 
 ## Workspace
 

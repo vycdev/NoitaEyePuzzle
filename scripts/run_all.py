@@ -29,11 +29,16 @@ REBUILT_FILES = [
     "results/rotation_shuffle_probe.json",
     "results/affine_coordinate_search.json", "results/affine_algebra_probe.json",
     "results/triangular_decoder_probe.json",
+    "results/adjacent_rotation_search.json",
+    "results/collision_period_probe.json", "results/projective_coordinate_probe.json",
+    "results/predecessor_anchor_probe.json",
+    "results/shifted_holdswap_probe.json", "results/adjacent_codebook_probe.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
                    "results/native_initializer_emulation.json", "results/mechanism_probe.json",
                    "results/holdswap_solver_attempt.json", "results/reverse_pair_solver.json",
-                   "results/affine_action_solver.json"]
+                   "results/affine_action_solver.json", "results/affine_coordinate_solver.json",
+                   "results/adjacent_rotation_solver.json", "results/projective_coordinate_third.json"]
 
 
 def main() -> None:
@@ -56,6 +61,10 @@ def main() -> None:
                 ["scripts/rotation_shuffle_probe.py"],
                 ["scripts/affine_coordinate_search.py"], ["scripts/affine_algebra_probe.py"],
                 ["scripts/triangular_decoder_probe.py"],
+                ["scripts/adjacent_rotation_search.py"],
+                ["scripts/collision_period_probe.py"], ["scripts/projective_coordinate_probe.py"],
+                ["scripts/predecessor_anchor_probe.py"],
+                ["scripts/shifted_holdswap_probe.py"], ["scripts/adjacent_codebook_probe.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]
@@ -69,7 +78,7 @@ def main() -> None:
     reproduction = {"python": platform.python_version(), "quick": args.quick,
                     "commands": commands, "output_sha256": hashes,
                     "archived_optional_audit_sha256": optional,
-                    "optional_audit_scope": "Local game/dependencies required to regenerate; offline pipeline verifies archived bytes only."}
+                    "optional_audit_scope": "Audits excluded from the default rebuild; regeneration requirements are documented per artifact. Offline verification checks their archived bytes only."}
     (ROOT / "results/reproduction.json").write_text(json.dumps(reproduction, indent=2) + "\n", "utf-8", newline="\n")
     print("All experiments and verification passed.")
 
