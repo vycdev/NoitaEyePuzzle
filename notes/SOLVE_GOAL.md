@@ -24,10 +24,12 @@ than exactly two occurrences in the whole body; the latter fails E4.
 
 Found a local Noita install and audited it read-only. Native CPU emulation
 verifies all150 constructed words across nine branches and three coordinate
-controls without running the game. This replaces one source-lineage concern
-with direct installed-file evidence, not stock-build authentication. Noita's
-installed executable has `.detour` sections; version metadata alone cannot
-authenticate it. The developer executable lacks almost all Eye constant words.
+controls without running the game. The named executable, developer executable
+and WAK subsequently match their full size/SHA1 and every chunk in the cached
+Steam depot manifest. Its empty signature section prevents cryptographic
+authentication. The `.detour` sections coexist with this complete record match
+and alone establish no patch. The developer executable lacks almost all Eye
+constant words.
 
 ## Next finite body test, frozen before execution
 

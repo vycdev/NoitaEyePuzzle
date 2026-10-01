@@ -45,8 +45,10 @@ The GitHub commits API confirmed this repository's current head is still
 
 Local installation version metadata is
 `9dbd52ced019a643169a2db02f46c77f8766c6e5`, branch `master`.
-The installed executable contains `.detour` sections and has not been matched
-to authenticated stock depot bytes. Its SHA-256 is
+The installed executable contains `.detour` sections. A later cached-depot
+audit matches every byte/chunk of the three named installed files to their
+recorded SHA1/size; no Valve signature is available in those cached records.
+Its SHA-256 is
 `808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd`.
 Fresh static audit locates all150 low-word instructions in canonical order
 and all146 explicit nonzero high/low pairs. CPU-only emulation of the
@@ -65,3 +67,12 @@ Implementation references: [original WAK reader](https://github.com/zatherz/wpak
 [Unicorn API](https://www.unicorn-engine.org/docs/tutorial.html).
 Installed distributions: Capstone5.0.9 (binding API reports5.0.7), Unicorn2.1.4.
 No game executable or archive is distributed with this repository.
+
+The [cached-manifest audit](MECHANISM_SOURCES.md) records depot881101,
+manifest1707227655636660075, created2025-01-25. Release EXE15/15 chunks,
+developer EXE17/17 and WAK52/52 match. The parser's primary format sources
+are pinned SteamKit and ValvePython schemas linked there. Empty signature
+sections prevent cryptographic provenance claims. Public manifest history
+agrees on identity/date but does not independently supply file hashes.
+Petri's MemoBinTester and CombinatorialsAbstractGame implementations were
+also inspected as operation leads; neither selects an Eye-facing cipher.

@@ -24,6 +24,9 @@ from wheel_constraints import audit, equations, control, find_windows, PATTERNS
 from headers import unrank, compose, inverse, group, inverse_cyclic_bwt, forward_cyclic_bwt, landmarks
 from game_assets import wak_index
 from nonlinear_feedback import controls as nonlinear_controls
+from deck_orbit_bound import controls as orbit_controls
+from mechanism_probe import controls as manifest_controls
+from holdswap_search import verify_graph_certificates, eye_specs, spec_pairs
 
 
 class CorpusTests(unittest.TestCase):
@@ -213,6 +216,41 @@ class StatisticalTests(unittest.TestCase):
 
 
 class AlgebraTests(unittest.TestCase):
+    def test_holdswap_certificates_reconstruct_corpus_events(self):
+        record = json.loads((ROOT / "results/holdswap_search.json").read_text("utf-8"))
+        skip = int(record["skip_marker"])
+        sequences = {n: m["values"][skip:] for n, m in load().items()}
+        training = [s for s in eye_specs() if not (s[0] == "late30" and s[3] == "east5")]
+        graph = record["eye_fit"]["orbit_graph"]
+        self.assertTrue(verify_graph_certificates(graph, sequences, spec_pairs(training, skip)))
+        self.assertEqual(len(graph["cases"]), 83)
+
+    def test_moving_hold_cycle_bound_accepts_actual_decks(self):
+        result = orbit_controls()
+        self.assertEqual(result["planted_cases"], 138)
+        self.assertTrue(result["actual_short_gap_coordinates_verified"])
+
+    def test_deck_orbit_witnesses_refer_to_consecutive_repeats(self):
+        record = json.loads((ROOT / "results/deck_orbit_bound.json").read_text("utf-8"))
+        corpus = load()
+        for policy in record["reading_policies"].values():
+            offset = policy["position_offset_to_original"]
+            for candidate in policy["candidates"]:
+                witnesses = candidate["short_gap_witnesses"] + ([candidate["forbidden_return_witness"]]
+                    if "forbidden_return_witness" in candidate else [])
+                for witness in witnesses:
+                    seq = corpus[witness["message"]]["values"][offset:]
+                    previous, current, card = witness["previous"], witness["current"], witness["card"]
+                    self.assertEqual(seq[previous], card)
+                    self.assertEqual(seq[current], card)
+                    self.assertNotIn(card, seq[previous + 1:current])
+                    self.assertEqual(current - previous, witness["gap"])
+                self.assertEqual(candidate["common_plaintext_coordinate_count_at_least"],
+                                 len({w["gap"] for w in candidate["short_gap_witnesses"]}))
+
+    def test_manifest_reader_rejects_malformed_wire_fields(self):
+        self.assertEqual(manifest_controls()["malformed_inputs_rejected"], 4)
+
     def test_wheel_positive_and_negative_controls(self):
         self.assertTrue(control()["actual_mixed_wheel_passes"])
         row = [0] * 83

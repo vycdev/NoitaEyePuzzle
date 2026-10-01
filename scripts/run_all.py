@@ -17,9 +17,17 @@ REBUILT_FILES = [
     "results/eye_coordinates.csv", "results/spatial.json", "results/structure.json",
     "results/toy_deck_model.json", "results/transitions.csv", "results/wheel_constraints.json",
     "results/headers.json", "results/nonlinear_feedback.json",
+    "results/feedback_followup.json", "results/deck_orbit_bound.json",
+    "results/holdswap_search.json",
+    "results/homophone_probe.json",
+    "results/holdswap_verify.json",
+    "results/reverse_pair_probe.json",
+    "results/affine_gak.json",
+    "results/cycle82_probe.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
-                   "results/native_initializer_emulation.json"]
+                   "results/native_initializer_emulation.json", "results/mechanism_probe.json",
+                   "results/holdswap_solver_attempt.json", "results/reverse_pair_solver.json"]
 
 
 def main() -> None:
@@ -30,6 +38,13 @@ def main() -> None:
                 ["scripts/cipher_models.py"], ["scripts/wheel_constraints.py"], ["scripts/deck_model.py"],
                 ["scripts/construction.py"],
                 ["scripts/headers.py"], ["scripts/nonlinear_feedback.py"],
+                ["scripts/feedback_followup.py"], ["scripts/deck_orbit_bound.py"],
+                ["scripts/holdswap_search.py", "--mode", "certificates", "--skip-marker", "--max-symbols", "26"],
+                ["scripts/holdswap_verify.py"],
+                ["scripts/homophone_probe.py"],
+                ["scripts/reverse_pair_probe.py"],
+                ["scripts/affine_gak.py"],
+                ["scripts/cycle82_probe.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]

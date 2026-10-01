@@ -25,7 +25,7 @@ separate spawning code and other game versions were not audited.
 Our independent port matches the orientation JSON, numeric CSV and original
 introduction's digit rows. The C listing's 150 low words and 146 explicit
 nonzero word pairs match the decoder constants as multisets. Source lineage
-may overlap; no authenticated game binary was inspected. All **150 constants**
+may overlap; the later installed-file audit is recorded below. All **150 constants**
 also match greedy maximal unsigned64 base-7 packing, including every boundary.
 Thus variable storage chunk lengths require no additional hidden information.
 This explains storage generation, not the authors' pre-storage cipher.
@@ -138,9 +138,9 @@ confirmation or complete all-game interaction audit was verified here.
 
 Run `python scripts/run_all.py`, then
 `python scripts/verify_reproduction.py --git-snapshot`, offline from the
-repository root. Python3.12.10 is the reference. All 24 tests pass. JSON
-records seeds, nulls, bounds, certificates and 15 rebuilt artifact hashes;
-three optional local-build audits are hashed as archived evidence. All26 raw
+repository root. Python3.12.10 is the reference. All 28 tests pass. JSON
+records seeds, nulls, bounds, certificates and 23 rebuilt artifact hashes;
+six optional audits are hashed as archived evidence. All26 raw
 sources have provenance. See [the detailed log](notes/INVESTIGATION_LOG.md).
 
 A fresh clone from GitHub at research commit `244d8ce` ran the full pipeline,
@@ -180,8 +180,9 @@ constant lows and146 nonzero high pairs match the compiled initializer.
 An isolated CPU emulator constructs every word in allnine branches under
 three coordinate controls (27 runs), stopping before base7 unpacking/rendering.
 Only vector append is substituted; unexpected external targets abort.
-This does not execute Noita. The executable includes `.detour` sections and
-has not been authenticated against stock depot bytes. The native audit is
+This does not execute Noita. A later audit matches the full files and every
+chunk to their cached Steam manifest records, including the `.detour` sections.
+The empty signature sections prevent Valve-signed authentication. The native audit is
 optional and cannot be regenerated without a local game installation.
 
 New exact feedback tests permit an **arbitrary lookup table** F rather than
@@ -200,7 +201,94 @@ reconstruct each equation from the actual corpus. Unknown mixed-coordinate
 small alphabets, multiple-predecessor/deck state and non-text units are not
 rejected by this bound. They remain decoder targets, not identified answers.
 
-The full offline pipeline now runs24 tests and rebuilds15 artifacts from26
-source snapshots. Three optional local-build audit artifacts are hashed as
+The full offline pipeline now runs28 tests and rebuilds23 artifacts from26
+source snapshots. Six optional audit artifacts are hashed as
 archived evidence rather than claimed as offline-regenerated outputs. No
 full decoder or verified body plaintext has been recovered.
+
+The [independent feedback audit](notes/FEEDBACK_AUDIT.md) reproduces192
+algebra audits,114 certificate sums and16 alphabet bounds. Its short signed
+certificates cancel the arbitrary table over the integers, so their
+conditional collision conclusions extend beyond fields83/101. Separate
+functions per typed header remove most collisions; per-message mixed
+functions remove every tested collision. Two-symbol/separable tables also
+survive necessary correspondence conditions. Low-degree numeric pair
+functions fail; unrestricted tables remain underconstrained.
+
+Without motif assumptions, raw forward pair feedback needs at least30
+consecutive codes even with a separate table per message (mod83), or36
+mod101. Reversing the body leaves message-specific pair feedback open at27
+codes, with necessary minima23/26. These minima alone do not construct a
+shared rule or a plaintext. The reverse shared-key reduction is being tested.
+
+The [deck-orbit bound](notes/DECK_ORBIT.md) uses observed consecutive repeat
+distances, with no motif correspondence assumptions. For emit/swap(h)/B,
+forbidding selection of h, the hold cycle cannot have an observed repeat
+length. Only lengths1,37,69,74 remain; the moving cases require35,66,70
+common plaintext coordinates. All138 planted deck cases pass. Thus this
+specific moving-hold mechanism cannot encode a common alphabet of34 or
+fewer units. Fixed hold and larger/message-specific codebooks remain open.
+
+The separate fixed-hold exact search derives integer-distance orbit
+constraints for an unknown83-position permutation, unknown hold and
+arbitrary code coordinates. Conditional registered motif equalities reject
+all83 holds with explicit collision witnesses. Rich supervised controls
+recover the complete gauged key and a wholly withheld message. Sparse
+matched controls preserve the true key and force part of it, but have not
+recovered all plaintext classes; a solver timeout supplies no exclusion.
+Neither those conditional contradictions nor the controls decode the Eyes.
+
+The [independent deck verification](notes/HOLDSWAP_VERIFY.md) reduces the
+fixed-hold contradiction to just two assumed plaintext equalities,
+E4[68]=W4[71] and E4[90]=W4[93]. The E4 rotating coordinates at these events
+are always equal; W4's are always distinct. A common B cubed cannot send
+two distinct coordinates to the same coordinate. Exhaustively checking
+all6,724 independent initial hold-card pairs per marker policy extends this
+two-equation proof to arbitrary separate initial decks. It retains the two
+conditional plaintext assumptions and a common physical B/codebook.
+
+The [stationary homophone audit](notes/HOMOPHONES.md) uses218 registered
+aligned pairs and forces one73-label class plus10 singleton classes. Thus
+three/four-homophone-per-letter models fail those correspondence assumptions.
+A fixed per-letter cyclic pool also fails directly: the forced class requires
+card2 to have successors6 and11 in different messages. The projected-cycle
+proof allows optional class merges and arbitrary per-message initial phases;
+its planted valid/mutated controls distinguish stationary from cyclic rules.
+Removing the same-plaintext assumptions leaves ordinary random homophony open.
+
+The [exact reverse-pair reductions](notes/REVERSE_PAIR.md) replace nine
+independent lookup tables with a shared table and specified message keys.
+For `p=s*c-b_message-F(next1,next2)`, the exact minimum consecutive alphabet
+is32 mod83 and40 mod101. Allowing a separate nonzero inverse scale s per
+message lowers these minima to28/32. This normalized form couples the
+plaintext and feedback scales; independent feedback scales are untested.
+There are1009 constrained outputs, eighteen observed boundary seeds and nine
+separate markers. All48 miniature exhaustive comparisons and both nine-message
+nonlinear positives pass, and four capacity witnesses re-encrypt4036 outputs.
+The shared table still has739 singleton contexts whose ranks are arbitrary,
+so those witnesses do not identify plaintext or a key. Six conditional header
+actions on feedback inputs also fail small consecutive alphabets. Optional
+SMT timeouts are archived separately from the deterministic finite bounds.
+
+The [affine-action GAK implementation](notes/AFFINE_GAK.md) supplies a
+complete decoder and exact supervised action recovery for this specific group.
+Nonzero output differences reduce to a bipartite log-distance graph over
+exponent moduli82/100; only addition/subtraction is needed. Shuffled-label
+field83/101 controls recover26 actions and wholly withheld ninth streams.
+A separate planted full-prime translation orbit recovers the unknown83-label
+map before action recovery. Independent materialized-deck replay checks every
+control. Generic controls still require oracle coordinates, and the unknown-map
+control's special orbit is absent as an established Eye crib. No Eye key,
+codebook, coordinate map or body plaintext has been recovered.
+
+An [unconditional one82-cycle bound](notes/CYCLE82.md) handles an arbitrary
+cycle order, arbitrary common reset deck and arbitrary common codebook.
+Each rotating-frame label supplies its observed step residues; translated
+sets must all fit the codebook with distinct cycle addresses. Exact four-label
+minima are36 for76 holds,37 for5 holds,38 forhold72; hold66 is initially
+forbidden. Thus support<=35 fails without motif equalities or consecutive-code
+restrictions. Ordinary-set verification checks every address assignment or a
+safe union bound. A27-code shuffled-cycle positive passes all1027 outputs and
+the bound. Its ciphertext-only cardinality fit fails a withheld plaintext
+prediction and is explicitly unpromoted. Other cycle partitions, separate
+resets and larger alphabets remain open.

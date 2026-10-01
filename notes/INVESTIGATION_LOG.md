@@ -168,3 +168,88 @@ Twenty-four tests now pass, including corpus-based certificate reconstruction.
 The previous goal turn is progress: it changed authoritative source/data/code
 state, added direct native-array evidence and narrowed body models. The
 decoder remains unknown. The goal remains active.
+
+## 2026-10-01: independent mechanism and provenance review
+
+The independent sparse feedback implementation reproduces192 original audits,
+114 saved linear-combination certificates and16 circular-alphabet bounds.
+The four short collision sums cancel feedback terms over the integers.
+Typed-header/message-specific functions materially change the conclusion;
+two-symbol lookup/separable forms pass necessary correspondence tests.
+Forward raw pair feedback still needs at least30 consecutive codes mod83
+even per message, while reverse body per-message pair feedback remains open
+at27. Shared keyed reductions are being tested separately.
+
+The fresh cached-depot audit matches full file sizes/SHA1s and every chunk
+for release EXE15/15, developer EXE17/17 and WAK52/52. The complete Eye
+constructor lies within one matching release chunk. All five inspected
+cached manifests have empty signatures; cryptographic authentication remains
+unavailable. `.detour` presence alone no longer supports a patching concern.
+The read-only audit was independently rerun and its JSON matched exactly.
+No game executable was started or distributed, and no account files were read.
+
+The moving-hold emit/swap/B model admits only hold cycle lengths1,37,69,74
+under the observed repeat distances. The moving cases need35/66/70 common
+plaintext coordinates, excluding small common alphabets without motif
+assumptions. An independent simulator validates all138 planted cases and
+25,128 short-gap actual-coordinate identities. See `DECK_ORBIT.md`.
+
+The exact hold-fixed graph handles arbitrary unknown B83, unknown hold and
+arbitrary nonconsecutive codes. Rich supervised controls recover all83
+conjugated base entries and a wholly withheld115-symbol message. Sparse
+matched controls recover the true hold and64 base entries but not the full
+key. Exact Eye collision certificates reject the conjunction of the model
+and registered plaintext equalities; a no-motif K27 test times out on both
+the unknown-key positive and the Eyes. Timed solver evidence stays separate
+from deterministic offline certificates. E4/E5 late30 withholding has14
+pre-implied and16 newly withheld equalities, not30 independent columns.
+
+Dense integer vectors in the original feedback JSON were compacted to single
+lines. Comparing parsed objects against the committed version proves all
+certificate data unchanged; bytes drop from5,119,802 to1,505,530. The active
+goal still requires an actual all-nine decoder and content.
+
+The independent fixed-hold verifier validates every compact certificate,
+reduces the contradiction to E4/W4 late30 relative columns0/22, and proves
+that separate initial decks cannot repair those two correspondences when
+physical B and plaintext coordinates remain common. It checks6,724 pairs
+of independently allowed hold-card labels per marker policy. Rich/sparse
+controls, the14/16 holdout overlap and every moving-hold witness also pass.
+`results/holdswap_verify.json` is deterministic and imports no inference code.
+
+A stationary homophone union probe uses218 registered aligned pairs and
+forces one73-label class plus10 singletons. Three/four-card letter pools fail
+conditionally. Fixed per-letter cyclic pools with arbitrary message phases
+also fail a projected successor identity2->6 versus2->11; optional class
+merges cannot repair it. Valid/mutated plants separate the static and cyclic
+conditions. No random homophonic model is excluded without the motif premise.
+
+The reverse pair reduction now has exact finite minima: shared inverse scale
+plus message shifts needs32/40 consecutive ranks mod83/101; normalized
+message-specific inverse scales plus shifts needs28/32. The normalized
+affine form scales plaintext and feedback together; independent feedback
+scales are outside scope. Tests use no motif assumptions. Forty-eight tiny
+explicit enumerations, nonlinear nine-message positives at both moduli and
+4036 independent witness re-encryptions pass. The842-entry shared table
+retains739 singleton contexts, each allowing an arbitrary plaintext rank.
+The feasible tables are capacity witnesses, with no meaningful reading.
+Optional SMT timing is separated into `reverse_pair_solver.json`; the finite
+rebuild reads no prior output and needs no dependency.
+
+A complete affine-action GAK decoder now has exact supervised key recovery
+and three full-nine-message planted controls. Random field83/101 action keys
+and nonlinear label maps recover all26 actions, infer the normalized initial
+top, and decode a wholly withheld ninth stream given coordinates. A separate
+translation-orbit plant recovers the entire unknown83-label map and then all
+actions. Materialized full-deck replay independently checks the recurrence.
+These are recovery controls, not an Eye candidate. The actual shared-coordinate
+affine-window test remains under study.
+
+The fixed hold plus arbitrary82-cycle now has exact no-motif four-label
+capacity certificates: every valid hold needs at least36 common arbitrary
+code coordinates (five need37 and one38). The27-code positive verifies all
+1027 ciphertexts and its bound accepts the true key. An unknown-key training
+cardinality fit fails held-out plaintext, so it is not promoted as recovery.
+The offline pipeline remains headless. New writers
+explicitly use LF; normalized JSON objects are unchanged, and dependent source
+hashes are regenerated before committing. The all-nine solve goal stays active.

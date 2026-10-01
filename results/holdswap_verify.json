@@ -1,0 +1,7447 @@
+{
+  "status": "INDEPENDENT HOLDSWAP VERIFICATION; no Eye decoder",
+  "corpus_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "holdswap_result_sha256": "35f9b245578bc9bb2722f8b5cc6be51799597b69809d8dd0168c633438297865",
+  "model": "emit D[p]; swap D[p],D[h]; then move old x to B[x]; B[h]=h; p!=h",
+  "saved_hold_certificates_verified": 83,
+  "all_conditional_specs_original_coordinates": [
+    [
+      "first_group_core",
+      "east1",
+      40,
+      "east1",
+      68,
+      9
+    ],
+    [
+      "first_group_core",
+      "east1",
+      40,
+      "west1",
+      40,
+      9
+    ],
+    [
+      "first_group_core",
+      "east1",
+      40,
+      "west1",
+      70,
+      9
+    ],
+    [
+      "first_group_core",
+      "east1",
+      40,
+      "east2",
+      45,
+      9
+    ],
+    [
+      "first_group_core",
+      "east1",
+      40,
+      "east2",
+      80,
+      9
+    ],
+    [
+      "last_group_core",
+      "east4",
+      51,
+      "west4",
+      53,
+      12
+    ],
+    [
+      "last_group_core",
+      "east4",
+      51,
+      "east5",
+      52,
+      12
+    ],
+    [
+      "last_group_long_gap",
+      "east3",
+      75,
+      "east4",
+      84,
+      14
+    ],
+    [
+      "last_group_long_gap",
+      "east3",
+      75,
+      "west4",
+      87,
+      14
+    ],
+    [
+      "last_group_long_gap",
+      "east3",
+      75,
+      "east5",
+      85,
+      14
+    ],
+    [
+      "bridge17",
+      "east4",
+      48,
+      "west4",
+      50,
+      17
+    ],
+    [
+      "bridge17",
+      "east4",
+      48,
+      "east5",
+      49,
+      17
+    ],
+    [
+      "late30",
+      "east4",
+      68,
+      "west4",
+      71,
+      30
+    ],
+    [
+      "late30",
+      "east4",
+      68,
+      "east5",
+      69,
+      30
+    ],
+    [
+      "literal_resync13",
+      "east1",
+      37,
+      "west1",
+      37,
+      13
+    ]
+  ],
+  "withheld_specs": [
+    [
+      "late30",
+      "east4",
+      68,
+      "east5",
+      69,
+      30
+    ]
+  ],
+  "holdout_overlap": [
+    {
+      "family": "late30",
+      "withheld_columns": 30,
+      "columns_already_implied_by_training": 14,
+      "newly_withheld_equalities": 16,
+      "implied_relative_columns": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "new_relative_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "common_initial_gauge_derivation_valid": true,
+  "independent_supervised_control": {
+    "seed": 8301001,
+    "size": 83,
+    "nontrivial_true_B": true,
+    "arbitrary_initial_gauge_verified": true,
+    "rotating_invariant_verified": true,
+    "surviving_holds": [
+      63
+    ],
+    "all_base_entries_recovered": true,
+    "heldout_messages_verified": 1,
+    "conditional_equalities": 894,
+    "rejection_certificates_verified": 82
+  },
+  "independent_matched_control": {
+    "seed": 8301002,
+    "true_hold": 60,
+    "true_key_not_rejected": true,
+    "surviving_holds": [
+      60
+    ],
+    "true_base_entries_forced": 64,
+    "partial_key_only": true,
+    "all_saved_exact_summary_counts_reproduced": true,
+    "training_and_withheld_true_plaintext_replay_verified": true
+  },
+  "independent_reset_frame_controls": {
+    "plants": 6,
+    "independent_initial_decks": true,
+    "individual_inverse_gauges_and_actual_plaintexts_verified": true,
+    "equal_and_unequal_frame_cases_checked": true,
+    "two_true_plaintext_equalities_never_generate_an_equal_distinct_mismatch": true
+  },
+  "reading_policies": {
+    "marker_in_cipher": {
+      "saved_certificate_checks": 0,
+      "training_equalities": 188,
+      "all_holds_rejected": true,
+      "family_sensitivity": {
+        "training": {
+          "equalities": 188,
+          "surviving_holds": []
+        },
+        "without_literal": {
+          "equalities": 175,
+          "surviving_holds": []
+        },
+        "without_same_time_copies": {
+          "equalities": 166,
+          "surviving_holds": []
+        },
+        "bridge17": {
+          "equalities": 34,
+          "surviving_holds": []
+        },
+        "first_group_core": {
+          "equalities": 45,
+          "surviving_holds": []
+        },
+        "last_group_core": {
+          "equalities": 24,
+          "surviving_holds": []
+        },
+        "last_group_long_gap": {
+          "equalities": 42,
+          "surviving_holds": []
+        },
+        "late30": {
+          "equalities": 30,
+          "surviving_holds": []
+        },
+        "literal_resync13": {
+          "equalities": 13,
+          "surviving_holds": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            29,
+            30,
+            31,
+            32,
+            35,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            45,
+            46,
+            48,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            75,
+            78,
+            79,
+            82
+          ]
+        }
+      },
+      "copied_rows_redundancy": [
+        {
+          "family": "first_group_core",
+          "original_start": 40,
+          "length": 9,
+          "all_holds_automatically_equal": false,
+          "minimum_automatic_equalities": 6,
+          "holds_with_additional_assumptions": [
+            0,
+            44,
+            47,
+            49,
+            62,
+            70
+          ]
+        },
+        {
+          "family": "literal_resync13",
+          "original_start": 37,
+          "length": 13,
+          "all_holds_automatically_equal": false,
+          "minimum_automatic_equalities": 10,
+          "holds_with_additional_assumptions": [
+            0,
+            1,
+            5,
+            19,
+            44,
+            47,
+            49,
+            62,
+            70,
+            81
+          ]
+        }
+      ],
+      "irredundant_universal_pairs": [
+        {
+          "reference_original": [
+            "east4",
+            68
+          ],
+          "other_original": [
+            "west4",
+            71
+          ],
+          "source_specs": [
+            [
+              "late30",
+              "east4",
+              68,
+              "west4",
+              71,
+              30
+            ]
+          ]
+        },
+        {
+          "reference_original": [
+            "east4",
+            90
+          ],
+          "other_original": [
+            "west4",
+            93
+          ],
+          "source_specs": [
+            [
+              "late30",
+              "east4",
+              68,
+              "west4",
+              71,
+              30
+            ]
+          ]
+        }
+      ],
+      "irredundant_subset_graph": {
+        "cases": [
+          {
+            "hold": 0,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 1,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 2,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 3,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 4,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 5,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 6,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 7,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 8,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                63,
+                77
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  77,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "25": 3,
+                "63": 0,
+                "77": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 9,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 10,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 11,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 12,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 13,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 14,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 15,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 16,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 17,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 18,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 19,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 20,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 21,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 22,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 23,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 24,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 25,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  27,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  27,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "27": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 26,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 27,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 27
+            }
+          },
+          {
+            "hold": 28,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 29,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 30,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 31,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 32,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 33,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 33
+            }
+          },
+          {
+            "hold": 34,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 34
+            }
+          },
+          {
+            "hold": 35,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 36,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 36
+            }
+          },
+          {
+            "hold": 37,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 38,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 39,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 40,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 41,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 42,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 43,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 44,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 45,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 46,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 47,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 48,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 49,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 50,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 50
+            }
+          },
+          {
+            "hold": 51,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 52,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 53,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 54,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 55,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 56,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 57,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 58,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 59,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 60,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 61,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 62,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 63,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 63
+            }
+          },
+          {
+            "hold": 64,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 65,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 66,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 67,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 68,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 69,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 70,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 71,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 72,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 73,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 74,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 75,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 76,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 76
+            }
+          },
+          {
+            "hold": 77,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 77
+            }
+          },
+          {
+            "hold": 78,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 79,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 80,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 80
+            }
+          },
+          {
+            "hold": 81,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 82,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          }
+        ],
+        "all_holds_rejected": true,
+        "surviving_holds": []
+      },
+      "all_new_certificates_verified": true,
+      "independent_reset_two_pair_certificate": {
+        "same_plaintext_assumptions_original": [
+          [
+            [
+              "east4",
+              68
+            ],
+            [
+              "west4",
+              71
+            ]
+          ],
+          [
+            [
+              "east4",
+              90
+            ],
+            [
+              "west4",
+              93
+            ]
+          ]
+        ],
+        "common_displacement": 3,
+        "intra_message_separation": 22,
+        "east4_admissible_initial_hold_labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82
+        ],
+        "west4_admissible_initial_hold_labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          78,
+          79,
+          80,
+          81,
+          82
+        ],
+        "independent_hold_label_combinations_covered": 6724,
+        "east4_canonical_frame_pairs": {
+          "0": [
+            25,
+            25
+          ],
+          "1": [
+            25,
+            25
+          ],
+          "2": [
+            25,
+            25
+          ],
+          "3": [
+            25,
+            25
+          ],
+          "4": [
+            25,
+            25
+          ],
+          "5": [
+            25,
+            25
+          ],
+          "6": [
+            25,
+            25
+          ],
+          "7": [
+            25,
+            25
+          ],
+          "8": [
+            25,
+            25
+          ],
+          "9": [
+            25,
+            25
+          ],
+          "10": [
+            25,
+            25
+          ],
+          "11": [
+            25,
+            25
+          ],
+          "12": [
+            25,
+            25
+          ],
+          "13": [
+            25,
+            25
+          ],
+          "14": [
+            25,
+            25
+          ],
+          "15": [
+            25,
+            25
+          ],
+          "16": [
+            25,
+            25
+          ],
+          "17": [
+            25,
+            25
+          ],
+          "18": [
+            25,
+            25
+          ],
+          "19": [
+            25,
+            25
+          ],
+          "20": [
+            25,
+            25
+          ],
+          "21": [
+            25,
+            25
+          ],
+          "22": [
+            25,
+            25
+          ],
+          "23": [
+            25,
+            25
+          ],
+          "24": [
+            25,
+            25
+          ],
+          "25": [
+            27,
+            27
+          ],
+          "26": [
+            25,
+            25
+          ],
+          "28": [
+            25,
+            25
+          ],
+          "29": [
+            25,
+            25
+          ],
+          "30": [
+            25,
+            25
+          ],
+          "31": [
+            25,
+            25
+          ],
+          "32": [
+            25,
+            25
+          ],
+          "33": [
+            25,
+            25
+          ],
+          "34": [
+            25,
+            25
+          ],
+          "35": [
+            25,
+            25
+          ],
+          "36": [
+            25,
+            25
+          ],
+          "37": [
+            25,
+            25
+          ],
+          "38": [
+            25,
+            25
+          ],
+          "39": [
+            25,
+            25
+          ],
+          "40": [
+            25,
+            25
+          ],
+          "41": [
+            25,
+            25
+          ],
+          "42": [
+            25,
+            25
+          ],
+          "43": [
+            25,
+            25
+          ],
+          "44": [
+            25,
+            25
+          ],
+          "45": [
+            25,
+            25
+          ],
+          "46": [
+            25,
+            25
+          ],
+          "47": [
+            25,
+            25
+          ],
+          "48": [
+            25,
+            25
+          ],
+          "49": [
+            25,
+            25
+          ],
+          "50": [
+            25,
+            25
+          ],
+          "51": [
+            25,
+            25
+          ],
+          "52": [
+            25,
+            25
+          ],
+          "53": [
+            25,
+            25
+          ],
+          "54": [
+            25,
+            25
+          ],
+          "55": [
+            25,
+            25
+          ],
+          "56": [
+            25,
+            25
+          ],
+          "57": [
+            25,
+            25
+          ],
+          "58": [
+            25,
+            25
+          ],
+          "59": [
+            25,
+            25
+          ],
+          "60": [
+            25,
+            25
+          ],
+          "61": [
+            25,
+            25
+          ],
+          "62": [
+            25,
+            25
+          ],
+          "63": [
+            25,
+            25
+          ],
+          "64": [
+            25,
+            25
+          ],
+          "65": [
+            25,
+            25
+          ],
+          "66": [
+            25,
+            25
+          ],
+          "67": [
+            25,
+            25
+          ],
+          "68": [
+            25,
+            25
+          ],
+          "69": [
+            25,
+            25
+          ],
+          "70": [
+            25,
+            25
+          ],
+          "71": [
+            25,
+            25
+          ],
+          "72": [
+            25,
+            25
+          ],
+          "73": [
+            25,
+            25
+          ],
+          "74": [
+            25,
+            25
+          ],
+          "75": [
+            25,
+            25
+          ],
+          "76": [
+            25,
+            25
+          ],
+          "77": [
+            25,
+            25
+          ],
+          "78": [
+            25,
+            25
+          ],
+          "79": [
+            25,
+            25
+          ],
+          "80": [
+            25,
+            25
+          ],
+          "81": [
+            25,
+            25
+          ],
+          "82": [
+            25,
+            25
+          ]
+        },
+        "west4_canonical_frame_pairs": {
+          "0": [
+            63,
+            8
+          ],
+          "1": [
+            63,
+            8
+          ],
+          "2": [
+            63,
+            8
+          ],
+          "3": [
+            63,
+            8
+          ],
+          "4": [
+            63,
+            8
+          ],
+          "5": [
+            63,
+            8
+          ],
+          "6": [
+            63,
+            8
+          ],
+          "7": [
+            63,
+            8
+          ],
+          "8": [
+            63,
+            77
+          ],
+          "9": [
+            63,
+            8
+          ],
+          "10": [
+            63,
+            8
+          ],
+          "11": [
+            63,
+            8
+          ],
+          "12": [
+            63,
+            8
+          ],
+          "13": [
+            63,
+            8
+          ],
+          "14": [
+            63,
+            8
+          ],
+          "15": [
+            63,
+            8
+          ],
+          "16": [
+            63,
+            8
+          ],
+          "17": [
+            63,
+            8
+          ],
+          "18": [
+            63,
+            8
+          ],
+          "19": [
+            63,
+            8
+          ],
+          "20": [
+            63,
+            8
+          ],
+          "21": [
+            63,
+            8
+          ],
+          "22": [
+            63,
+            8
+          ],
+          "23": [
+            63,
+            8
+          ],
+          "24": [
+            63,
+            8
+          ],
+          "25": [
+            63,
+            8
+          ],
+          "26": [
+            63,
+            8
+          ],
+          "27": [
+            63,
+            8
+          ],
+          "28": [
+            63,
+            8
+          ],
+          "29": [
+            63,
+            8
+          ],
+          "30": [
+            63,
+            8
+          ],
+          "31": [
+            63,
+            8
+          ],
+          "32": [
+            63,
+            8
+          ],
+          "33": [
+            63,
+            8
+          ],
+          "34": [
+            63,
+            8
+          ],
+          "35": [
+            63,
+            8
+          ],
+          "36": [
+            63,
+            8
+          ],
+          "37": [
+            63,
+            8
+          ],
+          "38": [
+            63,
+            8
+          ],
+          "39": [
+            63,
+            8
+          ],
+          "40": [
+            63,
+            8
+          ],
+          "41": [
+            63,
+            8
+          ],
+          "42": [
+            63,
+            8
+          ],
+          "43": [
+            63,
+            8
+          ],
+          "44": [
+            63,
+            8
+          ],
+          "45": [
+            63,
+            8
+          ],
+          "46": [
+            63,
+            8
+          ],
+          "47": [
+            63,
+            8
+          ],
+          "48": [
+            63,
+            8
+          ],
+          "49": [
+            63,
+            8
+          ],
+          "50": [
+            63,
+            8
+          ],
+          "51": [
+            63,
+            8
+          ],
+          "52": [
+            63,
+            8
+          ],
+          "53": [
+            63,
+            8
+          ],
+          "54": [
+            63,
+            8
+          ],
+          "55": [
+            63,
+            8
+          ],
+          "56": [
+            63,
+            8
+          ],
+          "57": [
+            63,
+            8
+          ],
+          "58": [
+            63,
+            8
+          ],
+          "59": [
+            63,
+            8
+          ],
+          "60": [
+            63,
+            8
+          ],
+          "61": [
+            63,
+            8
+          ],
+          "62": [
+            63,
+            8
+          ],
+          "63": [
+            77,
+            8
+          ],
+          "64": [
+            63,
+            8
+          ],
+          "65": [
+            63,
+            8
+          ],
+          "66": [
+            63,
+            8
+          ],
+          "67": [
+            63,
+            8
+          ],
+          "68": [
+            63,
+            8
+          ],
+          "69": [
+            63,
+            8
+          ],
+          "70": [
+            63,
+            8
+          ],
+          "71": [
+            63,
+            8
+          ],
+          "72": [
+            63,
+            8
+          ],
+          "73": [
+            63,
+            8
+          ],
+          "74": [
+            63,
+            8
+          ],
+          "75": [
+            63,
+            8
+          ],
+          "76": [
+            63,
+            8
+          ],
+          "78": [
+            63,
+            8
+          ],
+          "79": [
+            63,
+            8
+          ],
+          "80": [
+            63,
+            8
+          ],
+          "81": [
+            63,
+            8
+          ],
+          "82": [
+            63,
+            8
+          ]
+        },
+        "east4_all_candidate_pairs_equal": true,
+        "west4_all_candidate_pairs_distinct": true,
+        "common_initial_deck_required": false,
+        "scope": "One common physical B with fixed hold and common plaintext coordinates; initial decks may differ.",
+        "proof": [
+          "Each message has its own gauge phi_m(x)=D_initial_m[x]. Physical rotating coordinates are phi_m^-1(y_m,t).",
+          "A message-specific bijection preserves equality and inequality between its two canonical frame coordinates.",
+          "Thus physical E4 x_68=x_90 while physical W4 x_71!=x_93, for every admissible pair of initial hold cards.",
+          "The two equal-plaintext assumptions require B^3(x_W4,71)=x_E4,68 and B^3(x_W4,93)=x_E4,90.",
+          "Their equal right sides and distinct left arguments contradict injectivity of B^3."
+        ]
+      }
+    },
+    "marker_separate": {
+      "saved_certificate_checks": 83,
+      "training_equalities": 188,
+      "all_holds_rejected": true,
+      "family_sensitivity": {
+        "training": {
+          "equalities": 188,
+          "surviving_holds": []
+        },
+        "without_literal": {
+          "equalities": 175,
+          "surviving_holds": []
+        },
+        "without_same_time_copies": {
+          "equalities": 166,
+          "surviving_holds": []
+        },
+        "bridge17": {
+          "equalities": 34,
+          "surviving_holds": []
+        },
+        "first_group_core": {
+          "equalities": 45,
+          "surviving_holds": []
+        },
+        "last_group_core": {
+          "equalities": 24,
+          "surviving_holds": []
+        },
+        "last_group_long_gap": {
+          "equalities": 42,
+          "surviving_holds": []
+        },
+        "late30": {
+          "equalities": 30,
+          "surviving_holds": []
+        },
+        "literal_resync13": {
+          "equalities": 13,
+          "surviving_holds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82
+          ]
+        }
+      },
+      "copied_rows_redundancy": [
+        {
+          "family": "first_group_core",
+          "original_start": 40,
+          "length": 9,
+          "all_holds_automatically_equal": true,
+          "minimum_automatic_equalities": 9,
+          "holds_with_additional_assumptions": []
+        },
+        {
+          "family": "literal_resync13",
+          "original_start": 37,
+          "length": 13,
+          "all_holds_automatically_equal": true,
+          "minimum_automatic_equalities": 13,
+          "holds_with_additional_assumptions": []
+        }
+      ],
+      "irredundant_universal_pairs": [
+        {
+          "reference_original": [
+            "east4",
+            68
+          ],
+          "other_original": [
+            "west4",
+            71
+          ],
+          "source_specs": [
+            [
+              "late30",
+              "east4",
+              68,
+              "west4",
+              71,
+              30
+            ]
+          ]
+        },
+        {
+          "reference_original": [
+            "east4",
+            90
+          ],
+          "other_original": [
+            "west4",
+            93
+          ],
+          "source_specs": [
+            [
+              "late30",
+              "east4",
+              68,
+              "west4",
+              71,
+              30
+            ]
+          ]
+        }
+      ],
+      "irredundant_subset_graph": {
+        "cases": [
+          {
+            "hold": 0,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 1,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 2,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 3,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 4,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 5,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 6,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 7,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 8,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                63,
+                66
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  66,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "25": 3,
+                "63": 0,
+                "66": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 9,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 10,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 11,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 12,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 13,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 14,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 15,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 16,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 17,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 18,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 19,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 20,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 21,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 22,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 23,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 24,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 25,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  66,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  66,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "63": 0,
+                "66": 3
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 26,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 27,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 28,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 29,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 30,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 31,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 32,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 33,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 34,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 35,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 36,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 37,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 38,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 39,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 40,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 41,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 42,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 43,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 44,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 45,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 46,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 47,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 48,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 49,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 50,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 51,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 52,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 53,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 54,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 55,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 56,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 57,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 58,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 59,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 60,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 61,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 62,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 63,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                66
+              ],
+              "component_edges": [
+                [
+                  66,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "66": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 64,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 65,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 66,
+            "rejected": true,
+            "certificate": {
+              "type": "forbidden_initial_hold",
+              "first_card": 66
+            }
+          },
+          {
+            "hold": 67,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 68,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 69,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 70,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 71,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 72,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 73,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 74,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 75,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 76,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 77,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 78,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 79,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 80,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 81,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          },
+          {
+            "hold": 82,
+            "rejected": true,
+            "certificate": {
+              "type": "forced_label_collision",
+              "labels": [
+                8,
+                63
+              ],
+              "component_edges": [
+                [
+                  63,
+                  25,
+                  3,
+                  0
+                ],
+                [
+                  8,
+                  25,
+                  3,
+                  1
+                ]
+              ],
+              "potential": {
+                "8": 0,
+                "25": 3,
+                "63": 0
+              },
+              "cycle_gcd": 0,
+              "same_residue": 0
+            }
+          }
+        ],
+        "all_holds_rejected": true,
+        "surviving_holds": []
+      },
+      "all_new_certificates_verified": true,
+      "independent_reset_two_pair_certificate": {
+        "same_plaintext_assumptions_original": [
+          [
+            [
+              "east4",
+              68
+            ],
+            [
+              "west4",
+              71
+            ]
+          ],
+          [
+            [
+              "east4",
+              90
+            ],
+            [
+              "west4",
+              93
+            ]
+          ]
+        ],
+        "common_displacement": 3,
+        "intra_message_separation": 22,
+        "east4_admissible_initial_hold_labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82
+        ],
+        "west4_admissible_initial_hold_labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82
+        ],
+        "independent_hold_label_combinations_covered": 6724,
+        "east4_canonical_frame_pairs": {
+          "0": [
+            25,
+            25
+          ],
+          "1": [
+            25,
+            25
+          ],
+          "2": [
+            25,
+            25
+          ],
+          "3": [
+            25,
+            25
+          ],
+          "4": [
+            25,
+            25
+          ],
+          "5": [
+            25,
+            25
+          ],
+          "6": [
+            25,
+            25
+          ],
+          "7": [
+            25,
+            25
+          ],
+          "8": [
+            25,
+            25
+          ],
+          "9": [
+            25,
+            25
+          ],
+          "10": [
+            25,
+            25
+          ],
+          "11": [
+            25,
+            25
+          ],
+          "12": [
+            25,
+            25
+          ],
+          "13": [
+            25,
+            25
+          ],
+          "14": [
+            25,
+            25
+          ],
+          "15": [
+            25,
+            25
+          ],
+          "16": [
+            25,
+            25
+          ],
+          "17": [
+            25,
+            25
+          ],
+          "18": [
+            25,
+            25
+          ],
+          "19": [
+            25,
+            25
+          ],
+          "20": [
+            25,
+            25
+          ],
+          "21": [
+            25,
+            25
+          ],
+          "22": [
+            25,
+            25
+          ],
+          "23": [
+            25,
+            25
+          ],
+          "24": [
+            25,
+            25
+          ],
+          "25": [
+            66,
+            66
+          ],
+          "26": [
+            25,
+            25
+          ],
+          "27": [
+            25,
+            25
+          ],
+          "28": [
+            25,
+            25
+          ],
+          "29": [
+            25,
+            25
+          ],
+          "30": [
+            25,
+            25
+          ],
+          "31": [
+            25,
+            25
+          ],
+          "32": [
+            25,
+            25
+          ],
+          "33": [
+            25,
+            25
+          ],
+          "34": [
+            25,
+            25
+          ],
+          "35": [
+            25,
+            25
+          ],
+          "36": [
+            25,
+            25
+          ],
+          "37": [
+            25,
+            25
+          ],
+          "38": [
+            25,
+            25
+          ],
+          "39": [
+            25,
+            25
+          ],
+          "40": [
+            25,
+            25
+          ],
+          "41": [
+            25,
+            25
+          ],
+          "42": [
+            25,
+            25
+          ],
+          "43": [
+            25,
+            25
+          ],
+          "44": [
+            25,
+            25
+          ],
+          "45": [
+            25,
+            25
+          ],
+          "46": [
+            25,
+            25
+          ],
+          "47": [
+            25,
+            25
+          ],
+          "48": [
+            25,
+            25
+          ],
+          "49": [
+            25,
+            25
+          ],
+          "50": [
+            25,
+            25
+          ],
+          "51": [
+            25,
+            25
+          ],
+          "52": [
+            25,
+            25
+          ],
+          "53": [
+            25,
+            25
+          ],
+          "54": [
+            25,
+            25
+          ],
+          "55": [
+            25,
+            25
+          ],
+          "56": [
+            25,
+            25
+          ],
+          "57": [
+            25,
+            25
+          ],
+          "58": [
+            25,
+            25
+          ],
+          "59": [
+            25,
+            25
+          ],
+          "60": [
+            25,
+            25
+          ],
+          "61": [
+            25,
+            25
+          ],
+          "62": [
+            25,
+            25
+          ],
+          "63": [
+            25,
+            25
+          ],
+          "64": [
+            25,
+            25
+          ],
+          "65": [
+            25,
+            25
+          ],
+          "67": [
+            25,
+            25
+          ],
+          "68": [
+            25,
+            25
+          ],
+          "69": [
+            25,
+            25
+          ],
+          "70": [
+            25,
+            25
+          ],
+          "71": [
+            25,
+            25
+          ],
+          "72": [
+            25,
+            25
+          ],
+          "73": [
+            25,
+            25
+          ],
+          "74": [
+            25,
+            25
+          ],
+          "75": [
+            25,
+            25
+          ],
+          "76": [
+            25,
+            25
+          ],
+          "77": [
+            25,
+            25
+          ],
+          "78": [
+            25,
+            25
+          ],
+          "79": [
+            25,
+            25
+          ],
+          "80": [
+            25,
+            25
+          ],
+          "81": [
+            25,
+            25
+          ],
+          "82": [
+            25,
+            25
+          ]
+        },
+        "west4_canonical_frame_pairs": {
+          "0": [
+            63,
+            8
+          ],
+          "1": [
+            63,
+            8
+          ],
+          "2": [
+            63,
+            8
+          ],
+          "3": [
+            63,
+            8
+          ],
+          "4": [
+            63,
+            8
+          ],
+          "5": [
+            63,
+            8
+          ],
+          "6": [
+            63,
+            8
+          ],
+          "7": [
+            63,
+            8
+          ],
+          "8": [
+            63,
+            66
+          ],
+          "9": [
+            63,
+            8
+          ],
+          "10": [
+            63,
+            8
+          ],
+          "11": [
+            63,
+            8
+          ],
+          "12": [
+            63,
+            8
+          ],
+          "13": [
+            63,
+            8
+          ],
+          "14": [
+            63,
+            8
+          ],
+          "15": [
+            63,
+            8
+          ],
+          "16": [
+            63,
+            8
+          ],
+          "17": [
+            63,
+            8
+          ],
+          "18": [
+            63,
+            8
+          ],
+          "19": [
+            63,
+            8
+          ],
+          "20": [
+            63,
+            8
+          ],
+          "21": [
+            63,
+            8
+          ],
+          "22": [
+            63,
+            8
+          ],
+          "23": [
+            63,
+            8
+          ],
+          "24": [
+            63,
+            8
+          ],
+          "25": [
+            63,
+            8
+          ],
+          "26": [
+            63,
+            8
+          ],
+          "27": [
+            63,
+            8
+          ],
+          "28": [
+            63,
+            8
+          ],
+          "29": [
+            63,
+            8
+          ],
+          "30": [
+            63,
+            8
+          ],
+          "31": [
+            63,
+            8
+          ],
+          "32": [
+            63,
+            8
+          ],
+          "33": [
+            63,
+            8
+          ],
+          "34": [
+            63,
+            8
+          ],
+          "35": [
+            63,
+            8
+          ],
+          "36": [
+            63,
+            8
+          ],
+          "37": [
+            63,
+            8
+          ],
+          "38": [
+            63,
+            8
+          ],
+          "39": [
+            63,
+            8
+          ],
+          "40": [
+            63,
+            8
+          ],
+          "41": [
+            63,
+            8
+          ],
+          "42": [
+            63,
+            8
+          ],
+          "43": [
+            63,
+            8
+          ],
+          "44": [
+            63,
+            8
+          ],
+          "45": [
+            63,
+            8
+          ],
+          "46": [
+            63,
+            8
+          ],
+          "47": [
+            63,
+            8
+          ],
+          "48": [
+            63,
+            8
+          ],
+          "49": [
+            63,
+            8
+          ],
+          "50": [
+            63,
+            8
+          ],
+          "51": [
+            63,
+            8
+          ],
+          "52": [
+            63,
+            8
+          ],
+          "53": [
+            63,
+            8
+          ],
+          "54": [
+            63,
+            8
+          ],
+          "55": [
+            63,
+            8
+          ],
+          "56": [
+            63,
+            8
+          ],
+          "57": [
+            63,
+            8
+          ],
+          "58": [
+            63,
+            8
+          ],
+          "59": [
+            63,
+            8
+          ],
+          "60": [
+            63,
+            8
+          ],
+          "61": [
+            63,
+            8
+          ],
+          "62": [
+            63,
+            8
+          ],
+          "63": [
+            66,
+            8
+          ],
+          "64": [
+            63,
+            8
+          ],
+          "65": [
+            63,
+            8
+          ],
+          "67": [
+            63,
+            8
+          ],
+          "68": [
+            63,
+            8
+          ],
+          "69": [
+            63,
+            8
+          ],
+          "70": [
+            63,
+            8
+          ],
+          "71": [
+            63,
+            8
+          ],
+          "72": [
+            63,
+            8
+          ],
+          "73": [
+            63,
+            8
+          ],
+          "74": [
+            63,
+            8
+          ],
+          "75": [
+            63,
+            8
+          ],
+          "76": [
+            63,
+            8
+          ],
+          "77": [
+            63,
+            8
+          ],
+          "78": [
+            63,
+            8
+          ],
+          "79": [
+            63,
+            8
+          ],
+          "80": [
+            63,
+            8
+          ],
+          "81": [
+            63,
+            8
+          ],
+          "82": [
+            63,
+            8
+          ]
+        },
+        "east4_all_candidate_pairs_equal": true,
+        "west4_all_candidate_pairs_distinct": true,
+        "common_initial_deck_required": false,
+        "scope": "One common physical B with fixed hold and common plaintext coordinates; initial decks may differ.",
+        "proof": [
+          "Each message has its own gauge phi_m(x)=D_initial_m[x]. Physical rotating coordinates are phi_m^-1(y_m,t).",
+          "A message-specific bijection preserves equality and inequality between its two canonical frame coordinates.",
+          "Thus physical E4 x_68=x_90 while physical W4 x_71!=x_93, for every admissible pair of initial hold cards.",
+          "The two equal-plaintext assumptions require B^3(x_W4,71)=x_E4,68 and B^3(x_W4,93)=x_E4,90.",
+          "Their equal right sides and distinct left arguments contradict injectivity of B^3."
+        ]
+      }
+    }
+  },
+  "moving_hold_bound_review": {
+    "derivation_valid": true,
+    "policies": {
+      "marker_separate": {
+        "admissible_hold_cycle_lengths": [
+          1,
+          37,
+          69,
+          74
+        ],
+        "moving_hold_alphabet_lower_bound": 35,
+        "all_saved_witnesses_verified": true
+      },
+      "marker_in_cipher": {
+        "admissible_hold_cycle_lengths": [
+          1,
+          37,
+          69,
+          74
+        ],
+        "moving_hold_alphabet_lower_bound": 35,
+        "all_saved_witnesses_verified": true
+      }
+    },
+    "independent_plants": 138,
+    "short_gap_actual_coordinate_identities_checked": 25128,
+    "independent_initial_decks": true,
+    "reverse_gap_counts_verified": true
+  },
+  "limits": [
+    "The common identity reset gauge is justified only for one common initial deck and one common coordinate codebook.",
+    "Window isomorphism does not establish identical plaintext; every nonredundant listed equality is conditional.",
+    "Literal same-time E1/W1 rows are redundant with marker separate, but can add assumptions with marker included.",
+    "Removing all copied same-time rows still rejects all holds for both marker policies.",
+    "The saved full graph uses a common reset deck; the new two-pair certificate separately excludes independent reset decks with common physical B/h/codebook.",
+    "A moving hold, extra swaps, symbol-driven B or alternative readout is outside the fixed-hold graph model.",
+    "Rich supervised-control key recovery does not establish recovery from sparse Eye constraints.",
+    "The graph tests sufficient contradictions and complete forced components; a surviving incomplete case is not a recovered key.",
+    "Greedy irredundant correspondence subsets are not asserted globally smallest."
+  ]
+}

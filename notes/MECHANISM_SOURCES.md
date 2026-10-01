@@ -1,0 +1,113 @@
+# Mechanism-source lane, 2026-10-01
+
+No independently authored Eye-body operation or key was recovered in this
+lane. A concrete provenance improvement was recovered: the installed release
+and development executables and WAK exactly match their named records in the
+local Steam depot manifest. This does not satisfy the all-nine-message solve
+goal.
+
+## Cached distributor records
+
+The read-only probe is `python scripts/mechanism_probe.py`. It reads only
+`88110*.manifest` files from the local `Steam/depotcache`, the three named game
+files below, and the root's separately produced `results/game_assets.json`
+constructor span. It writes `results/mechanism_probe.json`. It neither runs
+Noita nor accesses Steam credentials, owner IDs, login state or account
+configuration.
+
+The original format references are the pinned
+[SteamKit manifest parser](https://github.com/SteamRE/SteamKit/blob/84c990c3982eedb5abd733116b987c9870a0dccb/SteamKit2/SteamKit2/Types/DepotManifest.cs)
+and [ValvePython protobuf schema](https://github.com/ValvePython/steam/blob/26166e047b66a7be10bdf3c90e2e14de9283ab5a/protobufs/content_manifest.proto).
+The new parser independently implements bounded protobuf wire reads and the
+four section markers; it validates the length-prefixed payload CRC, filename
+hashes, file sizes, content SHA1s and every file chunk. Positive wire-format
+controls pass; four malformed-input controls are rejected.
+
+`881101_1707227655636660075.manifest` has depot ID 881101, creation time
+2025-01-25 14:03:29 UTC and 753 file mappings. Its clear payload CRC matches.
+The [independent manifest history](https://steamdb.info/depot/881101/manifests/)
+reports this same manifest and creation time for public build 17130612; that
+page requires authentication to view its file hashes, so it is not an
+independent hash check.
+
+| Named file | Expected and installed SHA1 | Size | Chunk matches |
+|---|---|---:|---:|
+| `noita.exe` | `00c11fea7e9a6100e120dfcacbb684457f6d6782` | 15,460,864 | 15/15 |
+| `noita_dev.exe` | `e855f10cf48ae260d2db8705228275dc165cc67b` | 17,007,104 | 17/17 |
+| `data/data.wak` | `5b5b5e5fc66446b1a62e71d4bc6d0eeead69f29b` | 42,467,033 | 52/52 |
+
+Every chunk covers its corresponding file exactly without gaps. The complete
+Eye constructor is within the matching release-executable chunk at file
+offset 2,097,152, size 1,048,576, SHA1
+`c738c103e3baeed0389a38e1333b43ca1de6978b`.
+
+The executable's `.detour` sections therefore coexist with a complete cached
+distributor-record match. Their presence alone does not establish a local
+binary patch. All five cached manifests have **empty signature sections**;
+no Valve signature can be verified from these files. The precise claim is
+*the named installed files match the cached Steam manifest*, with additional
+independent agreement on manifest identity and date. Do not upgrade this to
+cryptographically verified Valve-signed provenance.
+
+The four cached depot-881100 records contain none of the three named targets;
+the earliest is dated 2020-12-16. They do not supply a pre-release Noita
+executable or WAK. No old payload was downloaded.
+
+## Operation selectors inspected
+
+The pinned workbench's
+[Petri source census](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-ninth-petri-triangle-order-freeze-2026-07-26.md)
+already bounds the literal alternating-triangle vertex order and several
+pre-2020 card/game experiments. Its
+[historical audit](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/historical-eye-authoring-audit-2026-07-30.md)
+does not supply an offline authoring transform. Its
+[source-deck screen](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/source-deck-family-results-2026-07-30.md)
+covers only its declared source orders and 14 small dynamic updates. These
+reports are researcher tests, not instructions from the Eye author, and their
+negative results are not a blanket exclusion of every game or cipher route.
+
+I independently read two small Petri-authored implementations that were not
+named in the startup summary:
+
+- [MemoBinTester](https://github.com/gummikana/MemoBinTester/blob/f0b8570541acefd1038e33fee57b3a3ec5d8187f/source/main.cpp),
+  committed 2015-06-06: `GetAsNum` extracts three red/black bits at cyclic deck
+  positions, and `FindHelpers` searches offsets producing eight distinct
+  three-bit values over an eight-position run. This is a concrete cyclic
+  observation rule over a memorized 52-card deck. It does not consume text,
+  Eye labels, a five-direction alphabet or nine panels. Extending its two-bit
+  colors to five Eye directions or changing its deck size would be a new
+  fitted hypothesis without an authored selector, so no Eye scan was run.
+- [CombinatorialsAbstractGame](https://github.com/gummikana/CombinatorialsAbstractGame/blob/f9efeee5380e44dc329dd3161fbb7ad1e2e160d6/run_me.py),
+  committed 2015-01-18: counts two-, three- and four-number subsets that sum
+  to each value in a fixed small multiset. It exposes no cipher transition,
+  key, string codebook or Eye-facing rule.
+
+The [salakieli editor author's reverse engineering](https://www.lightbourn.net/games/Noita/editor.html)
+identifies ordinary saved XML encryption as AES-CTR128 with executable key
+material; it explicitly reports no Eye discovery. It provides no selected
+connection to the 83-symbol stream or recurring equality contexts. This is
+an independently authored reverse-engineering artifact, not a developer hint.
+
+The local `tools_modding` inventory and selected plain-text API documents
+contain no exposed Eye generator/decryptor command. The documented material
+conversion preserves original material name IDs; no cipher operation is
+inferred. This is only an inspection of those named documents, not all native
+engine routines.
+
+## Provenance and decoder implications
+
+The pinned
+[direct author-attribution report](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-eighth-petri-eye-attribution-2026-07-26.md)
+points to NollaArvi's original developer message of 2021-04-02:
+[message 827647292805742683](https://discord.com/channels/453998283174576133/626180507323072512/827647292805742683).
+This lane read the pinned researcher's transcription and surrounding-context
+account; it did not independently retrieve the Discord original. That source
+supports targeting Petri's work but selects no body operation, plaintext
+language or Gate-asset author.
+
+The new cached-manifest result strengthens the reproducibility of the local
+binary/WAK substrate and removes `.detour` presence as standalone evidence of
+local patching. It supplies no new key and does not identify the authors'
+pre-storage cipher. A useful next source must specify an operation with an
+Eye-facing interface or supply original offline generator/codebook material;
+themes and numerical overlaps cannot choose one.

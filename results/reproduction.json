@@ -30,6 +30,35 @@
       "scripts/nonlinear_feedback.py"
     ],
     [
+      "scripts/feedback_followup.py"
+    ],
+    [
+      "scripts/deck_orbit_bound.py"
+    ],
+    [
+      "scripts/holdswap_search.py",
+      "--mode",
+      "certificates",
+      "--skip-marker",
+      "--max-symbols",
+      "26"
+    ],
+    [
+      "scripts/holdswap_verify.py"
+    ],
+    [
+      "scripts/homophone_probe.py"
+    ],
+    [
+      "scripts/reverse_pair_probe.py"
+    ],
+    [
+      "scripts/affine_gak.py"
+    ],
+    [
+      "scripts/cycle82_probe.py"
+    ],
+    [
       "-m",
       "unittest",
       "discover",
@@ -53,12 +82,23 @@
     "results/transitions.csv": "deb3defaa19ec884f96fefeface44ecbcf03fc2dca44809c2dc9d0ea33f2c82e",
     "results/wheel_constraints.json": "9105837767f471d9b1ca99bba1733e9f8c4018a2610b3bc1c671205b8620c334",
     "results/headers.json": "c24c5bc2e7337986e519906517e7e066c945c47ab00149f2d6c23415214a615c",
-    "results/nonlinear_feedback.json": "d9686d6eadcce289e998495c5a853aed79db4aef8ea97772258929137d6bfe1d"
+    "results/nonlinear_feedback.json": "1f4c19526071cdf7924b403f42a52f057d01d97735b1efcaf8664eb74aec4187",
+    "results/feedback_followup.json": "b3e16d7f58cc1ef90160f01e0a40a98fcd0fe8c4255ddf00bad8a42c88f437f5",
+    "results/deck_orbit_bound.json": "081abb86199641d9f8116aa3650804df3b82205bf5b07f20048621f3761a52cd",
+    "results/holdswap_search.json": "35f9b245578bc9bb2722f8b5cc6be51799597b69809d8dd0168c633438297865",
+    "results/homophone_probe.json": "cdcdb3460f9c6389632930fd96702b4f52bf6cdbfabba23e71a810e938ac9ad7",
+    "results/holdswap_verify.json": "3e881fef0a7dc49543d1a6ceb9c57554abdf5199ddf0a0c5160625a720566049",
+    "results/reverse_pair_probe.json": "0a372c830ddb67f1668abbada343c5184df9220c84dd7ddecc1f7787db4413bf",
+    "results/affine_gak.json": "88462ae3241cfadf0ba5a3553da0fe705f0d52f3aab35f60fbc42227bb0ad35f",
+    "results/cycle82_probe.json": "0722ee733b1219870cc95a25e3e9932d8eb2ccb1ea8a8c39403e0e73935d7559"
   },
   "archived_optional_audit_sha256": {
     "results/game_assets.json": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
     "results/noita_eye_initializer.asm": "49730280f5212e36fcd67787cc54642b99af238e074ba19943a72010ac8aa5fe",
-    "results/native_initializer_emulation.json": "450096a5c940912996c4b23e8b0ff82288625a648f94601c6eb3b423077340e8"
+    "results/native_initializer_emulation.json": "450096a5c940912996c4b23e8b0ff82288625a648f94601c6eb3b423077340e8",
+    "results/mechanism_probe.json": "63c4f2be7881c3077fb74f757eace11afa10d9292e7bb3da77952d435dd9fc45",
+    "results/holdswap_solver_attempt.json": "547ae24d3a0a7b6415edd0de30d50e2c683a862b6e7758b0734cf24de4f02ecc",
+    "results/reverse_pair_solver.json": "96a3b65d55c79f9ddd0f23b937c769f27b853b393400e9fb74f8e4212dfd1aa5"
   },
   "optional_audit_scope": "Local game/dependencies required to regenerate; offline pipeline verifies archived bytes only."
 }

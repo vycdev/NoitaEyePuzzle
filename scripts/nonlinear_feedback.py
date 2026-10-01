@@ -11,6 +11,7 @@ from collections import defaultdict
 from itertools import combinations
 import json
 import random
+import re
 
 from corpus import ROOT, load
 from cipher_models import circular_cover
@@ -234,7 +235,13 @@ def main() -> None:
                          "Does not cover independent F per message in the correspondence algebra (bounds do).",
                          "Does not cover hidden position/deck state, multiple-predecessor table, homophony or arbitrary plaintext code spacing.",
                          "A passing necessary condition is not a recovered key or a solution."]}
-    (ROOT / "results/nonlinear_feedback.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
+    encoded = json.dumps(result, indent=2)
+    # Keep dense integer certificate vectors on one line without changing the
+    # parsed data. Expanding their many zero entries obscures the actual proof.
+    encoded = re.sub(r"\[\s+(-?\d+(?:,\s+-?\d+)*)\s+\]",
+                     lambda match: "[" + ", ".join(re.findall(r"-?\d+", match[1])) + "]",
+                     encoded)
+    (ROOT / "results/nonlinear_feedback.json").write_text(encoded + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"controls": result["controls"], "combined": [{k: r[k] for k in ["modulus", "lag", "mixed_ciphertext_coordinates"]} | {"inconsistent": r["audit"]["inconsistent"], "forced_collisions": len(r["audit"].get("forced_coordinate_collisions", []))} for r in summaries if r["family"] == "combined"],
                       "alphabet_bounds": [{k: r[k] for k in ["modulus", "lag", "message_specific_F", "required_contiguous_alphabet_at_least"]} for r in bounds]}, indent=2))
 
