@@ -30,7 +30,7 @@ def main() -> None:
               for p in outputs if p.is_file() and p.name != "reproduction.json"}
     reproduction = {"python": platform.python_version(), "quick": args.quick,
                     "commands": commands, "output_sha256": hashes}
-    (ROOT / "results/reproduction.json").write_text(json.dumps(reproduction, indent=2) + "\n", "utf-8")
+    (ROOT / "results/reproduction.json").write_text(json.dumps(reproduction, indent=2) + "\n", "utf-8", newline="\n")
     print("All experiments and verification passed.")
 
 

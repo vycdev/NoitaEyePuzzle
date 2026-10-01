@@ -4,16 +4,18 @@ from __future__ import annotations
 import hashlib
 import json
 import random
+import re
 import sys
 import unittest
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from corpus import NAMES, decode_engine, load, triangles
-from corpus import parse_constants
+from corpus import parse_constants, extract_decompilation
 from construction import greedy_pack, crc32_bzip2, prefix_trie_counts
-from cipher_models import circular_cover, controls
+from cipher_models import circular_cover, controls, plaintext_memory
 from deck_model import actions, encrypt, decrypt
 from structure import equality_pattern, lag_counts, markov_no_repeat, stats
 from wheel_constraints import audit, equations, control, find_windows, PATTERNS
@@ -64,6 +66,12 @@ class CorpusTests(unittest.TestCase):
         for message, pairs in zip(load().values(), constants):
             self.assertEqual(greedy_pack(message["rendered_stream"]), pairs)
 
+    def test_decompiled_constants_correspond(self):
+        code = extract_decompilation()
+        lows = Counter(int(x, 16) for x in re.findall(r"local_50\._0_4_ = (0x[0-9a-f]+);", code))
+        pairs = parse_constants((ROOT / "data/raw/xkeeper_noita_eyes.php").read_text("utf-8"))
+        self.assertEqual(lows, Counter(lo for group in pairs for lo, hi in group))
+
     def test_crc_clue_variant_and_byte_order(self):
         self.assertEqual(crc32_bzip2(b"123456789"), 0xfc891918)
         digest = crc32_bzip2(b"lumikki")
@@ -99,6 +107,18 @@ class StatisticalTests(unittest.TestCase):
 
     def test_numeric_positive_controls(self):
         self.assertTrue(controls()["feedback_exact_roundtrip"])
+
+    def test_plaintext_memory_control(self):
+        rng = random.Random(765)
+        prev = 13
+        ciphertext = [17]
+        for _ in range(200):
+            p = rng.randrange(26)
+            ciphertext.append((p + 8 * prev + 9) % 83)
+            prev = p
+        result = plaintext_memory([ciphertext])
+        correct_beta = result["all_beta_bounds"][75]
+        self.assertLessEqual(correct_beta["minimum_required_alphabet"], 26)
 
 
 class AlgebraTests(unittest.TestCase):

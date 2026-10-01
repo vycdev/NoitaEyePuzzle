@@ -30,6 +30,10 @@ SOURCES = [
     ("ninji_render_function.html", "https://paste.wuffs.org/210324.183539.aez2chwf", None, "original decompiled eye-rendering function linked by Xkeeper"),
     ("reverse_engineering.txt", "https://docs.google.com/document/d/1kbAj0zoD8Q9MXuCsqIKCf_G6E4mpA7y8s13creelBUY/export?format=txt", None, "first-party reverse-engineering notes"),
     ("toboter_progress.html", "https://docs.google.com/document/d/1XMNXktCoSabnFWZf9rJFoaKMzsA1bbv7x1Xh9tXkKYk/export?format=html", None, "hyperlinks supporting accumulated community claims"),
+    ("mvelzel_readme.md", "https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/README.md", "0ba8ca9ed4660d74f68abafa3e4743935222e885", "first-party source of independently tested checksum and CRC leads"),
+    ("crc_catalogue.html", "https://reveng.sourceforge.io/crc-catalogue/17plus.htm", None, "CRC parameter catalogue; source for standard check vector"),
+    ("glyph_lore_wiki.html", "https://noita.wiki.gg/wiki/Glyphs", None, "community transcription of game lore; not authenticated game assets"),
+    ("emerald_tablet_wiki.html", "https://noita.wiki.gg/wiki/Emerald_Tablet", None, "community transcription of related lore and candidate phrases"),
 ]
 
 
@@ -65,8 +69,8 @@ def main() -> None:
             entry["error"] = str(error)
             print(f"unavailable {name}: {error}", flush=True)
         entries.append(entry)
-        manifest_path.write_text(json.dumps({"sources": entries}, indent=2) + "\n", "utf-8")
-    manifest_path.write_text(json.dumps({"sources": entries}, indent=2) + "\n", "utf-8")
+        manifest_path.write_text(json.dumps({"sources": entries}, indent=2) + "\n", "utf-8", newline="\n")
+    manifest_path.write_text(json.dumps({"sources": entries}, indent=2) + "\n", "utf-8", newline="\n")
 
 
 if __name__ == "__main__":

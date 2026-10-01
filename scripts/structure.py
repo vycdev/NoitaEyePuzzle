@@ -239,13 +239,13 @@ def main() -> None:
     out.mkdir(exist_ok=True)
     transition = Counter((a, b) for s in full for a, b in zip(s, s[1:]))
     with (out / "transitions.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["from", "to", "count"])
         writer.writerows((a, b, transition[a, b]) for a in range(83) for b in range(83))
     result["digit_slot_histograms"] = {
         kind: [dict(sorted(Counter(t["digits"][slot] for m in messages.values() for t in m["trigrams"] if t["type"] == kind).items())) for slot in range(3)]
         for kind in ("up", "down")}
-    (out / "structure.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8")
+    (out / "structure.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8", newline="\n")
     print(json.dumps({"total": result["pooled_statistics"]["n"], "alphabet": result["pooled_statistics"]["distinct"],
                       "doubles": sum(stats(s)["adjacent_equal"] for s in full),
                       "lag4_full": result["lags_full_permutation"][3],

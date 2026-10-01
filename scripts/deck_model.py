@@ -79,7 +79,7 @@ def main() -> None:
                               "External identifiers/common reset are assumed to model the leading symbol; not established by the data.",
                               "Does not reproduce actual numeric values, actual isomorph locations, resynchronizations or the lag-4 rate.",
                               "Flatness and equalities do not identify a unique cipher; this demonstrates compatibility of broad features only."]}
-    (ROOT / "results" / "toy_deck_model.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8")
+    (ROOT / "results" / "toy_deck_model.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8", newline="\n")
     print(json.dumps({"toy_roundtrip": True, "toy_alphabet": result["statistics"]["distinct"],
                       "toy_no_doubles": result["statistics"]["adjacent_equal"] == 0,
                       "toy_normalized_ioc": result["statistics"]["normalized_ioc"],

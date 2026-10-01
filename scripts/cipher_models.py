@@ -137,6 +137,41 @@ def second_order(sequences: list[list[int]]) -> dict:
             "scope": "c_i=a*p_i+b1*c_(i-1)+b2*c_(i-2)+k mod83 with a!=0 and shared constant k; no position-dependent key or mixed ciphertext wheel"}
 
 
+def plaintext_memory(sequences: list[list[int]]) -> dict:
+    """Bound straight affine adjacent-plaintext models without assuming English.
+
+    q_i=c_i+beta*q_(i-1)+delta mod83 after invertible plaintext scaling.
+    For beta!=1, a constant q shift absorbs delta; enumerate the initial q.
+    For beta==1, initial q only shifts all outputs; enumerate delta instead.
+    Each message may optimize its own initial state (even its delta at beta1):
+    this generous relaxation gives a valid necessary lower bound.
+    """
+    rows = []
+    for beta in range(MOD):
+        minima = []
+        witnesses = []
+        for seq in sequences:
+            best = MOD + 1
+            witness = None
+            for parameter in range(MOD):
+                q = 0 if beta == 1 else parameter
+                delta = parameter if beta == 1 else 0
+                values = set()
+                for c in seq[1:]:  # allow the initial marker to be outside the body cipher
+                    q = (c + beta * q + delta) % MOD
+                    values.add(q)
+                if len(values) < best:
+                    best = len(values)
+                    witness = parameter
+            minima.append(best)
+            witnesses.append(witness)
+        rows.append({"beta": beta, "per_message_minimum_support": minima,
+                     "per_message_best_parameter": witnesses, "minimum_required_alphabet": max(minima)})
+    return {"settings_per_message": MOD * MOD, "best": min(rows, key=lambda r: r["minimum_required_alphabet"]),
+            "all_beta_bounds": rows,
+            "scope": "c_i=a*p_i+b*p_(i-1)+k mod83 with a!=0; initial marker excluded; per-message state optimized separately; affine plaintext scaling does not change support. Mixed ciphertext lookup pi(c_i), syllable alphabets of sufficient size, and nonlinear F(p_i,p_prev) remain open."}
+
+
 def controls() -> dict:
     rng = random.Random(20261001)
     plaintext = [rng.randrange(26) for _ in range(500)]
@@ -166,6 +201,7 @@ def main() -> None:
     result["feedback_full"] = feedback(seqs)
     result["feedback_tails"] = feedback(seqs, 51)
     result["second_order"] = second_order(seqs)
+    result["plaintext_memory"] = plaintext_memory(seqs)
     print("Bounding arbitrary shared keystreams with affine feedback...", flush=True)
     result["shared_position_key_bounds"] = position_key_bounds(seqs)
     delta = [(s[i] - s[i - 1]) % MOD for s in seqs for i in range(2, len(s))]
@@ -180,10 +216,11 @@ def main() -> None:
     result["binary_ascii"] = binary_ascii(messages)
     path = ROOT / "results" / "cipher_models.json"
     path.parent.mkdir(exist_ok=True)
-    path.write_text(json.dumps(result, indent=2) + "\n", "utf-8")
+    path.write_text(json.dumps(result, indent=2) + "\n", "utf-8", newline="\n")
     print(json.dumps({"progressive_min_support": result["progressive"]["minimum_plaintext_symbols"],
-                      "feedback_best": result["feedback_full"][0], "second_order_best": result["second_order"]["best"],
-                      "position_key_bounds": result["shared_position_key_bounds"]["best_by_lag"],
+                      "feedback_best": result["feedback_full"][0], "second_order_min_support": result["second_order"]["best"]["distinct"],
+                      "plaintext_memory_best": result["plaintext_memory"]["best"],
+                      "position_key_min_alphabets": [r["required_contiguous_alphabet_at_least"] for r in result["shared_position_key_bounds"]["best_by_lag"]],
                       "binary_printable_candidates": len(result["binary_ascii"]["all_messages_printable"])}, indent=2))
 
 

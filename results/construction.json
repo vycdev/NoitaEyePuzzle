@@ -182,6 +182,98 @@
       "82": 7
     },
     "observed_search_score": 18.46048206736504,
+    "offset_direction_sensitivity": [
+      {
+        "reverse": false,
+        "offset": 0,
+        "edges": 1036,
+        "sum": 42483
+      },
+      {
+        "reverse": false,
+        "offset": 1,
+        "edges": 918,
+        "sum": 37774
+      },
+      {
+        "reverse": false,
+        "offset": 2,
+        "edges": 917,
+        "sum": 37708
+      },
+      {
+        "reverse": false,
+        "offset": 3,
+        "edges": 916,
+        "sum": 37703
+      },
+      {
+        "reverse": false,
+        "offset": 4,
+        "edges": 914,
+        "sum": 37606
+      },
+      {
+        "reverse": false,
+        "offset": 5,
+        "edges": 912,
+        "sum": 37469
+      },
+      {
+        "reverse": false,
+        "offset": 6,
+        "edges": 910,
+        "sum": 37402
+      },
+      {
+        "reverse": true,
+        "offset": 0,
+        "edges": 1036,
+        "sum": 42483
+      },
+      {
+        "reverse": true,
+        "offset": 1,
+        "edges": 1027,
+        "sum": 42183
+      },
+      {
+        "reverse": true,
+        "offset": 2,
+        "edges": 1018,
+        "sum": 41804
+      },
+      {
+        "reverse": true,
+        "offset": 3,
+        "edges": 1008,
+        "sum": 41369
+      },
+      {
+        "reverse": true,
+        "offset": 4,
+        "edges": 998,
+        "sum": 40884
+      },
+      {
+        "reverse": true,
+        "offset": 5,
+        "edges": 991,
+        "sum": 40577
+      },
+      {
+        "reverse": true,
+        "offset": 6,
+        "edges": 982,
+        "sum": 40085
+      }
+    ],
+    "equation_ranks_mod101": {
+      "nine_message_histograms": 9,
+      "plus_trie_histogram": 10,
+      "three_diagonal_histograms": 3,
+      "diagonals_plus_trie": 4
+    },
     "observed_best_setting": {
       "prime": 101,
       "message_indices": [
@@ -250,24 +342,28 @@
     "null_hits": {
       "fixed_diagonal_101": 0,
       "fixed_diagonal_and_trie_101": 0,
-      "searched_family_max": 1
+      "searched_family_max": 1,
+      "searched_family_14_trie_variants": 3
     },
     "marker_fixed_null_hits": {
       "fixed_diagonal_101": 0,
       "fixed_diagonal_and_trie_101": 0,
-      "searched_family_max": 0
+      "searched_family_max": 0,
+      "searched_family_14_trie_variants": 3
     },
     "p_add_one": {
       "fixed_diagonal_101": 4.999750012499375e-05,
       "fixed_diagonal_and_trie_101": 4.999750012499375e-05,
-      "searched_family_max": 9.99950002499875e-05
+      "searched_family_max": 9.99950002499875e-05,
+      "searched_family_14_trie_variants": 0.000199990000499975
     },
     "marker_fixed_p_add_one": {
       "fixed_diagonal_101": 4.999750012499375e-05,
       "fixed_diagonal_and_trie_101": 4.999750012499375e-05,
-      "searched_family_max": 4.999750012499375e-05
+      "searched_family_max": 4.999750012499375e-05,
+      "searched_family_14_trie_variants": 0.000199990000499975
     },
-    "selection_scope": "search primes 3..257, ANY message subset containing >=3 zero residues, with/without one marker-stripped prefix-trie closure; statistic=(count+trie_closure)*log(prime)",
+    "selection_scope": "search primes 3..257, ANY message subset containing >=3 zero residues, with/without one trie closure; additional broader family uses ALL 14 forward/reverse offset0..6 tries; statistic=(count+any_trie_closure)*log(prime)",
     "caveat": "Conditional on 0..82 labeling and chosen reading. DOES NOT correct for every historical checksum, normalization, modulus>257, alternative trie, or statistic ever tried. No checksum decoding rule or placement of hidden 83..100 labels is established."
   }
 }

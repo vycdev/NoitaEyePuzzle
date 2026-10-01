@@ -82,3 +82,28 @@ The usual reflected CRC32 of `lumikki` is 0x5bfc21b9 and does not match.
 CRC-32/BZIP2 is 0x7486f6ac; its big-endian digest bytes 74 86 f6 ac match the
 little-endian high word 0xacf68674 of E1 chunk0. Variant AND endianness matter.
 This is an arithmetic match, not proof that the word was used as a key.
+
+## 2026-10-01: wider construction and memory checks
+
+Expanded the mod101 null to 14 forward/reverse prefix tries, offsets0..6,
+plus primes3..257 and any zero-residue message subset of size at least3.
+Both free-label and marker-fixed policies have 3/20,000 exceedances;
+add-one p=0.00019999 for this declared family. The raw trie, nearby offsets
+and reversed tries do not reproduce the selected forward offset1 closure.
+The nine frequency vectors have F101 rank9; adding the trie gives rank10.
+This is algebraic independence, not proof of probabilistically independent
+checksum events. Historical search degrees of freedom remain unknown.
+
+Tested straight affine adjacent-plaintext memory independently of message
+initialization: 6,889 settings per message, optimizing each starting state.
+The generous necessary lower bound on alphabet size is57. Letter-sized
+models fail; large units and unknown mixed ciphertext lookups remain open.
+
+The CRC catalogue independently confirms the implemented BZIP2 parameter
+set and check vector. Archived the pinned mvelzel README and two lore pages,
+bringing the raw source inventory to21. Related Finnish/English glyph systems
+and tablet cribs do not establish the language of these messages.
+
+Added LF-stable generated files and a Git-blob hash verifier. Full pipeline
+passes all18 tests. The remaining release gate is fresh-checkout reproduction
+and remote synchronization verification; its result will be recorded below.

@@ -5,6 +5,7 @@ import csv
 import hashlib
 import json
 import re
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -118,7 +119,15 @@ def normalize() -> dict:
             if digest != source["sha256"]:
                 raise ValueError(f"raw source changed: {source['file']}")
     rendered = json.loads((raw / "ngraham_eyes.json").read_text("utf-8"))["messages"]
-    engine = decode_engine((raw / "xkeeper_noita_eyes.php").read_text("utf-8"))
+    constant_text = (raw / "xkeeper_noita_eyes.php").read_text("utf-8")
+    engine = decode_engine(constant_text)
+    constant_pairs = [p for group in parse_constants(constant_text) for p in group]
+    code = extract_decompilation()
+    c_lows = [int(x, 16) for x in re.findall(r"local_50\._0_4_ = (0x[0-9a-f]+);", code)]
+    c_explicit_pairs = [tuple(int(x, 16) for x in p) for p in re.findall(
+        r"local_50\._0_4_ = (0x[0-9a-f]+);\s*local_50\._4_4_ = (0x[0-9a-f]+);", code)]
+    assert Counter(c_lows) == Counter(p[0] for p in constant_pairs), "C constant low words differ"
+    assert Counter(c_explicit_pairs) == Counter(p for p in constant_pairs if p[1]), "C explicit high/low words differ"
     if rendered != engine:
         raise ValueError("engine constants and orientation transcription disagree")
     with (raw / "ngraham_trigrams.csv").open(encoding="utf-8-sig", newline="") as handle:
@@ -145,14 +154,15 @@ def normalize() -> dict:
                           "trigrams": tri, "values": values}
     out = ROOT / "data" / "derived"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "ninji_render_function.c").write_text(extract_decompilation(), "utf-8")
+    (out / "ninji_render_function.c").write_text(code, "utf-8", newline="\n")
     payload = {"orientation_labels": ["center", "up", "right", "down", "left"],
                "row_delimiter": 5, "coordinate_convention": "row/col zero-based; x2=2*col+(row%2), relative geometry only",
-               "crosschecks": ["game-constant decode == JSON orientations", "physical trigrams == CSV", "intro digit strings == JSON"],
+               "crosschecks": ["game-constant decode == JSON orientations", "physical trigrams == CSV", "intro digit strings == JSON",
+                               "published C low words and explicit word pairs match PHP constants as multisets"],
                "messages": messages}
-    (out / "messages.json").write_text(json.dumps(payload, indent=2) + "\n", "utf-8")
+    (out / "messages.json").write_text(json.dumps(payload, indent=2) + "\n", "utf-8", newline="\n")
     with (out / "trigrams.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["message", "index", "row_pair", "type", "digits_base5", "value"])
         for name, message in messages.items():
             for t in message["trigrams"]:
@@ -161,9 +171,10 @@ def normalize() -> dict:
                                "trigrams": len(m["values"])} for n, m in messages.items()},
              "total_trigrams": sum(len(m["values"]) for m in messages.values()),
              "crosschecks_passed": payload["crosschecks"]}
-    (out / "source_audit.json").write_text(json.dumps(audit, indent=2) + "\n", "utf-8")
+    (out / "source_audit.json").write_text(json.dumps(audit, indent=2) + "\n", "utf-8", newline="\n")
     return audit
 
 
 if __name__ == "__main__":
-    print(json.dumps(normalize(), indent=2))
+    audit = normalize()
+    print(json.dumps({"total_trigrams": audit["total_trigrams"], "message_lengths": {n: m["trigrams"] for n, m in audit["messages"].items()}, "crosschecks": audit["crosschecks_passed"]}, indent=2))

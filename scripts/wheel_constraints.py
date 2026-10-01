@@ -150,7 +150,7 @@ def main() -> None:
     result = {"modulus": MOD, "assumption": "ALL listed windows within EACH family encode identical plaintext under a cyclic wheel and constant relative shifts",
               "controls": control(), "families": families, "combined": combined,
               "conclusion": "Contradictions reject the stated conjunction, not all autokey ciphers or meaningful messages. Accidental isomorphs, disrupted matches, different plaintext, homophony or non-cyclic state remain alternatives."}
-    (ROOT / "results" / "wheel_constraints.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8")
+    (ROOT / "results" / "wheel_constraints.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8", newline="\n")
     print(json.dumps({"families": {n: {"occurrences": len(f["windows"]), "rank": f["audit"]["rank"],
                                          "forced_collisions": len(f["audit"]["forced_equal_symbol_pairs"])} for n, f in families.items()},
                       "combined_rank": combined["rank"], "combined_forced_collisions": len(combined["forced_equal_symbol_pairs"])}, indent=2))

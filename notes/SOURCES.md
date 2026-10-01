@@ -13,6 +13,10 @@ Accessed 2026-10-01. Exact snapshots and hashes are in `data/raw/manifest.json`.
 | [Lymm alignments](https://docs.google.com/document/d/12sCi3OrTuy4PPcu3zUykue7suHvAPyK-uFKcm8Rp4Go/edit) | Repeated equality patterns | Candidate correspondences; identical plaintext is an assumption |
 | [Capybar research](https://docs.google.com/document/d/1CT4VW_A20peJBt49F93sQEbnrYogcnO_igvjAtzYpyo/edit) | Period-14 lead, diamond and other failed encodings | First-party negative results and speculation |
 | [Isomorphism in classical ciphers](https://docs.google.com/document/d/1a4uOf7SkXEPCROEi1iHzU5Lbr3zMbtOqSq_J5c4kyOw/edit) | What equality-pattern matches imply | First-party explanatory analysis |
+| [Ninji function](https://paste.wuffs.org/210324.183539.aez2chwf) | Hardcoded arrays and base-7 decoding | Original published decompilation; constants checked against PHP, not against an authenticated binary |
+| [mvelzel research, pinned](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/README.md) | CRC, greedy packing and mod101 leads | First-party leads reproduced independently here; broader claims not adopted |
+| [CRC catalogue](https://reveng.sourceforge.io/crc-catalogue/17plus.htm#crc.cat.crc-32-bzip2) | BZIP2 parameters and check vector | Primary technical reference; downloaded exact bytes |
+| [Glyph lore](https://noita.wiki.gg/wiki/Glyphs), [Emerald Tablet](https://noita.wiki.gg/wiki/Emerald_Tablet) | Related writing systems and candidate phrase context | Community transcriptions; neither supplies an eye decoder |
 
 Recent [GarethLowe research](https://github.com/GarethLowe/Noita-Eyes) and
 [hansborr workbench](https://github.com/hansborr/noita-eye-puzzle-scratchpad)

@@ -67,12 +67,12 @@ def main() -> None:
     out = ROOT / "results"
     out.mkdir(exist_ok=True)
     with (out / "eye_coordinates.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["message", "row", "col", "x2", "orientation"])
         for name, m in messages.items():
             writer.writerows((name, g["row"], g["col"], g["x2"], g["orientation"]) for g in m["glyphs"])
     with (out / "direction_paths.csv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["message", "traversal", "index", "orientation", "x", "y"])
         writer.writerows(paths)
     result = {"physical_stream_recuts": readings, "trigram_columnar_widths": column_results,
@@ -81,7 +81,7 @@ def main() -> None:
               "caveats": ["Coordinates are one community-reported seed, not independent measurements or a multi-seed PRNG audit.",
                           "Direction walks use center=stay, up/right/down/left unit moves. No target shape or decoding oracle exists, so no intuitive shape claim is made.",
                           "Alternative traversal survey is finite, not an exhaustive proof against every spatial reading."]}
-    (out / "spatial.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8")
+    (out / "spatial.json").write_text(json.dumps(result, indent=2) + "\n", "utf-8", newline="\n")
     print(json.dumps({"recut_settings": len(readings), "gapless_83_readings": [r for r in readings if r["contiguous"] and r["alphabet_size"] == 83],
                       "best_columnar": min(column_results, key=lambda r: r["doubles"]), "coordinate_pairs": pairs}, indent=2))
 
