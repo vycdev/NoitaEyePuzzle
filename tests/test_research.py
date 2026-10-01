@@ -1,0 +1,136 @@
+"""Meaningful checks for decoding, geometry, null boundaries and algebra."""
+from __future__ import annotations
+
+import hashlib
+import json
+import random
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from corpus import NAMES, decode_engine, load, triangles
+from corpus import parse_constants
+from construction import greedy_pack, crc32_bzip2, prefix_trie_counts
+from cipher_models import circular_cover, controls
+from deck_model import actions, encrypt, decrypt
+from structure import equality_pattern, lag_counts, markov_no_repeat, stats
+from wheel_constraints import audit, equations, control, find_windows, PATTERNS
+
+
+class CorpusTests(unittest.TestCase):
+    def test_archived_source_hashes(self):
+        manifest = json.loads((ROOT / "data/raw/manifest.json").read_text("utf-8"))
+        for source in manifest["sources"]:
+            if "sha256" in source:
+                self.assertEqual(hashlib.sha256((ROOT / "data/raw" / source["file"]).read_bytes()).hexdigest(), source["sha256"], source["file"])
+
+    def test_synthetic_integer_roundtrip(self):
+        rng = random.Random(20261001)
+        strings = ["".join(str(rng.randrange(6)) for _ in range(12)) for _ in range(9)]
+        lines = []
+        for i, text in enumerate(strings):
+            n = 0
+            for c in text:
+                n = 7 * n + int(c) + 1
+            n *= 7
+            if i:
+                lines.append("$num++;")
+            lines.append(f"$message[$num][] = [ 0x{n & 0xffffffff:x}, 0x{n >> 32:x} ];")
+        self.assertEqual(decode_engine("\n".join(lines)), dict(zip(NAMES, strings)))
+
+    def test_corpus_dimensions_and_alphabet(self):
+        data = load()
+        self.assertEqual([len(data[n]["values"]) for n in NAMES], [99, 103, 118, 102, 137, 124, 119, 120, 114])
+        self.assertEqual({v for m in data.values() for v in m["values"]}, set(range(83)))
+        self.assertEqual(sum(len(m["glyphs"]) for m in data.values()), 3108)
+
+    def test_triangle_geometry_and_partial_pair(self):
+        self.assertEqual([t["value"] for t in triangles([[2, 0, 1], [0, 3, 2]])], [50, 66])
+        self.assertEqual([t["value"] for t in triangles([[2, 0], [0]])], [50])
+        with self.assertRaises(ValueError):
+            triangles([[2, 0, 1], [0]])
+
+    def test_each_eye_used_once(self):
+        for message in load().values():
+            coords = [tuple(c) for t in message["trigrams"] for c in t["coordinates"]]
+            self.assertEqual(len(coords), len(set(coords)))
+            self.assertEqual(set(coords), {(r, c) for r, row in enumerate(message["rows"]) for c in range(len(row))})
+
+    def test_all_storage_boundaries_are_greedy(self):
+        constants = parse_constants((ROOT / "data/raw/xkeeper_noita_eyes.php").read_text("utf-8"))
+        self.assertEqual(sum(map(len, constants)), 150)
+        for message, pairs in zip(load().values(), constants):
+            self.assertEqual(greedy_pack(message["rendered_stream"]), pairs)
+
+    def test_crc_clue_variant_and_byte_order(self):
+        self.assertEqual(crc32_bzip2(b"123456789"), 0xfc891918)
+        digest = crc32_bzip2(b"lumikki")
+        self.assertEqual(digest, 0x7486f6ac)
+        self.assertEqual(digest.to_bytes(4, "big"), (0xacf68674).to_bytes(4, "little"))
+
+    def test_marker_stripped_trie(self):
+        tree = prefix_trie_counts([m["values"][1:] for m in load().values()])
+        self.assertEqual(sum(tree.values()), 918)
+        self.assertEqual(sum(v * n for v, n in tree.items()), 37774)
+
+
+class StatisticalTests(unittest.TestCase):
+    def test_message_boundaries_are_not_transitions(self):
+        self.assertEqual(lag_counts([[1, 2], [2, 3]], 1), [0])
+
+    def test_ioc_normalization(self):
+        self.assertEqual(stats([0, 0, 1, 1], 2)["ioc"], 1 / 3)
+        self.assertAlmostEqual(stats([0, 0, 1, 1], 2)["normalized_ioc"], 2 / 3)
+
+    def test_no_repeat_null(self):
+        seq = markov_no_repeat(10000, random.Random(123))
+        self.assertTrue(all(a != b for a, b in zip(seq, seq[1:])))
+        self.assertEqual(set(seq), set(range(83)))
+
+    def test_circular_cover_against_brute_force(self):
+        self.assertEqual(circular_cover([82, 0, 1]), 3)
+        rng = random.Random(831026)
+        for _ in range(100):
+            values = [rng.randrange(83) for _ in range(9)]
+            brute = min(max((v - start) % 83 for v in values) + 1 for start in range(83))
+            self.assertEqual(circular_cover(values), brute)
+
+    def test_numeric_positive_controls(self):
+        self.assertTrue(controls()["feedback_exact_roundtrip"])
+
+
+class AlgebraTests(unittest.TestCase):
+    def test_wheel_positive_and_negative_controls(self):
+        self.assertTrue(control()["actual_mixed_wheel_passes"])
+        row = [0] * 83
+        row[2], row[5] = 1, -1
+        self.assertIn([2, 5], audit([row])["forced_equal_symbol_pairs"])
+
+    def test_collision_certificate_reconstructs_constraint(self):
+        sequences = {n: m["values"] for n, m in load().items()}
+        rows = equations(find_windows(sequences, PATTERNS["last_group_core"]))
+        result = audit(rows)
+        self.assertEqual(result["forced_equal_symbol_pairs"], [[26, 58]])
+        cert = result["collision_certificate"]
+        combined = [sum(m * row[i] for m, row in zip(cert["equation_multipliers_mod83"], rows)) % 83 for i in range(83)]
+        expected = [0] * 83
+        a, b = cert["forced_equal"]
+        expected[a], expected[b] = 1, 82
+        self.assertEqual(combined, expected)
+
+    def test_deck_roundtrip_no_doubles_and_isomorphs(self):
+        moves = actions()
+        text = "REPEATEDPLAINTEXTDOESNOTPROVEACIRCULARWHEEL" * 3
+        c = encrypt(text, moves)
+        self.assertEqual(decrypt(c, moves), text)
+        self.assertTrue(all(a != b for a, b in zip(c, c[1:])))
+        deck = list(range(83))
+        random.Random(777).shuffle(deck)
+        other = encrypt(text, moves, deck)
+        self.assertEqual(equality_pattern(c), equality_pattern(other))
+
+
+if __name__ == "__main__":
+    unittest.main()

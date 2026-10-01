@@ -5,14 +5,42 @@ import csv
 import hashlib
 import json
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = ["east1", "west1", "east2", "west2", "east3", "west3", "east4", "west4", "east5"]
 
 
-def decode_engine(text: str) -> dict[str, str]:
-    """Parse constants, never execute PHP. Python integers avoid precision loss."""
+def extract_decompilation() -> str:
+    class PreParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.blocks = []
+            self.active = False
+
+        def handle_starttag(self, tag, attrs):
+            if tag == "pre":
+                self.active = True
+                self.blocks.append([])
+
+        def handle_endtag(self, tag):
+            if tag == "pre":
+                self.active = False
+
+        def handle_data(self, text):
+            if self.active:
+                self.blocks[-1].append(text)
+
+    parser = PreParser()
+    parser.feed((ROOT / "data" / "raw" / "ninji_render_function.html").read_text("utf-8"))
+    code = "".join(parser.blocks[-1])
+    if "void __fastcall select_weird_eyes" not in code:
+        raise ValueError("decompiled source block not located")
+    return code
+
+
+def parse_constants(text: str) -> list[list[tuple[int, int]]]:
     groups: list[list[tuple[int, int]]] = [[]]
     for line in text.splitlines():
         if "$num++;" in line:
@@ -22,6 +50,12 @@ def decode_engine(text: str) -> dict[str, str]:
             groups[-1].append(tuple(int(x, 16) for x in match.groups()))
     if len(groups) != 9 or not all(groups):
         raise ValueError("expected nine nonempty constant groups")
+    return groups
+
+
+def decode_engine(text: str) -> dict[str, str]:
+    """Parse constants, never execute PHP. Python integers avoid precision loss."""
+    groups = parse_constants(text)
     decoded = {}
     for name, pairs in zip(NAMES, groups):
         output = []
@@ -111,6 +145,7 @@ def normalize() -> dict:
                           "trigrams": tri, "values": values}
     out = ROOT / "data" / "derived"
     out.mkdir(parents=True, exist_ok=True)
+    (out / "ninji_render_function.c").write_text(extract_decompilation(), "utf-8")
     payload = {"orientation_labels": ["center", "up", "right", "down", "left"],
                "row_delimiter": 5, "coordinate_convention": "row/col zero-based; x2=2*col+(row%2), relative geometry only",
                "crosschecks": ["game-constant decode == JSON orientations", "physical trigrams == CSV", "intro digit strings == JSON"],

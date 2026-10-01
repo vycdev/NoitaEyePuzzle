@@ -27,6 +27,9 @@ SOURCES = [
     ("codewarrior_analytical.txt", "https://docs.google.com/document/d/1QeagH8TklJsd8iribMtT5LIRL91laOUU_tFcVl7OOqA/export?format=txt", None, "first-party cipher analysis"),
     ("isomorphism_classical.txt", "https://docs.google.com/document/d/1a4uOf7SkXEPCROEi1iHzU5Lbr3zMbtOqSq_J5c4kyOw/export?format=txt", None, "first-party discussion of equality patterns"),
     ("lymm_alignments.txt", "https://docs.google.com/document/d/12sCi3OrTuy4PPcu3zUykue7suHvAPyK-uFKcm8Rp4Go/export?format=txt", None, "first-party alignment and gap observations"),
+    ("ninji_render_function.html", "https://paste.wuffs.org/210324.183539.aez2chwf", None, "original decompiled eye-rendering function linked by Xkeeper"),
+    ("reverse_engineering.txt", "https://docs.google.com/document/d/1kbAj0zoD8Q9MXuCsqIKCf_G6E4mpA7y8s13creelBUY/export?format=txt", None, "first-party reverse-engineering notes"),
+    ("toboter_progress.html", "https://docs.google.com/document/d/1XMNXktCoSabnFWZf9rJFoaKMzsA1bbv7x1Xh9tXkKYk/export?format=html", None, "hyperlinks supporting accumulated community claims"),
 ]
 
 

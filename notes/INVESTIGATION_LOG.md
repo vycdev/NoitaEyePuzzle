@@ -21,3 +21,64 @@ Lengths are 99,103,118,102,137,124,119,120,114.
 Next: quantify structure with matched null models; test physical reading
 orders, successor constraints, cross-message sections, isomorphs, periodic
 models, numeric feedback models, and game-coordinate alternatives.
+
+## 2026-10-01: structural and algebraic experiments
+
+The standard reading is unique among 36 up/down digit orders. Among all
+4,320 digit-label/order settings, only the original labeling and its numeric
+complement give a contiguous 83-value interval. Row-wise shuffled controls
+(300 draws, all 36 orders searched each time) leave at least 188 values above
+82, compared with zero observed. 144 alternative stream recuts recover only
+the original trigram stream and its reversal; 39 columnar widths yield at
+least five doubled symbols. Reversal is not excluded.
+
+5,000 frequency-matched permutations reproduce the adjacency anomaly and
+lag-4 excess. Conservative tails begin at index 51, omitting shared headers.
+The lag-4 tail count is 15 versus a null mean 6.2584 (20-lag two-sided
+Bonferroni p=0.04799). Under a uniform no-repeat Markov null it becomes
+p=0.12797 after that correction. This limits period-4 conclusions.
+Period-14 tail IoC=1.06998, pointwise p=0.36763; no scanned period 1..30
+is significant against the family maximum. Equality-pattern mining remains
+unusual against 500 prefix-preserving no-repeat nulls (maximum-score p=0.001996).
+
+Exhaustive straight-numeric tests: 83 progressive slopes, 1,328 first-order
+feedback settings (two directions, eight lags, 83 coefficients), 6,889
+second-order settings, 27,306 shared arbitrary-keystream/affine-feedback
+settings, and 7,200 direct binary-ASCII settings. Details and assumptions are
+in `results/cipher_models.json`. Small plaintext alphabets are incompatible
+with the stated numeric models. Mixed wheels and other encodings stay open.
+
+Conditional unknown-wheel algebra reproduces a sharper contradiction:
+the last-group 12-symbol core requires x26=x58 in any cyclic wheel if its
+three occurrences have identical plaintext and constant relative shifts.
+An explicit mod83 linear-combination certificate is checked by a unit test.
+Dropping relative position 2 OR 6 removes the forced collision, showing how
+an imperfect match could rescue this assumption. The first-group core has
+six occurrences and rank20, with no forced collision. No pass establishes
+a fully bijective wheel or a decoded plaintext.
+
+An authored synthetic 83-card action model round-trips, visits all 83 labels,
+forbids adjacent doubles, and preserves isomorphs. It is a mechanism witness
+and positive control only; it is not fitted to the eye messages. Coordinates,
+transition tables, and direction walks are preserved as CSV, without GUI use.
+
+Raw source bytes are now explicitly exempt from Git newline conversion so
+hashes remain valid after checkout. The initial commit used the account's
+default newline conversion; the next commit restores all raw blobs exactly.
+
+## 2026-10-01: construction leads
+
+Independent reconstruction of maximal base-7 chunks reproduces all 150
+published unsigned64 constants, including every boundary. This closes a
+simple hidden-information hypothesis in variable storage chunk lengths.
+
+A recent [mvelzel workbench](https://github.com/mvelzel/eye-vibe) reports
+checksum and Snow White hash clues. Reproduced E1/E3/E5 sums 4040/5656/4545
+and the marker-stripped prefix-trie sum 37774 over 918 edges: all divide by
+101. First label-permutation nulls are recorded in `results/construction.json`;
+the broader offset/direction sensitivity audit remains to be completed.
+
+The usual reflected CRC32 of `lumikki` is 0x5bfc21b9 and does not match.
+CRC-32/BZIP2 is 0x7486f6ac; its big-endian digest bytes 74 86 f6 ac match the
+little-endian high word 0xacf68674 of E1 chunk0. Variant AND endianness matter.
+This is an arithmetic match, not proof that the word was used as a key.
