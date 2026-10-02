@@ -216,6 +216,14 @@ the original ASCII map remain possible under this bound. The separate
 [partial-crib archive](notes/ADJACENT_PARTIAL_CRIB.md) preserves five matched
 eight-rank calibration attempts; all remain UNKNOWN with no recovered key.
 
+The [prefix capacity archive](notes/ADJACENT_PREFIX_CAPACITY.md) preserves
+the complete English and Finnish24-character scans. English gives zero
+matches under its52 retained maps. Finnish gives one local match among
+196,626,756 cases; independent counting agrees, and that fragment fails
+at the next output in all three first-family bodies. Its map also fails
+the shared normalized-alphabet return condition. These finite source tests
+recover no Eye plaintext or key.
+
 ## Workspace
 
 | Path | Purpose |

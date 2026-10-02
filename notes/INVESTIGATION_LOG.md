@@ -911,3 +911,51 @@ The completed English prefix experiment retains its original recipe and
 bound input SHA256afb80c73a9b5021df67004f624cc6ab5075b818da3b0b71554be3a22ed48c7aa.
 Those original bytes remain available in256d330; its frozen evidence is
 not rewritten and the prefix experiment is not repeated.
+
+## 2026-10-02: whole Finnish local prefix screen and full-body extension
+
+The prospective Finnish prefix recipe is independently reviewed before its
+single source count. It tests the raw shared first-trio24-output pattern
+under four whole-archive policies, including paratext and boundary crossings.
+Both native29-letter policies use all108 ordered maps; both folded26-letter
+policies use all114 maps. No global alphabet pruning, common reset, source
+word selection or motif plaintext equality is required for this local test.
+Recipe SHA256:
+7c9b97105dabf18b775b6bf8349f8670ead0c7916435873947d2f4ac0d1a20cc.
+
+All444 rows over196,626,756 distinct map/fragment cases complete. Three
+policies return zero; folded letters return one pair at one offset under
+plus_b55, normalized offset94045, raw decoded-character span[116162,116191).
+Assessment SHA256:
+603e9f61d8baf544d053f70d4d767aea709e7b841d7449e16d41f2667e3e1211.
+A separately frozen absolute-ring auditor repeats every case and matches
+every row, matching gram hash, sorted index, normalized offset and origin
+span. Auditor result SHA256:
+0172f2d88bc9d5ce15b9ea18d2cfb5395ac84bc499d59a18365065cca7292709.
+Both processes terminate with exit0; neither is a capped search or a timeout.
+
+Every retained source occurrence is extended to the complete East1/West1/
+East2 body length, without semantic selection or an adaptive extension cap.
+The sole candidate fails at body index24 in all three streams: its first
+extra output already disagrees. Independent materialized-deck replay agrees
+with all complete pattern hashes. Result SHA256:
+c51bb01dc69c74167834996a06e1e91dd7648a0298c54a44f348075c72a3573d.
+The map ranks55..80 also admit no normalized two-gap return; raw West2's
+[12,21,12] is a contradiction if the same map holds across the eight bodies.
+This conditional global exclusion needs no common reset or equal motif
+plaintext. Independent extension audit SHA256:
+0b84b23a6622a9c1535dbffe6ebfd30889c1b1acc3d30efa97ab351b175b34c6.
+
+The finite anthology/normalization/ordered-map prefix pool now has no full
+first-trio excerpt explanation under the adjacent rule. This establishes no
+general Finnish, source, cipher or arbitrary-key exclusion, and recovers no
+Eye plaintext. The all-nine solution goal remains active.
+
+The completed prefix archive preserves31 exact artifacts and548 captured
+count rows. Its stdlib default executes no archived source, native program
+or compiler and reads no installed game files. It replays saved count evidence
+while regenerating the raw target, original228 conditional bound rows and
+three complete Finnish candidate extensions. A root guard verifies these
+read/import/AST boundaries. The full55-generated/30-optional rebuild returns
+Python child exit0; all28 tests and112 raw/generated/optional byte checks
+pass. Capture: scratch/checkpoint-prefix-capacity-pipeline.log.

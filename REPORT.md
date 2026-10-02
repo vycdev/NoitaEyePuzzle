@@ -711,3 +711,17 @@ not excluded. Literal controls cover559,284 three-event cases; an independent
 implementation imports no producer and checks all228 map/policy rows,
 five raw witnesses and20 unchanged context records. No plaintext or Eye
 key is recovered, and the all-nine goal remains active.
+
+The [prefix capacity archive](notes/ADJACENT_PREFIX_CAPACITY.md) preserves
+both completed24-character source scans and their frozen inputs. The English
+scan has zero matches in3,229,616 cases under its52 globally retained maps.
+The whole Finnish archive uses all108 native and114 folded maps under four
+policies, without that global pruning. An independent absolute-ring count
+matches all444 rows over196,626,756 cases. The sole local match uses
+folded letters/plus_b55 at normalized offset94045. Full-body replay fails
+at body index24 in East1, West1 and East2; the map's ranks55..80 also admit
+no normalized two-gap return. An independent materialized-deck extension
+audit agrees. This closes only the declared finite source/policy/map pools,
+and leaves the generating mechanism, key and content unresolved. Default
+archive replay checks saved count evidence and regenerates the cheap local
+extension; it does not repeat either complete source scan.
