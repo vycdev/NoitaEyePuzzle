@@ -748,3 +748,29 @@ no local constraint repeats a joined class. Joining those classes alone
 cannot improve the current unary propagation. This does not rule out help
 from jointly satisfying rank assignments or shared-deck consistency. No
 key, plaintext or complete generating mechanism is recovered.
+
+The [guarded return test](notes/ADJACENT_GUARDED_RETURNS.md) retains the
+observed binary two-gap relations within all 414 existing single-card return
+factors, rather than reducing each factor to separate unary supports first.
+There are 12,447 internal guards, of which the first/last per return are
+already entailed by its tracked card. Exact five-card examples pass the old
+and paired filter yet have zero complete keys; the guarded filter rejects
+them. Independent controls verify the new bitset kernel and preserve all 914
+true ranks in the whole synthetic procedure, without giving truth to
+inference. This improves a necessary relaxation, not the key recovery gate.
+
+The single frozen Eye run starts at the previously audited paired fixed
+point. Every one of the four surviving numerical priors reaches a fixed
+point after one sweep with zero additional removals. A verifier frozen
+before the run independently reconstructs all 5,384 applications, unchanged
+applications included, and every final mask. No new exclusion or plaintext
+is recovered. The ninth body, source cribs, resets and motif equalities do
+not enter this test. Default preservation replay checks archived calculations
+and small literal controls; it does not repeat full-size propagation.
+
+The user's whole-video interest is retained in the separate
+[written-source audit](notes/VIDEO_WRITTEN_SOURCES.md). The accessible
+FuryForged description and twenty viewer comments provide no independently
+authored Eye operation selector. A named Solitaire paper is mathematical
+background, with no verified Eye configuration. Spoken narration and video
+images remain uninspected, so this written audit cannot stand in for them.

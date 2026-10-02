@@ -1032,3 +1032,60 @@ artifact bytes remain unchanged. The inventory adds the31st optional archive
 and its default command; all113 evidence hashes verify. The unchanged full
 pipeline is not repeated for this archive-only integration. Capture:
 scratch/checkpoint-paired-targeted-checks.log.
+
+## Guarded single-return correlations, 2026-10-02
+
+Independent structural work distinguishes the two-gap-only rank trie from
+long return relations. The trie remains a forest after literal-prefix joins;
+storing its binary relations alone adds no unary pruning. Long returns share
+two rank variables with internal two-gap factors and can preserve different
+correlations with identical unary supports. At N5, the nested pattern ABCBA
+has A-return middle pairs {(2,2),(4,4)}, while B's two-gap return requires
+{(2,4),(4,2)}. The old fixed point is nonempty, the existing interleaving-pair
+selector adds nothing, yet all 24 normalized complete keys fail. A second
+ABCDA example supplies a strict separation using a nonreturn guard.
+
+The new tracked-position/previous-rank kernel keeps every observed internal
+two-gap relation inside each of the existing 414 single-return factors.
+There are 12,447 guards over 12,861 rank occurrences; 11,619 middle guards
+are potentially informative beyond the tracked return. Existing 898 two-gap
+constraints, 34 paired windows, four surviving priors and all 914 independent
+first-eight rank variables stay fixed. No new reset, source, motif, prefix
+equality or ninth-body input is added. OR prefix/suffix bitsets provide exact
+supports without enumerating every position/previous-rank/rank edge.
+
+The prospective owner controls pass 500 tiny fixtures / 21,469 literal words
+and both 24-key separations. Two independent implementations verify 600
+other fixtures / 25,028 words and 256 other fixtures / 17,636 words; the latter
+also checks 24 conditional N83 supports. Both independently reconstruct the
+entire synthetic procedure and retain all 914 true ranks, comparing every
+application and final mask without supplying truth to inference. The frozen
+recipe SHA256 is b78f09a067b1f865a43a94deb41d596fcc678593411989b278590574ca1070f3.
+
+The sole real run starts at the saved paired fixed point and returns no new
+reductions for any of the four survivors. Each completes one sweep. The
+attempt SHA256 is 9c604fe8134d0f4f2c5fdcbb0a8903e0eb2ea4a519ffd080067433d756d625bd.
+A post-verifier frozen before execution independently reconstructs every
+one of the 5,384 changed/unchanged applications and final masks, plus the
+already rejected English27 baseline skip. Its audit SHA256 is
+f250ab627929463b33392828e08afae88e17f757b07b80c37bd1ee4571abbd33.
+Owner work counters are not independently verified. No additional family,
+key, plaintext or complete generating mechanism is recovered. Unchanged
+masks also preserve the previous prefix-join no-unary-gain proof.
+
+The durable guarded archive stores 17 new frozen members and resolves old
+bindings through the exact paired archive. Default replay checks archived
+bytes, ASTs, raw selection, summary and audit bindings; it recomputes only
+the two cheap complete-deck separations. A root read/import/AST guard and
+all 28 tests pass. All prior 55 generated and 31 optional bytes remain
+unchanged. The inventory adds the 32nd optional archive and its default
+command; the complete pipeline is not repeated for this targeted integration.
+Capture: scratch/checkpoint-guarded-targeted-checks.log.
+
+The written-video lane reads the actual public description and one supplied
+comments page (20 viewers). No inspected creator comment or independently
+authored Eye operation selector is found. The viewer-named Shiu Solitaire
+paper remains background with its original 54-card/26-output constants; no
+83-card adaptation or cipher scan follows. Further comments and narration
+remain uninspected. See notes/VIDEO_WRITTEN_SOURCES.md for exact provenance
+and the limits of this bounded audit.

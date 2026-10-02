@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and twenty-nine archived optional audits.
+hashes of 55 generated artifacts and 32 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -231,6 +231,18 @@ possible rank under the contiguous30 prior and excludes no additional
 family. Shared-prefix domains are already identical, so merely joining
 those variables cannot strengthen this propagation fixed point. Global
 deck consistency and the Eye plaintext remain unresolved.
+
+The [guarded return test](notes/ADJACENT_GUARDED_RETURNS.md) keeps the observed
+two-gap rank relations together inside all 414 existing consecutive-return
+windows. Small complete-deck examples prove this strengthens the previous
+filter, but the actual four surviving priors gain zero reductions. An
+independent reconstruction verifies all 5,384 applications and final masks.
+No additional exclusion, key or plaintext follows.
+
+The [written-video audit](notes/VIDEO_WRITTEN_SOURCES.md) covers FuryForged's
+accessible description and a bounded public comments page. It finds no
+verified developer clue selecting an Eye operation. The narration remains
+unavailable; no claim about its complete contents is made.
 
 ## Workspace
 
