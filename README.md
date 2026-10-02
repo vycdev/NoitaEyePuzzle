@@ -296,6 +296,11 @@ Its tiny independent audit checks all 4,226 saved cells and 216 complete
 keys. This stronger relaxation has not yet been tested in full-size search;
 all nine Eye messages remain unsolved.
 
+The [tiny physical suffix BestFirst integration](notes/ADJACENT_LANGUAGE_SUFFIX_BESTFIRST.md)
+also passes independent checks of all 216 complete keys and the fixed cap
+cases. Its first returned keys minimize the integer objective on those tiny
+cases. Full-size search with this bound remains untested.
+
 ## Workspace
 
 | Path | Purpose |

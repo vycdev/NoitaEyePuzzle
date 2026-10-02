@@ -954,3 +954,18 @@ including four object/DLL byte payloads, and inherits 113 exact members.
 Its default checks four archives for byte integrity and small provenance;
 numerical bodies remain opaque and native payloads are never loaded or
 written. All nine Eye messages remain unsolved.
+
+The [tiny physical suffix BestFirst integration](notes/ADJACENT_LANGUAGE_SUFFIX_BESTFIRST.md)
+passes its sole fixed controls and independently frozen saved-output audit.
+All 216 literal keys agree, with valid counts 18/12/72/18/0 and integer
+cost minima 715/939/1330/66/none. Independent reconstruction checks 396
+physical full-case captures and 46 cap captures. Nine cap cases distinguish
+necessary root infeasibility from mid-parent UNKNOWN, including queued goals.
+Synthetic queue and large-cost checks are separate from physical-prefix proofs.
+The proof reconstructs captured queries and local work partitions; it does
+not reconstruct the full uncaptured heap, runtime or mutation tests.
+
+Optional41 preserves 18 local members and inherits 170 disjoint members.
+Its default reads five archives for hashes, AST syntax and small provenance;
+new controls and all inherited JSON bodies stay opaque. Full-size table
+construction and search remain untested, and all nine Eye messages unsolved.

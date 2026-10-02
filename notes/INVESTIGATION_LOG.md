@@ -1510,3 +1510,28 @@ and parses no protected numerical body. Root guard and all28 existing tests
 pass, exit0/chunk836ade. All55 generated and39 prior optional artifact bytes
 remain unchanged. Inventory adds optional40; the full pipeline is not rerun.
 All nine Eye messages remain unsolved, and the full-solve goal stays active.
+
+## 2026-10-02: tiny physical suffix BestFirst integration
+
+Root and independent source/AST reviews precede metadata freezes and separate
+run admission. The sole fixed tiny controls exit0/chunk185aed; resultSHA:
+445583bd7ff82a1d3668d960613e962331e16fd07976e84f85417c5667b5ff11.
+The frozen independent saved-output audit exits0/chunkc6d2d3; auditSHA:
+fbef3b38ef6846e59dae8379832ae75ab30c949d0d07c9c0501513c363e064d0.
+All216 literal keys agree, with valid18/12/72/18/0 and integer C_d minima
+715/939/1330/66/none. Actual-state/query reconstruction checks396 physical
+full-case and46 cap captures;27 synthetic queue captures remain separate.
+Nine cap cases pass, including queued-goal UNKNOWN and exact-boundary goal
+popping. The proof does not reconstruct the uncaptured whole heap or runtime,
+and inherits F/U/cost proofs without rerunning the kernel or old controls.
+Full-size capacity and actual Eye inference remain untested.
+
+Root source review admits one byte archive construction, exit0/chunk518266:
+3218057bytes,18local+170inherited=188 resolved members. ArchiveSHA:
+edd88f8863afba417477eb2a570eace31986f243ddc8f45bc555ab5c756417de.
+The guarded default and all28 existing tests pass, exit0/chunk068aa8.
+Exactly5archives are read; all inheritedJSON and current controls remain
+opaque; captured owners/native/numerical/physical proofs do not execute.
+All55 generated and40 preceding optional artifacts retain their hashes.
+The inventory adds optional41 and its default command, without a full
+pipeline rerun. All nine Eye messages remain unsolved; full-solve staysactive.
