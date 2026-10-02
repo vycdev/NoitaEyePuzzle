@@ -45,6 +45,7 @@ REBUILT_FILES = [
     "results/adjacent_prefix_state.json",
     "results/adjacent_hit_budget.json", "results/adjacent_second_anchor.json",
     "results/whole_finnish_source_probe.json",
+    "results/adjacent_normalization_bound.json",
 ]
 OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.asm",
                    "results/native_initializer_emulation.json", "results/mechanism_probe.json",
@@ -64,7 +65,8 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "results/adjacent_native_long_recipe.json",
                    "results/adjacent_native_long_attempts.json",
                    "results/adjacent_local_gram_attempt.json",
-                   "results/adjacent_local_family_attempt.json"]
+                   "results/adjacent_local_family_attempt.json",
+                   "results/adjacent_partial_crib_attempts.json"]
 
 
 def main() -> None:
@@ -116,6 +118,8 @@ def main() -> None:
                 ["scripts/adjacent_native_long.py"],
                 ["scripts/adjacent_local_gram_probe.py"],
                 ["scripts/adjacent_local_family_probe.py"],
+                ["scripts/adjacent_normalization_bound.py"],
+                ["scripts/adjacent_partial_crib_archive.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]

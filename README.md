@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 54 generated artifacts and twenty-eight archived optional audits.
+hashes of 55 generated artifacts and twenty-nine archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -206,6 +206,15 @@ that run. An [equivalent second-output anchor](notes/ADJACENT_SECOND_ANCHOR.md)
 retains all training equalities and also finds no key at its fixed 100k-node
 cap. Their proof controls and saved attempts replay in the default rebuild;
 neither establishes an Eye decoder.
+
+The [normalized-alphabet bound](notes/ADJACENT_NORMALIZATION.md) excludes62
+of the114 consecutive-letter maps under each declared text normalization.
+It needs the same map across the first eight bodies, but no common reset or
+motif assumption. Fourteen of20 local offsets, including the sole maximal
+context pass, fail this global extension condition. Six local offsets and
+the original ASCII map remain possible under this bound. The separate
+[partial-crib archive](notes/ADJACENT_PARTIAL_CRIB.md) preserves five matched
+eight-rank calibration attempts; all remain UNKNOWN with no recovered key.
 
 ## Workspace
 

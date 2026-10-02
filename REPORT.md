@@ -682,3 +682,32 @@ UNKNOWN with 32 maximum assigned cards and no complete candidate. The private
 fixture is not read during that run, and held-out evaluation remains empty.
 This partial-crib recovery test has not passed; the actual Eye key remains
 unrecovered. The frozen trial is retained in the local scratch directory.
+
+The [partial-crib archive](notes/ADJACENT_PARTIAL_CRIB.md) now preserves five
+same-input attempts, including interior return12, common-first return12,
+and a globally linked BV formulation with Z3 and cvc5. The three searches
+hit their fixed100,000-node limits; both BV backends hit120,000-ms limits.
+Every run returns no candidate and leaves withheld evaluation empty.
+Z3's32 tiny fixtures match all1,216 literal keys and17 surviving cycles;
+the unchanged formula also passes cvc5's16 SAT/16 UNSAT fixtures. This
+confirms small-model correctness without demonstrating83-card recovery.
+Offline replay checks archived bytes and saved outcomes without solver
+imports or timed search regeneration. The recovery gate remains unpassed.
+
+An [exact normalized-alphabet bound](notes/ADJACENT_NORMALIZATION.md) narrows
+the local character-map family. West2 body[20,21,22] is [12,21,12]. Under
+the adjacent rule, its two later ranks require00 or a+b=84. Neither frozen
+normalization permits00. Exactly52 of114 maps admit a nonzero return pair;
+62 are excluded under each normalization, independently of keys, reset or
+motif assumptions. This requires one shared map and normalization across
+the first eight bodies; East1 alone contains no two-gap witness.
+
+Eight of the14 archived local pairs, at14 of20 offsets, fail this global
+normalized-alphabet condition. This includes candidate19/minus_b70, whose
+only return pair would be consecutive spaces. Its local eleven-character
+capacity remains true; it cannot extend under the shared normalized-text
+premise. Six local pairs at six offsets and the original plus_b33 map are
+not excluded. Literal controls cover559,284 three-event cases; an independent
+implementation imports no producer and checks all228 map/policy rows,
+five raw witnesses and20 unchanged context records. No plaintext or Eye
+key is recovered, and the all-nine goal remains active.

@@ -803,3 +803,95 @@ and context outcome without changing the archive. The full 54-generated /
 all 28 tests. Capture: scratch/checkpoint-localfamily-pipeline.log. The
 partially supervised calibration sources and attempt remain local scratch
 evidence, outside this durable map/context artifact inventory.
+
+## 2026-10-02: same-fixture partial-crib follow-up
+
+The frozen interior return12 attempt stops UNKNOWN at100,000 nodes:
+33 maximum assigned cards,115,806 edges,418 reverse edges, zero terminal
+permutations and candidates. A common-first frame uses exactly the same727
+post-crib domain masks, but starts at one assigned card. It also stops UNKNOWN
+at100,000 nodes,32 maximum assigned cards and26,895 edges. Its1,268,200
+return-domain reductions supply no key. Search-order changes and nonisolated
+telemetry justify no speed comparison. Neither evaluates the private fixture.
+
+A new exact QF_BV model links rank classes globally, fixes only the eight
+public ranks, normalizes the common first card to slot0 and aliases emitted
+successor coordinates. Complete tiny sets match1,216 literal cyclic keys
+and17 survivors across32 fixtures, with207 physical-head message replays.
+The one120,000-ms Z35.1.0 trial times out with no candidate. The same exported
+formula, SHA256896ec9579639e6415e7819ff80f8b82bebf677fcb25e9ecf37f0decf28538ba8,
+passes cvc51.4.1's16 SAT/16 UNSAT tiny cases and192 physical-head message
+replays, then also times out at120,000 ms. No syntax conversion, package
+installation or private-rank input occurs. All five matched eight-rank
+attempts are preserved in an optional26-member archive. Default replay
+verifies saved bytes/status and imports no solver; it does not recount the
+timed UNKNOWN searches. The partially supervised recovery gate remains
+unpassed, and no Eye inference follows these trials.
+
+The pushed0f1ea3f checkpoint was fetched into the existing independent
+remote clone and checked out there. Its new default family replay and
+committed-blob verification pass all109 evidence files with a clean
+checkout. This was not a complete fresh rebuild of0f1ea3f.
+
+## 2026-10-02: exact normalized-alphabet return certificate
+
+A whole-body normalization consequence narrows the already declared114
+maps without key inference or source selection. After an emission, its
+card sits at relative1. For a following nonrepeating rank a it moves to0
+when a=0, otherwise84-a. Thus a two-gap ciphertext return requires00 or
+a+b=84. Letters-only cannot contain0; collapsed-space text cannot contain00.
+The SAME declared map and normalization must hold across the eight bodies.
+West2 body[20,21,22]=[12,21,12] supplies the first witness. There are five
+witnesses across the first eight; East1 alone has none. No common reset,
+identical-plaintext motif assumption or ninth-message input is needed.
+
+For each normalization,62 maps fail and52 remain. This excludes eight of
+the14 local map/fragment pairs, at14 of20 offsets, under the global premise.
+All three letters-only pairs fail. The six remaining collapsed-space pairs
+are not keys or identified plaintext. Original plus_b33 remains possible.
+The sole maximal local-context pass, candidate19/minus_b70, is globally
+excluded because its ranks45..70 cannot sum to84 and would require repeated
+spaces. Its previously verified local capacity result remains unchanged;
+separate-message maps or unnormalized repeated spaces invalidate this bound.
+
+The standalone stdlib producer verifies559,284 absolute-ring three-event
+controls, all physical first heads at N3/5/11/83,6,724 relabeled pairs and512
+normalization cases. An independent literal-deck audit imports no producer
+and matches159,848 rank-pair cases, all228 map/policy rows, five raw witnesses
+and20 preserved context records. The result SHA256 is
+afb80c73a9b5021df67004f624cc6ab5075b818da3b0b71554be3a22ed48c7aa.
+The all-nine goal remains active; no Eye key or plaintext is recovered.
+
+The full55-generated/29-optional offline rebuild passes all28 tests and
+111 raw/generated/optional byte checks. Initial PowerShell stderr
+redirection incorrectly reports NativeCommandError on unittest's successful
+stderr output, despite reaching the final all-passed line. A second run
+captures stdout/stderr inside Python and explicitly returns child exit0.
+Capture: scratch/checkpoint-normalization-python-pipeline.log; status:
+scratch/checkpoint-normalization-python-status.json. No failed experiment
+or test is suppressed.
+
+## 2026-10-02: prospective24-symbol English prefix capacity
+
+A separate frozen local scan tests every24-character offset in the SAME
+3,706 English cells and both normalizations, under the52 maps remaining
+after the global alphabet bound. The raw first-trio body[0,24) is shared
+and has20 distinct output classes. The first source rank remains physically
+free; only its23 tail actions determine the local equality pattern. This
+test needs no known initial order, source-word selection or common reset.
+Letters:30,255 offsets/26,555 distinct fragments. Spaces:41,560 offsets/
+35,553 distinct fragments. All104 map/policy rows match zero times.
+
+The recipe is frozen before match counting, SHA256
+cc3394552aba044fc229a0c1d3b0aefa015bdb592ad68a37ce515a4a3b31117b.
+Producer controls cover312 positive/negative fixtures and25,896 physical
+first-head cases. An independent pre-count character-loop audit verifies
+every source/normalization/offset digest and936 materialized deck controls.
+A separate post-count deque implementation imports no producer and repeats
+all3,229,616 distinct map/fragment cases; every row, count and empty
+candidate list agrees. Result SHA256:
+2115847aa06e044391e84608b0e87ab82c720e606c02a5cc23c9fba9488e0422.
+The new prefix source, recipe and audits remain in scratch/adjacent_prefix24
+and associated scratch scripts, outside the111-file durable inventory.
+This excludes only this finite source/policy/map prefix pool, supplies no
+general language or cipher exclusion, and recovers no Eye plaintext or key.
