@@ -967,5 +967,40 @@ not reconstruct the full uncaptured heap, runtime or mutation tests.
 
 Optional41 preserves 18 local members and inherits 170 disjoint members.
 Its default reads five archives for hashes, AST syntax and small provenance;
-new controls and all inherited JSON bodies stay opaque. Full-size table
-construction and search remain untested, and all nine Eye messages unsolved.
+new controls and all inherited JSON bodies stay opaque. That historical tiny
+stage executes no full-size work; the separate extension below has its own
+proof and comparison. All nine Eye messages remain unsolved.
+
+The [full-size suffix comparison](notes/ADJACENT_LANGUAGE_SUFFIX_FULLSIZE.md)
+compiles the fixed N83/H3138/K27 table once. The separate independent
+saved-successor checker validates all 922 rows and 240,138,588 cells, including
+914 predecessor and eight terminal rows. Aggregate legal candidate visits
+are 6,185,336,904 across 914 calls, above 2^32; this does not demonstrate an
+individual native ABI counter crossing that boundary. The reader exposes
+only immutable mapped scalar cells, and the engine preserves the original
+physical transitions, head freedom, generated-child cap and first-goal-pop
+selection under the integer C_d objective.
+
+The sole comparison on the same consumed public Finnish fixture returns
+UNKNOWN at 100,000 generated children, with no candidate or private/ninth
+read. Captured maximum popped layer is 18 versus six in the earlier bound.
+The frozen postcheck validates 61 bounded saved states and 761 scalar
+comparisons, along with the 546,217 mapped-read partition and closure.
+It does not replay the full heap or establish recovery, true rational MAP,
+old floating-point ordering or key uniqueness. Both recovery gates remain
+unpassed; no actual Eye mechanism or plaintext is identified.
+
+Optional42 preserves 980 local members, including 922 opaque progress files,
+and inherits 188 disjoint members. Its six-archive default passes byte,
+source AST, configuration and provenance checks while numerical bodies,
+index and ledger remain opaque. The 960,558,448-byte table and its
+240,149,062-byte gzip are explicitly omitted from Git. A separate bounded
+byte-only gzip integrity check passes, but a clean clone cannot query the
+table or reproduce mapped search alone. No release upload has occurred.
+
+A narrow analytic note also excludes a complete visible 83-codebook direct
+readout from three fixed offsets of one five-color 83-cycle: the coordinate
+histogram multisets disagree, whereas translated views must agree. Its
+hidden-codebook, larger/subset-cycle, changing-offset and separate-header
+exceptions remain explicit. The two archived subsequent G design notes are
+prospective text, with no new implementation or trial.

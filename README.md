@@ -293,13 +293,20 @@ the key and withheld-message recovery gate remains unmet.
 The [native suffix-bound kernel](notes/ADJACENT_LANGUAGE_SUFFIX_KERNEL.md)
 tracks one physical card through future observations and deck operations.
 Its tiny independent audit checks all 4,226 saved cells and 216 complete
-keys. This stronger relaxation has not yet been tested in full-size search;
-all nine Eye messages remain unsolved.
+keys. The separate full-size extension is recorded below; all nine Eye
+messages remain unsolved.
 
 The [tiny physical suffix BestFirst integration](notes/ADJACENT_LANGUAGE_SUFFIX_BESTFIRST.md)
 also passes independent checks of all 216 complete keys and the fixed cap
 cases. Its first returned keys minimize the integer objective on those tiny
-cases. Full-size search with this bound remains untested.
+cases. Those controls establish tiny-case correctness.
+
+The [full-size suffix comparison](notes/ADJACENT_LANGUAGE_SUFFIX_FULLSIZE.md)
+independently checks all 922 saved rows and 240,138,588 cells. Its sole search
+on the same Finnish fixture reaches 100,000 generated children with no
+candidate, having popped states through layer 18 versus the earlier six.
+The recovery gates remain unmet. The large table and gzip stay outside Git;
+a clean clone verifies the archive but cannot reproduce mapped search alone.
 
 ## Workspace
 

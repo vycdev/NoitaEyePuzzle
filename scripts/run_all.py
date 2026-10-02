@@ -78,7 +78,8 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "results/adjacent_language_block_attempt.json",
                    "results/adjacent_language_bestfirst_attempt.json",
                    "results/adjacent_language_suffix_kernel_attempt.json",
-                   "results/adjacent_language_suffix_bestfirst_attempt.json"]
+                   "results/adjacent_language_suffix_bestfirst_attempt.json",
+                   "results/adjacent_language_suffix_fullsize_attempt.json"]
 
 
 def main() -> None:
@@ -144,6 +145,7 @@ def main() -> None:
                 ["scripts/adjacent_language_bestfirst_archive.py"],
                 ["scripts/adjacent_language_suffix_kernel_archive.py"],
                 ["scripts/adjacent_language_suffix_bestfirst_archive.py"],
+                ["scripts/adjacent_language_suffix_fullsize_archive.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]
