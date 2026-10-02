@@ -224,6 +224,14 @@ at the next output in all three first-family bodies. Its map also fails
 the shared normalized-alphabet return condition. These finite source tests
 recover no Eye plaintext or key.
 
+The [coupled return filter](notes/ADJACENT_PAIRED_RETURNS.md) preserves
+correlations between two Eye symbols. Tiny exhaustive controls show it is
+stronger than separate return filters. Its first-eight test removes one
+possible rank under the contiguous30 prior and excludes no additional
+family. Shared-prefix domains are already identical, so merely joining
+those variables cannot strengthen this propagation fixed point. Global
+deck consistency and the Eye plaintext remain unresolved.
+
 ## Workspace
 
 | Path | Purpose |

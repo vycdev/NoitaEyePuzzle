@@ -959,3 +959,76 @@ three complete Finnish candidate extensions. A root guard verifies these
 read/import/AST boundaries. The full55-generated/30-optional rebuild returns
 Python child exit0; all28 tests and112 raw/generated/optional byte checks
 pass. Capture: scratch/checkpoint-prefix-capacity-pipeline.log.
+
+Checkpointdd769e6 is pushed. The existing independent remote clone checks out
+that exact revision, runs the new default prefix archive replay and verifies
+all112 committed evidence hashes with a clean checkout. This checks the new
+default and snapshot; it is not a full fresh-clone pipeline rebuild.
+
+A bounded primary-source archaeology lane records Petri Purho's2011 checksum
+update in notes/AUTHOR_OPERATION_LEADS.md. Both APIs default to32 output cells;
+modulus94 is fixed. Indexed public matches expose declarations/implementations
+but no Eye-facing selector or compatible caller. Literal default output
+lengths0/32 match none of the Eye bodies. No adapted parameters, Eye scan,
+source execution or external contact occurs. This finding supplies authored
+background and closes only that literal default transfer; it selects no
+Eye mechanism or plaintext.
+
+## 2026-10-02: exact coupled return propagation
+
+Two tracked cards retain their distinct relative positions through the same
+rotate/swap update. The observed card determines whether the rank selects A,
+B or neither. A forward/backward automaton computes exact local occurrence
+supports; identities of other repeated labels remain relaxed. An independently
+enumerated N5 ABXAB case separates this joint filter from the existing
+single-return/two-gap fixedpoint, with zero complete keys among24 normalized
+decks. No cipher change or source text is introduced.
+
+The frozen first-eight recipe420d76d6622b33534aef19258bb6938a7cb578d68456c9ac5d32e22426c3d90f
+declares the same five rank priors,914 independent event variables,898 two-gap
+and414 unbounded single-return constraints, plus all34 interleaving paired
+windows spanning at most12. Preparation runs no new paired Eye propagation.
+Its280 exact fixtures match48,832 complete-deck cases, and the whole original
+N83 planted procedure retains all914 true ranks. Independent prospective
+review reproduces all five complete old baselines and the entire planted
+fixedpoint, plus1,096 paired support cases and128 single-return controls.
+
+The one real gate completes with exit0. Result SHA256:
+7128067e782c50bf29000d391f434a6048d1890db15d238cb95f49f0eab14d44.
+Contiguous27 was already rejected. Contiguous30 loses exactly rank0 at
+West2 body73/full74, paired constraint25, category AB..A.B anchored at
+body72/73/76/78. ASCII32, raw ASCII mod83 and unbounded priors gain no
+new reduction. All four remain nonempty. An independently frozen set/scalar
+implementation repeats every baseline, full schedule, unchanged application,
+reduction and final mask with no producer imports. Audit SHA256:
+958085cc4559132513e10b382f10af04ecdde411209a4ee0fad6203d5d52d072.
+
+A source-free proof explains the sole removal whenever Q is contained in
+0..M and2M<=N-3. After a first B rank0, A/B occupy0/1; two anonymous moves
+leave A/B adjacent beyond the swap slots. Selecting A moves B to0; the next
+anonymous rank moves B beyondM, contradicting its return. Independent literal
+controls check4,424 tiny rank words and the q3=0 boundary. Generic numeric
+counterexamples at the next maximum include consecutive zeros and do not
+establish normalized-space sharpness.
+
+A proposed literal-prefix-only followup is checked without running another
+gate. All42 prefix classes/131 occurrences already have identical domains
+in all four survivors; every local constraint uses a joined class at most
+once. Two independent audits verify unchanged local mask tuples, including
+all5,384 book/application inputs. Thus the existing unary occurrence-support
+fixedpoint also remains fixed after those joins. Shared reset can still
+matter to a global satisfying assignment or deck key; it supplies no extra
+pruning under this propagation alone. No larger gap, additional alphabet,
+key search cap, Eye plaintext or solution claim follows this weak result.
+
+The durable paired archive preserves22 exact members. Its stdlib default
+regenerates only the raw window selection, prefix-mask stability and tiny
+literal controls:24 complete N5 keys,4,424 low-rank words and five generic
+boundary positives. The complete real fixedpoint audit remains captured
+evidence; full-size propagation and its owner's work counters are not
+regenerated or independently recounted by the default. A root read/import/
+AST guard and targeted28-test run pass. All prior55 generated and30 optional
+artifact bytes remain unchanged. The inventory adds the31st optional archive
+and its default command; all113 evidence hashes verify. The unchanged full
+pipeline is not repeated for this archive-only integration. Capture:
+scratch/checkpoint-paired-targeted-checks.log.

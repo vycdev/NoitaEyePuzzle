@@ -111,3 +111,14 @@ solvability guarantee, and is independent of the unreviewed video narration.
 Root independently reads the ownership and follow-up posts on
 [thread page190](https://forums.somethingawful.com/showthread.php?noseen=0&pagenumber=190&perpage=40&threadid=3899511);
 the reviewer checks all three stable post IDs against public HTML.
+
+## Bounded primary operation archaeology, checked2026-10-02
+
+[Author operation notes](AUTHOR_OPERATION_LEADS.md) preserve a dated Petri
+Purho checksum implementation and its exact primary revision, source hash,
+API defaults and indexed-callsite limits. Its literal nonempty default emits
+32 characters from94 possible values after processing the whole input; no
+Eye body has that length. No inspected caller selects a compatible Eye
+configuration. This is authored background rather than an Eye-facing
+instruction, generator attribution or decoder. The operation is not adapted
+to83 states or panel lengths and no new Eye parameter scan is performed.

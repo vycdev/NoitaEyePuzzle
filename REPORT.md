@@ -725,3 +725,26 @@ audit agrees. This closes only the declared finite source/policy/map pools,
 and leaves the generating mechanism, key and content unresolved. Default
 archive replay checks saved count evidence and regenerates the cheap local
 extension; it does not repeat either complete source scan.
+
+The [coupled two-card return gate](notes/ADJACENT_PAIRED_RETURNS.md) is a
+stronger necessary filter for the same adjacent rule. An exact five-card
+case passes separate return and two-gap propagation yet has no coupled
+path or full deck key. The prospective gate uses only the first eight
+raw bodies,914 independent rank variables, all1,312 existing constraints
+and every one of34 interleaving return windows with span at most12. No
+reset, source, motif or literal-prefix rank equality is assumed. Complete
+small controls agree, and the whole83-card planted procedure retains all
+914 true ranks. The real result removes only rank0 at West2 body73 under
+the contiguous30 prior. The three other surviving priors gain no pruning;
+no new family is excluded. Independent reconstruction checks every
+application, including unchanged constraints and all final domains.
+
+A compact low-rank proof explains that removal: for the observed pattern
+AB..A.B, a first B rank0 is impossible when all ranks are at mostM and
+2M<=N-3. Literal controls verify the proof and show a generic numeric
+counterexample atN83/M41; that counterexample permits consecutive zeros.
+Separately, all42 shared-prefix classes have identical final domains, and
+no local constraint repeats a joined class. Joining those classes alone
+cannot improve the current unary propagation. This does not rule out help
+from jointly satisfying rank assignments or shared-deck consistency. No
+key, plaintext or complete generating mechanism is recovered.

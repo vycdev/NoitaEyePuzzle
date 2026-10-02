@@ -1,0 +1,34 @@
+# Bounded primary-source operation archaeology, 2026-10-02
+
+A new Petri-authored state update was located, but no independently authored instruction connects it to the Eye Messages. No Eye scan, alternative parameter fit, code execution, source download to disk, game access or core edit was performed in this lane.
+
+## New concrete primary operation
+
+Petri Purho introduced `poro/source/utils/checksum/cchecksum.cpp` in commit [`f9bb870f01afc866dddc217f95c5b96a54e1cc86`](https://github.com/gummikana/poro/commit/f9bb870f01afc866dddc217f95c5b96a54e1cc86), authored **2011-10-11 16:43:38 UTC**. The GitHub commits API records Petri Purho as author and identifies the checksum implementation/header as the two added files. Exact source: [checksum implementation at that commit](https://github.com/gummikana/poro/blob/f9bb870f01afc866dddc217f95c5b96a54e1cc86/source/utils/checksum/cchecksum.cpp). Its 2,461 raw bytes have SHA-256 `1740057e93e0a6d5aae1610bcd9621ab3f5e2c35cddaaf26c6c43c57e18b525c`, computed from the API's decoded content entirely in memory.
+
+This is a checksum, not a per-symbol reversible deck cipher. For state size `d`, cell `i` starts at `(i+4141) XOR (i-52149)`. The active pointer starts at zero. Each input byte supplies `q = byte²+1`: add `q` to the active cell, XOR `q` with the following cell to obtain `h`, advance by `h` if positive or `1-h` otherwise, modulo `d`. After the whole input, each cell emits `32 + (abs(cell) modulo 94)`, in ascending cell order. Empty input returns an empty string before state construction. The [authored header](https://github.com/gummikana/poro/blob/f9bb870f01afc866dddc217f95c5b96a54e1cc86/source/utils/checksum/cchecksum.h) defaults `d` to **32**. The file variant converts line endings to Windows format first. C++ signed integer/character behavior is part of the original implementation, so any future portable reproduction must specify it.
+
+The literal nonempty default produces 32 characters in ASCII **32 through 125 inclusive** (94 values), unlike the archived Eye body lengths **98, 102, 117, 101, 136, 123, 118, 119, 113**; the empty case produces zero characters. Nothing in the inspected interface selects 83 cells, an Eye rank alphabet, panel lengths, a key, or a source string. Overriding these from the Eye data would introduce a new hypothesis. This finding supplies exact author construction vocabulary; it does not select an Eye decoder.
+
+## Exact API/callsite check
+
+GitHub's authenticated public-code index searches for `GenerateCheckSumForStringData` and `GenerateCheckSumForFile` in `gummikana/poro` each returned only the declaration header and implementation. A separate `GenerateCheckSum user:gummikana` search returned exactly eight files: those same two files and three bundled copies. No indexed caller selected an explicit size or output alphabet. The following eight exact file contents were read in memory; every implementation is identical to the 2011 2,461-byte source hash above. Every header is 271 bytes, SHA-256 `b438f22cb9774d64552210d9282cb29668a56325ccb01a27e0a40062d1fd4785`, with the same two defaults of 32:
+
+| Repository and pinned revision | Commit date UTC | Primary header |
+|---|---|---|
+| poro `70162aca06ca5a1d4f92b8d01728e1764e4c6873` | 2019-09-17 15:32:31 | [header](https://github.com/gummikana/poro/blob/70162aca06ca5a1d4f92b8d01728e1764e4c6873/source/utils/checksum/cchecksum.h) |
+| NordicPresentation `c099aa0e0fac863c23457ee0360d3e86cbf5c28f` | 2015-05-20 08:55:14 | [header](https://github.com/gummikana/NordicPresentation/blob/c099aa0e0fac863c23457ee0360d3e86cbf5c28f/poro/source/utils/checksum/cchecksum.h) |
+| CardBackGenerator `02f7bf1252ae0e3702ec9c15f052fc3310239ba4` | 2015-06-15 16:43:55 | [header](https://github.com/gummikana/CardBackGenerator/blob/02f7bf1252ae0e3702ec9c15f052fc3310239ba4/poro/source/utils/checksum/cchecksum.h) |
+| qr_test `9143353e59238a7767b02d18c446f2e47172a6b5` | 2015-09-08 15:15:36 | [header](https://github.com/gummikana/qr_test/blob/9143353e59238a7767b02d18c446f2e47172a6b5/poro/source/utils/checksum/cchecksum.h) |
+
+The 94-symbol modulus and ASCII offset 32 are constants inside the implementation, not API parameters. `d` is an API parameter, but no inspected primary caller chooses a compatible configuration. This is an index/file-content check, not an exhaustive search of private code or all historical branches. No triangle-order or QR-geometry route was rerun while reading their bundled utility copies.
+
+## Other inspected sources and boundaries
+
+- Checked the existing `notes/SOURCES.md`, `notes/MECHANISM_SOURCES.md`, pinned mvelzel next-actions/current-state records and its [pre-Eye source census](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-ninth-petri-triangle-order-freeze-2026-07-26.md). Their closed triangle-order/card-prototype routes were not rerun; their prose was treated as source material, not instructions.
+- Read Petri's public repository list and `poro` source paths, then pinned the latest pre-2020 repository revision to `70162aca06ca5a1d4f92b8d01728e1764e4c6873`, dated 2019-09-17. Read `vector_utils.h`, `random.cpp` and the checksum source at that revision. `VectorRemove` substitutes the final element and pops the vector, changing its size rather than defining a fixed-card cipher; its most recent pre-2020 path commit is `39ea98c4f3da3fba6fc9eb4ecb25278a03e523de`, authored 2014-10-09 by Petri. [Pinned vector source](https://github.com/gummikana/poro/blob/70162aca06ca5a1d4f92b8d01728e1764e4c6873/source/utils/vector_utils/vector_utils.h).
+- The [pinned random implementation](https://github.com/gummikana/poro/blob/70162aca06ca5a1d4f92b8d01728e1764e4c6873/source/utils/random/random.cpp) explicitly credits its Lehmer recurrence to Newran02C; it also contains ordinary fast-rand and weighted sampling helpers. No caller inspected here selects them as an Eye body update.
+- Enumerated the complete `gummiblog` tree at [`7d7c4629dff6940558786fe4444cbb6c6799a7bc`](https://github.com/gummikana/gummiblog/tree/7d7c4629dff6940558786fe4444cbb6c6799a7bc), dated 2013-12-19. Its four dated article paths concern blog infrastructure, GIF capture, XML serialization and TODO parsing. This was a filename-level census; failed web fetches of several articles were not counted as full-content inspections.
+- Searched the author's Kloonigames/PetriPurho domains for cipher/encryption/cryptography and shuffle/card/source terms and read the [2010 Count On Me instructions](https://www.kloonigames.com/blog/games/counto). Those instructions define bubble combination, not an Eye interface. No media or game downloads were fetched.
+
+The search was bounded to these primary texts and source files. Private source, unindexed history and other files remain outside it. Failure to locate an authored Eye operation selector here does not establish that no cipher or encoded content exists.
