@@ -807,3 +807,21 @@ search trace. The original child-only timing was not repeated or used as a
 same-session benchmark. Default replay verifies the exact archive and cheap
 literal controls without rerunning the trials. The full-size recovery gate
 remains unpassed; no Eye inference or ninth-message prediction follows.
+
+The [global seeded calibration](notes/ADJACENT_GLOBAL_SEEDED.md) retains
+all future occurrence supports, intersects their shared rank classes and
+rebuilds exposed token constraints to a fixed point. Its pure bounded cache
+keeps exact support masks; physical class IDs and token images stay outside.
+Eight complete tiny cached/uncached traversals preserve identical key sets
+and non-cache outputs. Independent literal and support controls pass before
+the single frozen original-plant trial.
+
+That trial reaches 100,000 nodes with no candidate. Its captured work reports
+465,251 rank-value removals, 3,175 token removals and 91,906 cache hits from
+93,934 requests. These are cumulative branch-work counts, not distinct
+global assignments or recovered plaintext. Changed descendant choices make
+the maximum 30 assigned cards incomparable as search coverage to the old
+maximum 51. The post-verifier was frozen before execution; configuration,
+withholding and stop checks pass, while counters and timing remain telemetry.
+The full-size key/heldout gate remains unpassed. Default replay preserves
+the exact evidence without repeating full-size search or tiny traversals.

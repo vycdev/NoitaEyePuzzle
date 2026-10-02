@@ -1174,3 +1174,57 @@ the same authored heads and no verified all-nine decoder in the inspected
 files. Exact provenance and scope are in notes/MECHANISM_SOURCES.md. This
 does not cover uninspected repositories, private chats or spoken video
 content. The all-nine solve goal remains active and unsolved.
+
+## Global future supports and bounded cache, 2026-10-02
+
+The next frozen design retains all seeded suffix supports, intersects every
+occurrence belonging to a global rank class, propagates those copied domains
+and rebuilds exposed token constraints to a fixed point. First-event support
+uses the union of retained candidate ranks. A future singleton is not an
+emission or an observed used rank. Eight complete tiny cached/uncached
+traversals preserve the exact full key sets and non-cache outputs.
+Independent controls check literal keys, occurrence supports, alias grouping
+and a complete-keyed immutable LRU cache. Trial capacity is fixed at 4,096.
+
+The original seed 8305102, first-eight 914 events, 122 suffix columns, ASCII32
+rank set, normalization and 100,000 total nodes remain fixed. The prospective
+driver audit passes before execution. Root admission verifies 35 exact file
+bindings and the independent post-source/freeze. Those post files are frozen
+before started/result records exist. Inference receives no key, numeric
+plaintext or ninth ciphertext. Exactly one cached-global-joint trial exits 0.
+
+It returns unknown at the node limit, with no candidate, 140,773 processed
+edges and at most 30 assigned cards. Captured work includes 465,251 rank-value
+removals and 3,175 exposed-token removals across branch-owned copies, rather
+than distinct values removed from one global initial-domain system. The cache
+reports 93,934 requests, 91,906 hits, 2,028 misses and no evictions. Elapsed
+time is 51.489532 seconds. Globally carried masks can change descendant MRV
+choices, so the prior maximum 51 cards and 210,307 edges do not measure an
+equivalent traversal or coverage. No child-only, uncached or global-single
+full-size rerun is performed.
+
+The frozen postcheck runs exactly once, exit 0 PASS, with audit SHA256
+b5bea0de33828122669c04b63b74d3420e652029671f3b82fd203346dce7660e.
+It independently checks public generation, configuration, source bindings,
+stop metadata and withholding, plus shape/group arithmetic for 20 saved
+support captures. It does not reconstruct support kernels, every application,
+queue/cache/search counters or timing. The ninth has 113 events, with 93
+beyond its longest shared training prefix. There is no candidate to validate
+against it; the full-size key/heldout gate remains unpassed.
+
+The durable archive resolves 26 new exact members and 43 from the preceding
+seeded-frontier archive. Default replay reads only these two archives, checks
+hashes, ASTs, configuration and captured summaries, and recomputes one fixed
+18-word candidate-union/alias/cache-value control. It executes no archived
+Python and repeats no saved tiny traversal, cache-request suite, N83 inference
+or timing. The future-rank branching design is a separate prospective lane
+outside this completed trial's frozen evidence. No Eye inference or new model
+exclusion follows; all nine messages remain unsolved.
+
+Root's read/import/AST guard passes with exactly two archive reads. Archived
+Python is rejected by content hash or filename unless compiled only to AST;
+archived module imports and solver/subprocess imports are blocked. All 28
+tests pass, and every prior 55 generated and 34 optional artifact keeps its
+exact bytes. The inventory adds the 35th optional archive and its default
+command. The complete pipeline is not repeated for this integration.
+Capture: scratch/checkpoint-global-seeded-targeted-checks.log.

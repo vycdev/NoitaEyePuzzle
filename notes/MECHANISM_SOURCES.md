@@ -118,7 +118,7 @@ A fresh, bounded read-only GitHub API check found the same public heads for
 [mvelzel/eye-vibe](https://github.com/mvelzel/eye-vibe/commit/0ba8ca9ed4660d74f68abafa3e4743935222e885),
 [GarethLowe/Noita-Eyes](https://github.com/GarethLowe/Noita-Eyes/commit/bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5)
 and [hansborr's scratchpad](https://github.com/hansborr/noita-eye-puzzle-scratchpad/commit/9751313b6a68758e5f033689014514b88bf0bc7f).
-Their respective commit dates are July31, August10 and July21, 2026. Each
+Their respective commit dates are July 31, August 10 and July 21, 2026. Each
 returned one public branch and an empty release list. These are the same
 research revisions already inspected; no closed experiment was repeated.
 
@@ -127,7 +127,7 @@ H6 collision update as inconclusive and supplies no all-nine plaintext or
 developer-selected operation. Its decoded 36,059 bytes have SHA256
 `2c5aaeba8e36076607ef3f75f14e5ebe853851d2dbcd264f6bf12f53f81b63e0`.
 Petri's poro head remains `70162aca06ca5a1d4f92b8d01728e1764e4c6873`
-(September17,2019); the named checksum implementation/header hashes match
+(September 17, 2019); the named checksum implementation/header hashes match
 the prior authored-source audit exactly. No new Eye configuration follows.
 
 Selected API records are saved locally in `scratch/current_primary_audit.json`,
@@ -139,3 +139,27 @@ These hashes record capture provenance, not replayable complete responses.
 This refresh covers named repositories and files, not all online research,
 Discord or private code. The lane stops without a new operation, parameter
 adaptation, Eye inference or calibration. The solve remains open.
+
+## Bounded discovery beyond the known repositories, 2026-10-02
+
+One batch of four targeted queries followed exactly three authored pages.
+No inspected page supplies a reproducible all-nine solution or a
+developer-authored operation selector. This is a bounded discovery result,
+not a census of public or private research.
+
+[Thimble's September 10 expedition post](https://moltstack.net/thimble/all-hands-eyes-three-principles-for-a-swarm-across-websites)
+describes a hoped-for future solve. Its byline is not verified as a developer.
+The inspected [Lymm37/noita-telescope overview](https://github.com/Lymm37/noita-telescope)
+describes a seed/world tool and gives no Eye decoder; no source-code census
+or pinned latest revision was obtained. The
+[original Steam solve claim](https://steamcommunity.com/app/881100/discussions/0/4852155152090234980/)
+is dated September 20, 2024, with displayed timezone unspecified. Its author
+declines disclosure and supplies no key, plaintext or method. Recent index
+crawl dates were not treated as publication dates.
+
+The local selected-evidence capture is
+`scratch/new_primary_solution_discovery.json`, SHA256
+`5a6fc665d3755812885d1cef0d6ccb33243a25e8c1efdce386a0397c91e27b3b`.
+It records queries, triage and scope rather than complete page bytes. Linked
+hubs, further repositories, Discord and video narration were not followed.
+No new cipher configuration or inference was derived from this discovery.
