@@ -1280,3 +1280,76 @@ prior 55 generated and 35 optional artifact retains its exact bytes. The
 inventory adds optional36 and its default command; the full pipeline is not
 repeated. Capture: scratch/checkpoint-hybrid-rank-targeted-checks.log. The
 all-nine solve remains active and unsolved.
+
+## Held-out Finnish model and public language beam, 2026-10-02
+
+The read-only language design is frozen before implementation. The archived
+Gutenberg 45046 corpus is parsed into 50 numbered stories, with title/contents,
+license, decimal headings and story 40's Roman section headings excluded.
+The source/parser/normalization/split/model formula is frozen before counting:
+40 train / 5 dev / 5 calibration by story-ID residue. Folded uppercase letters/spaces use
+rank 0 and 33-58; predictive context length 3, unigram alpha 1/2 and recursive
+suffix interpolation lambda 5 stay fixed. The five calibration stories
+contribute only raw boundary/hash metadata at model-preparation time.
+
+Independent preparation matches 398,974 training units / 467 paragraphs / all 3,138
+integer rows, exact positive / sum 1 probabilities, the hand AB/A toy and the
+development score. The latter checks correctness without selecting a model.
+The beam source and controls are then frozen before 216 tiny literal-key and
+696 transition checks. All five complete key sets, 79 saved advances and six
+bounded controls pass an independent source/record audit. These establish
+small hard-filter/scoring correctness, not 83-card capacity. Early root BOS
+likelihood ties can discard truth at width 64; this limitation is recorded
+before calibration selection.
+
+The precommitted selection marker 8305113 chooses nine nonoverlapping unique
+held-out paragraph prefixes; key seed 8305114 generates one full initial order.
+The source/solver/worker/preflight are frozen before any calibration
+normalization. An independent fixture precheck passes before the single
+preparation, whose 25 eligible paragraphs yield all 83 observed training labels.
+The new input uses 914 first-eight events / 909 trie edges, without imposing the
+Eye copied-prefix graph or 122 motif columns. The wholly withheld ninth has 113
+events. No resampling, source fitting or model/beam tuning occurs.
+
+The prospective post-verifier/source manifest is frozen before any run record.
+Root checks 26 exact bindings and admits one public-input trial at 12:50:30 UTC,
+width 64/100,000 generated children/no time cap/full head preserved. The worker
+loads only public/configuration/code/model bytes and passes seven public
+values plus integer counts to pure inference; generator/raw/private paths,
+seeds, key, plaintext and ninth ciphertext are not inference inputs.
+
+The sole command exits 0 synchronously (chunk 9a76f2), returning UNKNOWN,
+empty_after_beam_truncation, with no candidate. Captured work is 40,491
+children = 40,270 unseen-card + 221 assigned-card attempts, 35 completed edges,
+38,323 beam discards and zero terminal permutations. Captured elapsed is
+0.5506067000096664 seconds. The result hash is
+67ef975efe261bf8b3e76457f7a6ce21a78f2aae80e30f88268ab45281c36a8d.
+
+Exactly one frozen postcheck exits 0 PASS, SHA256
+52bd7671adda95e44bea7d57259c10192268bef68d275583983787706d43b414.
+It rebuilds the public trie/schedule and checks frozen configuration,
+withholding, conservative stop and record arithmetic; full search counters
+and runtime remain telemetry. The candidate None path never reads private,
+ninth or raw corpus bytes. No exact-key/head, training-plaintext or full 113
+ninth validation is performed, so the new language gate remains unpassed.
+The historical random-Q gate remains separately unpassed in every outcome.
+All Eye messages remain unresolved; this trial admits no actual Eye inference
+and excludes no cipher or language.
+
+Optional37 preserves 32 exact-byte model/source/control/protocol/fixture/public
+input/trial/audit/admission/terminal members. Its singleton default reads only
+the archive and parses captured Python to AST without execution. It checks
+stored hashes, bindings, configuration and UNKNOWN metadata, and recomputes
+only the fixed AB/A rational toy. Training, development scoring, calibration
+normalization/selection, key/fixture generation, tiny enumeration, beam
+inference and timing are not regenerated.
+
+Raw/private bytes are omitted; their hashes remain explicit commitments.
+The known raw repository snapshot and deterministic source/protocol/seeds
+could reconstruct the fixture in principle, while this default does not.
+The recorded postcheck's unknown path performs no private/ninth literal
+validation. Root's read/import/content-hash/AST guard and all 28 tests pass,
+with every prior 55 generated and 36 optional byte unchanged. The inventory
+adds optional37 and its default command; the full pipeline is not repeated.
+Capture: scratch/checkpoint-language-targeted-checks.log. The solve goal
+remains active and incomplete.

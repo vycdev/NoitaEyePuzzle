@@ -844,3 +844,39 @@ configuration, withholding and twenty conditional selector snapshots. No
 key is available for ninth-message validation, so the full-size recovery
 gate remains unpassed. Default replay checks archived bytes and metadata
 without executing saved searches, selectors or support kernels.
+
+The [language-conditioned calibration](notes/ADJACENT_LANGUAGE.md) tests a
+different recovery assumption: folded Finnish with spaces mapped to rank 0
+and A-Z to 33-58. A positive character4-gram model is frozen before training
+on 40 stories of the archived Grimm anthology. The other stories split into
+five development and five calibration stories. Independent counts match
+all 3,138 integer contexts from 398,974 characters/467 training paragraphs;
+exact rational probability and development-score checks pass without tuning.
+This is a declared known codebook and source-domain experiment, not evidence
+that the Eyes use Finnish or this operation.
+
+The pure beam searches one shared physical 83-card key with per-message
+resets, full initial-head freedom, fixed depth/node order and occurrence-weighted
+rolling likelihood. Its hard filters preserve every complete key in five
+tiny exhaustive cases; separate controls check transition, scoring, deduplication
+and conservative budget/truncation results. Model probability only orders
+hypotheses. Width 64 can discard the true key, including on early BOS score
+ties before the next character supplies context.
+
+One prospectively sampled held-out fixture contains nine natural paragraph
+prefixes with the same body lengths as the Eyes. It imposes no Eye copied
+topology or suffix equalities. All 83 labels occur in the first eight, whose
+914 events form 909 distinct trie edges. The frozen worker receives only
+these ciphertexts and the model; private truth and all 113 ninth events stay
+withheld. It returns UNKNOWN after 35 edges, when a previously truncated beam
+becomes empty: 40,491 children, 38,323 discarded hypotheses and no candidate.
+Elapsed 0.550607 seconds and search counters remain captured telemetry.
+
+The independent verifier frozen before execution passes public configuration,
+topology and record checks. With no immutable candidate, it never opens the
+private key/plaintext/ninth plant. Exact full-key/head and complete ninth
+validation remain unperformed; both language and historical random-Q gates
+are unpassed. Default archive replay checks frozen bytes, ASTs and captured
+metadata plus a fixed rational toy; it repeats no training, selection, fixture
+generation or inference. This bounded failure gives no cipher exclusion or
+Eye plaintext.
