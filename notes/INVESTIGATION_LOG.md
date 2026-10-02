@@ -1228,3 +1228,55 @@ tests pass, and every prior 55 generated and 34 optional artifact keeps its
 exact bytes. The inventory adds the 35th optional archive and its default
 command. The complete pipeline is not repeated for this integration.
 Capture: scratch/checkpoint-global-seeded-targeted-checks.log.
+
+## Hybrid future-rank branching, 2026-10-02
+
+The frozen hybrid selector compares the unchanged selected card's retained
+token count with supported nonsingleton future classes in currently active
+seeded-joint suffixes. It excludes the normalized virtual first class and
+every real ready frontier class, and chooses a rank only on a strict smaller
+domain; ties retain card selection. Future children copy all branch state,
+narrow one class and consume one node before propagation. They do not move
+the physical deck, assign a card or update emitted-rank support.
+
+Four existing tiny complete traversals preserve the saved literal key sets,
+but all have zero production rank decisions. A direct branch-helper partition
+control proves disjoint complete-key support under copied narrowed domains;
+it does not exercise a production recursive rank subtree. Independent audits
+check all captured tiny selector/support contexts and the eleven-source
+full-size adapter closure. The source and constructor are frozen before the
+prospective post-verifier, which is itself frozen before any run record.
+
+Root verifies 58 exact bindings and admits exactly one original seed 8305102
+trial, first-eight 914 events / 122 suffix columns, N83, ASCII32 ranks, normalization,
+cache 4096 and one shared 100,000-node cap. Key, plaintext and ninth ciphertext
+are absent from inference. Session 3731 exits 0 and returns UNKNOWN at the cap,
+with zero candidates, 132,106 edges and at most 29 assigned cards. Captured work
+includes 6,600 future decisions, 22,855 rank children, 1,129,261 rank-value
+removals, 54,722 token removals, 87,663 cache requests / 83,196 hits / 4,467
+misses / 371 evictions.
+These are cumulative branch-work counters; elapsed 74.07008660002612 seconds
+is telemetry and the old searches are not repeated for comparison.
+
+Exactly one frozen postcheck exits 0 PASS, SHA256
+e90d4fc2ba616375c770dd74e2e6cf831594ba12f3486e85ca9938639a5a5cba.
+It reconstructs public generation, static constructor metadata, source and
+configuration bindings, stop/withholding records and twenty conditional
+selector snapshots. It does not recount the whole search or runtime. The
+wholly withheld ninth still has 113 events / 93 beyond its longest shared prefix;
+no candidate exists to validate. The full-size recovery gate stays unpassed,
+and no real Eye inference or model exclusion follows.
+
+The durable archive retains 32 new/bridged exact members and resolves 26
+members from optional35. Default replay reads exactly these two archives,
+checks the eleven-source AST closure and frozen evidence/metadata, and
+literally decodes eleven saved tiny keys plus four direct partition keys.
+It enumerates no keys and repeats no traversal, selector, cache control,
+support kernel, constructor or calibration. Earlier archive files remain
+unchanged.
+
+Root's read/import/content-hash/AST guard passes, as do all 28 tests. Every
+prior 55 generated and 35 optional artifact retains its exact bytes. The
+inventory adds optional36 and its default command; the full pipeline is not
+repeated. Capture: scratch/checkpoint-hybrid-rank-targeted-checks.log. The
+all-nine solve remains active and unsolved.

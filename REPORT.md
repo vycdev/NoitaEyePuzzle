@@ -825,3 +825,22 @@ maximum 51. The post-verifier was frozen before execution; configuration,
 withholding and stop checks pass, while counters and timing remain telemetry.
 The full-size key/heldout gate remains unpassed. Default replay preserves
 the exact evidence without repeating full-size search or tiny traversals.
+
+The [hybrid future-rank calibration](notes/ADJACENT_HYBRID_RANK.md) adds an
+explicit branch over a supported future rank when its domain is strictly
+smaller than the selected card's token domain. A rank branch narrows copied
+domains without moving a deck or recording a hypothetical emission. Both
+decision types consume one shared 100,000-node budget. Four tiny complete
+traversals preserve the saved full key sets but exercise no production rank
+decisions; a direct branch-helper control and independent source/selector
+checks cover that limitation before the full-size run.
+
+The sole original-plant trial activates 6,600 future-rank decisions and
+22,855 rank children, yet reaches the node limit without a candidate. It
+records 132,106 processed edges, at most 29 assigned cards and 74.070087
+seconds. These work counters and timing are telemetry, not an independent
+trace or a coverage-equivalent comparison. The prospective postcheck passes
+configuration, withholding and twenty conditional selector snapshots. No
+key is available for ninth-message validation, so the full-size recovery
+gate remains unpassed. Default replay checks archived bytes and metadata
+without executing saved searches, selectors or support kernels.

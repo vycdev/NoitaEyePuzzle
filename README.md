@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 35 archived optional audits.
+hashes of 55 generated artifacts and 36 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -262,6 +262,12 @@ The [written-video audit](notes/VIDEO_WRITTEN_SOURCES.md) covers FuryForged's
 accessible description and a bounded public comments page. It finds no
 verified developer clue selecting an Eye operation. The narration remains
 unavailable; no claim about its complete contents is made.
+
+The [future-rank calibration](notes/ADJACENT_HYBRID_RANK.md) branches on a
+future rank only when it has fewer choices than the selected card. Its one
+frozen full-size trial exercises this decision but stops at 100,000 nodes
+without a candidate. Independent checks pass; the key and withheld-message
+recovery gate remains unmet.
 
 ## Workspace
 
