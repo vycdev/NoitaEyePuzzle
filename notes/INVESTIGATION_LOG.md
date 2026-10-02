@@ -1482,3 +1482,31 @@ existing tests, exit0/chunkd6d6e9. Every prior55 generated and38 optional
 artifact retains its exact bytes. The inventory adds optional39 and its
 default command; the complete pipeline is not repeated. Capture:
 scratch/checkpoint-language-bestfirst-targeted-checks.log.
+
+## 2026-10-02: native suffix-bound kernel
+
+The dynamic relaxation tracks one designated card through each pre-action
+observation and deck action. Actual prefix history, deck position and progress
+select processed suffix costs; unprocessed messages sharing a root label sum
+costs before minimizing over unused initial slots. This bound dominates the
+unrestricted language suffix bound, with admissibility and consistency.
+
+The first native build preflight rejected a 65-character readobj digest before
+its construction marker or any compiler call. The rejected source/admission
+cohort is preserved. Only that digest and its dependent builder pin changed
+before fresh review and the sole successful build. The tiny controls and
+independent saved-output audit pass all4226 cells,216 complete keys,1218
+valid-key prefix states and58 checker calls. No full-size table, physical
+BestFirst recovery or Eye solution is established. Audit SHA:
+e9491b108eb38467749bfa0b076275c6af4823fefa542bbf51c269d264cb1c23.
+
+The sole byte archive construction exits0/chunk0b8cd6, retaining57 local
+members (53UTF8 and4 base64 native byte payloads) and113 inherited members.
+Archive5300177bytes, SHA:
+1e75d691dada9c5ed73b232440fe07a10e2b25ed0c0fc02995bbcdfdfecfc0ea.
+The default checks exactly4 pinned archives for bytes, AST syntax and small
+provenance. It loads/writes no native payload, imports no captured source,
+and parses no protected numerical body. Root guard and all28 existing tests
+pass, exit0/chunk836ade. All55 generated and39 prior optional artifact bytes
+remain unchanged. Inventory adds optional40; the full pipeline is not rerun.
+All nine Eye messages remain unsolved, and the full-solve goal stays active.

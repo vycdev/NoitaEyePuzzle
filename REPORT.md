@@ -937,3 +937,20 @@ three archives and checks hashes, ASTs, configurations and saved proof/result
 provenance. Large model, controls and input payloads remain opaque JSON.
 Default validation executes no captured source, numerical proof, model or
 table compilation, fixture generation, physical search or telemetry replay.
+
+The [native suffix-bound kernel](notes/ADJACENT_LANGUAGE_SUFFIX_KERNEL.md)
+adds a designated physical card to each language suffix state. Its position
+must agree with each observation before the rotate-left/swap01 action.
+For unprocessed messages sharing a root label, the bound sums their costs
+before minimizing over unused initial slots. Processed messages use their
+actual current deck position and language history. This relaxation is
+admissible and consistent and dominates the unrestricted suffix bound.
+
+The fixed tiny stage and independent saved-output audit pass all 4,226 F
+cells, 216 complete keys and 1,218 valid-key prefix states. Native overflow
+and wrapper rejection controls also pass. This establishes no full-size
+table or physical-search recovery. Optional40 preserves 57 local members,
+including four object/DLL byte payloads, and inherits 113 exact members.
+Its default checks four archives for byte integrity and small provenance;
+numerical bodies remain opaque and native payloads are never loaded or
+written. All nine Eye messages remain unsolved.

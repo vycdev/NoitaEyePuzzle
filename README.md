@@ -290,6 +290,12 @@ reaches 100,000 generated children with no candidate, having popped states
 only through the sixth scheduled edge. The bound is too weak for this test;
 the key and withheld-message recovery gate remains unmet.
 
+The [native suffix-bound kernel](notes/ADJACENT_LANGUAGE_SUFFIX_KERNEL.md)
+tracks one physical card through future observations and deck operations.
+Its tiny independent audit checks all 4,226 saved cells and 216 complete
+keys. This stronger relaxation has not yet been tested in full-size search;
+all nine Eye messages remain unsolved.
+
 ## Workspace
 
 | Path | Purpose |
