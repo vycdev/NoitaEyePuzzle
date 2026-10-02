@@ -111,3 +111,31 @@ local patching. It supplies no new key and does not identify the authors'
 pre-storage cipher. A useful next source must specify an operation with an
 Eye-facing interface or supply original offline generator/codebook material;
 themes and numerical overlaps cannot choose one.
+
+## Current primary-source refresh, 2026-10-02
+
+A fresh, bounded read-only GitHub API check found the same public heads for
+[mvelzel/eye-vibe](https://github.com/mvelzel/eye-vibe/commit/0ba8ca9ed4660d74f68abafa3e4743935222e885),
+[GarethLowe/Noita-Eyes](https://github.com/GarethLowe/Noita-Eyes/commit/bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5)
+and [hansborr's scratchpad](https://github.com/hansborr/noita-eye-puzzle-scratchpad/commit/9751313b6a68758e5f033689014514b88bf0bc7f).
+Their respective commit dates are July31, August10 and July21, 2026. Each
+returned one public branch and an empty release list. These are the same
+research revisions already inspected; no closed experiment was repeated.
+
+The current pinned Gareth notebook still describes the previously covered
+H6 collision update as inconclusive and supplies no all-nine plaintext or
+developer-selected operation. Its decoded 36,059 bytes have SHA256
+`2c5aaeba8e36076607ef3f75f14e5ebe853851d2dbcd264f6bf12f53f81b63e0`.
+Petri's poro head remains `70162aca06ca5a1d4f92b8d01728e1764e4c6873`
+(September17,2019); the named checksum implementation/header hashes match
+the prior authored-source audit exactly. No new Eye configuration follows.
+
+Selected API records are saved locally in `scratch/current_primary_audit.json`,
+SHA256 `d43366f97cc206f21171f3fd322f12cbda3adb37fff1cafa1e94d6b14847a3ae`.
+The selected content capture has SHA256
+`fd59e11cf15727671ac3c312fc09ce5386c018c40f2c1675c450a93094fe7373`;
+full HTTP/source bodies were processed in memory rather than archived.
+These hashes record capture provenance, not replayable complete responses.
+This refresh covers named repositories and files, not all online research,
+Discord or private code. The lane stops without a new operation, parameter
+adaptation, Eye inference or calibration. The solve remains open.

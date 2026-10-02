@@ -1,0 +1,204 @@
+# Optional seeded-frontier calibration
+
+The calibration recovery gate remains **UNPASSED**. Both new seeded
+frontier variants reached the unchanged 100,000-node cap without a
+candidate and removed zero additional initial-token choices. Each saved
+record reports 210,307 processed trie edges and at most 51 assigned cards;
+their complete search statistics are identical. All nine Eye messages
+remain unsolved. No Eye inference was attempted in this lane, and a
+capped synthetic unknown excludes neither the adjacent-swap model nor
+other ciphers.
+
+This checkpoint preserves one completed trial per new variant, plus the
+frozen designs, literal controls and independent audits. It introduces
+no stable decoder change. The tiny proof establishes that joint tracking
+can remove a choice missed by both immediate-child lookahead and full
+unary one-card filtering; the plant trial did not show that benefit in
+the visited budget.
+
+## What the filter knew
+
+LazySearch stores a concrete permutation of initial token IDs at each
+ready frontier. Earlier assigned cards have already been emitted by
+`settle`, so their current positions are known exactly. The previous
+paired/guarded domain gates initialized the second tracked card freely;
+the new filter starts from the current positions of two already emitted
+cards and the preceding processed numerical rank.
+
+The frozen selector uses two distinct cards' consecutive returns
+`a<b<a'<b'` with union span `b'-a<=12`. Only ready events `k` with
+`b<k<=a'` are considered: both starts have been processed and both return
+endpoints remain ahead. This gives 31 structural windows and 108 indexed
+frontier/window occurrences on the same plant. Boundary and internal
+two-gap observations are conjoined with the A/B/anonymous emission
+pattern. Rank 1 is excluded at later events under the existing
+no-adjacent-repeat premise.
+
+The seed uses exact positions from the current token deck, plus the
+singleton numerical rank of the real parent event. The common-first
+virtual rank 0 is a coordinate convention, not a recovered first
+plaintext code, and is never used as a boundary predecessor.
+
+The two consumed variants were:
+
+- **single:** independently track A and B with guards, intersect all
+  unary supports to a fixedpoint on copied suffix-class domains, then
+  return only the first-event support.
+- **joint:** track their distinct positions together in bitsets indexed
+  `x*N+y`, apply one guarded forward/backward support pass, then return
+  only the first-event support.
+
+For current token permutation `T`, that first support maps to tokens
+`T[q]`. Different ready occurrences contribute token-set intersections
+through their own decks. Future numerical ranks cannot be imaged through
+current `T`, because intervening actions move tokens. Neither variant
+commits hypothetical future ranks to global domains. Repeated suffix
+rank classes share copied unary masks; unresolved identities outside A/B
+and unrepresented correlations remain relaxed, preserving soundness.
+
+Existing immediate-child matrices, latent matching, Hall checks,
+baseline exposed MRV scores, degree tie-breaks and ascending token order
+remain active. The extra filter uses one deterministic window pass and
+no persistent cache. Its source and prospective recipes were frozen
+before either plant trial.
+
+## Fixed calibration and captured result
+
+Both variants use the original prefix-matched synthetic seed 8305102,
+first eight training streams, 914 training events, 122 registered suffix
+columns, declared ASCII32 rank set `{0,33,...,58}`, and wholly withheld
+ninth ciphertext. The key and numeric plaintext never enter inference.
+Each run retains 100,000 nodes, no time cap and a one-candidate solution
+limit. The existing child-only N83 measurement was not repeated.
+
+| Consumed variant | Outcome | Nodes | Processed edges | Maximum assigned cards | Token choices removed | Captured seconds |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Seeded single local GAC | unknown, node limit | 100,000 | 210,307 | 51 | 0 | 243.353280 |
+| Seeded joint first-event support | unknown, node limit | 100,000 | 210,307 | 51 | 0 | 200.126705 |
+
+Each record reports 43,410 filter calls and 43,435 window applications;
+the largest applied suffix has 8 events. Single reports 94,096 local
+sweeps, including 50,661 changing sweeps, and 188,192 one-card support
+calls. Joint reports 43,435 paired calls. Local future-domain changes in
+single were discarded after first-event projection, as specified; they
+did not delete a current token. These are preserved producer counters,
+not independently reconstructed application counts.
+
+The prior baseline-MRV child record also reports 100,000 nodes,
+210,307 edges, maximum 51 cards and unknown. Its originally observed
+40.566 seconds belongs to an older execution/source snapshot. It is
+preserved for provenance and is **not a same-session throughput
+comparison**. Neither the old timing nor either new runtime is
+regenerated by the default replay. Matching aggregate counters alone is
+not an independently replayed complete search trace.
+
+## Positive literal controls
+
+The two original N5 controls use `A B C D A C B` with fixed per-event
+rank masks and two different processed prefixes. They show exact
+current-position seeding, first-rank-to-token mapping, and preservation
+of the sole valid complete key extending each prefix. In one control,
+seeded B-only filtering already makes the joint removal; in the sharper
+prefix, first-only singles miss the removal but full shared unary
+single-card GAC catches it. Those limitations remain preserved.
+
+The independent **ABCAB** control demonstrates a difference even from
+full unary single-card GAC. At N5, after virtual A and real B rank 0, the
+current token deck is `[0,1,2,3,4]`. A is token 0 at position 0 and B is
+token 1 at position 1. The next first-sight C has tokens/ranks `{2,3,4}`,
+with suffix categories `.AB` and masks:
+
+```text
+C {2,3,4}; A {0,2,3}; B {0,4}
+```
+
+All boundary/internal two-gap returns are false. Immediate C→A
+lookahead, binary two-gap GAC, and independently seeded full unary A/B
+GAC leave every mask unchanged. For bad C rank 4, A-only permits
+`(4,0,4)` while B-only permits `(4,3,4)`; they require incompatible ranks
+at the same future A event. Joint literal supports retain exactly
+`(2,3,0)` and `(3,2,0)`, removing C token 4.
+
+All 24 normalized complete keys were materialized. Six extend the B0
+prefix; four with C token 2 or 3 satisfy every mask and remain supported,
+while the two with C token 4 fail. The cheap replay independently
+recomputes these 24 keys, 18 suffix rank words and 15 binary rank pairs.
+This is a finite mechanism proof, not an Eye key or plaintext fit.
+
+The producer preflight additionally preserves 12 complete N4/N5 lazy
+searches against full literal key enumeration, six concrete candidate
+tests,320 seeded kernel projection cases/7,680 literal words and
+operator basis controls. The independent prospective auditor verifies
+all saved small solution sets and 88 captured pruner calls, adds 240
+kernel and 480 alias checks, and checks fixed N83 operator/positive
+conditional controls. Importing frozen prototype definitions was
+confined to those synthetic kernel/candidate checks; no producer control
+census or N83 search was rerun by that auditor.
+
+The post-auditor source was frozen before reading either trial record.
+Its one verification independently reconstructs the public plant,
+training/suffix/heldout configuration and checks source, cap and result
+bindings. Both results have no candidate. It explicitly preserves
+runtime/work counters as telemetry and does not replay every filter
+application, search node or elapsed time. No child-only trial was
+consumed. Prospective and post audits passed with terminal exit 0.
+
+## Durable archive and safe default
+
+[`results/adjacent_seeded_frontier_attempts.json`](../results/adjacent_seeded_frontier_attempts.json)
+contains 43 exact UTF8 members, each with SHA256 and byte length. These
+include the design and both initial literal controls, independent proof
+sources/results, the prototype's six-source local import closure,
+preflight recipes/results/manifest, public generation input bytes,
+prior child telemetry, both consumed started/result files, and the
+independent prospective/frozen-post audit files. Executables and later
+global-support/cache/longer-window experiments are absent.
+
+Six earlier paired/guarded archive/default/note hashes remain captured
+bindings without duplicating their bytes. The archived preflight
+confirms those hashes were unchanged; this default does not read or
+recheck their current workspace files.
+
+Run the standard-library default:
+
+```powershell
+python scripts/adjacent_seeded_frontier_archive.py
+```
+
+It reads only the new archive, verifies all 43 member hashes, parses
+archived Python as ASTs, checks recipe/source/audit/start/result
+bindings, reconstructs the 31-window/108-occurrence structural index,
+and recomputes the cheap ABCAB literal proof. It does not import or
+execute any archived source, use a solver/compiler/game/network,
+repeat a large search, rerun saved small traversals or operator census,
+or regenerate benchmark telemetry. Its evidence distinguishes exact
+regenerated checks from captured soundness audits and captured runtime
+measurements.
+
+Principal frozen identifiers:
+
+```text
+archive
+  13a69c116700fce9d5508c3f1311d1218fd5c3ffe3f7e8d14e2f8a9e4503b749
+prototype
+  ccec2e607a658355be99899cee8a5017ba4a4b420544ddbd19c4ac6b730eaabe
+prospective trial recipe
+  50de1e33096c00da06954cbf5b636f04cac1b95b5d90a0a23c624e088f4b3f8f
+single result
+  c97145bd568b9e495004ba9028db6dec5d8b51c349389f06ffd4de7c3f80b589
+joint result
+  2014d5d548e0d823a4ed81c14f043adeabab79f26bfa40cf47d2fa5364761dcb
+independent prospective audit
+  c7cf73abff54d6ddfb0b13bf4bba41587985416a4ed7422bc7f097e33825f171
+independent post source/freeze/result
+  1e1073e702c880f0d7b14993515b6f5e2780e8e64bcecf2c1a85d9a051d0a331
+  fb28bc1bde6197ce93904d2317664567de0bd957980c2dacdf6cc2dc4ec226a1
+  9e40efa7d1c7a21d5cd65abeebb2e06672b07d534533d0e5b8941326eb4727ad
+```
+
+Any later global support propagation, caching or wider-window proposal
+is a separate prospective lane. Its behavior and measurements are not
+covered by these frozen sources, inputs or consumed trials. This
+checkpoint closes the two local first-event calibration attempts with
+zero added pruning in the visited budget and leaves the Eye-solving
+objective open.

@@ -70,7 +70,8 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "results/adjacent_prefix_capacity_attempts.json",
                    "results/adjacent_paired_return_attempt.json",
                    "results/adjacent_guarded_return_attempt.json",
-                   "results/adjacent_guarded_pair_attempt.json"]
+                   "results/adjacent_guarded_pair_attempt.json",
+                   "results/adjacent_seeded_frontier_attempts.json"]
 
 
 def main() -> None:
@@ -128,6 +129,7 @@ def main() -> None:
                 ["scripts/adjacent_paired_return_archive.py"],
                 ["scripts/adjacent_guarded_return_archive.py"],
                 ["scripts/adjacent_guarded_pair_archive.py"],
+                ["scripts/adjacent_seeded_frontier_archive.py"],
                 ["-m", "unittest", "discover", "-s", "tests", "-v"]]
     if args.quick:
         commands[2] += ["--trials", "100", "--spatial-trials", "10", "--isomorph-trials", "10"]

@@ -1132,3 +1132,45 @@ and 32 optional artifact bytes remain unchanged. The inventory adds the
 repeated for this integration. Capture:
 scratch/checkpoint-guarded-pair-targeted-checks.log. The all-nine solve goal
 remains active and unsolved.
+
+## Seeded frontier calibration, 2026-10-02
+
+The seeded filter starts from exact current positions of two already
+emitted cards and the real processed parent rank. The frozen selector has
+31 crossed-return windows and 108 frontier/window slots on the original
+seed 8305102 plant. Complete tiny controls establish a strict joint removal
+against both child lookahead and full seeded single-card unary propagation;
+all valid literal keys remain supported. Source and prospective recipes
+were frozen before either full-size trial.
+
+Exactly one single and one joint trial consumed the same first-eight,
+914-event/122-column plant, ASCII32 ranks, common-first convention and
+100,000-node cap. Neither supplied key, plaintext or ninth ciphertext to
+inference. Both return unknown at the node limit, with no candidate,
+210,307 edges, maximum 51 assigned cards and zero extra token removals.
+Single captured 243.353280 seconds; joint captured 200.126705 seconds.
+These measurements do not establish a same-session comparison with the
+older child-only baseline, which was not rerun.
+
+Independent prospective controls and the single frozen postcheck pass.
+The latter reconstructs public generation and configuration, but preserves
+work counters and runtimes as producer telemetry; it does not reconstruct
+every search application. No real Eye trial is admitted by these unknown
+results. Future-class propagation and cache designs are separate prospective
+work and are not part of this completed trial archive.
+
+The durable archive preserves 43 exact members and the six-source prototype
+closure. Default replay reads only its archive, checks hashes/ASTs/audit
+bindings and recomputes 24 complete ABCAB keys, 18 suffix words and 15 binary
+pairs. Archived Python, full-size traversal, operator census and recorded
+runtimes are not executed or regenerated. The root read/import/AST guard
+and all 28 tests pass. All prior 55 generated and 33 optional bytes remain
+unchanged. The inventory now records 55 generated and 34 optional artifacts;
+the complete pipeline was not repeated. Capture:
+scratch/checkpoint-seeded-frontier-targeted-checks.log.
+
+A bounded refresh of the previously inspected primary repositories finds
+the same authored heads and no verified all-nine decoder in the inspected
+files. Exact provenance and scope are in notes/MECHANISM_SOURCES.md. This
+does not cover uninspected repositories, private chats or spoken video
+content. The all-nine solve goal remains active and unsolved.

@@ -791,3 +791,19 @@ crib, motif equality or ninth body enters the test. Default archive replay
 checks saved evidence and regenerates only small controls; it does not repeat
 full-size propagation. Global deck consistency, the key and Eye content
 remain unresolved.
+
+The [seeded frontier calibration](notes/ADJACENT_SEEDED_FRONTIER.md) uses
+the exact current positions of two previously emitted cards and the real
+parent rank. A complete five-card control proves that joint suffix tracking
+can remove a token missed by immediate-child and full single-card unary
+filtering. Its two frozen full-size synthetic trials, however, each reach
+100,000 nodes with no candidate and zero additional token removals. Both
+report 210,307 processed edges and at most 51 assigned cards. Future supports
+were local and discarded after projection to the first event, as specified.
+
+Independent controls and a post-run configuration audit pass; work counters
+and elapsed times remain captured telemetry rather than a reconstructed
+search trace. The original child-only timing was not repeated or used as a
+same-session benchmark. Default replay verifies the exact archive and cheap
+literal controls without rerunning the trials. The full-size recovery gate
+remains unpassed; no Eye inference or ninth-message prediction follows.

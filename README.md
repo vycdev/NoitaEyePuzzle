@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 33 archived optional audits.
+hashes of 55 generated artifacts and 34 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -245,6 +245,12 @@ five-card control proves a further strengthening, preserving its one valid
 solution. The first-eight Eye run again removes zero ranks across all four
 surviving priors; independent reconstruction agrees on all 5,384 applications.
 The archived result adds no plaintext or model exclusion.
+
+The [seeded frontier calibration](notes/ADJACENT_SEEDED_FRONTIER.md) uses
+known positions in a partial key to look several events ahead. Complete small
+controls preserve every valid key and prove stronger pruning, but both frozen
+83-card trials stop at 100,000 nodes with no candidate and no extra token
+removals. The full-size recovery gate remains unmet.
 
 The [written-video audit](notes/VIDEO_WRITTEN_SOURCES.md) covers FuryForged's
 accessible description and a bounded public comments page. It finds no
