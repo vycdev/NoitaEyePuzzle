@@ -1414,3 +1414,71 @@ Root's file-read/import/content-hash/AST guard passes and all 28 tests pass.
 Every prior 55 generated and 37 optional artifact retains its exact bytes.
 The inventory adds optional38 and its default command; the complete pipeline
 is not repeated. Capture: scratch/checkpoint-language-block-targeted-checks.log.
+
+## Integer language bound and bestfirst comparison, 2026-10-02
+
+Separate frozen stages construct a pure S64 floor-cost kernel, a full saved
+integer machine/unconditional suffix table, and a bestfirst physical engine.
+The kernel uses exact Fraction probabilities and integer power/bit comparisons;
+it never equates quantized cost with rational MAP or old binary64 ordering.
+Independent small checks reconstruct 7,290 declared word rows. One full-model
+compiler and one frozen independent audit pass all 84,726 saved arcs and
+429,906 suffix cells. The table hash is
+522b796768d02f68d1a7710f4cb7a6a2715dd47a94ad6fb554f36a9386d517c9;
+the full audit is
+e2487cca6648f54e898ed9455a04ab05ede6c9fc8619593bdb5a5ea5f5dd93c3.
+
+The engine bounds incurred occurrence-weighted cost with one unrestricted
+suffix value per message at its actual history. It preserves full initial
+head freedom, exact deck transitions and full continuation identity. Lowest
+cost deduplication/reopening and stale-before-goal source ordering are fixed
+before controls. First fully bijective nonstale popped key selection concerns
+only the integer objective under no cap loss. Every attempted child or tail
+permutation consumes budget; a mid-parent cap gives UNKNOWN even with queued
+goals. Heap diagnostics are limited to fixed captures, not retained per child.
+
+The sole tiny suite and independently frozen saved-output audit pass all 216
+literal keys, survivor counts18/12/72/18/0, and 415 physical state-bound checks.
+Eight saved cap cases and fixed synthetic reopen/dedup/stale-prefix captures
+are checked; no runtime stale-goal activation or whole queue/counter replay
+is claimed. Tiny audit:
+8ea171ac53fb33d3f9be108e08f570a009ccd50a65dbf8335ddbb8951f7b35fa.
+
+Root source review, worker recipe and prospective postcheck are fixed before
+admission. The sole public command exits0 synchronously, chunk56aa96, using
+the same consumed Finnish fixture, same model/codebook/resets/head freedom
+and100000-child cap. There is no width/time limit, model retraining, fixture
+resampling, old beam rerun or actual Eye search. Result is UNKNOWN,
+generated_child_limit_mid_observed_parent, no candidate. Captured work is
+100000 valid unseen-card children,4396 heap pops/observed expansions,
+maximum popped layer6,95605 pending entries and100001 best-cost identities.
+Total5.229765299940482seconds and inference5.065705799963325seconds are
+telemetry. Result:
+7485f82125b275f31148de8c2c16d20860cf7bd39b3528c6951544dfb58fb239.
+
+Exactly one independently frozen postcheck exits0 PASS, chunkb96a2c,
+a10ba87c39d96eac05dff47ca1d88d4b8508c2444f7a1e72b93fdf5aad586ab0.
+It checks public topology/progress, exact bindings/configuration and saved
+accounting/capture shapes. It reconstructs no full heap/order/work/time trace.
+No candidate means no public literal candidate or conditional private/ninth
+validation. Private truth, raw corpus/count inputs and the entire113-event
+ninth message remain outside trial/postcheck. Both recovery gates are unmet;
+the full-solve goal remains active and all nine Eye messages unsolved.
+
+Optional39 retains65 new exact UTF8 members and resolves48 inherited members
+through unchanged optional37/38. Root and independent source reviews check
+all member pins and named binding maps before the sole exclusive archive
+build, exit0/chunk477f6a. Archive20886096bytes, SHA
+33a8c85b0ad9d9b5d5a8afdcebe6821662ce7e3f0e23fb98b12d140f7b0fe571.
+The reviewed validator changes only its own archive pin. Its default reads
+exactly3archives and checks byte/AST/configuration/proof/result provenance;
+large table/control/public/count JSON remains opaque. It imports or executes
+no captured source and repeats no experiment, numerical proof or telemetry.
+
+The first root guard invocation used an incorrect validator hash and stopped
+at the hash preflight before default/tests/inventory work. Corrected invocation
+passes the exact-read/import/captured-source-AST/opaque-JSON guard and all28
+existing tests, exit0/chunkd6d6e9. Every prior55 generated and38 optional
+artifact retains its exact bytes. The inventory adds optional39 and its
+default command; the complete pipeline is not repeated. Capture:
+scratch/checkpoint-language-bestfirst-targeted-checks.log.

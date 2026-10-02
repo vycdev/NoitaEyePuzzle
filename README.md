@@ -283,6 +283,13 @@ Tiny exact-key controls pass; the sole full-size comparison still returns
 UNKNOWN with no candidate. This uses an already tested fixture and provides
 no new blind calibration or Eye decoding.
 
+The [bestfirst comparison](notes/ADJACENT_LANGUAGE_BESTFIRST.md) replaces beam
+truncation with an integer language bound and a priority queue. Independent
+small-key and full-model checks pass. Its sole comparison on the same fixture
+reaches 100,000 generated children with no candidate, having popped states
+only through the sixth scheduled edge. The bound is too weak for this test;
+the key and withheld-message recovery gate remains unmet.
+
 ## Workspace
 
 | Path | Purpose |

@@ -900,3 +900,40 @@ and result metadata without opening private/ninth truth. Both recovery gates
 remain unpassed. Default replay reads the new archive and prior language
 archive, verifies bytes/ASTs/records and a deterministic public schedule,
 and executes no inference, model preparation or fixture generation.
+
+The [bestfirst comparison](notes/ADJACENT_LANGUAGE_BESTFIRST.md) removes beam
+truncation and changes the ordering objective to occurrence-weighted S64
+integer costs. Each arc cost is the exact floor of 64 times its rational
+negative log2 probability. An independently checked suffix table minimizes
+these costs over unrestricted future text. Adding one suffix value for each
+message's actual rolling history to the incurred cost supplies an admissible
+bound; it anticipates no future physical-card constraints. It does not prove
+equivalence to true rational MAP or the earlier binary64 score ordering.
+
+Separate frozen stages independently check 7,290 declared small word rows,
+all 84,726 saved full-model arcs and 429,906 suffix cells, and all 216 tiny
+physical keys with 415 saved state-bound checks. The engine preserves full
+initial-head freedom, exact shared-key physical transitions and conservative
+generated-child accounting. It discards stale queue entries before checking
+for a goal; a capped search with queued goals still returns UNKNOWN until
+a complete nonstale key is popped. First-goal optimality applies only to the
+integer objective when no cap prevents that pop. Runtime counters and the
+whole queue trace are not independently regenerated.
+
+The sole admitted full-size comparison uses the same consumed Finnish fixture
+with no width or time limit and the unchanged 100,000-child cap. It returns
+UNKNOWN while expanding a parent, with no candidate. Captured work includes
+100,000 valid unseen-card children, 4,396 heap pops, maximum popped layer 6
+and 95,605 pending entries; captured total time is 5.229765 seconds. This
+exposes a weak bound on early choices, not a cipher exclusion. The frozen
+postcheck passes public topology/progress, record and accounting checks;
+private truth and the entire ninth message remain unopened. It repeats no
+heap or timing trace. Both recovery gates remain unpassed and all nine Eye
+messages remain unsolved.
+
+Optional39 preserves 65 new exact evidence members and resolves 48 inherited
+members through optional37 and optional38. Its default reads exactly these
+three archives and checks hashes, ASTs, configurations and saved proof/result
+provenance. Large model, controls and input payloads remain opaque JSON.
+Default validation executes no captured source, numerical proof, model or
+table compilation, fixture generation, physical search or telemetry replay.
