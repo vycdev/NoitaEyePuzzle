@@ -895,3 +895,19 @@ The new prefix source, recipe and audits remain in scratch/adjacent_prefix24
 and associated scratch scripts, outside the111-file durable inventory.
 This excludes only this finite source/policy/map prefix pool, supplies no
 general language or cipher exclusion, and recovers no Eye plaintext or key.
+
+## 2026-10-02: fresh-checkout serialization correction
+
+Checkpoint256d330 was pushed. Its independent remote checkout reproduces
+every normalized-alphabet count but changes the order of two summary keys:
+the Counter consumed an unordered set of deduplicated candidate pairs.
+This changes the result bytes and fails snapshot verification. Sorting the
+summary Counter fixes the producer. Eight separate PYTHONHASHSEED processes
+give identical bytes, SHA256
+9c21cc44e17486922e1ab733c1d17caeb87dec74d5e12238deda5c4fa616a2b2.
+All228 map/policy rows, five witnesses,20 candidate implications and exact
+counts remain unchanged; the independent literal audit still passes.
+The completed English prefix experiment retains its original recipe and
+bound input SHA256afb80c73a9b5021df67004f624cc6ab5075b818da3b0b71554be3a22ed48c7aa.
+Those original bytes remain available in256d330; its frozen evidence is
+not rewritten and the prefix experiment is not repeated.

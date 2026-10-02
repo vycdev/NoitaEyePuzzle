@@ -69,5 +69,12 @@ producer verifies159,848 materialized pair cases, all228 map/policy rows,
 the five raw witnesses and all20 original context records unchanged.
 Its local audit is scratch/audit_normalization_bound.py.
 
+The independent remote checkout caught a summary-key ordering bug in the
+initial256d330 checkpoint. Sorting the deduplicated pair Counter fixes
+serialization without changing any map, witness or count. Eight separate
+Python processes with different hash seeds now produce identical bytes.
+The corrected result SHA256 is
+9c21cc44e17486922e1ab733c1d17caeb87dec74d5e12238deda5c4fa616a2b2.
+
 The bound does not cover other maps, character units, alphabets or state
 updates. No Eye key or plaintext is recovered; the all-nine solve is active.

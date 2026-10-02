@@ -173,8 +173,8 @@ def run():
             'original_local_context_results_preserved': contexts[candidate['candidate_id']]['context_results']})
     summary = {policy: dict(Counter(row['global_normalized_alphabet_status'] for row in rows if row['normalization'] == policy)) for policy in POLICIES}
     ref_counts = dict(Counter(row['global_normalized_alphabet_status'] for row in implications))
-    pair_counts = dict(Counter(status for _, _, _, status in
-                              {(row['normalization'], row['map_id'], row['gram_sha256'], row['global_normalized_alphabet_status']) for row in implications}))
+    pair_counts = dict(sorted(Counter(status for _, _, _, status in
+                              {(row['normalization'], row['map_id'], row['gram_sha256'], row['global_normalized_alphabet_status']) for row in implications}).items()))
     original33 = indexed[POLICIES[1], 'plus_b33']
     assert original33['global_normalized_alphabet_status'] == 'not_excluded_by_this_bound'
     result = {'schema': 'adjacent_normalized_alphabet_bound_v1',
