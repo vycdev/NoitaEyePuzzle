@@ -1089,3 +1089,46 @@ paper remains background with its original 54-card/26-output constants; no
 83-card adaptation or cipher scan follows. Further comments and narration
 remain uninspected. See notes/VIDEO_WRITTEN_SOURCES.md for exact provenance
 and the limits of this bounded audit.
+
+## Guarded paired-return correlations, 2026-10-02
+
+The same 34 paired windows now retain all 286 internal two-gap guards,
+including 110 comparisons between anonymous endpoints. A bitset over two
+tracked positions implements the exact rotation/swap permutation; one row
+per previous rank retains guard correlations. This keeps the prior 898
+two-gap and 414 guarded single-return factors and all 914 first-eight rank
+variables. The starting domains, four surviving priors and constraint order
+are frozen. No source, reset, prefix, motif or ninth-message input is added.
+
+At N5, ABCDAEB passes the preceding unary fixed point. The guarded pair removes
+rank0 at body event4. Complete enumeration checks 24 keys times 216 rank
+words and retains the sole fully labeled valid path. Independent operator
+controls cover all 571,787 N83 singleton state/rank maps and small complete
+keys. Both whole-procedure synthetic implementations retain all 914 true
+ranks and agree on every application and final mask without giving truth
+to inference. Recipe SHA256:
+4b7d862f2d4b2d7bce7f357ff090e0fcc4533ec9da903e313805ef9eafd666bb.
+
+The sole actual run adds zero removals for every survivor, each after one
+sweep. Attempt SHA256:
+9386dfccef5db3bf508cce74453c29b1c551cc716008b5f0ac66aecb4ab2677e.
+The verifier frozen beforehand independently reconstructs all 5,384
+applications, unchanged applications included, every final mask and the old
+English27 skip. Its postcheck SHA256:
+41f716ba8a479b1759e2b1702d376d10cb5cc8b755e01aa9ccf80095bc0f58e1.
+Owner work counters are not independently verified. This gate supplies no
+additional family exclusion, key, plaintext or complete mechanism.
+
+The durable archive preserves 15 new exact members and resolves 39 older
+members through the two preceding archives. The default reads exactly four
+inputs and executes no archived Python. It checks source/hash/audit bindings,
+raw window selection and unchanged summaries, and regenerates the 5,184
+literal tiny checks plus 495 small operator basis and 15 mixed controls.
+Full N83 operator census and propagation remain captured evidence.
+
+The root read/import/AST guard and all 28 tests pass. All prior 55 generated
+and 32 optional artifact bytes remain unchanged. The inventory adds the
+33rd optional archive and its default command. The complete pipeline is not
+repeated for this integration. Capture:
+scratch/checkpoint-guarded-pair-targeted-checks.log. The all-nine solve goal
+remains active and unsolved.

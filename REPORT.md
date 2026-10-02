@@ -774,3 +774,20 @@ FuryForged description and twenty viewer comments provide no independently
 authored Eye operation selector. A named Solitaire paper is mathematical
 background, with no verified Eye configuration. Spoken narration and video
 images remain uninspected, so this written audit cannot stand in for them.
+
+The [guarded paired return test](notes/ADJACENT_GUARDED_PAIRS.md) retains
+internal two-gap comparisons in the same 34 coupled windows. Its 286 guards
+include 110 comparisons between anonymous endpoints. It strengthens a local
+relaxation: an exhaustive five-card example loses an impossible rank while
+preserving its sole fully labeled solution. Independent operator and complete
+small-deck controls agree before the prospective run, and the whole planted
+83-card procedure preserves all 914 true ranks without supplying truth to
+inference.
+
+The single frozen first-eight run removes zero additional ranks. All four
+surviving priors remain nonempty after one sweep. An independently frozen
+verifier reconstructs all 5,384 applications and final masks. No reset, source
+crib, motif equality or ninth body enters the test. Default archive replay
+checks saved evidence and regenerates only small controls; it does not repeat
+full-size propagation. Global deck consistency, the key and Eye content
+remain unresolved.
