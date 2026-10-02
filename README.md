@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 37 archived optional audits.
+hashes of 55 generated artifacts and 38 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -275,6 +275,13 @@ controls pass, but its single 83-card beam trial returns UNKNOWN after
 pruning leaves no candidate. The private key and ninth message stay outside
 inference; neither the language recovery gate nor the earlier random-rank
 gate passes. This supplies no Eye plaintext or language identification.
+
+The separate [block traversal comparison](notes/ADJACENT_LANGUAGE_BLOCK.md)
+keeps that model, fixture and resource limits fixed. It visits four message
+path positions per turn, counting shared skips without refilling the turn.
+Tiny exact-key controls pass; the sole full-size comparison still returns
+UNKNOWN with no candidate. This uses an already tested fixture and provides
+no new blind calibration or Eye decoding.
 
 ## Workspace
 

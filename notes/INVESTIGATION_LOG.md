@@ -1353,3 +1353,64 @@ with every prior 55 generated and 36 optional byte unchanged. The inventory
 adds optional37 and its default command; the full pipeline is not repeated.
 Capture: scratch/checkpoint-language-targeted-checks.log. The solve goal
 remains active and incomplete.
+
+## Fixed four-position traversal comparison, 2026-10-02
+
+The new schedule design and implementation are frozen before their tiny
+controls. Each canonical message takes four path positions per turn;
+already processed shared nodes consume quota without emission, scoring,
+layer advancement or refill. Every unique node appears once after its
+parent. BlockBeam overrides only its constructor; physical transition,
+exposed-card checks, score weighting, full continuation deduplication,
+per-edge width truncation and child accounting remain inherited unchanged.
+
+Independent controls enumerate all 216 literal physical keys and reproduce
+18/12/72/18/0 complete survivors, including unseen tails and different heads.
+All 120 valid candidates match complete score-factor multisets and fixed
+score tolerance; 79 captured advances, six hand resource controls and the
+fixed deduplication records pass. The copied-prefix turn consumes four
+positions with three skips and one appended node. Neither source owner nor
+peer reruns the original BFS controls or any full-size search during preparation.
+The independent audit is
+599206979adbbd8ca7b5d850950610d85943dc123ef882b060fcf3a49617eb94.
+
+Root freezes a separate worker/recipe and prospective post verifier before
+admission. Its exact three-source closure and 39 current bindings preserve
+the old model, public fixture, codebook, reset/head freedom, width 64 and
+100,000 generated-child limit. This is a comparison on the already consumed
+fixture after the BFS result was known, expressly not a fresh blind calibration.
+No new target, seed, sampling, model training or original inference occurs.
+
+The sole new command exits 0 synchronously (chunk ca8046), returning UNKNOWN,
+empty_after_beam_truncation, with no complete candidate. Captured work is
+34,857 children = 34,665 unseen-card + 192 assigned-card attempts,
+103 assigned-rank/exposed failures, 32,974 beam discards, 30 completed edges,
+maximum 1,679 survivors before truncation and 38,252 generated occurrence
+score terms. Elapsed 0.6081156999571249 seconds is captured telemetry.
+Result SHA256:
+cf980870aebc51d216bf5e44eddadae3df6790f9db2b3bab5c904966a40ef233.
+
+Exactly one frozen post verification exits 0 PASS (chunk 6a64ff), SHA256
+a4e2e115632d594d09853fe97922fe2d8777f9317cab1ffe1bfb001040384c0f.
+It checks the independent public topology, path-position schedule, turns,
+bindings, candidate absence and accounting shape; it does not reconstruct
+the whole full-size physical advance/dedup/truncation trace or counters/time.
+UNKNOWN opens no private key, plaintext, raw corpus or ninth ciphertext.
+Thirty versus the original 35 edges is not equivalent coverage or a benefit
+claim because the schedule changes intermediate contexts and retained states.
+The original BFS and historical random-Q gates remain unpassed, the new
+comparison recovers no key, and no actual Eye inference runs. All nine Eye
+messages remain unsolved; the full-solve goal stays active.
+
+Optional38 preserves 16 new exact evidence members and resolves 32 prior
+members through the unchanged optional37 archive, without duplicating its
+payload. Default replay reads exactly two archives and verifies byte hashes,
+AST-only source closure, configurations, captured audits and UNKNOWN records.
+Its only regenerated operation is the fixed schedule from retained public
+paths. It executes no captured Python, trie constructor, physical inference,
+model preparation, target generation, private decoding or telemetry replay.
+
+Root's file-read/import/content-hash/AST guard passes and all 28 tests pass.
+Every prior 55 generated and 37 optional artifact retains its exact bytes.
+The inventory adds optional38 and its default command; the complete pipeline
+is not repeated. Capture: scratch/checkpoint-language-block-targeted-checks.log.

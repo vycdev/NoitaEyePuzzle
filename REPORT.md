@@ -880,3 +880,23 @@ are unpassed. Default archive replay checks frozen bytes, ASTs and captured
 metadata plus a fixed rational toy; it repeats no training, selection, fixture
 generation or inference. This bounded failure gives no cipher exclusion or
 Eye plaintext.
+
+The later [block traversal comparison](notes/ADJACENT_LANGUAGE_BLOCK.md)
+changes only the fixed order of public edges: four path positions per
+message turn, with shared skips consuming their quota and no refill. The
+physical transitions, full continuation deduplication, weighted likelihood,
+width 64 and 100,000-child limit retain the frozen implementation. Independent
+tiny controls match all 216 literal keys and all 120 valid complete score
+factor multisets; six resource controls pass.
+
+Its one admitted comparison uses the same already consumed public fixture
+and frozen model after the original BFS failure was known. It is not a new
+blind calibration. The result is UNKNOWN after 30 scheduled edges, with no
+complete candidate. Captured work is 34,857 children and 32,974 beam discards;
+elapsed 0.608116 seconds is telemetry. Different intermediate states and
+contexts mean that 30 versus 35 edges is not equivalent coverage or a measured
+benefit. Independent post verification checks exact public schedule, turns
+and result metadata without opening private/ninth truth. Both recovery gates
+remain unpassed. Default replay reads the new archive and prior language
+archive, verifies bytes/ASTs/records and a deterministic public schedule,
+and executes no inference, model preparation or fixture generation.
