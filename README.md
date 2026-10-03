@@ -315,6 +315,12 @@ filter, but demonstrate no pruning or search improvement. The separate
 archive check validates bytes and provenance without replaying the numerical
 proofs. No plaintext or Eye mechanism has been recovered.
 
+The [F plus Boolean-filter comparison](notes/ADJACENT_LANGUAGE_PAIR_SUFFIX.md)
+reaches the same 100,000-child cap and popped layer 18 as F alone. The filter
+rejects zero branches and recovers no candidate. An independent check covers
+the saved prefixes and scalar reads; it does not replay the whole heap.
+Its archive preserves the result and sources while reusing the tracked G table.
+
 ## Workspace
 
 | Path | Purpose |

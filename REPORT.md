@@ -1019,3 +1019,23 @@ passes seven pinned archive reads and one streaming binary integrity check;
 numerical bodies and the source index stay opaque. The old F table and gzip
 remain local pending the storage preference. This preservation step runs no
 new physical search and recovers no Eye plaintext or mechanism.
+
+The sole [F plus assigned-head G comparison](notes/ADJACENT_LANGUAGE_PAIR_SUFFIX.md)
+now completes with UNKNOWN at the unchanged 100,000 generated-child cap,
+maximum popped layer 18 and no candidate. All 99,998 operational G queries
+are feasible: zero branches are rejected. The preceding F-only comparison
+already reached layer 18 with the same reported physical work counts.
+The added predicate supplies no observed depth or candidate improvement.
+No speed or full-heap equivalence is inferred.
+
+Its separate independent saved-output check passes all 61 inherited F prefix
+records and 20 captured G states, with 780 F scalar reads and 808 full G
+slice reads. It verifies physical provenance, necessary-predicate support
+and saved accounting within that scope. It does not replay uncaptured heap
+states, infer optimality, or open private or ninth-message validation.
+
+Optional44 preserves 38 new UTF8 members and resolves 1,259 inherited members.
+Its default passes eight pinned archive reads and one integrity stream over
+the existing 21,328,704-byte tracked G file. Numerical result and audit bodies
+remain opaque; no binary is copied and no earlier computation is repeated.
+The F table and gzip remain local. All nine Eye messages remain unsolved.
