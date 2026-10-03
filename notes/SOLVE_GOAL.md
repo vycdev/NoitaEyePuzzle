@@ -13,6 +13,13 @@ stopping condition. No solution is claimed. The goal remains active.
 The original no-GUI/no-computer-use restriction and repository preservation,
 periodic commit/push, reproducibility and evidence requirements still apply.
 
+The [wholeword common-difference attempt](PLAINTEXT_DIFFERENCE_WHOLEWORD.md)
+subsequently returns UNKNOWN at its retained-proof byte limit, with no recovered
+table or rankwords and no contradiction. Its independent result check passes;
+this does not meet the stopping condition. Separate source-only degree and
+rigid-transition constraints may support a stronger future test. The goal
+remains active and all nine messages remain unsolved.
+
 ## Restart, 2026-10-01
 
 Archived five additional pinned primary researcher reports, then implemented
