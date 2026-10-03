@@ -74,6 +74,10 @@ The [shared-key multiplier certificates](MODULAR_SHUFFLE_EDGES.md) subsequently
 reject 81 of 82 original modular shuffles for arbitrary initial decks under
 the fixed rank book, without equal-plaintext templates. The independent set
 checker verifies every rejection and the necessary non-exclusion for m=50.
-The next proposal is complete coordinate-key propagation for that surviving
-branch. No compatible key or plaintext has been recovered, and the full-solve
-goal remains active.
+The subsequent [complete coordinate-key propagation test](MODULAR_SHUFFLE_M50_FULL_KEY.md)
+rejects that surviving branch: 630 sound removal steps leave card 13 with an
+empty coordinate domain. An independent scalar checker reconstructs the
+constraints and verifies the trace. Together these stages exclude all 82
+zero-offset modular shuffles under the declared alphabet/reset/common-key
+premises. No compatible key or plaintext has been recovered. Four related
+affine variants are now in source preparation; the full-solve goal remains active.

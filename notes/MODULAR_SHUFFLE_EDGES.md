@@ -1,8 +1,10 @@
 # Shared-key multiplier-shuffle certificates
 
-The fixed necessary test rejects **81 of 82** modular shuffles for every
-initial deck under the declared rank book. Multiplier **50** passes the test;
-this does not establish a compatible complete key or plaintext. The Eye
+This first necessary test rejects **81 of 82** modular shuffles for every
+initial deck under the declared rank book. Multiplier **50** passes these
+layers, then fails the independently checked
+[coordinate propagation test](MODULAR_SHUFFLE_M50_FULL_KEY.md). Together the
+tests reject all 82 zero-offset modular shuffles in this model. The Eye
 Messages remain unsolved.
 
 The saved [certificate](../results/modular_shuffle_edge_certificate.json)
@@ -101,9 +103,8 @@ The source drivers, rank/control definitions and independent verifier are
 included for review and a separately scoped reproduction. These optional
 artifacts do not add a scientific command to the default rebuild.
 
-The next proposed test is full-key propagation for m=50, whose inverse is 5
-mod83. That arithmetic fact does not identify the author's cipher. A complete
-key would require 83 distinct coordinates and independent literal deck replay;
-encoded content and the withheld ninth message would still need verification.
-Four other affine members of the old menu have shifted rank constraints and
-remain a separate proposal. Neither follow-on has been executed here.
+The subsequent full-key propagation test for m=50 finds a contradiction,
+independently verified by replaying its domain removals. Its separate source,
+receipt and certificate archive preserves this later result without changing
+the earlier 81-exclusion checkpoint. Four other affine members of the old menu
+have shifted rank constraints and remain a separate source proposal.

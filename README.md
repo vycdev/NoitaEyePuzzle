@@ -63,12 +63,13 @@ ASCII rank book, even with repeated spaces allowed. Collapsed-space and
 letters-only policies exclude 39 and 65 of the original 337 shuffles. This
 is a conditional local constraint; it does not recover a shared key or text.
 
-The [shared-key multiplier test](notes/MODULAR_SHUFFLE_EDGES.md) independently
-rejects 81 of 82 modular shuffles under the fixed ASCII rank book, using every
-adjacent edge in the first eight bodies and no equal-plaintext templates.
-Multiplier 50 passes those necessary checks; no compatible key or plaintext
-has been recovered. Its portable byte/AST integrity command is
-`python scripts/modular_shuffle_edge_checkpoint_archive.py`.
+The [shared-key multiplier test](notes/MODULAR_SHUFFLE_EDGES.md), followed by
+[coordinate propagation for m=50](notes/MODULAR_SHUFFLE_M50_FULL_KEY.md),
+independently rejects all 82 zero-offset modular shuffles under the fixed ASCII
+rank book. Both tests use every adjacent edge in the first eight bodies and no
+equal-plaintext templates. No key or plaintext has been recovered. The latest
+portable byte/AST integrity command is
+`python scripts/modular_shuffle_m50_full_key_checkpoint_archive.py`.
 
 The active [solve goal](notes/SOLVE_GOAL.md) adds factoradic header/BWT,
 feedback and deck audits. The candidate header reading `!Fi` does not decode
