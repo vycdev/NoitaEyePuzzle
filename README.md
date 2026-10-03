@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 38 archived optional audits.
+hashes of 55 generated artifacts and 47 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -320,6 +320,20 @@ reaches the same 100,000-child cap and popped layer 18 as F alone. The filter
 rejects zero branches and recovers no candidate. An independent check covers
 the saved prefixes and scalar reads; it does not replay the whole heap.
 Its archive preserves the result and sources while reusing the tracked G table.
+
+The [weighted tiny and actual pair checkpoint](notes/ACTUAL_WEIGHTED_CHECKPOINT.md)
+preserves a separately verified small weighted-bound test and an eight-message
+Eye test. The Eye test's eight root relations add no restriction beyond the
+first symbol's allowed ranks. Their abstract factors admit an assignment,
+which supplies no physical key or plaintext. The small weighted test improves
+its bound on some prefixes; usefulness at full size remains unmeasured.
+The archive checker verifies 70 preserved files and a separate 21 MB table
+without rerunning the experiments.
+
+The [additional source review](notes/EYE_SOURCE_UPDATE_20261003.md) records
+conditional community results and unresolved provenance. It yields no fixed
+generating rule or verified Eye key. The full contents of the supplied
+FuryForged video remain unavailable here.
 
 ## Workspace
 
