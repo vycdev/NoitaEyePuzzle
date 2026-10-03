@@ -61,3 +61,11 @@ passed 61 captured-state checks. The deepest popped layer was 6 of 909.
 See [the preserved checkpoint](WEIGHTED_ANCHOR_RECOVERY.md) for evidence and
 the portable byte/AST check. This is conditional capacity work, not actual
 Eye decoding. The full-solve goal remains active.
+
+The subsequent [fixed-shuffle return theorem](ROTATION_SHUFFLE_ABA.md)
+removes dependence on the six initial decks of the earlier finite screen.
+All 337 shuffles and 83 middle ranks pass independent literal/recurrence
+comparisons. The fixed rank book excludes seven operators even with repeated
+spaces, 39 under collapsed spaces and 65 under letters-only normalization.
+These necessary local exclusions supply no key or plaintext. The goal remains
+the reproducible, independently verified decoding of all nine messages.

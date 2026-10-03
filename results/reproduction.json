@@ -380,7 +380,8 @@
     "data/generated/adjacent_actual_weighted_checkpoint_archive.json": "d9fe937e957e9a417334184e7d758344e324e14baa6e4cbe5b4b6ba58679175f",
     "data/generated/adjacent_actual_eye_pair_boolean_table.bin": "374ce3195e02675bd37a4c4fb5c11e07e6eb6e051f5336ad3d5542d9568c283a",
     "data/generated/adjacent_weighted_anchor_recovery_checkpoint_archive.json": "df657c651b510f8960a232095d31953b7032c5e590b8f11309b1db6446f88630",
-    "results/adjacent_weighted_anchor_recovery_attempt.json": "3bd8697bdc7a8a812ee83f8b0b4f056469069bea4c653a10cf26cf6d929d68e7"
+    "results/adjacent_weighted_anchor_recovery_attempt.json": "3bd8697bdc7a8a812ee83f8b0b4f056469069bea4c653a10cf26cf6d929d68e7",
+    "results/rotation_shuffle_aba_certificate.json": "ec9c369e394f231b0f769440ae6191a7b09c59f1f67e7fce0c0a3ad06dbc240d"
   },
   "optional_audit_scope": "Audits excluded from the default rebuild; regeneration requirements are documented per artifact. Offline verification checks their archived bytes only.",
   "incremental_checkpoint_registration": {
@@ -409,6 +410,26 @@
     "mode": "BYTE_AST_INTEGRITY_ONLY",
     "historical_full_rebuild_or_tests_rerun": false,
     "scientific_experiments_rerun": false,
+    "all_nine_Eye_messages_solved": false
+  },
+  "fixed_shuffle_aba_certificate_registration": {
+    "mode": "NEW_OPTIONAL_SCALAR_CERTIFICATE",
+    "scientific_run_excluded_from_default_rebuild": true,
+    "manual_reproduction_command": [
+      "scripts/rotation_shuffle_aba_probe.py",
+      "--run",
+      "--source-sha256",
+      "7250ce153c9e5eea3325ea391065b9e6fad667e9edcb4bd9bc3074dff94977de"
+    ],
+    "run_exec_chunk": "6d9287",
+    "run_exit_code": 0,
+    "root_acceptance_exec_chunk": "21b048",
+    "root_acceptance_exit_code": 0,
+    "fixed_menu_size": 337,
+    "literal_all_middle_rank_comparisons": 27971,
+    "policy_support_comparisons": 1011,
+    "old_scientific_experiments_or_full_pipeline_rerun": false,
+    "corpus_private_ninth_model_cache_or_native_IO": false,
     "all_nine_Eye_messages_solved": false
   }
 }
