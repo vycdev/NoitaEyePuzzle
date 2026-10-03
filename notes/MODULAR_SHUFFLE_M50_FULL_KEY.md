@@ -94,8 +94,11 @@ proofs. Extraction requires a new directory and preserves consumed receipts.
 No raw CSV, private fixture, native dependency or cache is included.
 
 This closes the zero-offset family under Q and the shared-reset model; it
-does not establish the author's mechanism. The four related affine menu
-variants use `B[i]=m*i+b mod83`. Their constraints must retain interior rank 0
-unless it repeats the previous card, so they require a separate test. Their
-source preparation is the next lane. Decoding all nine messages with a
-reproducible, independently verified mechanism remains the active goal.
+does not establish the author's mechanism. The completed
+[four offset-affine test](AFFINE_SHUFFLE_FOUR.md) separately rejects the four
+related menu variants `B[i]=m*i+b mod83`, retaining legal interior rank 0.
+Together these stages exclude all 86 affine actions in the original
+337-shuffle menu under the stated premises. The other 251 actions and
+arbitrary offsets remain outside this conclusion. Decoding all nine
+messages with a reproducible, independently verified mechanism remains the
+active goal.

@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 52 archived optional audits.
+hashes of 55 generated artifacts and 56 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -63,13 +63,15 @@ ASCII rank book, even with repeated spaces allowed. Collapsed-space and
 letters-only policies exclude 39 and 65 of the original 337 shuffles. This
 is a conditional local constraint; it does not recover a shared key or text.
 
-The [shared-key multiplier test](notes/MODULAR_SHUFFLE_EDGES.md), followed by
-[coordinate propagation for m=50](notes/MODULAR_SHUFFLE_M50_FULL_KEY.md),
-independently rejects all 82 zero-offset modular shuffles under the fixed ASCII
-rank book. Both tests use every adjacent edge in the first eight bodies and no
-equal-plaintext templates. No key or plaintext has been recovered. The latest
-portable byte/AST integrity command is
-`python scripts/modular_shuffle_m50_full_key_checkpoint_archive.py`.
+The [shared-key multiplier test](notes/MODULAR_SHUFFLE_EDGES.md),
+[coordinate propagation for m=50](notes/MODULAR_SHUFFLE_M50_FULL_KEY.md), and
+[four offset-affine proofs](notes/AFFINE_SHUFFLE_FOUR.md) independently reject
+all 86 affine actions in the original 337-shuffle menu under the fixed ASCII
+rank book and common-key/body-reset premises. They use every adjacent edge in
+the first eight bodies and no equal-plaintext templates. The other 251 menu
+actions and arbitrary affine offsets are outside this conclusion. No key or
+plaintext has been recovered. The latest portable byte/AST integrity command is
+`python scripts/affine_shuffle_edge_four_checkpoint_archive.py`.
 
 The active [solve goal](notes/SOLVE_GOAL.md) adds factoradic header/BWT,
 feedback and deck audits. The candidate header reading `!Fi` does not decode

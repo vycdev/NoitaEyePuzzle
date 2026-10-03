@@ -1,8 +1,36 @@
 {
+  "affine_shuffle_edge_four_checkpoint_registration": {
+    "actual_independent_post_exit_code": 0,
+    "actual_independent_post_terminal_chunk": "a2899f",
+    "actual_ninth_numeric_decode": false,
+    "actual_trial_exit_code": 0,
+    "actual_trial_terminal_chunk": "0e6a8a",
+    "all_nine_Eye_messages_solved": false,
+    "archive": {
+      "path": "data/generated/affine_shuffle_edge_four_checkpoint_archive.json",
+      "sha256": "efdc141d80a43b4e824e84e53e85fd3c7f855784298ca6d8f9e857ae71b5dc53",
+      "size_bytes": 631918
+    },
+    "certificate": {
+      "path": "results/affine_shuffle_edge_four_certificate.json",
+      "sha256": "b32aa82ed25d1e4969114185a5b93bb6ef5cdd446d9c2c70dfb185ade47d0418",
+      "size_bytes": 47137
+    },
+    "excluded": 4,
+    "historical_full_rebuild_or_tests_rerun": false,
+    "key_or_plaintext_recovered": false,
+    "mode": "INCREMENTAL_ACCEPTED_CERTIFICATES_AND_PORTABLE_BYTE_AST_CHECK",
+    "portable_integrity_exit_code": 0,
+    "portable_integrity_reruns_arithmetic_proof": false,
+    "portable_integrity_terminal_chunk": "900c6b",
+    "root_final_acceptance_exit_code": 0,
+    "root_final_acceptance_terminal_chunk": "df1c23"
+  },
   "archived_optional_audit_sha256": {
     "data/generated/adjacent_actual_eye_pair_boolean_table.bin": "374ce3195e02675bd37a4c4fb5c11e07e6eb6e051f5336ad3d5542d9568c283a",
     "data/generated/adjacent_actual_weighted_checkpoint_archive.json": "d9fe937e957e9a417334184e7d758344e324e14baa6e4cbe5b4b6ba58679175f",
     "data/generated/adjacent_weighted_anchor_recovery_checkpoint_archive.json": "df657c651b510f8960a232095d31953b7032c5e590b8f11309b1db6446f88630",
+    "data/generated/affine_shuffle_edge_four_checkpoint_archive.json": "efdc141d80a43b4e824e84e53e85fd3c7f855784298ca6d8f9e857ae71b5dc53",
     "data/generated/modular_shuffle_edge_checkpoint_archive.json": "faa7639b883892780c8e7a3ff790e5a38b34ced48d2fdbd9151520c9707ec580",
     "data/generated/modular_shuffle_m50_full_key_checkpoint_archive.json": "d8610f95caaafe06923d89fbb535957fdb9a4a82ecb8f34ae675587707ffb100",
     "results/adjacent_backend_benchmark.json": "3120bfc6a3fed6935846619377428177ad064cbc038b45a6fa421b6b2fb4a210",
@@ -41,6 +69,7 @@
     "results/adjacent_weighted_anchor_recovery_attempt.json": "3bd8697bdc7a8a812ee83f8b0b4f056469069bea4c653a10cf26cf6d929d68e7",
     "results/affine_action_solver.json": "5055db444c1622a9d93d82d72aa9ca46058b8aa66fea62c6442bac1470594a5e",
     "results/affine_coordinate_solver.json": "7c0717daa3f401c85e5edd5927f2714a9a8673d627f4cd8d998e1adae538aafc",
+    "results/affine_shuffle_edge_four_certificate.json": "b32aa82ed25d1e4969114185a5b93bb6ef5cdd446d9c2c70dfb185ade47d0418",
     "results/game_assets.json": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
     "results/holdswap_solver_attempt.json": "547ae24d3a0a7b6415edd0de30d50e2c683a862b6e7758b0734cf24de4f02ecc",
     "results/lore_all_text_probe.json": "613faa0086a548bfa3390d93ecdc9fc0c5258dbfdcaba273092a096cf0939475",
@@ -326,6 +355,9 @@
       "-s",
       "tests",
       "-v"
+    ],
+    [
+      "scripts/affine_shuffle_edge_four_checkpoint_archive.py"
     ]
   ],
   "fixed_shuffle_aba_certificate_registration": {

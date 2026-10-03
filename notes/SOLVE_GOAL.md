@@ -79,5 +79,11 @@ rejects that surviving branch: 630 sound removal steps leave card 13 with an
 empty coordinate domain. An independent scalar checker reconstructs the
 constraints and verifies the trace. Together these stages exclude all 82
 zero-offset modular shuffles under the declared alphabet/reset/common-key
-premises. No compatible key or plaintext has been recovered. Four related
-affine variants are now in source preparation; the full-solve goal remains active.
+premises. The completed [four offset-affine test](AFFINE_SHUFFLE_FOUR.md) also
+rejects the four remaining affine menu variants, retaining legal interior
+rank 0. Its independent checker verifies all four contradictions and eight
+positive/four negative controls. All 86 affine actions in the original
+337-shuffle menu are now excluded under the fixed premises; the other 251
+actions and arbitrary affine offsets are outside that conclusion. No
+compatible key or plaintext has been recovered. The full-solve goal remains
+the reproducible, independently verified decoding of all nine messages.
