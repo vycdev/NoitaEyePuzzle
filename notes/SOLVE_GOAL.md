@@ -96,3 +96,13 @@ body event. Three known-function positives and one abstract negative pass
 independent verification. Unequal coefficients, body-specific tables or
 phases, and larger alphabets remain outside this test. No key or plaintext
 is recovered; the full nine-message solve goal remains active.
+
+The subsequent [plaintext-difference graph screen](PLAINTEXT_DIFFERENCE_UNION.md)
+passes its two necessary predicates: successor and predecessor graphs each
+have an independently verified seven-label independent set with neighbor
+union at most 27. The accepted aggregate is `NECESSARY_NONEMPTY`, after fixed
+nine-case calibration and fresh graph reconstruction. This weak relaxation
+does not supply a shared inverse table, whole-rank-word feasibility, key or
+plaintext. Its 54-member checkpoint preserves both stages and passes a
+portable byte/UTF-8/AST integrity check without replaying science. Recovering
+and independently decoding all nine messages remains the stopping condition.

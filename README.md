@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 58 archived optional audits.
+hashes of 55 generated artifacts and 60 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -80,8 +80,17 @@ but the pooled interior Eye outputs contain 83 distinct labels. Independent
 counting and three positive/one negative controls agree; each body's first
 emission is exempt. Unequal coefficients, body-specific functions or phases,
 and larger alphabets are outside this conclusion. No key or plaintext follows.
-The latest portable byte/AST integrity command is
+Its portable byte/AST integrity command is
 `python scripts/plaintext_memory_q_sum_checkpoint_archive.py`.
+
+The [plaintext-difference graph screen](notes/PLAINTEXT_DIFFERENCE_UNION.md)
+retains one common function of neighboring rank differences as a possibility.
+Both successor and predecessor graphs have independently verified seven-label
+witnesses with no internal edge and at most 27 neighbors. This tests a necessary
+relaxation; it supplies no shared inverse table, key or plaintext. The latest
+checkpoint preserves calibration and actual evidence in 54 members. Its default
+byte/AST integrity command is
+`python scripts/plaintext_difference_checkpoint_archive.py`.
 
 The active [solve goal](notes/SOLVE_GOAL.md) adds factoradic header/BWT,
 feedback and deck audits. The candidate header reading `!Fi` does not decode
