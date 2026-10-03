@@ -87,3 +87,12 @@ positive/four negative controls. All 86 affine actions in the original
 actions and arbitrary affine offsets are outside that conclusion. No
 compatible key or plaintext has been recovered. The full-solve goal remains
 the reproducible, independently verified decoding of all nine messages.
+
+The [plaintext-memory sum-image test](PLAINTEXT_MEMORY_Q_SUM.md) independently
+excludes one common function of neighboring rank sums under Q={0,33,...,58},
+including common affine recodings. Its 906 interior events contain 83 distinct
+labels, exceeding the 76-value sum image even after exempting every first
+body event. Three known-function positives and one abstract negative pass
+independent verification. Unequal coefficients, body-specific tables or
+phases, and larger alphabets remain outside this test. No key or plaintext
+is recovered; the full nine-message solve goal remains active.
