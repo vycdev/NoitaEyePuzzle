@@ -69,3 +69,11 @@ comparisons. The fixed rank book excludes seven operators even with repeated
 spaces, 39 under collapsed spaces and 65 under letters-only normalization.
 These necessary local exclusions supply no key or plaintext. The goal remains
 the reproducible, independently verified decoding of all nine messages.
+
+The [shared-key multiplier certificates](MODULAR_SHUFFLE_EDGES.md) subsequently
+reject 81 of 82 original modular shuffles for arbitrary initial decks under
+the fixed rank book, without equal-plaintext templates. The independent set
+checker verifies every rejection and the necessary non-exclusion for m=50.
+The next proposal is complete coordinate-key propagation for that surviving
+branch. No compatible key or plaintext has been recovered, and the full-solve
+goal remains active.

@@ -87,7 +87,9 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "data/generated/adjacent_actual_eye_pair_boolean_table.bin",
                    "data/generated/adjacent_weighted_anchor_recovery_checkpoint_archive.json",
                    "results/adjacent_weighted_anchor_recovery_attempt.json",
-                   "results/rotation_shuffle_aba_certificate.json"]
+                   "results/rotation_shuffle_aba_certificate.json",
+                   "data/generated/modular_shuffle_edge_checkpoint_archive.json",
+                   "results/modular_shuffle_edge_certificate.json"]
 
 
 def main() -> None:
