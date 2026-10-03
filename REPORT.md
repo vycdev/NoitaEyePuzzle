@@ -1004,3 +1004,18 @@ histogram multisets disagree, whereas translated views must agree. Its
 hidden-codebook, larger/subset-cycle, changing-offset and separate-header
 exceptions remain explicit. The two archived subsequent G design notes are
 prospective text, with no new implementation or trial.
+
+Optional43 now preserves the [guarded pair Boolean proofs](notes/ADJACENT_LANGUAGE_PAIR_BOOLEAN.md).
+The original tiny attempt remains FAILED; the separate corrected attempt
+passes its independent check of 2,483 cells and 1,049,116 suffix words.
+The assigned-head specialization independently agrees on 1,362 legal prefix
+queries, all with nonempty domains. These controls show no observed pruning
+or speed improvement. The separate full-size proof checks all 24,686 slices
+and 170,061,854 grid cells by saved-successor induction.
+
+Its archive contains 91 local members and resolves 1,168 inherited members.
+The 21,328,704-byte raw G table is a separate tracked artifact. The default
+passes seven pinned archive reads and one streaming binary integrity check;
+numerical bodies and the source index stay opaque. The old F table and gzip
+remain local pending the storage preference. This preservation step runs no
+new physical search and recovers no Eye plaintext or mechanism.

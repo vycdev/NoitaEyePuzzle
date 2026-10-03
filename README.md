@@ -308,6 +308,13 @@ candidate, having popped states through layer 18 versus the earlier six.
 The recovery gates remain unmet. The large table and gzip stay outside Git;
 a clean clone verifies the archive but cannot reproduce mapped search alone.
 
+The [guarded pair Boolean table](notes/ADJACENT_LANGUAGE_PAIR_BOOLEAN.md)
+also passes an independent check of all 24,686 slices. Its 21,328,704 bytes
+are preserved directly in Git. Small controls verify the assigned-head
+filter, but demonstrate no pruning or search improvement. The separate
+archive check validates bytes and provenance without replaying the numerical
+proofs. No plaintext or Eye mechanism has been recovered.
+
 ## Workspace
 
 | Path | Purpose |
