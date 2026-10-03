@@ -51,3 +51,13 @@ a known contradiction certificate before interpreting Eye results.
 These tests do not cover hidden multi-symbol state, position/deck memory,
 homophony or arbitrary nonconsecutive plaintext codes. They are an attempt
 to narrow the actual decoder, not a replacement success criterion.
+
+## 2026-10-03: second-anchor recovery remains UNKNOWN
+
+The full-size second-anchor bound and independent all-row verification
+passed. The sole fixed public synthetic F+B recovery returned UNKNOWN after
+100,000 generated children, with no key; its independent public post-check
+passed 61 captured-state checks. The deepest popped layer was 6 of 909.
+See [the preserved checkpoint](WEIGHTED_ANCHOR_RECOVERY.md) for evidence and
+the portable byte/AST check. This is conditional capacity work, not actual
+Eye decoding. The full-solve goal remains active.
