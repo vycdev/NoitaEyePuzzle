@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 62 archived optional audits.
+hashes of 55 generated artifacts and 64 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -101,6 +101,14 @@ The 48-member checkpoint's byte/AST integrity command is
 `python scripts/plaintext_difference_wholeword_checkpoint_archive.py`.
 Separate [degree and transition constraints](notes/PLAINTEXT_DIFFERENCE_CAPACITIES.md)
 provide source-only candidates for stronger propagation.
+
+The [common-zero graph constraint](notes/PLAINTEXT_DIFFERENCE_RIGID14.md) checks
+fourteen rigid difference labels across all 83 possible zero labels. Its
+first-eight result remains necessary nonempty after independent graph
+reconstruction and complete predicate checking. Seven abstract controls pass,
+including 420 literal small-case checks. This supplies no inverse key or
+plaintext. Its checkpoint integrity command is
+`python scripts/plaintext_difference_rigid14_checkpoint_archive.py`.
 
 The active [solve goal](notes/SOLVE_GOAL.md) adds factoradic header/BWT,
 feedback and deck audits. The candidate header reading `!Fi` does not decode

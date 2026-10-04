@@ -113,3 +113,10 @@ does not supply a shared inverse table, whole-rank-word feasibility, key or
 plaintext. Its 54-member checkpoint preserves both stages and passes a
 portable byte/UTF-8/AST integrity check without replaying science. Recovering
 and independently decoding all nine messages remains the stopping condition.
+
+The [common-zero graph constraint](PLAINTEXT_DIFFERENCE_RIGID14.md) also leaves
+the difference model open: its first-eight result is necessary nonempty after
+fresh independent reconstruction and checking of all 83 zero hypotheses.
+Seven fixed abstract controls pass, including 420 literal small-case checks.
+The result establishes no complete inverse table, key or meaningful plaintext.
+The ninth remains unused, and the full-solve goal remains active.
