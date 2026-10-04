@@ -1,0 +1,178 @@
+{
+  "schema": "breadth-edge-trace-v1-controls",
+  "status": "PASS_SYNTHETIC_ONLY",
+  "premise": "Each label is a fixed directed edge with distinct tail/head; parallel edges allowed.",
+  "no_self_loop_is_an_additional_assumption": true,
+  "quotient_uses_distinct_vertices_for_distinct_forced_classes_not_minimum_vertices": true,
+  "named_controls": [
+    {
+      "name": "triangle_path",
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "labels": 3,
+      "record": {
+        "status": "COMPATIBLE_LOOP_FREE_EDGE_MODEL",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "forced_loop_label": null,
+        "equality_chain": null
+      }
+    },
+    {
+      "name": "parallel_edges_allowed",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "labels": 3,
+      "record": {
+        "status": "COMPATIBLE_LOOP_FREE_EDGE_MODEL",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "forced_loop_label": null,
+        "equality_chain": null
+      }
+    },
+    {
+      "name": "independent_body_boundaries",
+      "bodies": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "labels": 1,
+      "record": {
+        "status": "COMPATIBLE_LOOP_FREE_EDGE_MODEL",
+        "edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "forced_loop_label": null,
+        "equality_chain": null
+      }
+    },
+    {
+      "name": "immediate_repeat_forces_loop",
+      "bodies": [
+        [
+          0,
+          0
+        ]
+      ],
+      "labels": 1,
+      "record": {
+        "status": "EXCLUDED_LOOP_FREE_EDGE_MODEL",
+        "edges": null,
+        "forced_loop_label": 0,
+        "equality_chain": [
+          {
+            "from_endpoint": 0,
+            "to_endpoint": 1,
+            "body": 0,
+            "left_index": 0,
+            "left": 0,
+            "right": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_repeats_but_forced_loop",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      ],
+      "labels": 3,
+      "record": {
+        "status": "EXCLUDED_LOOP_FREE_EDGE_MODEL",
+        "edges": null,
+        "forced_loop_label": 2,
+        "equality_chain": [
+          {
+            "from_endpoint": 4,
+            "to_endpoint": 1,
+            "body": 0,
+            "left_index": 2,
+            "left": 0,
+            "right": 2
+          },
+          {
+            "from_endpoint": 1,
+            "to_endpoint": 2,
+            "body": 0,
+            "left_index": 0,
+            "left": 0,
+            "right": 1
+          },
+          {
+            "from_endpoint": 2,
+            "to_endpoint": 5,
+            "body": 0,
+            "left_index": 3,
+            "left": 2,
+            "right": 1
+          }
+        ]
+      }
+    }
+  ],
+  "exhaustive_cases": 562,
+  "literal_endpoint_partition_candidates": 76635,
+  "accepted_cases": 118,
+  "excluded_cases": 444,
+  "reversal_and_relabeling_checks": 1124,
+  "actual_input_used": false,
+  "private_or_ninth_used": false,
+  "plaintext_or_semantics_recovered": false,
+  "source": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\breadth_edge_trace_v1.py",
+    "sha256": "691709db03de3b7748ddefcadaf7e258a63c55ff71ae642ceaf5400f5053ebc5",
+    "size_bytes": 8321
+  }
+}

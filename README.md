@@ -39,6 +39,12 @@ Eye run still produced no verified plaintext. One shuffled candidate has an
 invalid withheld COPY start and remains invalid. All outcomes were retained
 and independently checked.
 
+The subsequent [breadth screen](notes/BREADTH_SCREEN.md) tests three distinct
+mechanisms. All 272 fixed coordinate-block settings require at least 83
+codewords, and all eight bodies contradict a fixed loop-free-edge path model.
+A variable-length codeword prototype passed its synthetic controls but has
+not yet been applied to Eye data. These are scoped results, not a solution.
+
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,
 statistics, numeric ciphers, cyclic-wheel constraints, storage packing and

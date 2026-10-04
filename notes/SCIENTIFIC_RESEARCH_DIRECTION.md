@@ -8,6 +8,23 @@ post-check and ROOT acceptance preserve that inconclusive classification; it
 neither rejects the model nor supplies a candidate. More bookkeeping or a
 larger repeat of that search is not the next discovery step.
 
+## Breadth revision after the language experiments
+
+The user requested broader parallel work on 2026-10-04. Further homophonic
+language variants are deferred while three different mechanisms receive small,
+discriminating tests: coordinate fractionation before character decoding,
+fixed directed-edge paths as non-text data, and fixed variable-length
+codewords. These are separate hypotheses, not cumulative assumptions in one
+model. Each test states its premises and retains negative or inconclusive
+outcomes; synthetic recovery alone is not Eye evidence. Latin corpus metadata
+preparation is available for later use, but it does not take priority over
+these structurally different tests.
+
+The [first breadth batch](BREADTH_SCREEN.md) is now complete: the coordinate
+screen and loop-free-edge test give exact, narrow exclusions, while the
+variable-length prototype passes its tiny controls and remains untested on
+actual messages. The full results and assumptions are retained together.
+
 ## What the earlier tests actually leave open
 
 The [stationary homophone study](HOMOPHONES.md) assumes that selected,

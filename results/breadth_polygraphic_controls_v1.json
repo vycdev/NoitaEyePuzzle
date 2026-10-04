@@ -1,0 +1,133 @@
+{
+  "cipher_model_excluded": false,
+  "exhaustive_cases": 15330,
+  "exhaustive_matches": 800,
+  "exhaustive_mismatches": 0,
+  "named_controls": [
+    {
+      "name": "digraph_plant",
+      "record": {
+        "key": [
+          [
+            0,
+            "TH"
+          ],
+          [
+            1,
+            "E"
+          ],
+          [
+            2,
+            "RE"
+          ]
+        ],
+        "max_token_length": 3,
+        "nodes": 17,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "MATCHED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "same_plant_character_model",
+      "record": {
+        "key": null,
+        "max_token_length": 1,
+        "nodes": 1,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "EXCLUDED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "trigraph_plant",
+      "record": {
+        "key": [
+          [
+            0,
+            "THE"
+          ],
+          [
+            1,
+            "X"
+          ]
+        ],
+        "max_token_length": 3,
+        "nodes": 7,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "MATCHED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "same_plant_two_character_bound",
+      "record": {
+        "key": null,
+        "max_token_length": 2,
+        "nodes": 1,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "EXCLUDED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "repeat_contradiction",
+      "record": {
+        "key": null,
+        "max_token_length": 3,
+        "nodes": 3,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "EXCLUDED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "shared_body_key_contradiction",
+      "record": {
+        "key": null,
+        "max_token_length": 3,
+        "nodes": 4,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "EXCLUDED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "separate_body_key_a",
+      "record": {
+        "key": [
+          [
+            0,
+            "A"
+          ]
+        ],
+        "max_token_length": 3,
+        "nodes": 3,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "MATCHED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "separate_body_key_b",
+      "record": {
+        "key": [
+          [
+            0,
+            "B"
+          ]
+        ],
+        "max_token_length": 3,
+        "nodes": 3,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "MATCHED_FIXED_TARGET"
+      }
+    },
+    {
+      "name": "bounded_unknown",
+      "record": {
+        "key": null,
+        "max_token_length": 3,
+        "nodes": 1,
+        "schema": "synthetic-polygraphic-word-equation-v1",
+        "status": "UNKNOWN_NODE_LIMIT"
+      }
+    }
+  ],
+  "plaintext_or_key_recovered": false,
+  "scope": "synthetic-only; no Eye data or source-text screen",
+  "source_sha256": "84d425e2491bac5bf14939c79fd65390a7908e583060023fecea4da9d7fb1809"
+}
