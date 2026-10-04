@@ -14,7 +14,10 @@ matches in 76,695,872 window comparisons across Finnish and English editions
 under stationary homophonic decoding. This excludes the named source/encoding
 combinations, not those languages or other cipher families. The
 [Newton manuscript screen](notes/HOMOPHONIC_NEWTON_SCREEN.md) also found no
-complete matches in 262,768 comparisons of English and Latin alchemical texts.
+complete matches in 262,768 comparisons of English and Latin alchemical texts. A
+[language-informed key search](notes/HOMOPHONIC_LANGUAGE_SEARCH.md) has now
+passed known-text calibration at 98.35% English and 99.18% Finnish withheld
+character accuracy; these are synthetic results, not Eye plaintext.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,

@@ -67,8 +67,10 @@ matches in 128 cases and 76,695,872 window comparisons. The completed
 [Newton screen](HOMOPHONIC_NEWTON_SCREEN.md) likewise found zero matches in
 192 cases and 262,768 window comparisons, keeping the English Tablet, Latin
 Tablet and Latin commentary separate. Neither result excludes a language.
-The next direction is a calibrated language-informed search for a stationary
+A [language-informed key search](HOMOPHONIC_LANGUAGE_SEARCH.md) has passed
+known-text calibration for English and Finnish. It searches for a stationary
 homophone key without requiring the plaintext to quote a selected source.
+Its synthetic recovery results do not identify an Eye plaintext or language.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters
