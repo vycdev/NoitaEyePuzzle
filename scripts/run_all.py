@@ -91,7 +91,23 @@ OPTIONAL_AUDITS = ["results/game_assets.json", "results/noita_eye_initializer.as
                    "data/generated/modular_shuffle_edge_checkpoint_archive.json",
                    "results/modular_shuffle_edge_certificate.json",
                    "data/generated/modular_shuffle_m50_full_key_checkpoint_archive.json",
-                   "results/modular_shuffle_m50_full_key_certificate.json"]
+                   "results/modular_shuffle_m50_full_key_certificate.json",
+                   "data/generated/affine_shuffle_edge_four_checkpoint_archive.json",
+                   "data/generated/plaintext_difference_checkpoint_archive.json",
+                   "data/generated/plaintext_difference_matching_path_checkpoint_archive.json",
+                   "data/generated/plaintext_difference_rigid14_checkpoint_archive.json",
+                   "data/generated/plaintext_difference_wholeword_checkpoint_archive.json",
+                   "data/generated/plaintext_memory_q_sum_checkpoint_archive.json",
+                   "results/affine_shuffle_edge_four_certificate.json",
+                   "results/plaintext_difference_actual_certificate.json",
+                   "results/plaintext_difference_matching_path_actual_certificate.json",
+                   "results/plaintext_difference_rigid14_actual_certificate.json",
+                   "results/plaintext_difference_wholeword_actual_certificate.json",
+                   "results/plaintext_memory_q_sum_certificate.json",
+                   "scripts/plaintext_difference_matching_path_checkpoint_archive.py",
+                   "data/generated/plaintext_difference_zero_class_checkpoint_archive.json",
+                   "results/plaintext_difference_zero_class_actual_certificate.json",
+                   "scripts/plaintext_difference_zero_class_checkpoint_archive.py"]
 
 
 def main() -> None:

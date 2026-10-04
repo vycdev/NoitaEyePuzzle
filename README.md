@@ -34,7 +34,7 @@ The first command rebuilds derived data and results offline and runs 28 tests.
 Fixed parameters: 5,000 lag nulls, 300 row-shuffle nulls, 500 isomorph nulls,
 20,000 checksum relabelings per null policy. Seeds and settings live in JSON.
 `results/reproduction.json` records commands, Python version, and SHA-256
-hashes of 55 generated artifacts and 67 archived optional audits.
+hashes of 55 generated artifacts and 70 archived optional audits.
 The second command checks filesystem bytes and committed Git blobs. The
 optional audits are preserved evidence; their notes document the required
 local game files, isolated solver dependencies, or longer finite searches.
@@ -117,6 +117,18 @@ checks pass, with 2,808 literal oracle candidates. Its sole first-eight actual
 attempt remains UNKNOWN after independent receipt checking, with no key,
 plaintext or complete exclusion. Its byte/UTF-8/AST checkpoint command is
 `python scripts/plaintext_difference_matching_path_checkpoint_archive.py`.
+
+The [zero and rigid-class study](notes/PLAINTEXT_DIFFERENCE_ZERO_CLASS_RESULT.md)
+adds exhaustive zero hypotheses, class branching, rigid quotas and directed
+three-rank support. Calibration passes 31 producer and 38 independent controls
+with 361,827 literal oracle cases. The first-eight actual run remains UNKNOWN
+after independent checking, with no key, plaintext or complete exclusion.
+Its 37-member checkpoint's integrity command is
+`python scripts/plaintext_difference_zero_class_checkpoint_archive.py`.
+The [next source proposal](notes/PLAINTEXT_DIFFERENCE_NEIGHBOR_HALL_SOURCE.md)
+conditions neighborhood matching on each inverse candidate and simplifies
+the rigid quota exactly. Its hand proofs are reviewed; no new experiment
+has run.
 
 The active [solve goal](notes/SOLVE_GOAL.md) adds factoradic header/BWT,
 feedback and deck audits. The candidate header reading `!Fi` does not decode
