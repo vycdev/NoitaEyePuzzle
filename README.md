@@ -12,7 +12,9 @@ bounded difference-model run was inconclusive. The
 [Kalevala source screen](notes/HOMOPHONIC_KALEVALA_SCREEN.md) found no complete
 matches in 76,695,872 window comparisons across Finnish and English editions
 under stationary homophonic decoding. This excludes the named source/encoding
-combinations, not those languages or other cipher families.
+combinations, not those languages or other cipher families. The
+[Newton manuscript screen](notes/HOMOPHONIC_NEWTON_SCREEN.md) also found no
+complete matches in 262,768 comparisons of English and Latin alchemical texts.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,
@@ -133,10 +135,9 @@ with 361,827 literal oracle cases. The first-eight actual run remains UNKNOWN
 after independent checking, with no key, plaintext or complete exclusion.
 Its 37-member checkpoint's integrity command is
 `python scripts/plaintext_difference_zero_class_checkpoint_archive.py`.
-The [next source proposal](notes/PLAINTEXT_DIFFERENCE_NEIGHBOR_HALL_SOURCE.md)
-conditions neighborhood matching on each inverse candidate and simplifies
-the rigid quota exactly. Its hand proofs are reviewed; no new experiment
-has run.
+The [neighbor-Hall result](notes/PLAINTEXT_DIFFERENCE_NEIGHBOR_HALL_RESULT.md)
+adds neighborhood matching and rigid quotas. Its actual run also remains
+UNKNOWN after independent post-checking; it supplies no candidate or exclusion.
 
 The active [solve goal](notes/SOLVE_GOAL.md) adds factoradic header/BWT,
 feedback and deck audits. The candidate header reading `!Fi` does not decode

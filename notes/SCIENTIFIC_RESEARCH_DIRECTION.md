@@ -63,9 +63,12 @@ tests. For ciphertext body C and a source window P of equal length, require
 `C[i] == C[j]  =>  P[i] == P[j]`.
 
 The completed [Kalevala screen](HOMOPHONIC_KALEVALA_SCREEN.md) found zero full
-matches in 128 cases and 76,695,872 window comparisons. The next targeted
-corpus is Newton's English/Latin Emerald Tablet transcription, with its
-different subtexts kept separate.
+matches in 128 cases and 76,695,872 window comparisons. The completed
+[Newton screen](HOMOPHONIC_NEWTON_SCREEN.md) likewise found zero matches in
+192 cases and 262,768 window comparisons, keeping the English Tablet, Latin
+Tablet and Latin commentary separate. Neither result excludes a language.
+The next direction is a calibrated language-informed search for a stationary
+homophone key without requiring the plaintext to quote a selected source.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters

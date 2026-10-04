@@ -13,3 +13,10 @@ The snapshots were retrieved on 2026-10-04 and are not asserted to match the
 puzzle author's editions. Git attributes preserve their exact bytes.
 
 See [the experiment and its limits](../../notes/HOMOPHONIC_KALEVALA_SCREEN.md).
+
+Newton MS.28 references are handled separately. Its HTML and the English
+Tablet, Latin Tablet and Latin Commentary extracts are local research inputs
+excluded from Git because the scholarly edition restricts redistribution.
+The [Newton study](../../notes/HOMOPHONIC_NEWTON_SCREEN.md) records the original
+publisher, extraction choices and reconstruction requirements. Its manifest
+contains source identities and metadata rather than the complete texts.

@@ -1,0 +1,102 @@
+{
+  "schema": "newton-ms28-public-reference-texts-v1",
+  "source": {
+    "url": "https://newton.dlib.indiana.edu/text/ALCH00017/normalized",
+    "path": "data/reference_texts/newton_ms28_source.html",
+    "sha256": "fdc371c996d3d641edaec7fadf72c8d99202463c80bdc5d04e9e5eda93b723d2",
+    "size_bytes": 126531,
+    "access_date": "2026-10-04"
+  },
+  "extractor": {
+    "path": "scripts/prepare_newton_ms28_reference_texts.py",
+    "sha256": "f8e2298ec503c1e6b947c06a9d44cfb4298484fd3571939fabb665326b253dd3",
+    "size_bytes": 8114
+  },
+  "attribution": "Isaac Newton, Keynes MS.28; The Chymistry of Isaac Newton, June 2010; John A. Johnson, transcriber; William R. Newman, general editor.",
+  "editorial_policy_url": "https://newton.dlib.indiana.edu/page/editorial-practices",
+  "rights_url": "https://newton.dlib.indiana.edu/page/copyright",
+  "rights_scope": "Local personal/research use; no redistribution of snapshot or full transcriptions without written permission.",
+  "edition_scope": "Editor's normalized transcription: expanded known abbreviations, incorporated author insertions, omitted deletions and supplied corrections; spelling is not modernized. No additional manual expansion or correction.",
+  "extraction_policy": {
+    "container": "div.tei-body > div.tei-div (six direct divisions)",
+    "selection": "Direct div.tei-p paragraphs in divisions 1,3,4; first 11,1,3 respectively; fixed literal boundaries",
+    "omitted": [
+      "headings",
+      "figure milestones and page-break elements",
+      "English bibliographic aftermatter",
+      "Annotationes division",
+      "tei-fw catchwords",
+      "tei-ref note marker",
+      "literal commentary margin-note indicator",
+      "hand-labelled page number 7",
+      "editorial notes and citation popups"
+    ],
+    "preserved": [
+      "selected tei-reg and tei-expan text",
+      "tei-unclear and tei-damage readings",
+      "all other reading-bearing inline characters"
+    ],
+    "whitespace": "br becomes a space; Unicode whitespace collapsed within each paragraph; paragraphs separated by two LF; final LF",
+    "character_changes": "XHTML entities decoded; no case, punctuation, diacritic or Unicode normalization applied",
+    "subtexts_concatenated": false
+  },
+  "sections": [
+    {
+      "name": "ENGLISH_TABLET",
+      "path": "data/reference_texts/newton_ms28_english_tablet.txt",
+      "source_url": "https://newton.dlib.indiana.edu/text/ALCH00017/normalized",
+      "sha256": "c9b5713cf76b1ecd3dd5954802d7976578248094b8a50aab2de08d9e8a88bc19",
+      "size_bytes": 1267,
+      "paragraph_count": 11,
+      "direct_body_division_index_zero_based": 1,
+      "folio_anchors_in_division": [
+        "f2r",
+        "f2v"
+      ],
+      "manuscript_folios": [
+        "2r",
+        "2v"
+      ],
+      "beginning": "Tis true without lying, certain & most true.",
+      "ending": "is accomplished & ended."
+    },
+    {
+      "name": "LATIN_TABLET",
+      "path": "data/reference_texts/newton_ms28_latin_tablet.txt",
+      "source_url": "https://newton.dlib.indiana.edu/text/ALCH00017/normalized",
+      "sha256": "8f4313481f9ba15da89ea8e4f23b0603883a079147e49479adc7beeeb3f4fea8",
+      "size_bytes": 1040,
+      "paragraph_count": 1,
+      "direct_body_division_index_zero_based": 3,
+      "folio_anchors_in_division": [
+        "f6r"
+      ],
+      "manuscript_folios": [
+        "6r"
+      ],
+      "beginning": "Verum est sine mendacio, certum et verissimum.",
+      "ending": "dixi de opere solari."
+    },
+    {
+      "name": "LATIN_COMMENTARIUM",
+      "path": "data/reference_texts/newton_ms28_latin_commentarium.txt",
+      "source_url": "https://newton.dlib.indiana.edu/text/ALCH00017/normalized",
+      "sha256": "b1501939d331023ce9fd5549ae6e370b9a46c47a0e8f3dda64d73cd5d69bcc6c",
+      "size_bytes": 2679,
+      "paragraph_count": 3,
+      "direct_body_division_index_zero_based": 4,
+      "folio_anchors_in_division": [
+        "f6v",
+        "f7r"
+      ],
+      "manuscript_folios": [
+        "6r",
+        "6v",
+        "7r"
+      ],
+      "beginning": "Quae sequuntur verissima sunt.",
+      "ending": "vegetabili et animali dominatur."
+    }
+  ],
+  "puzzle_data_read_or_screen_executed": false
+}
