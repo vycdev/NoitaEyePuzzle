@@ -6,6 +6,14 @@ The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.
 
+The current [scientific direction](notes/SCIENTIFIC_RESEARCH_DIRECTION.md)
+adds historical-text and language analysis alongside cryptography. The latest
+bounded difference-model run was inconclusive. The
+[Kalevala source screen](notes/HOMOPHONIC_KALEVALA_SCREEN.md) found no complete
+matches in 76,695,872 window comparisons across Finnish and English editions
+under stationary homophonic decoding. This excludes the named source/encoding
+combinations, not those languages or other cipher families.
+
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,
 statistics, numeric ciphers, cyclic-wheel constraints, storage packing and

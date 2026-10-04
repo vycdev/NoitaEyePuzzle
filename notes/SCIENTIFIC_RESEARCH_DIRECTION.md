@@ -1,0 +1,111 @@
+# Scientific direction: language, historical texts and cipher structure
+
+Updated 2026-10-04 following the user's request to broaden the investigation.
+
+**No plaintext, language or complete decoder has been identified.** The latest
+neighbor-Hall difference-model attempt ended UNKNOWN_LIMIT. Its independent
+post-check and ROOT acceptance preserve that inconclusive classification; it
+neither rejects the model nor supplies a candidate. More bookkeeping or a
+larger repeat of that search is not the next discovery step.
+
+## What the earlier tests actually leave open
+
+The [stationary homophone study](HOMOPHONES.md) assumes that selected,
+nonidentical ciphertext passages contain identical plaintext. Its contradiction
+depends on that assumption. It explicitly leaves ordinary stationary
+homophones open without those guessed correspondences.
+
+The [lore crib](LORE_CRIBS.md), [full lore](LORE_ALL_TEXT.md),
+[Lumikki](LUMIKKI_ALIGNMENT.md), and [Finnish anthology](WHOLE_FINNISH_SOURCE.md)
+screens test specified source editions, framing and cipher properties. They
+do not exclude Finnish, historical prose, alchemy texts, or source-text use in
+general. A historical source can also be written in a modern language; script,
+language and cryptographic transformation are separate questions.
+
+Nearly uniform frequencies over 83 ciphertext symbols do not by themselves
+exclude a many-to-one symbol-to-letter map. Combining several symbols into one
+plaintext letter changes the frequencies. Likewise, absence of equal adjacent
+cipher symbols does not establish a unique state machine. Candidate families
+must explain these observations, but the observations do not choose the family.
+
+## Priority experiments
+
+| Direction | Falsifiable prediction | Main limitation |
+| --- | --- | --- |
+| Stationary homophones plus historical quotations | Every repeated cipher symbol denotes the same character throughout a complete source passage. | Tests named texts and normalizations; does not identify a language from a failed match. |
+| Historical alchemical texts in English and Latin | A fixed encoding and shared key explain complete passages and additional messages. | Alchemy in the game is motivation, not evidence that a particular book supplies Eye plaintext. |
+| Finnish epic and older orthography | Exact edition-specific passages survive the cipher constraints with declared treatment of accents, spacing and punctuation. | Different editions and translations must not be silently mixed. |
+| Bounded ciphertext feedback | Equal preceding contexts and current cipher symbols imply equal plaintext under the fixed-memory decoder. | Does not cover arbitrary hidden state or prove the context length. |
+| Syllabic or polygraphic codebook | Each symbol consistently expands to one fixed letter-group under one bounded dictionary. | Extra dictionary freedom can overfit; segmentation and validation must be fixed. |
+| Historical runic writing | A specified alphabet and transliteration rule account for whole messages consistently. | Shape resemblance and isolated word matches are insufficient. |
+
+The historical decipherment of [Copiale](https://aclanthology.org/W11-1202.pdf)
+provides a useful method: compare symbols by their surrounding contexts and
+test homophonic interpretations against language patterns. It does not supply
+an Eye key, and thematic similarity is not evidence of a connection. Research
+on [undersegmented ancient scripts](https://aclanthology.org/2021.tacl-1.5/)
+uses explicit phonetic and related-language assumptions; it is not a general
+translator for arbitrary unknown symbols.
+
+Historical corpora under consideration include the Finnish
+[Kalevala, Gutenberg 7000](https://www.gutenberg.org/ebooks/7000), Crawford's
+[English translation, Gutenberg 5186](https://www.gutenberg.org/ebooks/5186),
+and Newton's English/Latin [Tabula Smaragdina manuscript](https://newtonproject.ox.ac.uk/catalogue/record/ALCH00017).
+The two downloaded Kalevala snapshots are recorded in
+`data/reference_texts/kalevala_manifest.json`. The current electronic editions
+are not asserted to match files available to the puzzle's author.
+
+## First experiment: exact stationary-homophone source windows
+
+This experiment is distinct from the earlier common-reset and guessed-phrase
+tests. For ciphertext body C and a source window P of equal length, require
+
+`C[i] == C[j]  =>  P[i] == P[j]`.
+
+The completed [Kalevala screen](HOMOPHONIC_KALEVALA_SCREEN.md) found zero full
+matches in 128 cases and 76,695,872 window comparisons. The next targeted
+corpus is Newton's English/Latin Emerald Tablet transcription, with its
+different subtexts kept separate.
+
+Different cipher symbols may denote the same character. This is exactly the
+condition for a function from observed cipher symbols to candidate characters
+to exist. A representative position for each repeated symbol suffices to check
+all of its required equalities. This statement is independent of language,
+numeric ranks, alphabet size and inter-message reset assumptions.
+
+The first screen permits a different function per body. That relaxation avoids
+rejecting a candidate merely because messages might use different keys. It
+does not establish the common key needed by a particular proposed solution.
+
+Before reading Eye input, the choices are fixed as follows:
+
+- Two named corpora: the downloaded Finnish and English Kalevala snapshots.
+- Eight complete bodies, after the initial marker; the ninth remains withheld.
+- Both forward and reversed ciphertext order, each against forward source text.
+- Four normalizations: uppercase letters with accents preserved or combining
+  marks removed, each with spaces retained or removed. Retained whitespace is
+  collapsed; punctuation is deleted. No character is invented or rewritten to
+  improve a match.
+- The text between the Gutenberg START and END marker lines is searched,
+  including any headings or introductory material inside that envelope.
+- Every eligible contiguous offset is tested, including the final one. All
+  passing windows are counted; at most three examples per case are displayed.
+- The actual run writes an exclusive start record before opening RAW. Only the
+  physical header and first eight records are decoded. Whole-envelope hashing
+  may include opaque ninth bytes, but no ninth text or integer is decoded.
+- Synthetic checks precede the actual run and compare the optimized predicate
+  with an independent direct mapping construction, including many-to-one
+  mappings, contradictory repetitions and boundary cases.
+
+Zero matches is an exact rejection only of the named source/normalization/
+whole-window/stationary-character combination. No probability or language
+exclusion follows. Any surviving passage remains a lead: it needs controls for
+accidental fits and independent validation on data not used to choose the
+mapping. A common-key claim additionally needs one mapping across bodies;
+separate keys require a specified key policy. A proposed encoder must explain
+the observed cipher choices. For randomized homophones this means a specified
+legal selection rule, not identical output from every random run. An arbitrary
+many-to-one decoding alone does not specify an encoder.
+
+Progress will be reported as a concrete candidate, an exact scoped rejection,
+or an inconclusive test. A readable fragment or improved score is not a solution.
