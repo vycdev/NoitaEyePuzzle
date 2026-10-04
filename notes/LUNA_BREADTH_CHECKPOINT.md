@@ -523,3 +523,106 @@ This excludes only that period-83, F83, consecutive-rank model under the
 declared tokenization. Nonconsecutive codebooks, other periods, nonlinear
 rules, and other digit regroupings remain outside its scope. It is not a
 solution of the Eye messages.
+
+## Feedback, fractionation gaps, and variable-length capability
+
+This follow-up reused workers 85, 99, and 100 after all 100 requested Luna
+workers had returned. It adds no new worker launches. The three actual
+screens below have independently reproduced scoped exclusions; none recovers
+plaintext. The first-eight bodies are reused research data, and no ninth
+numeric message or private fixture was accessed in this follow-up.
+
+| Model | Complete menu | Result |
+| --- | --- | --- |
+| Third-order input-driven affine feedback over F83 | 564,898 filters per body; 4,519,184 body/filter cases | No residual alphabet of at most 30 codes for any body |
+| Coordinate-block period with phase carried across bodies | 838,124 phase/direction partitions, including the quotient for all periods above 914 | Minimum pooled codeword support 83; no support at most 30 |
+| One common permutation inside each ciphertext trigram, then reset-aligned coordinate-block decoding | 5 new permutations, 136 periods, 2 directions: 1,360 settings | Minimum pooled codeword support 83; no support at most 30 |
+
+The third-order model is
+`c[i] = a*p[i] + b1*c[i-1] + b2*c[i-2] + b3*c[i-3] + k (mod 83)`.
+Here `a` and `b3` are nonzero; `b1,b2,k` are arbitrary constants. The first
+three outputs are discarded to allow arbitrary initialization. If plaintext
+uses at most 30 numerical codes, the residual after subtracting the three
+ciphertext terms must have support at most 30. Codes need not be consecutive.
+Each body may choose its own coefficients and codebook in this necessary
+relaxation, so failure also excludes a shared choice. The case `b3=0` belongs
+to the previously examined lower-order model and was not replayed.
+
+The complete forward coefficient menu also covers token-order reversal:
+with `r=1/b3`, the reversed coefficients are `(-b2*r,-b1*r,r)`, and their
+residuals are `-r` times the reversed original residuals. This transformation
+is a bijection; it does not justify halving the forward menu. Global
+invertible affine ciphertext relabelings also preserve support. Nonlinear
+label maps, homophonic codebooks above 30 codes, varying keys and other state
+rules are outside the exclusion. In particular, an autonomous recurrence
+screen is a different model from this input-driven cipher.
+
+The native implementation uses two bitsets and stops a rejected filter at
+its 31st distinct value. Its saved histograms describe those prefix lengths;
+they do not claim exact final support minima. Tiny-field exhaustive oracles,
+a de Bruijn negative, and planted F83 alphabets of sizes 26, 30 and 31 passed.
+An independent array-stamp implementation reproduced every body histogram,
+survivor list and coefficient count, verified both input projections contain
+identical bodies, and independently checked the controls. Its first audit
+attempt had a list-wrapper comparison error in the negative-control adapter;
+the original failure/source and fresh corrected attempt are preserved. No
+producer change or actual-search retry was needed.
+
+For carried phase, a common period and initial phase advance by payload
+length across bodies, while each body boundary truncates the transposition
+block. The first block may be short; final blocks use their actual lengths.
+This is a precise boundary policy, not a test of every possible framing.
+All periods 1 through 914 and all their initial phases were tested. For
+periods above total payload length 914, at most one period boundary can occur:
+no internal cut and each possible single cut inside a body exhaust the
+distinct partitions. This gives 836,310 finite-period settings plus 1,814
+long-period representatives across two directions. Reversal applies to each
+body's entire digit stream, with body order and phase-advance policy unchanged.
+
+The separate coordinate-permutation screen applies one common nonidentity
+permutation to the three digits of every ciphertext symbol before optional
+full-digit reversal and block decoding. This operation differs from simply
+renaming the three axes of recovered plaintext triples. Identity was already
+covered and was not rerun. Blocks reset per body in this screen; periods above
+136 are equivalent to a whole-body block. Both fractionation exclusions
+assume one shared injective plaintext-character-to-triple codebook with at
+most 30 codewords. Homophones, larger alphabets, variable emissions and the
+joint combination of phase carry with input-axis permutation remain outside
+these separate menus.
+
+The independent fractionation implementation reconstructed every block from
+coordinate rows and enumerated both complete menus. All 1,360 axis cases
+match individually. For phase carry, four complete histograms match, split
+by direction and finite/long periods; all 838,124 saved producer CSV rows have
+complete unique menu coverage. This is an independent exhaustive computation
+and histogram comparison, not a per-setting join of the two phase outputs.
+A source reviewer initially confused the finite loop's upper bound 914 with
+the per-body optimization threshold 136, then corrected that review after
+checking the actual loop. No source change resulted.
+
+The variable-length branch tested capability before touching Eye data.
+A known synthetic shared map assigns each of 83 labels a string of length
+1--3; eight messages have the real body lengths, and one 2,182-character
+synthetic source contains their complete generated texts. The source matcher
+reached its fixed 200,000-node cap despite that valid witness. A root check
+independently verified every planted text and source offset and reproduced
+the same cap using the same solver. This is UNKNOWN, not source rejection.
+The literal fixture alphabet contains 23 letters; the original worker README
+mistakenly calls it 24, and is preserved with this correction. Full-size
+constraint propagation is needed before applying that matcher to historical
+texts. A separate lagged plaintext-memory bound has synthetic controls only;
+it was not promoted to an actual-data result.
+
+The summary and byte/hash provenance are in
+`results/feedback_fractionation_followup_v1`. Sources and receipts are preserved
+in `results/third_order_feedback_v1`, `results/fractionation_carried_phase_v1`,
+`results/fractionation_cipher_axes_v1`, `results/fractionation_gap_independent_v1`,
+and `results/variable_units_fullsize_control_v1`. The full phase table is stored
+as lossless `support_rows.csv.gz`. The context archive includes the exact
+isolated worker input in gzip form and the worker brief. The accompanying
+`original_text_bytes.tar.gz` preserves exact source/receipt bytes, including
+original CRLF endings, despite Git text normalization. Restore archived files
+and their recorded scratch paths when reproducing original hash identities. Executed sources
+are frozen; use a fresh checkout or fresh named attempt when reproducing
+one-use output/build directories. These results narrow the stated models;
+the goal of decoding all nine messages remains active and unsolved.

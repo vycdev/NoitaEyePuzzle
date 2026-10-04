@@ -48,8 +48,15 @@ not yet been applied to Eye data. These are scoped results, not a solution.
 A [Luna breadth campaign checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) now
 preserves independently reimplemented phase-support, coordinate-register,
 prefix-grammar, affine-block, and turtle-path checks. The requested 100-worker
-campaign is running in waves; this checkpoint does not claim its completion.
+campaign has completed all 100 worker returns; follow-up audits reuse existing
+workers. Completing the campaign has not solved the messages.
 Four prefix grammars remain syntactically compatible, with no plaintext.
+The latest audited follow-up excludes three additional bounded models:
+third-order affine ciphertext feedback, coordinate-block phase carry, and
+common coordinate permutations before block decoding. A full-size synthetic
+variable-length matcher reached its search cap despite a known solution;
+that result is UNKNOWN and supplies no Eye-data exclusion. See the latest
+sections of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md).
 The [fixed-width polygram source screen](notes/HOMOPHONIC_FIXED_POLYGRAM_SCREEN.md)
 has independently reproduced zero matches over 153,347,872 eligible offsets
 for two- and three-character codewords in the two named Kalevala editions.

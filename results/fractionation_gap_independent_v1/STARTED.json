@@ -1,0 +1,25 @@
+{
+  "source_sha256": "59e6e76bc4971d91d454553895bd29f0008851075e62aacdedc33dc5ad3736c3",
+  "input_path": "scratch\\luna_first_eight_input_v1.json",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "support_cap": 30,
+  "controls_seed": 2026100504,
+  "cipher_axes": "5 nonidentity common S3 input permutations, then full perbody digit reversal or forward; periods1..136; resetperbody; shortlastblock.",
+  "carried_phase": "Canonical digits; directionsforward/reverseperbody; T1..914 eachinitialphase0..T-1, phaseadvancesbybodylength, boundariestruncate; T>914=no_cut or onecutstrictlyinsideonebody.",
+  "interpretation": "Two separate menus, not their joint product. Pooled\u226430 is necessary, not decryption.",
+  "input_reused": true,
+  "ninth_read": false,
+  "producer_imported": false,
+  "outer_process_cap_seconds": 60,
+  "cap_policy": "UNKNOWN on timeout, preserve incomplete attempt."
+}

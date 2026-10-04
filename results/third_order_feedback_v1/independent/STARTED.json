@@ -1,0 +1,49 @@
+{
+  "schema": "third-order-independent-audit-started-v1",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "root_projection_path": "results/breadth_first_eight_v1.json",
+  "root_projection_sha256_authorized": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+  "root_attempt_dir": "results/third_order_feedback_v1",
+  "root_source_identities": {
+    "scripts/third_order_feedback.cpp": "77c7a9a635af0ea13a5ece8657ac7b2d250a40fc82da60f3c414bd4d4e4eae9f",
+    "scripts/third_order_feedback_verify.py": "0682ebbf9dda1a1713cd003169dd93f24c4ec572d6ce4a1fc5bc95f477a66313"
+  },
+  "own_source_identities": {
+    "scratch/third_order_feedback_independent_v1/audit.py": "a7f6f3509803080f9512974cfddab7373e5a4a362f997ec35b79d6d4e2507d94",
+    "scratch/third_order_feedback_independent_v1/independent.cpp": "f62aad0c7fde0b37994105ed47db9980d3a1f00fe21f92b89921e384af1ff8e4"
+  },
+  "menu": {
+    "modulus": 83,
+    "cap": 30,
+    "b1": [
+      0,
+      82
+    ],
+    "b2": [
+      0,
+      82
+    ],
+    "b3": [
+      1,
+      82
+    ],
+    "filters_per_body": 564898,
+    "bodies": 8,
+    "total_filters": 4519184,
+    "first_outputs_dropped": 3,
+    "rejection_rule": "stop at first 31st distinct residual"
+  },
+  "criterion": "independent complete coefficient census per body must match root totals, first-31 prefix histogram, survivor maps/supports, and body bindings; no surviving tuple for any body is only scoped exclusion.",
+  "process_caps_seconds": {
+    "compile": 60,
+    "independent_screen": 60
+  },
+  "scope": "source/synthetic controls plus authorized exact first-eight projections; no ninth/private fixture",
+  "sources": {
+    "scratch/third_order_feedback_independent_v1/audit.py": "a7f6f3509803080f9512974cfddab7373e5a4a362f997ec35b79d6d4e2507d94",
+    "scratch/third_order_feedback_independent_v1/independent.cpp": "f62aad0c7fde0b37994105ed47db9980d3a1f00fe21f92b89921e384af1ff8e4",
+    "scripts/third_order_feedback.cpp": "77c7a9a635af0ea13a5ece8657ac7b2d250a40fc82da60f3c414bd4d4e4eae9f",
+    "scripts/third_order_feedback_verify.py": "0682ebbf9dda1a1713cd003169dd93f24c4ec572d6ce4a1fc5bc95f477a66313"
+  }
+}

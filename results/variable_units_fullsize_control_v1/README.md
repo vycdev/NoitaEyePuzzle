@@ -1,0 +1,13 @@
+﻿# Full-size synthetic unknown-segmentation calibration
+
+The frozen test in this directory asks whether the prior exact source matcher can finish at realistic event/body scale before any actual-data application. It does **not** test puzzle input or a historical corpus.
+
+`run_control.py` wrote `STARTED.json` before generation and solver execution. The frozen producer SHA256 is `e5b2328485bc62e2ee64eaa50371627d1cb0937057ac09271f2765ee219fa84e`; its imported source matcher `scratch/variable_units_model_gap_v1/source_csp.py` is pinned at `2f381c13b640a90c915d41917dc841bae5e5cbd1b61022ed3ca4267a7dff28d7`. Both seeds and the complete settings are recorded in the marker.
+
+The synthetic plant used all eight specified body lengths, labels 0..82, a shared random 1–3-character key over the fixed 24-letter alphabet, no adjacent cipher repeats, and all labels in a shuffled prefix of body 0. A single 2,182-character synthetic source contains all eight generated plaintext bodies at the recorded offsets with the fixed 257/17/257 filler policy. The exact planted key/source-offset witness is present by construction and is mechanically confirmed in `worker_result.json`.
+
+The matcher reached its fixed 200,000-node cap in 0.235 seconds and returned `UNKNOWN_NODE_CAP`. It found no key before the cap. This is **not** a negative result: the planted witness exists. The 60-second process timeout did not fire. The run demonstrates that the tiny first-occurrence DFS is not practically complete at full body scale under this node budget. A first-body prefix containing 83 different labels creates many unconstrained first-use segment choices before later repeats can narrow them; independently unknown source offsets add another search dimension. Do not raise the cap and call the result a rejection.
+
+The next implementation should prune by future occurrences rather than defer all repeated-symbol evidence: encode a shared label's 1–3 character slots and per-body cumulative token-boundary sums, with source-offset variables and exact source-character constraints. A CP-SAT/SAT implementation can have a hard time cap, but must first reproduce this planted case and a complete finite-source negative; any cap remains UNKNOWN. This does not justify applying the unoptimized DFS to actual data.
+
+Artifacts: `STARTED.json` SHA256 `5f6b1d6e49744324b595925c07fe66802f4ca01c40c4349e801b8efde0133f9f`; `synthetic_case.json` SHA256 `e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149`; `worker_result.json` SHA256 `84f6f7b2b3df92a1e4dce7d5af34238b50b0c8b8aadeac06ab521b87cd9e8428`; `completion.json` SHA256 `df6fd690cf9b45ed8e6c4ba0be8b4e0190c133feee871ff1fc9bdd6f612df4a4`.

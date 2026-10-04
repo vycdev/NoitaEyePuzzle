@@ -1,0 +1,56 @@
+{
+  "sources": {
+    "scripts\\third_order_feedback_verify.py": "0682ebbf9dda1a1713cd003169dd93f24c4ec572d6ce4a1fc5bc95f477a66313",
+    "scripts\\third_order_feedback.cpp": "77c7a9a635af0ea13a5ece8657ac7b2d250a40fc82da60f3c414bd4d4e4eae9f"
+  },
+  "input": "results\\breadth_first_eight_v1.json",
+  "input_sha256": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "modulus": 83,
+  "max_plaintext_codes": 30,
+  "seed": 2026100503,
+  "coefficient_menu": {
+    "b1": [
+      0,
+      82
+    ],
+    "b2": [
+      0,
+      82
+    ],
+    "b3": [
+      1,
+      82
+    ]
+  },
+  "filters_per_body": 564898,
+  "first_outputs_discarded": 3,
+  "model": "c[i]=a*p[i]+b1*c[i-1]+b2*c[i-2]+b3*c[i-3]+k mod83; a!=0; at most30 plaintext codes",
+  "relaxation": "Each body may choose independent coefficients, scale, offset, initial state and arbitrary nonconsecutive codebook.",
+  "criterion": "At least one filter must give at most30 residual values for every body; no surviving filter for any body excludes stated model.",
+  "direction": "Full token-order reversal covered by b->(-b2/b3,-b1/b3,1/b3); do not quotient the forward coefficient menu.",
+  "label_scope": "Canonical numeric labels; global invertible affine relabelings preserve support. Nonlinear relabelings not covered.",
+  "caps": {
+    "native_process_seconds": 60,
+    "stored_survivors_per_body": 1024
+  },
+  "cap_policy": "Timeout or incomplete survivor record is UNKNOWN, never exclusion.",
+  "controls": "Seed2026100503; exact tiny-field oracle P3/5/7, caps1/P-1, lengths9/25/47; all tiny-field reversal and affine identities; deBruijn(3,4) cap2; F83 plants b=(4,9,7), length144, supports26/30/31.",
+  "compiler": "C:\\Program Files\\LLVM\\bin\\clang++.exe",
+  "compiler_flags": [
+    "-std=c++17",
+    "-O2"
+  ],
+  "ninth_read": false,
+  "first_eight_reused": true,
+  "interpretation": "Exact scoped necessary-condition screen, no language identification or complete decryption."
+}
