@@ -216,8 +216,9 @@ selection, original/effective coverage, paired nulls/reversals, source
 identities and opcode occurrence counts. It used the new result's recorded
 first-eight bodies; it did not reread RAW or rerun the native search.
 
-An unresolved calibration gap is the lower label exposure of the plants.
-Before expanding the decoder again, a useful next control would test recovery
-with 82-83 observed fitting labels and counts closer to the Eye sample. That
-would measure optimizer capability at the relevant difficulty; it would not
-constitute new evidence for a particular Eye language or key.
+The lower label exposure of these plants motivated a subsequent
+[full-coverage control](HOMOPHONIC_HIGH_COVERAGE_CALIBRATION.md). With all 83
+labels observed during fitting, all twelve positives passed and eleven
+recovered the withheld text exactly. That addresses this specific capability
+gap under a deliberately balanced selection policy; it does not establish an
+Eye language, key or encoder, or remove the other calibration differences.

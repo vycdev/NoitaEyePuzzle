@@ -83,6 +83,12 @@ fixed Eye run produced no verified plaintext. Three selected operators were
 absent from fitting, so their role had no fitting evidence. The fourth did
 appear but supplied no coherent complete decoding. Full results and matched
 controls are preserved; this finite failure does not exclude the mechanism.
+A [full-coverage calibration](HOMOPHONIC_HIGH_COVERAGE_CALIBRATION.md) then
+tested all 83 labels during fitting. All twelve positives passed with the
+unchanged search, and eleven recovered the withheld text exactly. This rules
+out symbol count alone as a failure on these constructed examples, without
+claiming they reproduce the unknown Eye encoder. The next separate assumption
+is word spacing: a letters-only language model needs its own calibration.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters

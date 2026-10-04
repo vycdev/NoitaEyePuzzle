@@ -28,6 +28,10 @@ recovered both planted operators and 99.18%/100% of withheld English/Finnish
 COPY text in calibration. Its fixed Eye run produced no verified plaintext;
 all candidate maps, restart scores and controls are preserved. This is further
 inconclusive evidence, not a solution or a general cipher exclusion.
+The [full-coverage control](notes/HOMOPHONIC_HIGH_COVERAGE_CALIBRATION.md)
+now exposes all 83 symbols during fitting: all twelve fixed-seed positives
+passed and eleven recovered the withheld text exactly. This addresses one
+calibration difficulty gap; it supplies no new Eye plaintext.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,
