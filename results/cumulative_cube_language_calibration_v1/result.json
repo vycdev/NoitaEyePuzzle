@@ -1,0 +1,565 @@
+{
+  "schema": "cumulative-cube-language-calibration-v1",
+  "status": "RECOVERY_THRESHOLD_MET",
+  "scope": {
+    "synthetic_plants_only": true,
+    "eye_input_used": false,
+    "ninth_accessed": false,
+    "interpretation": "conditional latent-state optimizer calibration only; not proof of the physical encoder or a 90-setting selection error rate"
+  },
+  "settings": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "fit_bodies": 6,
+    "holdout_bodies": 2,
+    "languages": [
+      "English",
+      "Finnish",
+      "Latin"
+    ],
+    "replicates_per_language": 3,
+    "models": {
+      "English/Finnish": "prefix_language_search.model(base.REFERENCES) and prefix.passages with the fixed requested lengths",
+      "Latin": "latin_homophonic_search.read_books/make_model; books 1-6 model, book 7 fit passages offset 0, book 8 holdout passages offset 0",
+      "tetragrams": "reuse each existing helper's exact pinned normalization, partition, and log(count+1) table"
+    },
+    "calibration_seed": 860500,
+    "language_seed_step": 1000,
+    "plant_seed_rule": "860500 + 1000*language_index + replicate_index",
+    "alphabet_states": 24,
+    "minimum_states_per_fit_character": 1,
+    "state_pool_allocation": "remaining states greedily maximize count/(pool_size+1), ties by codepoint ascending",
+    "balanced_plant": "choose least-used state within the true-character pool, random tie-break",
+    "state_shuffle": "one independent uniform within-body count-preserving shuffle per plant",
+    "ordinary_homophones": true,
+    "copy_constraint": false,
+    "shuffle_seed_offset": 1000000,
+    "optimizer_seed_offset": 2000000,
+    "native": {
+      "restarts": 12,
+      "proposals_per_restart": 200000,
+      "temperature_start": 20.0,
+      "temperature_end": 0.05,
+      "swap_probability": 0.2,
+      "timeout_seconds": 60
+    },
+    "pass_criterion": "all 9 planted cases: held character accuracy >=0.95 and fit-seen state-key accuracy >=0.95",
+    "interpretation": "conditional latent-state optimizer calibration only; not proof of the physical encoder or a 90-setting selection error rate"
+  },
+  "authorities": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\cumulative_cube_language_search.py",
+      "sha256": "e929ebcb0f9ff13249a11c6e4e93f53e052e62e77c39ab76a59c7b06b5f9f6fd",
+      "size_bytes": 43000
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\prefix_language_search.py",
+      "sha256": "14c47eb6633c4cc78534fd77c9380b1e1e0eb61938fcdf56a70d9211fb2f2087",
+      "size_bytes": 14090
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\homophonic_language_search.py",
+      "sha256": "b1b0709a5581b4e75328901dda32ce861294ddc46714132fbf313ff0ad7ac1d4",
+      "size_bytes": 14350
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\homophonic_source_screen.py",
+      "sha256": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+      "size_bytes": 11650
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\latin_homophonic_search.py",
+      "sha256": "3e8f6c3e8fa6a592f7cdf305892ab741ed2161716f04c4f689fc0bbfc8807aeb",
+      "size_bytes": 25263
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\homophonic_anneal.cpp",
+      "sha256": "24834858b28b7e078175e46c03eee5c897c2a2314ffd25c2f24c9ea8874ec5d7",
+      "size_bytes": 20308
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\prefix_language_native_v1\\homophonic_anneal.exe",
+      "sha256": "1ef341503653503a58a056ced4a26a08d5ab218b4916b933d110f41d2992a405",
+      "size_bytes": 348160
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\latin_caesar_source_v1\\data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml",
+      "sha256": "15ec3ef2a36352742ddb75d4f7da23a143899b6b60ee3a7ca3192d4917ca1568",
+      "size_bytes": 691991
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "size_bytes": 870311
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "size_bytes": 658382
+    }
+  ],
+  "driver": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\cumulative_cube_language_search.py",
+    "sha256": "e929ebcb0f9ff13249a11c6e4e93f53e052e62e77c39ab76a59c7b06b5f9f6fd",
+    "size_bytes": 43000
+  },
+  "synthetic_controls": {
+    "status": "PASS",
+    "rotation_group_order": 24,
+    "generators_rxplus_ryplus_order": 24,
+    "center_order": 1,
+    "command_assignments": 120,
+    "normalizer_order": 8,
+    "conjugacy_classes": 15,
+    "orbit_sizes": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "representative_command_index_tuples": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        3,
+        4,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      [
+        1,
+        3,
+        2,
+        4,
+        0
+      ],
+      [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        4,
+        2,
+        0
+      ]
+    ],
+    "synthetic_whole_trajectory_state_checks": 6240,
+    "synthetic_pooled_equality_checks": 6240,
+    "synthetic_reversal_roundtrips": 120,
+    "synthetic_inverse_sequence_roundtrips": 60,
+    "seed": 20261006
+  },
+  "native_incremental_check": {
+    "status": "INDEPENDENT_FULL_SCORE_PASS",
+    "moves": 8,
+    "snapshots": 17
+  },
+  "languages": [
+    {
+      "language": "English",
+      "reference": {
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "model_split": {
+        "cut1": 385815,
+        "cut2": 514420,
+        "buffer": 4,
+        "lm_codepoints": 385815,
+        "fit_partition_codepoints": 128601,
+        "holdout_partition_codepoints": 128601,
+        "passages": [
+          {
+            "partition": "fit",
+            "offset_in_partition": 0,
+            "length": 98
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 98,
+            "length": 102
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 200,
+            "length": 117
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 317,
+            "length": 101
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 418,
+            "length": 136
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 554,
+            "length": 123
+          },
+          {
+            "partition": "holdout",
+            "offset_in_partition": 0,
+            "length": 118
+          },
+          {
+            "partition": "holdout",
+            "offset_in_partition": 118,
+            "length": 119
+          }
+        ],
+        "quad_weight": "log(reference_count+1); unseen weight zero"
+      }
+    },
+    {
+      "language": "Finnish",
+      "reference": {
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+      "model_split": {
+        "cut1": 271785,
+        "cut2": 362380,
+        "buffer": 4,
+        "lm_codepoints": 271785,
+        "fit_partition_codepoints": 90591,
+        "holdout_partition_codepoints": 90592,
+        "passages": [
+          {
+            "partition": "fit",
+            "offset_in_partition": 0,
+            "length": 98
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 98,
+            "length": 102
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 200,
+            "length": 117
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 317,
+            "length": 101
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 418,
+            "length": 136
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 554,
+            "length": 123
+          },
+          {
+            "partition": "holdout",
+            "offset_in_partition": 0,
+            "length": 118
+          },
+          {
+            "partition": "holdout",
+            "offset_in_partition": 118,
+            "length": 119
+          }
+        ],
+        "quad_weight": "log(reference_count+1); unseen weight zero"
+      }
+    },
+    {
+      "language": "Latin",
+      "reference": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\latin_caesar_source_v1\\data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml",
+        "sha256": "15ec3ef2a36352742ddb75d4f7da23a143899b6b60ee3a7ca3192d4917ca1568"
+      },
+      "alphabet": "ABCDEFGHIKLMNOPQRSTVXYZ",
+      "model_split": {
+        "model_books": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fit_book": 7,
+        "fit_offset": 0,
+        "holdout_book": 8,
+        "holdout_offset": 0,
+        "passages": [
+          {
+            "partition": "fit",
+            "offset_in_partition": 0,
+            "length": 98
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 98,
+            "length": 102
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 200,
+            "length": 117
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 317,
+            "length": 101
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 418,
+            "length": 136
+          },
+          {
+            "partition": "fit",
+            "offset_in_partition": 554,
+            "length": 123
+          },
+          {
+            "partition": "holdout",
+            "offset_in_partition": 0,
+            "length": 118
+          },
+          {
+            "partition": "holdout",
+            "offset_in_partition": 118,
+            "length": 119
+          }
+        ],
+        "distinct_observed_quads": 18646
+      }
+    }
+  ],
+  "positive_summaries": [
+    {
+      "language": "English",
+      "language_index": 0,
+      "replicate": 0,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 24,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_0_0_positive.json"
+    },
+    {
+      "language": "English",
+      "language_index": 0,
+      "replicate": 1,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 24,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_0_1_positive.json"
+    },
+    {
+      "language": "English",
+      "language_index": 0,
+      "replicate": 2,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 24,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_0_2_positive.json"
+    },
+    {
+      "language": "Finnish",
+      "language_index": 1,
+      "replicate": 0,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 19,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_1_0_positive.json"
+    },
+    {
+      "language": "Finnish",
+      "language_index": 1,
+      "replicate": 1,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 19,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_1_1_positive.json"
+    },
+    {
+      "language": "Finnish",
+      "language_index": 1,
+      "replicate": 2,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 19,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_1_2_positive.json"
+    },
+    {
+      "language": "Latin",
+      "language_index": 2,
+      "replicate": 0,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 20,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_2_0_positive.json"
+    },
+    {
+      "language": "Latin",
+      "language_index": 2,
+      "replicate": 1,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 20,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_2_1_positive.json"
+    },
+    {
+      "language": "Latin",
+      "language_index": 2,
+      "replicate": 2,
+      "fit_seen_key_accuracy": 1.0,
+      "held_character_accuracy": 1.0,
+      "exact_heldout_bodies": true,
+      "fit_alphabet_size": 20,
+      "all_24_states_seen_in_fit": true,
+      "artifact": "cal_2_2_positive.json"
+    }
+  ],
+  "case_artifacts": [
+    "cal_0_0_positive.json",
+    "cal_0_0_state_shuffle.json",
+    "cal_0_1_positive.json",
+    "cal_0_1_state_shuffle.json",
+    "cal_0_2_positive.json",
+    "cal_0_2_state_shuffle.json",
+    "cal_1_0_positive.json",
+    "cal_1_0_state_shuffle.json",
+    "cal_1_1_positive.json",
+    "cal_1_1_state_shuffle.json",
+    "cal_1_2_positive.json",
+    "cal_1_2_state_shuffle.json",
+    "cal_2_0_positive.json",
+    "cal_2_0_state_shuffle.json",
+    "cal_2_1_positive.json",
+    "cal_2_1_state_shuffle.json",
+    "cal_2_2_positive.json",
+    "cal_2_2_state_shuffle.json"
+  ],
+  "all_nine_exact_heldout": true,
+  "multiple_selection_caveat": "three plants per language assess conditional per-configuration recovery, not the false-positive rate across 90 actual settings"
+}

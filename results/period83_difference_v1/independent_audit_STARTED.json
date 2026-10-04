@@ -1,0 +1,33 @@
+{
+    "status":  "STARTED",
+    "hypothesis":  "For each body of length\u003c166, lag83 pairs share the same periodic key term. Under c_t = a^-1*p_t + key_(t+phase) mod83 and consecutive plaintext ranks p in0..29, every lag83 pair must have scaled cyclic distance \u003c=29 for some scale representative a=1..41. Independently recompute every body/scale worst distance and saved first failure witness.",
+    "settings":  {
+                     "modulus":  83,
+                     "period":  83,
+                     "rank_count":  30,
+                     "scales":  "positive representatives 1..41 of ± pairs mod83",
+                     "decision":  "per body and scale pass iff max_i min((a*(c[i+83]-c[i])) mod83, 83-that) \u003c30",
+                     "fixed_body_lengths":  [
+                                                98,
+                                                102,
+                                                117,
+                                                101,
+                                                136,
+                                                123,
+                                                118,
+                                                119
+                                            ],
+                     "expected_body_scale_cases":  328,
+                     "expected_sign_reversal_cases":  656,
+                     "compare_translated_intervals":  "all83x83 ordered residue pairs, interval length30",
+                     "seed":  860583,
+                     "fixed_plant_scale":  7
+                 },
+    "expected_input_sha256":  "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+    "audit_source_sha256":  "4515868526e08d191b7c07de537fa5b18d4e0ae08be13192a5d0e6f60f0c73a3",
+    "producer_source_sha256":  "c7f88aa3d4ff9730fa7603040ad6aec592330bec40a41fde6ef4071ae7871a3b",
+    "saved_started_sha256":  "70a4a0144c0885674fb5255c76e5205c7fd5b05ddb8b18c702d63786f5fb223b",
+    "saved_result_sha256":  "384093f3888b67261cf99e086df757633e8b08b6595957624be725058ddadbe7",
+    "allowed_scope":  "exact pinned first-eight result/bodies only; no ninth or private input",
+    "output":  "audit_result.json"
+}

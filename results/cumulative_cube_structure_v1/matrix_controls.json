@@ -1,0 +1,157 @@
+{
+  "schema": "cumulative-cube-synthetic-controls-v1",
+  "status": "PASS",
+  "scope": "synthetic group controls only; no Eye input or results accessed",
+  "group": {
+    "proper_signed_permutation_matrices": 24,
+    "commands": 5,
+    "noncommuting_example": "Rx+ Ry+ != Ry+ Rx+",
+    "Rx+_Ry+_generated_subgroup_order": 24,
+    "center_order": 1
+  },
+  "quotient": {
+    "assignment_count": 120,
+    "normalizer_order": 8,
+    "orbit_count": 15,
+    "orbit_sizes": [
+      8
+    ],
+    "normalizer_elements": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "representative_assignment_indices": [
+      117,
+      116,
+      114,
+      107,
+      106,
+      105,
+      104,
+      103,
+      102,
+      100,
+      97,
+      96,
+      22,
+      19,
+      18
+    ]
+  },
+  "controls": {
+    "synthetic_body_digit_lengths": [
+      27,
+      39,
+      51,
+      63
+    ],
+    "fixed_seed": 20261005,
+    "whole_trajectory_conjugacy_state_checks": 57600,
+    "per_command_prefix_conjugacy_checks": 172800,
+    "pooled_equality_signature_checks": 57600,
+    "forward_inverse_roundtrips": 480,
+    "shared_reset_absorption_position_checks": 7200,
+    "left_right_equivalence_position_checks": 7200
+  },
+  "future_actual_menu": {
+    "input": "canonical trigram labels n in 0..82 expanded as [n//25,(n//5)%5,n%5]",
+    "forward": "within each body, concatenate triples in listed order; process commands from identity; emit state after each triple",
+    "full_physical_digit_reversal": "expand a whole body, reverse its complete digit stream, regroup consecutive triples, reset identity, then emit after each group",
+    "settings": "one global digit-to-command bijection and one global state-to-letter map; no equality constraint between corresponding positions across messages"
+  },
+  "coverage": {
+    "all_global_digit_bijections": true,
+    "per_trigram_coordinate_reordering_in_quotient": false,
+    "only_future_modes_forward_and_full_stream_reversal": true
+  },
+  "source": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\cumulative_cube_model_v1\\verify_cumulative_cube.py",
+    "sha256": "e9be4c5062b9add02f65a0d06d8af3ba77d07549a6c3545f39ad3508fa3650e1"
+  }
+}

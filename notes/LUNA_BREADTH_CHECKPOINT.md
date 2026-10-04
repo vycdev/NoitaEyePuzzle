@@ -371,3 +371,155 @@ directory first. Actual mode requires a passing calibration for the same
 binary and XML. The preserved actual outputs are in
 `results/latin_homophonic_actual_v1`; the ninth message remains unread by
 these follow-ups, and the full solve goal remains unfinished.
+
+## Cumulative cube model: corrected structural preparation
+
+The earlier worker-50 exclusion is withdrawn: a common orientation-to-letter
+map does not require corresponding positions in different messages to have
+the same orientation. A corrected model now has independent matrix and
+six-face-permutation derivations, preserved with provenance in
+`results/cumulative_cube_structure_v1/manifest.json`.
+
+Assign the five digits bijectively to identity and positive/negative quarter
+turns about the x and y axes. Reset to identity at each body, accumulate the
+three commands in each canonical trigram, and emit its endpoint orientation.
+There are 24 states. The command-set normalizer has order eight and acts
+freely on the 120 assignments, leaving 15 global assignment classes. This
+is a relabeling of every prefix state across all bodies, not merely an
+endpoint-frequency coincidence. A common reset is absorbed into the shared
+output map; left/right multiplication conventions are covered by inverting
+the primitive assignments and output states.
+
+Two physical readings remain distinct: forward, and reversal of the entire
+expanded digit stream within each body. That reversal changes both trigram
+order and within-trigram digit order. The menu does not cover arbitrary
+coordinate permutations, per-body assignments, or per-body resets.
+
+All 125 possible triples reach 23 rotations. The canonical 83 labels reach
+21--23, with the reversed physical-wire interpretation checked separately.
+Partitioning the 24 states into three fixed letter classes of eight gives
+at least five reachable destinations for every next letter from every state.
+After excluding the previous wire label, at least four choices remain.
+The physical encoder controls recover three fixed strings under every one
+of the 15 assignments in both directions, with valid labels and no adjacent
+wire repeats. These are small-alphabet synthetic controls; they do not
+establish that a natural-language passage over 19--24 letters can be encoded
+under a map fixed independently of that passage, or that the Eye uses this
+mechanism.
+
+The next step is a separately labeled conditional 24-state language-search
+calibration. The same native optimizer and search budget must recover known
+text before an actual-data trial. The 83-slot kernel can represent 24 active
+states, but many proposals affect only unused slots; its applicability alone
+does not establish sufficient recovery power. No Eye input was read during
+these structural preparations, and no plaintext was recovered by them.
+
+The maintained `scripts/cumulative_cube_language_search.py` subsequently
+passed nine conditional state-to-letter calibration cases: three fixed keys
+for each of English, Finnish, and Latin. Every selected fitting-score winner
+recovers all 24 fitted state mappings and both withheld passages exactly.
+The nine paired count-preserving shuffles and every restart are retained in
+`results/cumulative_cube_language_calibration_v1`. An independent auditor
+rebuilt all plants, shuffles, language models and source partitions, checked
+216 restart maps and scores, and verified the selected-winner and recovery
+figures. Three plants per language reuse the same text, so these are key
+replicates, not independent source samples. This is per-configuration
+optimizer capability; it does not estimate a false-positive rate across the
+90-setting actual menu.
+
+English and Finnish use letters-only normalized Kalevala text split 60/20/20
+with four-character buffers. Latin uses the same pinned Perseus XML as the
+earlier study, with books 1--6 for the model, book 7 for fitting and book 8
+for withheld recovery. All three use lengths 98, 102, 117, 101, 136, 123, 118,
+and 119. The native budget is unchanged: 12 restarts of 200,000 proposals,
+using only the first six bodies to select a key. Only the 24 observed state
+slots contribute to scores; the remaining slots in the 83-slot kernel
+reduce search efficiency. Calibration measures that same implementation.
+
+Source review caught and fixed a command-index/matrix mismatch in the
+actual transformation call and corrected inherited passage-length metadata
+before the source was frozen or calibration ran. The corrected physical
+transform was checked independently on 1,200 synthetic emitted states using
+face permutations. Calibration records the compiled binary hash and checks
+its incremental scores; actual mode requires the same sources, binary,
+references and settings. A fresh build must obtain its own passing
+calibration first.
+
+The frozen actual run completed all 15 assignment classes in both physical
+reading directions for English, Finnish and Latin: 90 settings and 90 paired
+within-body state-count shuffles. Each setting fits one shared map to the
+first six bodies and applies it unchanged to the last two. Review of all
+720 real decoded bodies found no coherent complete plaintext candidate.
+The English/Finnish and Latin reading assessments are saved with
+`results/cumulative_cube_language_actual_v1`; they are assessments of these
+selected keys, not proofs about every key or language. No score threshold or
+isolated readable fragment was accepted as a solution.
+
+| Model | Positive-control withheld score per quad | Actual range over 30 settings | Paired-shuffle range |
+| --- | ---: | ---: | ---: |
+| English | 3.4304 | 0.6756--1.4151 | 0.7000--1.1829 |
+| Finnish | 2.9094 | 0.8653--1.6374 | 0.6805--1.1461 |
+| Latin | 2.9440 | 0.7829--1.4098 | 0.7608--1.1222 |
+
+These descriptive heuristic scores cannot rank languages or establish a
+global significance level. One shuffle per setting does not repeat the
+whole research-selection process. All eight bodies have been reused; the
+last two are optimizer holdouts only. The ninth and the private fixture were
+not accessed by this follow-up. The finite search remains inconclusive for
+the cumulative-cube family; source styles, other command sets, reset rules,
+and coordinate permutations are explicit limits.
+
+The independent numerical audit verified all 2,160 restart fitting maps and
+180 selected withheld scores, all transformations and seeded shuffles, and
+the complete saved decodes. It also compared each saved input body with the
+authorized pinned first-eight projection after freezing its own start record.
+Maximum score roundoff was below 4.6e-13. Its first attempt compared integer
+state IDs from two differently ordered representations directly; the second
+uses the complete matrix/face-state bijection. Both attempts and the original
+sources are preserved. This audit repair required no producer change or
+optimizer rerun, and the original all-nine RAW file was not opened.
+
+To reproduce with the pinned public Latin XML and a compiled native kernel,
+use fresh output directories for each run:
+
+```powershell
+python scripts/cumulative_cube_language_search.py --mode calibrate --latin-reference scratch/latin_caesar_source_v1/data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml --native-source scripts/homophonic_anneal.cpp --kernel scratch/prefix_language_native_v1/homophonic_anneal.exe --output-dir results/cumulative_cube_language_calibration_new
+python scripts/cumulative_cube_language_search.py --mode actual --latin-reference scratch/latin_caesar_source_v1/data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml --native-source scripts/homophonic_anneal.cpp --kernel scratch/prefix_language_native_v1/homophonic_anneal.exe --calibration results/cumulative_cube_language_calibration_new/COMPLETION.json --input results/breadth_first_eight_v1.json --output-dir results/cumulative_cube_language_actual_new
+```
+
+## Separate arithmetic follow-up: period 83
+
+`scripts/period83_difference_verify.py` tests the natural period-83 extension
+separately from the earlier periods 1--64. Its fresh start record freezes
+the source and criterion before reading or hashing the pinned first-eight
+projection. It allows each body its own nonzero multiplier, additive key,
+and starting phase over F83, with plaintext ranks in a translated cyclic
+interval of at most 30 residues.
+
+An additive key of period 83 cancels between positions separated by 83.
+Every body is shorter than 166, so each phase contains at most two entries.
+For some nonzero multiplier, every such pair must have cyclic distance at
+most 29. Reflection identifies multipliers a and -a; phases merely relabel
+the residue classes, and reversing token order negates the differences.
+This is an exact necessary condition even for independently chosen body
+keys. It does not assume equal plaintext at corresponding positions.
+
+All 328 body/multiplier cases fail. The minimum required cyclic interval
+sizes across the 41 multiplier representatives are respectively
+31, 32, 38, 33, 40, 39, 39, and 38 in the fixed body order. Each rejected
+multiplier has a saved pair witnessing a distance greater than 29. Controls
+include all 6,889 residue pairs checked against explicit enumeration of
+translated intervals, eight planted bodies, eight distance boundaries, and
+sign/token-reversal comparisons. The result and frozen specification are
+in `results/period83_difference_v1`.
+
+An independent implementation froze its own specification before input access
+and reproduced all 328 decisions, 10,250 lag-pair distances, 328 failure
+witnesses, and the same eight minimum-rank bounds. Its source, start record,
+result, and original/local versus repository hash provenance are saved with
+the maintained result.
+
+This excludes only that period-83, F83, consecutive-rank model under the
+declared tokenization. Nonconsecutive codebooks, other periods, nonlinear
+rules, and other digit regroupings remain outside its scope. It is not a
+solution of the Eye messages.

@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "independent_representation": "permutations of six face labels; rotations built from right-handed perpendicular image triads",
+  "group_order": 24,
+  "command_menu_size": 5,
+  "normalizer_order": 8,
+  "global_assignments": 120,
+  "orbit_sizes": [
+    [
+      8,
+      15
+    ]
+  ],
+  "orbit_count": 15,
+  "Rx_plus_Ry_plus_generated_order": 24,
+  "controls": {
+    "fixed_seed": 20261005,
+    "body_digit_lengths": [
+      27,
+      39,
+      51,
+      63
+    ],
+    "whole_endpoint_conjugacy_checks": 57600,
+    "per_command_prefix_checks": 172800,
+    "pooled_equality_checks": 57600,
+    "common_reset_map_checks": 23040,
+    "left_right_prefix_checks": 21600,
+    "within_trigram_permutation_counterexample": {
+      "digits_a": [
+        1,
+        3,
+        0
+      ],
+      "digits_b": [
+        3,
+        1,
+        0
+      ],
+      "endpoints_differ": true
+    },
+    "full_digit_reversal_counterexample": {
+      "six_digits": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        0
+      ],
+      "reversed_endpoint_first_equals_original_left_first": false,
+      "reversed_final_equals_original_left_final": true
+    }
+  },
+  "scope": "Conjugacy preserves pooled state equality under one global assignment and identity reset; a shared nonidentity reset is absorbed into one common output map. No constraint equates corresponding positions across messages. Quotient excludes coordinate-position permutations and per-body digit maps. Full physical-digit reversal is a separate mode: it reverses block order and within-triple order; it is not left-vs-right multiplication equivalence.",
+  "audit_source_sha256": "fab22bf8c044be5a8f0bec45d8773b1c9b25d07c0a4366ecf4c6fcff4210081d"
+}

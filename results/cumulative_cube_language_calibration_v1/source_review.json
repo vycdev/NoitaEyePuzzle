@@ -1,0 +1,14 @@
+﻿{
+    "status":  "PASS",
+    "scope":  "source-only; no Eye input or result opened; no native calibration/actual run",
+    "source":  "scripts/cumulative_cube_language_search.py",
+    "source_sha256":  "e929ebcb0f9ff13249a11c6e4e93f53e052e62e77c39ab76a59c7b06b5f9f6fd",
+    "checks":  {
+                   "dynamic_kernel_identity":  "PASS: source_authorities records kernel path/hash and pins native source, while no static binary hash remains",
+                   "exact_calibration_actual_match":  "PASS: calibration_gate compares full authorities in STARTED and result against actual authorities/settings; binary identity is part of authority list",
+                   "incremental_check":  "PASS: latin.incremental_check(kernel) is required to equal INDEPENDENT_FULL_SCORE_PASS before any run, and is recorded in both receipts",
+                   "ordering":  "PASS: actual calibration gate and synthetic binary check precede exclusive STARTED; input_rows only called after STARTED inside run_actual",
+                   "model_metadata":  "PASS: EN/FI fixed passages use cube LENGTHS and store per-partition offsets; validation requires all eight requested lengths",
+                   "synthetic_route":  "PASS: prior independent face-permutation route probe covered 15 assignments × 2 directions × synthetic reset/pooled bodies, 1200 emitted states"
+               }
+}

@@ -3,13 +3,21 @@
 Updated 2026-10-05 following the user's request to broaden the investigation.
 
 **No plaintext, language or complete decoder has been identified.** The latest
-language follow-up tested all four surviving 29-leaf prefix parses in English
-and Finnish, then ordinary shared-key homophones under a corrected Latin
-model. Neither recovered coherent complete messages. The prefix controls
-recovered all eight planted keys and withheld texts exactly; the three Latin
-controls reached 241/243 withheld characters each. Full settings, outputs and
-independent checks are in the [Luna checkpoint](LUNA_BREADTH_CHECKPOINT.md).
-These are finite heuristic failures, not language or cipher-family exclusions.
+follow-up tested a corrected cumulative cube-state model: 15 command-assignment
+classes, two physical reading directions, and English, Finnish and Latin.
+All nine constructed state-map controls recovered fitted keys and withheld
+text exactly. The 90-setting actual search produced no coherent complete
+candidate in review of its 720 decoded bodies. This is a finite heuristic
+failure, not a language or cipher-family exclusion. Separately, an independently
+verified lag-83 bound excludes the stated period-83 additive-key model over
+F83 with a consecutive alphabet of at most 30 ranks. Full assumptions, outputs
+and checks are in the [Luna checkpoint](LUNA_BREADTH_CHECKPOINT.md).
+
+The earlier prefix-language and corrected Latin stationary-homophone
+follow-ups also produced no verified plaintext. Their successful constructed
+controls, actual outputs and scoped limitations remain preserved. Synthetic
+recovery demonstrates capability under its assumptions; it does not identify
+the Eye generator.
 
 The earlier neighbor-Hall difference-model attempt ended UNKNOWN_LIMIT. Its independent
 post-check and ROOT acceptance preserve that inconclusive classification; it

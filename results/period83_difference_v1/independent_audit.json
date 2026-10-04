@@ -1,0 +1,128 @@
+{
+  "status": "INDEPENDENT_AUDIT_PASS",
+  "scope": "period83 consecutive-rank necessary condition only; exact first-eight snapshot; no ninth/private input",
+  "audit_source_sha256": "4515868526e08d191b7c07de537fa5b18d4e0ae08be13192a5d0e6f60f0c73a3",
+  "producer_source_sha256": "c7f88aa3d4ff9730fa7603040ad6aec592330bec40a41fde6ef4071ae7871a3b",
+  "own_started_sha256": "dcd48f8afe6859eba5cdbcd9248125b2160f1d31856e5a7971b448106d1d2ba3",
+  "input_sha256": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+  "saved_started_sha256": "70a4a0144c0885674fb5255c76e5205c7fd5b05ddb8b18c702d63786f5fb223b",
+  "saved_result_sha256": "384093f3888b67261cf99e086df757633e8b08b6595957624be725058ddadbe7",
+  "expected_input_sha256_from_producer_literal": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+  "synthetic_controls": {
+    "all_residue_pair_interval_checks": 6889,
+    "boundary_acceptance": {
+      "0": true,
+      "29": true,
+      "30": false,
+      "41": false,
+      "42": false,
+      "53": false,
+      "54": true,
+      "82": true
+    },
+    "fixed_seed_plant_body_count": 8,
+    "fixed_seed_plant_scales": [
+      7,
+      76
+    ],
+    "seed": 860583
+  },
+  "body_scale_cases_recomputed": 328,
+  "body_scale_cases_expected": 328,
+  "actual_lag_pair_interval_checks": 10250,
+  "body_scale_direct_interval_calls": 328,
+  "sign_and_reversal_checks": 656,
+  "failure_witnesses_checked": 328,
+  "shared_scale_necessary_survivors": [],
+  "independent_body_results": [
+    {
+      "body": "east1",
+      "length": 98,
+      "lag_pairs": 15,
+      "surviving_scales": [],
+      "minimum_required_ranks": 31,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "west1",
+      "length": 102,
+      "lag_pairs": 19,
+      "surviving_scales": [],
+      "minimum_required_ranks": 32,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "east2",
+      "length": 117,
+      "lag_pairs": 34,
+      "surviving_scales": [],
+      "minimum_required_ranks": 38,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "west2",
+      "length": 101,
+      "lag_pairs": 18,
+      "surviving_scales": [],
+      "minimum_required_ranks": 33,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "east3",
+      "length": 136,
+      "lag_pairs": 53,
+      "surviving_scales": [],
+      "minimum_required_ranks": 40,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "west3",
+      "length": 123,
+      "lag_pairs": 40,
+      "surviving_scales": [],
+      "minimum_required_ranks": 39,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "east4",
+      "length": 118,
+      "lag_pairs": 35,
+      "surviving_scales": [],
+      "minimum_required_ranks": 39,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    },
+    {
+      "body": "west4",
+      "length": 119,
+      "lag_pairs": 36,
+      "surviving_scales": [],
+      "minimum_required_ranks": 38,
+      "failure_witnesses_checked": 41,
+      "all_41_worst_distances_match": true,
+      "direct_intervals_match": true,
+      "scale_sign_and_reversal_match": true
+    }
+  ],
+  "interpretation": "Failure for each body under independent scale/key/phase is a necessary-condition exclusion for this fixed period-83 consecutive 30-rank model. It says nothing about other periods, nonconsecutive rank sets, nonlinear encoders, or other tokenizations."
+}

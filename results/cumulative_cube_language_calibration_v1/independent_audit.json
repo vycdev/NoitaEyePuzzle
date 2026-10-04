@@ -1,0 +1,327 @@
+{
+  "schema": "cube-language-calibration-independent-audit-v1",
+  "status": "PASS",
+  "result_path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\cumulative_cube_language_calibration_v1\\result.json",
+  "started_path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\cumulative_cube_language_calibration_v1\\STARTED.json",
+  "result_sha256": "cc7f21ec3462b4fbe39da55a2902312cb59adcd0d9b1837382eca50c82e5405c",
+  "started_sha256": "06f861afdb9c213fbacfbbf524b2c4e7ca19e0b745894ca94a5b0ff8e1d30bfa",
+  "scope": "synthetic calibration only; no Eye input or native optimizer rerun",
+  "source_bindings": {
+    "English": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "size_bytes": 870311
+    },
+    "Finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "size_bytes": 658382
+    },
+    "Latin": {
+      "path": "scratch/latin_caesar_source_v1/data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml",
+      "sha256": "15ec3ef2a36352742ddb75d4f7da23a143899b6b60ee3a7ca3192d4917ca1568",
+      "size_bytes": 691991
+    }
+  },
+  "partition_checks": {
+    "English": {
+      "lm_range": [
+        0,
+        385815
+      ],
+      "fit_range": [
+        385819,
+        514420
+      ],
+      "holdout_range": [
+        514424,
+        643025
+      ],
+      "nonoverlap": true
+    },
+    "Finnish": {
+      "lm_range": [
+        0,
+        271785
+      ],
+      "fit_range": [
+        271789,
+        362380
+      ],
+      "holdout_range": [
+        362384,
+        452976
+      ],
+      "nonoverlap": true
+    },
+    "Latin": {
+      "lm_books": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fit_book": 7,
+      "holdout_book": 8,
+      "nonoverlap": true
+    }
+  },
+  "same_source_repetition_limitation": "three plants per language reuse the same pinned source model and disjoint fit/hold passages; plants are not independent source texts",
+  "languages": [
+    "English",
+    "Finnish",
+    "Latin"
+  ],
+  "positive_cases": 9,
+  "case_artifacts_checked": 18,
+  "restart_maps_checked": 216,
+  "cases": [
+    {
+      "artifact": "cal_0_0_positive.json",
+      "winner_restart_index": 1,
+      "fit_score": 2117.392567211923,
+      "holdout_score": 792.4313930469312,
+      "fit_states": 24,
+      "holdout_states": 21
+    },
+    {
+      "artifact": "cal_0_0_state_shuffle.json",
+      "winner_restart_index": 8,
+      "fit_score": 920.9254723567343,
+      "holdout_score": 217.9915051398196,
+      "fit_states": 24,
+      "holdout_states": 21
+    },
+    {
+      "artifact": "cal_0_1_positive.json",
+      "winner_restart_index": 4,
+      "fit_score": 2117.392567211923,
+      "holdout_score": 792.4313930469312,
+      "fit_states": 24,
+      "holdout_states": 21
+    },
+    {
+      "artifact": "cal_0_1_state_shuffle.json",
+      "winner_restart_index": 4,
+      "fit_score": 927.9953535446288,
+      "holdout_score": 190.58099012957118,
+      "fit_states": 24,
+      "holdout_states": 21
+    },
+    {
+      "artifact": "cal_0_2_positive.json",
+      "winner_restart_index": 0,
+      "fit_score": 2117.392567211923,
+      "holdout_score": 792.4313930469312,
+      "fit_states": 24,
+      "holdout_states": 21
+    },
+    {
+      "artifact": "cal_0_2_state_shuffle.json",
+      "winner_restart_index": 4,
+      "fit_score": 911.7495134156226,
+      "holdout_score": 248.91339181368124,
+      "fit_states": 24,
+      "holdout_states": 21
+    },
+    {
+      "artifact": "cal_1_0_positive.json",
+      "winner_restart_index": 0,
+      "fit_score": 1963.0326583060994,
+      "holdout_score": 672.0667966519694,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_1_0_state_shuffle.json",
+      "winner_restart_index": 6,
+      "fit_score": 980.3854985990149,
+      "holdout_score": 243.80007518857107,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_1_1_positive.json",
+      "winner_restart_index": 1,
+      "fit_score": 1963.0326583060994,
+      "holdout_score": 672.0667966519694,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_1_1_state_shuffle.json",
+      "winner_restart_index": 9,
+      "fit_score": 980.5771298658834,
+      "holdout_score": 252.16901555677237,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_1_2_positive.json",
+      "winner_restart_index": 0,
+      "fit_score": 1963.0326583060994,
+      "holdout_score": 672.0667966519694,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_1_2_state_shuffle.json",
+      "winner_restart_index": 7,
+      "fit_score": 995.1784087389204,
+      "holdout_score": 189.83719858279193,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_2_0_positive.json",
+      "winner_restart_index": 0,
+      "fit_score": 1972.5185202996884,
+      "holdout_score": 680.0579075765272,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_2_0_state_shuffle.json",
+      "winner_restart_index": 10,
+      "fit_score": 910.4613624739108,
+      "holdout_score": 216.470880223869,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_2_1_positive.json",
+      "winner_restart_index": 0,
+      "fit_score": 1972.5185202996884,
+      "holdout_score": 680.0579075765272,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_2_1_state_shuffle.json",
+      "winner_restart_index": 9,
+      "fit_score": 911.3321671255252,
+      "holdout_score": 216.36880548635224,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_2_2_positive.json",
+      "winner_restart_index": 3,
+      "fit_score": 1972.5185202996884,
+      "holdout_score": 680.0579075765272,
+      "fit_states": 24,
+      "holdout_states": 24
+    },
+    {
+      "artifact": "cal_2_2_state_shuffle.json",
+      "winner_restart_index": 0,
+      "fit_score": 915.9244322069341,
+      "holdout_score": 225.37166659727765,
+      "fit_states": 24,
+      "holdout_states": 24
+    }
+  ],
+  "independent_positive_summaries": [
+    {
+      "language": "English",
+      "language_index": 0,
+      "replicate": 0,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_0_0_positive.json",
+      "fit_alphabet_size": 24
+    },
+    {
+      "language": "English",
+      "language_index": 0,
+      "replicate": 1,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_0_1_positive.json",
+      "fit_alphabet_size": 24
+    },
+    {
+      "language": "English",
+      "language_index": 0,
+      "replicate": 2,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_0_2_positive.json",
+      "fit_alphabet_size": 24
+    },
+    {
+      "language": "Finnish",
+      "language_index": 1,
+      "replicate": 0,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_1_0_positive.json",
+      "fit_alphabet_size": 19
+    },
+    {
+      "language": "Finnish",
+      "language_index": 1,
+      "replicate": 1,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_1_1_positive.json",
+      "fit_alphabet_size": 19
+    },
+    {
+      "language": "Finnish",
+      "language_index": 1,
+      "replicate": 2,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_1_2_positive.json",
+      "fit_alphabet_size": 19
+    },
+    {
+      "language": "Latin",
+      "language_index": 2,
+      "replicate": 0,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_2_0_positive.json",
+      "fit_alphabet_size": 20
+    },
+    {
+      "language": "Latin",
+      "language_index": 2,
+      "replicate": 1,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_2_1_positive.json",
+      "fit_alphabet_size": 20
+    },
+    {
+      "language": "Latin",
+      "language_index": 2,
+      "replicate": 2,
+      "held_character_accuracy": 1.0,
+      "fit_seen_key_accuracy": 1.0,
+      "all_24_states_seen_in_fit": true,
+      "exact_heldout_bodies": true,
+      "artifact": "cal_2_2_positive.json",
+      "fit_alphabet_size": 20
+    }
+  ]
+}
