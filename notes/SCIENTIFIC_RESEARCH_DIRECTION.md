@@ -1,24 +1,35 @@
 # Scientific direction: language, historical texts and cipher structure
 
-Updated 2026-10-04 following the user's request to broaden the investigation.
+Updated 2026-10-05 following the user's request to broaden the investigation.
 
 **No plaintext, language or complete decoder has been identified.** The latest
-neighbor-Hall difference-model attempt ended UNKNOWN_LIMIT. Its independent
+language follow-up tested all four surviving 29-leaf prefix parses in English
+and Finnish, then ordinary shared-key homophones under a corrected Latin
+model. Neither recovered coherent complete messages. The prefix controls
+recovered all eight planted keys and withheld texts exactly; the three Latin
+controls reached 241/243 withheld characters each. Full settings, outputs and
+independent checks are in the [Luna checkpoint](LUNA_BREADTH_CHECKPOINT.md).
+These are finite heuristic failures, not language or cipher-family exclusions.
+
+The earlier neighbor-Hall difference-model attempt ended UNKNOWN_LIMIT. Its independent
 post-check and ROOT acceptance preserve that inconclusive classification; it
 neither rejects the model nor supplies a candidate. More bookkeeping or a
 larger repeat of that search is not the next discovery step.
 
 ## Breadth revision after the language experiments
 
-The user requested broader parallel work on 2026-10-04. Further homophonic
-language variants are deferred while three different mechanisms receive small,
-discriminating tests: coordinate fractionation before character decoding,
+The user requested broader parallel work on 2026-10-04. The 100-worker campaign
+is complete, with its scoped findings and corrections preserved in the
+[campaign ledger](../results/luna_breadth_campaign_v1.json). Its focused language
+follow-ups are also complete. Further stationary-homophone language variants
+are deferred pending a new mechanism-specific prediction. The earlier breadth
+revision gave three different mechanisms small, discriminating tests:
+coordinate fractionation before character decoding,
 fixed directed-edge paths as non-text data, and fixed variable-length
 codewords. These are separate hypotheses, not cumulative assumptions in one
 model. Each test states its premises and retains negative or inconclusive
-outcomes; synthetic recovery alone is not Eye evidence. Latin corpus metadata
-preparation is available for later use, but it does not take priority over
-these structurally different tests.
+outcomes; synthetic recovery alone is not Eye evidence. The Latin source
+metadata subsequently supported the separate calibration described above.
 
 The [first breadth batch](BREADTH_SCREEN.md) is now complete: the coordinate
 screen and loop-free-edge test give exact, narrow exclusions, while the
@@ -110,9 +121,9 @@ statistics with spaces removed before splitting. All twelve constructed
 controls passed and nine recovered withheld text exactly. Its fixed Eye run
 produced no verified plaintext; independent audits confirmed both computations.
 One shuffled candidate's withheld decoding is invalid because COPY starts a
-body, and no replacement winner was selected. Latin remains a separate
-unknown-text language hypothesis: the earlier Latin work only screened exact
-passages from the short Newton sections.
+body, and no replacement winner was selected. The subsequent Latin study
+added an ordinary unknown-text homophone search beyond the earlier exact
+Newton quotation screens, but likewise recovered no verified plaintext.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters

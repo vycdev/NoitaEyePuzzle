@@ -249,3 +249,125 @@ python scripts/luna_periodic_interval_verify.py --output-dir results/luna_period
 ```
 
 The preserved independent run is `results/luna_periodic_interval_v1/result.json`.
+
+## Focused follow-up: prefix grammar plus unknown text
+
+The four syntactically compatible reversed grammars now have a complete
+English/Finnish language test. `scripts/prefix_language_search.py` maps their
+29 leaves to letters with one stationary, potentially many-to-one map shared
+across bodies. It permits no COPY operator. Finnish bijective substitution
+is not separately optimized or claimed. The native optimizer and its fixed
+12 restarts of 200,000 proposals are unchanged from the earlier ordinary
+homophone implementation.
+
+Before actual input, eight constructed positives matched the four known
+grammar length vectors in each language. Language weights use the first 60%
+of the corresponding letters-only public Kalevala stream; planted fitting
+and withheld passages come from the later 20% partitions, with four-character
+buffers. Every selected positive recovered all 29 fitting key entries and
+the withheld text exactly. The full-coverage plants use balanced homophone
+selection; they are capability controls, not an inferred Eye encoder or a
+model of the physical 83-label restriction. Related shapes reuse passages,
+and text repetition within a work is not eliminated by positional separation.
+
+The fixed actual test then fitted the first six bodies and applied each
+unchanged map to the last two, for all four escapes in both languages.
+All 29 leaves occur during fitting, with no withheld-only labels. No coherent
+complete plaintext was recovered. Short familiar fragments embedded in
+incoherent output are not treated as candidates.
+
+| Language | Escape | Actual withheld score per quad | Paired shuffle |
+| --- | --- | ---: | ---: |
+| English | (0,3) | 0.9698 | 0.9158 |
+| English | (1,0) | 0.9312 | 0.9531 |
+| English | (1,3) | 0.9095 | 0.9326 |
+| English | (4,0) | 1.1703 | 0.8709 |
+| Finnish | (0,3) | 1.1094 | 0.9149 |
+| Finnish | (1,0) | 1.1160 | 1.1131 |
+| Finnish | (1,3) | 1.0948 | 0.9497 |
+| Finnish | (4,0) | 1.1912 | 1.1053 |
+
+The corresponding positive-control withheld ranges are 3.3967–3.4136 for
+English and 2.9344–2.9413 for Finnish. These are descriptive heuristic scores,
+not probabilities, language rankings or an exact family exclusion. One
+count-preserving shuffle per case is a sanity control; it does not repeat
+grammar selection or establish a global significance level. The last two
+bodies are optimizer holdouts only: all eight were reused and had already
+selected the four parse-compatible grammars. The ninth was not read.
+
+Separate auditors rebuilt the public models without importing the producer
+and verified all 192 restart fitting maps and scores in each of calibration
+and actual output, as well as selected withheld scores and fit-only winners.
+Only selected positive winners are all exact: 53 of 96 individual positive
+restarts reached 95% withheld accuracy. Audit sources and receipts are saved
+with `results/prefix_language_calibration_v1` and
+`results/prefix_language_actual_v1`.
+
+To reproduce, compile `scripts/homophonic_anneal.cpp` with an existing C++17
+compiler, then use fresh output directories:
+
+```powershell
+python scripts/prefix_language_search.py --mode calibrate --kernel scratch/prefix_language_native_v1/homophonic_anneal.exe --output-dir results/prefix_language_calibration_new
+python scripts/prefix_language_search.py --mode actual --kernel scratch/prefix_language_native_v1/homophonic_anneal.exe --calibration results/prefix_language_calibration_new/result.json --output-dir results/prefix_language_actual_new
+```
+
+## Focused follow-up: corrected Latin calibration
+
+A new ordinary-homophone calibration uses the pinned Perseus Latin edition
+of Caesar books 1–7 and Hirtius book 8, with uppercase letters, U folded to V,
+and the stated 23-letter alphabet. Books 1–6 train the model; consecutive
+passages from book 7 fit the key and book 8 assess withheld recovery. Paragraphs
+are concatenated within each book, and quadgrams never cross book boundaries.
+
+All three fixed-seed positives pass the predeclared 95% thresholds, with
+75–76 fitting labels observed, key accuracy 97.37–98.68%, and 241/243 withheld
+characters correct each. None recovers both withheld passages exactly; two
+plants also contain a withheld-only label. These controls do not establish
+full 83-label recovery or an Eye plaintext. Root independently reconstructed
+all plants and paired shuffles, checked 72 restart maps and all selected
+scores, and confirmed the figures without importing the producer or rerunning
+the optimizer. The original source, start record, result, reference provenance
+and independent audit are preserved in `results/latin_language_calibration_v1`.
+
+The subsequent fixed ordinary-homophone Eye test used that same Latin model
+and native binary, with separate forward and reverse readings. It selected
+each key on the first six bodies and applied it unchanged to the last two.
+No coherent complete Latin plaintext was recovered. Forward/reverse withheld
+scores per quad are 1.0274/0.9924; the paired shuffled controls are
+0.8977/0.9716. The positive-control range is 2.8612–2.8712. These descriptive
+heuristics provide no significance claim, and a failed finite search does
+not exclude Latin or ordinary homophones.
+
+Both readings observe 82 labels during fitting; label 27 occurs only in the
+withheld bodies and its mapping has no fitting evidence. The calibration's
+75–76 observed fitting labels also make its coverage less demanding than
+the actual sample. Source style, book partitions and normalizations are
+explicit assumptions, not an identification of the puzzle's language.
+
+An independent audit rebuilt the Latin model and verified all 48 restart
+fitting scores, four selected withheld scores, fit-only winners, complete
+decoded strings, coverage, and the shared reversed-shuffle relation. Maximum
+score difference was below 5e-13. It read saved actual outputs, not RAW or the
+ninth, and did not rerun the optimizer. The runtime calibration gate checks
+reference/native identities and recovery thresholds; this run also received
+source review and independent calibration reconstruction. The gate alone does
+not compare every calibration-driver setting or its identity, so arbitrary
+other calibration receipts must not be treated as interchangeable with the
+audited one.
+
+`scripts/latin_homophonic_search.py` provides calibration and actual modes,
+with an exclusive start record, pinned XML/source identities, a passing
+calibration gate and full score checks. The original frozen calibration
+producer is retained separately. To replay actual mode in this checkout:
+
+```powershell
+python scripts/latin_homophonic_search.py --mode actual --reference scratch/latin_caesar_source_v1/data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml --native-source scripts/homophonic_anneal.cpp --kernel scratch/prefix_language_native_v1/homophonic_anneal.exe --calibration results/latin_language_calibration_v1/COMPLETION.json --input results/breadth_first_eight_v1.json --output-dir results/latin_homophonic_actual_new
+```
+
+On another machine, obtain the exact public XML identified by
+`results/latin_language_calibration_v1/reference.json`, compile the fixed C++
+source, and run `--mode calibrate` with the new binary and a fresh output
+directory first. Actual mode requires a passing calibration for the same
+binary and XML. The preserved actual outputs are in
+`results/latin_homophonic_actual_v1`; the ninth message remains unread by
+these follow-ups, and the full solve goal remains unfinished.

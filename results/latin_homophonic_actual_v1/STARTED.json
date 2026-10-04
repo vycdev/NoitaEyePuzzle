@@ -1,0 +1,126 @@
+{
+  "schema": "latin-native-portable-started-v1",
+  "status": "STARTED",
+  "mode": "actual",
+  "hypothesis": "A shared ordinary homophone key scored with a Latin tetragram model can produce coherent mappings; actual mode is exploratory and makes no plaintext claim.",
+  "scope": {
+    "calibration_uses_only_synthetic_plants": false,
+    "actual_input_read": false,
+    "private_fixture_used": false,
+    "ninth_accessed": false
+  },
+  "normalization": {
+    "alphabet": "ABCDEFGHIKLMNOPQRSTVXYZ",
+    "rule": "NFC uppercase; U->V; retain alphabet symbols; concatenate normalized paragraphs within books."
+  },
+  "model": {
+    "books": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "quad_weight": "log(count+1)",
+    "quad_windows": "concatenated per-book paragraph stream"
+  },
+  "passages": {
+    "calibration_fit": {
+      "book": 7,
+      "offset": 0,
+      "lengths": [
+        110,
+        120,
+        100,
+        130,
+        115,
+        105
+      ]
+    },
+    "calibration_holdout": {
+      "book": 8,
+      "offset": 0,
+      "lengths": [
+        125,
+        118
+      ]
+    }
+  },
+  "native": {
+    "restarts": 12,
+    "proposals_per_restart": 200000,
+    "temperature_start": 20.0,
+    "temperature_end": 0.05,
+    "swap_probability": 0.2,
+    "timeout_seconds_per_call": 60,
+    "calibration_optimizer_seed_offset": 2000000,
+    "calibration_shuffle_seed_offset": 1000000,
+    "actual_forward_seed": 3850204,
+    "actual_reverse_seed": 3850205,
+    "actual_shuffle_seed": 4850204,
+    "calibration_incremental_check": "fixed eight-move suite; independently full-rescored"
+  },
+  "calibration_gate": "Each of 3 planted cases must have >=0.95 held-out character accuracy and >=0.95 fitting-observed key accuracy.",
+  "actual_design": {
+    "input_expected_path": "results/breadth_first_eight_v1.json",
+    "input_expected_sha256": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "split": "first 6 bodies fit; final 2 holdout",
+    "key_policy": "one independently fitted global key per direction; no known-key copy",
+    "shuffle": "one count-preserving no-adjacent-repeat shuffle; reverse those same shuffled bodies",
+    "plaintext_claim": "none; do not interpret heuristic decoded text as identified language"
+  },
+  "identities": {
+    "driver": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\latin_homophonic_search.py",
+      "sha256": "3e8f6c3e8fa6a592f7cdf305892ab741ed2161716f04c4f689fc0bbfc8807aeb",
+      "size_bytes": 25263
+    },
+    "reference_xml": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\latin_caesar_source_v1\\data__phi0448__phi001__phi0448.phi001.perseus-lat2.xml",
+      "sha256": "15ec3ef2a36352742ddb75d4f7da23a143899b6b60ee3a7ca3192d4917ca1568",
+      "size_bytes": 691991
+    },
+    "source_receipt": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\latin_caesar_source_v1\\source_receipt.json",
+      "sha256": "e08f9bb00fe91420cbcd2513b858a9e0d611184c1be31779750f839b38705cf8",
+      "size_bytes": 17265
+    },
+    "native_source": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\homophonic_anneal.cpp",
+      "sha256": "24834858b28b7e078175e46c03eee5c897c2a2314ffd25c2f24c9ea8874ec5d7",
+      "size_bytes": 20308
+    },
+    "native_binary": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\prefix_language_native_v1\\homophonic_anneal.exe",
+      "sha256": "1ef341503653503a58a056ced4a26a08d5ab218b4916b933d110f41d2992a405",
+      "size_bytes": 348160
+    }
+  },
+  "calibration_receipt": {
+    "completion": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\latin_language_calibration_v1\\COMPLETION.json",
+      "sha256": "2349c9409721aab5666307940240fa3e3b7acb6a712f6faa7a6a067e5d981758",
+      "size_bytes": 609
+    },
+    "result": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\latin_language_calibration_v1\\result.json",
+      "sha256": "41ea0f44723b23b45ab6da908a65adc85ec4a099a092461cd271d4777f6f89a4",
+      "size_bytes": 199863
+    },
+    "started": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\latin_language_calibration_v1\\STARTED.json",
+      "sha256": "66938a4bd0d0f0308305e660936efe6029a504a4492ab42d42ca304590dc177a",
+      "size_bytes": 4497
+    },
+    "status": "RECOVERY_THRESHOLD_MET"
+  },
+  "input_expected": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\breadth_first_eight_v1.json",
+    "sha256": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3"
+  }
+}

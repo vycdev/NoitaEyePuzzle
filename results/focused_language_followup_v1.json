@@ -1,0 +1,93 @@
+{
+  "schema": "noita-focused-language-followup-v1",
+  "status": "COMPLETED_RESEARCH_EYE_UNSOLVED",
+  "goal_turn_classification": "PROGRESS",
+  "all_nine_solution": false,
+  "ninth_used": false,
+  "prefix": {
+    "calibration_positive_cases": 8,
+    "all_selected_fitting_keys_exact": true,
+    "all_selected_withheld_texts_exact": true,
+    "actual_language_grammar_cases": 8,
+    "actual_paired_shuffles": 8,
+    "verified_plaintext_candidates": 0,
+    "interpretation": "Finite heuristic failure, not an exact exclusion of the grammar or either language.",
+    "independent_restart_maps_verified": 384
+  },
+  "Latin": {
+    "calibration_positive_cases": 3,
+    "calibration_threshold_passes": 3,
+    "heldout_characters_correct_each": 241,
+    "heldout_characters_each": 243,
+    "exact_withheld_cases": 0,
+    "actual_directions": [
+      "forward",
+      "reverse"
+    ],
+    "actual_paired_shuffles": 2,
+    "actual_fit_labels": 82,
+    "actual_holdout_only_labels": [
+      27
+    ],
+    "verified_plaintext_candidates": 0,
+    "independent_restart_maps_verified": 120,
+    "interpretation": "Finite heuristic failure of one ordinary homophone/normalization/model search, not a Latin-language exclusion."
+  },
+  "shared_limits": [
+    "All first-eight messages are reused; last two are optimizer holdouts only.",
+    "Language-model and plant positions are disjoint, but within-work repeated wording is possible.",
+    "Single paired shuffles are sanity controls and do not calibrate global significance.",
+    "No plaintext claim is based on isolated readable fragments.",
+    "Runtime Latin calibration admission is supplemented by source review and independent reconstruction of the specific accepted calibration."
+  ],
+  "artifact_hashes": [
+    {
+      "path": "scripts/prefix_language_search.py",
+      "repository_sha256": "14c47eb6633c4cc78534fd77c9380b1e1e0eb61938fcdf56a70d9211fb2f2087"
+    },
+    {
+      "path": "scripts/latin_calibration_verify.py",
+      "repository_sha256": "eae3a9561915fa60818bb3d6287a4f4cc0ba6069d28c26fcb810d1c45545c84a"
+    },
+    {
+      "path": "scripts/latin_homophonic_search.py",
+      "repository_sha256": "3e8f6c3e8fa6a592f7cdf305892ab741ed2161716f04c4f689fc0bbfc8807aeb"
+    },
+    {
+      "path": "results/prefix_language_calibration_v1/result.json",
+      "repository_sha256": "47a28ff52fee454b8cdc2d8b4aed2815e725970578d19b89ab10b9d22467df87"
+    },
+    {
+      "path": "results/prefix_language_calibration_v1/independent_audit.json",
+      "repository_sha256": "a2dd7d26b5b1ede222ba1fa26b7cc963e69b067dfc074894e5f8712a33b33867"
+    },
+    {
+      "path": "results/prefix_language_actual_v1/result.json",
+      "repository_sha256": "e0c98e5c4f2c14d24c3c6967d78e686d61561ee20ee504d06577a5497b2e6d53"
+    },
+    {
+      "path": "results/prefix_language_actual_v1/independent_audit.json",
+      "repository_sha256": "5d760e13af6a94d6967947e780269a9c455f304423f3d716c7d722c7fb377871",
+      "original_local_sha256": "0b6f3104231173f85c8b57614f1e20977f3125b69e64913051119eb022dce7a0"
+    },
+    {
+      "path": "results/latin_language_calibration_v1/result.json",
+      "repository_sha256": "41ea0f44723b23b45ab6da908a65adc85ec4a099a092461cd271d4777f6f89a4"
+    },
+    {
+      "path": "results/latin_language_calibration_v1/independent_audit.json",
+      "repository_sha256": "3ffe2d2e54f7bb8265e9f23a2084f2f7a05b4a5b536d76c3d468fae9db44acd4"
+    },
+    {
+      "path": "results/latin_homophonic_actual_v1/result.json",
+      "repository_sha256": "7054790db5ef04d2920d55b4761a46320a5648111f1101a00c5f03c1f4f383d9"
+    },
+    {
+      "path": "results/latin_homophonic_actual_v1/independent_audit.json",
+      "repository_sha256": "dca0c45f15e2db8047b82a5a0aaa413b32e5784ee30d994bfe91c38ebf30fbc7",
+      "original_local_sha256": "8978da6a6d27bf766ef862966a4f3973ced7c8d71f443c650aec5a1b383b34cb"
+    }
+  ],
+  "hash_note": "repository_sha256 identifies LF-normalized Git bytes; original_local_sha256 identifies a CRLF audit output when different. Frozen originals remain preserved.",
+  "next_research": "A separate cumulative-cube state mechanism is being prepared with synthetic group controls only; no actual cube follow-up has been run."
+}
