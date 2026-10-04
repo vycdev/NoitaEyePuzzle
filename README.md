@@ -19,7 +19,10 @@ complete matches in 262,768 comparisons of English and Latin alchemical texts. A
 passed known-text calibration at 98.35% English and 99.18% Finnish withheld
 character accuracy. Its subsequent first-eight Eye run produced no verified
 plaintext; all four language/direction configurations and matched shuffled
-controls are preserved. The result is inconclusive, not a language exclusion.
+controls are preserved. The result is inconclusive, not a language exclusion. A
+[contextual repeat-symbol screen](notes/COPY_OPERATOR_SOURCE_SCREEN.md) also
+found zero exact historical-source matches when one symbol may copy the
+preceding character; that exclusion remains limited to the named texts/model.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,

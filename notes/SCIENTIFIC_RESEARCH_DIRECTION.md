@@ -74,6 +74,10 @@ Its synthetic recovery results do not identify an Eye plaintext or language.
 The subsequent fixed first-eight screen produced no verified plaintext in
 either language or reading direction. The complete outputs and paired
 shuffled controls are preserved; this finite heuristic failure is inconclusive.
+A [COPY-operator extension](COPY_OPERATOR_SOURCE_SCREEN.md) completed an exact
+screen of the same five text sections: no matches under the optional-repeat
+rule. The next candidate extension searches unknown text with a shared opcode
+and map, using the exact collapse transformation described in that note.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters
