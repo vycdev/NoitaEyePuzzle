@@ -117,7 +117,7 @@ the first eight physical records. Full local output may contain source excerpts
 if a modified experiment finds matches; the public projection above omits that
 field. This optional experiment does not change the older default rebuild.
 
-## General text extension, not yet executed
+## General text extension
 
 For a fixed proposed opcode r, set t[0]=c[0], requiring c[0] != r. For later
 positions set t[i]=c[i] for ordinary labels and t[i]=t[i-1] for r. Induction
@@ -132,4 +132,7 @@ The transformed sequence can contain adjacent identical labels; the original
 ciphertext's no-repeat condition must not be imposed on it. A held-out body
 starting with the selected opcode invalidates the unseeded candidate; inventing
 a seed or choosing a new opcode from its language score would change the model.
-This is a proposed extension, not an Eye result or a recovered mechanism.
+The subsequent [unknown-text study](HOMOPHONIC_COPY_LANGUAGE_SEARCH.md)
+implemented this extension, passed known-answer calibration and completed
+a fixed first-eight run. It produced no verified plaintext; neither a general
+model exclusion nor a recovered mechanism follows.

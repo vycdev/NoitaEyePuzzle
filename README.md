@@ -23,6 +23,11 @@ controls are preserved. The result is inconclusive, not a language exclusion. A
 [contextual repeat-symbol screen](notes/COPY_OPERATOR_SOURCE_SCREEN.md) also
 found zero exact historical-source matches when one symbol may copy the
 preceding character; that exclusion remains limited to the named texts/model.
+The subsequent [unknown-text repeat-symbol search](notes/HOMOPHONIC_COPY_LANGUAGE_SEARCH.md)
+recovered both planted operators and 99.18%/100% of withheld English/Finnish
+COPY text in calibration. Its fixed Eye run produced no verified plaintext;
+all candidate maps, restart scores and controls are preserved. This is further
+inconclusive evidence, not a solution or a general cipher exclusion.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,

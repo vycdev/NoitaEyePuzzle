@@ -76,8 +76,13 @@ either language or reading direction. The complete outputs and paired
 shuffled controls are preserved; this finite heuristic failure is inconclusive.
 A [COPY-operator extension](COPY_OPERATOR_SOURCE_SCREEN.md) completed an exact
 screen of the same five text sections: no matches under the optional-repeat
-rule. The next candidate extension searches unknown text with a shared opcode
-and map, using the exact collapse transformation described in that note.
+rule. The [unknown-text COPY search](HOMOPHONIC_COPY_LANGUAGE_SEARCH.md) has
+since passed four known-answer controls, recovering both planted operators
+and 99.18%/100% of withheld English/Finnish COPY characters. The subsequent
+fixed Eye run produced no verified plaintext. Three selected operators were
+absent from fitting, so their role had no fitting evidence. The fourth did
+appear but supplied no coherent complete decoding. Full results and matched
+controls are preserved; this finite failure does not exclude the mechanism.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters
