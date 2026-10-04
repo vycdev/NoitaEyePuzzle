@@ -50,6 +50,9 @@ preserves independently reimplemented phase-support, coordinate-register,
 prefix-grammar, affine-block, and turtle-path checks. The requested 100-worker
 campaign is running in waves; this checkpoint does not claim its completion.
 Four prefix grammars remain syntactically compatible, with no plaintext.
+The [fixed-width polygram source screen](notes/HOMOPHONIC_FIXED_POLYGRAM_SCREEN.md)
+has independently reproduced zero matches over 153,347,872 eligible offsets
+for two- and three-character codewords in the two named Kalevala editions.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,

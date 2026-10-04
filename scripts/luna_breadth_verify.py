@@ -39,6 +39,8 @@ def parse_prefix(stream, escape):
 
 
 def run():
+    if not __debug__:
+        raise RuntimeError('Verification requires assertions; do not use python -O.')
     blob = INPUT.read_bytes()
     assert hashlib.sha256(blob).hexdigest() == INPUT_SHA
     rows = json.loads(blob)['body_rows']
@@ -92,6 +94,39 @@ def run():
         histogram[len(support)] += 1
     assert len(points) == 455 and histogram == {4: 2, 5: 3904}
 
+    # Post-affine symbol normalization p -> (p-p(0))/(p(1)-p(0)) reduces
+    # all 120 global digit permutations to these six representatives.
+    permutations = [(0,1)+tail for tail in itertools.permutations((2,3,4))]
+    classes = Counter()
+    for p in itertools.permutations(range(5)):
+        inv = pow((p[1]-p[0]) % 5, -1, 5)
+        classes[tuple((v-p[0])*inv % 5 for v in p)] += 1
+    assert set(classes) == set(permutations) and set(classes.values()) == {20}
+    forms = [a for a in itertools.product(range(5), repeat=6)
+             if next((v for v in a if v), 0) == 1]
+    affine_cases = []
+    for name, body in rows:
+        for p in permutations:
+            converted = [tuple(p[d] for d in digits(n)) for n in body]
+            for offset in (0,1):
+                pairs = [converted[i]+converted[i+1]
+                         for i in range(offset,len(body)-1,2)]
+                minimum = 4
+                for a,b,c,d,e,f in forms:
+                    mask = 0
+                    for u,v,w,x,y,z in pairs:
+                        mask |= 1 << ((a*u+b*v+c*w+d*x+e*y+f*z) % 5)
+                        # Clipping supplies a lower bound, not an exact histogram.
+                        if mask.bit_count() >= 4:
+                            break
+                    minimum = min(minimum, mask.bit_count())
+                witness = min(len({v[0] for v in pairs}), len({v[3] for v in pairs}))
+                # The lower bound and explicit coordinate witness coincide.
+                assert minimum == witness == 4
+                affine_cases.append({'body':name, 'digit_permutation':list(p),
+                                     'offset':offset, 'blocks':len(pairs), 'minimum_support':4})
+    assert len(affine_cases) == 96 and sum(c['blocks'] for c in affine_cases) == 5436
+
     # Turtle headings 0,1,2,3 mean east,north,west,south.
     closure_counts = [0] * 8
     common_closures = []
@@ -116,12 +151,17 @@ def run():
     return {'status': 'PASS', 'verification_only': True,
             'input': str(INPUT.relative_to(ROOT)).replace('\\','/'),
             'input_sha256': INPUT_SHA, 'body_names': [n for n, _ in rows],
+            'verifier_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
             'ninth_read': False, 'solution_recovered': False,
             'periodic_injective_support': phases,
             'coordinate_difference': {'events': 906, 'support': 124},
             'prefix_grammar': {'settings': 50, 'survivors': prefix},
             'affine_pair_blocks': {'blocks': 455, 'forms': 3906,
                                    'support_histogram': dict(histogram)},
+            'affine_renamings_and_offsets': {'cases':affine_cases,
+                'forms_per_case':3906, 'functional_evaluations':374976,
+                'method':'Support lower bound clipped at4 plus explicit four-value coordinate witness.',
+                'scope':'Each body may independently choose a digit permutation, pair offset, affine map and shift; contiguous plaintext ranks0..29 still required.'},
             'turtle_closure': {'assignments': 120, 'per_body_closing_assignments': closure_counts,
                                'all_body_closing_assignments': 0},
             'limits': 'Exact checks of specified models only. Prefix survivors are compatible parses, not plaintext. No general language or representation exclusion.'}

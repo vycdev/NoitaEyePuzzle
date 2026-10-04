@@ -49,6 +49,19 @@ must take at most two values. Adding a constant or scaling by a nonzero
 element does not change support size, so one representative per projective
 class suffices. An odd final token is omitted, which relaxes the rejection.
 
+The subsequent affine extension also allows every global orientation-digit
+renaming and both pairing offsets, independently for each body. The 120 digit
+permutations reduce to six representatives by post-affine normalization to
+p(0)=0 and p(1)=1; that normalization is absorbed into the unknown affine block
+map. All 96 body/renaming/offset cases have exact minimum support 4 across
+3,906 forms each. The verifier establishes a lower bound by clipping support
+counts at 4 and provides an explicit coordinate functional with support 4.
+This remains a rejection even if each body selects its own settings and map.
+It still does not cover arbitrary sparse plaintext codebooks, separate digit
+permutations for each coordinate, or other block sizes. Worker 35's attempted
+independent enumeration was incomplete and remains UNKNOWN; root's separate
+enumeration completed all 96 cases and independently verified the extension.
+
 ## Research and verification provenance
 
 The contributing workers were 6 (phase support), 7 (register differences),
@@ -69,6 +82,11 @@ historical resemblance, alphabet sizes, and a worker's plausible narrative
 are not treated as evidence of a solution. Broad language or cipher-family
 exclusions do not follow from the bounded tests in this checkpoint.
 
+A complete [fixed-width polygram quotation replication](HOMOPHONIC_FIXED_POLYGRAM_SCREEN.md)
+is now preserved separately. Its 256 cases and 153,347,872 eligible offsets
+have zero matches under the named source and encoding policies; its report
+discloses the faulty earlier control and the independent replacement run.
+
 ## Reproduce
 
 From the repository root, using the Python standard library:
@@ -77,7 +95,8 @@ From the repository root, using the Python standard library:
 python scripts/luna_breadth_verify.py
 ```
 
-The saved verification is `results/luna_breadth_invariants_v1.json`. The script
+The latest saved verification is `results/luna_breadth_invariants_v2.json`;
+the earlier v1 result remains preserved. The script
 prints JSON by default. `--output <new-path>` creates an output exclusively;
 it will not replace an existing result. It does not rerun the campaign or
 modify any worker's historical artifacts.
