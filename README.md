@@ -45,6 +45,12 @@ codewords, and all eight bodies contradict a fixed loop-free-edge path model.
 A variable-length codeword prototype passed its synthetic controls but has
 not yet been applied to Eye data. These are scoped results, not a solution.
 
+A [Luna breadth campaign checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) now
+preserves independently reimplemented phase-support, coordinate-register,
+prefix-grammar, affine-block, and turtle-path checks. The requested 100-worker
+campaign is running in waves; this checkpoint does not claim its completion.
+Four prefix grammars remain syntactically compatible, with no plaintext.
+
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,
 statistics, numeric ciphers, cyclic-wheel constraints, storage packing and
