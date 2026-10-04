@@ -20,6 +20,14 @@ this does not meet the stopping condition. Separate source-only degree and
 rigid-transition constraints may support a stronger future test. The goal
 remains active and all nine messages remain unsolved.
 
+The [matching and wholebody-path study](PLAINTEXT_DIFFERENCE_MATCHING_PATH_RESULT.md)
+also returns UNKNOWN on its first-eight actual attempt. Eleven abstract
+controls and 16 independent verifier calls pass, including 2,808 literal oracle
+checks. The actual post-check confirms the incomplete receipt's scope; it
+provides no plaintext candidate or exclusion. Its attempts are consumed and
+preserved. A separate zero-label and rigid-class SOURCE proposal is being
+prepared. The all-nine solve goal remains active.
+
 ## Restart, 2026-10-01
 
 Archived five additional pinned primary researcher reports, then implemented
