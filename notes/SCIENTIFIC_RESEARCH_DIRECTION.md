@@ -71,6 +71,9 @@ A [language-informed key search](HOMOPHONIC_LANGUAGE_SEARCH.md) has passed
 known-text calibration for English and Finnish. It searches for a stationary
 homophone key without requiring the plaintext to quote a selected source.
 Its synthetic recovery results do not identify an Eye plaintext or language.
+The subsequent fixed first-eight screen produced no verified plaintext in
+either language or reading direction. The complete outputs and paired
+shuffled controls are preserved; this finite heuristic failure is inconclusive.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters

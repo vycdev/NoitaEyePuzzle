@@ -125,9 +125,67 @@ Use a fresh output path. The reference hashes are fixed; cross-platform
 floating-point libraries may change stochastic search paths. The run used
 Clang 21.1.8 on Windows x64; binary and source hashes are in the result.
 
-The prospective Eye screen reuses the same models, objective and search
+The completed Eye screen reused the same models, objective and search
 budget for English/Finnish and forward/reverse body reading. It fits the first
 six bodies and scores the last two without modifying the chosen map. A
 count-preserving, no-adjacent-repeat shuffle receives the same search for
-each configuration. These four configurations are fixed before opening the
-new Eye experiment. No Eye key-search result is claimed here yet.
+each configuration. These four configurations were fixed before opening the
+new Eye experiment.
+
+
+## Eye result: inconclusive, no verified plaintext
+
+The first-eight screen completed on 2026-10-04. Each of four configurations
+received 12 restarts of 200,000 proposals, and its paired shuffle received the
+same budget: 19.2 million proposals across eight searches. The fitting bodies
+contain 677 symbols and the two withheld bodies contain 237. Fitting observes
+82 cipher labels; the remaining label appears once in the withheld bodies and
+its mapping has no training support.
+
+| Model | Reading | Fitting score per quad | Withheld score per quad | Paired shuffle withheld score |
+| --- | --- | ---: | ---: | ---: |
+| English | Forward | 2.1741 | 0.7263 | 0.4902 |
+| English | Reverse | 2.2210 | 0.7120 | 0.4770 |
+| Finnish | Forward | 2.0074 | 0.7380 | 0.6465 |
+| Finnish | Reverse | 2.0353 | 0.7175 | 0.4920 |
+
+The selected decodings contain word-like fragments but no coherent complete
+message or verified plaintext. Withheld scores are far below the corresponding
+known-text calibration scores (English 3.9631; Finnish 3.3694). The Eye outputs
+score somewhat above their paired shuffles. One shuffle per configuration,
+shared structure across messages and optimizer uncertainty prevent treating
+that difference as a significance result or a discovery of the cipher family.
+
+This is **not an exclusion** of English, Finnish or stationary homophones.
+The model assumes one common character mapping across bodies, the language
+models use particular poetry corpora, the search is finite, and the calibration
+plants exposed fewer distinct labels than the Eye fitting sample. Changing
+codebooks, polygraphs, transposition, feedback and other languages are outside
+the test. No ninth numeric record was decoded. No settings were changed after
+examining these withheld results.
+
+The [complete Eye result](../results/homophonic_language_eye_v1.json) preserves
+all eight runs, every restart's fitting-selected map, candidate texts, source
+identities, coverage and matched controls. The wrapper is
+`scripts/homophonic_language_eye.py`.
+The native results were checked by the independent full-score implementation
+on every restart and on each selected withheld decoding.
+A separate result audit rebuilt both reference models, directly rescored all
+16 selected fitting/withheld decoded strings and confirmed the eight fitting-only
+winner selections and paired-null consistency. It did not reread raw Eye data
+or rerun the native search.
+
+To reproduce after building the kernel and running a fresh calibration, use
+fresh marker/result paths and pass that calibration explicitly. The wrapper
+checks the unchanged source identities, fixed settings, successful recovery
+status, and the binary identity from the supplied calibration. This supports
+rebuilds whose executable hashes differ, without changing the search method.
+
+```text
+python scripts/homophonic_language_eye.py --kernel scratch/homophonic_anneal.exe --calibration scratch/homophonic_calibration_reproduction.json --started scratch/homophonic_eye_reproduction_STARTED.json --output scratch/homophonic_eye_reproduction.json
+```
+
+The next study should test an explicitly different decoder assumption rather
+than tune this search against its now-observed withheld messages. A bounded
+letter-group or context-dependent decoding is a possible next experiment;
+it needs its own known-answer control before an Eye failure is interpreted.
