@@ -182,12 +182,9 @@ calibration differences or exclude homophonic/COPY decoding of Eye messages.
 No new Eye input was opened, no ninth message was decoded, and no Eye plaintext
 or generating mechanism was recovered.
 
-The next distinct assumption to test is spacing. The current unknown-text
-language scores are trained on text with spaces. A model trained on letters
-only is needed to test unspaced plaintext fairly; allowing a map to omit the
-space character does not retrain its four-character statistics. That change
-requires fresh known-answer calibration before any new Eye experiment.
-Public-reference preflight confirms that the newly split letters-only
-passages have no unsupported withheld characters or infeasible repeated-letter
-pool minima in either language. The passages have not been optimized for
-recovery, and no letters-only search has yet run.
+The next distinct assumption tested was spacing. Allowing a map to omit the
+space character does not retrain its four-character statistics. The separate
+[letters-only study](HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md) therefore rebuilt
+the language models and fixed passages after removing spaces. All twelve
+known-answer controls passed, and its subsequent fixed Eye run produced no
+verified plaintext. Both saved computations were independently checked.

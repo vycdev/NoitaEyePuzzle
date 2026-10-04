@@ -32,6 +32,12 @@ The [full-coverage control](notes/HOMOPHONIC_HIGH_COVERAGE_CALIBRATION.md)
 now exposes all 83 symbols during fitting: all twelve fixed-seed positives
 passed and eleven recovered the withheld text exactly. This addresses one
 calibration difficulty gap; it supplies no new Eye plaintext.
+The [letters-only search](notes/HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md)
+retrained both language models after removing spaces. All twelve constructed
+controls passed, with nine exact withheld recoveries; its subsequent fixed
+Eye run still produced no verified plaintext. One shuffled candidate has an
+invalid withheld COPY start and remains invalid. All outcomes were retained
+and independently checked.
 
 The investigation cross-checks 3,108 eyes / 1,036 trigrams against reported
 game constants, preserves 27 source snapshots, and tests spatial readings,

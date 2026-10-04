@@ -87,8 +87,15 @@ A [full-coverage calibration](HOMOPHONIC_HIGH_COVERAGE_CALIBRATION.md) then
 tested all 83 labels during fitting. All twelve positives passed with the
 unchanged search, and eleven recovered the withheld text exactly. This rules
 out symbol count alone as a failure on these constructed examples, without
-claiming they reproduce the unknown Eye encoder. The next separate assumption
-is word spacing: a letters-only language model needs its own calibration.
+claiming they reproduce the unknown Eye encoder. The subsequent
+[letters-only study](HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md) rebuilt the language
+statistics with spaces removed before splitting. All twelve constructed
+controls passed and nine recovered withheld text exactly. Its fixed Eye run
+produced no verified plaintext; independent audits confirmed both computations.
+One shuffled candidate's withheld decoding is invalid because COPY starts a
+body, and no replacement winner was selected. Latin remains a separate
+unknown-text language hypothesis: the earlier Latin work only screened exact
+passages from the short Newton sections.
 
 Different cipher symbols may denote the same character. This is exactly the
 condition for a function from observed cipher symbols to candidate characters
