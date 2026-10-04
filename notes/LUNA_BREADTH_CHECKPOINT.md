@@ -1,16 +1,20 @@
 # Luna breadth checkpoint
 
-The user requested 100 Luna research workers. They are being dispatched in
-waves under the limit of three workers plus the coordinating agent. This is
-an intermediate checkpoint, **not a claim that all 100 workers have finished**.
-The live local dispatch ledger is `scratch/luna_breadth_queue_v1.json`.
-No Eye plaintext or complete generating mechanism has been recovered.
+All 100 requested Luna research workers have returned, after launch in waves under
+the limit of three workers plus the coordinating agent. Their work includes
+actual tests, synthetic controls, historical sources, mathematical proofs
+and independent reviews; this does not mean 100 discoveries or a solution.
+The [saved campaign ledger](../results/luna_breadth_campaign_v1.json) records
+all 100 launches and their outcome limitations. The final periodic-key screen
+has been independently verified. No Eye plaintext or complete generating
+mechanism has been recovered; the original solve goal remains unfinished.
 
-This checkpoint preserves five mathematical results from different branches.
-The maintained verifier independently implements their calculations using
+This checkpoint starts with five mathematical results from different branches,
+then records independent source, recurrence, overlap and periodic-key checks.
+The maintained verifiers independently implement their calculations using
 the eight bodies already stored in `results/breadth_first_eight_v1.json`.
-It imports no worker implementations, checks that input's exact SHA-256, and
-does not read RAW, private fixtures, or the ninth message. These eight bodies
+They import no worker implementations, check that input's exact SHA-256, and
+do not read RAW, private fixtures, or the ninth message. These eight bodies
 have been examined repeatedly; they are not a fresh statistical holdout.
 
 ## Verified results and their limits
@@ -76,7 +80,7 @@ These branches are **not described as flawless single-execution blind trials**.
 The deterministic results above have been reimplemented and verified; that
 verification does not erase those procedural limitations.
 
-Other workers are checking source quotations, historical mechanisms,
+The campaign also checked source quotations, historical mechanisms,
 language statistics, and controls for apparent leads. Synthetic roundtrips,
 historical resemblance, alphabet sizes, and a worker's plausible narrative
 are not treated as evidence of a solution. Broad language or cipher-family
@@ -131,3 +135,117 @@ eight messages to emit the same state at corresponding token positions.
 A common state-to-character mapping imposes no such cross-message equality.
 That extra-condition result has been withdrawn and does not reject the
 cumulative model. Its original files and explicit correction remain local.
+
+## Independently verified overlap models
+
+`scripts/luna_overlap_verify.py` checks fixed injective maps from ciphertext
+labels to character tuples. Adjacent tuples share the stated suffix/prefix;
+loop edges are allowed. All eight bodies independently, and a shared
+codebook pooled across their separate streams, force distinct labels to
+have identical tuples for two models: length-two tuples with one-character
+overlap, and length-three tuples with two-character overlap. This excludes
+those injective models over any plaintext alphabet. Worker 69 independently
+confirms the second model; its result field called labels counts retained
+signatures incorrectly, so the maintained verifier reports the actual count.
+Worker 64 failed its synthetic controls and never established an actual
+edge result; root implemented and completed that check separately.
+
+Length-three tuples with one-character overlap always admit an unlimited
+alphabet construction: assign label c the tuple (0,c,0). Passing an
+unbounded-alphabet consistency check is therefore nondiscriminating.
+However, labels forced to share both outer characters need distinct middle
+characters. The resulting necessary alphabet bounds for the eight bodies
+are 8, 14, 41, 7, 42, 33, 24, 21, in input order. They are lower bounds,
+not generally the exact per-body minima. The pooled bound is 83 and is
+exact: the universal construction uses 83 symbols, attaining that bound.
+Thus this shared-codebook model also fails for ordinary letter alphabets.
+Homophonic/noninjective maps, other overlaps, variable lengths and other
+reading orders remain outside these conclusions.
+
+The source imports no worker implementation and uses the pinned tracked
+first-eight projection only. All seven synthetic controls pass, including
+generated valid overlapping words, exact collision fixtures, and a valid
+graph with a loop. The 27 preserved cases are in
+`results/luna_overlap_v1/result.json`. Reproduce with a fresh directory:
+
+```powershell
+python scripts/luna_overlap_verify.py --output-dir results/luna_overlap_new
+```
+
+The Latin substitution control from worker 63 is not a valid blind
+calibration: it trained its language model on the plaintext windows used
+to generate its fitting ciphertext. That claim is withdrawn. Worker 70
+reported a disjoint-source correction, but neither the claimed source file
+nor a completed result was found at the supplied paths; it remains UNKNOWN. Neither
+control was applied to Eye data.
+
+## Algebraic extensions and repeated-search coverage
+
+The recurrence exclusion also covers a specific hidden-state family. Let
+x(t+1)=A*x(t)+b over the same finite field, with state dimension d, and let
+y(t)=c^T*x(t)+e. Applying the characteristic polynomial of A to the shift
+operator gives a constant vector: the state-dependent term vanishes by
+Cayley-Hamilton. Hence y obeys an affine scalar recurrence of order at most
+d. The verified failures through order eight therefore also exclude this
+autonomous affine-state family with d<=8 and affine-linear observations of
+the canonical F83 labels or F5 coordinates. Nonlinear output encodings,
+unknown nonlinear digit renamings, plaintext inputs, varying transitions
+and larger states remain outside the conclusion. This theorem extends the
+original scalar interpretation; it is not a general hidden-state exclusion.
+Worker 83 independently derived the proof. Root also checked the dimension-2
+identity for all 625 matrices over F5 with fixed bias, observation and initial
+state (11,250 exact equations); these synthetic controls support implementation
+checks, while the symbolic proof establishes the general result.
+
+For a turtle command word, reversing its order and inverting every primitive
+gives the inverse rigid motion. Its translation vanishes exactly when the
+original translation vanishes. Command inversion merely permutes the five
+commands, already covered by all 120 assignments. Full-stream reversal thus
+adds no position-closure cases to the verified screen. Reversing digits only
+within each trigram is a different operation and is not covered by this proof.
+
+The exact stationary homophone source scans depend on ciphertext equality
+patterns. Any global bijective relabeling preserves those patterns, including
+all global orientation-digit permutations and fixed permutations of the
+three digit positions inside every token. Such renamings need no repeat
+source scan; transformed numeric labels need not remain within 0..82.
+Position-dependent renamings, regrouping, and noninjective collapses can
+change equality and are outside this invariance result.
+
+The reported worker 70 corrected calibration source was not found at its
+claimed path when root checked; no result was found either. Its artifact and
+execution remain unverified. No corrected unknown-key Latin recovery is
+claimed.
+
+## Independent periodic-key exclusion
+
+`scripts/luna_periodic_interval_verify.py` tests periods T=1 through 64 for
+an additive periodic key over F83, allowing a nonzero global scale and
+plaintext ranks from a consecutive cyclic alphabet of at most 30 symbols.
+Each body may choose its own scale, key and starting phase, which is more
+permissive than requiring a shared key. For a fixed scale and period, the
+scaled labels at each residue class must fit a cyclic interval of 30 ranks.
+The shortest interval has cardinality 84 minus the largest cyclic gap.
+Phase shifts only permute residue classes; opposite scales have identical
+interval cardinalities, leaving 41 scale representatives.
+
+The independent root run completed all 20,992 body/period/scale cases.
+Every individual body/period pair has zero surviving scales. Worker
+85 independently obtained the same 512 sets of surviving scales after repairing
+serialization, compiler-availability and input-shape errors; its failed
+attempts remain preserved. Root's separate implementation completed five
+interval boundary controls, one planted periodic case, 164 sign-equivalence
+comparisons and 41 negative full-residue checks. A further source-only audit
+by worker 99 found no mathematical or implementation defect in this scope.
+
+This is an exact necessary-condition exclusion, so it needs no statistical
+significance correction. Surviving a necessary condition would not establish
+language, a common key or plaintext. Nonconsecutive codebooks, periods above
+64, and other readings remain open. In particular, the proposed period-83
+follow-up was not run in this campaign. Reproduce with a fresh directory:
+
+```powershell
+python scripts/luna_periodic_interval_verify.py --output-dir results/luna_periodic_interval_new
+```
+
+The preserved independent run is `results/luna_periodic_interval_v1/result.json`.

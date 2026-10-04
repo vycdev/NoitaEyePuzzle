@@ -1,0 +1,19 @@
+{
+  "input": "results\\breadth_first_eight_v1.json",
+  "input_sha256": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+  "source_sha256": "6af5f501268a403e0eb1132af3ef846ac4d30fcb5b5643a8d7915cf0f5de05d1",
+  "periods": [
+    1,
+    64
+  ],
+  "scale_representatives": [
+    1,
+    41
+  ],
+  "plaintext_rank_count": 30,
+  "model": "c_mt = a_inverse*p_mt + k[(t+phase_m) mod T], plaintext ranks0..29",
+  "relaxation": "Each body may select its own additive key, scale, and phase; phase only relabels its residue classes.",
+  "decision": "For each body/period/scale every residue class must fit a translated cyclic interval of30 ranks.",
+  "ninth_read": false,
+  "independent_implementation": true
+}

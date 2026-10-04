@@ -1,0 +1,865 @@
+{
+  "schema": "noita-eye-luna-campaign-v1",
+  "requested_workers": 100,
+  "successful_launches": 100,
+  "worker_turns_returned": 100,
+  "model": "gpt-6-luna",
+  "max_parallel_workers": 3,
+  "coordinator_slots": 1,
+  "count_semantics": "Counts unique successful worker launches. Repairs and follow-ups do not add workers. Returned turns include failed or incomplete experiments.",
+  "eye_solution_status": "UNSOLVED",
+  "verified_plaintext": null,
+  "evidence_semantics": "Synthetic controls, source/proof reviews, actual screens, replications, unknown runs and withdrawn claims remain distinct. One hundred workers does not mean one hundred discoveries.",
+  "input_scope": "Maintained verifiers use a pinned first-eight projection. Those eight are repeatedly examined, not a fresh holdout. No authorized ninth-message trial occurred.",
+  "scope_incident": "Worker3 performed an overbroad recursive search, then its branch was closed. Visible output did not show a private fixture or ninth-message content; omitted output contents are unknown. No result from that branch was adopted.",
+  "limitations": [
+    "Only maintained independent verifiers support the strongest reported exclusions.",
+    "Other worker findings retain their individual review and procedural limitations.",
+    "Original worker scratch paths are local provenance, not a guarantee that all claimed files exist or are in Git.",
+    "Worker50 false cross-message cube exclusion and worker63 blind Latin calibration claim are withdrawn.",
+    "Worker70 claimed corrected Latin source and completed result could not be verified.",
+    "Period83 was a synthetic follow-up design only, not an actual test."
+  ],
+  "maintained_verified_artifacts": [
+    {
+      "path": "results/luna_breadth_invariants_v2.json",
+      "sha256": "086a05844877335c6460734fd805fa5084e511206d6daa8b631f7d5c24b5c54f"
+    },
+    {
+      "path": "results/homophonic_fixed_polygram_v1/result.json",
+      "sha256": "ab5557f4576565cf9974b3862c19aeaaa49c073b996c727369ed27630cea8e0b"
+    },
+    {
+      "path": "results/luna_recurrence_v1/result.json",
+      "sha256": "649fc0479b9de56b7f02fc2fbba4556a3a7a39ac3998ddf6b860a6d8a0ebec60",
+      "local_run_sha256": "e4078f45158e098b833181b11a9bee6a206c844d836c64f233c6e5b412249041"
+    },
+    {
+      "path": "results/luna_overlap_v1/result.json",
+      "sha256": "43166edf45389e3664d4b69039b868c450a5c69fc4d64dedf81bc4cb09f8210b",
+      "local_run_sha256": "28944663f04c1b7fb8a965224e29670bacf9859c724c77856651c767a1840f79"
+    },
+    {
+      "path": "results/luna_periodic_interval_v1/result.json",
+      "sha256": "78fa47f5a9092c064e8c707814eb570f5ed8d3cc93c5d7f1aa1c4565e0f2077e",
+      "local_run_sha256": "53821e096abbc6384c6473b6f8abda375c7fb2452e0e2bada030d07137c1ad14"
+    },
+    {
+      "path": "results/luna_periodic_interval_v1/comparison.json",
+      "sha256": "6676532428163c67ebda3556bd647e7948c4dbb0960490099632d93871d393cb"
+    }
+  ],
+  "workers": [
+    {
+      "ordinal": 1,
+      "name": "luna_breadth_next",
+      "status": "COMPLETED",
+      "topic": "phase-dependent substitution synthetic control",
+      "actual_Eye_used": false,
+      "directory": "scratch/luna_breadth_next"
+    },
+    {
+      "ordinal": 2,
+      "name": "luna_historical_codes",
+      "status": "COMPLETED",
+      "topic": "historical shorthand suffix mechanism",
+      "actual_Eye_used": false,
+      "directory": "scratch/luna_historical_codes"
+    },
+    {
+      "ordinal": 3,
+      "name": "luna_code_channels",
+      "status": "COMPLETED_SCOPE_BREACH_CLOSED",
+      "topic": "constrained channel/prefix coding",
+      "directory": "scratch/luna_code_channels",
+      "actual_Eye_used": false,
+      "outcome": "Non-discriminating bijection; no actual run",
+      "scope_breach": "Overbroad rg recursively searched old scratch result files; possible private fixture scan, no contents relayed to root.",
+      "scope_breach_metadata": {
+        "command": "Get-Content notes/BREADTH_SCREEN.md -TotalCount 240; rg -n \"forbidden-transition|constrained|synchron|prefix|comma-free|first_eight_edge_input\" notes REPORT.md scripts scratch",
+        "reported_original_tokens": 79013433,
+        "reported_omitted_bytes": 315005155,
+        "explicit_private_or_ninth_in_visible_excerpt": false,
+        "omitted_output_contents": "UNKNOWN",
+        "branch_closed": true
+      }
+    },
+    {
+      "ordinal": 4,
+      "name": "luna_004_pair_fractionation",
+      "status": "COMPLETED",
+      "topic": "pair fractionation and bounded transposition",
+      "directory": "scratch/luna_004_pair_fractionation",
+      "actual_Eye_used": false,
+      "outcome": "Pair-fractionation columnar synthetic roundtrips widths2..8; no actual finding"
+    },
+    {
+      "ordinal": 5,
+      "name": "luna_005_finite_state",
+      "status": "COMPLETED",
+      "topic": "Small finite-state consistency",
+      "directory": "scratch/luna_005_finite_state",
+      "actual_Eye_used": false,
+      "outcome": "Under-specified state/decoding model; no discriminating test conducted; UNKNOWN is not a model exclusion"
+    },
+    {
+      "ordinal": 6,
+      "name": "luna_006_phase_support",
+      "status": "COMPLETED_VERIFIED_ARITHMETIC",
+      "topic": "Periodic injective-alphabet support bounds",
+      "directory": "scratch/luna_006_phase_support",
+      "actual_Eye_used": true,
+      "outcome": "Shared-reset injective phase support tested periods1..32, caps26/27/29/30; necessary survivors retained",
+      "root_audit": "scratch/luna_actual_math_audit_006_008_v1.json"
+    },
+    {
+      "ordinal": 7,
+      "name": "luna_007_modular_registers",
+      "status": "COMPLETED_VERIFIED_ARITHMETIC_WITH_METHOD_LIMIT",
+      "topic": "Quinary coordinate-register transforms",
+      "directory": "scratch/luna_007_modular_registers",
+      "scope_note": "Worker accidentally enumerated scratch filenames with rg --files; no listed file contents were opened; corrected to explicit paths.",
+      "actual_Eye_used": true,
+      "outcome": "Fixed coordinate lag1 differences require124 codewords over906events, excluding cap30",
+      "root_audit": "scratch/luna_actual_math_audit_006_008_v1.json",
+      "method_limit": "STARTED overwritten after input-schema repair; source uses nonexclusive write_text. Arithmetic independently verified; strict preregistration not claimed."
+    },
+    {
+      "ordinal": 8,
+      "name": "luna_008_prefix_framing",
+      "status": "COMPLETED_VERIFIED_ARITHMETIC",
+      "topic": "Self-delimiting prefix-code framing",
+      "directory": "scratch/luna_008_prefix_framing",
+      "actual_Eye_used": true,
+      "outcome": "Direct ue/MSB/zero-pad framing:8 invalid UTF8 outputs,914 labels roundtrip; scoped hypothesis only",
+      "root_audit": "scratch/luna_actual_math_audit_006_008_v1.json"
+    },
+    {
+      "ordinal": 9,
+      "name": "luna_009_word_source",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Whole-word Kalevala exact sources:64cases/6555280windows/zero matches;9330synthetic comparisons; retained v1 serialization failure and fresh v2 identical run",
+      "directory": "scratch/luna_009_word_source"
+    },
+    {
+      "ordinal": 10,
+      "name": "luna_010_polygram_source",
+      "status": "RESULT_REPLICATED_ORIGINAL_CONTROLS_UNRESOLVED",
+      "topic": "Fixed2/3-character source codewords",
+      "directory": "scratch/luna_010_polygram_source",
+      "outcome": "Worker23 found faulty self_test boundary assertion; source predicate and reported coverage arithmetic reviewed, zero-hit execution not independently verified",
+      "audit": "scratch/luna_023_source_audit/audit_result.json",
+      "independent_replication": "scratch/luna_027_polygram_replication/attempt_001_result.json"
+    },
+    {
+      "ordinal": 11,
+      "name": "luna_011_author_sources",
+      "status": "COMPLETED",
+      "topic": "Bounded primary author-source check; no concrete new encoder lead",
+      "directory": "scratch/luna_011_author_sources"
+    },
+    {
+      "ordinal": 12,
+      "name": "luna_012_spatial_groups",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Three-eye net-displacement partitions",
+      "directory": "scratch/luna_012_spatial_groups",
+      "outcome": "120 direction assignments quotient to15 D4 partitions; actual21/23 classes, no plaintext or mapping selection"
+    },
+    {
+      "ordinal": 13,
+      "name": "luna_013_quinary_prefix",
+      "status": "COMPLETED_INDEPENDENTLY_VERIFIED",
+      "topic": "Quinary29-leaf prefix framing",
+      "directory": "scratch/luna_013_quinary_prefix",
+      "outcome": "50 fixed prefix grammars; four reversed-stream complete parses, no plaintext",
+      "audit": "scratch/luna_014_prefix_review/results.json"
+    },
+    {
+      "ordinal": 14,
+      "name": "luna_014_prefix_review",
+      "status": "COMPLETED_INDEPENDENT_VERIFICATION",
+      "topic": "Independent prefix-grammar check and frequency diagnostics",
+      "directory": "scratch/luna_014_prefix_review",
+      "outcome": "Independent50 grammar screen and all survivor lengths agree; four reversed grammars each use29 leaves; no plaintext"
+    },
+    {
+      "ordinal": 15,
+      "name": "luna_015_linear_blocks",
+      "status": "COMPLETED_VERIFIED_ARITHMETIC",
+      "topic": "Affine F5 two-token block necessary linear-functional invariant",
+      "directory": "scratch/luna_015_linear_blocks",
+      "outcome": "All3906 projective F5 forms on455 two-token blocks:minimum support4>2 rejects scoped affine family; result retained despite final STARTED reopen error",
+      "method_limit": "Input bytes hashed before STARTED; parsed after. Exclusive pre-parse record retained, strict pre-byte-read protocol not met. Result written before final x-mode reopen failure.",
+      "root_audit": "scratch/luna_015_independent_audit_v1.json"
+    },
+    {
+      "ordinal": 16,
+      "name": "luna_016_turtle_closure",
+      "status": "COMPLETED_VERIFIED_ARITHMETIC_WITH_REPAIRS",
+      "topic": "All120 relative turtle command assignments: exact path closure",
+      "directory": "scratch/luna_016_turtle_closure",
+      "outcome": "120 turtle assignments; closure counts0,0,4,0,0,0,0,0; no common closure",
+      "method_limit": "Several parser/coordinate/representation repairs and repeated attempts preserved; final marker pre-final-run only. No strict one-execution claim.",
+      "root_audit": "results/luna_breadth_invariants_v1.json"
+    },
+    {
+      "ordinal": 17,
+      "name": "luna_017_spatial_language",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Independent displacement partitions and language frequency/order diagnostics",
+      "directory": "scratch/luna_017_spatial_language",
+      "outcome": "15 displacement partitions: no case passes frozen pooled+all8 text-descriptor criterion; descriptive evidence only"
+    },
+    {
+      "ordinal": 18,
+      "name": "luna_018_prefix_controls",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Prefix survivor multiplicity under fixed surrogate baselines",
+      "directory": "scratch/luna_018_prefix_controls",
+      "outcome": "Actual4 grammar survivors; neither200 label-shuffle nor200 uniform-no-repeat null datasets reached4; exploratory conditional tails1/201, not global significance"
+    },
+    {
+      "ordinal": 19,
+      "name": "luna_019_prefix_boundary_audit",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Independent prefix audit and boundary-preserving conditional controls",
+      "directory": "scratch/luna_019_prefix_boundary_audit",
+      "outcome": "Fresh per-body conditioned attempt:observed4;A boundaryshuffle counts2:166,3:34;B boundary+no-repeat counts2:162,3:33,4:5, no caps; originaljoint attemptUNKNOWN",
+      "method_limit": "Duplicate run stopped with no output; original joint rejection stopped incomplete. New source/marker retains same null target via per-body factorization."
+    },
+    {
+      "ordinal": 20,
+      "name": "luna_020_runic_systems",
+      "status": "COMPLETED_WITH_CORRECTION",
+      "topic": "Primary-source attested cryptographic rune mechanisms",
+      "directory": "scratch/luna_020_runic_systems",
+      "outcome": "Attested group/index rune mechanism; report corrected125 ordered tuples vs erroneous15; no Eye test"
+    },
+    {
+      "ordinal": 21,
+      "name": "luna_021_old_finnish",
+      "status": "COMPLETED_ROOT_CORRECTED",
+      "topic": "Historical Finnish spelling rules affecting equality patterns",
+      "directory": "scratch/luna_021_old_finnish",
+      "outcome": "Kotus c/k convention verified; corrected unsupported example attribution and erroneous equality pattern; partial rule, no Eye test"
+    },
+    {
+      "ordinal": 22,
+      "name": "luna_022_ogham",
+      "status": "COMPLETED_SOURCE_CHECKED",
+      "topic": "Attested Ogham grouped encoding and falsifiability",
+      "directory": "scratch/luna_022_ogham",
+      "outcome": "Ogham cryptic devices attested by Glasgow project; arbitrary Eye mapping remains unsupported; root checked primary project page"
+    },
+    {
+      "ordinal": 23,
+      "name": "luna_023_source_audit",
+      "status": "COMPLETED_REVIEW",
+      "topic": "Independent code/coverage review of word and fixed-polygram source screens",
+      "directory": "scratch/luna_023_source_audit",
+      "outcome": "Predicate/hash/coverage review of9/10;10 control claim unresolved; no150m actual reexecution"
+    },
+    {
+      "ordinal": 24,
+      "name": "luna_024_alchemy",
+      "status": "COMPLETED",
+      "topic": "Alchemy primary-source evidence",
+      "directory": "scratch/luna_024_alchemy"
+    },
+    {
+      "ordinal": 25,
+      "name": "luna_025_latin_abbreviations",
+      "status": "COMPLETED",
+      "topic": "Attested contextual Latin abbreviations",
+      "directory": "scratch/luna_025_latin_abbreviations",
+      "outcome": "Latin contractions preserve inflection endings; tradition-conditioned q abbreviation; no Eye test"
+    },
+    {
+      "ordinal": 26,
+      "name": "luna_026_contextual_forms",
+      "status": "COMPLETED_MODEL_NOTE",
+      "topic": "Contextual letter forms as deterministic finite-state alphabet expansion",
+      "directory": "scratch/luna_026_contextual_forms",
+      "outcome": "Contextual joining transducer model and synthetic examples; no actual test; underidentification claim not a general impossibility result"
+    },
+    {
+      "ordinal": 27,
+      "name": "luna_027_polygram_replication",
+      "status": "COMPLETED_INDEPENDENT_REPLICATION",
+      "topic": "Independent full fixed-polygram exact-source replication",
+      "directory": "scratch/luna_027_polygram_replication",
+      "outcome": "Fresh full256-case,153347872-offset scan independently matches zero bodyhits/32zero joins;3066 explicit oracle checks plus rightmost/conflict/collision controls"
+    },
+    {
+      "ordinal": 28,
+      "name": "luna_028_spatial_metric_audit",
+      "status": "COMPLETED_METHOD_AUDIT",
+      "topic": "Fair entropy/length comparison audit of displacement triage",
+      "directory": "scratch/luna_028_spatial_metric_audit",
+      "outcome": "Common raw-entropy scale preserves3English/0Finnish pooledpasses,0completecriterionpasses; posthoc arbitrarythreshold+smallstrata, no general exclusion"
+    },
+    {
+      "ordinal": 29,
+      "name": "luna_029_syllable_feasibility",
+      "status": "COMPLETED_SYNTHETIC_FEASIBILITY",
+      "topic": "Primary-source deterministic Finnish syllabification feasibility",
+      "directory": "scratch/luna_029_syllable_feasibility",
+      "outcome": "Kotus-based bounded Finnish syllabifier:9segmentations+2abstentions; noEye/sourcecorpus; exact syllable quotations remain open"
+    },
+    {
+      "ordinal": 30,
+      "name": "luna_030_affine_renamings",
+      "status": "COMPLETED_ROOT_VERIFIED",
+      "topic": "F5 affine blocks under6 global digit-renaming classes and independent bodyoffset0/1",
+      "directory": "scratch/luna_030_affine_renamings_v2",
+      "outcome": "All96 exactminimumsupports4 independentlyverified:5436 casepoints,374976 functionals;500literalcontrols plusknownplant",
+      "root_audit": "scratch/luna_030_root_audit_v1.json",
+      "maintained_replication": "results/luna_breadth_invariants_v2.json"
+    },
+    {
+      "ordinal": 31,
+      "name": "luna_031_base83_framing",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Direct positionalbase83 byte framing and prior-work scope audit",
+      "directory": "scratch/luna_031_base83_framing",
+      "outcome": "32 fixed directbase83 wholebody byteorder/digitorder candidates:0strictUTF8; no binary/compression exclusion"
+    },
+    {
+      "ordinal": 32,
+      "name": "luna_032_recurrence_audit",
+      "status": "COMPLETED_ROOT_INDEPENDENTLY_VERIFIED",
+      "topic": "Direct affine generator recurrences overF83,orders1..8/prioraudit",
+      "directory": "scratch/luna_032_recurrence_audit",
+      "outcome": "Eachbody inconsistent with directaffineF83recurrences orders1..8; plantedcontrols; no streamcipherexclusion; negativefixture labelstale",
+      "maintained_replication": "results/luna_recurrence_v1/result.json"
+    },
+    {
+      "ordinal": 33,
+      "name": "luna_033_fractionation_pairs",
+      "status": "COMPLETED_SYNTHETIC_DESIGN",
+      "topic": "Two-coordinate fractionation regrouped into3-eye tokens:framing/invariant design",
+      "directory": "scratch/luna_033_fractionation_pairs",
+      "outcome": "Pairedcoordinate/trigram framing2L+p=3N derived; synthetic4roundtrips/negativepadding; noactual"
+    },
+    {
+      "ordinal": 34,
+      "name": "luna_034_binary_storage",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "topic": "Strict standardcontainer decoding of32 directbase83 bytecandidates",
+      "directory": "scratch/luna_034_binary_storage",
+      "outcome": "160 directbase83 codec candidates:159malformed,1rawdeflate withtrailingdata;0accepted;controls5codecs;priorfailedattemptsretained"
+    },
+    {
+      "ordinal": 35,
+      "name": "luna_035_affine_independent_audit",
+      "status": "INDEPENDENT_ENUMERATION_UNKNOWN",
+      "topic": "Independent96-case affine/orientation/perbody-pairing audit",
+      "directory": "scratch/luna_035_affine_independent_audit",
+      "outcome": "Quotient proof/source reviewed; independentPython/C++attempts incomplete, no96casePASS claimed"
+    },
+    {
+      "ordinal": 36,
+      "name": "luna_036_permutation_state",
+      "status": "COMPLETED_PRIOR_MODEL_REVIEW",
+      "topic": "Small permutation-state generating models and prior-equivalence audit",
+      "directory": "scratch/luna_036_permutation_state",
+      "outcome": "Broadpermutationaction overlapsprior;exactfive-generator model needs explicitinput/outputalignment, noactual"
+    },
+    {
+      "ordinal": 37,
+      "name": "luna_037_recent_primary_leads",
+      "status": "COMPLETED",
+      "topic": "Four bounded searches sinceAug2026 foundno qualifying newprimarylead",
+      "directory": "scratch/luna_037_recent_primary_leads"
+    },
+    {
+      "ordinal": 38,
+      "name": "luna_038_initial_framing",
+      "status": "COMPLETED_REVIEW_PENDING_WITH_LOGIC_CORRECTION",
+      "topic": "100settings total:4reverseprefixsurvivors perinitialpolicy,disjointsets. Correctedfixedunit-tail implication andone addedadjacentdifference",
+      "directory": "scratch/luna_038_initial_framing"
+    },
+    {
+      "ordinal": 39,
+      "name": "luna_039_cube_orientation",
+      "status": "SYNTHETIC_COMPLETE_ACTUAL_NOT_RUN",
+      "topic": "Cube3-command endpoints:120assignments,23full-domainclasses;actualhash typo preventedparse",
+      "directory": "scratch/luna_039_cube_orientation"
+    },
+    {
+      "ordinal": 40,
+      "name": "luna_040_book_cipher",
+      "status": "COMPLETED",
+      "topic": "Book-as-key distinguishedfromplaintextquotation;3-coordinate lookup, nofixedlayout/key",
+      "directory": "scratch/luna_040_book_cipher"
+    },
+    {
+      "ordinal": 41,
+      "name": "luna_041_crc_feasibility",
+      "status": "COMPLETED_SYNTHETIC_DESIGN",
+      "topic": "CRC affineinit/xorout lengthconstraints; existingmod101/CRC32cluesnotrerun; noactual",
+      "directory": "scratch/luna_041_crc_feasibility"
+    },
+    {
+      "ordinal": 42,
+      "name": "luna_042_greek_alchemical",
+      "status": "COMPLETED_BOUNDED_SOURCE_SEARCH",
+      "topic": "No preciseGreekalchemicalcipher rule found inbounds",
+      "directory": "scratch/luna_042_greek_alchemical"
+    },
+    {
+      "ordinal": 43,
+      "name": "luna_043_cube_partition_audit",
+      "status": "COMPLETED_INDEPENDENT_DERIVATION_AND_ACTUAL",
+      "topic": "Independentface-permutationcube partitions andactualdescriptors",
+      "directory": "scratch/luna_043_cube_partition_audit",
+      "outcome": "Face-permutation derivation matches120assignments/15partitions/23fullclasses; verified8snapshot descriptors; initialresetfixture correction retained"
+    },
+    {
+      "ordinal": 44,
+      "name": "luna_044_linear_code",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "topic": "83distinctcodes cannotfit properaffineF5^3subspace(max25), nonlinearremainsopen",
+      "directory": "scratch/luna_044_linear_code"
+    },
+    {
+      "ordinal": 45,
+      "name": "luna_045_fibonacci_framing",
+      "status": "COMPLETED_REVIEW_PENDING_WITH_RETRIES",
+      "topic": "DirectFibonacci integerprefix-to-byte framing",
+      "directory": "scratch/luna_045_fibonacci_framing/attempt_03",
+      "outcome": "All8 fixed Fib(n+1) bitframing streams failUTF8 byte0; syntheticcontrols pass; BOM/earlier attempts retained"
+    },
+    {
+      "ordinal": 46,
+      "name": "luna_046_comma_free_bounds",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "topic": "Length3 fivearycomma-free bound40<83;no universalshift detection forstatic83codebook",
+      "directory": "scratch/luna_046_comma_free_bounds"
+    },
+    {
+      "ordinal": 47,
+      "name": "luna_047_bacon_length",
+      "status": "COMPLETED_LENGTH_INVARIANT",
+      "topic": "Fixed5/7/8bit sourcewords regrouped3eyes:exactminimalpadding lengthinvariants",
+      "directory": "scratch/luna_047_bacon_length",
+      "outcome": "5bit minimalpadding compatible3/8excludeinitial,6/8includeinitial; neitherglobalpolicyall8. Separate7/8bit cases reported."
+    },
+    {
+      "ordinal": 48,
+      "name": "luna_048_cube_language_controls",
+      "status": "COMPLETED_EXPLORATORY",
+      "topic": "Exploratory cube-language reference comparison; actualstats readbeforecomplete implementation freeze disclosed",
+      "directory": "scratch/luna_048_cube_language_controls",
+      "outcome": "100 matched EN/FI reference sets; no language identification; actual summaries read before full implementation freeze, disclosed"
+    },
+    {
+      "ordinal": 49,
+      "name": "luna_049_quinary_recurrence",
+      "status": "COMPLETED_ROOT_INDEPENDENTLY_VERIFIED",
+      "topic": "Direct affine scalarcoordinate F5 recurrences orders1..8",
+      "directory": "scratch/luna_049_quinary_recurrence",
+      "outcome": "24 canonical coordinate streams: no autonomous affine F5 recurrence orders1..8; 24 planted positives; retained hash-typo attempts",
+      "maintained_replication": "results/luna_recurrence_v1/result.json"
+    },
+    {
+      "ordinal": 50,
+      "name": "luna_050_cumulative_cube",
+      "status": "COMPLETED_FALSE_EXCLUSION_WITHDRAWN",
+      "topic": "Stateful cumulativecube orientation acrossbody,initialincluded/excluded initialization",
+      "directory": "scratch/luna_050_cumulative_cube",
+      "outcome": "Unsupported identical-cross-message-state constraint withdrawn; descriptive correction only; root reviewed list-label error in ROOT_REVIEW.md"
+    },
+    {
+      "ordinal": 51,
+      "name": "luna_051_dihedral_states",
+      "topic": "Dihedral command endpoint states",
+      "status": "COMPLETED_SYNTHETIC_WITH_CORRECTION",
+      "directory": "scratch/luna_051_dihedral_states",
+      "outcome": "Dihedral endpoints60partitions/120assignments each n5..8; erroneous missing-digits claim withdrawn"
+    },
+    {
+      "ordinal": 52,
+      "name": "luna_052_latin_model",
+      "topic": "Classical Latin source normalization and heldout-safe calibration",
+      "status": "ORIGINAL_CALIBRATION_INVALID_REPLACED_BY_WORKER59",
+      "directory": "scratch/luna_052_latin_model",
+      "outcome": "Latin23letter model books1..6train/7..8heldout; known-key plumbing only, no unknown-key recovery",
+      "root_review": "Retained spaces but23outcome smoothing; worker59 independently repairs letters-only model"
+    },
+    {
+      "ordinal": 53,
+      "name": "luna_053_quaternion_states",
+      "topic": "Quaternion endpoint partitions and physical rotation quotient",
+      "status": "COMPLETED_SYNTHETIC",
+      "directory": "scratch/luna_053_quaternion_states",
+      "outcome": "Q8 antipodal physicalquotient V4;15partitions of4classes, distinct commandpolicy from quarterturncube"
+    },
+    {
+      "ordinal": 54,
+      "name": "luna_054_torus_walks",
+      "topic": "Torus displacement partitions and saturation bounds",
+      "status": "COMPLETED_SYNTHETIC",
+      "directory": "scratch/luna_054_torus_walks"
+    },
+    {
+      "ordinal": 55,
+      "name": "luna_055_lzw_constraints",
+      "topic": "Canonical LZW dictionarygrowth admissibility",
+      "status": "COMPLETED_WITH_HASH_TYPO_CORRECTED",
+      "directory": "scratch/luna_055_lzw_constraints",
+      "outcome": "All32 canonicalLZW cases failinitiallabel66>=K; unknownlabelpermutation remainsopen"
+    },
+    {
+      "ordinal": 56,
+      "name": "luna_056_binary_lfsr",
+      "topic": "Autonomous affine F2 bitplane recurrences <=16",
+      "status": "COMPLETED_REVIEW_PENDING",
+      "directory": "scratch/luna_056_binary_lfsr",
+      "outcome": "56 bitplanes, no direct affine F2 recurrence orders1..16; two synthetic-failing attempts retained"
+    },
+    {
+      "ordinal": 57,
+      "name": "luna_057_arithmetic_coding",
+      "topic": "Arithmetic coding framing and source/synthetic controls",
+      "status": "COMPLETED_SYNTHETIC",
+      "directory": "scratch/luna_057_arithmetic_coding",
+      "outcome": "Exact Fraction arithmeticcoder A/B/EOS roundtrip; noEye"
+    },
+    {
+      "ordinal": 58,
+      "name": "luna_058_ans_state",
+      "topic": "rANS state equations and framing invariants",
+      "status": "COMPLETED_SYNTHETIC",
+      "directory": "scratch/luna_058_ans_state"
+    },
+    {
+      "ordinal": 59,
+      "name": "luna_059_latin_calibration_audit",
+      "topic": "Repair Latin23model spaces/smoothing mismatch",
+      "status": "COMPLETED_SOURCE_SYNTHETIC_REPAIR",
+      "directory": "scratch/luna_059_latin_calibration_audit",
+      "outcome": "23letters-only categoricalprobabilities sum1; separateheldoutbooks; knownkeyonly; noEye"
+    },
+    {
+      "ordinal": 60,
+      "name": "luna_060_deterministic_memory",
+      "topic": "Arbitrary nonlinear finite-memory next-label consistency",
+      "status": "COMPLETED_REVIEW_PENDING_WITH_RETRY",
+      "directory": "scratch/luna_060_deterministic_memory_retry",
+      "outcome": "Perbody arbitrarymemory k1 rejectsall; k2 rejectsw2/e3/e4/w4; k3/4 observationallycompatible; copiedhash typo repaired"
+    },
+    {
+      "ordinal": 61,
+      "name": "luna_061_huffman_identifiability",
+      "topic": "Fiveary full/incomplete prefixcode leaves",
+      "status": "COMPLETED_SYNTHETIC_ROOT_CORRECTED",
+      "directory": "scratch/luna_061_huffman_identifiability",
+      "outcome": "83mod4 is3, full5arytree exactly83leaves impossible; incomplete83code valid; erroneous prose preserved and corrected"
+    },
+    {
+      "ordinal": 62,
+      "name": "luna_062_repeat_avoidance",
+      "topic": "Fixedpartition homophone nonrepeat variant",
+      "status": "COMPLETED_SYNTHETIC",
+      "directory": "scratch/luna_062_repeat_avoidance"
+    },
+    {
+      "ordinal": 63,
+      "name": "luna_063_latin_unknownkey_control",
+      "topic": "Latin23 unknownkey solver calibration",
+      "status": "BLIND_CALIBRATION_CLAIM_WITHDRAWN",
+      "directory": "scratch/luna_063_latin_unknownkey_control",
+      "outcome": "Bounded Latinunknownkey control0/237 withheldchars/0of2messages; noEye; do not apply failed solver as language evidence",
+      "root_review": "Language model was fit on true plaintext fitting windows, violating independent-reference calibration. Worker70 claimed correction remains unverified: both reported source and result paths were absent."
+    },
+    {
+      "ordinal": 64,
+      "name": "luna_064_loop_allowed_edges",
+      "topic": "Injective directededge code withloops allowed",
+      "status": "INCOMPLETE_UNKNOWN_ROOT_INDEPENDENT_COMPLETED",
+      "directory": "scratch/luna_064_loop_allowed_edges",
+      "outcome": "Five failedsynthetic attempts; noactualworkerresult. Rootindependent results/luna_overlap_v1 completesedgevariant"
+    },
+    {
+      "ordinal": 65,
+      "name": "luna_065_overlapping_trigrams",
+      "topic": "Injective stationary trigram codeword overlap constraints",
+      "status": "COMPLETED_CONTROL_REPAIRED_ROOT_INDEPENDENTLY_VERIFIED",
+      "directory": "scratch/luna_065_overlapping_trigrams",
+      "outcome": "Overlap2 injective codewords collideeverybody/pooled; overlap1 unlimitedalphabet tautology; originalfailedcontrol retained",
+      "maintained_replication": "results/luna_overlap_v1/result.json"
+    },
+    {
+      "ordinal": 66,
+      "name": "luna_066_run_length",
+      "topic": "Runlength layout and local maximality invariant",
+      "status": "COMPLETED_SYNTHETIC",
+      "directory": "scratch/luna_066_run_length",
+      "outcome": "FourK/layout RLEcontrols; singletonextra characterrepeats unencodable without newexception; noactual"
+    },
+    {
+      "ordinal": 67,
+      "name": "luna_067_nomenclator",
+      "topic": "Primary historicalletter/word nomenclator andvariableunit toy",
+      "status": "COMPLETED_SOURCE_SYNTHETIC",
+      "directory": "scratch/luna_067_nomenclator"
+    },
+    {
+      "ordinal": 68,
+      "name": "luna_068_linear_b",
+      "topic": "Attested syllabic orthography andtextanalysis implications",
+      "status": "COMPLETED_SOURCE_REVIEW",
+      "directory": "scratch/luna_068_linear_b",
+      "outcome": "LinearB orthographic V/CV conventions; noEye identification or numerictrial"
+    },
+    {
+      "ordinal": 69,
+      "name": "luna_069_overlap_independent",
+      "topic": "Independent injective overlap2 exactaudit",
+      "status": "COMPLETED_INDEPENDENT_REPLICATION_WITH_FIELD_ERROR",
+      "directory": "scratch/luna_069_overlap_independent",
+      "outcome": "Overlap2 allbodies+pooled injectivitycollisions; labelsfield actuallyretainedsignaturecount; rootcorrect verifier independentlyagrees"
+    },
+    {
+      "ordinal": 70,
+      "name": "luna_070_latin_solver_audit",
+      "topic": "Repair Latinreference/plant overlap and protocol",
+      "status": "UNKNOWN_REPORTED_SOURCE_PATH_MISSING",
+      "directory": "scratch/luna_070_latin_solver_audit",
+      "root_review": "Root directread: reported latin_solver_audit.py and result.json absent (d4aaf7/a9c5ef). Correctedartifact not verified; toolruntimeUNKNOWN; WMIinspection accessdenied. No calibration result adopted."
+    },
+    {
+      "ordinal": 71,
+      "name": "luna_071_lzw_canonicality",
+      "topic": "Decoderadmissibility versuscanonical LZW encoder",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_071_lzw_canonicality"
+    },
+    {
+      "ordinal": 72,
+      "name": "luna_072_periodic_affine_intervals",
+      "topic": "Largestgap necessarycondition periodicF83keys",
+      "status": "COMPLETED_SYNTHETIC_AND_SCOPE_REVIEW",
+      "directory": "scratch/luna_072_periodic_affine_intervals"
+    },
+    {
+      "ordinal": 73,
+      "name": "luna_073_overlap_alphabet_bound",
+      "topic": "Necessary finitealphabet bound foroverlap1",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_073_overlap_alphabet_bound"
+    },
+    {
+      "ordinal": 74,
+      "name": "luna_074_selection_controls",
+      "topic": "Conditionalnull andpostselection interpretation",
+      "status": "COMPLETED_METHOD_PROOF",
+      "directory": "scratch/luna_074_selection_controls"
+    },
+    {
+      "ordinal": 75,
+      "name": "luna_075_cumulative_group_invariants",
+      "topic": "Initialstate translation invariants perbodyversuspooled",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_075_cumulative_group_invariants"
+    },
+    {
+      "ordinal": 76,
+      "name": "luna_076_periodic_scope_audit",
+      "topic": "Priorarbitrarykeystream versusperiodicmodel scope",
+      "status": "COMPLETED_SCOPE_AUDIT",
+      "directory": "scratch/luna_076_periodic_scope_audit",
+      "outcome": "Alignedperiodicfamily subsetofpriorarbitrarysharedkeystream; independentmessagephases notsubsumed; onebodyphasecannotbeidentified"
+    },
+    {
+      "ordinal": 77,
+      "name": "luna_077_fibonacci_scope_audit",
+      "topic": "DirectFibonacci framing initialbyte independentaudit",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_077_fibonacci_scope_audit",
+      "outcome": "FibonacciCode67=1010100011 startsA8 invalidUTF8lead; followsprovidedfirstlabel66, noactualread"
+    },
+    {
+      "ordinal": 78,
+      "name": "luna_078_base83_prefix_audit",
+      "topic": "Radix83 length/leadingzeros/byteframing",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_078_base83_prefix_audit",
+      "outcome": "Radix83integer shortestbytes loseleadingzero digits; lengthmetadata needed; invalidUTF8 onlynarrowsdeclaredframing"
+    },
+    {
+      "ordinal": 79,
+      "name": "luna_079_affine_quotient_review",
+      "topic": "Existentialfunctional andsixdigitrenamingclass proof",
+      "status": "COMPLETED_PROOF",
+      "directory": "scratch/luna_079_affine_quotient_review"
+    },
+    {
+      "ordinal": 80,
+      "name": "luna_080_transliteration_collisions",
+      "topic": "Unicode/transliteration equalitymergers",
+      "status": "COMPLETED_SOURCE_SYNTHETIC",
+      "directory": "scratch/luna_080_transliteration_collisions"
+    },
+    {
+      "ordinal": 81,
+      "name": "luna_081_phase_support_bounds",
+      "topic": "Phasealphabet supportbound scope",
+      "status": "COMPLETED_PROOF_WITH_ROOT_TOY_CORRECTION",
+      "directory": "scratch/luna_081_phase_support_bounds",
+      "root_correction": "Worker toy ABAB->xyzw incompatiblewithstatedphase maps. CorrectAABB->xzyw underphase0A=x/B=y,phase1A=z/B=w. Proof valid; noactual."
+    },
+    {
+      "ordinal": 82,
+      "name": "luna_082_turtle_reversal",
+      "topic": "Whole-streamreverse closureequivalence",
+      "status": "COMPLETED_PROOF_SYNTHETIC",
+      "directory": "scratch/luna_082_turtle_reversal"
+    },
+    {
+      "ordinal": 83,
+      "name": "luna_083_linear_hidden_state",
+      "topic": "CayleyHamilton affinehiddenstate recurrenceextension",
+      "status": "COMPLETED_PROOF_WITH_ROOT_TOY_CORRECTION",
+      "directory": "scratch/luna_083_linear_hidden_state",
+      "root_correction": "Coupledsequence1,0,4,0,1 haszerofollowers4and1 (not4and0). Affineorder<=d proof independentlychecked; root625matrices/11250equations pass inJS."
+    },
+    {
+      "ordinal": 84,
+      "name": "luna_084_polybius_primary",
+      "topic": "PrimaryPolybius lettercoordinates",
+      "status": "COMPLETED_SOURCE_REVIEW",
+      "directory": "scratch/luna_084_polybius_primary"
+    },
+    {
+      "ordinal": 85,
+      "name": "luna_085_periodic_interval_screen",
+      "topic": "Independent-phase periodicF83 necessaryarc screen",
+      "status": "COMPLETED_ROOT_INDEPENDENTLY_VERIFIED_WITH_REPAIRS",
+      "directory": "scratch/luna_085_periodic_interval_screen",
+      "actual_Eye_used": true,
+      "outcome": "Every one of 512 body/period pairs rejects all scales for K=30, T=1..64; root independent implementation agrees on every survivor set.",
+      "method_limit": "Three failed earlier attempts preserved: marker BOM, unavailable compiler, incorrect per-body length check. Same settings retained in repaired v4.",
+      "maintained_replication": "results/luna_periodic_interval_v1/result.json",
+      "comparison": "results/luna_periodic_interval_v1/comparison.json"
+    },
+    {
+      "ordinal": 86,
+      "name": "luna_086_null_symbol_constraints",
+      "topic": "Nullsymbol coverage andequality constraints",
+      "status": "COMPLETED_PROOF_SYNTHETIC",
+      "directory": "scratch/luna_086_null_symbol_constraints"
+    },
+    {
+      "ordinal": 87,
+      "name": "luna_087_relabeling_source_coverage",
+      "topic": "Exactsource invariance underglobal bijectiveglyphrelabeling",
+      "status": "COMPLETED_PROOF",
+      "directory": "scratch/luna_087_relabeling_source_coverage"
+    },
+    {
+      "ordinal": 88,
+      "name": "luna_088_homophone_entropy",
+      "topic": "Homophone conditionalentropy andnormalization",
+      "status": "COMPLETED_PROOF_SYNTHETIC",
+      "directory": "scratch/luna_088_homophone_entropy"
+    },
+    {
+      "ordinal": 89,
+      "name": "luna_089_ninth_gate_audit",
+      "topic": "Frozencompletecandidate ninthreleasegate",
+      "status": "COMPLETED_METHOD_REVIEW",
+      "directory": "scratch/luna_089_ninth_gate_audit"
+    },
+    {
+      "ordinal": 90,
+      "name": "luna_090_sparse_key_recovery",
+      "topic": "Sparsekey versusplaintext recoveryidentifiability",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_090_sparse_key_recovery"
+    },
+    {
+      "ordinal": 91,
+      "name": "luna_091_claims_audit",
+      "topic": "Maintained claims/code scopereview",
+      "status": "COMPLETED_SOURCE_MATH_REVIEW",
+      "directory": "scratch/luna_091_claims_audit",
+      "outcome": "No concrete scope/mathdefect in maintainedoverlap/recurrence source andcheckpoint; noactualreexecution"
+    },
+    {
+      "ordinal": 92,
+      "name": "luna_092_prefix_length_algebra",
+      "topic": "Prefixgrammar length andinitialpolicy logic",
+      "status": "COMPLETED_PROOF",
+      "directory": "scratch/luna_092_prefix_length_algebra",
+      "outcome": "2L+E=3N; complete reversedbody plus3digitsuffix parses iff suffixstartswithescape; initialpolicy disjointness canbeforced"
+    },
+    {
+      "ordinal": 93,
+      "name": "luna_093_debruijn_vs_fixed_tokens",
+      "topic": "Staticoverlap versusstateful decodingcounterexample",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_093_debruijn_vs_fixed_tokens"
+    },
+    {
+      "ordinal": 94,
+      "name": "luna_094_language_hypothesis_falsification",
+      "topic": "Source/model/language exclusion hierarchy",
+      "status": "COMPLETED_METHOD_REVIEW",
+      "directory": "scratch/luna_094_language_hypothesis_falsification"
+    },
+    {
+      "ordinal": 95,
+      "name": "luna_095_geometry_distinction",
+      "topic": "Cube rotations versuscommutative displacement partitions",
+      "status": "COMPLETED_SYNTHETIC_PROOF",
+      "directory": "scratch/luna_095_geometry_distinction"
+    },
+    {
+      "ordinal": 96,
+      "name": "luna_096_representation_provenance",
+      "topic": "Source-only physicaltrigram numberingprovenance",
+      "status": "COMPLETED_SOURCE_AUDIT",
+      "directory": "scratch/luna_096_representation_provenance"
+    },
+    {
+      "ordinal": 97,
+      "name": "luna_097_candidate_roundtrip_audit",
+      "topic": "Randomizedencoder support versus exactregeneration",
+      "status": "COMPLETED_METHOD_PROOF",
+      "directory": "scratch/luna_097_candidate_roundtrip_audit"
+    },
+    {
+      "ordinal": 98,
+      "name": "luna_098_period83_design",
+      "topic": "Naturalperiod83 independentphase necessarydifferencebound",
+      "status": "COMPLETED_SYNTHETIC_DESIGN",
+      "directory": "scratch/luna_098_period83_design",
+      "root_clarification": "Toymod7 changedpair negative is atfixedscale1 only; another scale canpass. Doesnotclaimall-scale negativecontrol. T83notactuallytested."
+    },
+    {
+      "ordinal": 99,
+      "name": "luna_099_lead_adversarial_review",
+      "topic": "Nextlead adversarialranking",
+      "status": "COMPLETED_METHOD_REVIEW_WITH_ROOT_CLARIFICATION",
+      "directory": "scratch/luna_099_lead_adversarial_review",
+      "root_clarification": "Exhaustive failureofnecessarymathematicalcondition excludesdeclaredmodel directly; doesnotneedstatisticalnull ormultiple-testing correction. Nullcalibration neededtointerpret compatibilityaspositiveevidence.",
+      "outcome": "Final source-only audit confirms interval cardinality, sign quotient, phase invariance and scoped deterministic exclusion. No actual reexecution by this reviewer."
+    },
+    {
+      "ordinal": 100,
+      "name": "luna_100_campaign_synthesis",
+      "topic": "Campaign evidence synthesis",
+      "status": "COMPLETED_SOURCE_REVIEW",
+      "directory": "scratch/luna_100_campaign_synthesis"
+    }
+  ],
+  "next_research": [
+    "Require complete-message predictions and independently calibrated unknown-key recovery before interpreting language scores.",
+    "Develop discriminating tests for surviving prefix and geometry models without treating compatibility or alphabet sizes as evidence of plaintext.",
+    "Keep any new arithmetic period or codebook test separately specified and scoped."
+  ],
+  "artifact_hash_semantics": "sha256 refers to LF-normalized repository bytes. local_run_sha256, when present, preserves the original Windows CRLF run-file digest. Frozen trial files were not rewritten."
+}
