@@ -100,3 +100,34 @@ the earlier v1 result remains preserved. The script
 prints JSON by default. `--output <new-path>` creates an output exclusively;
 it will not replace an existing result. It does not rerun the campaign or
 modify any worker's historical artifacts.
+
+## Independent recurrence verification
+
+`scripts/luna_recurrence_verify.py` independently audits direct autonomous
+affine recurrences of orders 1 through 8. Its 32 cases cover the eight
+canonical label streams over F83 and their 24 separate base-five coordinate
+streams over F5. Coefficients, constants, and seeds may differ in every
+stream. Every case is inconsistent: the exact augmented rank exceeds the
+coefficient rank. An order-eight inconsistency also rules out lower orders,
+which embed by setting the extra coefficients to zero. The saved result
+contains a finite inconsistent prefix for each case.
+
+All 18 independent synthetic controls pass: 16 planted recurrences and two
+contradictions with identical preceding states. This does not exclude
+hidden-state generators, recurrences driven by plaintext, arbitrary digit
+renamings, or general stream ciphers. It independently confirms the bounded
+claims of workers 32 and 49. Reproduce with a fresh output directory:
+
+```powershell
+python scripts/luna_recurrence_verify.py --output-dir results/luna_recurrence_new
+```
+
+The preserved run is `results/luna_recurrence_v1/result.json`.
+
+## Withdrawn worker inference
+
+Worker 50 initially filtered cumulative cube orientations by requiring all
+eight messages to emit the same state at corresponding token positions.
+A common state-to-character mapping imposes no such cross-message equality.
+That extra-condition result has been withdrawn and does not reject the
+cumulative model. Its original files and explicit correction remain local.

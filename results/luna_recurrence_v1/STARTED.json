@@ -1,0 +1,11 @@
+{
+  "input": "results\\breadth_first_eight_v1.json",
+  "input_sha256": "f4a6ab935b5b2265ff66f834e94deba57128d28c5719e953d5bd51a333a077b3",
+  "source_sha256": "7e56a8bdecf59822edc6965391b206027cefed2ae8198fb093768e0a6fcf1336",
+  "model": "x_t = bias + sum of fixed coefficients times previous <=8 values",
+  "cases": "eight F83 label streams and 24 separate canonical F5 coordinates",
+  "reset": "independent coefficients, bias and arbitrary seeds for each stream",
+  "decision": "exact coefficient rank less than augmented rank rejects orders1..8",
+  "ninth_read": false,
+  "controls": "16 planted recurrences and two exact contradictions"
+}
