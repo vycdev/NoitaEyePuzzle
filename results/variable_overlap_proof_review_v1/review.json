@@ -1,0 +1,34 @@
+{
+  "status": "PASS_WITH_SCOPE_CAVEAT",
+  "scope": "Derivative proof review only. Did not read any numeric result file, input, scratch, corpus, ninth-message data, or archive; did not independently rebuild the adjacency graph.",
+  "reviewed": [
+    "results/structural_stationary_design_v1/DESIGN.md",
+    "results/structural_stationary_design_v1/stationary_bound.py",
+    "notes/OVERLAP_FAMILY_BOUND.md"
+  ],
+  "proof_check": {
+    "model_premises": [
+      "one shared injective codebook for the labels under consideration",
+      "each codeword has length 1, 2, or 3 over an alphabet of K symbols",
+      "for every observed adjacent pair c->d, last(W_c)=first(W_d)",
+      "the bipartite graph on H_c and T_d vertices induced by those adjacencies is connected across all 2N vertices"
+    ],
+    "argument": "Every graph edge equates the value at H_c (last character of W_c) with the value at T_d (first character of W_d). Connectivity therefore makes all first and last characters equal one alpha. A length-1 word can only be alpha; a length-2 word can only be alpha-alpha; a length-3 word has form alpha-x-alpha, with K choices of x. Hence at most K+2 distinct codewords. The family {alpha, alpha-alpha} union {alpha-x-alpha: x in alphabet} attains K+2, so the bound is exact under these premises.",
+    "result": "The K+2 proof is valid; 83 injective labels require K>=81. For K<=80, the declared overlap model cannot assign 83 distinct codewords.",
+    "caveats": [
+      "Connectivity must include every H_c and T_c for all 83 labels; a connected component on only a subset is insufficient.",
+      "The argument is conditional on injectivity, a shared dictionary across the selected bodies, and one-character overlap on every observed adjacency.",
+      "Ordinary stationary concatenation does not impose this overlap equation. The proof excludes only the explicit overlap model, not ordinary substitution or general stationary encodings."
+    ]
+  },
+  "first_eight_certificate_scope": {
+    "note_claim": "notes/OVERLAP_FAMILY_BOUND.md states that the isolated first-eight graph is connected on all 166 H/T vertices for 83 labels and reports a 165-edge spanning certificate, with no artificial cross-body boundary adjacency.",
+    "sufficiency": "If that published certificate is accepted as verified and is for exactly the same isolated first-eight body adjacencies, it supplies the connectivity premise needed by the K+2 theorem. No rereading of numeric results is mathematically necessary to apply the theorem to that declared graph.",
+    "disposition": "This is derivative reuse of the published certificate, not an independent audit that the saved graph or edge certificate matches the input. It supports only the conditional first-eight, fixed shared injective overlap-codebook conclusion above."
+  },
+  "source_sha256": {
+    "results/structural_stationary_design_v1/DESIGN.md": "e8998ca365c834ddb95c882587ba1fb8162d627934dfb58a78b08fcde9b3317f",
+    "results/structural_stationary_design_v1/stationary_bound.py": "26916e10b6acbd952a8a082d8c5458bdfea5ae0cc0ed6ca9a21be7f637aa53c6",
+    "notes/OVERLAP_FAMILY_BOUND.md": "46e1e677012556b012b1095297b08a92d64fa09e04d10600c820260a735add65"
+  }
+}

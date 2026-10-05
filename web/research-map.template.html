@@ -23,6 +23,12 @@
       <p>Branches can combine. A failed test closes <b>only its stated assumptions</b>. A timeout leaves the question open.</p>
     </section>
 
+    <details class="coverage-section">
+      <summary>Compare progress across all seven routes</summary>
+      <p class="small">Counts describe recorded work, not the probability of a solution. A shortlist is a proposed next test, not a running job.</p>
+      <div id="route-coverage" class="route-coverage"></div>
+    </details>
+
     <section class="workspace" aria-label="Interactive decision tree">
       <div class="tree-panel">
         <div class="panel-heading"><h2>Decision tree</h2><div class="tree-actions"><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse</button></div></div>
@@ -42,9 +48,17 @@
         <h2 id="detail-title"></h2>
         <p id="detail-description" class="detail-description"></p>
         <section class="requirement"><h3>Must be true</h3><p id="detail-rule"></p></section>
+        <details id="rule-path-panel" class="rule-path-panel" open>
+          <summary>Rules along this branch</summary>
+          <p class="small">Read each rule within its stated scope. These are conditions to test; following a branch does not mean its conditions have passed. Calibration gates describe the tool.</p>
+          <ol id="rule-path"></ol>
+          <div class="final-gate"><span class="path-kind">Final solution gate — after these branch tests</span><p id="root-rule"></p></div>
+        </details>
         <section><h3>What we found</h3><p id="detail-observed"></p></section>
         <section><h3>What this does not establish</h3><p id="detail-limits"></p></section>
         <section class="next-test"><h3>Next discriminating test</h3><p id="detail-next"></p></section>
+        <section id="child-options-panel"><h3>Continue into a narrower branch</h3><ul id="child-options"></ul></section>
+        <section id="related-panel"><h3>Related branches</h3><p class="small">Connections to compare, not extra evidence for this result.</p><ul id="related-branches"></ul></section>
         <section><h3>Evidence &amp; reproducibility</h3><ul id="detail-evidence"></ul><p id="no-evidence" hidden>No completed experiment is attached to this branch.</p></section>
         <div class="detail-actions"><button id="pin" type="button" aria-pressed="false">Pin next test</button><button id="copy-link" type="button">Copy branch link</button><span id="action-message" aria-live="polite"></span></div>
         <p class="local-note">Pins stay in this browser. Research status comes from the versioned ledger.</p>
@@ -52,7 +66,7 @@
     </section>
 
     <section class="bottom-grid">
-      <div class="legend-section"><h2>Read the map</h2><dl id="legend"></dl><p class="small">“Calibration only” means a constructed puzzle was recovered. It does not identify the Eye mechanism. The shortlist proposes next tests; it does not indicate running processes. Counts describe this ledger, not a percentage solved.</p></div>
+      <div class="legend-section"><h2>Read the map</h2><dl id="legend"></dl><p class="small">“Calibration only” means a method was checked on constructed examples. It does not identify the Eye mechanism. The shortlist proposes next tests; it does not indicate running processes. Counts describe this ledger, not a percentage solved.</p></div>
       <div class="completion-section"><h2>What would count as solved?</h2><ol id="completion-gates"></ol><div class="history"><h3>Latest changes</h3><ul id="history"></ul></div></div>
     </section>
     <footer><span>Maintained in <a href="data/research-map.json">the research ledger</a> · <a href="notes/SCIENTIFIC_RESEARCH_DIRECTION.md">Scientific direction</a> · <a href="notes/LUNA_BREADTH_CHECKPOINT.md">Detailed checkpoint</a></span><span id="build-label"></span></footer>

@@ -21,7 +21,7 @@
     },
     "calibration": {
       "label": "Calibration only",
-      "meaning": "Constructed controls demonstrate limited solver capability; no Eye result."
+      "meaning": "Constructed controls demonstrate limited solver or test capability; no Eye result."
     },
     "excluded": {
       "label": "Scoped exclusion",
@@ -40,6 +40,10 @@
     "Predictions that distinguish the mechanism from overfitting and accidental resemblance."
   ],
   "history": [
+    {
+      "date": "2026-10-05",
+      "summary": "Added explicit rule chains, child navigation, cross-branch links and route coverage. Fixed-step wheel controls remain synthetic; the unknown-step degree proposal is redundant. An independently reviewed variable-width overlap theorem reuses the prior graph certificate to require at least 81 characters under that narrow model. No new actual-input run or decoded content."
+    },
     {
       "date": "2026-10-05",
       "summary": "The independently verified Bacon orientation screen rejects all 300 shared classifier/direction/phase settings. Allowing per-body framings leaves one syntax-only classifier, with no verified plaintext. Historical attestation motivates the finite test without proving an Eye connection."
@@ -190,7 +194,13 @@
           "label": "Independent actual graph and certificate check"
         }
       ],
-      "description": "The connected graph gives an exact alphabet tradeoff for every width and overlap, without enumerating language keys."
+      "description": "The connected graph gives an exact alphabet tradeoff for every width and overlap, without enumerating language keys.",
+      "related": [
+        {
+          "id": "variable-unit-overlap-bound",
+          "label": "Mixed-width version: synthetic theorem controls"
+        }
+      ]
     },
     {
       "id": "overlap-half-or-more",
@@ -1186,7 +1196,7 @@
     },
     {
       "id": "wheel-piecewise",
-      "parent": "arithmetic",
+      "parent": "hidden-additive-wheel",
       "title": "Additive wheel with assumed aligned actions",
       "kind": "test",
       "status": "excluded",
@@ -1584,7 +1594,17 @@
         }
       ],
       "description": "Runes, old scripts and forgotten languages",
-      "focus": true
+      "focus": true,
+      "related": [
+        {
+          "id": "single-character",
+          "label": "A script hypothesis still needs a character mapping"
+        },
+        {
+          "id": "other-commands",
+          "label": "Consider signs with command or separator roles"
+        }
+      ]
     },
     {
       "id": "mechanism-provenance",
@@ -1795,6 +1815,155 @@
         {
           "path": "results/bacon_orientation_actual_independent_v1/review.json",
           "label": "Independent string and prefix audit"
+        }
+      ]
+    },
+    {
+      "id": "hidden-additive-wheel",
+      "parent": "arithmetic",
+      "title": "An unknown cyclic order with fixed allowed steps",
+      "kind": "method",
+      "status": "open",
+      "description": "Every label occupies one fixed place around an 83-position wheel. Adjacent outputs must differ by one of the allowed steps. This route does not assume repeated plaintext.",
+      "rule": "One bijection x maps all labels to Z83, and each observed edge u to v requires x[v]-x[u] modulo 83 in a shared step set Q. Bodies may begin at arbitrary states.",
+      "observed": "Earlier aligned-action tests exclude only their registered plaintext-equality assumptions. New fixed-step synthetic controls supply no actual Eye result.",
+      "limits": "Translation is a free coordinate choice. Scaling also changes Q and cannot be silently normalized for a fixed step set. A feasible graph embedding would still require a full message interpretation.",
+      "next": "Choose and freeze Q or a finite family of step sets. Verify a graph obstruction detector on constructed streams before testing the first-eight support graph.",
+      "evidence": [
+        {
+          "path": "notes/WHEEL_PIECEWISE.md",
+          "label": "Prior conditional wheel tests"
+        },
+        {
+          "path": "results/hidden_wheel_design_v1/DESIGN.md",
+          "label": "Motif-free fixed-step model"
+        }
+      ],
+      "related": [
+        {
+          "id": "higher-state",
+          "label": "Other hidden-state updates"
+        },
+        {
+          "id": "difference-models",
+          "label": "Plaintext sums and differences use different assumptions"
+        }
+      ]
+    },
+    {
+      "id": "hidden-wheel-local-controls",
+      "parent": "hidden-additive-wheel",
+      "title": "Fixed steps 33 to 58: triangle obstruction controls",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": true,
+      "description": "A small directed graph can contradict a fixed wheel without assigning equal plaintext to repeated windows.",
+      "rule": "With Q={0,33,...,58}, a distinct-label directed triangle has step sum 166. A mutual edge in such a triangle forces one step 50 and the other two 58.",
+      "observed": "Independent source review confirms the proof and frozen records. Tiny arc-consistency controls reject none of 118 feasible graphs but leave 412 infeasible graphs alive. A planted 83-position wheel passes. No Eye graph has been screened here.",
+      "limits": "The filter is weak. Two same-direction triangle witnesses or triangles in both directions of a mutual edge give contradictions, but occurrence of these motifs in Eye data remains untested. Arbitrary Q is outside this fixed-set proof.",
+      "next": "Freeze a detector for these small certificates and challenge it with matched positive and negative synthetic streams. Apply to Eye data only after that detector has been checked.",
+      "evidence": [
+        {
+          "path": "results/hidden_wheel_design_v1/DESIGN.md",
+          "label": "Declared model and proof"
+        },
+        {
+          "path": "results/hidden_wheel_design_v1/result.json",
+          "label": "Synthetic controls"
+        },
+        {
+          "path": "results/hidden_wheel_design_review_v1/review.json",
+          "label": "Independent source and proof review"
+        }
+      ]
+    },
+    {
+      "id": "hidden-wheel-degree-review",
+      "parent": "hidden-additive-wheel",
+      "title": "Unknown step set: edge coloring repeats the degree bound",
+      "kind": "gate",
+      "status": "deferred",
+      "description": "Review a proposed cheap invariant before spending another actual-data run on it.",
+      "rule": "Edges using the same wheel step form a matching in the bipartite incidence graph. Relaxing all coordinate consistency leaves only the maximum distinct in/out-degree condition.",
+      "observed": "The source-only review finds no stronger discriminator from this edge-coloring relaxation. A synthetic directed cycle passes the relaxed degree condition despite having no singleton-step embedding.",
+      "limits": "Redundancy of this test does not exclude the unknown-step wheel. Coordinate consistency and cycle equations carry additional information.",
+      "next": "Require a genuinely stronger invariant or a calibrated full embedding solver before returning to an unknown-Q actual screen.",
+      "evidence": [
+        {
+          "path": "results/hidden_wheel_graph_design_v1/DESIGN.md",
+          "label": "Degree-relaxation review"
+        },
+        {
+          "path": "results/hidden_wheel_graph_design_v1/COMPLETION.json",
+          "label": "Synthetic record and retained attempts"
+        }
+      ]
+    },
+    {
+      "id": "variable-unit-overlap-bound",
+      "parent": "variable-units",
+      "title": "Mixed lengths with a required one-character overlap",
+      "kind": "gate",
+      "status": "calibration",
+      "description": "This adds an explicit shared-overlap rule to the variable-length model. Ordinary concatenation does not impose that rule.",
+      "rule": "Codewords are distinct, have lengths 1 to 3, and the last character of each equals the first of its successor. If the head/tail equality graph is connected, all endpoints are one common character.",
+      "observed": "The exact connected-graph capacity is K+2 words over K characters: a, aa, and a-x-a. Synthetic controls cover small exhaustive cases, a tight 83-label plant at K=81, and disconnected counterexamples. An independent proof review confirms the theorem; the child node applies it by reusing the earlier verified connectivity certificate.",
+      "limits": "No new actual-input test was performed. The bound applies only with injectivity, shared one-character overlap and connected head/tail constraints; it does not constrain ordinary stationary concatenation.",
+      "next": "A surviving alphabet or a dropped overlap/injectivity premise needs a distinct structural or source prediction before further search.",
+      "evidence": [
+        {
+          "path": "results/structural_stationary_design_v1/DESIGN.md",
+          "label": "Variable-width overlap theorem"
+        },
+        {
+          "path": "results/structural_stationary_design_v1/COMPLETION.json",
+          "label": "Synthetic control receipt"
+        },
+        {
+          "path": "results/variable_overlap_proof_review_v1/review.json",
+          "label": "Independent proof review; derivative certificate reuse"
+        }
+      ],
+      "related": [
+        {
+          "id": "overlap-family",
+          "label": "Fixed-width overlap: independently checked graph evidence"
+        },
+        {
+          "id": "variable-unit-kalevala-screen",
+          "label": "Ordinary concatenation: finite source tests"
+        }
+      ]
+    },
+    {
+      "id": "variable-overlap-at-most80",
+      "parent": "variable-unit-overlap-bound",
+      "title": "One-character overlap, mixed lengths: alphabet at most 80",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A derivative implication of the already verified first-eight connectivity certificate. It is not a new independent observation of the ciphertext.",
+      "rule": "All 83 labels have distinct words of lengths 1 to 3 in one shared codebook, with one-character overlap on each within-body adjacency, over an alphabet of at most 80 characters.",
+      "observed": "The previously verified graph connects all 166 head/tail vertices. The independently reviewed exact capacity K+2 then requires K>=81 for 83 distinct words, excluding K<=80 under these combined premises.",
+      "limits": "No new input was read and the prior graph certificate was reused, not independently re-audited here. Ordinary concatenation, homophones, longer words, different per-body books and other overlap policies remain outside this exclusion.",
+      "next": "Do not repeat this exact small-alphabet overlap model. For K>=81, a syntactically valid dictionary alone would still not identify any content.",
+      "evidence": [
+        {
+          "path": "notes/OVERLAP_FAMILY_BOUND.md",
+          "label": "Earlier independently verified first-eight connectivity"
+        },
+        {
+          "path": "results/structural_stationary_design_v1/DESIGN.md",
+          "label": "Exact K+2 theorem"
+        },
+        {
+          "path": "results/variable_overlap_proof_review_v1/review.json",
+          "label": "Independent proof review and derivative scope"
+        }
+      ],
+      "related": [
+        {
+          "id": "variable-unit-kalevala-screen",
+          "label": "Ordinary concatenation remains a separate open source model"
         }
       ]
     }

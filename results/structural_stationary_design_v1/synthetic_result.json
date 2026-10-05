@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "theorem": "With a connected bipartite head-tail adjacency graph and one-character suffix/prefix overlap on every observed adjacent pair, all first/last codeword characters equal a shared alpha. Injective codewords of lengths1..3 then number at most K+2: alpha, alphaalpha, and alpha-x-alpha for each x in alphabet. Bound is tight.",
+  "tiny_exhaustive_controls": [
+    {
+      "n": 2,
+      "alphabet": 1,
+      "graphs": 16,
+      "connected_graphs": 5,
+      "injective_assignments_checked": 96,
+      "feasible_assignments": 96,
+      "connected_feasible_assignments": 30,
+      "theorem_violations": 0
+    },
+    {
+      "n": 2,
+      "alphabet": 2,
+      "graphs": 16,
+      "connected_graphs": 5,
+      "injective_assignments_checked": 2912,
+      "feasible_assignments": 980,
+      "connected_feasible_assignments": 120,
+      "theorem_violations": 0
+    },
+    {
+      "n": 2,
+      "alphabet": 3,
+      "graphs": 16,
+      "connected_graphs": 5,
+      "injective_assignments_checked": 23712,
+      "feasible_assignments": 4992,
+      "connected_feasible_assignments": 300,
+      "theorem_violations": 0
+    },
+    {
+      "n": 3,
+      "alphabet": 1,
+      "graphs": 512,
+      "connected_graphs": 205,
+      "injective_assignments_checked": 3072,
+      "feasible_assignments": 3072,
+      "connected_feasible_assignments": 1230,
+      "theorem_violations": 0
+    },
+    {
+      "n": 3,
+      "alphabet": 2,
+      "graphs": 512,
+      "connected_graphs": 205,
+      "injective_assignments_checked": 1118208,
+      "feasible_assignments": 88524,
+      "connected_feasible_assignments": 9840,
+      "theorem_violations": 0
+    }
+  ],
+  "positive_connected_exact_capacity": {
+    "alphabet": 81,
+    "labels": 83,
+    "capacity": 83,
+    "bodies": 8,
+    "events": 1328,
+    "distinct_edges": 165,
+    "graph_connected": true,
+    "injective_codebook": true,
+    "all_edge_overlaps_satisfied": true
+  },
+  "negative_connected_capacity_certificate": {
+    "labels": 83,
+    "alphabet": 80,
+    "connected_graph": true,
+    "boundary_codeword_capacity": 82,
+    "deficit": 1
+  },
+  "small_exact_negative": {
+    "labels": 5,
+    "alphabet": 2,
+    "connected": true,
+    "injective_code_assignments_examined": 240240,
+    "feasible": false,
+    "feasible_count": 0
+  },
+  "disconnected_counterexample": {
+    "n": 5,
+    "K": 2,
+    "connected": false,
+    "injective_codewords": true,
+    "overlap_satisfied": true
+  },
+  "ordinary_concatenation_obstruction": {
+    "alphabet": 5,
+    "distinct_width1to3_strings": 155,
+    "injective_dictionary_for_83_labels_exists": true
+  },
+  "scope": "Synthetic theorem/control validation only. Does not read actual input or imply ordinary concatenative stationary encodings are excluded."
+}

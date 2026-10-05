@@ -30,6 +30,9 @@ def validate(data):
             raise ValueError('Broad research routes cannot be closed by scoped exclusions')
         if node['status'] == 'excluded' and not node.get('evidence'):
             raise ValueError('Exclusions require linked evidence')
+        for related in node.get('related', []):
+            if related.get('id') not in by_id or related['id'] == node['id'] or not related.get('label', '').strip():
+                raise ValueError('Invalid related branch: ' + node['id'])
         current = node
         seen = set()
         while current['parent'] is not None:

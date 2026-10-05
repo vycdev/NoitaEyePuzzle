@@ -13,6 +13,25 @@ a bounded variant fails. A changed premise creates a new variant rather than
 silently overwriting a previous result. Do not turn a cap into an exclusion,
 or a synthetic recovery into evidence of an Eye decoding.
 
+The map now shows each selected node's full rule path, navigation to its child
+tests, and explicit connections between related branches. A route-coverage
+overview makes it easier to compare where work is concentrated. Neither its
+counts nor its shortlist ranks the probability of a solution.
+
+The newest design work stays separate from actual Eye evidence: a
+[fixed-step hidden-wheel proof and synthetic controls](../results/hidden_wheel_design_v1/DESIGN.md)
+have an [independent source review](../results/hidden_wheel_design_review_v1/review.json),
+while an [unknown-step edge-coloring proposal](../results/hidden_wheel_graph_design_v1/DESIGN.md)
+reduces to the existing degree bound. A
+[variable-width overlap theorem](../results/structural_stationary_design_v1/DESIGN.md)
+gives exact capacity K+2 for distinct length-1-to-3 words under a connected,
+shared one-character overlap rule. An
+[independent proof review](../results/variable_overlap_proof_review_v1/review.json)
+confirms that reusing the earlier verified first-eight connectivity certificate
+implies K>=81 for this narrow model. This is derivative evidence, not a new
+independent observation; it does not constrain ordinary concatenation.
+No actual-input run was made for these three designs, and none recovers content.
+
 The [rank-deletion inventory bound](RANK_DELETION_SUPPORT.md) now excludes
 shared books of at most 41 ranks for every static alphabet order. A separate
 per-body argument still requires 34 ranks even with independent static keys.

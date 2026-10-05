@@ -112,6 +112,27 @@ test('calibration and capped Eye evidence stay separate and the root remains uns
   assert.ok(!data.nodes.some(node => node.status === 'solved'));
 });
 
+test('rule paths preserve scope and route coverage accounts for every descendant once', () => {
+  const model = makeModel();
+  assert.deepEqual(model.path('kalevala-single').map(node => node.id),
+    ['stationary', 'single-character', 'kalevala-single']);
+  assert.deepEqual(model.path('eye-messages'), []);
+  const coverage = model.coverage();
+  assert.equal(coverage.length, 7);
+  assert.equal(coverage.reduce((sum, item) => sum + item.count, 0), data.nodes.length - 8);
+  assert.equal(coverage.reduce((sum, item) => sum + item.excluded, 0),
+    data.nodes.filter(node => node.status === 'excluded').length);
+  for (const node of data.nodes) {
+    for (const related of node.related || []) {
+      assert.ok(model.byId.has(related.id), `${node.id} links to an unknown branch`);
+      assert.notEqual(related.id, node.id);
+    }
+  }
+  assert.equal(model.byId.get('hidden-additive-wheel').status, 'open');
+  assert.equal(model.byId.get('hidden-wheel-local-controls').status, 'calibration');
+  assert.equal(model.byId.get('variable-unit-overlap-bound').status, 'calibration');
+});
+
 function findHtmlIds(html) {
   return [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 }
@@ -180,7 +201,7 @@ class FakeElement {
   focus() { this.ownerDocument.activeElement = this; }
   querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
   querySelectorAll(selector) {
-    const attr = selector.match(/^\[data-(node|toggle)="([^"]+)"\]$/);
+    const attr = selector.match(/^\[data-(node|toggle|child|route|related)="([^"]+)"\]$/);
     const found = [];
     const visit = node => {
       if (attr && node.dataset[attr[1]] === attr[2]) found.push(node);
@@ -258,6 +279,26 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.ok(tree.querySelector('[data-node="kalevala-single"]'));
   assert.ok(tree.querySelector('[data-node="stationary"]'), 'open parent route remains in scoped-exclusion view');
   assert.ok(tree.querySelector('[data-node="single-character"]'), 'open method ancestor remains in scoped-exclusion view');
+
+  tree.querySelector('[data-node="kalevala-single"]').dispatch('click');
+  const rulePath = document.getElementById('rule-path');
+  assert.equal(rulePath.children.length, 3);
+  assert.equal(document.getElementById('root-rule').textContent, data.nodes.find(node => node.parent === null).rule);
+  for (const id of ['stationary', 'single-character', 'kalevala-single']) {
+    assert.ok(rulePath.textContent.includes(data.nodes.find(node => node.id === id).rule));
+  }
+  assert.equal(document.getElementById('child-options-panel').hidden, true);
+
+  const coverage = document.getElementById('route-coverage');
+  assert.equal(coverage.children.length, 7);
+  coverage.querySelector('[data-route="arithmetic"]').dispatch('click');
+  assert.equal(document.getElementById('status-filter').value, 'all');
+  document.getElementById('child-options').querySelector('[data-child="hidden-additive-wheel"]').dispatch('click');
+  assert.equal(document.getElementById('detail-title').textContent, 'An unknown cyclic order with fixed allowed steps');
+  document.getElementById('related-branches').querySelector('[data-related="higher-state"]').dispatch('click');
+  assert.equal(document.getElementById('detail-title').textContent, 'Other nonlinear or hidden-state updates');
+  assert.ok(tree.querySelector('[data-node="higher-state"]'), 'cross-branch navigation reveals its target');
+  assert.equal(document.activeElement.dataset.node, 'higher-state', 'navigation restores keyboard focus');
 });
 
 function modelRootTitle() { return data.nodes.find(node => node.parent === null).title; }

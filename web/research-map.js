@@ -34,7 +34,19 @@
       for (const id of matches) ancestors(id).forEach(node => visible.add(node.id));
       return { matches, visible };
     }
-    return { byId, children, root, ancestors, search };
+    function path(id) {
+      return [...ancestors(id), byId.get(id)].filter(node => node && node.kind !== 'root');
+    }
+    function coverage() {
+      return data.nodes.filter(node => node.kind === 'route').map(route => {
+        const members = data.nodes.filter(node => ancestors(node.id).some(parent => parent.id === route.id));
+        return { route, count: members.length,
+          excluded: members.filter(node => node.status === 'excluded').length,
+          inconclusive: members.filter(node => node.status === 'inconclusive').length,
+          shortlist: members.filter(node => node.focus === true) };
+      });
+    }
+    return { byId, children, root, ancestors, search, path, coverage };
   }
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { createModel };
@@ -134,6 +146,40 @@
       ['detail-rule', 'rule'], ['detail-observed', 'observed'], ['detail-limits', 'limits'], ['detail-next', 'next']]) {
       $(target).textContent = node[field] || '';
     }
+    const path = document.createDocumentFragment();
+    model.path(selected).forEach(step => {
+      const li = element('li');
+      const button = element('button', 'path-link', step.title);
+      button.type = 'button';
+      button.addEventListener('click', () => navigate(step.id));
+      li.append(element('span', 'path-kind', kinds[step.kind]), button,
+        statusBadge(step.status), element('p', '', step.rule));
+      path.append(li);
+    });
+    $('rule-path').replaceChildren(path);
+    $('rule-path-panel').hidden = node.kind === 'root';
+    const options = document.createDocumentFragment();
+    model.children.get(selected).forEach(child => {
+      const li = element('li');
+      const button = element('button', 'child-option');
+      button.type = 'button';
+      button.dataset.child = child.id;
+      button.append(element('span', '', child.title), statusBadge(child.status));
+      button.addEventListener('click', () => navigate(child.id));
+      li.append(button); options.append(li);
+    });
+    $('child-options').replaceChildren(options);
+    $('child-options-panel').hidden = model.children.get(selected).length === 0;
+    const related = document.createDocumentFragment();
+    (node.related || []).forEach(link => {
+      const li = element('li');
+      const button = element('button', 'path-link', link.label);
+      button.type = 'button'; button.dataset.related = link.id;
+      button.addEventListener('click', () => navigate(link.id));
+      li.append(button); related.append(li);
+    });
+    $('related-branches').replaceChildren(related);
+    $('related-panel').hidden = !node.related?.length;
     const evidence = document.createDocumentFragment();
     (node.evidence || []).forEach(item => {
       const li = element('li'); const link = element('a', '', item.label);
@@ -154,6 +200,11 @@
     renderTree(); renderDetails();
     if (restoreFocus) $('tree').querySelector('[data-node="' + id + '"]')?.focus({ preventScroll: true });
   }
+  function navigate(id) {
+    $('search').value = ''; $('status-filter').value = 'all';
+    select(id, true);
+    $('tree').querySelector('[data-node="' + id + '"]')?.scrollIntoView?.({ block: 'nearest' });
+  }
   $('search').addEventListener('input', renderTree);
   $('status-filter').addEventListener('change', renderTree);
   $('expand-all').addEventListener('click', () => { model.children.forEach((kids, id) => { if (kids.length) expanded.add(id); }); renderTree(); });
@@ -172,10 +223,22 @@
   });
   addEventListener('hashchange', () => { if (model.byId.has(location.hash.slice(1))) select(location.hash.slice(1)); });
   $('updated').textContent = 'Updated ' + data.updated;
+  $('root-rule').textContent = model.root.rule;
   $('family-count').textContent = data.nodes.filter(node => node.kind === 'route').length;
   $('test-count').textContent = data.nodes.filter(node => ['method', 'test'].includes(node.kind)).length;
   $('excluded-count').textContent = data.nodes.filter(node => node.status === 'excluded').length;
   $('build-label').textContent = 'Ledger v' + data.version + ' · works offline';
+  model.coverage().forEach(item => {
+    const card = element('button', 'coverage-card');
+    card.type = 'button'; card.dataset.route = item.route.id;
+    card.append(element('strong', '', item.route.title),
+      element('span', '', item.count + ' nodes · ' + item.excluded + ' scoped exclusions · ' + item.inconclusive + ' inconclusive'),
+      element('span', 'coverage-next', item.shortlist.length
+        ? 'Shortlisted: ' + item.shortlist.map(node => node.title).join('; ')
+        : 'No next experiment shortlisted'));
+    card.addEventListener('click', () => navigate(item.route.id));
+    $('route-coverage').append(card);
+  });
   Object.entries(data.statuses).forEach(([status, definition]) => {
     const dt = element('dt'); dt.append(statusBadge(status));
     $('legend').append(dt, element('dd', '', definition.meaning));

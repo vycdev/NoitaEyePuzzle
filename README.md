@@ -5,13 +5,22 @@ Reproducible research into the nine Eye Messages. **No solution is claimed.**
 Open [the research decision tree](research-map.html) to explore hypotheses by
 the properties they require. Each node records its rule, finding, exact scope,
 evidence and next discriminating test. The page works offline and supports
-search, status filters, collapsible branches and local pins. The maintained
+search, status filters, collapsible branches and local pins. Select a method to
+see the rules along its whole branch, then follow narrower tests or related
+routes. A coverage overview compares recorded work across all seven routes.
+The maintained
 ledger is [data/research-map.json](data/research-map.json); after updating it,
 run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs`.
 
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.
+
+The latest map update separates synthetic hidden-wheel controls from actual
+findings. An [independently reviewed variable-width overlap theorem](results/variable_overlap_proof_review_v1/review.json)
+reuses the earlier connected-graph certificate: distinct words of lengths 1 to 3
+with a shared one-character overlap need an alphabet of at least 81 characters.
+This derivative bound does not constrain ordinary concatenation or recover text.
 
 The latest [rank-deletion support theorem](notes/RANK_DELETION_SUPPORT.md)
 excludes shared books of at most 41 ranks under every fixed alphabet order;

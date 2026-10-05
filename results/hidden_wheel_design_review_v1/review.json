@@ -1,0 +1,25 @@
+﻿{
+  "schema": "hidden-wheel-design-independent-review-v1",
+  "status": "PASS_WITH_SCOPE_QUALIFICATIONS",
+  "scope": "read-only review of results/hidden_wheel_design_v1; no actual data, scratch, numeric archives, ninth body, or external corpus accessed; no command rerun",
+  "files_reviewed": {
+    "design": {"path": "results/hidden_wheel_design_v1/DESIGN.md", "sha256": "c80f35fd003587fe719d62e608f23286295420b3b11dd66791fc8e8ae50d8f51"},
+    "source": {"path": "results/hidden_wheel_design_v1/run_controls.py", "sha256": "40fd9b3bccc104570ac5de16df812e6ab61adc92fc2af1701aebb3cb9d34109d"},
+    "started": {"path": "results/hidden_wheel_design_v1/STARTED.json", "sha256": "d1060fe587fab12559222970d60aabe3b2275caf94793dc34cf8a9aac495b1cd"},
+    "result": {"path": "results/hidden_wheel_design_v1/result.json", "sha256": "1fa645dce6b92536e7d8ec4fd0d89ca47ee00fae097228fea3200db25ce95799"}
+  },
+  "findings": [
+    "The arc-consistency revision is sound: for every edge u->v it removes a coordinate only when no coordinate in the opposite endpoint domain supports a difference in Q. Translation anchoring at vertex 0 is valid. The exact oracle enumerates injective assignments with that anchor, which covers one representative per global translation.",
+    "The exhaustive tiny menu is correctly 2+16+512=530 directed simple-edge subsets including loops for n=1,2,3 at modulus 4, with fixed Q={0,1}. The recorded zero false rejections and 412 arc-consistent but exactly infeasible cases support only this tiny fixed-Q calibration.",
+    "The modulus-83 positive has 4 independently started walks of 8 edges each, with differences in P={33,...,58}; the planted affine coordinate map is a bijection because 17 is invertible modulo 83. This validates the stated positive construction and survival through arc consistency; it is not full-key recovery or evidence about actual ciphertext.",
+    "The triangle arithmetic is correct for unequal-label edges under Q={0} union P: injectivity excludes difference zero. Three P-steps summing to 0 modulo 83 have integer sum 166; each is at least 50. A mutual edge has d and -d in P. The orientation u->v->w->u forces d=50 and other steps 58, so two distinct such w collide in coordinates. The reverse orientation alone corresponds to d=33; it cannot coexist with the forward orientation for the same mutual pair. This is a conditional, ciphertext-graph obstruction requiring the exact listed edges, not a claim that the observed graph contains them.",
+    "The common-neighbor translate-intersection bounds are necessary but their general statement is not separately calibrated by the tiny arc-consistency tests. They should be presented as derived candidate bounds, not as a validated actual-stream screen."
+  ],
+  "map_guidance": {
+    "safe_claim": "Synthetic calibration: tiny exhaustive fixed-Q arc-consistency checks (530 graphs), one planted modulus-83 positive, and arithmetic derivation of a conditional two-triangle contradiction.",
+    "open_proposal": "Whether the actual ciphertext support contains the required motif or violates any stated common-neighbor bound is untested. No actual-screen result, exclusion, key, or decode follows.",
+    "not_claimed": ["actual ciphertext was tested", "the triangle obstruction occurs in the observed graph", "arc consistency is complete", "a surviving graph has an injective embedding", "the common-neighbor bound has been independently exercised against actual data"]
+  },
+  "actual_input_access": false,
+  "numeric_experiments_run": false
+}

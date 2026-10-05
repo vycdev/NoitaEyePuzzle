@@ -1,0 +1,64 @@
+﻿{
+    "status":  "STARTED",
+    "scope":  "synthetic-only; no actual input, time sets, or result data",
+    "source":  "results/hidden_wheel_design_v1/run_controls.py",
+    "source_sha256":  "40fd9b3bccc104570ac5de16df812e6ab61adc92fc2af1701aebb3cb9d34109d",
+    "design_sha256":  "c80f35fd003587fe719d62e608f23286295420b3b11dd66791fc8e8ae50d8f51",
+    "menu":  {
+                 "tiny_modulus":  4,
+                 "tiny_Q":  [
+                                0,
+                                1
+                            ],
+                 "vertex_counts":  [
+                                       1,
+                                       2,
+                                       3
+                                   ],
+                 "enumerate_all_directed_graphs_including_loops":  true,
+                 "fixed_positive_modulus":  83,
+                 "fixed_Q":  [
+                                 0,
+                                 33,
+                                 34,
+                                 35,
+                                 36,
+                                 37,
+                                 38,
+                                 39,
+                                 40,
+                                 41,
+                                 42,
+                                 43,
+                                 44,
+                                 45,
+                                 46,
+                                 47,
+                                 48,
+                                 49,
+                                 50,
+                                 51,
+                                 52,
+                                 53,
+                                 54,
+                                 55,
+                                 56,
+                                 57,
+                                 58
+                             ],
+                 "independent_body_starts":  [
+                                                 0,
+                                                 11,
+                                                 37,
+                                                 70
+                                             ],
+                 "triangle_negative":  "mutual edge plus two same-orientation triangle witnesses",
+                 "pair_intersection_sweep":  "all nonzero shifts modulo 83"
+             },
+    "limits":  {
+                   "timeout_seconds":  60,
+                   "no_external_dependencies":  true,
+                   "no_actual_data_reads":  true,
+                   "exact_search_only_tiny_graphs":  true
+               }
+}
