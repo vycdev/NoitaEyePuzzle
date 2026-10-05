@@ -12,6 +12,13 @@ The maintained
 ledger is [data/research-map.json](data/research-map.json); after updating it,
 run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs`.
 
+The map now contains 89 nodes across seven routes. Child choices display their
+required rules, each status explains how to proceed, and a saved-progress panel
+shows the latest checkpoint. Filters explicitly flag a hidden selection.
+New fixed-hold controls strengthen two synthetic 83-card bounds from 20 to 22
+and 23 while retaining their planted support of 27; a common-prefix reduction
+also has synthetic checks. These are calibration results, not new Eye bounds.
+
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.

@@ -18,6 +18,28 @@ tests, and explicit connections between related branches. A route-coverage
 overview makes it easier to compare where work is concentrated. Neither its
 counts nor its shortlist ranks the probability of a solution.
 
+Child choices now include their rules before navigation. Status-specific
+guidance distinguishes continuing an open branch, improving an inconclusive
+test, and closing only an excluded variant. The latest saved checkpoint is
+visible above the tree; it is not a live worker monitor. A notice appears when
+filters hide the selected branch without changing its details.
+
+The next fixed-hold tools remain calibration-only. An independently checked
+[all-occupant moment bound](../results/hold_global_matching_design_v1/attempt_03/review.json)
+strengthens two full-size physical plants from 20 to 22 and 23, below their
+known support 27. A [common-prefix equivalence](../results/hold_common_prefix_normalization_v1/DESIGN.md)
+may replace all unknown initial holds with one known suffix hold, provided
+every body shares its first output. No actual prefix check or new Eye bound
+was run in this checkpoint. The competing
+[single-residue incidence bound](../results/hold_all_label_incidence_design_v1/DESIGN.md)
+is analytically capped at 19 by the input dimensions, below the established 20,
+so it is deferred without another Eye run.
+
+The [dynamic wheel-reading review](../results/wheel_reading_spec_review_v1/review.json)
+records the missing transition, reset and output rules. It remains distinct
+from static additive wheels, Bacon classifications and turtle closure tests;
+none of those exclusions automatically transfers to this proposal.
+
 The [hidden-wheel graph screens](HIDDEN_WHEEL_GRAPH_BOUNDS.md) now provide
 actual, independently checked constraints without aligned-plaintext premises.
 A 78-endpoint two-hop certificate requires a containing cyclic step interval

@@ -1,0 +1,62 @@
+﻿{
+  "status": "UNDERSPECIFIED_NO_TEST_RUN",
+  "scope": "Bounded source-only review of the wheel-reading proposal and named prior local screens. No actual input, raw ciphertext, ninth data, private fixtures, experiments, or messages were used.",
+  "sources": [
+    {
+      "title": "GitHub issue #169: Eye directions as wheel-reading instructions",
+      "url": "https://github.com/unsolved-puzzles/unsolved-puzzles/issues/169",
+      "source_date": "Opened 2026-05-03",
+      "primary_claim": "Eye orientations may be directions for reading a wheel/disc; left means read center-to-left; straight eyes trigger special operations; 891 bits were produced from East 1.",
+      "source_quality": "Primary record of the submitter's own proposal, but a brief issue description without a reproducible algorithm."
+    },
+    {
+      "title": "Unsolved Puzzles Noita Eye page",
+      "url": "https://unsolved-puzzles.github.io/unsolved-puzzles/noita/eye-puzzle.html",
+      "source_date": "Page says last updated 2026-08-01",
+      "primary_claim": "Labels wheel-reading as tentative and unverified; attributes it to u/vollmondum and links the discussion.",
+      "source_quality": "Project-maintained finding index, not an independent validation."
+    },
+    {
+      "title": "Original Reddit discussion linked from the proposal",
+      "url": "https://www.reddit.com/r/noita/comments/1mt9hm2/comment/ofq0p30/",
+      "source_date": "Comment appears about five months old at inspection on 2026-10-05",
+      "primary_claim": "The author describes the wheel idea, gives an illustrative mapping for orientation values, reports a binary output of length 891, says it can be decoded, and identifies interpretation of the straight/MAGICK symbol as the missing piece.",
+      "source_quality": "Primary source for the claimant's own description. The post gives no published decoding or reproducible procedure."
+    }
+  ],
+  "model_specification_check": {
+    "wheel_contents_and_order": "Missing: what symbols/values occupy the wheel, in what order, and whether there are one or several rings.",
+    "initialization_and_reset": "Missing: starting cursor/rotation, how the state is initialized, and whether it resets at each message/body/row.",
+    "transition_rule": "Missing: exact per-orientation operation, whether directions are absolute or relative, motion distance, wrap behavior, operation order, and the state update after reading.",
+    "straight_MAGICK_rule": "Explicitly unresolved by the proposer; quarter-turn, read-direction, and inner-wheel rotation are speculative handwriting interpretations.",
+    "output_rule": "Missing: what wheel cell contributes each bit/value, when emission occurs, and how wheel contents map to plaintext or another representation.",
+    "framing": "Missing: bit ordering, grouping, padding, message boundaries, and the specified decoder/target that would validate the 891-bit output.",
+    "controls_and_prediction": "No known-answer synthetic control, matched null, held-out prediction, or complete decoded output is presented."
+  },
+  "prior_work_separation": {
+    "static_interval_wheel": "The local current evidence excludes containing step intervals of width at most 39 under one shared static injective coordinate map, and excludes Q={0,33..58}. A direction-instructed dynamic traversal is a different mechanism and is not rejected by those bounds.",
+    "Bacon": "notes/BACON_ORIENTATION_SCREEN.md tests a fixed Bacon 24-letter five-bit table on the canonical tripled orientation digits, including classification/direction/phase settings. It does not implement wheel-directed traversal; the shared-framing rule fails, while a permissive per-body framing survives syntactically without a plaintext.",
+    "turtle": "notes/LUNA_BREADTH_CHECKPOINT.md tests relative turtle commands from canonical three-digit values under body reset, forward order, unit moves and quarter-turns, requiring closed paths. It does not test a wheel-content/read-head model; its closure premise cannot be transferred automatically."
+  },
+  "decision": {
+    "enough_for_finite_falsifiable_model": false,
+    "reason": "The 891-bit length is an output-size report, not a deterministic encoder/decoder specification. Several independent choices (wheel contents, state initialization, movement and MAGICK updates, output emission, framing) are unconstrained, so there is no single frozen prediction to test.",
+    "provenance_caveat": "Missing provenance is not the reason to defer: a clearly stated empirical model could be tested without authenticated origin. The blocker is the absent transition/output rules themselves.",
+    "minimal_next_spec": [
+      "publish exact wheel/ring contents and order",
+      "give a complete orientation-to-operation transition table including every straight/MAGICK case and update order",
+      "specify initial state and reset policy for each body",
+      "specify output emission and bit/word framing, including how the 891-bit stream is decoded",
+      "provide at least one planted known-answer control and one distinguishing negative or held-out prediction"
+    ],
+    "possible_distinct_invariant_after_specification": "For a deterministic wheel transducer, identical complete states paired with the same eye instruction must produce the same output and next state. Once state, instruction, and emission are fully defined, repeated-context constraints can be checked across bodies; synthetic positive and altered-transition controls can verify that the implementation preserves the rule. This is distinct from static additive rank-difference tests, but cannot be instantiated from the published description alone.",
+    "do_not_infer": "No implication that all wheel/read-head models are impossible or globally untestable; no rejection of arbitrary Q or nonlinear state mechanisms; no key or plaintext recovered."
+  },
+  "local_prior_sources_reviewed": [
+    "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
+    "notes/BACON_ORIENTATION_SCREEN.md",
+    "notes/LUNA_BREADTH_CHECKPOINT.md",
+    "scripts/bacon_orientation_screen.py",
+    "scripts/luna_breadth_verify.py"
+  ]
+}

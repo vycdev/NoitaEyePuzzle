@@ -1,0 +1,21 @@
+﻿{
+    "schema":  "hold-all-label-incidence-design-v1",
+    "status":  "PASS_SYNTHETIC_ONLY_ANALYTICALLY_DOMINATED",
+    "source":  "results/hold_all_label_incidence_design_v1/run_controls.py",
+    "source_sha256":  "9be2eacbf5d39275bfbf65b81ee9d59c1de844f378d25c8d83f575beac6015bd",
+    "menu_sha256":  "7b960c887bbe4dfddc57b7ce922c7b693d020ca149aa58bf65ec3ab6c43e8721",
+    "started_sha256":  "54e22e9bb340f7966bae434afc419140d21bc319c0e51ffba6b214399b0ea679",
+    "design_sha256":  "6cba4128af54eff0bdc28ae21fd5d823b12946b61b80a2a3ba0ad5be3b9aaf68",
+    "result_sha256":  "9063edfb5e610c94059d442625dcff0b4d5ced5877cf90d41bcb003424fe51c3",
+    "bounded_prior_sources":  {
+                                  "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md":  "74c496fc3ce49a98524face07ac809a3fc1d84b025bd8cedafe2436690379f37",
+                                  "notes/HOLD_RESOURCE_DOMINANCE.md":  "f0cb2b4ad8c214c016ccee9e7156b693b4f1e51625f9efb32419cb9ef9166582",
+                                  "results/hold_cycle_assignment_design_v1/DESIGN.md":  "8ec9fcc8e6bdec88069ee34c0416e1496f81687cec2fa2d5cfc9d73df3067c4f",
+                                  "results/hold_assignment_physical_calibration_v1/calibrate.py":  "baebec5753f65dd0c45b5d67a9124ebee9004810b89232425deb28f85c9dd8c5"
+                              },
+    "tiny_controls":  "30 cases; cycle and global partition floors checked against exact address-permutation oracles; all pass",
+    "physical_controls":  "fresh 83-card fixed-hold physical model, 8 bodies and 914 events; all 82 nonheld labels observed; 914 literal recurrence checks pass; single82cycle incidence 16 and per-body ceiling sum16",
+    "analytic_dominance":  "For any eight nonempty bodies totaling914 events, one82cycle incidence max \u003c= sum ceil(n_b/82) \u003c= floor((914-8)/82)+8 =19, less than prior certified lower bound20",
+    "actual_input_used":  false,
+    "actual_screen_recommendation":  "NO-GO for this incidence-only relaxation; it cannot improve the 20 lower bound. Need joint-residue/translation constraints."
+}

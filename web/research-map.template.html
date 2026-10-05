@@ -23,6 +23,11 @@
       <p>Branches can combine. A failed test closes <b>only its stated assumptions</b>. A timeout leaves the question open.</p>
     </section>
 
+    <section class="checkpoint" aria-label="Latest saved progress">
+      <h2>Latest saved progress</h2><p id="latest-progress"></p>
+      <span class="small">A saved research checkpoint; the page updates when its ledger is rebuilt.</span>
+    </section>
+
     <details class="coverage-section">
       <summary>Compare progress across all seven routes</summary>
       <p class="small">Counts describe recorded work, not the probability of a solution. A shortlist is a proposed next test, not a running job.</p>
@@ -47,6 +52,8 @@
         <div class="detail-topline"><span id="detail-kind" class="kind-label"></span><span id="detail-status" class="status"></span></div>
         <h2 id="detail-title"></h2>
         <p id="detail-description" class="detail-description"></p>
+        <div id="selection-filter-notice" class="selection-filter-notice" hidden><p>The selected branch is outside the current filter.</p><button id="reveal-selected" type="button">Show selected branch</button></div>
+        <section class="decision-action"><h3>What to do with this result</h3><p id="detail-action"></p></section>
         <section class="requirement"><h3>Must be true</h3><p id="detail-rule"></p></section>
         <details id="rule-path-panel" class="rule-path-panel" open>
           <summary>Rules along this branch</summary>

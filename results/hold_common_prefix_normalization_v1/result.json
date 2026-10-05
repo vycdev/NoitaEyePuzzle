@@ -1,0 +1,102 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "scope": "synthetic only; no actual inputs or prior numeric results used",
+  "forward_roundtrips": [
+    {
+      "size": 1,
+      "prefix_card": 0,
+      "original_hold": 1,
+      "normalized_hold": 0,
+      "support_size_preserved": true,
+      "normalized_hold_not_in_support": true,
+      "common_post_event_reset": true,
+      "suffix_ciphertexts_match": true,
+      "body_count": 3,
+      "event_count": 74
+    },
+    {
+      "size": 7,
+      "prefix_card": 13,
+      "original_hold": 14,
+      "normalized_hold": 13,
+      "support_size_preserved": true,
+      "normalized_hold_not_in_support": true,
+      "common_post_event_reset": true,
+      "suffix_ciphertexts_match": true,
+      "body_count": 3,
+      "event_count": 74
+    },
+    {
+      "size": 27,
+      "prefix_card": 82,
+      "original_hold": 0,
+      "normalized_hold": 82,
+      "support_size_preserved": true,
+      "normalized_hold_not_in_support": true,
+      "common_post_event_reset": true,
+      "suffix_ciphertexts_match": true,
+      "body_count": 3,
+      "event_count": 74
+    },
+    {
+      "size": 82,
+      "prefix_card": 0,
+      "original_hold": 1,
+      "normalized_hold": 0,
+      "support_size_preserved": true,
+      "normalized_hold_not_in_support": true,
+      "common_post_event_reset": true,
+      "suffix_ciphertexts_match": true,
+      "body_count": 3,
+      "event_count": 74
+    }
+  ],
+  "converse_roundtrips": [
+    {
+      "size": 1,
+      "prefix_card": 13,
+      "chosen_first_code": 42,
+      "first_emission_is_c": true,
+      "post_first_deck_identity": true,
+      "support_excludes_hold": true,
+      "body_count": 3,
+      "suffix_ciphertexts_match": true
+    },
+    {
+      "size": 7,
+      "prefix_card": 82,
+      "chosen_first_code": 81,
+      "first_emission_is_c": true,
+      "post_first_deck_identity": true,
+      "support_excludes_hold": true,
+      "body_count": 3,
+      "suffix_ciphertexts_match": true
+    },
+    {
+      "size": 27,
+      "prefix_card": 0,
+      "chosen_first_code": 65,
+      "first_emission_is_c": true,
+      "post_first_deck_identity": true,
+      "support_excludes_hold": true,
+      "body_count": 3,
+      "suffix_ciphertexts_match": true
+    },
+    {
+      "size": 82,
+      "prefix_card": 13,
+      "chosen_first_code": 33,
+      "first_emission_is_c": true,
+      "post_first_deck_identity": true,
+      "support_excludes_hold": true,
+      "body_count": 3,
+      "suffix_ciphertexts_match": true
+    }
+  ],
+  "no_shared_prefix_control": {
+    "first_outputs_differ": true,
+    "post_event_decks_differ": true,
+    "scope_excludes_no_shared_prefix": true
+  },
+  "elapsed_seconds": 0.0
+}

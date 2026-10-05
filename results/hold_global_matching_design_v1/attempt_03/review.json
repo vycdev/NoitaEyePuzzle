@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "producer_source_sha256": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+  "controls_sha256": "2170d001327c157692b88cde5e2fa4eb71eeb5de5d24aa06b83c7958b3e53583",
+  "scope": "Synthetic source/control audit only; no actual data accessed.",
+  "source_review": {
+    "verified_functions": [
+      "ceiling_moment",
+      "cycle_tables",
+      "evaluate",
+      "exact_oracle",
+      "partition_bound"
+    ],
+    "top_m_cross_pair_relaxation": true,
+    "top_choose_m2_rest_pair_relaxation": true,
+    "nonheavy_reuse_between_cycles": "Explicit relaxed DP does not track nonheavy identities; it imposes distinct filler within each cycle only."
+  },
+  "tiny_cases_independently_replayed": [
+    {
+      "case": 0,
+      "labels": 2,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 1,
+      "labels": 3,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 2,
+      "labels": 4,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 4
+    },
+    {
+      "case": 3,
+      "labels": 5,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 4,
+      "labels": 6,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 4
+    },
+    {
+      "case": 5,
+      "labels": 7,
+      "baseline": 5,
+      "enhanced": 5,
+      "exact": 6
+    },
+    {
+      "case": 6,
+      "labels": 2,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 7,
+      "labels": 3,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 8,
+      "labels": 4,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 4
+    },
+    {
+      "case": 9,
+      "labels": 5,
+      "baseline": 4,
+      "enhanced": 5,
+      "exact": 5
+    },
+    {
+      "case": 10,
+      "labels": 6,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 5
+    },
+    {
+      "case": 11,
+      "labels": 7,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 6
+    },
+    {
+      "case": 12,
+      "labels": 2,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 13,
+      "labels": 3,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 14,
+      "labels": 4,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 15,
+      "labels": 5,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 5
+    },
+    {
+      "case": 16,
+      "labels": 6,
+      "baseline": 5,
+      "enhanced": 5,
+      "exact": 5
+    },
+    {
+      "case": 17,
+      "labels": 7,
+      "baseline": 4,
+      "enhanced": 5,
+      "exact": 6
+    },
+    {
+      "case": 18,
+      "labels": 2,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 19,
+      "labels": 3,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 20,
+      "labels": 4,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 4
+    },
+    {
+      "case": 21,
+      "labels": 5,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 4
+    },
+    {
+      "case": 22,
+      "labels": 6,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 5
+    },
+    {
+      "case": 23,
+      "labels": 7,
+      "baseline": 4,
+      "enhanced": 5,
+      "exact": 5
+    },
+    {
+      "case": 24,
+      "labels": 2,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 25,
+      "labels": 3,
+      "baseline": 3,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 26,
+      "labels": 4,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 4
+    },
+    {
+      "case": 27,
+      "labels": 5,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 5
+    },
+    {
+      "case": 28,
+      "labels": 6,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 4
+    },
+    {
+      "case": 29,
+      "labels": 7,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 5
+    },
+    {
+      "case": 30,
+      "labels": 2,
+      "baseline": 2,
+      "enhanced": 2,
+      "exact": 2
+    },
+    {
+      "case": 31,
+      "labels": 3,
+      "baseline": 2,
+      "enhanced": 3,
+      "exact": 3
+    },
+    {
+      "case": 32,
+      "labels": 4,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 4
+    },
+    {
+      "case": 33,
+      "labels": 5,
+      "baseline": 3,
+      "enhanced": 4,
+      "exact": 5
+    },
+    {
+      "case": 34,
+      "labels": 6,
+      "baseline": 4,
+      "enhanced": 4,
+      "exact": 5
+    },
+    {
+      "case": 35,
+      "labels": 7,
+      "baseline": 5,
+      "enhanced": 6,
+      "exact": 6
+    }
+  ],
+  "singleton_controls": {
+    "negative_baseline": 8,
+    "negative_enhanced": 12,
+    "positive_enhanced": 1
+  },
+  "non_singleton_strict_improvement": {
+    "cycle_length": 4,
+    "heavy_in_cycle": [],
+    "fillers": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "each_filler_residue_size": 3,
+    "baseline_floor": 3,
+    "all_occupant_floor": 4,
+    "exact_union_minimum": 4
+  },
+  "soundness": "For a chosen cycle and actual filler set, incidence I is at least I_min. Exact pair-overlap sum is at most M_upper because each cross/filler pair is bounded by its maximum nonzero-shift overlap. Thus support >= ceil(I^2/(I+2M)) >= ceil(I_min^2/(I_min+2M_upper)); the function is increasing in I and decreasing in M. Taking the max with existing valid floors is sound.",
+  "scope_limit": "DP allows nondesignated labels to be reused across different cycles, so the result remains a relaxation and not exact global assignment. It must not be presented as a realizable-key witness."
+}

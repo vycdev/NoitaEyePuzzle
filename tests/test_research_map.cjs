@@ -247,16 +247,20 @@ test('actual page script renders, selects details, filters, and pins through DOM
 
   assert.equal(document.getElementById('detail-title').textContent, modelRootTitle());
   assert.equal(document.getElementById('family-count').textContent, '7');
+  assert.ok(document.getElementById('latest-progress').textContent.includes(data.history[0].summary));
 
   const tree = document.getElementById('tree');
   const stationary = tree.querySelector('[data-node="stationary"]');
   assert.ok(stationary, 'root route should render');
   stationary.dispatch('click');
   assert.equal(document.getElementById('detail-title').textContent, 'Does each symbol have a fixed meaning?');
+  assert.equal(document.getElementById('detail-action').textContent, data.statuses.open.action);
+  assert.ok(document.getElementById('child-options').textContent.includes(data.nodes.find(node => node.id === 'single-character').rule));
 
   const search = document.getElementById('search');
   search.value = 'full-book Finnish plant';
   search.dispatch('input');
+  assert.equal(document.getElementById('selection-filter-notice').hidden, true, 'selected ancestor is still in this result path');
   let variable = tree.querySelector('[data-node="variable-units"]');
   assert.ok(variable, 'search should expose the calibration node with its path');
   variable.dispatch('click');
@@ -299,6 +303,13 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('detail-title').textContent, 'Other nonlinear or hidden-state updates');
   assert.ok(tree.querySelector('[data-node="higher-state"]'), 'cross-branch navigation reveals its target');
   assert.equal(document.activeElement.dataset.node, 'higher-state', 'navigation restores keyboard focus');
+  search.value = 'HOMOPHONIC_NEWTON_SCREEN.md';
+  search.dispatch('input');
+  assert.equal(document.getElementById('selection-filter-notice').hidden, false, 'hidden selection has an explicit notice');
+  document.getElementById('reveal-selected').dispatch('click');
+  assert.equal(search.value, '');
+  assert.equal(document.getElementById('selection-filter-notice').hidden, true);
+  assert.ok(tree.querySelector('[data-node="higher-state"]'));
 });
 
 function modelRootTitle() { return data.nodes.find(node => node.parent === null).title; }

@@ -1,0 +1,42 @@
+{
+    "status":  "STARTED",
+    "task":  "apply frozen hold occupant bound to synthetic attempt_02 plants",
+    "bound_source":  "scripts/hold_occupant_bound.py",
+    "bound_source_sha256":  "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "wrapper_source":  "results/hold_occupant_physical_v1/bound_apply_v1/apply_bound.py",
+    "wrapper_source_sha256":  "68d7fad08b87f533f5211a7958dfcf04dbac5631c48da19abb415d4a700a0971",
+    "plants":  "results/hold_occupant_physical_v1/attempt_02/plants.json",
+    "plants_sha256":  "35b8d07859b700c2bf61be7cab5a2f2d8251412fe61349995a086ba4c77e85b1",
+    "plants_completion":  "results/hold_occupant_physical_v1/attempt_02/COMPLETION.json",
+    "plants_completion_sha256":  "2e74260ef10b02ab2599088dc1ae4180afa0828174b47a584439930a67320b46",
+    "menu":  [
+                 {
+                     "cycle_lengths":  [
+                                           2,
+                                           3,
+                                           5,
+                                           7,
+                                           11,
+                                           13,
+                                           17,
+                                           24
+                                       ],
+                     "name":  "eight_cycles",
+                     "seed":  202610061
+                 },
+                 {
+                     "cycle_lengths":  [
+                                           2,
+                                           3,
+                                           77
+                                       ],
+                     "name":  "long_cycle",
+                     "seed":  202610062
+                 }
+             ],
+    "limits":  {
+                   "no_actual_input":  true,
+                   "max_seconds_per_process":  60,
+                   "designated_count":  8
+               }
+}

@@ -1,0 +1,70 @@
+{
+  "status": "STARTED",
+  "attempt": 2,
+  "preserved_prior_attempt": "../attempt_01_failure.json",
+  "prior_failure_sha256": "8c2de0d4fcdf9eb9b501a254f097030f90f6c2f1a30b4a74b28c810b831ebb4c",
+  "prior_menu_sha256": "edd9e9361a1f2d5a2f3b5d32d9bf3fc156c180dd4fe79502bf0c747d6ebe0221",
+  "scope": "Synthetic physical calibration only. No actual input, raw corpus, ninth message, private fixture, or old numeric result read.",
+  "model": {
+    "deck_size": 83,
+    "hold_position": 0,
+    "event": "emit selected card; swap it with fixed hold; apply B with B[hold]=hold",
+    "initial_deck": "one random common deck; same deck reset independently for every body",
+    "plaintext_support": "one arbitrary shared support of exactly 27 nonheld positions",
+    "body_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ]
+  },
+  "frozen_plants": [
+    {
+      "name": "eight_cycles",
+      "seed": 202610061,
+      "cycle_lengths": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        24
+      ]
+    },
+    {
+      "name": "long_cycle",
+      "seed": 202610062,
+      "cycle_lengths": [
+        2,
+        3,
+        77
+      ]
+    }
+  ],
+  "verification_menu": [
+    "save complete keys, support, plaintext/ciphertext/frame streams, times and move trace",
+    "independent literal event replay for 914 events per plant; hold-after-swap card must equal emitted card since B fixes hold",
+    "verify B^t(frame_label)=plaintext_position for all events",
+    "reconstruct frame time sets; translated residue unions equal actual plaintext addresses and total support<=27",
+    "verify every nonheld coordinate is observed"
+  ],
+  "limits": {
+    "runtime_seconds": 60,
+    "actual_input_read": false,
+    "bound_solver_run": false,
+    "new_key_search": false
+  },
+  "source_sha256": {
+    "run_plants.py": "e1d0e44ee3c7e96aec513b4471f7433ed8f580d3f71d65d867cd3815bf615044",
+    "design.md": "7f88f8dff01965914774f4fa3beee24ec26a98373f275592f90faefd6f198ec1",
+    "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md": "74c496fc3ce49a98524face07ac809a3fc1d84b025bd8cedafe2436690379f37",
+    "notes/GENERAL_ORBITS.md": "a52a897f062f84e4fb7adae5b8490e1530ac085bd662a4bf306d6e8e15842974",
+    "scripts/general_orbit_probe.py": "31df6a9f0d4fb3fcdd848f400507738305053a0624451eb965344f9ac0b99fcc"
+  }
+}

@@ -1,0 +1,35 @@
+{
+    "status":  "PASS",
+    "bound_source_sha256":  "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "wrapper_source_sha256":  "68d7fad08b87f533f5211a7958dfcf04dbac5631c48da19abb415d4a700a0971",
+    "plants_sha256":  "35b8d07859b700c2bf61be7cab5a2f2d8251412fe61349995a086ba4c77e85b1",
+    "actual_data_read":  false,
+    "plants":  [
+                   {
+                       "file":  "eight_cycles.json",
+                       "status":  "PASS",
+                       "baseline":  20,
+                       "enhanced":  22,
+                       "actual_support":  27,
+                       "elapsed_seconds":  4.577999999997701,
+                       "per_cycle_floors_pass":  true,
+                       "output_sha256":  "49c4cdd9e91391232548a4121518d18997490fa73be84b1f0acdf2dceb0221cd"
+                   },
+                   {
+                       "file":  "long_cycle.json",
+                       "status":  "PASS",
+                       "baseline":  20,
+                       "enhanced":  23,
+                       "actual_support":  27,
+                       "elapsed_seconds":  4.735000000000582,
+                       "per_cycle_floors_pass":  true,
+                       "output_sha256":  "8b2accc64dd0ccde7120843af2183548104776e46219e481ae4fb1517d14aba0"
+                   }
+               ],
+    "assertions":  [
+                       "baseline \u003c= enhanced \u003c= planted support globally for each plant",
+                       "baseline and enhanced per-cycle floors \u003c= independently reconstructed actual cycle support",
+                       "all 914 recurrence checks and nonheld frame coordinates passed in each plant",
+                       "each process completed under 60 seconds"
+                   ]
+}

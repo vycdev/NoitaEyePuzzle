@@ -1,0 +1,12 @@
+{
+  "schema": "hold-global-moment-audit-v2",
+  "status": "STARTED",
+  "producer_source": "scripts/hold_occupant_bound.py",
+  "producer_source_sha256": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+  "controls": "results/hold_occupant_controls_v1/result.json",
+  "controls_sha256": "2170d001327c157692b88cde5e2fa4eb71eeb5de5d24aa06b83c7958b3e53583",
+  "verifier": "results/hold_global_matching_design_v1/attempt_02/audit_controls.py",
+  "verifier_sha256": "503a3ae82c3c7cec5ebdec6af883c40482cc610e84337f0b1808790763946601",
+  "menu": "Recompute 36 saved tiny controls, exact partition/address oracle, singleton 12-label controls and fixed non-singleton strict witness L4; source/formula review. No actual data.",
+  "criteria": "Producer equality and exact<=enhanced<=exact optimum; table floors <=L; explicitly scope cross-cycle filler reuse."
+}

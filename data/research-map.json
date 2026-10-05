@@ -5,31 +5,38 @@
   "statuses": {
     "open": {
       "label": "Open",
-      "meaning": "No decisive test of this declared branch; broader variants remain possible."
+      "meaning": "No decisive test of this declared branch; broader variants remain possible.",
+      "action": "Keep the branch open. State a finite model and a prediction that separates it from the alternatives before testing it."
     },
     "observed": {
       "label": "Verified observation",
-      "meaning": "A property of the archived representation, not a cipher identification."
+      "meaning": "A property of the archived representation, not a cipher identification.",
+      "action": "Use this observation as a constraint within its recorded representation and scope. It does not identify a cipher."
     },
     "compatible": {
       "label": "Compatible only",
-      "meaning": "A necessary condition or relaxation survives; no full key follows."
+      "meaning": "A necessary condition or relaxation survives; no full key follows.",
+      "action": "Continue with a stronger discriminating test. Passing a necessary condition supplies neither a key nor plaintext."
     },
     "inconclusive": {
       "label": "Inconclusive",
-      "meaning": "Capped or heuristic search supplied neither a solution nor exhaustive rejection."
+      "meaning": "Capped or heuristic search supplied neither a solution nor exhaustive rejection.",
+      "action": "Keep the hypothesis open. Improve the test or justify a new search budget; repeating the same capped search adds no exclusion."
     },
     "calibration": {
       "label": "Calibration only",
-      "meaning": "Constructed controls demonstrate limited solver or test capability; no Eye result."
+      "meaning": "Constructed controls demonstrate limited solver or test capability; no Eye result.",
+      "action": "Use these controls to assess the method. An Eye-data test needs its own frozen protocol and independent verification."
     },
     "excluded": {
       "label": "Scoped exclusion",
-      "meaning": "Only the complete assumptions and settings in this node are contradicted."
+      "meaning": "Only the complete assumptions and settings in this node are contradicted.",
+      "action": "Stop this exact variant. Reopen it only if a stated assumption or the evidence changes; broader parent branches remain open."
     },
     "deferred": {
       "label": "Deferred",
-      "meaning": "Do not repeat without a new discriminating prediction."
+      "meaning": "Do not repeat without a new discriminating prediction.",
+      "action": "Do not repeat this test yet. Reopen it when the specific missing rule, stronger constraint, or new prediction is supplied."
     }
   },
   "completionGates": [
@@ -40,6 +47,10 @@
     "Predictions that distinguish the mechanism from overfitting and accidental resemblance."
   ],
   "history": [
+    {
+      "date": "2026-10-05",
+      "summary": "Made child rules and result-specific next actions visible, with a latest-progress checkpoint and a notice when filters hide the selection. Added four branches: independently checked all-occupant controls, a synthetic common-prefix reduction, a provably dominated incidence test, and an underspecified dynamic wheel proposal. No new Eye plaintext or actual-data exclusion."
+    },
     {
       "date": "2026-10-05",
       "summary": "Two independent first-eight graph audits constrain hidden static wheels without plaintext alignment. There are 37 six-edge contradictions for Q={0,33..58}; a 78-endpoint two-hop certificate requires any containing cyclic interval to span at least 40 positions at every offset. Arbitrary step sets remain open. A modulo 101 source review proposes no new numeric test. A bounded unknown-step recovery calibration failed to recover either planted key; no actual key search followed."
@@ -837,7 +848,7 @@
       "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
       "observed": "The first-eight eight-designated-label bound independently requires at least 20 code positions for every valid hold, excluding supports of 19 or fewer. A 27-position model remains open. The historical all-nine four-heavy bound was 18; selected fixed partitions required 35 to 36.",
       "limits": "These necessary relaxations permit reuse of nondesignated labels between cycles and do not produce a base permutation, initial deck or plaintext. The new independent audit certifies the threshold 20, not exact values above it. Only the isolated, previously reused first eight bodies were tested.",
-      "next": "Require a new constraint that couples the remaining labels across cycles, with exact small controls and a physical plant. Repeating the completed 83-hold menu cannot resolve 27-position models.",
+      "next": "Check the shared-prefix normalization and stronger all-occupant bound under a fresh finite protocol. These new tools have synthetic controls only; the existing actual bound remains 20.",
       "evidence": [
         {
           "path": "notes/GENERAL_ORBITS.md",
@@ -860,7 +871,7 @@
       "rule": "For every cycle partition, assign each nonheld label exactly once to a distinct cycle address and sum exact unions of translated event-time residues. Minimize across all such assignments.",
       "observed": "The corrected controls require the exact support-2 positive witness, and separate the negative-case quantile bound 1, four-heavy bound 4 and exact optimum 6. Optimized and direct enumeration agree on 30 seeded small cases; a source review confirmed the repaired guards.",
       "limits": "This full exact-assignment solver has abstract small controls only. Exponential/factorial scaling remains unresolved. The separately tested eight-designated-label relaxation does not solve the full assignment problem.",
-      "next": "Find a scalable sound constraint for nondesignated labels that demonstrably strengthens the reviewed eight-label relaxation; check it against exact small instances and physical known-key plants before another Eye experiment.",
+      "next": "The all-occupant moment child of the same parent now strengthens synthetic cases while keeping a scalable relaxation. A full exact assignment still requires distinct label identities across cycles.",
       "evidence": [
         {
           "path": "results/hold_cycle_assignment_design_v1/DESIGN.md",
@@ -884,7 +895,7 @@
         }
       ],
       "description": "A stronger mathematical formulation with small controls; no actual cipher/key recovery.",
-      "focus": true
+      "focus": false
     },
     {
       "id": "hold-eight-label-calibration",
@@ -2102,6 +2113,130 @@
         {
           "id": "higher-state",
           "label": "Other nonlinear update rules"
+        }
+      ]
+    },
+    {
+      "id": "hold-all-occupant-moment",
+      "parent": "arbitrary-hold-base",
+      "title": "Count every occupant in each proposed cycle",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": true,
+      "description": "A stronger necessary support bound that includes the combined demands of nondesignated labels inside each cycle.",
+      "rule": "For a length-L cycle with a fixed subset H of eight designated labels, choose L-|H| distinct fillers. Lower-bound total incidence by the smallest eligible set sizes; upper-bound pair intersections using the largest eligible cross and filler-pair maxima. Apply the square-sum bound, then minimize over relaxed cycle partitions.",
+      "observed": "Independent implementations agree on all 36 small cases and their exact address/partition oracles. The twelve-label singleton example improves from 8 to 12; a non-singleton cycle floor improves from 3 to its exact minimum 4. Two physical 83-card plants improve from 20 to 22 and 20 to 23, both below planted support 27; all per-cycle floors and 914 frame recurrences per plant pass. No actual Eye application has been run.",
+      "limits": "The partition program still permits nondesignated labels to be reused between different cycles. Pair maxima need not be jointly attainable. This is a necessary lower bound, not a complete assignment, key or decoded message.",
+      "next": "Freeze a bounded first-eight protocol, checking the shared-prefix condition before using the reviewed normalization. Preserve caps as UNKNOWN and independently reproduce any resulting actual bound.",
+      "evidence": [
+        {
+          "path": "scripts/hold_occupant_bound.py",
+          "label": "Bound implementation and tiny controls"
+        },
+        {
+          "path": "results/hold_occupant_controls_v1/COMPLETION.json",
+          "label": "Frozen synthetic completion"
+        },
+        {
+          "path": "results/hold_global_matching_design_v1/attempt_03/review.json",
+          "label": "Independent exact-oracle and source audit"
+        },
+        {
+          "path": "results/hold_occupant_physical_v1/bound_apply_v1/COMPLETION.json",
+          "label": "Two full-size physical plants and support comparisons"
+        },
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Derivation, synthetic results and limits"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-exact-assignment-design",
+          "label": "The full assignment problem remains harder"
+        },
+        {
+          "id": "hold-common-prefix-normalization",
+          "label": "Potential reduction to one known held label"
+        }
+      ]
+    },
+    {
+      "id": "hold-common-prefix-normalization",
+      "parent": "arbitrary-hold-base",
+      "title": "A shared first output can fix the suffix hold",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": true,
+      "description": "A model equivalence may remove the unknown held-card label before a support test.",
+      "rule": "Every body shares one reset deck, emits the same first card c, swaps with a hold fixed by B, and uses a nonempty shared nonheld support. Drop the common first output and relabel coordinates by the common post-event deck; the suffix resets to identity and its held label is c.",
+      "observed": "An independent source review confirms that the forward construction preserves support size. The converse constructs a reset deck that prepends c to every suffix, proving equivalence within this model. Four forward and four converse synthetic cases cover support sizes 1, 7, 27 and 82 and cycle through prefix labels 0, 13 and 82; each uses three bodies. Unequal first outputs necessarily leave different cards at the fixed hold, so they cannot share the post-event reset.",
+      "limits": "No actual shared-prefix check or suffix support computation was performed here. The reduction need not preserve additional restrictions on the initial deck, key or first plaintext. It cannot be transferred to different first outputs, independent resets or a moving hold.",
+      "next": "Freeze a protocol that checks the actual shared-prefix condition. If it holds, rebuild suffix frames with local time zero and the known hold, run the reviewed support bound, and independently verify its result; do not merely delete old frame times.",
+      "evidence": [
+        {
+          "path": "results/hold_common_prefix_normalization_v1/DESIGN.md",
+          "label": "Forward gauge and constructive converse"
+        },
+        {
+          "path": "results/hold_common_prefix_normalization_v1/COMPLETION.json",
+          "label": "Synthetic physical roundtrip receipt"
+        },
+        {
+          "path": "results/hold_common_prefix_source_review_v1/review.json",
+          "label": "Independent algebra and controls-source review"
+        },
+        {
+          "path": "results/hold_common_prefix_source_review_v1/CORRECTION.json",
+          "label": "Correction: unequal outputs force unequal post-event decks"
+        }
+      ]
+    },
+    {
+      "id": "hold-incidence-dominated",
+      "parent": "arbitrary-hold-base",
+      "title": "Single-residue incidence cannot beat the existing bound",
+      "kind": "test",
+      "status": "deferred",
+      "description": "A pre-run dimensional check prevents another uninformative experiment.",
+      "rule": "Within each cycle, a shared time residue requires distinct support positions for every label containing it. Sum the maximum single-residue incidence over a partition assigning each of the 82 labels exactly once, then minimize over partitions.",
+      "observed": "The relaxation admits one 82-cycle. For eight nonempty bodies containing 914 events, its single-cycle cost is at most sum ceil(n_b/82), which is at most 19. Consequently this relaxation cannot improve the independently certified bound of 20. No Eye run was needed.",
+      "limits": "This establishes a ceiling on this proposed relaxation, not an upper bound on the true required support. Coupling multiple residues or address choices can produce stronger bounds.",
+      "next": "Do not run the incidence-only formula on this snapshot. Use an argument that constrains several residue demands together, such as the all-occupant moment bound.",
+      "evidence": [
+        {
+          "path": "results/hold_all_label_incidence_design_v1/DESIGN.md",
+          "label": "Soundness and analytic dominance proof"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-all-occupant-moment",
+          "label": "A stronger bound combines demands across residues"
+        }
+      ]
+    },
+    {
+      "id": "wheel-reading-specification",
+      "parent": "higher-state",
+      "title": "Wheel-reading instructions need a complete transition rule",
+      "kind": "gate",
+      "status": "deferred",
+      "description": "The reported 891-bit output motivates a possible dynamic read-head model, but does not yet specify a reproducible decoder.",
+      "rule": "Declare wheel contents and order, all orientation-to-operation transitions, the straight-eye operation, reset state, output emission and bit framing. Freeze a finite model before deriving a test.",
+      "observed": "A bounded review of issue #169 and its linked author discussion found a reported bit length and partial interpretation, without the transition/output specification needed to reproduce it. No experiment followed.",
+      "limits": "Static additive-wheel bounds and the existing Bacon or turtle screens do not reject this different mechanism. Missing historical provenance is not a reason to reject a clearly specified empirical model.",
+      "next": "Supply or explicitly propose the missing deterministic rules, demonstrate a known-answer control, and identify a falsifiable prediction. Keep the broad hidden-state route open.",
+      "evidence": [
+        {
+          "path": "results/wheel_reading_spec_review_v1/review.json",
+          "label": "Primary-source links, specification gaps and scope"
+        }
+      ],
+      "related": [
+        {
+          "id": "hidden-additive-wheel",
+          "label": "Static additive wheels have different assumptions"
         }
       ]
     }

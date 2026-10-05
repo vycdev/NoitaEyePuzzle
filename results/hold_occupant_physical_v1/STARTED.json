@@ -1,0 +1,67 @@
+{
+  "status": "STARTED",
+  "scope": "Synthetic physical calibration only. No actual input, raw corpus, ninth message, private fixture, or old numeric result read.",
+  "model": {
+    "deck_size": 83,
+    "hold_position": 0,
+    "event": "emit selected card; swap with fixed hold; apply B with B[hold]=hold",
+    "initial_deck": "one random common deck; same deck reset independently for every body",
+    "plaintext_support": "one arbitrary shared support of exactly 27 nonheld positions",
+    "body_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ]
+  },
+  "frozen_plants": [
+    {
+      "name": "eight_cycles",
+      "seed": 202610061,
+      "cycle_lengths": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        24
+      ]
+    },
+    {
+      "name": "long_cycle",
+      "seed": 202610062,
+      "cycle_lengths": [
+        2,
+        3,
+        77
+      ]
+    }
+  ],
+  "frozen_verification_menu": [
+    "save base cycles/permutation, common initial deck, support, plaintext/ciphertext/frame streams, frame times and move trace",
+    "literal independent event-by-event move replay for all 914 events in each plant",
+    "verify B^t(frame_label)=plaintext_position at every event after per-body reset",
+    "reconstruct T_x and verify per-cycle translated residue unions exactly equal observed plaintext addresses and total <=27",
+    "verify all 82 nonheld frame coordinates are observed"
+  ],
+  "limits": {
+    "runtime_seconds": 60,
+    "actual_input_read": false,
+    "bound_solver_run": false,
+    "new_key_search": false
+  },
+  "source_sha256": {
+    "run_plants.py": "0484775fd2565057ee0549c7c87850ebe918dc302bf1c9dccbf2ef727afb6c35",
+    "DESIGN.md": "7f88f8dff01965914774f4fa3beee24ec26a98373f275592f90faefd6f198ec1",
+    "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md": "74c496fc3ce49a98524face07ac809a3fc1d84b025bd8cedafe2436690379f37",
+    "notes/GENERAL_ORBITS.md": "a52a897f062f84e4fb7adae5b8490e1530ac085bd662a4bf306d6e8e15842974",
+    "scripts/general_orbit_probe.py": "31df6a9f0d4fb3fcdd848f400507738305053a0624451eb965344f9ac0b99fcc",
+    "results/hold_assignment_physical_calibration_v1/DESIGN.md": "a13b75c06e2f9ceb0779c7a2d41e60fd5190088deeb22b6f59c0d6e6f18cdfa6"
+  }
+}

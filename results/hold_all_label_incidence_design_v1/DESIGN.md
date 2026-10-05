@@ -1,0 +1,7 @@
+﻿# Incidence-only cycle support relaxation and analytic dominance
+
+For a cycle C of length L, let A_x=T_x mod L. If r belongs to A_x, the support union for coordinate x contains r-a_x. The addresses a_x are distinct within a cycle, so for any fixed r, the positions r-a_x are distinct across all labels x with r in A_x. Thus exact cycle support is at least `max_r c_r`, where c_r counts labels whose residue set contains r.
+
+Minimizing the sum of these floors over all partitions of the 82 labels into cycle-sized blocks is a sound global assignment-aware relaxation: every label is assigned once, and labels cannot be reused across blocks. But the partition with one length-82 cycle is always admissible to the relaxation. Its cost is at most the maximum number of observed body-local event times congruent to a residue modulo 82. With eight nonempty bodies of total length 914, this is at most `sum_b ceil(n_b/82) <= floor((914-8)/82)+8 = 19`. Therefore this incidence-only relaxation cannot exceed 19 and cannot strengthen an independently certified lower bound of 20 on the same 8-body instance. Any residue-weighted dual using the same cycle maxima is likewise bounded by this single-cycle candidate. Improving the actual bound requires constraints that couple address translations across residues/cycles beyond one-residue incidence maxima.
+
+The synthetic tests verify the floor against exact injective address assignment on small cycles and reproduce a fresh literal fixed-hold physical plant with 8 bodies. No actual data is read.

@@ -126,6 +126,7 @@
     $('tree').replaceChildren(list);
     $('tree').scrollTop = scroll;
     $('empty-state').hidden = result.matches.size !== 0;
+    $('selection-filter-notice').hidden = !filtered || result.visible.has(selected);
     $('filter-count').textContent = filtered ? result.matches.size + ' matching nodes · parent paths retained' : 'Expand a property; select a node to inspect its rule and evidence.';
   }
   function renderDetails() {
@@ -141,6 +142,7 @@
     $('detail-kind').textContent = kinds[node.kind];
     $('detail-status').className = 'status ' + node.status;
     $('detail-status').textContent = data.statuses[node.status].label;
+    $('detail-action').textContent = data.statuses[node.status].action;
     $('selection-announcement').textContent = 'Selected: ' + node.title + '. ' + data.statuses[node.status].label + '. Details and evidence updated.';
     for (const [target, field] of [['detail-title', 'title'], ['detail-description', 'description'],
       ['detail-rule', 'rule'], ['detail-observed', 'observed'], ['detail-limits', 'limits'], ['detail-next', 'next']]) {
@@ -164,7 +166,8 @@
       const button = element('button', 'child-option');
       button.type = 'button';
       button.dataset.child = child.id;
-      button.append(element('span', '', child.title), statusBadge(child.status));
+      button.append(element('span', '', child.title), statusBadge(child.status),
+        element('span', 'child-rule', child.rule));
       button.addEventListener('click', () => navigate(child.id));
       li.append(button); options.append(li);
     });
@@ -207,6 +210,7 @@
   }
   $('search').addEventListener('input', renderTree);
   $('status-filter').addEventListener('change', renderTree);
+  $('reveal-selected').addEventListener('click', () => navigate(selected));
   $('expand-all').addEventListener('click', () => { model.children.forEach((kids, id) => { if (kids.length) expanded.add(id); }); renderTree(); });
   $('collapse-all').addEventListener('click', () => { $('search').value = ''; $('status-filter').value = 'all'; expanded.clear(); expanded.add(model.root.id); renderTree(); });
   $('pin').addEventListener('click', () => {
@@ -223,6 +227,7 @@
   });
   addEventListener('hashchange', () => { if (model.byId.has(location.hash.slice(1))) select(location.hash.slice(1)); });
   $('updated').textContent = 'Updated ' + data.updated;
+  $('latest-progress').textContent = data.history[0].date + ' — ' + data.history[0].summary;
   $('root-rule').textContent = model.root.rule;
   $('family-count').textContent = data.nodes.filter(node => node.kind === 'route').length;
   $('test-count').textContent = data.nodes.filter(node => ['method', 'test'].includes(node.kind)).length;

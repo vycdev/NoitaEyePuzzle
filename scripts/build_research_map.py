@@ -10,6 +10,9 @@ OUTPUT = ROOT / 'research-map.html'
 
 
 def validate(data):
+    for status, definition in data['statuses'].items():
+        if not isinstance(definition.get('action'), str) or not definition['action'].strip():
+            raise ValueError('Missing decision guidance: ' + status)
     nodes = data['nodes']
     ids = [node['id'] for node in nodes]
     if len(ids) != len(set(ids)) or any(not re.fullmatch(r'[a-z][a-z0-9-]*', value) for value in ids):

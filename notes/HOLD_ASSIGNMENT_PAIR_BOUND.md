@@ -132,3 +132,52 @@ The corrected runner SHA is
 An [independent review addendum](../results/hold_assignment_first_eight_driver_review_v1/review_addendum.json)
 checks both repairs and corrects its earlier inaccurate warning about direct
 child writes: the children print to logs, while the parent writes records.
+
+## All-occupant follow-up: synthetic only
+
+The [new bound](../scripts/hold_occupant_bound.py) counts the combined demands
+of every proposed occupant inside a cycle. For a fixed designated subset H
+in a length-L cycle, choose m=L-|H| distinct fillers from pool U. Let s_x be
+the residue-set size and M_xy the maximum pair intersection at a nonzero
+relative translation. A lower bound I_min on total incidence is the sum of
+designated sizes plus the m smallest filler sizes. An upper bound M_upper
+on pair intersections is the sum of H-H maxima, the m largest H-to-filler
+aggregate scores, and the largest choose(m,2) filler-pair maxima.
+
+The cycle needs at least `ceil(I_min^2/(I_min+2*M_upper))` positions. The
+ratio increases with incidence and decreases with pair overlap, so separately
+relaxing the two quantities is sound. Take its maximum with the existing
+cycle floor. The partition program still permits filler reuse between cycles;
+this is not an exact assignment or key witness.
+
+An [independent implementation](../results/hold_global_matching_design_v1/attempt_03/review.json)
+reproduces all 36 small cases, cycle tables and exact partition/address oracles.
+The twelve-label singleton bound rises from 8 to 12. A non-singleton cycle
+example rises from 3 to its exact minimum 4. Failed verifier attempts remain
+preserved: the first omitted the H-H pair term, and a later attempt had an
+incorrect repository path. The passing audit includes the missing term.
+
+Two [physical plants](../results/hold_occupant_physical_v1/bound_apply_v1/COMPLETION.json)
+each use 83 cards, eight reset bodies, 914 events and a shared support of 27.
+Their base partitions are 2+3+5+7+11+13+17+24 and 2+3+77. Global bounds rise
+from 20 to 22 and from 20 to 23, respectively. All per-cycle floors remain
+below the literal planted support, and both frame recurrences pass. These
+values describe constructed plants, not the Eye messages.
+
+A separate [common-prefix equivalence](../results/hold_common_prefix_normalization_v1/DESIGN.md)
+shows that if every body starts with the same card c, its common post-event
+deck can be the suffix reset. Relabeling positions by that deck makes the
+reset identity and the held label c. Support size is preserved; a constructive
+converse prepends c using one code position in the nonempty support. Four
+forward and four converse physical cases check this transform. It need not
+preserve extra constraints on a known initial deck or first plaintext.
+A separate [source review](../results/hold_common_prefix_source_review_v1/review.json)
+confirms the algebra; its [correction](../results/hold_common_prefix_source_review_v1/CORRECTION.json)
+notes that unequal first outputs necessarily leave unequal cards at the hold.
+No actual shared-prefix check or suffix-bound run was performed here.
+
+The competing [single-residue incidence relaxation](../results/hold_all_label_incidence_design_v1/DESIGN.md)
+cannot improve the current actual bound: its admissible single-82-cycle
+candidate costs at most `sum ceil(n_b/82) <= 19` for eight nonempty bodies
+totalling 914 events. This is a ceiling on the proposed relaxation, not on
+the true required support. It is deferred without an Eye experiment.

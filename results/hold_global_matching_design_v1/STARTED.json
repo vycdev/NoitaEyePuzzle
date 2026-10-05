@@ -1,0 +1,17 @@
+﻿{
+    "schema":  "hold-global-moment-audit-v1",
+    "status":  "STARTED",
+    "producer_source":  "scripts/hold_occupant_bound.py",
+    "producer_source_sha256":  "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "control_result":  "results/hold_occupant_controls_v1/result.json",
+    "verifier":  "results/hold_global_matching_design_v1/audit_controls.py",
+    "verifier_sha256":  "a1fe1af43148869aca3fb2f82c0fe737bceb56a36eb582a70be98c90655ddebf",
+    "menu":  {
+                 "singleton_controls":  "Recompute 12-label singleton negative baseline/enhanced and positive enhanced floors.",
+                 "producer_controls":  "Exactly 36 saved cases; independently recompute all cycle table entries, relaxed DP values, and exhaustive exact partition/address optimum.",
+                 "non_singleton_witness":  "Fixed L=4, 8 designated size-4 sets and 4 nondesignated size-3 sets; compare baseline cycle floor, all-occupant floor, and literal address minimum."
+             },
+    "criteria":  "No bound may exceed exact optimum; producer values/tables must match; scope must state nondesignated reuse between cycles.",
+    "no_actual_input":  true,
+    "max_runtime_seconds":  60
+}

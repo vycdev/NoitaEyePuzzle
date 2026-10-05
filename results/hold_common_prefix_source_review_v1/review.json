@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SOURCE_ONLY",
+  "source_hashes": {
+    "DESIGN.md": "982d26cf97873ef0e06b348764f18fea4d4f7fc02303f466f20f025098af6dac",
+    "run_controls.py": "d71fcd4dde5df33aa6b64cc7dd6de05a956668a83892fe59cf6dc85d75a12638"
+  },
+  "scope": "Algebra/source review only. No result.json or input/numeric data read; run_controls.py not executed. No actual-input applicability claim.",
+  "proof_review": {
+    "forward": "Given shared initial deck/reset and same emitted first card c, the selected initial position a is unique. Swapping a with common hold h places c at h; B[h]=h preserves it. Thus post-event deck E is common. Relabel old position p by card E[p]; this bijection sends reset E to identity, base B to B\u2032(E[p])=E(B[p]), and support P to E(P). Since E[h]=c, B\u2032 fixes c; if h is excluded from support, c is excluded from transformed support. Suffix ciphertext is preserved event by event.",
+    "converse": "For any normalized B\u2032 fixing c and nonempty P\u2032 excluding c, choose a in P\u2032, set E[p]=B\u2032[p], and form initial D0 by swapping E positions a,c. The first selection at a emits E[c]=c; the swap restores E and B\u2032 maps the resulting deck to identity. Remaining events then follow the normalized key exactly. This establishes existence without fixing the first plaintext beyond its membership in support.",
+    "scope": "Equivalence is conditional on a shared first emitted card under one common initial deck, hold, base permutation, and support model; it does not quantify over the full prefix-label Cartesian product and does not establish that the actual messages have this property."
+  },
+  "controls_source_review": {
+    "coverage": "The source defines four forward and four converse cases, cycling four support sizes against three prefix labels; it is not a full crossproduct. It checks support cardinality/exclusion, common post-event deck and suffix ciphertext roundtrip, plus a differing-prefix scope counterexample.",
+    "not_executed": true
+  },
+  "caveats": [
+    "A known first plaintext code can constrain the converse choice a; the unconditional converse only assumes a is some member of nonempty support.",
+    "The actual Eye marker policy must confirm the first symbol is an ordinary emitted support value and that all bodies share the modeled reset/hold/base. If a marker is external or exempt, the reduction does not apply as written.",
+    "The differing-prefix control illustrates that common-reset reduction is unavailable in general when first outputs differ; it does not prove every differing-prefix pair yields distinct post-event states."
+  ]
+}
