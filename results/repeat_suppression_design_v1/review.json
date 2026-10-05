@@ -1,0 +1,30 @@
+﻿{
+  "status": "PASS_SYNTHETIC_DESIGN_ONLY",
+  "question": "Can a fixed small rank alphabet under one unknown static order explain a repeat-free 83-symbol stream through previous-symbol deletion?",
+  "model": {
+    "alphabet": "83 symbols with a hidden fixed total order pi",
+    "state": "previous visible symbol x",
+    "encoder": "emit the d-th symbol of pi with x deleted; d belongs to one fixed rank set A subset {0..81}, |A|=k",
+    "decoder": "given pi and initial seed x, recover d as the position of current y in pi with x deleted; then set x=y",
+    "repeat_rule": "y cannot equal x"
+  },
+  "necessary_invariant": {
+    "derivation": "Let p(z) be the position of z in pi. The deleted-alphabet rank is d=p(y)-1[p(x)<p(y)]. Therefore p(y) is either d or d+1. For every event d in A, so every target symbol y lies at a position in A union (A+1).",
+    "order_free_bound": "The number of distinct symbols appearing as event targets is at most |A union (A+1)| <= 2k, for every hidden order and every seed.",
+    "contiguous_special_case": "For A={0,...,k-1}, target positions are contained in {0,...,k}, so the target-symbol count is at most k+1.",
+    "limits": "Necessary only. Passing the target-count ceiling does not imply a suitable order exists; order, seed, and actual digits remain unidentified. The premise is one static order and one fixed rank set shared across all bodies."
+  },
+  "prior_work_overlap": [
+    "Exact primitive duplicate: notes/TRIANGULAR_DECODER.md and scripts/triangular_decoder_probe.py implement c=d+[d>=s] / d=c-[c>s] for numeric and complemented numeric orders, using the full radix82 digit set and frozen byte framings. They already establish reversibility and explicitly say arbitrary shuffled orders are outside that run.",
+    "Adjacent guarded-pair notes/scripts also exploit the no-immediate-repeat observation, but for selected-rank deck transitions and rank-1 exclusions; they do not test a previous-symbol-deleted alphabet under an arbitrary static symbol order.",
+    "The new contribution is only a key-independent support invariant for the previously untested combination of an arbitrary static order and a fixed low-cardinality digit book. It is not a new decoder primitive or historical identification."
+  ],
+  "synthetic_controls": {
+    "artifact": "results/repeat_suppression_design_v1/synthetic_result.json",
+    "positive": "2,000 events round-trip under a random fixed order and ranks 0..26; all targets occupy the first 28 ordered positions.",
+    "arbitrary_rankbook_positive": "2,000 events round-trip under a random fixed order and a random fixed 27-rank book; every target lies in A union (A+1).",
+    "negative": "A repeat-free 250-event cycle targets all 83 symbols; it violates the order-free ceiling for every rank book of size 27 or 41, regardless of static order."
+  },
+  "actual_status": "Not tested. No actual input, screen result, raw file, corpus, ninth body, or private fixture was opened.",
+  "next_discriminating_test": "If authorized separately, count distinct event-target labels on a frozen stream. More than 54 targets rules out every fixed rank book of size 27 under every static symbol order; more than 28 rules out the contiguous low-rank book 0..26. This alone cannot distinguish larger books or message-specific order/book policies."
+}

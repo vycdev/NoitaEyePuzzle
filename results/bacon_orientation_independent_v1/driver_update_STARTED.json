@@ -1,0 +1,17 @@
+﻿{
+    "scope":  "read-only current-driver intersection audit on existing saved synthetic plants",
+    "status":  "STARTED",
+    "hashes":  {
+                   "source":  "5234d5c9b7014dd1b23f901e792641b204bc3dd24e9588acf058303a5288f871",
+                   "old_driver_snapshot":  "6de81e8aad9172c10bdffc463dbee5803eb963eb985b2f8da9cb70dd079b6416",
+                   "current_driver":  "7117b6fb6b93ab4bb80d4808463f24905ff137871da3f6f709e48632716b587f",
+                   "saved_plants":  "822aaea3cf7bfe0ee9b82d2cd0609f3c96f7757c5d0b4d5bbf2ec3d0308d5346"
+               },
+    "checks":  [
+                   "compare full record from current driver.frame against independent literal string groups for all 2400 settings per plant",
+                   "recompute per-body survival and intersection of passing direction/phase pairs across 8 bodies",
+                   "independent invalid-word predicate: a complete 5-bit word is invalid iff its first two bits are 11",
+                   "check saved planted payload codes"
+               ],
+    "forbidden":  "No actual input or actual result opened."
+}

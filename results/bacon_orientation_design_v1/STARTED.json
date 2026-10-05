@@ -1,0 +1,29 @@
+﻿{
+    "status":  "STARTED",
+    "source":  "results/bacon_orientation_design_v1/screen_controls.py",
+    "source_sha256":  "bf033a10004dc2f2917ec25e881313008cbc296929d50ab1b640544448e19bc1",
+    "hypothesis":  "A narrowly specified Bacon biliteral layer maps each five-digit block under a fixed nonconstant binary map from quinary symbols to bits into one of the 24 published Bacon patterns; whole-stream direction and block phase are nuisance framing choices.",
+    "menu":  {
+                 "binary_maps":  30,
+                 "directions":  2,
+                 "phases":  5,
+                 "synthetic_carriers":  2,
+                 "carrier_body_labels":  [
+                                             114,
+                                             114,
+                                             114,
+                                             114,
+                                             114,
+                                             114,
+                                             115,
+                                             115
+                                         ],
+                 "trigrams":  914,
+                 "characters_per_body":  68,
+                 "fixed_code_values":  "0..23, alphabet 24 letters with I/J and U/V combined",
+                 "tiny_digit_stream_lengths":  "0..5 exhaustive",
+                 "tiny_binary_stream_lengths":  "0..10 exhaustive"
+             },
+    "criteria":  "PASS iff 24 codewords roundtrip, 8 unused patterns reject, fast framing agrees with literal grouped-bit oracle exhaustively, and both full-size planted carriers survive all 8 bodies under their generating map.",
+    "scope":  "Synthetic-only validation. No actual input, corpus, private fixture, or ninth message may be read."
+}

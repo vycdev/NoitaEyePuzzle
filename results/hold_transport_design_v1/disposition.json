@@ -1,0 +1,15 @@
+﻿{
+    "actual_input_read":  false,
+    "status":  "NO_ACTUAL_RUN_JUSTIFIED",
+    "proof":  {
+                  "resource_upper_exact":  "ceil(914/82)=ceil(457/41)=12",
+                  "conclusion":  "The standalone all-label resource bound is at most 12 for every valid hold, below the independently certified pairwise bound of at least 20. Taking max with existing bounds leaves the current lower bound unchanged.",
+                  "per_label_term":  "min_{1\u003c=L\u003c=82} |T_x mod L|/L \u003c= |T_x mod 82|/82 \u003c= |T_x|/82",
+                  "cycle_count":  82,
+                  "event_cardinality_argument":  "Each of the 914 events contributes at most one (label, local-time) pair; deduplicating within T_x cannot increase the sum of cardinalities.",
+                  "existing_pair_bound_minimum":  20,
+                  "sum_cardinality_upper":  914
+              },
+    "reviewed_source":  "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+    "actual_screen_run":  false
+}

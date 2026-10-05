@@ -1,0 +1,29 @@
+{
+  "status": "DERIVED_FROM_INDEPENDENTLY_VERIFIED_COUNTS",
+  "producer_completion_sha256": "53b882b06f7c1d7d04c494c6e5b7f150ca81c2454e9647874465c4d80edc86d5",
+  "derivation": "Apply the same 2k and k+1 inventory ceilings separately to each body. West4 retains68targets in every policy, even allowing independent static orders and independent fixed rank books across bodies.",
+  "policies": [
+    {
+      "policy": "all_body_symbols_are_outputs",
+      "witness_body": "west4",
+      "distinct_targets": 68,
+      "arbitrary_rankbook_minimum": 34,
+      "contiguous_rankbook_minimum": 67
+    },
+    {
+      "policy": "first_body_symbol_is_seed_forward",
+      "witness_body": "west4",
+      "distinct_targets": 68,
+      "arbitrary_rankbook_minimum": 34,
+      "contiguous_rankbook_minimum": 67
+    },
+    {
+      "policy": "first_body_symbol_is_seed_reverse",
+      "witness_body": "west4",
+      "distinct_targets": 68,
+      "arbitrary_rankbook_minimum": 34,
+      "contiguous_rankbook_minimum": 67
+    }
+  ],
+  "scope": "Post-count analytic corollary; no new input access or cipher search. Within-body order and rank book remain fixed. Independent body keys do not rescue books of at most33 arbitrary ranks or66 contiguous ranks."
+}

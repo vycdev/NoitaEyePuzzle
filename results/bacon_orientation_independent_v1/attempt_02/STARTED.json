@@ -1,0 +1,55 @@
+﻿{
+    "scope":  "independent synthetic controls and source review only",
+    "plant_menu":  {
+                       "carrier":  "For each 3-bit Bacon carrier chunk, choose a random canonical numeric label in0..82 whose expanded base-five digits classify to that exact triple.",
+                       "payload_codes":  24,
+                       "labels_restricted_to":  "0..82",
+                       "letters_per_body":  68,
+                       "expected_framing_checks_per_plant":  2400,
+                       "body_label_counts":  [
+                                                 114,
+                                                 114,
+                                                 114,
+                                                 114,
+                                                 114,
+                                                 114,
+                                                 115,
+                                                 115
+                                             ],
+                       "seeds":  [
+                                     92001,
+                                     92002
+                                 ],
+                       "maps":  [
+                                    [
+                                        0,
+                                        0,
+                                        1,
+                                        1,
+                                        0
+                                    ],
+                                    [
+                                        1,
+                                        0,
+                                        1,
+                                        0,
+                                        0
+                                    ]
+                                ]
+                   },
+    "checks":  [
+                   "own literal string-group oracle compared with producer fast and literal functions",
+                   "per-body existential common-map survivors compared with producer",
+                   "true map forward phase1 recovers every full 68-code payload",
+                   "review actual driver menu/framing/gates without input read"
+               ],
+    "forbidden":  "Do not read or run actual mode/data.",
+    "status":  "STARTED",
+    "source_hashes":  {
+                          "independent_source":  "9d8ff8177b8d8a4202c51550a4e62d1e2281af92876dd6bc88db0cb2db258344",
+                          "producer":  "e4e61303ce7d1a52cdfd551fa84ebc754678788b85b1428226ee15e2865253d7",
+                          "driver":  "6de81e8aad9172c10bdffc463dbee5803eb963eb985b2f8da9cb70dd079b6416",
+                          "design":  "a5c57cdb0f825ccbc2f8ae21df9f54a0a47b3743af46397e6d535d5ecd4ed0e7",
+                          "completion":  "cebda6171dd71eceb196ed784626fd5d945509fdd280eeff9db96420a07c87e7"
+                      }
+}

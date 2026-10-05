@@ -1,0 +1,31 @@
+﻿{
+  "status": "PASS_PREFLIGHT_SYNTHETIC_ONLY",
+  "scope": "Source review and independent synthetic preflight; actual mode was not run.",
+  "producer_controls": "results/bacon_orientation_design_v1/attempt_03/screen_controls.py",
+  "actual_driver": "scripts/bacon_orientation_screen.py",
+  "design_findings": {
+    "menu": "Exactly 30 nonconstant maps from five base-five digit values to {0,1}, times two whole flattened-digit stream directions and five phases; 300 framings per body and 2,400 body framings for an eight-body input.",
+    "fixed_codes": "24 letters map to five-bit values 0..23; values 24..31 are rejected. The alphabet is fixed to 24 entries with I/J and U/V merged.",
+    "quantifier": "One map is shared across all bodies; each body independently needs at least one passing direction/phase. This is permissive and does not require one global framing.",
+    "partial_ends": "For each phase, only the incomplete leading prefix and trailing remainder are ignored; at least one complete five-bit group is required.",
+    "producer_controls": "Tiny digit/binary streams compare fast framing with a literal string oracle; the newly generated positive controls avoid labels above 82 and exercise every three-bit carrier preimage.",
+    "actual_driver": "Checks source/dependency/gate hashes and PASS statuses before reading only the pinned first-eight snapshot, checks its SHA/body inventory/canonical labels, records all per-map/per-body frames, stores the first invalid group witness, stores decoded Bacon text only for passing frames, and enforces 30 maps/2,400 evaluations.",
+    "algebraic_independent_invalid_test": "For a five-bit word, code>=24 iff its first two bits are 11: prefixes 00,01,10 cover 0..23; prefix 11 covers 24..31. This offers an independent actual-data check distinct from the producer's numeric accumulation."
+  },
+  "synthetic_attempt": "results/bacon_orientation_independent_v1/attempt_04",
+  "synthetic_result": {
+    "status": "PASS",
+    "seeds": [92001,92002],
+    "each_plant": "Eight bodies, lengths 114,114,114,114,114,114,115,115; 914 labels restricted to 0..82.",
+    "carrier": "Each body embeds 68 valid Bacon codewords (340 bits), a one-bit prefix and a partial tail. Each successive three-bit carrier chunk is mapped by seeded random choice to a canonical label whose base-five digits classify to that chunk.",
+    "literal_oracle_comparison": "For each plant, all 2,400 body/map/direction/phase settings matched both the independent string-group oracle and the producer's fast and literal framing functions.",
+    "positive_recovery": "The planted map, forward direction, phase 1 recovered all 68 code groups in every body.",
+    "survivors": "Four common maps per plant; the planted map survives, showing this permissive screen is nonunique."
+  },
+  "actual_status": "Not run; no actual input or result file was opened.",
+  "limitations": [
+    "The synthetic controls validate canonical numeric representation and parser agreement, not a historical Bacon origin.",
+    "The screen tests only these 30 direct orientation digit maps, whole flattened-stream reversal, and five phases. It does not test arbitrary bit classifiers, orderings, other Bacon tables, moving maps, or other carriers.",
+    "A surviving map/frame is syntactic compatibility, not language identification or a recovered plaintext."
+  ]
+}

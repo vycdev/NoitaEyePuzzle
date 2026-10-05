@@ -1,0 +1,19 @@
+﻿{
+    "status":  "PASS",
+    "reviewed":  [
+                     "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+                     "hold-related nodes in data/research-map.json",
+                     "README.md hold passages",
+                     "notes/SCIENTIFIC_RESEARCH_DIRECTION.md hold passages",
+                     "results/hold_assignment_actual_independent_v1/COMPLETION.json",
+                     "results/hold_assignment_actual_independent_v1/review.json"
+                 ],
+    "findings":  [
+                     "The independent result is accurately stated as \u003e=20 for all 82 valid holds, forbidden hold66, and zero UNKNOWN. It does not independently certify the producer-reported 21 at hold64 or exact global minimum, and it does not recompute the four-heavy values.",
+                     "The producer same-input first-eight comparison of 17 to 20 is kept distinct from the historical all-nine result of 18 on different input.",
+                     "The exact assignment solver is correctly described as a toy/small-control formulation. The eight-label relaxation permits reuse of remaining labels between cycles, produces no feasible key, and leaves support27 open.",
+                     "README and research-direction passages correctly scope exclusion to support \u003c=19 under the declared fixed-hold/common-reset/arbitrary-base model; no language, plaintext, or key conclusion is implied."
+                 ],
+    "scope":  "Read-only doc/ledger audit of cited receipts only; no new actual input read/hash or trial.",
+    "correction_needed":  false
+}

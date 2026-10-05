@@ -13,6 +13,18 @@ a bounded variant fails. A changed premise creates a new variant rather than
 silently overwriting a previous result. Do not turn a cap into an exclusion,
 or a synthetic recovery into evidence of an Eye decoding.
 
+The [rank-deletion inventory bound](RANK_DELETION_SUPPORT.md) now excludes
+shared books of at most 41 ranks for every static alphabet order. A separate
+per-body argument still requires 34 ranks even with independent static keys.
+The [Bacon orientation test](BACON_ORIENTATION_SCREEN.md) supplies a distinct
+historically grounded screen: no common classification/framing passes all
+eight bodies; one classification survives independent per-body framing but
+has supplied no verified plaintext. Both results are independently checked.
+The [all-label hold resource inequality](HOLD_RESOURCE_DOMINANCE.md) illustrates
+another decision-tree gate: its synthetic improvement cannot apply here,
+because the known event count caps it below the bound already established.
+No new Eye run was made for that formula.
+
 The [prefix-grammar boundary diagnostic](PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md)
 now explains why the four complete parses survive: their completion depends
 only on the first 1 to 7 original body trigrams. An independent implementation

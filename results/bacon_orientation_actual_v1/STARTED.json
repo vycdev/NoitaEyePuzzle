@@ -1,0 +1,42 @@
+{
+  "source_sha256": "7117b6fb6b93ab4bb80d4808463f24905ff137871da3f6f709e48632716b587f",
+  "dependency": {
+    "path": "results/bacon_orientation_design_v1/attempt_03/screen_controls.py",
+    "sha256": "e4e61303ce7d1a52cdfd551fa84ebc754678788b85b1428226ee15e2865253d7"
+  },
+  "gates": [
+    {
+      "path": "results/bacon_orientation_design_v1/attempt_03/COMPLETION.json",
+      "sha256": "cebda6171dd71eceb196ed784626fd5d945509fdd280eeff9db96420a07c87e7"
+    },
+    {
+      "path": "results/bacon_orientation_independent_v1/attempt_04/synthetic_result.json",
+      "sha256": "822aaea3cf7bfe0ee9b82d2cd0609f3c96f7757c5d0b4d5bbf2ec3d0308d5346"
+    },
+    {
+      "path": "results/bacon_orientation_independent_v1/review_addendum.json",
+      "sha256": "1bb42aa27593beef95d4facf06c95815d8cf2cbf758cb85853989ba9240435aa"
+    }
+  ],
+  "input": {
+    "path": "scratch/luna_first_eight_input_v1.json",
+    "sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "identity_source": "Literal SHA256 field in scratch/luna_breadth_brief_v3.md parsed before STARTED"
+  },
+  "protocol": {
+    "classifier": "All30 nonconstant maps from canonical orientation digits0..4 to bits0/1; one classifier shared across bodies.",
+    "framing": "Flatten each body through [n//25,(n//5)%5,n%5], preserve leadingzero. Both whole-stream directions and all phases0..4; ignore only incomplete ends; require a nonempty complete-group set.",
+    "table": "Five bits MSB-first, fixed Bacon table values0..23;24..31 invalid.",
+    "primary_relaxation": "A map survives if every body independently has any passing direction/phase.",
+    "secondary_common_framing": "Also compute the intersection of passing direction/phase pairs across all bodies for each map;300 complete common-map/common-framing settings.",
+    "total_body_framings": 2400,
+    "selection": "Save every setting, first invalid witness and full decoded valid frames. No language fitting, source matching or selected promising outputs.",
+    "scope": "Markers and ninth omitted; eight bodies previously reused; no historical attribution from compatibility."
+  },
+  "source_reference": {
+    "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1433/Bacon_AdvancementLearning0414.pdf",
+    "page_index": 123,
+    "table": "24 entries aaaaa..babbb"
+  },
+  "no_input_access_before_this_record": true
+}

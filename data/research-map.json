@@ -42,6 +42,14 @@
   "history": [
     {
       "date": "2026-10-05",
+      "summary": "The independently verified Bacon orientation screen rejects all 300 shared classifier/direction/phase settings. Allowing per-body framings leaves one syntax-only classifier, with no verified plaintext. Historical attestation motivates the finite test without proving an Eye connection."
+    },
+    {
+      "date": "2026-10-05",
+      "summary": "An independently checked rank-deletion inventory theorem excludes shared rank books of at most 41 under every fixed alphabet order. All three first-eight seed framings require at least 42 ranks; a contiguous book needs all 82. A separate all-label hold bound is provably dominated before any Eye run."
+    },
+    {
+      "date": "2026-10-05",
       "summary": "A new fixed-hold support relaxation passes independent mathematical and physical controls. All 83 holds are accounted for on the first eight bodies; the independent audit certifies at least 20 code positions for every valid hold. Supports of 19 or fewer are excluded only within the declared model; 27-position models and the Eye plaintext remain unresolved."
     },
     {
@@ -1558,9 +1566,9 @@
       "kind": "method",
       "status": "open",
       "rule": "A specified script inventory, transliteration and cipher rule must account for complete messages with independent provenance or predictive evidence.",
-      "observed": "Historical reviews have not supplied a reproducible Eye key. Alphabet-size and shape resemblance alone have not identified a writing system.",
+      "observed": "Primary historical sources supply concrete encoding rules but no authenticated Eye key. The fixed-table Bacon orientation screen has a common-framing exclusion and one permissive syntax-only survivor; Polybius and Ogham analogies supplied no specified Eye rule in this pass.",
       "limits": "A script is not a language, and an old source may use a modern language. Short apparent words occur by chance.",
-      "next": "Find a primary attestation that predicts a concrete symbol/value or structural feature, then test it across messages.",
+      "next": "Use a clearly stated finite historical hypothesis or a new semantic prediction; authenticated provenance is helpful but not required for a mathematical or empirical test. Do not infer a script from alphabet size or shape resemblance.",
       "evidence": [
         {
           "path": "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
@@ -1569,6 +1577,10 @@
         {
           "path": "notes/MECHANISM_SOURCES.md",
           "label": "MECHANISM SOURCES"
+        },
+        {
+          "path": "notes/BACON_ORIENTATION_SCREEN.md",
+          "label": "Historical rule, finite test and remaining ambiguity"
         }
       ],
       "description": "Runes, old scripts and forgotten languages",
@@ -1599,6 +1611,192 @@
         }
       ],
       "description": "Authenticated operation, key or generator"
+    },
+    {
+      "id": "rank-deletion-small-book",
+      "parent": "rank-deletion",
+      "title": "Delete the previous symbol: at most 41 fixed ranks",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Use one arbitrary fixed order of 83 labels. Delete the previous output from the selection list, emit the label at a rank from one fixed shared book, and update previous. Seeds may differ by body. Require at most 41 distinct ranks, or a contiguous interval of at most 81 ranks, under the three declared body/seed policies.",
+      "observed": "Every output position is d or d+1 for a rank d in the book, so k ranks cover at most 2k output labels, or k+1 for a contiguous interval. All three first-eight policies retain all 83 labels, independently recounted: any rank book needs at least 42 ranks, and a contiguous one needs all 82. A synthetic 42-rank stream reaches all 83 labels, showing the inventory bound is sharp.",
+      "limits": "This requires a shared fixed order and rank book. Larger or changing books, changing orders and other physical units remain outside the exclusion. The full-radix byte channel is not ruled out by this bound. No language, order, seed policy or plaintext is identified.",
+      "next": "Close this small-book variant under every static order. A full-radix representation needs a content or format prediction; inventory compatibility alone is automatic for repeat-free streams.",
+      "description": "A key-independent inventory bound for a previous-symbol deletion transducer.",
+      "evidence": [
+        {
+          "path": "notes/RANK_DELETION_SUPPORT.md",
+          "label": "Proof, sharpness and scope"
+        },
+        {
+          "path": "results/rank_deletion_support_actual_v1/STARTED.json",
+          "label": "Inventory protocol before input access"
+        },
+        {
+          "path": "results/rank_deletion_support_actual_v1/COMPLETION.json",
+          "label": "Three completed framing certificates"
+        },
+        {
+          "path": "results/rank_deletion_support_actual_independent_v1/COMPLETION.json",
+          "label": "Independent input recount"
+        },
+        {
+          "path": "notes/TRIANGULAR_DECODER.md",
+          "label": "Earlier full-radix byte-channel test"
+        }
+      ]
+    },
+    {
+      "id": "hold-resource-dominated",
+      "parent": "arbitrary-hold-base",
+      "title": "All-label resource average: cannot improve this data",
+      "kind": "test",
+      "status": "deferred",
+      "rule": "Sum each label's minimum residue density over possible cycle lengths, then round up. Each actual cycle support is at least the mean of its labels' residue counts, so this counts every label once while relaxing shared cycle-length compatibility.",
+      "observed": "The bound improves a synthetic case from 18 to 75 and has a matching assignment. But the actual input size proves its result is at most ceil(914/82)=12, below the already certified support bound of 20. This dominance argument was independently checked; no new Eye run was performed.",
+      "limits": "A synthetic improvement need not be useful on the Eye data. The inequality is sound, but independent choices of cycle length make it too weak here. This is not a new model exclusion or an actual-data bound computation.",
+      "next": "Do not run this formula on the same snapshot. Require a stronger coupling of labels or residue unions that escapes the event-count ceiling.",
+      "description": "A pre-run mathematical screen prevents spending another search on a bound known to be dominated.",
+      "evidence": [
+        {
+          "path": "notes/HOLD_RESOURCE_DOMINANCE.md",
+          "label": "Why no Eye run is useful"
+        },
+        {
+          "path": "results/hold_transport_design_v1/DESIGN.md",
+          "label": "Derivation and synthetic comparisons"
+        },
+        {
+          "path": "results/hold_transport_design_v1/disposition.json",
+          "label": "Independent dominance proof"
+        }
+      ]
+    },
+    {
+      "id": "rank-deletion",
+      "parent": "stateful",
+      "title": "Select a rank after deleting the previous symbol",
+      "kind": "method",
+      "status": "open",
+      "rule": "Start with a static ordered alphabet, remove the previous output for each selection, emit the rank-selected label, then update previous. Distinguish shared order/book policies from body-specific static ones.",
+      "observed": "The output at rank d must occupy position d or d+1 in the full order. This gives inventory bounds under every hidden order; the child nodes state which small books fail. The full-radix representation remains possible.",
+      "limits": "Representation alone cannot identify content: any repeat-free sequence can be represented when all ranks are allowed. No actual alphabet key or plaintext is recovered.",
+      "next": "Use the support bounds to avoid small-book key searches. A remaining full-radix hypothesis needs an independently testable content or format rule.",
+      "description": "A simple stateful representation with key-independent support constraints.",
+      "evidence": [
+        {
+          "path": "notes/RANK_DELETION_SUPPORT.md",
+          "label": "Support theorem and actual inventory"
+        },
+        {
+          "path": "notes/TRIANGULAR_DECODER.md",
+          "label": "Earlier reversible byte-channel decoder"
+        }
+      ]
+    },
+    {
+      "id": "rank-deletion-independent-small-books",
+      "parent": "rank-deletion",
+      "title": "Body-specific static orders: at most 33 ranks",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Allow each body its own arbitrary static alphabet order, seed and fixed rank book, but require at most 33 arbitrary ranks per book, or a contiguous interval of at most 66. Use the same three declared body/seed policies.",
+      "observed": "West4 retains 68 distinct output labels in all three policies, independently recounted. Applying the same per-body ceilings 2k and k+1 requires at least 34 arbitrary ranks or 67 contiguous ranks even with independent static keys.",
+      "limits": "This is an analytic consequence of the verified per-body counts, derived after the inventory run. It does not exclude larger books or an order/book that changes within a body; no language or key is identified.",
+      "next": "Close this body-specific small-book variant. Distinguish any proposed moving-order mechanism explicitly before another key search.",
+      "description": "Independent body keys cannot overcome the target-count bound within a single body.",
+      "evidence": [
+        {
+          "path": "notes/RANK_DELETION_SUPPORT.md",
+          "label": "Body-specific corollary"
+        },
+        {
+          "path": "results/rank_deletion_support_actual_v1/independent_body_corollary.json",
+          "label": "68-label witness under all three policies"
+        },
+        {
+          "path": "results/rank_deletion_support_actual_independent_v1/COMPLETION.json",
+          "label": "Independent per-body count audit"
+        }
+      ]
+    },
+    {
+      "id": "bacon-orientation",
+      "parent": "historical-scripts",
+      "title": "Fixed Bacon alphabet from binary eye orientations",
+      "kind": "method",
+      "status": "compatible",
+      "rule": "Map the five canonical orientation values to bits with one fixed nonconstant classifier. Expand every label with leading zero retained. Read five-bit groups in the fixed historical 24-entry table, values 0 through 23. Distinguish shared framing from independent body framings.",
+      "observed": "All 30 classifiers and 2,400 body/direction/phase settings were tested and independently reproduced. One classifier survives with body-specific framings; no classifier with one common direction/phase survives. Synthetic canonical controls recover planted codes but are nonunique.",
+      "limits": "This is an explicitly hypothesized carrier, not an authenticated Noita connection. Table membership does not establish meaningful content. Different tables, carriers and physical traversals remain outside the screen.",
+      "next": "Keep the framing variants separate. Any further work on the survivor needs a new content or semantic prediction, not syntax alone.",
+      "description": "A historically grounded finite model with declared carrier and grouping assumptions.",
+      "evidence": [
+        {
+          "path": "notes/BACON_ORIENTATION_SCREEN.md",
+          "label": "Primary source, model and outcome"
+        },
+        {
+          "path": "results/bacon_orientation_actual_v1/STARTED.json",
+          "label": "Frozen classifiers, framings and controls"
+        },
+        {
+          "path": "results/bacon_orientation_independent_v1/review_addendum.json",
+          "label": "Canonical synthetic controls and source review"
+        }
+      ]
+    },
+    {
+      "id": "bacon-common-framing",
+      "parent": "bacon-orientation",
+      "title": "One classifier, direction and phase for every body",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Share the orientation-to-bit classifier, whole-stream reading direction and grouping phase across all eight bodies. Only incomplete framing ends may be ignored, and every complete word must be in the fixed Bacon table 0 through 23.",
+      "observed": "None of the 30 x 2 x 5 = 300 shared settings passes all eight bodies. Independent literal expansion, forbidden-prefix checking and intersections reproduce all settings and saved invalid-word witnesses.",
+      "limits": "This closes only the specified common-framing, fixed-table carrier model on canonical digits. It does not exclude Bacon-like schemes with another carrier/table/traversal or body-specific framings, and it does not identify any language.",
+      "next": "Do not repeat this completed finite menu. A different carrier, table or framing must be stated as a new hypothesis with its own prediction.",
+      "description": "A fully enumerated historical cipher variant with no surviving common framing.",
+      "evidence": [
+        {
+          "path": "notes/BACON_ORIENTATION_SCREEN.md",
+          "label": "Exact exclusion scope"
+        },
+        {
+          "path": "results/bacon_orientation_actual_v1/COMPLETION.json",
+          "label": "Completed 300-setting intersection"
+        },
+        {
+          "path": "results/bacon_orientation_actual_independent_v1/COMPLETION.json",
+          "label": "Independent actual verification"
+        }
+      ]
+    },
+    {
+      "id": "bacon-independent-framings",
+      "parent": "bacon-orientation",
+      "title": "Each body chooses its own direction and phase",
+      "kind": "test",
+      "status": "compatible",
+      "rule": "Keep one classifier and the fixed 24-entry table, but allow each body to choose independently among both directions and all five grouping phases. Ignore only the declared partial ends.",
+      "observed": "Exactly one of the 30 classifiers survives: orientation 4 maps to b and orientations 0 through 3 map to a. All valid body-frame decodings are retained and independently reproduced. They supply no coherent complete Eye content or verified plaintext.",
+      "limits": "Syntactic compatibility alone is weak: a five-bit word is valid exactly when its first two bits are not both 1. Planted controls also retain multiple classifiers. The input is reused, and no statistical significance or provenance claim is attached.",
+      "next": "Do not treat the surviving classifier as a key discovery. Require a concrete semantic or framing prediction before extending this branch.",
+      "description": "One permissive syntactic survivor, with no shared framing or recovered message.",
+      "evidence": [
+        {
+          "path": "notes/BACON_ORIENTATION_SCREEN.md",
+          "label": "Survivor and interpretive limits"
+        },
+        {
+          "path": "results/bacon_orientation_actual_v1/records.json",
+          "label": "Every setting, invalid witness and valid decoding"
+        },
+        {
+          "path": "results/bacon_orientation_actual_independent_v1/review.json",
+          "label": "Independent string and prefix audit"
+        }
+      ]
     }
   ]
 }

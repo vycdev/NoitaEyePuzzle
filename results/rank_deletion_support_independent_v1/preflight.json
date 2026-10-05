@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "source_sha256": "8097faa440aad615a83f9a47a39bb1c5c61353ae1363a8b36861be21e2aebb38",
+  "independent_verifier_sha256": "a18f75beafa4c6140666af0a1ce3f8fee524d36cb1f9934fa71326c64152d5a9",
+  "control_completion_sha256": "6f999b9b09284dd95a1c3b62989bf35386cc13d09e7ff44bee070d6c54651f3f",
+  "scope": "saved synthetic controls only; no actual mode or Eye input read/executed",
+  "theorem": {
+    "proof": "If order-position p of target y is before previous symbol, deleting previous leaves rank d=p; if after, d=p-1. Thus every output position belongs to A union (A+1).",
+    "arbitrary_rankbook_bound": "M distinct targets imply M <= |A union (A+1)| <= 2k, hence k >= ceil(M/2).",
+    "contiguous_rankbook_bound": "For contiguous A of size k, A union (A+1) is contiguous of size at most k+1; hence k >= max(0,M-1).",
+    "small_symbolic_checks": 866
+  },
+  "saved_control_counts": {
+    "rank_books": 4094,
+    "independently_recomputed_rank_books": 4094,
+    "literal_transitions": 229374,
+    "independently_recomputed_transitions": 229374,
+    "exhaustive_n_minima_match_ceil_n_over_2": true
+  },
+  "sharpness_independent_replay": {
+    "seed": 20261006,
+    "initial_previous": 63,
+    "order_matches_seed": true,
+    "digits_match_saved": true,
+    "emitted_match_saved": true,
+    "distinct_output_labels": 83,
+    "distinct_ranks_used": 42,
+    "literal_rank_position_checks": 123,
+    "roundtrip": true,
+    "arbitrary_seed_roundtrips": 83,
+    "rankbook_target_positions_covered": 83
+  },
+  "framing_policies": {
+    "all_body_events": {
+      "policy_slice": "seq",
+      "arbitrary_seed_valid_cases": 83
+    },
+    "first_symbol_seed_forward": {
+      "policy_slice": "seq[1:]",
+      "arbitrary_seed_valid_cases": 83
+    },
+    "first_symbol_seed_reverse": {
+      "reverse_seed": "seq[-1]",
+      "producer_slice": "seq[:-1]",
+      "intended_reverse_targets": "reversed(seq[:-1])",
+      "same_multiset_for_support": true,
+      "arbitrary_seed_valid_cases": 83,
+      "limitation": "producer computes order-insensitive support only; it does not replay reverse traversal"
+    }
+  },
+  "limits": [
+    "This is a fixed-order support inventory only; it does not infer an order or plaintext.",
+    "The reverse policy is verified as a support multiset; producer does not replay reverse traversal.",
+    "No source bug found in target-position bound or saved synthetic sharpness stream."
+  ]
+}

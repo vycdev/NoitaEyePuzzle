@@ -1,0 +1,9 @@
+﻿# Bacon biliteral bounded screen design
+
+This is a finite, explicit historical hypothesis, not a provenance claim: expand each numeric label as three canonical base-five digits, preserving leading zero, and apply one fixed nonconstant map from the five digit values to binary. The historical Bacon alphabet table is fixed to its 24 entries (I/J and U/V combined), encoded as the integer words 0..23 in five-bit, most-significant-first order. Patterns 24..31 are invalid.
+
+For every one of the 30 nonconstant digit-to-bit maps, each body independently receives all ten framing possibilities: forward or whole-body reverse, and phase 0..4. Drop only the partial prefix/suffix implied by that phase and the final remainder; reject empty complete-group sets; require every full five-bit group to be one of codes 0..23. A map survives only when every body has at least one passing framing. The per-body existential is deliberately permissive: it does not require a common direction or phase.
+
+Synthetic controls include all 24 letter/code roundtrips and eight invalid words, exhaustive literal-oracle checks over all quinary streams of lengths 0..5 and all binary streams of lengths 0..10, and two 8-body/914-label planted carriers with random digit representatives inside each binary class. This verifies capability and no false negatives, not discrimination or an Eye result. The full menu keeps three maps on each planted control, so the deliberately relaxed screen is nonunique.
+
+A future empirical test is permissible without authenticated provenance if its hypothesis, source, choices and interpretation are fixed first. Any result would be a finite compatibility screen and should not be promoted to historical attribution. The main unresolved empirical choice is whether this direct digit-map/carrier assumption merits preregistering against the isolated first-eight data; that is separate from these synthetic controls.

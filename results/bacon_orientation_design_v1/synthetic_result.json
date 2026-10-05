@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "binary_maps": 30,
+  "framing_settings_per_body": 10,
+  "fixed_table_letters": 24,
+  "roundtrip_codes": 24,
+  "rejected_unused_codes": 8,
+  "tiny_exhaustive_digit_checks": 1171800,
+  "tiny_exhaustive_binary_checks": 614100,
+  "planted_full_size_controls": [
+    {
+      "seed": 7101,
+      "map": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "body_label_counts": [
+        114,
+        114,
+        114,
+        114,
+        114,
+        114,
+        115,
+        115
+      ],
+      "screen_body_passes": 8,
+      "screen_settings_per_body": 10,
+      "message_codes": 544,
+      "selected_digit_histogram": [
+        501,
+        516,
+        620,
+        563,
+        520
+      ],
+      "same_map_all_bodies_survive": true
+    },
+    {
+      "seed": 7102,
+      "map": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "body_label_counts": [
+        114,
+        114,
+        114,
+        114,
+        114,
+        114,
+        115,
+        115
+      ],
+      "screen_body_passes": 8,
+      "screen_settings_per_body": 10,
+      "message_codes": 544,
+      "selected_digit_histogram": [
+        583,
+        493,
+        589,
+        523,
+        532
+      ],
+      "same_map_all_bodies_survive": true
+    }
+  ],
+  "screen_definition": "For each nonconstant map {0..4}->{0,1}, every body independently chooses any of 2 whole-stream directions x 5 phases. Ignore partial leading/trailing bits; require at least one complete five-bit group and every complete value in fixed Bacon codes 0..23. A common map survives iff each of 8 bodies has some framing; per-body choices are intentionally more permissive than a global framing.",
+  "scope": "Synthetic controls only; no Eye input or corpus read."
+}

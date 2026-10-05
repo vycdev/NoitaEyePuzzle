@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "synthetic only",
+  "seed": 20261005,
+  "positive": {
+    "events": 2000,
+    "rankbook": "0..26",
+    "roundtrip": true,
+    "observed_target_count": 28,
+    "bound": 28
+  },
+  "arbitrary_rankbook_positive": {
+    "events": 2000,
+    "rankbook_size": 27,
+    "allowed_position_count": 45,
+    "observed_target_count": 45,
+    "contained": true
+  },
+  "negative": {
+    "events": 250,
+    "adjacent_equal": false,
+    "distinct_targets": 83,
+    "violates_general_size27_bound": true,
+    "violates_general_size41_bound": true
+  }
+}

@@ -1,0 +1,29 @@
+﻿{
+    "expected_records_path":  "records.json",
+    "input_path":  "scratch/luna_first_eight_input_v1.json",
+    "menu":  {
+                 "frame_checks":  2400,
+                 "fixed_codes":  "0..23",
+                 "common_map_direction_phase_settings":  300,
+                 "body_count":  8,
+                 "label_alphabet":  "0..82",
+                 "phases":  5,
+                 "maps":  30,
+                 "directions":  2
+             },
+    "brief_sha256":  "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806",
+    "driver_source_sha256":  "7117b6fb6b93ab4bb80d4808463f24905ff137871da3f6f709e48632716b587f",
+    "source_sha256":  "9e0d16f3798eb03669e298e7b40abe0afdaa25534ad04ffb8e91fd60f7315285",
+    "status":  "STARTED",
+    "scope":  "full independent audit of completed Bacon screen; input/records unopened at freeze",
+    "input_expected_sha256":  "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "expected_completion_path":  "COMPLETION.json",
+    "producer_directory":  "results/bacon_orientation_actual_v1",
+    "checks":  [
+                   "all frame records equal independent literal bitstring/group oracle",
+                   "all first invalid witnesses and valid decoded strings exact",
+                   "per-body map quantifier and per-map eight-body intersection exact",
+                   "completion survivors and common setting counts match"
+               ],
+    "prohibited":  "No ninth, language fitting, corpus, raw or private data."
+}

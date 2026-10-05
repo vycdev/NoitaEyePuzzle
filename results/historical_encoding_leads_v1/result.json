@@ -1,0 +1,47 @@
+﻿{
+  "status": "NO_JUSTIFIED_NEW_EYE_LEAD",
+  "prior_work": {
+    "search": "Bounded rg over notes/*.md for ogham/ogam, Bacon, Polybius, Trithemius, telegraph, five-symbol, pentadic, vowel, numeral, rune.",
+    "finding": "No targeted prior historical mechanism note was found. Incidental matches were numeric/pruning uses of five, a CYCLE82 combinatorial count, and a feedback note on a five-symbol typed header; none establishes a historical decoding rule.",
+    "selected_notes": [
+      {"path": "notes/LUNA_BREADTH_CHECKPOINT.md", "relevance": "Existing quinary pair-prefix grammar and canonical base-five coordinates are described; the note treats grammar as syntactic compatibility, not alphabet identification."},
+      {"path": "notes/FEEDBACK_AUDIT.md", "relevance": "Inspected the five-symbol-header discussion as a nearby structural branch; no Bacon/Polybius/Ogham rule is asserted there."}
+    ]
+  },
+  "candidates": [
+    {
+      "name": "Polybius fire-signal alphabet grid",
+      "source": {
+        "title": "Polybius, Histories, Book 10, 45.6–46.9",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10*.html",
+        "attestation": "The translated primary text says divide the alphabet into five groups of five. The sender signals first the group/tablet using a left torch count, then the letter position in that group using a right torch count; its example sends kappa as group 2, position 5."
+      },
+      "rule": "Each letter is a two-coordinate symbol (group 1..5, within-group 1..5); the signal has an ordered left/right pair.",
+      "possible_prediction": "A direct Polybian layer predicts exactly two ordinal 1..5 components per letter token, with fixed row/column interpretation and an agreed letter table. It does not predict three base-five digits, 125 labels, or a free per-message orientation.",
+      "prior_coverage": "The breadth checkpoint records canonical base-five expansion and a quinary pair-prefix grammar test, but the bounded notes search found no Polybius-specific hypothesis. Existing pair-prefix results are syntax only.",
+      "discriminator": "No test is justified yet: there is no independent evidence that a label/token is one letter, that any of its three base-five digits are torch counts, or what a third coordinate would mean. A test would become falsifiable only after those choices are fixed from an external rule; then require every token to decode through the same two-coordinate 5x5 table, with no per-body remapping.",
+      "lead": "Historically concrete mechanism, but current representation leaves its application underdetermined."
+    },
+    {
+      "name": "Bacon biliteral cipher",
+      "source": {
+        "title": "Francis Bacon, The Advancement of Learning, Book VI, Chapter 1",
+        "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1433/Bacon_AdvancementLearning0414.pdf",
+        "attestation": "Bacon's text describes representing alphabet letters with five positions, each selected from two classes a/b, yielding 32 patterns for a 24-letter alphabet. It describes carrying those two classes through two visually different forms (e.g. Roman/Italic type) and decoding groups of five."
+      },
+      "rule": "A letter is encoded by exactly five binary choices, with a separate carrier that distinguishes the two classes.",
+      "possible_prediction": "A direct Baconian layer predicts a binary carrier distinction and fixed five-item grouping; decoded five-bit groups must be valid members of one fixed alphabet table. Five-valued base digits are not themselves the two classes.",
+      "prior_coverage": "The bounded search found no Bacon-specific prior note. The existing five-symbol header analysis does not identify two carrier forms or Bacon's five-bit alphabet; no such equation should be inferred from five alone.",
+      "discriminator": "No test is justified without an independently observable a/b carrier and a fixed grouping origin. A valid test would freeze the carrier classifier and phase in advance, then require all complete groups to map through one fixed Bacon table. Choosing fonts, binary partitions, offsets, or partial groups after inspection would be unconstrained fitting.",
+      "lead": "Exact historically attested five-symbol mechanism, but no supported connection to the numeric label representation."
+    }
+  ],
+  "nearby_nonlead": {
+    "name": "Ogham",
+    "url": "https://mural.maynoothuniversity.ie/id/eprint/14583/1/DS_Ogam.pdf",
+    "attestation": "The scholarly overview describes four aicme classes; letter forms use one to five marks, with the classes distinguished by stroke/notch orientation and vowels grouped separately.",
+    "reason": "This is a concrete orientation-plus-count alphabet rule, but it encodes roughly twenty letter forms, not three independent five-valued digits. Mapping current labels to an Ogham orientation/count would require an unsupported conversion and no testable rule."
+  },
+  "decision": "These sources supply genuine mechanisms, not merely alphabet-size resemblance. Neither creates a discriminating prediction for the current numeric labels without adding an ungrounded segmentation, carrier, digit role, key, or mapping. Preserve them as historical analogies only; do not open a new Eye experiment or language fit.",
+  "scope": "No Eye input, corpus, private fixture, ninth message, or closed video retrieval was accessed. Web checks were limited to the cited primary/authoritative historical material."
+}

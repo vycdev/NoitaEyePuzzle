@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "reviewed": [
+    "notes/RANK_DELETION_SUPPORT.md",
+    "notes/HOLD_RESOURCE_DOMINANCE.md",
+    "data/research-map.json nodes: rank-deletion, rank-deletion-small-book, rank-deletion-independent-small-books, hold-resource-dominated",
+    "results/rank_deletion_support_actual_v1/independent_body_corollary.json"
+  ],
+  "scope_checks": {
+    "shared_fixed_order_and_rankbook": "The pooled 83-target inventory supports the 42 arbitrary-rank and 82 contiguous-rank necessary minima for all three stated seed framings.",
+    "body_specific_static_keys": "West4 has 68 targets in each framing; per-body independent fixed orders/books therefore need at least 34 arbitrary or 67 contiguous ranks. The stated exclusions through 33 and 66 are correct.",
+    "resource_dominance": "The all-label resource formula is bounded by ceil(914/82)=12, below the already certified pairwise lower bound 20; deferred/no-run disposition is consistent.",
+    "language_and_key_scope": "These are numeric inventory/support exclusions only within the stated fixed-order, previous-symbol-deletion models. They do not identify or exclude a language, recover an order/key/plaintext, or rule out larger/changing books, changing orders, other units, or the full-radix channel."
+  },
+  "corollary_check": {
+    "witness_body": "west4",
+    "targets_each_policy": 68,
+    "arbitrary_rank_minimum": 34,
+    "contiguous_rank_minimum": 67,
+    "shared_pooled_minima": {
+      "arbitrary_rank_minimum": 42,
+      "contiguous_rank_minimum": 82
+    }
+  },
+  "corrections": [],
+  "input_access": "No isolated input or numeric result time sets read; review used the named notes, map nodes, and saved corollary only."
+}

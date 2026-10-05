@@ -13,6 +13,16 @@ The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.
 
+The latest [rank-deletion support theorem](notes/RANK_DELETION_SUPPORT.md)
+excludes shared books of at most 41 ranks under every fixed alphabet order;
+even independent body-specific static keys need at least 34 ranks. A separate
+[historical Bacon screen](notes/BACON_ORIENTATION_SCREEN.md) rejects all 300
+common classification/direction/phase settings. One classification remains
+syntactically compatible when bodies choose their own framings, without
+verified plaintext. Both actual results have independent checks. A proposed
+[all-label hold bound](notes/HOLD_RESOURCE_DOMINANCE.md) was proved unable to
+improve the existing result, so no further Eye run was needed for it.
+
 The current [scientific direction](notes/SCIENTIFIC_RESEARCH_DIRECTION.md)
 adds historical-text and language analysis alongside cryptography. The latest
 bounded difference-model run was inconclusive. The

@@ -1,0 +1,29 @@
+﻿{
+  "status": "PASS",
+  "scope": "Full independent audit of the completed Bacon orientation screen on the isolated first eight only.",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "verified": {
+    "records": "All 30 map records and all 2,400 body/map/direction/phase frame records match independently expanded base-five digit strings and literal five-bit grouping.",
+    "first_invalid": "Every first-invalid group witness matches its group number, oriented digit offset, five digits, five bits, and integer value.",
+    "decoded": "Every passing frame's full decoded string matches; invalid frames carry no decoded text as specified.",
+    "per_body_survival": "For each map, each body's any-direction/any-phase result matches the independent oracle.",
+    "global_framing": "All 300 map/direction/phase settings were independently checked as intersections across all eight bodies.",
+    "completion": "Completion map list and counts agree with recomputed records."
+  },
+  "result": {
+    "per_body_existential_survivors": [[0,0,0,0,1]],
+    "common_map_direction_phase_survivors": 0,
+    "interpretation": "One fixed orientation map passes only when each body may choose its own framing; no map with one common direction and phase passes all eight bodies."
+  },
+  "independent_algebra": "For each five-bit group, code >=24 exactly when its first two bits are 11; checked alongside literal integer decoding.",
+  "limits": [
+    "This verifies the finite specified Bacon compatibility screen only; it does not establish historical provenance or meaningful plaintext.",
+    "No ninth message, language fitting, raw corpus, or private data was used."
+  ],
+  "artifacts": {
+    "audit_source": "results/bacon_orientation_actual_independent_v1/audit.py",
+    "audit_result": "results/bacon_orientation_actual_independent_v1/audit.json",
+    "producer_records": "results/bacon_orientation_actual_v1/records.json",
+    "producer_completion": "results/bacon_orientation_actual_v1/COMPLETION.json"
+  }
+}
