@@ -1,0 +1,23 @@
+{
+  "schema": "variable-unit-on-demand-independent-witness-audit-v1",
+  "status": "PASS",
+  "rows": [
+    {
+      "language": "EN",
+      "status": "UNKNOWN_NO_WITNESS",
+      "nodes": 200000,
+      "null_key_and_spans": true,
+      "result_sha256": "4839279ae2762b5a720b5c048f2f6518f9a1151f67e2a7d1f916b554aab5cce4"
+    },
+    {
+      "language": "FI",
+      "status": "PASS_INDEPENDENT_LITERAL_WITNESS",
+      "used_key_labels": 49,
+      "all8_full_plaintexts_keys_and_absolute_spans_exact": true,
+      "all8_literal_whole_book_slices_exact": true,
+      "result_sha256": "4e8542e882f6adbfbeff4bebe0016bc82ec84fb2c3339e66d7bddf577b58c7a6"
+    }
+  ],
+  "scope": "EN cap metadata plus FI known-answer synthetic natural-source witness only; no Eye input and no solver import.",
+  "source_review": "independent parser and literal source-slice verification"
+}

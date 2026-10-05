@@ -1,0 +1,36 @@
+{
+  "schema": "decision-tree-followup-review-v1",
+  "status": "PASS_WITH_MINOR_WORDING_NOTE",
+  "review_scope": "Metadata and claim consistency only; no numeric Eye inputs, raw archive, corpus, GUI, or experiment accessed.",
+  "files_read": [
+    "data/research-map.json",
+    "results/variable_unit_eye_source_screen_v1/COMPLETION.json",
+    "results/variable_unit_on_demand_fullsource_v1/COMPLETION.json",
+    "results/variable_unit_on_demand_witness_audit_v1/attempt_02/result.json"
+  ],
+  "checks": {
+    "no_cap_to_exclusion": {
+      "status": "PASS",
+      "evidence": "The four English/Finnish forward/reverse Eye cases are UNKNOWN_NODE_CAP at 200000 nodes; the map keeps the variable-unit method open and its named-source case inconclusive. The Finnish calibrated plant is a positive capability result, not an Eye result."
+    },
+    "calibration_vs_actual": {
+      "status": "PASS",
+      "evidence": "The map separates the variable-unit-calibration gate from the actual variable-unit-kalevala-screen. The on-demand whole-source completion and independent witness audit report Finnish as a literal matched calibration plant and English as UNKNOWN; the Eye source screen reports four capped UNKNOWN outcomes and no witness."
+    },
+    "source_premises": {
+      "status": "PASS",
+      "evidence": "The actual-screen rule and limits state complete first-eight bodies, shared stationary label-to-string key, unit lengths 1..3, homophones allowed, named English/Finnish Kalevala editions, whole-token forward/reverse, and omitted markers. The scope remains edition/normalization/framing specific."
+    },
+    "stale_no_eye_claims": {
+      "status": "PASS",
+      "evidence": "The map says no verified Eye plaintext or complete decoder, records an actual four-case Eye source screen with no witness, and explicitly says the matcher has not been tested as an Eye decoding. The Finnish calibration is labeled a plant and not an Eye result."
+    }
+  },
+  "minor_wording_note": {
+    "node": "variable-units",
+    "field": "observed",
+    "text": "?All reached 200,000 nodes without a witness? is consistent with the completion metadata, but ?All returned UNKNOWN_NODE_CAP at 200,000 nodes with no witness? would make the unresolved cap status explicit and reduce the chance readers infer exhaustive failure. The child inconclusive node already states this explicitly.",
+    "severity": "clarity_only"
+  },
+  "limitations": "This review did not validate the underlying runs or inspect full result payloads; it checked the stated metadata and map wording in the four authorized files only. No shared file was edited."
+}

@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETED_BOUNDED_FOLLOWUP",
+  "eye_goal": "ACTIVE_UNSOLVED",
+  "classification": "PROGRESS",
+  "date": "2026-10-05",
+  "map": {
+    "path": "research-map.html",
+    "nodes": 57,
+    "routes": 7,
+    "scoped_exclusions": 23,
+    "checks": "builder freshness and all 7 Node tests PASS; no GUI used"
+  },
+  "independent_solver_audit": {
+    "status": "PASS_BOUNDED_SYNTHETIC",
+    "path": "results/variable_unit_lazy_domains_independent_v2/result.json",
+    "provenance_limit": "Candidate/baseline source hashes were fixed before the run; audit driver hash and exact loop counts were recorded afterward. See provenance.json."
+  },
+  "natural_calibration": {
+    "path": "results/variable_unit_on_demand_fullsource_v1/COMPLETION.json",
+    "EN": "UNKNOWN_NODE_CAP 200000",
+    "FI": "MATCHED_FINITE_SOURCE 163491 nodes; 49 used labels; all 8 keys/texts/absolute spans verified independently",
+    "independent_witness": "results/variable_unit_on_demand_witness_audit_v1/attempt_02/result.json",
+    "unexecuted_attempt": "Witness audit top-level STARTED and source were preserved unexecuted after source review caught a field-name error; attempt_02 alone executed."
+  },
+  "actual_screen": {
+    "path": "results/variable_unit_eye_source_screen_v1/COMPLETION.json",
+    "menu": [
+      "EN forward",
+      "EN reverse",
+      "FI forward",
+      "FI reverse"
+    ],
+    "outcomes": "All four UNKNOWN_NODE_CAP200000, key/placements/plaintexts null; no exclusion or candidate.",
+    "scope": "Shared label->strings of length1..3, complete first-eight bodies are substrings of common named normalized source; markers omitted, ninth not read.",
+    "controls_limit": "Whole-book English planted recovery also remains capped."
+  },
+  "breadth_reviews": {
+    "structural": "results/decision_tree_branch_review_v1/review.json",
+    "structural_addendum": "results/decision_tree_branch_review_v1/addendum.json",
+    "historical": "results/decision_tree_historical_review_v1/review.json",
+    "disposition": "No new test prioritized within these bounded reviews; broader methods remain open. Mathematical invariants and predeclared empirical models do not need primary provenance."
+  },
+  "next": "Review surviving branches for a new discriminating prediction. Do not rerun this four-case menu or raise its cap without a substantial demonstrated capability gain. No active processes remain.",
+  "actual_record_consistency_checks": [
+    {
+      "case": "EN forward",
+      "sha256": "9956d65db9528a7333d036b3d35f8fa65a969a8697b374a2bafa4728d9d0295e",
+      "nodes": 200000,
+      "no_witness": true
+    },
+    {
+      "case": "EN reverse",
+      "sha256": "bab42ea3bb14aa2626a7f23380bddf0408aad76a5453cc68f188358088f80b63",
+      "nodes": 200000,
+      "no_witness": true
+    },
+    {
+      "case": "FI forward",
+      "sha256": "0a18d87f7e37b1b2df1bd65b41b7c2e9483cf10ddd8a87bc5f01efa955a67f91",
+      "nodes": 200000,
+      "no_witness": true
+    },
+    {
+      "case": "FI reverse",
+      "sha256": "926a1a29062b70078d5f82f1fe86361db3d02b6eaca76cdc2c227a273c2ad573",
+      "nodes": 200000,
+      "no_witness": true
+    }
+  ],
+  "map_review": {
+    "path": "results/decision_tree_followup_review_v1/review.json",
+    "status": "PASS_WITH_MINOR_WORDING_NOTE",
+    "disposition": "Aggregate node now explicitly says UNKNOWN_NODE_CAP; child was already inconclusive."
+  },
+  "reproduction": {
+    "exact_bytes": "original_text_bytes.tar.gz",
+    "previous_exact_dependency_archive": "results/variable_units_joint_followup_v1/original_text_bytes.tar.gz",
+    "isolated_first_eight_archive": "See results/feedback_fractionation_followup_v1 preservation records.",
+    "instructions": "Frozen hashes bind the original bytes. Restore exact paths and bytes from these preservation records before replaying; Git LF normalization changes some text hashes. Use a fresh output directory, never overwrite the recorded attempt."
+  }
+}

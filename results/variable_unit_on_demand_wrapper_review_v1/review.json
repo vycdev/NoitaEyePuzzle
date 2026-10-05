@@ -1,0 +1,33 @@
+﻿{
+  "schema": "variable-unit-on-demand-wrapper-source-review-v1",
+  "source": "scripts/variable_unit_on_demand_calibrate.py",
+  "review_mode": "Source inspection only. The wrapper was not executed; no corpus, fixture, result, or numeric Eye input was read or hashed.",
+  "expected_bindings_checked_as_literals": {
+    "solver_sha256": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153",
+    "EN_fixture_sha256": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+    "FI_fixture_sha256": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35"
+  },
+  "assessment": "The fixed menu and wrapper design match the requested scope: exact EN/FI alphabets, NFC-uppercase-NFC normalization followed by exact alphabet filtering, unchanged plants bound to the supplied fixture hashes, length-3 maximum units, 200,000 solver-node cap, and one 60-second child limit per language. Main creates an exclusive output directory and writes STARTED with settings and source hashes before launching child workers; each child checks marker settings/source bindings before reading or hashing its selected corpus and fixture. The solver call uses the pinned solver hash and whole normalized book for all eight bodies. The MATCHED path constructs plaintexts, requires the used key set to equal observed labels, compares every used key entry and complete text against the planted answer, checks all eight absolute spans against frozen window offsets, and verifies every selected source slice.",
+  "findings": [
+    {
+      "severity": "bug",
+      "location": "scripts/variable_unit_on_demand_calibrate.py:101-107",
+      "finding": "The MATCHED_FINITE_SOURCE branch records the four witness checks as booleans but never requires them to be true. A solver result can therefore be written with status MATCHED_FINITE_SOURCE and one or more false checks, then included in COMPLETION.json without causing the wrapper to fail or mark the case as a witness-verification failure.",
+      "recommendation": "After constructing checks, explicitly raise or convert the case to a verification-failure status unless every required check is true. Completion should distinguish a solver match from a fully verified planted witness."
+    }
+  ],
+  "checks_that_look_sound_by_source_inspection": [
+    "STARTED is created with exclusive directory/file creation before workers open corpus/fixture inputs; worker validates settings and hashes registered code sources first.",
+    "Per-language immutable fixture and corpus hashes are fixed literals and checked before parsing/normalizing inputs.",
+    "Exact alphabets are fixed: EN A-Z; FI A-Z plus Å, Ä, Ö. The normalized text is filtered to only the selected alphabet and its expected length is checked.",
+    "Plants are described as unchanged/no resampling; body count and all eight fixed body lengths are checked.",
+    "Solver receives max_unit_length=3 and node_cap=200000. Each worker subprocess has timeout=60 seconds; a timeout before a saved result is recorded UNKNOWN_PROCESS_CAP, not exclusion.",
+    "Full-span checks use the frozen absolute window_start plus planted relative starts/ends, then confirm exact normalized-source slices."
+  ],
+  "scope_caveats": [
+    "Because execution and fixture reads were forbidden, this review confirms only that the source contains the supplied literal hashes and implements the described checks; it does not confirm those hashes against bytes or report calibration outcomes.",
+    "The PG-envelope behavior is delegated to the source-hash-bound pg_body helper; that helper was not opened in this source-only review.",
+    "The status branch accepts only MATCHED_FINITE_SOURCE, UNKNOWN_NODE_CAP, and EXCLUDED_FINITE_SOURCE; unexpected solver statuses raise, which is appropriate for the fixed protocol."
+  ],
+  "decision": "Wrapper is suitably frozen for the stated calibration after fixing enforcement of witness-check booleans. No corpus execution or Eye inference is recommended by this source review."
+}

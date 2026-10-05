@@ -1,0 +1,53 @@
+﻿{
+    "schema":  "variable-unit-on-demand-witness-audit-started-v1",
+    "status":  "STARTED",
+    "settings":  {
+                     "menu":  [
+                                  "EN_UNKNOWN_CAP",
+                                  "FI_MATCHED_WITNESS"
+                              ],
+                     "normalization":  "PG start/end envelope; NFC; uppercase; NFC; retain exact declared alphabet",
+                     "cases":  {
+                                   "EN":  {
+                                              "corpus":  "data/reference_texts/kalevala_english_pg5186.txt",
+                                              "corpus_sha256":  "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+                                              "fixture":  "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+                                              "fixture_sha256":  "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+                                              "result":  "results/variable_unit_on_demand_fullsource_v1/EN_result.json",
+                                              "result_sha256":  "4839279ae2762b5a720b5c048f2f6518f9a1151f67e2a7d1f916b554aab5cce4",
+                                              "alphabet":  "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                                              "window_start":  417966
+                                          },
+                                   "FI":  {
+                                              "corpus":  "data/reference_texts/kalevala_finnish_pg7000.txt",
+                                              "corpus_sha256":  "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+                                              "fixture":  "scratch/variable_unit_natural_calibration_v2/FI_result.json",
+                                              "fixture_sha256":  "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35",
+                                              "result":  "results/variable_unit_on_demand_fullsource_v1/FI_result.json",
+                                              "result_sha256":  "4e8542e882f6adbfbeff4bebe0016bc82ec84fb2c3339e66d7bddf577b58c7a6",
+                                              "alphabet":  "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+                                              "window_start":  294434
+                                          }
+                               },
+                     "body_lengths":  [
+                                          98,
+                                          102,
+                                          117,
+                                          101,
+                                          136,
+                                          123,
+                                          118,
+                                          119
+                                      ],
+                     "eye_input":  false,
+                     "solver_import":  false,
+                     "criterion":  "EN must be UNKNOWN_NODE_CAP at exactly 200000 nodes with null key and placements. FI all used-label mappings, eight complete plaintexts, absolute starts/ends, and exact normalized whole-book source slices must equal the unchanged known-answer plant.",
+                     "seed":  null
+                 },
+    "sources":  {
+                    "results/variable_unit_on_demand_witness_audit_v1/attempt_02/audit_witnesses.py":  "3fbd629c86a84ec165e725079f2c49117eb0adbe50e596ec32b65d65ad173ec1",
+                    "scripts/variable_unit_on_demand_calibrate.py":  "ff2bbb2c6bc7afd8451df429a23080eb5589001f5813bf0dfa3d53e91194f99b"
+                },
+    "input_hashes_declared_before_read":  true,
+    "created_utc":  "2026-10-05T16:04:41Z"
+}

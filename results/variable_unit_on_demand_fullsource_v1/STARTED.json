@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "menu": [
+      "EN",
+      "FI"
+    ],
+    "source": "entire normalized book",
+    "normalization": "PG envelope, NFC, uppercase, NFC, exact declared alphabet",
+    "plants": "Unchanged original eight-body natural plants; no resampling.",
+    "max_unit_length": 3,
+    "node_cap": 200000,
+    "child_timeout_seconds": 60,
+    "criterion": "Literal witnesses must match every used planted key, plaintext and absolute source span. Caps remain UNKNOWN; no tuning or retry.",
+    "cases": {
+      "EN": {
+        "corpus": "data/reference_texts/kalevala_english_pg5186.txt",
+        "corpus_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+        "fixture": "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+        "fixture_sha256": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "length": 643025,
+        "window_start": 417966
+      },
+      "FI": {
+        "corpus": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "corpus_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+        "fixture": "scratch/variable_unit_natural_calibration_v2/FI_result.json",
+        "fixture_sha256": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35",
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+        "length": 452976,
+        "window_start": 294434
+      }
+    },
+    "eye_input": false
+  },
+  "sources": {
+    "scripts/variable_unit_on_demand_calibrate.py": "ff2bbb2c6bc7afd8451df429a23080eb5589001f5813bf0dfa3d53e91194f99b",
+    "results/variable_unit_lazy_domains_v1/attempt_02/solver.py": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153",
+    "scripts/homophonic_source_screen.py": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+    "results/variable_unit_lazy_domains_independent_v2/result.json": "29682b62cb1e3e15302a097cb1e4ff1125924b54f77e1205d45bd6e3ea36cbe1"
+  },
+  "created_utc": "2026-10-05T16:00:00Z"
+}

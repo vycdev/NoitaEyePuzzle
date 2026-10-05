@@ -92,13 +92,17 @@ test('focus and pinned filters select only their own matches while retaining pat
   assert.ok(!pinned.visible.has('newton-single'));
 });
 
-test('variable-unit evidence is calibration status and the root remains unsolved', () => {
+test('calibration and capped Eye evidence stay separate and the root remains unsolved', () => {
   const model = makeModel();
-  const calibration = model.byId.get('variable-units');
+  const calibration = model.byId.get('variable-unit-calibration');
   assert.equal(calibration.status, 'calibration');
   assert.match(calibration.observed, /full-book Finnish plant was recovered/);
   assert.match(calibration.observed, /English remained UNKNOWN at 200,000 nodes/);
-  assert.match(calibration.observed, /No actual Eye test of this matcher has run/);
+  const screen = model.byId.get('variable-unit-kalevala-screen');
+  assert.equal(screen.status, 'inconclusive');
+  assert.match(screen.observed, /All four frozen cases returned UNKNOWN_NODE_CAP/);
+  assert.equal(screen.parent, calibration.parent);
+  assert.equal(model.byId.get(screen.parent).status, 'open');
   assert.equal(model.root.status, 'open');
   assert.match(model.root.observed, /No verified Eye plaintext or complete decoder/);
   assert.ok(!data.nodes.some(node => node.status === 'solved'));

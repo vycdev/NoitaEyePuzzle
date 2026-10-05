@@ -49,8 +49,9 @@ and independently checked.
 The subsequent [breadth screen](notes/BREADTH_SCREEN.md) tests three distinct
 mechanisms. All 272 fixed coordinate-block settings require at least 83
 codewords, and all eight bodies contradict a fixed loop-free-edge path model.
-A variable-length codeword prototype passed its synthetic controls but has
-not yet been applied to Eye data. These are scoped results, not a solution.
+A variable-length codeword prototype passed its synthetic controls; the later
+audited matcher has now been applied to Eye data as described below. These are
+scoped results, not a solution.
 
 A [Luna breadth campaign checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) now
 preserves independently reimplemented phase-support, coordinate-register,
@@ -66,6 +67,11 @@ that result is UNKNOWN and supplies no Eye-data exclusion. The replacement
 matcher now recovers all three full-size random plants and the used mappings
 in two natural-text controls. Its template extension also recovers the
 whole-book Finnish plant; the English comparison remains inconclusive.
+After an independent audit, the on-demand-domain implementation repeated those
+unchanged controls. Its [first Eye source screen](results/variable_unit_eye_source_screen_v1/COMPLETION.json)
+then reached the 200,000-node cap in all four English/Finnish and forward/reverse
+cases. No key or plaintext was returned; the finite source models remain
+inconclusive. The decision tree separates these actual outcomes from calibration.
 Independent follow-ups also exclude the joint phase/coordinate-permutation
 menu and a specified lag-2 plaintext-memory model. See the latest sections
 of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) for exact assumptions,

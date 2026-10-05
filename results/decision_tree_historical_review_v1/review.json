@@ -1,0 +1,57 @@
+﻿{
+  "schema": "decision-tree-historical-review-v1",
+  "disposition": "NO_DEFENSIBLE_NEW_TEST",
+  "scope": "Bounded primary-source/provenance review. No Eye values, numeric archives, private fixtures, video, GUI, or solver runs accessed. The repository evidence and map were searched only in notes/*.md and scripts/*.py,*.cpp, then selected notes were read.",
+  "conclusion": "Two historically documented techniques have concrete rules, but neither currently yields a non-arbitrary mapping from the Eye representation to its carrier. They are useful provenance reference points, not defensible new decoding branches. Do not add a method-only branch until there is a physical/source clue selecting the required carrier and alignment.",
+  "leads": [
+    {
+      "name": "Bacon biliteral encoding (typographic or other two-form cover)",
+      "historical_rule": "Encode one alphabet symbol per five carrier elements: classify each carrier element as form A or B, concatenate the binary forms, and decode fixed groups of five through the biliteral table. Bacon's documented typographic use distinguishes two forms/fonts; a cover needs at least five carrier elements per hidden symbol.",
+      "conditional_prediction": "If an independently identified two-form carrier exists, a fixed A/B classification and five-element grouping must decode complete messages under one table; any proposed cover shorter than five carrier elements per hidden symbol is impossible under this rule.",
+      "novelty_check": "The bounded map and note/script search surfaced no dedicated Eye Bacon-biliteral screen. Existing fixed polygram and general carrier tests are not this visual two-form extraction rule.",
+      "why_not_defensible_now": "The Eye's canonical input consists of five-way eye orientations packed into numeric trigrams, not typography with two authored forms. Selecting a binary partition of orientations, symbol-to-carrier correspondence, cover, grouping phase, and alphabet table would introduce several unsupported choices. No Eye-facing author source selects this mechanism.",
+      "branch_disposition": "Do not add as an active decoding branch. Retain as a provenance lead only; revisit if original artwork/source evidence identifies a two-form carrier or cover text.",
+      "sources": [
+        {
+          "kind": "primary artifact record/facsimile locator",
+          "url": "https://folgerpedia.folger.edu/Decoding_the_Renaissance_exhibition_material",
+          "evidence": "The Folger record identifies Bacon's 1623 De dignitate & augmentis scientiarum, pp. 278–279, and the 1640 translation, p. 266, as displayed primary artifacts; its biliteral description specifies five-letter A/B groups. The folio image link is https://digitalcollections.folger.edu/img74609.",
+          "qualification": "The museum's prose is curatorial description; the listed 1623/1640 book pages are the primary artifacts. The Folger image endpoint could not be opened by the research tool, so no independent transcription of those page images is claimed."
+        }
+      ]
+    },
+    {
+      "name": "Della Porta/Cardan grille (spatial steganographic mask)",
+      "historical_rule": "A fixed perforated sheet or membrane is registered over a cover page; hidden text is written only through its openings, then the remaining space is filled with cover text. Recovery requires the same grid, orientation, and registration. Della Porta's described instructions mark the four page edges to locate the overlay.",
+      "conditional_prediction": "Given an independently evidenced cover layout and grille, the same fixed cells and registration must extract a complete message; changing the registration should fail according to the declared mask rather than being retuned per message.",
+      "novelty_check": "No dedicated grille/mask test appears in the bounded map or the targeted notes/scripts search. The existing turtle-path test is a different geometric walk and does not test a fixed overlay or covertext.",
+      "why_not_defensible_now": "No physical page/cover, grid, registration marks, or source tying a grille to the nine streams is identified in the reviewed evidence. Treating sequence positions as a page and inventing a mask would be unconstrained fitting, not a test of the historical method.",
+      "branch_disposition": "Do not add as an active decoding branch. Keep as a source-contingent non-text possibility; reopen only if an original carrier/layout or author instruction identifies a mask.",
+      "sources": [
+        {
+          "kind": "primary artifact record/facsimile locator",
+          "url": "https://folgerpedia.folger.edu/Decoding_the_Renaissance_exhibition_material",
+          "evidence": "The Folger identifies Giambattista della Porta's De occultis literarum notis (1593), p. 134, as a primary artifact showing the grille/membrane instruction; the exhibit describes windows/gaps and four edge registration marks. The listed page image is https://luna.folger.edu/luna/servlet/s/o727x8.",
+          "qualification": "The page image endpoint could not be retrieved in this review. The exact operating description comes from the Folger's curatorial guide, which points to the primary page; no claim is made that this method has any historical connection to the Eye puzzle."
+        }
+      ]
+    }
+  ],
+  "novelty_and_scope": {
+    "reviewed_local_evidence": [
+      "data/research-map.json",
+      "scratch/luna_breadth_brief_v3.md",
+      "notes/MECHANISM_SOURCES.md",
+      "notes/AUTHOR_OPERATION_LEADS.md",
+      "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
+      "notes/BREADTH_SCREEN.md",
+      "notes/VIDEO_WRITTEN_SOURCES.md",
+      "notes/LUNA_BREADTH_CHECKPOINT.md",
+      "notes/COPY_OPERATOR_SOURCE_SCREEN.md"
+    ],
+    "local_state": "The current map already treats language, script, source-text, syntax, geometric paths, and payload as separate branches; it says historical reviews have not supplied a reproducible Eye key. Existing source screens are named-source/model tests, not proof against historical mechanisms in general.",
+    "search_boundary": "A bounded filename/content search within notes Markdown and scripts Python/C++; not a census of every repository file, private source, unindexed author history, or all historical cryptography.",
+    "inference": "Because each candidate needs an unsupported carrier-to-symbol mapping, current evidence does not justify a discriminating test. This is a research-priority judgment, not evidence that the historical methods are impossible or absent."
+  },
+  "proposed_tree_change": "None. Preserve the open provenance/script route and add no speculative cipher-family leaf. A future source finding should supply the carrier, mapping, framing/alignment, and an all-message prediction before any experiment."
+}

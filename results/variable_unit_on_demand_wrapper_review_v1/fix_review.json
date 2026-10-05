@@ -1,0 +1,13 @@
+﻿{
+  "schema": "variable-unit-on-demand-wrapper-fix-review-v1",
+  "source": "scripts/variable_unit_on_demand_calibrate.py",
+  "review_mode": "Source-only recheck. No result, corpus, fixture, or input was read; no execution or hashes were performed.",
+  "prior_finding": "The MATCHED_FINITE_SOURCE branch previously recorded witness-check booleans without enforcing them; a known-plant exclusion could also be reported as an ordinary model exclusion.",
+  "fix_assessment": {
+    "disposition": "PASS_SOURCE_RECHECK",
+    "details": "The revised code computes verified_status after the solver result. A MATCHED_FINITE_SOURCE result with any false witness boolean is relabeled CALIBRATION_FAILED, and EXCLUDED_FINITE_SOURCE is also relabeled CALIBRATION_FAILED because the frozen known plant must be present. The original solver result remains in the record under solver_result, preserving the distinction between solver output and failed calibration validation. UNKNOWN_NODE_CAP remains unchanged and is not treated as exclusion.",
+    "scope": "The prior witness checks still cover exact used key entries, full plaintexts, absolute spans, and exact source slices. Node/time caps and the pre-read STARTED protocol were not changed in the inspected source."
+  },
+  "remaining_caveat": "This confirms status handling by source inspection only; it does not verify runtime outcomes or input bytes. Any MATCHED plant still needs the separately requested independent witness check against its saved result and frozen inputs.",
+  "recommendation": "Proceed with the frozen calibration as root authorized. Preserve CALIBRATION_FAILED as terminal for a failed known-answer witness; do not reinterpret it as an Eye/model exclusion."
+}

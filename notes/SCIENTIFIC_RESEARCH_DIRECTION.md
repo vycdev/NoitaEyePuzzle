@@ -22,12 +22,20 @@ After updating the ledger, rebuild with `python scripts/build_research_map.py`,
 then check it with `python scripts/build_research_map.py --check` and
 `node tests/test_research_map.cjs`. Publish linked evidence before rebuilding.
 
-The latest variable-unit template calibration recovered the whole-book Finnish
-plant with 49 used labels at 163,491 nodes; English remains UNKNOWN at 200,000
-nodes. A separate literal audit verifies all returned Finnish key entries,
-complete texts and absolute source spans. No actual Eye variable-unit source
-screen has run. The new on-demand-domain implementation has synthetic controls
-but its independent audit is unexecuted; user-requested map work took priority.
+The audited on-demand variable-unit matcher recovered the unchanged whole-book
+Finnish plant with 49 used labels at 163,491 nodes; English remained UNKNOWN at
+200,000 nodes. The subsequent [four-case Eye source screen](../results/variable_unit_eye_source_screen_v1/COMPLETION.json)
+also reached 200,000 nodes in every English/Finnish and forward/reverse case,
+without a key or plaintext. These outcomes are inconclusive, not exclusions.
+Calibration and actual Eye evidence now have separate child nodes in the map.
+
+Separate [structural](../results/decision_tree_branch_review_v1/review.json) and
+[historical](../results/decision_tree_historical_review_v1/review.json) reviews
+found no new experiment to prioritize within their bounded scope. A primary
+source is useful but is not required for a mathematical invariant or a simple
+empirical model with a frozen menu and controls; the structural review's
+[addendum](../results/decision_tree_branch_review_v1/addendum.json) makes this
+distinction explicit. None of these reviews closes a broader branch.
 
 **No plaintext, language or complete decoder has been identified.** The latest
 follow-up tested a corrected cumulative cube-state model: 15 command-assignment

@@ -42,6 +42,14 @@
   "history": [
     {
       "date": "2026-10-05",
+      "summary": "First variable-unit Eye source screen: all four English/Finnish and forward/reverse cases reached 200,000 nodes, with no witness or exclusion. Independent synthetic audit and unchanged natural controls preceded the screen."
+    },
+    {
+      "date": "2026-10-05",
+      "summary": "Separate structural and historical reviews found no new test to prioritize. This is a bounded review outcome; provenance is not a prerequisite for mathematically motivated tests."
+    },
+    {
+      "date": "2026-10-05",
       "summary": "Added this broad property-based map. Research status stays separate from personal pinned next tests."
     },
     {
@@ -82,7 +90,7 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Start with a property of the proposed encoder. Follow the matching route, then inspect the exact rule and evidence. These routes can be combined; they are not mutually exclusive guesses."
+      "description": "Start with a property of the proposed encoder. Follow the matching route, then inspect the exact rule and evidence. These routes can be combined; they are not mutually exclusive guesses. A mathematical invariant or a frozen empirical model can justify a test without an author-supplied rule."
     },
     {
       "id": "representation",
@@ -384,11 +392,11 @@
       "parent": "stationary",
       "title": "Mixed one-, two-, and three-character units",
       "kind": "method",
-      "status": "calibration",
+      "status": "open",
       "rule": "One shared label-to-string key must explain every complete body as a source substring; repeated labels retain the same nonempty string.",
-      "observed": "All three random 83-label plants were recovered. Natural windows recovered all used mappings (EN 65, FI 49). The full-book Finnish plant was recovered at 163,491 nodes and its complete key/text/spans independently checked. English remained UNKNOWN at 200,000 nodes. No actual Eye test of this matcher has run.",
-      "limits": "These are constructed positives, not Eye plaintext. Finnish natural calibration covers 49 used labels, not all 83. The English cap is UNKNOWN.",
-      "next": "Audit the new on-demand-domain implementation before using it; its synthetic controls passed but independent review is pending. Then freeze a bounded source test. Keep other research routes active rather than repeatedly changing languages.",
+      "observed": "The first Eye source screen ran in four fixed English/Finnish and forward/reverse cases. All returned UNKNOWN_NODE_CAP at 200,000 nodes without a witness. Separate constructed controls below demonstrate limited solver capability.",
+      "limits": "A cap does not exclude this model, either source, or either language. A general shared variable-string key need not decode to either named book. First-eight data are extensively reused; the ninth was not accessed in this screen.",
+      "next": "Require a new discriminating property or a substantial demonstrated search-capability gain before revisiting this capped branch. Do not automatically increase the cap or cycle through more languages.",
       "evidence": [
         {
           "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
@@ -407,8 +415,43 @@
           "label": "Independent complete synthetic witness check"
         }
       ],
-      "description": "Current solver work is one branch of the tree. It has not displaced the other unresolved mechanisms.",
-      "focus": true
+      "description": "Follow separate children for solver calibration and the actual Eye test. Neither supplies a decoded Eye message.",
+      "focus": false
+    },
+    {
+      "id": "variable-unit-calibration",
+      "parent": "variable-units",
+      "title": "Can the matcher recover known answers?",
+      "kind": "gate",
+      "status": "calibration",
+      "rule": "An audited implementation must recover planted keys, complete plaintexts and source offsets without being given the answer.",
+      "observed": "The on-demand implementation passed 4,091 independent domain checks and 126 tiny solver-oracle cases. The unchanged full-book Finnish plant was recovered at 163,491 nodes with all 49 used keys and eight complete texts/spans exact. English remained UNKNOWN at 200,000 nodes.",
+      "limits": "These are constructed positives, not Eye plaintext. The Finnish plant uses 49 labels, not all 83. The independent synthetic audit bound solver bytes before running but recorded its own driver hash afterward; the provenance caveat is preserved.",
+      "next": "Use these fixed controls to assess any substantive algorithm change; no larger cap or new plant is automatically justified.",
+      "evidence": [
+        {"path": "results/variable_unit_lazy_domains_independent_v2/result.json", "label": "Independent synthetic audit"},
+        {"path": "results/variable_unit_lazy_domains_independent_v2/provenance.json", "label": "Audit provenance limit"},
+        {"path": "results/variable_unit_on_demand_fullsource_v1/COMPLETION.json", "label": "Unchanged whole-book controls"},
+        {"path": "results/variable_unit_on_demand_witness_audit_v1/attempt_02/result.json", "label": "Independent literal witness verification"}
+      ],
+      "description": "Calibration measures demonstrated capability; it is separate from evidence about the Eye messages."
+    },
+    {
+      "id": "variable-unit-kalevala-screen",
+      "parent": "variable-units",
+      "title": "Do the eight bodies decode to this Kalevala edition?",
+      "kind": "test",
+      "status": "inconclusive",
+      "rule": "Each complete first-eight body must be a substring of one common normalized English or Finnish Kalevala, under a shared label-to-string key of lengths 1..3. Homophones are allowed. Test forward and whole-token reversal, with markers omitted.",
+      "observed": "All four frozen cases returned UNKNOWN_NODE_CAP at 200,000 nodes. No key, placement or plaintext was returned. No process exceeded its 60-second cap.",
+      "limits": "This is neither an exhaustive finite-source rejection nor a decoding. English positive-control recovery also remained capped. Normalization is NFC, uppercase, NFC, then the exact A-Z or A-ZÅÄÖ alphabet; edition, framing and unit-width assumptions are part of the test.",
+      "next": "Keep this exact menu inconclusive. A new test needs a distinguishing property or proven capability gain, not a repeated capped run.",
+      "evidence": [
+        {"path": "results/variable_unit_eye_source_screen_v1/STARTED.json", "label": "Frozen model, menu and sources"},
+        {"path": "results/variable_unit_eye_source_screen_v1/COMPLETION.json", "label": "All four outcomes"},
+        {"path": "scripts/variable_unit_eye_source_screen.py", "label": "Reproducible screen driver"}
+      ],
+      "description": "The actual Eye test has run; every case exhausted the fixed search budget."
     },
     {
       "id": "copy-symbol",
