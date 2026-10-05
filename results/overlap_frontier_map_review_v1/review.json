@@ -1,0 +1,41 @@
+{
+  "schema": "overlap-frontier-map-source-review-v1",
+  "status": "PASS_WITH_SCOPE_NOTES",
+  "review_mode": "Metadata/source-only comparison of the current map and exactly the four requested reports. No experiments or other inputs read.",
+  "overall": "The two overlap exclusions remain correctly conditional on the connected head/tail graph, one shared injective fixed-width codebook, and stated alphabet/interior-width bounds. The hold and prefix design nodes do not present their weak synthetic controls as validated full actual-data propagators. The periodic-shared-base node correctly remains deferred and separates the tested decoder-side coloring model from the usual ciphertext-side rotor.",
+  "checks": [
+    {
+      "branch": "overlap-family children",
+      "status": "PASS",
+      "basis": "Map scopes graph theorem to 83 labels/166 vertices connected on the first-eight representation, shared injective fixed-width codewords, and fixed overlap 1<=r<w. For 2r>=w all coordinates are in shared prefix/suffix, forcing identical words; for w-2r=1 all 83 labels need distinct middle characters, so K<=82 fails. The compatible m>=2 node states only the bound 83<=K^m and explicitly says no decoded text. The independent completion reports PASS for graph/certificate check, and the producer result states eye_solution=false and the first-eight limits.",
+      "caveat": "These are structural exclusions of the declared codebook family only; they do not imply a language or general cipher exclusion."
+    },
+    {
+      "branch": "hold-exact-assignment-design",
+      "status": "PASS_WITH_DISCLOSED_CONTROL_LIMIT",
+      "basis": "Map labels this as calibration and explicitly says no 82-label Eye bound. It records the weak executable positive guard (only upper bound 6), toy exact optimum 6 versus quantile baseline 1, planted reported optimum 2, and calls for guard/plant validation before actual use. Independent review further corrects that 1 is not the four-heavy comparator (which is 4); the map does not claim it is.",
+      "caveat": "The map's observation that exact algorithm and direct enumeration agree on the fixed controls and 30 seeded cases is supported by the review, but the planted positive PASS guard itself does not enforce the reported optimum. The limits and next step expose this; do not describe it as a fully validated actual-data propagator."
+    },
+    {
+      "branch": "prefix-synchronous-pair-design",
+      "status": "PASS_WITH_SCOPE_NOTE",
+      "basis": "Map status is calibration. It says only small physical updates preserve distinctness and a counterexample exists; it expressly says the complete synchronous pair propagator has not been validated on Eye streams. Limits distinguish 10,944 emissions across 2,736 prefixes from multi-event propagation, Eye pruning, key consistency, or plaintext. Independent review confirms the exact limitation and recommends an exhaustive tiny oracle including emissions, unary domains, repeated shared-rank variables, and reset handling.",
+      "caveat": "The source report's 10,944 count is emissions/update applications, not prefixes; current map wording correctly says 'literal update applications across 2,736 prefixes.' No full propagator capability is advertised."
+    },
+    {
+      "branch": "periodic-shared-base-design",
+      "status": "PASS",
+      "basis": "Map status is deferred, with no Eye trial; rule and limits identify output-side decoder p=sigma^(i mod T)(f(c)), graph-coloring scope, distinction from ordinary ciphertext-side rotor, and invalid period-4 wrap in the toy because sigma order is 3. Next step requires fixed and motivated encoder/reset/wrap policy.",
+      "caveat": "The source scope report says clarification is required before any actual test and explicitly distinguishes usual ciphertext-side rotor constraints. The map preserves that distinction and does not transfer the coloring result."
+    }
+  ],
+  "source_premises": "No unconditional cipher-family claim was found. The overlap graph evidence pertains to the specified first-eight representation; hold/prefix are synthetic design/calibration only; periodic is a partial-constraint demonstration only.",
+  "files_compared": [
+    "data/research-map.json",
+    "results/overlap_family_actual_v1/result.json",
+    "results/overlap_family_actual_independent_v1/COMPLETION.json",
+    "results/structural_designs_review_v1/review.json",
+    "results/periodic_shared_map_design_v1/model_scope.json"
+  ],
+  "not_accessed": "No raw/snapshot input, corpus, old numeric archive, GUI, or other result file was opened. No shared files were edited."
+}

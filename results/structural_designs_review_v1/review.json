@@ -1,0 +1,74 @@
+﻿{
+  "schema": "structural-synthetic-designs-source-review-v1",
+  "review_mode": "Independent source-only review of the explicitly named design/source/result files and selected notes. No execution, new data access, or actual Eye test.",
+  "overall": "Both mathematical directions are defensible as scoped necessary-constraint ideas, but neither synthetic artifact is an actual-data result. The hold-cycle toy must not be compared as if its cost 1 were the prior four-heavy bound. The prefix demo validates transition bijectivity and a product-relaxation counterexample, not the proposed full pairwise propagation algorithm.",
+  "reviews": [
+    {
+      "design": "hold_cycle_assignment_design_v1",
+      "model_compatibility": "The fixed-hold model in GENERAL_ORBITS fixes a hold coordinate, uses one common reset deck/base permutation, and allows arbitrary disjoint cycles on the 82 nonheld coordinates. For a cycle of length L, the translated return-time residues for each label must be included in that cycle's code support. Fixing one address to zero is a valid rotational gauge. Minimizing exact translated-union cost over injective addresses and all set partitions assigns every label once; since disjoint cycle supports add under the declared model, S* is a sound lower bound on common code-support size. This is a conditional necessary invariant, not an encoder reconstruction.",
+      "synthetic_result_scope": "The saved N=6 result demonstrates a finite toy separation: exact minimum 6, brute oracle 6, and the simple quantile/reuse relaxation 1; the planted N=6 2+4 construction has exact minimum 2 and brute oracle 2. Thirty small random cases agree with direct enumeration. This proves the implementation on these tiny fixtures only.",
+      "findings": [
+        {
+          "severity": "scope correction",
+          "location": "DESIGN.md and result.json fixed_weak_relaxation_case",
+          "finding": "The value 1 is the simple quantile/reuse relaxation, not the previously recorded four-heavy relaxation. For this all-singleton T_x={0}, six-label fixture, the four-heavy relaxation has cost 4: one length-6 cycle with all four heavy labels has exact heavy-union cost 4 and the two-light-label quantile floor 1, so the cycle cost is max(4,1)=4. The new exact cost 6 is stronger than that comparator too, but the artifact does not compute or independently check it. Do not cite 6-versus-1 as a comparison to four-heavy.",
+          "recommendation": "Name the 1 result only as the quantile/reuse baseline. If comparing to the four-heavy relaxation, report its separately computed value 4 and bind the exact implementation/menu."
+        },
+        {
+          "severity": "control weakness",
+          "location": "run_design.py main() planted positive assertions",
+          "finding": "The code checks pscore>6 and pscore<0, which does not assert the advertised optimum 2 or the planted 2+4/address witness. The saved result and brute oracle both report 2, and the displayed singleton-time/address construction is manually a valid support-2 witness, but the executable PASS guard would accept many incorrect positive outputs.",
+          "recommendation": "For any future synthetic replay, explicitly require pscore==poracle==2 and verify each planted block's injective addresses and residue union has size 1 per block."
+        },
+        {
+          "severity": "practicality",
+          "location": "DESIGN.md direct exact implementation",
+          "finding": "The exact route combines subset-partition DP with per-block injective address enumeration of order (L-1)!, and is exponential over 82 labels. The artifact correctly says it gives no practical 82-label result. It neither strengthens the historical actual bound 18 nor supplies an actual Eye exclusion.",
+          "recommendation": "Keep as an invariant/design lead only unless a safe branch-and-bound or relaxation is proposed and separately shown to be useful at the actual 82-label scale."
+        }
+      ],
+      "status_recommendation": "Synthetic design only; no claim about the historical 18-code actual bound or Eye messages."
+    },
+    {
+      "design": "prefix_common_key_design_v1 attempt_04",
+      "model_compatibility": "The update T_q(z)=((q-z if z<=q else z)+1) mod N matches PREFIX_RIGHT.md and PREFIX_RIGHT_RETURNS.md. It is a permutation for every q, so a single common q update preserves distinct positions for any two distinct card labels. Pairwise synchronous paths that apply the same q to both tracked labels and enforce observed emission/nonemission are a sound necessary relaxation of a common physical deck trajectory. The prior higher-return filter propagates one target at a time and explicitly permits a repeated action variable to vary inside a local return path, so cross-label synchronous coupling is a distinct strengthening.",
+      "synthetic_result_scope": "The probe exhausts one-step distinct-pair preservation for N=3..6, checks literal small physical deck/rank transitions, and finds an explicit collision when separate trajectories use different later ranks. It does not implement the planned per-label-pair multi-event reachability filter, observed-emission constraints, rank-domain filtering, repeated-variable CSP, or common-reset actual-model propagation.",
+      "findings": [
+        {
+          "severity": "count wording",
+          "location": "prefix_common_key_design_v1/design.json synthetic_controls and attempt_04/COMPLETION.json",
+          "finding": "The reported 10,944 is the number of literal update applications, not the number of length-four physical prefixes. The source enumerates 2,736 deck/rank-prefix combinations (N=3 contributes 144; N=4 contributes 2,592) and increments the counter once per each of four events, yielding 10,944 emissions.",
+          "recommendation": "Call it 10,944 literal emissions across 2,736 prefixes."
+        },
+        {
+          "severity": "scope boundary",
+          "location": "attempt_04/probe.py and COMPLETION.json",
+          "finding": "The named proposal is a multi-step pairwise reachability propagator, but the probe only verifies the local transition invariant plus one incompatible product-path combination. It does not show that event filtering or stored pair supports are correctly implemented, or that the new propagator improves pruning on any real or large synthetic instance.",
+          "recommendation": "Describe results as validation of the mathematical invariant and counterexample only. Any later implementation needs independent tiny exhaustive comparison including event labels, unary rank domains, repeated shared-rank variables, and common-reset handling."
+        },
+        {
+          "severity": "practical bottleneck",
+          "location": "prefix_common_key_design_v1/design.json proposed_use",
+          "finding": "At N=83 there are 3,403 unordered label pairs and 6,806 ordered distinct position states per pair before event/rank-support storage; naively retaining trajectories or q supports for each pair over every event may be memory/time heavy. Pairwise nonempty supports still do not guarantee one whole-deck trajectory, and independent pair relaxations may retain incompatible global q/state choices.",
+          "recommendation": "Treat the method as a sound propagator only. Preserve global body reset, shared action-variable equalities, and UNKNOWN on resource caps; benchmark against an exact tiny oracle before estimating large-instance value."
+        }
+      ],
+      "status_recommendation": "Synthetic invariant only, not an Eye test, deck recovery, or evidence of useful pruning."
+    }
+  ],
+  "evidence_paths_read": [
+    "results/hold_cycle_assignment_design_v1/DESIGN.md",
+    "results/hold_cycle_assignment_design_v1/run_design.py",
+    "results/hold_cycle_assignment_design_v1/result.json",
+    "results/hold_cycle_assignment_design_v1/STARTED.json",
+    "results/hold_cycle_assignment_design_v1/completion.json",
+    "results/prefix_common_key_design_v1/design.json",
+    "results/prefix_common_key_design_v1/attempt_04/probe.py",
+    "results/prefix_common_key_design_v1/attempt_04/menu.json",
+    "results/prefix_common_key_design_v1/attempt_04/STARTED.json",
+    "results/prefix_common_key_design_v1/attempt_04/COMPLETION.json",
+    "notes/GENERAL_ORBITS.md",
+    "notes/PREFIX_RIGHT_RETURNS.md",
+    "notes/PREFIX_RIGHT.md"
+  ]
+}

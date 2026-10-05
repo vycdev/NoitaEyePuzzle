@@ -1,0 +1,11 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "For arbitrary fixed-hold base permutations, exact assignment of each distinct coordinate label to exactly one cycle, plus injective cycle addresses, yields a sound finite minimum-support invariant that is at least as strong as per-cycle residue-count quantiles that can reuse favorable labels across cycles.",
+  "candidate_algorithm": "For a label block S of size L, minimize the union of translated T_x mod L masks over all injective address assignments, fixing one address to zero by cycle rotation. Then minimize the sum over all set partitions of labels; each block size is its cycle length. This ranges over arbitrary cycle partitions and assigns every label once.",
+  "synthetic_menu": "Fixed N=6 singleton-residue negative-bound fixture (all T_x={0}); fixed planted 2+4 positive assignment; 30 deterministic random nonempty residue-set cases with N uniformly 1..6 and residue universe 0..5, seed 20261005. For each case compare optimized subset DP plus cached cycle scores against direct enumeration of all set partitions and all injective address vectors.",
+  "criteria": "PASS if exact DP agrees with independent brute-force oracle on every case, address witnesses are injective, fixed negative fixture exact minimum is 6 while old reuse-quantile relaxation is 1 (so support<=5 is excluded only by stronger exact assignment), and planted fixture survives at its planted support upper bound.",
+  "runtime_limit_seconds": 60,
+  "source_path": "results/hold_cycle_assignment_design_v1/run_design.py",
+  "source_sha256": "20c7ac9bfc2a872f5862a13d8b9879c787b312cd94d991920d7603d1b92f2217",
+  "scope": "Synthetic only. No actual Eye numeric results, corpus, or private fixture input."
+}

@@ -1,0 +1,54 @@
+{
+  "mode": "controls",
+  "source_sha256": "74ba4882c90be3c35daabcd16e7a2ddd9a02b8565f9e3c25cef84665b5a4ee75",
+  "menu": {
+    "model": "Shared stationary injective label-to-word map, fixed width w and fixed suffix/prefix overlap r, 1<=r<w; one arbitrary character alphabet of size K. Separate bodies, no boundary joins.",
+    "theorem": "Connected bipartite adjacency graph on all 2N head/tail vertices implies identical codewords if 2r>=w. Otherwise the exact minimum K is the least integer with K**(w-2r)>=N.",
+    "controls": "All 16 directed graphs on two labels; all connected ones, w2..5, every r1..w-1, K1/2 by literal injective word enumeration. Two connected three-label graphs (tree/full), w2..4, every r, K1/2. Disconnected counterexample and explicit boundary/middle constructions.",
+    "illustrations": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        6
+      ]
+    ],
+    "actual_scope": "Pooled isolated first-eight body_rows, unchanged token order and omitted initial markers; no ninth.",
+    "decision": "Apply the all-width theorem only after all head/tail vertices are connected. A disconnected graph is UNKNOWN for this theorem, never exclusion.",
+    "randomness": "None; exhaustive bounded controls and deterministic graph traversal."
+  }
+}

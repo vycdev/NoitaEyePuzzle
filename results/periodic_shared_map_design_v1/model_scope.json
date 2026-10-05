@@ -1,0 +1,37 @@
+﻿{
+  "schema": "periodic-shared-map-model-scope-v1",
+  "disposition": "CLARIFICATION_REQUIRED_BEFORE_ANY_ACTUAL_TEST",
+  "model_a_tested_by_design": {
+    "name": "output-side shared-base decoder",
+    "generator_or_decoder": "For observed ciphertext label c at body-local position i, r=i mod T and p_i = sigma^r(f(c)).",
+    "domains": {
+      "cipher_labels": "C_obs is the union of labels observed in the fixed phase supports; f is one shared partial map C_obs -> A. It may be many-to-one across labels that never occur together in a phase.",
+      "plaintext": "A has K symbols; sigma is a permutation of A.",
+      "phase_support": "S_r is the set of labels observed at residue r across the messages sharing phase-zero reset."
+    },
+    "injection_rule": "For every r, the restriction f|S_r is injective. Therefore sigma^r composed with f is injective on S_r.",
+    "period_reset_and_wrap": "Bodies start at phase zero. A T-periodic one-step rotor update M_(r+1)=sigma composed with M_r wraps consistently exactly when sigma^T fixes every symbol in f(C_obs); require sigma^T=id on A as the clean predeclared rule. If one instead defines a T-entry lookup table M_r=sigma^r f and forcibly resets its index modulo T, that is a periodic table with a discontinuity at wrap unless this identity holds; do not describe that version as a one-step rotor.",
+    "graph_invariant_scope": "Create an edge between any two labels that occur together in S_r for some r. K-colorability is necessary and sufficient for existence of f on C_obs satisfying only all phase-restricted injectivity constraints. Given such an f and any sigma with sigma^T=id, the resulting phase maps meet that structural constraint. It is not a full encoding/decoder fit: it imposes no plaintext message, language, independent side information, or authentic key; it is compatibility for this decoder family only.",
+    "domain_extension": "A coloring covers every observed label. Any unobserved members of the full 83-label universe can be assigned arbitrary f values because they impose no observed phase constraints. The model does not demand f injective over all 83 labels; doing so into K<83 would make it impossible by cardinality.",
+    "ordinary_rotor_distinction": "This is not the usual ciphertext-side rotor C_i=pi^i(E(p_i)). It permutes plaintext outputs after a shared ciphertext-to-plaintext base map. The two are not generally equivalent when f is many-to-one or the alphabets differ."
+  },
+  "usual_ciphertext_side_rotor": {
+    "generator": "c_i = pi^r(E(p_i)), r=i mod T, with one fixed injective encoder E:A->C (|A|=K, |C|=83) and one permutation pi of C.",
+    "decoder": "p_i = E^{-1}(pi^{-r}(c_i)); the inverse is defined only when pi^{-r}(c_i) belongs to B=E(A).",
+    "domains_and_period": "E is an injection into the cipher-symbol universe, B is its K-element image, and pi^T must fix B pointwise for an unbroken T-step permutation rotor to wrap. Bodies reset to r=0; marker-selected phases are an untested separate variant.",
+    "structural_invariant": "For phase supports S_r, the shared image B must contain U=union_r pi^{-r}(S_r). With fixed pi and a T-step wrap rule, a K-element B exists exactly when U is a subset of Fix(pi^T) and |Fix(pi^T)|>=K; equivalently the support images fit inside K symbols that pi^T fixes. Under the simpler full-cycle constraint pi^T=id on C, this reduces to |U|<=K. This does not determine E, plaintext, or a message-level solution.",
+    "relationship_to_graph_test": "The phase-support graph K-colorability invariant from the synthetic demo does not establish this standard rotor's feasibility. The two are distinct model families and need separate tests."
+  },
+  "synthetic_demo_caveat": {
+    "existing_file": "results/periodic_shared_map_design_v1/result.json",
+    "finding": "The frozen demo uses period T=4 and sigma=[1,2,0], a 3-cycle of order 3. Its four displayed maps show a shared f over residues 0..3, but sigma^4 is not identity; it therefore does not demonstrate a wrapping period-4 one-step rotor under the clarified rule.",
+    "what_remains_valid": "The finite four-support graph calculation still demonstrates that each phase clique can have size <=3 while the union graph is not 3-colorable. It validates the coloring distinction only; it does not validate period-four wrap.",
+    "required_corrective_control": "A new separately frozen synthetic run should use a nontrivial permutation whose order divides T (e.g., an order-2 permutation for T=4), verify the wrap explicitly, then repeat the positive/negative graph controls. Preserve the old artifact and label it as the finite-residue control."
+  },
+  "prior_work_boundary": {
+    "exact_existing_test": "notes/LUNA_BREADTH_CHECKPOINT.md and scripts/luna_breadth_verify.py: for shared phase-zero periods 1..32, each phase support is checked separately against the alphabet size; this does not impose one common base map/permutation relation across phases.",
+    "related_but_distinct_followup": "scripts/luna_periodic_interval_verify.py tests additive F83 keys and translated cyclic intervals with per-body parameters; it does not test either rotor model above.",
+    "no_eye_data_accessed": true,
+    "recommendation": "Before an actual-data proposal, choose explicitly between output-side decoder permutation and ciphertext-side rotor encoder, state reset/wrap and injectivity domains, then freeze its necessary support test. Do not transfer results between these models."
+  }
+}

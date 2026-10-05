@@ -37,6 +37,15 @@ empirical model with a frozen menu and controls; the structural review's
 [addendum](../results/decision_tree_branch_review_v1/addendum.json) makes this
 distinction explicit. None of these reviews closes a broader branch.
 
+A subsequent mathematical pass produced a [whole-family overlap bound](OVERLAP_FAMILY_BOUND.md)
+with an independently verified first-eight graph certificate. This generalizes
+the earlier fixed-width tests; it does not identify the cipher. Separate
+all-label cycle-assignment and synchronous card-pair designs remain synthetic
+only. Their [independent review](../results/structural_designs_review_v1/review.json)
+records the control weaknesses and scalability gaps that must be addressed
+before actual-data use. The decoder-side shared-map proposal is deferred;
+its partial coloring demonstration is not a general rotor-cipher result.
+
 **No plaintext, language or complete decoder has been identified.** The latest
 follow-up tested a corrected cumulative cube-state model: 15 command-assignment
 classes, two physical reading directions, and English, Finnish and Latin.

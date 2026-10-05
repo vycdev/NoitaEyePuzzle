@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "audit": "Independent actual first-eight graph/certificate validation and fixed illustration DSU checks",
+  "result_path": "results/overlap_family_actual_independent_v1/result.json",
+  "hashes": {
+    "attempt_03/STARTED.json": "1c5a5370412827ec5179c835cfe7f97cd632c1de9cf6345fd6e81f97d9fddc57",
+    "attempt_03/audit.py": "27da7ace120b3d87fd08213e4b5f8cfb25554787dd5453b7daba759cd125b00a",
+    "result.json": "21791659ae468f2b4792c8dae65efb1cd84e7b6b0a6bd1af77e3ba0d9059fc61",
+    "STARTED.json": "2fc0e3326522a3b8f2f70728244a7518cfc6e9278189b01645d38ab960bf3ed5",
+    "audit.py": "81262614b7b81b35930c7657ae47c4cebd2d393a283c864d79891ac2aadba070",
+    "attempt_02/STARTED.json": "8f29e850e6b9063a3203f965ef6146d0542be6d5f102157fde057ed80127b8df"
+  },
+  "provenance_caveats": [
+    "Attempt1 and attempt2 are preserved. Attempt1 mislabeled the root control-result SHA as the graph-result SHA and stopped before parsing either JSON; attempt2 made no content read and was superseded after the root completion receipt supplied the actual result SHA. Attempt3 is the executed attempt and pins both correct digests."
+  ],
+  "scope": "Only the first-eight projection and root graph result; no ninth, private fixture, or other actual input."
+}

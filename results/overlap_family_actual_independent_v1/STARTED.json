@@ -1,0 +1,15 @@
+﻿{
+ "status":"STARTED",
+ "hypothesis":"The pooled actual first-eight adjacency graph independently connects all 166 head/tail vertices; root's 165-edge certificate consists solely of actual named-body/zero-based-left-position transitions and spans all vertices. For each frozen (w,r) illustration, DSU over exact overlap equalities fixes each border coordinate across labels and leaves precisely w-2r unconstrained middle coordinates when positive.",
+ "input_path":"scratch/luna_first_eight_input_v1.json",
+ "input_expected_sha256":"f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+ "root_result_path":"results/overlap_family_actual_v1/result.json",
+ "root_result_expected_sha256":"4c9b16842a1179bd8d79a54515b7fc8cdc11160b02b395cca82b4fb9f521fc61",
+ "root_source_sha256":"74ba4882c90be3c35daabcd16e7a2ddd9a02b8565f9e3c25cef84665b5a4ee75",
+ "root_marker_menu":"Read only root STARTED metadata before this marker; it records actual mode, expected input/result identities, model, theorem, illustration list, and no-boundary-joins scope.",
+ "fixed_menu":"Verify expected input/result byte digests; require 8 bodies and label census0..82; independently count all within-body adjacency occurrences and unique directed label pairs; BFS all166 H/T vertices; locate exactly one saved 165-record spanning/certificate/tree list and verify each record by named body plus zero-based left-token position against input; check 165 unique edges, one 166-vertex component, and acyclicity. Independently DSU each frozen illustration [(2,1),(3,1),(3,2),(4,1),(5,2),(6,3),(8,3),(9,4),(12,1),(12,6)] and verify label-independent boundaries, free middle coordinates, coverage when2r>=w, and exact minimum K when m>0.",
+ "criteria":"PASS only if all identities, graph counts, certificate checks, connectivity, and all ten illustration DSU checks match; any mismatch is FAIL.",
+ "source_path":"results/overlap_family_actual_independent_v1/audit.py",
+ "source_sha256":"81262614b7b81b35930c7657ae47c4cebd2d393a283c864d79891ac2aadba070",
+ "scope":"No ninth, private fixture, or other numeric result/input. Independent implementation; no producer import."
+}

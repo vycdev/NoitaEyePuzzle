@@ -1,0 +1,28 @@
+{
+  "hypothesis": "For emit D[p], reverse prefix 0..p, rotate right one, any real stationary common label-to-rank key must satisfy all consecutive-return path constraints with one shared rank variable per cipher label across the entire body collection; initial decks may differ by body.",
+  "invariant": "After a target card is emitted it is at position 1. For each later event with rank q, no hit before its next occurrence is allowed; propagate z <- ((q-z if z<=q else z)+1) mod N. At the next target occurrence q must equal z. Unlike the older relaxation, q is the same key variable whenever its label repeats, including across separate return intervals and bodies.",
+  "scope": "Necessary common-key path CSP only; it does not enforce consistency among distinct target-card trajectories or reconstruct any deck. Rank book all N positions; first action unrestricted, later p!=1 for synthetic streams with no adjacent cipher repeat; independent body resets.",
+  "test_menu": {
+    "deck_sizes": [
+      3,
+      4
+    ],
+    "cipher_alphabets": [
+      2,
+      3
+    ],
+    "stream_lengths": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "controls": "Exhaustively enumerate eligible cipher words; enumerate every shared label-to-rank map and compare path-CSP feasibility against literal deck/key encryption. Search for a stream where occurrence-local relaxed path feasibility survives but shared-map feasibility is empty. Also check every physically generated positive remains feasible.",
+    "runtime_limit_seconds_per_command": 60
+  },
+  "decision": "PASS means sound on exhaustive tiny cases and at least one discriminating negative versus occurrence-local relaxation; not an Eye result or key recovery.",
+  "prior_work": "notes/PREFIX_RIGHT.md and notes/PREFIX_RIGHT_RETURNS.md already derive exact return laws and higher-return per-occurrence support propagation. They explicitly permit repeated variables to vary within a local path; this test adds global repeated-label key consistency. No exact common-key path CSP result found in the bounded notes/scripts search.",
+  "source": "probe.py",
+  "source_sha256": "776cab1461dac05c39b888634ab973c4e180ef03aebcdd16c5b41d96d95071e0",
+  "menu_sha256": "bc7374b4728d5b6381f19814884cfe97c5713531cfa1bf6dc87d73b06fe6448d"
+}\n

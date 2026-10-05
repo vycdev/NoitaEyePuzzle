@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "seed": 20261005,
+  "random_cases": 30,
+  "fixed_weak_relaxation_case": {
+    "labels": 6,
+    "times": "all six labels have T_x={0}",
+    "exact_min_support": 6,
+    "independent_oracle": 6,
+    "quantile_reuse_relaxation": 1,
+    "support_le_5": "EXCLUDED_BY_EXACT_ASSIGNMENT",
+    "support_6": "COMPATIBLE"
+  },
+  "planted_positive_case": {
+    "partition": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "times": {
+      "0": [
+        0
+      ],
+      "1": [
+        1
+      ],
+      "2": [
+        0
+      ],
+      "3": [
+        1
+      ],
+      "4": [
+        2
+      ],
+      "5": [
+        3
+      ]
+    },
+    "exact_min_support": 2,
+    "oracle": 2,
+    "relaxation": 1,
+    "planted_support_upper_bound": 6
+  },
+  "random_exact_oracle_agreements": 30,
+  "random_min_max_exact_support": [
+    1,
+    5
+  ],
+  "algorithm": "Enumerate each block\u2019s exact minimum union over injective addresses (rotation-gauge one address to zero), then subset DP over all label partitions; cycle length equals block size.",
+  "scope": "Synthetic only; no Eye numeric values or actual-input files were read."
+}

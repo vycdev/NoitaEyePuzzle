@@ -1,0 +1,73 @@
+﻿{
+    "schema":  "periodic-shared-map-design-started-v1",
+    "status":  "STARTED",
+    "source_sha256":  "66383daef640cdc987d413255761adadda948746675cf93be1d666980418461e",
+    "sources":  {
+                    "results/periodic_shared_map_design_v1/demo.py":  "66383daef640cdc987d413255761adadda948746675cf93be1d666980418461e"
+                },
+    "settings":  {
+                     "period":  4,
+                     "plaintext_alphabet_size":  3,
+                     "phase_maps":  "M_t = sigma^t composed with one shared base map f, all bodies reset at phase zero",
+                     "phase_injectivity":  "f restricted to labels seen in each residue class is injective",
+                     "negative_supports":  [
+                                               [
+                                                   0,
+                                                   1,
+                                                   2
+                                               ],
+                                               [
+                                                   0,
+                                                   1,
+                                                   3
+                                               ],
+                                               [
+                                                   0,
+                                                   2,
+                                                   3
+                                               ],
+                                               [
+                                                   1,
+                                                   2,
+                                                   3
+                                               ]
+                                           ],
+                     "positive_supports":  [
+                                               [
+                                                   0,
+                                                   1,
+                                                   2
+                                               ],
+                                               [
+                                                   1,
+                                                   2,
+                                                   3
+                                               ],
+                                               [
+                                                   0,
+                                                   1,
+                                                   2
+                                               ],
+                                               [
+                                                   1,
+                                                   2,
+                                                   3
+                                               ]
+                                           ],
+                     "common_permutation":  [
+                                                1,
+                                                2,
+                                                0
+                                            ],
+                     "seed":  null,
+                     "criterion":  "Both controls pass max phase support \u003c= 3; positive admits one shared 3-coloring and common-permutation phase maps, while negative has zero shared colorings despite independent per-phase injections.",
+                     "eye_input":  false
+                 },
+    "novelty_check":  {
+                          "prior_exact_test":  "notes/LUNA_BREADTH_CHECKPOINT.md; scripts/luna_breadth_verify.py",
+                          "existing_rule":  "For each shared-reset period 1..32, count distinct labels separately in each phase; only maximum support \u003c= alphabet size is necessary compatibility.",
+                          "followup":  "scripts/luna_periodic_interval_verify.py tests additive F83 interval keys, not phase-specific injective maps linked by one shared output permutation.",
+                          "new_rule":  "Union graph of phase-support cliques must be K-colorable when phase maps are sigma^t composed with one shared base label map."
+                      },
+    "created_utc":  "2026-10-05T16:14:53Z"
+}

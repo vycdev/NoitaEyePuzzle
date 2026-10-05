@@ -42,6 +42,10 @@
   "history": [
     {
       "date": "2026-10-05",
+      "summary": "A connected adjacency graph extends fixed-overlap exclusions to every width/overlap, with exact alphabet bounds for the surviving cases. Two stateful designs have synthetic-only controls; a periodic shared-map design remains deferred after scope review."
+    },
+    {
+      "date": "2026-10-05",
       "summary": "First variable-unit Eye source screen: all four English/Finnish and forward/reverse cases reached 200,000 nodes, with no witness or exclusion. Independent synthetic audit and unchanged natural controls preceded the screen."
     },
     {
@@ -133,6 +137,106 @@
       ],
       "description": "Does each symbol have a fixed meaning?",
       "branch": "Choose a property"
+    },
+    {
+      "id": "overlap-family",
+      "parent": "stationary",
+      "title": "Do fixed codewords overlap in the plaintext?",
+      "kind": "method",
+      "status": "observed",
+      "rule": "A shared injective label-to-word map has fixed width w and overlap r, with 1<=r<w. Every within-body adjacency must join equal suffix/prefix characters.",
+      "observed": "The first-eight head/tail graph is connected on all 166 vertices for 83 labels. Therefore every label has the same prefix and suffix characters; only w-2r interior characters can distinguish labels when that number is positive.",
+      "limits": "Generalizes earlier width 2/3 results, rather than adding independent evidence. Noninjective maps, variable widths/overlaps, other readings and different codebooks per body are outside scope.",
+      "next": "Apply the exact width/overlap boundary below before trying another fixed overlapping-codeword width. A compatible construction still needs semantics.",
+      "evidence": [
+        {
+          "path": "notes/OVERLAP_FAMILY_BOUND.md",
+          "label": "Whole-family proof and exact scope"
+        },
+        {
+          "path": "results/overlap_family_actual_v1/result.json",
+          "label": "Connected graph and spanning certificate"
+        },
+        {
+          "path": "results/overlap_family_controls_v1/COMPLETION.json",
+          "label": "Literal producer controls"
+        },
+        {
+          "path": "results/overlap_family_independent_design_v1/completion.json",
+          "label": "Independent mathematical review"
+        },
+        {
+          "path": "results/overlap_family_actual_independent_v1/COMPLETION.json",
+          "label": "Independent actual graph and certificate check"
+        }
+      ],
+      "description": "The connected graph gives an exact alphabet tradeoff for every width and overlap, without enumerating language keys."
+    },
+    {
+      "id": "overlap-half-or-more",
+      "parent": "overlap-family",
+      "title": "Overlap covers at least half the word",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Shared injective fixed-width codebook and 2r>=w, under the verified connected head/tail graph.",
+      "observed": "The shared prefix/suffix regions cover every character. All 83 labels would have identical words, contradicting injectivity. This holds for every width meeting 2r>=w.",
+      "limits": "Requires the declared graph, common codebook and injectivity. It does not reject overlapping encodings with homophones or changing words.",
+      "next": "Do not screen further widths within this same family; a changed premise is a different branch.",
+      "evidence": [
+        {
+          "path": "notes/OVERLAP_FAMILY_BOUND.md",
+          "label": "Whole-family proof and exact scope"
+        },
+        {
+          "path": "results/overlap_family_actual_v1/result.json",
+          "label": "Connected graph and spanning certificate"
+        }
+      ],
+      "description": "An entire parameter family fails its necessary injectivity rule."
+    },
+    {
+      "id": "overlap-one-free-character",
+      "parent": "overlap-family",
+      "title": "Only one middle character remains; alphabet at most82",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Shared injective fixed-width codebook, w-2r=1, and alphabet size K<=82 under the verified connected graph.",
+      "observed": "All 83 words must differ in their sole free middle character. At least 83 distinct characters are required, so every K<=82 instance is excluded.",
+      "limits": "An alphabet of 83 attains this structural bound with constant borders and distinct middle characters; that is compatibility only.",
+      "next": "Keep larger free interiors or different encoding rules separate; no language exclusion follows outside this model.",
+      "evidence": [
+        {
+          "path": "notes/OVERLAP_FAMILY_BOUND.md",
+          "label": "Whole-family proof and exact scope"
+        },
+        {
+          "path": "results/overlap_family_actual_v1/result.json",
+          "label": "Connected graph and spanning certificate"
+        }
+      ],
+      "description": "Extends the earlier width3/overlap1 lower bound to every width with one free interior character."
+    },
+    {
+      "id": "overlap-two-or-more-free",
+      "parent": "overlap-family",
+      "title": "At least two middle characters remain",
+      "kind": "test",
+      "status": "compatible",
+      "rule": "Let m=w-2r>=2. A K-character codebook requires83<=K^m; constant shared borders and distinct middles attain this bound.",
+      "observed": "For width 4/overlap 1 and width 8/overlap 3, K>=10 is exact. These cases survive ordinary alphabet-size bounds. No decoded text follows.",
+      "limits": "A universally constructible codebook is weak evidence. Codewords and concatenated content still need a concrete interpretation.",
+      "next": "Require a complete-content prediction beyond structural existence before fitting a larger codebook.",
+      "evidence": [
+        {
+          "path": "notes/OVERLAP_FAMILY_BOUND.md",
+          "label": "Whole-family proof and exact scope"
+        },
+        {
+          "path": "results/overlap_family_actual_v1/result.json",
+          "label": "Connected graph and spanning certificate"
+        }
+      ],
+      "description": "Passing this bound is a compatible codebook construction, not evidence of the Eye cipher."
     },
     {
       "id": "coordinates",
@@ -429,10 +533,22 @@
       "limits": "These are constructed positives, not Eye plaintext. The Finnish plant uses 49 labels, not all 83. The independent synthetic audit bound solver bytes before running but recorded its own driver hash afterward; the provenance caveat is preserved.",
       "next": "Use these fixed controls to assess any substantive algorithm change; no larger cap or new plant is automatically justified.",
       "evidence": [
-        {"path": "results/variable_unit_lazy_domains_independent_v2/result.json", "label": "Independent synthetic audit"},
-        {"path": "results/variable_unit_lazy_domains_independent_v2/provenance.json", "label": "Audit provenance limit"},
-        {"path": "results/variable_unit_on_demand_fullsource_v1/COMPLETION.json", "label": "Unchanged whole-book controls"},
-        {"path": "results/variable_unit_on_demand_witness_audit_v1/attempt_02/result.json", "label": "Independent literal witness verification"}
+        {
+          "path": "results/variable_unit_lazy_domains_independent_v2/result.json",
+          "label": "Independent synthetic audit"
+        },
+        {
+          "path": "results/variable_unit_lazy_domains_independent_v2/provenance.json",
+          "label": "Audit provenance limit"
+        },
+        {
+          "path": "results/variable_unit_on_demand_fullsource_v1/COMPLETION.json",
+          "label": "Unchanged whole-book controls"
+        },
+        {
+          "path": "results/variable_unit_on_demand_witness_audit_v1/attempt_02/result.json",
+          "label": "Independent literal witness verification"
+        }
       ],
       "description": "Calibration measures demonstrated capability; it is separate from evidence about the Eye messages."
     },
@@ -447,9 +563,18 @@
       "limits": "This is neither an exhaustive finite-source rejection nor a decoding. English positive-control recovery also remained capped. Normalization is NFC, uppercase, NFC, then the exact A-Z or A-ZÅÄÖ alphabet; edition, framing and unit-width assumptions are part of the test.",
       "next": "Keep this exact menu inconclusive. A new test needs a distinguishing property or proven capability gain, not a repeated capped run.",
       "evidence": [
-        {"path": "results/variable_unit_eye_source_screen_v1/STARTED.json", "label": "Frozen model, menu and sources"},
-        {"path": "results/variable_unit_eye_source_screen_v1/COMPLETION.json", "label": "All four outcomes"},
-        {"path": "scripts/variable_unit_eye_source_screen.py", "label": "Reproducible screen driver"}
+        {
+          "path": "results/variable_unit_eye_source_screen_v1/STARTED.json",
+          "label": "Frozen model, menu and sources"
+        },
+        {
+          "path": "results/variable_unit_eye_source_screen_v1/COMPLETION.json",
+          "label": "All four outcomes"
+        },
+        {
+          "path": "scripts/variable_unit_eye_source_screen.py",
+          "label": "Reproducible screen driver"
+        }
       ],
       "description": "The actual Eye test has run; every case exhausted the fixed search budget."
     },
@@ -678,7 +803,7 @@
       "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
       "observed": "The four-heavy-label relaxation requires support >=18 for all allowed holds; it excludes supports <=17 but leaves 27-code models open. Fixed partitions 82, 41+41, 27+27+28 and 20+20+21+21 require 35–36.",
       "limits": "Relaxation permits reuse of favorable nonheavy labels across cycles and is not a witness for a full base/key. It neither excludes a 27-code arbitrary partition nor recovers plaintext.",
-      "next": "Use exact distinct-label assignments across cycles for a justified support bound, with known-key positives; do not promote the relaxed minimum to a compatible full cipher.",
+      "next": "See the exact-assignment design child. Its small controls do not update the old numerical Eye bound; production needs a scalable sound bound and physical known-key controls.",
       "evidence": [
         {
           "path": "notes/GENERAL_ORBITS.md",
@@ -687,6 +812,33 @@
       ],
       "description": "Fixed hold with arbitrary base cycle partition",
       "branch": "Declared model"
+    },
+    {
+      "id": "hold-exact-assignment-design",
+      "parent": "arbitrary-hold-base",
+      "title": "Assign every label to one cycle and one address",
+      "kind": "gate",
+      "status": "calibration",
+      "rule": "For every cycle partition, assign each nonheld label exactly once to a distinct cycle address and sum exact unions of translated event-time residues. Minimize across all such assignments.",
+      "observed": "An exact small-instance subset algorithm and direct enumeration agree on fixed controls and 30 seeded cases. This enforces distinctness that the older relaxation omits. No 82-label Eye bound was computed.",
+      "limits": "Exponential/factorial scaling is unresolved. The toy baseline of 1 is quantile-only; the four-heavy toy bound is 4 and the exact optimum is 6. The planted case reports optimum 2, but its weak executable guard only enforces an upper bound of 6. No actual Eye bound improved.",
+      "next": "Strengthen the positive-control guard, validate literal physical plants, then derive a scalable lower bound enforcing distinct assignments before actual-data use.",
+      "evidence": [
+        {
+          "path": "results/hold_cycle_assignment_design_v1/DESIGN.md",
+          "label": "Exact assignment derivation"
+        },
+        {
+          "path": "results/hold_cycle_assignment_design_v1/completion.json",
+          "label": "Small synthetic comparisons"
+        },
+        {
+          "path": "results/structural_designs_review_v1/review.json",
+          "label": "Independent design limitations and count corrections"
+        }
+      ],
+      "description": "A stronger mathematical formulation with small controls; no actual cipher/key recovery.",
+      "focus": true
     },
     {
       "id": "hold-suffix-equalities",
@@ -735,7 +887,7 @@
       "rule": "Emit D[p], reverse physical positions 0..p, then rotate right one; propagate exact consecutive-return paths and intersect per-occurrence supports into shared action domains.",
       "observed": "All six reset/equality policies retain nonempty domains; no contradiction or complete key. Extra suffix/prefix equalities add no meaningful further pruning under the tested priors.",
       "limits": "Domains are a necessary relaxation that allows repeated action variables to vary within a local path. Nonempty domains do not prove a simultaneous deck assignment.",
-      "next": "Condition supports on a shared key only if a sound complete-key propagation is available; otherwise retain as compatible but unresolved.",
+      "next": "See the synchronous-pair design child. Build and validate complete pair reachability before expecting its stronger common-action constraint to prune Eye data.",
       "evidence": [
         {
           "path": "notes/PREFIX_RIGHT_RETURNS.md",
@@ -744,6 +896,33 @@
       ],
       "description": "Prefix reversal plus right rotation, higher returns",
       "branch": "Declared model"
+    },
+    {
+      "id": "prefix-synchronous-pair-design",
+      "parent": "prefix-right",
+      "title": "Track two labels under the same rank update",
+      "kind": "gate",
+      "status": "calibration",
+      "rule": "At each event, both card positions must follow the same prefix-reversal/right-rotation permutation and the observed emission constraints. Distinct labels stay at distinct positions.",
+      "observed": "Small physical updates preserve distinctness. A counterexample shows independent per-label actions can collide. A complete synchronous pair propagator has not yet been validated on Eye streams.",
+      "limits": "The demo covers 10,944 literal update applications across 2,736 prefixes, plus one-step pair invariants. It does not implement the proposed multi-event propagator or demonstrate Eye pruning, full-key consistency or plaintext.",
+      "next": "Implement bounded pair reachability and compare it with complete physical-deck enumeration on small fixtures before an actual screen.",
+      "evidence": [
+        {
+          "path": "results/prefix_common_key_design_v1/design.json",
+          "label": "Synchronous pair design"
+        },
+        {
+          "path": "results/prefix_common_key_design_v1/attempt_04/COMPLETION.json",
+          "label": "Corrected synthetic controls"
+        },
+        {
+          "path": "results/structural_designs_review_v1/review.json",
+          "label": "Independent design limitations and count corrections"
+        }
+      ],
+      "description": "A prospective common-action constraint, distinct from independent one-card return supports.",
+      "focus": true
     },
     {
       "id": "prefix-history",
@@ -1050,6 +1229,28 @@
         }
       ],
       "description": "Periodic injective substitutions, periods 1–32"
+    },
+    {
+      "id": "periodic-shared-base-design",
+      "parent": "periodic-substitution",
+      "title": "Decoder-side common base map: scope review",
+      "kind": "gate",
+      "status": "deferred",
+      "rule": "For decoder p=sigma^(i mod T)(f(c)), requiring each phase restriction to be injective makes the union of phase-support cliques K-colorable.",
+      "observed": "Tiny positive/negative examples distinguish the shared-f constraint from independent phase injections. The period 4 example used an order 3 permutation, so it does not establish continuous period 4 rotor wrap.",
+      "limits": "This is not the standard ciphertext-side rotor c=pi^i(E(p)). Coloring proves only a shared base-map subconstraint, not a full encoder or decoded content. No Eye trial ran.",
+      "next": "Fix and motivate the exact encoder/reset/wrap policy before any further test; do not promote this example to general rotor evidence.",
+      "evidence": [
+        {
+          "path": "results/periodic_shared_map_design_v1/result.json",
+          "label": "Partial-constraint demonstration"
+        },
+        {
+          "path": "results/periodic_shared_map_design_v1/model_scope.json",
+          "label": "Model distinction and wrap limitation"
+        }
+      ],
+      "description": "Preserved design review with a limitation that prevents actual-test promotion."
     },
     {
       "id": "period-83",

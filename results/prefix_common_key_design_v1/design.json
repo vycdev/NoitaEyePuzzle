@@ -1,0 +1,18 @@
+{
+  "finding": "A sound stronger invariant exists: each update is the same permutation T_q on all card positions, so positions of distinct ciphertext labels stay distinct. Pairwise synchronous reachability can enforce one q per event for both tracked labels and observed-emission inequalities/equalities. This couples label trajectories and rejects incompatible combinations admitted by separate single-card path supports.",
+  "algorithm": {
+    "state": "For each unordered label pair (a,b), maintain reachable ordered positions (z_a,z_b), always distinct, immediately after each event. Initialize to every ordered distinct pair for an unknown initial deck.",
+    "event_filter": "For each event i with ciphertext label c_i and rank domain D_i, retain q in D_i only if before update (c_i==a implies z_a=q, else z_a!=q) and likewise for b. Apply both positions with the same q using T_q(z)=((q-z if z<=q else z)+1) mod N. Keep pair states and q supports that reach later states.",
+    "soundness": "Every physical deck/key trajectory induces one path for every label pair; pairwise emptiness is therefore a valid contradiction for the declared rank domains and event equalities. Nonempty pair paths need not join to a whole-deck model. If action equalities reuse one rank variable across events, preserve that equality in a joint CSP; treating per-event domains independently weakens but does not invalidate the relaxation."
+  },
+  "prior_work_boundary": "notes/PREFIX_RIGHT_RETURNS.md already propagates exact consecutive returns for each target card, then intersects occurrence supports into shared action domains; it explicitly allows a repeated action variable to vary within each local target path. The proposed pair automaton is across distinct card labels and uses the same event update simultaneously, so it is not another higher-return/finite-rank menu.",
+  "synthetic_controls": {
+    "artifact": "attempt_04/COMPLETION.json",
+    "source": "attempt_04/probe.py",
+    "freeze": "attempt_04/STARTED.json",
+    "positive": "10,944 legal length-four physical prefixes across all decks at N=3,4 retained permutation/bijection structure.",
+    "negative": "For N=4, independently evolving distinct positions [3,2] with different later ranks [3,2] makes both appear at position 1; rank 1 is excluded in both. Such a product of separate trajectory supports cannot represent one common event update. Synchronous shared-rank update preserves distinctness across 346 rank applications on all 68 distinct input pairs for N=3..6."
+  },
+  "status": "Design and invariant merit a bounded implementation/actual-model audit if requested; synthetic test validates the invariant and exposes the independent-path relaxation, but does not establish useful pruning on Eye streams.",
+  "prohibitions_respected": "No Eye numeric input, archive, corpus, private fixture, or GUI used."
+}

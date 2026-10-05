@@ -72,6 +72,12 @@ unchanged controls. Its [first Eye source screen](results/variable_unit_eye_sour
 then reached the 200,000-node cap in all four English/Finnish and forward/reverse
 cases. No key or plaintext was returned; the finite source models remain
 inconclusive. The decision tree separates these actual outcomes from calibration.
+The [overlapping-codeword bound](notes/OVERLAP_FAMILY_BOUND.md) now covers every
+fixed width and overlap: the independently checked connected adjacency graph
+excludes injective codewords whose overlap covers at least half their width.
+For smaller overlaps it gives an exact minimum alphabet size. Two additional
+stateful propagation designs have small synthetic controls, while a periodic
+shared-map proposal remains deferred after a model-scope correction.
 Independent follow-ups also exclude the joint phase/coordinate-permutation
 menu and a specified lag-2 plaintext-memory model. See the latest sections
 of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) for exact assumptions,
@@ -89,8 +95,8 @@ library. An optional C++17 search port requires an existing compiler.
 Read [the research report](REPORT.md), [experiment log](notes/INVESTIGATION_LOG.md),
 [source inventory](notes/SOURCES.md), and [data conventions](data/README.md).
 
-The strongest leads are a possible mod-101 construction/checksum and a
-nonlinear permutation-action body cipher. They are hypotheses, not decodings.
+Open alternatives include a possible mod-101 construction/checksum and a
+nonlinear permutation-action body cipher. No branch has a verified decoder.
 Straight mod-83 small-alphabet models fail explicit tests. An unknown cyclic
 wheel fails only under specified identical-plaintext motif assumptions.
 

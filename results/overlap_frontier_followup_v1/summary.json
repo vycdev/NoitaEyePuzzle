@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETED_BOUNDED_PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "date": "2026-10-05",
+  "previous_turn_classification": "PROGRESS",
+  "actual_result": {
+    "model": "One shared stationary injective label-to-word map, fixed width w and suffix/prefix overlap r, across separate first-eight bodies.",
+    "graph": "83 labels; 166 head/tail vertices; 906 within-body occurrences; 764 distinct adjacencies; connected; 165-edge spanning certificate.",
+    "theorem": "For any w and 1 <= r < w, 2r >= w contradicts injectivity. Otherwise the exact minimum K is the least integer satisfying K**(w-2r) >= 83.",
+    "novelty": "Generalizes prior width-two/three overlap observations to all widths and overlaps; this is not independent evidence of multiple cipher failures.",
+    "root_result": "results/overlap_family_actual_v1/result.json",
+    "independent_actual": "results/overlap_family_actual_independent_v1/COMPLETION.json",
+    "source_sha256": "74ba4882c90be3c35daabcd16e7a2ddd9a02b8565f9e3c25cef84665b5a4ee75",
+    "ninth_read_this_followup": false,
+    "limits": "Does not cover noninjective codebooks, variable width/overlap, altered readings or separate codebooks per body. Compatible free-interior constructions are not plaintext."
+  },
+  "controls": {
+    "producer": "124 literal exhaustive comparisons, 120 attaining constructions, and a disconnected exception.",
+    "independent": "Separate proof and 3,026 satisfying graph/word assignments, 81 constructions; original failed harness preserved.",
+    "actual_verifier": "The third attempt used the correct completion-result hash; two earlier field-mixup attempts are preserved. No old attempt was rewritten."
+  },
+  "designs": {
+    "hold_cycle_assignment": {
+      "status": "SYNTHETIC_DESIGN_ONLY",
+      "review": "results/structural_designs_review_v1/review.json",
+      "limits": "Exact small algorithm, no 82-label actual bound. Quantile toy bound 1 differs from four-heavy bound 4; exact bound is 6. Positive case result 2 agrees with brute oracle, but its executable guard enforces only upper bound 6; strengthen before promotion."
+    },
+    "prefix_common_key": {
+      "status": "SYNTHETIC_INVARIANT_ONLY",
+      "limits": "Same-permutation pair distinctness and independent-action collision demonstration: 10,944 updates across 2,736 prefixes. The full multi-event propagator has not been implemented or tested."
+    },
+    "periodic_shared_map": {
+      "status": "DEFERRED_SCOPE_CORRECTION",
+      "limits": "Decoder-side shared-f graph-coloring subconstraint, not a ciphertext-side rotor. The period-4/order-3 example does not validate continuous wrap; no actual trial."
+    }
+  },
+  "map": {
+    "path": "research-map.html",
+    "nodes": 64,
+    "routes": 7,
+    "scoped_exclusions": 25,
+    "checks": "Build freshness and all seven Node checks pass; no GUI."
+  },
+  "next": "Prioritize a bounded synchronous-pair propagator against exact small physical-deck enumeration, including observed-event constraints and common resets. Fix the hold-design control guard and seek a scalable bound before actual use. Do not rerun the closed four-case source test.",
+  "running": [],
+  "map_review": {
+    "path": "results/overlap_frontier_map_review_v1/review.json",
+    "status": "PASS_WITH_SCOPE_NOTES"
+  },
+  "reproduction": "Restore exact frozen bytes from original_text_bytes.tar.gz if checkout line endings differ. The isolated first-eight input and brief were previously preserved in results/feedback_fractionation_followup_v1; input identity is pinned in the new STARTED records. Use fresh output directories, never overwrite recorded runs."
+}

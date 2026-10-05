@@ -1,0 +1,31 @@
+{
+  "status": "PASS_SYNTHETIC_INVARIANT_ONLY",
+  "source_sha256": "e19a7f5619c9d6fb8a5dc57470182cec1b502bda014263ed2435317e4a44772f",
+  "menu_sha256": "b46c69e428922a298df05839328e8afda8977e2425035007c9c2599f54702878",
+  "started_hashes_verified": true,
+  "result": {
+    "status": "PASS",
+    "shared_update_pair_states_checked": 346,
+    "distinct_input_pair_states": 68,
+    "literal_physical_prefixes_checked": 10944,
+    "independent_path_collision_witness": {
+      "N": 4,
+      "positions": [
+        3,
+        2
+      ],
+      "independent_ranks": [
+        3,
+        2
+      ],
+      "collision_position": 1
+    },
+    "invariant": "Every rank q applies the same permutation T_q to every card position, so distinct card labels remain at distinct positions. Pair-state propagation must choose one shared q at each time; independently propagated per-label supports may combine incompatible q choices and admit collisions.",
+    "proposed_use": "At each global time, retain synchronous reachable position pairs per label pair under shared event-rank domains and observed emissions; filter q choices against all pair states. This is a sound common-deck necessary propagation, stronger than separate single-card return paths, but not complete deck/key recovery."
+  },
+  "limits": [
+    "No Eye data read or tested.",
+    "This does not implement an optimized pair-support solver over the archived corpus.",
+    "Feasible pair supports would be necessary only; correlations across three or more cards, repeated action-equality variables and a single global initial deck can still fail."
+  ]
+}

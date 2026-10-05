@@ -1,0 +1,139 @@
+{
+  "schema": "periodic-shared-map-synthetic-design-v1",
+  "status": "PASS",
+  "rule": "For period T, a single partial base map f labels every ciphertext symbol; phase t uses sigma^t(f(c)) for one shared plaintext permutation sigma. Each phase map must be injective on labels observed at that phase.",
+  "invariant": "Build a graph on labels with an edge for every pair co-occurring in any one phase support. A shared f exists exactly when this graph is K-colorable. The prior max-support check sees each phase clique separately; it can pass while their union graph is not K-colorable.",
+  "controls": [
+    {
+      "name": "shared-map positive",
+      "phase_supports": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "old_max_phase_support": 3,
+      "old_phase_support_pass": true,
+      "vertices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "union_graph_edge_count": 5,
+      "exact_shared_base_colorings": 6,
+      "shared_map_condition_pass": true,
+      "example_base_map": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      },
+      "common_permutation": [
+        1,
+        2,
+        0
+      ],
+      "derived_phase_maps": [
+        {
+          "0": 0,
+          "1": 1,
+          "2": 2
+        },
+        {
+          "1": 2,
+          "2": 0,
+          "3": 1
+        },
+        {
+          "0": 2,
+          "1": 0,
+          "2": 1
+        },
+        {
+          "1": 1,
+          "2": 2,
+          "3": 0
+        }
+      ],
+      "all_phase_maps_injective": true
+    },
+    {
+      "name": "independent-phase-only negative",
+      "phase_supports": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "old_max_phase_support": 3,
+      "old_phase_support_pass": true,
+      "vertices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "union_graph_edge_count": 6,
+      "exact_shared_base_colorings": 0,
+      "shared_map_condition_pass": false,
+      "independent_phase_injections": [
+        {
+          "0": 0,
+          "1": 1,
+          "2": 2
+        },
+        {
+          "0": 0,
+          "1": 1,
+          "3": 2
+        },
+        {
+          "0": 0,
+          "2": 1,
+          "3": 2
+        },
+        {
+          "1": 0,
+          "2": 1,
+          "3": 2
+        }
+      ],
+      "independent_phase_injections_exist": true
+    }
+  ],
+  "limits": "This is a necessary structural condition for the stated shared-map schedule, not a plaintext decoder. It does not test any Eye stream and does not exclude independently chosen phase maps, homophones, other schedules, or other reset rules.",
+  "next_test_if_independently_justified": "Apply exact/complete K-colorability to phase-support graphs for a predeclared alphabet size and period menu; report UNKNOWN unless colorability is fully decided. A surviving coloring remains compatibility only and requires complete message-level key/text validation."
+}
