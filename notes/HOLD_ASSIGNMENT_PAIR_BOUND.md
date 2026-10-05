@@ -181,3 +181,60 @@ cannot improve the current actual bound: its admissible single-82-cycle
 candidate costs at most `sum ceil(n_b/82) <= 19` for eight nonempty bodies
 totalling 914 events. This is a ceiling on the proposed relaxation, not on
 the true required support. It is deferred without an Eye experiment.
+
+## Normalized first-eight screen: support at least 24
+
+The [new protocol](../results/hold_normalized_actual_v1/STARTED.json) freezes
+one shared-prefix check and the reviewed all-occupant bound before reading
+the isolated first-eight input. Every body starts with card 66. Removing
+exactly that first event from each body leaves 906 events; hold-only replay
+from identity with hold 66 observes all 82 other frame positions. Local time
+restarts at zero for each suffix. Ciphertext card 66 can recur; selecting
+frame position 66 is forbidden. The independent replay counted 13 permitted
+recurrences of card 66 and no forbidden frame selections.
+
+The [producer](../results/hold_normalized_actual_v1/COMPLETION.json) and a
+separate [independent implementation](../results/hold_normalized_independent_v1/COMPLETION.json)
+both give baseline 20 and enhanced lower bound **24**. The independent result
+was frozen before the worker saw producer values. Its extractor uses literal
+deck searches and its overlap calculation uses explicit residue sets. It
+passed 36 exact tiny controls and a fresh 83-card physical normalization plant.
+Early independent fixture/guard failures were preserved and repaired before
+the actual run. Producer runtime was 4.375 seconds with an external 60-second
+deadline; no cap or error supplied the bound.
+
+The subsequent [frozen-result comparison](../results/hold_normalized_independent_v1/comparison_v1/comparison.json)
+matches every one of the 82 time sets, eight frame sequences, 42,496 baseline
+and enhanced table cells, designated labels, global floors and both DP paths.
+It rereads only the fresh result artifacts, without reopening the actual input.
+
+By the shared-prefix equivalence, the support bound applies to the original
+common-reset fixed-hold body model for every possible initial held-card label.
+It excludes **supports of 23 or fewer** under exactly that model. A
+27-position support remains open. The mathematical relaxation's minimizing
+path uses lengths 8,37,37 with floors 8,8,8; that path is not a valid full
+assignment because filler identities may be reused between cycles.
+
+This screen uses the same extensively reused first eight bodies, with initial
+markers omitted. It provides neither a key nor content, does not validate the
+ninth message or explain markers, and is not a general language/script
+exclusion. The earlier bound of 20 remains a separate completed experiment;
+the new value comes from the normalized suffix and stronger constraint.
+
+## Next constraint: couple cycles without keeping the cheaper bypass
+
+A [synthetic grouped-cycle proposal](../results/hold_cycle_group_design_v1/FOLLOWUP_DESIGN.md)
+counts distinct filler identities jointly across equal-length cycles. A local
+six-label example raises the floor for two length-three cycles from 2 to 4,
+with exact group minimum 6. However, the first implementation keeps arbitrary
+single-cycle transitions. Every added grouped transition costs at least the
+corresponding sequence of single-cycle transitions, so its global minimum
+always equals the old bound. The
+[independent audit](../results/hold_cycle_group_review_v1/COMPLETION.json)
+confirms this dominance and all 24 exact tiny comparisons. No actual run was
+performed for this ineffective global implementation.
+
+The replacement design groups all cycles of each length into one transition
+and processes each length once. Its proof permits filler reuse between
+different length groups, so it remains a relaxation. This design has source
+review but no implementation, full-size controls or actual result yet.

@@ -1,0 +1,13 @@
+{
+  "status": "LOCAL_BOUND_VALID_GLOBAL_IMPLEMENTATION_DOMINATED",
+  "source_sha256": "c63cc8cf1d724e2d0903070a092c07d31620fbbaa594516f8ade4090fb097773",
+  "controls_receipt": "results/hold_cycle_group_design_v1/COMPLETION.json",
+  "correction": "The tested grouped_partition_bound keeps every r=1 empty-designated transition available for every cycle length. Each r-cycle grouped transition has cost max(group_floor, r*floor1), so it costs at least the same r*floor1 as replacing it with r independent singleton transitions. Replacing every grouped transition this way preserves covered positions and designated mask and does not increase cost. Conversely, the r=1 baseline path remains available in the grouped variants. Therefore the global DP optimum is exactly the r<=1 baseline for every max_copies>=1; no global strengthening is demonstrated by the 24 randomized oracle comparisons.",
+  "what_controls_show": [
+    "The local grouped moment floor is valid in the tested small cases and can exceed the sum of independent local floors.",
+    "The global lower-bound values for the tested implementation are no stronger than the existing baseline; analytically they are equal because of the retained r=1 routes.",
+    "The fixed L=3,r=2 local example has independent sum 2, grouped floor 4, and exact group minimum 6."
+  ],
+  "remedy": "Use the one-group-per-length outer DP design in FOLLOWUP_DESIGN.md, which forces all cycles of each length into a single multiplicity transition while assigning each designated subset across that group. This remains design-only and has not been implemented or benchmarked.",
+  "scope": "Synthetic-only; no actual input or numeric results read. Frozen source, STARTED, result, and completion records were not changed."
+}

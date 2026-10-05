@@ -1,0 +1,5156 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "source_sha256": "44ff675051e16ff5ef80778579da738e25114e65e7dd437f11f0922dbfe25234",
+  "helper_sha256": "56b9f31bfd5bda159e0eb9ae19863ae0d131040a8f4017d1e2c937abe7e34fd5",
+  "positive": {
+    "source": "ABACADABBCADABACAD",
+    "bodies": [
+      [
+        0,
+        7,
+        2,
+        3,
+        7,
+        1,
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        7,
+        2,
+        2,
+        7,
+        1,
+        3,
+        4,
+        7
+      ]
+    ],
+    "planted_witness": [
+      7,
+      [
+        0,
+        6
+      ],
+      [
+        [
+          0,
+          "A"
+        ],
+        [
+          1,
+          "C"
+        ],
+        [
+          2,
+          "B"
+        ],
+        [
+          3,
+          "A"
+        ],
+        [
+          4,
+          "D"
+        ]
+      ]
+    ],
+    "all_witnesses": [
+      [
+        7,
+        [
+          0,
+          6
+        ],
+        [
+          [
+            0,
+            "A"
+          ],
+          [
+            1,
+            "C"
+          ],
+          [
+            2,
+            "B"
+          ],
+          [
+            3,
+            "A"
+          ],
+          [
+            4,
+            "D"
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          12,
+          6
+        ],
+        [
+          [
+            0,
+            "A"
+          ],
+          [
+            1,
+            "C"
+          ],
+          [
+            2,
+            "B"
+          ],
+          [
+            3,
+            "A"
+          ],
+          [
+            4,
+            "D"
+          ]
+        ]
+      ]
+    ],
+    "candidate_null_labels": [
+      7
+    ],
+    "null_unique": true,
+    "full_planted_witness_recovered": true
+  },
+  "negative_names": [
+    "shared-key-conflict",
+    "two-nulls-required",
+    "one-character-degeneracy"
+  ],
+  "random_exact_oracle_cases": [
+    {
+      "case": 0,
+      "source": "CBABCCA",
+      "bodies": [
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 1,
+      "source": "ACBABCC",
+      "bodies": [
+        [
+          2,
+          0,
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 2,
+      "source": "BBCBCBB",
+      "bodies": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 24
+    },
+    {
+      "case": 3,
+      "source": "BCAACBB",
+      "bodies": [
+        [
+          3,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 4,
+      "source": "CCCCBCC",
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 5,
+      "source": "CCBACBC",
+      "bodies": [
+        [
+          3,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 6,
+      "source": "CCAABBB",
+      "bodies": [
+        [
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 11
+    },
+    {
+      "case": 7,
+      "source": "BABABAA",
+      "bodies": [
+        [
+          1,
+          3,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 8,
+      "source": "BBAABAB",
+      "bodies": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 24
+    },
+    {
+      "case": 9,
+      "source": "ABCAACC",
+      "bodies": [
+        [
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 10,
+      "source": "ACABAAA",
+      "bodies": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 18
+    },
+    {
+      "case": 11,
+      "source": "CCCBAAA",
+      "bodies": [
+        [
+          1,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 12,
+      "source": "CBBCCAC",
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 13,
+      "source": "BACCCAC",
+      "bodies": [
+        [
+          3,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 14,
+      "source": "CACCACA",
+      "bodies": [
+        [
+          3,
+          1,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 12
+    },
+    {
+      "case": 15,
+      "source": "BCBABBA",
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 16,
+      "source": "ABCCBBB",
+      "bodies": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 17,
+      "source": "CBABCCB",
+      "bodies": [
+        [
+          3,
+          3,
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 18,
+      "source": "CAABACA",
+      "bodies": [
+        [
+          2,
+          3,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 19,
+      "source": "CACBCCC",
+      "bodies": [
+        [
+          3,
+          1,
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 20,
+      "source": "BCCCCAA",
+      "bodies": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 32
+    },
+    {
+      "case": 21,
+      "source": "CAACABB",
+      "bodies": [
+        [
+          3,
+          0,
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 22,
+      "source": "BBABCBC",
+      "bodies": [
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 23,
+      "source": "BCBCBCB",
+      "bodies": [
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 24,
+      "source": "CBABBBA",
+      "bodies": [
+        [
+          3,
+          2,
+          2,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 25,
+      "source": "ABACAAC",
+      "bodies": [
+        [
+          2,
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 26,
+      "source": "ACBAACB",
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 27,
+      "source": "BBACBBC",
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 28,
+      "source": "ABBCBAA",
+      "bodies": [
+        [
+          0,
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 29,
+      "source": "ABCAAAC",
+      "bodies": [
+        [
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          3,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 30,
+      "source": "BCACCBA",
+      "bodies": [
+        [
+          1,
+          0,
+          2,
+          3,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 31,
+      "source": "BCAAAAC",
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 13
+    },
+    {
+      "case": 32,
+      "source": "BABCBBB",
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 33,
+      "source": "BBACACC",
+      "bodies": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 34,
+      "source": "AABACBB",
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          3,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 35,
+      "source": "CCCBACC",
+      "bodies": [
+        [
+          2,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 36,
+      "source": "BAABAAC",
+      "bodies": [
+        [
+          1,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 37,
+      "source": "BBCAAAC",
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 38,
+      "source": "BCCAABB",
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 39,
+      "source": "BCCCBAC",
+      "bodies": [
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 40,
+      "source": "BCACAAC",
+      "bodies": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 15
+    },
+    {
+      "case": 41,
+      "source": "CBAABBA",
+      "bodies": [
+        [
+          3,
+          2,
+          3,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 42,
+      "source": "BBCBCAC",
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 43,
+      "source": "ABABCAB",
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 44,
+      "source": "AACCBCA",
+      "bodies": [
+        [
+          0,
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 45,
+      "source": "CACAAAA",
+      "bodies": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 46,
+      "source": "ABABABA",
+      "bodies": [
+        [
+          2,
+          3,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 47,
+      "source": "CBCCAAC",
+      "bodies": [
+        [
+          1,
+          3,
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 48,
+      "source": "CCBABBA",
+      "bodies": [
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 49,
+      "source": "AABCCBA",
+      "bodies": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 32
+    },
+    {
+      "case": 50,
+      "source": "ACBACBC",
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          2,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 51,
+      "source": "CCCABBC",
+      "bodies": [
+        [
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 52,
+      "source": "CCBCCCC",
+      "bodies": [
+        [
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 53,
+      "source": "BBCAACC",
+      "bodies": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 54,
+      "source": "ABCACAA",
+      "bodies": [
+        [
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 55,
+      "source": "BCBACAC",
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 56,
+      "source": "CAABBAA",
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 57,
+      "source": "BCACAAA",
+      "bodies": [
+        [
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 58,
+      "source": "AAABBCA",
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 59,
+      "source": "ACBBABA",
+      "bodies": [
+        [
+          3,
+          2,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 60,
+      "source": "BACCCCB",
+      "bodies": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 28
+    },
+    {
+      "case": 61,
+      "source": "BBABABB",
+      "bodies": [
+        [
+          3,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          2,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 62,
+      "source": "AAACBCC",
+      "bodies": [
+        [
+          0,
+          2,
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          1,
+          3,
+          1,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 63,
+      "source": "ABCCABC",
+      "bodies": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 33
+    },
+    {
+      "case": 64,
+      "source": "AAAAACC",
+      "bodies": [
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 21
+    },
+    {
+      "case": 65,
+      "source": "CAAABCC",
+      "bodies": [
+        [
+          3,
+          2,
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 66,
+      "source": "AAAACBC",
+      "bodies": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 67,
+      "source": "AABBBCB",
+      "bodies": [
+        [
+          3,
+          3,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 68,
+      "source": "ACABCCA",
+      "bodies": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 69,
+      "source": "CBACBBB",
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 70,
+      "source": "BCCBCCC",
+      "bodies": [
+        [
+          3,
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 71,
+      "source": "CAAAAAC",
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 11
+    },
+    {
+      "case": 72,
+      "source": "BACCCCB",
+      "bodies": [
+        [
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          3,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 73,
+      "source": "BBABBAC",
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 74,
+      "source": "CCAACCB",
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 75,
+      "source": "CABACCA",
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 76,
+      "source": "ACCABCC",
+      "bodies": [
+        [
+          1,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 77,
+      "source": "CACBABC",
+      "bodies": [
+        [
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 78,
+      "source": "BCBABBB",
+      "bodies": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 18
+    },
+    {
+      "case": 79,
+      "source": "CAAAACB",
+      "bodies": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 80,
+      "source": "ACBBBBB",
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 81,
+      "source": "AAAAABB",
+      "bodies": [
+        [
+          0,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 17
+    },
+    {
+      "case": 82,
+      "source": "BAAABBC",
+      "bodies": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 83,
+      "source": "BBCCBBA",
+      "bodies": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 13
+    },
+    {
+      "case": 84,
+      "source": "CCCAAAC",
+      "bodies": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          2,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 85,
+      "source": "ACACBAC",
+      "bodies": [
+        [
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 86,
+      "source": "BCBABAB",
+      "bodies": [
+        [
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 11
+    },
+    {
+      "case": 87,
+      "source": "CACABCB",
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 88,
+      "source": "BCABACC",
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 89,
+      "source": "CBBACBB",
+      "bodies": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 34
+    },
+    {
+      "case": 90,
+      "source": "CBACAAB",
+      "bodies": [
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 91,
+      "source": "ACCABAA",
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          0,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 92,
+      "source": "BCBCBBA",
+      "bodies": [
+        [
+          2,
+          1,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 19
+    },
+    {
+      "case": 93,
+      "source": "BCCBCBC",
+      "bodies": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          3,
+          1,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 94,
+      "source": "BABCBAA",
+      "bodies": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 15
+    },
+    {
+      "case": 95,
+      "source": "ABBBACC",
+      "bodies": [
+        [
+          1,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 96,
+      "source": "CCBABBC",
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 97,
+      "source": "CBBCCAA",
+      "bodies": [
+        [
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 98,
+      "source": "BCCBCCA",
+      "bodies": [
+        [
+          2,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 99,
+      "source": "ACABABA",
+      "bodies": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 100,
+      "source": "ACABCBC",
+      "bodies": [
+        [
+          0,
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 101,
+      "source": "BACBAAC",
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 102,
+      "source": "BBCCCCB",
+      "bodies": [
+        [
+          1,
+          3,
+          2,
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 103,
+      "source": "ABAAACC",
+      "bodies": [
+        [
+          3,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          0,
+          2,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 104,
+      "source": "CABBBAC",
+      "bodies": [
+        [
+          3,
+          3,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 105,
+      "source": "CCCAABC",
+      "bodies": [
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 106,
+      "source": "BAAACAC",
+      "bodies": [
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          3,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 107,
+      "source": "CCCAAAC",
+      "bodies": [
+        [
+          0,
+          2,
+          3,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 108,
+      "source": "ABABCBA",
+      "bodies": [
+        [
+          2,
+          1,
+          3,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 109,
+      "source": "AABACBC",
+      "bodies": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 15
+    },
+    {
+      "case": 110,
+      "source": "ABCAACA",
+      "bodies": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 111,
+      "source": "AACCBBA",
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 112,
+      "source": "AACBCBC",
+      "bodies": [
+        [
+          0,
+          2,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 113,
+      "source": "CCBBCCB",
+      "bodies": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          2,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 14
+    },
+    {
+      "case": 114,
+      "source": "BABACBB",
+      "bodies": [
+        [
+          0,
+          3,
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 115,
+      "source": "BABCACC",
+      "bodies": [
+        [
+          2,
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 116,
+      "source": "ACBBCAA",
+      "bodies": [
+        [
+          2,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 117,
+      "source": "BBBCAAB",
+      "bodies": [
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 118,
+      "source": "BABCABB",
+      "bodies": [
+        [
+          1,
+          3,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 119,
+      "source": "CBCCBBA",
+      "bodies": [
+        [
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 10
+    },
+    {
+      "case": 120,
+      "source": "AAACCBB",
+      "bodies": [
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 121,
+      "source": "BABCBCC",
+      "bodies": [
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 122,
+      "source": "AABCBAB",
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 123,
+      "source": "BABACAB",
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          2,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 124,
+      "source": "BBBAACC",
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 125,
+      "source": "BACCBBB",
+      "bodies": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 28
+    },
+    {
+      "case": 126,
+      "source": "CBBBBAA",
+      "bodies": [
+        [
+          0,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 127,
+      "source": "CABCBBB",
+      "bodies": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          1,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 128,
+      "source": "AACABCC",
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 129,
+      "source": "ACABABC",
+      "bodies": [
+        [
+          1,
+          3,
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          1,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 130,
+      "source": "CCCCBAA",
+      "bodies": [
+        [
+          0,
+          3,
+          1,
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 131,
+      "source": "CBBCAAC",
+      "bodies": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 50
+    },
+    {
+      "case": 132,
+      "source": "CBCBBCB",
+      "bodies": [
+        [
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 15
+    },
+    {
+      "case": 133,
+      "source": "CCBCBAC",
+      "bodies": [
+        [
+          1,
+          3,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 134,
+      "source": "BCCCCAB",
+      "bodies": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 9
+    },
+    {
+      "case": 135,
+      "source": "AABACBA",
+      "bodies": [
+        [
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 136,
+      "source": "CCCCABA",
+      "bodies": [
+        [
+          2,
+          2,
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 137,
+      "source": "CBCABCA",
+      "bodies": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 11
+    },
+    {
+      "case": 138,
+      "source": "CAABCBB",
+      "bodies": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 10
+    },
+    {
+      "case": 139,
+      "source": "BBBABBC",
+      "bodies": [
+        [
+          3,
+          2,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          1,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 140,
+      "source": "CABBCBB",
+      "bodies": [
+        [
+          3,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 141,
+      "source": "BABCAAA",
+      "bodies": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          1,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 142,
+      "source": "BAABABA",
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 143,
+      "source": "ABCCCCB",
+      "bodies": [
+        [
+          3,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 144,
+      "source": "AABCCBB",
+      "bodies": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 21
+    },
+    {
+      "case": 145,
+      "source": "ACACACA",
+      "bodies": [
+        [
+          2,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 10
+    },
+    {
+      "case": 146,
+      "source": "CCBACAC",
+      "bodies": [
+        [
+          3,
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 147,
+      "source": "BAAABCC",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 148,
+      "source": "CACACBB",
+      "bodies": [
+        [
+          2,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 149,
+      "source": "ACAABCC",
+      "bodies": [
+        [
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 150,
+      "source": "ABBACBC",
+      "bodies": [
+        [
+          3,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 151,
+      "source": "BCCCABC",
+      "bodies": [
+        [
+          0,
+          3,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 12
+    },
+    {
+      "case": 152,
+      "source": "ACCBCBA",
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 153,
+      "source": "BABBBCA",
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          0,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 154,
+      "source": "ABCABAB",
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 155,
+      "source": "CCABAAC",
+      "bodies": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 156,
+      "source": "CCCBCAB",
+      "bodies": [
+        [
+          3,
+          3,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 157,
+      "source": "BCBBBBA",
+      "bodies": [
+        [
+          3,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 11
+    },
+    {
+      "case": 158,
+      "source": "BBCBCBA",
+      "bodies": [
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 159,
+      "source": "CCBCBBA",
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 160,
+      "source": "BBACCBA",
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 161,
+      "source": "ABACBBA",
+      "bodies": [
+        [
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 162,
+      "source": "CCACABC",
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 163,
+      "source": "BCCBCCC",
+      "bodies": [
+        [
+          3,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          2,
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 9
+    },
+    {
+      "case": 164,
+      "source": "CAACBCC",
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 165,
+      "source": "CABBBCB",
+      "bodies": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 18
+    },
+    {
+      "case": 166,
+      "source": "CAACABB",
+      "bodies": [
+        [
+          2,
+          0,
+          3,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 167,
+      "source": "AABBACA",
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 168,
+      "source": "ACCABAA",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 169,
+      "source": "CCAABBB",
+      "bodies": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          1,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 12
+    },
+    {
+      "case": 170,
+      "source": "BBBCABB",
+      "bodies": [
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 171,
+      "source": "BCCCAAB",
+      "bodies": [
+        [
+          2,
+          3,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 172,
+      "source": "CABCBAB",
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 173,
+      "source": "CBBBBAC",
+      "bodies": [
+        [
+          3,
+          1,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 174,
+      "source": "BAACBBB",
+      "bodies": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 175,
+      "source": "ACBBAAC",
+      "bodies": [
+        [
+          0,
+          1,
+          3,
+          3,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 176,
+      "source": "ABABAAC",
+      "bodies": [
+        [
+          2,
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 177,
+      "source": "BCAAACC",
+      "bodies": [
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 16
+    },
+    {
+      "case": 178,
+      "source": "ABAAABB",
+      "bodies": [
+        [
+          1,
+          1,
+          2,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 179,
+      "source": "BAACCCB",
+      "bodies": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 180,
+      "source": "BABAABA",
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 181,
+      "source": "CAABAAC",
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          3,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 182,
+      "source": "ACBBBAB",
+      "bodies": [
+        [
+          3,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 183,
+      "source": "BACBCBC",
+      "bodies": [
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 184,
+      "source": "CABBBAB",
+      "bodies": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 185,
+      "source": "ABBCABA",
+      "bodies": [
+        [
+          1,
+          1,
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 186,
+      "source": "CABBABC",
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 187,
+      "source": "ACCBACC",
+      "bodies": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 188,
+      "source": "BBCCBAB",
+      "bodies": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 189,
+      "source": "ACCAACC",
+      "bodies": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 9
+    },
+    {
+      "case": 190,
+      "source": "ABACBBB",
+      "bodies": [
+        [
+          0,
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 191,
+      "source": "CCACCCA",
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          3,
+          0,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 10
+    },
+    {
+      "case": 192,
+      "source": "BBACCBC",
+      "bodies": [
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 193,
+      "source": "CCCBCCC",
+      "bodies": [
+        [
+          2,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 18
+    },
+    {
+      "case": 194,
+      "source": "BBABCCA",
+      "bodies": [
+        [
+          2,
+          3,
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 195,
+      "source": "ABCBAAA",
+      "bodies": [
+        [
+          1,
+          3,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 196,
+      "source": "CCACCAC",
+      "bodies": [
+        [
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 197,
+      "source": "BAABBBB",
+      "bodies": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 13
+    },
+    {
+      "case": 198,
+      "source": "CBBCAAA",
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 199,
+      "source": "AABAAAB",
+      "bodies": [
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 200,
+      "source": "BBCBCCC",
+      "bodies": [
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 201,
+      "source": "AAABBAA",
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 202,
+      "source": "ACBBBCC",
+      "bodies": [
+        [
+          3,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 203,
+      "source": "ACABAAC",
+      "bodies": [
+        [
+          1,
+          2,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 204,
+      "source": "BCCBAAA",
+      "bodies": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 205,
+      "source": "ACCBAAC",
+      "bodies": [
+        [
+          1,
+          0,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 206,
+      "source": "BACCBCB",
+      "bodies": [
+        [
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 5
+    },
+    {
+      "case": 207,
+      "source": "BBCCBCC",
+      "bodies": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 17
+    },
+    {
+      "case": 208,
+      "source": "CCAACBB",
+      "bodies": [
+        [
+          0,
+          3,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          2,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 209,
+      "source": "CBCCCCA",
+      "bodies": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 16
+    },
+    {
+      "case": 210,
+      "source": "ABCCBCB",
+      "bodies": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 211,
+      "source": "AAACCCC",
+      "bodies": [
+        [
+          3,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          3,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 212,
+      "source": "ABAACBB",
+      "bodies": [
+        [
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 213,
+      "source": "BABCBBA",
+      "bodies": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 40
+    },
+    {
+      "case": 214,
+      "source": "ACAABAA",
+      "bodies": [
+        [
+          3,
+          3,
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 215,
+      "source": "ACCABBB",
+      "bodies": [
+        [
+          1,
+          3,
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 216,
+      "source": "AABCABA",
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 217,
+      "source": "ABBBBAA",
+      "bodies": [
+        [
+          0,
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 218,
+      "source": "ABBBAAA",
+      "bodies": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 219,
+      "source": "BAABBAA",
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "witnesses": 31
+    },
+    {
+      "case": 220,
+      "source": "ACBBBBA",
+      "bodies": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 221,
+      "source": "CCABACA",
+      "bodies": [
+        [
+          3,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ]
+      ],
+      "witnesses": 30
+    },
+    {
+      "case": 222,
+      "source": "CCCACAB",
+      "bodies": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 223,
+      "source": "AAAACAA",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ]
+      ],
+      "witnesses": 8
+    },
+    {
+      "case": 224,
+      "source": "AACBCBA",
+      "bodies": [
+        [
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 225,
+      "source": "BBBCACC",
+      "bodies": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          1,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 226,
+      "source": "CABCBAB",
+      "bodies": [
+        [
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 227,
+      "source": "BAACCBA",
+      "bodies": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          3,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 228,
+      "source": "CCCABCB",
+      "bodies": [
+        [
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 229,
+      "source": "CABBCBC",
+      "bodies": [
+        [
+          0,
+          1,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 230,
+      "source": "CBCCBCB",
+      "bodies": [
+        [
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 231,
+      "source": "ABACABB",
+      "bodies": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 1
+    },
+    {
+      "case": 232,
+      "source": "BABBBAB",
+      "bodies": [
+        [
+          1,
+          1,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 6
+    },
+    {
+      "case": 233,
+      "source": "CCBCABC",
+      "bodies": [
+        [
+          2,
+          3,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 7
+    },
+    {
+      "case": 234,
+      "source": "CBCBCBB",
+      "bodies": [
+        [
+          0,
+          2,
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 4
+    },
+    {
+      "case": 235,
+      "source": "CCAACBC",
+      "bodies": [
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 236,
+      "source": "ABCBBBB",
+      "bodies": [
+        [
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 237,
+      "source": "ACCCABA",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 31
+    },
+    {
+      "case": 238,
+      "source": "ABBCAAA",
+      "bodies": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "witnesses": 10
+    },
+    {
+      "case": 239,
+      "source": "ACACCBB",
+      "bodies": [
+        [
+          2,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          3,
+          3,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 240,
+      "source": "ACBCACC",
+      "bodies": [
+        [
+          3,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          1,
+          2
+        ]
+      ],
+      "witnesses": 3
+    },
+    {
+      "case": 241,
+      "source": "CBABACB",
+      "bodies": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 12
+    },
+    {
+      "case": 242,
+      "source": "ACBBCCC",
+      "bodies": [
+        [
+          2,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          3
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 243,
+      "source": "AACAACB",
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 2
+    },
+    {
+      "case": 244,
+      "source": "BCACCAA",
+      "bodies": [
+        [
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 245,
+      "source": "AACBBCB",
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          2,
+          3,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 246,
+      "source": "BBACCAB",
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 247,
+      "source": "BBCACBB",
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          0,
+          2
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 248,
+      "source": "CCCCABA",
+      "bodies": [
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "witnesses": 0
+    },
+    {
+      "case": 249,
+      "source": "CBAACBB",
+      "bodies": [
+        [
+          0,
+          3,
+          2,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          3,
+          0
+        ]
+      ],
+      "witnesses": 0
+    }
+  ],
+  "elapsed_seconds": 0.10900000000037835,
+  "actual_input_access": false,
+  "limit": "Tiny known-source matcher calibration only; no natural/full-size recovery and no Eye screen."
+}

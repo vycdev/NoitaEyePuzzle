@@ -1,0 +1,190 @@
+{
+  "status": "PASS_SOURCE_AND_SYNTHETIC_AUDIT",
+  "source_sha256": "c63cc8cf1d724e2d0903070a092c07d31620fbbaa594516f8ade4090fb097773",
+  "control_result_sha256": "afa7343af9fc3b62262786ca148fa59134691f7959a62fc6b3c10f5eefa4f139",
+  "cases": [
+    {
+      "case": 0,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 1,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 2,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 4
+    },
+    {
+      "case": 3,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 4,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 5,
+      "r1": 5,
+      "r2": 5,
+      "all": 5,
+      "exact": 5
+    },
+    {
+      "case": 6,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 7,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 8,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 9,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 10,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 11,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 12,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 13,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 14,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 15,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 16,
+      "r1": 5,
+      "r2": 5,
+      "all": 5,
+      "exact": 5
+    },
+    {
+      "case": 17,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 4
+    },
+    {
+      "case": 18,
+      "r1": 2,
+      "r2": 2,
+      "all": 2,
+      "exact": 2
+    },
+    {
+      "case": 19,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 4
+    },
+    {
+      "case": 20,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 4
+    },
+    {
+      "case": 21,
+      "r1": 3,
+      "r2": 3,
+      "all": 3,
+      "exact": 3
+    },
+    {
+      "case": 22,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 4
+    },
+    {
+      "case": 23,
+      "r1": 4,
+      "r2": 4,
+      "all": 4,
+      "exact": 5
+    }
+  ],
+  "current_dp_global_dominance": {
+    "all_24_r1_r2_all_equal": true,
+    "reason": "Every r=1 empty-designated transition remains available. For r>1, group floor is a lower bound on that group and cost is max(groupfloor,r*floor1)>=r*floor1, so replacing r singleton cycles cannot lower cost; designated cycles are unchanged."
+  },
+  "local_group_example": {
+    "L": 3,
+    "r": 2,
+    "one_group_floor": 1,
+    "independent_sum": 2,
+    "group_floor": 4,
+    "exact_group_minimum": 6
+  },
+  "followup_design_assessment": "The one-length-group plus subset DP proposal in FOLLOWUP_DESIGN.md is mathematically sound as a lower-bound construction: enumerate allocations of H among r cycles; group moment pools distinct fillers and upper-bounds co-resident filler pairs by K=floor(m/L)*C(L,2)+C(m mod L,2). Outer DP processes each length once and permits filler reuse across lengths, a relaxation. It is not implemented or calibrated by these controls.",
+  "scope": "Synthetic only; no actual input/result or completed actual run read. Controls were inspected only after STARTED.",
+  "elapsed_seconds": 0.10900000000037835
+}

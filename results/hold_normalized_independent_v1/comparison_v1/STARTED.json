@@ -1,0 +1,11 @@
+﻿{
+  "schema": "hold-normalized-producer-comparison-v1",
+  "status": "STARTED",
+  "independent_result": "results/hold_normalized_independent_v1/actual_result.json",
+  "independent_result_sha256": "8a1326b3a55ede855a21c2838380a4aacc9bdd7e1a793e30558e922bcfb95815",
+  "producer_source": "scripts/hold_normalized_screen.py",
+  "producer_source_sha256_expected": "139767b09eb7d75feeda505eebaedb87478c2bba052834acd669d3df5a0cfadf",
+  "producer_result": "results/hold_normalized_actual_v1/result.json",
+  "menu": "After this marker, hash/read the named producer source/result. Compare status, common first card, every normalized frame-position timestamp set, designated labels, every available baseline/enhanced cycle-table cell, global floors and DP paths. Recompute any omitted producer-comparison data only from the already frozen independent normalized-time fixture, with a 60-second cap; do not reread actual input or rerun either actual search.",
+  "criteria": "Exact frame-time-set equality and exact reported numerical/table/path equality; preserve mismatches and source/result hashes. No broader model claim."
+}

@@ -1,0 +1,19 @@
+﻿{
+  "schema": "hold-normalized-independent-v1",
+  "status": "STARTED",
+  "allowed_source_reads": [
+    "scripts/hold_occupant_bound.py",
+    "results/hold_common_prefix_normalization_v1/DESIGN.md",
+    "results/hold_common_prefix_source_review_v1/review.json",
+    "results/hold_common_prefix_source_review_v1/CORRECTION.json"
+  ],
+  "independent_driver": "results/hold_normalized_independent_v1/independent.py",
+  "synthetic_menu": {
+    "seed": 2026100521,
+    "random_tiny_cases": "For n=2..7, 6 cases per n with fixed designated count 2; compare independently implemented normalized suffix extraction, cycle moment tables, relaxed partition DP, and exhaustive address/partition oracle.",
+    "physical_plant": "Fresh 83-card plant: common first output, fixed hold/base/support size 27, eight nonempty bodies totaling 914 events. Independently encrypt, normalize/drop one event per body, verify identity-reset suffix replay and gauge recurrence."
+  },
+  "actual_gate": "Only after synthetic controls pass: parse expected input SHA256 literally from scratch/luna_breadth_brief_v3.md, then create exclusive actual STARTED before reading or hashing scratch/luna_first_eight_input_v1.json. Check 8 bodies, 914 events, labels 0..82 and common first card; drop exactly one event/body; include all 82 nonheld labels even if empty; no hold selection. Compute independent baseline/enhanced DP floors with top 8 designated by descending |T| then numeric label.",
+  "criteria": "Source/control equality not used. Prefix mismatch => NOT_APPLICABLE; caps/errors => UNKNOWN. Never claim key/solution. No producer outputs until independent result frozen.",
+  "limits": "No ninth, raw/private fixture, old numeric archive, run_all, GUI or Git."
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "hold-normalized-synthetic-start-v3",
+  "status": "STARTED",
+  "independent_driver_sha256": "923e0a16a1e4156a51f2002b6561ca72f832ca4b15ec17da93ad972e42ef61f5",
+  "allowed_candidate_source_sha256": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+  "seed": 2026100521,
+  "menu": "Same 36 tiny exact-oracle cases plus same synthetic plant. Repair corrects frame extraction: track current frame position of each emitted card, exclude only position c, then swap frame[x] with frame[c]; ciphertext card value c is allowed to recur. Verify extracted position x maps to full selected coordinate B^t(x).",
+  "criteria": "Exact<=enhanced and all normalization/gauge/suffix/frame recurrence invariants; 60-second cap."
+}

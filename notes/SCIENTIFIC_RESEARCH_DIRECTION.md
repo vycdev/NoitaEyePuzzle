@@ -24,13 +24,19 @@ test, and closing only an excluded variant. The latest saved checkpoint is
 visible above the tree; it is not a live worker monitor. A notice appears when
 filters hide the selected branch without changing its details.
 
-The next fixed-hold tools remain calibration-only. An independently checked
+An independently checked
 [all-occupant moment bound](../results/hold_global_matching_design_v1/attempt_03/review.json)
 strengthens two full-size physical plants from 20 to 22 and 23, below their
 known support 27. A [common-prefix equivalence](../results/hold_common_prefix_normalization_v1/DESIGN.md)
 may replace all unknown initial holds with one known suffix hold, provided
-every body shares its first output. No actual prefix check or new Eye bound
-was run in this checkpoint. The competing
+every body shares its first output. The subsequent
+[first-eight screen](HOLD_ASSIGNMENT_PAIR_BOUND.md) verifies that condition
+and independently establishes support at least 24. Both implementations agree
+on all 82 frame-time sets, eight frame sequences and 42,496 cycle-table cells.
+This excludes support at most 23 in the common-reset fixed-hold model; 27 remains
+open. The relaxed minimizing partition can reuse fillers between cycles,
+which identifies a specific weakness for the next mathematical constraint.
+The competing
 [single-residue incidence bound](../results/hold_all_label_incidence_design_v1/DESIGN.md)
 is analytically capped at 19 by the input dimensions, below the established 20,
 so it is deferred without another Eye run.
@@ -39,6 +45,23 @@ The [dynamic wheel-reading review](../results/wheel_reading_spec_review_v1/revie
 records the missing transition, reset and output rules. It remains distinct
 from static additive wheels, Bacon classifications and turtle closure tests;
 none of those exclusions automatically transfers to this proposal.
+
+A separate empirical route now allows exactly one shared ciphertext label to
+emit the empty string, while every other label emits one fixed character.
+This changes output length and was outside the prior one-character and COPY
+searches. The [corrected tiny controls](../results/homophonic_null_corrected_controls_v1/COMPLETION.json)
+recover the full planted key/window witness and uniquely identify null label
+7, with two source-position witnesses. The matcher agrees with a separate
+exhaustive character-key oracle on 250 fixed-seed cases and three provable
+negatives. Original misdesigned fixtures and unfinished worker repairs remain
+preserved; they supply no successful calibration claim. This is synthetic
+only, without natural-text/full-size validation or an Eye run.
+
+The [local historical/script review](../results/historical_script_next_model_v1/review.json)
+found no new specified mechanism in the inspected notes. Its
+[scope addendum](../results/historical_script_next_model_v1/SCOPE_ADDENDUM.json)
+clarifies that historical attribution is not required to test a finite
+empirical mechanism, such as the one-null model.
 
 The [hidden-wheel graph screens](HIDDEN_WHEEL_GRAPH_BOUNDS.md) now provide
 actual, independently checked constraints without aligned-plaintext premises.

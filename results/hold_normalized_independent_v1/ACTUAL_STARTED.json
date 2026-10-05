@@ -1,0 +1,10 @@
+﻿{
+  "schema": "hold-normalized-actual-audit-v1",
+  "status": "STARTED",
+  "input": "scratch/luna_first_eight_input_v1.json",
+  "expected_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "brief_source": "scratch/luna_breadth_brief_v3.md",
+  "audit_menu": "Only the first-eight JSON: hash match; require 8 bodies, 914 labels in range 0..82; check common first output. If shared, drop one event/body, literal hold-only frame-extract by inverse card location and swap with c, verify 82 nonheld frame positions all represented including empties and none selected; compute independently implemented baseline and all-occupant cycle floors/partition DP with designated top8 by (-occurrence-count,label).",
+  "caps": "No loops beyond 82 cycle lengths x 256 designated masks; failures/inconsistent prefix => UNKNOWN or NOT_APPLICABLE. No producer result reads until this result is frozen.",
+  "prohibitions": "No ninth, raw/private fixture, old numeric archives, run_all, GUI, Git. No key/solution claim."
+}

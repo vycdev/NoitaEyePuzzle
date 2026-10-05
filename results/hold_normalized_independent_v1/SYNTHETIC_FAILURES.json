@@ -1,0 +1,12 @@
+{
+  "status": "PRESERVED_FAILURES",
+  "attempt_01": {
+    "driver_sha256": "d06363564b4dfdcfa81c2c64d68c4bc70cf4b3ee6d2dfcd5b211d9568cc75bd0",
+    "error": "Synthetic plant fixture asserted initial[a] != 42 after defining a=initial.index(42); fixture setup was internally contradictory. No actual data accessed."
+  },
+  "attempt_02": {
+    "driver_sha256": "bb49f5dce5eded5cccff9a16c661ef9dfc0c010ae2eb801ce7185bdd48ad2a15",
+    "error": "Synthetic raw suffix emitted ciphertext card label 42 after a later event, contradicting the independent driver assertion that no hold label can ever be emitted. This indicates support/selected-position exclusion must not be conflated with the observed ciphertext alphabet. No actual data accessed."
+  },
+  "gate": "Actual input gate not opened. Resolve the time-table semantics before any synthetic correction or actual read."
+}

@@ -1,0 +1,65 @@
+{
+  "status": "PROGRESS_UNSOLVED",
+  "previous_goal_turn": "PROGRESS",
+  "goal_status": "ACTIVE",
+  "tree": {
+    "nodes": 94,
+    "routes": 7,
+    "scoped_exclusions": 33
+  },
+  "normalized_actual": {
+    "shared_first_card": 66,
+    "bodies": 8,
+    "original_events": 914,
+    "suffix_events": 906,
+    "observed_nonheld_frame_positions": 82,
+    "permitted_ciphertext_card66_recurrences": 13,
+    "forbidden_hold_selections": 0,
+    "baseline": 20,
+    "enhanced": 24,
+    "excluded_support_max": 23,
+    "support27_status": "OPEN",
+    "independent_result": "PASS",
+    "comparison": {
+      "time_sets": 82,
+      "frame_sequences": 8,
+      "cycle_table_cells": 42496,
+      "both_DP_paths": "MATCH"
+    },
+    "scope": "Common arbitrary reset deck, common fixed hold, common base fixing hold, arbitrary shared nonheld code support; initial markers omitted, first eight reused, no ninth/key/content."
+  },
+  "next_group_constraint": {
+    "local_example": [
+      2,
+      4,
+      6
+    ],
+    "tiny_exact_cases": 24,
+    "current_global_implementation": "Provably equals baseline because singleton bypasses remain; no actual run",
+    "replacement": "Once-per-length group DP, independently source-reviewed design only; needs implementation and physical calibration."
+  },
+  "one_null_calibration": {
+    "model": "Exactly one global observed null label; other labels each emit one fixed character across bodies, homophones allowed",
+    "exact_planted_witness": "PASS",
+    "candidate_null_labels": [
+      7
+    ],
+    "source_position_witnesses": 2,
+    "independent_key_oracle_cases": 250,
+    "provable_negatives": 3,
+    "scope": "Tiny synthetic known-source only; no natural/full-size or actual Eye screen",
+    "preservation": "Original positive/key and shared-key-negative fixture defects retained; partial worker repairs and interrupted review retained without PASS claims."
+  },
+  "historical_review": "Bounded local review found no new specified mechanism; scope addendum permits explicit empirical models without historical attribution.",
+  "checks": {
+    "build": "PASS",
+    "freshness": "PASS",
+    "page_tests": "8 PASS",
+    "original_archive": "PASS"
+  },
+  "new_actual_input_run": true,
+  "complete_decoder_or_plaintext": false,
+  "next": "Implement corrected length-group partition bound and full-size controls; separately calibrate the one-null matcher on natural/full-size fixed-key source plants. Do not rerun completed normalized24 or bypassable group program unchanged.",
+  "original_byte_members": 64,
+  "finished_utc": "2026-10-05T20:26:19.168682+00:00"
+}

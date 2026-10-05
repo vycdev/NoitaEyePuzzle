@@ -1,0 +1,17 @@
+﻿{
+    "status":  "STARTED",
+    "source":  "results/hold_cycle_group_design_v1/group_bound_controls.py",
+    "source_sha256":  "c63cc8cf1d724e2d0903070a092c07d31620fbbaa594516f8ade4090fb097773",
+    "scope":  "synthetic only; no actual input/result read",
+    "menu":  "Independent residue-set implementation; 24 fixed-seed random cases, n=4..6 labels, 8 event-time candidates, designated_count=2; compare r=1, max-two-copy group transitions, unrestricted copy counts against exact cycle-address/partition oracle. Separate fixed L=3,r=2 local case with 3 full residue sets and 3 singleton sets; exhaust all 3+3 partitions and cycle addresses.",
+    "seed":  2026100522,
+    "timeout_seconds":  60,
+    "model":  "Cycle length L and r disjoint cycles contain rL distinct filler labels within each group. Each coordinate x has residue set T_x mod L; pair maximum is over all nonzero relative translations. Group support floor is ceil(I_min^2/(I_min+2*M_upper)), with I_min from rL smallest incidences and M_upper from largest r*C(L,2) distinct pair maxima. Global DP uses such groups only for empty-designated cycles, while permitting filler reuse across groups and other cycles.",
+    "preregistered_variants":  [
+                                   "r\u003c=1",
+                                   "r\u003c=2",
+                                   "all feasible r"
+                               ],
+    "reference_source":  "scripts/hold_occupant_bound.py read for context only; new control implementation is self-contained",
+    "created_utc":  "2026-10-05T20:12:46.0638584Z"
+}

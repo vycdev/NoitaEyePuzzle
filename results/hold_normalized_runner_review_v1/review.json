@@ -1,0 +1,20 @@
+﻿{
+    "status":  "PASS_SOURCE_ONLY",
+    "reviewed_source":  "scripts/hold_normalized_screen.py",
+    "source_sha256":  "139767b09eb7d75feeda505eebaedb87478c2bba052834acd669d3df5a0cfadf",
+    "bound_dependency_sha256":  "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "actual_input_read_by_reviewer":  false,
+    "findings":  [
+                     "Shared first emitted card is checked across all nonempty bodies; unequal prefixes return NOT_APPLICABLE, not an exclusion. Exactly one first output is removed, suffix times restart at zero, and normalized hold is that common card.",
+                     "Suffix frames are extracted from identity reset with that hold by card-position inversion; selecting the hold during suffix returns a model contradiction. The time sets include every nonheld coordinate, including empty/unseen labels.",
+                     "Normalization matches the conjugacy argument: post-first-event deck is the shared reset; conjugating the base by it fixes the held card and preserves support size. No marker or first-plaintext constraint is introduced.",
+                     "Runner checks isolated input digest against the literal brief digest, eight bodies, total 914 symbols, and card range 0..82 before extracting. STARTED is written before reading the isolated input; the brief digest is parsed before STARTED and pinned into it.",
+                     "Bound dependency hash is pinned before import. The all-occupant evaluation receives the full 82-label dictionary and the eight most frequent labels as designated; its cycle partition is a relaxation, so its value is a necessary support floor, not a feasible key or solution.",
+                     "Internal elapsed check is post-computation; parent-provided subprocess timeout is required for an enforceable 60-second cap. Errors/timeouts must remain UNKNOWN; a completed bound at or below the support threshold does not establish a key."
+                 ],
+    "limitations":  [
+                        "Source-only review; no actual input or actual result was read, and no execution was performed. Synthetic controls were parent-reported PASS but not independently read.",
+                        "The normalization improves gauge knowledge only when every body shares its first emitted card. It leaves 82 nonheld labels and the suffix may have fewer events, so the resulting bound may be weaker than the unnormalized screen."
+                    ],
+    "created_utc":  "2026-10-05T20:06:42.7386377Z"
+}
