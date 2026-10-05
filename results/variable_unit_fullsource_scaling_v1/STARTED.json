@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "schema": "variable-unit-fullsource-scaling-started-v1",
+    "hypothesis": "The unchanged solver recovers each fixed v2 natural-text plant from the entire normalized Gutenberg body rather than an 8000-character window.",
+    "source_scope": "entire exact PG envelope body, NFC uppercase, retain exact alphabet A-Z for EN and A-ZÅÄÖ for FI",
+    "fixed_plants": "reuse v2 planted code bodies, 83-entry keys, plaintext chunks and source offsets verbatim; no replanting, reseeding, or key/text changes",
+    "solver": "scripts/variable_unit_source_search.py::solve unchanged",
+    "max_unit_length": 3,
+    "node_cap": 200000,
+    "per_language_process_timeout_seconds": 60,
+    "timeout_scope": "includes corpus byte read/hash, PG parse, normalization, solver indexing/search, and verification",
+    "decision": "record exact literal witness, UNKNOWN_NODE_CAP, or UNKNOWN_PROCESS_CAP; no budget increases or reruns",
+    "reference_hashes": {
+      "EN": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "FI": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "sources": {
+    "driver": {
+      "path": "scratch\\variable_unit_fullsource_scaling_v1\\run.py",
+      "bytes": 6863,
+      "sha256": "d02fb73161e8d940218adb27b7a82a9eeef539dfc45c77ad75b73860371f4355"
+    },
+    "solver": {
+      "path": "scripts\\variable_unit_source_search.py",
+      "bytes": 8242,
+      "sha256": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60"
+    },
+    "pg_reader": {
+      "path": "scripts\\homophonic_source_screen.py",
+      "bytes": 11650,
+      "sha256": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74"
+    },
+    "plant_fixture_en": {
+      "path": "scratch\\variable_unit_natural_calibration_v2\\EN_result.json",
+      "bytes": 25075,
+      "sha256": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880"
+    },
+    "plant_fixture_fi": {
+      "path": "scratch\\variable_unit_natural_calibration_v2\\FI_result.json",
+      "bytes": 23423,
+      "sha256": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35"
+    }
+  },
+  "created_utc": "2026-10-04T23:24:29Z",
+  "reference_data_read_after_marker": true
+}

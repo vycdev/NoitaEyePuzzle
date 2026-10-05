@@ -1,0 +1,184 @@
+(function () {
+  'use strict';
+
+  function createModel(data) {
+    const byId = new Map(data.nodes.map(node => [node.id, node]));
+    const children = new Map(data.nodes.map(node => [node.id, []]));
+    data.nodes.forEach(node => { if (node.parent) children.get(node.parent).push(node); });
+    const root = data.nodes.find(node => node.parent === null);
+    function ancestors(id) {
+      const result = [];
+      let current = byId.get(id);
+      while (current && current.parent) {
+        current = byId.get(current.parent);
+        result.unshift(current);
+      }
+      return result;
+    }
+    function search(query, filter, pins) {
+      const needle = query.trim().toLocaleLowerCase();
+      const matches = new Set();
+      for (const node of data.nodes) {
+        const haystack = [node.title, node.rule, node.observed, node.limits,
+          node.next, node.description, ...(node.tags || [])].join(' ').toLocaleLowerCase();
+        const statusMatch = filter === 'all' ||
+          (filter === 'unresolved' && !['observed', 'excluded'].includes(node.status)) ||
+          (filter === 'excluded' && node.status === 'excluded') ||
+          (filter === 'focus' && node.focus === true) ||
+          (filter === 'bookmarked' && pins.has(node.id));
+        if (statusMatch && (!needle || haystack.includes(needle))) matches.add(node.id);
+      }
+      const visible = new Set(matches);
+      for (const id of matches) ancestors(id).forEach(node => visible.add(node.id));
+      return { matches, visible };
+    }
+    return { byId, children, root, ancestors, search };
+  }
+
+  if (typeof module !== 'undefined' && module.exports) module.exports = { createModel };
+  if (typeof document === 'undefined') return;
+
+  const data = JSON.parse(document.getElementById('research-data').textContent);
+  const model = createModel(data);
+  const $ = id => document.getElementById(id);
+  const kinds = { root: 'Research objective', route: 'Decision property',
+    property: 'Required property', method: 'Method / hypothesis', test: 'Bounded test', gate: 'Validation gate' };
+  const symbols = { root: '◉', route: '◇', property: '◇', method: '○', test: '□', gate: '◇' };
+  const storageKey = 'noita-eye-research-pins-v1';
+  let pins;
+  try { pins = new Set(JSON.parse(localStorage.getItem(storageKey) || '[]').filter(id => model.byId.has(id))); }
+  catch (_) { pins = new Set(); }
+  let selected = model.byId.has(location.hash.slice(1)) ? location.hash.slice(1) : model.root.id;
+  const expanded = new Set([model.root.id, ...model.ancestors(selected).map(node => node.id)]);
+
+  function element(tag, className, text) {
+    const result = document.createElement(tag);
+    if (className) result.className = className;
+    if (text !== undefined) result.textContent = text;
+    return result;
+  }
+  function statusBadge(status) {
+    return element('span', 'status ' + status, data.statuses[status].label);
+  }
+  function renderTree() {
+    const scroll = $('tree').scrollTop;
+    const filtered = $('search').value.trim() !== '' || $('status-filter').value !== 'all';
+    const result = model.search($('search').value, $('status-filter').value, pins);
+    function branch(node) {
+      if (!result.visible.has(node.id)) return null;
+      const li = element('li');
+      const row = element('div', 'node-row');
+      const kids = model.children.get(node.id).filter(child => result.visible.has(child.id));
+      const isOpen = filtered || expanded.has(node.id);
+      if (kids.length) {
+        const toggle = element('button', 'expander', isOpen ? '−' : '+');
+        toggle.type = 'button';
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', (isOpen ? 'Collapse ' : 'Expand ') + node.title);
+        toggle.dataset.toggle = node.id;
+        toggle.addEventListener('click', () => {
+          if (filtered) { $('search').value = ''; $('status-filter').value = 'all'; }
+          if (expanded.has(node.id)) expanded.delete(node.id); else expanded.add(node.id);
+          renderTree();
+          $('tree').querySelector('[data-toggle="' + node.id + '"]')?.focus({ preventScroll: true });
+        });
+        row.append(toggle);
+      } else row.append(element('span', 'expander-space'));
+      const button = element('button', 'node-button' + (node.id === selected ? ' selected' : '') + (pins.has(node.id) ? ' node-pinned' : ''));
+      button.type = 'button';
+      button.dataset.node = node.id;
+      button.setAttribute('aria-controls', 'details');
+      button.setAttribute('aria-pressed', String(node.id === selected));
+      button.append(element('div', 'node-type', (node.branch || kinds[node.kind]) + (node.focus ? ' · SHORTLIST' : '')));
+      const top = element('div', 'node-top');
+      const title = element('span', 'node-title');
+      const symbol = element('span', 'node-symbol', symbols[node.kind]);
+      symbol.setAttribute('aria-hidden', 'true');
+      title.append(symbol, document.createTextNode(node.title));
+      top.append(title, statusBadge(node.status));
+      button.append(top, element('span', 'node-rule', node.rule));
+      button.addEventListener('click', () => select(node.id, true));
+      row.append(button); li.append(row);
+      if (kids.length && isOpen) {
+        const ul = element('ul', 'children');
+        kids.forEach(child => { const item = branch(child); if (item) ul.append(item); });
+        li.append(ul);
+      }
+      return li;
+    }
+    const list = element('ul');
+    const root = branch(model.root);
+    if (root) list.append(root);
+    $('tree').replaceChildren(list);
+    $('tree').scrollTop = scroll;
+    $('empty-state').hidden = result.matches.size !== 0;
+    $('filter-count').textContent = filtered ? result.matches.size + ' matching nodes · parent paths retained' : 'Expand a property; select a node to inspect its rule and evidence.';
+  }
+  function renderDetails() {
+    const node = model.byId.get(selected);
+    const crumbs = document.createDocumentFragment();
+    model.ancestors(selected).forEach(parent => {
+      const button = element('button', '', parent.title);
+      button.type = 'button'; button.addEventListener('click', () => select(parent.id, true));
+      crumbs.append(button, element('span', '', '›'));
+    });
+    crumbs.append(document.createTextNode(node.title));
+    $('breadcrumb').replaceChildren(crumbs);
+    $('detail-kind').textContent = kinds[node.kind];
+    $('detail-status').className = 'status ' + node.status;
+    $('detail-status').textContent = data.statuses[node.status].label;
+    $('selection-announcement').textContent = 'Selected: ' + node.title + '. ' + data.statuses[node.status].label + '. Details and evidence updated.';
+    for (const [target, field] of [['detail-title', 'title'], ['detail-description', 'description'],
+      ['detail-rule', 'rule'], ['detail-observed', 'observed'], ['detail-limits', 'limits'], ['detail-next', 'next']]) {
+      $(target).textContent = node[field] || '';
+    }
+    const evidence = document.createDocumentFragment();
+    (node.evidence || []).forEach(item => {
+      const li = element('li'); const link = element('a', '', item.label);
+      link.href = item.path; link.target = '_blank'; link.rel = 'noopener';
+      li.append(link); evidence.append(li);
+    });
+    $('detail-evidence').replaceChildren(evidence);
+    $('no-evidence').hidden = Boolean(node.evidence?.length);
+    $('pin').setAttribute('aria-pressed', String(pins.has(node.id)));
+    $('pin').textContent = pins.has(node.id) ? 'Unpin next test' : 'Pin next test';
+    $('action-message').textContent = '';
+  }
+  function select(id, restoreFocus = false) {
+    if (!model.byId.has(id)) return;
+    selected = id;
+    model.ancestors(id).forEach(node => expanded.add(node.id));
+    try { history.replaceState(null, '', '#' + id); } catch (_) { /* file URLs may restrict history */ }
+    renderTree(); renderDetails();
+    if (restoreFocus) $('tree').querySelector('[data-node="' + id + '"]')?.focus({ preventScroll: true });
+  }
+  $('search').addEventListener('input', renderTree);
+  $('status-filter').addEventListener('change', renderTree);
+  $('expand-all').addEventListener('click', () => { model.children.forEach((kids, id) => { if (kids.length) expanded.add(id); }); renderTree(); });
+  $('collapse-all').addEventListener('click', () => { $('search').value = ''; $('status-filter').value = 'all'; expanded.clear(); expanded.add(model.root.id); renderTree(); });
+  $('pin').addEventListener('click', () => {
+    if (pins.has(selected)) pins.delete(selected); else pins.add(selected);
+    let saved = true;
+    try { localStorage.setItem(storageKey, JSON.stringify([...pins])); } catch (_) { saved = false; }
+    renderTree(); renderDetails();
+    $('action-message').textContent = saved ? 'Pin updated.' : 'Pin kept for this visit; browser storage unavailable.';
+  });
+  $('copy-link').addEventListener('click', async () => {
+    const url = new URL(location.href); url.hash = selected;
+    try { await navigator.clipboard.writeText(url.href); $('action-message').textContent = 'Branch link copied.'; }
+    catch (_) { $('action-message').textContent = 'Branch address: #' + selected; }
+  });
+  addEventListener('hashchange', () => { if (model.byId.has(location.hash.slice(1))) select(location.hash.slice(1)); });
+  $('updated').textContent = 'Updated ' + data.updated;
+  $('family-count').textContent = data.nodes.filter(node => node.kind === 'route').length;
+  $('test-count').textContent = data.nodes.filter(node => ['method', 'test'].includes(node.kind)).length;
+  $('excluded-count').textContent = data.nodes.filter(node => node.status === 'excluded').length;
+  $('build-label').textContent = 'Ledger v' + data.version + ' · works offline';
+  Object.entries(data.statuses).forEach(([status, definition]) => {
+    const dt = element('dt'); dt.append(statusBadge(status));
+    $('legend').append(dt, element('dd', '', definition.meaning));
+  });
+  data.completionGates.forEach(gate => $('completion-gates').append(element('li', '', gate)));
+  data.history.forEach(item => $('history').append(element('li', '', item.date + ' — ' + item.summary)));
+  select(selected);
+})();

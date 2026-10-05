@@ -1,0 +1,65 @@
+{
+  "status": "STARTED",
+  "purpose": "Correct-policy exact natural fixture replay using unchanged solver bytes.",
+  "solver_source": {
+    "path": "scratch\\variable_unit_lazy_chain_v2\\attempt_2\\lazy_solver.py",
+    "sha256": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549"
+  },
+  "normalizer_source": {
+    "path": "scripts\\homophonic_source_screen.py",
+    "sha256": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+    "function": "normalize(pg_body(decoded UTF-8), nfkd_letters)"
+  },
+  "corpora": [
+    {
+      "language": "EN",
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311,
+      "normalized_length": 643025,
+      "window_offset": 417966,
+      "window_chars": 8000,
+      "planted_starts": [
+        257,
+        415,
+        572,
+        741,
+        893,
+        1090,
+        1270,
+        1460
+      ]
+    },
+    {
+      "language": "FI",
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382,
+      "normalized_length": 452976,
+      "window_offset": 294434,
+      "window_chars": 8000,
+      "planted_starts": [
+        257,
+        399,
+        537,
+        690,
+        837,
+        1021,
+        1192,
+        1363
+      ]
+    }
+  ],
+  "fixture_result_hashes": {
+    "EN": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+    "FI": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35"
+  },
+  "settings": {
+    "max_unit_length": 3,
+    "node_cap": 200000,
+    "per_language_timeout_seconds": 60,
+    "output_log": "flushed phase output to per-language log",
+    "offset_comparison": "integer start indices only, tuple/list representation normalized"
+  },
+  "criterion": "Each normalized corpus length must equal frozen fixture metadata; reconstructed 8000 windows must replay to MATCHED_FINITE_SOURCE with exact natural plaintexts and planted starts. Caps UNKNOWN. Whole-source attempt only after both pass."
+}

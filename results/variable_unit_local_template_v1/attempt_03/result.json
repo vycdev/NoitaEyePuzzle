@@ -1,0 +1,124 @@
+{
+  "schema": "variable-unit-local-template-results-v1",
+  "status": "PASS",
+  "started_sha256": "d9a78a1b96f18441810785ad210118544cb12d88046389d01541893f80946ec6",
+  "driver_sha256": "f8fcd5bd3662b2a40e0e35cbb17c183cd448fca8867da4bc8610ab05810d1b69",
+  "baseline_sha256": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+  "fixture_sha256": [
+    "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+    "b8f1af070421f055397734499228bd2bf874695315e1fa312569f77b62ebeada",
+    "c9c9fef600a8a2145269f47772683365db6ade742a264c7c6ccf99cbd740e311",
+    "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+    "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35"
+  ],
+  "frozen_template_policy": "Examine all bodies using labels only; select shortest then earliest (body index, token start) substring up to 12 tokens with >=3 independent equalities sum(count(label)-1); if none, relax thresholds2 then1; otherwise zero-constraint first-body fallback. No source-text dependent selection.",
+  "sieve_semantics": "At each source offset, overlapping lookahead regex: first occurrence of each label matches any 1..3 chars; later occurrences are exact backreferences; labels appearing once are independent any-1..3 wildcards. Candidate retention is necessary only.",
+  "exhaustive_soundness": {
+    "alphabet": "{a,b}",
+    "label_sequences": "all two-label sequences of lengths1..4",
+    "per-label_units": "all 14 nonempty binary strings of widths1..3, including equal units for homophony",
+    "prefix_suffix": "all binary strings of lengths0..2",
+    "valid_anchored_templates_checked": 288120,
+    "multiple_feasible_candidate_texts": 276300,
+    "false_negatives": 0,
+    "seconds": 0.603829499999847,
+    "scope": "Every planted source offset in the stated finite exhaustive set remained a candidate, including possible overlapping matches."
+  },
+  "synthetic_source_profiles": [
+    {
+      "case": 0,
+      "source_chars": 2182,
+      "selected_body": 3,
+      "template_token_count": 12,
+      "template_repeat_constraints": 3,
+      "template_threshold": 3,
+      "candidate_start_count": 34,
+      "planted_template_offset": 893,
+      "planted_offset_retained": true,
+      "template_anchored_parse_count": 6,
+      "template_exact_planted_parse_count": 6,
+      "template_expansion_steps": 662,
+      "regex_scan_seconds": 0.007373099999995247,
+      "regex_scan_peak_tracemalloc_bytes": 3449
+    },
+    {
+      "case": 1,
+      "source_chars": 2407,
+      "selected_body": 2,
+      "template_token_count": 10,
+      "template_repeat_constraints": 3,
+      "template_threshold": 3,
+      "candidate_start_count": 12,
+      "planted_template_offset": 855,
+      "planted_offset_retained": true,
+      "template_anchored_parse_count": 7,
+      "template_exact_planted_parse_count": 7,
+      "template_expansion_steps": 1294,
+      "regex_scan_seconds": 0.02235619999987648,
+      "regex_scan_peak_tracemalloc_bytes": 2601
+    },
+    {
+      "case": 2,
+      "source_chars": 2356,
+      "selected_body": 2,
+      "template_token_count": 12,
+      "template_repeat_constraints": 3,
+      "template_threshold": 3,
+      "candidate_start_count": 5,
+      "planted_template_offset": 831,
+      "planted_offset_retained": true,
+      "template_anchored_parse_count": 141,
+      "template_exact_planted_parse_count": 141,
+      "template_expansion_steps": 2508,
+      "regex_scan_seconds": 0.01010960000007799,
+      "regex_scan_peak_tracemalloc_bytes": 2429
+    }
+  ],
+  "natural_fixture_template_selections": [
+    {
+      "language": "EN",
+      "body_index": 0,
+      "window_start": 8,
+      "labels": [
+        34,
+        0,
+        42,
+        8,
+        22,
+        10,
+        0,
+        34,
+        0
+      ],
+      "tokens": 9,
+      "repeat_constraints": 3,
+      "threshold": 3,
+      "source_window_available": false
+    },
+    {
+      "language": "FI",
+      "body_index": 0,
+      "window_start": 49,
+      "labels": [
+        20,
+        28,
+        20,
+        28,
+        18,
+        28
+      ],
+      "tokens": 6,
+      "repeat_constraints": 3,
+      "threshold": 3,
+      "source_window_available": false
+    }
+  ],
+  "aggregate": {
+    "max_regex_peak_tracemalloc_bytes": 3449
+  },
+  "limits": [
+    "Only saved synthetic bidirectional source windows were used for timing; the natural calibration fixture stores bodies/results but no source window, so it was not timed.",
+    "A retained start does not establish a complete parse or shared cross-body key. Full anchored expansion must still branch over all widths and enforce repeated-label key equality.",
+    "This is alternative preparation evidence, not an integrated solver or measured full-source bottleneck."
+  ]
+}

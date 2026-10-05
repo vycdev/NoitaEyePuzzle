@@ -1,0 +1,51 @@
+﻿{
+  "review_scope": "Static review of data/research-map.json language/source/script/grammar-related ledger entries and web/research-map.template.html + web/research-map.css. No browser, GUI, corpus, numeric input, or solver experiment used.",
+  "summary": {
+    "ledger_nodes": 55,
+    "overall": "Claims generally preserve the distinction between scoped source/model exclusions and language/script hypotheses. Prefix grammar is correctly described as syntax-only compatibility. One variable-unit summary is stale against the root-approved current run state; two small evidence-boundary edits are advisable.",
+    "template_css": "Responsive layout and visible keyboard focus are present. Static accessibility gaps remain around dynamic tree/details updates and page navigation; a narrow tablet-width node row may overflow."
+  },
+  "findings": [
+    {
+      "severity": "update",
+      "location": "data/research-map.json#nodes[id=variable-units]",
+      "finding": "The observation says the full-book Finnish plant was recovered and English hit 200,000 nodes, but omits the approved exact count and the current solver status. Its next step still says to independently verify the Finnish witness and finish the on-demand-domain audit, though root reports the recovered full-source Finnish witness at 163,491 nodes and no actual Eye variable-unit screen. The auditor paused before lazy-domain source access/tests.",
+      "recommendation": "State FI full-book plant recovered at 163,491 nodes; EN remains UNKNOWN at 200,000; no Eye variable-unit screen has run. Remove the stale on-demand-audit task. Keep calibration status and do not imply an Eye result."
+    },
+    {
+      "severity": "minor",
+      "location": "data/research-map.json#nodes[id=grammar] and [id=prefix-grammar]",
+      "finding": "The four complete parses are correctly marked as compatible without plaintext. The parent grammar node says 'four ... settings parse all eight bodies'; the child gives the fuller 4-of-50, all-29-leaves, reversed-stream qualification.",
+      "recommendation": "Optionally mirror the child’s 4-of-50 and all-29-leaves qualifiers in the parent summary so a skim does not overstate the result."
+    },
+    {
+      "severity": "minor",
+      "location": "data/research-map.json#nodes[id=historical-scripts]",
+      "finding": "The language/script distinction and lack of identified writing system are appropriately scoped. Evidence links are broad direction/source notes rather than a focused historical review result.",
+      "recommendation": "Consider linking the specific bounded provenance/source review note as supporting evidence, while retaining the statement as an evidence gap rather than a script exclusion."
+    },
+    {
+      "severity": "accessibility",
+      "location": "web/research-map.template.html#main and #details",
+      "finding": "There is no skip link to the main content. The selected hypothesis detail pane and empty-state paragraph are not live regions; when JavaScript replaces their content after tree selection/filtering, screen-reader users may not be notified. The filter count is already aria-live.",
+      "recommendation": "Add a visible-on-focus skip link to main. Consider a polite live announcement for selected-node title/status and expose empty-state changes; avoid making the whole long details pane live."
+    },
+    {
+      "severity": "responsive",
+      "location": "web/research-map.css @media(max-width:760px) and @media(max-width:420px)",
+      "finding": "From 421–760px, `.node-top` is forced to `flex-wrap:nowrap` while status badges use `white-space:nowrap`; long node titles plus badges may compress or overflow on narrow tablets. Below 420px wrapping is restored.",
+      "recommendation": "Allow `.node-top` to wrap at tablet widths or set `.node-title{min-width:0;overflow-wrap:anywhere}` and verify long labels at 421px and 760px."
+    }
+  ],
+  "confirmed_scope_points": [
+    "Kalevala and Newton nodes describe named finite-source/model failures and explicitly leave languages and wider hypotheses open.",
+    "Unknown-language-key and historical-script nodes remain inconclusive/open rather than treating failed searches as language/script exclusions.",
+    "Prefix grammar reports exact parsing compatibility without assigning characters or claiming plaintext.",
+    "Radix-82 packing distinguishes tested fixed settings from binary payloads, other framing, and the representation family."
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "node_count": 55,
+    "template_css_review": "static source inspection only; no GUI/browser rendering"
+  }
+}

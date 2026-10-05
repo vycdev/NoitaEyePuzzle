@@ -1,0 +1,148 @@
+{
+  "schema": "variable-unit-natural-independent-audit-v1",
+  "status": "PASS",
+  "started_sha256": "637203c93ac8b1028de4085e361c760d65bf06bd4f82706d6f028c0dae40eeec",
+  "sources": {
+    "scratch/variable_unit_natural_full_audit_v1/attempt_04/audit.py": "b9d9f3293b2a8d9c85f0285c840d0b2bb67509efc04f3070b575f9e30e2fb5ab",
+    "scratch/variable_unit_natural_calibration_v2/run.py": "a8de3351e6ac922ffd900220c8884b3e881f8e22e12e34be7d1411d1e1cefc0d",
+    "scripts/variable_unit_source_search.py": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+    "scripts/homophonic_source_screen.py": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74"
+  },
+  "languages": [
+    {
+      "language": "EN",
+      "reference_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "reference_bytes": 870311,
+      "normalized_length": 643025,
+      "training_chars": 385815,
+      "window_start": 417966,
+      "window_chars": 8000,
+      "alphabet_codepoints": 26,
+      "dictionary_entries": 83,
+      "dictionary_sha256": "091125fce46bb79a58419e8d64af0a5f06379f5dd98fa4d7173bfecb0cc69e5a",
+      "singleton_entries": 52,
+      "bigram_entries": 15,
+      "trigram_entries": 16,
+      "all8_planted_bodies_reconstructed": true,
+      "all8_literal_window_witnesses_verified": true,
+      "returned_key_label_coverage": 65,
+      "actually_used_label_coverage": 65,
+      "solver_nodes": 4613,
+      "valid_returned_offsets": {
+        "0": [
+          257,
+          398
+        ],
+        "4": [
+          893,
+          1073
+        ],
+        "5": [
+          1090,
+          1253
+        ],
+        "7": [
+          1460,
+          1627
+        ],
+        "6": [
+          1270,
+          1443
+        ],
+        "2": [
+          572,
+          724
+        ],
+        "3": [
+          741,
+          876
+        ],
+        "1": [
+          415,
+          555
+        ]
+      },
+      "planted_offsets": [
+        257,
+        415,
+        572,
+        741,
+        893,
+        1090,
+        1270,
+        1460
+      ],
+      "returned_offsets_equal_planted": true,
+      "result_sha256": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+      "scope_limit": "One shared natural-source 8000-character window per language; 65/49 used labels and full 83-entry key returned. This is not full-corpus coverage or recovery evidence for all 83 labels."
+    },
+    {
+      "language": "FI",
+      "reference_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "reference_bytes": 658382,
+      "normalized_length": 452976,
+      "training_chars": 271785,
+      "window_start": 294434,
+      "window_chars": 8000,
+      "alphabet_codepoints": 29,
+      "dictionary_entries": 83,
+      "dictionary_sha256": "aeaae6a498bfcef5b68f2fd02443c1660bd7a2111f5d15b5adf33324bfa1f768",
+      "singleton_entries": 58,
+      "bigram_entries": 12,
+      "trigram_entries": 13,
+      "all8_planted_bodies_reconstructed": true,
+      "all8_literal_window_witnesses_verified": true,
+      "returned_key_label_coverage": 49,
+      "actually_used_label_coverage": 49,
+      "solver_nodes": 1703,
+      "valid_returned_offsets": {
+        "0": [
+          257,
+          382
+        ],
+        "4": [
+          837,
+          1004
+        ],
+        "5": [
+          1021,
+          1175
+        ],
+        "7": [
+          1363,
+          1513
+        ],
+        "6": [
+          1192,
+          1346
+        ],
+        "2": [
+          537,
+          673
+        ],
+        "1": [
+          399,
+          520
+        ],
+        "3": [
+          690,
+          820
+        ]
+      },
+      "planted_offsets": [
+        257,
+        399,
+        537,
+        690,
+        837,
+        1021,
+        1192,
+        1363
+      ],
+      "returned_offsets_equal_planted": true,
+      "result_sha256": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35",
+      "scope_limit": "One shared natural-source 8000-character window per language; 65/49 used labels and full 83-entry key returned. This is not full-corpus coverage or recovery evidence for all 83 labels."
+    }
+  ],
+  "scope": "Independent public-source normalization, dictionary, plant, key, plaintext, and literal-placement verification; no Eye input."
+}

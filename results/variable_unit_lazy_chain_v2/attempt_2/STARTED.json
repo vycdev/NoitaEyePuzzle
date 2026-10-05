@@ -1,0 +1,58 @@
+{
+  "status": "STARTED",
+  "hypothesis": "For every finite valid chain input, memoized lazy exact DFS produces the same existence answer as original full DP and literal combinations; the 2048-visit cap triggers exact full-DP fallback and cannot create a false result.",
+  "prediction": "All 120,840 exhaustive cases agree among lazy, original full DP, literal combinations, and forced full-DP mode. Then replay the fixed prior fixture sets without tuning.",
+  "settings": {
+    "unit_width": [
+      1,
+      2,
+      3
+    ],
+    "max_width": [
+      1,
+      2,
+      3
+    ],
+    "valid_pairing": "unit_width <= max_width",
+    "body_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "source_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cipher_index_subsets": "all nonempty subsets of [0,body_length)",
+    "source_position_subsets": "all nonempty subsets of valid occurrence starts 0..source_length-unit_width",
+    "lazy_visit_cap": 2048,
+    "fallback": "chain_possible_full exact DP",
+    "node_cap": 200000,
+    "per_command_timeout_seconds": 60,
+    "encoding": "explicit UTF-8",
+    "controls_count": 120840
+  },
+  "replays": [
+    "results/variable_unit_bidirectional_calibration_v1/controls.json (180 controls)",
+    "results/variable_unit_bidirectional_calibration_v1/case_0.json",
+    "results/variable_unit_bidirectional_calibration_v1/case_1.json",
+    "results/variable_unit_bidirectional_calibration_v1/case_2.json",
+    "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+    "scratch/variable_unit_natural_calibration_v2/FI_result.json"
+  ],
+  "source_sha256": {
+    "lazy_solver.py": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549",
+    "original_solver.py": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+    "scripts/variable_unit_source_search.py": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60"
+  },
+  "decision_criterion": "Exact agreement required; any command cap is UNKNOWN. Do not rerun full source search without authorization."
+}

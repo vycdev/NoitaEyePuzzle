@@ -1,0 +1,19 @@
+﻿{
+  "status": "CORE_PASS_POLICY_FAIL",
+  "peer_source": "scratch/variable_unit_local_template_v1/attempt_03/run.py",
+  "peer_source_sha256": "f8fcd5bd3662b2a40e0e35cbb17c183cd448fca8867da4bc8610ab05810d1b69",
+  "audit_script_sha256": "f0af5680313ff7a709da1c997895fe30997ad88d2c705724bfa88ebcfdf8d4f1",
+  "anchored_oracle_cases": 9630,
+  "planted_embeddings": 52920,
+  "regex_false_negatives": 0,
+  "special_cases_passed": ["regex metacharacter source chars", "DOTALL newline", "homophone", "overlap [0,1]", "final legal start", "out-of-range start rejected"],
+  "template_policy_cases": 930,
+  "template_policy_mismatches_observed": 5,
+  "minimal_counterexample": {
+    "bodies": [[0,1,0],[0,0]],
+    "actual": {"body_index":0,"start":0,"width":3,"repeat_constraints":1,"threshold":1,"labels":[0,1,0]},
+    "advertised_global_shortest_expected": {"body_index":1,"start":0,"width":2,"repeat_constraints":1,"threshold":1,"labels":[0,0]}
+  },
+  "actual_text_or_corpus_read": false,
+  "saved_peer_result_claim": "288120 planted templates, 0 false negatives; not an audit of global chooser selection"
+}

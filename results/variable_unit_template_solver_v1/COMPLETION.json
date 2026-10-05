@@ -1,0 +1,59 @@
+{
+  "schema": "variable-unit-template-solver-completion-v1",
+  "status": "PASS",
+  "scope": "Synthetic controls and three saved random full fixtures only; no corpus, Eye, private, or whole-source input accessed.",
+  "started_sha256": "888d292c53fc7e60ae1a3e70e41fd2d210bbc534cdd68b834a0fe5494e281781",
+  "integrated_solver_sha256": "3988914ce353f77bfc3e775288d11f8b9bebde8606a8833716a7ceb478166f89",
+  "frozen_lazy_base_sha256": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549",
+  "controls": {
+    "status": "PASS",
+    "count": 180,
+    "matches": 112,
+    "literal_verified_matches": 112,
+    "selector_counterexample_passed": true,
+    "maxwidth_1_2_small_body_controls_passed": true,
+    "seconds": 0.04101670000000013
+  },
+  "full_fixtures": [
+    {
+      "case": "case_0",
+      "status": "MATCHED_FINITE_SOURCE",
+      "matches_prior": true,
+      "old_nodes": 1653,
+      "new_nodes": 1196,
+      "old_seconds": 0.9529999999999745,
+      "new_seconds": 1.5028191999999763,
+      "template_scan_seconds": 0.160049699999945,
+      "template_candidates": 8,
+      "domain_candidate_tests": 180857,
+      "all_literals_and_planted_exact": true
+    },
+    {
+      "case": "case_1",
+      "status": "MATCHED_FINITE_SOURCE",
+      "matches_prior": true,
+      "old_nodes": 3721,
+      "new_nodes": 4771,
+      "old_seconds": 1.0470000000000255,
+      "new_seconds": 1.0908159999999043,
+      "template_scan_seconds": 0.019794999999703577,
+      "template_candidates": 12,
+      "domain_candidate_tests": 180027,
+      "all_literals_and_planted_exact": true
+    },
+    {
+      "case": "case_2",
+      "status": "MATCHED_FINITE_SOURCE",
+      "matches_prior": true,
+      "old_nodes": 2531,
+      "new_nodes": 1346,
+      "old_seconds": 1.125,
+      "new_seconds": 1.0714653999998518,
+      "template_scan_seconds": 0.0030698999999003718,
+      "template_candidates": 9,
+      "domain_candidate_tests": 185671,
+      "all_literals_and_planted_exact": true
+    }
+  ],
+  "conclusion": "All 180 status controls and three full-fixture outcomes agree with the prior lazy solver; every matched witness is literal, and each full fixture recovers its planted key, plaintexts, and offsets. Candidate starts shrink to 8/12/9. Node counts improve in cases 0 and 2 but rise in case 1; case 0 timing rises due to a 0.160s template scan, so these replays do not establish an overall wall-time win. Domain candidate tests remain the same by design. No whole-source result is claimed."
+}

@@ -1,0 +1,188 @@
+"""Exact capped variable-string source matcher with repeat-domain pruning.
+
+No file access. A result is either a full verified shared key, finite-source
+exhaustion, or UNKNOWN at the caller's node cap.
+"""
+from bisect import bisect_left, bisect_right
+from collections import Counter, defaultdict
+
+
+class NodeCap(Exception):
+    pass
+
+
+def occurrence_index(text, width):
+    index=defaultdict(list)
+    for start in range(len(text)):
+        for size in range(1,min(width,len(text)-start)+1):
+            index[text[start:start+size]].append(start)
+    return dict(index)
+
+
+def chain_possible(indices, positions, width, body_length, source_length, max_width):
+    """Necessary placement of one label's repeated, nonoverlapping emissions."""
+    if len(positions)<len(indices):return False
+    live=[p for p in positions if p>=indices[0]]
+    for previous,current in zip(indices,indices[1:]):
+        gap=current-previous-1
+        low,high=width+gap,width+max_width*gap
+        following=[]
+        for p in positions:
+            j=bisect_left(live,p-high)
+            if j<len(live) and live[j]<=p-low:following.append(p)
+        if not following:return False
+        live=following
+    remaining=body_length-indices[-1]-1
+    return any(p+width+remaining<=source_length for p in live)
+
+
+def solve(bodies, source_texts, max_unit_length=3, node_cap=200000):
+    if not bodies or len(bodies)!=len(source_texts):raise ValueError('one source per nonempty body required')
+    if not 1<=max_unit_length<=3 or node_cap<1:raise ValueError('width/cap')
+    if any(not b or any(type(c)!=int or c<0 for c in b) for b in bodies):raise ValueError('labels')
+    if any(not isinstance(s,str) for s in source_texts):raise ValueError('sources')
+    indexes={s:occurrence_index(s,max_unit_length) for s in set(source_texts)}
+    label_positions=[]
+    for body in bodies:
+        row=defaultdict(list)
+        for i,c in enumerate(body):row[c].append(i)
+        label_positions.append(dict(row))
+    labels=sorted({c for body in bodies for c in body})
+    domains={}
+    candidate_tests=0
+    for c in labels:
+        occurrences=[(bi,row[c]) for bi,row in enumerate(label_positions) if c in row]
+        # Start with the source having fewest possible substrings.
+        origin=min(occurrences,key=lambda item:len(indexes[source_texts[item[0]]]))[0]
+        domain=set()
+        for unit in indexes[source_texts[origin]]:
+            candidate_tests+=1
+            if all(chain_possible(pos,indexes[source_texts[bi]].get(unit,[]),len(unit),
+                                  len(bodies[bi]),len(source_texts[bi]),max_unit_length)
+                   for bi,pos in occurrences):domain.add(unit)
+        domains[c]=domain
+    stats={'domain_sizes':{c:len(domains[c]) for c in labels},'domain_candidate_tests':candidate_tests}
+    if any(not domain for domain in domains.values()):
+        return {'status':'EXCLUDED_FINITE_SOURCE','nodes':0,'key':None,'placements':None,**stats}
+    key={};placements={};nodes=0
+    global_count=Counter(c for body in bodies for c in body)
+
+    def tick():
+        nonlocal nodes
+        if nodes>=node_cap:raise NodeCap
+        nodes+=1
+
+    def anchor(bi):
+        body=bodies[bi];row=label_positions[bi]
+        bound=[c for c in row if c in key]
+        if bound:
+            c=min(bound,key=lambda c:(-len(row[c]),len(indexes[source_texts[bi]].get(key[c],[])),c))
+            return min(row[c],key=lambda i:abs(2*i-len(body))),(-sum(len(row[x]) for x in bound),0,bi)
+        pairs=[(b-a,-len(row[c]),-global_count[c],a) for c,ps in row.items() for a,b in zip(ps,ps[1:])]
+        if pairs:
+            best=min(pairs)
+            return best[-1],(0,best[0],bi)
+        return len(body)//2,(0,len(body)+1,bi)
+
+    def bound_possible(bi,left,right,lo,hi):
+        body=bodies[bi];text=source_texts[bi];index=indexes[text]
+        # Check the nearest assigned label in each direction before branching.
+        for direction,positions in ((-1,range(left,-1,-1)),(1,range(right,len(body)))):
+            unknown=0
+            for i in positions:
+                if body[i] not in key:
+                    unknown+=1
+                    continue
+                unit=key[body[i]]
+                if direction==1:lower,upper=hi+unknown,hi+max_unit_length*unknown
+                else:lower,upper=lo-len(unit)-max_unit_length*unknown,lo-len(unit)-unknown
+                possible=index.get(unit,[])
+                j=bisect_left(possible,lower)
+                if j>=len(possible) or possible[j]>upper:return False
+                break
+        return True
+
+    def next_side(body,left,right):
+        if left<0:return 1
+        if right>=len(body):return -1
+        def priority(start,step):
+            c=body[start]
+            if c in key:return (0,0,-global_count[c])
+            distance=1
+            i=start+step
+            while 0<=i<len(body):
+                if body[i] in key or body[i]==c:break
+                distance+=1;i+=step
+            return (1,distance,-global_count[c])
+        return -1 if priority(left,-1)<priority(right,1) else 1
+
+    def expand(bi,left,right,lo,hi,remaining):
+        tick()
+        body=bodies[bi];text=source_texts[bi]
+        if left<0 and right==len(body):
+            placements[bi]=(lo,hi)
+            try:return search(remaining)
+            finally:del placements[bi]
+        if lo<left+1 or len(text)-hi<len(body)-right:return None
+        if not bound_possible(bi,left,right,lo,hi):return None
+        side=next_side(body,left,right)
+        position=left if side==-1 else right
+        c=body[position]
+        bound=c in key
+        widths=(len(key[c]),) if bound else range(1,max_unit_length+1)
+        for width in widths:
+            start,end=(lo-width,lo) if side==-1 else (hi,hi+width)
+            if start<0 or end>len(text):continue
+            unit=text[start:end]
+            if (bound and unit!=key[c]) or (not bound and unit not in domains[c]):continue
+            if not bound:key[c]=unit
+            try:
+                found=expand(bi,left-1 if side==-1 else left,right+1 if side==1 else right,
+                             start if side==-1 else lo,end if side==1 else hi,remaining)
+                if found is not None:return found
+            finally:
+                if not bound:del key[c]
+        return None
+
+    def search(remaining):
+        tick()
+        if not remaining:return {'key':dict(key),'placements':dict(placements)}
+        chosen=min((anchor(bi)[1],bi,anchor(bi)[0]) for bi in remaining)
+        _,bi,at=chosen
+        other=tuple(x for x in remaining if x!=bi)
+        c=bodies[bi][at];text=source_texts[bi]
+        bound=c in key
+        widths=(len(key[c]),) if bound else range(1,max_unit_length+1)
+        for start in range(len(text)):
+            for width in widths:
+                end=start+width
+                if end>len(text):continue
+                unit=text[start:end]
+                if (bound and unit!=key[c]) or (not bound and unit not in domains[c]):continue
+                if not bound:key[c]=unit
+                try:
+                    found=expand(bi,at-1,at+1,start,end,other)
+                    if found is not None:return found
+                finally:
+                    if not bound:del key[c]
+        return None
+
+    try:
+        found=search(tuple(range(len(bodies))))
+        status='MATCHED_FINITE_SOURCE' if found is not None else 'EXCLUDED_FINITE_SOURCE'
+    except NodeCap:
+        found=None;status='UNKNOWN_NODE_CAP'
+    return {'status':status,'nodes':nodes,'key':None if found is None else found['key'],
+            'placements':None if found is None else found['placements'],**stats}
+
+
+def verify(bodies,sources,record,max_unit_length=3):
+    if record['status']!='MATCHED_FINITE_SOURCE':
+        if record['key'] is not None or record['placements'] is not None:raise ValueError('invalid nonmatch')
+        return
+    key=record['key'];places=record['placements']
+    for i,(body,text) in enumerate(zip(bodies,sources)):
+        plain=''.join(key[c] for c in body)
+        lo,hi=places[i]
+        if not 0<=lo<hi<=len(text) or text[lo:hi]!=plain:raise ValueError('bad literal witness')
+    if any(not 1<=len(v)<=max_unit_length for v in key.values()):raise ValueError('bad unit length')

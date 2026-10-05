@@ -1,0 +1,42 @@
+{
+  "schema": "plaintext-memory-lag2-actual-started-v1",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "sources": {
+    "scratch/plaintext_memory_lag2_actual_v1/attempt_02/audit.py": "b5d057c35a4fe351b3471e1341a765dcafa4676c39ec6fa716eb8d52e524990e",
+    "scratch/feedback_model_gap_v1/lagged_memory.py": "d0a7a2c608502564bbc4e56f7b902f3c3e87096f141eb30edcd4a9b647e7e65f"
+  },
+  "model": "q[i]=c[i]+beta*q[i-2]+delta mod83, i>=2; plaintext support counts q0,q1 and every generated q",
+  "menu": {
+    "directions": [
+      "forward",
+      "full_token_order_reverse"
+    ],
+    "beta": [
+      0,
+      82
+    ],
+    "beta_not_1_reps_per_body_direction": 564898,
+    "beta_1_gauge_reps_per_body_direction": 6889,
+    "total_reps_per_body_direction": 571787,
+    "support_cap": 30,
+    "max_saved_survivor_records": 1024,
+    "codebook_policy": "each body and direction may independently choose its <=30 numeric code set and beta; necessary relaxed screen",
+    "beta_not_1_gauge": "common q translation sets delta=0; enumerate all q0,q1",
+    "beta_1_gauge": "common q translation fixes q0=0; enumerate relative q1 and delta",
+    "support_policy": "include q0,q1; histogram support size over all representative parameter cases; retain per-beta minimum and one witness"
+  },
+  "criteria": {
+    "direction_viable": "every body has at least one beta with <=30 support and complete saved survivors",
+    "direction_excluded": "at least one body has zero <=30 survivors in that direction, with no record cap",
+    "record_cap": "more than 1024 survivors in any body-direction means UNKNOWN_RECORD_CAP, even though exact counts/histograms are retained",
+    "interpretation": "necessary scoped test only; no general plaintext-memory or decoder claim"
+  },
+  "process_cap_seconds": 60,
+  "random_seed": 850603,
+  "randomness": "synthetic controls only; actual menu deterministic",
+  "source_sha256": {
+    "scratch/plaintext_memory_lag2_actual_v1/attempt_02/audit.py": "b5d057c35a4fe351b3471e1341a765dcafa4676c39ec6fa716eb8d52e524990e",
+    "scratch/feedback_model_gap_v1/lagged_memory.py": "d0a7a2c608502564bbc4e56f7b902f3c3e87096f141eb30edcd4a9b647e7e65f"
+  }
+}

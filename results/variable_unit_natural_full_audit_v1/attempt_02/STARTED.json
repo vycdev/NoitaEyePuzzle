@@ -1,0 +1,44 @@
+{
+  "schema": "variable-unit-natural-independent-audit-started-v1",
+  "sources": {
+    "scratch/variable_unit_natural_full_audit_v1/attempt_02/audit.py": "e587ee873f53fd62d6531ff9d5538cb1c3dbdf531186801670e3a62dc0489868",
+    "scratch/variable_unit_natural_calibration_v2/run.py": "a8de3351e6ac922ffd900220c8884b3e881f8e22e12e34be7d1411d1e1cefc0d",
+    "scripts/variable_unit_source_search.py": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+    "scripts/homophonic_source_screen.py": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74"
+  },
+  "expected_public_references": {
+    "EN": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "FI": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "producer_artifacts": [
+    "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+    "scratch/variable_unit_natural_calibration_v2/FI_result.json"
+  ],
+  "frozen_recipe": {
+    "normalization": "strip exact single PG envelope; NFC; uppercase; NFC; retain only exact configured alphabet",
+    "fit_prefix_fraction": 0.6,
+    "ngram_counts": "overlapping; sort descending count then lexicographic",
+    "dictionary": "duplicate each alphabet singleton twice; remaining slots floor(rem/2) bigrams, remainder trigrams",
+    "window": "8000 chars at floor(0.65*N)",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "starts": "first 257; each later previous end +17",
+    "plant": "longest matching dictionary unit then lowest eligible label; no adjacent same label; fail without adjustment",
+    "expected_result": "EN 4613 nodes, 65 used key labels; FI 1703 nodes, 49 used key labels; eight exact plaintexts each; alternate valid offsets permitted"
+  },
+  "scope": "Public-reference replay and returned-witness verification only; no Eye input."
+}

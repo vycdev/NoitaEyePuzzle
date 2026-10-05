@@ -1,0 +1,48 @@
+{
+  "schema": "variable-unit-local-template-started-v2",
+  "hypothesis": "A regex necessary-condition sieve over a deterministic short repeated-label template can retain every planted source offset while filtering impossible starts before full variable-width anchored expansion.",
+  "criterion": "Select shortest then earliest body index/token start window <=12 tokens reaching at least 3 independent label equalities sum(count(label)-1); fallback thresholds2 then1 then first-body window. Use only labels for selection. Keep any source offset where overlapping lookahead regex can assign each repeated label a consistent 1..3-character string.",
+  "profile_inputs": "Three already-saved synthetic bidirectional source_text fixtures for timing; natural calibration result files only for deterministic template selection because they do not store source windows.",
+  "exhaustive_domain": "All two-label sequences lengths1..4; each label assigned any binary string length1..3 (homophonic assignments included); all binary prefixes/suffixes length0..2.",
+  "decision": "No false-negative planted offsets over exhaustive finite domain required for PASS; report timing/candidate counts only as synthetic alternative preparation, not full-solver bottleneck evidence.",
+  "coordinate_note": "Cipher token start becomes character offset by summing saved key unit widths of preceding tokens.",
+  "sources": {
+    "driver": {
+      "path": "scratch/variable_unit_local_template_v1/attempt_02/run.py",
+      "sha256": "eac59a7ce8094dc9244ae0d82d5e0a8ed89e328589ce35ec7238d806d8df289b",
+      "bytes": 8844
+    },
+    "baseline": {
+      "path": "scripts/variable_unit_source_search.py",
+      "sha256": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+      "bytes": 8242
+    },
+    "fixtures": [
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_0.json",
+        "sha256": "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+        "bytes": 16202
+      },
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_1.json",
+        "sha256": "b8f1af070421f055397734499228bd2bf874695315e1fa312569f77b62ebeada",
+        "bytes": 16512
+      },
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_2.json",
+        "sha256": "c9c9fef600a8a2145269f47772683365db6ade742a264c7c6ccf99cbd740e311",
+        "bytes": 16382
+      },
+      {
+        "path": "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+        "sha256": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+        "bytes": 25075
+      },
+      {
+        "path": "scratch/variable_unit_natural_calibration_v2/FI_result.json",
+        "sha256": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35",
+        "bytes": 23423
+      }
+    ]
+  }
+}

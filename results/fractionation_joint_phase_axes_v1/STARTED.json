@@ -1,0 +1,94 @@
+{
+  "schema": "fractionation-joint-phase-axes-start-v1",
+  "status": "STARTED",
+  "hypothesis": "A common nonidentity permutation of the three digit positions within every observed cipher trigram precedes fixed-period coordinate row fractionation; period phase carries across the eight payload bodies.",
+  "input_expected": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\luna_first_eight_input_v1.json",
+    "sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "body_count": 8,
+    "trigram_count": 914
+  },
+  "authorities": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\fractionation_joint_phase_axes_v1\\scan.py",
+      "sha256": "600bcd7983774407a172a59285049e03dd170bea5deb4dfcba6af2ad6008d236",
+      "size_bytes": 17418
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\fractionation_gap_independent.py",
+      "sha256": "59e6e76bc4971d91d454553895bd29f0008851075e62aacdedc33dc5ad3736c3",
+      "size_bytes": 8981
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\fractionation_carried_phase_v1\\scan.py",
+      "sha256": "ee4046e17acd17cb6cac93bf44acdce945143b4f242adc560c9ce0c8afad1a25",
+      "size_bytes": 15559
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\luna_breadth_brief_v3.md",
+      "sha256": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806",
+      "size_bytes": 6451
+    }
+  ],
+  "settings": {
+    "glyph_permutations": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "axis_permutation_semantics": "one fixed nonidentity coordinate-position permutation applied inside every ciphertext trigram before digit-stream reversal and deinterleaving",
+    "phase_carried_periods": {
+      "T": "1..914",
+      "initial_phase": "0..T-1 all values",
+      "phase_advance": "prior payload token lengths; markers consume zero"
+    },
+    "long_period_quotient": ">N: no cut or one strict interior cut per concatenated payload, retaining body boundaries",
+    "block_policy": "body boundaries truncate blocks; first width T-phase (or T at zero), following full T, final actual short",
+    "directions": [
+      "forward",
+      "reverse each body complete digit stream after the common in-glyph permutation"
+    ],
+    "codebook_assumption": "one shared injective coordinate triple per plaintext symbol; pooled support <=30",
+    "finite_phase_cases_per_perm": 836310,
+    "long_quotient_cases_per_perm": 1814,
+    "cases_per_perm": 838124,
+    "total_cases": 4190620,
+    "row_file_encoding": "one unsigned byte per case in menu order; value=pooled support 0..125; menu coordinates are deterministic from this settings object",
+    "menu_order": "permutation lexicographic; direction forward then reverse; T ascending and phase ascending; then long no_cut followed by body/local cut order",
+    "criterion": "zero pooled-support<=30 survivors excludes only this exact joint model; survivors are compatibility only",
+    "process_cap_seconds": 55.0,
+    "seed": 991104
+  },
+  "synthetic_controls": {
+    "status": "PASS_SYNTHETIC",
+    "seed": 991104,
+    "tiny_full_combination_roundtrips": 1620,
+    "fixed_shape_plants": 4,
+    "long_period_quotient_checks": 5796,
+    "permutations_in_controls": 6,
+    "scope": "synthetic only"
+  },
+  "actual_read_follows_exclusive_marker": true
+}

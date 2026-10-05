@@ -1,0 +1,31 @@
+{
+  "status": "PASS_BOTH_NATURAL_8000_FIXTURES",
+  "normalization": "original run.py exact language alphabet after NFC-uppercase-NFC",
+  "results": {
+    "EN": {
+      "status": "MATCHED_FINITE_SOURCE",
+      "key_labels": 65,
+      "nodes": 4613,
+      "elapsed_seconds": 1.280999999999949,
+      "exact_planted_key_used_labels": true,
+      "exact_plaintexts": true,
+      "exact_starts": true,
+      "normalized_length": 643025,
+      "window_start": 417966,
+      "window_chars": 8000
+    },
+    "FI": {
+      "status": "MATCHED_FINITE_SOURCE",
+      "key_labels": 49,
+      "nodes": 1703,
+      "elapsed_seconds": 0.9059999999999491,
+      "exact_planted_key_used_labels": true,
+      "exact_plaintexts": true,
+      "exact_starts": true,
+      "normalized_length": 452976,
+      "window_start": 294434,
+      "window_chars": 8000
+    }
+  },
+  "note": "attempt_3 used helper nfc_letters (Unicode isalpha), which included 60 non-A-Z EN codepoints; preserved and excluded from replay evidence. attempt_4 NFKD marker created but no corpus read or solver run; retained."
+}

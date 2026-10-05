@@ -1,0 +1,6193 @@
+{
+  "status": "PASS",
+  "seed": 2026100505,
+  "oracle_cases": [
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 8
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AABA",
+        "BB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AAABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 5
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAAAB",
+        "AAAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 15,
+        "key": {
+          "2": "A",
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ],
+          "1": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "A",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "2": 2
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "ABABA",
+        "BBABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 3,
+          "1": 5,
+          "2": 0
+        },
+        "domain_candidate_tests": 13
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBBBBBBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "1": "B",
+          "2": "B",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            6
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "BB",
+        "BBABAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "BBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "ABBABBAAABAABB",
+        "AAABBBAAABAABAABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 66,
+        "key": {
+          "1": "AAB",
+          "0": "BBA"
+        },
+        "placements": {
+          "0": [
+            1,
+            13
+          ],
+          "1": [
+            1,
+            16
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 2
+        },
+        "domain_candidate_tests": 26
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "BBABABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "1": 5
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "BBB",
+        "BAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "2": 3
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "AAAAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "1": "A",
+          "0": "A",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 2,
+          "2": 4
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "BA",
+        "BAAABBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 2
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "BABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABAB",
+        "AAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "1": "A",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 4
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "BABB",
+        "ABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 2,
+          "1": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "ABABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "1": 8
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "BAABBBA",
+        "BB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AABAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AABBBBAB",
+        "ABBBBABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 14,
+        "key": {
+          "2": "B",
+          "1": "A",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            5
+          ],
+          "1": [
+            3,
+            7
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 4,
+          "2": 2
+        },
+        "domain_candidate_tests": 16
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "1": "A",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "1": 1,
+          "2": 1
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "AAAB",
+        "AABABABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "AABAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "2": "A",
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "1": 4,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AABBA",
+        "BBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "1": "A",
+          "0": "BB"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 1
+        },
+        "domain_candidate_tests": 11
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AABBBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "1": "A",
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 3,
+          "2": 2
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "ABAAB",
+        "AAAABAABAABAAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            4
+          ],
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 9
+        },
+        "domain_candidate_tests": 17
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "BBBBAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 5
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "A",
+        "BBBAABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "1": "A",
+          "2": "B",
+          "0": "B"
+        },
+        "placements": {
+          "1": [
+            1,
+            5
+          ],
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 1,
+          "2": 5
+        },
+        "domain_candidate_tests": 13
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "1": 1
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AABAA",
+        "AAAABAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "2": "A",
+          "1": "AB",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 3,
+          "2": 1
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "ABAABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "1": "A",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "AAAAB",
+        "AABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "1": "A",
+          "0": "AB",
+          "2": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            4
+          ],
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 13
+      }
+    },
+    {
+      "bodies": [
+        [
+          2
+        ]
+      ],
+      "texts": [
+        "BABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "2": 5
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "BBAABB",
+        "BBBBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 1,
+          "1": 0,
+          "2": 2
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBBBBBB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 3
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "ABBA",
+        "AA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 1,
+          "1": 1,
+          "2": 0
+        },
+        "domain_candidate_tests": 9
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AABBBAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 16,
+        "key": {
+          "2": "A",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            4,
+            8
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "2": 2
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "AABBB",
+        "AAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "1": "A",
+          "0": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            1
+          ],
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 4
+        },
+        "domain_candidate_tests": 9
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "ABBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BAAAA",
+        "BAABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 1,
+          "2": 1
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AABAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "A",
+          "2": "AB"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "2": 5
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "A",
+        "AAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "BAAAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 2
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AABABABAB",
+        "AABAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "0": "A",
+          "1": "AB"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 6,
+          "1": 6
+        },
+        "domain_candidate_tests": 16
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "BBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AABAA",
+        "B"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "2": "A",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            2,
+            5
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "2": 1
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 1
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AB",
+        "BBBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 11
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AAAAAB",
+        "AAAAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "2": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ],
+          "1": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 3
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AA",
+        "AAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AAABAABABAABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "A",
+          "1": "AB"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 9
+        },
+        "domain_candidate_tests": 24
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "BBABA",
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 1,
+          "1": 1,
+          "2": 0
+        },
+        "domain_candidate_tests": 11
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AAABABAB",
+        "AAABAABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 15,
+        "key": {
+          "2": "A",
+          "1": "B",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            4,
+            9
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 4,
+          "2": 3
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0
+        },
+        "domain_candidate_tests": 1
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "BAAABAB",
+        "ABABAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 2,
+          "2": 5
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAAAAAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "0": "A",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "B",
+        "BAABAABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 2
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 4
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAABAAAABAAAB",
+        "AAAAAAAAAAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 13,
+        "key": {
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            3
+          ],
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 8
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "BBABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "2": "B",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "2": 5
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "BB",
+        "AAAAABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 2,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 9
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "ABABABABABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "AB"
+        },
+        "placements": {
+          "0": [
+            0,
+            10
+          ]
+        },
+        "domain_sizes": {
+          "0": 2
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "BAABBBB",
+        "ABABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "2": "A",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            3
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "2": 3
+        },
+        "domain_candidate_tests": 11
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "BBBBBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "B",
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "2": 4
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "ABBBBBBBB",
+        "ABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "1": "B",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            1,
+            5
+          ],
+          "1": [
+            1,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 2
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "BABAAAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "1": "BA"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "1": 3
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AA",
+        "BABBBBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 1,
+          "2": 4
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AAABBB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 8,
+          "1": 8
+        },
+        "domain_candidate_tests": 18
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "BABAAA",
+        "ABABBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "1": "A",
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            3,
+            6
+          ],
+          "1": [
+            1,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 1,
+          "2": 5
+        },
+        "domain_candidate_tests": 11
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AABBBBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 3
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABABB",
+        "ABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "0": "A",
+          "1": "B",
+          "2": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            1
+          ],
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 5,
+          "2": 4
+        },
+        "domain_candidate_tests": 14
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BBBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 1,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "ABAAA",
+        "BBBBBBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AABBBBBBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "B",
+          "2": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 5,
+          "2": 4
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AAAA",
+        "BAAABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "2": "A",
+          "1": "A",
+          "0": "A"
+        },
+        "placements": {
+          "1": [
+            1,
+            4
+          ],
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 5,
+          "2": 1
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "BB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 1
+        },
+        "domain_candidate_tests": 2
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "ABBBB",
+        "AABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 6,
+          "1": 7
+        },
+        "domain_candidate_tests": 13
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "BABBABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 4
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "BBBB",
+        "ABAAABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "ABABAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "AB",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 5
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AA",
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "AABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "2": 1
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "AAAB",
+        "AAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "1": "A",
+          "2": "A",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 1,
+          "2": 4
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BA",
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AAABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 8
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AABB",
+        "BABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 13
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AAAB",
+        "AABBBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "2": "A",
+          "1": "B",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ],
+          "1": [
+            1,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 2,
+          "2": 1
+        },
+        "domain_candidate_tests": 14
+      }
+    },
+    {
+      "bodies": [
+        [
+          2
+        ]
+      ],
+      "texts": [
+        "BBBBAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "2": 5
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "BBBBAAAB",
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 2
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "ABBABBBBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "1": "B",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            2,
+            7
+          ]
+        },
+        "domain_sizes": {
+          "1": 2,
+          "2": 5
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "A",
+        "BBAABABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 13
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "ABBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "1": 4
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABBB",
+        "ABBB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 6
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "BBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "2": "B",
+          "1": "B",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 2,
+          "2": 1
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "A",
+        "ABABAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "AAABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "1": "A",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 5
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AABBB",
+        "BAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "2": 2
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "BABBABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "0": "A",
+          "1": "BB",
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 5,
+          "2": 5
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AAABBABABB",
+        "ABBABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "0": "B",
+          "2": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            5
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 6,
+          "2": 5
+        },
+        "domain_candidate_tests": 16
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "BA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 3
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "BBBABABB",
+        "BBBAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "2": "B",
+          "0": "B",
+          "1": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            4
+          ],
+          "0": [
+            2,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 3,
+          "2": 2
+        },
+        "domain_candidate_tests": 16
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBBBBABBABBABBAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "B",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 9
+        },
+        "domain_candidate_tests": 18
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BBBBB",
+        "BBAAAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 1,
+          "1": 0,
+          "2": 2
+        },
+        "domain_candidate_tests": 9
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "AAAABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "2": "A",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AABB",
+        "ABAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "1": "A",
+          "2": "B"
+        },
+        "placements": {
+          "1": [
+            1,
+            5
+          ],
+          "0": [
+            1,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 1,
+          "2": 3
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 1,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "ABABBAA",
+        "BBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            2,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 4
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "ABABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "1": "A",
+          "0": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 2
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "B",
+        "BAABABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 5,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 2
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AAAAB",
+        "AAABAAAABAABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 19,
+        "key": {
+          "0": "A",
+          "1": "AAB"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ],
+          "1": [
+            1,
+            12
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 4
+        },
+        "domain_candidate_tests": 17
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "2": "B",
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "1": 4,
+          "2": 4
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "BAA",
+        "AB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "1": "B",
+          "0": "B",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 4,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "AAABBAAAAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 13,
+        "key": {
+          "2": "A",
+          "1": "BB"
+        },
+        "placements": {
+          "0": [
+            2,
+            8
+          ]
+        },
+        "domain_sizes": {
+          "1": 6,
+          "2": 2
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "AA",
+        "AABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 3,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "ABBBBB",
+        "ABBBBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "1": "B",
+          "2": "B",
+          "0": "B"
+        },
+        "placements": {
+          "1": [
+            1,
+            5
+          ],
+          "0": [
+            1,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 2,
+          "2": 2
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AAAABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "2": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "1": 1,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "BBAAABAA",
+        "BBBABABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 5,
+          "1": 3,
+          "2": 0
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 5
+        },
+        "domain_candidate_tests": 5
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "B",
+        "ABAABBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "ABBBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 1,
+          "1": 0,
+          "2": 1
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "AAAAAB",
+        "AAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "1": 1
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 6
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "AAABAA",
+        "AABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "0": "A",
+          "2": "B",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ],
+          "1": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 4,
+          "2": 3
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 1
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "ABBA",
+        "BABBABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "0": "B",
+          "1": "A",
+          "2": "A"
+        },
+        "placements": {
+          "1": [
+            1,
+            5
+          ],
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 5,
+          "2": 5
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 2
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "ABBBB",
+        "AABBAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "0": "B",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            4
+          ],
+          "1": [
+            1,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 2
+        },
+        "domain_candidate_tests": 16
+      }
+    },
+    {
+      "bodies": [
+        [
+          2
+        ]
+      ],
+      "texts": [
+        "A"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "2": 1
+        },
+        "domain_candidate_tests": 1
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "BB",
+        "ABBBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 1
+        },
+        "domain_candidate_tests": 7
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "AAABBBBAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "1": "AA",
+          "2": "BB",
+          "0": "BB"
+        },
+        "placements": {
+          "0": [
+            1,
+            9
+          ]
+        },
+        "domain_sizes": {
+          "0": 6,
+          "1": 4,
+          "2": 6
+        },
+        "domain_candidate_tests": 18
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "A",
+        "AABAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AABBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 6
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "AAAABABAAB",
+        "AAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "2": "A",
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 5,
+          "2": 3
+        },
+        "domain_candidate_tests": 14
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "ABABBBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "2": "B",
+          "1": "A",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 5,
+          "2": 5
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "BBA",
+        "ABBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 3,
+          "2": 0
+        },
+        "domain_candidate_tests": 14
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AAAAABAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 8
+        },
+        "domain_candidate_tests": 18
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "A",
+        "BB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 1,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "BAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AAB",
+        "AAABAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "A",
+          "1": "A",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 4,
+          "2": 5
+        },
+        "domain_candidate_tests": 14
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "BABABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 4,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "B",
+        "ABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 4,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "0": "B",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "2": 4
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AA",
+        "AAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "ABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "ABABBABABB",
+        "ABABBAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 16,
+        "key": {
+          "0": "B",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            6
+          ],
+          "1": [
+            1,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 7
+        },
+        "domain_candidate_tests": 18
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "BBBBBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": {
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "1": 2
+        },
+        "domain_candidate_tests": 2
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "B",
+        "BBBBAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 2
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "B",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 5
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABBA",
+        "AAABBAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "A",
+          "2": "B"
+        },
+        "placements": {
+          "1": [
+            0,
+            1
+          ],
+          "0": [
+            2,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "2": 4
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ]
+      ],
+      "texts": [
+        "BA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "1": 3
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AABB",
+        "AAABBB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "1": "B",
+          "2": "A",
+          "0": "A"
+        },
+        "placements": {
+          "1": [
+            1,
+            5
+          ],
+          "0": [
+            1,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 1,
+          "2": 4
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "AAAABAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "1": "A",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "1": 2,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BB",
+        "BB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 6
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "ABBABBAABAABABBAB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "0": "ABB",
+          "1": "AAB"
+        },
+        "placements": {
+          "0": [
+            0,
+            15
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 6
+        },
+        "domain_candidate_tests": 24
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "BBBBBA",
+        "BAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": {
+          "1": "B",
+          "0": "B",
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 2,
+          "2": 4
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "texts": [
+        "AABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "ABABABBAB",
+        "AABAABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 14,
+        "key": {
+          "1": "AB",
+          "0": "B",
+          "2": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            8
+          ],
+          "1": [
+            1,
+            6
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 2,
+          "2": 4
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "texts": [
+        "AAABABB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 4,
+          "1": 0
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "texts": [
+        "AB",
+        "B"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 3
+      }
+    },
+    {
+      "bodies": [
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "ABAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 3,
+        "key": {
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 4
+        },
+        "domain_candidate_tests": 4
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "ABBAABAB",
+        "AAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "BAABAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 9,
+        "key": {
+          "0": "A",
+          "2": "B",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            1,
+            6
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 5,
+          "2": 5
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "AAABAABAABAABAABB",
+        "AAABAABB"
+      ],
+      "max_unit_length": 3,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "0": "ABA",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            11
+          ],
+          "1": [
+            1,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 3,
+          "1": 4
+        },
+        "domain_candidate_tests": 22
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          2
+        ]
+      ],
+      "texts": [
+        "BABA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "2": "A",
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            2
+          ]
+        },
+        "domain_sizes": {
+          "1": 4,
+          "2": 4
+        },
+        "domain_candidate_tests": 8
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "BABAAABB",
+        "BAABABBA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 12,
+        "key": {
+          "0": "A",
+          "2": "B"
+        },
+        "placements": {
+          "0": [
+            2,
+            5
+          ],
+          "1": [
+            2,
+            4
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "2": 5
+        },
+        "domain_candidate_tests": 12
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "texts": [
+        "ABAABAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 7,
+        "key": {
+          "0": "B",
+          "2": "A",
+          "1": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "0": 5,
+          "1": 5,
+          "2": 5
+        },
+        "domain_candidate_tests": 15
+      }
+    },
+    {
+      "bodies": [
+        [
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "texts": [
+        "AB",
+        "AAAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 8,
+        "key": {
+          "0": "A",
+          "1": "A"
+        },
+        "placements": {
+          "1": [
+            0,
+            4
+          ],
+          "0": [
+            0,
+            1
+          ]
+        },
+        "domain_sizes": {
+          "0": 1,
+          "1": 3
+        },
+        "domain_candidate_tests": 7
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "texts": [
+        "AABAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "2": "A",
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            3
+          ]
+        },
+        "domain_sizes": {
+          "1": 4,
+          "2": 1
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          0
+        ]
+      ],
+      "texts": [
+        "AAB",
+        "ABABAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "2": "A",
+          "0": "A",
+          "1": "B"
+        },
+        "placements": {
+          "0": [
+            0,
+            1
+          ],
+          "1": [
+            1,
+            6
+          ]
+        },
+        "domain_sizes": {
+          "0": 2,
+          "1": 2,
+          "2": 3
+        },
+        "domain_candidate_tests": 14
+      }
+    },
+    {
+      "bodies": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "texts": [
+        "BABAAAA"
+      ],
+      "max_unit_length": 2,
+      "expected_match": true,
+      "result": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 5,
+        "key": {
+          "1": "BA",
+          "0": "A"
+        },
+        "placements": {
+          "0": [
+            0,
+            5
+          ]
+        },
+        "domain_sizes": {
+          "0": 4,
+          "1": 2
+        },
+        "domain_candidate_tests": 10
+      }
+    },
+    {
+      "bodies": [
+        [
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "texts": [
+        "BA",
+        "BAAB"
+      ],
+      "max_unit_length": 2,
+      "expected_match": false,
+      "result": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 0,
+        "key": null,
+        "placements": null,
+        "domain_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "domain_candidate_tests": 9
+      }
+    }
+  ],
+  "named_negative": {
+    "status": "EXCLUDED_FINITE_SOURCE",
+    "nodes": 0,
+    "key": null,
+    "placements": null,
+    "domain_sizes": {
+      "0": 0
+    },
+    "domain_candidate_tests": 8
+  },
+  "node_cap_control": {
+    "status": "UNKNOWN_NODE_CAP",
+    "nodes": 1,
+    "key": null,
+    "placements": null,
+    "domain_sizes": {
+      "0": 2,
+      "1": 5
+    },
+    "domain_candidate_tests": 12
+  }
+}

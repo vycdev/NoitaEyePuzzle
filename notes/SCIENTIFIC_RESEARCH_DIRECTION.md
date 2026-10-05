@@ -2,6 +2,33 @@
 
 Updated 2026-10-05 following the user's request to broaden the investigation.
 
+## Maintain a decision tree, not a single favored solution
+
+The [offline research map](../research-map.html) organizes the investigation by
+required cryptographic properties. Its [versioned ledger](../data/research-map.json)
+is the progress index. For each new experiment, update or add its precise
+node: hypothesis and premises, distinguishing rule, result, evidence paths,
+limits, and next discriminating test. Keep broad parent routes open when only
+a bounded variant fails. A changed premise creates a new variant rather than
+silently overwriting a previous result. Do not turn a cap into an exclusion,
+or a synthetic recovery into evidence of an Eye decoding.
+
+Review the open routes before allocating another batch of work. A repeated
+search needs a new structural prediction or demonstrated capability gain;
+changing language or increasing a cap alone is not progress. The map is a
+curated index, not an exhaustive catalogue or a probability ranking. Its
+browser pins are personal navigation; only ledger edits change research status.
+After updating the ledger, rebuild with `python scripts/build_research_map.py`,
+then check it with `python scripts/build_research_map.py --check` and
+`node tests/test_research_map.cjs`. Publish linked evidence before rebuilding.
+
+The latest variable-unit template calibration recovered the whole-book Finnish
+plant with 49 used labels at 163,491 nodes; English remains UNKNOWN at 200,000
+nodes. A separate literal audit verifies all returned Finnish key entries,
+complete texts and absolute source spans. No actual Eye variable-unit source
+screen has run. The new on-demand-domain implementation has synthetic controls
+but its independent audit is unexecuted; user-requested map work took priority.
+
 **No plaintext, language or complete decoder has been identified.** The latest
 follow-up tested a corrected cumulative cube-state model: 15 command-assignment
 classes, two physical reading directions, and English, Finnish and Latin.

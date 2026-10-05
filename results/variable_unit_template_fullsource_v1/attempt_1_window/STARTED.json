@@ -1,0 +1,75 @@
+{
+  "status": "STARTED",
+  "stage": "window",
+  "hypothesis": "Frozen repeated-label local template sieve preserves exact finite-source reachability and improves the unchanged natural source calibration search.",
+  "producer_pass": true,
+  "producer_completion_path": "scratch/variable_unit_template_solver_v1/COMPLETION.json",
+  "producer_completion_sha256": "3b4c7f2c1aa6b365a22e23d954e57d6a88ab6f80213648c35667d813f70750cd",
+  "independent_audit_pass": true,
+  "independent_audit_path": "scratch\\variable_unit_template_solver_audit_v1\\AUDIT_RECEIPT.json",
+  "independent_audit_sha256": "b6dd839a299d6e9bf659c3e705bca8838b9237add7392a1ff5e124cfc45c95ee",
+  "sources_sha256": {
+    "integrated_solver": "3988914ce353f77bfc3e775288d11f8b9bebde8606a8833716a7ceb478166f89",
+    "run_driver": "a8de3351e6ac922ffd900220c8884b3e881f8e22e12e34be7d1411d1e1cefc0d",
+    "PG_reader": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+    "wrapper": "0ec0c7313707cef557800d3e02185214ee494074eb3f6d35dd4603939cf17c7c",
+    "marker_preparer": "8fda72618036b14ce510332ff8794a5e93dfe9e6919cd078621979a7455c5ea8"
+  },
+  "source_hashes": {
+    "scratch/variable_unit_template_fullsource_v1/prepare_attempt.py": "8fda72618036b14ce510332ff8794a5e93dfe9e6919cd078621979a7455c5ea8",
+    "scratch/variable_unit_template_fullsource_v1/run_template_calibration.py": "0ec0c7313707cef557800d3e02185214ee494074eb3f6d35dd4603939cf17c7c",
+    "scratch/variable_unit_template_solver_v1/solver.py": "3988914ce353f77bfc3e775288d11f8b9bebde8606a8833716a7ceb478166f89",
+    "scratch/variable_unit_template_solver_v1/run_replays.py": "9b841728809e69977f4b87a104eb4679d93252848c5c6663b6edfffd6beaffcb",
+    "scratch/variable_unit_template_solver_v1/STARTED.json": "888d292c53fc7e60ae1a3e70e41fd2d210bbc534cdd68b834a0fe5494e281781",
+    "scratch/variable_unit_template_solver_v1/COMPLETION.json": "3b4c7f2c1aa6b365a22e23d954e57d6a88ab6f80213648c35667d813f70750cd",
+    "scratch/variable_unit_template_solver_v1/controls_result.json": "7f782370ab997c150f1a6cf7ff2fd152bac8b855c8345b0d393cd3186cb52bf3",
+    "results/variable_unit_bidirectional_calibration_v1/controls.json": "5c581c76b7e8cb456755200bbb1e46dfb6575a43d9b3903481cdfb1fb4f4de39",
+    "scratch/variable_unit_lazy_chain_v2/attempt_2/lazy_solver.py": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549",
+    "scratch/variable_unit_natural_calibration_v2/run.py": "a8de3351e6ac922ffd900220c8884b3e881f8e22e12e34be7d1411d1e1cefc0d",
+    "scripts/homophonic_source_screen.py": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+    "scratch/variable_unit_template_solver_audit_v1/AUDIT_RECEIPT.json": "b6dd839a299d6e9bf659c3e705bca8838b9237add7392a1ff5e124cfc45c95ee",
+    "results/variable_unit_bidirectional_calibration_v1/case_0.json": "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+    "scratch/variable_unit_template_solver_v1/case_0_result.json": "c5990b5e4b16cad844ec1877b12a252c6edba332dfb8f67c44c218b9842dc259",
+    "results/variable_unit_bidirectional_calibration_v1/case_1.json": "b8f1af070421f055397734499228bd2bf874695315e1fa312569f77b62ebeada",
+    "scratch/variable_unit_template_solver_v1/case_1_result.json": "6532020d744b6c899f256007b33a867cf4cacb480137877f054a798e36c49750",
+    "results/variable_unit_bidirectional_calibration_v1/case_2.json": "c9c9fef600a8a2145269f47772683365db6ade742a264c7c6ccf99cbd740e311",
+    "scratch/variable_unit_template_solver_v1/case_2_result.json": "cd4bff054d8f8c85931368d1d297f45de23fccb5af287883ce594bff2dc8c41f",
+    "scratch/variable_unit_natural_calibration_v2/EN_result.json": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+    "scratch/variable_unit_natural_calibration_v2/FI_result.json": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35"
+  },
+  "corpora": [
+    {
+      "language": "EN",
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "bytes": 870311,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "normalized_length": 643025,
+      "window_start": 417966
+    },
+    {
+      "language": "FI",
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "bytes": 658382,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+      "normalized_length": 452976,
+      "window_start": 294434
+    }
+  ],
+  "settings": {
+    "normalization": "original run.py: pg_body; NFC, uppercase, NFC; exact membership alphabet EN A-Z and FI A-ZÅÄÖ",
+    "plants": "unchanged natural calibration result plant.bodies/plaintexts/starts, eight bodies each",
+    "source": "8000 normalized codepoints at frozen offset",
+    "max_unit_length": 3,
+    "node_cap": 200000,
+    "timeout_seconds_per_language_process": 60,
+    "no_retries_or_cap_increases": true,
+    "save_full_solver_result": true,
+    "save_decoded_plaintexts": true,
+    "verify_literal_source_slices": true,
+    "verify_planted_key_and_window_starts": true
+  },
+  "required_prior_window_pass": false,
+  "corpus_read_hash_decode_and_solver_run_follow_this_marker": true
+}

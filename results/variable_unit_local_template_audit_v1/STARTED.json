@@ -1,0 +1,29 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "For each source offset, the regex-template sieve returns true whenever some valid partition of the chosen body subwindow into same-label homophones and independent 1..3-character singleton emissions matches the source; false is therefore a sound exclusion, not a witness. Overlapping lookahead must preserve all offsets.",
+  "fixed_test_menu": {
+    "synthetic_exhaustive": "Import frozen peer run.py core only. Enumerate every two-label sequence over IDs {0,1} of lengths 1..4; every per-label unit over {a,b} of widths 1..2, allowing homophones; every binary prefix/suffix of lengths 0..2. At each planted start compare regex starts with an independent literal parser and exact_parse results. Then exhaustively scan all source strings over {a,b} up to length 5 and all those label sequences, asserting every literal-valid start is retained. Separately test source alphabet metacharacters dot/backslash and newline, overlap-heavy runs, zero-prefix/final-legal-start, and end-of-source rejection.",
+    "template_selection": "Exhaust all body collections of one or two bodies, each nonempty binary label word length 1..4, against an independent implementation of the documented shortest/earliest 12-token threshold-3-then-2-then-1 policy.",
+    "allowed_saved_fixtures": [
+      "results/variable_unit_bidirectional_calibration_v1/case_0.json",
+      "results/variable_unit_bidirectional_calibration_v1/case_1.json",
+      "results/variable_unit_bidirectional_calibration_v1/case_2.json",
+      "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+      "scratch/variable_unit_natural_calibration_v2/FI_result.json"
+    ],
+    "limits": "Do not read or inspect saved fixtures during this synthetic audit; only their hashes were captured. No actual source text, corpus, private data, Eye inference, or whole-book scan. Each command under 60 seconds. No tuning after test execution."
+  },
+  "decision_criterion": "Every literal-valid start must be in the regex candidate set; regex positives may be false positives. exact_parse must enumerate exactly the independent parser's end/key witnesses. Template selection must match fixed shortest/earliest policy.",
+  "frozen_source": {
+    "path": "scratch/variable_unit_local_template_v1/attempt_03/run.py",
+    "sha256": "f8fcd5bd3662b2a40e0e35cbb17c183cd448fca8867da4bc8610ab05810d1b69"
+  },
+  "fixture_hashes_captured_without_reading": [
+    "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+    "b8f1af070421f055397734499228bd2bf874695315e1fa312569f77b62ebeadA",
+    "c9c9fef600a8a2145269f47772683365db6ade742a264c7c6ccf99cbd740e311",
+    "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+    "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35"
+  ],
+  "created_before_audit_tests": true
+}

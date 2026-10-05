@@ -1,0 +1,13 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "The lazy per-(label,unit) membership predicate agrees exactly with the original eager necessary-domain set membership for every tested candidate unit, and its use only prunes impossible assignments without changing finite-source truth. This predicate tests one label independently; it is not a full decoded-domain certificate.",
+  "fixed_test_menu": {
+    "source_review": "After source hash capture, inspect only the frozen lazy-domain implementation and named source/receipt files. Trace missing-unit cases, bodies where a label is absent, homophones, assignment checks, full-width expansion, and full exact backtracking.",
+    "synthetic_regression": "Compare lazy predicate with independent eager set construction and literal one-label occurrence-chain enumeration over a fixed exhaustive small alphabet/body/source menu. Include missing unit in some but not all occurrence-bearing bodies, repeated occurrences, final/end constraints, and same text emitted by distinct labels (homophones). Add one focused impossible-label/source case to check exact EXCLUDED versus UNKNOWN semantics where supported.",
+    "replay_review": "Check only the existing 180 fixed controls and three named random bidirectional fixtures, with all match witnesses literal-verified and statuses checked against saved controls.",
+    "limits": "No corpus, whole source, Eye inference, private data, or unrelated results. No source edits. Commands under 60 seconds; do not widen the menu based on outcomes."
+  },
+  "decision_criterion": "Every tested per-label/unit membership answer equals the eager/reference answer. A missing unit in any body containing that label is false; bodies not containing it impose no constraint. Positives are necessary-domain members only. Full solver replay status and literal witnesses must agree on the fixed fixtures.",
+  "source_capture": "Wait for the producer's frozen source and exact paths; hash before opening source or results.",
+  "created_before_source_read_or_tests": true
+}

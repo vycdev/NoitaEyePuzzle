@@ -1,0 +1,67 @@
+{
+  "schema": "variable-unit-template-solver-started-v1",
+  "hypothesis": "A local repeated-label necessary-condition sieve for the first anchor reduces the initial source-start set while preserving finite-source match/exclude truth; exact expansion still explores all allowed unit widths.",
+  "policy": "When the shared key is empty, select globally shortest then earliest (body index, token start) window of at most 12 cipher tokens with >=3 independent equalities sum(count-1), relaxing to2 then1; if none use first-body prefix up to12. Compile an overlapping regex over the selected labels where each first-seen label captures .{1,max_unit_length} and repeats are exact backreferences; singleton labels are independent wildcards. Pass every retained offset to the unchanged all-width anchor and full expansion. Once any key label is bound, preserve frozen anchor choice and scan every source start as before.",
+  "controls": "Replay 180 fixed expected-match controls and verify every matched witness. Also assert global-shortest selector counterexample and body-length/width-parameter controls.",
+  "full_fixtures": "Replay three saved synthetic random full fixtures with node cap 200000; 60 seconds maximum per fixture; compare status to prior lazy receipt and verify all literal witnesses plus planted key/plaintext/offset exactness.",
+  "decision": "Any UNKNOWN_NODE_CAP or timeout remains UNKNOWN; no corpus/Eye/private input and no whole-source run.",
+  "settings": {
+    "max_template_tokens": 12,
+    "thresholds": [
+      3,
+      2,
+      1
+    ],
+    "regex_width": [
+      1,
+      "max_unit_length"
+    ],
+    "solver_node_cap": 200000,
+    "wallclock_cap_seconds_per_full_fixture": 60
+  },
+  "sources": {
+    "integrated_solver": {
+      "path": "scratch/variable_unit_template_solver_v1/solver.py",
+      "sha256": "3988914ce353f77bfc3e775288d11f8b9bebde8606a8833716a7ceb478166f89",
+      "bytes": 14014
+    },
+    "replay_driver": {
+      "path": "scratch/variable_unit_template_solver_v1/run_replays.py",
+      "sha256": "9b841728809e69977f4b87a104eb4679d93252848c5c6663b6edfffd6beaffcb",
+      "bytes": 6788
+    },
+    "frozen_lazy_base": {
+      "path": "scratch/variable_unit_lazy_chain_v2/attempt_2/lazy_solver.py",
+      "sha256": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549",
+      "bytes": 11267
+    },
+    "controls": {
+      "path": "results/variable_unit_bidirectional_calibration_v1/controls.json",
+      "sha256": "5c581c76b7e8cb456755200bbb1e46dfb6575a43d9b3903481cdfb1fb4f4de39",
+      "bytes": 103589
+    },
+    "full_fixtures": [
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_0.json",
+        "sha256": "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+        "bytes": 16202
+      },
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_1.json",
+        "sha256": "b8f1af070421f055397734499228bd2bf874695315e1fa312569f77b62ebeada",
+        "bytes": 16512
+      },
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_2.json",
+        "sha256": "c9c9fef600a8a2145269f47772683365db6ade742a264c7c6ccf99cbd740e311",
+        "bytes": 16382
+      }
+    ],
+    "prior_full_fixture_summary": {
+      "path": "scratch/variable_unit_lazy_chain_v2/attempt_2/fullsize_replay_summary.json",
+      "sha256": "cd352e10d9dba950b38a2441b5dad7a73316b04804c605ef7ab1b134491a546c",
+      "bytes": 1444
+    }
+  },
+  "created_utc": "2026-10-05T15:15:24Z"
+}

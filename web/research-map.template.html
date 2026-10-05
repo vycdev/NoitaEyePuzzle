@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noita Eye Messages · Research decision tree</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to research tree</a>
+  <header class="page-header">
+    <div class="eyebrow">NOITA EYE MESSAGES <span class="divider">/</span> RESEARCH MAP</div>
+    <div class="heading-line"><h1>Follow the evidence.</h1><span class="unsolved">Unsolved</span></div>
+    <p class="intro">A decision tree of hypotheses, the rules they must satisfy, and what our tests actually establish.</p>
+    <div class="meta"><span id="updated"></span><span>First eight bodies reused for current tests</span><span>No verified nine-message decoder</span></div>
+  </header>
+
+  <main id="main-content">
+    <section class="overview" aria-label="Research overview">
+      <div><strong id="family-count">—</strong><span>research routes</span></div>
+      <div><strong id="test-count">—</strong><span>tracked tests / methods</span></div>
+      <div><strong id="excluded-count">—</strong><span>scoped exclusions</span></div>
+      <p>Branches can combine. A failed test closes <b>only its stated assumptions</b>. A timeout leaves the question open.</p>
+    </section>
+
+    <section class="workspace" aria-label="Interactive decision tree">
+      <div class="tree-panel">
+        <div class="panel-heading"><h2>Decision tree</h2><div class="tree-actions"><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse</button></div></div>
+        <div class="controls">
+          <label class="search-label"><span class="sr-only">Search hypotheses, rules and evidence</span><input id="search" type="search" placeholder="Search a method, property, or clue…" autocomplete="off"></label>
+          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="focus">Next-test shortlist</option><option value="bookmarked">My pinned tests</option></select></label>
+        </div>
+        <div id="filter-count" class="filter-count" aria-live="polite"></div>
+        <nav id="tree" aria-label="Hypothesis branches"></nav>
+        <p id="empty-state" hidden>No matching branch. Try another term or clear the filter.</p>
+      </div>
+
+      <aside id="details" aria-label="Selected hypothesis and evidence">
+        <span id="selection-announcement" class="sr-only" aria-live="polite" aria-atomic="true"></span>
+        <div id="breadcrumb" class="breadcrumb"></div>
+        <div class="detail-topline"><span id="detail-kind" class="kind-label"></span><span id="detail-status" class="status"></span></div>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description" class="detail-description"></p>
+        <section class="requirement"><h3>Must be true</h3><p id="detail-rule"></p></section>
+        <section><h3>What we found</h3><p id="detail-observed"></p></section>
+        <section><h3>What this does not establish</h3><p id="detail-limits"></p></section>
+        <section class="next-test"><h3>Next discriminating test</h3><p id="detail-next"></p></section>
+        <section><h3>Evidence &amp; reproducibility</h3><ul id="detail-evidence"></ul><p id="no-evidence" hidden>No completed experiment is attached to this branch.</p></section>
+        <div class="detail-actions"><button id="pin" type="button" aria-pressed="false">Pin next test</button><button id="copy-link" type="button">Copy branch link</button><span id="action-message" aria-live="polite"></span></div>
+        <p class="local-note">Pins stay in this browser. Research status comes from the versioned ledger.</p>
+      </aside>
+    </section>
+
+    <section class="bottom-grid">
+      <div class="legend-section"><h2>Read the map</h2><dl id="legend"></dl><p class="small">“Calibration only” means a constructed puzzle was recovered. It does not identify the Eye mechanism. The shortlist proposes next tests; it does not indicate running processes. Counts describe this ledger, not a percentage solved.</p></div>
+      <div class="completion-section"><h2>What would count as solved?</h2><ol id="completion-gates"></ol><div class="history"><h3>Latest changes</h3><ul id="history"></ul></div></div>
+    </section>
+    <footer><span>Maintained in <a href="data/research-map.json">the research ledger</a> · <a href="notes/SCIENTIFIC_RESEARCH_DIRECTION.md">Scientific direction</a> · <a href="notes/LUNA_BREADTH_CHECKPOINT.md">Detailed checkpoint</a></span><span id="build-label"></span></footer>
+  </main>
+  <noscript><p class="no-js">Enable JavaScript to explore the tree, or read <a href="data/research-map.json">the complete research ledger</a>.</p></noscript>
+  <script id="research-data" type="application/json">__DATA__</script>
+  <script>__SCRIPT__</script>
+</body>
+</html>

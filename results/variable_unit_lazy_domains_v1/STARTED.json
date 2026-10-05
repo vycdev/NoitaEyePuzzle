@@ -1,0 +1,70 @@
+{
+  "schema": "variable-unit-lazy-domains-started-v1",
+  "hypothesis": "A memoized exact predicate queried only for unbound (label,unit) candidates preserves the eager domain-membership truth while avoiding full domain construction for unused units.",
+  "frozen_start": "Copy of the complete template solver with only eager domain materialization/empty-domain precheck replaced; template chooser, sieve, anchor/width order and search/node caps remain fixed.",
+  "predicate_definition": "For candidate label c and unit u, require exact chain_possible(c positions, u occurrences) in EVERY body where c occurs, including false when any such source has no occurrence. Cache result by (c,u); all possible unit strings are 1..max_unit_length substrings of a participating source. No global empty-domain early exit; exact exhaustive search establishes exclusion.",
+  "proof_test": "For all 180 control cases and all three fixed full fixtures, compare lazy predicate membership against the former complete origin-source domain set over the union of all substrings in sources where each label occurs; require exact set equality. Also compare statuses and verify matches/witnesses/planted exactness.",
+  "settings": {
+    "node_cap": 200000,
+    "wallclock_cap_seconds_per_full_fixture": 60,
+    "template_policy": "unchanged, frozen global shortest/earliest threshold3/2/1 max12",
+    "controls_count": 180,
+    "random_full_fixtures": 3
+  },
+  "decision": "Any cap/timeout UNKNOWN; no corpus/Eye/private input or whole-source search.",
+  "sources": {
+    "lazy_domain_solver": {
+      "path": "scratch/variable_unit_lazy_domains_v1/solver.py",
+      "sha256": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153",
+      "bytes": 14198
+    },
+    "replay_driver": {
+      "path": "scratch/variable_unit_lazy_domains_v1/run_replays.py",
+      "sha256": "2c56bcc67caf821cd10d63a2c410182649ef5b8d64f2cc99cf4c75d850de17d7",
+      "bytes": 8131
+    },
+    "template_solver": {
+      "path": "scratch/variable_unit_template_solver_v1/solver.py",
+      "sha256": "3988914ce353f77bfc3e775288d11f8b9bebde8606a8833716a7ceb478166f89",
+      "bytes": 14014
+    },
+    "template_completion": {
+      "path": "scratch/variable_unit_template_solver_v1/COMPLETION.json",
+      "sha256": "3b4c7f2c1aa6b365a22e23d954e57d6a88ab6f80213648c35667d813f70750cd",
+      "bytes": 2490
+    },
+    "frozen_lazy_base": {
+      "path": "scratch/variable_unit_lazy_chain_v2/attempt_2/lazy_solver.py",
+      "sha256": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549",
+      "bytes": 11267
+    },
+    "controls": {
+      "path": "results/variable_unit_bidirectional_calibration_v1/controls.json",
+      "sha256": "5c581c76b7e8cb456755200bbb1e46dfb6575a43d9b3903481cdfb1fb4f4de39",
+      "bytes": 103589
+    },
+    "full_fixtures": [
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_0.json",
+        "sha256": "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+        "bytes": 16202
+      },
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_1.json",
+        "sha256": "b8f1af070421f055397734499228bd2bf874695315e1fa312569f77b62ebeada",
+        "bytes": 16512
+      },
+      {
+        "path": "results/variable_unit_bidirectional_calibration_v1/case_2.json",
+        "sha256": "c9c9fef600a8a2145269f47772683365db6ade742a264c7c6ccf99cbd740e311",
+        "bytes": 16382
+      }
+    ],
+    "prior_lazy_summary": {
+      "path": "scratch/variable_unit_lazy_chain_v2/attempt_2/fullsize_replay_summary.json",
+      "sha256": "cd352e10d9dba950b38a2441b5dad7a73316b04804c605ef7ab1b134491a546c",
+      "bytes": 1444
+    }
+  },
+  "created_utc": "2026-10-05T15:22:48Z"
+}

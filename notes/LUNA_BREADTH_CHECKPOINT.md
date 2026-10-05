@@ -626,3 +626,125 @@ and their recorded scratch paths when reproducing original hash identities. Exec
 are frozen; use a fresh checkout or fresh named attempt when reproducing
 one-use output/build directories. These results narrow the stated models;
 the goal of decoding all nine messages remains active and unsolved.
+
+## Joint fractionation, lag-2 memory, and variable-length source matching
+
+The joint fractionation follow-up closes the combination left open above:
+five common nonidentity permutations inside the physical ciphertext triples,
+both full-digit reading directions, and carried block phase. Its 4,190,620
+settings cover periods 1--914 with every phase and the complete single-cut
+quotient for longer periods. Every setting still requires at least 83 distinct
+decoded triples. This excludes only the declared framing with a shared
+injective codebook of at most 30 characters. The independent implementation
+enumerated the entire menu and matched all ten permutation/direction
+histograms. It did not perform a per-setting join of the output vectors.
+Artifacts: `results/fractionation_joint_phase_axes_v1` and
+`results/fractionation_joint_independent_v1`.
+
+The separate plaintext-memory model is
+`q[i] = c[i] + beta*q[i-2] + delta (mod 83)` for `i >= 2`, with free
+`q[0],q[1]` included in the output support. A common translation removes
+`delta` when `beta != 1`; when `beta == 1`, it sets `q[0]=0` and leaves the
+relative second seed and `delta` free. This gives exactly 571,787
+representatives for each body and token direction, or 9,148,592 in total.
+The search counts the union of both parity chains, not their separate minima.
+Every case needs more than 30 codes; the smallest support is 43. Allowing
+each body its own parameters and codebook is a necessary relaxation of a
+shared model. The independent implementation reproduced all 16 histograms,
+1,328 per-beta minima, and all saved minimizing witnesses. This result
+does not exclude nonlinear, changing-key, or general plaintext-memory rules.
+The initial producer attempt failed a synthetic bookkeeping check before
+reading Eye input; its fixed-menu repair and failure are both retained in
+`results/plaintext_memory_lag2_actual_v1`.
+
+The new `scripts/variable_unit_source_search.py` addresses a different
+mechanism: one shared arbitrary map from each label to a nonempty string of
+one, two, or three characters, with homophones allowed. Each decoded body
+must occur as a complete substring of its named source. Repeated occurrences
+of a label constrain the gaps between occurrences of its candidate string.
+Exact domain filtering followed by a bidirectional anchored search preserves
+all solutions. Exhaustion proves only the finite source/model combination;
+a search or process cap remains UNKNOWN.
+
+The matcher passes 180 tiny cases against literal exhaustive enumeration.
+It also recovers all 83 planted mappings and all eight complete texts in
+three fixed full-size random controls, using 1,653, 3,721, and 2,531 nodes.
+The first is the unchanged fixture that defeated the earlier plain search
+at 200,000 nodes. Node definitions differ between implementations, so this
+is not a measured CPU-speed ratio. An independent audit checks all cases
+and witnesses. An odd-cycle shared-key contradiction and a witness at the
+last legal source offset supply additional adversarial controls.
+
+Two natural-text controls recover all eight planted English and Finnish
+Kalevala passages from fixed 8,000-character windows. They recover all used
+mappings, respectively 65 and 49; the unused dictionary entries are not
+recovered. Their dictionaries have 83 entries: English has 52 singleton,
+15 bigram and 16 trigram entries, and Finnish has 58, 12 and 13. Independent
+reconstruction verifies the normalized sources, dictionaries, encodings,
+keys and literal placements. The original producer's false
+`planted_offsets_exact` flag is a tuple-versus-list comparison error: all
+returned offsets actually equal the planted offsets. The independent
+receipt's phrase “full 83-entry key returned” is also incorrect; its numeric
+coverage fields correctly report 65 and 49. Frozen records remain intact
+and separate errata document the corrections.
+
+Both attempts to recover those same plants from the entire normalized books
+hit the 60-second process cap. The original runner did not record which
+phase timed out. These outcomes are UNKNOWN, not source exclusions. The
+next optimization replaces eager reachability evaluation with early exact
+chain discovery, falling back to the original complete dynamic program
+after a fixed local work limit. It must pass independent equivalence checks
+before any larger-source comparison. No Eye variable-length plaintext has
+been recovered, and the nine-message objective remains unmet.
+
+The exact lazy-chain implementation subsequently passed 120,840 exhaustive
+chain comparisons, the 180 whole-solver tiny controls and all three random
+plants. An independent check covered 11,400 chain cases, an explicitly forced
+fallback and an automatic 2,048-state fallback. That independent synthetic
+audit omitted a pre-run STARTED marker and discloses the omission; it did
+not access Eye or reference-corpus data. Replaying the natural windows with
+the exact original normalization returned the same keys, texts and offsets.
+One earlier replay accidentally used the helper's broader `isalpha()` filter;
+its shifted offsets invalidate it as a same-fixture comparison. A proposed
+NFKD repair failed to parse before corpus access. Both attempts are retained.
+
+With lazy chains, the unchanged whole-book plants now finish within 60 seconds
+but both reach the 200,000-node search cap. English domain filtering takes
+48.51 seconds and Finnish 38.77 seconds; neither returns a key. This locates
+two separate costs: eager domain construction and many unsuccessful starting
+positions. The records in `results/variable_unit_lazy_chain_v2` contain phase
+logs and the repaired normalization provenance.
+
+A separate necessary filter uses a short repeated-label template to retain
+only source positions admitting some local parse. Overlapping regex matches
+capture strings of length 1--3 and use backreferences for repeated labels.
+Only starting positions are retained: the full solver still explores every
+width and does not adopt the regex engine's chosen captures as a key. The
+initial template chooser violated its advertised global-shortest policy;
+this affected selectivity, not the filter's necessary-condition proof. The
+corrected integration passes the named counterexample, 930 independent
+selector comparisons, 30,690 literal-oracle regex checks, all 180 whole-solver
+tiny cases and all three random plants. Its random-plant node counts are
+1,196, 4,771 and 1,346, so performance is mixed rather than uniformly better.
+The isolated prototype, correction and audits are preserved separately.
+
+The corrected template solver recovered both fixed 8,000-character windows.
+Searching the full Finnish source then recovered all 49 used key entries,
+eight complete plaintexts and their planted absolute spans at 163,491 nodes.
+The English full-source comparison reached 200,000 nodes with no witness.
+An independent root audit, without importing the solver, verifies every
+returned key and complete literal span for the two window controls and the
+Finnish whole-book control. These are synthetic plants, not Eye messages.
+The exact positive outputs and phase logs are in
+`results/variable_unit_template_fullsource_v1`; literal verification is in
+`results/variable_unit_template_natural_independent_v1`.
+
+The next isolated source version caches the same necessary unit-domain
+predicate only when search considers a label/unit pair. Its 180 tiny controls
+and three random plants passed, but the independent audit did not run and
+no natural-corpus or Eye trial was performed. The first wrapper attempt had
+a source-record field-name mismatch; its fresh corrected attempt is retained.
+The user then requested the broad [research decision tree](../research-map.html),
+which became the active deliverable. The prepared Eye source driver remains
+unexecuted. Neither source-size calibration nor a map of exclusions meets
+the nine-message completion objective.

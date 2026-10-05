@@ -1,0 +1,525 @@
+{
+  "schema": "fractionation-joint-phase-axes-result-v1",
+  "status": "EXACT_COMPLETED",
+  "scope": {
+    "isolated_first_eight_only": true,
+    "ninth_read_or_decoded": false,
+    "private_fixture_read": false,
+    "input_identity": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\luna_first_eight_input_v1.json",
+      "sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "size_bytes": 11469
+    },
+    "plaintext_or_key_recovered": false,
+    "identity_permutation_screen_repeated": false,
+    "phase_reset_screen_repeated": false
+  },
+  "settings": {
+    "glyph_permutations": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "axis_permutation_semantics": "one fixed nonidentity coordinate-position permutation applied inside every ciphertext trigram before digit-stream reversal and deinterleaving",
+    "phase_carried_periods": {
+      "T": "1..914",
+      "initial_phase": "0..T-1 all values",
+      "phase_advance": "prior payload token lengths; markers consume zero"
+    },
+    "long_period_quotient": ">N: no cut or one strict interior cut per concatenated payload, retaining body boundaries",
+    "block_policy": "body boundaries truncate blocks; first width T-phase (or T at zero), following full T, final actual short",
+    "directions": [
+      "forward",
+      "reverse each body complete digit stream after the common in-glyph permutation"
+    ],
+    "codebook_assumption": "one shared injective coordinate triple per plaintext symbol; pooled support <=30",
+    "finite_phase_cases_per_perm": 836310,
+    "long_quotient_cases_per_perm": 1814,
+    "cases_per_perm": 838124,
+    "total_cases": 4190620,
+    "row_file_encoding": "one unsigned byte per case in menu order; value=pooled support 0..125; menu coordinates are deterministic from this settings object",
+    "menu_order": "permutation lexicographic; direction forward then reverse; T ascending and phase ascending; then long no_cut followed by body/local cut order",
+    "criterion": "zero pooled-support<=30 survivors excludes only this exact joint model; survivors are compatibility only",
+    "process_cap_seconds": 55.0,
+    "seed": 991104
+  },
+  "authorities": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\fractionation_joint_phase_axes_v1\\scan.py",
+      "sha256": "600bcd7983774407a172a59285049e03dd170bea5deb4dfcba6af2ad6008d236",
+      "size_bytes": 17418
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\fractionation_gap_independent.py",
+      "sha256": "59e6e76bc4971d91d454553895bd29f0008851075e62aacdedc33dc5ad3736c3",
+      "size_bytes": 8981
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\fractionation_carried_phase_v1\\scan.py",
+      "sha256": "ee4046e17acd17cb6cac93bf44acdce945143b4f242adc560c9ce0c8afad1a25",
+      "size_bytes": 15559
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\luna_breadth_brief_v3.md",
+      "sha256": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806",
+      "size_bytes": 6451
+    }
+  ],
+  "synthetic_controls": {
+    "status": "PASS_SYNTHETIC",
+    "seed": 991104,
+    "tiny_full_combination_roundtrips": 1620,
+    "fixed_shape_plants": 4,
+    "long_period_quotient_checks": 5796,
+    "permutations_in_controls": 6,
+    "scope": "synthetic only"
+  },
+  "cases_completed": 4190620,
+  "cases_expected": 4190620,
+  "per_permutation_direction": [
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "direction": "forward",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "108": 1,
+        "109": 1,
+        "118": 8,
+        "119": 23,
+        "120": 123,
+        "121": 752,
+        "122": 9257,
+        "123": 77416,
+        "124": 224404,
+        "125": 107076
+      }
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "direction": "reverse",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "108": 1,
+        "109": 1,
+        "117": 1,
+        "118": 1,
+        "119": 11,
+        "120": 99,
+        "121": 668,
+        "122": 8931,
+        "123": 77232,
+        "124": 224612,
+        "125": 107504
+      }
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "direction": "forward",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "117": 1,
+        "118": 7,
+        "119": 63,
+        "120": 891,
+        "121": 11133,
+        "122": 43158,
+        "123": 137330,
+        "124": 163383,
+        "125": 63095
+      }
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "direction": "reverse",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "116": 1,
+        "118": 7,
+        "119": 63,
+        "120": 851,
+        "121": 10921,
+        "122": 43539,
+        "123": 136733,
+        "124": 163645,
+        "125": 63301
+      }
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "direction": "forward",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "109": 2,
+        "118": 1,
+        "119": 17,
+        "120": 153,
+        "121": 1212,
+        "122": 29105,
+        "123": 97082,
+        "124": 195881,
+        "125": 95608
+      }
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "direction": "reverse",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "109": 2,
+        "118": 2,
+        "119": 30,
+        "120": 160,
+        "121": 1077,
+        "122": 28956,
+        "123": 97201,
+        "124": 195777,
+        "125": 95856
+      }
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "direction": "forward",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "118": 4,
+        "119": 16,
+        "120": 75,
+        "121": 574,
+        "122": 3941,
+        "123": 26089,
+        "124": 176668,
+        "125": 211694
+      }
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "direction": "reverse",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "117": 1,
+        "119": 10,
+        "120": 101,
+        "121": 533,
+        "122": 3747,
+        "123": 26260,
+        "124": 177054,
+        "125": 211355
+      }
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "direction": "forward",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "115": 1,
+        "118": 1,
+        "119": 17,
+        "120": 117,
+        "121": 1200,
+        "122": 9231,
+        "123": 47710,
+        "124": 197502,
+        "125": 163282
+      }
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "direction": "reverse",
+      "cases": 419062,
+      "minimum_support": 83,
+      "histogram": {
+        "83": 1,
+        "115": 1,
+        "118": 4,
+        "119": 17,
+        "120": 126,
+        "121": 1180,
+        "122": 9766,
+        "123": 47175,
+        "124": 197070,
+        "125": 163722
+      }
+    }
+  ],
+  "histograms": {
+    "(0, 2, 1):forward": {
+      "83": 1,
+      "108": 1,
+      "109": 1,
+      "118": 8,
+      "119": 23,
+      "120": 123,
+      "121": 752,
+      "122": 9257,
+      "123": 77416,
+      "124": 224404,
+      "125": 107076
+    },
+    "(0, 2, 1):reverse": {
+      "83": 1,
+      "108": 1,
+      "109": 1,
+      "117": 1,
+      "118": 1,
+      "119": 11,
+      "120": 99,
+      "121": 668,
+      "122": 8931,
+      "123": 77232,
+      "124": 224612,
+      "125": 107504
+    },
+    "(1, 0, 2):forward": {
+      "83": 1,
+      "117": 1,
+      "118": 7,
+      "119": 63,
+      "120": 891,
+      "121": 11133,
+      "122": 43158,
+      "123": 137330,
+      "124": 163383,
+      "125": 63095
+    },
+    "(1, 0, 2):reverse": {
+      "83": 1,
+      "116": 1,
+      "118": 7,
+      "119": 63,
+      "120": 851,
+      "121": 10921,
+      "122": 43539,
+      "123": 136733,
+      "124": 163645,
+      "125": 63301
+    },
+    "(1, 2, 0):forward": {
+      "83": 1,
+      "109": 2,
+      "118": 1,
+      "119": 17,
+      "120": 153,
+      "121": 1212,
+      "122": 29105,
+      "123": 97082,
+      "124": 195881,
+      "125": 95608
+    },
+    "(1, 2, 0):reverse": {
+      "83": 1,
+      "109": 2,
+      "118": 2,
+      "119": 30,
+      "120": 160,
+      "121": 1077,
+      "122": 28956,
+      "123": 97201,
+      "124": 195777,
+      "125": 95856
+    },
+    "(2, 0, 1):forward": {
+      "83": 1,
+      "118": 4,
+      "119": 16,
+      "120": 75,
+      "121": 574,
+      "122": 3941,
+      "123": 26089,
+      "124": 176668,
+      "125": 211694
+    },
+    "(2, 0, 1):reverse": {
+      "83": 1,
+      "117": 1,
+      "119": 10,
+      "120": 101,
+      "121": 533,
+      "122": 3747,
+      "123": 26260,
+      "124": 177054,
+      "125": 211355
+    },
+    "(2, 1, 0):forward": {
+      "83": 1,
+      "115": 1,
+      "118": 1,
+      "119": 17,
+      "120": 117,
+      "121": 1200,
+      "122": 9231,
+      "123": 47710,
+      "124": 197502,
+      "125": 163282
+    },
+    "(2, 1, 0):reverse": {
+      "83": 1,
+      "115": 1,
+      "118": 4,
+      "119": 17,
+      "120": 126,
+      "121": 1180,
+      "122": 9766,
+      "123": 47175,
+      "124": 197070,
+      "125": 163722
+    }
+  },
+  "minima": {
+    "(0, 2, 1):forward": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(0, 2, 1):reverse": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(1, 0, 2):forward": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(1, 0, 2):reverse": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(1, 2, 0):forward": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(1, 2, 0):reverse": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(2, 0, 1):forward": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(2, 0, 1):reverse": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(2, 1, 0):forward": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    },
+    "(2, 1, 0):reverse": {
+      "support": 83,
+      "case": {
+        "period": 1,
+        "phase": 0
+      }
+    }
+  },
+  "all_survivors_support_le_30": [],
+  "support_vector_file": "support_rows.u8",
+  "support_vector_bytes_per_row": 1,
+  "support_vector_order": "permutation lexicographic; direction forward then reverse; T ascending and phase ascending; then long no_cut followed by body/local cut order",
+  "elapsed_seconds": 27.703,
+  "conclusion": "zero survivors: excludes only the frozen joint nonidentity-axis-permutation plus carried-phase model"
+}

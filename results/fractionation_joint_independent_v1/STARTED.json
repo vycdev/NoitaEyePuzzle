@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "scripts\\fractionation_joint_independent.py": "72c71697dbe6cab8d0571c0edb0ddfa16937d7dcf9c85f2693e89b90db8af073",
+    "scripts\\fractionation_gap_independent.py": "59e6e76bc4971d91d454553895bd29f0008851075e62aacdedc33dc5ad3736c3"
+  },
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "input_path": "scratch\\luna_first_eight_input_v1.json",
+  "producer_directory": "scratch\\fractionation_joint_phase_axes_v1",
+  "menu": "5 nonidentity commoncipheraxis permutations, eachbody complete-digitforward/reverse; T1..914 allphases; T>914 no-cut/oneinteriorcut quotient; phasecarries bypayloadlength withtruncationatbodyboundaries.",
+  "cases_expected": 4190620,
+  "support_cap": 30,
+  "outer_process_cap_seconds": 60,
+  "criterion": "Independent exhaustive histogram equality in all10 groups; producer vector length, groups and result/receipt hashes; minimumsupport>30.",
+  "limit": "Histogram comparison, not a per-case support join. Reused first8, no ninth. No plaintext claim."
+}

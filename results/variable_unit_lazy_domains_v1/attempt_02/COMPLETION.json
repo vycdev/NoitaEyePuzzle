@@ -1,0 +1,100 @@
+{
+  "schema": "variable-unit-lazy-domains-completion-v1",
+  "status": "PASS",
+  "scope": "180 saved synthetic controls and three fixed synthetic random full fixtures only; no corpus/Eye/private input read and no whole-source run.",
+  "started_sha256": "44f4519e4beadb1568954a2dcee7fdae4c0668176ec8348b94df9d16742c846e",
+  "solver_path": "scratch/variable_unit_lazy_domains_v1/attempt_02/solver.py",
+  "solver_sha256": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153",
+  "replay_driver_path": "scratch/variable_unit_lazy_domains_v1/attempt_02/run_replays.py",
+  "replay_driver_sha256": "d3e397ca46c362944b9eb5ccef3e2527bf6182692557903aa798c8985fa050aa",
+  "controls": {
+    "status": "PASS",
+    "cases": 180,
+    "matches": 112,
+    "literal_verified_matches": 112,
+    "expected_statuses_all_match": true,
+    "per_case_domain_equivalence": "PASS",
+    "domain_membership_pairs_checked": 1945,
+    "eager_domain_entries": 866,
+    "elapsed_seconds": 0.049661099999866565
+  },
+  "fixtures": [
+    {
+      "case": "case_0",
+      "status": "MATCHED_FINITE_SOURCE",
+      "matches_prior_template_solver": true,
+      "nodes": 1196,
+      "all_witnesses_literal_and_planted_key_plaintext_offsets_exact": true,
+      "domain_equivalence": {
+        "status": "PASS",
+        "labels": 83,
+        "membership_pairs_checked": 180857,
+        "eager_domain_entries": 8366,
+        "lazy_distinct_membership_tests": 180857,
+        "lazy_cache_hits": 0,
+        "lazy_occurrence_checks": 1148333,
+        "elapsed_seconds": 3.427728399999978
+      },
+      "lazy_solver_metrics": {
+        "solver_elapsed_seconds": 0.3125614000000496,
+        "lazy_domain_units_tested": 297,
+        "lazy_domain_cache_hits": 65,
+        "lazy_domain_occurrence_checks": 1910,
+        "template_scan_seconds": 0.2598077000002377,
+        "template_candidate_starts": 8
+      }
+    },
+    {
+      "case": "case_1",
+      "status": "MATCHED_FINITE_SOURCE",
+      "matches_prior_template_solver": true,
+      "nodes": 4771,
+      "all_witnesses_literal_and_planted_key_plaintext_offsets_exact": true,
+      "domain_equivalence": {
+        "status": "PASS",
+        "labels": 83,
+        "membership_pairs_checked": 180027,
+        "eager_domain_entries": 6806,
+        "lazy_distinct_membership_tests": 180027,
+        "lazy_cache_hits": 0,
+        "lazy_occurrence_checks": 1132218,
+        "elapsed_seconds": 3.8261348999999427
+      },
+      "lazy_solver_metrics": {
+        "solver_elapsed_seconds": 0.101276400000188,
+        "lazy_domain_units_tested": 404,
+        "lazy_domain_cache_hits": 4611,
+        "lazy_domain_occurrence_checks": 2605,
+        "template_scan_seconds": 0.035299900000154594,
+        "template_candidate_starts": 12
+      }
+    },
+    {
+      "case": "case_2",
+      "status": "MATCHED_FINITE_SOURCE",
+      "matches_prior_template_solver": true,
+      "nodes": 1346,
+      "all_witnesses_literal_and_planted_key_plaintext_offsets_exact": true,
+      "domain_equivalence": {
+        "status": "PASS",
+        "labels": 83,
+        "membership_pairs_checked": 185671,
+        "eager_domain_entries": 8892,
+        "lazy_distinct_membership_tests": 185671,
+        "lazy_cache_hits": 0,
+        "lazy_occurrence_checks": 1167714,
+        "elapsed_seconds": 4.159141300000101
+      },
+      "lazy_solver_metrics": {
+        "solver_elapsed_seconds": 0.06748150000021269,
+        "lazy_domain_units_tested": 338,
+        "lazy_domain_cache_hits": 37,
+        "lazy_domain_occurrence_checks": 2211,
+        "template_scan_seconds": 0.005063999999947555,
+        "template_candidate_starts": 9
+      }
+    }
+  ],
+  "eager_lazy_equivalence_argument": "For each label, the former domain is precisely origin-source candidate units whose exact chain predicate succeeds in every body where the label occurs. The cached predicate applies that identical per-body chain predicate to any candidate substring, including all such bodies and missing-unit cases. Any predicate-true unit must occur in the origin source, so the former origin-source enumeration and the lazy predicate have identical membership. The replay oracle explicitly compared the full old domain set against lazy membership over every substring candidate from every source where each label occurs; all pairs agreed. Omitting the empty-domain precheck is exact because exhaustive all-width search tests every possible first assignment, and an empty label domain leaves no branch for that label.",
+  "performance_note": "On these small random fixtures, only 297/404/338 distinct (label,unit) predicates were needed during solving; prior eager domain candidate counts were 180857/180027/185671. No speedup claim is made for a whole corpus, which was deliberately not read or tested. The equivalence oracle itself materializes full domains and is test-only."
+}

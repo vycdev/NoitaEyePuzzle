@@ -1,0 +1,15 @@
+exit=1
+Traceback (most recent call last):
+  File "C:\Users\Vycto\Documents\GitHub\NoitaEyePuzzle\scratch\variable_unit_natural_calibration_v1\run.py", line 125, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\Vycto\Documents\GitHub\NoitaEyePuzzle\scratch\variable_unit_natural_calibration_v1\run.py", line 111, in main
+    worker(a.language); return
+    ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vycto\Documents\GitHub\NoitaEyePuzzle\scratch\variable_unit_natural_calibration_v1\run.py", line 80, in worker
+    pg=types.ModuleType('pg_helper'); exec(compile(PGREADER.read_bytes(),str(PGREADER),'exec'),pg.__dict__)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Vycto\Documents\GitHub\NoitaEyePuzzle\scripts\homophonic_source_screen.py", line 16, in <module>
+    ROOT = Path(__file__).resolve().parents[1]
+                ^^^^^^^^
+NameError: name '__file__' is not defined. Did you mean: '__name__'?

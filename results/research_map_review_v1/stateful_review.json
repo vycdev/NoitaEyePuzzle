@@ -1,0 +1,59 @@
+{
+  "schema": "research_map_review_v1",
+  "reviewed": {
+    "data/research-map.json": "77660d883e36ec10c5f7403f638f6ae005177b6dc0ff42df83e05d4430b9d35a",
+    "web/research-map.js": "7fb7f16d1fd99ac14ac97aee5c4dcda5e3abfe2f053362d0fa7cc8d71fbbe23e"
+  },
+  "overall": "Good epistemic framing; fix stale variable-unit evidence links and make alphabet caps explicit in two hold-rule summaries. Verify evidence-link base against the final HTML location.",
+  "structure": {
+    "nodes": 55,
+    "routes": 7,
+    "duplicate_ids": [],
+    "invalid_parents": [],
+    "cycles": [],
+    "unknown_statuses": [],
+    "missing_evidence_paths": [
+      {"node": "variable-units", "path": "results/variable_unit_template_solver_v1/COMPLETION.json"},
+      {"node": "variable-units", "path": "results/variable_unit_template_fullsource_v1/attempt_2_whole/FI_result.json"}
+    ]
+  },
+  "findings": [
+    {
+      "severity": "P1",
+      "kind": "broken_evidence_links",
+      "node": "variable-units",
+      "detail": "Both evidence paths in the current mixed-unit calibration card do not exist at those repository paths. The claim itself is carefully marked calibration-only and explicitly says no actual Eye test; users cannot open the evidence backing the newest whole-book Finnish/English outcomes.",
+      "fix": "Point to the current preserved result/receipt locations or the authoritative note that records the calibration. Keep actual Eye status explicitly separate."
+    },
+    {
+      "severity": "P2",
+      "kind": "missing_scope_bound_in_rule",
+      "nodes": ["moving-hold", "cycle82-hold"],
+      "detail": "The observed/limits text states the support thresholds, but the rule field beside the Scoped exclusion badge omits them. The card can initially read as rejecting all moving-hold or all single-82-cycle keys.",
+      "fix": "Include the exact common plaintext-coordinate support cap (<=34 for moving hold; <=35 for the single 82-cycle result) in each rule sentence or title."
+    },
+    {
+      "severity": "P2",
+      "kind": "relative_evidence_url",
+      "detail": "The UI assigns each repository-relative evidence path directly to anchor.href. If the page is served from /web/, README.md and notes/... resolve beneath /web/ and will be broken unless the HTML sets a repository-root base URL.",
+      "fix": "Confirm the final document base. If it lives in /web/, resolve evidence URLs against ../ or set a root-relative base; validate a sample link in the headless URL model."
+    },
+    {
+      "severity": "P3",
+      "kind": "filter_contract",
+      "detail": "The JS recognizes only all, unresolved, excluded, focus, and bookmarked filter values. It does not dynamically handle individual status keys such as compatible, inconclusive, or calibration.",
+      "fix": "Keep UI options to the five supported values, or make status matching fall back to node.status === filter if individual status options are present."
+    }
+  ],
+  "epistemic_review": {
+    "conditional_deck_results": "Generally clear: hold-suffix and header-phase cards explicitly state shared suffix-action conditions and common-reset scope; prefix-history calls action equalities conditional; arbitrary-base orbit card labels its bound a relaxation and keeps 27-code models open.",
+    "variable_unit": "Correctly marked Calibration only. The text distinguishes three synthetic plants, fixed-window natural-text plants, full-book Finnish synthetic recovery, English UNKNOWN at 200000 nodes, and no actual Eye test. No calibration claim is presented as Eye plaintext.",
+    "scoped_exclusions": "Status definitions and most leaves make limits explicit; fixed shuffle, arithmetic, fractionation, homophone-source, and recurrence exclusions are not promoted to whole families.",
+    "known_scope_issue": "Moving-hold and cycle82 support bounds should appear in the rule field as well as observed/limits."
+  },
+  "js_review": {
+    "tree_model": "Parent/child graph is coherent; search adds matching nodes and ancestors; filters and pins retain parent paths; data is rendered with textContent and evidence links use noopener.",
+    "navigation": "Hash-selected node, breadcrumbs, expand/collapse, search, pins, and counts are connected. No concrete logic defect found beyond evidence-path/base and filter-contract checks above.",
+    "headless_only": true
+  }
+}

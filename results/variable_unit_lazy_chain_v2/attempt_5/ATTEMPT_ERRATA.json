@@ -1,0 +1,25 @@
+{
+  "schema": "attempt-normalization-provenance-errata-v1",
+  "attempt_3": {
+    "status": "INVALID_NORMALIZATION_REPLAY_RETAINED",
+    "normalization_used": "scripts/homophonic_source_screen.py normalize(..., nfc_letters): NFC/uppercase/NFC then retain all Unicode codepoints with str.isalpha().",
+    "source_identity": "Original Kalevala corpus bytes were read and SHA-256 checked in this attempt.",
+    "observed_issue": "EN normalized length was 643085 instead of frozen fixture length 643025; solver returned plaintexts matching but starts shifted by 56. This was not accepted as a replay.",
+    "disposition": "Preserved; excluded from natural replay evidence."
+  },
+  "attempt_4": {
+    "status": "STARTED_BUT_NO_CORPUS_READ_OR_SOLVER_RUN",
+    "normalization_planned": "NFKD, uppercase, remove combining marks (incorrectly proposed while diagnosing attempt_3).",
+    "source_identity": "Only implementation and fixture metadata hashes were read to write STARTED.",
+    "execution_evidence": "The generated runner failed to parse with a SyntaxError before any corpus read or solver execution; there is no corpus hash or phase log.",
+    "disposition": "Preserved as unused STARTED record; excluded from replay evidence."
+  },
+  "attempt_5": {
+    "status": "PASS_BOTH_NATURAL_8000_FIXTURES",
+    "normalization_used": "Exact original scratch/variable_unit_natural_calibration_v2/run.py recipe: pg_body; NFC, uppercase, NFC; retain exact language alphabet membership (EN A-Z; FI A-Z plus ???).",
+    "source_identity": "Both authorized public corpus files were read and matched frozen byte lengths and SHA-256 values after exclusive STARTED creation.",
+    "results": "Both normalized lengths, window offsets and lengths, planted used-label keys, plaintexts and starts matched. See attempt_5/EN_replay_summary.json, FI_replay_summary.json, solver logs and COMPLETION.json.",
+    "disposition": "Accepted natural-window replay evidence."
+  },
+  "guidance": "The nfc_letters helper is broader than the original calibration normalizer because it uses str.isalpha(); the two recipes must not be conflated."
+}

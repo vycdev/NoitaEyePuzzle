@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE_WITH_LIMITATION",
+  "sources_frozen": true,
+  "source_sha256": {
+    "lazy_solver.py": "25cc7bf2e6578d3ddca5c55c9962d7f0264600e590b3465cd7233045a74a5549",
+    "original_solver.py": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60"
+  },
+  "checks": {
+    "exhaustive_chain_cases": 120840,
+    "lazy_vs_original_dp": "PASS",
+    "literal_combinations": "PASS",
+    "forced_full_dp_fallback": "PASS",
+    "prior_solver_controls": 180,
+    "prior_solver_controls_status": "PASS",
+    "fullsize_cases": 3,
+    "fullsize_matches": "PASS",
+    "fullsize_exact_key_plaintext_offsets": "PASS"
+  },
+  "natural_fixture_replay": "NOT_RUN: result JSON does not contain source text/window, and no raw corpus input was accessed. Stored outcome audit only: EN 65 returned labels, FI 49; both normalized placement starts equal planted starts and exact plaintext/key flags are true.",
+  "attempt_1_note": "Initial STARTED menu counted 49,533 cases because it omitted emitted-unit width; retained with no actual fixtures opened. Corrected complete menu frozen and executed in attempt_2.",
+  "performance": "Each bounded command completed below 60 seconds; 200000-node cap unchanged; no full source search run."
+}

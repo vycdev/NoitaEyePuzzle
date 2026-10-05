@@ -2,6 +2,13 @@
 
 Reproducible research into the nine Eye Messages. **No solution is claimed.**
 
+Open [the research decision tree](research-map.html) to explore hypotheses by
+the properties they require. Each node records its rule, finding, exact scope,
+evidence and next discriminating test. The page works offline and supports
+search, status filters, collapsible branches and local pins. The maintained
+ledger is [data/research-map.json](data/research-map.json); after updating it,
+run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs`.
+
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.
@@ -49,14 +56,20 @@ A [Luna breadth campaign checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) now
 preserves independently reimplemented phase-support, coordinate-register,
 prefix-grammar, affine-block, and turtle-path checks. The requested 100-worker
 campaign has completed all 100 worker returns; follow-up audits reuse existing
-workers. Completing the campaign has not solved the messages.
+workers where available. Completing the campaign has not solved the messages.
 Four prefix grammars remain syntactically compatible, with no plaintext.
 The latest audited follow-up excludes three additional bounded models:
 third-order affine ciphertext feedback, coordinate-block phase carry, and
 common coordinate permutations before block decoding. A full-size synthetic
 variable-length matcher reached its search cap despite a known solution;
-that result is UNKNOWN and supplies no Eye-data exclusion. See the latest
-sections of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md).
+that result is UNKNOWN and supplies no Eye-data exclusion. The replacement
+matcher now recovers all three full-size random plants and the used mappings
+in two natural-text controls. Its template extension also recovers the
+whole-book Finnish plant; the English comparison remains inconclusive.
+Independent follow-ups also exclude the joint phase/coordinate-permutation
+menu and a specified lag-2 plaintext-memory model. See the latest sections
+of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) for exact assumptions,
+counts, repairs and limits.
 The [fixed-width polygram source screen](notes/HOMOPHONIC_FIXED_POLYGRAM_SCREEN.md)
 has independently reproduced zero matches over 153,347,872 eligible offsets
 for two- and three-character codewords in the two named Kalevala editions.

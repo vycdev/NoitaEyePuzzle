@@ -1,0 +1,255 @@
+﻿'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const test = require('node:test');
+const vm = require('node:vm');
+
+const root = path.resolve(__dirname, '..');
+const data = require(path.join(root, 'data/research-map.json'));
+const pageScript = fs.readFileSync(path.join(root, 'web/research-map.js'), 'utf8');
+const pageTemplate = fs.readFileSync(path.join(root, 'web/research-map.template.html'), 'utf8');
+const { createModel } = require(path.join(root, 'web/research-map.js'));
+
+function makeModel() {
+  return createModel(data);
+}
+
+test('ledger is one rooted tree with every node reachable and no orphan or cycle', () => {
+  const model = makeModel();
+  const roots = data.nodes.filter(node => node.parent === null);
+  assert.equal(roots.length, 1, 'exactly one root is required');
+  assert.equal(model.root.id, 'eye-messages');
+  assert.equal(model.byId.size, data.nodes.length, 'node IDs must be unique');
+
+  for (const node of data.nodes) {
+    if (node.parent !== null) {
+      assert.ok(model.byId.has(node.parent), `${node.id} has a missing parent ${node.parent}`);
+      assert.ok(model.children.get(node.parent).some(child => child.id === node.id), `${node.id} is missing from its parent children`);
+    }
+  }
+
+  const visiting = new Set();
+  const visited = new Set();
+  function walk(node) {
+    assert.ok(!visiting.has(node.id), `cycle at ${node.id}`);
+    if (visited.has(node.id)) return;
+    visiting.add(node.id);
+    for (const child of model.children.get(node.id)) walk(child);
+    visiting.delete(node.id);
+    visited.add(node.id);
+  }
+  walk(model.root);
+  assert.equal(visited.size, data.nodes.length, 'every node must be reachable from root');
+  assert.deepEqual(data.nodes.filter(node => node.kind === 'route').map(node => node.id), [
+    'representation', 'stationary', 'coordinates', 'stateful', 'arithmetic', 'grammar', 'interpretation'
+  ]);
+  for (const route of data.nodes.filter(node => node.kind === 'route')) {
+    assert.ok(visited.has(route.id), `route ${route.id} is reachable`);
+    assert.equal(route.parent, model.root.id, `route ${route.id} is directly under the root`);
+  }
+});
+
+test('search returns a matching leaf and its ancestors, without unrelated leaves', () => {
+  const model = makeModel();
+  const target = model.byId.get('newton-single');
+  assert.ok(target);
+  const result = model.search(target.title, 'all', new Set());
+  const ancestorIds = model.ancestors(target.id).map(node => node.id);
+  assert.ok(result.matches.has(target.id));
+  for (const id of ancestorIds) assert.ok(result.visible.has(id), `ancestor ${id} remains visible`);
+
+  const unrelatedLeaf = data.nodes.find(node => model.children.get(node.id).length === 0 &&
+    node.id !== target.id && !ancestorIds.includes(node.id) && !result.matches.has(node.id));
+  assert.ok(unrelatedLeaf, 'fixture must contain an unrelated leaf');
+  assert.ok(!result.visible.has(unrelatedLeaf.id), 'unrelated leaves must not leak into filtered results');
+});
+
+test('scoped-exclusion filtering keeps open ancestors visible', () => {
+  const model = makeModel();
+  const result = model.search('', 'excluded', new Set());
+  const excluded = model.byId.get('kalevala-single');
+  assert.ok(result.matches.has(excluded.id));
+  for (const parent of model.ancestors(excluded.id)) {
+    assert.equal(parent.status, 'open', `${parent.id} is an unresolved ancestor`);
+    assert.ok(result.visible.has(parent.id), `open ancestor ${parent.id} must remain visible`);
+  }
+  assert.ok(!result.matches.has('stationary'), 'ancestors are visible paths, not filter matches');
+});
+
+test('focus and pinned filters select only their own matches while retaining paths', () => {
+  const model = makeModel();
+  const focusIds = data.nodes.filter(node => node.focus === true).map(node => node.id).sort();
+  const focused = model.search('', 'focus', new Set());
+  assert.deepEqual([...focused.matches].sort(), focusIds);
+  for (const id of focusIds) for (const parent of model.ancestors(id)) assert.ok(focused.visible.has(parent.id));
+
+  const pinnedId = 'variable-units';
+  const pinned = model.search('', 'bookmarked', new Set([pinnedId]));
+  assert.deepEqual([...pinned.matches], [pinnedId]);
+  for (const parent of model.ancestors(pinnedId)) assert.ok(pinned.visible.has(parent.id));
+  assert.ok(!pinned.visible.has('newton-single'));
+});
+
+test('variable-unit evidence is calibration status and the root remains unsolved', () => {
+  const model = makeModel();
+  const calibration = model.byId.get('variable-units');
+  assert.equal(calibration.status, 'calibration');
+  assert.match(calibration.observed, /full-book Finnish plant was recovered/);
+  assert.match(calibration.observed, /English remained UNKNOWN at 200,000 nodes/);
+  assert.match(calibration.observed, /No actual Eye test of this matcher has run/);
+  assert.equal(model.root.status, 'open');
+  assert.match(model.root.observed, /No verified Eye plaintext or complete decoder/);
+  assert.ok(!data.nodes.some(node => node.status === 'solved'));
+});
+
+function findHtmlIds(html) {
+  return [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+}
+
+function referencedIds(script) {
+  return [...script.matchAll(/\$\('([^']+)'\)/g)].map(match => match[1]);
+}
+
+test('page script references only IDs present in the HTML template', () => {
+  const ids = findHtmlIds(pageTemplate);
+  assert.equal(new Set(ids).size, ids.length, 'template IDs must be unique');
+  const idSet = new Set(ids);
+  const missing = [...new Set(referencedIds(pageScript))].filter(id => !idSet.has(id));
+  assert.deepEqual(missing, []);
+});
+
+class FakeElement {
+  constructor(tagName, ownerDocument) {
+    this.tagName = tagName;
+    this.ownerDocument = ownerDocument;
+    this.children = [];
+    this.listeners = Object.create(null);
+    this.attributes = Object.create(null);
+    this.dataset = Object.create(null);
+    this.hidden = false;
+    this.value = '';
+    this.scrollTop = 0;
+    this.className = '';
+    this._text = '';
+    this.parentNode = null;
+    this.isFragment = tagName === '#fragment';
+  }
+  set textContent(value) {
+    this._text = String(value);
+    this.children = [];
+  }
+  get textContent() {
+    return this._text + this.children.map(child => child.textContent).join('');
+  }
+  append(...items) {
+    for (const item of items) {
+      if (item == null) continue;
+      if (item.isFragment) {
+        const moved = [...item.children];
+        item.children = [];
+        this.append(...moved);
+      } else {
+        item.parentNode = this;
+        this.children.push(item);
+      }
+    }
+  }
+  replaceChildren(...items) {
+    this.children = [];
+    this._text = '';
+    this.append(...items);
+  }
+  setAttribute(name, value) { this.attributes[name] = String(value); }
+  getAttribute(name) { return this.attributes[name] ?? null; }
+  addEventListener(type, callback) {
+    (this.listeners[type] ||= []).push(callback);
+  }
+  dispatch(type) {
+    for (const callback of this.listeners[type] || []) callback({ target: this, type });
+  }
+  focus() { this.ownerDocument.activeElement = this; }
+  querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
+  querySelectorAll(selector) {
+    const attr = selector.match(/^\[data-(node|toggle)="([^"]+)"\]$/);
+    const found = [];
+    const visit = node => {
+      if (attr && node.dataset[attr[1]] === attr[2]) found.push(node);
+      for (const child of node.children) visit(child);
+    };
+    for (const child of this.children) visit(child);
+    return found;
+  }
+}
+
+function makeDocument() {
+  const ids = new Map();
+  return {
+    ids,
+    activeElement: null,
+    createElement(tag) { return new FakeElement(tag, this); },
+    createTextNode(text) { const node = new FakeElement('#text', this); node.textContent = text; return node; },
+    createDocumentFragment() { return new FakeElement('#fragment', this); },
+    getElementById(id) { return ids.get(id) || null; }
+  };
+}
+
+test('actual page script renders, selects details, filters, and pins through DOM events', () => {
+  const document = makeDocument();
+  for (const id of findHtmlIds(pageTemplate)) document.ids.set(id, new FakeElement('div', document));
+  document.getElementById('research-data').textContent = JSON.stringify(data);
+  document.getElementById('status-filter').value = 'all';
+  const stored = new Map();
+  const localStorage = {
+    getItem(key) { return stored.has(key) ? stored.get(key) : null; },
+    setItem(key, value) { stored.set(key, String(value)); }
+  };
+  const location = { hash: '', href: 'file:///research-map.html' };
+  const history = { replaceState(_state, _title, url) { location.hash = url.slice(url.indexOf('#')); } };
+  const globalListeners = Object.create(null);
+  const module = { exports: {} };
+  const context = {
+    document, localStorage, location, history, module, console, URL,
+    navigator: { clipboard: { writeText: async () => {} } },
+    addEventListener(type, callback) { (globalListeners[type] ||= []).push(callback); }
+  };
+  vm.runInNewContext(pageScript, context, { filename: 'research-map.js' });
+
+  assert.equal(document.getElementById('detail-title').textContent, modelRootTitle());
+  assert.equal(document.getElementById('family-count').textContent, '7');
+
+  const tree = document.getElementById('tree');
+  const stationary = tree.querySelector('[data-node="stationary"]');
+  assert.ok(stationary, 'root route should render');
+  stationary.dispatch('click');
+  assert.equal(document.getElementById('detail-title').textContent, 'Does each symbol have a fixed meaning?');
+
+  const search = document.getElementById('search');
+  search.value = 'full-book Finnish plant';
+  search.dispatch('input');
+  let variable = tree.querySelector('[data-node="variable-units"]');
+  assert.ok(variable, 'search should expose the calibration node with its path');
+  variable.dispatch('click');
+  assert.equal(document.getElementById('detail-title').textContent, 'Mixed one-, two-, and three-character units');
+
+  const pin = document.getElementById('pin');
+  pin.dispatch('click');
+  assert.equal(pin.getAttribute('aria-pressed'), 'true');
+  assert.equal(document.getElementById('action-message').textContent, 'Pin updated.');
+  assert.ok([...stored.values()].some(value => value.includes('variable-units')));
+
+  document.getElementById('search').value = '';
+  document.getElementById('status-filter').value = 'bookmarked';
+  document.getElementById('status-filter').dispatch('change');
+  assert.ok(tree.querySelector('[data-node="variable-units"]'));
+  assert.equal(tree.querySelector('[data-node="newton-single"]'), null);
+
+  document.getElementById('status-filter').value = 'excluded';
+  document.getElementById('status-filter').dispatch('change');
+  assert.ok(tree.querySelector('[data-node="kalevala-single"]'));
+  assert.ok(tree.querySelector('[data-node="stationary"]'), 'open parent route remains in scoped-exclusion view');
+  assert.ok(tree.querySelector('[data-node="single-character"]'), 'open method ancestor remains in scoped-exclusion view');
+});
+
+function modelRootTitle() { return data.nodes.find(node => node.parent === null).title; }

@@ -1,0 +1,139 @@
+{
+  "schema": "variable-unit-natural-errata-v1",
+  "scope": "Record corrections from explicitly permitted saved artifacts only. No Eye/private/corpus input opened.",
+  "hashes": {
+    "audit04_result": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/attempt_04/result.json",
+      "sha256": "280f427e4fcc30d5593742c3f77d787f57081496117782d2f3709f390dee76d7",
+      "bytes": 4294
+    },
+    "audit04_started": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/attempt_04/STARTED.json",
+      "sha256": "637203c93ac8b1028de4085e361c760d65bf06bd4f82706d6f028c0dae40eeec",
+      "bytes": 2072
+    },
+    "audit03_started": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/attempt_03/STARTED.json",
+      "sha256": "63febb92fd779f3f6128990d69d661b59b48637e88bcdbcbb84f90ba902f09a7",
+      "bytes": 2072
+    },
+    "audit02_started": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/attempt_02/STARTED.json",
+      "sha256": "b1859565c91f84680d1473c2ad946a28fca1dd27c71929bac27db5f65a548845",
+      "bytes": 2072
+    },
+    "audit02_failure": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/attempt_02/FAILURE.json",
+      "sha256": "466ac7fbbf0af8398711ed56d43e794bc08810b250a22e6f94ac9958597d326f",
+      "bytes": 217
+    },
+    "audit_root_started": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/STARTED.json",
+      "sha256": "8a5df0f14f4fa6e2e0c16b3e883d1e3618931729cf3c474a415dd65184cf4bdc",
+      "bytes": 2061
+    },
+    "audit_root_failure": {
+      "path": "scratch/variable_unit_natural_full_audit_v1/FAILURE.json",
+      "sha256": "dfb5a8c3aca82dc5a0baac37ccf787648ebbcf347872a9ae72705abf01c1b0e2",
+      "bytes": 274
+    },
+    "cal1_started": {
+      "path": "scratch/variable_unit_natural_calibration_v1/STARTED.json",
+      "sha256": "6a5c7efbf0d9a7f8192f884aba554092de42f03f0f1a69869c74e94f9d76a658",
+      "bytes": 2758
+    },
+    "cal1_run": {
+      "path": "scratch/variable_unit_natural_calibration_v1/run.py",
+      "sha256": "1c99c336940a7d4b5a87db1a3444630071ebbd2b5464a5972fe06450ce6cfafa",
+      "bytes": 9413
+    },
+    "cal1_en_error": {
+      "path": "scratch/variable_unit_natural_calibration_v1/EN_worker_error.txt",
+      "sha256": "706d35d72e8a82792739f985fb878604bbf33a4faa91985131a42a80d77ae591",
+      "bytes": 1040
+    },
+    "cal1_fi_error": {
+      "path": "scratch/variable_unit_natural_calibration_v1/FI_worker_error.txt",
+      "sha256": "706d35d72e8a82792739f985fb878604bbf33a4faa91985131a42a80d77ae591",
+      "bytes": 1040
+    },
+    "cal2_started": {
+      "path": "scratch/variable_unit_natural_calibration_v2/STARTED.json",
+      "sha256": "76b9bc41b41598de4ab598b8180d95414997261bc1cf387abd85fb11819d03d2",
+      "bytes": 2758
+    },
+    "cal2_run": {
+      "path": "scratch/variable_unit_natural_calibration_v2/run.py",
+      "sha256": "a8de3351e6ac922ffd900220c8884b3e881f8e22e12e34be7d1411d1e1cefc0d",
+      "bytes": 9440
+    },
+    "cal2_en": {
+      "path": "scratch/variable_unit_natural_calibration_v2/EN_result.json",
+      "sha256": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+      "bytes": 25075
+    },
+    "cal2_fi": {
+      "path": "scratch/variable_unit_natural_calibration_v2/FI_result.json",
+      "sha256": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35",
+      "bytes": 23423
+    }
+  },
+  "literal_fixture_checks": {
+    "EN": {
+      "status": "MATCHED_FINITE_SOURCE",
+      "nodes": 4613,
+      "dictionary_entries": 83,
+      "dictionary_parts": {
+        "singletons": 52,
+        "bigrams": 15,
+        "trigrams": 16
+      },
+      "used_label_count": 65,
+      "returned_key_label_count": 65,
+      "returned_key_covers_all_observed_labels": true,
+      "all_eight_recovered_texts_equal_planted_texts": true,
+      "all_eight_returned_offsets_equal_planted_offsets_after_json_normalization": true,
+      "producer_offset_flag": false,
+      "attempt04_independent_literal_witnesses_verified": true,
+      "attempt04_used_labels_reported": 65,
+      "attempt04_report_scope_limit": "One shared natural-source 8000-character window per language; 65/49 used labels and full 83-entry key returned. This is not full-corpus coverage or recovery evidence for all 83 labels."
+    },
+    "FI": {
+      "status": "MATCHED_FINITE_SOURCE",
+      "nodes": 1703,
+      "dictionary_entries": 83,
+      "dictionary_parts": {
+        "singletons": 58,
+        "bigrams": 12,
+        "trigrams": 13
+      },
+      "used_label_count": 49,
+      "returned_key_label_count": 49,
+      "returned_key_covers_all_observed_labels": true,
+      "all_eight_recovered_texts_equal_planted_texts": true,
+      "all_eight_returned_offsets_equal_planted_offsets_after_json_normalization": true,
+      "producer_offset_flag": false,
+      "attempt04_independent_literal_witnesses_verified": true,
+      "attempt04_used_labels_reported": 49,
+      "attempt04_report_scope_limit": "One shared natural-source 8000-character window per language; 65/49 used labels and full 83-entry key returned. This is not full-corpus coverage or recovery evidence for all 83 labels."
+    },
+    "FAILED_ATTEMPTS": {
+      "calibration_v1_EN_FI": "Both saved workers exit 1: dynamically exec()ed homophonic_source_screen.py reads __file__, which was not defined in the helper module; traceback identifies NameError at line 16.",
+      "audit_root": {
+        "detail": "Initial independent check incorrectly expected unused labels to be present in the finite solver key. Producer schema retains only observed labels. No conclusion drawn; fresh same-recipe audit follows.",
+        "status": "AUDIT_IMPLEMENTATION_ERROR"
+      },
+      "audit_attempt_02": {
+        "status": "AUDIT_SCHEMA_ADAPTER_ERROR",
+        "detail": "Producer artifact has status only under solver_result; independent replay and witness checks passed before top-level status check. Fresh adapter attempt follows."
+      },
+      "audit_attempt_03": "STARTED.json and audit.py exist; no result.json or FAILURE.json terminal record is present. Reason remains unknown; do not infer from source."
+    }
+  },
+  "corrections": [
+    "Calibration v2 planted_offsets_exact=false is a tuple/list comparison artifact in in-memory solver placements versus list-valued expected offsets; both saved EN and FI result JSON placements normalize to exactly the planted starts/ends. The offsets are original planted locations, so no alternate-occurrence recovery claim is warranted.",
+    "EN returned key has 65 labels and uses 65; FI returned key has 49 labels and uses 49. The audit attempt_04 scope_limit phrase ?full 83-entry key returned? is incorrect. Results demonstrate the used-label subsets only.",
+    "Saved dictionary structures are EN 52 singleton entries, 15 bigram entries, 16 trigram entries; FI 58 singleton, 12 bigram, 13 trigram. Dictionary size is 83 each.",
+    "Audit attempt_04 independent literal window checks pass for all eight bodies per language; this erratum records that saved check and does not recompute against source corpus."
+  ]
+}

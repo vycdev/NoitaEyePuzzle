@@ -1,0 +1,42 @@
+{
+  "schema": "variable-unit-source-controls-audit-v1",
+  "status": "PASS",
+  "audited_sources": {
+    "solver": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+    "calibrator": "fad5ee9f7739a741e088931c99017b4fb898fab4c78fed1ad445d86c3c5c6e68",
+    "controls_source": "477d0dd7157443a652cebe7b2a7c023a6aa635d6419102fb5126e48a39bcaef0"
+  },
+  "audited_receipts": {
+    "started": "b81489399d5ae1ee3440917c7807a5aa1d37237226a751cc7bd7eabf1be85026",
+    "result": "772c1b759ecd533aca7fe5c7d1111d4508168d19813626ef351058eafa3e1265"
+  },
+  "odd_cycle": {
+    "independent_reason": "Each used token must be one character A or B; each ABA adjacent pair forces distinct symbols, producing an impossible 3-cycle.",
+    "producer_status": "EXCLUDED_FINITE_SOURCE",
+    "domain_sizes": {
+      "0": 2,
+      "1": 2,
+      "2": 2
+    },
+    "nodes": 18
+  },
+  "endpoint": {
+    "independent_literal_witnesses": [
+      [
+        "F",
+        5,
+        7
+      ]
+    ],
+    "producer_key": {
+      "0": "F"
+    },
+    "producer_placement": {
+      "0": [
+        5,
+        7
+      ]
+    }
+  },
+  "review": "Source review only. The matcher searches finite literal shared-unit keys with contiguous per-body placements and reports cap as UNKNOWN. Controls are synthetic; no Eye or natural-reference calibration inputs were read. No claim is made about natural-source fit."
+}

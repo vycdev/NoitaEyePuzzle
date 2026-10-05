@@ -1,0 +1,13 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "The integrated template sieve is a necessary-only candidate source-start filter, consulted only while the shared key is empty; it never commits captures or restricts subsequent full-search choices. Corrected chooser is globally shortest then earliest across all bodies.",
+  "fixed_test_menu": {
+    "source_review": "Inspect only the frozen integrated source after recording its exact path/hash. Trace source-offset filtering through key-empty and key-nonempty branches, candidate parsing, width enumeration, and all later branches. Verify the seed filter does not bind captured regex parses and full search retains original choices.",
+    "synthetic_regression": "Run the previously failing chooser counterexample [[0,1,0],[0,0]] and verify body1 width2 is selected; compare other bounded tiny body collections to independent shortest/earliest threshold 3,2,1 policy. Exercise seed offset candidates under multiple valid partitions, including offsets where the regex's first capture parse differs from a later exact parse.",
+    "replay_review": "Read only the recorded 180-control and three random bidirectional fixture replay summaries after the peer reports completion; verify statuses and match literal checks, and compare against baseline records if available in the same explicitly named fixture set.",
+    "limits": "No corpus, whole-source text, Eye inference, private fixtures, or unrelated result files. Commands under 60 seconds; no source modification by auditor."
+  },
+  "decision_criterion": "Chooser matches independent global policy. Seed filtering only removes impossible source offsets while key is empty. Once key is nonempty, existing branch enumeration remains available and is unaffected by captured regex groups. All widths 1..3 remain in exact expansion and later source/body branches remain exhaustive. Replay statuses agree with expected fixture outcomes.",
+  "source_capture": "Capture integrated source path and SHA256 before opening source content or running tests.",
+  "created_before_source_read_or_tests": true
+}

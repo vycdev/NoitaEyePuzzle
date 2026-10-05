@@ -1,0 +1,334 @@
+{
+  "schema": "noita_crypto_hypothesis_tree_review_v1",
+  "purpose": "Branch by cryptographic properties before viewing individual result cards; evidence does not promote a narrow model to an entire family.",
+  "source_scope": {
+    "read": [
+      "README.md",
+      "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
+      "notes/OBJECTIVE.md",
+      "notes/DECK_ORBIT.md",
+      "notes/CYCLE82.md",
+      "notes/GENERAL_ORBITS.md",
+      "notes/ROTATION_SHUFFLE_ABA.md",
+      "notes/MODULAR_SHUFFLE_EDGES.md",
+      "notes/MODULAR_SHUFFLE_M50_FULL_KEY.md",
+      "notes/AFFINE_SHUFFLE_FOUR.md",
+      "notes/PLAINTEXT_MEMORY_Q_SUM.md",
+      "notes/PLAINTEXT_DIFFERENCE_UNION.md",
+      "notes/PLAINTEXT_DIFFERENCE_WHOLEWORD.md",
+      "notes/PLAINTEXT_DIFFERENCE_RIGID14.md",
+      "notes/PLAINTEXT_DIFFERENCE_CAPACITIES.md",
+      "notes/PLAINTEXT_DIFFERENCE_MATCHING_PATHS.md",
+      "notes/PREFIX_RIGHT_RETURNS.md",
+      "notes/PREFIX_HISTORY.md",
+      "notes/SHIFTED_HOLDSWAP.md",
+      "notes/HEADER_PHASE_HOLDSWAP.md",
+      "notes/WHEEL_PIECEWISE.md",
+      "notes/BREADTH_SCREEN.md",
+      "notes/HOMOPHONIC_KALEVALA_SCREEN.md",
+      "notes/HOMOPHONIC_LANGUAGE_SEARCH.md",
+      "notes/ADJACENT_LOCAL_FAMILY.md"
+    ],
+    "excluded": ["numeric result archives", "private data", "actual message input", "whole-source corpus"],
+    "interpretation_rule": "Each leaf is a bounded hypothesis, not a blanket decision about the broader family. A compatible relaxation is not a witness to the full cipher. Synthetic calibration is not Eye evidence."
+  },
+  "statuses": {
+    "open": "No complete discriminating test yet for this declared branch.",
+    "compatible": "Necessary constraints or a relaxation retain a witness; sufficiency, key, and plaintext are not established.",
+    "scoped_exclusion": "A verified contradiction excludes only the exact rule, alphabet, reset, input, and settings stated in that leaf.",
+    "inconclusive": "A run ended without a complete witness or exhaustive contradiction, including capped searches.",
+    "calibration_only": "Synthetic controls establish limited implementation capability; the mechanism has not passed an Eye test."
+  },
+  "decision_tree": {
+    "root": "state_scope",
+    "nodes": [
+      {
+        "id": "state_scope",
+        "question": "Does an output depend on a changing hidden state across token emissions?",
+        "branches": [
+          {"answer": "No or proposed fixed symbol map", "next": "codeword_or_homophone"},
+          {"answer": "Yes: selected card, slot, or deck update", "next": "deck_update"},
+          {"answer": "Yes: prior plaintext rank/value", "next": "recurrence"},
+          {"answer": "Characters are regrouped across coordinates/blocks", "next": "fractionation"}
+        ]
+      },
+      {
+        "id": "deck_update",
+        "question": "What exact event changes the state, and when does state reset?",
+        "branches": [
+          {"answer": "One fixed permutation/shuffle per emission", "leaves": ["aba_return", "modular_shuffle", "affine_shuffle"]},
+          {"answer": "Selected card swaps with a fixed or moving hold", "leaves": ["moving_hold", "cycle82_hold", "arbitrary_hold_base", "hold_suffix_equalities", "hold_header_phase"]},
+          {"answer": "Prefix reversal/rotation or selected-to-last update", "leaves": ["prefix_right", "prefix_history"]},
+          {"answer": "Other/custom state update", "status": "open"}
+        ]
+      },
+      {
+        "id": "recurrence",
+        "question": "Which prior plaintext values determine the current action/output?",
+        "branches": [
+          {"answer": "Adjacent sum", "leaves": ["plaintext_sum"]},
+          {"answer": "Adjacent difference through a common function", "leaves": ["difference_graph", "difference_rigid14", "difference_wholeword"]},
+          {"answer": "Piecewise additive action with bounded errors", "leaves": ["wheel_piecewise"]},
+          {"answer": "Longer memory, nonlinear recurrence, or hidden phase", "status": "open"}
+        ]
+      },
+      {
+        "id": "fractionation",
+        "question": "What fixed framing and coordinate transform maps plaintext blocks into observed trigrams?",
+        "branches": [
+          {"answer": "Three coordinate streams rejoined in fixed-size blocks", "leaves": ["coordinate_fractionation"]},
+          {"answer": "Other fractionation/permutation", "status": "open"}
+        ]
+      },
+      {
+        "id": "codeword_or_homophone",
+        "question": "Does each observed label have one stable expansion, and what is its unit?",
+        "branches": [
+          {"answer": "Shared nonempty variable-length string, length 1..3", "leaves": ["variable_codewords"]},
+          {"answer": "One plaintext character, source window fixed", "leaves": ["stationary_homophone_sources"]},
+          {"answer": "One character, unknown text scored by language model", "leaves": ["stationary_homophone_language"]},
+          {"answer": "Polyalphabetic, changing, or context-dependent map", "status": "open"}
+        ]
+      }
+    ],
+    "workflow": ["state_scope", "write the complete event/reset/alphabet rule", "select the matching leaf", "inspect the exact limits before interpreting status", "record a new hypothesis for any changed premise"]
+  },
+  "leaves": [
+    {
+      "id": "coordinate_fractionation",
+      "branch": "fractionation",
+      "title": "Base-5 coordinate streams in fixed blocks",
+      "status": "scoped_exclusion",
+      "rule": "Expand each trigram label into three base-5 digits; for block length B, concatenate the first coordinates, then second, then third, regroup into trigrams; decode by splitting/zip; body boundaries reset and complete digit stream may be forward or reversed.",
+      "evidence": "notes/BREADTH_SCREEN.md",
+      "finding": "All 272 periods/settings require at least 83 shared codewords, exceeding tested 27/30-character alphabets.",
+      "limits": "Excludes this exact block transform and small shared alphabet, not arbitrary fractionation, digit shuffles, homophones, polygrams, framing, or stateful encoders.",
+      "next_test": "Only test a different transform if a game clue fixes its coordinate permutation/framing before the data are inspected; otherwise keep the branch open."
+    },
+    {
+      "id": "fixed_directed_edges",
+      "branch": "stateless_graph_encoding",
+      "title": "Each label is one fixed loop-free directed edge",
+      "status": "scoped_exclusion",
+      "rule": "Each symbol c has fixed endpoints T(c) != H(c); every observed adjacency c,d forces H(c)=T(d).",
+      "evidence": "notes/BREADTH_SCREEN.md",
+      "finding": "Three adjacencies contradict the combined graph and each of eight bodies independently contradicts this fixed loop-free model.",
+      "limits": "No-self-loop and state-independent edge identity are extra premises. Loops, state-dependent edges, displacement meanings, or separate per-position actions remain open.",
+      "next_test": "If pursued, predefine a state-dependent edge/displacement rule and test its positive controls plus whole-body consistency; do not infer it from edge-shape resemblance."
+    },
+    {
+      "id": "variable_codewords",
+      "branch": "codeword_or_homophone",
+      "title": "Shared variable-length codewords",
+      "status": "calibration_only",
+      "rule": "One shared key maps every label to a fixed nonempty string of 1..3 characters; repeated labels emit the same string; complete target matching is exact.",
+      "evidence": "notes/BREADTH_SCREEN.md",
+      "finding": "Tiny word-equation prototype passed nine named controls and 15,330 literal comparisons; it only handles at most two bodies and 16 total positions.",
+      "limits": "No Eye or historical-source test; short fits are common and synthetic recovery does not identify an encoder.",
+      "next_test": "Scale to full-body calibration with planted shared keys, complete offset accounting, fixed node/time caps, and an independent verifier before any source search."
+    },
+    {
+      "id": "aba_return",
+      "branch": "fixed_shuffle_deck",
+      "title": "A–B–A return under rotate-then-fixed-shuffle",
+      "status": "scoped_exclusion",
+      "rule": "Emit D[p], rotate left by p, then apply one fixed permutation B; for observed A-B-A, derive the required middle rank from B and require it to be allowed.",
+      "evidence": "notes/ROTATION_SHUFFLE_ABA.md",
+      "finding": "A key-free calculation excludes seven of the original 337 fixed shuffles for every initial deck, even when repeated spaces are allowed.",
+      "limits": "A passing local return is only local support; it does not solve all rank choices. Other updates, arbitrary codebooks, and the other 330 actions remain outside the exclusion.",
+      "next_test": "For any surviving fixed shuffle, intersect all return constraints with shared rank choices and then check complete-body consistency without selecting a readable fragment."
+    },
+    {
+      "id": "modular_shuffle",
+      "branch": "fixed_shuffle_deck",
+      "title": "Zero-offset modular shuffles",
+      "status": "scoped_exclusion",
+      "rule": "83-card deck; emit rank q, rotate emitted card to slot zero, then pull B[i]=m*i mod83; fixed ASCII-minus-32 rank book; common key and reset; all m=1..82.",
+      "evidence": "notes/MODULAR_SHUFFLE_EDGES.md; notes/MODULAR_SHUFFLE_M50_FULL_KEY.md",
+      "finding": "Necessary edge/triangle/Hall layers reject 81 multipliers; full coordinate propagation rejects m=50, completing all 82 zero-offset cases under the stated premises.",
+      "limits": "Does not exclude arbitrary permutations, nonzero offsets, other rank books, reset rules, operation order, or non-deck ciphers.",
+      "next_test": "Treat any variant as a new leaf; derive its own recurrence and independent positive controls rather than extending this result by analogy."
+    },
+    {
+      "id": "affine_shuffle",
+      "branch": "fixed_shuffle_deck",
+      "title": "Original-menu affine shuffles",
+      "status": "scoped_exclusion",
+      "rule": "Same fixed-rank rotate/pull model, B[p]=(m*p+b) mod83, common reset/key; interior rank zero retained; test the original 86 affine menu actions.",
+      "evidence": "notes/AFFINE_SHUFFLE_FOUR.md; notes/MODULAR_SHUFFLE_EDGES.md",
+      "finding": "All 86 affine actions in the original menu are excluded by independently checked necessary graph contradictions.",
+      "limits": "The other 251 menu actions, arbitrary affine offsets outside the menu, rank books, and cipher families remain open.",
+      "next_test": "For another finite shuffle menu, publish the full menu first and seek a necessary relation that covers every member with independent witnesses."
+    },
+    {
+      "id": "moving_hold",
+      "branch": "hold_swap_deck",
+      "title": "Moving hold and one base-permutation orbit",
+      "status": "scoped_exclusion",
+      "rule": "Emit at plaintext position p, swap p with distinguished hold h, then apply common base permutation B; h is forbidden as plaintext; use repeat gaps before the hold orbit returns.",
+      "evidence": "notes/DECK_ORBIT.md",
+      "finding": "Observed return gaps force moving-hold cycle lengths 37, 69, or 74 and at least 35, 66, or 70 common plaintext coordinates respectively; moving holds with <=34 coordinates are excluded.",
+      "limits": "Fixed hold remains open; a common code set of >=35 coordinates, message-specific B/h, extra swaps, internal resets and other traversals are not excluded.",
+      "next_test": "If a common alphabet bound <=34 is independently justified, retain this as a decisive scoped exclusion; otherwise test fixed-hold and arbitrary-base branches separately."
+    },
+    {
+      "id": "cycle82_hold",
+      "branch": "hold_swap_deck",
+      "title": "Fixed hold with a single 82-cycle",
+      "status": "scoped_exclusion",
+      "rule": "Common reset deck, one fixed hold, base is one 82-cycle on the other positions; common arbitrary plaintext-coordinate set P; exclude the held position from text.",
+      "evidence": "notes/CYCLE82.md",
+      "finding": "Exact orbit-support enumeration gives at least 36 distinct code positions for every allowed hold; therefore |P|<=35 is impossible.",
+      "limits": "Other cycle partitions, larger code supports, separate reset decks and other hold policies remain open. A training fit at another hold failed withheld recovery and is not a decoder.",
+      "next_test": "A future claim needs a justified cycle model and full withheld-message recovery; support compatibility alone is not a key."
+    },
+    {
+      "id": "arbitrary_hold_base",
+      "branch": "hold_swap_deck",
+      "title": "Fixed hold with arbitrary base cycle partition",
+      "status": "compatible",
+      "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
+      "evidence": "notes/GENERAL_ORBITS.md",
+      "finding": "The four-heavy-label relaxation requires support >=18 for all allowed holds; it excludes supports <=17 but leaves 27-code models open. Fixed partitions 82, 41+41, 27+27+28 and 20+20+21+21 require 35–36.",
+      "limits": "Relaxation permits reuse of favorable nonheavy labels across cycles and is not a witness for a full base/key. It neither excludes a 27-code arbitrary partition nor recovers plaintext.",
+      "next_test": "Use exact distinct-label assignments across cycles for a justified support bound, with known-key positives; do not promote the relaxed minimum to a compatible full cipher."
+    },
+    {
+      "id": "hold_suffix_equalities",
+      "branch": "hold_swap_deck",
+      "title": "Fixed-hold common base with registered shared suffix actions",
+      "status": "scoped_exclusion",
+      "rule": "For common reset, fixed h and B fixing h, condition on registered equality of plaintext actions at suffix columns only; omit each first action; convert action pairs to exact orbit-potential coincidences.",
+      "evidence": "notes/SHIFTED_HOLDSWAP.md",
+      "finding": "All 83 common-reset holds have independently checkable collision certificates under the conditional suffix-action equalities.",
+      "limits": "The equal-action premise is not established by equal ciphertext patterns. Not an independent-reset exclusion under the weaker premise and not a general GAK rejection.",
+      "next_test": "Seek an independently justified plaintext-action equality before applying the certificate; otherwise keep this conditional branch separate from cipher-level evidence."
+    },
+    {
+      "id": "hold_header_phase",
+      "branch": "hold_swap_deck",
+      "title": "Marker-driven reset phase variants",
+      "status": "scoped_exclusion",
+      "rule": "Same fixed-hold common-base model and conditional shared suffix actions; compare exactly three phase rules: marker in cipher, +raw marker exponent, or -raw marker exponent.",
+      "evidence": "notes/HEADER_PHASE_HOLDSWAP.md",
+      "finding": "All 83 holds are rejected under each of the three declared phase policies; three full controls preserve their planted keys.",
+      "limits": "No authored clue selects these marker rules; arbitrary phases or phase selectors and false suffix-action premises are outside the exclusion.",
+      "next_test": "Only expand the phase menu if an independent game rule predicts the new phase function; predeclare that function before testing."
+    },
+    {
+      "id": "prefix_right",
+      "branch": "prefix_stateful_deck",
+      "title": "Prefix reversal plus right rotation, higher returns",
+      "status": "compatible",
+      "rule": "Emit D[p], reverse physical positions 0..p, then rotate right one; propagate exact consecutive-return paths and intersect per-occurrence supports into shared action domains.",
+      "evidence": "notes/PREFIX_RIGHT_RETURNS.md",
+      "finding": "All six reset/equality policies retain nonempty domains; no contradiction or complete key. Extra suffix/prefix equalities add no meaningful further pruning under the tested priors.",
+      "limits": "Domains are a necessary relaxation that allows repeated action variables to vary within a local path. Nonempty domains do not prove a simultaneous deck assignment.",
+      "next_test": "Condition supports on a shared key only if a sound complete-key propagation is available; otherwise retain as compatible but unresolved."
+    },
+    {
+      "id": "prefix_history",
+      "branch": "prefix_stateful_deck",
+      "title": "Selected-to-last operation with arbitrary prefix permutation",
+      "status": "scoped_exclusion",
+      "rule": "Select rank p, emit card, move it to last; cards in the current distinct suffix shift left in order. Test registered equality of numerical action ranks at paired events.",
+      "evidence": "notes/PREFIX_HISTORY.md",
+      "finding": "Five direct endpoint-interval conflicts occur in two action classes; each needs only one registered action equality.",
+      "limits": "Ciphertext-pattern similarity does not establish equal plaintext or equal ranks. Excludes only the retained conditional action-equality hypothesis for this operation family.",
+      "next_test": "Find an independent clue grounding the action equalities, or define a ciphertext-only invariant that does not assume them."
+    },
+    {
+      "id": "plaintext_sum",
+      "branch": "plaintext_recurrence",
+      "title": "One common function of adjacent plaintext-rank sums",
+      "status": "scoped_exclusion",
+      "rule": "For every interior event, c_i=f((q_(i-1)+q_i) mod83), Q={0,33..58}, one common deterministic f, separate unrestricted first-event seeds.",
+      "evidence": "notes/PLAINTEXT_MEMORY_Q_SUM.md",
+      "finding": "Interior sum image has 76 values but all 83 cipher labels occur, so no function on the image can produce the observed distinct outputs.",
+      "limits": "First output is exempt. A different rank book, memory operation, state, non-common function, or larger input domain is a different model.",
+      "next_test": "For another memory operator, derive its exact input image before examining output labels and test cardinality with a boundary-safe positive control."
+    },
+    {
+      "id": "difference_graph",
+      "branch": "plaintext_recurrence",
+      "title": "Common function of adjacent plaintext-rank differences: graph relaxations",
+      "status": "compatible",
+      "rule": "c_i=f(q_i-q_(i-1) mod83), fixed Q and one common function; use separate successor and predecessor graph necessary predicates for increments that must touch rank zero.",
+      "evidence": "notes/PLAINTEXT_DIFFERENCE_UNION.md",
+      "finding": "Both fixed graph queries retain necessary witnesses (NECESSARY_NONEMPTY).",
+      "limits": "The witnesses need not share one inverse table, be mutually disjoint, or form complete rankwords; this is compatibility of a relaxation only.",
+      "next_test": "Enforce one global inverse permutation and complete per-body Q paths, with a proof-preserving cap and independent small oracles."
+    },
+    {
+      "id": "difference_rigid14",
+      "branch": "plaintext_recurrence",
+      "title": "Common-difference graph with fourteen rigid zero-touch transitions",
+      "status": "compatible",
+      "rule": "Under the same fixed-Q common bijection model, increments 26..32 must end at 0 and 51..57 must start at 0; for each proposed zero label, require a 14-label selection with partner closure and graph degree constraints.",
+      "evidence": "notes/PLAINTEXT_DIFFERENCE_RIGID14.md",
+      "finding": "A necessary witness survives; independent checker verifies all proposed-zero predicates. Full model compatibility is not established.",
+      "limits": "The predicate does not construct a common inverse table or complete rankwords; no key/plaintext follows.",
+      "next_test": "Add full AllDifferent matching and conditional path support with separate controls and proof receipts before another Eye run."
+    },
+    {
+      "id": "difference_wholeword",
+      "branch": "plaintext_recurrence",
+      "title": "Wholeword shared inverse table and rank paths",
+      "status": "inconclusive",
+      "rule": "One common bijection D from 83 labels to residues; q_i-q_(i-1)=D[c_i] mod83, each rank in Q, separate unrestricted first seeds.",
+      "evidence": "notes/PLAINTEXT_DIFFERENCE_WHOLEWORD.md",
+      "finding": "Actual search stopped at retained-proof byte ceiling after 427 entered nodes; result is UNKNOWN_LIMIT without witness or contradiction.",
+      "limits": "Five fixed controls and four tiny oracles pass, but no complete search tree or Eye exclusion is established. Increasing cap alone adds no constraints.",
+      "next_test": "Implement and independently validate the proposed degree-capacity, matching, or conditional path constraints, then use a fresh fixed attempt; never relabel UNKNOWN as exclusion."
+    },
+    {
+      "id": "wheel_piecewise",
+      "branch": "plaintext_recurrence",
+      "title": "Additive F83 wheel with at most two interior action errors",
+      "status": "scoped_exclusion",
+      "rule": "An injective output coordinate x[label] follows an additive action selected by plaintext; each comparison window has an independent entry offset; enumerate 0, 1, or 2 interior split boundaries.",
+      "evidence": "notes/WHEEL_PIECEWISE.md",
+      "finding": "The unchanged case, all 29 single-boundary choices, and all 406 double-boundary choices have exact signed linear certificates of coordinate collision.",
+      "limits": "Only aligned additive-action windows and the declared error timing are covered; insertions, deletions, other update laws, or more boundaries are open.",
+      "next_test": "If considering editing errors beyond two, preregister a bounded alignment/error model and controls; do not infer a general wheel exclusion."
+    },
+    {
+      "id": "stationary_homophone_sources",
+      "branch": "stationary_substitution_source",
+      "title": "Stationary homophones in two named Kalevala editions",
+      "status": "scoped_exclusion",
+      "rule": "Within a complete contiguous source window, equal ciphertext labels must map to equal normalized characters; different labels may share a character. Test first eight bodies, two named editions, four fixed normalizations, both directions.",
+      "evidence": "notes/HOMOPHONIC_KALEVALA_SCREEN.md",
+      "finding": "Zero full-message matches in 76,695,872 window comparisons across the Finnish and English snapshots.",
+      "limits": "Excludes only those editions, normalizations, directions and whole-window stationary mapping; it does not exclude either language, other texts, noncontiguous quotes, or stateful encodings.",
+      "next_test": "A new source candidate needs edition provenance and a fixed normalization before scanning; validate any hit on independent messages/held-out text."
+    },
+    {
+      "id": "stationary_homophone_language",
+      "branch": "stationary_substitution_unknown_text",
+      "title": "Unknown-text English/Finnish stationary-homophone language search",
+      "status": "inconclusive",
+      "rule": "One fixed shared label-to-character mapping scored with four-character language groups and an entropy term; fit first six bodies and score last two under a frozen key.",
+      "evidence": "notes/HOMOPHONIC_LANGUAGE_SEARCH.md; README.md",
+      "finding": "Synthetic calibration crossed preset withheld-accuracy thresholds; fixed first-eight English/Finnish forward/reverse runs produced no verified plaintext and matched shuffled controls are retained.",
+      "limits": "Heuristic failure is not a language or cipher-family exclusion; training corpus is poetic, and the first-eight data are reused rather than blind.",
+      "next_test": "Require a mechanism-specific reason for another model change; any candidate must predict unseen evidence and explain the encoder, not merely score better."
+    }
+  ],
+  "open_residual_branches": [
+    "Other 251 non-affine fixed shuffle menu actions and arbitrary position permutations",
+    "Other cycle partitions/code supports for hold ciphers, separate resets, extra swaps, or state-driven bases",
+    "Longer-memory/nonlinear recurrences and common hidden-state updates not specified by the tested rules",
+    "Other fractionation, polygraphic, variable framing, and arbitrary transposition rules",
+    "Polyalphabetic or state-dependent character/codeword maps",
+    "Other historical texts and editions after a reproducible selection rule is declared"
+  ],
+  "decision_tree_guardrails": [
+    "Record the complete event order, state reset policy, alphabet/rank book, and marker treatment before interpreting a result.",
+    "A necessary-condition witness is compatible evidence, not a complete key or decoder.",
+    "A timeout, memory cap, or retained-proof cap is inconclusive/UNKNOWN, never exclusion.",
+    "A scoped exclusion may not be promoted to a whole cipher family without proving that the leaf assumptions cover it.",
+    "Calibration-only means synthetic behavior only; it does not become compatible with Eye data.",
+    "Separate statistical evidence, exact finite rejection, candidate recovery, and nine-message validation in the interface."
+  ]
+}

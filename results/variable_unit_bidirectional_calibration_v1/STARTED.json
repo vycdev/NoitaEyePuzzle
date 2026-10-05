@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "scripts\\variable_unit_source_calibrate.py": "fad5ee9f7739a741e088931c99017b4fb898fab4c78fed1ad445d86c3c5c6e68",
+    "scripts\\variable_unit_source_search.py": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60"
+  },
+  "tiny_oracle_seed": 2026100505,
+  "tiny_oracle_cases": 180,
+  "fullsize_cases": [
+    "previous_known_positive",
+    [
+      2026100601,
+      2026100602
+    ],
+    [
+      2026100603,
+      2026100604
+    ]
+  ],
+  "previous_positive_path": "results\\variable_units_fullsize_control_v1\\synthetic_case.json",
+  "previous_positive_sha256": "e64464dd22175e74e891546feab61a08cdce1061ef5765ea6b57fb653f684149",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "alphabet": "ABCDEFGHIKLMNOPQRSTVXYZ",
+  "unit_length_domain": [
+    1,
+    2,
+    3
+  ],
+  "all83_labels_in_first_body_prefix": true,
+  "no_adjacent_equal_cipher": true,
+  "node_cap": 200000,
+  "per_case_process_seconds": 60,
+  "node_definition": "calls to body selection or one anchored interval expansion; domain preprocessing counted separately",
+  "cap_semantics": "UNKNOWN, never source exclusion; no cap increases.",
+  "criterion": "Exact finite-source witness on all3 known positives, after complete agreement with tiny brute-force oracle. Known-positive rejection is a defect.",
+  "eye_input_access": false,
+  "corpora_access": false
+}
