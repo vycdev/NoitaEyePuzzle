@@ -18,7 +18,26 @@ tests, and explicit connections between related branches. A route-coverage
 overview makes it easier to compare where work is concentrated. Neither its
 counts nor its shortlist ranks the probability of a solution.
 
-The newest design work stays separate from actual Eye evidence: a
+The [hidden-wheel graph screens](HIDDEN_WHEEL_GRAPH_BOUNDS.md) now provide
+actual, independently checked constraints without aligned-plaintext premises.
+A 78-endpoint two-hop certificate requires a containing cyclic step interval
+of width at least 40, at every offset and common nonzero scale. The fixed
+Q={0,33,...,58} subcase also has 37 six-edge contradictions. These overlap;
+they are not independent statistical discoveries. They leave arbitrary
+nonconsecutive steps and other update rules open. A full-size key-recovery
+control is the next gate before trying an unknown-step actual key search.
+The [modulo101 source review](../results/mod101_next_test_design_v1/review.json)
+identified no new specified generator to test. Its
+[scope correction](../results/mod101_next_test_design_v1/SCOPE_ADDENDUM.json)
+allows explicit mathematical or empirical tests without authenticated provenance.
+
+The bounded [current primary-source review](../results/current_primary_leads_v1/findings.json)
+inspected two project status reports and a recent wheel-reading proposal. It
+found no complete decoder in those sources; this is not a global absence claim.
+The wheel-reading idea needs a full rule and key specification before it can
+be compared with the already tested static-coordinate models.
+
+The earlier design work stays separate from actual Eye evidence: a
 [fixed-step hidden-wheel proof and synthetic controls](../results/hidden_wheel_design_v1/DESIGN.md)
 have an [independent source review](../results/hidden_wheel_design_review_v1/review.json),
 while an [unknown-step edge-coloring proposal](../results/hidden_wheel_graph_design_v1/DESIGN.md)
@@ -30,7 +49,8 @@ shared one-character overlap rule. An
 confirms that reusing the earlier verified first-eight connectivity certificate
 implies K>=81 for this narrow model. This is derivative evidence, not a new
 independent observation; it does not constrain ordinary concatenation.
-No actual-input run was made for these three designs, and none recovers content.
+That design-only checkpoint had no actual-input run. The subsequent hidden-wheel
+screens are recorded above; none recovers content.
 
 The [rank-deletion inventory bound](RANK_DELETION_SUPPORT.md) now excludes
 shared books of at most 41 ranks for every static alphabet order. A separate

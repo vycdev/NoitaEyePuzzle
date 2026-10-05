@@ -1,0 +1,14 @@
+﻿{
+    "schema":  "wheel-twohop-independent-v1",
+    "status":  "STARTED",
+    "verifier":  "results/wheel_twohop_independent_v1/verify_bound.py",
+    "verifier_sha256":  "20a9a81d57d6ec598f0c2a7a7142602dd58684bee6cee1c1ddf5ed443bc4f439",
+    "menu":  {
+                 "counterexamples":  "One loop-free width-2 graph with max degree \u003c=2 and four 2-hop endpoints; one exact Cayley embedding on Z11 with Q={1,2,4}, |Q+Q|=6",
+                 "positive_plants":  "Four frozen seeded shared-injective walk plants, widths 2,3,5,9; 4-7 walks of 40 edges each; pooled support and endpoint bounds",
+                 "interval_sumsets":  "All 83 starts x widths 1..83 on Z83; all nonempty subsets of every interval of widths 1..5"
+             },
+    "claim":  "Common static injective coordinate map; edges across bodies pool because the map is shared; no plaintext equality assumption",
+    "limits":  "Synthetic only; no actual input/result or corpus read.",
+    "max_runtime_seconds":  60
+}

@@ -42,6 +42,10 @@
   "history": [
     {
       "date": "2026-10-05",
+      "summary": "Two independent first-eight graph audits constrain hidden static wheels without plaintext alignment. There are 37 six-edge contradictions for Q={0,33..58}; a 78-endpoint two-hop certificate requires any containing cyclic interval to span at least 40 positions at every offset. Arbitrary step sets remain open. A modulo 101 source review proposes no new numeric test. A bounded unknown-step recovery calibration failed to recover either planted key; no actual key search followed."
+    },
+    {
+      "date": "2026-10-05",
       "summary": "Added explicit rule chains, child navigation, cross-branch links and route coverage. Fixed-step wheel controls remain synthetic; the unknown-step degree proposal is redundant. An independently reviewed variable-width overlap theorem reuses the prior graph certificate to require at least 81 characters under that narrow model. No new actual-input run or decoded content."
     },
     {
@@ -1613,8 +1617,8 @@
       "kind": "method",
       "status": "open",
       "rule": "An origin claim must be tied to an authenticated Eye-facing procedure or source, not a second-hand attribution.",
-      "observed": "The bounded source review has not located a verified authored operation/key. The complete narration of the supplied video was unavailable here.",
-      "limits": "A gap in retrieved evidence is not proof that no source exists. The supplied video is not claimed to have been watched in full.",
+      "observed": "The bounded source review has not located a verified authored operation/key. The complete narration of the supplied video was unavailable here. A bounded October5 primary-source review found no complete decoder in the inspected projects; a wheel-reading proposal still lacks a specified key and full decoding.",
+      "limits": "A gap in retrieved evidence is not proof that no source exists. The supplied video is not claimed to have been watched in full. This limited source search is not proof that no solution exists elsewhere.",
       "next": "Pursue a primary source that states an actual generating rule; avoid repeating the closed video retrieval attempt.",
       "evidence": [
         {
@@ -1628,6 +1632,10 @@
         {
           "path": "notes/VIDEO_WRITTEN_SOURCES.md",
           "label": "VIDEO WRITTEN SOURCES"
+        },
+        {
+          "path": "results/current_primary_leads_v1/findings.json",
+          "label": "Bounded current primary-source review and URLs"
         }
       ],
       "description": "Authenticated operation, key or generator"
@@ -1826,9 +1834,9 @@
       "status": "open",
       "description": "Every label occupies one fixed place around an 83-position wheel. Adjacent outputs must differ by one of the allowed steps. This route does not assume repeated plaintext.",
       "rule": "One bijection x maps all labels to Z83, and each observed edge u to v requires x[v]-x[u] modulo 83 in a shared step set Q. Bodies may begin at arbitrary states.",
-      "observed": "Earlier aligned-action tests exclude only their registered plaintext-equality assumptions. New fixed-step synthetic controls supply no actual Eye result.",
+      "observed": "Independent first-eight checks exclude Q={0,33,...,58} by 37 six-edge certificates. A broader exact two-hop bound requires any containing cyclic step interval to be at least 40 positions wide, regardless of offset; this does not exclude arbitrary nonconsecutive step sets.",
       "limits": "Translation is a free coordinate choice. Scaling also changes Q and cannot be silently normalized for a fixed step set. A feasible graph embedding would still require a full message interpretation.",
-      "next": "Choose and freeze Q or a finite family of step sets. Verify a graph obstruction detector on constructed streams before testing the first-eight support graph.",
+      "next": "Demonstrate full-size known-key recovery for an unknown nonconsecutive step set before any actual key search. The closed interval family does not need another run.",
       "evidence": [
         {
           "path": "notes/WHEEL_PIECEWISE.md",
@@ -1837,6 +1845,10 @@
         {
           "path": "results/hidden_wheel_design_v1/DESIGN.md",
           "label": "Motif-free fixed-step model"
+        },
+        {
+          "path": "notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md",
+          "label": "Independently checked motif-free graph bounds"
         }
       ],
       "related": [
@@ -1856,12 +1868,12 @@
       "title": "Fixed steps 33 to 58: triangle obstruction controls",
       "kind": "gate",
       "status": "calibration",
-      "focus": true,
+      "focus": false,
       "description": "A small directed graph can contradict a fixed wheel without assigning equal plaintext to repeated windows.",
       "rule": "With Q={0,33,...,58}, a distinct-label directed triangle has step sum 166. A mutual edge in such a triangle forces one step 50 and the other two 58.",
-      "observed": "Independent source review confirms the proof and frozen records. Tiny arc-consistency controls reject none of 118 feasible graphs but leave 412 infeasible graphs alive. A planted 83-position wheel passes. No Eye graph has been screened here.",
+      "observed": "Independent source review confirms the proof and frozen records. Tiny arc-consistency controls reject none of 118 feasible graphs but leave 412 infeasible graphs alive. A planted 83-position wheel passes. No Eye graph has been screened here. The later detector has separate full-size controls and an independently checked actual child result.",
       "limits": "The filter is weak. Two same-direction triangle witnesses or triangles in both directions of a mutual edge give contradictions, but occurrence of these motifs in Eye data remains untested. Arbitrary Q is outside this fixed-set proof.",
-      "next": "Freeze a detector for these small certificates and challenge it with matched positive and negative synthetic streams. Apply to Eye data only after that detector has been checked.",
+      "next": "The validated detector has now been applied to first-eight data; inspect the fixed-Q child result. Further work needs a different step-set premise.",
       "evidence": [
         {
           "path": "results/hidden_wheel_design_v1/DESIGN.md",
@@ -1964,6 +1976,132 @@
         {
           "id": "variable-unit-kalevala-screen",
           "label": "Ordinary concatenation remains a separate open source model"
+        }
+      ]
+    },
+    {
+      "id": "hidden-wheel-fixed-q-excluded",
+      "parent": "hidden-wheel-local-controls",
+      "title": "Fixed steps {0,33,...,58}: six-edge contradictions",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A graph obstruction under a shared static wheel key, without repeated-plaintext assumptions.",
+      "rule": "Each distinct-label edge has coordinate difference from 33 through 58 modulo 83 under one shared injective coordinate map. Bodies may start independently.",
+      "observed": "The first-eight support has 49 mutual anchor pairs, of which 37 have six-edge contradictions: 18 two-forward, 13 two-reverse and 6 opposite-orientation motifs. Independent replay verifies every edge position and no omitted qualifying anchors.",
+      "limits": "Only this step-set model is excluded. The interval-bound sibling subsumes this narrow case; these are overlapping structural exclusions, not separate statistical discoveries. No key or plaintext was found.",
+      "next": "Keep this model closed. Use the broader interval result to locate genuinely different wheel variants.",
+      "evidence": [
+        {
+          "path": "notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md",
+          "label": "Proof, model and full validation scope"
+        },
+        {
+          "path": "results/wheel_triangle_actual_v1/result.json",
+          "label": "All 37 six-edge certificates"
+        },
+        {
+          "path": "results/wheel_triangle_actual_independent_v1/result.json",
+          "label": "Independent graph and position audit"
+        }
+      ],
+      "related": [
+        {
+          "id": "wheel-interval-width-39",
+          "label": "Broader result: every interval width through39"
+        }
+      ]
+    },
+    {
+      "id": "wheel-interval-width-39",
+      "parent": "hidden-additive-wheel",
+      "title": "Steps contained in at most 39 consecutive positions",
+      "kind": "test",
+      "status": "excluded",
+      "description": "Every cyclic interval offset is covered by a sumset bound. This concerns the span of allowed nonzero steps, not the number of symbols in an arbitrary alphabet.",
+      "rule": "One common static injective coordinate map makes all nonzero differences lie in a cyclic interval of width k<=39, optionally adding zero or applying a common nonzero scalar.",
+      "observed": "Label 26 reaches 78 distinct labels through exactly two pooled graph edges. An interval of width k can produce at most min(83,2k-1) such differences, so k>=40. Independent replay confirms all 83 counts, all 78 certificate paths and 156 edge positions.",
+      "limits": "Composing observed edges across occurrences is valid under the common static map. It assumes no equal plaintext and does not join body boundaries. Width 40+ is unproved; arbitrary nonconsecutive Q and changing coordinate maps are outside the exclusion.",
+      "next": "Calibrate recovery for a genuinely different step-set family; do not enlarge the same search merely to obtain a surviving interval.",
+      "evidence": [
+        {
+          "path": "notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md",
+          "label": "Two-hop sumset theorem and scope"
+        },
+        {
+          "path": "results/wheel_twohop_actual_v1/result.json",
+          "label": "First-eight endpoint certificate"
+        },
+        {
+          "path": "results/wheel_twohop_actual_independent_v1/result.json",
+          "label": "Independent actual replay"
+        },
+        {
+          "path": "results/wheel_twohop_source_review_v2/review.json",
+          "label": "Independent source and synthetic controls"
+        }
+      ]
+    },
+    {
+      "id": "mod101-mechanism-gap",
+      "parent": "arithmetic",
+      "title": "Modulo 101 checksum: specify a generating rule",
+      "kind": "method",
+      "status": "deferred",
+      "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
+      "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
+      "observed": "A bounded source review found existing checks of packing, selected CRC variants, checksum equations and declared relabeling families. It identified no distinct specified generator to test; no new numeric experiment was run.",
+      "limits": "The whole modulo 101 family remains open. The review does not establish historical search completeness, author intent or encoded content. Authenticated provenance is useful but is not required for a finite mathematical or empirical test.",
+      "next": "Develop a concrete generator with a new prediction and synthetic controls. Another unrestricted search over residues, subsets or normalization choices would repeat the current uncertainty.",
+      "evidence": [
+        {
+          "path": "results/mod101_next_test_design_v1/review.json",
+          "label": "Bounded prior-work review"
+        },
+        {
+          "path": "results/mod101_next_test_design_v1/SCOPE_ADDENDUM.json",
+          "label": "Correction: mathematical tests do not require provenance"
+        }
+      ],
+      "related": [
+        {
+          "id": "mechanism-provenance",
+          "label": "Generator and construction evidence"
+        }
+      ]
+    },
+    {
+      "id": "hidden-wheel-unknown-q-recovery",
+      "parent": "hidden-additive-wheel",
+      "title": "Unknown nonconsecutive steps: recovery has not passed calibration",
+      "kind": "gate",
+      "status": "inconclusive",
+      "description": "A synthetic capability test for learning both a hidden cyclic order and 27 unknown allowed nonzero steps. No actual Eye input was used.",
+      "rule": "Before an actual optimization run, a solver must recover known full-size planted keys or equivalent held-out predictions from eight fitting streams alone; it must not receive the planted key, step set or withheld stream.",
+      "observed": "On two fixed 914-event plants, the bounded annealer reduced training uncovered edges from 495 to 281 and from 483 to 311. Neither affine-equivalent key was recovered. Held-out step coverage was only 56/113 and 46/113, while the planted keys covered all fitting and held-out edges. An unchanged replay reconstructed the omitted fitted keys and independently reproduced these coverage and equivalence metrics.",
+      "limits": "This is a failed synthetic recovery calibration, not an Eye-data result or an exclusion of arbitrary step sets. Improving a fitting score is insufficient to recover a generating mechanism.",
+      "next": "Develop a materially stronger inference method and test it on frozen independent synthetic plants before an actual key search. Increasing an actual-data search budget would not repair this demonstrated capability gap.",
+      "evidence": [
+        {
+          "path": "results/unknown_step_wheel_recovery_v1/COMPLETION.json",
+          "label": "Frozen synthetic recovery receipt"
+        },
+        {
+          "path": "results/unknown_step_wheel_recovery_v1/recover.py",
+          "label": "Bounded recovery implementation"
+        },
+        {
+          "path": "results/unknown_step_wheel_recovery_replay_v1/result.json",
+          "label": "Retained fitted keys and independent metric recomputation"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-exact-assignment-design",
+          "label": "Different stateful family: exact held-card assignment"
+        },
+        {
+          "id": "higher-state",
+          "label": "Other nonlinear update rules"
         }
       ]
     }

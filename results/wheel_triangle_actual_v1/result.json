@@ -1,0 +1,3087 @@
+{
+  "status": "PASS",
+  "scope": "Reused first eight bodies, initial markers omitted",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "control_sha256": "716dba80ebf941bb168f7f14d1ed0caa29125b1ddba7ea79269018dcef70c3ed",
+  "review_sha256": "2b11a49a0afb5eab0d26e630e510e51703012704cf45a9b10c3279de86457757",
+  "bodies": 8,
+  "events": 914,
+  "distinct_edges": 764,
+  "mutual_anchor_pairs": 49,
+  "certificates": [
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        1,
+        64
+      ],
+      "witnesses": [
+        38,
+        63
+      ],
+      "edges": [
+        [
+          1,
+          64
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          63,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          64,
+          38
+        ],
+        [
+          64,
+          63
+        ]
+      ],
+      "forward_count": 3,
+      "reverse_count": 4,
+      "edge_provenance": [
+        {
+          "source": 1,
+          "target": 64,
+          "body": "east3",
+          "from_index": 110,
+          "to_index": 111
+        },
+        {
+          "source": 38,
+          "target": 1,
+          "body": "east4",
+          "from_index": 22,
+          "to_index": 23
+        },
+        {
+          "source": 63,
+          "target": 1,
+          "body": "east3",
+          "from_index": 109,
+          "to_index": 110
+        },
+        {
+          "source": 64,
+          "target": 1,
+          "body": "west1",
+          "from_index": 58,
+          "to_index": 59
+        },
+        {
+          "source": 64,
+          "target": 38,
+          "body": "west4",
+          "from_index": 47,
+          "to_index": 48
+        },
+        {
+          "source": 64,
+          "target": 63,
+          "body": "east2",
+          "from_index": 49,
+          "to_index": 50
+        }
+      ]
+    },
+    {
+      "kind": "both_orientations",
+      "anchors": [
+        1,
+        69
+      ],
+      "witnesses": [
+        70,
+        64
+      ],
+      "edges": [
+        [
+          1,
+          64
+        ],
+        [
+          1,
+          69
+        ],
+        [
+          64,
+          69
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          69,
+          70
+        ],
+        [
+          70,
+          1
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 1,
+          "target": 64,
+          "body": "east3",
+          "from_index": 110,
+          "to_index": 111
+        },
+        {
+          "source": 1,
+          "target": 69,
+          "body": "east2",
+          "from_index": 23,
+          "to_index": 24
+        },
+        {
+          "source": 64,
+          "target": 69,
+          "body": "east3",
+          "from_index": 111,
+          "to_index": 112
+        },
+        {
+          "source": 69,
+          "target": 1,
+          "body": "east3",
+          "from_index": 125,
+          "to_index": 126
+        },
+        {
+          "source": 69,
+          "target": 70,
+          "body": "west3",
+          "from_index": 59,
+          "to_index": 60
+        },
+        {
+          "source": 70,
+          "target": 1,
+          "body": "east3",
+          "from_index": 65,
+          "to_index": 66
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        1,
+        80
+      ],
+      "witnesses": [
+        6,
+        32
+      ],
+      "edges": [
+        [
+          1,
+          80
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          80,
+          32
+        ]
+      ],
+      "forward_count": 3,
+      "reverse_count": 3,
+      "edge_provenance": [
+        {
+          "source": 1,
+          "target": 80,
+          "body": "east1",
+          "from_index": 23,
+          "to_index": 24
+        },
+        {
+          "source": 6,
+          "target": 1,
+          "body": "west2",
+          "from_index": 80,
+          "to_index": 81
+        },
+        {
+          "source": 32,
+          "target": 1,
+          "body": "west2",
+          "from_index": 7,
+          "to_index": 8
+        },
+        {
+          "source": 80,
+          "target": 1,
+          "body": "west4",
+          "from_index": 22,
+          "to_index": 23
+        },
+        {
+          "source": 80,
+          "target": 6,
+          "body": "east2",
+          "from_index": 43,
+          "to_index": 44
+        },
+        {
+          "source": 80,
+          "target": 32,
+          "body": "west2",
+          "from_index": 14,
+          "to_index": 15
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        2,
+        11
+      ],
+      "witnesses": [
+        39,
+        64
+      ],
+      "edges": [
+        [
+          2,
+          11
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          39
+        ],
+        [
+          11,
+          64
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          64,
+          2
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 2,
+          "target": 11,
+          "body": "west1",
+          "from_index": 89,
+          "to_index": 90
+        },
+        {
+          "source": 11,
+          "target": 2,
+          "body": "west3",
+          "from_index": 107,
+          "to_index": 108
+        },
+        {
+          "source": 11,
+          "target": 39,
+          "body": "east4",
+          "from_index": 105,
+          "to_index": 106
+        },
+        {
+          "source": 11,
+          "target": 64,
+          "body": "west3",
+          "from_index": 87,
+          "to_index": 88
+        },
+        {
+          "source": 39,
+          "target": 2,
+          "body": "east3",
+          "from_index": 34,
+          "to_index": 35
+        },
+        {
+          "source": 64,
+          "target": 2,
+          "body": "east3",
+          "from_index": 76,
+          "to_index": 77
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        2,
+        60
+      ],
+      "witnesses": [
+        29,
+        65
+      ],
+      "edges": [
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          2,
+          65
+        ],
+        [
+          29,
+          60
+        ],
+        [
+          60,
+          2
+        ],
+        [
+          65,
+          60
+        ]
+      ],
+      "forward_count": 0,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 2,
+          "target": 29,
+          "body": "east1",
+          "from_index": 19,
+          "to_index": 20
+        },
+        {
+          "source": 2,
+          "target": 60,
+          "body": "east3",
+          "from_index": 5,
+          "to_index": 6
+        },
+        {
+          "source": 2,
+          "target": 65,
+          "body": "east3",
+          "from_index": 16,
+          "to_index": 17
+        },
+        {
+          "source": 29,
+          "target": 60,
+          "body": "west2",
+          "from_index": 39,
+          "to_index": 40
+        },
+        {
+          "source": 60,
+          "target": 2,
+          "body": "east3",
+          "from_index": 15,
+          "to_index": 16
+        },
+        {
+          "source": 65,
+          "target": 60,
+          "body": "east4",
+          "from_index": 107,
+          "to_index": 108
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        4,
+        43
+      ],
+      "witnesses": [
+        15,
+        71
+      ],
+      "edges": [
+        [
+          4,
+          43
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          43,
+          4
+        ],
+        [
+          43,
+          15
+        ],
+        [
+          43,
+          71
+        ],
+        [
+          71,
+          4
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 0,
+      "edge_provenance": [
+        {
+          "source": 4,
+          "target": 43,
+          "body": "west3",
+          "from_index": 39,
+          "to_index": 40
+        },
+        {
+          "source": 15,
+          "target": 4,
+          "body": "east2",
+          "from_index": 69,
+          "to_index": 70
+        },
+        {
+          "source": 43,
+          "target": 4,
+          "body": "east3",
+          "from_index": 114,
+          "to_index": 115
+        },
+        {
+          "source": 43,
+          "target": 15,
+          "body": "west3",
+          "from_index": 68,
+          "to_index": 69
+        },
+        {
+          "source": 43,
+          "target": 71,
+          "body": "west2",
+          "from_index": 46,
+          "to_index": 47
+        },
+        {
+          "source": 71,
+          "target": 4,
+          "body": "east1",
+          "from_index": 74,
+          "to_index": 75
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        4,
+        56
+      ],
+      "witnesses": [
+        58,
+        74
+      ],
+      "edges": [
+        [
+          4,
+          56
+        ],
+        [
+          4,
+          58
+        ],
+        [
+          4,
+          74
+        ],
+        [
+          56,
+          4
+        ],
+        [
+          58,
+          56
+        ],
+        [
+          74,
+          56
+        ]
+      ],
+      "forward_count": 0,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 4,
+          "target": 56,
+          "body": "east4",
+          "from_index": 69,
+          "to_index": 70
+        },
+        {
+          "source": 4,
+          "target": 58,
+          "body": "east3",
+          "from_index": 115,
+          "to_index": 116
+        },
+        {
+          "source": 4,
+          "target": 74,
+          "body": "east1",
+          "from_index": 71,
+          "to_index": 72
+        },
+        {
+          "source": 56,
+          "target": 4,
+          "body": "east1",
+          "from_index": 70,
+          "to_index": 71
+        },
+        {
+          "source": 58,
+          "target": 56,
+          "body": "east3",
+          "from_index": 67,
+          "to_index": 68
+        },
+        {
+          "source": 74,
+          "target": 56,
+          "body": "east1",
+          "from_index": 69,
+          "to_index": 70
+        }
+      ]
+    },
+    {
+      "kind": "both_orientations",
+      "anchors": [
+        4,
+        58
+      ],
+      "witnesses": [
+        56,
+        6
+      ],
+      "edges": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          58
+        ],
+        [
+          6,
+          58
+        ],
+        [
+          56,
+          4
+        ],
+        [
+          58,
+          4
+        ],
+        [
+          58,
+          56
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 4,
+          "target": 6,
+          "body": "east3",
+          "from_index": 103,
+          "to_index": 104
+        },
+        {
+          "source": 4,
+          "target": 58,
+          "body": "east3",
+          "from_index": 115,
+          "to_index": 116
+        },
+        {
+          "source": 6,
+          "target": 58,
+          "body": "east3",
+          "from_index": 62,
+          "to_index": 63
+        },
+        {
+          "source": 56,
+          "target": 4,
+          "body": "east1",
+          "from_index": 70,
+          "to_index": 71
+        },
+        {
+          "source": 58,
+          "target": 4,
+          "body": "west3",
+          "from_index": 38,
+          "to_index": 39
+        },
+        {
+          "source": 58,
+          "target": 56,
+          "body": "east3",
+          "from_index": 67,
+          "to_index": 68
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        5,
+        17
+      ],
+      "witnesses": [
+        21,
+        36
+      ],
+      "edges": [
+        [
+          5,
+          17
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          17,
+          36
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          36,
+          5
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 5,
+          "target": 17,
+          "body": "west4",
+          "from_index": 97,
+          "to_index": 98
+        },
+        {
+          "source": 17,
+          "target": 5,
+          "body": "east3",
+          "from_index": 105,
+          "to_index": 106
+        },
+        {
+          "source": 17,
+          "target": 21,
+          "body": "west1",
+          "from_index": 74,
+          "to_index": 75
+        },
+        {
+          "source": 17,
+          "target": 36,
+          "body": "west1",
+          "from_index": 71,
+          "to_index": 72
+        },
+        {
+          "source": 21,
+          "target": 5,
+          "body": "west4",
+          "from_index": 96,
+          "to_index": 97
+        },
+        {
+          "source": 36,
+          "target": 5,
+          "body": "east4",
+          "from_index": 17,
+          "to_index": 18
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        5,
+        36
+      ],
+      "witnesses": [
+        3,
+        17
+      ],
+      "edges": [
+        [
+          3,
+          36
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          17,
+          36
+        ],
+        [
+          36,
+          5
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 3,
+      "edge_provenance": [
+        {
+          "source": 3,
+          "target": 36,
+          "body": "east4",
+          "from_index": 16,
+          "to_index": 17
+        },
+        {
+          "source": 5,
+          "target": 3,
+          "body": "east2",
+          "from_index": 91,
+          "to_index": 92
+        },
+        {
+          "source": 5,
+          "target": 17,
+          "body": "west4",
+          "from_index": 97,
+          "to_index": 98
+        },
+        {
+          "source": 5,
+          "target": 36,
+          "body": "east3",
+          "from_index": 106,
+          "to_index": 107
+        },
+        {
+          "source": 17,
+          "target": 36,
+          "body": "west1",
+          "from_index": 71,
+          "to_index": 72
+        },
+        {
+          "source": 36,
+          "target": 5,
+          "body": "east4",
+          "from_index": 17,
+          "to_index": 18
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        6,
+        80
+      ],
+      "witnesses": [
+        1,
+        58
+      ],
+      "edges": [
+        [
+          1,
+          80
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          58
+        ],
+        [
+          6,
+          80
+        ],
+        [
+          58,
+          80
+        ],
+        [
+          80,
+          6
+        ]
+      ],
+      "forward_count": 0,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 1,
+          "target": 80,
+          "body": "east1",
+          "from_index": 23,
+          "to_index": 24
+        },
+        {
+          "source": 6,
+          "target": 1,
+          "body": "west2",
+          "from_index": 80,
+          "to_index": 81
+        },
+        {
+          "source": 6,
+          "target": 58,
+          "body": "east3",
+          "from_index": 62,
+          "to_index": 63
+        },
+        {
+          "source": 6,
+          "target": 80,
+          "body": "east4",
+          "from_index": 110,
+          "to_index": 111
+        },
+        {
+          "source": 58,
+          "target": 80,
+          "body": "east4",
+          "from_index": 31,
+          "to_index": 32
+        },
+        {
+          "source": 80,
+          "target": 6,
+          "body": "east2",
+          "from_index": 43,
+          "to_index": 44
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        11,
+        21
+      ],
+      "witnesses": [
+        5,
+        32
+      ],
+      "edges": [
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          21,
+          32
+        ],
+        [
+          32,
+          11
+        ]
+      ],
+      "forward_count": 3,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 5,
+          "target": 11,
+          "body": "east4",
+          "from_index": 48,
+          "to_index": 49
+        },
+        {
+          "source": 11,
+          "target": 21,
+          "body": "east3",
+          "from_index": 46,
+          "to_index": 47
+        },
+        {
+          "source": 21,
+          "target": 5,
+          "body": "west4",
+          "from_index": 96,
+          "to_index": 97
+        },
+        {
+          "source": 21,
+          "target": 11,
+          "body": "west3",
+          "from_index": 86,
+          "to_index": 87
+        },
+        {
+          "source": 21,
+          "target": 32,
+          "body": "west3",
+          "from_index": 45,
+          "to_index": 46
+        },
+        {
+          "source": 32,
+          "target": 11,
+          "body": "west3",
+          "from_index": 22,
+          "to_index": 23
+        }
+      ]
+    },
+    {
+      "kind": "both_orientations",
+      "anchors": [
+        11,
+        39
+      ],
+      "witnesses": [
+        2,
+        18
+      ],
+      "edges": [
+        [
+          2,
+          11
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          11,
+          39
+        ],
+        [
+          18,
+          39
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          39,
+          11
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 2,
+          "target": 11,
+          "body": "west1",
+          "from_index": 89,
+          "to_index": 90
+        },
+        {
+          "source": 11,
+          "target": 18,
+          "body": "west3",
+          "from_index": 23,
+          "to_index": 24
+        },
+        {
+          "source": 11,
+          "target": 39,
+          "body": "east4",
+          "from_index": 105,
+          "to_index": 106
+        },
+        {
+          "source": 18,
+          "target": 39,
+          "body": "west3",
+          "from_index": 65,
+          "to_index": 66
+        },
+        {
+          "source": 39,
+          "target": 2,
+          "body": "east3",
+          "from_index": 34,
+          "to_index": 35
+        },
+        {
+          "source": 39,
+          "target": 11,
+          "body": "west3",
+          "from_index": 106,
+          "to_index": 107
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        11,
+        74
+      ],
+      "witnesses": [
+        21,
+        81
+      ],
+      "edges": [
+        [
+          11,
+          74
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          74,
+          11
+        ],
+        [
+          74,
+          21
+        ],
+        [
+          74,
+          81
+        ],
+        [
+          81,
+          11
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 0,
+      "edge_provenance": [
+        {
+          "source": 11,
+          "target": 74,
+          "body": "east1",
+          "from_index": 68,
+          "to_index": 69
+        },
+        {
+          "source": 21,
+          "target": 11,
+          "body": "west3",
+          "from_index": 86,
+          "to_index": 87
+        },
+        {
+          "source": 74,
+          "target": 11,
+          "body": "west3",
+          "from_index": 6,
+          "to_index": 7
+        },
+        {
+          "source": 74,
+          "target": 21,
+          "body": "west4",
+          "from_index": 95,
+          "to_index": 96
+        },
+        {
+          "source": 74,
+          "target": 81,
+          "body": "west4",
+          "from_index": 37,
+          "to_index": 38
+        },
+        {
+          "source": 81,
+          "target": 11,
+          "body": "west2",
+          "from_index": 62,
+          "to_index": 63
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        13,
+        60
+      ],
+      "witnesses": [
+        26,
+        29
+      ],
+      "edges": [
+        [
+          13,
+          60
+        ],
+        [
+          26,
+          13
+        ],
+        [
+          29,
+          13
+        ],
+        [
+          60,
+          13
+        ],
+        [
+          60,
+          26
+        ],
+        [
+          60,
+          29
+        ]
+      ],
+      "forward_count": 3,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 13,
+          "target": 60,
+          "body": "east3",
+          "from_index": 26,
+          "to_index": 27
+        },
+        {
+          "source": 26,
+          "target": 13,
+          "body": "east4",
+          "from_index": 99,
+          "to_index": 100
+        },
+        {
+          "source": 29,
+          "target": 13,
+          "body": "east1",
+          "from_index": 20,
+          "to_index": 21
+        },
+        {
+          "source": 60,
+          "target": 13,
+          "body": "east3",
+          "from_index": 27,
+          "to_index": 28
+        },
+        {
+          "source": 60,
+          "target": 26,
+          "body": "west2",
+          "from_index": 10,
+          "to_index": 11
+        },
+        {
+          "source": 60,
+          "target": 29,
+          "body": "east3",
+          "from_index": 6,
+          "to_index": 7
+        }
+      ]
+    },
+    {
+      "kind": "both_orientations",
+      "anchors": [
+        14,
+        47
+      ],
+      "witnesses": [
+        60,
+        78
+      ],
+      "edges": [
+        [
+          14,
+          47
+        ],
+        [
+          14,
+          78
+        ],
+        [
+          47,
+          14
+        ],
+        [
+          47,
+          60
+        ],
+        [
+          60,
+          14
+        ],
+        [
+          78,
+          47
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 14,
+          "target": 47,
+          "body": "east4",
+          "from_index": 43,
+          "to_index": 44
+        },
+        {
+          "source": 14,
+          "target": 78,
+          "body": "west4",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 47,
+          "target": 14,
+          "body": "east3",
+          "from_index": 19,
+          "to_index": 20
+        },
+        {
+          "source": 47,
+          "target": 60,
+          "body": "east3",
+          "from_index": 10,
+          "to_index": 11
+        },
+        {
+          "source": 60,
+          "target": 14,
+          "body": "west4",
+          "from_index": 103,
+          "to_index": 104
+        },
+        {
+          "source": 78,
+          "target": 47,
+          "body": "east3",
+          "from_index": 9,
+          "to_index": 10
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        15,
+        43
+      ],
+      "witnesses": [
+        4,
+        10
+      ],
+      "edges": [
+        [
+          4,
+          43
+        ],
+        [
+          10,
+          43
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          15,
+          43
+        ],
+        [
+          43,
+          15
+        ]
+      ],
+      "forward_count": 0,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 4,
+          "target": 43,
+          "body": "west3",
+          "from_index": 39,
+          "to_index": 40
+        },
+        {
+          "source": 10,
+          "target": 43,
+          "body": "west1",
+          "from_index": 95,
+          "to_index": 96
+        },
+        {
+          "source": 15,
+          "target": 4,
+          "body": "east2",
+          "from_index": 69,
+          "to_index": 70
+        },
+        {
+          "source": 15,
+          "target": 10,
+          "body": "west1",
+          "from_index": 85,
+          "to_index": 86
+        },
+        {
+          "source": 15,
+          "target": 43,
+          "body": "east3",
+          "from_index": 113,
+          "to_index": 114
+        },
+        {
+          "source": 43,
+          "target": 15,
+          "body": "west3",
+          "from_index": 68,
+          "to_index": 69
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        19,
+        43
+      ],
+      "witnesses": [
+        18,
+        26
+      ],
+      "edges": [
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          43
+        ],
+        [
+          26,
+          19
+        ],
+        [
+          43,
+          18
+        ],
+        [
+          43,
+          19
+        ],
+        [
+          43,
+          26
+        ]
+      ],
+      "forward_count": 3,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 18,
+          "target": 19,
+          "body": "west3",
+          "from_index": 24,
+          "to_index": 25
+        },
+        {
+          "source": 19,
+          "target": 43,
+          "body": "west3",
+          "from_index": 25,
+          "to_index": 26
+        },
+        {
+          "source": 26,
+          "target": 19,
+          "body": "west3",
+          "from_index": 10,
+          "to_index": 11
+        },
+        {
+          "source": 43,
+          "target": 18,
+          "body": "west3",
+          "from_index": 64,
+          "to_index": 65
+        },
+        {
+          "source": 43,
+          "target": 19,
+          "body": "west3",
+          "from_index": 26,
+          "to_index": 27
+        },
+        {
+          "source": 43,
+          "target": 26,
+          "body": "west2",
+          "from_index": 86,
+          "to_index": 87
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        19,
+        47
+      ],
+      "witnesses": [
+        43,
+        78
+      ],
+      "edges": [
+        [
+          19,
+          47
+        ],
+        [
+          43,
+          19
+        ],
+        [
+          47,
+          19
+        ],
+        [
+          47,
+          43
+        ],
+        [
+          47,
+          78
+        ],
+        [
+          78,
+          19
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 19,
+          "target": 47,
+          "body": "east2",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 43,
+          "target": 19,
+          "body": "west3",
+          "from_index": 26,
+          "to_index": 27
+        },
+        {
+          "source": 47,
+          "target": 19,
+          "body": "east1",
+          "from_index": 46,
+          "to_index": 47
+        },
+        {
+          "source": 47,
+          "target": 43,
+          "body": "west2",
+          "from_index": 85,
+          "to_index": 86
+        },
+        {
+          "source": 47,
+          "target": 78,
+          "body": "west2",
+          "from_index": 51,
+          "to_index": 52
+        },
+        {
+          "source": 78,
+          "target": 19,
+          "body": "east4",
+          "from_index": 116,
+          "to_index": 117
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        21,
+        60
+      ],
+      "witnesses": [
+        14,
+        29
+      ],
+      "edges": [
+        [
+          14,
+          21
+        ],
+        [
+          21,
+          60
+        ],
+        [
+          29,
+          21
+        ],
+        [
+          60,
+          14
+        ],
+        [
+          60,
+          21
+        ],
+        [
+          60,
+          29
+        ]
+      ],
+      "forward_count": 3,
+      "reverse_count": 0,
+      "edge_provenance": [
+        {
+          "source": 14,
+          "target": 21,
+          "body": "east1",
+          "from_index": 36,
+          "to_index": 37
+        },
+        {
+          "source": 21,
+          "target": 60,
+          "body": "west4",
+          "from_index": 102,
+          "to_index": 103
+        },
+        {
+          "source": 29,
+          "target": 21,
+          "body": "west4",
+          "from_index": 101,
+          "to_index": 102
+        },
+        {
+          "source": 60,
+          "target": 14,
+          "body": "west4",
+          "from_index": 103,
+          "to_index": 104
+        },
+        {
+          "source": 60,
+          "target": 21,
+          "body": "east1",
+          "from_index": 60,
+          "to_index": 61
+        },
+        {
+          "source": 60,
+          "target": 29,
+          "body": "east3",
+          "from_index": 6,
+          "to_index": 7
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        23,
+        26
+      ],
+      "witnesses": [
+        24,
+        32
+      ],
+      "edges": [
+        [
+          23,
+          24
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          32,
+          26
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 23,
+          "target": 24,
+          "body": "west4",
+          "from_index": 50,
+          "to_index": 51
+        },
+        {
+          "source": 23,
+          "target": 26,
+          "body": "east4",
+          "from_index": 98,
+          "to_index": 99
+        },
+        {
+          "source": 23,
+          "target": 32,
+          "body": "west2",
+          "from_index": 72,
+          "to_index": 73
+        },
+        {
+          "source": 24,
+          "target": 26,
+          "body": "east2",
+          "from_index": 58,
+          "to_index": 59
+        },
+        {
+          "source": 26,
+          "target": 23,
+          "body": "west2",
+          "from_index": 71,
+          "to_index": 72
+        },
+        {
+          "source": 32,
+          "target": 26,
+          "body": "west4",
+          "from_index": 68,
+          "to_index": 69
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        25,
+        79
+      ],
+      "witnesses": [
+        63,
+        77
+      ],
+      "edges": [
+        [
+          25,
+          79
+        ],
+        [
+          63,
+          25
+        ],
+        [
+          77,
+          25
+        ],
+        [
+          79,
+          25
+        ],
+        [
+          79,
+          63
+        ],
+        [
+          79,
+          77
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 3,
+      "edge_provenance": [
+        {
+          "source": 25,
+          "target": 79,
+          "body": "east3",
+          "from_index": 71,
+          "to_index": 72
+        },
+        {
+          "source": 63,
+          "target": 25,
+          "body": "east2",
+          "from_index": 108,
+          "to_index": 109
+        },
+        {
+          "source": 77,
+          "target": 25,
+          "body": "east2",
+          "from_index": 99,
+          "to_index": 100
+        },
+        {
+          "source": 79,
+          "target": 25,
+          "body": "east4",
+          "from_index": 55,
+          "to_index": 56
+        },
+        {
+          "source": 79,
+          "target": 63,
+          "body": "east3",
+          "from_index": 108,
+          "to_index": 109
+        },
+        {
+          "source": 79,
+          "target": 77,
+          "body": "east4",
+          "from_index": 85,
+          "to_index": 86
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        26,
+        28
+      ],
+      "witnesses": [
+        13,
+        57
+      ],
+      "edges": [
+        [
+          13,
+          28
+        ],
+        [
+          26,
+          13
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          26,
+          57
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          57,
+          28
+        ]
+      ],
+      "forward_count": 0,
+      "reverse_count": 3,
+      "edge_provenance": [
+        {
+          "source": 13,
+          "target": 28,
+          "body": "west3",
+          "from_index": 8,
+          "to_index": 9
+        },
+        {
+          "source": 26,
+          "target": 13,
+          "body": "east4",
+          "from_index": 99,
+          "to_index": 100
+        },
+        {
+          "source": 26,
+          "target": 28,
+          "body": "west3",
+          "from_index": 51,
+          "to_index": 52
+        },
+        {
+          "source": 26,
+          "target": 57,
+          "body": "east4",
+          "from_index": 93,
+          "to_index": 94
+        },
+        {
+          "source": 28,
+          "target": 26,
+          "body": "west3",
+          "from_index": 9,
+          "to_index": 10
+        },
+        {
+          "source": 57,
+          "target": 28,
+          "body": "east1",
+          "from_index": 92,
+          "to_index": 93
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        26,
+        78
+      ],
+      "witnesses": [
+        14,
+        45
+      ],
+      "edges": [
+        [
+          14,
+          78
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          26,
+          45
+        ],
+        [
+          26,
+          78
+        ],
+        [
+          45,
+          78
+        ],
+        [
+          78,
+          26
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 3,
+      "edge_provenance": [
+        {
+          "source": 14,
+          "target": 78,
+          "body": "west4",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 26,
+          "target": 14,
+          "body": "east1",
+          "from_index": 35,
+          "to_index": 36
+        },
+        {
+          "source": 26,
+          "target": 45,
+          "body": "east2",
+          "from_index": 111,
+          "to_index": 112
+        },
+        {
+          "source": 26,
+          "target": 78,
+          "body": "east2",
+          "from_index": 93,
+          "to_index": 94
+        },
+        {
+          "source": 45,
+          "target": 78,
+          "body": "east4",
+          "from_index": 64,
+          "to_index": 65
+        },
+        {
+          "source": 78,
+          "target": 26,
+          "body": "east4",
+          "from_index": 65,
+          "to_index": 66
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        29,
+        60
+      ],
+      "witnesses": [
+        2,
+        75
+      ],
+      "edges": [
+        [
+          2,
+          29
+        ],
+        [
+          29,
+          60
+        ],
+        [
+          60,
+          2
+        ],
+        [
+          60,
+          29
+        ],
+        [
+          60,
+          75
+        ],
+        [
+          75,
+          29
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 2,
+          "target": 29,
+          "body": "east1",
+          "from_index": 19,
+          "to_index": 20
+        },
+        {
+          "source": 29,
+          "target": 60,
+          "body": "west2",
+          "from_index": 39,
+          "to_index": 40
+        },
+        {
+          "source": 60,
+          "target": 2,
+          "body": "east3",
+          "from_index": 15,
+          "to_index": 16
+        },
+        {
+          "source": 60,
+          "target": 29,
+          "body": "east3",
+          "from_index": 6,
+          "to_index": 7
+        },
+        {
+          "source": 60,
+          "target": 75,
+          "body": "east3",
+          "from_index": 11,
+          "to_index": 12
+        },
+        {
+          "source": 75,
+          "target": 29,
+          "body": "east1",
+          "from_index": 5,
+          "to_index": 6
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        30,
+        37
+      ],
+      "witnesses": [
+        26,
+        44
+      ],
+      "edges": [
+        [
+          26,
+          30
+        ],
+        [
+          30,
+          37
+        ],
+        [
+          37,
+          26
+        ],
+        [
+          37,
+          30
+        ],
+        [
+          37,
+          44
+        ],
+        [
+          44,
+          30
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 26,
+          "target": 30,
+          "body": "east1",
+          "from_index": 62,
+          "to_index": 63
+        },
+        {
+          "source": 30,
+          "target": 37,
+          "body": "west3",
+          "from_index": 49,
+          "to_index": 50
+        },
+        {
+          "source": 37,
+          "target": 26,
+          "body": "west3",
+          "from_index": 50,
+          "to_index": 51
+        },
+        {
+          "source": 37,
+          "target": 30,
+          "body": "east2",
+          "from_index": 74,
+          "to_index": 75
+        },
+        {
+          "source": 37,
+          "target": 44,
+          "body": "west1",
+          "from_index": 93,
+          "to_index": 94
+        },
+        {
+          "source": 44,
+          "target": 30,
+          "body": "west4",
+          "from_index": 106,
+          "to_index": 107
+        }
+      ]
+    },
+    {
+      "kind": "both_orientations",
+      "anchors": [
+        30,
+        73
+      ],
+      "witnesses": [
+        31,
+        71
+      ],
+      "edges": [
+        [
+          30,
+          71
+        ],
+        [
+          30,
+          73
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          71,
+          73
+        ],
+        [
+          73,
+          30
+        ],
+        [
+          73,
+          31
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 30,
+          "target": 71,
+          "body": "east3",
+          "from_index": 80,
+          "to_index": 81
+        },
+        {
+          "source": 30,
+          "target": 73,
+          "body": "west1",
+          "from_index": 60,
+          "to_index": 61
+        },
+        {
+          "source": 31,
+          "target": 30,
+          "body": "east1",
+          "from_index": 88,
+          "to_index": 89
+        },
+        {
+          "source": 71,
+          "target": 73,
+          "body": "east3",
+          "from_index": 130,
+          "to_index": 131
+        },
+        {
+          "source": 73,
+          "target": 30,
+          "body": "east3",
+          "from_index": 79,
+          "to_index": 80
+        },
+        {
+          "source": 73,
+          "target": 31,
+          "body": "west4",
+          "from_index": 81,
+          "to_index": 82
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        34,
+        54
+      ],
+      "witnesses": [
+        38,
+        57
+      ],
+      "edges": [
+        [
+          34,
+          54
+        ],
+        [
+          38,
+          34
+        ],
+        [
+          54,
+          34
+        ],
+        [
+          54,
+          38
+        ],
+        [
+          54,
+          57
+        ],
+        [
+          57,
+          34
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 0,
+      "edge_provenance": [
+        {
+          "source": 34,
+          "target": 54,
+          "body": "east2",
+          "from_index": 65,
+          "to_index": 66
+        },
+        {
+          "source": 38,
+          "target": 34,
+          "body": "east2",
+          "from_index": 115,
+          "to_index": 116
+        },
+        {
+          "source": 54,
+          "target": 34,
+          "body": "west2",
+          "from_index": 24,
+          "to_index": 25
+        },
+        {
+          "source": 54,
+          "target": 38,
+          "body": "west4",
+          "from_index": 83,
+          "to_index": 84
+        },
+        {
+          "source": 54,
+          "target": 57,
+          "body": "west4",
+          "from_index": 59,
+          "to_index": 60
+        },
+        {
+          "source": 57,
+          "target": 34,
+          "body": "west1",
+          "from_index": 81,
+          "to_index": 82
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        34,
+        60
+      ],
+      "witnesses": [
+        38,
+        53
+      ],
+      "edges": [
+        [
+          34,
+          60
+        ],
+        [
+          38,
+          34
+        ],
+        [
+          53,
+          34
+        ],
+        [
+          60,
+          34
+        ],
+        [
+          60,
+          38
+        ],
+        [
+          60,
+          53
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 0,
+      "edge_provenance": [
+        {
+          "source": 34,
+          "target": 60,
+          "body": "east4",
+          "from_index": 28,
+          "to_index": 29
+        },
+        {
+          "source": 38,
+          "target": 34,
+          "body": "east2",
+          "from_index": 115,
+          "to_index": 116
+        },
+        {
+          "source": 53,
+          "target": 34,
+          "body": "west4",
+          "from_index": 77,
+          "to_index": 78
+        },
+        {
+          "source": 60,
+          "target": 34,
+          "body": "west3",
+          "from_index": 16,
+          "to_index": 17
+        },
+        {
+          "source": 60,
+          "target": 38,
+          "body": "east2",
+          "from_index": 114,
+          "to_index": 115
+        },
+        {
+          "source": 60,
+          "target": 53,
+          "body": "west2",
+          "from_index": 40,
+          "to_index": 41
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        42,
+        60
+      ],
+      "witnesses": [
+        63,
+        81
+      ],
+      "edges": [
+        [
+          42,
+          60
+        ],
+        [
+          60,
+          42
+        ],
+        [
+          60,
+          63
+        ],
+        [
+          60,
+          81
+        ],
+        [
+          63,
+          42
+        ],
+        [
+          81,
+          42
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 42,
+          "target": 60,
+          "body": "west2",
+          "from_index": 9,
+          "to_index": 10
+        },
+        {
+          "source": 60,
+          "target": 42,
+          "body": "east3",
+          "from_index": 55,
+          "to_index": 56
+        },
+        {
+          "source": 60,
+          "target": 63,
+          "body": "east4",
+          "from_index": 29,
+          "to_index": 30
+        },
+        {
+          "source": 60,
+          "target": 81,
+          "body": "east2",
+          "from_index": 62,
+          "to_index": 63
+        },
+        {
+          "source": 63,
+          "target": 42,
+          "body": "east4",
+          "from_index": 79,
+          "to_index": 80
+        },
+        {
+          "source": 81,
+          "target": 42,
+          "body": "west3",
+          "from_index": 28,
+          "to_index": 29
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        43,
+        47
+      ],
+      "witnesses": [
+        19,
+        66
+      ],
+      "edges": [
+        [
+          19,
+          47
+        ],
+        [
+          43,
+          19
+        ],
+        [
+          43,
+          47
+        ],
+        [
+          43,
+          66
+        ],
+        [
+          47,
+          43
+        ],
+        [
+          66,
+          47
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 19,
+          "target": 47,
+          "body": "east2",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 43,
+          "target": 19,
+          "body": "west3",
+          "from_index": 26,
+          "to_index": 27
+        },
+        {
+          "source": 43,
+          "target": 47,
+          "body": "west3",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 43,
+          "target": 66,
+          "body": "west4",
+          "from_index": 45,
+          "to_index": 46
+        },
+        {
+          "source": 47,
+          "target": 43,
+          "body": "west2",
+          "from_index": 85,
+          "to_index": 86
+        },
+        {
+          "source": 66,
+          "target": 47,
+          "body": "west4",
+          "from_index": 75,
+          "to_index": 76
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        47,
+        77
+      ],
+      "witnesses": [
+        45,
+        68
+      ],
+      "edges": [
+        [
+          45,
+          77
+        ],
+        [
+          47,
+          45
+        ],
+        [
+          47,
+          68
+        ],
+        [
+          47,
+          77
+        ],
+        [
+          68,
+          77
+        ],
+        [
+          77,
+          47
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 45,
+          "target": 77,
+          "body": "east2",
+          "from_index": 98,
+          "to_index": 99
+        },
+        {
+          "source": 47,
+          "target": 45,
+          "body": "east4",
+          "from_index": 50,
+          "to_index": 51
+        },
+        {
+          "source": 47,
+          "target": 68,
+          "body": "east4",
+          "from_index": 60,
+          "to_index": 61
+        },
+        {
+          "source": 47,
+          "target": 77,
+          "body": "east4",
+          "from_index": 19,
+          "to_index": 20
+        },
+        {
+          "source": 68,
+          "target": 77,
+          "body": "east4",
+          "from_index": 113,
+          "to_index": 114
+        },
+        {
+          "source": 77,
+          "target": 47,
+          "body": "west2",
+          "from_index": 50,
+          "to_index": 51
+        }
+      ]
+    },
+    {
+      "kind": "two_forward_witnesses",
+      "anchors": [
+        47,
+        78
+      ],
+      "witnesses": [
+        19,
+        36
+      ],
+      "edges": [
+        [
+          19,
+          47
+        ],
+        [
+          36,
+          47
+        ],
+        [
+          47,
+          78
+        ],
+        [
+          78,
+          19
+        ],
+        [
+          78,
+          36
+        ],
+        [
+          78,
+          47
+        ]
+      ],
+      "forward_count": 2,
+      "reverse_count": 4,
+      "edge_provenance": [
+        {
+          "source": 19,
+          "target": 47,
+          "body": "east2",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 36,
+          "target": 47,
+          "body": "east3",
+          "from_index": 100,
+          "to_index": 101
+        },
+        {
+          "source": 47,
+          "target": 78,
+          "body": "west2",
+          "from_index": 51,
+          "to_index": 52
+        },
+        {
+          "source": 78,
+          "target": 19,
+          "body": "east4",
+          "from_index": 116,
+          "to_index": 117
+        },
+        {
+          "source": 78,
+          "target": 36,
+          "body": "east3",
+          "from_index": 99,
+          "to_index": 100
+        },
+        {
+          "source": 78,
+          "target": 47,
+          "body": "east3",
+          "from_index": 9,
+          "to_index": 10
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        53,
+        60
+      ],
+      "witnesses": [
+        34,
+        63
+      ],
+      "edges": [
+        [
+          34,
+          60
+        ],
+        [
+          53,
+          34
+        ],
+        [
+          53,
+          60
+        ],
+        [
+          53,
+          63
+        ],
+        [
+          60,
+          53
+        ],
+        [
+          63,
+          60
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 34,
+          "target": 60,
+          "body": "east4",
+          "from_index": 28,
+          "to_index": 29
+        },
+        {
+          "source": 53,
+          "target": 34,
+          "body": "west4",
+          "from_index": 77,
+          "to_index": 78
+        },
+        {
+          "source": 53,
+          "target": 60,
+          "body": "east2",
+          "from_index": 113,
+          "to_index": 114
+        },
+        {
+          "source": 53,
+          "target": 63,
+          "body": "west2",
+          "from_index": 97,
+          "to_index": 98
+        },
+        {
+          "source": 60,
+          "target": 53,
+          "body": "west2",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 63,
+          "target": 60,
+          "body": "west2",
+          "from_index": 98,
+          "to_index": 99
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        60,
+        63
+      ],
+      "witnesses": [
+        26,
+        53
+      ],
+      "edges": [
+        [
+          26,
+          63
+        ],
+        [
+          53,
+          63
+        ],
+        [
+          60,
+          26
+        ],
+        [
+          60,
+          53
+        ],
+        [
+          60,
+          63
+        ],
+        [
+          63,
+          60
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 26,
+          "target": 63,
+          "body": "west4",
+          "from_index": 69,
+          "to_index": 70
+        },
+        {
+          "source": 53,
+          "target": 63,
+          "body": "west2",
+          "from_index": 97,
+          "to_index": 98
+        },
+        {
+          "source": 60,
+          "target": 26,
+          "body": "west2",
+          "from_index": 10,
+          "to_index": 11
+        },
+        {
+          "source": 60,
+          "target": 53,
+          "body": "west2",
+          "from_index": 40,
+          "to_index": 41
+        },
+        {
+          "source": 60,
+          "target": 63,
+          "body": "east4",
+          "from_index": 29,
+          "to_index": 30
+        },
+        {
+          "source": 63,
+          "target": 60,
+          "body": "west2",
+          "from_index": 98,
+          "to_index": 99
+        }
+      ]
+    },
+    {
+      "kind": "two_reverse_witnesses",
+      "anchors": [
+        63,
+        79
+      ],
+      "witnesses": [
+        5,
+        25
+      ],
+      "edges": [
+        [
+          5,
+          79
+        ],
+        [
+          25,
+          79
+        ],
+        [
+          63,
+          5
+        ],
+        [
+          63,
+          25
+        ],
+        [
+          63,
+          79
+        ],
+        [
+          79,
+          63
+        ]
+      ],
+      "forward_count": 0,
+      "reverse_count": 2,
+      "edge_provenance": [
+        {
+          "source": 5,
+          "target": 79,
+          "body": "west3",
+          "from_index": 89,
+          "to_index": 90
+        },
+        {
+          "source": 25,
+          "target": 79,
+          "body": "east3",
+          "from_index": 71,
+          "to_index": 72
+        },
+        {
+          "source": 63,
+          "target": 5,
+          "body": "west4",
+          "from_index": 70,
+          "to_index": 71
+        },
+        {
+          "source": 63,
+          "target": 25,
+          "body": "east2",
+          "from_index": 108,
+          "to_index": 109
+        },
+        {
+          "source": 63,
+          "target": 79,
+          "body": "east1",
+          "from_index": 82,
+          "to_index": 83
+        },
+        {
+          "source": 79,
+          "target": 63,
+          "body": "east3",
+          "from_index": 108,
+          "to_index": 109
+        }
+      ]
+    },
+    {
+      "kind": "both_orientations",
+      "anchors": [
+        66,
+        80
+      ],
+      "witnesses": [
+        1,
+        68
+      ],
+      "edges": [
+        [
+          1,
+          66
+        ],
+        [
+          66,
+          68
+        ],
+        [
+          66,
+          80
+        ],
+        [
+          68,
+          80
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          80,
+          66
+        ]
+      ],
+      "forward_count": 1,
+      "reverse_count": 1,
+      "edge_provenance": [
+        {
+          "source": 1,
+          "target": 66,
+          "body": "west4",
+          "from_index": 31,
+          "to_index": 32
+        },
+        {
+          "source": 66,
+          "target": 68,
+          "body": "east4",
+          "from_index": 112,
+          "to_index": 113
+        },
+        {
+          "source": 66,
+          "target": 80,
+          "body": "east2",
+          "from_index": 29,
+          "to_index": 30
+        },
+        {
+          "source": 68,
+          "target": 80,
+          "body": "west2",
+          "from_index": 90,
+          "to_index": 91
+        },
+        {
+          "source": 80,
+          "target": 1,
+          "body": "west4",
+          "from_index": 22,
+          "to_index": 23
+        },
+        {
+          "source": 80,
+          "target": 66,
+          "body": "east4",
+          "from_index": 111,
+          "to_index": 112
+        }
+      ]
+    }
+  ],
+  "outcome": "EXCLUDED_FIXED_Q",
+  "limits": "This excludes only Q={0,33..58} under one shared static injective wheel. No claim about other Q or plaintext.",
+  "source_sha256": "86293dd935fa168a3bf335752a145245f681127f9995c0dc91d556a2ff969fcd"
+}

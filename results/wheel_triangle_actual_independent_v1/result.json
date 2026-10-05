@@ -1,0 +1,546 @@
+{
+  "status": "PASS",
+  "scope": "Independent audit of fixed Q={0,33..58}, shared static injective coordinate map, arbitrary body starts; no plaintext equality assumptions.",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "producer_result_sha256": "084e985504e764776029c240dca840d406b59bb733df4f50508b90dc472cdb80",
+  "input_dimensions": {
+    "bodies": 8,
+    "events": 914,
+    "distinct_labels": 83,
+    "labels": [
+      0,
+      82
+    ],
+    "distinct_directed_edges": 764
+  },
+  "independent_graph_rebuild": {
+    "mutual_anchor_pairs": 49,
+    "qualifying_anchors": 37,
+    "producer_certificates_checked": 37,
+    "omitted_qualifying_anchors": 0,
+    "all_certificate_positions_verified": true
+  },
+  "step_arithmetic": {
+    "modulus": 83,
+    "effective_unequal_edge_steps": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "mutual_edge_differences": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "forward_triangle_compatible_differences": [
+      50
+    ],
+    "forward_remaining_steps": {
+      "50": [
+        [
+          58,
+          58
+        ]
+      ]
+    },
+    "reverse_triangle_compatible_differences": [
+      33
+    ],
+    "reverse_remaining_steps": {
+      "33": [
+        [
+          58,
+          58
+        ]
+      ]
+    },
+    "same_orientation_two_witness_result": "both witnesses map to the same coordinate, contradicting injectivity",
+    "both_orientation_result": "impossible because a mutual difference cannot be both 33 and 50",
+    "loop_rule": "0 is permitted only on self-edges; injectivity makes distinct-label edges unequal-coordinate edges"
+  },
+  "certificates": [
+    {
+      "anchors": [
+        1,
+        64
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        38,
+        63
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        1,
+        69
+      ],
+      "kind": "both_orientations",
+      "witnesses": [
+        70,
+        64
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        1,
+        80
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        6,
+        32
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        2,
+        11
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        39,
+        64
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        2,
+        60
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        29,
+        65
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        4,
+        43
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        15,
+        71
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        4,
+        56
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        58,
+        74
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        4,
+        58
+      ],
+      "kind": "both_orientations",
+      "witnesses": [
+        56,
+        6
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        5,
+        17
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        21,
+        36
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        5,
+        36
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        3,
+        17
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        6,
+        80
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        1,
+        58
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        11,
+        21
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        5,
+        32
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        11,
+        39
+      ],
+      "kind": "both_orientations",
+      "witnesses": [
+        2,
+        18
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        11,
+        74
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        21,
+        81
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        13,
+        60
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        26,
+        29
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        14,
+        47
+      ],
+      "kind": "both_orientations",
+      "witnesses": [
+        60,
+        78
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        15,
+        43
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        4,
+        10
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        19,
+        43
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        18,
+        26
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        19,
+        47
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        43,
+        78
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        21,
+        60
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        14,
+        29
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        23,
+        26
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        24,
+        32
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        25,
+        79
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        63,
+        77
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        26,
+        28
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        13,
+        57
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        26,
+        78
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        14,
+        45
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        29,
+        60
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        2,
+        75
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        30,
+        37
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        26,
+        44
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        30,
+        73
+      ],
+      "kind": "both_orientations",
+      "witnesses": [
+        31,
+        71
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        34,
+        54
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        38,
+        57
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        34,
+        60
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        38,
+        53
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        42,
+        60
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        63,
+        81
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        43,
+        47
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        19,
+        66
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        47,
+        77
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        45,
+        68
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        47,
+        78
+      ],
+      "kind": "two_forward_witnesses",
+      "witnesses": [
+        19,
+        36
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        53,
+        60
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        34,
+        63
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        60,
+        63
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        26,
+        53
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        63,
+        79
+      ],
+      "kind": "two_reverse_witnesses",
+      "witnesses": [
+        5,
+        25
+      ],
+      "edge_count": 6
+    },
+    {
+      "anchors": [
+        66,
+        80
+      ],
+      "kind": "both_orientations",
+      "witnesses": [
+        1,
+        68
+      ],
+      "edge_count": 6
+    }
+  ],
+  "interpretation": "The 37 finite graph certificates each contradict the declared fixed-Q injective model. This does not exclude other step sets, time-varying/noninjective models, or any plaintext hypothesis."
+}

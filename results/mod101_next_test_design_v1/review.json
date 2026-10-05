@@ -1,0 +1,48 @@
+{
+  "status": "NO_NEW_TEST_JUSTIFIED",
+  "scope": "Source/documentation review only. No synthetic result, actual input, time set, scratch, corpus, archive, ninth-message, or private fixture was read. No test was run.",
+  "already_tested": [
+    {
+      "mechanism_or_claim": "Maximal unsigned-64 base-7 storage packing of digit+1, with a zero low padding digit",
+      "coverage": "scripts/construction.py verifies every published constant/chunk exactly; interpretation is a storage construction and author intent is unknown."
+    },
+    {
+      "mechanism_or_claim": "CRC-32/BZIP2 of case variants of ?lumikki? compared to stored constant words and byte-swapped values",
+      "coverage": "script checks the CRC check vector and scans the published constants for exact or byte-swapped matches. The reported big-endian-digest/little-endian-word match depends on variant and byte order; the reverse-word search and historical selection are unreported. Arithmetic match is not a key or decode."
+    },
+    {
+      "mechanism_or_claim": "Linear checksum closures modulo 101 for selected message sums and a marker-stripped prefix-trie histogram",
+      "coverage": "Reported E1/E3/E5 sums and trie sum close modulo 101; the nine message histograms have F101 rank 9 and adding the trie row gives rank 10. Rank establishes linear independence, not probabilistic independence or a generating rule."
+    },
+    {
+      "mechanism_or_claim": "Relabeling null for the selected checksum score",
+      "coverage": "One common permutation of 0..82 preserving equality structure and headers, and a policy fixing the nine leading symbols; declared family searches primes 3..257, any message subset with at least three zero sums, and the selected trie closure. Broader family additionally covers 14 forward/reverse prefix tries at offsets 0..6. Reported 3/20,000 exceedances in each policy. This corrects only the declared family, not all historic searches or researcher degrees of freedom."
+    }
+  ],
+  "distinct_model_assessment": {
+    "conclusion": "No additional bounded falsifiable model is justified by the reviewed source. Choosing an arbitrary injection of the 83 labels into 101 residues, an arbitrary subset of checksum rows, or another normalization/byte order would add unconstrained researcher choices and repeat the checksum-coincidence search rather than test a mechanism.",
+    "open_gap": "Residues 83..100 have no established assignment or role. No source-backed rule specifies how labels map to F101, which payload is summed, which records/markers are included, or how a checksum is generated.",
+    "future_test_gate": "A distinct test becomes justified only after a documented generator or an authenticated independent prediction fixes the label-to-residue map, exact message/marker normalization, checksum equation, and expected output before comparing it to the record. Then verify on synthetic positive/negative controls and a nonselected control set before any actual-data test.",
+    "decision": "Do not run another actual checksum search now."
+  },
+  "source_sha256": {
+    "scripts/construction.py": "77506ab9bcc5e36a924e4e681e68481ad5e6188ab1029bf20d92547143f91630",
+    "notes/METHODS.md": "1c0a6bc1a645bcec25953710b78ce6737b09f5a52ad8ab123cf87d546930f399",
+    "notes/INVESTIGATION_LOG.md": "bce0c1b4a9f5f742ad37969e534c0d11c40c2ee84aa62b2c3814378a0a050678",
+    "notes/REVERSE_PAIR.md": "866b0f8311b62bc3217aa43354ca2e9ab56e978b37121590e6e7e7370b5ba9b7",
+    "notes/COMPLETION_AUDIT.md": "9c8a0a1a120f73d284cdb3c5322dbb633cab33f39c398835b7ef974c67965f0c",
+    "notes/SOURCES.md": "fc4356287938ffcc9a7f083a6e5d1c1b6e53b195a298b00c1f9cc8592bfdfd5b",
+    "README.md": "db2d182d2119d573ff9336e96f006997915c1404246fe4e9be5e8245f70e4183",
+    "REPORT.md": "6eb6c398803d72d57b47c89951908d8ea50f8dffd581f2c7c02b24f4b153e05e"
+  },
+  "evidence_paths": [
+    "scripts/construction.py",
+    "notes/METHODS.md",
+    "notes/INVESTIGATION_LOG.md",
+    "notes/REVERSE_PAIR.md",
+    "notes/COMPLETION_AUDIT.md",
+    "notes/SOURCES.md",
+    "README.md",
+    "REPORT.md"
+  ]
+}

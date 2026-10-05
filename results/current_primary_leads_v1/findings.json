@@ -1,0 +1,37 @@
+﻿{
+  "checked_on": "2026-10-05",
+  "status": "NO_CREDIBLE_PRIMARY_SOURCE_DECODER_FOUND_IN_BOUNDED_SEARCH",
+  "scope": "A few targeted web searches and read-only inspection of primary project repositories / their own status pages and a project issue. No raw ciphertext or ninth-message data was read or downloaded; no external messages were sent.",
+  "leads": [
+    {
+      "source": "mvelzel/eye-vibe project README and current-state snapshot",
+      "url": "https://github.com/mvelzel/eye-vibe/blob/main/docs/working-set/current-state.md",
+      "source_date": "Snapshot explicitly dated 2026-07-31; repository README states unsolved as of 2026-07-22.",
+      "claims": "The project reports structured header/locale/pointer metadata and detailed body-facing relations, but explicitly states there is no validated plaintext or complete body decoder. Its stated blockers include missing letter-to-action key material, a method disclosure, or known plaintext.",
+      "classification": "Substantial research and model evidence; not solved decoding or recovered key.",
+      "relation_to_current_open_models": "Does not close arbitrary step sets or nonlinear state models; it reiterates unknown body semantics."
+    },
+    {
+      "source": "hansborr/noita-eye-puzzle-scratchpad project README and architecture",
+      "url": "https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/main/README.md",
+      "source_date": "GitHub page inspected 2026-10-05; README has no explicit snapshot date, so access date is not treated as commit date.",
+      "claims": "The project says its tested cipher and decryption experiments remain negative on the Eye messages, no surviving candidate is produced, and the symbol/action mapping remains unknown. It characterizes the data as structured but of unknown meaning.",
+      "classification": "A recent analysis workbench and scoped negative results; no decoder/key recovery.",
+      "relation_to_current_open_models": "Supports that a broad candidate battery did not decode the messages; it does not prove global unsolvability or cover every nonlinear/stateful mechanism."
+    },
+    {
+      "source": "unsolved-puzzles GitHub issue #169, ‘Eye directions as wheel-reading instructions’",
+      "url": "https://github.com/unsolved-puzzles/unsolved-puzzles/issues/169",
+      "source_date": "Opened 2026-05-03.",
+      "claims": "A user proposes that eye directions instruct reading a wheel/disc cipher and reports producing 891 bits from East 1. The issue supplies no complete decoding, recovered key, holdout validation, or plaintext evidence.",
+      "classification": "Concrete alternative reading-order hypothesis, still speculation rather than key recovery.",
+      "relation_to_current_open_models": "Could motivate a separately specified state/reading-instruction model; it is not a contradiction of the existing narrow fixed interval exclusions because no complete common static step-set model is established."
+    }
+  ],
+  "false_positive_note": "A search result announcing ‘42’ is a satirical missing-alphabet/meaning-of-life interpretation, not a decoder or primary-source solution announcement; excluded from the three leads above.",
+  "bounded_conclusion": "No credible newer primary-source announcement of a complete Eye decoder or recovered key surfaced in this limited search. This is not proof that no solution exists or that private/community channels contain no newer result.",
+  "open_models_per_task_context": [
+    "arbitrary static step sets outside the already tested interval families",
+    "nonlinear or stateful transition mechanisms"
+  ]
+}

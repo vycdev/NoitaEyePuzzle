@@ -1,0 +1,14 @@
+﻿{
+  "model": "m=83, one Q interval {a,...,a+29} modulo 83, optionally union {0}; x is a shared unknown bijection; each observed directed edge has coordinate difference in Q",
+  "all_interval_offsets": "test every a in 0..82; no additive normalization",
+  "anchors": "every unordered label pair u,v and every relative offset d=1..82",
+  "witness_patterns": "all four directed incidences u->w,w->u,v->w,w->v; intersect exact translated Q domains and exclude anchor coordinates by injectivity",
+  "matching": "exact bipartite matching from distinct witness labels to allowed residues for each candidate d; anchor pair survives if any d has a matching; interval offset survives iff all anchor pairs survive",
+  "tiny_exhaustive": "all directed graphs including loops on n=1,2,3 vertices; m=5, width=2; both Q interval alone and Q interval union {0}; compare against all injective assignments and all five interval offsets",
+  "plants": [
+    {"seed": 2026100511, "m":83,"n":83,"width":30,"interval_offset":11,"optional_zero":false,"edges_per_source":2},
+    {"seed": 2026100512, "m":83,"n":83,"width":30,"interval_offset":62,"optional_zero":true,"edges_per_source":2}
+  ],
+  "hall_fixture_menu": "bounded synthetic enumeration m=5..12, width=2..min(5,m-1), all offsets and d, all nonempty four-incidence patterns; stop at lexicographically first two-identical-singleton plus wider-domain proper Hall violation"
+}
+

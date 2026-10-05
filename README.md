@@ -16,7 +16,15 @@ The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter
 stopping condition; research continues from the archived experiments.
 
-The latest map update separates synthetic hidden-wheel controls from actual
+The latest [hidden-wheel graph bounds](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md)
+require any containing cyclic step interval to be at least 40 positions wide:
+one label reaches 78 distinct endpoints in exactly two graph moves. This
+independently checked bound covers every interval offset without assuming
+repeated plaintext. A narrower fixed-step model also has 37 independently
+verified six-edge contradictions. Arbitrary nonconsecutive steps and changing
+coordinate maps remain open; neither result recovers content.
+
+The preceding map update separated synthetic hidden-wheel controls from actual
 findings. An [independently reviewed variable-width overlap theorem](results/variable_overlap_proof_review_v1/review.json)
 reuses the earlier connected-graph certificate: distinct words of lengths 1 to 3
 with a shared one-character overlap need an alphabet of at least 81 characters.
@@ -129,8 +137,10 @@ Read [the research report](REPORT.md), [experiment log](notes/INVESTIGATION_LOG.
 
 Open alternatives include a possible mod-101 construction/checksum and a
 nonlinear permutation-action body cipher. No branch has a verified decoder.
-Straight mod-83 small-alphabet models fail explicit tests. An unknown cyclic
-wheel fails only under specified identical-plaintext motif assumptions.
+Straight mod-83 small-alphabet models fail explicit tests. The earlier cyclic
+wheel tests required identical-plaintext motif assumptions; the newer graph
+bounds exclude step intervals of width at most 39 without those assumptions.
+Unknown nonconsecutive step sets remain open.
 
 ## Reproduce
 

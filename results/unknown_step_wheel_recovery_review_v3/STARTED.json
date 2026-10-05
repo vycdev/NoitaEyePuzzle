@@ -1,0 +1,28 @@
+﻿{
+    "schema":  "unknown-step-wheel-recovery-review-v3",
+    "status":  "STARTED",
+    "producer_source":  "results/unknown_step_wheel_recovery_v1/recover.py",
+    "producer_source_sha256":  "1e7f422563ec7a43beb62da53519f2a3dc21a35dba5e78aaf1afaf77b8494149",
+    "menu":  "results/unknown_step_wheel_recovery_v1/menu.json",
+    "menu_sha256":  "58c8d8fb944226b859083a27a5fe12d604fdc05917aa538039468d34960f733b",
+    "numeric_inputs":  [
+                           "results/unknown_step_wheel_recovery_v1/optimizer_inputs.json",
+                           "results/unknown_step_wheel_recovery_v1/truth_and_withheld.json",
+                           "results/unknown_step_wheel_recovery_v1/result.json",
+                           "results/unknown_step_wheel_recovery_v1/COMPLETION.json"
+                       ],
+    "verifier":  "results/unknown_step_wheel_recovery_review_v3/replay_original_fit.py",
+    "verifier_sha256":  "45a5e18a680cf5d3e854c9d4ab152063863c5c5840f2e9685dde14afa6bff926",
+    "plan":  {
+                 "actions":  "Validate planted fixtures, then call exact frozen fit(streams,k) once per unchanged eight-body input using original settings. Save returned key and learned Q, independently recompute training/withheld coverage and affine equivalence, compare all reported metrics.",
+                 "cases":  "Exactly two original saved plants",
+                 "limits":  "No new seeds/settings, no tuning, no actual data; do not exceed original declared 60-second budget."
+             },
+    "expected":  {
+                     "Q_size":  27,
+                     "plants":  2,
+                     "training_edges_per_case":  906,
+                     "withheld_edges_per_case":  113
+                 },
+    "max_runtime_seconds":  60
+}

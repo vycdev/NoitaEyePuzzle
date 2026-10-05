@@ -1,0 +1,16 @@
+﻿{
+    "schema":  "wheel-triangle-independent-v1",
+    "status":  "STARTED",
+    "producer_source":  "scripts/wheel_triangle_obstruction.py",
+    "producer_source_sha256":  "86293dd935fa168a3bf335752a145245f681127f9995c0dc91d556a2ff969fcd",
+    "control_result":  "results/wheel_triangle_controls_v1/result.json",
+    "menu":  {
+                 "tiny_graphs":  "Independently replay all 69 loop-free labeled graphs for n=1,2,3 at modulus 83; compare literal injective feasibility and directly enumerated certificates",
+                 "motifs":  "Brute-force each of the four named negative motifs and directly validate two valid triangle positives",
+                 "plants":  "Recompute all 16 planted 8-body streams, 914 events each, validate every transition against Q and check detector criterion"
+             },
+    "limits":  "Synthetic only; no actual input, ninth body, private fixture, or corpus.",
+    "verifier":  "results/wheel_triangle_independent_v1/audit_controls.py",
+    "verifier_sha256":  "3cb7a47cbce637e129348f9469236c613a0c738401c00d3cae43f2dcba7fa1a6",
+    "max_runtime_seconds":  60
+}

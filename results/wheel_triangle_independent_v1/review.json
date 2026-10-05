@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "producer_source_sha256": "86293dd935fa168a3bf335752a145245f681127f9995c0dc91d556a2ff969fcd",
+  "controls_sha256": "716dba80ebf941bb168f7f14d1ed0caa29125b1ddba7ea79269018dcef70c3ed",
+  "scope": "Synthetic controls only; no actual input read or tested.",
+  "checks": {
+    "tiny_graphs_independently_replayed": 69,
+    "tiny_graphs_by_n": {
+      "1": 1,
+      "2": 4,
+      "3": 64
+    },
+    "negative_motifs_bruteforce_infeasible_and_detected": [
+      "two_forward",
+      "two_reverse",
+      "both_distinct",
+      "both_same"
+    ],
+    "valid_triangle_positives": [
+      "forward",
+      "reverse"
+    ],
+    "full_size_plants_independently_validated": [
+      {
+        "seed": 202610050,
+        "events": 914,
+        "edges": 763
+      },
+      {
+        "seed": 202610051,
+        "events": 914,
+        "edges": 745
+      },
+      {
+        "seed": 202610052,
+        "events": 914,
+        "edges": 732
+      },
+      {
+        "seed": 202610053,
+        "events": 914,
+        "edges": 760
+      },
+      {
+        "seed": 202610054,
+        "events": 914,
+        "edges": 739
+      },
+      {
+        "seed": 202610055,
+        "events": 914,
+        "edges": 746
+      },
+      {
+        "seed": 202610056,
+        "events": 914,
+        "edges": 742
+      },
+      {
+        "seed": 202610057,
+        "events": 914,
+        "edges": 752
+      },
+      {
+        "seed": 202610058,
+        "events": 914,
+        "edges": 741
+      },
+      {
+        "seed": 202610059,
+        "events": 914,
+        "edges": 758
+      },
+      {
+        "seed": 202610060,
+        "events": 914,
+        "edges": 730
+      },
+      {
+        "seed": 202610061,
+        "events": 914,
+        "edges": 753
+      },
+      {
+        "seed": 202610062,
+        "events": 914,
+        "edges": 745
+      },
+      {
+        "seed": 202610063,
+        "events": 914,
+        "edges": 726
+      },
+      {
+        "seed": 202610064,
+        "events": 914,
+        "edges": 738
+      },
+      {
+        "seed": 202610065,
+        "events": 914,
+        "edges": 767
+      }
+    ]
+  },
+  "limits": "Valid graph survival is necessary only; it does not establish a full message interpretation. No claim about actual graph motif presence."
+}

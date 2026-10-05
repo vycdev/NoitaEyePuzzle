@@ -1,0 +1,88 @@
+{
+  "status": "COMPLETED_SYNTHETIC_CALIBRATION",
+  "scope": "synthetic only; optimizer fit receives eight training bodies and k=27; planted x/Q and withheld stream are used only after fit for evaluation",
+  "optimizer_interface": "fit(streams,k)",
+  "optimizer_constants": {
+    "restarts": 2,
+    "swaps_per_restart": 30000,
+    "seed": 314159265,
+    "temperature_start": 4.0,
+    "temperature_end": 0.2
+  },
+  "cases": [
+    {
+      "seed": 2026100517,
+      "body_count": 8,
+      "event_count": 914,
+      "training_edge_events": 906,
+      "Q_size": 27,
+      "Q_noninterval": true,
+      "optimizer_training_uncovered": 281,
+      "optimizer_best_initial_uncovered": 495,
+      "affine_equivalent_key_recovered": {
+        "equivalent": false,
+        "alpha": null,
+        "beta": null
+      },
+      "learned_key_holdout_step_coverage": {
+        "covered": 56,
+        "total": 113,
+        "fraction": 0.49557522123893805
+      },
+      "planted_control_training_coverage": {
+        "covered": 906,
+        "total": 906,
+        "fraction": 1.0
+      },
+      "planted_control_withheld_coverage": {
+        "covered": 113,
+        "total": 113,
+        "fraction": 1.0
+      },
+      "optimizer_budget": {
+        "accepted_swaps": 6916,
+        "proposed_swaps": 60000,
+        "fixed_restart_count": 2,
+        "fixed_swaps_per_restart": 30000
+      }
+    },
+    {
+      "seed": 2026100529,
+      "body_count": 8,
+      "event_count": 914,
+      "training_edge_events": 906,
+      "Q_size": 27,
+      "Q_noninterval": true,
+      "optimizer_training_uncovered": 311,
+      "optimizer_best_initial_uncovered": 483,
+      "affine_equivalent_key_recovered": {
+        "equivalent": false,
+        "alpha": null,
+        "beta": null
+      },
+      "learned_key_holdout_step_coverage": {
+        "covered": 46,
+        "total": 113,
+        "fraction": 0.40707964601769914
+      },
+      "planted_control_training_coverage": {
+        "covered": 906,
+        "total": 906,
+        "fraction": 1.0
+      },
+      "planted_control_withheld_coverage": {
+        "covered": 113,
+        "total": 113,
+        "fraction": 1.0
+      },
+      "optimizer_budget": {
+        "accepted_swaps": 6954,
+        "proposed_swaps": 60000,
+        "fixed_restart_count": 2,
+        "fixed_swaps_per_restart": 30000
+      }
+    }
+  ],
+  "elapsed_seconds": 1.89,
+  "interpretation": "A failure to recover is heuristic UNKNOWN; it does not exclude the arbitrary-Q model."
+}

@@ -1,0 +1,15 @@
+﻿{
+  "scope": "synthetic calibration only",
+  "modulus": 83,
+  "Q_size": 27,
+  "Q_domain": "uniform random 27-subset of nonzero residues, explicitly reject cyclic intervals",
+  "plants": [
+    {"seed": 2026100517, "bodies": 8, "lengths": [115,115,114,114,114,114,114,114], "withheld_events": 114},
+    {"seed": 2026100529, "bodies": 8, "lengths": [115,115,114,114,114,114,114,114], "withheld_events": 114}
+  ],
+  "optimizer_input": "only each case's eight training bodies and k=27 via fit(streams,k); never x, Q, or withheld stream",
+  "optimizer": {"restarts": 2, "swaps_per_restart": 30000, "seed": 314159265, "temperature_start": 4.0, "temperature_end": 0.2},
+  "evaluation": ["objective uncovered training edge events after best 27 difference bins", "affine-equivalent key recovery", "learned 27-step withheld coverage", "literal planted-key training and withheld positive controls"],
+  "timeout_seconds": 60,
+  "no_actual_data": true
+}

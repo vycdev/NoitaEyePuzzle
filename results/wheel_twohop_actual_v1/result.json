@@ -1,0 +1,1505 @@
+{
+  "status": "PASS",
+  "scope": "Reused first eight bodies, markers omitted",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "control_sha256": "373571818607a8ca4a099f890d598ad5f5b8ff056bb8ab470917bf7621b98eb0",
+  "review_sha256": "e30af17c344ec533bcd79b6e417dffa4b1d82f39aac00177c6684dc8dc8bdae4",
+  "loop_free_edges": 764,
+  "labels": 83,
+  "per_label_twohop_counts": {
+    "0": 43,
+    "1": 72,
+    "2": 60,
+    "3": 49,
+    "4": 62,
+    "5": 75,
+    "6": 55,
+    "7": 31,
+    "8": 51,
+    "9": 49,
+    "10": 56,
+    "11": 77,
+    "12": 37,
+    "13": 75,
+    "14": 53,
+    "15": 56,
+    "16": 38,
+    "17": 59,
+    "18": 48,
+    "19": 67,
+    "20": 61,
+    "21": 71,
+    "22": 59,
+    "23": 55,
+    "24": 43,
+    "25": 67,
+    "26": 78,
+    "27": 7,
+    "28": 49,
+    "29": 60,
+    "30": 62,
+    "31": 59,
+    "32": 57,
+    "33": 45,
+    "34": 60,
+    "35": 42,
+    "36": 53,
+    "37": 63,
+    "38": 51,
+    "39": 57,
+    "40": 69,
+    "41": 58,
+    "42": 68,
+    "43": 70,
+    "44": 64,
+    "45": 49,
+    "46": 56,
+    "47": 71,
+    "48": 58,
+    "49": 65,
+    "50": 45,
+    "51": 43,
+    "52": 21,
+    "53": 44,
+    "54": 71,
+    "55": 41,
+    "56": 46,
+    "57": 64,
+    "58": 47,
+    "59": 45,
+    "60": 74,
+    "61": 40,
+    "62": 65,
+    "63": 71,
+    "64": 71,
+    "65": 59,
+    "66": 69,
+    "67": 56,
+    "68": 70,
+    "69": 48,
+    "70": 56,
+    "71": 48,
+    "72": 57,
+    "73": 52,
+    "74": 57,
+    "75": 65,
+    "76": 31,
+    "77": 61,
+    "78": 56,
+    "79": 67,
+    "80": 66,
+    "81": 61,
+    "82": 45
+  },
+  "max_twohop_targets": 78,
+  "anchor": 26,
+  "required_interval_width": 40,
+  "certificate": [
+    {
+      "target": 0,
+      "middle": 19,
+      "first_edge": {
+        "source": 26,
+        "target": 19,
+        "body": "west3",
+        "from_index": 10,
+        "to_index": 11
+      },
+      "second_edge": {
+        "source": 19,
+        "target": 0,
+        "body": "east1",
+        "from_index": 30,
+        "to_index": 31
+      }
+    },
+    {
+      "target": 1,
+      "middle": 19,
+      "first_edge": {
+        "source": 26,
+        "target": 19,
+        "body": "west3",
+        "from_index": 10,
+        "to_index": 11
+      },
+      "second_edge": {
+        "source": 19,
+        "target": 1,
+        "body": "west4",
+        "from_index": 30,
+        "to_index": 31
+      }
+    },
+    {
+      "target": 2,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 2,
+        "body": "east3",
+        "from_index": 4,
+        "to_index": 5
+      }
+    },
+    {
+      "target": 3,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 3,
+        "body": "east3",
+        "from_index": 57,
+        "to_index": 58
+      }
+    },
+    {
+      "target": 4,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 4,
+        "body": "west4",
+        "from_index": 107,
+        "to_index": 108
+      }
+    },
+    {
+      "target": 5,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 5,
+        "body": "east1",
+        "from_index": 63,
+        "to_index": 64
+      }
+    },
+    {
+      "target": 6,
+      "middle": 63,
+      "first_edge": {
+        "source": 26,
+        "target": 63,
+        "body": "west4",
+        "from_index": 69,
+        "to_index": 70
+      },
+      "second_edge": {
+        "source": 63,
+        "target": 6,
+        "body": "east2",
+        "from_index": 50,
+        "to_index": 51
+      }
+    },
+    {
+      "target": 7,
+      "middle": 77,
+      "first_edge": {
+        "source": 26,
+        "target": 77,
+        "body": "east2",
+        "from_index": 59,
+        "to_index": 60
+      },
+      "second_edge": {
+        "source": 77,
+        "target": 7,
+        "body": "east4",
+        "from_index": 86,
+        "to_index": 87
+      }
+    },
+    {
+      "target": 8,
+      "middle": 78,
+      "first_edge": {
+        "source": 26,
+        "target": 78,
+        "body": "east2",
+        "from_index": 93,
+        "to_index": 94
+      },
+      "second_edge": {
+        "source": 78,
+        "target": 8,
+        "body": "east2",
+        "from_index": 94,
+        "to_index": 95
+      }
+    },
+    {
+      "target": 9,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 9,
+        "body": "west1",
+        "from_index": 77,
+        "to_index": 78
+      }
+    },
+    {
+      "target": 10,
+      "middle": 77,
+      "first_edge": {
+        "source": 26,
+        "target": 77,
+        "body": "east2",
+        "from_index": 59,
+        "to_index": 60
+      },
+      "second_edge": {
+        "source": 77,
+        "target": 10,
+        "body": "east2",
+        "from_index": 60,
+        "to_index": 61
+      }
+    },
+    {
+      "target": 11,
+      "middle": 68,
+      "first_edge": {
+        "source": 26,
+        "target": 68,
+        "body": "west4",
+        "from_index": 57,
+        "to_index": 58
+      },
+      "second_edge": {
+        "source": 68,
+        "target": 11,
+        "body": "west3",
+        "from_index": 92,
+        "to_index": 93
+      }
+    },
+    {
+      "target": 12,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 12,
+        "body": "east1",
+        "from_index": 89,
+        "to_index": 90
+      }
+    },
+    {
+      "target": 13,
+      "middle": 28,
+      "first_edge": {
+        "source": 26,
+        "target": 28,
+        "body": "west3",
+        "from_index": 51,
+        "to_index": 52
+      },
+      "second_edge": {
+        "source": 28,
+        "target": 13,
+        "body": "east1",
+        "from_index": 93,
+        "to_index": 94
+      }
+    },
+    {
+      "target": 14,
+      "middle": 63,
+      "first_edge": {
+        "source": 26,
+        "target": 63,
+        "body": "west4",
+        "from_index": 69,
+        "to_index": 70
+      },
+      "second_edge": {
+        "source": 63,
+        "target": 14,
+        "body": "west2",
+        "from_index": 95,
+        "to_index": 96
+      }
+    },
+    {
+      "target": 16,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 16,
+        "body": "east2",
+        "from_index": 54,
+        "to_index": 55
+      }
+    },
+    {
+      "target": 17,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 17,
+        "body": "west1",
+        "from_index": 73,
+        "to_index": 74
+      }
+    },
+    {
+      "target": 18,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 18,
+        "body": "east2",
+        "from_index": 87,
+        "to_index": 88
+      }
+    },
+    {
+      "target": 19,
+      "middle": 57,
+      "first_edge": {
+        "source": 26,
+        "target": 57,
+        "body": "east4",
+        "from_index": 93,
+        "to_index": 94
+      },
+      "second_edge": {
+        "source": 57,
+        "target": 19,
+        "body": "west4",
+        "from_index": 29,
+        "to_index": 30
+      }
+    },
+    {
+      "target": 20,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 20,
+        "body": "west1",
+        "from_index": 34,
+        "to_index": 35
+      }
+    },
+    {
+      "target": 21,
+      "middle": 14,
+      "first_edge": {
+        "source": 26,
+        "target": 14,
+        "body": "east1",
+        "from_index": 35,
+        "to_index": 36
+      },
+      "second_edge": {
+        "source": 14,
+        "target": 21,
+        "body": "east1",
+        "from_index": 36,
+        "to_index": 37
+      }
+    },
+    {
+      "target": 22,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 22,
+        "body": "east3",
+        "from_index": 88,
+        "to_index": 89
+      }
+    },
+    {
+      "target": 23,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 23,
+        "body": "west3",
+        "from_index": 4,
+        "to_index": 5
+      }
+    },
+    {
+      "target": 24,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 24,
+        "body": "west4",
+        "from_index": 50,
+        "to_index": 51
+      }
+    },
+    {
+      "target": 25,
+      "middle": 63,
+      "first_edge": {
+        "source": 26,
+        "target": 63,
+        "body": "west4",
+        "from_index": 69,
+        "to_index": 70
+      },
+      "second_edge": {
+        "source": 63,
+        "target": 25,
+        "body": "east2",
+        "from_index": 108,
+        "to_index": 109
+      }
+    },
+    {
+      "target": 26,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 26,
+        "body": "east4",
+        "from_index": 98,
+        "to_index": 99
+      }
+    },
+    {
+      "target": 28,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 28,
+        "body": "west3",
+        "from_index": 8,
+        "to_index": 9
+      }
+    },
+    {
+      "target": 30,
+      "middle": 57,
+      "first_edge": {
+        "source": 26,
+        "target": 57,
+        "body": "east4",
+        "from_index": 93,
+        "to_index": 94
+      },
+      "second_edge": {
+        "source": 57,
+        "target": 30,
+        "body": "west4",
+        "from_index": 53,
+        "to_index": 54
+      }
+    },
+    {
+      "target": 31,
+      "middle": 48,
+      "first_edge": {
+        "source": 26,
+        "target": 48,
+        "body": "west2",
+        "from_index": 11,
+        "to_index": 12
+      },
+      "second_edge": {
+        "source": 48,
+        "target": 31,
+        "body": "east3",
+        "from_index": 37,
+        "to_index": 38
+      }
+    },
+    {
+      "target": 32,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 32,
+        "body": "west2",
+        "from_index": 72,
+        "to_index": 73
+      }
+    },
+    {
+      "target": 33,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 33,
+        "body": "west3",
+        "from_index": 70,
+        "to_index": 71
+      }
+    },
+    {
+      "target": 34,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 34,
+        "body": "west2",
+        "from_index": 24,
+        "to_index": 25
+      }
+    },
+    {
+      "target": 35,
+      "middle": 14,
+      "first_edge": {
+        "source": 26,
+        "target": 14,
+        "body": "east1",
+        "from_index": 35,
+        "to_index": 36
+      },
+      "second_edge": {
+        "source": 14,
+        "target": 35,
+        "body": "west3",
+        "from_index": 102,
+        "to_index": 103
+      }
+    },
+    {
+      "target": 36,
+      "middle": 78,
+      "first_edge": {
+        "source": 26,
+        "target": 78,
+        "body": "east2",
+        "from_index": 93,
+        "to_index": 94
+      },
+      "second_edge": {
+        "source": 78,
+        "target": 36,
+        "body": "east3",
+        "from_index": 99,
+        "to_index": 100
+      }
+    },
+    {
+      "target": 37,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 37,
+        "body": "west3",
+        "from_index": 49,
+        "to_index": 50
+      }
+    },
+    {
+      "target": 38,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 38,
+        "body": "west4",
+        "from_index": 83,
+        "to_index": 84
+      }
+    },
+    {
+      "target": 40,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 40,
+        "body": "west3",
+        "from_index": 82,
+        "to_index": 83
+      }
+    },
+    {
+      "target": 41,
+      "middle": 28,
+      "first_edge": {
+        "source": 26,
+        "target": 28,
+        "body": "west3",
+        "from_index": 51,
+        "to_index": 52
+      },
+      "second_edge": {
+        "source": 28,
+        "target": 41,
+        "body": "west3",
+        "from_index": 52,
+        "to_index": 53
+      }
+    },
+    {
+      "target": 42,
+      "middle": 48,
+      "first_edge": {
+        "source": 26,
+        "target": 48,
+        "body": "west2",
+        "from_index": 11,
+        "to_index": 12
+      },
+      "second_edge": {
+        "source": 48,
+        "target": 42,
+        "body": "east1",
+        "from_index": 41,
+        "to_index": 42
+      }
+    },
+    {
+      "target": 43,
+      "middle": 19,
+      "first_edge": {
+        "source": 26,
+        "target": 19,
+        "body": "west3",
+        "from_index": 10,
+        "to_index": 11
+      },
+      "second_edge": {
+        "source": 19,
+        "target": 43,
+        "body": "west3",
+        "from_index": 25,
+        "to_index": 26
+      }
+    },
+    {
+      "target": 44,
+      "middle": 77,
+      "first_edge": {
+        "source": 26,
+        "target": 77,
+        "body": "east2",
+        "from_index": 59,
+        "to_index": 60
+      },
+      "second_edge": {
+        "source": 77,
+        "target": 44,
+        "body": "east4",
+        "from_index": 20,
+        "to_index": 21
+      }
+    },
+    {
+      "target": 45,
+      "middle": 14,
+      "first_edge": {
+        "source": 26,
+        "target": 14,
+        "body": "east1",
+        "from_index": 35,
+        "to_index": 36
+      },
+      "second_edge": {
+        "source": 14,
+        "target": 45,
+        "body": "east3",
+        "from_index": 20,
+        "to_index": 21
+      }
+    },
+    {
+      "target": 46,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 46,
+        "body": "west4",
+        "from_index": 114,
+        "to_index": 115
+      }
+    },
+    {
+      "target": 47,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 47,
+        "body": "east1",
+        "from_index": 45,
+        "to_index": 46
+      }
+    },
+    {
+      "target": 48,
+      "middle": 19,
+      "first_edge": {
+        "source": 26,
+        "target": 19,
+        "body": "west3",
+        "from_index": 10,
+        "to_index": 11
+      },
+      "second_edge": {
+        "source": 19,
+        "target": 48,
+        "body": "east1",
+        "from_index": 43,
+        "to_index": 44
+      }
+    },
+    {
+      "target": 49,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 49,
+        "body": "east1",
+        "from_index": 21,
+        "to_index": 22
+      }
+    },
+    {
+      "target": 50,
+      "middle": 48,
+      "first_edge": {
+        "source": 26,
+        "target": 48,
+        "body": "west2",
+        "from_index": 11,
+        "to_index": 12
+      },
+      "second_edge": {
+        "source": 48,
+        "target": 50,
+        "body": "west2",
+        "from_index": 12,
+        "to_index": 13
+      }
+    },
+    {
+      "target": 51,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 51,
+        "body": "east2",
+        "from_index": 105,
+        "to_index": 106
+      }
+    },
+    {
+      "target": 52,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 52,
+        "body": "west1",
+        "from_index": 26,
+        "to_index": 27
+      }
+    },
+    {
+      "target": 53,
+      "middle": 14,
+      "first_edge": {
+        "source": 26,
+        "target": 14,
+        "body": "east1",
+        "from_index": 35,
+        "to_index": 36
+      },
+      "second_edge": {
+        "source": 14,
+        "target": 53,
+        "body": "west2",
+        "from_index": 96,
+        "to_index": 97
+      }
+    },
+    {
+      "target": 54,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 54,
+        "body": "west3",
+        "from_index": 120,
+        "to_index": 121
+      }
+    },
+    {
+      "target": 55,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 55,
+        "body": "east4",
+        "from_index": 38,
+        "to_index": 39
+      }
+    },
+    {
+      "target": 56,
+      "middle": 57,
+      "first_edge": {
+        "source": 26,
+        "target": 57,
+        "body": "east4",
+        "from_index": 93,
+        "to_index": 94
+      },
+      "second_edge": {
+        "source": 57,
+        "target": 56,
+        "body": "west4",
+        "from_index": 60,
+        "to_index": 61
+      }
+    },
+    {
+      "target": 57,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 57,
+        "body": "east2",
+        "from_index": 83,
+        "to_index": 84
+      }
+    },
+    {
+      "target": 58,
+      "middle": 45,
+      "first_edge": {
+        "source": 26,
+        "target": 45,
+        "body": "east2",
+        "from_index": 111,
+        "to_index": 112
+      },
+      "second_edge": {
+        "source": 45,
+        "target": 58,
+        "body": "east4",
+        "from_index": 51,
+        "to_index": 52
+      }
+    },
+    {
+      "target": 59,
+      "middle": 77,
+      "first_edge": {
+        "source": 26,
+        "target": 77,
+        "body": "east2",
+        "from_index": 59,
+        "to_index": 60
+      },
+      "second_edge": {
+        "source": 77,
+        "target": 59,
+        "body": "east4",
+        "from_index": 114,
+        "to_index": 115
+      }
+    },
+    {
+      "target": 60,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 60,
+        "body": "east3",
+        "from_index": 26,
+        "to_index": 27
+      }
+    },
+    {
+      "target": 62,
+      "middle": 19,
+      "first_edge": {
+        "source": 26,
+        "target": 19,
+        "body": "west3",
+        "from_index": 10,
+        "to_index": 11
+      },
+      "second_edge": {
+        "source": 19,
+        "target": 62,
+        "body": "east4",
+        "from_index": 40,
+        "to_index": 41
+      }
+    },
+    {
+      "target": 63,
+      "middle": 45,
+      "first_edge": {
+        "source": 26,
+        "target": 45,
+        "body": "east2",
+        "from_index": 111,
+        "to_index": 112
+      },
+      "second_edge": {
+        "source": 45,
+        "target": 63,
+        "body": "west2",
+        "from_index": 94,
+        "to_index": 95
+      }
+    },
+    {
+      "target": 64,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 64,
+        "body": "east1",
+        "from_index": 94,
+        "to_index": 95
+      }
+    },
+    {
+      "target": 65,
+      "middle": 30,
+      "first_edge": {
+        "source": 26,
+        "target": 30,
+        "body": "east1",
+        "from_index": 62,
+        "to_index": 63
+      },
+      "second_edge": {
+        "source": 30,
+        "target": 65,
+        "body": "east3",
+        "from_index": 84,
+        "to_index": 85
+      }
+    },
+    {
+      "target": 66,
+      "middle": 48,
+      "first_edge": {
+        "source": 26,
+        "target": 48,
+        "body": "west2",
+        "from_index": 11,
+        "to_index": 12
+      },
+      "second_edge": {
+        "source": 48,
+        "target": 66,
+        "body": "east2",
+        "from_index": 28,
+        "to_index": 29
+      }
+    },
+    {
+      "target": 67,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 67,
+        "body": "east4",
+        "from_index": 100,
+        "to_index": 101
+      }
+    },
+    {
+      "target": 68,
+      "middle": 63,
+      "first_edge": {
+        "source": 26,
+        "target": 63,
+        "body": "west4",
+        "from_index": 69,
+        "to_index": 70
+      },
+      "second_edge": {
+        "source": 63,
+        "target": 68,
+        "body": "east3",
+        "from_index": 69,
+        "to_index": 70
+      }
+    },
+    {
+      "target": 69,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 69,
+        "body": "west2",
+        "from_index": 4,
+        "to_index": 5
+      }
+    },
+    {
+      "target": 70,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 70,
+        "body": "east2",
+        "from_index": 66,
+        "to_index": 67
+      }
+    },
+    {
+      "target": 71,
+      "middle": 19,
+      "first_edge": {
+        "source": 26,
+        "target": 19,
+        "body": "west3",
+        "from_index": 10,
+        "to_index": 11
+      },
+      "second_edge": {
+        "source": 19,
+        "target": 71,
+        "body": "east1",
+        "from_index": 73,
+        "to_index": 74
+      }
+    },
+    {
+      "target": 72,
+      "middle": 28,
+      "first_edge": {
+        "source": 26,
+        "target": 28,
+        "body": "west3",
+        "from_index": 51,
+        "to_index": 52
+      },
+      "second_edge": {
+        "source": 28,
+        "target": 72,
+        "body": "west1",
+        "from_index": 56,
+        "to_index": 57
+      }
+    },
+    {
+      "target": 73,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 73,
+        "body": "west4",
+        "from_index": 80,
+        "to_index": 81
+      }
+    },
+    {
+      "target": 74,
+      "middle": 23,
+      "first_edge": {
+        "source": 26,
+        "target": 23,
+        "body": "west2",
+        "from_index": 71,
+        "to_index": 72
+      },
+      "second_edge": {
+        "source": 23,
+        "target": 74,
+        "body": "west3",
+        "from_index": 5,
+        "to_index": 6
+      }
+    },
+    {
+      "target": 75,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 75,
+        "body": "east1",
+        "from_index": 4,
+        "to_index": 5
+      }
+    },
+    {
+      "target": 76,
+      "middle": 28,
+      "first_edge": {
+        "source": 26,
+        "target": 28,
+        "body": "west3",
+        "from_index": 51,
+        "to_index": 52
+      },
+      "second_edge": {
+        "source": 28,
+        "target": 76,
+        "body": "east4",
+        "from_index": 25,
+        "to_index": 26
+      }
+    },
+    {
+      "target": 77,
+      "middle": 45,
+      "first_edge": {
+        "source": 26,
+        "target": 45,
+        "body": "east2",
+        "from_index": 111,
+        "to_index": 112
+      },
+      "second_edge": {
+        "source": 45,
+        "target": 77,
+        "body": "east2",
+        "from_index": 98,
+        "to_index": 99
+      }
+    },
+    {
+      "target": 78,
+      "middle": 14,
+      "first_edge": {
+        "source": 26,
+        "target": 14,
+        "body": "east1",
+        "from_index": 35,
+        "to_index": 36
+      },
+      "second_edge": {
+        "source": 14,
+        "target": 78,
+        "body": "west4",
+        "from_index": 40,
+        "to_index": 41
+      }
+    },
+    {
+      "target": 79,
+      "middle": 54,
+      "first_edge": {
+        "source": 26,
+        "target": 54,
+        "body": "west1",
+        "from_index": 33,
+        "to_index": 34
+      },
+      "second_edge": {
+        "source": 54,
+        "target": 79,
+        "body": "east4",
+        "from_index": 34,
+        "to_index": 35
+      }
+    },
+    {
+      "target": 80,
+      "middle": 68,
+      "first_edge": {
+        "source": 26,
+        "target": 68,
+        "body": "west4",
+        "from_index": 57,
+        "to_index": 58
+      },
+      "second_edge": {
+        "source": 68,
+        "target": 80,
+        "body": "west2",
+        "from_index": 90,
+        "to_index": 91
+      }
+    },
+    {
+      "target": 81,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 81,
+        "body": "east3",
+        "from_index": 28,
+        "to_index": 29
+      }
+    },
+    {
+      "target": 82,
+      "middle": 13,
+      "first_edge": {
+        "source": 26,
+        "target": 13,
+        "body": "east4",
+        "from_index": 99,
+        "to_index": 100
+      },
+      "second_edge": {
+        "source": 13,
+        "target": 82,
+        "body": "west2",
+        "from_index": 35,
+        "to_index": 36
+      }
+    }
+  ],
+  "limits": "Interval-contained nonzero steps only, with one common static injective coordinate map. This gives no key, plaintext, or arbitrary-step-set exclusion.",
+  "source_sha256": "cc2e2fdeddc9f81a4153b42602aa71a0f96d17bc15eea5912b70d3d79977011c"
+}

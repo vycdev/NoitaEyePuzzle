@@ -1,0 +1,15 @@
+﻿{
+    "schema":  "wheel-twohop-source-review-v2",
+    "status":  "STARTED",
+    "producer_source":  "scripts/wheel_twohop_support.py",
+    "producer_source_sha256":  "cc2e2fdeddc9f81a4153b42602aa71a0f96d17bc15eea5912b70d3d79977011c",
+    "controls_result":  "results/wheel_twohop_controls_v1/result.json",
+    "verifier":  "results/wheel_twohop_source_review_v2/replay_controls.py",
+    "verifier_sha256":  "6fa9a07860d0bd7dacf7657eff26d6285e60d62cd03a1d71ed9a6370be50b23a",
+    "menu":  {
+                 "controls":  "Reconstruct boundary pooling, duplicate endpoint/self-loop handling, and degree-passing width-two negative from frozen source definitions",
+                 "intervals":  "For each modulus 3..11, width 1..m and offset 0..m-1, exclude only empty P=interval\\{0}; independently form Cayley graph, R2, |P+P|, and verify min(m,2k-1). Total is sum(m^2)-9=492."
+             },
+    "limits":  "Synthetic only; no actual input or corpus access.",
+    "max_runtime_seconds":  60
+}
