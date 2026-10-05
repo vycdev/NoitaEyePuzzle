@@ -42,6 +42,10 @@
   "history": [
     {
       "date": "2026-10-05",
+      "summary": "The independently replayed two-card ASCII-rank screen found no extra pruning in 47 windows. The all-rank screen remains incomplete: 13 feasible, 28 capped, 6 unprocessed. Corrected cycle-assignment controls remain synthetic only; no Eye plaintext."
+    },
+    {
+      "date": "2026-10-05",
       "summary": "A connected adjacency graph extends fixed-overlap exclusions to every width/overlap, with exact alphabet bounds for the surviving cases. Two stateful designs have synthetic-only controls; a periodic shared-map design remains deferred after scope review."
     },
     {
@@ -820,9 +824,9 @@
       "kind": "gate",
       "status": "calibration",
       "rule": "For every cycle partition, assign each nonheld label exactly once to a distinct cycle address and sum exact unions of translated event-time residues. Minimize across all such assignments.",
-      "observed": "An exact small-instance subset algorithm and direct enumeration agree on fixed controls and 30 seeded cases. This enforces distinctness that the older relaxation omits. No 82-label Eye bound was computed.",
-      "limits": "Exponential/factorial scaling is unresolved. The toy baseline of 1 is quantile-only; the four-heavy toy bound is 4 and the exact optimum is 6. The planted case reports optimum 2, but its weak executable guard only enforces an upper bound of 6. No actual Eye bound improved.",
-      "next": "Strengthen the positive-control guard, validate literal physical plants, then derive a scalable lower bound enforcing distinct assignments before actual-data use.",
+      "observed": "The corrected controls require the exact support-2 positive witness, and separate the negative-case quantile bound 1, four-heavy bound 4 and exact optimum 6. Optimized and direct enumeration agree on 30 seeded small cases; a source review confirmed the repaired guards.",
+      "limits": "These are abstract cycle-address assignment controls, not a physical encoder plant. Exponential/factorial scaling is unresolved. No new 82-label Eye bound or plaintext was computed.",
+      "next": "Validate a literal physical plant and derive a scalable lower bound enforcing distinct assignments before applying this method to Eye data.",
       "evidence": [
         {
           "path": "results/hold_cycle_assignment_design_v1/DESIGN.md",
@@ -835,6 +839,14 @@
         {
           "path": "results/structural_designs_review_v1/review.json",
           "label": "Independent design limitations and count corrections"
+        },
+        {
+          "path": "results/hold_cycle_assignment_controls_v2/COMPLETION.json",
+          "label": "Corrected synthetic control receipt"
+        },
+        {
+          "path": "results/hold_controls_v2_independent_review/review.json",
+          "label": "Independent source review and scope limits"
         }
       ],
       "description": "A stronger mathematical formulation with small controls; no actual cipher/key recovery.",
@@ -887,7 +899,7 @@
       "rule": "Emit D[p], reverse physical positions 0..p, then rotate right one; propagate exact consecutive-return paths and intersect per-occurrence supports into shared action domains.",
       "observed": "All six reset/equality policies retain nonempty domains; no contradiction or complete key. Extra suffix/prefix equalities add no meaningful further pruning under the tested priors.",
       "limits": "Domains are a necessary relaxation that allows repeated action variables to vary within a local path. Nonempty domains do not prove a simultaneous deck assignment.",
-      "next": "See the synchronous-pair design child. Build and validate complete pair reachability before expecting its stronger common-action constraint to prune Eye data.",
+      "next": "The synchronous-pair child records a completed 47-window ASCII-rank screen with no extra pruning. Require a new constraint or a demonstrated capability gain before repeating this local-window search.",
       "evidence": [
         {
           "path": "notes/PREFIX_RIGHT_RETURNS.md",
@@ -900,29 +912,98 @@
     {
       "id": "prefix-synchronous-pair-design",
       "parent": "prefix-right",
-      "title": "Track two labels under the same rank update",
+      "title": "Validate tracking two labels under the same rank update",
       "kind": "gate",
       "status": "calibration",
       "rule": "At each event, both card positions must follow the same prefix-reversal/right-rotation permutation and the observed emission constraints. Distinct labels stay at distinct positions.",
-      "observed": "Small physical updates preserve distinctness. A counterexample shows independent per-label actions can collide. A complete synchronous pair propagator has not yet been validated on Eye streams.",
-      "limits": "The demo covers 10,944 literal update applications across 2,736 prefixes, plus one-step pair invariants. It does not implement the proposed multi-event propagator or demonstrate Eye pruning, full-key consistency or plaintext.",
-      "next": "Implement bounded pair reachability and compare it with complete physical-deck enumeration on small fixtures before an actual screen.",
+      "observed": "A complete bounded pair-position propagator now passes 49 independent tiny comparisons. It is stronger than the one-card fixed point on 4,384 of 10,508 larger tiny controls; 1,336 strict cases have the enclosing-window shape used below. All 24 selected 83-card planted windows retain their planted positions and ranks.",
+      "limits": "The 83-card calibration selected windows only from a repeated-rank prefix, not the random tail. Tiny controls demonstrate the pair relaxation, not a full-key solver. This validation node is separate from the actual Eye outcomes below.",
+      "next": "The current Eye menu is recorded below. Do not rerun it solely with a larger cap; first demonstrate a constraint that addresses the missing consistency between windows.",
       "evidence": [
         {
-          "path": "results/prefix_common_key_design_v1/design.json",
-          "label": "Synchronous pair design"
+          "path": "notes/PREFIX_PAIR_WINDOWS.md",
+          "label": "Pair model, controls, repairs and actual outcomes"
         },
         {
-          "path": "results/prefix_common_key_design_v1/attempt_04/COMPLETION.json",
-          "label": "Corrected synthetic controls"
+          "path": "results/prefix_pair_independent_v1/COMPLETION.json",
+          "label": "Independent tiny pair oracle"
         },
         {
-          "path": "results/structural_designs_review_v1/review.json",
-          "label": "Independent design limitations and count corrections"
+          "path": "results/prefix_pair_window_strictness_v1/result.json",
+          "label": "10,508 pair-versus-unary comparisons"
+        },
+        {
+          "path": "results/prefix_pair_window_strictness_v1/scope_check.json",
+          "label": "Post-run enclosing-window scope check"
+        },
+        {
+          "path": "results/prefix_pair_window_enclosing_v1/COMPLETION.json",
+          "label": "Limited 83-card plant calibration"
         }
       ],
-      "description": "A prospective common-action constraint, distinct from independent one-card return supports.",
-      "focus": true
+      "description": "Exact local reachability for two distinct tracked cards under a shared action at each event, compared on the same final domains with two independent one-card filters."
+    },
+    {
+      "id": "prefix-pair-ascii-windows",
+      "parent": "prefix-synchronous-pair-design",
+      "title": "47 ASCII-rank windows: no additional pruning",
+      "kind": "test",
+      "status": "compatible",
+      "branch": "Ranks {0, 33..58}",
+      "rule": "For the declared 83-card prefix-reversal/right-rotation model, test all 47 first-eight windows of enclosing span <=12 formed by consecutive returns of two distinct labels. First reach a two-one-card fixed point, then compute exact pair supports on those same rank domains. Allow ranks {0,33..58}; after the first event of each body, equal adjacent emissions require rank 1 and unequal emissions exclude it.",
+      "observed": "All 47 windows retain nonempty pair supports, with zero additional rank values removed beyond the one-card fixed point. An independent implementation reproduced all 47 unary fixed points, initial-pair supports and per-event rank supports.",
+      "limits": "Each window permits its own arbitrary distinct starting positions. Other labels are anonymous except for not emitting the two tracked cards. No common full deck, shared reset, plaintext equality or consistency between windows is enforced. The first eight bodies are extensively reused; markers and the ninth are omitted. Local feasibility does not establish the full cipher or a plaintext.",
+      "next": "Treat this local screen as completed. A further experiment needs a new consistency constraint with demonstrated discriminating power, rather than another pass through these windows.",
+      "description": "A completed necessary-condition test that supplied no new pruning or key.",
+      "evidence": [
+        {
+          "path": "results/prefix_pair_eye_screen_v1/STARTED.json",
+          "label": "Frozen model, input digest, sources and limits"
+        },
+        {
+          "path": "results/prefix_pair_eye_screen_v1/ASCII32/result.json",
+          "label": "Completed 47-window result"
+        },
+        {
+          "path": "results/prefix_pair_eye_independent_v1/result.json",
+          "label": "Independent actual replay and accounting"
+        },
+        {
+          "path": "notes/PREFIX_PAIR_WINDOWS.md",
+          "label": "Interpretation and provenance"
+        }
+      ]
+    },
+    {
+      "id": "prefix-pair-all83-windows",
+      "parent": "prefix-synchronous-pair-design",
+      "title": "All-rank windows: 13 feasible, 34 unresolved",
+      "kind": "test",
+      "status": "inconclusive",
+      "branch": "Ranks 0..82",
+      "rule": "For the declared 83-card prefix-reversal/right-rotation model, test all 47 first-eight windows of enclosing span <=12 formed by consecutive returns of two distinct labels. First reach a two-one-card fixed point, then compute exact pair supports on those same rank domains. Allow all ranks 0..82 with the same adjacent-emission rule; cap each window at 2,000,000 transitions and the whole prior at 60 seconds.",
+      "observed": "Of 47 selected windows, 13 completed with nonempty supports and no additional rank cuts; 28 returned UNKNOWN at the transition cap, and 6 were unprocessed when the process cap fired. Independent accounting checked all 41 saved rows and the discarded partial supports.",
+      "limits": "Each window permits its own arbitrary distinct starting positions. Other labels are anonymous except for not emitting the two tracked cards. No common full deck, shared reset, plaintext equality or consistency between windows is enforced. The first eight bodies are extensively reused; markers and the ninth are omitted. The 28 capped and 6 unprocessed cases are unresolved. The independent audit recomputed ASCII-rank supports, but checked saved records/accounting only for this unrestricted prior.",
+      "next": "Preserve the capped records. Do not treat the 41 saved rows as 41 solved cases or increase the cap without a new demonstrated solver gain.",
+      "description": "An incomplete screen; no exclusion, complete key or plaintext follows.",
+      "evidence": [
+        {
+          "path": "results/prefix_pair_eye_screen_v1/STARTED.json",
+          "label": "Frozen menu and caps"
+        },
+        {
+          "path": "results/prefix_pair_eye_screen_v1/COMPLETION.json",
+          "label": "Process timeout receipt"
+        },
+        {
+          "path": "results/prefix_pair_eye_independent_v1/COMPLETION.json",
+          "label": "Independent saved-row and cap accounting"
+        },
+        {
+          "path": "notes/PREFIX_PAIR_WINDOWS.md",
+          "label": "Interpretation and provenance"
+        }
+      ]
     },
     {
       "id": "prefix-history",

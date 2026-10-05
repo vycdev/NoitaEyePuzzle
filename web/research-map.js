@@ -20,7 +20,9 @@
       const matches = new Set();
       for (const node of data.nodes) {
         const haystack = [node.title, node.rule, node.observed, node.limits,
-          node.next, node.description, ...(node.tags || [])].join(' ').toLocaleLowerCase();
+          node.next, node.description, ...(node.tags || []),
+          ...(node.evidence || []).flatMap(item => [item.label, item.path])]
+          .join(' ').toLocaleLowerCase();
         const statusMatch = filter === 'all' ||
           (filter === 'unresolved' && !['observed', 'excluded'].includes(node.status)) ||
           (filter === 'excluded' && node.status === 'excluded') ||

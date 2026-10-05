@@ -1,0 +1,62 @@
+{
+  "status": "SYNTHETIC_CALIBRATION_COMPLETE",
+  "attempt": "02",
+  "frozen_harness_sha256": "576ff0b7b24ab450ca1068b0eba32d7f0450dc321344159a6e74dda685c91609",
+  "frozen_solver_sha256": "4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae",
+  "frozen_menu_sha256": "8660cb76b359175cac2f1e733ae2041ff327b96fd8ef32acce3781c53983d6b0",
+  "process_wall_limits_seconds": 60,
+  "child_outcomes": {
+    "ALL83": {
+      "status": "COMPLETE_SYNTHETIC",
+      "total_selected_windows_available": 80,
+      "selected_count": 12,
+      "solver_statuses": [
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "UNKNOWN_CAP",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "UNKNOWN_CAP",
+        "FEASIBLE_PAIR"
+      ],
+      "cap_count": 2,
+      "zero_windows": false,
+      "uncapped_positive_retention_failures": [],
+      "fixture": "results/prefix_pair_window_design_v1/runs/ALL83/ALL83_plant.json",
+      "window_results": "results/prefix_pair_window_design_v1/runs/ALL83/ALL83_window_results.json"
+    },
+    "ASCII32": {
+      "status": "COMPLETE_SYNTHETIC",
+      "total_selected_windows_available": 81,
+      "selected_count": 12,
+      "solver_statuses": [
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "UNKNOWN_CAP",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR"
+      ],
+      "cap_count": 1,
+      "zero_windows": false,
+      "uncapped_positive_retention_failures": [],
+      "fixture": "results/prefix_pair_window_design_v1/runs/ASCII32/ASCII32_plant.json",
+      "window_results": "results/prefix_pair_window_design_v1/runs/ASCII32/ASCII32_window_results.json"
+    }
+  },
+  "scope": "Synthetic calibration only; no actual data or source windows tested. Every uncapped selected window retained its planted starting pair and all planted ranks. UNKNOWN_CAP cases remain unknown, and no pair was labeled impossible due to a cap.",
+  "preservation": "Attempt 01 source and original freeze record are preserved separately with failure-before-fixture evidence.",
+  "selector_variant": "ATTEMPT_02_UNION_CARDINALITY",
+  "scope_warning": "This is the explicitly frozen attempt-02 menu: max_span checks cardinality of the union of the two return intervals. Root clarified that the intended use is maximum enclosing-window length max(e1,e2)-min(s1,s2)<=12. These synthetic outputs may include enclosing spans greater than 12 and are not the intended selector calibration; preserve only as a distinct variant. No corrected-selector rerun was started."
+}

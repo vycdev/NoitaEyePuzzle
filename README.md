@@ -75,9 +75,13 @@ inconclusive. The decision tree separates these actual outcomes from calibration
 The [overlapping-codeword bound](notes/OVERLAP_FAMILY_BOUND.md) now covers every
 fixed width and overlap: the independently checked connected adjacency graph
 excludes injective codewords whose overlap covers at least half their width.
-For smaller overlaps it gives an exact minimum alphabet size. Two additional
-stateful propagation designs have small synthetic controls, while a periodic
-shared-map proposal remains deferred after a model-scope correction.
+For smaller overlaps it gives an exact minimum alphabet size. The subsequent
+[two-card window screen](notes/PREFIX_PAIR_WINDOWS.md) found no extra pruning
+beyond the one-card fixed point in all 47 ASCII-rank windows, independently
+replayed. The unrestricted-rank screen remains incomplete: 13 feasible windows,
+28 transition-capped, and 6 unprocessed. Corrected cycle-assignment controls
+remain synthetic only, while a periodic shared-map proposal stays deferred
+after a model-scope correction.
 Independent follow-ups also exclude the joint phase/coordinate-permutation
 menu and a specified lag-2 plaintext-memory model. See the latest sections
 of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) for exact assumptions,

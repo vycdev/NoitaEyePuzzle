@@ -1,0 +1,19 @@
+{
+  "source_sha256": "8897b73f961dd59fd9593a7980e3747d45a28510f8dfb6d9b34f6121adaf8066",
+  "pair_source_sha256": "4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae",
+  "one_card_oracle": {
+    "seed": 2026100522,
+    "cases": 80,
+    "n": [
+      3,
+      4
+    ],
+    "length": [
+      1,
+      5
+    ],
+    "domains": "Each rank independently included with probability 1/2, including empty domains."
+  },
+  "strictness_menu": "All no-adjacent-repeat sequences: N3 lengths2..6 and N4 lengths2..5, pair(0,1), constant ALL or NO_RANK1 domains. Repeated one-card filtering to a fixed point before pair comparison; node cap100000.",
+  "criteria": "Literal one-card supports agree; pair supports contained in unary fixed point; any strictness is recorded, not required. Capped cases UNKNOWN. No Eye data."
+}

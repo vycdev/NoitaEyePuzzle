@@ -1,0 +1,107 @@
+{
+  "status": "SYNTHETIC_CALIBRATION_COMPLETE",
+  "source_sha256": "2b3d160e33ce05e601e8d6dec95a320060c3f55cbc002cff579b4c2ac9fa4a44",
+  "menu_sha256": "a8121e951c9a0b9192f8b68990f53b3802e68f782a84e073c5e337d669e6a5bc",
+  "solver_sha256": "4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae",
+  "selector_regression": "PASS: target enclosing span 8 excluded at max_span=4, included at max_span=8",
+  "child_process_limit_seconds": 60,
+  "results": {
+    "ALL83": {
+      "status": "COMPLETE_SYNTHETIC",
+      "available_windows": 57,
+      "selected": 12,
+      "statuses": [
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR"
+      ],
+      "cap_count": 0,
+      "zero_windows": false,
+      "window_spans": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        4,
+        6,
+        8,
+        10,
+        4,
+        6,
+        8
+      ],
+      "uncapped_retention_failures": [],
+      "plant_fixture": "results/prefix_pair_window_enclosing_v1/runs/ALL83/ALL83_plant.json",
+      "window_results_file": "results/prefix_pair_window_enclosing_v1/runs/ALL83/ALL83_window_results.json",
+      "plant_bodies": {
+        "body_a": {
+          "ciphertext_length": 32,
+          "rank_length": 32
+        },
+        "body_b": {
+          "ciphertext_length": 32,
+          "rank_length": 32
+        }
+      }
+    },
+    "ASCII32": {
+      "status": "COMPLETE_SYNTHETIC",
+      "available_windows": 55,
+      "selected": 12,
+      "statuses": [
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR",
+        "FEASIBLE_PAIR"
+      ],
+      "cap_count": 0,
+      "zero_windows": false,
+      "window_spans": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        4,
+        6,
+        8,
+        10,
+        4,
+        6,
+        8
+      ],
+      "uncapped_retention_failures": [],
+      "plant_fixture": "results/prefix_pair_window_enclosing_v1/runs/ASCII32/ASCII32_plant.json",
+      "window_results_file": "results/prefix_pair_window_enclosing_v1/runs/ASCII32/ASCII32_window_results.json",
+      "plant_bodies": {
+        "body_a": {
+          "ciphertext_length": 32,
+          "rank_length": 32
+        },
+        "body_b": {
+          "ciphertext_length": 32,
+          "rank_length": 32
+        }
+      }
+    }
+  },
+  "scope": "Synthetic-only. First lexicographic 12 windows per prior, independent all-distinct initial pair positions per window, local rank domains only; no actual Eye data. Every uncapped selected window retained planted start and all planted ranks; caps are UNKNOWN only."
+}

@@ -1,0 +1,12 @@
+﻿{
+ "status":"STARTED",
+ "input_path":"scratch/luna_first_eight_input_v1.json",
+ "input_expected_sha256_from_brief":"f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+ "producer_paths":{"started":"results/prefix_pair_eye_screen_v1/STARTED.json","completion":"results/prefix_pair_eye_screen_v1/COMPLETION.json","ASCII32":"results/prefix_pair_eye_screen_v1/ASCII32/00000.json..00046.json","ALL83":"results/prefix_pair_eye_screen_v1/ALL83/00000.json..00040.json","ALL83_log":"results/prefix_pair_eye_screen_v1/ALL83.log"},
+ "frozen_source_identities_from_producer_STARTED":{"pair_solver":"4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae","window_harness":"2b3d160e33ce05e601e8d6dec95a320060c3f55cbc002cff579b4c2ac9fa4a44","unary_baseline":"8897b73f961dd59fd9593a7980e3747d45a28510f8dfb6d9b34f6121adaf8066","driver":"9142e181b9536a9457c72b7ebb6a8a6f2c090eb8f5a259ae25ba77f406fa82eb"},
+ "fixed_menu":"Independently enumerate every within-body pair of consecutive-return intervals whose enclosing span is <=12, sorted by body/start/end/sorted pair. Require 47 windows per prior. For ASCII32 read exactly rows00000..00046, independently regenerate full-body-derived local domains and unary one-card fixed point, then compute exact pair supports with a fresh forward/backward algorithm over materialized position permutations; compare status, all ordered supported starts, every event-local rank support, and cut list. For ALL83 read only rows00000..00040 and ALL83 progress log, independently verify window/domain/unary identities, transition cap accounting, empty cap supports, finite support integrity, last log index40, and report unprocessed count; never continue the search.",
+ "decision":"Any mismatch is FAIL. ASCII32 completion count47 and zero extra cuts are independently verified. ALL83 completed rows count41 is bounded preservation only; unprocessed rows remain UNKNOWN under the process cap.",
+ "oracle_script":"results/prefix_pair_eye_independent_v1/audit.py",
+ "oracle_sha256":"64213c02472e78f2fc8684e37e466a52719eccecbb3ea6dc8b7e529ef1dca7f6",
+ "limits":"No ninth, raw, corpus, or private input. ASCII32 exact pair oracle is event-local pair-relaxation feasibility; it does not imply one common deck across different windows, shared-key consistency, or plaintext."
+}

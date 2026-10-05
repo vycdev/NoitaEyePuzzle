@@ -60,6 +60,10 @@ test('search returns a matching leaf and its ancestors, without unrelated leaves
   assert.ok(result.matches.has(target.id));
   for (const id of ancestorIds) assert.ok(result.visible.has(id), `ancestor ${id} remains visible`);
 
+  const evidenceOnly = model.search('HOMOPHONIC_NEWTON_SCREEN.md', 'all', new Set());
+  assert.ok(evidenceOnly.matches.has(target.id), 'evidence paths must be searchable');
+  for (const id of ancestorIds) assert.ok(evidenceOnly.visible.has(id), `evidence search retains ancestor ${id}`);
+
   const unrelatedLeaf = data.nodes.find(node => model.children.get(node.id).length === 0 &&
     node.id !== target.id && !ancestorIds.includes(node.id) && !result.matches.has(node.id));
   assert.ok(unrelatedLeaf, 'fixture must contain an unrelated leaf');

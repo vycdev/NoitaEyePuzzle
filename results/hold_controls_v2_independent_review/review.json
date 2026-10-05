@@ -1,0 +1,39 @@
+{
+  "schema": "hold-controls-v2-independent-source-review-v1",
+  "status": "PASS_WITH_SCOPE_LIMITS",
+  "review_mode": "Read-only source/result/hash review. No execution and no actual-data access.",
+  "freeze_integrity": {
+    "source": "results/hold_cycle_assignment_controls_v2/run_controls.py",
+    "expected_sha256": "fc906eef142e3819752fde465292ea51a22f1af914827cd14b18a2bbe915dea5",
+    "matches_STARTED": true,
+    "menu": "The STARTED.json itself contains the fixed cases, random count, seed, Python mode and time cap; its SHA-256 3fa7eb3d8e37814cef06e3c47528a8ff828d9e3466d84183f34f126e1b44362c matches COMPLETION.menu_sha256. No separate menu.json exists.",
+    "result_sha256": "a695b8ae18f57fd9a01eda28efc6de9f9cee5600c1ce5c5cbeffd6867d192305",
+    "matches_COMPLETION": true
+  },
+  "positive_control": {
+    "status": "ENFORCED_IN_SOURCE_AND_REPORTED",
+    "evidence": "run_controls.py requires (pscore,poracle)==(2,2) and raises otherwise. It explicitly checks each planted block has distinct addresses exactly 0..L-1; every label has a singleton residue set; each block's residue union has size one; and total planted witness support is exactly two. The result reports exact_min_support=2, oracle=2, upper bound=2, with the 2+4 partition and explicit addresses/residue unions for both blocks.",
+    "assessment": "The weak v1 guard called out in structural_designs_review_v1 is repaired in v2."
+  },
+  "negative_control": {
+    "status": "SCOPE_AND_COMPARATORS_DISTINCT",
+    "evidence": "The fixed all-singleton T_x={0}, six-label case requires exact/oracle support 6; the source checks the full tuple (6,6,1,4), separately identifying quantile/reuse relaxation 1 and four-heavy relaxation 4. Support <=5 is labeled excluded by the exact assignment calculation; support 6 compatible.",
+    "assessment": "This avoids conflating the quantile value 1 with the four-heavy bound 4; the exact-versus-four-heavy comparison is 6 versus 4."
+  },
+  "random_controls": {
+    "status": "PASS_REPORTED_AND_SOURCE_GUARDED",
+    "evidence": "Seed 20261005, 30 cases; check_case compares the optimized algorithm with direct partition/address enumeration and raises on any disagreement. STARTED specifies non-optimized Python and 60-second cap; COMPLETION reports 30/30 agreements and 0.0657 seconds."
+  },
+  "scope": "Entirely synthetic mathematical assignment controls. The source constructs sets of times and abstract cycle-address assignments; it does not simulate a physical full encoder/deck plant. No 82-label result, Eye exclusion, plaintext, or actual cipher recovery is claimed. This agrees with the prior structural review's scalability and actual-data caveats.",
+  "related_erratum": "The frozen corrected-window harness at results/prefix_pair_window_enclosing_v1/harness.py implements enclosing-span selection, but its select_windows docstring still says 'Qualification uses cardinality of the interval union'. The code uses max(e1,e2)-min(s1,s2), and the frozen fixed regression checks span4 rejection/span8 inclusion. Do not edit frozen source; the docstring is stale prose only.",
+  "prior_review_comparison": "results/structural_designs_review_v1/review.json flagged the old planted-positive guard (pscore>6 and pscore<0) and warned that 1 was the quantile baseline, not four-heavy. V2 directly enforces the exact support-2 oracle/witness and reports all three distinct comparator values.",
+  "files_read": [
+    "results/hold_cycle_assignment_controls_v2/STARTED.json",
+    "results/hold_cycle_assignment_controls_v2/run_controls.py",
+    "results/hold_cycle_assignment_controls_v2/result.json",
+    "results/hold_cycle_assignment_controls_v2/COMPLETION.json",
+    "results/structural_designs_review_v1/review.json",
+    "results/prefix_pair_window_enclosing_v1/harness.py"
+  ],
+  "not_accessed": "No Eye data, corpus, numeric archive, private fixture, or GUI. No source files edited."
+}

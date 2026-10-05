@@ -1,0 +1,19 @@
+{
+  "status": "PASS_WITH_SCOPE_LIMITS",
+  "reviewer": "/root/lazy_chain_audit",
+  "review_mode": "Source and documentation review against the current completed receipts; no new experiment or input access.",
+  "reviewed": [
+    "notes/PREFIX_PAIR_WINDOWS.md",
+    "data/research-map.json#prefix-synchronous-pair-design",
+    "data/research-map.json#prefix-pair-ascii-windows",
+    "data/research-map.json#prefix-pair-all83-windows",
+    "data/research-map.json#hold-exact-assignment-design"
+  ],
+  "finding": "No material correction. ASCII32 has 47 feasible windows and no extra cuts. ALL83 has 13 uncapped rows, 28 transition-capped rows and 6 unprocessed windows. The ALL83 independent audit is correctly limited to saved-row and cap accounting; it did not independently recompute the uncapped supports. Hold controls correctly state the exact support-2 witness and the distinct 1/4/6 negative-case comparisons.",
+  "ui_review": {
+    "reviewer": "/root/lazy_chain_continue",
+    "finding": "The source presents parent-child branches with kinds, rules, statuses, evidence, limits and next tests. Timeout and scoped-exclusion language are distinct. A discovered evidence-search omission was fixed in web/research-map.js and the existing search/ancestor test was extended.",
+    "validation": "node --test tests/test_research_map.cjs: 7/7 pass. Root rebuild and freshness checks pass for 66 nodes, 7 routes and 25 scoped exclusions.",
+    "limits": "Source and automated interaction checks; no visual browser inspection."
+  }
+}

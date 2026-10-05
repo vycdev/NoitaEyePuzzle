@@ -1,0 +1,24 @@
+{
+  "status": "PASS_SYNTHETIC_TINY_ORACLE",
+  "solver_sha256": "4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae",
+  "controls_sha256": "f58248996c89e93e3ca7bf37aafee13af5e5a9e057ea581455b59171208ac74b",
+  "menu_sha256": "9d8f419631fc966b0d3aea8edfe2b4a3a4c62d9a1c70455ea73f174c52ded767",
+  "result": {
+    "status": "PASS",
+    "seed": 20261005,
+    "random_bruteforce_cases": 180,
+    "positive_endpoint": "FEASIBLE_PAIR",
+    "negative_endpoint": "INFEASIBLE_PAIR",
+    "forced_cap": {
+      "status": "UNKNOWN_CAP",
+      "transition_count": 0,
+      "partial_support_discarded": true
+    },
+    "meaning": "Exact two-label synchronous relaxation agrees with literal enumeration of all initial ordered pairs and event-rank sequences on these tiny cases. This is not whole-deck feasibility."
+  },
+  "limits": [
+    "No Eye input or actual stream tested.",
+    "The relaxation omits cross-event shared-rank equality and cross-pair/global-deck consistency.",
+    "UNKNOWN_CAP is never an exclusion and returns no partial final supports."
+  ]
+}

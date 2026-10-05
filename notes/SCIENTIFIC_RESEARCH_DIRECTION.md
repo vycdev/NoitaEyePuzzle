@@ -39,12 +39,20 @@ distinction explicit. None of these reviews closes a broader branch.
 
 A subsequent mathematical pass produced a [whole-family overlap bound](OVERLAP_FAMILY_BOUND.md)
 with an independently verified first-eight graph certificate. This generalizes
-the earlier fixed-width tests; it does not identify the cipher. Separate
-all-label cycle-assignment and synchronous card-pair designs remain synthetic
-only. Their [independent review](../results/structural_designs_review_v1/review.json)
-records the control weaknesses and scalability gaps that must be addressed
-before actual-data use. The decoder-side shared-map proposal is deferred;
-its partial coloring demonstration is not a general rotor-cipher result.
+the earlier fixed-width tests; it does not identify the cipher. The subsequent
+[synchronous card-pair screen](PREFIX_PAIR_WINDOWS.md) completed all 47 local
+ASCII-rank windows, with no additional rank pruning over the one-card fixed
+point. An independent implementation reproduced all 47. The unrestricted-rank
+screen remains inconclusive: 13 feasible windows, 28 transition-capped and 6
+unprocessed at the process cap. This local filter is off the next-test shortlist;
+repeating it requires a new constraint or demonstrated capability gain.
+
+The all-label cycle-assignment positive guard was repaired and reviewed, but
+its controls remain abstract and small; no actual Eye bound was improved.
+Both the original [design review](../results/structural_designs_review_v1/review.json)
+and the [corrected-control review](../results/hold_controls_v2_independent_review/review.json)
+remain available. The decoder-side shared-map proposal is deferred; its partial
+coloring demonstration is not a general rotor-cipher result.
 
 **No plaintext, language or complete decoder has been identified.** The latest
 follow-up tested a corrected cumulative cube-state model: 15 command-assignment

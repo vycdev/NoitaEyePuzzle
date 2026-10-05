@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "window_count_each_prior": 47,
+  "ASCII32": {
+    "completed": 47,
+    "independent_pair_matches": 47,
+    "independent_unary_matches": 47,
+    "statuses": {
+      "FEASIBLE_PAIR": 47
+    },
+    "unary_exclusions": 0,
+    "additional_pair_cuts": 0
+  },
+  "ALL83": {
+    "completed_rows": 41,
+    "last_log_index": 40,
+    "logged_rows": 41,
+    "uncapped_rows": 13,
+    "transition_cap_rows": 28,
+    "unprocessed_windows": 6,
+    "log_status": "UNKNOWN_PROCESS_CAP",
+    "continuation": "NOT RUN"
+  },
+  "independent_methods": "Consecutive-occurrence enclosing-window enumeration; domains derived from full body positions; one-card exact forward/backward supports to fixed point; two-card exact pair-position forward DAG plus backward edge supports using materialized physical position permutations T_q (no candidate import).",
+  "scope": "Only first-eight projection. ASCII32 outputs independently recomputed; ALL83 saved completed rows/cap accounting only. No ninth/private/corpus or unfinished ALL83 windows."
+}

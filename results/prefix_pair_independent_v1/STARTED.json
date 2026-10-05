@@ -1,0 +1,13 @@
+﻿{
+ "status":"STARTED",
+ "candidate_path":"results/prefix_pair_solver_v1/solver.py",
+ "candidate_sha256":"4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae",
+ "frozen_candidate_copy":"results/prefix_pair_independent_v1/candidate_frozen.py",
+ "oracle_path":"results/prefix_pair_independent_v1/run_oracle.py",
+ "oracle_sha256":"0f41e33286006b86906ff0f32c3a4a5fe178d33880e22aee97200d54828dfee3",
+ "hypothesis":"The candidate returns exactly the same initial-pair support and per-event rank supports as literal full-deck enumeration for the specified two-label relaxation. Every physical full-deck path survives. Caps return UNKNOWN with no partial support claim.",
+ "fixed_menu":"8 deterministic fixtures: empty sequence; rank-1 boundary; repeated tracked events plus nontracked labels; unsorted ordered pair and forced multiple starts; arbitrary first rank with forced initial pair; excluded target rank; excluded nonemission equal to tracked position; N=2 alternating pair. Plus 40 deterministic random cases with n=2..4, sequence length0..4, arbitrary rank subsets (including empty), random ordered tracked pair, optionally random forced starts; seed681205. One separately seeded planted physical full-deck path (n4,length5,seed202606), checked against complete deck oracle and candidate supports. One explicit transition_cap=1 case must return UNKNOWN_CAP and empty supports.",
+ "oracle_semantics":"Brute-force every full permutation of n labels consistent with each initial position pair, every rank sequence in the event domains, simulate complete deck prefix reversal through q followed by right rotation, and enforce ciphertext equality iff the selected card is one of the tracked pair; all other labels are treated only as nonemissions (q differs from both tracked positions). Union event-local q values over complete paths; impose no cross-event q equality.",
+ "criteria":"PASS only if exact status, initial_pairs_supported, and every event rank_support match in all uncapped cases, the planted path's start/ranks are retained, and the cap has UNKNOWN_CAP with empty supports/partial_support_discarded=true.",
+ "scope":"Synthetic only; no actual Eye/input/corpus/private data. Total process limit60seconds."
+}

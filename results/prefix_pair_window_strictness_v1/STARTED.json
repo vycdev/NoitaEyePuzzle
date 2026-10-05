@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "scripts/prefix_pair_unary_baseline.py": "8897b73f961dd59fd9593a7980e3747d45a28510f8dfb6d9b34f6121adaf8066",
+    "results/prefix_pair_solver_v1/solver.py": "4a2349ec020e1b0a44bfaa686ff530a058ff458447325a5a7d286e0ce20998ae",
+    "results/prefix_pair_window_strictness_v1/run.py": "8c1b2c80af464ac2bcf5c8662e52a4e33ad15240626b028255abd9f087244421"
+  },
+  "reason": "Earlier short controls found strict reductions but none with both tracked labels occurring twice, which is required by the proposed actual window selector.",
+  "menu": "N4; all sequences of lengths6,7,8 with no adjacent repeats, containing at least two0 and two1; track(0,1). First-rank priors ALL or NO1; every later domain excludes1 due to no observed adjacent repeat. One-card fixed point followed by exact pair supports.",
+  "cap": 100000,
+  "seeds": null,
+  "criterion": "Pair supports must be subsets of the unary fixed point; count strict cases, do not require them; no caps promoted to conclusions. No Eye input."
+}

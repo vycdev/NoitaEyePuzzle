@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "cases": 10508,
+  "unary_exclusions": 0,
+  "caps": 0,
+  "strict_cases": 4384,
+  "strict_pair_exclusions": 0,
+  "first_strict": {
+    "cipher": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "prior": "ALL",
+    "unary": {
+      "status": "NONEMPTY_UNARY_FIXEDPOINT",
+      "domains": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "passes": 2
+    },
+    "pair": {
+      "status": "FEASIBLE_PAIR",
+      "initial_pairs_supported": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "transition_count": 52,
+      "transition_cap": 100000,
+      "partial_support_discarded": false
+    }
+  },
+  "scope": "Synthetic coverage of repeated tracked labels; no actual data."
+}

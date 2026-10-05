@@ -1,0 +1,2990 @@
+[
+  {
+    "n": 4,
+    "cipher": [
+      3
+    ],
+    "label": 0,
+    "domains": [
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      0,
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      1,
+      1,
+      1,
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [],
+      [],
+      [
+        0,
+        1,
+        2
+      ],
+      [],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      0
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      3,
+      0,
+      1,
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      2,
+      3,
+      3,
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      3,
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      2,
+      3,
+      2,
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      1,
+      0,
+      0,
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      []
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      3,
+      2,
+      2,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      0,
+      3
+    ],
+    "label": 3,
+    "domains": [
+      [
+        0,
+        1,
+        3
+      ],
+      [],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        3
+      ],
+      "rank_supports": [
+        [
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      2,
+      1
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1
+      ],
+      []
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      1
+    ],
+    "label": 3,
+    "domains": [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1
+    ],
+    "label": 3,
+    "domains": [
+      [
+        0,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2
+    ],
+    "label": 3,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      3,
+      2,
+      3
+    ],
+    "label": 3,
+    "domains": [
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      0
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      []
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      2,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      0,
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      3,
+      0,
+      1
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      1
+    ],
+    "label": 0,
+    "domains": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      2
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0
+      ],
+      "rank_supports": [
+        [
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      0,
+      0,
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1
+      ],
+      "rank_supports": [
+        [
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      1,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      2,
+      2,
+      1
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "label": 3,
+    "domains": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      0,
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0
+      ],
+      "rank_supports": [
+        [
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1,
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      1,
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        2
+      ],
+      "rank_supports": [
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1
+      ],
+      "rank_supports": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      3,
+      1
+    ],
+    "label": 3,
+    "domains": [
+      [
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0
+      ],
+      "rank_supports": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      2
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      []
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      2,
+      1,
+      2,
+      2
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2,
+      0,
+      3,
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      1,
+      0
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      [],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      2,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1
+      ],
+      "rank_supports": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      1,
+      0
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2,
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      0,
+      0
+    ],
+    "label": 0,
+    "domains": [
+      [],
+      [],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      0,
+      2,
+      2,
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1
+      ],
+      "rank_supports": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      1,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      [],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      0,
+      3,
+      3,
+      3
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2,
+      3,
+      2,
+      2,
+      3
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [],
+      [],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      0,
+      0
+    ],
+    "label": 0,
+    "domains": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        2
+      ],
+      "rank_supports": [
+        [
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2
+      ],
+      "rank_supports": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1
+      ],
+      [],
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      1,
+      1,
+      3,
+      3
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1,
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      2,
+      2,
+      1,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1,
+      1,
+      2,
+      0
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2
+    ],
+    "label": 2,
+    "domains": [
+      []
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      0,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1
+      ],
+      "rank_supports": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      1
+    ],
+    "label": 1,
+    "domains": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1
+      ],
+      "rank_supports": [
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      3,
+      0,
+      2,
+      2
+    ],
+    "label": 3,
+    "domains": [
+      [
+        0
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2
+    ],
+    "label": 1,
+    "domains": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      2,
+      1,
+      1,
+      0
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        2
+      ],
+      [
+        2
+      ],
+      [],
+      []
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      0,
+      3,
+      2,
+      1,
+      3
+    ],
+    "label": 1,
+    "domains": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      3,
+      0
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        2,
+        3
+      ],
+      "rank_supports": [
+        [
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      1,
+      1,
+      0,
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [],
+      [
+        0,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [],
+      "rank_supports": [
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      1
+    ],
+    "label": 0,
+    "domains": [
+      [
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        2
+      ],
+      "rank_supports": [
+        [
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      0,
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        0,
+        1,
+        2
+      ],
+      "rank_supports": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "cipher": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "label": 0,
+    "domains": [
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        2
+      ],
+      "rank_supports": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "cipher": [
+      2
+    ],
+    "label": 2,
+    "domains": [
+      [
+        1,
+        3
+      ]
+    ],
+    "expected": {
+      "initial_positions": [
+        1,
+        3
+      ],
+      "rank_supports": [
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  }
+]

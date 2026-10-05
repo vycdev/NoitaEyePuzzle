@@ -1,0 +1,49 @@
+{
+  "status": "COMPLETED_BOUNDED_PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "date": "2026-10-05",
+  "turn_classification": "PROGRESS",
+  "actual_result": {
+    "model": "Local synchronous two-card prefix-reversal/right-rotation relaxation, arbitrary distinct start positions per window, compared against the two-one-card fixed point on identical rank domains.",
+    "scope": "First eight reused bodies, 914 labels, no markers or ninth; all 47 enclosing spans <=12 from pairs of consecutive-return intervals of distinct labels.",
+    "ASCII32": {
+      "allowed_ranks": "{0,33..58}",
+      "feasible": 47,
+      "transition_caps": 0,
+      "unprocessed": 0,
+      "additional_rank_cuts": 0,
+      "independent_recomputed_support_matches": 47
+    },
+    "ALL83": {
+      "allowed_ranks": "{0..82}",
+      "feasible": 13,
+      "transition_caps": 28,
+      "unprocessed": 6,
+      "additional_rank_cuts_in_finite_cases": 0,
+      "independent_scope": "Saved-record and cap accounting only; no unfinished case continued."
+    },
+    "caps": "2,000,000 transitions per pair window; 60 seconds per prior process.",
+    "audit": "results/prefix_pair_eye_independent_v1/COMPLETION.json",
+    "limits": "No cross-window/global-deck consistency, guessed-plaintext equality or full key. Nonempty relaxation is not a solution. Caps are UNKNOWN. No new Eye exclusion or plaintext."
+  },
+  "controls": {
+    "pair_oracles": "180 producer tiny comparisons; 49 independent literal-deck comparisons; forced-cap support discard checked.",
+    "unary_and_strictness": "80 literal one-card comparisons. Initial 1,332 comparisons find 162 strict pair improvements but lack two occurrences of each tracked label. New 10,508-case repeated-label menu finds 4,384 strict improvements; post-run deterministic scope check qualifies 1,336 as whole enclosing windows.",
+    "scale": "24 selected 83-card planted windows, all uncapped and retaining planted positions/ranks. All selected windows lie in the repeated-rank prefix; not a random-tail or full-body calibration.",
+    "hold": "V2 enforces exact positive score/oracle/witness 2; negative quantile 1, four-heavy 4, exact 6 kept distinct; 30 random oracle agreements. Independent source review only; no physical full encoder plant or improved 82-label Eye bound."
+  },
+  "preserved_corrections": [
+    "Original union-cardinality window variant and failed import retained. Corrected enclosing-span variant has new source/menu/output and span4/span8 regression; stale frozen docstring explicitly documented.",
+    "Pre-run driver review retained. Before actual input access, corrected unary-versus-pair contradiction attribution, strictness-count gates, unary digest pin and scale-source binding. Actual STARTED records final driver SHA9142e181b9536a9457c72b7ebb6a8a6f2c090eb8f5a259ae25ba77f406fa82eb."
+  ],
+  "map": {
+    "path": "research-map.html",
+    "nodes": 66,
+    "routes": 7,
+    "scoped_exclusions": 25,
+    "checks": "Build and freshness PASS; seven Node checks PASS. Evidence paths/labels now searchable. No GUI rendering claimed."
+  },
+  "next": "Review surviving routes for a different falsifiable prediction. Further pair work needs a new consistency constraint or demonstrated capability gain; do not replay these windows, expand the cap alone, or reopen closed source screens. Hold assignment still needs physical calibration and scalable bounds.",
+  "running": [],
+  "reproduction": "Exact original source/result bytes are in original_text_bytes.tar.gz. Restore them in an isolated workspace if checkout LF normalization changes receipt digests. The isolated first-eight input and brief were previously preserved in results/feedback_fractionation_followup_v1; never open the private Finnish fixture. Fresh output directories are required for any justified future experiment."
+}

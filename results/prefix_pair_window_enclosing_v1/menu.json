@@ -1,0 +1,54 @@
+{
+  "purpose": "Synthetic-only local-window calibration for frozen synchronous pair solver; corrected enclosing-window selector.",
+  "selector": {
+    "interval": "[first occurrence, next consecutive occurrence + 1)",
+    "pairing": "Two intervals in same body only, distinct labels; nested/disjoint/interleaved; unique sorted (body,min_start,max_end,pair) tuples.",
+    "span": "Require enclosing window length max(e1,e2)-min(s1,s2) <= max_span (12).",
+    "fixed_regression": {
+      "body": [
+        0,
+        0,
+        9,
+        9,
+        9,
+        9,
+        1,
+        1
+      ],
+      "target": [
+        "regression",
+        0,
+        8,
+        [
+          0,
+          1
+        ]
+      ],
+      "max_span_4": "reject target window",
+      "max_span_8": "allow target window"
+    }
+  },
+  "rank_priors": {
+    "ALL83": "0..82",
+    "ASCII32": "{0,33..58}"
+  },
+  "event_domains": "At global body index 0 use selected rank book. At later i, if c[i]==c[i-1], use {1}; otherwise selected book minus 1. No motif/suffix equality.",
+  "plant": {
+    "N": 83,
+    "two_bodies_each_prior": true,
+    "body_length": 32,
+    "deck": "Shuffle 0..82 using random.Random(2026100521); reset same deck at each body.",
+    "ranks": "Each body gets 12 rank-33 actions followed by 20 draws uniform from the selected prior rank book excluding 1, using fixed seed 2026100521."
+  },
+  "solve": {
+    "first_windows": 12,
+    "order": "Lexicographic sorted windows",
+    "initial_positions": "All ordered distinct pair positions per independent window",
+    "transition_cap_each": 2000000,
+    "process_limit_seconds_each_prior": 60,
+    "cap": "UNKNOWN_CAP, never exclusion; discard partial supports.",
+    "positive_check": "On every uncapped selected window, planted start pair and every planted rank must be retained."
+  },
+  "scope": "Synthetic only. No actual Eye input, corpus, numeric archive, or private fixture.",
+  "solver_path": "results/prefix_pair_solver_v1/solver.py"
+}
