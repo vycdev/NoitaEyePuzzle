@@ -1,0 +1,47 @@
+{
+  "schema": "hold-assignment-bound-independent-review-v1",
+  "status": "MATHEMATICS_AND_TINY_ORACLE_PASS_WITH_INTEGRATION_LIMIT",
+  "review_mode": "Independent source/report review plus exhaustive synthetic-only tiny oracle. No actual Eye data or external inputs accessed.",
+  "mathematical_audit": {
+    "cauchy_bound": "PASS. For each cycle assignment, I=sum_r c_r. Sum_r c_r^2 = I+2*sum_pair intersection_pair. Each actual pair has a nonzero relative translation because addresses are distinct; its intersection is at most the maximum m_xy over all nonzero shifts. Thus actual square-sum denominator <= I+2*sum m_xy, and |union| >= ceil(I^2/upper_denominator). max with the largest individual residue-set size is also sound.",
+    "cycle_dp": "PASS. Every designated label is assigned once through the subset mask. A cycle of length L containing h designated labels must have L>=h. The pair floor and the q-th smallest residue-set cardinality among the non-designated labels (q=L-h) are both lower bounds on that cycle's union, so max is safe. Reusing non-designated labels between relaxed cycles weakens but cannot raise the result above a realizable exact assignment. Summing cycle floors and minimizing over all admissible cycle lengths/subsets is therefore a sound global lower bound.",
+    "unsafe_pruning": "No unsafe pruning found in the reviewed source. The subset DP only omits impossible h>L or q>number-of-rest choices and otherwise minimizes all designated subsets/cycle lengths. Python integer arithmetic avoids numeric rounding in the Cauchy ceil."
+  },
+  "independent_validation": {
+    "artifact": "results/hold_assignment_bound_independent_v1/COMPLETION.json",
+    "source": "results/hold_assignment_bound_independent_v1/audit.py",
+    "status": "PASS",
+    "cases": 2800,
+    "event_set_domain": "For every n=1..4, independently assign each label any nonempty subset of {0,1,2}.",
+    "oracle": "Enumerated all set partitions and injective cycle-relative addresses directly, fixing one address only as rotational gauge.",
+    "pair_floor_checks": 108983,
+    "dp_comparisons": 5600,
+    "designated_counts": [
+      2,
+      8
+    ],
+    "scope": "Exhaustive in the stated tiny event-set domain; not a proof for all inputs and not an actual-data run."
+  },
+  "producer_controls_review": {
+    "source_hashes": "Producer source, STARTED, result and COMPLETION hashes match their receipts.",
+    "reported_synthetic_cases": "The fixed N=12 singleton example reports B8=8 vs four-heavy=4 and exact optimum12; N=6 reports B8=exact6; N=82 singleton profile reports B8=8 with 20,224 DP entries/19,199 cost entries. The source has explicit guards for each displayed expected result. Twenty random N=2..6 cases require the new bound not exceed exact_small."
+  },
+  "runtime_and_scope": {
+    "N82": "The 6.277-second completion is a single sparse singleton-time profile. DESIGN.md explicitly says this checks computational shape, not realistic data performance. It does not establish arbitrary dense-T_x runtime at N=82.",
+    "complexity": "The pair floor is polynomial for a fixed cycle subset/length; the DP enumerates subsets of the designated labels and is exponential if designated_count is scaled. With the fixed default of eight designated labels, the state factor is bounded, while length/time-set density still affects cost.",
+    "integration_gap": "DESIGN.md says the final safe combined score is max(existing_four_heavy_score, pairwise_designated_score), but bound_design.py computes and returns only the new pairwise bound. This is not an unsoundness in the new bound; callers must actually take the max if they want the combined score."
+  },
+  "full_physical_plant": "None is claimed. Both producer and independent control use abstract event-time sets/cycle address assignments; there is no literal full encoder/deck simulation or Eye conclusion.",
+  "files_read": [
+    "results/hold_assignment_bound_design_v1/DESIGN.md",
+    "results/hold_assignment_bound_design_v1/STARTED.json",
+    "results/hold_assignment_bound_design_v1/bound_design.py",
+    "results/hold_assignment_bound_design_v1/result.json",
+    "results/hold_assignment_bound_design_v1/COMPLETION.json",
+    "results/hold_assignment_bound_independent_v1/STARTED.json",
+    "results/hold_assignment_bound_independent_v1/menu.json",
+    "results/hold_assignment_bound_independent_v1/audit.py",
+    "results/hold_assignment_bound_independent_v1/COMPLETION.json"
+  ],
+  "not_accessed": "No raw/snapshot/ninth input, private fixture, actual source data, numeric archive, corpus, or GUI. Producer files were not modified."
+}

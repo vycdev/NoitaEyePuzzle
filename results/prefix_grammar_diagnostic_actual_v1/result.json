@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETE",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "completed_replicates": 1999,
+  "rejection_failure": null,
+  "elapsed_seconds": 2.5940000000009604,
+  "observed_parse_count": 4,
+  "observed_full_coverage_count": 4,
+  "inference": {
+    "parse_count": {
+      "observed": 4,
+      "null_histogram": {
+        "0": 1677,
+        "1": 296,
+        "2": 25,
+        "3": 1
+      },
+      "at_least_observed": 0,
+      "replicates": 1999,
+      "plus_one_upper_tail_fraction": 0.0005,
+      "wilson_95_interval_for_null_exceedance_probability": [
+        1.0842021724855044e-19,
+        0.0019180044450228424
+      ]
+    },
+    "full_coverage_count": {
+      "observed": 4,
+      "null_histogram": {
+        "0": 1719,
+        "1": 264,
+        "2": 15,
+        "3": 1
+      },
+      "at_least_observed": 0,
+      "replicates": 1999,
+      "plus_one_upper_tail_fraction": 0.0005,
+      "wilson_95_interval_for_null_exceedance_probability": [
+        1.0842021724855044e-19,
+        0.0019180044450228424
+      ]
+    }
+  },
+  "scope": "Null preserves lengths, exact per-body label counts, canonical digits and no adjacent equal labels. It does not preserve cross-body motifs, endpoints or longer serial dependence. The first eight have been extensively reused; markers and ninth omitted."
+}

@@ -1,0 +1,45 @@
+{
+  "mode": "actual",
+  "source_sha256": "87678dcc4cb36d93186d06978fbda5841bbcc07ea0e122fd6c653817bc0c9960",
+  "settings": {
+    "menu": "All 25 ordered quinary escape pairs, each forward and whole-digit-stream reversed; start/end at a codeword boundary.",
+    "primary_statistic": "Number of the 50 settings that consume all eight bodies and jointly use all 29 leaves.",
+    "secondary_statistic": "Number consuming all eight bodies, irrespective of pooled leaf coverage (the historical parse selection criterion).",
+    "null": "Independently permute each body exact canonical-trigram multiset, conditional on no adjacent equal trigrams; rejection sampling independently per body.",
+    "replicates": 1999,
+    "seed": 2026100542,
+    "max_draws_per_body": 1000,
+    "soft_wall_seconds": 50,
+    "suffix_diagnostic": "For each actual parse survivor and body, shortest digit suffix whose DFA transition map sends all four states to boundary B; no fitted short-tail cutoff.",
+    "decision": "Retrospective family-specific diagnostic, not a cipher probability, independent validation set, language test or exclusion. Any runtime/rejection cap is UNKNOWN; no inferential summary for a partial null sample.",
+    "limitations": "Null preserves lengths, exact per-body label counts, canonical digits and no adjacent equal labels. It does not preserve cross-body motifs, endpoints or longer serial dependence. The first eight have been extensively reused; markers and ninth omitted."
+  },
+  "control_menu": {
+    "enumerate_word_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "alphabet": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "all_escapes": 25,
+    "all_dfa_starts": 4,
+    "suffix_random_cases": 120,
+    "seed": 2026100541,
+    "conditional_permutation_body": [
+      0,
+      0,
+      1,
+      2
+    ]
+  },
+  "input_expected_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "control_receipt_sha256": "58cb2ed064b0706024284fbbd8a182c811f658ec932edbc16db1e01d8b40c293"
+}

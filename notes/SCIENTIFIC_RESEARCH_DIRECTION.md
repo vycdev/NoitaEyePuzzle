@@ -13,6 +13,15 @@ a bounded variant fails. A changed premise creates a new variant rather than
 silently overwriting a previous result. Do not turn a cap into an exclusion,
 or a synthetic recovery into evidence of an Eye decoding.
 
+The [prefix-grammar boundary diagnostic](PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md)
+now explains why the four complete parses survive: their completion depends
+only on the first 1 to 7 original body trigrams. An independent implementation
+replayed 3,998 conditional controls and all minimal boundary certificates.
+Preserving the first seven trigrams reproduces the full-leaf selection
+criterion in 1,992 of 1,999 controls. This is an explicitly adaptive explanation,
+not a new blind test or a general exclusion. The branch is off the shortlist
+until it supplies a prediction about the interiors or a concrete semantic rule.
+
 Review the open routes before allocating another batch of work. A repeated
 search needs a new structural prediction or demonstrated capability gain;
 changing language or increasing a cap alone is not progress. The map is a
@@ -47,14 +56,23 @@ screen remains inconclusive: 13 feasible windows, 28 transition-capped and 6
 unprocessed at the process cap. This local filter is off the next-test shortlist;
 repeating it requires a new constraint or demonstrated capability gain.
 
-The all-label cycle-assignment positive guard was repaired and reviewed, but
-its controls remain abstract and small; no actual Eye bound was improved.
+The full all-label cycle-assignment solver's positive guard was repaired and
+reviewed; that exact solver's controls remain abstract and small.
 Both the original [design review](../results/structural_designs_review_v1/review.json)
 and the [corrected-control review](../results/hold_controls_v2_independent_review/review.json)
-remain available. The decoder-side shared-map proposal is deferred; its partial
-coloring demonstration is not a general rotor-cipher result.
+remain available. A separate [eight-designated-label relaxation](HOLD_ASSIGNMENT_PAIR_BOUND.md)
+has now passed independent exhaustive tiny checks and an 83-card physical
+control. Its first-eight screen covers all 83 holds with no UNKNOWN cases:
+82 valid bounds and one forbidden hold. An independent implementation certifies
+at least 20 code positions for every valid hold, excluding support sizes at
+most 19 within the fixed-hold, common-reset, arbitrary-base model. The producer's
+same-input comparison is 17 to 20; the historical all-nine bound of 18 used a
+different input. The relaxation still permits reuse of nondesignated labels
+between cycles. It supplies no feasible key; 27-position models remain open.
+The decoder-side shared-map proposal is deferred; its partial coloring
+demonstration is not a general rotor-cipher result.
 
-**No plaintext, language or complete decoder has been identified.** The latest
+**No plaintext, language or complete decoder has been identified.** An earlier
 follow-up tested a corrected cumulative cube-state model: 15 command-assignment
 classes, two physical reading directions, and English, Finnish and Latin.
 All nine constructed state-map controls recovered fitted keys and withheld

@@ -1,0 +1,21 @@
+﻿{
+    "status":  "PASS_WITH_SCOPE_CAVEATS",
+    "reviewed_source":  "scripts/prefix_grammar_diagnostic.py",
+    "source_sha256":  "87678dcc4cb36d93186d06978fbda5841bbcc07ea0e122fd6c653817bc0c9960",
+    "controls_receipt":  "results/prefix_grammar_diagnostic_controls_v1/COMPLETION.json",
+    "controls_status":  "PASS",
+    "findings":  [
+                     "Full 50-setting menu and whole-digit-stream reverse are implemented correctly via reversed labels plus reversed per-label digits. DFA block transitions are checked against a literal parser across all labels and both directions.",
+                     "Observed primary statistic is full parse across all eight AND pooled 29-leaf coverage; secondary parse_count captures all-eight parse-only. The null recomputes both over the full fixed menu.",
+                     "Per-body uniform permutation followed by rejection on no-adjacent-equal gives the conditional order null, assuming standard uniform shuffle; independent body rejection factorizes. Exact per-body compositions, lengths, and the conditioning event are preserved.",
+                     "Shortest suffix is tested incrementally from the right and returns the first boundary-synchronizing length; non-B synchronizers do not qualify.",
+                     "STARTED is created before actual input bytes are read/hashed; the exact expected digest is parsed from the permitted brief. Exclusive output and receipt/hash checks gate actual mode. Any rejection/time cap suppresses inference."
+                 ],
+    "caveats":  [
+                    "Result supports only retrospective calibration within this preselected 50-setting grammar family; it is not global significance, a cipher probability, or independent validation.",
+                    "Null does not preserve endpoints, cross-body patterns, or longer serial dependence; report as an explicitly conditional reference distribution.",
+                    "The no-adjacent condition is treated as a conditioning event because it is documented for the isolated snapshot; source code rejects actual mode if any body violates it.",
+                    "No actual input or numeric actual-result archive was read or hashed during this review."
+                ],
+    "recommendation":  "Actual run may proceed on frozen source. Preserve all null records and report UNKNOWN with no inference if any cap prevents all 1999 replicates."
+}

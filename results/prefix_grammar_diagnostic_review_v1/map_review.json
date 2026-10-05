@@ -1,0 +1,17 @@
+﻿{
+    "status":  "PASS",
+    "reviewed":  [
+                     "notes/PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md",
+                     "data/research-map.json nodes prefix-grammar and prefix-grammar-boundary-diagnostic"
+                 ],
+    "verified_against":  "results/prefix_grammar_diagnostic_independent_v5/result.json and COMPLETION.json",
+    "findings":  [
+                     "Counts and selection framing match the independent replay: whole-body null has zero of 1,999 replicates with parse_count \u003e=4 or full-coverage_count \u003e=4; first-seven-fixed null has parse_count \u003e=4 in 1,999 and full coverage \u003e=4 in 1,992.",
+                     "Adaptive choice of seven is disclosed and correctly treated as an explanatory conditional comparison, not blind validation or cipher evidence. Grammar remains compatible; parsing alone is removed as a reason to prioritize it.",
+                     "The boundary argument is sound: all four original survivors shortest reversed-stream suffixes (3 to 21 digits) map every parser state to boundary. Reversal maps those suffixes to the original body beginnings, so fixing the maximum 21-digit/seven-trigram beginning guarantees those four parses independently of the remaining digits. Per-body minimal witnesses were independently checked.",
+                     "Internal codeword completeness explanation is accurate: all non-escape pairs consume two digits; escape consumes any third digit; only an incomplete terminal codeword can fail. Kraft sum 24/25+5/125=1 is accurate.",
+                     "No stale or overstated broad-family exclusion found; conditional null limitations and retrospective reuse are explicit."
+                 ],
+    "scope":  "Read-only documentation/map review; no actual input, numeric archive, or new trial accessed.",
+    "correction_needed":  false
+}

@@ -1,0 +1,9 @@
+﻿{
+ "status":"STARTED",
+ "hypothesis":"The single-escape greedy prefix parser has an exact four-state DFA. A message's parse-completion result is determined solely by a suffix only when that suffix maps every DFA state to boundary B; syncing to a partial state A/O/E is insufficient and yields an incomplete parse.",
+ "frozen_source":"results/prefix_grammar_discriminator_design_v1/dfa_controls.py",
+ "source_sha256":"2700177f10be56c15d82af264e577bfc9cf2aa32e51ac5553e7b7531d4896063",
+ "synthetic_menu":"For every one of 25 digit-pair escapes, exhaust every quinary stream of lengths0..5 (3906 streams), compare DFA acceptance from B with a separate direct pair/triple tokenizer, and compare shortest suffix-to-B with direct four-start state simulation. For each escape, find the lexicographically first suffix of length<=5 that synchronizes all four starts specifically to B, if any, and verify it completes parsing after every prefix of length<=4 (781 prefixes). Also detect nonboundary synchronizers and ensure they do not falsely count as complete-parse certificates.",
+ "criteria":"PASS iff all DFA/direct parse comparisons agree, all shortest suffix searches agree, every found boundary-synchronizing suffix completes after every bounded prefix, and no nonboundary synchronizer is counted as a complete-parse certificate.",
+ "scope":"Synthetic-only design validation. No actual message data, corpus, numeric result, private fixture, or raw input is accessed."
+}

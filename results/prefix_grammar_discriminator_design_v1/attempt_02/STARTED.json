@@ -1,0 +1,9 @@
+﻿{
+    "status":  "STARTED",
+    "hypothesis":  "Exact four-state DFA acceptance and suffix-to-boundary synchronization match direct greedy parser semantics.",
+    "frozen_source":  "results/prefix_grammar_discriminator_design_v1/attempt_02/dfa_controls.py",
+    "source_sha256":  "a82fe74f2ea99fb0f8dfaba06d1a671a045f3b225fc10681d0e8ed3980ad7917",
+    "synthetic_menu":  "For each 25 escape pairs, exhaust all quinary streams length 0..5 (3906 each), compare DFA and direct parser acceptance and shortest suffix-to-B. Find first suffix \u003c=5 mapping all four states to B and check it after every prefix \u003c=4; detect nonboundary synchronizers.",
+    "criteria":  "PASS iff all bounded comparisons agree and suffix checks hold.",
+    "scope":  "Synthetic DFA controls only; no actual messages or numeric results read."
+}

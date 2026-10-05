@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETE",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "completed_replicates": 1999,
+  "rejection_failure": null,
+  "observed_parse_count": 4,
+  "observed_full_coverage_count": 4,
+  "inference": {
+    "parse_count": {
+      "observed": 4,
+      "null_histogram": {
+        "4": 1553,
+        "5": 404,
+        "6": 41,
+        "7": 1
+      },
+      "at_least_observed": 1999,
+      "replicates": 1999,
+      "plus_one_upper_tail_fraction": 1.0,
+      "wilson_95_interval_for_null_exceedance_probability": [
+        0.9980819955549771,
+        1.0
+      ]
+    },
+    "full_coverage_count": {
+      "observed": 4,
+      "null_histogram": {
+        "3": 7,
+        "4": 1783,
+        "5": 194,
+        "6": 15
+      },
+      "at_least_observed": 1992,
+      "replicates": 1999,
+      "plus_one_upper_tail_fraction": 0.9965,
+      "wilson_95_interval_for_null_exceedance_probability": [
+        0.9927892073898718,
+        0.998302719161719
+      ]
+    }
+  },
+  "elapsed_seconds": 8.078999999999724,
+  "scope": "Isolated reused first8 only, no markers/ninth/private/corpus. Fixedprefix length is derived from previous observed outcomes. Null still discards longer serial and cross-body dependence."
+}

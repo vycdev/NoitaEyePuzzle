@@ -1,0 +1,16 @@
+{
+  "status": "DISPOSED_FROM_DECLARED_MODEL_AND_EXISTING_ALPHABET_FACTS",
+  "scope": "Analytical follow-up to the design review; no new Eye-data screen or parameter search.",
+  "comma_free": {
+    "declared_codebook": "Canonical triples for labels0..82, including000.",
+    "certificate": "Take both codewords as000. Their concatenation000000 contains000 at both shifted offsets. The declared codebook is therefore not comma-free; enumerating13,778 pairs/shifts is unnecessary.",
+    "limit": "Does not reject physically supplied triangle grouping or other codebooks/framing conventions."
+  },
+  "morse_run_bijection": {
+    "declared_property": "Every digit is always a mark-run or always a gap-run; successive runs must alternate classes.",
+    "certificate": "Any two equal adjacent digits violate this alternation under every bijection. Canonical label0 produces000; the previously verified first-eight support includes every label0..82. Whole-stream reversal preserves such a repeated-digit witness. The specific five-run bijection is already contradicted by this established alphabet fact.",
+    "evidence": "scripts/luna_breadth_verify.py records and checks first-eight phase-one support83; notes/LUNA_BREADTH_CHECKPOINT.md publishes that result.",
+    "limit": "This concerns only the declared serialized five-run model. It is not a general exclusion of Morse, historical codes or orientation-based transducers."
+  },
+  "next": "No new actual trial for these two versions; retain the design record and the direct certificates instead of promoting a large enumeration."
+}

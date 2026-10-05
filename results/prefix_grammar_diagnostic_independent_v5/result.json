@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "observed_parse_count": 4,
+  "observed_full_coverage_count": 4,
+  "minimal_suffix_witnesses_checked": 32,
+  "whole_body_null": {
+    "count": 1999,
+    "parse_histogram": {
+      "0": 1677,
+      "1": 296,
+      "2": 25,
+      "3": 1
+    },
+    "full_coverage_histogram": {
+      "0": 1719,
+      "1": 264,
+      "2": 15,
+      "3": 1
+    },
+    "parse_ge_observed": 0,
+    "full_ge_observed": 0
+  },
+  "fixed_prefix_tail_null": {
+    "count": 1999,
+    "parse_histogram": {
+      "4": 1553,
+      "5": 404,
+      "6": 41,
+      "7": 1
+    },
+    "full_coverage_histogram": {
+      "3": 7,
+      "4": 1783,
+      "5": 194,
+      "6": 15
+    },
+    "parse_ge_observed": 1999,
+    "full_ge_observed": 1992
+  },
+  "scope": "Independent regex recognizer + literal leaf decoding; retrospective reused first-eight diagnostic only."
+}

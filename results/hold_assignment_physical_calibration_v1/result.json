@@ -1,0 +1,102 @@
+﻿{
+    "status":  "PASS",
+    "seed":  20261005,
+    "model":  "synthetic common reset; emit selected card; swap fixed hold; apply one fixed permutation B fixing hold",
+    "physical_parameters":  {
+                                "size":  83,
+                                "physical_hold":  0,
+                                "gauged_hold":  21,
+                                "cycle_lengths":  [
+                                                      2,
+                                                      3,
+                                                      5,
+                                                      7,
+                                                      11,
+                                                      13,
+                                                      17,
+                                                      24
+                                                  ],
+                                "same_initial_deck_each_message":  true,
+                                "plaintext_support_size":  27,
+                                "message_count":  9,
+                                "body_lengths":  [
+                                                     114,
+                                                     114,
+                                                     114,
+                                                     114,
+                                                     114,
+                                                     114,
+                                                     114,
+                                                     114,
+                                                     115
+                                                 ],
+                                "body_event_count":  1027
+                            },
+    "known_key_checks":  {
+                             "encryption_same_reset_replays":  9,
+                             "literal_frame_address_recurrence_events":  1027,
+                             "observed_nonhold_labels":  82,
+                             "all_82_nonhold_labels_observed":  true,
+                             "true_cycle_support":  [
+                                                        {
+                                                            "cycle_length":  13,
+                                                            "planted_support":  3
+                                                        },
+                                                        {
+                                                            "cycle_length":  5,
+                                                            "planted_support":  1
+                                                        },
+                                                        {
+                                                            "cycle_length":  24,
+                                                            "planted_support":  8
+                                                        },
+                                                        {
+                                                            "cycle_length":  11,
+                                                            "planted_support":  1
+                                                        },
+                                                        {
+                                                            "cycle_length":  7,
+                                                            "planted_support":  3
+                                                        },
+                                                        {
+                                                            "cycle_length":  17,
+                                                            "planted_support":  9
+                                                        },
+                                                        {
+                                                            "cycle_length":  3,
+                                                            "planted_support":  1
+                                                        },
+                                                        {
+                                                            "cycle_length":  2,
+                                                            "planted_support":  1
+                                                        }
+                                                    ]
+                         },
+    "calibration":  {
+                        "new_pairwise_designated_bound":  15,
+                        "new_bound_metadata":  {
+                                                   "designated":  [
+                                                                      42,
+                                                                      49,
+                                                                      14,
+                                                                      64,
+                                                                      77,
+                                                                      74,
+                                                                      82,
+                                                                      59
+                                                                  ],
+                                                   "states":  20224,
+                                                   "cost_entries":  19199
+                                               },
+                        "old_four_heavy_bound":  12,
+                        "combined_max_if_computed_by_caller":  15,
+                        "known_plaintext_support":  27,
+                        "both_bounds_le_known_support":  true,
+                        "time_set_cardinality":  {
+                                                     "min":  1,
+                                                     "median":  11,
+                                                     "max":  23
+                                                 }
+                    },
+    "scope":  "synthetic only; all nine messages were generated from the frozen seed and physical model; no supplied actual input, private fixture, corpus, or ninth-body input was read"
+}

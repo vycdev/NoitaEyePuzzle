@@ -42,6 +42,14 @@
   "history": [
     {
       "date": "2026-10-05",
+      "summary": "A new fixed-hold support relaxation passes independent mathematical and physical controls. All 83 holds are accounted for on the first eight bodies; the independent audit certifies at least 20 code positions for every valid hold. Supports of 19 or fewer are excluded only within the declared model; 27-position models and the Eye plaintext remain unresolved."
+    },
+    {
+      "date": "2026-10-05",
+      "summary": "Independent replay shows the four prefix-grammar parses are guaranteed by the first 1 to 7 body trigrams. Keeping the first seven while shuffling the rest reproduces the full-leaf criterion in 1,992 of 1,999 controls; successful parsing is off the shortlist."
+    },
+    {
+      "date": "2026-10-05",
       "summary": "The independently replayed two-card ASCII-rank screen found no extra pruning in 47 windows. The all-rank screen remains incomplete: 13 feasible, 28 capped, 6 unprocessed. Corrected cycle-assignment controls remain synthetic only; no Eye plaintext."
     },
     {
@@ -318,7 +326,7 @@
       "kind": "route",
       "status": "open",
       "rule": "A grammar must consume complete streams under one fixed parsing/reset policy; character meanings must then be supplied independently.",
-      "observed": "Four of 50 quinary pair-prefix settings parse all eight bodies, reverse the complete digit stream, and use all 29 leaves. No character assignment or plaintext follows.",
+      "observed": "The four reversed prefix parses survive, but their completion is guaranteed by short original beginnings; boundary-conditioned shuffled controls reproduce the selection signal. No character assignment or plaintext follows.",
       "limits": "Syntactic compatibility is weak evidence. Several parsers can consume the same stream.",
       "next": "Require a fixed character assignment or an independently motivated operator before interpreting a parse.",
       "evidence": [
@@ -805,13 +813,17 @@
       "kind": "test",
       "status": "compatible",
       "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
-      "observed": "The four-heavy-label relaxation requires support >=18 for all allowed holds; it excludes supports <=17 but leaves 27-code models open. Fixed partitions 82, 41+41, 27+27+28 and 20+20+21+21 require 35–36.",
-      "limits": "Relaxation permits reuse of favorable nonheavy labels across cycles and is not a witness for a full base/key. It neither excludes a 27-code arbitrary partition nor recovers plaintext.",
-      "next": "See the exact-assignment design child. Its small controls do not update the old numerical Eye bound; production needs a scalable sound bound and physical known-key controls.",
+      "observed": "The first-eight eight-designated-label bound independently requires at least 20 code positions for every valid hold, excluding supports of 19 or fewer. A 27-position model remains open. The historical all-nine four-heavy bound was 18; selected fixed partitions required 35 to 36.",
+      "limits": "These necessary relaxations permit reuse of nondesignated labels between cycles and do not produce a base permutation, initial deck or plaintext. The new independent audit certifies the threshold 20, not exact values above it. Only the isolated, previously reused first eight bodies were tested.",
+      "next": "Require a new constraint that couples the remaining labels across cycles, with exact small controls and a physical plant. Repeating the completed 83-hold menu cannot resolve 27-position models.",
       "evidence": [
         {
           "path": "notes/GENERAL_ORBITS.md",
           "label": "GENERAL ORBITS"
+        },
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Stronger bound, model and independent checks"
         }
       ],
       "description": "Fixed hold with arbitrary base cycle partition",
@@ -825,8 +837,8 @@
       "status": "calibration",
       "rule": "For every cycle partition, assign each nonheld label exactly once to a distinct cycle address and sum exact unions of translated event-time residues. Minimize across all such assignments.",
       "observed": "The corrected controls require the exact support-2 positive witness, and separate the negative-case quantile bound 1, four-heavy bound 4 and exact optimum 6. Optimized and direct enumeration agree on 30 seeded small cases; a source review confirmed the repaired guards.",
-      "limits": "These are abstract cycle-address assignment controls, not a physical encoder plant. Exponential/factorial scaling is unresolved. No new 82-label Eye bound or plaintext was computed.",
-      "next": "Validate a literal physical plant and derive a scalable lower bound enforcing distinct assignments before applying this method to Eye data.",
+      "limits": "This full exact-assignment solver has abstract small controls only. Exponential/factorial scaling remains unresolved. The separately tested eight-designated-label relaxation does not solve the full assignment problem.",
+      "next": "Find a scalable sound constraint for nondesignated labels that demonstrably strengthens the reviewed eight-label relaxation; check it against exact small instances and physical known-key plants before another Eye experiment.",
       "evidence": [
         {
           "path": "results/hold_cycle_assignment_design_v1/DESIGN.md",
@@ -851,6 +863,70 @@
       ],
       "description": "A stronger mathematical formulation with small controls; no actual cipher/key recovery.",
       "focus": true
+    },
+    {
+      "id": "hold-eight-label-calibration",
+      "parent": "arbitrary-hold-base",
+      "title": "Eight distinct labels: pair bounds and physical controls",
+      "kind": "gate",
+      "status": "calibration",
+      "rule": "Designate eight labels by event-set size. Bound each cycle union using maximum pair intersections at nonzero relative shifts and the square-sum inequality. Assign each designated label exactly once across the cycle partition; combine with the old four-heavy bound on the same input.",
+      "observed": "Independent exhaustive checks cover 2,800 tiny event-set cases, 108,983 cycle floors and 5,600 global comparisons. A literal 83-card plant using 27 code positions gives pair bound 15 versus four-heavy 12; all 1,027 physical events and the frame recurrence pass independent replay. The cached implementation matches the reference on the physical plant and 20 abstract controls.",
+      "limits": "Pair maxima need not occur simultaneously, and nondesignated labels can be reused across relaxed cycles. This is a lower bound, not a full assignment or key-recovery solver. Synthetic controls do not identify an Eye mechanism.",
+      "next": "Controls support the bounded first-eight screen in the child node. Further tightening needs a new mathematical constraint, not more repetitions of these controls.",
+      "description": "A scalable necessary support relaxation with independent mathematical and literal physical checks.",
+      "evidence": [
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Derivation and control scope"
+        },
+        {
+          "path": "results/hold_assignment_bound_independent_v1/review.json",
+          "label": "Independent exhaustive tiny audit"
+        },
+        {
+          "path": "results/hold_assignment_physical_independent_v1/review.json",
+          "label": "Independent 83-card physical replay"
+        },
+        {
+          "path": "results/hold_assignment_bound_optimized_v1/COMPLETION.json",
+          "label": "Cached implementation equivalence"
+        }
+      ]
+    },
+    {
+      "id": "hold-support-at-most-19",
+      "parent": "hold-eight-label-calibration",
+      "title": "At most 19 code positions under the fixed-hold model",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Emit the selected card, swap with one fixed hold, then apply one shared arbitrary base permutation that fixes the hold. Every body resets to one common unknown initial deck. All bodies use one arbitrary shared support of at most 19 nonheld code positions. No repeated-plaintext motif assumptions.",
+      "observed": "All 83 holds are accounted for: hold 66 is forbidden by literal replay, and all 82 other holds independently need at least 20 code positions. There are no UNKNOWN holds. The producer reports 20 for 81 holds and 21 for hold 64; its fresh same-input four-heavy minimum is 17.",
+      "limits": "The independent program certifies the threshold 20, not the producer's exact value 21 or exact relaxation minimum. It checks reported four-heavy values for combination arithmetic without recomputing them. Only the isolated first eight bodies were used. No feasible 20-position key follows, and 27-position models remain open. This is not an exclusion of a language or script under arbitrary encoding.",
+      "next": "Close only this support-at-most-19 variant. To investigate larger supports, first demonstrate a stronger constraint or a solver that recovers a matched physical plant.",
+      "description": "An independently certified necessary support bound excludes only the complete model stated here.",
+      "evidence": [
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Assumptions, result and limits"
+        },
+        {
+          "path": "results/hold_assignment_first_eight_screen_v1/STARTED.json",
+          "label": "Frozen all-83-hold protocol"
+        },
+        {
+          "path": "results/hold_assignment_first_eight_screen_v1/completion.json",
+          "label": "Completed producer screen"
+        },
+        {
+          "path": "results/hold_assignment_actual_independent_v1/COMPLETION.json",
+          "label": "Independent all-hold threshold audit"
+        },
+        {
+          "path": "results/hold_assignment_actual_independent_v1/review.json",
+          "label": "Independent audit scope"
+        }
+      ]
     },
     {
       "id": "hold-suffix-equalities",
@@ -1358,17 +1434,50 @@
       "kind": "test",
       "status": "compatible",
       "rule": "Every complete digit stream must parse into ordinary length-two leaves or a length-three escape leaf without dangling digits.",
-      "observed": "Four of 50 settings parse all eight streams exactly, use all 29 leaves, and reverse the complete digit stream.",
-      "limits": "No character mapping or language follows from successful parsing.",
-      "next": "Use a fixed character-assignment hypothesis that predicts complete messages; compare against matched controls.",
+      "observed": "Four of 50 settings parse all eight streams, reverse the digit stream and use all 29 leaves. An independently replayed diagnostic shows their completion is guaranteed by the first 1 to 7 original body trigrams, regardless of the remainder.",
+      "limits": "No character map or language follows. The code accepts every internal digit sequence and can fail only on an unfinished final codeword. Boundary-conditioned shuffles reproduce the selection signal.",
+      "next": "Do not repeat language fitting because of complete parsing. Require an independently testable semantic rule or a prediction about the message interiors.",
       "evidence": [
         {
           "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
           "label": "LUNA BREADTH CHECKPOINT"
+        },
+        {
+          "path": "notes/PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md",
+          "label": "Boundary certificates and selection-matched controls"
         }
       ],
-      "description": "Pair-prefix grammar with one escape pair",
-      "focus": true
+      "description": "Pair-prefix grammar with one escape pair"
+    },
+    {
+      "id": "prefix-grammar-boundary-diagnostic",
+      "parent": "prefix-grammar",
+      "title": "Short beginnings explain the four complete parses",
+      "kind": "test",
+      "status": "observed",
+      "rule": "Evaluate the full 50-setting escape/direction menu, measuring all-eight parse completion and pooled 29-leaf coverage; preserve exact per-body trigram counts and no equal neighboring labels in the conditional null. Separately test the boundary certificate.",
+      "observed": "None of 1,999 whole-body shuffles match four full-coverage survivors. All four parsers have boundary-synchronizing suffixes of 3 to 21 digits, corresponding to the original first 1 to 7 trigrams. Fixing the first seven gives at least four complete parses in all 1,999 controls and at least four full-coverage parses in 1,992. All 3,998 records and 32 minimal suffix witnesses were independently reproduced.",
+      "limits": "Keeping the first seven trigrams is an explicitly adaptive condition chosen after the earlier diagnostic. These are retrospective conditional comparisons on reused data, not global significance or probabilities of a cipher. The model remains compatible; the short beginnings themselves are not decoded.",
+      "next": "Remove complete parsing as a reason to prioritize this grammar. Another experiment must distinguish message interiors or supply a concrete semantic mechanism.",
+      "description": "A necessary-condition diagnostic showing why apparent full-stream parse success can come from short boundary patterns.",
+      "evidence": [
+        {
+          "path": "notes/PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md",
+          "label": "Model, exact boundary proof and interpretation"
+        },
+        {
+          "path": "results/prefix_grammar_diagnostic_actual_v1/result.json",
+          "label": "Whole-body conditional null"
+        },
+        {
+          "path": "results/prefix_grammar_boundary_diagnostic_actual_v1/result.json",
+          "label": "First-seven-fixed explanatory null"
+        },
+        {
+          "path": "results/prefix_grammar_diagnostic_independent_v5/COMPLETION.json",
+          "label": "Independent actual audit"
+        }
+      ]
     },
     {
       "id": "grammar-language",

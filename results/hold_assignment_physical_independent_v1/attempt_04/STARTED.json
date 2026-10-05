@@ -1,0 +1,47 @@
+﻿{
+    "checks":  [
+                   "literal emit/swap/B replay",
+                   "hold-only frame extraction",
+                   "iterate gauged T_x to known decoded coordinate for all 1027 events",
+                   "all 82 nonhold frame labels observed",
+                   "cycle support sums to 27",
+                   "cross-check frozen bound receipt values without recomputing optimizer"
+               ],
+    "hold":  0,
+    "dependency_hashes":  {
+                              "calibration_result_sha256":  "fecd78fac9e16d9a228461de117d4ffbb90286dbc6d9dd0a291ce3828c642fcb",
+                              "model_source_sha256":  "31df6a9f0d4fb3fcdd848f400507738305053a0624451eb965344f9ac0b99fcc",
+                              "calibration_completion_sha256":  "1fa17c6aa9fb2c4e04aea2ee5d2d83fc9e6d2ecd707945787cdbd69fdf8d5c9a",
+                              "calibration_source_sha256":  "baebec5753f65dd0c45b5d67a9124ebee9004810b89232425deb28f85c9dd8c5",
+                              "bound_source_sha256":  "42fa5c9afa9468494e9e4c2844ee7656bf7347d560838ebdb2e11fe32d3f8815"
+                          },
+    "expected_body_events":  1027,
+    "verifier_sha256":  "ac2843e4e6e3cd821d095962e84489ba45c5704d67ae52f3dbeb53b30262f840",
+    "cycle_lengths":  [
+                          2,
+                          3,
+                          5,
+                          7,
+                          11,
+                          13,
+                          17,
+                          24
+                      ],
+    "forbidden":  "No actual puzzle data, numeric archives, private fixtures, corpus, or ninth body read.",
+    "body_lengths":  [
+                         114,
+                         114,
+                         114,
+                         114,
+                         114,
+                         114,
+                         114,
+                         114,
+                         115
+                     ],
+    "status":  "STARTED",
+    "scope":  "independent deterministic synthetic reenactment only",
+    "seed":  20261005,
+    "support":  27,
+    "n":  83
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "orientation-coding-structure-design-v1",
+  "status": "DESIGN_ONLY_NO_ACTUAL_TRIALS",
+  "scope": "At most two falsifiable structural candidates. No Eye input, numeric archive, private/ninth input, corpus, GUI, or experiment was accessed/run.",
+  "bounded_prior_work": {
+    "search_scope": "Current data/research-map.json; bounded rg over notes/*.md and scripts/*.py/*.cpp for Morse/telegraph/digraph, comma-free/self-synchronizing, variable-length and transducer terms; then selected explicit notes/scripts.",
+    "closest_existing_work": [
+      {
+        "path": "notes/BREADTH_SCREEN.md",
+        "overlap": "Variable-length codeword family and coordinate fractionation are already screened narrowly. It specifies each observed label emitting one shared 1..3-character string to a fixed target, not a digit-stream Morse transducer or synchronization code."
+      },
+      {
+        "path": "scripts/breadth_polygraphic.py",
+        "overlap": "Exact tiny shared label-to-string word equation with synthetic controls; no actual/historical source search. The proposed Morse parser operates directly on the expanded orientation-digit stream and uses a fixed external symbol table."
+      },
+      {
+        "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
+        "overlap": "Pair-prefix grammar parses quinary digits as length-two leaves plus one length-three escape in 50 settings; syntax-only. This does not test ITU Morse timing runs or comma-free fixed trigram framing."
+      },
+      {
+        "path": "notes/TRIANGULAR_DECODER.md",
+        "overlap": "Canonical numeric symbols uniquely expose the three base-five orientation digits. Existing decoder work is a rank-deletion/byte-packing channel, not the stateful timing-run model below."
+      },
+      {
+        "path": "notes/EYE_SOURCE_UPDATE_20261003.md",
+        "overlap": "Contains an external resynchronization sampler on cipher-symbol correspondences; it is not a self-synchronizing code property of the expanded 5-ary stream."
+      }
+    ],
+    "search_finding": "The bounded search returned no Morse/telegraph or comma-free/synchronizing-code hit. This is a bounded review result, not a claim of exhaustive repository absence."
+  },
+  "candidates": [
+    {
+      "id": "morse-run-transducer",
+      "title": "One global orientation-to-Morse-run map",
+      "model": {
+        "input": "Each marker-omitted body is expanded into its complete forward stream d_i in {0,1,2,3,4} using the canonical base-five digits of each visible trigram.",
+        "key": "One bijection from the five orientation values to {dot mark (1 unit), dash mark (3 units), intra-letter gap (1 unit), inter-letter gap (3 units), inter-word gap (7 units), shared across all bodies}. This encodes the five run types; it is a formal Morse timing transducer, not an authorship claim.",
+        "transducer": "Reset each body expecting a mark. A mark appends dot/dash and switches to gap; intra-letter gap requires a nonempty current character and switches to mark; inter-letter gap closes the current Morse symbol and switches to mark; inter-word gap closes it and appends a word boundary. A mark where a gap is expected, a gap where a mark is expected, an empty code, or a code absent from the fixed ITU table rejects. At EOF close a nonempty mark sequence; disallow a dangling intra-letter gap. No skipped input, extra separators, reversal, or per-body key."
+      },
+      "prior_overlap": "The existing variable-length prototype assigns a shared 1..3-character word to each whole numeric label and targets supplied text. This candidate instead maps raw orientation digits to temporal run classes and decodes via a fixed standards table. Quinary pair-prefix grammar shares the input stream but not the symbol/state grammar.",
+      "cheap_discriminator": "Enumerate exactly 5!=120 shared bijections, parse every entire body with a deterministic finite-state transducer, and require every completed Morse run to be in the selected fixed ITU character table. Preserve all failures. Any survivor is syntax compatibility only; report the exact mapping, parses, and full output, without language-score fitting.",
+      "synthetic_controls": {
+        "positive": "Encode six E characters: each E is dot-mark then inter-letter-gap. Choose digit 0=dot mark and 1=inter-letter gap; raw digits 010101010101 group into 010_5=5 and 101_5=26, both within the repository's 0..82 visible-symbol range. Require the known bijection to parse all six E characters and be found among the 120.",
+        "negative": "A body of three digit-0 marks (000_5=0) under the same known map has mark-mark adjacency where a gap is required; require rejection. Add exact transition-table tests for valid intra-letter and word gaps."
+      },
+      "source": {
+        "official_primary": "https://www.itu.int/dms_pubrec/itu-r/rec/m/r-rec-m.1677-1-200910-i!!pdf-e.pdf",
+        "basis": "ITU-R M.1677-1 ?1.1 defines the character Morse signals; ?2 gives dash/dot and intra-letter/inter-letter/inter-word timing ratios. The proposed five-run input alphabet is an explicit hypothesis over those five run classes, not a claim that the Eye uses Morse."
+      },
+      "decision_scope": "A full parse rejects only this exact shared bijection, direction, reset, no-error Morse timing model. A parse does not identify a plaintext mechanism or origin."
+    },
+    {
+      "id": "comma-free-canonical-triples",
+      "title": "The canonical three-digit symbols form a comma-free code",
+      "model": {
+        "alphabet": "Sigma={0,1,2,3,4}; C consists of the fixed canonical triples for visible labels 0..82, with no inferred character assignment.",
+        "property": "For every x,y in C and shift s in {1,2}, the length-three window suffix_s(x)||prefix_(3-s)(y) is not in C. This exact cross-boundary condition makes a concatenation of C symbols unambiguous against a one- or two-digit phase shift."
+      },
+      "prior_overlap": "The existing pair-prefix grammar uses length-two leaves and one length-three escape while parsing reversed complete digit streams. Existing fractionation tests regroup digits and impose shared character triples; neither asks whether the fixed canonical 3-ary symbol set synchronizes its framing under arbitrary concatenation. Symbol-level plaintext resynchronization studies use other assumptions and do not test this code property.",
+      "cheap_discriminator": "For the fixed codebook, test all 2*|C|^2 cross-boundary windows (at most 13,778 for 83 labels) and return each violating pair/shift as a certificate. If no violations, a follow-up can check every observed body at offsets 0,1,2, but do not treat the code property alone as a cipher or plaintext.",
+      "synthetic_controls": {
+        "positive": "Exhaustively check C={001,011}: all concatenations of two codewords and both nonzero shifts avoid C; extend literal concatenation tests over short codeword lists and verify unique alignment.",
+        "negative": "C={000} violates the property because 000||000 contains codeword 000 at both shifted offsets; ensure the checker returns the exact pair/shift witness."
+      },
+      "decision_scope": "Only the fixed-length-three comma-free/self-synchronizing codebook hypothesis is tested. Failure does not reject known physical grouping, other codebooks, variable-length codes, insertion/deletion channels, or non-comma-free stream parsers."
+    }
+  ],
+  "priority": "The comma-free codebook check is the cleaner first discriminator: fixed finite alphabet and no free key or language map. The Morse transducer is also bounded (120 maps), but its orientation-to-run bijection is a new unmotivated hypothesis and a surviving syntactic parse would be weak evidence.",
+  "sources_read": [
+    "data/research-map.json",
+    "notes/BREADTH_SCREEN.md",
+    "notes/HOMOPHONES.md",
+    "notes/TRIANGULAR_DECODER.md",
+    "notes/COPY_OPERATOR_SOURCE_SCREEN.md",
+    "notes/LUNA_BREADTH_CHECKPOINT.md",
+    "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
+    "notes/EYE_SOURCE_UPDATE_20261003.md",
+    "scripts/breadth_polygraphic.py",
+    "scripts/cumulative_cube_language_search.py",
+    "scripts/breadth_first_eight_screen.py"
+  ],
+  "external_primary_source": {
+    "title": "Recommendation ITU-R M.1677-1, International Morse code",
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/r-rec-m.1677-1-200910-i!!pdf-e.pdf",
+    "sections": "?1.1 and ?2"
+  }
+}

@@ -1,0 +1,48 @@
+﻿{
+    "abstract_cases":  20,
+    "time_cap_seconds":  60,
+    "physical_fixture":  {
+                             "cycle_lengths":  [
+                                                   2,
+                                                   3,
+                                                   5,
+                                                   7,
+                                                   11,
+                                                   13,
+                                                   17,
+                                                   24
+                                               ],
+                             "require_frame_address_recurrence":  true,
+                             "body_lengths":  [
+                                                  114,
+                                                  114,
+                                                  114,
+                                                  114,
+                                                  114,
+                                                  114,
+                                                  114,
+                                                  114,
+                                                  115
+                                              ],
+                             "size":  83,
+                             "expected_designated":  [
+                                                         42,
+                                                         49,
+                                                         14,
+                                                         64,
+                                                         77,
+                                                         74,
+                                                         82,
+                                                         59
+                                                     ],
+                             "expected_new_bound":  15,
+                             "support":  27,
+                             "hold":  0,
+                             "require_full_82_label_coverage":  true
+                         },
+    "scope":  "synthetic only; compare reference and cached exact-formula implementations",
+    "reference_bound_source_sha256":  "42fa5c9afa9468494e9e4c2844ee7656bf7347d560838ebdb2e11fe32d3f8815",
+    "seed":  20261005,
+    "physical_generator_source_sha256":  "baebec5753f65dd0c45b5d67a9124ebee9004810b89232425deb28f85c9dd8c5",
+    "optimized_source_sha256":  "ec743532902b19fa9119ac318c9048785e7216f2ce092f3fc5aec949ee9fb4ac"
+}

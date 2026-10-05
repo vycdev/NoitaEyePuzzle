@@ -1,0 +1,32 @@
+﻿{
+  "status": "PASS_WITH_SCOPE_LIMITS",
+  "scope": "Independent deterministic synthetic reenactment and frozen bound recomputation only; no actual numeric inputs, private fixtures, corpus, or ninth body read.",
+  "calibration": "results/hold_assignment_physical_calibration_v1",
+  "independent_attempt": "results/hold_assignment_physical_independent_v1/attempt_10",
+  "checks": {
+    "frozen_calibration_source_hashes_match": true,
+    "common_initial_deck_reset_each_message": true,
+    "literal_emit_swap_then_old_position_to_B_recurrence": "all 1,027 events replayed",
+    "hold_only_ciphertext_frame_extraction": "all 1,027 events",
+    "gauge": "B'[initial[q]] = initial[B[q]], hold'=initial[hold]; B' is a permutation fixing hold'",
+    "T_x_relation": "explicitly iterate B'^t(frame_label) and compare with initial[plaintext_position] at every event; all 1,027 pass",
+    "observed_labels": "all 82 nonhold coordinates; no hold coordinate",
+    "true_cycle_partition": [13,5,24,11,7,17,3,2],
+    "planted_support_by_cycle": [3,1,8,1,3,9,1,1],
+    "planted_support_total": 27,
+    "new_pairwise_bound_recomputed_on_regenerated_times": 15,
+    "old_four_heavy_bound_recomputed_on_regenerated_ciphertexts": 12,
+    "bound_le_support": true
+  },
+  "assessment": [
+    "The physical model and gauge are internally consistent: conjugating B by the initial card-at-position labeling preserves the fixed hold and cycle lengths.",
+    "The frame extraction is literal repeated hold-only swapping; the additional B'^t comparison validates the direction and indexing of the address recurrence, including t=0 and reset-per-message local indices.",
+    "Both frozen bounds are necessary lower bounds under the stated common-reset, fixed-hold, fixed-permutation, all-nonhold-label-observed premises; the reported synthetic values are reproduced on independently regenerated event sets and remain below planted support.",
+    "This is not a full encoder validation or actual-data screen. It does not establish that any real cipher uses this model. No first-eight screen has been run by this verifier."
+  ],
+  "limitations": [
+    "The producer did not save generated plaintext, ciphertext, or key arrays. The verifier regenerated them deterministically from seed and frozen recipe; independent reproduction therefore depends on the recipe source rather than byte-comparing a saved fixture.",
+    "Bound optimizer implementations were invoked from their frozen sources; the mathematical source review and small-oracle audit are prior work and are not duplicated here.",
+    "Attempts 01 through 09 in the independent directory are preserved as setup failures before a successful completed run; attempt 10 is the completed source/menu-frozen run."
+  ]
+}

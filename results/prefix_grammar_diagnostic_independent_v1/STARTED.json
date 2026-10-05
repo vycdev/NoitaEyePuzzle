@@ -1,0 +1,25 @@
+﻿{
+    "status":  "STARTED",
+    "auditor_source":  "results/prefix_grammar_diagnostic_independent_v1/audit.py",
+    "auditor_source_sha256":  "eeec2c409dd44accb55f278c017e858a67b8e8bf20e2d7e55ecab086c66839e6",
+    "input_path":  "scratch/luna_first_eight_input_v1.json",
+    "input_expected_sha256":  "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "whole_attempt":  {
+                          "source":  "scripts/prefix_grammar_diagnostic.py",
+                          "source_sha256":  "87678dcc4cb36d93186d06978fbda5841bbcc07ea0e122fd6c653817bc0c9960",
+                          "completion_file_sha256":  "e4f8e101fa7ea0943855fb8548f6baf3d73a3b6857ed41f0320cbbc461af5377",
+                          "seed":  2026100542,
+                          "replicates":  1999,
+                          "menu":  "All 50 fixed settings; whole-body per-body shuffle with no-adjacent-equal rejection, cap 1000."
+                      },
+    "boundary_attempt":  {
+                             "source":  "scripts/prefix_grammar_boundary_diagnostic.py",
+                             "source_sha256":  "3c6601360e9747f46ed9deee584f4624d4fa01f76e1f70a3259e3a53b1bc401e",
+                             "completion_file_sha256":  "afd3ec7cc52b151c850e7d30e5a7d2ebbd974c43cbe0f6a8684b15b080daf225",
+                             "seed":  2026100543,
+                             "replicates":  1999,
+                             "menu":  "All 50 fixed settings; preserve first 7 original trigrams per body, shuffle exact tail multiset, reject unless whole body has no adjacent equal, cap 1000."
+                         },
+    "criteria":  "Independent literal parser must match both observed statistics, all saved shortest suffixes, all 3998 null records including draws per body; no caps.",
+    "scope":  "First-eight isolated snapshot only; retrospective calibration, not cipher identification."
+}

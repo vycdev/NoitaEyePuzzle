@@ -58,7 +58,11 @@ preserves independently reimplemented phase-support, coordinate-register,
 prefix-grammar, affine-block, and turtle-path checks. The requested 100-worker
 campaign has completed all 100 worker returns; follow-up audits reuse existing
 workers where available. Completing the campaign has not solved the messages.
-Four prefix grammars remain syntactically compatible, with no plaintext.
+Four prefix grammars remain syntactically compatible, with no plaintext. Their
+[independently checked boundary diagnostic](notes/PREFIX_GRAMMAR_BOUNDARY_DIAGNOSTIC.md)
+shows that the first 1 to 7 original body trigrams guarantee parse completion.
+Keeping the first seven while shuffling the rest reproduces the full-leaf
+selection criterion in 1,992 of 1,999 controls; this parsing lead is off the shortlist.
 The latest audited follow-up excludes three additional bounded models:
 third-order affine ciphertext feedback, coordinate-block phase carry, and
 common coordinate permutations before block decoding. A full-size synthetic
@@ -79,9 +83,14 @@ For smaller overlaps it gives an exact minimum alphabet size. The subsequent
 [two-card window screen](notes/PREFIX_PAIR_WINDOWS.md) found no extra pruning
 beyond the one-card fixed point in all 47 ASCII-rank windows, independently
 replayed. The unrestricted-rank screen remains incomplete: 13 feasible windows,
-28 transition-capped, and 6 unprocessed. Corrected cycle-assignment controls
-remain synthetic only, while a periodic shared-map proposal stays deferred
-after a model-scope correction.
+28 transition-capped, and 6 unprocessed. A new
+[fixed-hold support bound](notes/HOLD_ASSIGNMENT_PAIR_BOUND.md) has passed
+independent mathematical and physical controls and a first-eight screen of
+all 83 holds. An independent implementation certifies at least 20 code
+positions for every valid hold, excluding supports of 19 or fewer within the
+declared model. A 27-position support remains possible under this necessary
+test. The full exact-assignment solver remains a small-control prototype,
+while a periodic shared-map proposal stays deferred after a model-scope correction.
 Independent follow-ups also exclude the joint phase/coordinate-permutation
 menu and a specified lag-2 plaintext-memory model. See the latest sections
 of the [checkpoint](notes/LUNA_BREADTH_CHECKPOINT.md) for exact assumptions,
@@ -222,8 +231,11 @@ specified small-codebook deck model without motif assumptions. The
 fixed-hold model has exact conditional orbit certificates and a separate
 small-alphabet solver probe. Its [one82-cycle restriction](notes/CYCLE82.md)
 needs at least36 arbitrary common code coordinates without motif assumptions.
-The [arbitrary-cycle relaxation](notes/GENERAL_ORBITS.md) gives a weaker
-general bound of 18 codes and stronger bounds for selected cycle partitions.
+The original [arbitrary-cycle relaxation](notes/GENERAL_ORBITS.md) gives a
+general bound of 18 codes on all nine bodies and stronger bounds for selected
+cycle partitions. The [eight-designated-label extension](notes/HOLD_ASSIGNMENT_PAIR_BOUND.md)
+now certifies at least 20 using only the first eight bodies. Its producer's
+fresh same-input comparison improves the old relaxation from 17 to 20.
 Unknown multi-symbol/deck state remains under study; no passing fitted table
 is a recovered cipher.
 

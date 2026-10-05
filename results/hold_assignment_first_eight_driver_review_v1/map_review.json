@@ -1,0 +1,19 @@
+﻿{
+    "status":  "PASS",
+    "reviewed":  [
+                     "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+                     "hold-related nodes in data/research-map.json",
+                     "README.md short hold passages",
+                     "notes/SCIENTIFIC_RESEARCH_DIRECTION.md short hold passages",
+                     "results/hold_assignment_actual_independent_v1/COMPLETION.json",
+                     "results/hold_assignment_actual_independent_v1/review.json"
+                 ],
+    "findings":  [
+                     "Independent scope is stated precisely: 82 valid holds have \u003e=20 threshold certification; hold66 is independently forbidden; zero unknowns. It does not claim exact 21 at hold64 or the producer global minimum.",
+                     "Producer comparison is correctly scoped as same-input first-eight 17 to 20. Historical all-nine four-heavy 18 is separately identified as different input.",
+                     "The exact assignment solver remains calibration-only; the eight-label relaxation permits nondesignated-label reuse across cycles and yields no feasible key. 27-position models remain open.",
+                     "README and scientific-direction summaries preserve those limits and exclude only support \u003c=19 within the declared fixed-hold/common-reset/arbitrary-base model. No key, plaintext, or language conclusion is implied."
+                 ],
+    "scope":  "Read-only documentation/map review; no input, new actual data, or trial accessed.",
+    "correction_needed":  false
+}

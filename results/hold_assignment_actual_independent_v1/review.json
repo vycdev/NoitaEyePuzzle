@@ -1,0 +1,29 @@
+﻿{
+  "status": "PASS",
+  "scope": "Independent audit of the completed first-eight fixed-hold screen; no recovery or plaintext claim.",
+  "successful_attempt": "results/hold_assignment_actual_independent_v1/attempt_08",
+  "input": {
+    "path": "scratch/luna_first_eight_input_v1.json",
+    "sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "body_count": 8,
+    "event_count": 914
+  },
+  "audit": {
+    "hold_menu_size": 83,
+    "valid_holds": 82,
+    "forbidden_holds": [66],
+    "unknown_holds": 0,
+    "independent_frame_extraction_matches_all_records": true,
+    "all_valid_holds_observe_all_82_nonhold_labels": true,
+    "Cauchy_pairwise_DP": "For each valid hold, the independently implemented cached Cauchy/pair floor and designated-label partition DP was clipped at 20. Every run reaches 20, proving there is no relaxed partition below 20.",
+    "result": "The full declared model has a necessary support lower bound of at least 20 for every fixed hold in this first-eight screen. Hold 66 is contradicted by its literal forbidden-selection event.",
+    "producer_combined_bound_arithmetic": "Checked for every record as max(reported four-heavy, reported pairwise).",
+    "four_heavy_limit": "The four-heavy optimizer values were not independently recomputed; only their receipt values and combination arithmetic were checked.",
+    "hold_64_limit": "The audit certifies at least 20, not the reported exact pairwise value 21 or exact global minimum."
+  },
+  "synthetic_control": "24 seeded cases with 2–5 labels; the C++ pairwise lower bound did not exceed the brute-force exact cycle-address/partition optimum.",
+  "limits": [
+    "This is a support lower bound within the stated fixed-hold, common-reset, arbitrary-base model, not a feasible key or decipherment.",
+    "Only the isolated first eight were audited. This does not validate ninth-message consistency or the full encoder."
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+    "status":  "PASS",
+    "reviewed_runner_sha256":  "16b2ede8ddee4a082b54fbbed340d1d06662ec058f1c511a8526d790b45f82e4",
+    "confirmed":  [
+                      "verify_started now hashes the live model and optimized dependency bytes against the frozen expected digests before any input access.",
+                      "Workers send their single JSON record to a per-hold exclusive log file, eliminating bounded-pipe backpressure while the parent waits for process exit. Parent then validates the record; on timeout it kills and waits for the worker, closes the log, and writes a parent-owned UNKNOWN record.",
+                      "The runner rejects optimized Python mode and validates exactly 914 labels in eight rows."
+                  ],
+    "correction":  "The earlier review caveat that a child directly writes a JSON result and may leave a partial result file was incorrect. Workers print JSON to the log; the parent alone writes per-hold JSON records. This addendum supersedes that caveat. A timeout may leave a partial log, which is preserved, while the parent records UNKNOWN.",
+    "scope":  "Source-only review; no actual input/numeric archive accessed or hashed.",
+    "recommendation":  "No material source defect found in the fixes; proceed only with fresh parent STARTED binding this exact source and all four PASS gates."
+}

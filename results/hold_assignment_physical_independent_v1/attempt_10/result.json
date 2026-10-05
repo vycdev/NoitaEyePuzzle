@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "scope": "independent deterministic synthetic reenactment; no actual inputs read",
+  "source_hashes_verified": {
+    "calibration_source_sha256": "baebec5753f65dd0c45b5d67a9124ebee9004810b89232425deb28f85c9dd8c5",
+    "bound_source_sha256": "42fa5c9afa9468494e9e4c2844ee7656bf7347d560838ebdb2e11fe32d3f8815",
+    "model_source_sha256": "31df6a9f0d4fb3fcdd848f400507738305053a0624451eb965344f9ac0b99fcc"
+  },
+  "seed": 20261005,
+  "parameters": {
+    "n": 83,
+    "physical_hold": 0,
+    "gauged_hold": 21,
+    "cycle_lengths": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      24
+    ],
+    "body_lengths": [
+      114,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114,
+      115
+    ],
+    "support_size": 27
+  },
+  "independent_checks": {
+    "messages": 9,
+    "event_replays": 1027,
+    "all_nonhold_frame_labels_seen": 82,
+    "all_event_iterated_Tx_matches_decoded_key": true,
+    "cycle_support_sum": 27,
+    "cycle_supports": [
+      {
+        "cycle_length": 13,
+        "support": 3
+      },
+      {
+        "cycle_length": 5,
+        "support": 1
+      },
+      {
+        "cycle_length": 24,
+        "support": 8
+      },
+      {
+        "cycle_length": 11,
+        "support": 1
+      },
+      {
+        "cycle_length": 7,
+        "support": 3
+      },
+      {
+        "cycle_length": 17,
+        "support": 9
+      },
+      {
+        "cycle_length": 3,
+        "support": 1
+      },
+      {
+        "cycle_length": 2,
+        "support": 1
+      }
+    ],
+    "same_deck_reset": true
+  },
+  "bound_recomputation": {
+    "new_pairwise": 15,
+    "old_four_heavy": 12,
+    "both_le_planted_support": true,
+    "method": "recomputed using frozen pairwise and four-heavy implementations on regenerated ciphertext-derived time sets; their algorithms were separately audited"
+  },
+  "limitations": [
+    "producer does not retain key/cipher/plaintext fixture; independent verifier regenerates it from recipe and seed",
+    "optimizer implementations are frozen source dependencies and are not independently reimplemented here",
+    "synthetic soundness only; no full encoder or actual-data validation"
+  ]
+}
