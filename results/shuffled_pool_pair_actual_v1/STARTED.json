@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-06T17:12:04.843862+00:00",
+  "sources": {
+    "scripts/shuffled_pool_pair_bound.py": "d3b759b8de945b4e15839f5915617d0caba85188208d20e0e9ea8428951fe7ab",
+    "scripts/cyclic_pool_pair_bound.py": "5591472a702fae7e5e495038ff12e96269e823d2b17e7d4c50d5a9d8c0e8c5d4"
+  },
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "control_receipt_sha256": "690dafed64a04b8522fb5b299bea847cf368ca21fd10d814c4b79cfd6df5fa36",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "model": "Disjoint fixed-membership homophone pools. Every class occurrence consumes one pool member; each member appears exactly once per bag, then an arbitrary new permutation starts. Arbitrary partial initial bag, phase and per-bag order in each body. No internal premature refill or skipped outputs.",
+  "test": "Every pair projects within each body to AB/BA blocks with optional one-symbol partial ends. Enumerate all3403pairs; compatible-graph independent set lower-bounds pool count.",
+  "certificate": "Frozen cyclic_pool_pair_bound independent_certificate: deterministic minimum-degree greedy, every forced first vertex, ascending/descending ties. No optimum claim.",
+  "directions": "Whole-body reversal preserves the predicate, independently per body.",
+  "scope": "Reused isolated first8,914events,83labels,markers omitted. No ninth/private/raw/corpus. No guessed plaintext equality or language prior."
+}

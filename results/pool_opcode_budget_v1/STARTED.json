@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_TINY_SYNTHETIC_CONTROLS",
+  "source_sha256": "e18290c7e56645d6162a3f3446efcf32da71e66e59ecb169b2350425125c7485",
+  "source": "results/pool_opcode_budget_v1/check.py",
+  "menu": {
+    "ordinary_symbols": [0, 1, 2],
+    "candidate_opcode_labels": [3, 4],
+    "base_streams": "all ordinary words of lengths 0 through 4",
+    "opcode_counts": "0, 1, or 2 distinct opcode labels; enumerate all label orders and all interleaving gaps",
+    "pair_rules": ["one-advance cyclic pool: pair projection strictly alternates", "shuffled bags: pair projection has a partition into AB/BA pairs with optional singleton endpoints"],
+    "certificate": "exact maximum independent set over the tiny observed-label compatibility graph; test every subset of observed opcode labels"
+  },
+  "expected_claim": "If B is a pairwise-incompatible label certificate of size b and Q is any at-most-q set of non-pool labels whose emissions do not consume, skip, or reset ordinary pool state, then deleting Q preserves each pair projection for labels in B\\Q; at least b-q ordinary pools are required.",
+  "negative_scope_control": "One state-changing opcode skip in a two-label cyclic pool can turn ordinary output A,B into A,A after erasure; the no-state-effect premise is necessary.",
+  "seed": null,
+  "actual_input_access": false
+}

@@ -1,0 +1,47 @@
+{
+    "status":  "STARTED",
+    "source":  "results/framing_body_local_actual_v1/attempt_02/run_screen.py",
+    "source_sha256":  "be493baea66050221fa98b9bae58a225288417e4923547634a3ef968f564bcda",
+    "decoder_source":  "results/framing_next_rule_v1/attempt_02/roundtrip_controls.py",
+    "pinned_files":  {
+                         "results/framing_body_local_actual_v1/attempt_02/run_screen.py":  "be493baea66050221fa98b9bae58a225288417e4923547634a3ef968f564bcda",
+                         "results/framing_next_rule_v1/run_controls.py":  "8ff65acea0414dc480c67e029d25a69292f0a5aeb498f5197763b8e813913fa7",
+                         "results/framing_next_rule_v1/controls.json":  "66fff5c20f9a7b9eefd1e5440df1777f167a2f7580b5a43bd7a3a5eecb249767",
+                         "results/framing_next_rule_v1/attempt_02/roundtrip_controls.py":  "c0ce859fa5f1172a9ecb357260b3578dcb53d71b70be4a42a20ecd2ebd76e115",
+                         "results/framing_next_rule_v1/attempt_02/roundtrip_controls.json":  "3487264ed780c08bcd5c149c276161b54a9707eec0401bb867278ef4b1fa1bad"
+                     },
+    "brief_path":  "scratch/luna_breadth_brief_v3.md",
+    "brief_input_sha256":  "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "input_path":  "scratch/luna_first_eight_input_v1.json",
+    "preserved_preinput_failure":  "Parent-directory marker at results/framing_body_local_actual_v1/STARTED.json listed nonexistent attempt_01 control paths; process stopped before any input read/hash.",
+    "menu":  {
+                 "hypothesis":  "Per-body independent fixed within-ciphertext-trigram digit-slot permutation, whole-digit direction, reset-aligned period; support\u003c=30 is a necessary per-body condition for one shared injective codebook.",
+                 "body_lengths":  [
+                                      98,
+                                      102,
+                                      117,
+                                      101,
+                                      136,
+                                      123,
+                                      118,
+                                      119
+                                  ],
+                 "slot_permutations":  "all6",
+                 "directions":  [
+                                    "forward",
+                                    "reverse whole 3n digit stream"
+                                ],
+                 "periods":  "1..body_length",
+                 "reset":  "each body",
+                 "partial_block":  "actual remaining width",
+                 "settings_per_body":  "12*body_length",
+                 "process_cap_seconds":  60
+             },
+    "recording":  {
+                      "every_setting_support":  true,
+                      "every_setting_canonical_vector_digest":  true,
+                      "digest_encoding":  "one byte per packed triple value 25*a+5*b+c (0..124), SHA256 over ordered vector",
+                      "no_partial_result_on_cap":  true
+                  },
+    "actual_execution_authorized":  true
+}

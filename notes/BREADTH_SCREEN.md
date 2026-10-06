@@ -143,3 +143,34 @@ python scripts/breadth_independent_audit.py
 
 These checks verify the computation under the declared assumptions. They do
 not turn the two scoped exclusions or the polygraphic controls into a solution.
+
+## Body-local fractionation axes
+
+A separate finite screen tested a body-specific extension of the coordinate
+fractionation rule. For each body independently, it tried all six fixed
+permutations of the three base-5 digit positions within each ciphertext
+trigram, forward or reversed reading of the resulting whole digit stream, and
+every reset-aligned period from 1 through that body's length. Each block is
+deinterleaved into its three coordinate rows; a final short block uses its
+actual width. This differs from the earlier common-axis menus, which required
+one input-trigram permutation across all bodies.
+
+All 10,968 settings completed. The minimum decoded-triple supports for the
+eight bodies were 56, 56, 61, 55, 67, 65, 61, and 63. Any shared injective
+codebook fitting every body must contain at least the largest per-body
+minimum, 67 triples, so this exact menu cannot fit a codebook of at most 30.
+This is a necessary support bound, not a construction of a shared codebook or
+a decryption. Independent reproduction matched every setting's support and
+ordered decoded-vector digest in the [comparison receipt](../results/framing_body_local_root_actual_v1/COMPARISON.json).
+The complete per-setting records and frozen source/menu are in
+[`result.json`](../results/framing_body_local_actual_v1/attempt_02/result.json)
+and [`STARTED.json`](../results/framing_body_local_actual_v1/attempt_02/STARTED.json).
+
+The first synthetic positive used only 27 triples from the 0–2 digit cube,
+making every digit permutation trivially remain inside that cube. It is
+preserved but not relied on for validation. A strengthened synthetic control
+sampled 27 triples from the full 125-triple space and passed 720 complete
+vector round trips, including 672 partial-final-block cases; an independent
+full-space control also passed. These controls validate the implementation,
+not natural-text recovery. Only the previously reused first eight bodies were
+screened; no ninth message was used.

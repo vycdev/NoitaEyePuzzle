@@ -1,0 +1,21 @@
+{
+    "status":  "STARTED",
+    "purpose":  "Synthetic full-vector inverse controls",
+    "source":  "results/framing_next_rule_v1/attempt_02/roundtrip_controls.py",
+    "source_sha256":  "c0ce859fa5f1172a9ecb357260b3578dcb53d71b70be4a42a20ecd2ebd76e115",
+    "input_data":  "None; no actual input/corpus read",
+    "seed":  2026100619,
+    "codebook_size":  27,
+    "carrier_domain":  "0..124 canonical base-5 triples; deliberately broader than observed 0..82",
+    "body_lengths":  [
+                         31,
+                         29
+                     ],
+    "menu":  {
+                 "permutations":  "all6 permutations of digit slots",
+                 "directions":  "forward and whole-digit reversal",
+                 "periods":  "every integer 1..body_length",
+                 "boundary":  "block reset per body; final block width=min(period,remaining)"
+             },
+    "independent_check":  "Direct vector decoder re-expands ciphertext trigrams, reverses if selected, slices each block into three actual-width rows, zips columns, and compares every output triple to original plaintext sequence."
+}

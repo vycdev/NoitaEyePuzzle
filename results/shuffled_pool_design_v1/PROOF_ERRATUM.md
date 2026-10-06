@@ -1,0 +1,3 @@
+﻿## Proof wording erratum
+
+The phrase in `DESIGN.md` saying the walk occupies “at most two adjacent levels” is inaccurate: an integer interval of width at most two can contain three consecutive levels. The needed parity fact remains valid. Prefix sums satisfy `P_i ≡ i (mod 2)`, so the two parity classes occupy opposite parities among those at most three levels; one class occupies at most one level. Therefore one of the two possible pair phases has equal balance at every pair boundary, yielding the required unequal adjacent pairs. This corrects the proof explanation without changing the interval-range criterion or any synthetic/actual results.

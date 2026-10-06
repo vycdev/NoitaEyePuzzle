@@ -1,0 +1,5 @@
+﻿# Provenance addendum: controls receipt and superseded review file
+
+`attempt_03/STARTED.json` records `pre_input_controls_sha256` as `e7010a1c74a31d3b3f5d63c77e4add4b7c1106addff22101105cefca5a128721`. That digest belongs to `attempt_02/PRE_INPUT_CONTROLS.json`, not the later `attempt_03/PRE_INPUT_CONTROLS.json` file (whose digest is `62cc62a4d5d4be3e30ec7be0ef281fa5c70f25d0488d5f2e947b3efdc35e7d23`). The attempt-03 controls command did run and pass before the attempt-03 actual command, but the marker pinned the earlier summary instead of a receipt produced from that run. This is a provenance-binding gap; it must not be represented as a pinned attempt-03 pre-input receipt. Root's separately planned controls-mode rerun is a post-actual validation and does not retroactively repair that binding.
+
+`INDEPENDENT_REVIEW.json` is a malformed superseded write with missing values. Preserve it as-is; `INDEPENDENT_REVIEW_v2.json` is the valid replacement summary, and the fully hash-pinned comparison is in `comparison_v5/`.

@@ -47,6 +47,33 @@ The [bounded primary-source refresh](../results/primary_mechanism_refresh_v2/rep
 also supplies no verified all-nine decoder in the inspected material; it is
 not a comprehensive search of public or private research.
 
+Two broader alternatives now have independent finite checks. The
+[shuffled-pool branch](../research-map.html#shuffled-homophone-pools) permits
+arbitrary reshuffling after every pool exhaustion, rather than one fixed
+cycle order. It requires at least 33 pools, with all 3,403 graph pairs compared
+and all 528 selected witnesses independently replayed. If at most q globally
+designated non-pool labels leave ordinary pool state unchanged, deleting them
+from the certificate gives the additional necessary rule K + q >= 33 for K
+ordinary pools. State-changing opcodes require a different model. The old
+high-coverage language controls use shuffled bags, so their generating rule
+should not be treated as a structural match to the Eye input merely because
+their unknown-key recovery succeeds.
+
+The [body-specific framing branch](../research-map.html#body-local-fractionation-small-codebook)
+lets each body independently select an input-trigram digit-slot permutation,
+whole-digit direction and reset period. All 10,968 support counts and complete
+ordered-vector hashes agree between implementations. The minimum supports
+are 56,56,61,55,67,65,61,63, so a shared codebook needs at least 67 triples.
+The tested at-most-30 injective codebook is excluded; no larger codebook or
+plaintext has been recovered. Both studies reuse the first eight bodies and
+omit initial markers. They do not explain the ninth message.
+
+The [bounded historical review](../results/historical_rule_next_v1/review.json)
+found an archival mixed letter/syllable/word nomenclator, but selected no new
+finite Eye-facing transformation from it. This does not prohibit a clearly
+declared mathematical or language hypothesis without historical provenance;
+the next test still needs a fixed rule and a discriminating prediction.
+
 An independently checked
 [all-occupant moment bound](../results/hold_global_matching_design_v1/attempt_03/review.json)
 strengthens two full-size physical plants from 20 to 22 and 23, below their

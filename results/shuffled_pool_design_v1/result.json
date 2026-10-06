@@ -1,0 +1,85 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "seed": 2026100617,
+  "theorem_control": {
+    "word_checks": 25380,
+    "valid_cycle_words": 5499,
+    "binary_strings_checked": 8191,
+    "binary_pair_range_mismatches": 0,
+    "reversal_mismatches": 0,
+    "pairwise_false_positive": {
+      "q": 3,
+      "word": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "all_pairs_pass": true,
+      "cycle_oracle_accepts": false
+    },
+    "explicit_global_segmentation_counterexample": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "physical_control": {
+    "seed": 2026100617,
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "events": 914,
+    "labels": 83,
+    "pool_count": 27,
+    "pool_sizes": [
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "within_pool_pairs_checked": 87,
+    "all_true_pairs_pass": true,
+    "compatible_edges": 3382,
+    "independent_lower_bound": 2,
+    "independent_set": [
+      19,
+      62
+    ],
+    "all_labels_observed": true
+  },
+  "scope": "Synthetic only. Pair-block/range rule is necessary for pools shuffled without replacement after exhaustion. It is not sufficient for a common cycle partition or any plaintext assignment."
+}

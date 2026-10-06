@@ -1,0 +1,31 @@
+{
+  "status": "PASS_INDEPENDENTLY_VERIFIED",
+  "utc": "2026-10-06T17:25:04.145012+00:00",
+  "root_result_sha256": "7a02f34f2c69521e16b5ab86c5ff794d76011604f6fc579102fece0d4a3b1201",
+  "independent_result_sha256": "2a6ab7a02c0cc3f450f9bc94a4d5453be7c9628b3b8e61f711febf2fc2c06883",
+  "corrected_independent_certificate_sha256": "44192d50ae493648d68af460ad33b38ac81177fe8078b98f55e96de4471614b7",
+  "comparison_path": "results/shuffled_pool_independent_v1/attempt_03/comparison_v5/COMPLETION.json",
+  "comparison_result_sha256": "2eda9752f936914e66854e2ba8c98a371dce985ee44642fe7554577832502609",
+  "pairs_compared": 3403,
+  "compatible_edges": 876,
+  "required_pools_at_least": 33,
+  "selected_pair_witnesses": 528,
+  "optimality_claimed": false,
+  "scope": "Disjoint fixed-membership shuffled pools, exactly one use of every member before refill. Reused first8/914events/83labels, markers omitted. No actual input accessed by root acceptance.",
+  "opcode_derivation": {
+    "necessary_condition": "K+q>=33",
+    "premises": "At most q fixed observed labels are non-pool opcodes; their emissions do not consume, skip or reset ordinary pool members. K is the number of ordinary pools.",
+    "one_opcode_requires_ordinary_pools_at_least": 32,
+    "new_actual_run": false,
+    "shuffled_state_change_counterexample": "A 2-member pool cycles A,B; after each emitted A an opcode consumes B silently, yielding A,op,A,op,A. Ordinary projection AAA violates the shuffled-pair bound, illustrating why state-changing opcodes are outside scope."
+  },
+  "caveats": [
+    "Initial independent graph-orientation error yielded certificate1; preserved graph is correct and separately corrected compatibility-graph certificate33 is audited.",
+    "Comparison v5 adds both-coordinate and complete-pair-set replay checks missing from v4.",
+    "Separate proof erratum corrects width2 walk to three levels.",
+    "Separate source-review addendum corrects nonexistent module digest constant claim.",
+    "Earlier78/3003 belongs to fixed cycles, not shuffled bags.",
+    "First root acceptance attempt assumed wrong comparison source filename; corrected read-only audit performed without input access."
+  ],
+  "all_nine_solved": false
+}

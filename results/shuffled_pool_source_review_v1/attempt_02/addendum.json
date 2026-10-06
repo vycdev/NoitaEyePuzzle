@@ -1,0 +1,7 @@
+{
+  "status": "CORRECTION_TO_REVIEW_RECEIPT",
+  "corrected_claim": "scripts/shuffled_pool_pair_bound.py has no module INPUT_SHA constant.",
+  "accurate_read_order": "freeze() parses the labeled SHA256 line from the brief and stores that value in STARTED.json. actual() validates the source hashes and fixed input path/name/length menu, writes EXECUTION_STARTED.json exclusively, then reads the hardcoded input and compares its digest to protocol['input_sha256_from_brief'] before parsing rows.",
+  "digest_gate_limit": "The actual routine does not independently reparse the brief or revalidate that the frozen protocol digest still equals its literal SHA256 field. Thus the existing frozen marker currently agrees with the brief, but the runtime gate trusts that marker for the expected digest. The path is hardcoded; a modified marker could still weaken same-path content identity checks if paired with a changed input. The control receipt hash is also stored at freeze but not rechecked by actual().",
+  "preservation": "The earlier review.json is preserved unchanged. No actual input or actual result was accessed during this correction."
+}

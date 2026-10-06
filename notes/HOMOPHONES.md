@@ -154,3 +154,46 @@ and [source/protocol review](../results/cyclic_pool_source_review_v1/review.json
 The frozen protocol says “3321” pairs in one sentence; this is an arithmetic
 typo: 83 choose 2 is 3,403, which is what the source's combinations loop
 enumerates.
+
+## Shuffled without-replacement pools
+
+A broader bag model permits each class's pool to be emitted in a fresh
+permutation whenever its current bag is exhausted. Pool membership stays
+fixed; every bag contains every pool member once; each class occurrence
+consumes exactly one member. Body starts and ends may fall partway through a
+bag, and each body/refill may have an arbitrary order and phase. This differs
+from the preceding fixed-cycle model, which requires the same order on every
+advance.
+
+For any pair `A,B` in one pool, each completed bag projects to `AB` or `BA`.
+The body projection must therefore partition into such pairs, with at most one
+unpaired symbol at either endpoint. There are two possible pair alignments.
+If both alignments contain an equal adjacent pair, the labels cannot share a
+pool. The first-eight screen found 876 compatible pairs and 2,527 conflicts
+among all 3,403 pairs. Its independently verified 33-label certificate has
+explicit witnesses for all 528 pairs, so this model requires at least 33
+ordinary pools and excludes pool counts of 32 or fewer. The greedy
+certificate is not an optimality claim. The independent replay compared all
+3,403 pair statuses and verified the selected labels and witness coordinates;
+an earlier independent graph-certificate error was preserved separately and
+corrected in that replay.
+
+The [opcode budget argument and controls](../results/pool_opcode_budget_v1/result.json)
+give an additive extension: if at most `q` globally designated labels are
+non-pool opcodes and their emissions do not consume, skip, or reset ordinary
+bag members, deleting those labels leaves every ordinary pair projection
+unchanged. A `b`-label incompatibility certificate then implies at least
+`b-q` ordinary pools; here `K + q >= 33`, so one such opcode still requires at
+least 32 ordinary pools. This does not apply to opcodes that alter bag state.
+
+Reproduction and audit records: [shuffled-bag producer](../scripts/shuffled_pool_pair_bound.py),
+[actual result](../results/shuffled_pool_pair_actual_v1/result.json),
+[completion](../results/shuffled_pool_pair_actual_v1/COMPLETION.json),
+[synthetic controls](../results/shuffled_pool_pair_controls_v1/result.json),
+[corrected independent replay](../results/shuffled_pool_independent_v1/attempt_03/comparison_v5/result.json),
+[source review](../results/shuffled_pool_source_review_v1/attempt_02/review.json),
+[gate correction](../results/shuffled_pool_source_review_v1/attempt_02/addendum.json),
+and [fixed-cycle result for comparison](../results/cyclic_pool_pair_actual_v1/COMPLETION.json).
+Both screens reuse the isolated first eight (914 events, 83 labels, markers
+omitted); neither decodes plaintext or examines the ninth. Other pool-selection
+rules, language identification, and changing memberships remain open.

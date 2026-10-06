@@ -1,0 +1,46 @@
+{
+  "status": "PASS_EXHAUSTIVE_TINY_OPCODE_DELETION_CONTROLS",
+  "ordinary_alphabet": [
+    0,
+    1,
+    2
+  ],
+  "opcode_alphabet": [
+    3,
+    4
+  ],
+  "base_streams": 121,
+  "interleaved_rows_checked": 6317,
+  "rule_graph_cases": 12634,
+  "ordinary_pair_relation_checks": 187924,
+  "certificate_subset_checks": 45434,
+  "rules": {
+    "cyclic": {
+      "cases": 6317,
+      "max_certificate": 3
+    },
+    "shuffled_bags": {
+      "cases": 6317,
+      "max_certificate": 2
+    }
+  },
+  "state_changing_counterexample": {
+    "before": [
+      0,
+      1
+    ],
+    "opcode": 4,
+    "after_state_changing_skip": [
+      0,
+      4,
+      0
+    ],
+    "ordinary_projection": [
+      0,
+      0
+    ],
+    "cyclic_pair_compatible_after_skip": false
+  },
+  "proof_scope": "If a pairwise-incompatible certificate B has size b among observed labels and Q is the set of at most q opcode labels, then B\\Q has at least b-q ordinary labels. When opcode emissions do not consume, skip, or reset ordinary state, deleting them leaves each ordinary pair projection unchanged, so B\\Q remains pairwise incompatible and requires at least b-q distinct ordinary pools.",
+  "limits": "This is an additive necessary bound only. It does not identify opcodes, prove the certificate maximal, or cover opcodes that alter ordinary pool state, overloaded labels, changing membership, or other mechanisms."
+}

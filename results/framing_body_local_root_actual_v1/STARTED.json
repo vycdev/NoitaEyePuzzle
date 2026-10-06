@@ -1,0 +1,72 @@
+{
+  "utc": "2026-10-06T17:17:40.775127+00:00",
+  "source_sha256": "3ac690b4c83776cabb77accd84275132565924203e9b1e530c2c619ed730ac5d",
+  "control_receipt_sha256": "09d8fd8c1ced04251a15bc24d834eaec1555cc8722d7993823e6682b9c6abdac",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "model": "Each body independently chooses one fixed permutation of canonical input-trigram digit slots, whole-digit direction, and reset-aligned block period. Deinterleave each actual-width block into triples. A shared injective <=30-triple plaintext codebook is proposed; per-body minima are a necessary relaxation.",
+  "menu": {
+    "permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "reverse": [
+      false,
+      true
+    ],
+    "periods": "1..body_length",
+    "settings": 10968,
+    "support_limit": 30
+  },
+  "larger_periods": "Any period>=body_length decodes the same whole-body block.",
+  "decision": "A minimum >30 for any body rules out a shared<=30 codebook. All minima<=30 gives no pooled-feasibility claim. Record full vector hashes/supports for every setting, no search cap.",
+  "scope": "Reused first8 canonical914tokens, markers omitted. No actualninth/raw/private/corpus. Fixed reset phase0 only; body-specific axes are an extension beyond common-axis studies."
+}

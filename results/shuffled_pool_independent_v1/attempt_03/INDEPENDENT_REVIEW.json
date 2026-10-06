@@ -1,0 +1,27 @@
+﻿{
+  "status": "PASS_INDEPENDENT_PAIR_GRAPH_AUDIT",
+  "actual_screen": {
+    "source_sha256": "4ed145cd2c56755a83bfaa2e0e9630654188a4c0d80047536e0f1c13e6668d83",
+    "started_sha256": "a92b9ac08fdbc0fa49e3f12c288695f74bc5a255c3b94cf4ddaa3ad2d8b964e9",
+    "pre_input_controls_sha256": "62cc62a4d5d4be3e30ec7be0ef281fa5c70f25d0488d5f2e947b3efdc35e7d23",
+    "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "all_pairs_checked": 3403,
+    "compatible_edges": 876,
+    "conflicting_pairs": 2527
+  },
+  "producer_comparison": {
+    "completion_sha256": "",
+    "all_pairwise_statuses_and_adjacency_equal": true,
+    "producer_selected_certificate_size": ,
+    "producer_selected_pair_witnesses_replayed": 
+  },
+  "independent_certificate": {
+    "path": "corrected_certificate.json",
+    "sha256": "44192d50ae493648d68af460ad33b38ac81177fe8078b98f55e96de4471614b7",
+    "size": 33,
+    "every_pair_has_range_failure_witness": true,
+    "optimality_claimed": false
+  },
+  "provenance_note": "The initial result.json's independent_set field used the conflict-graph orientation and returned a non-useful size-1 certificate. It is preserved. corrected_certificate.json recomputes a valid independent set in the compatibility graph from the saved graph only; no input reread or solver rerun.",
+  "scope": "Necessary pairwise lower bound for disjoint pools reshuffled after exhaustion; pairwise compatibility is not sufficient to recover a common pool partition."
+}

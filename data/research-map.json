@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Two independently checked alternatives add scoped exclusions. Homophone pools reshuffled after exhaustion require at least 33 classes; even with q inert opcode labels, ordinary pools K must satisfy K+q >= 33. A separate body-specific digit-order/direction/reset-period screen completes all 10,968 settings and requires a common codebook of at least 67 triples. Full graph witnesses and decoded-vector hashes agree independently. General homophones, other framing rules and language interpretations remain open. No verified Eye plaintext or all-nine decoder."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Two independent implementations agree: cyclic homophones require at least 78 pools on the first eight bodies. Only 10 of 3,403 symbol pairs are compatible; all 3,003 witnesses for the 78-label certificate were independently replayed. This closes only cyclic selection with at most 77 plaintext classes. A separate variable-string prune passes controls but shows no full-size speedup, so prior capped searches stay inconclusive. Filtered expansion now preserves search and status. No verified Eye plaintext or all-nine decoder."
     },
     {
@@ -479,7 +483,7 @@
       "kind": "method",
       "status": "open",
       "rule": "If C[i] = C[j], then P[i] = P[j] under one shared stationary character map. Different labels may share a character.",
-      "observed": "The cyclic selection rule requires at least 78 plaintext classes on the first eight bodies. Named finite-source tests exclude their specific combinations; general homophones and unknown-text language searches remain open or inconclusive.",
+      "observed": "Selection rules give separate necessary bounds: fixed cycles require at least 78 plaintext classes; reshuffling only after pool exhaustion requires at least 33. General homophones remain open, and language searches remain inconclusive.",
       "limits": "The general stationary-homophone family remains open; a bounded optimization failure is not a proof of impossibility.",
       "next": "Require a new mechanism-specific prediction before repeating a language-score search.",
       "evidence": [
@@ -1674,6 +1678,10 @@
         {
           "path": "results/historical_language_next_v1/ROOT_SCOPE_ADDENDUM.json",
           "label": "Single-character versus string transliteration; provenance is not mandatory"
+        },
+        {
+          "path": "results/historical_rule_next_v1/review.json",
+          "label": "Bounded archival nomenclator review: no new finite Eye rule selected"
         }
       ],
       "description": "Runes, old scripts and forgotten languages",
@@ -3334,6 +3342,230 @@
           "id": "variable-unit-kalevala-screen",
           "label": "Earlier capped Eye menu: still inconclusive"
         }
+      ]
+    },
+    {
+      "id": "shuffled-homophone-pools",
+      "parent": "single-character",
+      "title": "Are homophones sampled without replacement?",
+      "kind": "method",
+      "status": "open",
+      "description": "Each character owns a pool of symbols. Use every member once, then reshuffle the pool for the next round.",
+      "entryCondition": "Follow when pool membership stays fixed and every ordinary emission consumes one member, with refills only after exhaustion.",
+      "rule": "Disjoint fixed pools; each completed bag contains every member once. Bag order and initial partial bag may differ by body and by refill.",
+      "observed": "A necessary pair constraint requires at least 33 pools on the first eight bodies. This is broader than fixed cyclic order, whose separate bound is 78.",
+      "limits": "General random selection with replacement, early refills, skipped emissions, overlapping pools or changing membership are outside this model. A pool count of 33 or more has no verified key or text.",
+      "next": "Close only the small-pool variants below. A surviving generator must change a stated selection premise or justify a larger plaintext inventory and predict new evidence.",
+      "evidence": [
+        {
+          "path": "notes/HOMOPHONES.md",
+          "label": "Fixed cycles versus reshuffled pools"
+        }
+      ],
+      "related": [
+        {
+          "id": "cyclic-homophone-pools",
+          "label": "Fixed cycle order: stronger 78-pool bound"
+        },
+        {
+          "id": "pool-opcode-budget",
+          "label": "Additional opcode labels require an explicit budget"
+        }
+      ]
+    },
+    {
+      "id": "shuffled-pool-controls",
+      "parent": "shuffled-homophone-pools",
+      "title": "Every pair must fit shuffled two-symbol blocks",
+      "kind": "gate",
+      "status": "calibration",
+      "description": "After deleting all other symbols, each complete bag contributes AB or BA. Only the ends may be partial.",
+      "entryCondition": "Use the pair condition as a necessary test of the declared shuffled-pool model.",
+      "rule": "In each body, one of two pair-block phases must have unequal symbols in every complete block. Equivalently, the A-minus-B prefix count has range at most two. Thus no interval can contain three more As than Bs, or vice versa.",
+      "observed": "Root controls pass 2,047 binary strings against an independent generative language oracle. Independent controls check 8,191 binary strings and 25,380 cycle-word cases. Both physical 83-label/27-pool plants preserve all true within-pool pairs.",
+      "limits": "Pairwise compatibility does not establish a valid whole pool: aabbcc is a three-label counterexample. Greedy independent sets are certified lower bounds, not optimal partitions. These controls are synthetic.",
+      "next": "Require independent graph comparison and a complete replay of any selected incompatibility certificate before claiming an actual exclusion.",
+      "evidence": [
+        {
+          "path": "results/shuffled_pool_pair_controls_v1/COMPLETION.json",
+          "label": "Root synthetic controls"
+        },
+        {
+          "path": "results/shuffled_pool_design_v1/COMPLETION.json",
+          "label": "Independent synthetic controls"
+        },
+        {
+          "path": "results/shuffled_pool_design_v1/DESIGN.md",
+          "label": "Pair theorem and insufficiency example"
+        },
+        {
+          "path": "results/shuffled_pool_design_v1/PROOF_ERRATUM.md",
+          "label": "Proof wording correction: width two permits three levels"
+        },
+        {
+          "path": "results/shuffled_pool_source_review_v1/attempt_02/addendum.json",
+          "label": "Source review and corrected hash-gate description"
+        }
+      ]
+    },
+    {
+      "id": "shuffled-pools-at-most32",
+      "parent": "shuffled-homophone-pools",
+      "title": "Shuffled pools with at most 32 plaintext classes",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A necessary constraint rejects small shuffled-pool inventories without guessed words or aligned plaintext.",
+      "entryCondition": "Follow when every observed label belongs to a shuffled pool and the proposed plaintext inventory has at most 32 classes.",
+      "rule": "Shared disjoint pools; consume every member once before arbitrary reshuffling; arbitrary initial bag phase and independent bag orders per body. Use the first-eight canonical bodies with initial markers omitted.",
+      "observed": "All 3,403 pairs were compared independently: 876 are compatible and 2,527 conflict. A set of 33 mutually incompatible labels has 528 unique pair witnesses. Every witness was independently replayed with both coordinates, phase and prefix-range checks.",
+      "limits": "These are reused first-eight data, not blind validation. No optimum, pool assignment, plaintext, language exclusion, or ninth-message explanation follows. Whole-body reversal leaves the condition unchanged.",
+      "next": "Stop this at-most-32 variant. Investigate replacement selection, a specified state update or larger units only under a new explicit rule.",
+      "evidence": [
+        {
+          "path": "results/shuffled_pool_pair_actual_v1/STARTED.json",
+          "label": "Frozen model and sources"
+        },
+        {
+          "path": "results/shuffled_pool_pair_actual_v1/result.json",
+          "label": "Graph and all selected witnesses"
+        },
+        {
+          "path": "results/shuffled_pool_independent_v1/attempt_03/comparison_v5/COMPLETION.json",
+          "label": "Independent complete graph and 528-witness replay"
+        },
+        {
+          "path": "results/shuffled_pool_pair_actual_v1/ROOT_ACCEPTANCE.json",
+          "label": "Saved-byte audit and disclosed corrections"
+        },
+        {
+          "path": "results/shuffled_pool_pair_actual_v1/ROOT_PROVENANCE_ADDENDUM.json",
+          "label": "Independent pre-control pin gap and explicit post-actual validation"
+        }
+      ],
+      "tags": [
+        "33",
+        "32",
+        "homophones",
+        "without replacement",
+        "bag",
+        "prefix count"
+      ]
+    },
+    {
+      "id": "pool-opcode-budget",
+      "parent": "other-commands",
+      "title": "Shuffled pools plus inert opcodes: total budget at most 32",
+      "kind": "test",
+      "status": "excluded",
+      "description": "Allowing a few fixed null or opcode labels does not erase the entire pool-count certificate.",
+      "entryCondition": "Follow when at most q fixed labels are non-pool opcodes and the remaining labels use shuffled pools; opcode emissions leave ordinary pool state unchanged.",
+      "rule": "Let K be the number of ordinary pools and q the maximum number of exempt opcode labels. OpCodes may not consume, skip or reset ordinary members. The proposed budget is K+q <= 32.",
+      "observed": "Deleting at most q labels from the verified 33-label incompatibility set leaves at least 33-q ordinary mutually incompatible labels, so K+q must be at least 33. One opcode still requires at least 32 ordinary pools. Tiny exhaustive controls check 6,317 interleavings under each pair rule.",
+      "limits": "This derives from the existing certificate, with no new actual-input run. It does not identify any opcode. State-changing or overloaded symbols and more general pool policies are outside scope; no language exclusion follows.",
+      "next": "Close only budgets K+q <= 32 under these premises. A COPY/reset/skip proposal that advances hidden state needs its own transition rule and independent test.",
+      "evidence": [
+        {
+          "path": "results/pool_opcode_budget_v1/STARTED.json",
+          "label": "Frozen generic proof-control menu"
+        },
+        {
+          "path": "results/pool_opcode_budget_v1/result.json",
+          "label": "Projection-deletion controls and state-change counterexample"
+        },
+        {
+          "path": "results/shuffled_pool_pair_actual_v1/ROOT_ACCEPTANCE.json",
+          "label": "Application to the independently verified 33-label certificate"
+        }
+      ],
+      "related": [
+        {
+          "id": "shuffled-homophone-pools",
+          "label": "Underlying shuffled-pool property"
+        },
+        {
+          "id": "one-null-homophone",
+          "label": "General one-null mapping remains a broader model"
+        },
+        {
+          "id": "copy-symbol",
+          "label": "COPY semantics must specify effects on ordinary state"
+        }
+      ]
+    },
+    {
+      "id": "body-local-fractionation",
+      "parent": "coordinates",
+      "title": "Can each body use its own digit-slot order?",
+      "kind": "gate",
+      "status": "calibration",
+      "description": "This relaxes earlier common-axis framing: each body chooses its own input-trigram slot order, direction and reset period.",
+      "entryCondition": "Follow when triples encode coordinates that were serialized in reset-aligned blocks, with one fixed input-slot permutation per body.",
+      "rule": "Unpack each canonical base-five label, permute its three digits, optionally reverse the whole digit stream, then split each period block into three coordinate rows and zip their columns. A final short block uses its actual width.",
+      "observed": "The first 27-word control used the entire ternary cube and was too permissive. A stronger sampled codebook across all 125 triples passes 720 full-vector round trips, including 672 partial blocks. An independent direct-index decoder passes 3,660 cases exercising all 125 output triples.",
+      "limits": "These are synthetic transformation controls, not natural-language or 83-label key recovery. They do not cover changing within-body permutations, other traversals or carried phase.",
+      "next": "Compare every finite actual setting using both support size and the complete ordered decoded-vector digest.",
+      "evidence": [
+        {
+          "path": "results/framing_next_rule_v1/attempt_02/roundtrip_controls.json",
+          "label": "Strengthened full-vector controls"
+        },
+        {
+          "path": "results/framing_body_local_root_controls_v1/COMPLETION.json",
+          "label": "Independent direct-index controls"
+        },
+        {
+          "path": "notes/BREADTH_SCREEN.md",
+          "label": "Scope relative to earlier common-axis framing"
+        }
+      ],
+      "related": [
+        {
+          "id": "joint-fractionation",
+          "label": "Earlier common-axis carried-phase menu"
+        },
+        {
+          "id": "arbitrary-transposition",
+          "label": "Other traversals and rearrangements remain open"
+        }
+      ]
+    },
+    {
+      "id": "body-local-fractionation-small-codebook",
+      "parent": "body-local-fractionation",
+      "title": "Body-specific framing with at most 30 decoded triples",
+      "kind": "test",
+      "status": "excluded",
+      "description": "Independent per-body framing choices still require too many distinct decoded triples for this small injective codebook.",
+      "entryCondition": "Follow when a shared injective character codebook contains at most 30 triples and the framing follows the parent rule.",
+      "rule": "Every body independently selects one of six input-slot permutations, forward or whole-digit reversal, and a reset period from 1 to its length. Larger periods equal a whole-body block. Initial markers are omitted; no carried phase.",
+      "observed": "Two implementations agree on all 10,968 support counts and full ordered-vector hashes. Per-body minimum supports are 56,56,61,55,67,65,61,63; none is at most 30. Any common codebook therefore needs at least 67 triples, as a necessary lower bound.",
+      "limits": "A 67-triple shared codebook is not constructed. This does not exclude homophonic coordinate codes, arbitrary transpositions, changing slot orders or languages. The input is the reused first eight bodies; no ninth was read.",
+      "next": "Close this finite small-codebook menu. Broader coordinate hypotheses need a specified different framing or codebook rule before another search.",
+      "evidence": [
+        {
+          "path": "results/framing_body_local_actual_v1/attempt_02/STARTED.json",
+          "label": "Frozen finite menu"
+        },
+        {
+          "path": "results/framing_body_local_actual_v1/attempt_02/COMPLETION.json",
+          "label": "Completed 10,968-setting screen"
+        },
+        {
+          "path": "results/framing_body_local_root_actual_v1/COMPARISON.json",
+          "label": "Independent full-vector comparison"
+        },
+        {
+          "path": "scripts/body_local_fractionation_audit.py",
+          "label": "Independent reproducible implementation"
+        }
+      ],
+      "tags": [
+        "fractionation",
+        "67",
+        "30",
+        "body-specific",
+        "10968",
+        "coordinates"
       ]
     }
   ]

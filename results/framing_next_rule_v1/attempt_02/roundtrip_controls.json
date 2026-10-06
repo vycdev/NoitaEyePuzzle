@@ -1,0 +1,204 @@
+{
+  "status": "PASS_FULL_VECTOR_ROUNDTRIPS",
+  "scope": "Synthetic algebraic control only; unrestricted canonical carriers 0..124, not the observed 0..82 alphabet. Tests the exact encode/decode inverse for body-local fixed slot permutation, whole-digit direction, reset-aligned period and actual-width final block.",
+  "seed": 2026100619,
+  "sampled_codebook": [
+    [
+      3,
+      0,
+      4
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      4
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      1,
+      4,
+      1
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      3,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      3,
+      1,
+      3
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      0
+    ],
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      3
+    ],
+    [
+      2,
+      4,
+      3
+    ],
+    [
+      3,
+      4,
+      0
+    ]
+  ],
+  "menu": {
+    "slot_permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "directions": [
+      false,
+      true
+    ],
+    "periods": "all 1..body_length",
+    "body_lengths": [
+      31,
+      29
+    ],
+    "final_partial_block": "width=min(period, remaining tokens)"
+  },
+  "settings_checked": 720,
+  "partial_final_block_cases": 672,
+  "maximum_cipher_label": 123,
+  "body_results": [
+    {
+      "body_index": 0,
+      "length": 31,
+      "settings_checked": 372,
+      "contains_full_sampled_codebook": true
+    },
+    {
+      "body_index": 1,
+      "length": 29,
+      "settings_checked": 348,
+      "contains_full_sampled_codebook": true
+    }
+  ],
+  "elapsed_seconds": 0.047
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS_SOURCE_AND_PROTOCOL_REVIEW_WITH_GATE_NOTE",
+  "frozen_attempt": "results/shuffled_pool_source_review_v1/attempt_02/STARTED.json",
+  "source_and_protocol_hashes": {
+    "scripts/shuffled_pool_pair_bound.py": "d3b759b8de945b4e15839f5915617d0caba85188208d20e0e9ea8428951fe7ab",
+    "scripts/cyclic_pool_pair_bound.py": "5591472a702fae7e5e495038ff12e96269e823d2b17e7d4c50d5a9d8c0e8c5d4",
+    "results/shuffled_pool_pair_controls_v1/STARTED.json": "610acc655c4298bf07535d5b0c4240514cea927e79b68b2facf12ac2e38f4cc9",
+    "results/shuffled_pool_pair_controls_v1/result.json": "837b951054101eb5342e0610a24c7d365dfb68514092649df1b20369a324567b",
+    "results/shuffled_pool_pair_controls_v1/COMPLETION.json": "690dafed64a04b8522fb5b299bea847cf368ca21fd10d814c4b79cfd6df5fa36",
+    "results/shuffled_pool_pair_actual_v1/STARTED.json": "4aae657b8749216f60eab7e3bfbf97418aa91a946c57b30e3d465ca12fd1596e",
+    "scratch/luna_breadth_brief_v3.md": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806"
+  },
+  "model_proof": {
+    "pair_language": "For a fixed class pair inside a pool, each completed bag contains each label exactly once; projection of that bag is therefore AB or BA. An arbitrary starting offset can contribute an initial projected singleton, a projected AB/BA pair, or nothing; the final partial bag has the same possibilities. Hence the whole body projection is partitionable into AB/BA pairs with at most one singleton at either endpoint.",
+    "phase_violations": "A pair partition has only two alignments, indexed by projected-rank parity. A repeated adjacent same-label pair at rank parity p invalidates alignment p. If both parities have a same-label adjacency in one body, neither alignment can partition the projection; the pair cannot share a pool. Conversely, absent both violations, at least one alignment has no equal adjacent pair and is compatible with this necessary condition. The implementation checks both violations per body, correctly allowing a different initial phase in each body.",
+    "graph_direction": "An edge means pair-compatible. Every pool therefore induces a clique. An independent set has no two labels that can share a pool, so its cardinality lower-bounds pool count. Reversing the graph interpretation would be incorrect.",
+    "certificate": "Selected independent-set pairs are explicitly checked against both phase witnesses and source positions. The inherited greedy certificate is checked to be independent; it makes no maximum or optimality claim."
+  },
+  "controls": {
+    "tiny_oracle": "PASS: 2,047 binary strings of lengths 0..10 checked against all substrings of six concatenated AB/BA blocks, reversal, and the equivalent walk-range bound.",
+    "physical_plant": "PASS: fixed-seed 83-label / 27-disjoint-pool shuffled-bag plant over 914 events; output bound 11 <= 27; all 87 true within-pool pairs compatible; reversal check passes.",
+    "completion_integrity": "PASS: control STARTED source hashes match the reviewed scripts; control completion hashes the saved result correctly; actual STARTED control-receipt hash matches the control COMPLETION bytes."
+  },
+  "input_gate_review": {
+    "digest": "PASS: actual STARTED expected digest matches the literal SHA256 field in the brief. No actual input bytes or actual result were read or hashed.",
+    "read_order": "PASS by source: actual() checks source pins and fixed path/names/lengths, writes EXECUTION_STARTED.json exclusively, then reads the hardcoded input path and checks its digest against the frozen marker and module constant before parsing rows.",
+    "gate_hardening_note": "The actual routine does not revalidate the stored control_receipt_sha256 or all descriptive model/test/scope strings against constants. The input path, names, lengths and digest are constrained in code, so this is protocol-metadata hardening rather than a path to silently substitute another input. The control receipt was separately verified here against the actual STARTED bytes.",
+    "pair_count": "The shuffled protocol correctly says 3403 pairs for 83 labels. The cyclic dependency source also uses itertools.combinations over all labels."
+  },
+  "limits": [
+    "The necessary bound applies only when pool membership is fixed, every class occurrence emits one pool member, and each completed bag is a permutation containing every pool member once. It permits arbitrary bag orders, phases, and partial endpoint bags per body.",
+    "It does not cover skipped or repeated outputs, premature resets, changing membership, overlapping pools, or general stationary homophones.",
+    "The controls establish the pair invariant and synthetic encoding capability, not an optimal pool count or decoding."
+  ],
+  "receipt_note": "The first parent-level STARTED.json was preserved but had a transcribed dependency hash error. This corrected attempt_02 pins the verified source hash; no actual input was accessed before the correction."
+}

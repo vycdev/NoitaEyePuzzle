@@ -28,6 +28,17 @@ other selection rules, and larger inventories remain open. No plaintext or
 all-nine decoder follows. The decision tree records the assumptions, controls,
 certificate and remaining alternatives as separate nodes.
 
+The broader [shuffled-pool test](notes/HOMOPHONES.md#shuffled-without-replacement-pools)
+allows a new symbol order after every exhaustion. Independent implementations
+require at least **33 pools**, with all 528 selected pair witnesses replayed.
+With at most q non-pool opcode labels that leave ordinary pool state unchanged,
+the number K of ordinary pools must satisfy **K + q >= 33**.
+A separate [body-local framing screen](notes/BREADTH_SCREEN.md#body-local-fractionation-axes)
+lets each body choose its digit-slot order, direction and reset period. Both
+implementations agree on all 10,968 settings and ordered decoded-vector hashes;
+any shared codebook needs at least **67 distinct triples** in that model.
+Neither result identifies plaintext or excludes a language.
+
 The latest [fixed-hold screen](notes/HOLD_ASSIGNMENT_PAIR_BOUND.md) independently
 requires at least **25 code positions**, excluding supports of 24 or fewer in
 the specified common-reset model. All eight bodies begin with card 66, allowing

@@ -1,0 +1,37 @@
+{
+    "status":  "STARTED",
+    "purpose":  "Synthetic-only controls for per-body fixed digit-slot permutation extension",
+    "source":  "results/framing_next_rule_v1/run_controls.py",
+    "source_sha256":  "8ff65acea0414dc480c67e029d25a69292f0a5aeb498f5197763b8e813913fa7",
+    "input_data":  "None; no actual input/corpus read",
+    "prior_work_scope":  [
+                             "notes/BREADTH_SCREEN.md",
+                             "notes/LUNA_BREADTH_CHECKPOINT.md",
+                             "scripts/breadth_fractionation.py",
+                             "scripts/fractionation_gap_independent.py",
+                             "data/research-map.json"
+                         ],
+    "menu":  {
+                 "body_lengths":  [
+                                      98,
+                                      102,
+                                      117,
+                                      101,
+                                      136,
+                                      123,
+                                      118,
+                                      119
+                                  ],
+                 "per_body_permutation":  "all six permutations of canonical base-5 digit slots within each ciphertext trigram",
+                 "per_body_direction":  "forward or reversal of the whole 3n digit stream",
+                 "per_body_period":  "1..min(136,n), reset at each body, final partial block uses its actual width",
+                 "pooled_rule":  "one shared injective codebook of at most 30 triples",
+                 "necessary_filter":  "every body must have at least one setting with support \u003c=30",
+                 "control_seeds":  [
+                                       2026100617,
+                                       2026100618
+                                   ],
+                 "cap_seconds":  60
+             },
+    "transformation_order":  "Decode: unpack each label to canonical trigram; apply the body fixed slot permutation; optionally reverse the whole digit stream; deinterleave each reset-aligned block into three coordinate rows and zip columns. Encode controls use the exact inverse order."
+}

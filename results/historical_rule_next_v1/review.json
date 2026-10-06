@@ -1,0 +1,36 @@
+{
+  "status": "NO_NEW_JUSTIFIED_HISTORICAL_SCREEN",
+  "decision": "One documented mixed nomenclator supplies a genuine historical transformation, but the available primary-source account does not select a finite Eye-facing key or yield a useful plaintext-independent prediction from the abstract labels. I recommend no new screen from this bounded review.",
+  "prior_work_overlap": {
+    "notes/BREADTH_SCREEN.md": "Already has a shared stationary arbitrary label-to-string model of lengths 1..3, a word-equation prototype with synthetic controls, and explicit limits for longer words/dictionary entries.",
+    "notes/HOMOPHONIC_FIXED_POLYGRAM_SCREEN.md": "Already bounds selected stationary fixed-length polygram families; broadening the length menu alone would not identify a historical construction.",
+    "notes/HOMOPHONES.md": "Already distinguishes stationary homophones and cyclic pools; its newest pool bound applies only to fixed disjoint pools with one advance per occurrence.",
+    "notes/BACON_ORIENTATION_SCREEN.md": "Already screens the declared Bacon biliteral table and orientations/phases."
+  },
+  "historical_lead": {
+    "name": "Venetian Z10 mixed cipher/nomenclator",
+    "source": "https://suriano.huygens.knaw.nl/about/venetian-cipher/",
+    "source_character": "Huygens Institute project account tied to archival keys (ASVe, Consiglio dei Dieci, Cifre, chiavi e scontri di cifra, busta 1, fol. 3); it describes the historical key but is not itself an Eye source.",
+    "mechanism": "The account specifies signs for letters, numerals, consonant-vowel syllables arranged by vowel endings, and whole words. It identifies a 295-sign nomenclature and notes that actual use varied between dictionary and syllabary.",
+    "potential_prediction": "With an identified source language and a frozen key family, code groups would map consistently to letter, CV-syllable, or dictionary entries; exact decoded spans could then be checked against a declared plaintext source.",
+    "why_not_runnable_here": "Eye symbols are available to this review only as abstract distinct labels, with no evidence mapping them to the historical sign families or numerical suffix classes. Ignoring those categories leaves a broad stationary variable-length substitution, which adds no useful distinction without a predeclared finite dictionary or justified source language. Category counts or length patterns cannot be inferred from arbitrary label IDs. The source's stated Italian orientation does not justify selecting Italian for the Eye."
+  },
+  "other_primary_leads": [
+    {
+      "name": "Sir Thomas Smith cipher/key summary",
+      "url": "https://dbourdeau.github.io/cyphersolver/smith1562.html",
+      "disposition": "A concrete archival key mixes homophonic letters, dotted-letter word signs, name signs, suffixes, and null words. Its codebook is specific to that key and historical English despatches; transferring it to the Eye requires unsupported sign and language correspondences. This reinforces the underdetermination rather than supplying a new Eye rule."
+    },
+    {
+      "name": "Vigenere Traicté des chiffres (1586) transcription",
+      "url": "https://wulfric.artsci.utoronto.ca/rentexte/vigenere/chif.htm",
+      "disposition": "The cited transcription endpoint presented an access-verification page on inspection; no specific mechanism was extracted from it and no claim relies on it."
+    }
+  ],
+  "bounded_review": {
+    "local_search": "Bounded targeted search over notes/*.md and scripts/*.py/*.cpp found prior work on Bacon, fixed polygrams, stationary homophones, variable-length shared strings, and source matching. The review then read only the explicit notes listed in STARTED.json.",
+    "external_search": "Three focused search queries and selected primary/archival-project pages; no external code executed.",
+    "synthetic_controls": "None run because no new finite Eye-facing rule was selected.",
+    "limits": "This is not an exhaustive history of cipher systems and does not exclude historical nomenclators or other encodings. It says only that these bounded sources do not justify a distinct test without adding a guessed language, source, label-family assignment, or dictionary."
+  }
+}
