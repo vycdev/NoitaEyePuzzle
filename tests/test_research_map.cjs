@@ -206,9 +206,11 @@ class FakeElement {
   querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
   querySelectorAll(selector) {
     const attr = selector.match(/^\[data-(node|toggle|child|route|related)="([^"]+)"\]$/);
+    const id = selector.match(/^#([a-zA-Z][a-zA-Z0-9_-]*)$/);
     const found = [];
     const visit = node => {
       if (attr && node.dataset[attr[1]] === attr[2]) found.push(node);
+      if (id && node.id === id[1]) found.push(node);
       for (const child of node.children) visit(child);
     };
     for (const child of this.children) visit(child);
@@ -289,6 +291,41 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.ok(tree.querySelector('[data-node="kalevala-single"]'));
   assert.ok(tree.querySelector('[data-node="stationary"]'), 'open parent route remains in scoped-exclusion view');
   assert.ok(tree.querySelector('[data-node="single-character"]'), 'open method ancestor remains in scoped-exclusion view');
+
+  search.value = data.nodes.find(node => node.id === 'kalevala-single').title;
+  search.dispatch('input');
+  const filteredToggle = tree.querySelector('[data-toggle="stationary"]');
+  assert.ok(filteredToggle, 'filtered matching path can be collapsed');
+  assert.equal(filteredToggle.getAttribute('aria-expanded'), 'true');
+  const controlledListId = filteredToggle.getAttribute('aria-controls');
+  assert.equal(controlledListId, 'child-list-stationary');
+  assert.ok(tree.querySelector('#' + controlledListId), 'expander controls a stable child-list element');
+  filteredToggle.dispatch('click');
+  assert.equal(search.value, data.nodes.find(node => node.id === 'kalevala-single').title,
+    'collapsing a filtered branch preserves the search');
+  assert.equal(document.getElementById('status-filter').value, 'excluded',
+    'collapsing a filtered branch preserves the status filter');
+  assert.equal(tree.querySelector('[data-toggle="stationary"]').getAttribute('aria-expanded'), 'false');
+  assert.equal(tree.querySelector('#' + controlledListId).hidden, true);
+  assert.equal(tree.querySelector('[data-node="single-character"]'), null,
+    'collapsed matching descendants are hidden');
+  document.getElementById('expand-all').dispatch('click');
+  assert.equal(search.value, data.nodes.find(node => node.id === 'kalevala-single').title,
+    'Expand all preserves the search');
+  assert.equal(document.getElementById('status-filter').value, 'excluded',
+    'Expand all preserves the status filter');
+  assert.equal(tree.querySelector('[data-toggle="stationary"]').getAttribute('aria-expanded'), 'true');
+  assert.equal(tree.querySelector('#' + controlledListId).hidden, false);
+  assert.ok(tree.querySelector('[data-node="kalevala-single"]'),
+    'Expand all reopens matching descendants hidden by filtered collapse');
+  tree.querySelector('[data-toggle="stationary"]').dispatch('click');
+  assert.equal(tree.querySelector('[data-toggle="stationary"]').getAttribute('aria-expanded'), 'false');
+  tree.querySelector('[data-toggle="stationary"]').dispatch('click');
+  assert.equal(search.value, data.nodes.find(node => node.id === 'kalevala-single').title);
+  assert.equal(document.getElementById('status-filter').value, 'excluded');
+  assert.equal(tree.querySelector('[data-toggle="stationary"]').getAttribute('aria-expanded'), 'true');
+  assert.equal(tree.querySelector('#' + controlledListId).hidden, false);
+  assert.ok(tree.querySelector('[data-node="kalevala-single"]'), 'reopening restores the matching branch');
 
   tree.querySelector('[data-node="kalevala-single"]').dispatch('click');
   const rulePath = document.getElementById('rule-path');

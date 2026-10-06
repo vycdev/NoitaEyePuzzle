@@ -1,0 +1,7 @@
+{
+  "status": "PRE_COMPARISON_ARITHMETIC_CORRECTION",
+  "field": "independent STARTED.json unordered_pairs",
+  "incorrect_value": 3321,
+  "correct_value": 3403,
+  "reason": "For 83 labels the full unordered pair universe is 83*82/2=3403. The frozen independent code uses itertools.combinations(range(83),2), therefore enumerates 3403. This prose count error is disclosed without changing the original STARTED."
+}

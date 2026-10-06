@@ -30,6 +30,23 @@ conditions. They select a hypothesis for testing rather than assert that its
 parent passed; remaining children explicitly request testing their additional
 rule. This distinction also permits mechanisms that combine several routes.
 
+The [cyclic-pool branch](../research-map.html#cyclic-homophone-pools) adds a
+plaintext-independent test. If symbols take turns representing a character,
+every pair in its pool must alternate after all other symbols are removed.
+The first-eight graph has only 10 compatible pairs out of 3,403. A set of 78
+mutually incompatible labels requires at least 78 plaintext classes, excluding
+only models with at most 77 cyclic pools. Orders and phases may differ by
+body; pool membership and one-step advancement are fixed. This does not use
+the earlier guessed motif equalities. See [the model and witnesses](HOMOPHONES.md#plaintext-independent-cyclic-pool-lower-bound).
+
+The separate [variable-string capacity check](../results/variable_unit_next_constraint_review_v1/review.json)
+is sound and preserves 180 tiny outcomes and three full-size synthetic
+witnesses, but their node counts are unchanged. It supplies no demonstrated
+speedup and does not justify repeating the previous capped Eye/source menu.
+The [bounded primary-source refresh](../results/primary_mechanism_refresh_v2/report.json)
+also supplies no verified all-nine decoder in the inspected material; it is
+not a comprehensive search of public or private research.
+
 An independently checked
 [all-occupant moment bound](../results/hold_global_matching_design_v1/attempt_03/review.json)
 strengthens two full-size physical plants from 20 to 22 and 23, below their

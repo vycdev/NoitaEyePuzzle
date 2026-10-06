@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-06T16:52:11.743411+00:00",
+  "driver_sha256": "5591472a702fae7e5e495038ff12e96269e823d2b17e7d4c50d5a9d8c0e8c5d4",
+  "control_sha256": "7c8d1a295366910de39bcc616c2b2084a5441ac3b3108b63968a20027bff5d68",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "model": "Disjoint observed-label pools; each plaintext class uses one pool, emits its next cyclic member and advances exactly once per occurrence. The cyclic order and starting phase may differ by body. No plaintext motif equalities or language prior.",
+  "test": "All3321unorderedlabelpairs must alternate on projection to share a pool. Independentset in compatible-pair graph certifies that many distinct plaintext pools. Deterministic min-degree greedy with each forced initial vertex and ascending/descending tie order; no optimality claim.",
+  "direction": "Pair alternation invariant under reversing any body; no separate reverse search needed.",
+  "scope": "Reused isolatedfirsteight914events, canonical83labels, initialmarkersomitted. No ninth or privatefixture. Bound applies only exact cyclic-pool advancement, not randomhomophones/skips/internalresets/overlappingpools/changingmaps."
+}

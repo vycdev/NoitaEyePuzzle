@@ -1,0 +1,27 @@
+{
+  "status": "PASS_SOURCE_AND_PROTOCOL_WITH_GATE_HARDENING_NOTE",
+  "files_read": [
+    "scripts/cyclic_pool_pair_bound.py",
+    "results/cyclic_pool_pair_actual_v1/STARTED.json",
+    "results/cyclic_pool_pair_controls_v1/STARTED.json",
+    "results/cyclic_pool_pair_controls_v1/result.json",
+    "results/cyclic_pool_pair_controls_v1/COMPLETION.json",
+    "scratch/luna_breadth_brief_v3.md"
+  ],
+  "input_or_actual_result_read": false,
+  "proof_review": {
+    "same_pool_pair_projection": "PASS. In a fixed cycle containing labels a and b, each plaintext-class occurrence emits one next pool member. Deleting all other labels from repeated traversals of that cycle leaves alternating a,b,a,b (or b,a,b,a), regardless of cycle ordering or starting phase. Any repeated adjacent a,a or b,b within a body's projection disproves shared-pool membership.",
+    "body_resets_and_endpoints": "PASS. pair_witness resets its predecessor for every body, so arbitrary cycle order/phase at body boundaries is allowed. Truncated endpoints only shorten an alternating sequence and cannot invalidate the necessary condition. Reversing a body's sequence preserves alternation.",
+    "graph_semantics": "PASS. graph() inserts an edge exactly when the pair has no within-body alternation violation. Thus any valid pool forms a clique in the compatibility graph. Every pair in an independent set is incompatible and must occupy different pools; the independent-set cardinality is a valid lower bound on distinct pools. Reversing this graph interpretation would be wrong.",
+    "certificate": "PASS. independent_certificate() constructs a valid independent set by greedy vertex selection and neighbor deletion, optionally forcing a first vertex and trying tie directions. analyze() verifies all chosen pairs have explicit same-label/nonintervening-other-label witnesses. No maximum-independent-set or optimality claim is made, correctly.",
+    "controls": "PASS receipt. The recorded result reports 100 tiny cases compared against an exact small independent-set oracle, reversal invariance, and an 83-label / 27-disjoint-pool plant over 914 events with a bound of 27. Its completion hash matches the result file hash, and its STARTED driver hash matches the reviewed source."
+  },
+  "protocol_review": {
+    "driver_hash": "PASS. Current script SHA256 matches both actual STARTED and controls STARTED.",
+    "control_hash": "PASS. The actual STARTED control_sha256 matches the controls COMPLETION.json bytes; that completion's result_sha256 matches the controls result.json bytes.",
+    "input_digest": "PASS for the frozen record. The expected first-eight digest in actual STARTED exactly matches the literal SHA256 field in the brief. No input bytes were opened or hashed.",
+    "exclusive_markers": "PASS by source inspection. freeze() creates a fresh output directory and save() opens each record with mode x; actual() writes EXECUTION_STARTED.json exclusively before reading the hardcoded input path. It then validates the raw digest against both the frozen marker and the source literal before parsing rows.",
+    "hardening_note": "freeze() checks that INPUT_SHA occurs among all 64-hex tokens in the brief rather than parsing the labeled SHA256 field specifically. For this frozen run the marker value independently matches the field exactly. actual() also checks the driver hash and payload hash but does not revalidate every copied protocol field (such as input_path/names/lengths) against constants; the actual path, row order, lengths, and label domain are hardcoded and validated during processing, so this is a metadata-hardening improvement rather than a route to reading another input."
+  },
+  "scope": "Source/protocol review only. No actual input, private fixture, corpus text, or root actual numeric result was accessed. The bound applies only to disjoint fixed per-class cyclic pools with exactly one-step advancement per occurrence; it does not cover skipping, internal resets, overlapping pools, or changing class maps."
+}

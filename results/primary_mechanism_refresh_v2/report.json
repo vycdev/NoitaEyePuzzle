@@ -1,0 +1,55 @@
+{
+  "status": "BOUNDED_NO_NEW_VERIFIED_DECODER_OR_DEVELOPER_RULE",
+  "checked_at": "2026-10-06",
+  "local_scope": {
+    "read": ["notes/MECHANISM_SOURCES.md", "notes/EYE_SOURCE_UPDATE_20261003.md"],
+    "duplicate_search": "Bounded rg over notes/*.md and scripts/*.py,*.cpp for terms around all-nine, solved, decoder, decryption, plaintext, mechanism announcements, new Noita eye source leads, rafern, SirCapybar, and 42.",
+    "prior_known_revisions": "The pinned mvelzel, GarethLowe, and hansborr sources are already recorded in MECHANISM_SOURCES.md; this review does not count their unchanged claims as new evidence.",
+    "not_accessed": ["raw ciphertext", "ninth message", "private fixtures", "private Discord", "the closed RI9DDwTVcBI video"]
+  },
+  "web_searches": {
+    "query_count": 4,
+    "queries": [
+      "Noita Eye Messages decoder all nine solved plaintext 2026 GitHub",
+      "site:github.com Noita Eye Messages solution decoder cipher plaintext",
+      "Noita Eye Message cipher solution announcement developer",
+      "site:noitagame.com OR site:steamcommunity.com Noita eye messages solved decoder"
+    ],
+    "scope_note": "Targeted search and selected primary/community source follow-ups only; not a global web, Discord, or private-research census. Search-engine crawl ages are not treated as publication dates."
+  },
+  "sources": [
+    {
+      "kind": "researcher-authored primary notebook, previously known revision",
+      "url": "https://github.com/GarethLowe/Noita-Eyes/blob/claude/bootstrap-files-extract-myxfgl/NOTEBOOK.md",
+      "date_evidence": "The inspected entry is explicitly dated 2026-08-10 in the notebook. The web page was crawled today; that crawl date is not its publication date. The local source note pins the already-reviewed revision at commit bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5.",
+      "evidence_summary": "The author reports a period-four/plaintext-chain collision-bump construction that approaches several corpus statistics but misses the measured distance-four strength; its verdict is inconclusive-leaning-negative. It is a proposed model and statistical study, not a complete decryption or an independently sourced developer rule.",
+      "classification": "No new source claim; matches the mechanism already summarized in local notes."
+    },
+    {
+      "kind": "user-authored community post, recent relative date",
+      "url": "https://www.reddit.com/r/noita/comments/1vtc1ou/we_solved_the_eye_messages_the_answer_is_42/",
+      "date_evidence": "Reddit displays ‘1mo ago’; the exact calendar publication date is not exposed in the inspected page. Search/page crawl dates are not used as publication dates.",
+      "evidence_summary": "The post infers 42 from 125 possible trigrams minus 83 observed, then interprets the number thematically. The author’s own follow-up says they do not think it is the real answer, and an edit notes inversion fills the supposedly absent states. No decoding transform, plaintext, key, or full-message prediction is supplied.",
+      "classification": "Joke/speculation, not an all-nine solution."
+    },
+    {
+      "kind": "user-authored community discussion and hypothesis",
+      "url": "https://www.reddit.com/r/noita/comments/1so4si9/state_of_the_cauldron_eyes_mystery_in_noita_2026/",
+      "date_evidence": "The thread and the lead comment are shown only as relative ages (‘5mo ago’ and ‘2mo ago’). No precise publish date is claimed.",
+      "evidence_summary": "One commenter proposes that the Noita intro may suggest a numerical ordering for the five eye directions. The post labels the lead tentative; it gives no exact source-frame sequence, mapping convention, grouping rule, or full-message predicted text. This is a community proposal, not a developer statement. The linked video was not opened.",
+      "classification": "Possible finite lead, currently underspecified and not a verified generator/decoder."
+    },
+    {
+      "kind": "researcher code repository, newly surfaced in this search",
+      "url": "https://github.com/rafern/noita-eye-messages",
+      "date_evidence": "The repository page shows 80 commits, while the search index and source directories report crawl ages of weeks/months. The latest commit date could not be retrieved from the selected GitHub pages; no publication date is inferred from crawl age.",
+      "evidence_summary": "The repository describes experiments and exposes analysis and cipher-code directories, but its overview supplies no full-message plaintext or developer selector. Direct fetches of the commit list and selected cipher files failed with cache misses, so this limited read cannot establish what every branch contains.",
+      "classification": "Insufficiently inspected to treat as evidence for or against a new mechanism; no solution claim verified."
+    }
+  ],
+  "conclusion": {
+    "finding": "No inspected source yielded a reproducible all-nine decryption or a new developer-authored Eye generator/decoding rule.",
+    "limits": "This is a bounded four-query discovery result, not proof that no public or private solution exists. The author-origin message referenced in existing notes was not retrieved from private Discord, and no private source was sought.",
+    "next_action": "Promote the intro-order suggestion only if an exact sequence, direction-to-value rule, and complete-message prediction are specified from a source that can be cited and independently tested. Do not treat the 42 arithmetic coincidence as a decoder."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "FROZEN_SOURCE_PROTOCOL_REVIEW",
+  "source": {"path": "scripts/cyclic_pool_pair_bound.py", "sha256": "5591472a702fae7e5e495038ff12e96269e823d2b17e7d4c50d5a9d8c0e8c5d4"},
+  "actual_protocol": {"path": "results/cyclic_pool_pair_actual_v1/STARTED.json", "sha256": "02526ad278325abe542e0542265f7f3e02f7b1c43f214c367162a1ebaca9d77e"},
+  "controls": {
+    "result_path": "results/cyclic_pool_pair_controls_v1/result.json",
+    "result_sha256": "fe463f02fbe84fd4ad65dc1cf3792a16de21d9d4394e9f365d49044c6b97a4cb",
+    "completion_path": "results/cyclic_pool_pair_controls_v1/COMPLETION.json",
+    "completion_sha256": "7c8d1a295366910de39bcc616c2b2084a5441ac3b3108b63968a20027bff5d68",
+    "status": "PASS"
+  },
+  "proof_checks": [
+    "Disjoint fixed cyclic pools with one-step advancement imply every same-pool pair alternates in each body after projection to that pair, independent of pool order or starting phase.",
+    "Restarting pair projections at body boundaries is necessary and correctly permits arbitrary body resets/phases.",
+    "The graph's edges mean pairwise compatible (no repeated adjacent symbol in any body's two-label projection); every valid pool is a clique in this graph.",
+    "An independent set in this compatibility graph therefore requires distinct pools; do not reverse the graph semantics.",
+    "The deterministic greedy certificate is independently valid but not claimed maximum/optimal.",
+    "Pairwise witnesses must provide two occurrences of the same label with the other pair label absent between them within one body."
+  ],
+  "out_of_scope": ["actual/private/input/corpus data", "root actual result", "language hypotheses"]
+}

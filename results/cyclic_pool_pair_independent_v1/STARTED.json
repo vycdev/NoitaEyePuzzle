@@ -1,0 +1,37 @@
+{
+  "status": "FROZEN_BEFORE_INPUT_READ_OR_HASH",
+  "independent_driver_sha256": "c5e6ed138928c19cfa4187a87c19062b140f90c4dcab6e1c20508b1714548e9c",
+  "root_driver_sha256": "5591472a702fae7e5e495038ff12e96269e823d2b17e7d4c50d5a9d8c0e8c5d4",
+  "root_actual_started_sha256": "02526ad278325abe542e0542265f7f3e02f7b1c43f214c367162a1ebaca9d77e",
+  "root_controls_completion_sha256": "7c8d1a295366910de39bcc616c2b2084a5441ac3b3108b63968a20027bff5d68",
+  "root_controls_started_sha256": "f647efad3fb19473d4379cc105ef1b87b5cad2ec3c5950311c0adcd46d2f3ce1",
+  "brief_sha256": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "body_names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "labels": 83,
+  "unordered_pairs": 3321,
+  "total_events": 914,
+  "rule": "For each unordered label pair and each of 8 bodies, filter to that pair; a same-label consecutive pair in any projection forbids shared pool. Pairwise incompatible set size certifies pool lower bound.",
+  "independent_method": "Scan all 3321 pairs independently; build complete adjacency/conflict witnesses. Build a greedy compatibility-independent witness by ascending current degree (different from root forced-start scan), verify every selected pair directly in retained witnesses. No optimality claim.",
+  "scope": "Only isolated first-eight canonical input; no ninth/private/raw/corpus. No motifs or plaintext equality. Pair alternation is necessary under per-body cyclic order and arbitrary phase."
+}

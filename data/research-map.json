@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Two independent implementations agree: cyclic homophones require at least 78 pools on the first eight bodies. Only 10 of 3,403 symbol pairs are compatible; all 3,003 witnesses for the 78-label certificate were independently replayed. This closes only cyclic selection with at most 77 plaintext classes. A separate variable-string prune passes controls but shows no full-size speedup, so prior capped searches stay inconclusive. Filtered expansion now preserves search and status. No verified Eye plaintext or all-nine decoder."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Broadened the exact 25-cell source test to arbitrary repeated reset characters: two implementations agree on zero matches across 96 scans and 57,521,904 offsets for the four named Kalevala/normalization variants. A known-key restricted-domain plant encodes all 25 output identities but is not natural-text recovery. A separate proof rules out zero-price old-first branch selection for the hold-bound optimizer. New branches retain assumptions, failed attempts and the disclosed overwritten control marker. No verified Eye plaintext or all-nine decoder."
     },
     {
@@ -475,7 +479,7 @@
       "kind": "method",
       "status": "open",
       "rule": "If C[i] = C[j], then P[i] = P[j] under one shared stationary character map. Different labels may share a character.",
-      "observed": "Named finite-source tests below exclude specific combinations; unknown-text language searches did not find verified plaintext.",
+      "observed": "The cyclic selection rule requires at least 78 plaintext classes on the first eight bodies. Named finite-source tests exclude their specific combinations; general homophones and unknown-text language searches remain open or inconclusive.",
       "limits": "The general stationary-homophone family remains open; a bounded optimization failure is not a proof of impossibility.",
       "next": "Require a new mechanism-specific prediction before repeating a language-score search.",
       "evidence": [
@@ -1692,7 +1696,7 @@
       "kind": "method",
       "status": "open",
       "rule": "An origin claim must be tied to an authenticated Eye-facing procedure or source, not a second-hand attribution.",
-      "observed": "The bounded source review has not located a verified authored operation/key. The complete narration of the supplied video was unavailable here. A bounded October5 primary-source review found no complete decoder in the inspected projects; a wheel-reading proposal still lacks a specified key and full decoding.",
+      "observed": "The bounded source review has not located a verified authored operation/key. The complete narration of the supplied video was unavailable here. A bounded October5 primary-source review found no complete decoder in the inspected projects; a wheel-reading proposal still lacks a specified key and full decoding. An October 6 four-query refresh found no verified decoder in the inspected sources; this is a bounded search, not a census.",
       "limits": "A gap in retrieved evidence is not proof that no source exists. The supplied video is not claimed to have been watched in full. This limited source search is not proof that no solution exists elsewhere.",
       "next": "Pursue a primary source that states an actual generating rule; avoid repeating the closed video retrieval attempt.",
       "evidence": [
@@ -1711,6 +1715,14 @@
         {
           "path": "results/current_primary_leads_v1/findings.json",
           "label": "Bounded current primary-source review and URLs"
+        },
+        {
+          "path": "results/primary_mechanism_refresh_v2/report.json",
+          "label": "October 6 bounded primary-source refresh"
+        },
+        {
+          "path": "results/primary_mechanism_refresh_v2/ROOT_SOURCE_FOLLOWUP.json",
+          "label": "Selected ARX code: stationary byte map, source-only review"
         }
       ],
       "description": "Authenticated operation, key or generator"
@@ -3171,6 +3183,156 @@
         {
           "id": "hold-constant-filler-prices",
           "label": "Underlying identity-blind pricing dominance"
+        }
+      ]
+    },
+    {
+      "id": "cyclic-homophone-pools",
+      "parent": "single-character",
+      "title": "Do homophones take turns in fixed cycles?",
+      "kind": "method",
+      "status": "open",
+      "description": "A fixed decoder can coexist with a cycling encoder: several symbols represent one character, and the encoder takes turns emitting them.",
+      "entryCondition": "Follow when the proposed encoder selects each character's homophones cyclically, with one advance per occurrence and no internal reset.",
+      "rule": "Disjoint symbol pools with shared membership; each plaintext-class occurrence emits the next pool member and advances exactly once. Cycle order and starting phase may differ by body.",
+      "observed": "The first-eight compatibility graph forces at least 78 distinct pools. The child test excludes pool counts of 77 or fewer under this exact selection rule.",
+      "limits": "Random selection, skipped advances, internal resets, overlapping pools and changing maps are outside this model. A larger pool count has no demonstrated key or content.",
+      "next": "Do not repeat a small-alphabet cyclic-pool search. A surviving variant needs an explicit changed selection rule or a justified larger plaintext inventory with a new prediction.",
+      "evidence": [
+        {
+          "path": "notes/HOMOPHONES.md",
+          "label": "Cyclic-pool model and earlier conditional motif tests"
+        }
+      ],
+      "related": [
+        {
+          "id": "stateful",
+          "label": "Other encoder state updates can obey different constraints"
+        }
+      ],
+      "tags": [
+        "homophones",
+        "round robin",
+        "cycle",
+        "78",
+        "pool",
+        "alternation"
+      ]
+    },
+    {
+      "id": "cyclic-pool-pair-controls",
+      "parent": "cyclic-homophone-pools",
+      "title": "Same-pool symbols must alternate in every body",
+      "kind": "gate",
+      "status": "calibration",
+      "description": "Delete every symbol except A and B. If they belong to one cyclic pool, the remaining sequence must alternate: ABAB or BABA, truncated at either end.",
+      "entryCondition": "Test the necessary pair-alternation rule before using it to exclude a cyclic-pool hypothesis.",
+      "rule": "An edge joins a pair only if it alternates in every body. Every true pool is a clique in this compatibility graph. Mutually incompatible vertices therefore require distinct pools.",
+      "observed": "Source/proof review passes. Root controls check 100 tiny cases against an exact independent-set oracle and reversal invariance. A physical 83-label, 27-pool, 914-event plant preserves every true pool pair and yields a valid bound of 27. A separate implementation checks independently constructed positive and negative examples.",
+      "limits": "Passing pairwise alternation is necessary but does not establish one common cyclic order. Greedy certificates provide lower bounds without an optimality claim. Controls are constructed examples.",
+      "next": "Apply the frozen graph construction to a declared input and independently verify every graph pair and certificate witness.",
+      "evidence": [
+        {
+          "path": "results/cyclic_pool_pair_controls_v1/COMPLETION.json",
+          "label": "Root synthetic controls"
+        },
+        {
+          "path": "results/cyclic_pool_design_review_v1/attempt_02/DESIGN.md",
+          "label": "Independent proof and counterexample"
+        },
+        {
+          "path": "results/cyclic_pool_source_review_v1/review.json",
+          "label": "Source and protocol review"
+        }
+      ],
+      "tags": [
+        "proof",
+        "synthetic",
+        "compatibility graph"
+      ]
+    },
+    {
+      "id": "cyclic-pools-at-most77",
+      "parent": "cyclic-homophone-pools",
+      "title": "Cyclic homophones with at most 77 plaintext classes",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A language-independent certificate closes this precise branch without guessed words or aligned-message equalities.",
+      "entryCondition": "Follow when the cyclic-pool hypothesis uses at most 77 distinct plaintext classes.",
+      "rule": "Disjoint symbol pools with shared membership; each plaintext-class occurrence emits the next pool member and advances exactly once. Cycle order and starting phase may differ by body. There are at most 77 pools; input is the canonical first-eight bodies with initial markers omitted.",
+      "observed": "All 3,403 unordered pairs of 83 labels were checked across 914 events. Only 10 pairs are compatible. A set of 78 mutually incompatible labels, supported by 3,003 explicit pair witnesses, requires at least 78 pools. Independent implementations agree on all pair classifications and conflict coordinates; all 3,003 selected witnesses were independently replayed.",
+      "limits": "The first eight are reused research data, not a blind validation set. No ninth-message or marker explanation, optimality claim, key or plaintext follows. This does not exclude a language or general stationary homophones. Reversing any whole body preserves pair alternation.",
+      "next": "Close only the at-most-77 cyclic-pool variant. Keep the broader stationary family open and require a different test for noncyclic homophone selection.",
+      "evidence": [
+        {
+          "path": "results/cyclic_pool_pair_actual_v1/STARTED.json",
+          "label": "Frozen model and input identity"
+        },
+        {
+          "path": "results/cyclic_pool_pair_actual_v1/PROTOCOL_ARITHMETIC_ERRATUM.json",
+          "label": "Preserved pair-count typo and execution-order disclosure"
+        },
+        {
+          "path": "results/cyclic_pool_pair_actual_v1/COMPLETION.json",
+          "label": "Actual bound: at least 78 pools"
+        },
+        {
+          "path": "results/cyclic_pool_pair_actual_v1/result.json",
+          "label": "Complete compatibility graph and pair witnesses"
+        },
+        {
+          "path": "scripts/cyclic_pool_pair_bound.py",
+          "label": "Reproducible frozen implementation"
+        },
+        {
+          "path": "results/cyclic_pool_pair_independent_v1/comparison_v1/attempt_04/COMPLETION.json",
+          "label": "Independent full-graph comparison and 3,003-witness replay"
+        },
+        {
+          "path": "results/cyclic_pool_pair_actual_v1/ROOT_ACCEPTANCE.json",
+          "label": "Root audit of saved sources and receipts"
+        }
+      ],
+      "related": [
+        {
+          "id": "unknown-language-key",
+          "label": "General homophone language searches remain inconclusive"
+        }
+      ],
+      "tags": [
+        "78",
+        "77",
+        "independent set",
+        "certificate",
+        "round robin"
+      ]
+    },
+    {
+      "id": "variable-unit-span-capacity",
+      "parent": "variable-units",
+      "title": "Account for assigned word lengths before extending a source match",
+      "kind": "gate",
+      "status": "calibration",
+      "description": "A solver improvement can be sound without making the unresolved Eye search practical.",
+      "entryCondition": "Follow when stationary strings have lengths 1 to 3 and a source matcher needs to prune impossible partial placements.",
+      "rule": "Each unexpanded side needs at least the sum of already assigned codeword lengths plus one character for each unassigned token. Reject a partial placement only if that minimum exceeds available source space.",
+      "observed": "Independent source/receipt review confirms soundness. All 180 tiny outcomes (112 matches) and three complete 914-event synthetic witnesses are preserved. Node counts remain 1,196, 4,771 and 1,346; one impossible partial state is newly rejected.",
+      "limits": "No speedup is demonstrated on the full-size controls. No actual-input or source-corpus run occurred. The four previous Eye cases remain inconclusive at their node cap.",
+      "next": "Require a demonstrated capability gain before repeating capped Eye/source menus; retain this sound prune as a tested solver component.",
+      "evidence": [
+        {
+          "path": "results/variable_unit_next_constraint_v1/review.json",
+          "label": "Controls, unchanged node counts and strict local witness"
+        },
+        {
+          "path": "results/variable_unit_next_constraint_review_v1/review.json",
+          "label": "Independent source and receipt review"
+        }
+      ],
+      "related": [
+        {
+          "id": "variable-unit-kalevala-screen",
+          "label": "Earlier capped Eye menu: still inconclusive"
         }
       ]
     }

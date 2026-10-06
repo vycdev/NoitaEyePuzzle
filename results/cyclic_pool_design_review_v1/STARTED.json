@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_CONTROLS",
+  "source_sha256": "33cc789bb9f16cd69fb14509b4fd0ba37825e1cb7e8c38c0c78f3ff68096e4d5",
+  "prior_sources": {
+    "notes/HOMOPHONES.md": "1416b6a1bc0ac40d73b619daa294eac894b1a12cd8bebe1faf06fa7f50b31bb6",
+    "scripts/homophone_probe.py": "420b86a4c69721f177247faf94234549831f7ed5a7548d65cb8438503f03d61a"
+  },
+  "seed": 2026100615,
+  "menu": "One positive synthetic physical plant: 83 distinct labels in27 disjoint pools (2 pools size4, 25 size3), nine synthetic bodies of lengths [19,23,29,31,37,41,43,47,53], random plaintext-pool selections, arbitrary initial phase and independently shuffled cycle order per pool per body. Check all within-pool pairs (sum choose(size,2)), deterministic minimum-degree greedy independent-set certificate in compatibility graph, and lower-bound<=27. Also three malformed pair-projection negatives and fixed-order insufficiency example bodies abcabc/acbacb. No actual/corpus/private/ninth input.",
+  "criteria": "PASS iff every true within-pool pair compatible across all bodies, independent set consists only of pairwise incompatible labels and size<=27, all three negative controls rejected, and counterexample graph is K3."
+}

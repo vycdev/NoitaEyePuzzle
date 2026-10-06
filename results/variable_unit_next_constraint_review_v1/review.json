@@ -1,0 +1,30 @@
+{
+  "status": "PASS_SOURCE_AND_SYNTHETIC_RECEIPT_REVIEW",
+  "source_hashes": {
+    "results/variable_unit_next_constraint_v1/solver.py": "62fa02f769bf91618fe43b84faf2a496b24c724821e9b11db0a58573ded6847c",
+    "results/variable_unit_next_constraint_v1/review.json": "607ce0d12353e176b4d98b258e6da62cb66a15f1f1ef8cdfa2ba1950869c7390",
+    "results/variable_unit_next_constraint_v1/result_v3.json": "b0ab376ff6318cb6ee04a574f813aaac3441afd5a7a1da092fcc558fae7ed0c5",
+    "results/variable_unit_lazy_domains_v1/attempt_02/solver.py": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153"
+  },
+  "soundness": {
+    "width_aware_capacity": "For a partial anchor, every remaining token on the left/right consumes len(key[label]) if already assigned, otherwise at least one character. Summing these minima gives necessary lower bounds on the available source prefix and suffix. Rejecting when lo < left_min or len(text)-hi < right_min cannot remove a valid parse under the stated 1..max_unit_length widths.",
+    "local_template_filter": "The chosen template is a contiguous body slice. The overlapping lookahead regex gives each distinct label one arbitrary 1..max-width capture and repeats it by backreference, so every valid anchored parse has a retained start. Search still branches over all widths and verifies the complete source spans; regex captures are used only as an existence filter.",
+    "lazy_domain_relation": "The memoized per-(label,unit) predicate checks exact chain feasibility for every body containing that label, matching the eager domain intersection. Its reachability walk falls back to the retained full DP after its state threshold."
+  },
+  "what_controls_establish": {
+    "tiny": "The producer receipt reports 180 fixed synthetic cases (112 matches), with statuses equal to the cited baseline.",
+    "positive_plants": "Three saved synthetic plants retain MATCHED_FINITE_SOURCE and literal witnesses. Baseline/improved node counts are respectively 1196/1196, 4771/4771, and 1346/1346.",
+    "strict_local_example": "The saved partial state has old token-capacity check pass but width-aware minimum fail (left minimum 3 exceeds lo=2; right minimum 4 exceeds source suffix 3), demonstrating a real rejection of that impossible state.",
+    "limit": "These controls support soundness of this necessary prune and preserve the listed synthetic outcomes. They do not establish a whole-search speedup, broader completeness than the finite capped search, or any actual-record conclusion. No speedup is demonstrated; all three positive node counts are unchanged."
+  },
+  "scope_notes": [
+    "Review was limited to the requested solver, its review and result receipts, and the explicitly cited baseline solver.",
+    "A cap remains UNKNOWN, not finite-source exclusion.",
+    "No actual input, raw corpus, private fixture, or ninth data was accessed."
+  ],
+  "separate_protocol_erratum": {
+    "path": "results/cyclic_pool_pair_actual_v1/STARTED.json",
+    "issue": "Frozen prose says there are 3321 unordered pairs for 83 labels.",
+    "correction": "83 choose 2 is 3403. The source's itertools.combinations(labels, 2) loop correctly enumerates all 3403 pairs; the typo is in protocol prose and the source remains frozen."
+  }
+}

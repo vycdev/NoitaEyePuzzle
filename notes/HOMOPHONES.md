@@ -119,3 +119,38 @@ codebooks, skipped counter advances, context-dependent symbols and other
 encoding mechanisms are outside the tested round-robin rule. A surviving
 partition would still require an independently justified decoder and
 content for all nine messages.
+
+## Plaintext-independent cyclic-pool lower bound
+
+A separate test removes the equal-plaintext motif assumptions above. It tests
+only this model: each label belongs to one fixed, disjoint pool; every
+occurrence of a plaintext class emits the next label in that pool's cycle and
+advances exactly once. Pool order and starting phase may differ by body.
+
+Within one cycle, any two labels alternate when the body is projected onto
+just those labels. Thus a pair such as `A ... A` with no `B` between the two
+`A`s in the same body cannot share a pool. This condition is unchanged by
+reversing a body. The compatibility graph joins pairs with no such conflict;
+an independent set therefore certifies labels that must occupy distinct
+pools. The frozen search found an independently verified set of 78 labels,
+with explicit witnesses for all 3,003 pairs in that set. Only 10 of all
+3,403 label pairs are compatible. An independent implementation also returned
+78, and the saved small controls checked the certificate logic against an
+exact oracle.
+
+This excludes models with at most 77 pools under the stated rule. It does not
+find an optimal pool assignment, key, plaintext, or language exclusion, and it
+does not exclude general stationary homophony. The screen reused the isolated
+first eight bodies (914 events, 83 labels) with initial markers omitted; it
+did not inspect the ninth message. Skipped advances, changing membership,
+overlapping pools, and other homophone rules remain outside scope.
+
+Reproduction and audit records: [producer](../scripts/cyclic_pool_pair_bound.py),
+[actual result](../results/cyclic_pool_pair_actual_v1/result.json),
+[completion](../results/cyclic_pool_pair_actual_v1/COMPLETION.json),
+[independent completion](../results/cyclic_pool_pair_independent_v1/COMPLETION.json),
+[full comparison and witness replay](../results/cyclic_pool_pair_independent_v1/comparison_v1/attempt_04/COMPLETION.json),
+and [source/protocol review](../results/cyclic_pool_source_review_v1/review.json).
+The frozen protocol says “3321” pairs in one sentence; this is an arithmetic
+typo: 83 choose 2 is 3,403, which is what the source's combinations loop
+enumerates.

@@ -65,6 +65,7 @@
   catch (_) { pins = new Set(); }
   let selected = model.byId.has(location.hash.slice(1)) ? location.hash.slice(1) : model.root.id;
   const expanded = new Set([model.root.id, ...model.ancestors(selected).map(node => node.id)]);
+  const filteredCollapsed = new Set();
 
   function element(tag, className, text) {
     const result = document.createElement(tag);
@@ -84,16 +85,20 @@
       const li = element('li');
       const row = element('div', 'node-row');
       const kids = model.children.get(node.id).filter(child => result.visible.has(child.id));
-      const isOpen = filtered || expanded.has(node.id);
+      const isOpen = filtered ? !filteredCollapsed.has(node.id) : expanded.has(node.id);
       if (kids.length) {
         const toggle = element('button', 'expander', isOpen ? '−' : '+');
         toggle.type = 'button';
         toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-controls', 'child-list-' + node.id);
         toggle.setAttribute('aria-label', (isOpen ? 'Collapse ' : 'Expand ') + node.title);
         toggle.dataset.toggle = node.id;
         toggle.addEventListener('click', () => {
-          if (filtered) { $('search').value = ''; $('status-filter').value = 'all'; }
-          if (expanded.has(node.id)) expanded.delete(node.id); else expanded.add(node.id);
+          if (filtered) {
+            if (filteredCollapsed.has(node.id)) filteredCollapsed.delete(node.id);
+            else filteredCollapsed.add(node.id);
+          } else if (expanded.has(node.id)) expanded.delete(node.id);
+          else expanded.add(node.id);
           renderTree();
           $('tree').querySelector('[data-toggle="' + node.id + '"]')?.focus({ preventScroll: true });
         });
@@ -114,9 +119,11 @@
       button.append(top, element('span', 'node-rule', node.rule));
       button.addEventListener('click', () => select(node.id, true));
       row.append(button); li.append(row);
-      if (kids.length && isOpen) {
+      if (kids.length) {
         const ul = element('ul', 'children');
-        kids.forEach(child => { const item = branch(child); if (item) ul.append(item); });
+        ul.id = 'child-list-' + node.id;
+        ul.hidden = !isOpen;
+        if (isOpen) kids.forEach(child => { const item = branch(child); if (item) ul.append(item); });
         li.append(ul);
       }
       return li;
@@ -208,14 +215,22 @@
   }
   function navigate(id) {
     $('search').value = ''; $('status-filter').value = 'all';
+    filteredCollapsed.clear();
     select(id, true);
     $('tree').querySelector('[data-node="' + id + '"]')?.scrollIntoView?.({ block: 'nearest' });
   }
-  $('search').addEventListener('input', renderTree);
-  $('status-filter').addEventListener('change', renderTree);
+  $('search').addEventListener('input', () => { filteredCollapsed.clear(); renderTree(); });
+  $('status-filter').addEventListener('change', () => { filteredCollapsed.clear(); renderTree(); });
   $('reveal-selected').addEventListener('click', () => navigate(selected));
-  $('expand-all').addEventListener('click', () => { model.children.forEach((kids, id) => { if (kids.length) expanded.add(id); }); renderTree(); });
-  $('collapse-all').addEventListener('click', () => { $('search').value = ''; $('status-filter').value = 'all'; expanded.clear(); expanded.add(model.root.id); renderTree(); });
+  $('expand-all').addEventListener('click', () => {
+    filteredCollapsed.clear();
+    model.children.forEach((kids, id) => { if (kids.length) expanded.add(id); });
+    renderTree();
+  });
+  $('collapse-all').addEventListener('click', () => {
+    $('search').value = ''; $('status-filter').value = 'all'; filteredCollapsed.clear();
+    expanded.clear(); expanded.add(model.root.id); renderTree();
+  });
   $('pin').addEventListener('click', () => {
     if (pins.has(selected)) pins.delete(selected); else pins.add(selected);
     let saved = true;

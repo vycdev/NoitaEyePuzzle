@@ -1,0 +1,124 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "seed": 2026100615,
+  "model": "83 labels in 27 disjoint pools (two size4, twenty-five size3); each body has arbitrary initial phase and independently randomized pool cycle order; no plaintext-equality or motif assumptions.",
+  "body_lengths": [
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53
+  ],
+  "body_count": 9,
+  "label_count": 83,
+  "pool_count": 27,
+  "within_true_pool_pair_checks": 87,
+  "all_true_pool_pairs_compatible": true,
+  "independent_set_certificate": [
+    12,
+    80,
+    10,
+    35,
+    18,
+    69,
+    56,
+    54,
+    39,
+    29,
+    8
+  ],
+  "independent_set_size": 11,
+  "planted_pool_count": 27,
+  "lower_bound_valid": true,
+  "negative_pair_controls": [
+    {
+      "streams": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "accepted": false
+    },
+    {
+      "streams": [
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "accepted": false
+    },
+    {
+      "streams": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "accepted": false
+    }
+  ],
+  "fixed_order_not_sufficient_example": {
+    "streams": [
+      [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1
+      ]
+    ],
+    "compatibility_graph": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        0,
+        2
+      ],
+      "2": [
+        0,
+        1
+      ]
+    },
+    "all_three_pairwise_compatible": true,
+    "one_common_cycle_orientation_exists": false
+  },
+  "scope": "Pairwise alternation is necessary for a pool under any per-body cyclic ordering/phase, but a compatibility clique is not sufficient to establish one common order across bodies. Greedy independent-set size is a certified lower bound, not an exact clique-cover optimum."
+}

@@ -18,6 +18,16 @@ shows the latest checkpoint. Filters explicitly flag a hidden selection.
 Main forks also state when to follow them. These entry conditions describe
 which hypothesis to test; moving down a branch does not mean its rules passed.
 
+A new [cyclic-homophone test](notes/HOMOPHONES.md#plaintext-independent-cyclic-pool-lower-bound)
+requires at least **78 plaintext classes** if each class's symbols take turns
+in a fixed cycle. This closes only the variant with 77 or fewer classes,
+even allowing different cycle orders and phases per body. It uses no guessed
+plaintext equalities: 78 mutually incompatible labels provide 3,003 explicit
+pair witnesses across the reused first eight bodies. General homophones,
+other selection rules, and larger inventories remain open. No plaintext or
+all-nine decoder follows. The decision tree records the assumptions, controls,
+certificate and remaining alternatives as separate nodes.
+
 The latest [fixed-hold screen](notes/HOLD_ASSIGNMENT_PAIR_BOUND.md) independently
 requires at least **25 code positions**, excluding supports of 24 or fewer in
 the specified common-reset model. All eight bodies begin with card 66, allowing
