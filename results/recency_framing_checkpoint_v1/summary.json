@@ -1,0 +1,66 @@
+{
+  "status": "PROGRESS_UNSOLVED",
+  "goal_status": "ACTIVE",
+  "previous_goal_turn": "PROGRESS",
+  "tree": {
+    "nodes": 129,
+    "routes": 7,
+    "scoped_exclusions": 44,
+    "entry_conditions": 128,
+    "revisit_gates": 64
+  },
+  "framing": {
+    "settings": 639132,
+    "per_body_minima": [
+      54,
+      56,
+      61,
+      53,
+      64,
+      62,
+      59,
+      61
+    ],
+    "shared_codebook_lower_bound": 64,
+    "registered_limit": 30,
+    "survivors": 0,
+    "verification": "Two implementations agree on all ordered setting/vector record streams, counts, first argmins and full minimizing vectors.",
+    "scope": "Each body independently selects input-digit-slot order, whole-digit direction, period and separately serialized short-first-block width. Actual-width final block. No arbitrary later widths."
+  },
+  "recency": {
+    "returns_replayed": 419,
+    "adjacent_duplicates": 0,
+    "ABA_witnesses": 5,
+    "minimum_gap": 1,
+    "r_ge2": "SCOPED_EXCLUSION",
+    "r1": "COMPATIBLE_ONLY",
+    "r1_necessary_maximum_pool_count": 78,
+    "r1_forces_equal_character_triples": 5,
+    "scope": "Fixed disjoint pools, uniform per-pool recency depth, no internal reset or skipped outputs; arbitrary interbody reset."
+  },
+  "recency_opcodes": {
+    "minimum_fixed_opcode_labels": 5,
+    "excluded_budget": "q<=4",
+    "scope": "Uniform ordinary r>=2; fixed opcode labels may change arbitrary pool memories; ordinary events have no extra state effects or hidden resets.",
+    "proof_review": "Independent root witness-field/disjointness checks and separate proof review."
+  },
+  "provenance_notes": [
+    "Producer framing control attempts01/02 retain outputs but their original source snapshots were overwritten; they are not relied on. Actual-used attempt03 source matches all recorded pins.",
+    "Producer wrapper attempt01 stopped before launch due to a wrong expected root-source hash. Successful wrapper02 verifies source/control paths and caps the whole child at55seconds.",
+    "Recency original producers omit separate execution markers; root fresh replay independently validates all419 returns and five complete witness triples.",
+    "No new raw, ninth or private fixture access. Framing screens and recency census reuse first8; no all-nine explanation.",
+    "Opcode producer witness guard uses the wrong field indices and its proof misnames one local trace. Root actual replay and independent proof review check the correct five triples; original diagnostics retained.",
+    "Old notes pinned by historical controls can change as documentation advances; their previous checkpoint archives preserve the earlier bytes. New actual executed sources and receipts remain unchanged."
+  ],
+  "checks": {
+    "page_tests": "9 PASS",
+    "page_freshness": "PASS",
+    "original_archive": "PASS"
+  },
+  "input_scope": "Reused first8 canonical914tokens,83labels,markers omitted; ninth absent. Not blind.",
+  "all_nine_mechanism": false,
+  "plaintext_or_key": false,
+  "archive_members": 87,
+  "archive_bytes": 1054720,
+  "next": "Do not repeat the completed framing menu or uniform r>=2 with at most4 fixed opcodes. A nontrivial r1 partition/content hypothesis must satisfy all five equal-character triples. Observable-reset-key calibration needs a feasible coverage objective. General homophones, other framing/state rules and language interpretations remain open."
+}

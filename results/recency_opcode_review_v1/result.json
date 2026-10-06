@@ -1,0 +1,130 @@
+{
+  "schema": "recency-opcode-independent-proof-review-v1",
+  "status": "PASS_WITH_NARROW_DISCLOSURES",
+  "review_mode": "read-only artifact review; no raw/first-eight input or corpus accessed; no new experiment run",
+  "reviewed_files": {
+    "opcode_proof": {
+      "path": "results/recency_opcode_design_v1/PROOF.md",
+      "sha256": "96c8e6bacb99f4350d8be1322c0f6d466de5d4f4f98b6d5ee01afeef65b8c3c4"
+    },
+    "opcode_control_receipt": {
+      "path": "results/recency_opcode_design_v1/CONTROL_RECEIPT.json",
+      "sha256": "6c7cc614c60726a8f675e8f09cfbe57865c9cf1c47571f481e18e0aaf6407983"
+    },
+    "opcode_controls_source": {
+      "path": "results/recency_opcode_design_v1/recency_opcode_controls.py",
+      "sha256": "f8cfb5dd9b5e2743e4d5a1c5f988948ae6215f571b866466e18914e071e7e556"
+    },
+    "root_census_review": {
+      "path": "results/recency_pool_root_review_v1/result.json",
+      "sha256": "8acb35b930f6991b4f9ced377146bb7e89f9a8ef2b5c62717222bb9414a8fe57"
+    }
+  },
+  "independent_witness_check": {
+    "source": "root census review result only",
+    "witness_count": 5,
+    "witnesses": [
+      {
+        "body": "east3",
+        "positions": [
+          26,
+          27,
+          28
+        ],
+        "A": 13,
+        "B": 60,
+        "consecutive_positions": true,
+        "distinct_AB": true
+      },
+      {
+        "body": "west2",
+        "positions": [
+          20,
+          21,
+          22
+        ],
+        "A": 12,
+        "B": 21,
+        "consecutive_positions": true,
+        "distinct_AB": true
+      },
+      {
+        "body": "west3",
+        "positions": [
+          25,
+          26,
+          27
+        ],
+        "A": 19,
+        "B": 43,
+        "consecutive_positions": true,
+        "distinct_AB": true
+      },
+      {
+        "body": "west3",
+        "positions": [
+          75,
+          76,
+          77
+        ],
+        "A": 37,
+        "B": 0,
+        "consecutive_positions": true,
+        "distinct_AB": true
+      },
+      {
+        "body": "west3",
+        "positions": [
+          93,
+          94,
+          95
+        ],
+        "A": 11,
+        "B": 71,
+        "consecutive_positions": true,
+        "distinct_AB": true
+      }
+    ],
+    "all_consecutive_and_A_neq_B": true,
+    "unique_edges": [
+      [
+        0,
+        37
+      ],
+      [
+        11,
+        71
+      ],
+      [
+        12,
+        21
+      ],
+      [
+        13,
+        60
+      ],
+      [
+        19,
+        43
+      ]
+    ],
+    "matches_proof_pairs": true,
+    "vertex_disjoint": true
+  },
+  "conclusion": {
+    "claim": "Under uniform r>=2, ordinary labels in fixed disjoint pools, globally fixed opcode labels outside those pools, arbitrary opcode memory changes, no ordinary cross-pool effects and no other internal reset/skip, each observed consecutive A-B-A with A!=B must include an opcode label among {A,B}. Five vertex-disjoint pairs therefore require at least five distinct opcode labels; q<=4 is excluded.",
+    "boundary_reason": "If A is ordinary, after its first emission it is present in its pool history. If B is ordinary in another pool, that history does not change; if B is ordinary in the same pool, exactly one ordinary output intervenes, so A remains among the last r outputs for r>=2. If B is an opcode, the pair already contains an opcode endpoint and that opcode may reset memory. An opcode outside the three-event interval cannot change this local conclusion; no assumption places opcode positions before the end of a body.",
+    "scope": "Necessary hitting-set bound only for the stated model. It does not construct a feasible trace, infer language/plaintext, or support a broader language claim."
+  },
+  "source_deviations": [
+    {
+      "file": "results/recency_opcode_design_v1/recency_opcode_controls.py",
+      "issue": "The control receipt guard uses row[3] != row[4], comparing the right position with A, rather than checking row[4] != row[5] for A != B. This guard does not validate distinct ABA labels. The theorem review instead checked every saved root witness?s actual A and B fields; all five are distinct."
+    },
+    {
+      "file": "results/recency_opcode_design_v1/PROOF.md",
+      "issue": "The proof describes the local reset control as A-opcode-B-A, but the saved control trace is [0,1,0] with opcode label 1, i.e. A-opcode-A. This supports only the narrower local claim that an intervening opcode can reset memory and allow an ordinary A return. It does not affect the five-pair hitting-set proof."
+    }
+  ],
+  "actual_input_access": false
+}

@@ -1,0 +1,41 @@
+{
+  "status": "PASS_BEFORE_INPUT_ACCESS",
+  "all_controls_precede_input_read_or_hash": true,
+  "synthetic_seed": 20261006,
+  "synthetic_fixture_count": 34,
+  "direct_vs_naive_all_pairs_comparisons": 34,
+  "aba_control": "A-B-A with A!=B yields one d=1 witness",
+  "adjacent_control": "A-A yields one d=0 consecutive-return witness",
+  "union_control": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "components": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "component_count_upper_bound": 3
+  },
+  "actual_input_accessed": false
+}

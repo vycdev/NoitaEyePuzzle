@@ -1,0 +1,42 @@
+{
+  "status": "STARTED",
+  "hypothesis": "Fixed disjoint pools; one uniform r>=1 for every class; each occurrence emits a member absent from the last r outputs of that class; no within-body reset or skipped outputs. Arbitrary interbody resets are allowed.",
+  "menu": {
+    "r_scope": "all integers r>=1",
+    "input": "only scratch/luna_first_eight_input_v1.json after controls; first eight body_rows only",
+    "coordinates": "zero-based positions within each body after omitted marker",
+    "checks": [
+      "consecutive same-label return gaps d=right-left-1",
+      "minimum d and every minimum witness",
+      "d=0 adjacent-repeat witnesses",
+      "all d=1 A-B-A witnesses with A!=B",
+      "necessary same-pool A-B edges for r=1",
+      "transitive components over all 83 labels"
+    ]
+  },
+  "decision_criterion": "Any d=0 return excludes every r>=1. Any d=1 return excludes uniform r>=2. For r=1, each A-B-A with A!=B forces A and B into one pool; components are necessary unions, and their count is an upper bound on possible pool count, not a lower bound. No adjacent-repeat sequence has a legal one-pool r=1 emission rule, without a plaintext/content claim.",
+  "expected_input_sha256_parsed_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "optimize": 0,
+  "sources": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\luna_breadth_brief_v3.md",
+      "sha256": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_pool_actual_v1\\recency_pool_census.py",
+      "sha256": "3c695efe3b8347b485ba9c452ddd4785da887f630bc2c626f4f7474b1a2d4412"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_selection_design_v1\\attempt_02\\PROOF.md",
+      "sha256": "05a8d7bba426430124bdb8d4103d237b3b748ca937772403db5da8f9e8c16cb0"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_selection_design_v1\\attempt_02\\CONTROL_RECEIPT.json",
+      "sha256": "98ff8724934794040dd6c0b9e1837d1c02e8b600dc8f5420a8c243ad57c917f3"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\decision_tree_checkpoint_v1\\REVIEW_RESULT.json",
+      "sha256": "9f4cf320558a2b6e6a9fa6c24eb51b9de7fa83e6f23a48a463453ef4a8b6d98d"
+    }
+  ]
+}

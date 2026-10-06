@@ -197,3 +197,42 @@ and [fixed-cycle result for comparison](../results/cyclic_pool_pair_actual_v1/CO
 Both screens reuse the isolated first eight (914 events, 83 labels, markers
 omitted); neither decodes plaintext or examines the ninth. Other pool-selection
 rules, language identification, and changing memberships remain open.
+
+## Avoiding recent symbols within a pool
+
+This separate selection model gives each plaintext class a fixed disjoint pool.
+An occurrence emits a member absent from that pool's last `r` outputs, using
+one uniform `r` across classes. There are no internal resets or skipped outputs;
+arbitrary resets between bodies are allowed. If the same label returns with
+`d` intervening ciphertext events, at most `d` outputs of its pool intervened.
+Thus `d < r` makes the return impossible under every pool partition.
+
+Two independent censuses, followed by a fresh root replay, agree on all 419
+within-body consecutive same-label returns. No adjacent duplicate occurs.
+Five `A-B-A` patterns give minimum `d=1`, ruling out every uniform `r>=2` in
+this model. Their zero-based coordinates and labels are preserved in the
+[complete replay](../results/recency_pool_root_review_v1/result.json).
+
+At `r=1`, each such pattern forces A and B to share a plaintext class. The
+five pairs are `(0,37)`, `(11,71)`, `(12,21)`, `(13,60)`, and `(19,43)`.
+Their closure has 78 components over all 83 labels: a necessary **upper**
+bound on pool count, not a lower bound or a full partition characterization.
+With one character per class, every witness decodes to three equal adjacent
+characters. This is a required property of a proposed text, not a language
+exclusion. One pool trivially admits any stream without adjacent duplicates,
+so mere encoder compatibility is insufficient to identify content.
+
+The [opcode extension](../results/recency_opcode_review_v1/result.json) allows
+globally fixed opcode labels outside the ordinary pools to change any recency
+memory. If both A and B in a witnessed triple are ordinary, no opcode occurs
+between the two As and the `r>=2` contradiction remains. Every pair must
+therefore contain an opcode label. The five pairs are vertex-disjoint, so
+at least **five distinct opcode labels** are necessary; four or fewer cannot
+rescue this exact model. Ordinary outputs must have no additional state effects,
+and hidden resets and context-dependent opcode meanings remain outside scope.
+Five opcodes do not establish a feasible key or mechanism.
+
+The opcode control source has an incorrect witness-field guard, and its proof
+misnames the local reset trace. The independent review instead validates the
+actual A/B fields and all five disjoint pairs from the root replay; it retains
+both discrepancies. No ninth message or language corpus was used in these tests.

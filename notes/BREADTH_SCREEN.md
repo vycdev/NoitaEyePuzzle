@@ -174,3 +174,38 @@ vector round trips, including 672 partial-final-block cases; an independent
 full-space control also passed. These controls validate the implementation,
 not natural-text recovery. Only the previously reused first eight bodies were
 screened; no ninth message was used.
+
+## Leading short-block framing
+
+The next finite model relaxes the aligned first block. Each body independently
+chooses its input-trigram digit-slot permutation, whole-digit direction,
+period `B=1..n`, and `q=0..B-1`. With `q=0`, blocks start aligned. Otherwise
+the first `q` tokens form a separately serialized short block, followed by
+full `B`-token blocks and an actual-width tail. Each block has three coordinate
+rows, which are zipped into triples. This does not model a cut inside an
+already serialized block or arbitrary subsequent widths. Periods above `n`
+produce no new partition: a short leading block and tail, or one whole block.
+
+Both implementations completed **639,132 settings**. The per-body minimum
+supports are **54, 56, 61, 53, 64, 62, 59, 61** in the standard body order.
+No setting has support at most 30. Any shared injective codebook needs at
+least 64 triples in this model, although the per-body relaxation does not
+construct such a shared codebook. The implementations agree on every decoded
+vector through an ordered record-stream digest, as well as all minima, first
+minimizing settings, minimizing vectors and support counts. See the
+[source and record audit](../results/recency_framing_checkpoint_v1/REVIEW_RESULT.json)
+and [cross-implementation comparison](../results/leading_block_producer_v1/comparison_v1/RESULT.json).
+
+The earlier design's attempt05 applied reversal twice in its menu and is
+invalid as support evidence. The actual scanners use the corrected semantics.
+Root controls include 18,480 inverse round trips, 84 cases using all 125 triples,
+and a full tiny-menu record comparison; producer controls independently check
+1,056 oracle vectors and 84 full-domain cases. The actual-used producer source
+is pinned and verified. Earlier producer control attempts01/02 have missing
+historical source snapshots and are not relied on. A first wrapper preflight
+failed before launch; the successful wrapper checked the current frozen
+sources and imposed a total 55-second child limit. All bodies completed.
+
+These results reuse the first eight bodies with markers omitted. They provide
+neither plaintext nor an all-nine explanation, and do not exclude other
+framings, larger or noninjective codebooks, or different coordinate mechanisms.

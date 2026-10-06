@@ -1,0 +1,74 @@
+{
+  "utc": "2026-10-06T18:11:50.960374+00:00",
+  "source": {
+    "path": "results/recency_pool_root_review_v1/replay.py",
+    "sha256": "569e24da2ea58369bcf7ff66d62af359ee6c997e2c8fb83e2726efee621c50a5"
+  },
+  "records": [
+    {
+      "path": "results/recency_pool_actual_v1/STARTED.json",
+      "sha256": "613ba3f6d28172f7f900944210aab4435f5b49210dfc28bd8abfe1a59b818b3d"
+    },
+    {
+      "path": "results/recency_pool_actual_v1/CONTROL_RECEIPT.json",
+      "sha256": "86990e74ae7f395cfe28e93d0b3601fa35c4f18174631dca21d970bacc3772b3"
+    },
+    {
+      "path": "results/recency_pool_actual_v1/EXECUTION.json",
+      "sha256": "b08d854b45e1b60c65ee15131633fc02e4086e3d43199085c4d55a1fd0721f3a"
+    },
+    {
+      "path": "results/recency_pool_actual_v1/COMPLETION.json",
+      "sha256": "0388b7feda94e65b790ff402cda0609edb68374794c2152fbc7e2169c67d79f9"
+    },
+    {
+      "path": "results/recency_pool_actual_v1/recency_pool_census.py",
+      "sha256": "3c695efe3b8347b485ba9c452ddd4785da887f630bc2c626f4f7474b1a2d4412"
+    },
+    {
+      "path": "results/recency_pool_independent_v1/STARTED.json",
+      "sha256": "b2d4aa6a9731e5f170b2f164480d4cde4ef5eaa21da06e6b690e5b3c97a0ffc1"
+    },
+    {
+      "path": "results/recency_pool_independent_v1/CONTROL_RECEIPT.json",
+      "sha256": "5cc5231f1512d1f32314351846a108b90e1e03b164eb1aa9f50c8bfac07cc546"
+    },
+    {
+      "path": "results/recency_pool_independent_v1/result.json",
+      "sha256": "42d3fcc6b6f430169b49e07efaa9adf9b041695794241fcb4f8ec7210cd1f292"
+    },
+    {
+      "path": "results/recency_pool_independent_v1/COMPLETION.json",
+      "sha256": "8c6a6982bf6d45eb3601c8748aaa907310d26c93d8416bbced04389a39e6eab0"
+    },
+    {
+      "path": "results/recency_pool_independent_v1/run.py",
+      "sha256": "e5fe9be2d6f45290880cd1aa29c277f96b7eff6a03ced703f4e6c86823e7706f"
+    }
+  ],
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "scope": "Post-result independent replay; source/witness conclusions already known. Not blind, no new search or tuning.",
+  "menu": "Recompute every within-body consecutive-label return with a last-seen table; all minimum-gap, adjacent and ABA witnesses; edge sets and BFS closure over all83labels. Compare every coordinate with both implementations.",
+  "decision": "Verify exact census and recorded source pins; no language or plaintext inference."
+}

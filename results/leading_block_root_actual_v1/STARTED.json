@@ -1,0 +1,87 @@
+{
+  "utc": "2026-10-06T18:05:21.225109+00:00",
+  "source": {
+    "path": "scripts/leading_block_framing_audit.py",
+    "sha256": "2423b66a09d7ab9ec578829904175f3e5524310fff4bd46935f524b03e4a4784"
+  },
+  "controls": {
+    "path": "results/leading_block_root_controls_v1/COMPLETION.json",
+    "sha256": "962b78c3ccd52dfa43098b3f6ecfddfa7ee960f5214589f960905931a2828ef5"
+  },
+  "control_start": {
+    "path": "results/leading_block_root_controls_v1/STARTED.json",
+    "sha256": "c382232e8fc570fadfadbaf4451b77cca7583da45c1939d14c7a528466975d31"
+  },
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "model": "Each body independently selects a fixed input-digit-slot permutation, whole-digit direction, period B and leading-short-block width q. q=0 aligned; q>0 serializes the first q-token block in its own three rows; subsequent widths B, actual-width last block. No inverse output-slot permutation.",
+  "menu": {
+    "permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "reverse": [
+      false,
+      true
+    ],
+    "period": "1..n inclusive",
+    "phase": "0..period-1 inclusive",
+    "loop_order": "permutation index, reverse, period, phase; each ascending",
+    "record_bytes": "[permutation_index,int(reverse),period,phase,support] followed by the n decoded values as bytes",
+    "settings": 639132,
+    "support_limit": 30,
+    "cap_seconds_per_body_command": 55.0
+  },
+  "larger_periods": "B>n: q<n gives the same two blocks as B=n,q; q>=n gives one whole-body block. Thus B<=n is sufficient.",
+  "execution": "Eight separate body commands use one frozen menu. Every command has an exclusive BODY_STARTED_i before input access and a 55s scan cap. No retries within an attempt.",
+  "decision": "Only eight COMPLETE results permit a whole-menu claim; per-body minimum >30 excludes the shared injective <=30 codebook. All minima <=30 supplies no pooled feasibility or key.",
+  "scope": "Reused first eight, markers omitted; not blind. No ninth, raw corpus, private fixture, or language fitting."
+}

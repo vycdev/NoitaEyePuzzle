@@ -1,0 +1,92 @@
+{
+  "status": "PASS_INDEPENDENT_RECORD_AND_SOURCE_AUDIT",
+  "framing": {
+    "all_bodies_complete": true,
+    "all_setting_records_compared": 639132,
+    "bodies": [
+      {
+        "name": "east1",
+        "settings": 58212,
+        "minimum": 54,
+        "full_ordered_record_stream_sha256": "8d6b4a5fe3def85ed446d6ce385e112c359fb1e012d1ca488306c601ec3f1355"
+      },
+      {
+        "name": "west1",
+        "settings": 63036,
+        "minimum": 56,
+        "full_ordered_record_stream_sha256": "9f11b61a1e59def6f1d506d6555a7dae51bcf8496fbe79df70190c3142bbf562"
+      },
+      {
+        "name": "east2",
+        "settings": 82836,
+        "minimum": 61,
+        "full_ordered_record_stream_sha256": "dac0e1451529d7095575bebb9b24b478034cb39eeefdb0faf5ef0de02a77518d"
+      },
+      {
+        "name": "west2",
+        "settings": 61812,
+        "minimum": 53,
+        "full_ordered_record_stream_sha256": "1194e14f9a7cc895f0b0143b2b855b72214adbf5cbf91c03ecf93e84c2a3ac36"
+      },
+      {
+        "name": "east3",
+        "settings": 111792,
+        "minimum": 64,
+        "full_ordered_record_stream_sha256": "8f57557ace2efa5bfd36ef1bd36d9644645a231845653d314cc59653244b386a"
+      },
+      {
+        "name": "west3",
+        "settings": 91512,
+        "minimum": 62,
+        "full_ordered_record_stream_sha256": "80cbe585cded6f76c696508180a0799674d778dc2b0d6951f53a792be1b6ef74"
+      },
+      {
+        "name": "east4",
+        "settings": 84252,
+        "minimum": 59,
+        "full_ordered_record_stream_sha256": "9d2dda6fffb5206d0de49ce896f02c49537c90cac86771e75b70629da5ffdf4f"
+      },
+      {
+        "name": "west4",
+        "settings": 85680,
+        "minimum": 61,
+        "full_ordered_record_stream_sha256": "b89681c0c283ae622f2c058cf3e85c4f8c06e4ea604a5a777a1f8348a0c2340d"
+      }
+    ],
+    "shared_codebook_necessary_size": 64,
+    "registered_support_limit": 30,
+    "survivors": 0,
+    "constructive_shared_codebook": false
+  },
+  "recency": {
+    "all_returns_replayed": 419,
+    "ABA_witnesses": 5,
+    "minimum_gap": 1,
+    "r_ge2_excluded_without_internal_reset": true,
+    "r1_necessary_pool_count_upper_bound": 78,
+    "r1_meaningful_plaintext": false
+  },
+  "opcode_extension": {
+    "fixed_opcode_labels_required_at_least": 5,
+    "scope": "Uniform r>=2 ordinary pools; fixed opcode labels outside them may change memory. Ordinary emissions only update their own pool memory; no hidden resets/skips.",
+    "independent_field_and_disjointness_check": "PASS",
+    "source_deviations": [
+      {
+        "file": "results/recency_opcode_design_v1/recency_opcode_controls.py",
+        "issue": "The control receipt guard uses row[3] != row[4], comparing the right position with A, rather than checking row[4] != row[5] for A != B. This guard does not validate distinct ABA labels. The theorem review instead checked every saved root witness?s actual A and B fields; all five are distinct."
+      },
+      {
+        "file": "results/recency_opcode_design_v1/PROOF.md",
+        "issue": "The proof describes the local reset control as A-opcode-B-A, but the saved control trace is [0,1,0] with opcode label 1, i.e. A-opcode-A. This supports only the narrower local claim that an intervening opcode can reset memory and allow an ordinary A return. It does not affect the five-pair hitting-set proof."
+      }
+    ]
+  },
+  "provenance": [
+    "Producer framing control attempts01/02 retain outputs but their original source snapshots were overwritten; they are not relied on. Actual-used attempt03 source matches all recorded pins.",
+    "Producer wrapper attempt01 stopped before launch due to a wrong expected root-source hash. Successful wrapper02 verifies source/control paths and caps the whole child at55seconds.",
+    "Recency original producers omit separate execution markers; root fresh replay independently validates all419 returns and five complete witness triples.",
+    "No new raw, ninth or private fixture access. Framing screens and recency census reuse first8; no all-nine explanation."
+  ],
+  "new_actual_input_access_by_this_audit": false,
+  "plaintext_or_key": false
+}

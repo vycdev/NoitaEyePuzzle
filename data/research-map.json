@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "The recency census excludes uniform depth r>=2 under fixed pools without within-body resets, skips or opcodes; r=1 remains compatible but forces five symbol pairs into the same pools and gives at most 78 pools. A scoped fixed-opcode argument also excludes q<=4 for r>=2. The corrected leading-short-block screen completes 639,132 settings and requires at least 64 codewords under its registered menu. The first eight bodies are reused, markers are omitted, and the ninth remains untouched; no plaintext or all-nine decoder was recovered."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Every non-root branch now has a specific entry condition. Excluded, deferred and inconclusive tests state what must change before revisiting them. Three parallel lanes add reviewed controls for recent-symbol avoidance, corrected short-first-block framing, and a failed full-coverage natural-text reset gate. No new Eye-data exclusion or plaintext is claimed."
     },
     {
@@ -3724,13 +3728,12 @@
       "title": "Avoid recently used symbols within each homophone pool",
       "kind": "method",
       "status": "open",
-      "focus": true,
       "description": "A separate selection rule allows reuse before every pool member has been consumed, provided recently emitted pool symbols are avoided.",
       "entryCondition": "Each character has a fixed disjoint symbol pool, and the encoder avoids its last r emitted pool symbols.",
       "rule": "At every occurrence of a plaintext class, emit one member of its fixed pool absent from the last r outputs of that pool. The same r applies to all classes; there are no internal resets or hidden skipped emissions.",
-      "observed": "Synthetic proof checks separate r=1 from r>=2. A repeated label with d intervening ciphertext events contradicts every partition when d<r. For r=1, A-B-A forces A and B into the same pool.",
-      "limits": "This checkpoint has no new Eye-data census. An arbitrary one-pool encoder can emit any sequence without adjacent repeats at r=1; that existence statement does not decode meaningful text. Per-pool memory sizes, resets, skipped outputs and changing membership are different models.",
-      "next": "Freeze a within-body return-gap and A-B-A census, then independently replay its witnesses. If r=1 survives, test the forced plaintext equalities against a declared content model; a small-pool count alone cannot reject it.",
+      "observed": "The first-eight census is complete and independently replayed: 419 same-label returns have minimum gap d=1, five A-B-A witnesses, and no adjacent repeats. Uniform r>=2 is excluded under the stated no-reset/no-skip model. For r=1, the five forced symbol pairs yield 78 components as a necessary maximum pool count; a one-pool rule remains compatible with any no-adjacent-repeat stream and does not identify text.",
+      "limits": "The census reuses the first eight bodies with markers omitted; it does not test the ninth. An arbitrary one-pool encoder can emit any sequence without adjacent repeats at r=1, without decoding meaningful text. Per-pool memory sizes, resets, skipped outputs and changing membership are different models.",
+      "next": "Use the r=1 child to compare its five forced same-character relations against an independently justified content model. Do not repeat the completed return-gap census unchanged; opcode exceptions, within-body resets, skipped emissions and changing memberships need separate rules.",
       "evidence": [
         {
           "path": "results/recency_selection_design_v1/attempt_02/PROOF.md",
@@ -3739,6 +3742,10 @@
         {
           "path": "results/decision_tree_checkpoint_v1/REVIEW_RESULT.json",
           "label": "Independent synthetic review; no Eye input"
+        },
+        {
+          "path": "results/recency_pool_root_review_v1/result.json",
+          "label": "Actual census independently replayed"
         }
       ],
       "related": [
@@ -3781,13 +3788,12 @@
       "title": "Begin with a short coordinate block, then repeat a fixed width",
       "kind": "gate",
       "status": "calibration",
-      "focus": true,
       "description": "This changes the aligned-boundary premise by allowing each body a separately serialized short first block.",
       "entryCondition": "A body can start with q tokens serialized as three q-digit rows before full B-token blocks.",
       "rule": "Per body, permute input-trigram digit slots, optionally reverse the complete digit stream once, then deinterleave blocks. Choose B=1..n and q=0..B-1: q=0 starts aligned, q>0 creates an initial q-token block, then B-token blocks and an actual-width tail.",
-      "observed": "The first support scanner reversed twice and its attempt05 minima are invalid. Corrected attempt06 compares all 1,056 candidate vectors with a scalar oracle. The root independently checks 18,480 inverse-encoder round trips plus 84 cases containing all 125 triples. Corrected controls pass; the 639,132-setting actual menu has not been run.",
+      "observed": "Corrected candidate controls compare 1,056 full vectors with a scalar oracle. Independent scanner controls add 18,480 inverse round trips, 84 full-domain cases and a 180-record menu comparison. The actual 639,132-setting screen is now complete and independently matched; its separate child records the 64-triple necessary bound. No codebook or plaintext was recovered.",
       "limits": "This is a leading short block, not a cut through an already serialized block. It does not allow arbitrary later block widths or within-body slot changes. Old plant/null support minima from attempt05 must not be cited. Transformation controls do not validate language recovery or establish Eye support bounds.",
-      "next": "Freeze a scanner using the corrected candidate, then compare every setting and full decoded vector independently. A per-body minimum above K would exclude a shared injective K-codeword book in this exact model; passing is necessary only.",
+      "next": "Do not repeat this completed menu. A new screen needs a different framing or codebook premise and a prediction beyond codebook support; any surviving support must still be followed by a constructed key and complete-message validation.",
       "evidence": [
         {
           "path": "results/variable_framing_design_v1/attempt_06/result.json",
@@ -3848,6 +3854,113 @@
         {
           "id": "aki-shared-reset-language-trial",
           "label": "Earlier shared-reset heuristic trial remains inconclusive"
+        }
+      ]
+    },
+    {
+      "id": "recency-depth-atleasttwo",
+      "parent": "recency-homophone-pools",
+      "title": "Recency depth two or higher is excluded",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A uniform memory window of two or more ordinary pool outputs cannot explain the observed within-body returns under this exact rule.",
+      "entryCondition": "The same recency depth r>=2 applies to every fixed disjoint pool, with no within-body resets, skipped outputs or opcode exceptions.",
+      "rule": "At each ordinary class occurrence, emit a member absent from the last r outputs of that class pool; use fixed disjoint pools and one uniform r>=2, with no internal resets or skipped outputs.",
+      "observed": "The independently checked first-eight census found five internal A-B-A witnesses, each with d=1 intervening ciphertext event, and no d=0 returns. At most one pool output can intervene, so the earlier A remains in the last r outputs for every r>=2.",
+      "limits": "This excludes only uniform r>=2 under fixed pools with no within-body reset, skipped output or opcode. The first eight bodies are reused research data; markers are omitted and the ninth is untouched. No plaintext, language or general homophone exclusion follows.",
+      "next": "Keep r=1 and state-changing variants separate. Reopen this exact depth only if a within-body reset, skipped output, nonuniform depth, or other changed premise is specified as a new testable rule.",
+      "revisitWhen": "A within-body reset, skipped ordinary output, nonuniform recency depth, or other changed selection rule is explicitly specified.",
+      "evidence": [
+        {
+          "path": "results/recency_pool_root_review_v1/result.json",
+          "label": "Root replay of all 419 returns and five witnesses"
+        },
+        {
+          "path": "results/recency_pool_actual_v1/EXECUTION.json",
+          "label": "First-eight per-body census and forced return witnesses"
+        }
+      ]
+    },
+    {
+      "id": "recency-depth-one",
+      "parent": "recency-homophone-pools",
+      "title": "Depth one forces five symbol pairs to share pools",
+      "kind": "test",
+      "status": "compatible",
+      "description": "At recency depth one, every witnessed A-B-A return forces A and B into the same fixed pool, but the surviving rule remains content-underdetermined.",
+      "entryCondition": "A one-character-per-class model avoids the immediately previous symbol from that class pool.",
+      "rule": "With r=1, a pool may emit any member except its most recently emitted member. Each A-B-A with A!=B forces A and B into one pool; if the class denotes one character, that event triple has one repeated plaintext character.",
+      "observed": "Five A-B-A witnesses force pairs (0,37), (11,71), (12,21), (13,60), and (19,43). Their components leave 78 components across 83 labels, a necessary maximum pool count. There are no adjacent repeats, so a single pool can emit the observed stream under r=1; this is compatibility, not decoding.",
+      "limits": "The 78 figure is an upper bound on pool count from necessary unions, not a lower bound or a complete partition test. The first eight bodies are reused research data; markers are omitted and the ninth is untouched. One-character-per-class makes each witnessed A-B-A three adjacent copies of one character, but no coherent text or language is established.",
+      "next": "Compare the five forced equal-character triples against an independently justified content or structural model. Do not treat a pool-count bound or the one-pool witness as plaintext evidence.",
+      "evidence": [
+        {
+          "path": "results/recency_pool_root_review_v1/result.json",
+          "label": "Five replayed A-B-A witnesses and 78-component bound"
+        },
+        {
+          "path": "results/recency_pool_actual_v1/EXECUTION.json",
+          "label": "Census, edge list and transitive components"
+        }
+      ]
+    },
+    {
+      "id": "recency-opcode-budget",
+      "parent": "other-commands",
+      "title": "Four fixed opcodes cannot absorb five return pairs",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A bounded opcode allowance cannot rescue the uniform depth-two-or-higher rule when opcodes are fixed labels and ordinary outputs have no other state effects.",
+      "entryCondition": "A uniform r>=2 ordinary-pool rule is augmented by at most four globally fixed opcode labels, disjoint from ordinary pool labels.",
+      "rule": "For each observed A-B-A label pair, at least one of A or B must be a fixed opcode; otherwise all three events are ordinary and the pattern is impossible.",
+      "observed": "The five witnessed pairs (0,37), (11,71), (12,21), (13,60), and (19,43) are vertex-disjoint. Independent field and proof review confirms that any fixed opcode set hitting all five needs at least five labels, even with arbitrary opcode memory changes; q<=4 is excluded. Review records an incorrect producer witness-field guard and a misnamed local control; the bound rests on the separately replayed actual witnesses.",
+      "limits": "This applies only to globally fixed opcode labels disjoint from ordinary pools, uniform r>=2, and no ordinary cross-pool state effects or hidden resets. An opcode may act differently by position or state, but labels switching between ordinary and opcode roles are outside this model. The first eight bodies are reused; markers are omitted and the ninth is untouched. Five opcodes do not construct a feasible mechanism or identify plaintext.",
+      "next": "Keep the fixed-label q<=4 budget closed. A different opcode policy needs an explicit state transition and independent positive controls before any actual test.",
+      "revisitWhen": "A changed opcode policy specifies nonfixed labels, ordinary cross-pool state effects, hidden resets, or a different uniform recency rule and supplies independent controls.",
+      "evidence": [
+        {
+          "path": "results/recency_pool_root_review_v1/result.json",
+          "label": "Five first-eight A-B-A witness pairs"
+        },
+        {
+          "path": "results/recency_opcode_design_v1/CONTROL_RECEIPT.json",
+          "label": "Producer hitting-set and opcode-reset controls"
+        },
+        {
+          "path": "results/recency_opcode_design_v1/PROOF.md",
+          "label": "Scoped fixed-opcode hitting-set proof"
+        },
+        {
+          "path": "results/recency_opcode_review_v1/result.json",
+          "label": "Independent proof and witness-field review with control corrections"
+        }
+      ]
+    },
+    {
+      "id": "leading-short-block-small-codebook",
+      "parent": "leading-short-block-framing",
+      "title": "Short-first-block framing with at most 30 triples",
+      "kind": "test",
+      "status": "excluded",
+      "description": "The registered leading-short-block menu cannot produce a shared injective codebook of 30 or fewer triples.",
+      "entryCondition": "A body begins with a short coordinate block, then repeats one fixed block width under the registered digit order, direction and reset menu.",
+      "rule": "Under the registered per-body digit-order, direction, width and leading-offset menu, one shared injective codebook has at most 30 triples.",
+      "observed": "All 639,132 settings completed. Independent implementations agree on each setting and every full decoded-vector stream. Per-body minimum supports are 54, 56, 61, 53, 64, 62, 59 and 61, so any shared injective codebook under this model needs at least 64 triples. This is a necessary bound, not a constructed codebook.",
+      "limits": "The registered target was K<=30; the complete support minima also give the necessary bound K>=64. A shared 64-word codebook is not constructed. The first eight bodies are reused, initial markers are omitted, and the ninth remains untested here. Other framings, a full key and plaintext are not established.",
+      "next": "Keep the registered K<=30 menu closed. A different framing or codebook premise needs its own complete-vector test; any surviving support still requires a constructed key and complete-message validation.",
+      "revisitWhen": "A different framing or codebook premise is specified with a distinguishing prediction beyond the registered K<=30 menu.",
+      "evidence": [
+        {
+          "path": "results/leading_block_producer_v1/comparison_v1/RESULT.json",
+          "label": "Independent complete-menu and full-vector comparison"
+        },
+        {
+          "path": "results/leading_block_root_actual_v1/COMPLETION.json",
+          "label": "Root completion record for the actual screen"
+        },
+        {
+          "path": "results/recency_framing_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Root verification of every record digest and current frozen source"
         }
       ]
     }

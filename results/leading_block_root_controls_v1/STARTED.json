@@ -1,0 +1,80 @@
+{
+  "utc": "2026-10-06T18:05:19.270210+00:00",
+  "source": {
+    "path": "scripts/leading_block_framing_audit.py",
+    "sha256": "2423b66a09d7ab9ec578829904175f3e5524310fff4bd46935f524b03e4a4784"
+  },
+  "encoder": {
+    "path": "results/decision_tree_checkpoint_v1/review.py",
+    "sha256": "d77da127e509e666e4b1f3c6f223f8e6deca2f34aadf268bd7c48429d6fddbbf"
+  },
+  "scope": "Synthetic only; inverse encoder extracted by AST, no module-level execution.",
+  "lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "menu": {
+    "permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "reverse": [
+      false,
+      true
+    ],
+    "period": "1..n inclusive",
+    "phase": "0..period-1 inclusive",
+    "loop_order": "permutation index, reverse, period, phase; each ascending",
+    "record_bytes": "[permutation_index,int(reverse),period,phase,support] followed by the n decoded values as bytes",
+    "settings": 639132,
+    "support_limit": 30,
+    "cap_seconds_per_body_command": 55.0
+  },
+  "full_domain_cases": "n=125; B=1,7,19,125; q in sorted({0,B-1}); all permutations and directions."
+}

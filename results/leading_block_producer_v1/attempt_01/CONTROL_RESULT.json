@@ -1,0 +1,70 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "scanner_fixtures": [
+    {
+      "fixture_length": 5,
+      "settings": 180,
+      "candidate_oracle_all_vectors_equal": true,
+      "vectors_digest_sha256": "0916eb26fbf06f154246ceb499ba11b6e8146bae312cdebef423da1ded211410",
+      "minimum_support": 4,
+      "support_le30_count": 180
+    },
+    {
+      "fixture_length": 7,
+      "settings": 336,
+      "candidate_oracle_all_vectors_equal": true,
+      "vectors_digest_sha256": "a853613bf53f2375adc33f9b5eb15c3ec03a73e791891b9862f2afa77f1739ca",
+      "minimum_support": 5,
+      "support_le30_count": 336
+    },
+    {
+      "fixture_length": 9,
+      "settings": 540,
+      "candidate_oracle_all_vectors_equal": true,
+      "vectors_digest_sha256": "18ce9fc5a66337325e9f550aacb190117d7fe3f224b681a07aae8791307c010f",
+      "minimum_support": 7,
+      "support_le30_count": 540
+    }
+  ],
+  "full125_roundtrips_and_exact_whole_menu_digest_checks": 84,
+  "full125_all_coordinate_values": true,
+  "exact_digest_plant": {
+    "body": [
+      58,
+      31,
+      0,
+      115,
+      27,
+      0,
+      0,
+      1,
+      0
+    ],
+    "setting": {
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "reverse": true,
+      "B": 4,
+      "q": 2
+    },
+    "expected_vector": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "candidate_oracle_digest": "0bcd71079610635df1e986eade269a69c49a410fb3df55a779308cc4b10102f8",
+    "support": 9,
+    "whole_menu_candidate_oracle_equal": true
+  },
+  "actual_input_accessed": false,
+  "scope": "synthetic transformation and complete-menu digest correctness only"
+}

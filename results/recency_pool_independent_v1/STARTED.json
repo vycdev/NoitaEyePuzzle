@@ -1,0 +1,67 @@
+{
+  "schema": "recency-pool-independent-v1",
+  "status": "STARTED",
+  "frozen_utc_note": "local run; no clock claim",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "body_names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "body_count": 8,
+  "event_count": 914,
+  "label_domain": {
+    "minimum": 0,
+    "maximum": 82,
+    "count": 83
+  },
+  "r_menu": [
+    1,
+    2,
+    3
+  ],
+  "resets": "arbitrary between bodies; within-body fixed disjoint pools and no internal reset or skipped output",
+  "statistics": [
+    "all within-body consecutive same-label returns (left/right zero-based positions and d=right-left-1)",
+    "minimum d and every minimizing witness per body and pooled across bodies",
+    "all within-body adjacent duplicate positions",
+    "all within-body ABA witnesses A!=B",
+    "forced same-pool edges from ABA when r=1",
+    "union-find components over labels 0..82"
+  ],
+  "cap_seconds": 30.0,
+  "decision": "r>=2 impossible if any ABA; r=1 impossible if any adjacent repeat; for any r, any same-label return with d<r is impossible. Components provide a necessary maximum pool count, not a minimum. One-pool compatibility is reported separately and is not meaningful plaintext recovery.",
+  "synthetic_control_receipt_path": "results\\recency_pool_independent_v1\\CONTROL_RECEIPT.json",
+  "synthetic_control_receipt_sha256": "5cc5231f1512d1f32314351846a108b90e1e03b164eb1aa9f50c8bfac07cc546",
+  "frozen_sources": [
+    {
+      "path": "scratch/luna_breadth_brief_v3.md",
+      "sha256": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806"
+    },
+    {
+      "path": "results/recency_selection_design_v1/attempt_02/PROOF.md",
+      "sha256": "05a8d7bba426430124bdb8d4103d237b3b748ca937772403db5da8f9e8c16cb0"
+    },
+    {
+      "path": "results\\recency_pool_independent_v1\\run.py",
+      "sha256": "e5fe9be2d6f45290880cd1aa29c277f96b7eff6a03ced703f4e6c86823e7706f"
+    }
+  ],
+  "input_policy": "Do not open or hash the input until this exclusive STARTED is saved and source hashes are revalidated."
+}

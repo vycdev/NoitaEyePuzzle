@@ -20,13 +20,15 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [independent review](results/decision_tree_checkpoint_v1/REVIEW_RESULT.json)
-adds three parallel branches: recent-symbol avoidance within homophone pools,
-a corrected framing transform with a short first block, and natural-text
-register-reset calibration. The first two pass synthetic controls. The fixed
-English and Finnish targets cannot cover all 25 register identities under a
-bijection, so that full-key calibration remains gated. No new Eye-data
-exclusion or plaintext is claimed by this checkpoint.
+The latest [independent review](results/recency_framing_checkpoint_v1/REVIEW_RESULT.json)
+completes two of those branches on the reused first eight bodies. Five short
+returns reject uniform avoidance of the last two or more symbols within each
+homophone pool. Even arbitrary memory-changing opcodes need at least five
+globally designated labels in that model. Avoiding only the last symbol remains
+open, with five forced plaintext equalities. A separate 639,132-setting framing
+screen allows a short first coordinate block; both implementations agree that
+any shared injective codebook needs at least **64 triples**. These are scoped
+constraints, not a key, plaintext, or an all-nine solution.
 
 A new [cyclic-homophone test](notes/HOMOPHONES.md#plaintext-independent-cyclic-pool-lower-bound)
 requires at least **78 plaintext classes** if each class's symbols take turns

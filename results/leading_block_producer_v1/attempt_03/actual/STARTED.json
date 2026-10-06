@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-06T18:08:45.488333+00:00",
+  "producer_sha256": "dae2b094f3eaf60e7483653bb48efaaeae5074dbcaf4ea6fe7a3695c4b42f1d5",
+  "oracle_sha256": "40d9eff7b053a851dbc0228b01269be338029f83b728f4682709c02a66c391bd",
+  "control_receipt_sha256": "fffc842d1707a3a573c5d3aeeceb9936ad6e9160e7952293173e2284ed3bc287",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "body_names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "label_domain": "0..82",
+  "menu": "perm lexicographic; reverse false then true; B=1..n; q=0..B-1; each body independent.",
+  "digest_record": "bytes([perm_index,int(reverse),B,q,support])+bytes(full decoded vector), streamed in loop order.",
+  "decision": "support limit30. Any complete per-body minimum>30 excludes only the shared injective K<=30 codebook model; capped body is UNKNOWN.",
+  "per_body_cap_seconds": 55.0,
+  "total_expected_settings": 639132,
+  "actual_input_accessed": false
+}

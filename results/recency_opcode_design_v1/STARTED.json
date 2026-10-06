@@ -1,0 +1,17 @@
+{
+  "status": "STARTED",
+  "hypothesis": "Uniform r>=2 ordinary fixed disjoint pools, plus q globally fixed opcode labels disjoint from ordinary pool labels. Ordinary outputs only update their own class recency memory. Opcode occurrences may arbitrarily reset/change pool-memory state. No other hidden resets or cross-pool side effects.",
+  "claim_to_check": "Every within-body A-B-A witness (A!=B) must have at least one endpoint in the fixed opcode set. Five vertex-disjoint witness pairs therefore imply q>=5.",
+  "boundary_assessment": "An internal ordinary A-B-A is invalid independent of arbitrary initial state, interbody reset, or end-of-body behavior: if its first A is emitted, that A remains among the last two ordinary outputs of its pool at the second A, whether B shares the pool or not. No opcode occurs inside the witness to alter state.",
+  "sources": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_opcode_design_v1\\recency_opcode_controls.py",
+      "sha256": "f8cfb5dd9b5e2743e4d5a1c5f988948ae6215f571b866466e18914e071e7e556"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_pool_actual_v1\\EXECUTION.json",
+      "sha256": "b08d854b45e1b60c65ee15131633fc02e4086e3d43199085c4d55a1fd0721f3a"
+    }
+  ],
+  "optimize": 0
+}

@@ -1,0 +1,64 @@
+{
+  "status": "PASS_SYNTHETIC_PROOF_CONTROLS",
+  "census_path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_pool_actual_v1\\EXECUTION.json",
+  "census_sha256": "b08d854b45e1b60c65ee15131633fc02e4086e3d43199085c4d55a1fd0721f3a",
+  "actual_corpus_accessed": false,
+  "three_label_aba_partition_and_opcode_marking_cases": 90,
+  "ordinary_aba_r2_always_rejected": true,
+  "fixed_opcode_hitting_set": {
+    "pairs": [
+      [
+        0,
+        37
+      ],
+      [
+        11,
+        71
+      ],
+      [
+        12,
+        21
+      ],
+      [
+        13,
+        60
+      ],
+      [
+        19,
+        43
+      ]
+    ],
+    "minimum_q": 5,
+    "example_minimum_hitting_set": [
+      0,
+      11,
+      12,
+      13,
+      19
+    ],
+    "reason": "The five pairs are vertex-disjoint, so each requires a different opcode endpoint."
+  },
+  "opcode_reset_control": {
+    "trace": [
+      0,
+      1,
+      0
+    ],
+    "opcode_labels": [
+      1
+    ],
+    "ordinary_pool": {
+      "0": [
+        0,
+        2
+      ]
+    },
+    "r": 2,
+    "local_rule_legal_with_opcode_reset": true,
+    "whole_trace_feasibility_claim": false
+  },
+  "boundary_control": {
+    "arbitrary_initial_histories_checked": 4,
+    "interbody_reset_relevance": "No effect on an internal witness after its first A; body-end state is irrelevant."
+  }
+}
