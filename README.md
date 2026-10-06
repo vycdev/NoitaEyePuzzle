@@ -15,8 +15,18 @@ run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs
 The map covers seven research routes. Child choices display their
 required rules, each status explains how to proceed, and a saved-progress panel
 shows the latest checkpoint. Filters explicitly flag a hidden selection.
-Main forks also state when to follow them. These entry conditions describe
+Every branch states when to follow it. These entry conditions describe
 which hypothesis to test; moving down a branch does not mean its rules passed.
+Excluded, capped and deferred tests also state **what must change before
+revisiting them**, with links to stronger tests where available.
+
+The latest [independent review](results/decision_tree_checkpoint_v1/REVIEW_RESULT.json)
+adds three parallel branches: recent-symbol avoidance within homophone pools,
+a corrected framing transform with a short first block, and natural-text
+register-reset calibration. The first two pass synthetic controls. The fixed
+English and Finnish targets cannot cover all 25 register identities under a
+bijection, so that full-key calibration remains gated. No new Eye-data
+exclusion or plaintext is claimed by this checkpoint.
 
 A new [cyclic-homophone test](notes/HOMOPHONES.md#plaintext-independent-cyclic-pool-lower-bound)
 requires at least **78 plaintext classes** if each class's symbols take turns

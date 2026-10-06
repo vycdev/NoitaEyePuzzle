@@ -19,7 +19,7 @@
       const needle = query.trim().toLocaleLowerCase();
       const matches = new Set();
       for (const node of data.nodes) {
-        const haystack = [node.title, node.rule, node.entryCondition || '', node.observed, node.limits,
+        const haystack = [node.title, node.rule, node.entryCondition || '', node.revisitWhen || '', node.observed, node.limits,
           node.next, node.description, ...(node.tags || []),
           ...(node.evidence || []).flatMap(item => [item.label, item.path])]
           .join(' ').toLocaleLowerCase();
@@ -57,7 +57,7 @@
   const $ = id => document.getElementById(id);
   const kinds = { root: 'Research objective', route: 'Decision property',
     property: 'Required property', method: 'Method / hypothesis', test: 'Bounded test', gate: 'Validation gate' };
-  const followWhen = node => node.entryCondition || 'Investigate the additional rule below; the parent does not decide this result.';
+  const followWhen = node => node.entryCondition.replace(/^Follow when\s+/i, '');
   const symbols = { root: '◉', route: '◇', property: '◇', method: '○', test: '□', gate: '◇' };
   const storageKey = 'noita-eye-research-pins-v1';
   let pins;
@@ -169,6 +169,17 @@
     });
     $('rule-path').replaceChildren(path);
     $('rule-path-panel').hidden = node.kind === 'root';
+    $('revisit-panel').hidden = !node.revisitWhen;
+    $('detail-revisit').textContent = node.revisitWhen || '';
+    const revisit = document.createDocumentFragment();
+    (node.revisitVia || []).forEach(id => {
+      const li = element('li');
+      const button = element('button', 'path-link', model.byId.get(id).title);
+      button.type = 'button'; button.dataset.revisit = id;
+      button.addEventListener('click', () => navigate(id));
+      li.append(button); revisit.append(li);
+    });
+    $('revisit-links').replaceChildren(revisit);
     const options = document.createDocumentFragment();
     model.children.get(selected).forEach(child => {
       const li = element('li');

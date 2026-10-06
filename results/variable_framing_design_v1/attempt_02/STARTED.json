@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-06T17:39:13.120325+00:00",
+  "source_sha256": "d071db9fd69357b1c871b23d724662b3e6a59dee7c28d4a0dae8b835ae166d01",
+  "scope": "synthetic controls only; no Eye input opened",
+  "model": "For each body independently choose fixed period B and phase q in 0..B-1. q=0 means full B blocks from position zero; q>0 means an initial q-token block followed by B-token blocks; final block is short. For each block, split its 3w canonical base-5 digits into three consecutive width-w rows and zip columns. Try all six digit-slot permutations, whole-stream direction, B=1..n, q=0..B-1.",
+  "bound": "Exact finite per-body minimum number of distinct decoded triples. A shared injective alphabet of size K requires every body minimum <=K; any minimum>K excludes this model. This is necessary only.",
+  "candidate_count_eight_lengths": 639132,
+  "control_domain": "full 125-triple cube"
+}

@@ -116,6 +116,25 @@ test('calibration and capped Eye evidence stay separate and the root remains uns
   assert.ok(!data.nodes.some(node => node.status === 'solved'));
 });
 
+test('every branch has a concrete entry condition and stopped searches have a revisit gate', () => {
+  const model = makeModel();
+  for (const node of data.nodes) {
+    if (node.parent !== null) {
+      assert.ok(node.entryCondition?.trim(), `${node.id} needs a branch condition`);
+      assert.ok(!node.entryCondition.includes('Investigate the additional rule below'), `${node.id} uses a generic fallback`);
+    }
+    if (['excluded', 'inconclusive', 'deferred'].includes(node.status)) {
+      assert.ok(node.revisitWhen?.trim(), `${node.id} needs a reason to repeat work`);
+      assert.ok(model.search(node.revisitWhen, 'all', new Set()).matches.has(node.id), 'revisit conditions must be searchable');
+    }
+    for (const id of node.revisitVia || []) {
+      assert.ok(model.byId.has(id), `${node.id} has an unknown revisit target`);
+      assert.notEqual(id, node.id);
+      assert.ok(node.revisitWhen?.trim());
+    }
+  }
+});
+
 test('rule paths preserve scope and route coverage accounts for every descendant once', () => {
   const model = makeModel();
   assert.deepEqual(model.path('kalevala-single').map(node => node.id),
@@ -205,7 +224,7 @@ class FakeElement {
   focus() { this.ownerDocument.activeElement = this; }
   querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
   querySelectorAll(selector) {
-    const attr = selector.match(/^\[data-(node|toggle|child|route|related)="([^"]+)"\]$/);
+    const attr = selector.match(/^\[data-(node|toggle|child|route|related|revisit)="([^"]+)"\]$/);
     const id = selector.match(/^#([a-zA-Z][a-zA-Z0-9_-]*)$/);
     const found = [];
     const visit = node => {
@@ -234,6 +253,7 @@ test('actual page script renders, selects details, filters, and pins through DOM
   const document = makeDocument();
   const pageData = JSON.parse(JSON.stringify(data));
   pageData.nodes.find(node => node.id === 'single-character').entryCondition = 'A fixed one-character mapping survives a whole-body consistency check.';
+  pageData.nodes.find(node => node.id === 'kalevala-single').revisitVia = ['variable-units'];
   for (const id of findHtmlIds(pageTemplate)) document.ids.set(id, new FakeElement('div', document));
   document.getElementById('research-data').textContent = JSON.stringify(pageData);
   document.getElementById('status-filter').value = 'all';
@@ -335,8 +355,16 @@ test('actual page script renders, selects details, filters, and pins through DOM
     assert.ok(rulePath.textContent.includes(data.nodes.find(node => node.id === id).rule));
   }
   assert.ok(rulePath.textContent.includes('Follow when: A fixed one-character mapping survives a whole-body consistency check.'));
-  assert.ok(rulePath.textContent.includes('Follow when: Investigate the additional rule below; the parent does not decide this result.'));
+  assert.ok(rulePath.textContent.includes('Follow when: ' + data.nodes.find(node => node.id === 'kalevala-single').entryCondition));
+  assert.ok(!rulePath.textContent.includes('undefined'));
+  assert.equal(document.getElementById('revisit-panel').hidden, false);
+  assert.equal(document.getElementById('detail-revisit').textContent, data.nodes.find(node => node.id === 'kalevala-single').revisitWhen);
   assert.equal(document.getElementById('child-options-panel').hidden, true);
+  document.getElementById('revisit-links').querySelector('[data-revisit="variable-units"]').dispatch('click');
+  assert.equal(document.getElementById('detail-title').textContent, 'Mixed one-, two-, and three-character units');
+  assert.equal(document.getElementById('revisit-panel').hidden, true, 'open branches have no stale stop condition');
+  assert.equal(document.getElementById('detail-revisit').textContent, '');
+  assert.equal(document.getElementById('revisit-links').children.length, 0);
 
   const coverage = document.getElementById('route-coverage');
   assert.equal(coverage.children.length, 7);

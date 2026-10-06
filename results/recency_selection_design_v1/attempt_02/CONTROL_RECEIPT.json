@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "exhaustive": {
+    "alphabet_size": 3,
+    "word_lengths": "1..6",
+    "r_values": [
+      1,
+      2,
+      3
+    ],
+    "global_return_gap_partition_checks": 41985,
+    "ABA_partition_checks": 12,
+    "one_pool_no_adjacent_word_checks": 381
+  },
+  "physical_sampling_controls": [
+    {
+      "r": 1,
+      "synthetic_bodies": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "joined_trace": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "expected_legal": true,
+      "observed_legal": true,
+      "reset_between_bodies": false
+    },
+    {
+      "r": 2,
+      "synthetic_bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "joined_trace": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected_legal": true,
+      "observed_legal": true,
+      "reset_between_bodies": false
+    },
+    {
+      "r": 3,
+      "synthetic_bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          4,
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "joined_trace": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        4,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected_legal": false,
+      "observed_legal": false,
+      "reset_between_bodies": false
+    }
+  ],
+  "actual_data_used": false,
+  "claims": {
+    "global_return_with_d_intervening_events_impossible_if_d_lt_r": true,
+    "r1_ABA_forces_same_pool": true,
+    "one_pool_r1_accepts_every_no_adjacent_repeat_word": true,
+    "decoder_recovered": false
+  }
+}

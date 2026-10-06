@@ -1,0 +1,44 @@
+{
+  "status": "PASS_SYNTHETIC_ORACLE_COMPARISON",
+  "fixtures": 3,
+  "full_vector_comparisons": 1056,
+  "settings_per_fixture": [
+    180,
+    336,
+    540
+  ],
+  "explicit_reversal_witness": {
+    "fixture_index": 0,
+    "body": [
+      1,
+      7,
+      23,
+      48,
+      82
+    ],
+    "perm": [
+      2,
+      0,
+      1
+    ],
+    "period": 2,
+    "phase": 1,
+    "forward_vector": [
+      25,
+      55,
+      19,
+      98,
+      36
+    ],
+    "reverse_vector": [
+      42,
+      115,
+      48,
+      35,
+      1
+    ],
+    "vectors_differ": true
+  },
+  "actual_input_accessed": false,
+  "scope": "Validates candidate implementation against separate scalar formula; does not evaluate any Eye body or establish cipher fit."
+}

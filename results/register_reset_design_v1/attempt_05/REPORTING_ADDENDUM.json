@@ -1,0 +1,23 @@
+{
+  "schema": "register-reset-design-reporting-addendum-v1",
+  "status": "DISCLOSURE",
+  "attempt": "results/register_reset_design_v1/attempt_05",
+  "frozen_source_sha256": "561ec8e389c3883336d6b8bc7b1febbe7eef8ffb6114eb9be4a799afd1200e96",
+  "started_sha256": "ce4fe97dab740d7b4dd91c1e093694fb64062ebc1ee4aaac0fda475be2a15731",
+  "result_sha256": "7d67fa3bbb907386d2dcc00ef7882494a76bd25099ff9a1a49c53f9da6f5ef82",
+  "run_sha256": "561ec8e389c3883336d6b8bc7b1febbe7eef8ffb6114eb9be4a799afd1200e96",
+  "correction": "The attempt_05 driver performs literal simulator replay and saves values_by_body only inside the PASS_ENCODER_25_OF_25 branch. Both saved language statuses are ENCODED_BUT_COVERAGE_BELOW_25, so that replay assertion did not run and chosen values were not persisted.",
+  "supported_claims": [
+    "The frozen normalized targets were encoded through the bounded width-64 0..82 beam procedure until all target events completed.",
+    "The saved counts report 22 distinct output identities for English and 19 for Finnish.",
+    "Each frozen body has fewer than 25 distinct plaintext characters, and the combined target supports contain fewer than 25; therefore 25-identity coverage is impossible under a bijective reset on these exact targets.",
+    "The exact-target positive-control coverage gate fails, so this attempt does not justify starting unknown-key recovery."
+  ],
+  "not_established": [
+    "No independent replay of the selected numeric value sequences was performed; values were not saved.",
+    "The selected beam path was not independently validated by literal replay.",
+    "No inference is made about other natural-text windows or general 0..82 encodability."
+  ],
+  "actual_input_access": false,
+  "note": "Earlier attempts 01-04 remain preserved; this addendum corrects the reporting for attempt 05 without modifying its STARTED.json, run.py, or result.json."
+}

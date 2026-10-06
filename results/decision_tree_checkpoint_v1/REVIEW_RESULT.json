@@ -1,0 +1,51 @@
+{
+  "status": "PASS_SCOPED_REVIEW",
+  "framing_roundtrips": 18480,
+  "full_125_domain_roundtrips": 84,
+  "recency_oracle_comparisons": 49200,
+  "fixed_public_targets": [
+    {
+      "language": "English",
+      "per_body_support": [
+        21,
+        21,
+        21,
+        21,
+        20,
+        19,
+        18,
+        21
+      ],
+      "combined_support": 22,
+      "target_sha256": "63f288d575fa702695255c2bcfdda0adb20b2783e74d73ced592654f49e4ae66",
+      "full_25_identity_coverage": "IMPOSSIBLE_FOR_THIS_FIXED_TARGET_UNDER_A_BIJECTION",
+      "encoder_replay": "NOT_EXECUTED_OR_PERSISTED"
+    },
+    {
+      "language": "Finnish",
+      "per_body_support": [
+        18,
+        17,
+        17,
+        17,
+        18,
+        16,
+        17,
+        16
+      ],
+      "combined_support": 19,
+      "target_sha256": "13c4364d3cda372650799b899eaf3b9fad8834caa77586ad3459e84b54db6ddb",
+      "full_25_identity_coverage": "IMPOSSIBLE_FOR_THIS_FIXED_TARGET_UNDER_A_BIJECTION",
+      "encoder_replay": "NOT_EXECUTED_OR_PERSISTED"
+    }
+  ],
+  "limits": [
+    "Only synthetic controls and public target supports; no actual Eye input was opened.",
+    "Recency prior marker pins notes but not its own control source; this is a post-result independent source check.",
+    "Framing attempt05 menu minima are invalid: two reversals canceled. Attempt06 corrects the candidate only.",
+    "Register attempt05 reports completed beams, but did not execute or persist literal replay for its below-25 outcomes.",
+    "Register encoder work after the known coverage failure was unnecessary and is not key recovery."
+  ],
+  "new_eye_exclusion": false,
+  "plaintext_recovered": false
+}

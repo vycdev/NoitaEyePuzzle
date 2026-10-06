@@ -1,0 +1,47 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "roundtrip_cases": 71808,
+  "nonzero_phase_cases": 65472,
+  "full_domain_roundtrips": 4,
+  "full125_domain_exercised": true,
+  "phase_plants": [
+    {
+      "n": 29,
+      "period": 7,
+      "phase": 3,
+      "alphabet_size": 27,
+      "minimum_support": 5,
+      "planted_setting_in_menu": true,
+      "known_key_roundtrip": true
+    },
+    {
+      "n": 31,
+      "period": 11,
+      "phase": 8,
+      "alphabet_size": 30,
+      "minimum_support": 5,
+      "planted_setting_in_menu": true,
+      "known_key_roundtrip": true
+    },
+    {
+      "n": 32,
+      "period": 5,
+      "phase": 1,
+      "alphabet_size": 27,
+      "minimum_support": 5,
+      "planted_setting_in_menu": true,
+      "known_key_roundtrip": true
+    }
+  ],
+  "digit_shuffle_nulls": [
+    {
+      "length": 60,
+      "alphabet_cap": 27,
+      "minimum_support": 5,
+      "digit_counts_preserved": true,
+      "rejects_cap": false
+    }
+  ],
+  "model_limit": "Fixed period after one initial partial block; does not allow later variable block lengths, state changes, or arbitrary transposition.",
+  "discrimination_assessment": "This phase-only relaxation is still falsifiable by the exact support bound. Allowing every subsequent block length 1..B instead would admit arbitrary compositions and is materially more permissive; support minimization then becomes a set-valued segmentation problem and synthetic fits would be weak evidence."
+}

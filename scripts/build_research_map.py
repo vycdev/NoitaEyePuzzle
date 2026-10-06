@@ -25,8 +25,17 @@ def validate(data):
         for field in ('title', 'rule', 'observed', 'limits', 'next', 'description'):
             if not isinstance(node.get(field), str) or not node[field].strip():
                 raise ValueError(f"Missing {field}: {node['id']}")
-        if 'entryCondition' in node and (not isinstance(node['entryCondition'], str) or not node['entryCondition'].strip()):
-            raise ValueError('Empty branch entry condition: ' + node['id'])
+        if node['parent'] is not None and (not isinstance(node.get('entryCondition'), str) or not node['entryCondition'].strip()):
+            raise ValueError('Missing branch entry condition: ' + node['id'])
+        if node['status'] in ('excluded', 'inconclusive', 'deferred') and (not isinstance(node.get('revisitWhen'), str) or not node['revisitWhen'].strip()):
+            raise ValueError('Missing condition for revisiting: ' + node['id'])
+        revisit = node.get('revisitVia', [])
+        if not isinstance(revisit, list) or any(not isinstance(value, str) for value in revisit):
+            raise ValueError('Invalid revisit links: ' + node['id'])
+        if len(revisit) != len(set(revisit)) or any(value not in by_id or value == node['id'] for value in revisit):
+            raise ValueError('Invalid revisit target: ' + node['id'])
+        if revisit and not node.get('revisitWhen'):
+            raise ValueError('Revisit links need a condition: ' + node['id'])
         if node['status'] not in data['statuses']:
             raise ValueError('Unknown status: ' + node['id'])
         if node['kind'] not in ('root', 'route', 'property', 'method', 'test', 'gate'):

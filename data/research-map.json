@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Every non-root branch now has a specific entry condition. Excluded, deferred and inconclusive tests state what must change before revisiting them. Three parallel lanes add reviewed controls for recent-symbol avoidance, corrected short-first-block framing, and a failed full-coverage natural-text reset gate. No new Eye-data exclusion or plaintext is claimed."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Two independently checked alternatives add scoped exclusions. Homophone pools reshuffled after exhaustion require at least 33 classes; even with q inert opcode labels, ordinary pools K must satisfy K+q >= 33. A separate body-specific digit-order/direction/reset-period screen completes all 10,968 settings and requires a common codebook of at least 67 triples. Full graph witnesses and decoded-vector hashes agree independently. General homophones, other framing rules and language interpretations remain open. No verified Eye plaintext or all-nine decoder."
     },
     {
@@ -268,7 +272,9 @@
           "label": "Connected graph and spanning certificate"
         }
       ],
-      "description": "An entire parameter family fails its necessary injectivity rule."
+      "description": "An entire parameter family fails its necessary injectivity rule.",
+      "entryCondition": "The fixed-width codewords overlap by at least half their width.",
+      "revisitWhen": "A changed codeword-width or overlap premise defines a different test."
     },
     {
       "id": "overlap-one-free-character",
@@ -290,7 +296,9 @@
           "label": "Connected graph and spanning certificate"
         }
       ],
-      "description": "Extends the earlier width3/overlap1 lower bound to every width with one free interior character."
+      "description": "Extends the earlier width3/overlap1 lower bound to every width with one free interior character.",
+      "entryCondition": "The shared codewords leave exactly one unconstrained middle character and use an alphabet of at most 82 symbols.",
+      "revisitWhen": "A changed width, overlap count, graph premise, or alphabet bound defines a different test."
     },
     {
       "id": "overlap-two-or-more-free",
@@ -312,7 +320,8 @@
           "label": "Connected graph and spanning certificate"
         }
       ],
-      "description": "Passing this bound is a compatible codebook construction, not evidence of the Eye cipher."
+      "description": "Passing this bound is a compatible codebook construction, not evidence of the Eye cipher.",
+      "entryCondition": "The shared codewords leave at least two unconstrained middle characters."
     },
     {
       "id": "coordinates",
@@ -515,7 +524,9 @@
           "label": "HOMOPHONIC KALEVALA SCREEN"
         }
       ],
-      "description": "Named Kalevala editions, one-character mapping"
+      "description": "Named Kalevala editions, one-character mapping",
+      "entryCondition": "A named Kalevala edition is proposed as the source under a fixed one-character mapping.",
+      "revisitWhen": "A specifically justified new edition, normalization, or encoding prediction changes the tested source menu."
     },
     {
       "id": "newton-single",
@@ -533,7 +544,9 @@
           "label": "HOMOPHONIC NEWTON SCREEN"
         }
       ],
-      "description": "Named Newton alchemical texts"
+      "description": "Named Newton alchemical texts",
+      "entryCondition": "A named English or Latin Newton text is proposed under stationary homophonic substitution.",
+      "revisitWhen": "A specific reason identifies a new Newton text or edition with a testable complete-window prediction."
     },
     {
       "id": "unknown-language-key",
@@ -555,7 +568,9 @@
           "label": "HOMOPHONIC LETTERS LANGUAGE SEARCH"
         }
       ],
-      "description": "Unknown text scored as English or Finnish"
+      "description": "Unknown text scored as English or Finnish",
+      "entryCondition": "A fixed shared key is proposed to decode complete bodies as English or Finnish.",
+      "revisitWhen": "A new ciphertext-derived structural prediction or a solver that passes complete known-text calibration justifies a fresh search."
     },
     {
       "id": "fixed-polygrams",
@@ -574,7 +589,8 @@
         }
       ],
       "description": "Exactly two or three characters per label",
-      "entryCondition": "Follow the stationary branch when every label emits the same fixed number of characters: two or three."
+      "entryCondition": "Follow the stationary branch when every label emits the same fixed number of characters: two or three.",
+      "revisitWhen": "A calibrated exact matcher for variable-length emissions is available."
     },
     {
       "id": "variable-units",
@@ -636,7 +652,8 @@
           "label": "Independent literal witness verification"
         }
       ],
-      "description": "Calibration measures demonstrated capability; it is separate from evidence about the Eye messages."
+      "description": "Calibration measures demonstrated capability; it is separate from evidence about the Eye messages.",
+      "entryCondition": "A one-to-three-character matcher needs a known-answer capability check."
     },
     {
       "id": "variable-unit-kalevala-screen",
@@ -662,7 +679,9 @@
           "label": "Reproducible screen driver"
         }
       ],
-      "description": "The actual Eye test has run; every case exhausted the fixed search budget."
+      "description": "The actual Eye test has run; every case exhausted the fixed search budget.",
+      "entryCondition": "A named Kalevala edition is proposed as a complete source for all eight bodies under one-to-three-character emissions.",
+      "revisitWhen": "A distinguishing prediction or demonstrated capability gain supports a new test beyond the capped menu."
     },
     {
       "id": "copy-symbol",
@@ -685,7 +704,8 @@
         }
       ],
       "description": "A special COPY-previous-character symbol",
-      "entryCondition": "a specified label copies a previous character and other labels retain fixed meanings."
+      "entryCondition": "a specified label copies a previous character and other labels retain fixed meanings.",
+      "revisitWhen": "A new operator has an independent behavioral prediction and a valid beginning-of-message rule."
     },
     {
       "id": "deck-shuffles",
@@ -760,7 +780,8 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "A common function of plaintext sums or differences"
+      "description": "A common function of plaintext sums or differences",
+      "entryCondition": "Adjacent plaintext ranks are proposed to map to labels by one shared sum or difference rule."
     },
     {
       "id": "fixed-directed-edges",
@@ -779,7 +800,9 @@
         }
       ],
       "description": "Each label is one fixed loop-free directed edge",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "Each cipher label is proposed to represent one fixed directed edge.",
+      "revisitWhen": "A state-dependent edge or displacement rule passes positive controls and predicts whole-body consistency."
     },
     {
       "id": "aba-return",
@@ -798,7 +821,9 @@
         }
       ],
       "description": "A–B–A return under rotate-then-fixed-shuffle",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "The operator is one of the seven fixed shuffles tested by the A-B-A return condition.",
+      "revisitWhen": "A surviving fixed shuffle has intersected return constraints and is ready for complete-body consistency testing."
     },
     {
       "id": "modular-shuffle",
@@ -821,7 +846,9 @@
         }
       ],
       "description": "Zero-offset modular shuffles",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "The proposed shuffle rotates the emitted card to the front, then pulls by a zero-offset modular step.",
+      "revisitWhen": "A different modular recurrence is fully specified and passes independent positive controls."
     },
     {
       "id": "affine-shuffle",
@@ -844,7 +871,9 @@
         }
       ],
       "description": "Original-menu affine shuffles",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "The proposed shuffle uses one action from the original 86 affine rotate-and-pull menu.",
+      "revisitWhen": "A new finite affine menu is frozen with a necessary relation and independently checked witnesses."
     },
     {
       "id": "moving-hold",
@@ -863,7 +892,9 @@
         }
       ],
       "description": "Moving hold and one base-permutation orbit",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "A distinguished hold moves through one common base-permutation orbit with at most 34 plaintext coordinates.",
+      "revisitWhen": "A proposed variant uses at least 35 coordinates or changes the common orbit, hold, or reset premise. The completed at-most-34 case remains closed."
     },
     {
       "id": "cycle82-hold",
@@ -882,7 +913,9 @@
         }
       ],
       "description": "Fixed hold with a single 82-cycle",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "The fixed-hold base permutation is one 82-cycle and the shared support has at most 35 positions.",
+      "revisitWhen": "A proposed variant uses at least 36 positions or changes the cycle partition, reset, or hold rule. The completed at-most-35 case remains closed."
     },
     {
       "id": "arbitrary-hold-base",
@@ -911,7 +944,8 @@
           "id": "hold-tangent-prices",
           "label": "Filler-dependent bounds: tiny gains, full-size price selection unresolved"
         }
-      ]
+      ],
+      "entryCondition": "A common reset deck uses one fixed hold and an arbitrary base permutation."
     },
     {
       "id": "hold-exact-assignment-design",
@@ -946,7 +980,8 @@
         }
       ],
       "description": "A stronger mathematical formulation with small controls; no actual cipher/key recovery.",
-      "focus": false
+      "focus": false,
+      "entryCondition": "The calibration assigns each nonheld label to one cycle and one address exactly once."
     },
     {
       "id": "hold-eight-label-calibration",
@@ -976,7 +1011,8 @@
           "path": "results/hold_assignment_bound_optimized_v1/COMPLETION.json",
           "label": "Cached implementation equivalence"
         }
-      ]
+      ],
+      "entryCondition": "The fixed-hold bound designates eight labels and combines pair-intersection bounds with the four-heavy bound."
     },
     {
       "id": "hold-support-at-most-19",
@@ -1010,6 +1046,11 @@
           "path": "results/hold_assignment_actual_independent_v1/review.json",
           "label": "Independent audit scope"
         }
+      ],
+      "entryCondition": "A common-reset fixed-hold model uses at most 19 shared nonheld code positions.",
+      "revisitWhen": "A stronger constraint or matched-plant solver capability supports testing larger fixed-hold supports.",
+      "revisitVia": [
+        "hold-support-at-most-24"
       ]
     },
     {
@@ -1029,7 +1070,9 @@
         }
       ],
       "description": "Fixed-hold common base with registered shared suffix actions",
-      "branch": "Conditional model"
+      "branch": "Conditional model",
+      "entryCondition": "The fixed-hold common-base proposal includes the registered equal plaintext actions at suffix columns.",
+      "revisitWhen": "An independent clue establishes the registered suffix plaintext-action equalities."
     },
     {
       "id": "hold-header-phase",
@@ -1048,7 +1091,9 @@
         }
       ],
       "description": "Marker-driven reset phase variants",
-      "branch": "Conditional model"
+      "branch": "Conditional model",
+      "entryCondition": "The fixed-hold model uses one of the three tested marker-driven reset phases.",
+      "revisitWhen": "An independent game rule predicts a new marker-driven phase function."
     },
     {
       "id": "prefix-right",
@@ -1067,7 +1112,8 @@
         }
       ],
       "description": "Prefix reversal plus right rotation, higher returns",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "Each event emits by rank, reverses the prefix through that rank, then rotates right once."
     },
     {
       "id": "prefix-synchronous-pair-design",
@@ -1101,7 +1147,8 @@
           "label": "Limited 83-card plant calibration"
         }
       ],
-      "description": "Exact local reachability for two distinct tracked cards under a shared action at each event, compared on the same final domains with two independent one-card filters."
+      "description": "Exact local reachability for two distinct tracked cards under a shared action at each event, compared on the same final domains with two independent one-card filters.",
+      "entryCondition": "A control must track two distinct labels through the same prefix-reversal/right-rotation updates."
     },
     {
       "id": "prefix-pair-ascii-windows",
@@ -1132,7 +1179,8 @@
           "path": "notes/PREFIX_PAIR_WINDOWS.md",
           "label": "Interpretation and provenance"
         }
-      ]
+      ],
+      "entryCondition": "The prefix-reversal/right-rotation model uses the declared ASCII rank set and the 47 short return windows."
     },
     {
       "id": "prefix-pair-all83-windows",
@@ -1163,7 +1211,9 @@
           "path": "notes/PREFIX_PAIR_WINDOWS.md",
           "label": "Interpretation and provenance"
         }
-      ]
+      ],
+      "entryCondition": "The prefix-reversal/right-rotation model uses all 83 ranks on the 47 short return windows.",
+      "revisitWhen": "A new constraint or demonstrated solver gain resolves the capped windows beyond the 13 feasible cases."
     },
     {
       "id": "prefix-history",
@@ -1182,7 +1232,9 @@
         }
       ],
       "description": "Selected-to-last operation with arbitrary prefix permutation",
-      "branch": "Conditional model"
+      "branch": "Conditional model",
+      "entryCondition": "The proposed operation emits the selected rank and moves that card to the end of the current distinct prefix.",
+      "revisitWhen": "An independent clue grounds the action equalities, or a ciphertext-only invariant removes that assumption."
     },
     {
       "id": "plaintext-sum",
@@ -1201,7 +1253,9 @@
         }
       ],
       "description": "One common function of adjacent plaintext-rank sums",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "Each interior label is proposed to encode the sum of two adjacent plaintext ranks through one common function.",
+      "revisitWhen": "A different memory operator has a derived input image and passes a boundary-safe positive control."
     },
     {
       "id": "difference-graph",
@@ -1220,7 +1274,8 @@
         }
       ],
       "description": "Common function of adjacent plaintext-rank differences: graph relaxations",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "Each interior label is proposed to encode the difference of adjacent plaintext ranks through one common function."
     },
     {
       "id": "difference-rigid14",
@@ -1239,7 +1294,8 @@
         }
       ],
       "description": "Common-difference graph with fourteen rigid zero-touch transitions",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "The fixed-rank difference model uses the fourteen zero-touch transitions and their partner constraints."
     },
     {
       "id": "difference-wholeword",
@@ -1258,7 +1314,9 @@
         }
       ],
       "description": "Wholeword shared inverse table and rank paths",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "entryCondition": "One shared bijection maps all labels to the adjacent plaintext-rank differences.",
+      "revisitWhen": "Capacity, matching, or path propagation is independently strengthened beyond the recorded capped search."
     },
     {
       "id": "wheel-piecewise",
@@ -1277,7 +1335,9 @@
         }
       ],
       "description": "Additive F83 wheel with at most two interior action errors",
-      "branch": "Conditional model"
+      "branch": "Conditional model",
+      "entryCondition": "An additive wheel is proposed with the registered equal-action alignments and at most two shared error boundaries.",
+      "revisitWhen": "A bounded alignment/error model with controls is frozen for a changed error-bound assumption."
     },
     {
       "id": "block-coordinate",
@@ -1295,7 +1355,9 @@
           "label": "BREADTH SCREEN"
         }
       ],
-      "description": "Coordinate-block decoding with reset boundaries"
+      "description": "Coordinate-block decoding with reset boundaries",
+      "entryCondition": "Decoded blocks are split into three coordinate rows and use reset boundaries.",
+      "revisitWhen": "A specified phase or coordinate-permutation premise changes the completed base menu."
     },
     {
       "id": "joint-fractionation",
@@ -1317,7 +1379,9 @@
           "label": "result.json"
         }
       ],
-      "description": "Coordinate permutation plus carried block phase"
+      "description": "Coordinate permutation plus carried block phase",
+      "entryCondition": "The coordinate transform uses one input-triple permutation and a carried block phase.",
+      "revisitWhen": "A different framing or noninjective codebook is specified with a testable prediction."
     },
     {
       "id": "affine-coordinate",
@@ -1335,7 +1399,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Two-character affine transform over F5"
+      "description": "Two-character affine transform over F5",
+      "entryCondition": "The leading plaintext coordinate is proposed to be a sparse affine form over F5.",
+      "revisitWhen": "A new affine codebook or block structure has its own invariant."
     },
     {
       "id": "arbitrary-transposition",
@@ -1357,7 +1423,8 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "Other transpositions or coordinate framings"
+      "description": "Other transpositions or coordinate framings",
+      "entryCondition": "A specified invertible position permutation is proposed across complete messages."
     },
     {
       "id": "cube-state",
@@ -1375,7 +1442,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Cumulative cube orientations"
+      "description": "Cumulative cube orientations",
+      "entryCondition": "Eye commands are proposed to update a cumulative cube orientation that selects characters.",
+      "revisitWhen": "A new state-command prediction is established before language optimization."
     },
     {
       "id": "higher-state",
@@ -1418,7 +1487,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Autonomous affine recurrence, orders 1–8"
+      "description": "Autonomous affine recurrence, orders 1–8",
+      "entryCondition": "Labels or base-five coordinates are proposed to follow an autonomous affine recurrence of order at most eight.",
+      "revisitWhen": "A model with plaintext input or a different state update supplies a distinct invariant."
     },
     {
       "id": "third-order-feedback",
@@ -1436,7 +1507,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Affine ciphertext feedback through three lags"
+      "description": "Affine ciphertext feedback through three lags",
+      "entryCondition": "Ciphertext feedback through three fixed F83 lags is proposed with a nonzero third-lag coefficient.",
+      "revisitWhen": "A different memory order or update rule has its own invariant and positive controls."
     },
     {
       "id": "lag-two-plaintext",
@@ -1458,7 +1531,9 @@
           "label": "INDEPENDENT AUDIT.json"
         }
       ],
-      "description": "Lag-2 plaintext-memory recurrence"
+      "description": "Lag-2 plaintext-memory recurrence",
+      "entryCondition": "The proposed recurrence uses the current label and plaintext rank from two positions earlier.",
+      "revisitWhen": "A concrete alternative recurrence predicts a new necessary condition."
     },
     {
       "id": "periodic-substitution",
@@ -1476,7 +1551,8 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Periodic injective substitutions, periods 1–32"
+      "description": "Periodic injective substitutions, periods 1–32",
+      "entryCondition": "The proposed cipher uses phase-zero periodic injective substitutions with period at most 32."
     },
     {
       "id": "periodic-shared-base-design",
@@ -1498,7 +1574,9 @@
           "label": "Model distinction and wrap limitation"
         }
       ],
-      "description": "Preserved design review with a limitation that prevents actual-test promotion."
+      "description": "Preserved design review with a limitation that prevents actual-test promotion.",
+      "entryCondition": "A shared base map is proposed, with phase-dependent powers applied at the decoder.",
+      "revisitWhen": "The exact encoder, reset, and wrap policy is specified and motivated, with a new prediction."
     },
     {
       "id": "period-83",
@@ -1516,7 +1594,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Period-83 additive key and consecutive ranks"
+      "description": "Period-83 additive key and consecutive ranks",
+      "entryCondition": "The proposed key is an additive period-83 schedule over consecutive plaintext ranks.",
+      "revisitWhen": "A different key schedule predicts a distinct cancellation invariant."
     },
     {
       "id": "prefix-grammar",
@@ -1538,7 +1618,8 @@
           "label": "Boundary certificates and selection-matched controls"
         }
       ],
-      "description": "Pair-prefix grammar with one escape pair"
+      "description": "Pair-prefix grammar with one escape pair",
+      "entryCondition": "The digit stream is proposed to parse as pairs with one three-digit escape form."
     },
     {
       "id": "prefix-grammar-boundary-diagnostic",
@@ -1568,7 +1649,8 @@
           "path": "results/prefix_grammar_diagnostic_independent_v5/COMPLETION.json",
           "label": "Independent actual audit"
         }
-      ]
+      ],
+      "entryCondition": "The four complete parses are being tested against the frozen escape/direction menu and boundary certificate."
     },
     {
       "id": "grammar-language",
@@ -1586,7 +1668,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Do grammar leaves decode to coherent language?"
+      "description": "Do grammar leaves decode to coherent language?",
+      "entryCondition": "A fixed mapping from parsed grammar leaves is proposed to yield complete coherent text.",
+      "revisitWhen": "A structural clue identifies leaf mappings or operator semantics before another language search."
     },
     {
       "id": "other-commands",
@@ -1610,7 +1694,8 @@
           "id": "one-null-homophone",
           "label": "Exactly one stationary null label has its own finite model and controls"
         }
-      ]
+      ],
+      "entryCondition": "A fixed command grammar is proposed to control parsing or change emission lengths."
     },
     {
       "id": "turtle-path",
@@ -1628,7 +1713,9 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "Five relative turtle commands, closed paths"
+      "description": "Five relative turtle commands, closed paths",
+      "entryCondition": "Five eye digits are proposed as relative turtle commands that close each reset path.",
+      "revisitWhen": "A specific alternative geometric model predicts a whole-body result."
     },
     {
       "id": "radix82-packing",
@@ -1646,7 +1733,9 @@
           "label": "TRIANGULAR DECODER"
         }
       ],
-      "description": "Specified radix-82 rank-deletion text carriers"
+      "description": "Specified radix-82 rank-deletion text carriers",
+      "entryCondition": "A declared radix-82 rank-deletion order and byte-packing format is proposed for all nine messages.",
+      "revisitWhen": "A specific framing or payload-format prediction is documented."
     },
     {
       "id": "historical-scripts",
@@ -1695,7 +1784,8 @@
           "id": "other-commands",
           "label": "Consider signs with command or separator roles"
         }
-      ]
+      ],
+      "entryCondition": "A named historical script and transliteration are proposed to explain complete messages."
     },
     {
       "id": "mechanism-provenance",
@@ -1733,7 +1823,8 @@
           "label": "Selected ARX code: stationary byte map, source-only review"
         }
       ],
-      "description": "Authenticated operation, key or generator"
+      "description": "Authenticated operation, key or generator",
+      "entryCondition": "An authenticated source is proposed to document the Eye-facing operation, key, or generator."
     },
     {
       "id": "rank-deletion-small-book",
@@ -1767,7 +1858,9 @@
           "path": "notes/TRIANGULAR_DECODER.md",
           "label": "Earlier full-radix byte-channel test"
         }
-      ]
+      ],
+      "entryCondition": "The previous output is deleted before selecting from one fixed shared rank book of at most 41 ranks.",
+      "revisitWhen": "A changed book-size/order premise or a content/format prediction makes a different test informative."
     },
     {
       "id": "hold-resource-dominated",
@@ -1793,7 +1886,9 @@
           "path": "results/hold_transport_design_v1/disposition.json",
           "label": "Independent dominance proof"
         }
-      ]
+      ],
+      "entryCondition": "The all-label residue-density average is proposed as a stronger bound on this fixed-hold snapshot.",
+      "revisitWhen": "A stronger coupling of label identities or residue unions escapes the event-count ceiling."
     },
     {
       "id": "rank-deletion",
@@ -1815,7 +1910,8 @@
           "path": "notes/TRIANGULAR_DECODER.md",
           "label": "Earlier reversible byte-channel decoder"
         }
-      ]
+      ],
+      "entryCondition": "The proposed selector removes the previous output from a static ordered alphabet before choosing a rank."
     },
     {
       "id": "rank-deletion-independent-small-books",
@@ -1841,7 +1937,9 @@
           "path": "results/rank_deletion_support_actual_independent_v1/COMPLETION.json",
           "label": "Independent per-body count audit"
         }
-      ]
+      ],
+      "entryCondition": "Each body uses its own static order and rank book, with at most 33 ranks per book.",
+      "revisitWhen": "A moving-order mechanism is specified distinctly from the excluded body-specific static books."
     },
     {
       "id": "bacon-orientation",
@@ -1867,7 +1965,8 @@
           "path": "results/bacon_orientation_independent_v1/review_addendum.json",
           "label": "Canonical synthetic controls and source review"
         }
-      ]
+      ],
+      "entryCondition": "Five eye-orientation values are proposed to produce bits read through the fixed Bacon table."
     },
     {
       "id": "bacon-common-framing",
@@ -1893,7 +1992,9 @@
           "path": "results/bacon_orientation_actual_independent_v1/COMPLETION.json",
           "label": "Independent actual verification"
         }
-      ]
+      ],
+      "entryCondition": "The Bacon carrier uses one classifier, direction, and grouping phase across all bodies.",
+      "revisitWhen": "A different carrier, table, or framing is specified with its own prediction."
     },
     {
       "id": "bacon-independent-framings",
@@ -1919,7 +2020,8 @@
           "path": "results/bacon_orientation_actual_independent_v1/review.json",
           "label": "Independent string and prefix audit"
         }
-      ]
+      ],
+      "entryCondition": "The Bacon carrier uses one classifier but allows each body its own direction and grouping phase."
     },
     {
       "id": "hidden-additive-wheel",
@@ -1955,7 +2057,8 @@
           "id": "difference-models",
           "label": "Plaintext sums and differences use different assumptions"
         }
-      ]
+      ],
+      "entryCondition": "One hidden cyclic coordinate map and one shared allowed-step set explain every observed edge."
     },
     {
       "id": "hidden-wheel-local-controls",
@@ -1982,7 +2085,8 @@
           "path": "results/hidden_wheel_design_review_v1/review.json",
           "label": "Independent source and proof review"
         }
-      ]
+      ],
+      "entryCondition": "The fixed step set {0,33,...,58} is being checked against triangle and mutual-edge controls."
     },
     {
       "id": "hidden-wheel-degree-review",
@@ -2004,7 +2108,9 @@
           "path": "results/hidden_wheel_graph_design_v1/COMPLETION.json",
           "label": "Synthetic record and retained attempts"
         }
-      ]
+      ],
+      "entryCondition": "An unknown wheel step set is being tested using the edge-coloring degree relaxation.",
+      "revisitWhen": "A stronger invariant or calibrated full-embedding solver adds information beyond the degree bound."
     },
     {
       "id": "variable-unit-overlap-bound",
@@ -2040,7 +2146,8 @@
           "id": "variable-unit-kalevala-screen",
           "label": "Ordinary concatenation: finite source tests"
         }
-      ]
+      ],
+      "entryCondition": "Distinct one-to-three-character codewords overlap by one character at every within-body adjacency."
     },
     {
       "id": "variable-overlap-at-most80",
@@ -2072,7 +2179,9 @@
           "id": "variable-unit-kalevala-screen",
           "label": "Ordinary concatenation remains a separate open source model"
         }
-      ]
+      ],
+      "entryCondition": "The shared one-to-three-character codebook has one-character overlaps and at most 80 plaintext characters.",
+      "revisitWhen": "The alphabet bound rises above 80 or the overlap/codebook rule changes."
     },
     {
       "id": "hidden-wheel-fixed-q-excluded",
@@ -2104,7 +2213,9 @@
           "id": "wheel-interval-width-39",
           "label": "Broader result: every interval width through39"
         }
-      ]
+      ],
+      "entryCondition": "One common injective coordinate map uses only differences 33 through 58 modulo 83.",
+      "revisitWhen": "A wheel variant lies outside the fixed step set and the broader interval bound."
     },
     {
       "id": "wheel-interval-width-39",
@@ -2134,7 +2245,9 @@
           "path": "results/wheel_twohop_source_review_v2/review.json",
           "label": "Independent source and synthetic controls"
         }
-      ]
+      ],
+      "entryCondition": "One common static coordinate map places all nonzero steps in a cyclic interval of width at most 39.",
+      "revisitWhen": "A genuinely different step-set family passes calibration; merely widening the same interval is insufficient."
     },
     {
       "id": "mod101-mechanism-gap",
@@ -2162,7 +2275,9 @@
           "id": "mechanism-provenance",
           "label": "Generator and construction evidence"
         }
-      ]
+      ],
+      "entryCondition": "A modulo-101 checksum is proposed, but its finite generator and framing must be specified.",
+      "revisitWhen": "A finite modulo-101 generator, residue interpretation, framing, and distinguishing prediction are specified."
     },
     {
       "id": "hidden-wheel-unknown-q-recovery",
@@ -2198,7 +2313,9 @@
           "id": "higher-state",
           "label": "Other nonlinear update rules"
         }
-      ]
+      ],
+      "entryCondition": "An unknown nonconsecutive wheel step set requires a solver-capability calibration before actual optimization.",
+      "revisitWhen": "A materially stronger solver recovers frozen independent synthetic plants from the fitting streams."
     },
     {
       "id": "hold-all-occupant-moment",
@@ -2243,7 +2360,8 @@
           "id": "hold-common-prefix-normalization",
           "label": "Potential reduction to one known held label"
         }
-      ]
+      ],
+      "entryCondition": "The cycle bound accounts for every occupant while coupling designated labels, fillers, and pair intersections."
     },
     {
       "id": "hold-common-prefix-normalization",
@@ -2274,7 +2392,8 @@
           "path": "results/hold_common_prefix_source_review_v1/CORRECTION.json",
           "label": "Correction: unequal outputs force unequal post-event decks"
         }
-      ]
+      ],
+      "entryCondition": "Every body emits the same first card from a common reset deck before the fixed-hold suffix."
     },
     {
       "id": "hold-incidence-dominated",
@@ -2298,7 +2417,9 @@
           "id": "hold-all-occupant-moment",
           "label": "A stronger bound combines demands across residues"
         }
-      ]
+      ],
+      "entryCondition": "The proposed fixed-hold relaxation sums single-residue incidence over a partition of all 82 labels.",
+      "revisitWhen": "A new bound couples multiple residue demands or cycle-address choices beyond single-residue incidence."
     },
     {
       "id": "wheel-reading-specification",
@@ -2322,7 +2443,9 @@
           "id": "hidden-additive-wheel",
           "label": "Static additive wheels have different assumptions"
         }
-      ]
+      ],
+      "entryCondition": "A wheel-reading hypothesis is proposed and needs deterministic transition, reset, output, and framing rules.",
+      "revisitWhen": "Deterministic wheel transitions, reset, emission, and framing are specified and pass a known-answer control."
     },
     {
       "id": "hold-prefix-first-eight",
@@ -2354,7 +2477,8 @@
           "id": "hold-support-at-most-24",
           "label": "This condition also supports the newer bound of 25"
         }
-      ]
+      ],
+      "entryCondition": "All eight bodies are proposed to share first card 66 under the common-reset fixed-hold model."
     },
     {
       "id": "hold-support-at-most-23",
@@ -2398,6 +2522,11 @@
           "id": "hold-support-at-most-24",
           "label": "Newer verified bound: at least 25 positions"
         }
+      ],
+      "entryCondition": "The common-reset fixed-hold model uses at most 23 shared nonheld support positions.",
+      "revisitWhen": "A stronger cross-length filler constraint or complete-key recovery on matched controls supports a new support test.",
+      "revisitVia": [
+        "hold-support-at-most-24"
       ]
     },
     {
@@ -2431,7 +2560,9 @@
           "id": "hold-length-group-calibration",
           "label": "Replacement: process each length exactly once"
         }
-      ]
+      ],
+      "entryCondition": "Equal-length fixed-hold cycles are grouped to strengthen the cycle-incidence bound.",
+      "revisitWhen": "The bypass is removed and a strict global improvement is demonstrated on controls and the recorded bound."
     },
     {
       "id": "one-null-homophone",
@@ -2487,7 +2618,8 @@
           "id": "one-null-natural-calibration",
           "label": "Full-size source matching with one unknown null label"
         }
-      ]
+      ],
+      "entryCondition": "A controlled source is encoded with one fixed homophone key and null symbols at declared offsets."
     },
     {
       "id": "hold-length-group-calibration",
@@ -2532,7 +2664,8 @@
           "id": "hold-exact-assignment-design",
           "label": "The complete assignment still requires unique label identities"
         }
-      ]
+      ],
+      "entryCondition": "The fixed-hold bound processes all cycles of each length together in one decision."
     },
     {
       "id": "hold-support-at-most-24",
@@ -2572,7 +2705,9 @@
           "id": "hold-support-at-most-23",
           "label": "Earlier bound of 24, preserved with its own evidence"
         }
-      ]
+      ],
+      "entryCondition": "The common-reset fixed-hold model uses at most 24 shared nonheld support positions.",
+      "revisitWhen": "A stronger cross-length label-reuse constraint or complete-key recovery on controlled plants supports a new test."
     },
     {
       "id": "one-null-natural-calibration",
@@ -2617,7 +2752,8 @@
           "id": "one-null-kalevala-screen",
           "label": "Actual source screen: four bounded variants excluded"
         }
-      ]
+      ],
+      "entryCondition": "A full-size natural-text plant is encoded with a fixed key and one unknown null symbol."
     },
     {
       "id": "one-null-kalevala-screen",
@@ -2662,7 +2798,8 @@
           "label": "Constructed examples were recovered before the actual run"
         }
       ],
-      "entryCondition": "the complete projected bodies are proposed to be contiguous text from either named Kalevala edition under the frozen normalization."
+      "entryCondition": "the complete projected bodies are proposed to be contiguous text from either named Kalevala edition under the frozen normalization.",
+      "revisitWhen": "A new source or normalization has an explicit rationale and a frozen complete-window scope."
     },
     {
       "id": "hold-constant-filler-prices",
@@ -2691,7 +2828,8 @@
           "label": "Retaining filler-specific incidence can strengthen the bound"
         }
       ],
-      "entryCondition": "Review this limitation before trying prices that leave the existing group floors independent of filler identity."
+      "entryCondition": "Review this limitation before trying prices that leave the existing group floors independent of filler identity.",
+      "revisitWhen": "A price model retains filler-specific information and demonstrates a strict bound improvement."
     },
     {
       "id": "hold-tangent-prices",
@@ -2884,7 +3022,8 @@
           "id": "one-null-kalevala-screen",
           "label": "A different mechanism has its own separate source exclusion"
         }
-      ]
+      ],
+      "revisitWhen": "A changed, explicitly motivated register assumption or source menu is frozen with positive controls."
     },
     {
       "id": "hold-integer-occupancy-lines",
@@ -2918,7 +3057,8 @@
           "id": "hold-tangent-prices",
           "label": "Affine incidence costs can retain filler identity"
         }
-      ]
+      ],
+      "revisitWhen": "A group-level strict witness or compatible filler-specific construction improves the bound."
     },
     {
       "id": "aki-trigram-algebra",
@@ -3032,7 +3172,8 @@
           "id": "interpretation",
           "label": "Language, script and non-text interpretations remain separate routes"
         }
-      ]
+      ],
+      "revisitWhen": "A solver passes the difficult calibration plant or a discriminating structural prediction narrows the model."
     },
     {
       "id": "aki-repeated-reset-calibration",
@@ -3112,7 +3253,8 @@
           "id": "aki-25cell-kalevala-screen",
           "label": "Earlier narrower source exclusion with distinct reset symbols"
         }
-      ]
+      ],
+      "revisitWhen": "A new source, movement, or framing assumption is explicit and independently motivated."
     },
     {
       "id": "aki-restricted-encoder-control",
@@ -3192,7 +3334,8 @@
           "id": "hold-constant-filler-prices",
           "label": "Underlying identity-blind pricing dominance"
         }
-      ]
+      ],
+      "revisitWhen": "A nonzero heterogeneous price policy preserves filler-specific information and strictly improves full-size controls."
     },
     {
       "id": "cyclic-homophone-pools",
@@ -3313,7 +3456,8 @@
         "independent set",
         "certificate",
         "round robin"
-      ]
+      ],
+      "revisitWhen": "A noncyclic homophone rule or a pool budget above 77 is specified with a different necessary test."
     },
     {
       "id": "variable-unit-span-capacity",
@@ -3449,7 +3593,8 @@
         "without replacement",
         "bag",
         "prefix count"
-      ]
+      ],
+      "revisitWhen": "Replacement selection, state updates, or larger units are specified as a different finite rule."
     },
     {
       "id": "pool-opcode-budget",
@@ -3490,7 +3635,8 @@
           "id": "copy-symbol",
           "label": "COPY semantics must specify effects on ordinary state"
         }
-      ]
+      ],
+      "revisitWhen": "A proposed opcode changes pool state under a fully specified transition rule and independent controls."
     },
     {
       "id": "body-local-fractionation",
@@ -3566,6 +3712,143 @@
         "body-specific",
         "10968",
         "coordinates"
+      ],
+      "revisitWhen": "A different framing or codebook rule is specified and makes a new falsifiable prediction.",
+      "revisitVia": [
+        "leading-short-block-framing"
+      ]
+    },
+    {
+      "id": "recency-homophone-pools",
+      "parent": "single-character",
+      "title": "Avoid recently used symbols within each homophone pool",
+      "kind": "method",
+      "status": "open",
+      "focus": true,
+      "description": "A separate selection rule allows reuse before every pool member has been consumed, provided recently emitted pool symbols are avoided.",
+      "entryCondition": "Each character has a fixed disjoint symbol pool, and the encoder avoids its last r emitted pool symbols.",
+      "rule": "At every occurrence of a plaintext class, emit one member of its fixed pool absent from the last r outputs of that pool. The same r applies to all classes; there are no internal resets or hidden skipped emissions.",
+      "observed": "Synthetic proof checks separate r=1 from r>=2. A repeated label with d intervening ciphertext events contradicts every partition when d<r. For r=1, A-B-A forces A and B into the same pool.",
+      "limits": "This checkpoint has no new Eye-data census. An arbitrary one-pool encoder can emit any sequence without adjacent repeats at r=1; that existence statement does not decode meaningful text. Per-pool memory sizes, resets, skipped outputs and changing membership are different models.",
+      "next": "Freeze a within-body return-gap and A-B-A census, then independently replay its witnesses. If r=1 survives, test the forced plaintext equalities against a declared content model; a small-pool count alone cannot reject it.",
+      "evidence": [
+        {
+          "path": "results/recency_selection_design_v1/attempt_02/PROOF.md",
+          "label": "Return-gap theorem and the one-pool limitation"
+        },
+        {
+          "path": "results/decision_tree_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Independent synthetic review; no Eye input"
+        }
+      ],
+      "related": [
+        {
+          "id": "shuffled-homophone-pools",
+          "label": "Compare sampling without replacement"
+        },
+        {
+          "id": "cyclic-homophone-pools",
+          "label": "Compare fixed cyclic selection"
+        }
+      ]
+    },
+    {
+      "id": "recency-pool-controls",
+      "parent": "recency-homophone-pools",
+      "title": "Check the return-gap theorem before an actual census",
+      "kind": "gate",
+      "status": "calibration",
+      "description": "Exhaustive tiny-alphabet controls check per-pool memory directly and expose the weak r=1 case.",
+      "entryCondition": "The proposed last-r selection rule needs a validated partition-independent return constraint.",
+      "rule": "Project each word onto every pool of a proposed partition and reject a symbol found in the preceding r projected outputs. Compare this with explicit per-pool memory simulation.",
+      "observed": "Producer controls include 41,985 return-gap partition checks, 12 legal A-B-A partition checks and 381 one-pool checks. The root independently compared projection with memory simulation on all three-symbol words of lengths 0..7, all five partitions and r=1..3: 49,200 comparisons pass.",
+      "limits": "Synthetic controls only. The original recency STARTED record pins notes but not its own control source; the root review separately pins and checks that source after the result. No new actual-data exclusion follows.",
+      "next": "Use these controls for a fresh frozen actual census; preserve body boundaries and state exactly whether resets between bodies are allowed.",
+      "evidence": [
+        {
+          "path": "results/recency_selection_design_v1/attempt_02/CONTROL_RECEIPT.json",
+          "label": "Producer synthetic controls"
+        },
+        {
+          "path": "results/decision_tree_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Independent memory-oracle comparison"
+        }
+      ]
+    },
+    {
+      "id": "leading-short-block-framing",
+      "parent": "coordinates",
+      "title": "Begin with a short coordinate block, then repeat a fixed width",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": true,
+      "description": "This changes the aligned-boundary premise by allowing each body a separately serialized short first block.",
+      "entryCondition": "A body can start with q tokens serialized as three q-digit rows before full B-token blocks.",
+      "rule": "Per body, permute input-trigram digit slots, optionally reverse the complete digit stream once, then deinterleave blocks. Choose B=1..n and q=0..B-1: q=0 starts aligned, q>0 creates an initial q-token block, then B-token blocks and an actual-width tail.",
+      "observed": "The first support scanner reversed twice and its attempt05 minima are invalid. Corrected attempt06 compares all 1,056 candidate vectors with a scalar oracle. The root independently checks 18,480 inverse-encoder round trips plus 84 cases containing all 125 triples. Corrected controls pass; the 639,132-setting actual menu has not been run.",
+      "limits": "This is a leading short block, not a cut through an already serialized block. It does not allow arbitrary later block widths or within-body slot changes. Old plant/null support minima from attempt05 must not be cited. Transformation controls do not validate language recovery or establish Eye support bounds.",
+      "next": "Freeze a scanner using the corrected candidate, then compare every setting and full decoded vector independently. A per-body minimum above K would exclude a shared injective K-codeword book in this exact model; passing is necessary only.",
+      "evidence": [
+        {
+          "path": "results/variable_framing_design_v1/attempt_06/result.json",
+          "label": "Corrected candidate and explicit reversal witness"
+        },
+        {
+          "path": "results/decision_tree_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Independent inverse-encoder controls"
+        },
+        {
+          "path": "results/variable_framing_design_v1/attempt_05/COMPLETION.json",
+          "label": "Preserved earlier receipt: invalid as support-menu evidence"
+        }
+      ],
+      "related": [
+        {
+          "id": "body-local-fractionation-small-codebook",
+          "label": "Completed aligned-boundary screen: a different premise"
+        },
+        {
+          "id": "arbitrary-transposition",
+          "label": "Other specified framings remain open"
+        }
+      ]
+    },
+    {
+      "id": "aki-body-reset-natural-gate",
+      "parent": "aki-25cell-reset-reduction",
+      "title": "Natural-text controls must exercise the key they claim to recover",
+      "kind": "gate",
+      "status": "deferred",
+      "description": "The two fixed natural-text targets cannot supply full 25-identity coverage under any bijective reset. This blocks this control design, not the register family.",
+      "entryCondition": "A proposed per-body reset recovery experiment requires known-key natural-text controls covering all 25 register identities.",
+      "rule": "Use the pinned English and Finnish alphabets, take exactly 914 normalized characters after the first 80% of each source, and split into the eight recorded body lengths. Under a bijection, distinct plaintext characters equal the distinct register identities used in that body.",
+      "observed": "Independent public-target reconstruction finds 22 distinct English characters and 19 Finnish overall; individual bodies have 18..21 and 16..18 respectively. Thus neither fixed target can meet the 25-identity gate. The bounded encoder reports completed paths, but its replay and value-saving branch did not execute for these below-25 outcomes.",
+      "limits": "No Eye input or unknown-key recovery was performed. No complete encoder replay is claimed. Other windows, partial-key objectives, repeated reset characters and other machines are not excluded. The pinned Finnish alphabet is valid; a new PowerShell literal was corrupted in an earlier failed attempt.",
+      "next": "Define a justified calibration objective before another encoder search: either recover exactly the observable part of a bijective key, or construct a declared full-coverage target. Check target coverage before spending search time.",
+      "revisitWhen": "A frozen control design demonstrates the identity coverage required by its key-recovery objective, or explicitly validates recovery only of observable identities.",
+      "evidence": [
+        {
+          "path": "results/register_reset_design_v1/attempt_05/result.json",
+          "label": "Bounded encoder report and target supports"
+        },
+        {
+          "path": "results/register_reset_design_v1/attempt_05/REPORTING_ADDENDUM.json",
+          "label": "Correction: literal replay did not execute"
+        },
+        {
+          "path": "results/decision_tree_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Independent exact-target support verification"
+        }
+      ],
+      "related": [
+        {
+          "id": "aki-repeated-reset-calibration",
+          "label": "Repeated reset characters change the bijection premise"
+        },
+        {
+          "id": "aki-shared-reset-language-trial",
+          "label": "Earlier shared-reset heuristic trial remains inconclusive"
+        }
       ]
     }
   ]

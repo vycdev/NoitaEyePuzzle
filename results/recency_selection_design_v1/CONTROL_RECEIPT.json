@@ -1,0 +1,10 @@
+﻿{
+  "status": "complete_design_only",
+  "controls": [
+    {"r":3,"trace":["A","B","C","D","A"],"expected":"pass","reason":"A is outside the last three emissions at its return"},
+    {"r":3,"trace":["A","B","C","A"],"expected":"fail","reason":"A occurs in the preceding three emissions"},
+    {"r":1,"trace":["A","B","C","A"],"expected":"pass","reason":"no adjacent repeat; separates r=3 from no-adjacent-repeat"}
+  ],
+  "actual_data_used": false,
+  "corpus_claim": "none"
+}
