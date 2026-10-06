@@ -1,0 +1,52 @@
+{
+  "started_utc": "2026-10-06T14:31:46.363800+00:00",
+  "source_sha256": "b5c74e90c2fcdc3c3e52cca4876baa4ceb9d23f314f367b0f98780245d3f5387",
+  "dependencies": {
+    "results\\homophonic_null_natural_v1\\attempt_06\\calibrate.py": "2f945e682e8fae9cdf05bce2dab595fa57421476853157f5a98001ece956b9c6",
+    "results\\homophonic_null_corrected_controls_v1\\check.py": "44ff675051e16ff5ef80778579da738e25114e65e7dd437f11f0922dbfe25234"
+  },
+  "model": {
+    "null": "Exactly one observed label emits empty output everywhere",
+    "key": "Every other observed label emits one fixed character shared across all bodies; homophones allowed",
+    "source": "Each complete projected body is a contiguous source window, all eligible starts; overlaps allowed",
+    "normalization": "Inside PG envelope; NFC, uppercase, NFC; Unicode alphabetic codepoints only",
+    "admissibility": "Each projected body nonempty; at least two distinct emitted characters overall",
+    "scope": "First eight bodies reused, initial markers omitted; no ninth or unknown-source/language exclusion",
+    "direction": "One common forward or reversed ciphertext order; forward normalized source"
+  },
+  "complete_menu": [
+    [
+      "english",
+      "forward"
+    ],
+    [
+      "english",
+      "reverse"
+    ],
+    [
+      "finnish",
+      "forward"
+    ],
+    [
+      "finnish",
+      "reverse"
+    ]
+  ],
+  "case": [
+    "english",
+    "forward"
+  ],
+  "caps": {
+    "seconds_per_case": 60,
+    "local_matches_per_body_per_q": 5000,
+    "join_nodes_per_case": 2000000,
+    "witnesses_per_case": 1000
+  },
+  "input_path": "scratch\\luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "public_source": {
+    "path": "data/reference_texts/kalevala_english_pg5186.txt",
+    "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+  },
+  "decision": "EXHAUSTED_NO_WITNESS only after every observed null candidate is disproved; any cap/error UNKNOWN; any witness requires independent validation, not a solution claim."
+}

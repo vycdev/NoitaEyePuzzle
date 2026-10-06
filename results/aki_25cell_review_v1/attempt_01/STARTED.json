@@ -1,0 +1,35 @@
+{
+  "status": "STARTED_SYNTHETIC_REVIEW_CONTROLS",
+  "actual_or_private_data_access": false,
+  "independent_control_source_sha256": "5021a1359738dac9249475d6174fddeec817f44d4cdef29c6bac6985e2845e94",
+  "menu": {
+    "seed": 2506100607,
+    "random_traces": 256,
+    "messages_per_trace": 8,
+    "trigrams_per_message": 9,
+    "unique_initial_states_per_message": 2,
+    "operator_tests_per_orientation": 8,
+    "taps_zero_based": [
+      2,
+      18,
+      2,
+      2,
+      18,
+      2,
+      2,
+      18,
+      2
+    ]
+  },
+  "source_under_review": {
+    "path": "results/aki_25cell_design_v1/attempt_04/run.py",
+    "sha256": "fe077bf53a42e01743949fd80ab7dd33cde9903b09c1a522a757a19b78e5a6a4"
+  },
+  "source_commit": "2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+  "primary_files": [
+    "automaton/init.lua",
+    "machine.lua",
+    "reading.lua"
+  ],
+  "limits": "synthetic controls only; no Eye inputs or message data"
+}

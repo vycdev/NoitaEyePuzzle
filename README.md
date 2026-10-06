@@ -15,6 +15,8 @@ run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs
 The map covers seven research routes. Child choices display their
 required rules, each status explains how to proceed, and a saved-progress panel
 shows the latest checkpoint. Filters explicitly flag a hidden selection.
+Main forks also state when to follow them. These entry conditions describe
+which hypothesis to test; moving down a branch does not mean its rules passed.
 
 The latest [fixed-hold screen](notes/HOLD_ASSIGNMENT_PAIR_BOUND.md) independently
 requires at least **25 code positions**, excluding supports of 24 or fewer in
@@ -27,9 +29,22 @@ A 27-position model remains open; no key or plaintext follows.
 A separate [one-null-symbol calibration](results/homophonic_null_natural_v1/attempt_06/COMPLETION.json)
 recovers the complete shared keys and source offsets of two constructed English
 and Finnish plants, each with 914 events and all 83 labels. An independent
-saved-output audit re-encodes both plants exactly. This is synthetic capability
-evidence; no one-null Eye source screen has run. Its earlier public-source
-hash-ordering deviation and failed preflight attempts are retained.
+saved-output audit re-encodes both plants exactly. The subsequent
+[one-null source screen](results/homophonic_null_screen_independent_v1/COMPARISON_RESULT_FINAL.json)
+independently finds no witness in either selected Kalevala edition under
+letters-only normalization and forward/reversed ciphertext order. This excludes
+those four finite source variants, not a language or the general one-null
+model. The earlier calibration's public-source hash-ordering deviation and
+failed preflight attempts are retained.
+
+An independent [25-cell register screen](results/aki_25cell_independent_screen_v1/attempt_03/ROOT_COMPARISON.json)
+also finds no compatible source window in the two selected Kalevala editions,
+with either letters-only or collapsed-space normalization. Both implementations
+complete all 96 body/phase comparisons, covering 57,521,904 eligible offsets.
+This excludes only the specified 25-cell permutations with distinct initial
+symbols and the named source variants. It leaves unknown plaintext and other
+register rules open. The decision tree now records **103 nodes across seven
+routes**, including **36 scoped exclusions**.
 
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter

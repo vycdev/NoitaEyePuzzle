@@ -19,7 +19,7 @@
       const needle = query.trim().toLocaleLowerCase();
       const matches = new Set();
       for (const node of data.nodes) {
-        const haystack = [node.title, node.rule, node.observed, node.limits,
+        const haystack = [node.title, node.rule, node.entryCondition || '', node.observed, node.limits,
           node.next, node.description, ...(node.tags || []),
           ...(node.evidence || []).flatMap(item => [item.label, item.path])]
           .join(' ').toLocaleLowerCase();
@@ -57,6 +57,7 @@
   const $ = id => document.getElementById(id);
   const kinds = { root: 'Research objective', route: 'Decision property',
     property: 'Required property', method: 'Method / hypothesis', test: 'Bounded test', gate: 'Validation gate' };
+  const followWhen = node => node.entryCondition || 'Investigate the additional rule below; the parent does not decide this result.';
   const symbols = { root: '◉', route: '◇', property: '◇', method: '○', test: '□', gate: '◇' };
   const storageKey = 'noita-eye-research-pins-v1';
   let pins;
@@ -155,7 +156,8 @@
       button.type = 'button';
       button.addEventListener('click', () => navigate(step.id));
       li.append(element('span', 'path-kind', kinds[step.kind]), button,
-        statusBadge(step.status), element('p', '', step.rule));
+        statusBadge(step.status), element('p', '', step.rule),
+        element('p', 'follow-when', 'Follow when: ' + followWhen(step)));
       path.append(li);
     });
     $('rule-path').replaceChildren(path);
@@ -167,7 +169,8 @@
       button.type = 'button';
       button.dataset.child = child.id;
       button.append(element('span', '', child.title), statusBadge(child.status),
-        element('span', 'child-rule', child.rule));
+        element('span', 'child-rule', child.rule),
+        element('span', 'follow-when', 'Follow when: ' + followWhen(child)));
       button.addEventListener('click', () => navigate(child.id));
       li.append(button); options.append(li);
     });

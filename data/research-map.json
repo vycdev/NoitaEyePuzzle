@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Added explicit entry conditions at the main forks. Independent implementations close two precise source menus: one shared null symbol with four Kalevala/direction variants, and a distinct-reset 25-cell register with four Kalevala/normalization variants. The latter covers 96 body/phase comparisons and 57,521,904 eligible offsets, with no matches or caps. A separate fixed-hold tangent bound improves tiny constructed examples, including one where every label occurs; its actual bound remains 25. No plaintext or all-nine decoder has been recovered."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Independent implementations raise the fixed-hold support bound from 24 to 25 by coupling all cycles of each length. Supports of at most 24 are excluded only under the declared common-reset model; 27 remains open. Separately, a one-null-symbol matcher recovers both full-size constructed English and Finnish examples, including their complete keys and source offsets. This is calibration, not an Eye decoding. Failed attempts and the earlier public-source hash-ordering deviation are retained."
     },
     {
@@ -164,7 +168,8 @@
         }
       ],
       "description": "Are the units and boundaries correct?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "Start here when grouping, reading direction, leading digits, or marker handling is uncertain."
     },
     {
       "id": "stationary",
@@ -183,7 +188,8 @@
         }
       ],
       "description": "Does each symbol have a fixed meaning?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "the proposed key gives each repeated label the same output, independent of position and history."
     },
     {
       "id": "overlap-family",
@@ -223,7 +229,8 @@
           "id": "variable-unit-overlap-bound",
           "label": "Mixed-width version: synthetic theorem controls"
         }
-      ]
+      ],
+      "entryCondition": "consecutive stationary codewords share plaintext characters instead of simply concatenating."
     },
     {
       "id": "overlap-half-or-more",
@@ -312,7 +319,8 @@
         }
       ],
       "description": "Were coordinates or positions rearranged?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "the proposed mechanism rearranges positions or splits and recombines coordinates."
     },
     {
       "id": "stateful",
@@ -335,7 +343,8 @@
         }
       ],
       "description": "Does decoding depend on a changing state?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "the same observed label can decode differently because a register, deck, or other state has changed."
     },
     {
       "id": "arithmetic",
@@ -358,7 +367,8 @@
         }
       ],
       "description": "Is there an arithmetic or periodic rule?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "the proposed mechanism predicts a numerical relation, recurrence, or repeating key schedule."
     },
     {
       "id": "grammar",
@@ -377,7 +387,8 @@
         }
       ],
       "description": "Are some symbols syntax or commands?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "some labels control parsing or operations instead of directly denoting content."
     },
     {
       "id": "interpretation",
@@ -400,7 +411,8 @@
         }
       ],
       "description": "Is the content text, a drawing, or a payload?",
-      "branch": "Choose a property"
+      "branch": "Choose a property",
+      "entryCondition": "a language, old script, source text, drawing, or payload hypothesis makes a whole-message prediction."
     },
     {
       "id": "physical-data",
@@ -422,7 +434,8 @@
           "label": "README"
         }
       ],
-      "description": "Preserve the original eye geometry"
+      "description": "Preserve the original eye geometry",
+      "entryCondition": "Check before a transformed representation is used as experimental input."
     },
     {
       "id": "initial-markers",
@@ -444,7 +457,8 @@
           "label": "LUNA BREADTH CHECKPOINT"
         }
       ],
-      "description": "What do initial markers control?"
+      "description": "What do initial markers control?",
+      "entryCondition": "a proposed decoder uses the leading marker as a header, seed, or reset instruction."
     },
     {
       "id": "single-character",
@@ -466,7 +480,8 @@
           "label": "HOMOPHONIC LANGUAGE SEARCH"
         }
       ],
-      "description": "One character per label: homophonic substitution"
+      "description": "One character per label: homophonic substitution",
+      "entryCondition": "Follow the stationary branch when each label emits exactly one character."
     },
     {
       "id": "kalevala-single",
@@ -542,7 +557,8 @@
           "label": "HOMOPHONIC FIXED POLYGRAM SCREEN"
         }
       ],
-      "description": "Exactly two or three characters per label"
+      "description": "Exactly two or three characters per label",
+      "entryCondition": "Follow the stationary branch when every label emits the same fixed number of characters: two or three."
     },
     {
       "id": "variable-units",
@@ -573,7 +589,8 @@
         }
       ],
       "description": "Follow separate children for solver calibration and the actual Eye test. Neither supplies a decoded Eye message.",
-      "focus": false
+      "focus": false,
+      "entryCondition": "Follow the stationary branch when labels emit fixed strings of different lengths, from one to three."
     },
     {
       "id": "variable-unit-calibration",
@@ -651,7 +668,8 @@
           "label": "HOMOPHONIC COPY LANGUAGE SEARCH"
         }
       ],
-      "description": "A special COPY-previous-character symbol"
+      "description": "A special COPY-previous-character symbol",
+      "entryCondition": "a specified label copies a previous character and other labels retain fixed meanings."
     },
     {
       "id": "deck-shuffles",
@@ -669,7 +687,8 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "Rotate, then apply a fixed deck shuffle"
+      "description": "Rotate, then apply a fixed deck shuffle",
+      "entryCondition": "an output rank selects a deck rotation followed by one shared shuffle."
     },
     {
       "id": "hold-swap",
@@ -687,7 +706,8 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "Swap a selected card with a held position"
+      "description": "Swap a selected card with a held position",
+      "entryCondition": "each output is produced by swapping a selected card with a held position."
     },
     {
       "id": "prefix-actions",
@@ -705,7 +725,8 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "Reverse or rearrange a selected prefix"
+      "description": "Reverse or rearrange a selected prefix",
+      "entryCondition": "state updates reverse or rearrange a selected prefix."
     },
     {
       "id": "difference-models",
@@ -868,7 +889,13 @@
         }
       ],
       "description": "Fixed hold with arbitrary base cycle partition",
-      "branch": "Declared model"
+      "branch": "Declared model",
+      "related": [
+        {
+          "id": "hold-tangent-prices",
+          "label": "A filler-dependent constraint has tiny strict improvements"
+        }
+      ]
     },
     {
       "id": "hold-exact-assignment-design",
@@ -1350,7 +1377,14 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "Other nonlinear or hidden-state updates"
+      "description": "Other nonlinear or hidden-state updates",
+      "related": [
+        {
+          "id": "aki-25cell-machine",
+          "label": "A concrete 25-cell direction-driven permutation model"
+        }
+      ],
+      "entryCondition": "a compact state transition is specified but is outside the tested deck, cube, or register rules."
     },
     {
       "id": "autonomous-recurrence",
@@ -2371,9 +2405,9 @@
       "status": "open",
       "description": "An empirical stationary homophone model with one empty-output label; no historical attribution is assumed.",
       "rule": "Exactly one observed label q always emits the empty string. Every other observed label emits one fixed character shared across bodies; multiple labels may emit the same character. Null positions are exactly the occurrences of q, with no free deletions, COPY or state changes.",
-      "observed": "This structural variation was outside the previous one-character and COPY models. Tiny controls and two full-size natural-text plants recover complete shared-key witnesses, but no actual Eye fit or one-null source screen has been run.",
+      "observed": "Tiny controls and two full-size natural-text plants recover complete shared-key witnesses. The independently repeated four-case Kalevala source screen now finds no witness; this rules out only those source/normalization/direction combinations.",
       "limits": "The declared calibration requires nonempty decoded bodies and at least two emitted characters overall. A compatible source window is not proof of origin, and an arbitrary null set or variable units are different models.",
-      "next": "Freeze a finite source menu, normalization and shared-key policy before an independently checked Eye source screen. Keep source-window tests separate from unknown-text language inference.",
+      "next": "Do not repeat the completed Kalevala menu unchanged. Other texts or unknown-text decoding require a separately specified source or language model and suitable controls.",
       "evidence": [
         {
           "path": "results/homophonic_null_design_v1/DESIGN.md",
@@ -2383,7 +2417,8 @@
           "path": "results/homophonic_null_design_v1/PROVENANCE.json",
           "label": "Original fixture defects and corrected calibration location"
         }
-      ]
+      ],
+      "entryCondition": "exactly one observed label emits nothing and all other labels emit one fixed character."
     },
     {
       "id": "one-null-calibration",
@@ -2509,12 +2544,12 @@
       "title": "Recover one unknown null on full-size natural-text plants",
       "kind": "gate",
       "status": "calibration",
-      "focus": true,
+      "focus": false,
       "description": "Constructed source quotations test the one-null matcher at the current body count, event count and label count.",
       "rule": "Generate eight bodies totaling 914 events with all 83 labels observed, exactly one shared null label and 82 fixed homophones. Give the matcher ciphertext and an entire normalized source, without the planted key, null identity or offsets. Enumerate eligible windows and require one consistent key across all bodies; caps remain inconclusive.",
       "observed": "The English and Finnish plants each yield exactly one complete witness: null 82, the planted key and all eight source offsets. Each has 96 null events and 818 emitted characters. Indexed tiny controls agree exactly with both the earlier matcher and a direct positional oracle before corpus access. The full-size runs complete within their frozen 60-second limits. Independent saved-output checks re-encode all sixteen bodies and confirm the complete witnesses.",
       "limits": "Two constructed public-text examples only, not Eye data or evidence for a language/source. Earlier failed preflights are retained. Public source files were hashed before the first intended start record; this ordering deviation is disclosed, so the run is not described as blind or fully preregistered. Independent source and saved-witness checks do not constitute an independent full-corpus rerun.",
-      "next": "Freeze an explicit source/normalization/orientation menu and an independently checkable shared-key protocol for an Eye source screen. No null-label hypothesis is accepted from calibration alone.",
+      "next": "The separate actual screen is complete and independently checked. This calibration remains a constructed capability test; it is not evidence for the Eye language or source.",
       "evidence": [
         {
           "path": "results/homophonic_null_natural_v1/attempt_06/STARTED.json",
@@ -2541,6 +2576,257 @@
         {
           "id": "one-null-calibration",
           "label": "Earlier exact tiny controls and fixture corrections"
+        },
+        {
+          "id": "one-null-kalevala-screen",
+          "label": "Actual source screen: four bounded variants excluded"
+        }
+      ]
+    },
+    {
+      "id": "one-null-kalevala-screen",
+      "parent": "one-null-homophone",
+      "title": "One shared null with either selected Kalevala edition",
+      "kind": "test",
+      "status": "excluded",
+      "description": "A completed exact source-window screen, independently repeated after synthetic calibration.",
+      "rule": "Exactly one observed label emits nothing; every other label has one fixed character shared across bodies. Every projected body must be a complete contiguous window in the same selected English or Finnish Kalevala snapshot, using NFC-uppercase-NFC letters-only text inside its Gutenberg envelope. Use one common forward or reversed ciphertext direction, nonempty bodies and at least two distinct emitted characters overall.",
+      "observed": "All four source/direction cases finish without caps and have no complete witness in both implementations. Every observed null candidate 0..82 is covered. Producer diagnostics reject each of the 332 case/null combinations already on the first body. The source lengths are 643,085 English and 452,976 Finnish characters.",
+      "limits": "Only these exact editions, normalization, complete contiguous windows and one-null mechanism are excluded. Other texts, retained spaces, several nulls, changing maps and unknown-text language models remain open. The independent output lacks per-null counts and a normalized-content hash; those were not compared. Input/source byte hashes, normalized lengths, model/caps and complete witness sets agree. The first eight are reused; markers/ninth/content remain unexplained.",
+      "next": "Close these four finite variants. Do not infer a language exclusion or rerun the same menu. A new source or normalization must have an explicit rationale and frozen scope.",
+      "evidence": [
+        {
+          "path": "scripts/homophonic_null_source_screen.py",
+          "label": "Frozen source-screen implementation"
+        },
+        {
+          "path": "results/homophonic_null_screen_controls_v1/COMPLETION.json",
+          "label": "Tiny, full-size and long-gap controls"
+        },
+        {
+          "path": "results/homophonic_null_screen_review_v1/review.json",
+          "label": "Independent pre-actual source review"
+        },
+        {
+          "path": "results/homophonic_null_eye_screen_v1/PROCESS_COMPLETION.json",
+          "label": "All four producer processes completed"
+        },
+        {
+          "path": "results/homophonic_null_screen_independent_v1/ACTUAL_COMPLETION.json",
+          "label": "Independent full-source controls and actual completion"
+        },
+        {
+          "path": "results/homophonic_null_screen_independent_v1/COMPARISON_RESULT_FINAL.json",
+          "label": "Saved-output comparison and its precise limits"
+        }
+      ],
+      "related": [
+        {
+          "id": "one-null-natural-calibration",
+          "label": "Constructed examples were recovered before the actual run"
+        }
+      ],
+      "entryCondition": "the complete projected bodies are proposed to be contiguous text from either named Kalevala edition under the frozen normalization."
+    },
+    {
+      "id": "hold-constant-filler-prices",
+      "parent": "arbitrary-hold-base",
+      "title": "Prices alone cannot strengthen an identity-blind group floor",
+      "kind": "test",
+      "status": "deferred",
+      "description": "A mathematical check rules out an ineffective way of coupling cycle groups before any Eye run.",
+      "rule": "Keep each group floor independent of the chosen filler identities, subtract the largest possible sum of m filler prices, minimize over cycle groups, then add every filler price once.",
+      "observed": "Any valid partition of all fillers is included in the relaxed independent group choices and uses every price once. Therefore the priced minimum cannot exceed the unpriced path cost. Forty-eight constructed assignment-enumeration cases confirm the arithmetic.",
+      "limits": "This dominance proof concerns only pricing already aggregated floors. It does not apply when group support estimates depend on the actual chosen filler incidences.",
+      "next": "Do not run this variant on Eye data. Follow the separate tangent model, which retains filler-specific information.",
+      "evidence": [
+        {
+          "path": "results/hold_cross_length_prices_design_v1/DESIGN.md",
+          "label": "Dominance proof and distinction from tangent costs"
+        },
+        {
+          "path": "results/hold_cross_length_prices_design_v1/attempt_02/COMPLETION.json",
+          "label": "Finite arithmetic controls"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-tangent-prices",
+          "label": "Retaining filler-specific incidence can strengthen the bound"
+        }
+      ],
+      "entryCondition": "Review this limitation before trying prices that leave the existing group floors independent of filler identity."
+    },
+    {
+      "id": "hold-tangent-prices",
+      "parent": "arbitrary-hold-base",
+      "title": "Make cycle costs depend on which filler labels they use",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": true,
+      "description": "An exact-rational lower-bound construction begins to couple filler demands across different cycle lengths.",
+      "rule": "Use lower tangents to the convex incidence bound I²/(I+2M). For fixed filler prices, minimize each tangent cost minus selected prices over m distinct fillers. Combine with the existing priced group floor, minimize once per length, add every filler price once and round up only at the end.",
+      "observed": "The first six-case menu had five already-exact baselines and produced no strengthening. A separate frozen sparse menu sampled 16 schedules and selected six with an actual relaxation gap; 162 price vectors improved two cases from 2 to exact minimum 3. A root algebra/source review and independent enumeration of all 24 base permutations per strict example confirm both optima; 4,096 scalar tangent checks pass. A later frozen all-nonempty menu samples 19 schedules, finds six gaps and improves one from 3 to exact 4. Root independently verifies that witness against all 120 five-label base permutations.",
+      "limits": "Tiny synthetic capability only, with no Eye application or full-size benchmark. The first strict examples had empty time sets; the later five-label example closes that specific control gap. Root independently checked base-permutation oracles and the proof, not a second implementation of the full priced dynamic program. Other prices or schedules are not ruled out.",
+      "next": "Verify a full-size known-key plant and runtime, and independently audit a scalable implementation before freezing an actual price-search protocol. A synthetic bound improvement is not a recovered key.",
+      "evidence": [
+        {
+          "path": "results/hold_cross_length_prices_design_v1/tangent_v1/addendum.json",
+          "label": "Why the first control menu had little room to improve"
+        },
+        {
+          "path": "results/hold_cross_length_prices_design_v1/tangent_v1/attempt_04/COMPLETION.json",
+          "label": "Gap-seeking menu and two strict witnesses"
+        },
+        {
+          "path": "results/hold_cross_length_prices_root_review_v1/COMPLETION.json",
+          "label": "Source proof, scalar checks and direct base-permutation oracles"
+        },
+        {
+          "path": "results/hold_cross_length_prices_root_review_v1/result.json",
+          "label": "Proof steps, exact witnesses and applicability limits"
+        },
+        {
+          "path": "results/hold_nonempty_tangent_controls_v1/COMPLETION.json",
+          "label": "One strict improvement with every label observed"
+        },
+        {
+          "path": "results/hold_cross_length_prices_root_review_v1/nonempty_v1/COMPLETION.json",
+          "label": "Independent enumeration of all 120 base permutations"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-length-group-calibration",
+          "label": "Current unpriced group method"
+        },
+        {
+          "id": "hold-support-at-most-24",
+          "label": "Actual bound remains 25; support 27 remains open"
+        }
+      ],
+      "entryCondition": "strengthening the fixed-hold lower bound by making group costs depend on the chosen filler labels."
+    },
+    {
+      "id": "aki-25cell-machine",
+      "parent": "stateful",
+      "title": "Five eye directions permute a 25-cell register",
+      "kind": "method",
+      "status": "open",
+      "focus": false,
+      "description": "A researcher-authored 2024 implementation supplies a concrete alternative to the 83-card models; its connection to the puzzle is unproven.",
+      "rule": "Use the five fixed 25-cell permutations in the pinned Aki source. Expand each canonical trigram into its three base-five digits and apply the corresponding updates sequentially. Emit from cell 3 or 19 according to the three-trigram tap cycle. State carries within a body; initial contents and phase must be specified by each tested variant.",
+      "observed": "The pinned source and its reading helper specify the exact movements and one-based trigram index. Its literal initializer has 25 distinct symbols, but the source does not establish whether it is an intended key. A bounded local duplicate check found no earlier test of this exact machine.",
+      "limits": "Researcher implementation is not developer provenance or an authenticated decoder. Testing the literal reset cannot reject arbitrary reset contents. Omitting an initial marker can change both the register state and tap phase. The source calls this implementation simplified; testing its 25 cells does not test other register sizes or a broader mechanism.",
+      "next": "The named Kalevala source variants are excluded in the child screen. Unknown plaintext, other sources and explicitly different register rules remain open; each needs a discriminating prediction and controlled solver before a new actual test.",
+      "evidence": [
+        {
+          "path": "results/eye_primary_followup_v1/automaton_supplement.json",
+          "label": "Primary commit, exact mechanism and corrected source-review conclusion"
+        },
+        {
+          "path": "results/aki_25cell_design_v1/attempt_04/reading_source_addendum.json",
+          "label": "Same-commit grouping and tap-index semantics"
+        },
+        {
+          "path": "results/aki_25cell_review_v1/attempt_02/review.json",
+          "label": "Independent source and reset-mapping review"
+        },
+        {
+          "path": "results/eye_primary_followup_v1/automaton_scope_correction.json",
+          "label": "Simplified-model scope and corrected register layout description"
+        }
+      ],
+      "related": [
+        {
+          "id": "representation",
+          "label": "The interpretation of digits, markers and boundaries is a separate premise"
+        }
+      ],
+      "entryCondition": "the proposed state updates are exactly the five permutations of the pinned 25-cell implementation."
+    },
+    {
+      "id": "aki-25cell-reset-reduction",
+      "parent": "aki-25cell-machine",
+      "title": "Unknown reset contents become a fixed map of register identities",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": false,
+      "description": "A source-derived reduction makes arbitrary initial symbols testable without guessing their order.",
+      "rule": "Carry identities 0..24 through the same permutations. At each output, record the original identity now at the tap. Output symbols equal the initial-content map applied to these identities. If initial contents are distinct, symbol equality is equivalent to identity equality; separate body resets permit separate maps.",
+      "observed": "Independent source and direct-state controls confirm all five permutations and the tap schedule 3,19,3,3,19,3. Constructed traces cover 2,048 nine-trigram messages under arbitrary distinct resets and confirm the identity-to-symbol relation. Two independent matchers also recover all 24 planted windows in separate 800,000-character benchmarks, including the final eligible offset. Independent tiny matcher controls cover 300 direct-oracle cases and 6,912 state-update trigrams.",
+      "limits": "Synthetic/source evidence only. The original control STARTED file has a disclosed trailing literal escape and is preserved unchanged; its source hash is recoverable, but the marker is not strict JSON. No key, plaintext or Eye fit follows from a valid permutation simulator.",
+      "next": "The finite source screen is now independently complete in the child node. Any unknown-text or other-register variant needs a separate specified mechanism and controls; do not repeat the completed source menu.",
+      "evidence": [
+        {
+          "path": "results/aki_25cell_design_v1/attempt_04/COMPLETION.json",
+          "label": "Synthetic source-transcription controls and formatting caveat"
+        },
+        {
+          "path": "results/aki_25cell_review_v1/attempt_02/review.json",
+          "label": "Independent proof and direct-state checks"
+        },
+        {
+          "path": "results/aki_25cell_full_source_controls_v1/COMPLETION.json",
+          "label": "Producer full-source positive benchmark"
+        },
+        {
+          "path": "results/aki_25cell_independent_screen_v1/controls_result.json",
+          "label": "Independent direct matcher and state controls"
+        },
+        {
+          "path": "results/aki_25cell_independent_screen_v1/benchmark_result.json",
+          "label": "Independent full-source positive benchmark"
+        }
+      ],
+      "entryCondition": "Use this reduction when reset contents are unknown but all 25 initial symbols are distinct."
+    },
+    {
+      "id": "aki-25cell-kalevala-screen",
+      "parent": "aki-25cell-reset-reduction",
+      "title": "Distinct 25-cell resets with either selected Kalevala edition",
+      "kind": "test",
+      "status": "excluded",
+      "description": "An exact source-compatibility screen under independent body resets and all three tap phases.",
+      "entryCondition": "every full output body is proposed to be a contiguous window in either named Kalevala edition, with distinct reset symbols and the pinned 25-cell rules.",
+      "rule": "Apply the pinned five 25-cell permutations to canonical forward base-five triples. Allow arbitrary distinct reset contents and phase 0, 1 or 2 independently per body. Each emitted register-identity tape must match a complete contiguous source window through an injective character map. Test both selected English/Finnish snapshots with letters-only or collapsed-space normalization inside the Gutenberg envelope; uppercase using NFC-uppercase-NFC.",
+      "observed": "Both implementations complete all four source/normalization cases without caps. All 96 body/phase comparisons have zero matches across 57,521,904 eligible offsets. All register tapes, phase statuses, offset counts and full candidate maps agree, as do source/input byte identities, normalized lengths, body dimensions and menu settings.",
+      "limits": "This excludes only the declared 25-cell rules, distinct resets, forward triples and complete-window source variants. Independent body maps/phases are a rejection relaxation, not a common key or marker explanation. The source calls the construction simplified; other register sizes and a broader mechanism remain untested. The producer omitted normalized-content hashes, so those were not cross-compared. The extensively reused first eight are not blind; the ninth and markers remain unexplained.",
+      "next": "Close these four source variants and avoid unchanged repeats. Reopen only with a changed, explicitly motivated assumption. Unknown-text language models and other exact register mechanisms need their own positive controls and frozen scope.",
+      "evidence": [
+        {
+          "path": "scripts/aki_25cell_source_screen.py",
+          "label": "Frozen literal-window implementation"
+        },
+        {
+          "path": "scripts/run_aki_25cell_screen.py",
+          "label": "Frozen menu and checked launch wrapper"
+        },
+        {
+          "path": "results/aki_25cell_review_v1/attempt_05/review.json",
+          "label": "Independent protocol and wrapper review"
+        },
+        {
+          "path": "results/aki_25cell_eye_screen_v2/PROCESS_COMPLETION.json",
+          "label": "All four producer processes completed"
+        },
+        {
+          "path": "results/aki_25cell_independent_screen_v1/attempt_03/ACTUAL_COMPLETION.json",
+          "label": "Independent four-case completion"
+        },
+        {
+          "path": "results/aki_25cell_independent_screen_v1/attempt_03/ROOT_COMPARISON.json",
+          "label": "Independent saved-artifact comparison and limits"
+        },
+        {
+          "path": "results/eye_primary_followup_v1/automaton_scope_correction.json",
+          "label": "Source scope and register-layout correction"
+        }
+      ],
+      "related": [
+        {
+          "id": "one-null-kalevala-screen",
+          "label": "A different mechanism has its own separate source exclusion"
         }
       ]
     }

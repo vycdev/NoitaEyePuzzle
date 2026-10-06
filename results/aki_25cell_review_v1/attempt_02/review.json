@@ -1,0 +1,90 @@
+{
+  "status": "PASS_SYNTHETIC_AND_SOURCE_REVIEW",
+  "source_under_review": {
+    "path": "results/aki_25cell_design_v1/attempt_04/run.py",
+    "sha256": "fe077bf53a42e01743949fd80ab7dd33cde9903b09c1a522a757a19b78e5a6a4",
+    "expected_sha256": "fe077bf53a42e01743949fd80ab7dd33cde9903b09c1a522a757a19b78e5a6a4"
+  },
+  "primary_source": {
+    "commit": "2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+    "url": "https://git.ignore.pl/noita-eyes/commit/?id=2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+    "scope": [
+      "automaton/init.lua",
+      "machine.lua",
+      "reading.lua"
+    ],
+    "no_eyes_lua_or_message_data_read": true
+  },
+  "source_findings": {
+    "operations": "Five full-cell permutations: 0 pivot, 1 up, 2 right, 3 down, 4 left. Direct 0-based assignment semantics inspected against cited Lua operations; every destination is assigned exactly once and each operation is bijective.",
+    "trigram_reading": "The iterator returns one-based ordinal i and triples at offset (i-1)*3. machine.lua taps Lua cell 3 except when (i-1)%3==1, where it taps cell 19. Zero-based taps are 2,18,2,2,18,2,...",
+    "reset": "machine.lua creates a fresh automaton from its initializer for each message. The codebook is stationary within a message. When reset contents are arbitrary, the output at each tap is exactly the initial codebook value at an action-stream-determined address.",
+    "distinctness": "A 25-distinct-symbol initial state makes the codebook injective; equality of emitted symbols then iff equality of source-cell addresses. For duplicated reset contents, only the stationary codebook factorization remains; equality no longer identifies the same address.",
+    "separate_resets": "If the model permits a different arbitrary reset for each body, each body has its own stationary codebook. Those separate maps cannot be joined into a shared key without an additional common-reset premise.",
+    "dead_initializer_note": "run.py first assigns a literal PERMS dictionary, then immediately replaces PERMS with lua_perms(); the operative mappings are the procedural translations. The stale pre-override literal is dead code and should not be cited as the operative permutation table.",
+    "provenance_note": "attempt_04 COMPLETION records the old STARTED marker was invalid strict JSON due to trailing literal escape; it preserves and discloses that fact. No repair or reinterpretation was performed."
+  },
+  "independent_synthetic_controls": {
+    "status": "PASS_INDEPENDENT_DIRECT_STATE_CONTROLS",
+    "seed": 2026100607,
+    "per_operation": [
+      {
+        "operation": 0,
+        "random_unique_states": 8,
+        "bijection_and_state_independence": true
+      },
+      {
+        "operation": 1,
+        "random_unique_states": 8,
+        "bijection_and_state_independence": true
+      },
+      {
+        "operation": 2,
+        "random_unique_states": 8,
+        "bijection_and_state_independence": true
+      },
+      {
+        "operation": 3,
+        "random_unique_states": 8,
+        "bijection_and_state_independence": true
+      },
+      {
+        "operation": 4,
+        "random_unique_states": 8,
+        "bijection_and_state_independence": true
+      }
+    ],
+    "trace_count": 2048,
+    "messages": 2048,
+    "trigrams_per_message": 9,
+    "tap_sequence_zero_based": [
+      2,
+      18,
+      2,
+      2,
+      18,
+      2,
+      2,
+      18,
+      2
+    ],
+    "ordinal_convention": "one-based ordinal i; offset=(i-1)*3; tap Lua slot19 iff (i-1)%3==1 else slot3",
+    "identity_reduction": "For each fixed action stream, composition is a permutation P on cell indices independent of contents; every initial 25-tuple emits initial[P[tap_i]].",
+    "distinct_initial_state": "Injective codebook: output equality iff source-cell index equality, and output symbols uniquely name cells.",
+    "separate_reset_scope": "If each message has its own arbitrary initial permutation, each message gets its own stationary injective codebook; do not join codebooks across messages unless a common reset is an explicit premise.",
+    "duplicate_state_counterexample": "All-equal reset contents erase address distinction; distinctness is required for symbol-equality equivalence.",
+    "duplicate_demo_output": [
+      "x",
+      "x"
+    ],
+    "actual_or_private_data_access": false
+  },
+  "scope_limitations": [
+    "The synthetic checks verify permutation/source transcription and reset-cell reduction, not fit to Eye messages.",
+    "No actual case, Eye input, private fixture, or message data was read.",
+    "Independent controls use 256 seeded traces x 8 messages x 9 trigrams, separate pairwise-distinct 25-symbol resets, and eight permutation tests per operation."
+  ],
+  "completion_artifact_sha256": "4e8d0f6bef840a770ac63ce42044de38bf6b7e6e3da941c3b9cf8deefa33dccf",
+  "independent_controls_source_sha256": "5d29127f27649e3d09498db4370bf855b46a2d82da3050d4f0a4b3a065182cc9",
+  "started_sha256": "3464cb3121f910ec845ff510c1749bd7270478927d41e2b9025b508c85a48c49"
+}

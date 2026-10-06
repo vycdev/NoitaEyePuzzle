@@ -1,0 +1,51 @@
+﻿{
+  "review_date": "2026-10-06",
+  "scope": "Bounded primary-source refresh: two required local notes read, then bounded searches of notes and scripts for overlap; six web queries maximum were used. No actual/private/raw/ninth inputs were accessed. No new experiment or actual-data screen was run.",
+  "prior_work_check": {
+    "files": [
+      "notes/MECHANISM_SOURCES.md",
+      "notes/SCIENTIFIC_RESEARCH_DIRECTION.md"
+    ],
+    "search_terms": "mechanism, primary source, author, historical, cipher, translation, rotor, homophonic, null, length-group, verified25 across notes/*.md; reviewed available cipher/mechanism script filenames only for candidate lanes",
+    "finding": "The existing notes already separate authored operation evidence, finite model tests, synthetic known-answer calibration, and actual-source exclusions. No candidate historical rule emerged from the bounded scan that both specifies an untested operation and adds a distinguishing prediction."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/main/README.md",
+      "type": "Researcher-authored repository status and methods (primary for that work, not an Eye-author source)",
+      "date_scope": "Current README retrieved 2026-10-06; it does not provide a precise last-edit date in the inspected excerpt.",
+      "evidence": "The author describes the puzzle as unsolved, says the workbench's cipher/decryption results are negative, and identifies missing key assignment, method disclosure, or known plaintext as blockers.",
+      "distinguishing_rule": null,
+      "assessment": "Adds a current independently authored status statement and a reproducibility workbench, but no new Eye-facing encoder, finite key rule, or source-attributed mechanism. Its negative tests cannot exclude untested constructions."
+    },
+    {
+      "url": "https://github.com/mvelzel/eye-vibe",
+      "type": "Researcher-authored repository / original analyses (primary for its own claims; not developer provenance)",
+      "date_scope": "Repository page retrieved 2026-10-06; README describes work through 2026-07-24 and references later additions in the page body.",
+      "evidence": "The repository reports a marker/BWT-derived `!Fi` header candidate, prefix-trie checksum structures, and a hidden-state group-autokey direction; it explicitly says these do not decode the bodies. A more recent repository section describes the body mechanism as a class rather than a key/plaintext.",
+      "distinguishing_rule": null,
+      "assessment": "These are structural/construction leads, not a complete finite body encoder. The author's own page records tested projections and held-out failures; re-running them or elevating the header candidate would duplicate existing work. No new falsifiable body rule was specified by the inspected source."
+    },
+    {
+      "url": "https://github.com/unsolved-puzzles/unsolved-puzzles/issues/277",
+      "type": "Community puzzle listing (not primary developer evidence)",
+      "date_scope": "Issue opened 2026-05-10.",
+      "evidence": "The issue description labels the cipher polyalphabetic with 83 internal states and says the messages contain real information, but gives no construction, key schedule, or citation to an original developer statement.",
+      "distinguishing_rule": null,
+      "assessment": "This is a summary assertion, not a new testable rule or independently documented mechanism. It cannot justify narrowing the model tree."
+    },
+    {
+      "url": "https://git.ignore.pl/noita-eyes/log/?id=d4dd6baae7ec7d4c02d978762cf4dd99b83ec04a",
+      "type": "Researcher-authored repository history (primary for the repository's own chronology)",
+      "date_scope": "Inspected history entries dated 2024-10-27 through 2024-11-07.",
+      "evidence": "The log names aligned-disk data and a sketch of a simplified automaton/cipher mechanism, but the inspected history listing alone does not define a complete encoder or a new prediction.",
+      "distinguishing_rule": null,
+      "assessment": "Potentially relevant older lead, but not new to public research and underspecified in the inspected source; no test proposed from a commit title alone."
+    }
+  ],
+  "conclusion": {
+    "new_specified_mechanism": false,
+    "decision": "No defensible new mechanism test from this bounded source pass. No synthetic test was run because no complete distinguishing rule was recovered.",
+    "limits": "This is not a census of public/private research and does not establish that no solution exists. Community/researcher assertions are kept distinct from developer-authored provenance. The actual Eye model remains open beyond already bounded exclusions."
+  }
+}

@@ -1,0 +1,16 @@
+﻿{
+  "status": "PASS_SYNTHETIC_STRICT_IMPROVEMENTS",
+  "source_sha256": "e8cc241d9d6e26b614c1580ca339f31b7590a9080653531b5aa5c2e346becc7b",
+  "result_sha256": "fd5c7f629949fb27a8d0352004cdd04bc4df4d6ca2ea7c336ede08764ec89b3f",
+  "seed": 2026100604,
+  "sampled_cases": 16,
+  "gap_cases": 6,
+  "tangent_price_vectors": 162,
+  "strict_improvement_cases": 2,
+  "witnesses": [
+    {"index":8,"n":4,"times":{"0":[1,6],"1":[9],"2":[3,5,7],"3":[]},"baseline":2,"exact":3,"tangent_bound":3,"prices":["0","-1/2"]},
+    {"index":9,"n":4,"times":{"0":[4,5],"1":[0,2,10],"2":[],"3":[0]},"baseline":2,"exact":3,"tangent_bound":3,"prices":["-1/2","0"]}
+  ],
+  "elapsed_seconds": 1.4220000000059372,
+  "scope": "The tangent method strictly closes the one-unit relaxation gap on two of six selected synthetic n=4..6 cases, matching but not exceeding the exact full-assignment optimum. This is a tiny synthetic capability result, not evidence of useful actual-data performance."
+}

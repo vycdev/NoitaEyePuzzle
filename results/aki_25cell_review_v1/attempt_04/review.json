@@ -1,0 +1,80 @@
+{
+  "status": "PASS_MARKER_CONTENTS_WITH_WRAPPER_PINNING_DEFECT",
+  "wrapper_sha256": "e85bab4f2c9a969671245abaf74d81666572b399fbef19522cb6eca46b423bb2",
+  "expected_wrapper_sha256": "e85bab4f2c9a969671245abaf74d81666572b399fbef19522cb6eca46b423bb2",
+  "runner_sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+  "expected_runner_sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+  "menu_started_sha256": "89eea4a055edc2526db235d2b56b4dbff3033a97c3725197daf64f26e4c07f60",
+  "cases": [
+    {
+      "case": [
+        "english",
+        "letters_only"
+      ],
+      "checks": {
+        "wrapper_and_runner_pins": true,
+        "literal_input_digest": true,
+        "source_and_policy": true,
+        "full_permutation_and_digit_model": true,
+        "phase_and_dimensions": true,
+        "reset_and_caps": true,
+        "marker_precedes_data_claim": true
+      },
+      "started_sha256": "760a66e3c5506d7b2295ce94343afe4bdfe4ed425dae39ccaf3b56790c933c78"
+    },
+    {
+      "case": [
+        "english",
+        "letters_collapsed_space"
+      ],
+      "checks": {
+        "wrapper_and_runner_pins": true,
+        "literal_input_digest": true,
+        "source_and_policy": true,
+        "full_permutation_and_digit_model": true,
+        "phase_and_dimensions": true,
+        "reset_and_caps": true,
+        "marker_precedes_data_claim": true
+      },
+      "started_sha256": "b214b9e7d44da9a43a817727902506ce14d3b256d443d70b06fc1012abcc83ee"
+    },
+    {
+      "case": [
+        "finnish",
+        "letters_only"
+      ],
+      "checks": {
+        "wrapper_and_runner_pins": true,
+        "literal_input_digest": true,
+        "source_and_policy": true,
+        "full_permutation_and_digit_model": true,
+        "phase_and_dimensions": true,
+        "reset_and_caps": true,
+        "marker_precedes_data_claim": true
+      },
+      "started_sha256": "27adbd303b570845cfe924baecd6854282705c3206e12962ec8437325547dc2f"
+    },
+    {
+      "case": [
+        "finnish",
+        "letters_collapsed_space"
+      ],
+      "checks": {
+        "wrapper_and_runner_pins": true,
+        "literal_input_digest": true,
+        "source_and_policy": true,
+        "full_permutation_and_digit_model": true,
+        "phase_and_dimensions": true,
+        "reset_and_caps": true,
+        "marker_precedes_data_claim": true
+      },
+      "started_sha256": "73b84a9a22d5ca3762e64515f650dadbdbc1bca4288d69bd3a68622c284433c7"
+    }
+  ],
+  "failed_marker_fields": [],
+  "ordering": "freeze parses the literal brief SHA first, reads only the reference manifest metadata, then writes MENU_STARTED and all four per-case STARTED files without reading the isolated input or public text bodies. run verifies MENU_STARTED wrapper/runner source hashes before dispatch.",
+  "material_issue": "run() does not hash or cross-check any per-case STARTED file against MENU_STARTED before launching it. It therefore does not enforce that the currently reviewed source path, normalization, input SHA and case menu remain the frozen values. Runner checks protocol input SHA against bytes and source against manifest, but an edited STARTED could select another manifest source or expected digest. Pin case-marker hashes in a post-freeze manifest or validate every protocol field against MENU_STARTED before dispatch, then issue a fresh frozen menu.",
+  "actual_dispatch_ready": false,
+  "no_actual_or_public_text_access": true,
+  "no_private_fixture_access": true
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS_INDEPENDENT_DIRECT_STATE_CONTROLS",
+  "seed": 2026100607,
+  "per_operation": [
+    {
+      "operation": 0,
+      "random_unique_states": 8,
+      "bijection_and_state_independence": true
+    },
+    {
+      "operation": 1,
+      "random_unique_states": 8,
+      "bijection_and_state_independence": true
+    },
+    {
+      "operation": 2,
+      "random_unique_states": 8,
+      "bijection_and_state_independence": true
+    },
+    {
+      "operation": 3,
+      "random_unique_states": 8,
+      "bijection_and_state_independence": true
+    },
+    {
+      "operation": 4,
+      "random_unique_states": 8,
+      "bijection_and_state_independence": true
+    }
+  ],
+  "trace_count": 2048,
+  "messages": 2048,
+  "trigrams_per_message": 9,
+  "tap_sequence_zero_based": [
+    2,
+    18,
+    2,
+    2,
+    18,
+    2,
+    2,
+    18,
+    2
+  ],
+  "ordinal_convention": "one-based ordinal i; offset=(i-1)*3; tap Lua slot19 iff (i-1)%3==1 else slot3",
+  "identity_reduction": "For each fixed action stream, composition is a permutation P on cell indices independent of contents; every initial 25-tuple emits initial[P[tap_i]].",
+  "distinct_initial_state": "Injective codebook: output equality iff source-cell index equality, and output symbols uniquely name cells.",
+  "separate_reset_scope": "If each message has its own arbitrary initial permutation, each message gets its own stationary injective codebook; do not join codebooks across messages unless a common reset is an explicit premise.",
+  "duplicate_state_counterexample": "All-equal reset contents erase address distinction; distinctness is required for symbol-equality equivalence.",
+  "duplicate_demo_output": [
+    "x",
+    "x"
+  ],
+  "actual_or_private_data_access": false
+}

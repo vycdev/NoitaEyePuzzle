@@ -1,0 +1,22 @@
+{
+  "status": "PASS_RUNNER_IMPLEMENTATION_REVIEW_WITH_PROTOCOL_PRECONDITION",
+  "runner_sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+  "controls_completion_sha256": "a8071a78cd9cfbd2ae5f253709df23f350c3a68164527b5841faa668d153423a",
+  "controls_marker_sha256": "3bcc57ceca530d2a3d49eae2c0cedce74c5ad991cd29488dbcfde1408392ef80",
+  "findings": {
+    "transducer": "Five source permutations match reviewed direct-state translation; each value expands to three forward base-5 orientation digits. Reset-cell label tape is computed independent of reset contents.",
+    "phase": "Per-body phases 0,1,2 use exact tap formula: zero-based event i taps one-based Lua cell 19 iff (i+phase)%3==1, otherwise cell 3.",
+    "matching": "mapping_for_window enforces both label->character and character->label consistency, exactly the required injective equality-pattern match for distinct reset contents. scan_windows visits every legal start including N-L; match cap is UNKNOWN_MATCH_CAP and deadline is UNKNOWN_TIME_CAP.",
+    "normalization": "NFC-uppercase-NFC, Unicode isalpha-only or Unicode letters plus collapsed whitespace inside one ordered PG envelope; source bytes and source identity checked against pinned manifest.",
+    "input_gate": "Body names/order, total 914 labels, integer values 0..82 are checked. The runner reads only the named isolated input path.",
+    "caps": "60 seconds per source/normalization case; 5,000 full matches per body/phase. Any unfinished phase makes the case UNKNOWN. No cap outcome is an exclusion."
+  },
+  "protocol_order": {
+    "runner_behavior": "main reads the supplied protocol and checks script SHA before run_case. run_case then reads/hashes manifest, public source, and finally isolated input, checking protocol input SHA.",
+    "external_precondition": "Runner does not itself parse the literal input SHA from the research brief or write its own STARTED marker. Caller must freeze a fresh protocol/STARTED first, parse the expected SHA literally from the brief without reading input, and pass that exact digest. The synthetic marker only says future dispatch must supply the hash; no actual-case protocol marker was present in the reviewed paths.",
+    "actual_dispatchable": false
+  },
+  "scope": "Per body and phase are tested independently; no shared reset map or cross-body key is inferred. A survivor is only source-window compatibility with this 25-cell transducer.",
+  "no_actual_or_corpus_access": true,
+  "no_private_fixture_access": true
+}

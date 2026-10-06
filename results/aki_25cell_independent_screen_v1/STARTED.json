@@ -1,0 +1,63 @@
+{
+  "status": "STARTED_SYNTHETIC_VALIDATION",
+  "actual_or_corpus_access": false,
+  "source_hashes": {
+    "screen.py": "5b5b72812f86cfa17c518939f060c6c375d4e249d699b10a177aa8d115b11fee",
+    "controls.py": "3d57e6d2043a65e332ae659d33a1b8f00deeadaea01ba8bdff5951f9da06d31b",
+    "benchmark.py": "a4f8128c3987cdca0fca7e89001566cb013ec563913fbe1e2479c4788a51077f",
+    "actual.py": "9744affdfb1e7cbeac46927eaa0dc3b40a194429ad73d9dfe07b4079855b99a2"
+  },
+  "direct_oracle_menu": {
+    "seed": 2026100611,
+    "cases": 300,
+    "max_pattern_length": 16,
+    "final_offset_case": true,
+    "caps_unknown_case": true,
+    "normalization_controls": [
+      "letters_only",
+      "letters_collapsed_space"
+    ],
+    "direct_state_messages": 128,
+    "trigrams_each": 18,
+    "all_phases": [
+      0,
+      1,
+      2
+    ]
+  },
+  "full_source_benchmark": {
+    "seed": 2026100612,
+    "source_length": 800000,
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "events": 914,
+    "body_phase_plants": 24,
+    "last_window_final_legal_start": true,
+    "seconds_cap": 60
+  },
+  "actual_menu_prepared": {
+    "input_path": "scratch/luna_first_eight_input_v1.json",
+    "literal_digest_must_be_parsed_before_access": true,
+    "sources": [
+      "EN",
+      "FI"
+    ],
+    "normalizations": [
+      "letters_only",
+      "letters_collapsed_space"
+    ],
+    "caps": {
+      "seconds": 60,
+      "matches_per_body_phase": 5000
+    }
+  },
+  "method": "bit-parallel exact equality and inequality constraints on source windows; direct injective-map oracle for controls"
+}

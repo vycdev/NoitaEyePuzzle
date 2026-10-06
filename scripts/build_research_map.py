@@ -25,6 +25,8 @@ def validate(data):
         for field in ('title', 'rule', 'observed', 'limits', 'next', 'description'):
             if not isinstance(node.get(field), str) or not node[field].strip():
                 raise ValueError(f"Missing {field}: {node['id']}")
+        if 'entryCondition' in node and (not isinstance(node['entryCondition'], str) or not node['entryCondition'].strip()):
+            raise ValueError('Empty branch entry condition: ' + node['id'])
         if node['status'] not in data['statuses']:
             raise ValueError('Unknown status: ' + node['id'])
         if node['kind'] not in ('root', 'route', 'property', 'method', 'test', 'gate'):

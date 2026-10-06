@@ -1,0 +1,131 @@
+{
+  "status": "PASS_SAVED_ARTIFACT_COMPARISON",
+  "cases": [
+    {
+      "case": [
+        "english",
+        "forward"
+      ],
+      "checks": {
+        "status_equal": true,
+        "full_witness_sets_equal": true,
+        "input_sha_equal_and_expected": true,
+        "source_sha_equal_and_expected": true,
+        "normalized_length_equal": true,
+        "body_names_equal": true,
+        "body_lengths_equal": true,
+        "direction_equal": true,
+        "language_equal": true,
+        "root_null_records_cover_0_82": true,
+        "independent_label_domain_is_0_82": true,
+        "caps_equal": true,
+        "model_semantics_agree": true,
+        "normalization_recipe_agrees_by_saved_model_and_code": true,
+        "menu_case_frozen": true
+      },
+      "root_elapsed_seconds": 0.3119999999908032,
+      "independent_elapsed_seconds": 3.0309999999881256,
+      "root_null_diagnostics": 83,
+      "all_root_q_have_local_rejection": true,
+      "root_result_sha256": "b7ecf06c8d141868a9e413677a29fcab4c2eb4e5faac536c823ee55789ad7d78",
+      "independent_result_sha256": "54ccdc500257568d7e43aca212e1a7bb1f046201503b1aa6ac19ebeada815a71",
+      "root_normalized_source_sha256": "84abbeee202e9ab4ea5437b7a744cf3271d2b1e22bb7d8ce3d69df22512962b7"
+    },
+    {
+      "case": [
+        "english",
+        "reverse"
+      ],
+      "checks": {
+        "status_equal": true,
+        "full_witness_sets_equal": true,
+        "input_sha_equal_and_expected": true,
+        "source_sha_equal_and_expected": true,
+        "normalized_length_equal": true,
+        "body_names_equal": true,
+        "body_lengths_equal": true,
+        "direction_equal": true,
+        "language_equal": true,
+        "root_null_records_cover_0_82": true,
+        "independent_label_domain_is_0_82": true,
+        "caps_equal": true,
+        "model_semantics_agree": true,
+        "normalization_recipe_agrees_by_saved_model_and_code": true,
+        "menu_case_frozen": true
+      },
+      "root_elapsed_seconds": 0.2970000000059372,
+      "independent_elapsed_seconds": 3.2339999999967404,
+      "root_null_diagnostics": 83,
+      "all_root_q_have_local_rejection": true,
+      "root_result_sha256": "82313cfcdf83658e74b9fff29aff7fd2e57e96e6330f1937f3cb08a780bdf40f",
+      "independent_result_sha256": "616b07661e7cd0393564222ccb5ad05fb777d98bad54a8784e29e5465e70aa81",
+      "root_normalized_source_sha256": "84abbeee202e9ab4ea5437b7a744cf3271d2b1e22bb7d8ce3d69df22512962b7"
+    },
+    {
+      "case": [
+        "finnish",
+        "forward"
+      ],
+      "checks": {
+        "status_equal": true,
+        "full_witness_sets_equal": true,
+        "input_sha_equal_and_expected": true,
+        "source_sha_equal_and_expected": true,
+        "normalized_length_equal": true,
+        "body_names_equal": true,
+        "body_lengths_equal": true,
+        "direction_equal": true,
+        "language_equal": true,
+        "root_null_records_cover_0_82": true,
+        "independent_label_domain_is_0_82": true,
+        "caps_equal": true,
+        "model_semantics_agree": true,
+        "normalization_recipe_agrees_by_saved_model_and_code": true,
+        "menu_case_frozen": true
+      },
+      "root_elapsed_seconds": 0.1869999999908032,
+      "independent_elapsed_seconds": 1.75,
+      "root_null_diagnostics": 83,
+      "all_root_q_have_local_rejection": true,
+      "root_result_sha256": "e63174c3ee452619928d35755a005781c30d3fe3c4df482656f56e4f5f83316c",
+      "independent_result_sha256": "aa14a05626082002bcf3b3e8e3e214d5c930eb5fe72eed126e2c24e70e9e3528",
+      "root_normalized_source_sha256": "a7e66afda5accbf0a2323f8445b4c3bdc5ba6c57c1c329cb61fcbd746c25fe18"
+    },
+    {
+      "case": [
+        "finnish",
+        "reverse"
+      ],
+      "checks": {
+        "status_equal": true,
+        "full_witness_sets_equal": true,
+        "input_sha_equal_and_expected": true,
+        "source_sha_equal_and_expected": true,
+        "normalized_length_equal": true,
+        "body_names_equal": true,
+        "body_lengths_equal": true,
+        "direction_equal": true,
+        "language_equal": true,
+        "root_null_records_cover_0_82": true,
+        "independent_label_domain_is_0_82": true,
+        "caps_equal": true,
+        "model_semantics_agree": true,
+        "normalization_recipe_agrees_by_saved_model_and_code": true,
+        "menu_case_frozen": true
+      },
+      "root_elapsed_seconds": 0.20300000000861473,
+      "independent_elapsed_seconds": 1.514999999999418,
+      "root_null_diagnostics": 83,
+      "all_root_q_have_local_rejection": true,
+      "root_result_sha256": "b1b2715e61be08f2bcb5e92380a3d4184f082f2bd01393c7ce7c1df55c1050dd",
+      "independent_result_sha256": "2c6e82b4970920ec9136e186f73c2096ecc314ad0bba9ad76bea10344e19da03",
+      "root_normalized_source_sha256": "a7e66afda5accbf0a2323f8445b4c3bdc5ba6c57c1c329cb61fcbd746c25fe18"
+    }
+  ],
+  "failed_checks": [],
+  "candidate_domain": "Independent label gate is exactly 0..82 and matcher iterates sorted union of every observed label; root saved 83 q records for 0..82. All root q records have at least one zero local-match count, but per-q rejection counts are intentionally not compared because independent output did not retain them.",
+  "normalization_digest": "Root normalized-source SHA is preserved in root artifacts. Independent result lacks a normalized-source digest; source bytes SHA and normalized length agree, and frozen independent normalizer recipe agrees with root STARTED model. No normalized content was recomputed for this comparison.",
+  "caps": "Both sides pin 60 seconds, 5,000 local matches per body/q, 2,000,000 joins, and 1,000 witnesses.",
+  "no_reread_or_rerun": true,
+  "no_private_fixture_access": true
+}

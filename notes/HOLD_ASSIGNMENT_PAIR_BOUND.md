@@ -282,3 +282,38 @@ not a key witness, and support 27 remains open. The grouped path permits filler
 reuse across lengths and proves neither a realizable assignment nor a
 plaintext. These extensively reused first-eight bodies do not validate the
 ninth message or explain initial markers.
+
+## Cross-length filler prices: controlled follow-up
+
+Simply subtracting the largest possible filler-price sum from each existing
+identity-independent group floor cannot improve the bound. Every valid filler
+partition is already among the independent choices and uses each price once;
+after the price sum is restored, the relaxed minimum is at most the old path
+cost. The [finite dominance audit](../results/hold_cross_length_prices_design_v1/attempt_02/COMPLETION.json)
+confirms this accounting on 48 constructed cases. No Eye run was needed.
+
+A different bound retains each filler's incidence size. For a fixed group
+overlap upper bound `M`, the function `f(I)=I^2/(I+2M)` is convex. Its lower
+tangent at `x0` has slope `x0*(x0+4M)/(x0+2M)^2` and intercept
+`-2M*x0^2/(x0+2M)^2`. Subtract filler prices, choose the required number of
+smallest tangent coefficients, and combine this floor with the priced old
+group floor. Minimize over the same once-per-length partition program, restore
+the sum of all filler prices and round up only at the end. The zero-denominator
+case uses the continuous `M=0` identity. The
+[root proof review](../results/hold_cross_length_prices_root_review_v1/result.json)
+records why this is sound; it does not require the priced objective to be
+concave in prices.
+
+The initial six-case menu had five already-exact baselines, so its failure to
+improve supplied little capability evidence. A separately frozen sparse menu
+then found two strict improvements from 2 to exact optimum 3, but both used an
+empty time set. A subsequent [all-nonempty menu](../results/hold_nonempty_tangent_controls_v1/COMPLETION.json)
+sampled 19 schedules and selected six with a real baseline gap. One improved
+from 3 to exact optimum 4. Root [independently enumerated all 120 base permutations](../results/hold_cross_length_prices_root_review_v1/nonempty_v1/COMPLETION.json)
+for that five-label witness, confirming the optimum without the subset-partition
+oracle. Earlier failures and fixed menus remain preserved.
+
+These are tiny synthetic results only. There is no full-size implementation
+benchmark or actual price search yet, and the actual support lower bound
+remains **25**. A scalable implementation needs a known-key physical control
+and independent checks before another actual experiment.

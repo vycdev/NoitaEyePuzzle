@@ -1,0 +1,102 @@
+{
+  "status": "PASS_CALIBRATION_AND_FOUR_EXHAUSTIVE_NO_WITNESS_CASES",
+  "actual_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "matcher_sha256": "b201c9c79e19231995cb64e8c420fb3fd5a1a3866d74ec603d17e862cdef5b09",
+  "benchmark_driver_sha256": "0138d52f7863d8398f84846689b241042261b575c04c2ce3bbb6c1ddc0a313b6",
+  "controls_result_sha256": "34c3ee0791646403b31971f0d30f736090f0facc2ba55ca19879fe83490dfd85",
+  "case_cap": {
+    "seconds": 60,
+    "local_matches": 5000,
+    "join_nodes": 2000000,
+    "witnesses": 1000
+  },
+  "outcomes": [
+    {
+      "phase": "natural plant calibration",
+      "language": "english",
+      "status": "PASS_PLANTED_WITNESS",
+      "planted_witness_found": true,
+      "complete_witness_count": 1,
+      "source_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "normalized_source_length": 643085,
+      "elapsed_seconds": 2.937999999994645,
+      "result_sha256": "4e8b9218d1ccf0f5f1179330a0ba107ec0b22d15e753c725d80183908cc42805"
+    },
+    {
+      "phase": "natural plant calibration",
+      "language": "finnish",
+      "status": "PASS_PLANTED_WITNESS",
+      "planted_witness_found": true,
+      "complete_witness_count": 1,
+      "source_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "normalized_source_length": 452976,
+      "elapsed_seconds": 1.6560000000026776,
+      "result_sha256": "d6a6fc943755482836671404aa6d5091aa0f066789ed331e2ce6f6b2cc60899b"
+    },
+    {
+      "phase": "independent actual case",
+      "language": "english",
+      "direction": "forward",
+      "status": "EXHAUSTED_NO_WITNESS",
+      "candidate_nulls": [],
+      "complete_witness_count": 0,
+      "join_nodes": 0,
+      "dynamic_max_gap": 135,
+      "normalized_source_length": 643085,
+      "elapsed_seconds": 3.0309999999881256,
+      "source_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "result_sha256": "54ccdc500257568d7e43aca212e1a7bb1f046201503b1aa6ac19ebeada815a71"
+    },
+    {
+      "phase": "independent actual case",
+      "language": "english",
+      "direction": "reverse",
+      "status": "EXHAUSTED_NO_WITNESS",
+      "candidate_nulls": [],
+      "complete_witness_count": 0,
+      "join_nodes": 0,
+      "dynamic_max_gap": 135,
+      "normalized_source_length": 643085,
+      "elapsed_seconds": 3.2339999999967404,
+      "source_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "result_sha256": "616b07661e7cd0393564222ccb5ad05fb777d98bad54a8784e29e5465e70aa81"
+    },
+    {
+      "phase": "independent actual case",
+      "language": "finnish",
+      "direction": "forward",
+      "status": "EXHAUSTED_NO_WITNESS",
+      "candidate_nulls": [],
+      "complete_witness_count": 0,
+      "join_nodes": 0,
+      "dynamic_max_gap": 135,
+      "normalized_source_length": 452976,
+      "elapsed_seconds": 1.75,
+      "source_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "result_sha256": "aa14a05626082002bcf3b3e8e3e214d5c930eb5fe72eed126e2c24e70e9e3528"
+    },
+    {
+      "phase": "independent actual case",
+      "language": "finnish",
+      "direction": "reverse",
+      "status": "EXHAUSTED_NO_WITNESS",
+      "candidate_nulls": [],
+      "complete_witness_count": 0,
+      "join_nodes": 0,
+      "dynamic_max_gap": 135,
+      "normalized_source_length": 452976,
+      "elapsed_seconds": 1.514999999999418,
+      "source_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "result_sha256": "2c6e82b4970920ec9136e186f73c2096ecc314ad0bba9ad76bea10344e19da03"
+    }
+  ],
+  "limitations": [
+    "The exact search loop tried each observed label as null, but this matcher output did not retain per-null local failure counts or first-empty-body certificates.",
+    "EXHAUSTED_NO_WITNESS is scoped to the fixed one-null, shared one-character key model and the two public source snapshots under both whole-body directions; it does not exclude other models, sources, framing, or language hypotheses.",
+    "No private fixture was accessed."
+  ]
+}

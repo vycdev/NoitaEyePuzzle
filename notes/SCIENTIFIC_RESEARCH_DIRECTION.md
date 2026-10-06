@@ -23,6 +23,12 @@ guidance distinguishes continuing an open branch, improving an inconclusive
 test, and closing only an excluded variant. The latest saved checkpoint is
 visible above the tree; it is not a live worker monitor. A notice appears when
 filters hide the selected branch without changing its details.
+The main forks now have explicit entry conditions: when to investigate a
+stationary map, changing state, rearrangement, arithmetic rule, grammar, or
+content interpretation. Child transitions and rule paths display these
+conditions. They select a hypothesis for testing rather than assert that its
+parent passed; remaining children explicitly request testing their additional
+rule. This distinction also permits mechanisms that combine several routes.
 
 An independently checked
 [all-occupant moment bound](../results/hold_global_matching_design_v1/attempt_03/review.json)
@@ -79,10 +85,67 @@ re-encodes all sixteen bodies from the recorded windows and keys. This checks
 the saved witnesses, without rerunning the full-corpus search. Earlier path,
 bitmap and metadata preflight failures remain preserved. A premature hash
 read of the public sources is explicitly disclosed as an ordering deviation;
-the calibration is exploratory, not blind or fully preregistered. No actual
-Eye source screen or language identification follows. The next step on this
-separate stationary route is a frozen, finite source/normalization menu with
-an independently checkable shared-key screen.
+the calibration is exploratory, not blind or fully preregistered.
+
+The subsequent [one-null source screen](../scripts/homophonic_null_source_screen.py)
+uses fresh markers and the literal input hash from the brief. Its four fixed
+cases cover both selected Kalevala snapshots and forward/reversed ciphertext,
+with NFC-uppercase-NFC letters-only normalization. The runner has new dynamic
+length controls, including a repeated-label gap of 136 and the final source
+offset; it does not reuse the calibration's fixed 114-gap horizon. All four
+actual cases exhaust the observed null candidates without a witness or cap.
+An [independent implementation and comparison](../results/homophonic_null_screen_independent_v1/COMPARISON_RESULT_FINAL.json)
+reproduce the empty witness sets and matching input/source byte identities,
+normalized lengths, body dimensions and model settings. The producer records
+83 local rejection diagnostics per case; each already fails on the first
+body. The independent outputs do not retain per-null counts or a normalized
+content digest, so those were not compared. The result closes only the named
+complete-window/source/normalization/one-null combinations. Other sources,
+spaces, different operators and unknown-text language models remain open.
+
+## A separate 25-cell permutation model
+
+The bounded primary-source refresh initially inspected only a repository log.
+Opening the actual [2024 Aki implementation](https://git.ignore.pl/noita-eyes/commit/?id=2eee005702d1be7e0391399f203cdbd9d7d5a42a)
+revealed a concrete model, so the initial no-new-rule finding is corrected by
+the [supplement](../results/eye_primary_followup_v1/automaton_supplement.json).
+Five eye values select five fixed permutations of 25 cells. Three updates
+precede each output; the tap cycles through cells 3,19,3. The same-commit
+[reading helper](https://git.ignore.pl/noita-eyes/tree/reading.lua?id=2eee005702d1be7e0391399f203cdbd9d7d5a42a)
+confirms consecutive triples and one-based trigram indexing. This is a
+researcher's specified construction, not authenticated developer provenance.
+
+An [independent source review](../results/aki_25cell_review_v1/attempt_02/review.json)
+confirms the reduction: carrying original register identities through the
+permutations gives an output label tape independent of initial symbols. A
+distinct-symbol reset then supplies an injective, stationary map of those
+identities. Initial symbols can be tested without guessing a literal key.
+Separate resets imply separate maps; successful independent maps would not
+establish a common key. Unknown omitted-marker effects motivate allowing all
+three tap phases and arbitrary distinct reset contents per body in a source
+screen. Those allowances are a necessary relaxation for rejecting the source
+model, not a claimed account of the markers.
+
+The source calls this automaton **simplified**, and its displayed register has
+rows of 9, 7 and 9 cells. The earlier 5-by-5 description is corrected in a
+[preserved scope note](../results/eye_primary_followup_v1/automaton_scope_correction.json).
+The index permutations are unchanged; these tests say nothing about other
+register sizes or a broader proposed mechanism.
+
+Two separate exact matchers pass direct-oracle controls and recover every
+planted window in separate 800,000-character synthetic benchmarks. The frozen
+actual menu then tests the two named Kalevala snapshots with letters-only and
+collapsed-space normalization. Each of eight bodies may choose its own
+distinct-symbol reset and any of three tap phases. The
+[independent comparison](../results/aki_25cell_independent_screen_v1/attempt_03/ROOT_COMPARISON.json)
+agrees on all 96 register tapes, phase statuses, match sets and offset counts:
+**zero matches across 57,521,904 eligible offsets**, with no caps. Source/input
+byte identities, normalized lengths, dimensions and settings also match.
+The producer did not retain normalized-content hashes, so those are not claimed
+as compared. Failed pre-input attempts and an unused earlier wrapper protocol
+remain preserved. These results close only the four explicit source variants;
+they do not decode unknown text, establish a reset key, or explain the ninth
+message or its markers.
 
 The [local historical/script review](../results/historical_script_next_model_v1/review.json)
 found no new specified mechanism in the inspected notes. Its

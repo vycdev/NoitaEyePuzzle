@@ -1,0 +1,44 @@
+{
+  "status": "STARTED",
+  "phase": "independent fixed-menu actual case",
+  "case": [
+    "english",
+    "forward"
+  ],
+  "driver_sha256": "0138d52f7863d8398f84846689b241042261b575c04c2ce3bbb6c1ddc0a313b6",
+  "matcher_sha256": "b201c9c79e19231995cb64e8c420fb3fd5a1a3866d74ec603d17e862cdef5b09",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "brief_path": "scratch/luna_breadth_brief_v3.md",
+  "public_source": {
+    "path": "data/reference_texts/kalevala_english_pg5186.txt",
+    "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+  },
+  "model": "exactly one observed null; every other observed label has a shared one-character output across all bodies; homophones allowed; all projected bodies nonempty; >=2 distinct emitted characters",
+  "complete_menu": [
+    [
+      "english",
+      "forward"
+    ],
+    [
+      "english",
+      "reverse"
+    ],
+    [
+      "finnish",
+      "forward"
+    ],
+    [
+      "finnish",
+      "reverse"
+    ]
+  ],
+  "caps": {
+    "seconds": 60,
+    "local_matches": 5000,
+    "join_nodes": 2000000,
+    "witnesses": 1000
+  },
+  "actual_input_access": false,
+  "private_fixture_access": false
+}

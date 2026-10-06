@@ -1,0 +1,43 @@
+{
+  "status": "PASS_DISPATCH_SOURCE_AND_MARKER_REVIEW",
+  "wrapper_sha256": "9605b3641f35b7693bee4e67a1ed49474e188ca0a9229e853b6f010682ec8f03",
+  "runner_sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+  "menu_started_sha256": "488fb737edfd5959afdeca6cc50f2ce67e6047a953e12c29fd4c518a2458241c",
+  "case_protocols": {
+    "english_letters_only": {
+      "sha256": "71a9436e800c85fa772a346283ccf0a6441020d8f9d543f4570970884fbe7848",
+      "source": "data/reference_texts/kalevala_english_pg5186.txt",
+      "normalization": "letters_only",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "status": "consistent_with_menu"
+    },
+    "english_letters_collapsed_space": {
+      "sha256": "ab938dbc1097c47636e6d6d08bc199b26da71e0d7d111486991c2d0228ec2604",
+      "source": "data/reference_texts/kalevala_english_pg5186.txt",
+      "normalization": "letters_collapsed_space",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "status": "consistent_with_menu"
+    },
+    "finnish_letters_only": {
+      "sha256": "2fb7ee13fd81b5885447b2b4e301ffad8bb3f3069ceb8cfe8c053ad7b082d4f1",
+      "source": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "normalization": "letters_only",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "status": "consistent_with_menu"
+    },
+    "finnish_letters_collapsed_space": {
+      "sha256": "ec77da939047492bf48f5a4c8dcecc5e41c3a5db87f9882a2149a3adce6b02b3",
+      "source": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "normalization": "letters_collapsed_space",
+      "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+      "status": "consistent_with_menu"
+    }
+  },
+  "findings": {
+    "case_marker_pinning": "The menu lists exactly four marker hashes. The wrapper checks exact inventory and hashes before dispatch, and rechecks each case marker immediately before launch.",
+    "freeze_order": "Literal expected input SHA is parsed from brief before reference-manifest metadata; all per-case STARTED markers are created before any actual input or public text bytes are opened.",
+    "one_shot": "The wrapper refuses an existing result or process record, so results cannot be silently reused.",
+    "model": "All four protocols match independent 25-cell resets, distinct reset symbols, all three phases, canonical forward digits, 914 values, and no cross-body shared-key claim."
+  },
+  "actual_or_corpus_access": false
+}

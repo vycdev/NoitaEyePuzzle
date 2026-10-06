@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "scope": "Saved-artifact comparison only; no rerun, no new corpus/input read. Root normalized-content digest was not saved, so comparison covers source byte SHA and normalized length but not normalized-content SHA equality.",
+  "independent_completion_sha256": "966566a8c6e4c6a9a140f68a2728728b38eae0d577bd185f36ecfe353e048c3e",
+  "root_menu_sha256": "488fb737edfd5959afdeca6cc50f2ce67e6047a953e12c29fd4c518a2458241c",
+  "cases": {
+    "english_letters_collapsed_space": {
+      "checks": {
+        "status": true,
+        "source_sha256": true,
+        "normalized_length": true,
+        "input_sha256": true,
+        "body_count_events": true,
+        "body_lengths": true,
+        "phase_menu": true,
+        "caps": true,
+        "all_24_tapes": true,
+        "all_phase_statuses": true,
+        "offsets_scanned": true,
+        "match_counts_and_full_candidate_maps": true
+      },
+      "independent_normalized_sha256": "0577fc0c415c36be1495fe0cf2035706cbf84a53cbca146c951e4be46c436014",
+      "root_normalized_content_hash_saved": false,
+      "independent_result_sha256": "97a9210ad91a14682256566c27e04a49573711dc26609a7246710929e35786ad",
+      "root_result_sha256": "4d192e2e2d5c04a64a84c7a2b0851b6d112e4d149fbd58cc0fe651b31412fb77"
+    },
+    "english_letters_only": {
+      "checks": {
+        "status": true,
+        "source_sha256": true,
+        "normalized_length": true,
+        "input_sha256": true,
+        "body_count_events": true,
+        "body_lengths": true,
+        "phase_menu": true,
+        "caps": true,
+        "all_24_tapes": true,
+        "all_phase_statuses": true,
+        "offsets_scanned": true,
+        "match_counts_and_full_candidate_maps": true
+      },
+      "independent_normalized_sha256": "84abbeee202e9ab4ea5437b7a744cf3271d2b1e22bb7d8ce3d69df22512962b7",
+      "root_normalized_content_hash_saved": false,
+      "independent_result_sha256": "eefaaa7900ec3e909422f405abdd541922bf48258aee4307ded18798b9e332eb",
+      "root_result_sha256": "084e10cd229dc4c5f15c1ed1364a6381c7a57d6d0cbaf85362764c4bf07fcb68"
+    },
+    "finnish_letters_collapsed_space": {
+      "checks": {
+        "status": true,
+        "source_sha256": true,
+        "normalized_length": true,
+        "input_sha256": true,
+        "body_count_events": true,
+        "body_lengths": true,
+        "phase_menu": true,
+        "caps": true,
+        "all_24_tapes": true,
+        "all_phase_statuses": true,
+        "offsets_scanned": true,
+        "match_counts_and_full_candidate_maps": true
+      },
+      "independent_normalized_sha256": "c2a785eac42de9b93ee69746be2a162b71ca69e75524bb5dec91bfe87d1fea1b",
+      "root_normalized_content_hash_saved": false,
+      "independent_result_sha256": "21619887a6ca39d6d43d549b3c508512a4901dd2e87081b3f5d1dbb7d1290c91",
+      "root_result_sha256": "399af1175ba954b4f2621b110c6ca5c17f7be52bc6245b2321ef737bbb03f043"
+    },
+    "finnish_letters_only": {
+      "checks": {
+        "status": true,
+        "source_sha256": true,
+        "normalized_length": true,
+        "input_sha256": true,
+        "body_count_events": true,
+        "body_lengths": true,
+        "phase_menu": true,
+        "caps": true,
+        "all_24_tapes": true,
+        "all_phase_statuses": true,
+        "offsets_scanned": true,
+        "match_counts_and_full_candidate_maps": true
+      },
+      "independent_normalized_sha256": "a7e66afda5accbf0a2323f8445b4c3bdc5ba6c57c1c329cb61fcbd746c25fe18",
+      "root_normalized_content_hash_saved": false,
+      "independent_result_sha256": "8ce94bcf2182c112e36e5e70905724f96a5ad739ed026bfd213fa840bae9dfb8",
+      "root_result_sha256": "f359acc932f75617a203aef6ce3afc09e03b4cfeaa6c0d61fe68c350a6ee371b"
+    }
+  },
+  "per_case_q_counts_compared": false,
+  "notes": [
+    "Exact 24 register tapes, all phase statuses, offsets scanned, match counts, and complete candidate map objects compared.",
+    "Both menus are limited to the same four language/normalization cases, forward direction, 8 bodies/914 events, three phases, 60s and 5000-match caps.",
+    "The root output omits normalized content digest; independent SHA is retained but cannot be cross-compared."
+  ]
+}

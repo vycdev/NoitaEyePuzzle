@@ -1,0 +1,29 @@
+{
+  "status": "PASS_SOURCE_REVIEW_AND_SYNTHETIC_CONTROLS",
+  "runner_sha256": "b5c74e90c2fcdc3c3e52cca4876baa4ceb9d23f314f367b0f98780245d3f5387",
+  "runner_scope_review": {
+    "candidate_nulls": "enumerates every observed label as q",
+    "shared_key": "exact per-body local maps joined consistently; homophones allowed",
+    "complete_body": "rejects empty projected bodies; witnesses require >=2 distinct mapped characters",
+    "source_windows": "all eligible contiguous starts via equality-gap masks; dynamic maximum gap is max body length minus one",
+    "menu": "English/Finnish public source x forward/reversed ciphertext; one common key and q across bodies",
+    "input_gate": "checks eight bodies, 914 events, integer labels exactly 0..82 after reading; STARTED records literal brief SHA before input read",
+    "caps": "60 seconds/case, 5000 local matches, 2,000,000 join nodes, 1000 witnesses; cap/error yields UNKNOWN",
+    "normalization": "delegates to pinned calibrated normalizer: one ordered PG envelope, NFC-uppercase-NFC, Unicode alphabetic codepoints"
+  },
+  "synthetic_controls": {
+    "status": "PASS",
+    "seed": 2026100603,
+    "differential_cases": 250,
+    "long_gap": 116,
+    "long_body_length": 118,
+    "normalization_expected": "ÄÉSSİΛ",
+    "malformed_envelope_rejected": true
+  },
+  "limitations": [
+    "Source review did not execute or inspect actual input or public corpus text.",
+    "A no-witness result applies only to the fixed one-null/shared-character model, source menu, and selected ciphertext directions; it is not a general decipherment exclusion."
+  ],
+  "private_fixture_access": false,
+  "actual_input_access": false
+}

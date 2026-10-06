@@ -1,0 +1,55 @@
+{
+  "status": "STARTED_INDEPENDENT_ACTUAL_MENU_ATTEMPT_03",
+  "created_utc": "2026-10-06T15:09:22.599957+00:00",
+  "screen_sha256": "5b5b72812f86cfa17c518939f060c6c375d4e249d699b10a177aa8d115b11fee",
+  "actual_driver_sha256": "f2d8029e0742ace2c07541baa69b578bdbd74c1319b3e08005845951636789bd",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "sources": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  },
+  "policies": [
+    "letters_only",
+    "letters_collapsed_space"
+  ],
+  "direction": "forward",
+  "complete_case_inventory": [
+    "english_letters_collapsed_space",
+    "english_letters_only",
+    "finnish_letters_collapsed_space",
+    "finnish_letters_only"
+  ],
+  "case_protocol_sha256": {
+    "english_letters_only": "1181418af665a5124448774bb626d5da1b98e817a821394a5ce4fd20fdb2efd6",
+    "english_letters_collapsed_space": "1c5393ecb0a4a4094639353695f23bed12cc408c5585669dbf3930c8e1755712",
+    "finnish_letters_only": "67e2bc69f90a84ca70f38dde068aeb3e2dd802535d95838229fd5e0574bb8a0a",
+    "finnish_letters_collapsed_space": "6bdf9e95a07f2674c5c37ed6c050c6dbb58a2839b804e6a34b1dadf4af1565d1"
+  },
+  "caps": {
+    "seconds": 60,
+    "matches_per_body_phase": 5000
+  },
+  "permutations": "independent source-transcribed direct assignments; same five operations as audited runner",
+  "digit_expansion": "base-five n//25,(n//5)%5,n%5 in forward order",
+  "body_menu": {
+    "count": 8,
+    "events": 914,
+    "canonical_values": "0..82",
+    "phases": [
+      0,
+      1,
+      2
+    ]
+  },
+  "model": "Each body and phase independently tested; 25 distinct reset codebook entries; no cross-body shared codebook or language fit.",
+  "source_validation": "Public source byte digest compared to exact named digest after marker; input bytes compared to literal brief SHA after marker.",
+  "actual_read": false,
+  "corpus_read": false,
+  "private_fixture_read": false
+}

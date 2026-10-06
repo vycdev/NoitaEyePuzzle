@@ -1,0 +1,21 @@
+﻿{
+  "review_date": "2026-10-06",
+  "supplements": [
+    {
+      "source": "https://git.ignore.pl/noita-eyes/commit/?id=2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+      "source_date": "2024-11-07",
+      "source_kind": "Aki-authored public repository commit; commit message calls this a sketch of Patrick's simplified automaton/cipher mechanism and links a Google document and Discord message. Those linked origins were not opened or independently attributed.",
+      "files_inspected": ["automaton/init.lua", "machine.lua"],
+      "rules": {
+        "state": "A 25-cell array, initialized identically for each message from the literal 25-character string `abcdefghijklm opqrstuvxyz`.",
+        "input": "Each eye orientation 0..4 selects one fixed permutation of the array: 0 pivot; 1 up; 2 right; 3 down; 4 left. The permutation definitions are literal index-copy rules in automaton/init.lua.",
+        "transition": "For each trigram, apply the three orientation-selected permutations sequentially to the same array state.",
+        "output": "After each trigram, emit current cell 3 when (index-1) mod 3 is 0 or 2, and current cell 19 when it is 1; the state carries across trigrams within a message and resets to the same literal array for the next message."
+      },
+      "comparison": "This is a fully specified fixed 25-position permutation transducer. It is structurally distinct from a fixed-hold 83-card emit/swap/base-permutation model, rank-deletion channel, and static additive wheel: its control input is each of the three raw orientation values, and its output is a phase-selected register tap. It is not equivalent to those models under the literal definitions inspected. It is an exact candidate worth a separately frozen direct known-source test if not already covered elsewhere; this review did not run it or access puzzle data.",
+      "limits": "The code's existence proves only that a researcher implemented this candidate, not that Patrick authored or used it. The linked Google document and Discord origin were not inspected. No provenance, plaintext, or successful Eye fit is asserted."
+    }
+  ],
+  "bounded_duplicate_check": "A targeted search of notes/*.md and scripts/*.py,*.cpp for `simplified automaton`, `automaton/cipher`, `pivot()`, `25-cell`, `5x5`, `slot 19`, `slot 3`, `Aki`, `Patrick`, and `automaton` found no explicit record of this exact 25-cell permutation/tap machine. The similarly named scripts/triangular_decoder_probe.py tests an 83-symbol rank-deletion channel followed by radix-82 byte packing and is unrelated.",
+  "disposition": "Supplement corrects the earlier first-pass characterization: this source does specify a finite distinguishing rule. Do not label the whole source pass as having found no specified model. Whether the rule has already been tested outside the bounded local search remains unknown. No test was performed here."
+}

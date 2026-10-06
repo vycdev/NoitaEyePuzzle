@@ -1,0 +1,14 @@
+﻿{
+  "review_date": "2026-10-06",
+  "source_url": "https://git.ignore.pl/noita-eyes/tree/reading.lua?id=2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+  "commit": "2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+  "reading_lua_blob": "7ab8bc19f9aece71f275e4dfdb1b4e3bab84a367",
+  "verified_semantics": {
+    "next_trigram_index": "Starts at 1 when start is omitted: next_trigram computes index=(index or 0)+1.",
+    "group_offset": "offset=(index-1)*3, then a=message[offset+1], b=message[offset+2], c=message[offset+3]. Thus each yielded index is the one-based ordinal trigram number, and grouping begins at the first eye with consecutive nonoverlapping triples.",
+    "tap_rule": "The machine's default tap is slot 3; it switches to slot 19 exactly when (index-1)%3==1. Therefore the one-based trigram tap pattern is 3,19,3,3,19,3,3,19,3,... .",
+    "down_rule": "The direct Lua `down` assignments are a 180-degree index reflection over the 5x5 register (with center fixed), not the inverse of `up`; the simulator follows those literal assignments."
+  },
+  "impact": "The ordinal index and tap convention used by attempt_04 are confirmed by the same immutable commit. No changes to frozen run source/results are required. This source was inspected after the synthetic attempt; the commit hash itself was already pinned in STARTED, but the reading.lua blob identifier is recorded here as a later derivation receipt.",
+  "limits": "Source semantics only; no Eye message arrays or other puzzle data were opened. The fixed literal reset remains a demonstration choice of unspecified key/example intent."
+}

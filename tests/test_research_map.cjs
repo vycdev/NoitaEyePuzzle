@@ -64,6 +64,10 @@ test('search returns a matching leaf and its ancestors, without unrelated leaves
   assert.ok(evidenceOnly.matches.has(target.id), 'evidence paths must be searchable');
   for (const id of ancestorIds) assert.ok(evidenceOnly.visible.has(id), `evidence search retains ancestor ${id}`);
 
+  const entryNode = data.nodes.find(node => node.id === 'aki-25cell-machine');
+  const entryOnly = model.search(entryNode.entryCondition, 'all', new Set());
+  assert.ok(entryOnly.matches.has(entryNode.id), 'branch entry conditions must be searchable');
+
   const unrelatedLeaf = data.nodes.find(node => model.children.get(node.id).length === 0 &&
     node.id !== target.id && !ancestorIds.includes(node.id) && !result.matches.has(node.id));
   assert.ok(unrelatedLeaf, 'fixture must contain an unrelated leaf');
@@ -226,8 +230,10 @@ function makeDocument() {
 
 test('actual page script renders, selects details, filters, and pins through DOM events', () => {
   const document = makeDocument();
+  const pageData = JSON.parse(JSON.stringify(data));
+  pageData.nodes.find(node => node.id === 'single-character').entryCondition = 'A fixed one-character mapping survives a whole-body consistency check.';
   for (const id of findHtmlIds(pageTemplate)) document.ids.set(id, new FakeElement('div', document));
-  document.getElementById('research-data').textContent = JSON.stringify(data);
+  document.getElementById('research-data').textContent = JSON.stringify(pageData);
   document.getElementById('status-filter').value = 'all';
   const stored = new Map();
   const localStorage = {
@@ -248,7 +254,6 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('detail-title').textContent, modelRootTitle());
   assert.equal(document.getElementById('family-count').textContent, '7');
   assert.ok(document.getElementById('latest-progress').textContent.includes(data.history[0].summary));
-
   const tree = document.getElementById('tree');
   const stationary = tree.querySelector('[data-node="stationary"]');
   assert.ok(stationary, 'root route should render');
@@ -256,6 +261,7 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('detail-title').textContent, 'Does each symbol have a fixed meaning?');
   assert.equal(document.getElementById('detail-action').textContent, data.statuses.open.action);
   assert.ok(document.getElementById('child-options').textContent.includes(data.nodes.find(node => node.id === 'single-character').rule));
+  assert.ok(document.getElementById('child-options').textContent.includes('Follow when: A fixed one-character mapping survives a whole-body consistency check.'));
 
   const search = document.getElementById('search');
   search.value = 'full-book Finnish plant';
@@ -291,6 +297,8 @@ test('actual page script renders, selects details, filters, and pins through DOM
   for (const id of ['stationary', 'single-character', 'kalevala-single']) {
     assert.ok(rulePath.textContent.includes(data.nodes.find(node => node.id === id).rule));
   }
+  assert.ok(rulePath.textContent.includes('Follow when: A fixed one-character mapping survives a whole-body consistency check.'));
+  assert.ok(rulePath.textContent.includes('Follow when: Investigate the additional rule below; the parent does not decide this result.'));
   assert.equal(document.getElementById('child-options-panel').hidden, true);
 
   const coverage = document.getElementById('route-coverage');

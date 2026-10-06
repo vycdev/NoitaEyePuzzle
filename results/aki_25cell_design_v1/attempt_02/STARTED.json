@@ -1,0 +1,23 @@
+{
+  "run_source": "results/aki_25cell_design_v1/attempt_02/run.py",
+  "design": "results/aki_25cell_design_v1/attempt_02/DESIGN.md",
+  "source_url": "https://git.ignore.pl/noita-eyes/commit/?id=2eee005702d1be7e0391399f203cdbd9d7d5a42a",
+  "seed": 25061006,
+  "trace_count": 256,
+  "messages_per_trace": 8,
+  "trigrams_per_message": 9,
+  "checks": [
+    "all five permutations bijective",
+    "inverse roundtrip for four fixed-seed 25-position states per orientation",
+    "literal six-trigram tap boundary schedule",
+    "literal-array simulation equals independent source-index propagation",
+    "seeded distinct-25-symbol initial mapping preserves same emitted register-label streams under changed initial symbols"
+  ],
+  "prohibited_inputs": [
+    "puzzle data",
+    "actual input",
+    "private/raw/ninth data"
+  ],
+  "source_sha256": "531c50e20d07974874205c7474ced08e11c5821fd589bb5b5917fc8f1bc0de3f",
+  "design_sha256": "16cb87f89caefe4b54468b546189cb2f8e26e4c252f4774a1c08828b7e5230e3"
+}\n

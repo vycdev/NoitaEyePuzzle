@@ -1,0 +1,10 @@
+﻿{
+    "source_sha256":  "ecec42fc3114c718b4d5635cf197ff251ec22bda54b5d5debd77b41bfeea179f",
+    "timeout_seconds":  60,
+    "menu":  "48 deterministic cases; filler_count 1..7; 1..5 groups; group slot counts from sorted seeded cuts summing exactly to filler_count; integer prices uniform by PRNG in [-20,20]; integer group floors [0,12]; exhaustively enumerate all filler permutations. Check assignment-independent price relaxation never exceeds unpriced sum and every disjoint partition objective equals unpriced sum.",
+    "input_access":  false,
+    "source":  "results/hold_cross_length_prices_design_v1/attempt_02/no_go_control.py",
+    "status":  "FROZEN_BEFORE_CONTROL",
+    "prior_failure":  "Parent attempt control driver had a loop-guard error when a zero-slot first group caused total price to be added more than once. Preserved at ../no_go_control.py; assertion failure retained in the execution transcript.",
+    "seed":  2026100601
+}
