@@ -1,0 +1,69 @@
+{
+  "utc": "2026-10-06T16:00:12.402059+00:00",
+  "input_path": "scratch\\luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "source_hashes": {
+    "scripts\\aki_native_language_trial.py": "6707af3f841e8f6bd8f2b42670c03a8ff20463df77ae41fb7117cfa128cdf9e3",
+    "results\\aki_native_language_controls_v1\\run.py": "059f84deb5203ac52d1426dbef184a7d89a9069eb7c21265f82395b1d084a24f",
+    "scripts\\bijective25_anneal.cpp": "1035707d09ba27feb91eba7176248d79dab8fea0b6e95a79c8aa85b0051c0cfb",
+    "scratch\\bijective25_native_v1\\bijective25_anneal.exe": "48eafdcbcfac05be86717d795b686b5bb3fe026c29d587e673b7a41a6f918640",
+    "scripts\\aki_25cell_source_screen.py": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+    "scripts\\aki_substitution_calibration_v3.py": "532ac85c06582cfdf6dc63fe549da4de7517170736c504abbf865ee98ce7ef62"
+  },
+  "sources": {
+    "English": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ"
+    },
+    "Finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVÅÄÖ"
+    }
+  },
+  "cases": [
+    {
+      "language": "English",
+      "phase": 0,
+      "seed": 2026100620
+    },
+    {
+      "language": "English",
+      "phase": 1,
+      "seed": 2026100621
+    },
+    {
+      "language": "English",
+      "phase": 2,
+      "seed": 2026100622
+    },
+    {
+      "language": "Finnish",
+      "phase": 0,
+      "seed": 2026100623
+    },
+    {
+      "language": "Finnish",
+      "phase": 1,
+      "seed": 2026100624
+    },
+    {
+      "language": "Finnish",
+      "phase": 2,
+      "seed": 2026100625
+    }
+  ],
+  "model": "Pinned five25cellpermutations, canonicalforwardtrigrams, one arbitrary distinct25character reset shared by all8bodies after marker omission, one common phase0/1/2. Each case fixes its25letteralphabet andprefixtrainedlanguage model. Fit first6 bodies only; decode final2 using same key without refinement.",
+  "scope": "Actual isolatedfirsteight914events; extensively reused, not blind. Initialmarkers/ninth unavailable tothisrun. Commonresetafteromittedmarkers andcommonphase are hypotheses; arbitraryindependentresets/otheralphabets/models are untested.",
+  "normalization": "Same pinned publictextPGinner NFC-uppercase-NFC exact25alphabet; first80percent trains model, with no target Eye text used for training.",
+  "solver": {
+    "restarts": 16,
+    "proposals": 100000,
+    "temperature_start": 20,
+    "temperature_end": 0.2,
+    "seconds_per_case": 60,
+    "initialization": "one frequency-order restart, then15 random bijections"
+  },
+  "interpretation": "Heuristic candidate generation only. A low score or unreadable output cannot exclude this model. No automatic plaintext acceptance; inspect all complete outputs and require independent decode/re-encoding for a candidate."
+}

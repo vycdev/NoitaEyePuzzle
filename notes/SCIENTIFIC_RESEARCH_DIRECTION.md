@@ -147,6 +147,53 @@ remain preserved. These results close only the four explicit source variants;
 they do not decode unknown text, establish a reset key, or explain the ninth
 message or its markers.
 
+The [native unknown-reset calibration](../results/aki_native_language_controls_v1/COMPLETION.json)
+tested recovery without exposing the planted key or heldout tapes to the solver,
+on two constructed 914-event plants. The fixed English
+alphabet was `ABCDEFGHIKLMNOPQRSTUVWXYZ` and the fixed Finnish alphabet was
+`ABCDEFGHIJKLMNOPQRSTUVÅÄÖ`; these are controlled 25-symbol subsets, not full
+language alphabets. The plants were generated from public-text windows using
+the full 0..124 trigram domain, whereas the actual first-eight trial used the
+observed 0..82 domain. Across eight tapes, the EN plant exposed 23 distinct
+reset labels and the FI plant 18; the actual first-eight tapes use all 25
+labels, so those plants had lower label coverage than the actual trial.
+The native solver received only the first six tapes plus the source-prefix
+model, then recovered all observed mappings and decoded both withheld bodies
+exactly in each language (228/228 characters, 2/2 bodies). The English run's
+two unobserved reset entries happened to match the planted full key; this is
+coincidence, not identification. Seven Finnish reset entries were unobserved,
+so its full key remains underdetermined. The
+[independent saved-artifact audit](../results/aki_native_language_review_v1/result.json)
+replayed all saved trigrams and tapes without reopening text or inputs, checked
+the disjoint training/target boundaries and fit-only solver interface, and
+confirmed the metrics. It did not rebuild the dense language model or its score.
+This is a synthetic/public-text capability control, not evidence that Aki's
+automaton generated the Eye values. An earlier Python solver failed its
+synthetic blind-recovery control, and both public-text attempts reached the
+fixed process cap. The native calibration followed those failures, so this
+method was not an untouched, preregistered selection.
+
+The [trigram action quotient](../results/aki_trigram_quotient_independent_v1/result.json)
+was independently replayed from the source permutations. All 125 triples
+produce 86 distinct full permutations and can reach all 25 reset identities at
+both taps. Restricting the menu to values 0..82 gives 68 permutations and
+reaches 24 identities at cell 3 and 23 at cell 19. These finite counts do not
+explain why an 83-value alphabet would be used, and do not establish a key.
+
+The subsequent [six-case native trial](../results/aki_native_eye_trial_v2/COMPLETION.json)
+tested English and Finnish with three fixed body-global tap phases. It is an
+exploratory heuristic search using the first six of the extensively reused
+first-eight messages; its fit/withheld division was 677/237 characters, not a
+blind split. The six cases completed, but
+none yielded a coherent message among the 48 decoded full texts, and no key or
+plaintext was verified. The
+[saved-output audit](../results/aki_native_eye_saved_review_v1/attempt_02/review.json)
+confirmed that the 48 saved tapes match the named phase results and that their
+keys reproduce the saved decoded text. It did not reread the input or corpus,
+re-encrypt the original values, or independently rebuild the language model.
+This inconclusive search does not exclude the transducer, a language, or other
+reset/phase rules.
+
 The [local historical/script review](../results/historical_script_next_model_v1/review.json)
 found no new specified mechanism in the inspected notes. Its
 [scope addendum](../results/historical_script_next_model_v1/SCOPE_ADDENDUM.json)

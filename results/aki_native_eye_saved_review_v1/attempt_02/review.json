@@ -1,0 +1,147 @@
+{
+  "status": "PASS_SAVED_ARTIFACT_AUDIT",
+  "trial_started_sha256": "5c74899ee990c41f8f730959b567f05dc47cf7b9207ef39ad5721c5f05d12905",
+  "execution_marker_sha256": "3635b8cf656e379d21911420a8ac0a6e65da46f0273a6eee2dbc3ecc2436b877",
+  "completion_sha256": "6ad84eace8913b72722519375496c36c93ed8122a993b831a6f4684e57f02a29",
+  "case_result_sha256": {
+    "results/aki_native_eye_trial_v2/English_phase0_result.json": "6a7b48fe53e14432dce996ebd8144ffbf202f635ab40c318db897e313749bd87",
+    "results/aki_native_eye_trial_v2/English_phase1_result.json": "dbcf5aff0f6c35629b5369375b4fa2df6cd6eba4c8a65e5540c996340ee91bb7",
+    "results/aki_native_eye_trial_v2/English_phase2_result.json": "db64b02fd5b049fbceea46347eff8571494835a2194781aae0ae64e14cfc35ac",
+    "results/aki_native_eye_trial_v2/Finnish_phase0_result.json": "654c826712785efe7e4529d69f92a41ea62eff976527444ab707e58e8000b020",
+    "results/aki_native_eye_trial_v2/Finnish_phase1_result.json": "ab703ba4a91cc7a1715935f596592d986f50460fc43d93ecc10d6cc23c219f93",
+    "results/aki_native_eye_trial_v2/Finnish_phase2_result.json": "06c67801ef9e1ce92332eba94b44ce5d62cf6f46ac8e9e801e7ca35e03d37aae"
+  },
+  "source_hashes": {
+    "scripts\\aki_native_language_trial.py": "6707af3f841e8f6bd8f2b42670c03a8ff20463df77ae41fb7117cfa128cdf9e3",
+    "results\\aki_native_language_controls_v1\\run.py": "059f84deb5203ac52d1426dbef184a7d89a9069eb7c21265f82395b1d084a24f",
+    "scripts\\bijective25_anneal.cpp": "1035707d09ba27feb91eba7176248d79dab8fea0b6e95a79c8aa85b0051c0cfb",
+    "scratch\\bijective25_native_v1\\bijective25_anneal.exe": "48eafdcbcfac05be86717d795b686b5bb3fe026c29d587e673b7a41a6f918640",
+    "scripts\\aki_25cell_source_screen.py": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+    "scripts\\aki_substitution_calibration_v3.py": "532ac85c06582cfdf6dc63fe549da4de7517170736c504abbf865ee98ce7ef62"
+  },
+  "source_contract_checks": {
+    "fit_only_native_input": true,
+    "heldout_receipt_false": true,
+    "heldout_decoded_after_fit": true,
+    "native_score_recomputed": true,
+    "heldout_score_separate": true,
+    "non_exclusion_completion": true
+  },
+  "cases": [
+    {
+      "case": "English_phase0",
+      "status": "COMPLETE",
+      "elapsed_seconds": 1.6720000000059372,
+      "fit_score_per_quad": -14.105374792289345,
+      "heldout_score_per_quad": -15.189939886638218,
+      "fit_quad_count": 659,
+      "heldout_quad_count": 231,
+      "key_is_25_bijection": true,
+      "events": 914,
+      "source_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "case": "English_phase1",
+      "status": "COMPLETE",
+      "elapsed_seconds": 3.702999999994063,
+      "fit_score_per_quad": -14.239498335813366,
+      "heldout_score_per_quad": -15.008386687978456,
+      "fit_quad_count": 659,
+      "heldout_quad_count": 231,
+      "key_is_25_bijection": true,
+      "events": 914,
+      "source_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "case": "English_phase2",
+      "status": "COMPLETE",
+      "elapsed_seconds": 4.89100000000326,
+      "fit_score_per_quad": -14.257446258422537,
+      "heldout_score_per_quad": -15.351980795235237,
+      "fit_quad_count": 659,
+      "heldout_quad_count": 231,
+      "key_is_25_bijection": true,
+      "events": 914,
+      "source_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "case": "Finnish_phase0",
+      "status": "COMPLETE",
+      "elapsed_seconds": 1.860000000000582,
+      "fit_score_per_quad": -13.964669164079549,
+      "heldout_score_per_quad": -14.781510654166013,
+      "fit_quad_count": 659,
+      "heldout_quad_count": 231,
+      "key_is_25_bijection": true,
+      "events": 914,
+      "source_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "case": "Finnish_phase1",
+      "status": "COMPLETE",
+      "elapsed_seconds": 3.264999999999418,
+      "fit_score_per_quad": -14.125930061225223,
+      "heldout_score_per_quad": -14.598980984311426,
+      "fit_quad_count": 659,
+      "heldout_quad_count": 231,
+      "key_is_25_bijection": true,
+      "events": 914,
+      "source_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "case": "Finnish_phase2",
+      "status": "COMPLETE",
+      "elapsed_seconds": 2.202999999994063,
+      "fit_score_per_quad": -14.142803036890717,
+      "heldout_score_per_quad": -14.969862534407731,
+      "fit_quad_count": 659,
+      "heldout_quad_count": 231,
+      "key_is_25_bijection": true,
+      "events": 914,
+      "source_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "tape_checks": [
+    {
+      "case": "English_phase0",
+      "all_eight_key_decodes_match_saved_text": true,
+      "all_eight_tapes_match_prior_named_result": true,
+      "events": 914
+    },
+    {
+      "case": "English_phase1",
+      "all_eight_key_decodes_match_saved_text": true,
+      "all_eight_tapes_match_prior_named_result": true,
+      "events": 914
+    },
+    {
+      "case": "English_phase2",
+      "all_eight_key_decodes_match_saved_text": true,
+      "all_eight_tapes_match_prior_named_result": true,
+      "events": 914
+    },
+    {
+      "case": "Finnish_phase0",
+      "all_eight_key_decodes_match_saved_text": true,
+      "all_eight_tapes_match_prior_named_result": true,
+      "events": 914
+    },
+    {
+      "case": "Finnish_phase1",
+      "all_eight_key_decodes_match_saved_text": true,
+      "all_eight_tapes_match_prior_named_result": true,
+      "events": 914
+    },
+    {
+      "case": "Finnish_phase2",
+      "all_eight_key_decodes_match_saved_text": true,
+      "all_eight_tapes_match_prior_named_result": true,
+      "events": 914
+    }
+  ],
+  "case_count": 6,
+  "tape_count": 48,
+  "decoded_body_count": 48,
+  "events_per_case": 914,
+  "limitations": "Saved-output audit only: no input/corpus reread. It checks key-to-saved-tape text consistency and exact tape equality to the named prior per-phase result, not a fresh ciphertext re-encryption or independent language-model rebuild. Search remains a candidate result; it does not establish a unique or verified plaintext, marker/ninth-message explanation, or language conclusion."
+}

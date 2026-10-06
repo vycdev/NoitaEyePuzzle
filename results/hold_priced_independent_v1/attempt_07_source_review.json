@@ -1,0 +1,15 @@
+{
+  "status": "PASS_SOURCE_ONLY_PRE_RUN",
+  "paths": {
+    "scripts/hold_priced_bound_v4.py": "6f644eb18bf23e1598b322a77294072fc3d51060c407abc87bb5c6e6da57eda4",
+    "results/hold_priced_scalable_v1/attempt_07/run_controls.py": "ab2a2d3667a5f0b2f109c71a1e8b73f57ff95001a84fd00756729650166302e7",
+    "results/hold_priced_scalable_v1/attempt_07/STARTED.json": "0c50657386892eefea10a82fda05501a9f61a9126eb0b0718920c651ff3eeb15"
+  },
+  "findings": [
+    "The uniform-price shortcut is algebraically exact: all filler coefficients share the same slope and constant price, so the minimum m-label contribution is the m-smallest residue sizes minus m*lambda.",
+    "The per-length residue sizes are sorted before prefix sums; the branch falls back to label-aligned coefficients for heterogeneous prices.",
+    "Uniform price shifts every complete relaxed path by exactly -(n-k)*lambda, then the final restored price sum adds +(n-k)*lambda; it cannot strengthen the unpriced bound.",
+    "Tiny menu retains all half-step vectors and checks exact raw parity with the prior rational implementation and the exact support oracle; the full-size menu only checks one known-key plant with the uniform vector, group floors and cap."
+  ],
+  "limitations": "Source review only at this point; no run was executed by this reviewer. Physical uniform-price calibration cannot demonstrate strict improvement. No actual input was accessed."
+}

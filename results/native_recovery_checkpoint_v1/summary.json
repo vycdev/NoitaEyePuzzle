@@ -1,0 +1,100 @@
+{
+  "status": "PROGRESS_UNSOLVED",
+  "previous_goal_turn": "PROGRESS",
+  "goal_status": "ACTIVE",
+  "tree": {
+    "nodes": 107,
+    "routes": 7,
+    "scoped_exclusions": 36,
+    "explicit_entry_conditions": 29
+  },
+  "ui": "Four additional rule branches; existing offline search, filters, pins, evidence, next-action and history panels retained.",
+  "hold_price_bound": {
+    "scope": "Synthetic only; actual fixed-hold bound remains 25 and support 27 remains open.",
+    "tiny_implementation_comparisons": 126,
+    "independent_price_vectors": 90,
+    "fullsize": {
+      "events": 906,
+      "labels": 82,
+      "known_support": 27,
+      "old_individual_bound": 18,
+      "unpriced_group_bound": 20,
+      "heterogeneous_price_bound": 5,
+      "combined_bound": 20,
+      "elapsed_seconds": 38.484
+    },
+    "uniform_prices": "Cancel and cannot improve the baseline.",
+    "fullsize_audit": "Source and saved result review, no independent fullsize rerun."
+  },
+  "integer_occupancy": {
+    "formula": "U >= 2*(q*I-M)/(q*(q+1)) for integer q>=1",
+    "scalar_checks": 50624,
+    "independent_occupancy_vectors": 3905,
+    "strict_scalar": {
+      "old": 10,
+      "new": 11,
+      "realized_union": 11
+    },
+    "small_schedules": 60,
+    "improved_group_cells": 0,
+    "improved_global_bounds": 0,
+    "actual_application": false
+  },
+  "aki_trigram_algebra": {
+    "independent_counts": "PASS",
+    "all125_unique_permutations": 86,
+    "prefix83_unique_permutations": 68,
+    "all125_tap_reachability": [
+      25,
+      25
+    ],
+    "prefix83_tap_reachability": [
+      24,
+      23
+    ],
+    "actual_input_access": false
+  },
+  "native_calibration": {
+    "positive_plants": 2,
+    "events_per_plant": 914,
+    "full_plaintext_recoveries": 2,
+    "heldout_characters_correct_each": "228/228",
+    "heldout_bodies_exact_each": "2/2",
+    "used_labels_english_finnish": [
+      23,
+      18
+    ],
+    "all_used_mappings_correct": true,
+    "limits": "Artificial EN/FI 25-character subsets; full125 trigram encoding; unused reset slots underdetermined. Prior failed algorithms informed tuning.",
+    "shuffled_fit_heldout_matches": [
+      "21/228",
+      "18/228"
+    ],
+    "independent_saved_replay": "PASS; no independent language-model rebuild."
+  },
+  "native_eye_trial": {
+    "input": "Extensively reused first eight bodies, 914 events, markers omitted.",
+    "cases": 6,
+    "menu": "Two fixed 25-character alphabets times three common phases; one shared distinct reset.",
+    "fit_events": 677,
+    "withheld_from_fit_events": 237,
+    "complete_cases": 6,
+    "caps_hit": false,
+    "inspected_complete_outputs": 48,
+    "verified_plaintexts": 0,
+    "outcome": "INCONCLUSIVE, not a family or language exclusion.",
+    "independent_audit": "All key bijections and 48 saved tape/text outputs verified; tapes match prior named phase result. No optimizer rerun, model rebuild or fresh ciphertext re-encoding.",
+    "review": "results/aki_native_eye_saved_review_v1/attempt_02/review.json"
+  },
+  "key_or_plaintext": false,
+  "ninth_or_marker_explanation": false,
+  "checks": {
+    "build": "PASS",
+    "page_tests": "8 PASS",
+    "freshness": "PASS",
+    "original_archive": "PASS"
+  },
+  "next": "Keep all seven routes visible. Require a fullsize price improvement before actual hold-price search. For register language work, address plant difficulty/domain mismatch or supply a new structural prediction before repeating actual heuristic menus.",
+  "original_byte_members": 163,
+  "finished_utc": "2026-10-06T16:15:59.498044+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-06T15:53:03.540825+00:00",
+  "driver_sha256": "059f84deb5203ac52d1426dbef184a7d89a9069eb7c21265f82395b1d084a24f",
+  "cpp_sha256": "1035707d09ba27feb91eba7176248d79dab8fea0b6e95a79c8aa85b0051c0cfb",
+  "binary_sha256": "48eafdcbcfac05be86717d795b686b5bb3fe026c29d587e673b7a41a6f918640",
+  "helper_sha256": "532ac85c06582cfdf6dc63fe549da4de7517170736c504abbf865ee98ce7ef62",
+  "aki_sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+  "sources": {
+    "English": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ"
+    },
+    "Finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVÅÄÖ"
+    }
+  },
+  "menu": "Both public snapshots; normalize PG-inner NFC-uppercase-NFC fixed25alphabet; first80percent trains quadgram and unigram model, final914characters split115,115,114x6. First6 fit, final2 heldout. Hidden keys and phases identical to frozen prior Python calibration. Full125 eye-trigram encoder, literal replay. Native receives only fit tapes and source-prefix model. Each positive and count-shuffled negative has16restarts x100000swaps, total-score temperature20to0.2,60sec externalcap each.",
+  "seeds": {
+    "plant": [
+      250610061,
+      250610062
+    ],
+    "shuffle": [
+      250610071,
+      250610072
+    ],
+    "positive": [
+      250610081,
+      250610082
+    ],
+    "negative": [
+      250610082,
+      250610083
+    ]
+  },
+  "restarts": 16,
+  "proposals": 100000,
+  "admission": "Exact all-used-label key and both heldout bodies for each language. Unseen reset entries may remain ambiguous. Scores alone are not success.",
+  "limits": "Calibration after prior Python timeouts; frozen method adjusted on synthetic fixtures, not an untouched algorithm. Shared known phase/reset and full125 encoder are weaker controls than independent resets or the actual83-value domain.",
+  "actual_input_access": false
+}

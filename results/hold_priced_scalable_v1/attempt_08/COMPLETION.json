@@ -1,0 +1,29 @@
+﻿{
+  "status": "PASS_SYNTHETIC_FULLSIZE_CAPABILITY",
+  "driver_sha256": "8f9e003e6ee655bce08d86363d127ddb2a8999c9aa1c638a4d396285287718cb",
+  "result_sha256": "6cce1317ea827ae52c840af973ac6efd03c23a38a1d90cf08cd56bd3c0198b9c",
+  "implementation_sha256": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+  "tiny_parity": {
+    "receipt": "../attempt_06/tiny_checkpoint.json",
+    "status": "PASS",
+    "cases": 4,
+    "price_vectors": 126,
+    "includes_nonempty_strict_3_to_4_witness": true
+  },
+  "physical": {
+    "seed": 2026100534,
+    "n": 83,
+    "observed_positions": 82,
+    "support": 27,
+    "events": 906,
+    "baseline": 18,
+    "unpriced_grouped_bound": 20,
+    "heterogeneous_tangent_bound": 5,
+    "fixedpoint_lower_value": "9/2",
+    "scale": 1000000,
+    "combined_with_baseline": 20,
+    "true_group_floors_validated": 2,
+    "elapsed_seconds": 38.48399999999674
+  },
+  "scope": "This establishes exact tiny parity and full-size synthetic execution under a 60-second cap. The fixed even-label price vector is sound but weak on this plant; max with the existing grouped bound preserves 20. It is not an actual-data result or a strict full-size tangent improvement."
+}

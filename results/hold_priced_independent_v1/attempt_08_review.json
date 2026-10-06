@@ -1,0 +1,30 @@
+{
+  "status": "PASS_SOURCE_AND_SAVED_SYNTHETIC_RESULT_REVIEW",
+  "sources": {
+    "scripts/hold_priced_bound_v3.py": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+    "results/hold_priced_scalable_v1/attempt_08/run_physical.py": "8f9e003e6ee655bce08d86363d127ddb2a8999c9aa1c638a4d396285287718cb",
+    "results/hold_priced_scalable_v1/attempt_08/STARTED.json": "82901e504a8e1a5dec67e83089ecd2c60f700f7413914da01335a07d83879699",
+    "results/hold_priced_scalable_v1/attempt_08/plant.json": "a058144edc045b2d787d8dc1e037fbfdcc3a5f97cfb92097e38d2e6e55b83896",
+    "results/hold_priced_scalable_v1/attempt_08/prepared.json": "aab51ab09d8d64a25924f1652b55e29e3add4823d5b59c830a052dc0fe3ea7cb",
+    "results/hold_priced_scalable_v1/attempt_08/price.json": "ba653a00a0977602e80bb4661c2aa66a55df126a5e65775ca0f561931dfec5b5",
+    "results/hold_priced_scalable_v1/attempt_08/result.json": "6cce1317ea827ae52c840af973ac6efd03c23a38a1d90cf08cd56bd3c0198b9c"
+  },
+  "checks": {
+    "frozen_hashes_match_STARTED": true,
+    "physical_dimensions": true,
+    "known_key_bound_does_not_exceed_support": true,
+    "true_group_floor_checks_pass": true,
+    "runtime_under_cap": true,
+    "checkpoint_values_match_result": true
+  },
+  "reported": {
+    "base": 18,
+    "unpriced_grouped": 20,
+    "priced_bound": 5,
+    "scaled_lower_value": "9/2",
+    "scale": 1000000,
+    "price_policy": "even_label_minus_half",
+    "elapsed_seconds": 38.48399999999674
+  },
+  "interpretation": "Synthetic capability only. The heterogeneous priced bound 5 is weaker than the unpriced grouped bound 20; the valid combined lower bound remains 20 and no strengthening is demonstrated. Driver source proof was reviewed; no control was rerun independently."
+}

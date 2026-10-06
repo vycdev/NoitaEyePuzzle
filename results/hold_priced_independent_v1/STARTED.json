@@ -1,0 +1,64 @@
+{
+  "status": "STARTED_SYNTHETIC_FIXED_POINT_AUDIT",
+  "created_utc": "2026-10-06T15:30:00Z",
+  "sources": {
+    "checker": {
+      "path": "results/hold_priced_independent_v1/check.py",
+      "sha256": "7bcd11e33421b5edf5e12eb7a2e9dfce9e02221a8bbb2d95d6bd7544106f35c1"
+    },
+    "group_bound": {
+      "path": "scripts/hold_length_group_bound.py",
+      "sha256": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29"
+    },
+    "occupant_oracle": {
+      "path": "scripts/hold_occupant_bound.py",
+      "sha256": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0"
+    },
+    "pair_bound_note": {
+      "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+      "sha256": "c5e06b5c151a3c8fb2f38af557b23631e8d8a2f046d6f49cef92f88208bb6c8a"
+    },
+    "proof_review": {
+      "path": "results/hold_cross_length_prices_root_review_v1/result.json",
+      "sha256": "0d989be0b01e06882efc1167a5624b7844ae5dff59ab398dbd1fa9a0a4e7222d"
+    },
+    "tangent_control": {
+      "path": "results/hold_cross_length_prices_design_v1/tangent_v1/attempt_04/tangent_control.py",
+      "sha256": "e8cc241d9d6e26b614c1580ca339f31b7590a9080653531b5aa5c2e346becc7b"
+    }
+  },
+  "checker_sha256": "7bcd11e33421b5edf5e12eb7a2e9dfce9e02221a8bbb2d95d6bd7544106f35c1",
+  "menu": {
+    "seed": 2026100606,
+    "cases": 10,
+    "labels": 4,
+    "designated_count": 2,
+    "times_sampled_from": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "time_subset_cardinality": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "prices_per_filler": [
+      "-1/2",
+      "0",
+      "1/2"
+    ],
+    "vectors_per_case": 9,
+    "fixed_point_scale": 2,
+    "rounding": "floor every rational transition cost at scale 2; exact scaled price sum at target; ceil once at output",
+    "cap_seconds": 60
+  },
+  "oracle": "Independent exhaustive exact support oracle from pinned hold_occupant_bound.py; compare both rational and fixed-point priced bounds."
+}

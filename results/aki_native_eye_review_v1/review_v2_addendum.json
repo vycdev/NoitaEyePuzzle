@@ -1,0 +1,62 @@
+{
+  "status": "PASS_SCHEMA_AND_GATE_REVIEW_NO_ACTUAL_RUN",
+  "old_trial_snapshot_sha256": "861d6df36e3e78dc21fbc2fc3307b191d11bfe21a8ae2af6f17fd7fe833469aa",
+  "new_wrapper_sha256": "6707af3f841e8f6bd8f2b42670c03a8ff20463df77ae41fb7117cfa128cdf9e3",
+  "new_started_sha256": "5c74899ee990c41f8f730959b567f05dc47cf7b9207ef39ad5721c5f05d12905",
+  "diff_summary": [
+    "OUT changes from aki_native_eye_trial_v1 to aki_native_eye_trial_v2.",
+    "Positive-control gate now reads result.json, requires result status PASS, requires completion status COMPLETED, and requires the completion result_sha256 to match result.json bytes.",
+    "No other source changes relative to frozen v1."
+  ],
+  "all_started_source_hashes_match": {
+    "scripts\\aki_native_language_trial.py": true,
+    "results\\aki_native_language_controls_v1\\run.py": true,
+    "scripts\\bijective25_anneal.cpp": true,
+    "scratch\\bijective25_native_v1\\bijective25_anneal.exe": true,
+    "scripts\\aki_25cell_source_screen.py": true,
+    "scripts\\aki_substitution_calibration_v3.py": true
+  },
+  "six_case_menu": [
+    {
+      "language": "English",
+      "phase": 0,
+      "seed": 2026100620
+    },
+    {
+      "language": "English",
+      "phase": 1,
+      "seed": 2026100621
+    },
+    {
+      "language": "English",
+      "phase": 2,
+      "seed": 2026100622
+    },
+    {
+      "language": "Finnish",
+      "phase": 0,
+      "seed": 2026100623
+    },
+    {
+      "language": "Finnish",
+      "phase": 1,
+      "seed": 2026100624
+    },
+    {
+      "language": "Finnish",
+      "phase": 2,
+      "seed": 2026100625
+    }
+  ],
+  "model_and_scope": "Pinned five25cellpermutations, canonicalforwardtrigrams, one arbitrary distinct25character reset shared by all8bodies after marker omission, one common phase0/1/2. Each case fixes its25letteralphabet andprefixtrainedlanguage model. Fit first6 bodies only; decode final2 using same key without refinement.",
+  "input_digest": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "gate": {
+    "completion_status": "COMPLETED",
+    "review_status": "PASS",
+    "result_hash_matches": true,
+    "required_and_satisfied_before_trial": true
+  },
+  "ordering": "Wrapper checks pinned files, review result/receipt and no prior EXECUTION_STARTED; writes EXECUTION_STARTED before reading actual input or public sources. freeze() checked the literal brief digest before writing STARTED.",
+  "outcome_scope": "Still heuristic candidate generation only; timeout/process errors are unknown and no score/plaintext automatically excludes the declared model.",
+  "reviewer_access": "Read wrapper, both STARTED records, preserved v1 source snapshot, positive-control result/receipt metadata, and brief digest literal. Did not read actual input rows or public source corpus bytes/hashes. Actual cases were not run by reviewer."
+}

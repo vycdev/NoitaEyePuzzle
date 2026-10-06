@@ -1,0 +1,33 @@
+{
+  "status": "PASS_INTEGER_OCCUPANCY_INEQUALITY",
+  "vectors_checked": 3905,
+  "q_values": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "strict_example": {
+    "occupancies": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "I": 14,
+    "M": 3,
+    "support": 12,
+    "ceil_cauchy": 10,
+    "q1_bound": 11
+  },
+  "proof": "For each integer v>=1, C(v,2)-q*v+q(q+1)/2=(v-q)(v-q-1)/2>=0. Sum over the U occupied addresses, then use total pair count <= M to derive U>=2(qI-M)/(q(q+1))."
+}

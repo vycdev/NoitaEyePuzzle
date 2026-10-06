@@ -1,0 +1,70 @@
+{
+  "status": "PASS_SOURCE_REVIEW_WITH_EXTERNAL_GATE_PENDING",
+  "source": "scripts/aki_native_language_trial.py",
+  "source_sha256": "861d6df36e3e78dc21fbc2fc3307b191d11bfe21a8ae2af6f17fd7fe833469aa",
+  "started_path": "results/aki_native_eye_trial_v1/STARTED.json",
+  "started_sha256": "acb4dc42aa40843f2f453bafc75cca5dfa9cebb95809eaab1f267526ee4c1d65",
+  "source_hashes_match": {
+    "scripts\\aki_native_language_trial.py": true,
+    "results\\aki_native_language_controls_v1\\run.py": true,
+    "scripts\\bijective25_anneal.cpp": true,
+    "scratch\\bijective25_native_v1\\bijective25_anneal.exe": true,
+    "scripts\\aki_25cell_source_screen.py": true,
+    "scripts\\aki_substitution_calibration_v3.py": true
+  },
+  "verified_scope": {
+    "case_menu": [
+      {
+        "language": "English",
+        "phase": 0,
+        "seed": 2026100620
+      },
+      {
+        "language": "English",
+        "phase": 1,
+        "seed": 2026100621
+      },
+      {
+        "language": "English",
+        "phase": 2,
+        "seed": 2026100622
+      },
+      {
+        "language": "Finnish",
+        "phase": 0,
+        "seed": 2026100623
+      },
+      {
+        "language": "Finnish",
+        "phase": 1,
+        "seed": 2026100624
+      },
+      {
+        "language": "Finnish",
+        "phase": 2,
+        "seed": 2026100625
+      }
+    ],
+    "fit_bodies": "First six only; tapes[:6] are sent to native solver.",
+    "heldout": "Final two decoded with unchanged fitted key, not sent to solver and not used for refinement.",
+    "reset_and_phase": "Each case has one common arbitrary distinct 25-character reset across all eight bodies and one common phase; six fixed cases are EN/FI ? phases 0,1,2.",
+    "caps": {
+      "restarts": 16,
+      "proposals": 100000,
+      "temperature_start": 20,
+      "temperature_end": 0.2,
+      "seconds_per_case": 60,
+      "initialization": "one frequency-order restart, then15 random bijections"
+    },
+    "outcomes": "Timeout/process failure remain UNKNOWN; low or unreadable scores are candidate-search results only. Completion explicitly says no key/plaintext verification and no ninth/marker explanation.",
+    "verification": "Candidate key is checked as a 25-permutation; Python recomputes fit and heldout scores, decodes all eight, and checks each decoded body against direct literal simulation."
+  },
+  "ordering": "freeze() verifies the exact literal SHA appears in the brief and writes STARTED before run() reads the isolated input or reads public source bytes. run() verifies all pinned implementation hashes, requires independent control review PASS, writes EXECUTION_STARTED, and only then reads the input. The brief check is membership of the expected SHA among 64-hex tokens, not a structural parser of the SHA256 field; the current brief contains the expected SHA literal.",
+  "review_gate": {
+    "path": "results/aki_native_language_review_v1/COMPLETION.json",
+    "exists": false,
+    "required_status": "PASS",
+    "impact": "The actual runner must remain gated until this independent positive-control review file exists with status PASS."
+  },
+  "access_scope": "Source, marker, controls completion metadata, and brief literal only. No actual input bytes/rows or public corpus bytes/hashes were read by this reviewer."
+}

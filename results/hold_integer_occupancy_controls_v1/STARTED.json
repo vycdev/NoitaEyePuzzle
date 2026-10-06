@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-06T15:33:14.613747+00:00",
+  "source_sha256": "809adaf1f1733ea0a8c10a9c784fefaeae41357db7ee343c4a66ad3188c606de",
+  "dependencies": {
+    "scripts\\hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "scripts\\hold_occupant_bound.py": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0"
+  },
+  "proof": "For positive integer v and q>=1, (v-q)(v-q-1)>=0; sum over occupied points. Pair count <= M implies U>=2(qI-M)/(q(q+1)). Positive slope permits replacing actual I with its lower bound.",
+  "scalar_menu": "All sorted occupancy vectors: union sizes1..7, positive multiplicities1..5; pair slack0..3; q1..16. Also exact strict witness I14 M3 U11.",
+  "time_set_menu": "60 seeded n4..6 schedules; each label1..4 times from0..11; two designated; all q1..L per group. Compare whole bound against exhaustive cycle-partition oracle.",
+  "seed": 2026100613,
+  "seconds_cap": 60,
+  "actual_input_or_public_corpus_access": false
+}

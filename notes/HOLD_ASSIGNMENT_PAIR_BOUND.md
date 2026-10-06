@@ -313,7 +313,40 @@ from 3 to exact optimum 4. Root [independently enumerated all 120 base permutati
 for that five-label witness, confirming the optimum without the subset-partition
 oracle. Earlier failures and fixed menus remain preserved.
 
-These are tiny synthetic results only. There is no full-size implementation
-benchmark or actual price search yet, and the actual support lower bound
-remains **25**. A scalable implementation needs a known-key physical control
-and independent checks before another actual experiment.
+The scalable [fixed-point implementation](../scripts/hold_priced_bound_v3.py)
+precomputes group transitions and floors each rational transition at scale
+1,000,000 before integer min-plus DP. Since each transition is rounded down,
+the DP cannot overstate the priced lower bound; it restores the exactly scaled
+total filler price and rounds up only at the end. The [tiny parity menu](../results/hold_priced_scalable_v1/attempt_06/tiny_checkpoint.json)
+matches the earlier rational implementation on 126 vectors across four cases,
+including the all-nonempty 3-to-4 strict witness.
+
+On a constructed 83-card, support-27 plant with 906 events, the heterogeneous
+even-label price vector completed in 38.484 seconds. Its priced bound was 5
+(fixed-point value 9/2), weaker than the unpriced grouped bound 20; combining
+the bounds therefore still gives 20. Two true group floors were checked. The
+[independent review](../results/hold_priced_independent_v1/attempt_08_review.json)
+verified the frozen hashes, values, support ceiling and runtime. This is a
+full-size synthetic runtime/capability check, not a strict full-size
+improvement. Uniform prices cancel because every complete allocation uses the
+same total number of filler slots, so that price vector cannot improve the
+unpriced global bound. No priced run was made on the isolated first-eight
+input; its previously established fixed-hold lower bound remains **25**.
+
+An optional integer-occupancy line gives another valid group floor. If `v_j`
+is the positive occupancy of a used residue, then for each integer `q >= 1`,
+`choose(v_j, 2) >= q*v_j - q*(q+1)/2`. Summing and using the pair-overlap
+upper bound `M` yields `U >= 2*(q*I-M)/(q*(q+1))`, where `I` is incidence and
+`U` is the number of occupied residues. A realizable scalar example with
+`I=14`, `M=3`, `U=11` raises the rounded floor from 10 to 11; 50,624 scalar
+checks passed. However, a separate 60-schedule small-case menu changed zero
+group cells and zero global bounds. The [independent inequality audit](../results/hold_priced_independent_v1/integer_occupancy_v1/COMPLETION.json)
+checked 3,905 finite vectors. Thus the inequality is sound, but useful
+strengthening in the hold-bound schedules has not been demonstrated.
+
+Before any actual-data priced run, the next gate is a principled full-size
+synthetic plant where the heterogeneous priced DP strictly improves the
+unpriced grouped global bound, with independent validation of the resulting
+path and bound. Earlier failed and capped attempts remain preserved in their
+attempt directories; none is treated as a pass or used to change the frozen
+menu retroactively.

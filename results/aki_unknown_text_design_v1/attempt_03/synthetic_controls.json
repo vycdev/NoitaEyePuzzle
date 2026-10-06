@@ -1,0 +1,21 @@
+{
+  "status": "SYNTHETIC_BLIND_RECOVERY_FAILED",
+  "scope": "No public text or Eye input read; fixed synthetic pangram plant only",
+  "encoder_roundtrip_bodies": 2,
+  "roundtrip_characters": 50,
+  "independent_literal_replay_characters": 914,
+  "full_size_body_count": 8,
+  "full_size_event_count": 914,
+  "incremental_vs_full_score_differential_checks": 3,
+  "fixed_alphabets_are_25_distinct": true,
+  "positive": {
+    "source": "fixed literal pangram repetition",
+    "alphabet_symbols_used": 24,
+    "unobserved_symbol": "J",
+    "exact_all_observed_key": false,
+    "fit_observed_label_accuracy": 0.043478260869565216,
+    "heldout_character_accuracy": 0.06140350877192982,
+    "heldout_exact_bodies": 0
+  },
+  "interpretation": "Transducer encoding and literal replay passed, but blind annealing did not recover even the observed substitution on this synthetic positive. Public EN/FI calibration was therefore not started. This is a solver-capability failure, not evidence against the Aki transducer or any actual text."
+}

@@ -1,0 +1,13 @@
+# Aki 25-cell blind substitution calibration
+
+This is a synthetic/public-text capability calibration only. It does not read the isolated Eye input or assert that this transducer produced it.
+
+The ciphertext alphabet is the 25 reset-register identity indices emitted by the exact five-permutation, three-digit Aki transducer. A single hidden bijection from those 25 identities to a fixed 25-character language alphabet is shared across all eight bodies. Each body has a predeclared tap phase. The unknown-text solver receives only the eight label tapes and a quadgram table trained on the first 80% of the pinned public text; it does not receive the planted key, source offsets, plaintext windows, or phase values. It fits on bodies 0–5 and evaluates bodies 6–7 without refitting.
+
+The fixed alphabets are `ABCDEFGHIKLMNOPQRSTUVWXYZ` for English and `ABCDEFGHIJKLMNOPQRSTUVÅÄÖ` for Finnish. Input normalization is the public Gutenberg envelope's inner text, NFC, uppercase, NFC, then retain only characters in the fixed alphabet. This controlled alphabet can omit source letters; it is not an unrestricted language test.
+
+The positive generator takes eight disjoint source windows from the final 20% of the normalized stream, with lengths 115, 115, 114, 114, 114, 114, 114, 114. It encodes each target character by selecting the smallest trigram value in the full syntactic domain 0..124 that causes the exact transducer to emit the hidden reset-register identity for that character. Bodies reset the transducer state, share the same hidden bijection, and use frozen phases `[0,1,2,0,1,2,0,1]`. This deliberately tests the complete 125-value generator domain; it does not establish feasibility using an 0..82-only input alphabet. If a target cannot be encoded, preserve the failure as `UNENCODABLE`.
+
+The blind solver is a fixed-seed swap-only simulated annealer over the 25! bijections. Its objective is the sum of within-body log-smoothed quadgram scores over fit bodies only. The quadgram model is trained on the first 80% of the same normalized public source; no target window overlaps that region. The fixed run budget, seed, smoothing constant, and scoring formula are pinned in `STARTED.json`. A count-preserving label-shuffle negative is produced from the tapes using a separate fixed seed and receives the same solver budget. The negative is a diagnostic control, not a false-positive-rate estimate.
+
+Report exact key recovery, fit-observed mapping accuracy, held-out character accuracy, held-out exact-body count, and objective scores separately. A score or partial mapping is never called key recovery. This is a capability calibration, not an actual-text test; inferences about Aki provenance are out of scope.

@@ -43,8 +43,34 @@ with either letters-only or collapsed-space normalization. Both implementations
 complete all 96 body/phase comparisons, covering 57,521,904 eligible offsets.
 This excludes only the specified 25-cell permutations with distinct initial
 symbols and the named source variants. It leaves unknown plaintext and other
-register rules open. The decision tree now records **103 nodes across seven
-routes**, including **36 scoped exclusions**.
+register rules open.
+
+A [native unknown-reset calibration](results/aki_native_language_controls_v1/COMPLETION.json)
+recovered all observed labels and both heldout bodies (228/228 characters)
+for constructed English and Finnish plants. It used artificial fixed
+25-character alphabets and the full 0..124 trigram domain; their eight tapes
+exposed 23 and 18 reset labels respectively, compared with all 25 on the
+actual first-eight tapes. Two English reset entries happened to match despite
+being unobserved, while seven Finnish entries remain undetermined. Earlier
+Python controls failed blind synthetic recovery, and the public-text attempts
+reached their fixed time caps; the native calibration followed those attempts.
+The [independent audit](results/aki_native_language_review_v1/result.json)
+replayed the saved plants and checked the fit/heldout boundary without
+rereading the public text. This is a capability control, not an Eye decoding.
+
+The [trigram action count](results/aki_trigram_quotient_independent_v1/result.json)
+is 86 distinct permutations over all 125 triples, versus 68 over the prefix
+0..82; the latter reaches only 24 origins at cell 3 and 23 at cell 19.
+
+The subsequent [six-case actual trial](results/aki_native_eye_trial_v2/COMPLETION.json)
+was heuristic and fit on the first six of the extensively reused first eight
+(677/237 fit/withheld characters), so it was not a blind split. All six runs
+completed, but none yielded a
+coherent message among the 48 decoded full texts; no key or plaintext was verified.
+Its [saved-output audit](results/aki_native_eye_saved_review_v1/attempt_02/review.json)
+confirmed saved tape/text consistency, without re-encrypting the original
+values or rebuilding the language model. The decision tree now records
+**107 nodes across seven routes**, including **36 scoped exclusions**.
 
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter

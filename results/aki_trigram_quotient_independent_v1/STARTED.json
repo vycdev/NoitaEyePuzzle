@@ -1,0 +1,28 @@
+{
+  "schema": "aki-trigram-quotient-started-v1",
+  "status": "STARTED",
+  "scope": {
+    "source_only": true,
+    "corpus_opened": false,
+    "Eye_input_opened": false,
+    "ninth_accessed": false
+  },
+  "run_path": "results/aki_trigram_quotient_independent_v1/run.py",
+  "run_sha256": "e8709b0951084cf4a91191e7c9b42e500e3ae646cc6085b4a7feba36955a8d78",
+  "operation_source_path": "results/aki_25cell_independent_screen_v1/screen.py",
+  "operation_source_sha256": "5b5b72812f86cfa17c518939f060c6c375d4e249d699b10a177aa8d115b11fee",
+  "settings": {
+    "domains": {
+      "full": [0, 124],
+      "prefix83": [0, 82]
+    },
+    "digit_order": ["n//25", "(n//5)%5", "n%5"],
+    "composition": "apply the three operations sequentially to identity-cell labels",
+    "tap_cells_zero_based": [2, 18],
+    "outputs": ["distinct full permutations per domain", "distinct identity-cell outputs at each tap per domain"]
+  },
+  "expected_replay_targets_from_parent": {
+    "full_125": {"distinct_full_permutations": 86, "tap_cell_3_reachable_origin_count": 25, "tap_cell_19_reachable_origin_count": 25},
+    "prefix_0_82": {"distinct_full_permutations": 68, "tap_cell_3_reachable_origin_count": 24, "tap_cell_19_reachable_origin_count": 23}
+  }
+}

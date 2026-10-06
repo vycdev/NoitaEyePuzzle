@@ -1,0 +1,54 @@
+{
+  "schema": "aki-native-saved-review-started-v1",
+  "status": "STARTED",
+  "scope": {
+    "captured_synthetic_public_artifacts_only": true,
+    "public_text_reread": false,
+    "Eye_input_read": false,
+    "ninth_accessed": false,
+    "raw_or_private_read": false
+  },
+  "preflight_disclosure": "Before this review STARTED was written, only artifact directory filenames, source code (runner, native C++, helper and independent operation transcription), and the native STARTED metadata were inspected to establish paths/schema. No plant JSON, positive/shuffle result JSON, public text, or Eye input bytes were opened.",
+  "audit_path": "results/aki_native_language_review_v1/audit.py",
+  "audit_source_sha256": "8485c38b9a50ae1bab6c750328591e94f47249ff72975a188dede69be62652ac",
+  "sources": {
+    "runner": "059f84deb5203ac52d1426dbef184a7d89a9069eb7c21265f82395b1d084a24f",
+    "cpp": "1035707d09ba27feb91eba7176248d79dab8fea0b6e95a79c8aa85b0051c0cfb",
+    "helper": "532ac85c06582cfdf6dc63fe549da4de7517170736c504abbf865ee98ce7ef62",
+    "screen": "5b5b72812f86cfa17c518939f060c6c375d4e249d699b10a177aa8d115b11fee"
+  },
+  "expected_source_menu": {
+    "English": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ"
+    },
+    "Finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVÅÄÖ"
+    }
+  },
+  "captured_artifacts_to_audit": [
+    "results/aki_native_language_controls_v1/STARTED.json",
+    "results/aki_native_language_controls_v1/English_plant.json",
+    "results/aki_native_language_controls_v1/English_positive_result.json",
+    "results/aki_native_language_controls_v1/English_shuffle_result.json",
+    "results/aki_native_language_controls_v1/English_positive_STARTED.json",
+    "results/aki_native_language_controls_v1/English_shuffle_STARTED.json",
+    "results/aki_native_language_controls_v1/Finnish_plant.json",
+    "results/aki_native_language_controls_v1/Finnish_positive_result.json",
+    "results/aki_native_language_controls_v1/Finnish_shuffle_result.json",
+    "results/aki_native_language_controls_v1/Finnish_positive_STARTED.json",
+    "results/aki_native_language_controls_v1/Finnish_shuffle_STARTED.json",
+    "results/aki_native_language_controls_v1/COMPLETION.json"
+  ],
+  "audit_checks": [
+    "independent literal operation replay of every saved chosen trigram and all 914 outputs per language",
+    "shared planted key maps every tape exactly to each saved plaintext window",
+    "first80-percent training boundary precedes final914-character target suffix",
+    "native numeric key/permutation and saved all-observed/fit/heldout metrics independently recomputed",
+    "fit-only solver input and malformed native input guards source-checked",
+    "native score compared to the runner's saved helper recomputation; no corpus/model reread for a separate rebuild"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "aki-unknown-text-started-v1",
+  "status": "STARTED",
+  "mode": "public-calibrate",
+  "scope": {
+    "synthetic_public_text_only": true,
+    "eye_input_read": false,
+    "ninth_accessed": false,
+    "private_fixture_used": false,
+    "no_source_text_read_at_freeze": true
+  },
+  "driver_path": "scripts/aki_substitution_calibration.py",
+  "driver_sha256": "6bf74845ca064bbed96bc08d56b2bf2220e58124b615a7b5a908c869d1f49c97",
+  "aki_source_path": "scripts/aki_25cell_source_screen.py",
+  "aki_source_sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5",
+  "manifest_path": "data/reference_texts/kalevala_manifest.json",
+  "manifest_sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee",
+  "sources": {
+    "English": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ"
+    },
+    "Finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVÅÄÖ"
+    }
+  },
+  "normalization": "Gutenberg inner text, NFC-uppercase-NFC, retain exact fixed alphabet only",
+  "body_lengths": [115, 115, 114, 114, 114, 114, 114, 114],
+  "phases": [0, 1, 2, 0, 1, 2, 0, 1],
+  "split_policy": "quadgrams train on first floor(4N/5) normalized characters; target is final 914 characters within remaining suffix, eight contiguous nonoverlapping windows; fit bodies 0..5, heldout 6..7",
+  "generator": {
+    "model": "exact Aki 25-cell five-permutation, base-five triple update, identity reset per body",
+    "value_domain": "0..124 inclusive",
+    "key": "one shared hidden bijection from 25 emitted register identity labels to the fixed 25-character alphabet",
+    "selection": "smallest value in the complete domain that emits the desired hidden label at the frozen tap for that body phase"
+  },
+  "seeds": {
+    "plant": {"English": 250610061, "Finnish": 250610062},
+    "count_shuffle": {"English": 250610071, "Finnish": 250610072},
+    "solver": {"English": 250610081, "Finnish": 250610082}
+  },
+  "solver": {
+    "algorithm": "swap-only simulated annealing over bijections, optimize fit bodies only",
+    "restarts": 8,
+    "steps_per_restart": 120000,
+    "smoothing": 0.1,
+    "objective": "sum of within-body quadgram log probabilities; no cross-body grams",
+    "language_model_training": "normalized source prefix ending at floor(4N/5), add-alpha smoothing over |alphabet|^4 quadgrams"
+  },
+  "reporting": ["exact_full_key", "fit_observed_label_accuracy", "heldout_character_accuracy", "heldout_exact_bodies", "fit_and_heldout_scores"],
+  "interpretation": "Synthetic/public capacity calibration only. Partial mappings and high scores are not full key recovery; count shuffle is diagnostic, not a false-positive-rate estimate. The full 125-value domain is not an 0..82-domain feasibility result."
+}

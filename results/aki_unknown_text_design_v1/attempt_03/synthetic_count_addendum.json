@@ -1,0 +1,11 @@
+{
+  "schema": "aki-unknown-text-addendum-v1",
+  "scope": "Source-free correction to synthetic control reporting; no frozen source or result edited",
+  "literal_phrase": "THEQUICKBROWNFOXWALKSOVERLAZYDOG",
+  "fixed_english_alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ",
+  "actual_distinct_phrase_symbols": 23,
+  "missing_from_fixed_english_alphabet": ["M", "P"],
+  "J_is_not_in_fixed_english_alphabet": true,
+  "absent_from_full_26_letter_latin_set": ["J", "M", "P"],
+  "correction": "The frozen self-test's hardcoded claim of 24 used symbols and one unobserved symbol was wrong. The phrase uses 23 distinct letters from the 25-letter alphabet; M and P are unused. J was excluded from that alphabet by design. The generic metrics function itself calculates observed labels from generated tapes; this defect affects only those synthetic diagnostic fields, not the public-case encoder, solver, or observed-label metrics."
+}

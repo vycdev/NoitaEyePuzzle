@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SOURCE_ONLY_RUNTIME_UNRESOLVED",
+  "attempt": "results/hold_priced_scalable_v1/attempt_05",
+  "implementation": {
+    "path": "scripts/hold_priced_bound_v2.py",
+    "sha256": "00e39188f8adb93b9410037c2725c7f21b203df45a1674ca634f666d1ab1a356"
+  },
+  "driver": {
+    "path": "results/hold_priced_scalable_v1/attempt_05/run_controls.py",
+    "sha256": "615bcc8ab67c87c36e5171e5900c39d5b7e3cf90a267602de9f64a877993a341"
+  },
+  "started": "results/hold_priced_scalable_v1/attempt_05/STARTED.json",
+  "review_findings": [
+    "Residue bitmasks deduplicate t mod L before aggregation; aligned filler sizes retain label order for label-specific prices.",
+    "Pair rotations use nonzero shifts; H-H, selected top-m H/filler, and feasible top-K filler-pair maxima give a sound overlap upper bound.",
+    "The tangent uses exact alpha/beta and residue incidence interval endpoints; candidate subset minima remain aligned with prices.",
+    "Independent lower bounds are max-combined, transition costs are floored at the declared exact scale before integer min-plus DP, scaled price sums are exact, and the sum is restored only at the target before final ceiling.",
+    "Driver pins implementation and dependencies for the four tiny parity/oracle cases and the fixed support-27 known-key plant."
+  ],
+  "limitation": "The external 60-second process timed out without phase checkpoint or result; source review does not establish runtime or plant completion. The driver hash is recorded in STARTED but the script does not self-check its own bytes at launch; it must be invoked from the exact pinned path. No actual data was accessed or authorized.",
+  "capabilities": "No claim of strict bound improvement from uniform prices; parent analysis shows a constant price cancels along every complete filler path. A heterogeneous vector is needed to test strengthening."
+}
