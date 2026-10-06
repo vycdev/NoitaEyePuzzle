@@ -1,0 +1,74 @@
+{
+  "status": "PROGRESS_UNSOLVED",
+  "goal_status": "ACTIVE",
+  "previous_goal_turn": "PROGRESS",
+  "tree": {
+    "nodes": 132,
+    "routes": 7,
+    "scoped_exclusions": 45,
+    "entry_conditions": 131,
+    "revisit_gates": 65
+  },
+  "recency_depth_one": {
+    "candidate_pools_tested": 95367,
+    "sizes": [
+      1,
+      2,
+      3
+    ],
+    "legal_counts": {
+      "1": 3,
+      "2": 10,
+      "3": 77
+    },
+    "L_histogram": {
+      "1": 3,
+      "2": 8,
+      "3": 19,
+      "4": 53
+    },
+    "exact_reciprocal_sum": "319/12",
+    "observed_class_upper_bound": 26,
+    "verification": "Gap-mask and literal-projection implementations agree on every ordered verdict and all valid subsets.",
+    "scope": "Fixed disjoint pools; avoid only the previous output of that pool; independent body resets; no within-body resets/skips/opcodes. Counts classes represented in the reused first eight bodies, with markers omitted.",
+    "attainability_or_plaintext": false
+  },
+  "known_key_register_calibration": {
+    "English": {
+      "events": 914,
+      "bodies": 8,
+      "observed_identities": 22,
+      "elapsed_seconds": 24.516,
+      "exact_replay": true
+    },
+    "Finnish": {
+      "events": 914,
+      "bodies": 8,
+      "observed_identities": 19,
+      "elapsed_seconds": 24.734,
+      "exact_replay": true
+    }
+  },
+  "calibration_limit": "Known-key encoder feasibility and full saved-stream replay, not unknown-key recovery. Unused key identities remain unidentifiable. Peer audit independently reconstructs normalization but uses the previously independently validated scalar interpreter.",
+  "packing_refinement": "Synthetic only: 9,210 solver/oracle cases and278 partition inequalities. Requires a complete small-pool candidate family. No actual packing result or improved bound.",
+  "source_review": "Bounded six-query researcher-source review selected no eligible new finite rule; not an exhaustive web or community census.",
+  "provenance": [
+    "Producer EXECUTION_STARTED and completion use replace-capable atomic writes, despite an inline claim of exclusivity. No overwrite is observed; root replay independently uses exclusive file creation for all its markers and results.",
+    "Synthetic producer attempts 01 through 05 failed and remain preserved; only attempt06 source and controls are authoritative.",
+    "Synthetic proof and observable-key controls have completion source hashes; they do not constitute pre-registered actual-data experiments.",
+    "L=4 means no legal pool of size at most3 was found in the complete enumeration; it is a lower bound, not an assertion that a size4 pool exists.",
+    "Documentation pinned by historical controls has since been updated; the previous checkpoint archive preserves those earlier bytes. Executed source and result files in this checkpoint are unchanged.",
+    "Synthetic bound proof source checks one/two bodies of lengths0..2 on alphabets1..5; the separate literal/gap controls include all three-symbol words through length7."
+  ],
+  "checks": {
+    "page_tests": "9 PASS",
+    "page_freshness": "PASS",
+    "original_archive": "PASS"
+  },
+  "input_scope": "Extensively reused first eight bodies,914 events and83 labels; markers omitted. No ninth or private/raw input accessed in this checkpoint.",
+  "plaintext_or_key": false,
+  "all_nine_mechanism": false,
+  "archive_members": 61,
+  "archive_bytes": 972800,
+  "next": "Apply a frozen exact packing or upper-certificate test to the complete small-pool catalog, or supply a new content/state prediction. Do not rerun old Eye language searches solely because a known-key encoder now passes replay."
+}

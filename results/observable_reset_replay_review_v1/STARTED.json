@@ -1,0 +1,57 @@
+{
+  "status": "STARTED",
+  "purpose": "Independent fixed-target replay audit; no Eye ciphertext input.",
+  "frozen_rule": "Normalize each pinned public text with UTF-8-sig, exact Gutenberg envelope extraction, NFC-uppercase-NFC, then retain exact language alphabet; target is normalized[floor(4*n/5):floor(4*n/5)+914]. Replay saved values in domain 0..82, reset identity state for every body, known reversed 25-letter alphabet and phases [0,1,2,0,1,2,0,1].",
+  "target_public_hashes": {
+    "English": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "Finnish": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+  },
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "expected_observed_identity_diagnostics": {
+    "English": 22,
+    "Finnish": 19
+  },
+  "pins": {
+    "audit_source": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_review_v1\\audit.py",
+      "sha256": "8092f045719e6591887a589b1fb7cf4732a3effa56e203cc52feb4dba17b9f1f"
+    },
+    "producer_driver": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_v1\\run.py",
+      "sha256": "7c6430af2586f86405c273e439f562d9d2bb61113465978908e1e6ebb75ba456"
+    },
+    "producer_started": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_v1\\STARTED.json",
+      "sha256": "10fa123810c92fcd4fc6da58f3f633068ef8266a96d7011e8f920d3f7669400c"
+    },
+    "producer_execution": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_v1\\EXECUTION_STARTED.json",
+      "sha256": "7b26466b74ae615c875e5d8da4c9395ca0a88974d47f70a21eabec4f03af48aa"
+    },
+    "producer_completion": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_v1\\COMPLETION.json",
+      "sha256": "feec2c2eaf98549c01bdfe5524e0a4259b209998c85786d23fcbb505ae44f7bd"
+    },
+    "producer_english_result": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_v1\\english_result.json",
+      "sha256": "52a578551c3bfbd94e940cd275354ff924e3a839b0b91b853c3492e3378dc9ab"
+    },
+    "producer_finnish_result": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\observable_reset_replay_v1\\finnish_result.json",
+      "sha256": "c9226fcfe3fa6fcff7fa4d4ecdf717a214c10d597f471847414a9606700fe8fd"
+    },
+    "state_interpreter": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\aki_25cell_source_screen.py",
+      "sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5"
+    }
+  }
+}

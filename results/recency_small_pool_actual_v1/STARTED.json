@@ -1,0 +1,71 @@
+{
+  "status": "STARTED",
+  "hypothesis": "For fixed disjoint r=1 pools, a pool S is legal exactly when every consecutive within-body return gap of each A in S intersects S. Enumerate every candidate S of size 1..3; L[a] is its smallest legal candidate size, else 4 as a lower bound.",
+  "input_path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scratch\\luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "menu": {
+    "labels": 83,
+    "pool_sizes": [
+      1,
+      2,
+      3
+    ],
+    "candidate_count": 95367,
+    "body_rows": [
+      [
+        "east1",
+        98
+      ],
+      [
+        "west1",
+        102
+      ],
+      [
+        "east2",
+        117
+      ],
+      [
+        "west2",
+        101
+      ],
+      [
+        "east3",
+        136
+      ],
+      [
+        "west3",
+        123
+      ],
+      [
+        "east4",
+        118
+      ],
+      [
+        "west4",
+        119
+      ]
+    ],
+    "ordering": "k ascending, then combinations lexicographic",
+    "verdict_digest_encoding": "bytes([k,*subset,int(valid)])",
+    "elapsed_cap_seconds": 55
+  },
+  "pinned_files": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_small_pool_actual_v1\\census.py",
+      "sha256": "717e68eba180ae283ff36b0014f29a57a9cc8413f4c612e3345f261e4a2d1543"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\recency_small_pool_design_attempt06.py",
+      "sha256": "06fa88cef89243f5d5e1ee94d28a67d2ead94f3ada57cc57cb796c6fed744830"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_small_pool_design_v1\\attempt_06\\CONTROL_RECEIPT.json",
+      "sha256": "6407df04173da3981d62d4c95dbefe2bd14916cb2c62fd121525cf62815a2c6c"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\recency_small_pool_design_v1\\attempt_06\\STARTED.json",
+      "sha256": "19aa05ee3bf9674af33e9a90de458f7f2d9e934286c0620334dc8582047fb917"
+    }
+  ],
+  "access_restriction": "Only designated isolated first-eight input; no ninth/raw/private fixture."
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "observable-reset-gate-synthetic-v1",
+  "status": "PASS",
+  "actual_data_used": false,
+  "corpora_read": false,
+  "source_window_resampling": false,
+  "criterion": "A candidate succeeds for this target iff every target character decodes exactly under its body key and, when a shared-key model is claimed, observed label assignments agree across bodies and are injective. Equality on all 25 key entries is not required; unused entries are an equivalence class.",
+  "identifiability": "For fixed tapes T and key maps K,K', observational equivalence is K[x]=K'[x] for every x in U=union(T). Thus the target identifies only K restricted to U; permutations among unused output characters/labels that preserve a bijection are not errors.",
+  "fixed_body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "sources_inspected_sha256": {
+    "scripts/aki_substitution_calibration_v3.py": "532ac85c06582cfdf6dc63fe549da4de7517170736c504abbf865ee98ce7ef62",
+    "scripts/aki_native_language_trial.py": "6707af3f841e8f6bd8f2b42670c03a8ff20463df77ae41fb7117cfa128cdf9e3",
+    "scripts/bijective25_anneal.cpp": "1035707d09ba27feb91eba7176248d79dab8fea0b6e95a79c8aa85b0051c0cfb",
+    "scripts/aki_restricted_encoder_v2.py": "b480b3f544262d35b6d3bf9535b44a63078bbf3d603143ead72800d2bcf55799",
+    "results/register_reset_design_v1/attempt_05/STARTED.json": "ce4fe97dab740d7b4dd91c1e093694fb64062ebc1ee4aaac0fda475be2a15731",
+    "results/register_reset_design_v1/attempt_05/run.py": "561ec8e389c3883336d6b8bc7b1febbe7eef8ffb6114eb9be4a799afd1200e96",
+    "results/register_reset_design_v1/attempt_05/result.json": "7d67fa3bbb907386d2dcc00ef7882494a76bd25099ff9a1a49c53f9da6f5ef82",
+    "results/register_reset_design_v1/attempt_05/REPORTING_ADDENDUM.json": "bbd2ee3d97d4be49a7a2468f84f60c36564aafd6c5932552797cca943dd7e715",
+    "results/decision_tree_checkpoint_v1/REVIEW_RESULT.json": "9f4cf320558a2b6e6a9fa6c24eb51b9de7fa83e6f23a48a463453ef4a8b6d98d"
+  },
+  "controls": {
+    "English": {
+      "events": 914,
+      "body_count": 8,
+      "fixed_observed_identity_count": 22,
+      "unused_identities": 3,
+      "full_key_positive": {
+        "all_body_plaintexts_exact": true,
+        "common_key_observed_exact": true,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 22
+      },
+      "unused_only_permutation_positive": {
+        "all_body_plaintexts_exact": true,
+        "common_key_observed_exact": true,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 22
+      },
+      "wrong_observed_assignment_negative": {
+        "all_body_plaintexts_exact": false,
+        "common_key_observed_exact": false,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 22
+      },
+      "target_resampling": false
+    },
+    "Finnish": {
+      "events": 914,
+      "body_count": 8,
+      "fixed_observed_identity_count": 19,
+      "unused_identities": 6,
+      "full_key_positive": {
+        "all_body_plaintexts_exact": true,
+        "common_key_observed_exact": true,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 19
+      },
+      "unused_only_permutation_positive": {
+        "all_body_plaintexts_exact": true,
+        "common_key_observed_exact": true,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 19
+      },
+      "wrong_observed_assignment_negative": {
+        "all_body_plaintexts_exact": false,
+        "common_key_observed_exact": false,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 19
+      },
+      "target_resampling": false
+    },
+    "key_scope_controls": {
+      "disjoint_supports_common_key": {
+        "all_body_plaintexts_exact": true,
+        "common_key_observed_exact": true,
+        "shared_assignment_conflict": false,
+        "observed_injective": true,
+        "observed_labels": 4
+      },
+      "different_body_keys": {
+        "all_body_plaintexts_exact": true,
+        "common_key_observed_exact": false,
+        "shared_assignment_conflict": true,
+        "observed_injective": true,
+        "observed_labels": 2
+      }
+    }
+  }
+}

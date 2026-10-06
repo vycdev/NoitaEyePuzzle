@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Independent complete small-pool censuses tighten depth-one recency to at most 26 observed plaintext classes: all 95,367 verdicts agree, with exact sum 319/12. A separate known-key register calibration now saves and exactly replays fixed 914-event English/Finnish targets using 22/19 identities; unused key entries are unidentifiable. A packing bound has synthetic controls only. The first eight bodies are reused, markers omitted, and the ninth was not accessed in these tests. No Eye plaintext or all-nine decoder."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "The recency census excludes uniform depth r>=2 under fixed pools without within-body resets, skips or opcodes; r=1 remains compatible but forces five symbol pairs into the same pools and gives at most 78 pools. A scoped fixed-opcode argument also excludes q<=4 for r>=2. The corrected leading-short-block screen completes 639,132 settings and requires at least 64 codewords under its registered menu. The first eight bodies are reused, markers are omitted, and the ninth remains untouched; no plaintext or all-nine decoder was recovered."
     },
     {
@@ -1775,6 +1779,10 @@
         {
           "path": "results/historical_rule_next_v1/review.json",
           "label": "Bounded archival nomenclator review: no new finite Eye rule selected"
+        },
+        {
+          "path": "results/primary_finite_lead_v1/report.json",
+          "label": "Bounded six-query researcher-source review; no new finite rule selected"
         }
       ],
       "description": "Runes, old scripts and forgotten languages",
@@ -3731,9 +3739,9 @@
       "description": "A separate selection rule allows reuse before every pool member has been consumed, provided recently emitted pool symbols are avoided.",
       "entryCondition": "Each character has a fixed disjoint symbol pool, and the encoder avoids its last r emitted pool symbols.",
       "rule": "At every occurrence of a plaintext class, emit one member of its fixed pool absent from the last r outputs of that pool. The same r applies to all classes; there are no internal resets or hidden skipped emissions.",
-      "observed": "The first-eight census is complete and independently replayed: 419 same-label returns have minimum gap d=1, five A-B-A witnesses, and no adjacent repeats. Uniform r>=2 is excluded under the stated no-reset/no-skip model. For r=1, the five forced symbol pairs yield 78 components as a necessary maximum pool count; a one-pool rule remains compatible with any no-adjacent-repeat stream and does not identify text.",
+      "observed": "The independently replayed first-eight census excludes uniform r>=2 under no within-body resets/skips. At r=1, five A-B-A witnesses force same-pool pairs. A new complete enumeration of all 95,367 pools of sizes 1..3 agrees between two implementations and strengthens the necessary upper bound from 78 to 26 observed classes; one pool remains compatible.",
       "limits": "The census reuses the first eight bodies with markers omitted; it does not test the ninth. An arbitrary one-pool encoder can emit any sequence without adjacent repeats at r=1, without decoding meaningful text. Per-pool memory sizes, resets, skipped outputs and changing membership are different models.",
-      "next": "Use the r=1 child to compare its five forced same-character relations against an independently justified content model. Do not repeat the completed return-gap census unchanged; opcode exceptions, within-body resets, skipped emissions and changing memberships need separate rules.",
+      "next": "Use the depth-one children for a content constraint or a stronger complete-pool packing bound. Keep within-body resets, skipped emissions, opcodes and changing memberships as separate explicitly specified rules.",
       "evidence": [
         {
           "path": "results/recency_selection_design_v1/attempt_02/PROOF.md",
@@ -3746,6 +3754,10 @@
         {
           "path": "results/recency_pool_root_review_v1/result.json",
           "label": "Actual census independently replayed"
+        },
+        {
+          "path": "results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Independent complete small-pool census comparison"
         }
       ],
       "related": [
@@ -3822,7 +3834,7 @@
     {
       "id": "aki-body-reset-natural-gate",
       "parent": "aki-25cell-reset-reduction",
-      "title": "Natural-text controls must exercise the key they claim to recover",
+      "title": "Full 25 coverage is impossible for these fixed control passages",
       "kind": "gate",
       "status": "deferred",
       "description": "The two fixed natural-text targets cannot supply full 25-identity coverage under any bijective reset. This blocks this control design, not the register family.",
@@ -3830,7 +3842,7 @@
       "rule": "Use the pinned English and Finnish alphabets, take exactly 914 normalized characters after the first 80% of each source, and split into the eight recorded body lengths. Under a bijection, distinct plaintext characters equal the distinct register identities used in that body.",
       "observed": "Independent public-target reconstruction finds 22 distinct English characters and 19 Finnish overall; individual bodies have 18..21 and 16..18 respectively. Thus neither fixed target can meet the 25-identity gate. The bounded encoder reports completed paths, but its replay and value-saving branch did not execute for these below-25 outcomes.",
       "limits": "No Eye input or unknown-key recovery was performed. No complete encoder replay is claimed. Other windows, partial-key objectives, repeated reset characters and other machines are not excluded. The pinned Finnish alphabet is valid; a new PowerShell literal was corrupted in an earlier failed attempt.",
-      "next": "Define a justified calibration objective before another encoder search: either recover exactly the observable part of a bijective key, or construct a declared full-coverage target. Check target coverage before spending search time.",
+      "next": "Retain this failed full-coverage design as history. Follow the observable-key child: exact fixed-target replay now succeeds at 22/19 used identities; recovery of an unknown key remains a separate gate.",
       "revisitWhen": "A frozen control design demonstrates the identity coverage required by its key-recovery objective, or explicitly validates recovery only of observable identities.",
       "evidence": [
         {
@@ -3855,6 +3867,9 @@
           "id": "aki-shared-reset-language-trial",
           "label": "Earlier shared-reset heuristic trial remains inconclusive"
         }
+      ],
+      "revisitVia": [
+        "aki-observable-reset-replay"
       ]
     },
     {
@@ -3884,15 +3899,15 @@
     {
       "id": "recency-depth-one",
       "parent": "recency-homophone-pools",
-      "title": "Depth one forces five symbol pairs to share pools",
+      "title": "Depth one constrains equalities and the number of used classes",
       "kind": "test",
       "status": "compatible",
       "description": "At recency depth one, every witnessed A-B-A return forces A and B into the same fixed pool, but the surviving rule remains content-underdetermined.",
       "entryCondition": "A one-character-per-class model avoids the immediately previous symbol from that class pool.",
       "rule": "With r=1, a pool may emit any member except its most recently emitted member. Each A-B-A with A!=B forces A and B into one pool; if the class denotes one character, that event triple has one repeated plaintext character.",
-      "observed": "Five A-B-A witnesses force pairs (0,37), (11,71), (12,21), (13,60), and (19,43). Their components leave 78 components across 83 labels, a necessary maximum pool count. There are no adjacent repeats, so a single pool can emit the observed stream under r=1; this is compatibility, not decoding.",
-      "limits": "The 78 figure is an upper bound on pool count from necessary unions, not a lower bound or a complete partition test. The first eight bodies are reused research data; markers are omitted and the ninth is untouched. One-character-per-class makes each witnessed A-B-A three adjacent copies of one character, but no coherent text or language is established.",
-      "next": "Compare the five forced equal-character triples against an independently justified content or structural model. Do not treat a pool-count bound or the one-pool witness as plaintext evidence.",
+      "observed": "The five A-B-A witnesses force pairs (0,37), (11,71), (12,21), (13,60), and (19,43) into shared pools. Their older 78-component upper bound is strengthened to at most 26 observed classes by the independently matched small-pool census in the child node. One pool can still emit every body because no adjacent repeated label occurs.",
+      "limits": "The upper bound counts classes actually represented in the reused first eight bodies, not every character in a language alphabet. It does not prove that 26 classes are attainable. With one character per class, each witnessed A-B-A is three identical consecutive plaintext characters. No coherent text is established; markers are omitted and the ninth is not accessed in these tests.",
+      "next": "Any proposed content must respect the five equal-character triples and the at-most 26 observed-class bound. A complete packing calculation can strengthen the bound; alphabet size alone cannot identify or exclude a language.",
       "evidence": [
         {
           "path": "results/recency_pool_root_review_v1/result.json",
@@ -3901,6 +3916,10 @@
         {
           "path": "results/recency_pool_actual_v1/EXECUTION.json",
           "label": "Census, edge list and transitive components"
+        },
+        {
+          "path": "results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "All 95,367 verdicts and valid subsets independently agree"
         }
       ]
     },
@@ -3961,6 +3980,109 @@
         {
           "path": "results/recency_framing_checkpoint_v1/REVIEW_RESULT.json",
           "label": "Root verification of every record digest and current frozen source"
+        }
+      ]
+    },
+    {
+      "id": "recency-depth-one-class-bound",
+      "parent": "recency-depth-one",
+      "kind": "test",
+      "status": "excluded",
+      "title": "Depth one cannot use 27 or more observed plaintext classes",
+      "entryCondition": "The exact fixed-pool depth-one model is proposed to represent at least 27 distinct plaintext classes in these first eight bodies.",
+      "description": "A complete small-pool census gives a necessary maximum of 26 used classes without guessing plaintext.",
+      "rule": "Project each body onto a candidate pool. No projected adjacent pair may repeat. Enumerate every size 1..3 subset of the 83 labels. For each label a let L(a) be its smallest legal size, or the lower bound 4 if none exists. Every partition into K legal observed pools satisfies K <= floor(sum_a 1/L(a)).",
+      "observed": "Two independent implementations match all 95,367 ordered verdicts and every valid subset:3 singletons,10 pairs and 77 triples. The L histogram is {1:3,2:8,3:19,4:53}; its exact reciprocal sum is 319/12, so K<=26. Both scans complete without caps.",
+      "limits": "L=4 is a lower bound, not a known legal size 4 pool. No 26-pool partition or meaningful plaintext is constructed. This counts only represented classes and does not exclude a language with a larger alphabet. Fixed membership, independent body resets, no within-body resets/skips/opcodes, marker omission and extensively reused first-eight data are essential scope.",
+      "next": "Keep this exact K>=27 variant closed. Compare the surviving bound with a specified content requirement, or calculate the complete small-pool packing relaxation in the separate calibration branch.",
+      "revisitWhen": "Pool membership, recency, hidden emissions, internal reset/opcode rules, or the input representation changes explicitly; a larger unused language alphabet alone does not reopen or contradict this test.",
+      "evidence": [
+        {
+          "path": "results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Complete independent verdict and source audit"
+        },
+        {
+          "path": "results/recency_small_pool_root_v1/actual/result.json",
+          "label": "Literal-projection census and all valid pools"
+        },
+        {
+          "path": "results/recency_small_pool_actual_v1/COMPLETION.json",
+          "label": "Independent return-gap-mask census"
+        },
+        {
+          "path": "results/recency_cardinality_proof_v1/proof.md",
+          "label": "Observed-class cardinality proof and scope"
+        }
+      ],
+      "related": [
+        {
+          "id": "unknown-language-key",
+          "label": "Unknown-text scoring remains inconclusive; this bound is no language identification"
+        }
+      ]
+    },
+    {
+      "id": "recency-small-pool-packing-gate",
+      "parent": "recency-depth-one",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Check whether disjoint small pools tighten the class bound",
+      "entryCondition": "A complete enumeration of every legal pool of size 1..3 is available, and incompatible choices must be accounted for jointly.",
+      "description": "An exact weighted packing calculation could strengthen the per-label bound; only synthetic controls have run.",
+      "rule": "Over a candidate family containing every legal size 1..3 pool, maximize W=sum(4-|S|) over disjoint subsets. Every legal observed partition satisfies K<=floor((n+W)/4). Incomplete candidate catalogs invalidate this upper-bound argument.",
+      "observed": "The memoized solver agrees with an exhaustive partition oracle in 9,210 synthetic cases, plus 278 partition inequalities. No 83-label actual packing calculation has run. A scope addendum explicitly requires a complete candidate family or a superset relaxation.",
+      "limits": "A capped maximization incumbent is a lower bound on W and cannot certify the required class upper bound. A feasible packing does not construct a full legal partition or plaintext. Tiny controls do not establish full-size runtime.",
+      "next": "Freeze the complete verified census artifact and a finite runtime before the 83-label calculation; independently verify an exact optimum or a valid upper certificate. On a cap, report UNKNOWN and keep 26 as the verified bound.",
+      "evidence": [
+        {
+          "path": "results/recency_packing_design_v1/result.json",
+          "label": "Synthetic solver and partition-oracle controls"
+        },
+        {
+          "path": "results/recency_packing_design_v1/SCOPE_ADDENDUM.json",
+          "label": "Candidate-completeness requirement"
+        },
+        {
+          "path": "results/recency_packing_design_v1/proof.md",
+          "label": "Packing inequality"
+        }
+      ],
+      "focus": true
+    },
+    {
+      "id": "aki-observable-reset-replay",
+      "parent": "aki-25cell-reset-reduction",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Recover observable key assignments; verify complete literal replay",
+      "entryCondition": "The calibration target uses fewer than 25 identities, so unused-key permutations must be treated as unidentifiable.",
+      "description": "The corrected known-key feasibility gate accepts exact target replay while reporting unused identities separately.",
+      "rule": "Keep the fixed English/Finnish 25-character alphabets, target 914 characters after floor 80% of the normalized public source, eight fixed lengths, phases 0,1,2,0,1,2,0,1 and common reversed-alphabet key. Independently reset each body. Emit only values 0..82, save complete paths, replay the literal rules and require every target character to match.",
+      "observed": "Synthetic evaluation accepts permutations of unused identities, rejects wrong observed assignments, and rejects conflicting body-specific keys under a shared-key claim. Fresh deterministic known-key encoder runs complete both 914-event targets; every saved body replays exactly. English uses 22 identities and Finnish 19. The prior driver did not save paths, so its unverified below 25 results were not relabeled as passed.",
+      "limits": "Known-key encoding and literal replay establish feasibility of these constructed controls. They do not recover an unknown key or decode Eye data. Existing unknown-key calibration already distinguishes observed-key and full-key accuracy; repeating it unchanged adds no new evidence. A target that uses fewer identities than the Eye tape can remain easier to solve. The saved-stream audit reconstructs public normalization independently and reuses the pinned, previously independently validated scalar state interpreter; it does not rederive the movement table.",
+      "next": "Use exact plaintext and all observed key assignments as the recovery objective; retain 25-of-25 as a coverage diagnostic. A new Eye search still needs a demonstrated solver improvement or structural prediction beyond this feasibility correction.",
+      "evidence": [
+        {
+          "path": "results/observable_reset_gate_v1/result.json",
+          "label": "Observable-key equivalence and shared-key controls"
+        },
+        {
+          "path": "results/observable_reset_replay_v1/COMPLETION.json",
+          "label": "Fresh full saved encoder paths and literal replay"
+        },
+        {
+          "path": "results/register_reset_design_v1/attempt_05/REPORTING_ADDENDUM.json",
+          "label": "Earlier missing replay remains disclosed"
+        },
+        {
+          "path": "results/observable_reset_replay_review_v1/COMPLETION.json",
+          "label": "Independent public-target reconstruction and saved-stream replay"
+        }
+      ],
+      "related": [
+        {
+          "id": "aki-shared-reset-language-trial",
+          "label": "Earlier Eye language searches remain inconclusive"
         }
       ]
     }

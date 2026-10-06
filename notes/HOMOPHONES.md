@@ -236,3 +236,53 @@ The opcode control source has an incorrect witness-field guard, and its proof
 misnames the local reset trace. The independent review instead validates the
 actual A/B fields and all five disjoint pairs from the root replay; it retains
 both discrepancies. No ninth message or language corpus was used in these tests.
+
+## Depth-one bound on observed plaintext classes
+
+The full small-pool census strengthens the earlier 78-component upper bound
+to **26 observed classes**. It retains fixed disjoint pools and avoids only
+the immediately previous output of the emitting pool, allowing independent
+resets between bodies but no internal resets, hidden outputs or opcodes.
+
+A pool is legal exactly when each body's projection onto that pool has no
+adjacent equal labels. Equivalently, every consecutive return of a member
+must contain another member of the same pool between its endpoints. Both
+implementations enumerate all 95,367 subsets of sizes one through three over
+the 83 observed labels. One checks return-gap bitmasks; the independent audit
+literally filters each body. Their complete ordered verdict streams agree,
+as do all valid subsets: 3 singletons, 10 pairs and 77 triples.
+
+For each label `a`, define `L(a)` as the smallest legal pool size found, or
+the lower bound 4 if no pool of size at most 3 is legal. The histogram is
+`{1: 3, 2: 8, 3: 19, 4: 53}`. Any legal pool `S` has `L(a) <= |S|` for each
+of its members, so its contribution to `sum(1/L(a))` is at least one.
+Summing over a partition gives
+`K <= floor(3 + 8/2 + 19/3 + 53/4) = floor(319/12) = 26`.
+
+The bound counts classes represented by observed labels. Unused symbols in
+an actual pool do not affect the observed projection; wholly unused classes
+do not contribute to `K`. A language with more than 26 letters is therefore
+not excluded unless a separately justified content hypothesis requires more
+than 26 distinct classes in these bodies. The 26 bound is not an attainable
+partition claim, and `L=4` does not assert a legal size-four pool exists.
+The five forced equal-character triples remain necessary. One pool still
+fits structurally; no key, coherent text or all-nine mechanism follows.
+
+The [complete independent comparison](../results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json)
+checks all verdicts, valid subsets, exact rational arithmetic and source pins.
+See the [literal projection result](../results/recency_small_pool_root_v1/actual/result.json),
+[gap-mask result](../results/recency_small_pool_actual_v1/COMPLETION.json),
+and [proof and reset scope](../results/recency_cardinality_proof_v1/proof.md).
+Both actual scans completed within their frozen caps on the reused first
+eight bodies; markers were omitted, and the ninth was not accessed.
+The producer's execution marker uses replace-capable atomic writing despite
+an exclusivity comment; the independent root replay uses exclusive creation
+for all markers and results. Failed synthetic source attempts are retained.
+
+A [weighted packing bound](../results/recency_packing_design_v1/proof.md)
+has synthetic controls but has not run on the actual candidate family.
+If `W` is the maximum sum of `4-|S|` over disjoint legal pools of sizes 1--3,
+then `K <= floor((83+W)/4)`. The family must contain every legal small pool
+or a superset relaxation. An incomplete catalog or a capped maximization
+incumbent cannot certify this upper bound. This is a concrete next gate,
+not a stronger result already obtained.

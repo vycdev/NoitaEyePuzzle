@@ -20,7 +20,17 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [independent review](results/recency_framing_checkpoint_v1/REVIEW_RESULT.json)
+The latest [independent review](results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json)
+strengthens the depth-one recency constraint to at most **26 observed plaintext
+classes**. Both implementations agree on every one of 95,367 candidate pools
+of sizes one through three. This bounds characters actually used in these
+messages, not a language's entire alphabet; it supplies no plaintext or key.
+A separate [known-key calibration](results/observable_reset_replay_v1/COMPLETION.json)
+now saves and exactly replays both fixed English and Finnish targets. Their
+22 and 19 used identities show why unused key entries cannot be a recovery
+requirement. This is constructed-text feasibility, not Eye key recovery.
+
+The preceding [independent review](results/recency_framing_checkpoint_v1/REVIEW_RESULT.json)
 completes two of those branches on the reused first eight bodies. Five short
 returns reject uniform avoidance of the last two or more symbols within each
 homophone pool. Even arbitrary memory-changing opcodes need at least five

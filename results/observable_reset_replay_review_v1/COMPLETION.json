@@ -1,0 +1,20 @@
+{
+  "status": "PASS_INDEPENDENT_LITERAL_REPLAY",
+  "audit_source_sha256": "8092f045719e6591887a589b1fb7cf4732a3effa56e203cc52feb4dba17b9f1f",
+  "started_sha256": "7c8c269acbc00b9182d5d305ffc5f9c9fede7e4761fbd9ad2e8ed73b321476d3",
+  "execution_started_sha256": "fcc5a4b711464ca0ec5319c6a808ad0fb041aa558a6810d08cb64a1a9cdc2cca",
+  "audit_result_sha256": "a0ba144bd0a7d515b7974be328541cec103329af6f69daa7da095b912ded8a53",
+  "languages": {
+    "English": {
+      "full_exact_match": true,
+      "target_events": 914,
+      "coverage": 22
+    },
+    "Finnish": {
+      "full_exact_match": true,
+      "target_events": 914,
+      "coverage": 19
+    }
+  },
+  "independence_scope": "Public normalization reimplemented directly from pinned helper definition. Stream replay uses the prior independently validated scalar apply_literal_lua interpreter from the pinned Aki source; this audit independently parses saved streams and compares every output to public target. It does not independently derive the state transition table."
+}

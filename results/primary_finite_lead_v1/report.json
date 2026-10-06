@@ -1,0 +1,38 @@
+{
+  "status": "NO_ELIGIBLE_NEW_FINITE_LEAD",
+  "review_date": "2026-10-06",
+  "scope": {
+    "prior_artifacts_read": [
+      "results/primary_mechanism_refresh_v2/report.json",
+      "results/historical_rule_next_v1/review.json"
+    ],
+    "web_queries": 6,
+    "primary_or_researcher_authored_pages_opened": [
+      "https://github.com/ngraham20/NoitaCryptographyResearch",
+      "https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/main/README.md"
+    ],
+    "not_accessed": ["actual Eye input", "private/raw/ninth data", "closed YouTube video", "private messages"]
+  },
+  "candidate_review": [
+    {
+      "source": "https://github.com/ngraham20/NoitaCryptographyResearch",
+      "kind": "researcher-authored public repository; not a developer or archival source",
+      "source_text_excerpt": "For every message location in the East Parallel, there is an equivalent message in the same location in the West Parallel",
+      "finding": "Its repository overview describes the existing East/West location pairing (with East 5 unmatched) and presents wheel-cipher ideas as exploratory. This is already familiar structural context, not a newly authenticated encoding rule; the wheel proposal has no frozen key, exact symbol transformation, or complete-message prediction.",
+      "disposition": "duplicate/underspecified; no finite test justified"
+    },
+    {
+      "source": "https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/main/README.md",
+      "kind": "researcher-authored public analysis repository; not a primary developer source",
+      "source_text_excerpt": "the mapping that would actually turn glyphs into letters isn't in the game files",
+      "finding": "The author separates storage integers (base-7 representation, including row delimiter) from rendered base-5 eye trigrams. Its README argues that the missing symbol-to-meaning assignment needs lore/developer information. This is an analysis claim, not independently authenticated provenance for the intended encoding. The README's cipher menu and unknown mapping do not supply a new concrete finite Eye-facing rule.",
+      "model_distinction": "Storage-layer base-7 decoding is not a candidate plaintext encoding over the already rendered 0..124 trigrams. The 83 observed trigram labels do not imply an 83-letter plaintext alphabet, and alphabet-size arithmetic alone is not evidence.",
+      "disposition": "useful provenance distinction, but not an eligible new lead"
+    }
+  ],
+  "conclusion": {
+    "finding": "No eligible new finite encoding hypothesis or independently authenticated Eye clue surfaced in this bounded six-query review. I found no source claim that warrants a frozen prediction and cheap discriminating test.",
+    "limits": "This is not an exhaustive web, community, or private-source census. The repositories are researcher-authored and cannot authenticate developer intent. The previously reviewed Venetian Z10 nomenclator was not repeated, and the closed video lane was not used.",
+    "next_discriminating_input": "A directly citable developer-authored rule, exact finite key/layout, or lore passage explicitly connected to the Eye would justify a separate frozen test."
+  }
+}

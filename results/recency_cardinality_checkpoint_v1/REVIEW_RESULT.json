@@ -1,0 +1,67 @@
+{
+  "status": "PASS_INDEPENDENT_COMPLETE_CENSUS_COMPARISON",
+  "compared_fields": [
+    [
+      "tested",
+      "candidate_count"
+    ],
+    [
+      "verdict_stream_sha256",
+      "candidate_verdict_sha256"
+    ],
+    [
+      "legal_pools",
+      "valid_subsets_by_size"
+    ],
+    [
+      "per_label_L",
+      "per_label_L"
+    ],
+    [
+      "L_histogram",
+      "L_histogram"
+    ],
+    [
+      "reciprocal_sum",
+      "exact_sum_reciprocals"
+    ],
+    [
+      "observed_pool_upper_bound",
+      "observed_pool_count_upper_bound"
+    ]
+  ],
+  "candidate_verdicts": 95367,
+  "verdict_stream_sha256": "dd5ccdf385ee1e7d209f288978927c9cdeb6d928c1cceeccf76f36a887a20d01",
+  "legal_counts": {
+    "1": 3,
+    "2": 10,
+    "3": 77
+  },
+  "L_histogram": {
+    "1": 3,
+    "2": 8,
+    "3": 19,
+    "4": 53
+  },
+  "exact_reciprocal_sum": "319/12",
+  "observed_class_upper_bound": 26,
+  "attaining_partition_constructed": false,
+  "plaintext_or_key_recovered": false,
+  "all_nine_solution": false,
+  "scope": "Fixed disjoint pools; avoid only the previous output of that pool; independent body resets; no within-body resets/skips/opcodes. Counts classes represented in the reused first eight bodies, with markers omitted.",
+  "independence": "Producer tests return-gap bitmasks; root filters each body literally for every candidate subset. All ordered verdicts and complete valid-set lists agree.",
+  "provenance": [
+    "Producer EXECUTION_STARTED and completion use replace-capable atomic writes, despite an inline claim of exclusivity. No overwrite is observed; root replay independently uses exclusive file creation for all its markers and results.",
+    "Synthetic producer attempts 01 through 05 failed and remain preserved; only attempt06 source and controls are authoritative.",
+    "Synthetic proof and observable-key controls have completion source hashes; they do not constitute pre-registered actual-data experiments.",
+    "L=4 means no legal pool of size at most3 was found in the complete enumeration; it is a lower bound, not an assertion that a size4 pool exists."
+  ],
+  "root_result": {
+    "path": "results/recency_small_pool_root_v1/actual/result.json",
+    "sha256": "3d8986299c0adc5ec6196b04dba0b2566723aa44728dd27ccc5a1b1909d93576"
+  },
+  "producer_result": {
+    "path": "results/recency_small_pool_actual_v1/COMPLETION.json",
+    "sha256": "5a8569e4b94242a085ce8be9a3767f9692f052255fafdca0e9e7cd6ed935bbb4"
+  }
+}

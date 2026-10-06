@@ -1,0 +1,15 @@
+{
+  "status": "PASS_SYNTHETIC_EXACT_RATIONAL_CONTROLS",
+  "actual_eye_data_read": false,
+  "alphabets": "sizes 1..5",
+  "body_menu": "one or two bodies; every body sequence length 0..2, every label assignment",
+  "cases": 1704,
+  "gap_condition_equivalence_checks": 39136,
+  "partitions_checked": 59548,
+  "legal_partitions_checked": 41710,
+  "bound_comparisons": "exact Fraction arithmetic; every legal partition K <= floor(sum_a 1/L(a))",
+  "unseen_label_control": "unseen labels preserve legality under observed-intersection projection; wholly unseen classes excluded",
+  "superset_control": "legal singleton {0} in [0,1,1], but superset {0,1} is illegal",
+  "union_legal_pool_pairs_checked": 7354,
+  "note": "Synthetic controls validate the finite argument only; they do not compute L(a) or a bound for Eye labels."
+}

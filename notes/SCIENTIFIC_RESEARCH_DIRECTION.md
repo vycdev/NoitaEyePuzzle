@@ -30,6 +30,26 @@ conditions. They select a hypothesis for testing rather than assert that its
 parent passed; remaining children explicitly request testing their additional
 rule. This distinction also permits mechanisms that combine several routes.
 
+The latest [complete small-pool census](../results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json)
+narrows the depth-one recency branch to at most **26 observed plaintext
+classes**. Independent implementations agree on all 95,367 candidate pools
+of sizes one through three. This is a necessary bound on used classes under
+the stated fixed-pool/no-internal-reset model, not a language identification
+or a feasible 26-class key. The corresponding tree child states the exact
+assumptions and what would permit revisiting them. A weighted packing
+refinement has synthetic controls only and remains a separate gate.
+
+In parallel, [observable-key controls](../results/observable_reset_gate_v1/result.json)
+correct the interpretation of the natural-text register calibration. Unused
+key identities cannot be inferred from fixed targets that never emit them.
+A [fresh known-key encoding](../results/observable_reset_replay_v1/COMPLETION.json)
+now saves and exactly replays both 914-event targets, using 22 English and
+19 Finnish identities. This establishes encoder feasibility and complete
+literal replay, not unknown-key recovery or Eye decoding. The previous
+six Eye language trials remain inconclusive. A bounded six-query review of
+public researcher sources selected no new finite encoding rule; it is not
+an exhaustive source census or evidence that other routes are unpromising.
+
 The [cyclic-pool branch](../research-map.html#cyclic-homophone-pools) adds a
 plaintext-independent test. If symbols take turns representing a character,
 every pair in its pool must alternate after all other symbols are removed.
