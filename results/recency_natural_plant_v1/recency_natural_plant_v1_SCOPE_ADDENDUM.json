@@ -1,0 +1,35 @@
+{
+  "applies_to": "recency_natural_plant_v1 artifacts",
+  "correction": "The original PUBLIC_CIPHERTEXT_ONLY fixture is not a blinded unknown-key recovery input. It contains exact source paths and offsets, normalized target hashes, per-character occurrence counts, pool sizes, and allocation metadata; with the known public source and construction details this reveals substantial generation structure.",
+  "evidence_scope": "The fixture demonstrates known-key physical feasibility of the declared depth-one homophonic encoder on two fixed natural-text targets. It does not demonstrate unknown-key recovery, solver performance, or independent holdout validation.",
+  "future_solver_boundary": [
+    "Any future solver process must receive only the sanitized SOLVER_INPUT.json.",
+    "Do not provide or read the truth fixture, original public fixture, builder source, allocation/seed metadata, source text, or this folder?s other metadata during a solver run.",
+    "Freeze and record the objective, split, and compute budget before solving; no solver run or recovery claim is part of this correction."
+  ],
+  "original_public_fixture": "recency_natural_plant_v1_PUBLIC_CIPHERTEXT_ONLY.json",
+  "provenance_limits": [
+    "Expected public-source hashes and the normalized 80%-offset target window were declared in the STARTED receipt before extraction.",
+    "The executed builder source hash was not pinned in STARTED.",
+    "The Gutenberg parsing regex was repaired after source reads. This history is documented in the execution error record; the final source/output binding is therefore weaker than a pre-pinned builder run.",
+    "The original public fixture and separate truth fixture are preserved unchanged."
+  ],
+  "sanitized_input": {
+    "case_ids": [
+      "case_01",
+      "case_02"
+    ],
+    "ciphertext_body_lists_preserved_without_reencoding": true,
+    "derived_only_from_existing_ciphertext_fixture": true,
+    "fields_only": [
+      "schema",
+      "opaque case_id",
+      "alphabet",
+      "ciphertext_bodies"
+    ],
+    "no_source_or_truth_read": true,
+    "path": "recency_natural_plant_v1_SOLVER_INPUT.json",
+    "sha256_utf8": "9af956e5397cad3e852121422a728ddf79d5f05a50160fab0149aca129e38801"
+  },
+  "status": "SCOPE_CORRECTION"
+}

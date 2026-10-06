@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "rotor": {
+    "selected_labels": [
+      13,
+      64,
+      26,
+      60
+    ],
+    "bounds": [
+      {
+        "width": 3,
+        "status": "COMPLETE",
+        "lower_bound": 32,
+        "witness_coordinates": [
+          0,
+          41,
+          5
+        ],
+        "settings": 6642
+      },
+      {
+        "width": 4,
+        "status": "COMPLETE",
+        "lower_bound": 37,
+        "witness_coordinates": [
+          0,
+          41,
+          5,
+          10
+        ],
+        "settings": 531360
+      }
+    ],
+    "complete_class_lower_bound": 37,
+    "independence": "Separate input extraction; bitset rotations versus literal modular sets; all cardinalities, selected sets, minima, witnesses and counts agree.",
+    "scope": "First8 reused bodies only; markers omitted; no ninth; fixed common step nonzero modulo83 equivalent after coordinate rescaling; arbitrary per-body offsets outside model",
+    "attainability_or_full_key": false
+  },
+  "split": {
+    "cases": 3536,
+    "physical_peer_oracle_cases": 12800,
+    "cap_checks": [
+      {
+        "cap": 0,
+        "status": "UNKNOWN",
+        "nodes": 0
+      },
+      {
+        "cap": 1,
+        "status": "UNKNOWN",
+        "nodes": 1
+      },
+      {
+        "cap": 2,
+        "status": "SAT",
+        "nodes": 2
+      },
+      {
+        "cap": 3,
+        "status": "SAT",
+        "nodes": 2
+      }
+    ],
+    "discovered_batch_split": true,
+    "text_or_key_recovery": false
+  },
+  "natural_fixtures": [
+    {
+      "case_id": "case_01",
+      "events": 914,
+      "all83labels": true,
+      "literal_replay": "PASS",
+      "per_body_class_memory": "PASS"
+    },
+    {
+      "case_id": "case_02",
+      "events": 914,
+      "all83labels": true,
+      "literal_replay": "PASS",
+      "per_body_class_memory": "PASS"
+    }
+  ],
+  "provenance": [
+    "First eight Eye bodies are heavily reused, not blind; no ninth accessed in these tests.",
+    "Split attempt03 had false CNF prose and inaccurate global caps. Attempt04 source was changed after its pin; only corrected attempt05 supports solver claims.",
+    "Original natural fixture exposes source offsets, per-character counts and pool sizes; it is not blinded. Sanitized input removes these fields, but no solver has run.",
+    "Natural source hashes and fixed target recipe precede source access, but executed builder was not STARTED-pinned; parser repairs are disclosed.",
+    "Original rotor control repeats its comparison expression and misstates settings count. Independent full-coordinate controls and the two fresh actual implementations support the new bound."
+  ],
+  "plaintext_or_key": false,
+  "all_nine_decoder": false
+}

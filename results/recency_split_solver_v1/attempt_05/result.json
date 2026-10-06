@@ -1,0 +1,82 @@
+{
+  "schema": "recency-split-solver-v1",
+  "scope": "synthetic-only",
+  "source": "recency_split_solver_v1.py",
+  "source_sha256": "7cf6070936c1dfec581b279499fb1999cd79acf2247f57472f1348cbb2c0a8ba",
+  "cnf_equivalence": "For each projected consecutive A...A return, the clauses (not x_A OR any x_B) and (x_A OR any not x_B) require an interior label in A's class: when x_A=1 at least one interior x_B=1; when x_A=0 at least one interior x_B=0. This is equivalent to no adjacent equal label in either class projection. Empty interiors create contradictory unit clauses. It is not an iff between x_A and the OR of interior variables.",
+  "solver": "complete recursive DPLL with unit propagation; systematically tries unordered label pairs as opposite anchors to discover a nontrivial split; one global node budget is shared across anchor attempts; cap exhaustion returns UNKNOWN",
+  "controls": {
+    "cases": 3536,
+    "oracle": "all nontrivial binary assignments enumerated modulo class-label symmetry",
+    "comparison": "pass",
+    "cap_zero_status": "UNKNOWN",
+    "one_node_global_cap_status": "UNKNOWN",
+    "one_node_global_cap_nodes": 1
+  },
+  "four_label_trap": {
+    "bodies": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        2
+      ]
+    ],
+    "status": "SAT",
+    "assignment": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 1
+    },
+    "anchors": [
+      0,
+      2
+    ],
+    "nodes": 2,
+    "literal_validation": "pass"
+  },
+  "synthetic_plant": {
+    "seed_pair": [
+      914083,
+      914084
+    ],
+    "body_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ],
+    "events": 914,
+    "observed_labels": 83,
+    "status": "SAT",
+    "nodes": 78,
+    "clauses": 608,
+    "anchors": [
+      0,
+      1
+    ],
+    "literal_validation": "pass"
+  },
+  "work_counts": {
+    "SAT": 458,
+    "UNSAT": 3078,
+    "cap_status": "UNKNOWN",
+    "cap_nodes": 1,
+    "plant_dpll_nodes": 78,
+    "trap_dpll_nodes": 2
+  },
+  "limits": [
+    "Generated synthetic bodies only; no actual ciphertext, raw/private fixture, ninth body, or plaintext corpus was used.",
+    "The seed pair defines synthetic events only and provides no actual-key evidence.",
+    "No language score or full-plaintext recovery claim."
+  ]
+}

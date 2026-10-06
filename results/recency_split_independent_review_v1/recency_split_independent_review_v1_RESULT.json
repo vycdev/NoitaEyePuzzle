@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "scope": "synthetic-only; no actual ciphertext, private fixture, raw input, ninth body or natural plaintext",
+  "subject_source": {
+    "path": "results/recency_split_solver_v1/attempt_03/recency_split_solver_v1.py",
+    "sha256": "9d1166ab64c726bf0f00b0a3ec2d55e4ce5ce35ce1235ad0577458cce8c23a58"
+  },
+  "oracle_source": {
+    "path": "results/recency_split_independent_review_v1/recency_split_independent_review_v1.py",
+    "sha256": "c03d4785617ca469d117224deec72c70776a26f8675f598cd2110420552d147a"
+  },
+  "enumeration": {
+    "alphabet": [
+      0,
+      1,
+      2
+    ],
+    "word_lengths": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "words": 40,
+    "ordered_two_body_fixtures": 1600,
+    "binary_mappings_per_fixture": 8,
+    "fixture_mapping_comparisons": 12800,
+    "eventwise_memory_resets": "class memory independently reset at each body",
+    "empty_gap_returns_tested": 1680,
+    "nonempty_interior_returns_tested": 480
+  },
+  "cnf_vs_physical_event_memory": {
+    "verdict": "EXACT_MATCH",
+    "mismatches": 0,
+    "definition": "For each body and each class, processing an event fails iff the last event assigned to that class used the same label; otherwise update that class memory."
+  },
+  "empty_gap_explicit_checks": [
+    {
+      "mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "physical": false,
+      "cnf": false
+    },
+    {
+      "mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 0
+      },
+      "physical": false,
+      "cnf": false
+    }
+  ],
+  "attempt_03_result_wording_check": {
+    "verdict": "FALSE_IFF_WORDING_COUNTEREXAMPLE_FOUND",
+    "counterexample": {
+      "bodies": [
+        [],
+        [
+          0,
+          0
+        ]
+      ],
+      "mapping": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "physical_event_memory": false,
+      "emitted_cnf_truth": false,
+      "result_text_iff_truth": true,
+      "explanation": "For a multi-event interior, the two class-coverage clauses require at least one interior label in A's class and at least one in the opposite class; that is not generally equivalent to x_A iff OR(x_B)."
+    }
+  },
+  "limitations": [
+    "This checks the formula and physical event semantics on exhaustive tiny cases; it is not a large-instance solver correctness proof.",
+    "It does not assess global node-cap accounting or any Eye/private/ninth input."
+  ]
+}

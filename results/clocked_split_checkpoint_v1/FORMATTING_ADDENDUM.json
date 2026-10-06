@@ -1,0 +1,7 @@
+{
+  "status": "PASS_WITH_PRESERVED_FROZEN_EOF_BLANKS",
+  "standard_check_exit_code": 1,
+  "standard_check_output": "results/recency_natural_plant_v1/recency_natural_plant_v1.py:191: new blank line at EOF.\nresults/recency_natural_plant_v1/recency_natural_plant_v1_independent_audit.py:55: new blank line at EOF.\nresults/recency_split_independent_review_v1/attempt_05_REVIEW_STARTED.json:10: new blank line at EOF.\nresults/recency_split_independent_review_v1/attempt_05_independent_review.py:47: new blank line at EOF.\nresults/recency_split_independent_review_v1/recency_split_independent_review_v1.py:105: new blank line at EOF.\n",
+  "remaining_whitespace_check": "PASS: git -c core.whitespace=-blank-at-eof diff --cached --check",
+  "reason": "Five frozen source/receipt files retain their extra final blank lines so pre-execution hashes remain valid. Git settings were not changed."
+}

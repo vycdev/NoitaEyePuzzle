@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "pinned source byte hashes",
+    "exact fixed source offsets and target lengths",
+    "exactly 83 labels assigned and all appear",
+    "each pool size within target occurrence cap and above per-character depth-one minimum",
+    "literal key replay equals all target plaintext codepoints",
+    "no same-character pool label repeats within a body",
+    "no resampling or text modification"
+  ],
+  "fixture_sha256": "3ec847b977d5e228ba632d553e4fc72f639dfa94324919cba3d141e1dea0c6e8",
+  "public_fixture": "recency_natural_plant_v1_PUBLIC_CIPHERTEXT_ONLY.json",
+  "status": "PASS",
+  "truth_fixture": "recency_natural_plant_v1_TRUTH_SEPARATE_DO_NOT_SUPPLY.json"
+}

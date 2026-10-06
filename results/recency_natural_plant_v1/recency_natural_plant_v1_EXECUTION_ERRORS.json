@@ -1,0 +1,20 @@
+﻿{
+    "disclosed_generation_errors":  [
+                                        {
+                                            "attempt":  1,
+                                            "error":  "Local marker regex was over-escaped, so no Gutenberg envelope matched.",
+                                            "impact":  "No fixture outputs were written; source hash pins remained unchanged."
+                                        },
+                                        {
+                                            "attempt":  2,
+                                            "error":  "The first regex correction retained double escaping and again matched no Gutenberg envelope.",
+                                            "impact":  "No fixture outputs were written; source hash pins remained unchanged."
+                                        },
+                                        {
+                                            "attempt":  3,
+                                            "error":  "Independent audit initially compared ciphertext body lengths to target body metadata objects instead of their length fields.",
+                                            "impact":  "Audit stopped before writing receipts; fixture bytes were unchanged."
+                                        }
+                                    ],
+    "resolution":  "Corrected audit assertion to compare against each fixed body length; independent replay passed."
+}

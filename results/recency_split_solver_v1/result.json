@@ -1,0 +1,80 @@
+{
+  "schema": "recency-split-solver-v1",
+  "scope": "synthetic-only",
+  "source": "recency_split_solver_v1.py",
+  "source_sha256": "01ef018f5b528d0b881d60b7ea49d7d88839c6256c69508d8c617a4fe38786c5",
+  "cnf_equivalence": "For each projected consecutive A...A return, clauses (not x_A OR any x_B) and (x_A OR any not x_B) express x_A iff OR(x_B). If the interior is empty they become unit clauses not x_A and x_A, hence UNSAT. This is exactly the condition that each projected body has no adjacent equal labels in either split part.",
+  "solver": "complete recursive DPLL with unit propagation; fixed first two observed labels opposite; node cap yields UNKNOWN only",
+  "controls": {
+    "cases": 3536,
+    "oracle": "all anchored binary assignments enumerated",
+    "comparison": "pass",
+    "cap_zero_status": "UNKNOWN"
+  },
+  "four_label_trap": {
+    "bodies": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        2
+      ]
+    ],
+    "status": "SAT",
+    "assignment": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 1
+    },
+    "anchors": [
+      0,
+      2
+    ],
+    "nodes": 1,
+    "literal_validation": "pass"
+  },
+  "synthetic_plant": {
+    "seed_pair": [
+      914083,
+      914084
+    ],
+    "body_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ],
+    "events": 914,
+    "observed_labels": 83,
+    "status": "SAT",
+    "nodes": 78,
+    "clauses": 608,
+    "anchors": [
+      0,
+      1
+    ],
+    "literal_validation": "pass"
+  },
+  "work_counts": {
+    "SAT": 458,
+    "UNSAT": 3078,
+    "cap_status": "UNKNOWN",
+    "cap_nodes": 1,
+    "plant_dpll_nodes": 78,
+    "trap_dpll_nodes": 1
+  },
+  "limits": [
+    "Generated synthetic bodies only; no actual ciphertext, raw/private fixture, ninth body, or plaintext corpus was used.",
+    "The seed pair defines synthetic events only and provides no actual-key evidence.",
+    "No language score or full-plaintext recovery claim."
+  ]
+}

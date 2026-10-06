@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "source": {
+    "sha256": "7cf6070936c1dfec581b279499fb1999cd79acf2247f57472f1348cbb2c0a8ba",
+    "result_sha256": "91f49c1aa108ae130bc293e8a3aac47e365777d99632d055961712da0f1000b9",
+    "controls_sha256": "d45e7f7f30e87187f23da1b48de62fdc0e44cf094280d8724f9545c68beaa32e"
+  },
+  "prose_review": "PASS: attempt_05 states both clause meanings accurately and explicitly rejects the earlier iff wording.",
+  "cap_review": {
+    "verdict": "PASS",
+    "checks": "All DPLL nodes are charged to one solve_split-wide budget; when no budget remains, or a DPLL subsearch returns UNKNOWN, search stops and returns UNKNOWN.",
+    "trap_cap_tests": [
+      {
+        "cap": 0,
+        "status": "UNKNOWN",
+        "nodes": 0,
+        "within_global_cap": true
+      },
+      {
+        "cap": 1,
+        "status": "UNKNOWN",
+        "nodes": 1,
+        "within_global_cap": true
+      },
+      {
+        "cap": 2,
+        "status": "SAT",
+        "nodes": 2,
+        "within_global_cap": true
+      },
+      {
+        "cap": 3,
+        "status": "SAT",
+        "nodes": 2,
+        "within_global_cap": true
+      }
+    ],
+    "independent_rerun_controls": {
+      "cases": 3536,
+      "oracle": "all nontrivial binary assignments enumerated modulo class-label symmetry",
+      "comparison": "pass",
+      "cap_zero_status": "UNKNOWN",
+      "one_node_global_cap_status": "UNKNOWN",
+      "one_node_global_cap_nodes": 1
+    }
+  },
+  "saved_record_review": {
+    "cases": 3536,
+    "comparison": "pass",
+    "cap_zero": "UNKNOWN",
+    "one_node_global_cap": [
+      "UNKNOWN",
+      1
+    ],
+    "plant_nodes": 78,
+    "plant_status": "SAT"
+  },
+  "limitations": [
+    "Review concerns synthetic solver logic and saved synthetic controls only.",
+    "No actual/private/raw/ninth input or natural plaintext was opened."
+  ]
+}

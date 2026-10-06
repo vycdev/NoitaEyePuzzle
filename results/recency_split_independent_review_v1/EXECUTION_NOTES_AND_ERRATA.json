@@ -1,0 +1,27 @@
+﻿{
+  "status": "DISCLOSED",
+  "oracle_run_notes": [
+    {
+      "attempt": 1,
+      "error": "An assertion expected a multi-label interior gap in fixtures whose maximum body length is three; such a gap cannot occur.",
+      "resolution": "Changed the coverage condition to require nonempty return interiors. The exhaustive run completed with 1,680 empty and 480 nonempty returns."
+    },
+    {
+      "attempt": 2,
+      "error": "A hand-written empty-gap mapping used string keys and raised KeyError.",
+      "resolution": "Corrected the mapping to integer label keys."
+    },
+    {
+      "attempt": 3,
+      "error": "The result and completion were saved, then the console summary referenced an obsolete counter variable and raised NameError.",
+      "resolution": "Saved result and completion were intact; the output summary was corrected in the script afterward."
+    }
+  ],
+  "attempt_03_wording_erratum": "The recorded false-iff counterexample is an empty gap: bodies [[], [0,0]], all labels assigned class 0. Physical legality and the actual clauses are false; x_A iff OR(empty) is true for x_A=0. The earlier explanatory sentence about multi-event interiors did not describe this recorded counterexample. For nonempty single-label gaps, the two-clause pair does coincide with the iff; longer gaps are needed to distinguish that case.",
+  "attempt_05_review_notes": [
+    {
+      "error": "The first review script incorrectly rejected SAT at exactly the final allowed DPLL node.",
+      "resolution": "Removed that invalid assertion; the solver is allowed to find SAT on the last node within budget. Caps 0, 1, 2, and 3 then returned UNKNOWN/0, UNKNOWN/1, SAT/2, and SAT/2 nodes, all within budget."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-06T19:25:44.046642+00:00",
+  "mode": "actual-derived bounded necessary-bound audit",
+  "source": "results/clocked_rotor_peer_v1/run_actual.py",
+  "source_sha256": "625c330764e4374053593655f4f75e4dbde42c9c935adff78a078e54fd4a21b3",
+  "controls_source": "results/clocked_rotor_peer_v1/peer_controls.py",
+  "controls_source_sha256": "1118150b2110b184c13800aa4b9b5e646d276a062d19422916aacbc28103b4a3",
+  "controls_result": "results/clocked_rotor_peer_v1/controls/result.json",
+  "controls_result_sha256": "cfd4696611507986133f7ce969250af2a148a59d5b10461693db2dde6e24a5c1",
+  "brief": "scratch/luna_breadth_brief_v3.md",
+  "brief_parsed_expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "input": "scratch/luna_first_eight_input_v1.json",
+  "input_expected_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "model": "shared bijection x and codebook Q; c_i=x^-1(i+q(p_i)); every body resets phase zero",
+  "selection": "Top four labels by descending distinct residual-set cardinality, then ascending label; evaluate first3 and first4",
+  "menu": {
+    "widths": [
+      3,
+      4
+    ],
+    "distinct_nonzero_relative_shifts": true,
+    "settings_per_bound": [
+      6642,
+      531360
+    ]
+  },
+  "cap_seconds_per_bound": 55,
+  "scope": "first eight named bodies only, markers omitted; no ninth; fixed common nonzero step absorbed by coordinate rescaling; body-specific offsets excluded",
+  "decision": "Only a complete lower bound > K excludes codebook size <= K; a cap is UNKNOWN; no full-key claim"
+}
