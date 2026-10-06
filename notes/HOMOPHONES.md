@@ -239,7 +239,7 @@ both discrepancies. No ninth message or language corpus was used in these tests.
 
 ## Depth-one bound on observed plaintext classes
 
-The full small-pool census strengthens the earlier 78-component upper bound
+The initial full small-pool census strengthens the earlier 78-component upper bound
 to **26 observed classes**. It retains fixed disjoint pools and avoids only
 the immediately previous output of the emitting pool, allowing independent
 resets between bodies but no internal resets, hidden outputs or opcodes.
@@ -280,9 +280,70 @@ an exclusivity comment; the independent root replay uses exclusive creation
 for all markers and results. Failed synthetic source attempts are retained.
 
 A [weighted packing bound](../results/recency_packing_design_v1/proof.md)
-has synthetic controls but has not run on the actual candidate family.
+was first validated with synthetic controls at that checkpoint.
 If `W` is the maximum sum of `4-|S|` over disjoint legal pools of sizes 1--3,
 then `K <= floor((83+W)/4)`. The family must contain every legal small pool
 or a superset relaxation. An incomplete catalog or a capped maximization
-incumbent cannot certify this upper bound. This is a concrete next gate,
-not a stronger result already obtained.
+incumbent cannot certify this upper bound. The completed refinement follows.
+
+## Complete-partition eligibility and a 24-class bound
+
+The packing refinement is now complete. On the initial 90 small legal pools,
+an integer packing and a matching rational upper certificate establish exact
+`W=18`, hence `K<=25`. A stronger eligibility condition then removes pools
+that cannot be blocks in any full legal partition.
+
+If `S` is a block of such a partition, its complement is a union of other legal
+blocks. A union of legal pools is legal: an adjacent repeated label in its
+projection would also repeat adjacently in the original block containing it.
+Therefore both `S` and its complement must have legal projections. This is
+stronger than checking `S` alone; for example, `{1}` is legal in `[0,1,0]`, but
+its complement leaves `[0,0]` and prevents it from being a partition block.
+
+Two independent scanners agree on all 95,367 ordered candidate verdicts.
+The eligible family contains **2 singletons, 7 pairs and 52 triples**. Exact
+minimum-size aggregation gives histogram `{1:2,2:7,3:19,4:55}` and reciprocal
+sum `307/12`, whose floor remains 25. The producer incorrectly aggregated
+maximum sizes; its `277/12` summary is withdrawn and must not support a bound.
+The correction uses the independently saved root candidate family, since the
+producer saved its verdict digest but omitted a complete candidate list.
+
+Joint packing is stronger. Give labels `27,76` weight 3 each; labels
+`3,7,8,15,31,53,65,70,82` weight 1 each; give every other label zero weight.
+Every one of the 61 eligible subsets receives at least `4-size` weight.
+No disjoint packing can reuse any label's weight, so its total is at most 15.
+The saved eight-pool packing attains 15, proving `W=15` exactly. Thus every
+full observed partition satisfies `K <= floor((83+15)/4) = 24`.
+
+The [root comparison](../results/partition_rotor_checkpoint_v1/REVIEW_RESULT.json)
+checks the complete candidate digest, counts, source pins and equality closure.
+The [independent certificate audit](../results/recency_complement_certificate_review_v1/attempt_02/AUDIT_RESULT.json)
+checks all 61 weight inequalities and the disjoint attaining packing. This does
+not construct a full 24-class partition: the remaining large pools are a
+relaxation. No plaintext, language identification or all-nine decoder follows.
+All tests reuse the first eight bodies and omit initial markers.
+
+A separate fixed-point equality rule merges a repeated label with the common
+class of its interior labels whenever those labels are already forced equal.
+Synthetic examples show propagation beyond initial ABA equalities, but the
+actual closure still has only the five earlier merges and 78 components.
+It adds no further actual constraint here.
+
+## Constraint evaluation is not sufficient for text recovery
+
+The corrected [incremental evaluator](../results/recency_decoder_controls_v2/result.json)
+checks every return gap, including an empty gap for adjacent equal labels.
+An independent physical simulator agrees on 29,484 additional tiny cases.
+The first evaluator omitted empty gaps and compared clauses with the same
+clause definition; its claimed physical validation is withdrawn and preserved.
+Its synthetic pool counters also failed to reset between bodies as claimed.
+
+Even a correct validator can trap a search. With bodies `[0,1,0]` and `[2,3,2]`,
+both one pool and `{0,1}|{2,3}` are valid, but every single-label reassignment
+from one pool is invalid. Swapping class IDs there changes nothing. A supplied
+batch split works. Merge closure proves that suitable batch split/merge moves
+connect every valid partition through one pool, but that proof does not discover
+the required subsets. The [move audit](../results/decoder_gate_review_v1/review.json)
+therefore prevents promoting a feasible one-pool initializer plus single-label
+moves to an actual decoder. Coordinated proposals and full-text recovery controls
+are still required.

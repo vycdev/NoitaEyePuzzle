@@ -1,0 +1,61 @@
+{
+  "status": "PROGRESS_UNSOLVED",
+  "goal_status": "ACTIVE",
+  "previous_goal_turn": "PROGRESS",
+  "tree": {
+    "nodes": 136,
+    "routes": 7,
+    "scoped_exclusions": 46,
+    "entry_conditions": 135,
+    "revisit_gates": 67
+  },
+  "recency": {
+    "unfiltered_packing_W": 18,
+    "unfiltered_class_bound": 25,
+    "complete_partition_candidates_tested": 95367,
+    "eligible_counts": {
+      "1": 2,
+      "2": 7,
+      "3": 52
+    },
+    "eligible_candidate_count": 61,
+    "filtered_packing_W": 15,
+    "observed_class_upper_bound": 24,
+    "certificate": "An integral disjoint packing attains15; nonnegative label weights totaling15 cover every eligible small pool. Two implementations match all candidate verdicts; peer and root independently check the certificate.",
+    "closure": "Five original ABA merges only;78 forced components, no new equality from propagation.",
+    "attainability": false,
+    "scope": "Uniform depth-one fixed disjoint homophone pools, independent body resets, no hidden emissions/internal resets/opcodes. Reused first eight bodies,83 observed labels,914 events; markers omitted."
+  },
+  "decoder_gate": {
+    "status": "SYNTHETIC_ONLY",
+    "corrected_projection_vs_incremental_edits": 145200,
+    "independent_memory_simulator_cases": 29484,
+    "move_finding": "One-pool feasible initialization can be isolated under legal single-label reassignment; class-ID swaps there are no-ops. Supplied legal batch splits prove reachability only when target subsets are known.",
+    "recovery_claim": false
+  },
+  "rotor_gate": {
+    "status": "SYNTHETIC_ONLY",
+    "model": "c_i=pi^(i modT)(E(p_i));83-label permutation with order dividingT; shared injective E; body reset tophase0.",
+    "counterexample": "T27,pi order3,K2,two bodies yield three phase supports forming a triangle. Static shared-decoder-map coloring would falsely reject this valid output-side rotor.",
+    "limit": "No Eye key inference or new actual period screen. Previous valid phase-support exclusions remain unchanged."
+  },
+  "provenance": [
+    "Producer attempt05 maximum-L aggregation is mathematically invalid and withdrawn. Its complete candidate verdict digest, counts and equality closure match the independent literal scanner. Correct minimum-L aggregation is reconstructed from the root saved full family, not from an unavailable producer candidate-list output.",
+    "Producer initial top-level complement source snapshot is missing. Attempts02..05 have retained exact sources; only05 completed the accepted candidate census. The root scanner pins its executed source and control before input access.",
+    "Decoder evaluator v1 omitted adjacent equal labels and compared clauses against themselves; its plant did not reset as claimed. V2 includes empty gaps and uses a physical projection oracle; a separate memory-simulator review supplies29484 finite synthetic comparisons.",
+    "The rotor all-zero example did not disprove phase-graph coloring. The corrected T27 order3 two-body example produces a triangle for K2; original files and correction retained.",
+    "The old complement producer result did not save the full eligible pool family; its aggregate correction uses the explicitly pinned root catalog.",
+    "Independent mechanism review initially treated unavailable lane input as a global blocker; its correction retracts that interpretation and any provenance prerequisite for a finite mathematical model."
+  ],
+  "checks": {
+    "page_tests": "9 PASS",
+    "page_freshness": "PASS",
+    "rotor_control_replay": "PASS",
+    "original_archive": "PASS"
+  },
+  "archive_members": 109,
+  "archive_bytes": 1157120,
+  "plaintext_or_key": false,
+  "all_nine_mechanism": false,
+  "next": "Demonstrate discoverable coordinated recency-pool moves and complete known-text recovery before a constrained actual language search. Alternatively calibrate exact ciphertext-side rotor inference. Do not repeat the completed size1..3 census or treat invalid maximum-L aggregation as evidence."
+}

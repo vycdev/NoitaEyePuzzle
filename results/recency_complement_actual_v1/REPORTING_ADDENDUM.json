@@ -1,0 +1,77 @@
+{
+    "schema":  "recency-complement-reporting-addendum-v1",
+    "status":  "COMPLETE_WITH_WITHDRAWN_PRODUCER_L_AGGREGATION",
+    "attempt05_source":  "results/recency_complement_actual_v1/attempt_05/run.py",
+    "attempt05_source_sha256":  "850bd7f47cd35fc5fee75d57e429b45305fd87acc7317ee45b7ea4f9f91181fc",
+    "attempt05_result":  "results/recency_complement_actual_v1/attempt_05/result.json",
+    "attempt05_result_sha256":  "e4db27ffc1ad4538267cdfed7e048efc6cb104bd459e1eab83d9df4f1f37baf1",
+    "matched_independent_fields":  [
+                                       "95367 candidate verdict stream digest",
+                                       "original legal counts 3/10/77",
+                                       "eligible pool counts 2/7/52",
+                                       "419 return events",
+                                       "78 equality components",
+                                       "five merge witnesses",
+                                       "body manifest and input hash"
+                                   ],
+    "withdrawal":  {
+                       "status":  "WITHDRAWN_DO_NOT_USE",
+                       "max_L_formula":  "maximum eligible pool size per label, default 4",
+                       "histogram":  {
+                                         "3":  28,
+                                         "4":  55
+                                     },
+                       "reciprocal_sum":  "277/12",
+                       "reason":  "Invalid for the reciprocal cardinality upper bound: a valid partition may use a legal singleton even when larger eligible pools containing its label exist."
+                   },
+    "corrected_aggregation":  {
+                                  "source":  "results/recency_complement_actual_v1/aggregation_review_v1/result.json",
+                                  "receipt_sha256":  "3e4dd9134a6982ec5123be50eb0576eb96c3f1d113b28e65a504d52333f3a0ae",
+                                  "result_sha256":  "fc01f31bc892168643207c1196f9bc6257c630d048076a6e97ce0d641649385b",
+                                  "method":  "minimum eligible pool size containing label; default 4 when absent, computed from saved independent eligible pool lists only",
+                                  "histogram":  {
+                                                    "1":  2,
+                                                    "2":  7,
+                                                    "3":  19,
+                                                    "4":  55
+                                                },
+                                  "floor_bound":  25,
+                                  "sum_reciprocal":  "307/12",
+                                  "actual_input_read":  false,
+                                  "source_sha256":  "59bcf9c0e9b814e93d04bce44ad4332a89462e091eac2fa8c3dadab8b7faa564"
+                              },
+    "separate_bound":  "The L reciprocal bound is K\u003c=25. The independently certified weighted-packing bound is K\u003c=24; do not combine or conflate these.",
+    "attempt_source_inventory":  [
+                                     {
+                                         "attempt":  "top_level initial attempt",
+                                         "marker_sha256":  "81781d2eeec51408cc893e88f7c13de2d72363a7d2f433af090426c281452401",
+                                         "note":  "run.py was edited after STARTED; exact original source is missing/unreproducible",
+                                         "exact_source_retained":  false,
+                                         "retained_source_sha256":  "6eabef668f2c445f36be663f927b756d6396e9900d81778ac86fe23fcca0d01e"
+                                     },
+                                     {
+                                         "attempt":  "attempt_02",
+                                         "source_sha256":  "48a3b5a146067acbdd41952199faddc2b13117fa716cdd0a401d324a5eb2065d",
+                                         "note":  "actual parser failure; source retained",
+                                         "exact_source_retained":  true
+                                     },
+                                     {
+                                         "attempt":  "attempt_03",
+                                         "source_sha256":  "01226b455119e6ace991cfaba2f1566e204e85fdf112a0a7c3b979ddaefe56e6",
+                                         "note":  "synthetic indentation failure; source retained",
+                                         "exact_source_retained":  true
+                                     },
+                                     {
+                                         "attempt":  "attempt_04",
+                                         "source_sha256":  "0869684c9d974082ec68fe7094cd2c4ae094fa9de27308ac1abb97ee14781b89",
+                                         "note":  "completed; maximum-L aggregation withdrawn",
+                                         "exact_source_retained":  true
+                                     },
+                                     {
+                                         "attempt":  "attempt_05",
+                                         "source_sha256":  "850bd7f47cd35fc5fee75d57e429b45305fd87acc7317ee45b7ea4f9f91181fc",
+                                         "note":  "completed; candidate/census/closure match independent root; maximum-L aggregation withdrawn",
+                                         "exact_source_retained":  true
+                                     }
+                                 ]
+}

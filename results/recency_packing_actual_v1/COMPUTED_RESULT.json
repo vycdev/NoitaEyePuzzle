@@ -1,0 +1,87 @@
+{
+  "schema": "recency-packing-actual-result-v1",
+  "status": "COMPLETE",
+  "catalog_path": "results/recency_small_pool_root_v1/actual/result.json",
+  "catalog_sha256": "3d8986299c0adc5ec6196b04dba0b2566723aa44728dd27ccc5a1b1909d93576",
+  "catalog_tested": 95367,
+  "universe_size": 83,
+  "legal_pool_counts": {
+    "1": 3,
+    "2": 10,
+    "3": 77
+  },
+  "solver": "exact memoized bitmask DP, lowest remaining label branch, omit or select a compatible legal pool",
+  "state_cap": 250000,
+  "states_entered": 234066,
+  "runtime_seconds": 0.189072,
+  "process_cap_seconds": 55,
+  "source_sha256": "00fa8084e3dd2bf2a2fb8dc8f95855b38346295f81cc93cd3185f4f23542379e",
+  "max_W": 18,
+  "witness_disjoint_packing": [
+    {
+      "pool": [
+        0
+      ],
+      "weight": 3
+    },
+    {
+      "pool": [
+        3,
+        16,
+        56
+      ],
+      "weight": 1
+    },
+    {
+      "pool": [
+        7,
+        65
+      ],
+      "weight": 2
+    },
+    {
+      "pool": [
+        8,
+        14,
+        81
+      ],
+      "weight": 1
+    },
+    {
+      "pool": [
+        15,
+        70
+      ],
+      "weight": 2
+    },
+    {
+      "pool": [
+        27
+      ],
+      "weight": 3
+    },
+    {
+      "pool": [
+        31,
+        33,
+        69
+      ],
+      "weight": 1
+    },
+    {
+      "pool": [
+        53,
+        82
+      ],
+      "weight": 2
+    },
+    {
+      "pool": [
+        76
+      ],
+      "weight": 3
+    }
+  ],
+  "necessary_K_bound": 25,
+  "attainability_claim": false
+}

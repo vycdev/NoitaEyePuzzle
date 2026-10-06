@@ -1,0 +1,48 @@
+{
+  "schema": "recency-decoder-controls-v2",
+  "scope": "synthetic-only",
+  "executed_source": "recency_decoder_gate_v2.py",
+  "executed_source_sha256": "fbcf755abce7221e8090fae9520e8f0fd82efa20b33bc2cf5bbc46c39875c6c6",
+  "semantics": "All consecutive within-body same-label returns, including adjacent AA, require an interior label in endpoint class; empty interior is unsatisfiable. Independent oracle checks per-body class projections for adjacent equal ciphertext labels.",
+  "exhaustive": {
+    "word_alphabet_size": 3,
+    "max_word_length": 7,
+    "words": 3279,
+    "binary_maps_per_word": 8,
+    "assignments": 26232,
+    "single_label_edits": 145200,
+    "adjacent_AA_same_body": "rejected_for_both_keys",
+    "A_then_A_in_separate_bodies": "accepted",
+    "oracle": "per-body class projections; adjacent equal cipher labels reject",
+    "clause_oracle_agreement": "pass"
+  },
+  "plant": {
+    "seed": 914083,
+    "body_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ],
+    "events": 914,
+    "observed_labels": 83,
+    "pool_count": 21,
+    "independent_body_phase_resets": true,
+    "gap_constraints_including_adjacent": 304,
+    "physical_plant_key": "accepted",
+    "scrambled_key": "rejected",
+    "incremental_edits_oracle_checked": 154,
+    "source": "generated synthetic events only"
+  },
+  "interpretation": "Synthetic evaluator matches an independent physical projection oracle; it does not decode or validate the rule on actual ciphertext.",
+  "limits": [
+    "No game ciphertext, raw snapshot, private fixture, Eye target, ninth body, or language corpus was read.",
+    "Synthetic plant is evaluator control only; it supplies no actual-key or prevalence evidence.",
+    "No expensive search or annealer was run.",
+    "Earlier v1 controls are invalid as physical validation: gap extraction omitted adjacent AA and the purported literal comparator repeated the same clause expression."
+  ]
+}

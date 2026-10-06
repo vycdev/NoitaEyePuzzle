@@ -30,14 +30,25 @@ conditions. They select a hypothesis for testing rather than assert that its
 parent passed; remaining children explicitly request testing their additional
 rule. This distinction also permits mechanisms that combine several routes.
 
-The latest [complete small-pool census](../results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json)
-narrows the depth-one recency branch to at most **26 observed plaintext
+The latest [complete-partition review](../results/partition_rotor_checkpoint_v1/REVIEW_RESULT.json)
+narrows the depth-one recency branch to at most **24 observed plaintext
 classes**. Independent implementations agree on all 95,367 candidate pools
-of sizes one through three. This is a necessary bound on used classes under
-the stated fixed-pool/no-internal-reset model, not a language identification
-or a feasible 26-class key. The corresponding tree child states the exact
-assumptions and what would permit revisiting them. A weighted packing
-refinement has synthetic controls only and remains a separate gate.
+of sizes one through three. A valid partition block must leave a legal
+complement; the remaining 61 candidates have exact packing weight 15,
+certified by matching lower and upper witnesses. This is a necessary bound on
+used classes, not a language identification or a feasible 24-class key.
+The invalid producer maximum-size summary is preserved with a withdrawal;
+the independent verdict census and certificate support the published bound.
+
+The [decoder gate](../results/decoder_gate_review_v1/review.json) also checks
+the search strategy. Corrected physical constraints are necessary, but feasible
+single-label moves can trap a one-pool start. Known batch splits prove abstract
+connectivity; discovering them and recovering complete text remain open.
+The [rotor correction](../results/periodic_rotor_gate_v3/RECEIPT.md) supplies a
+separate model distinction: a valid two-symbol rotating-output encoder can
+create a triangle in the aggregate phase-support graph. A static decoder-map
+coloring test therefore cannot reject that encoder. This synthetic counterexample
+does not reopen periods already excluded by their valid support bounds.
 
 In parallel, [observable-key controls](../results/observable_reset_gate_v1/result.json)
 correct the interpretation of the natural-text register calibration. Unused

@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-06T18:57:42.108276+00:00",
+  "source": {
+    "path": "scripts/recency_complement_audit.py",
+    "sha256": "2f9dc57b9cc4debc7e72414ccbb1ffb01fd3e1a81d4e29bf1c19df6dec0ca851"
+  },
+  "control": {
+    "path": "results/recency_complement_root_v1/controls/result.json",
+    "sha256": "93c6562b79a52626ba955f7971cde405811c8286e6a04b67545a0ed4c10bfca5"
+  },
+  "brief": {
+    "path": "scratch/luna_breadth_brief_v3.md",
+    "sha256": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806"
+  },
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "menu": {
+    "labels": 83,
+    "sizes": [
+      1,
+      2,
+      3
+    ],
+    "candidates": 95367,
+    "cap_seconds": 55,
+    "record": "bytes([size,*subset,int(legalS),int(legalS and legalComplement)])",
+    "order": "size then lexicographic subset",
+    "forced_equality": "least fixed point of monochromatic return-gap unions"
+  },
+  "scope": "Reused first eight bodies; markers omitted; no private/raw/ninth input."
+}

@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-06T18:47:42.018176+00:00",
+  "source": {
+    "path": "scripts/recency_packing_dual_audit.py",
+    "sha256": "a76547fb499684e42b8598e65d211d0d30f0ff6e222236913ac58f2470d64bfd"
+  },
+  "control": {
+    "path": "results/recency_packing_dual_v1/controls/result.json",
+    "sha256": "43b9cc2be026e072661fa0e5e4de22116d62bc8bd3ddad6b14558426073e1d5e"
+  },
+  "catalog_review": {
+    "path": "results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json",
+    "sha256": "0b628c12ae146e5568750a51b08bb8b2a5eaa4d94aa4741961a706d425de067b"
+  },
+  "catalog": {
+    "path": "results/recency_small_pool_root_v1/actual/result.json",
+    "sha256": "3d8986299c0adc5ec6196b04dba0b2566723aa44728dd27ccc5a1b1909d93576"
+  },
+  "menu": {
+    "n": 83,
+    "pool_sizes": [
+      1,
+      2,
+      3
+    ],
+    "complete_catalog_counts": [
+      3,
+      10,
+      77
+    ],
+    "weights": "4-size",
+    "cap_seconds": 55,
+    "pivot_cap": 4096,
+    "bound": "K <= floor((83 + certified dual sum)/4)"
+  },
+  "scope": "Saved first-eight-derived catalog only; no raw Eye or private/ninth input."
+}

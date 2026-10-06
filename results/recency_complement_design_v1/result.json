@@ -1,0 +1,113 @@
+{
+  "status": "PASS_SYNTHETIC_COMPLEMENT_AND_EQUALITY_CONTROLS",
+  "actual_data_read": false,
+  "single_body_words_tested": 5704,
+  "subset_complement_equivalence_checks": 150008,
+  "legal_pool_cases": 86486,
+  "two_reset_body_partition_cases": 1382313,
+  "legal_partitions_checked": 470877,
+  "legal_S_illegal_complement_counterexample": {
+    "alphabet": [
+      0,
+      1,
+      2
+    ],
+    "body": [
+      0,
+      1,
+      0
+    ],
+    "S": [
+      1
+    ],
+    "complement": [
+      0,
+      2
+    ]
+  },
+  "fixed83_partition_control": {
+    "labels": 83,
+    "partition_sizes": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "bodies": "forward and reverse; independent resets",
+    "all_blocks_and_complements_legal": true
+  },
+  "forced_equality": {
+    "rule": "if every interior label between two equal occurrences belongs to one forced-equivalence component, merge the repeated label into that component; iterate to fixed point",
+    "ABA_control_components": [
+      [
+        0,
+        1
+      ]
+    ],
+    "no_ABA_control_components": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "sound_partition_checks": 45007,
+    "propagation_control_components": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "propagation_control_merge_log": [
+      [
+        1,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        0,
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    ],
+    "propagation_control_partition_checks": 2
+  },
+  "runtime_seconds": 8.744839
+}

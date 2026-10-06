@@ -1,0 +1,46 @@
+{
+  "schema": "recency-decoder-controls-v1",
+  "scope": "synthetic-only",
+  "rule": "Each within-body consecutive A...A return requires an interior label in A's mapped class; bodies reset independently.",
+  "exhaustive": {
+    "words": 3279,
+    "assignments": 26232,
+    "single_label_edits": 145200,
+    "alphabet_labels": 3,
+    "map_classes": 2,
+    "max_word_length": 7,
+    "status": "pass"
+  },
+  "plant": {
+    "seed": 914083,
+    "bodies": 8,
+    "body_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ],
+    "events": 914,
+    "labels": 83,
+    "pool_count": 21,
+    "independent_body_phase_resets": true,
+    "gap_constraints": 304,
+    "incremental_index_entries": 15019,
+    "valid_key_status": "pass",
+    "invalid_key_status": "rejected",
+    "first_changed_label": 82,
+    "wrong_key_distinct_classes": 21,
+    "all_clause_literal_incremental_agreement": true,
+    "source": "synthetic generated events only"
+  },
+  "interpretation": "This is a hard feasibility gate for the fixed-pool depth-one model. It is stronger than a language score because an illegal key is rejected independent of n-gram likelihood. Passing does not identify plaintext or validate the model against external evidence.",
+  "limits": [
+    "No game ciphertext, raw snapshot, private fixture, Eye target, ninth body, or language corpus was read.",
+    "Synthetic plant checks evaluator correctness and discrimination only, not prevalence or decoding efficacy.",
+    "No expensive search/annealer was run."
+  ]
+}

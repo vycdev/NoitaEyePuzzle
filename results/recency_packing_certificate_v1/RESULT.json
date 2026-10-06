@@ -1,0 +1,31 @@
+{
+  "status": "PASS_MATCHING_INTEGER_WITNESS_AND_DUAL_CERTIFICATE",
+  "catalog_sha256": "3d8986299c0adc5ec6196b04dba0b2566723aa44728dd27ccc5a1b1909d93576",
+  "candidate_count": 90,
+  "positive_weights": {
+    "0": "3",
+    "3": "1",
+    "7": "1",
+    "8": "1",
+    "15": "1",
+    "27": "3",
+    "31": "1",
+    "53": "1",
+    "65": "1",
+    "70": "1",
+    "76": "3",
+    "82": "1"
+  },
+  "dual_sum": "18",
+  "packing_weight": 18,
+  "exact_integer_W": 18,
+  "observed_class_upper_bound": 25,
+  "proof": "Each legal small pool S receives dual weight at least4-|S|. Disjoint pools cannot reuse a label weight, so every packing has weight<=18. The explicit disjoint packing attains18. For a full legal observed partition, K<=floor((83+W)/4)=25.",
+  "all_large_pools_checked": false,
+  "full_25_class_partition_constructed": false,
+  "plaintext_or_key": false,
+  "provenance": [
+    "DP STARTED pins the reference control kernel but not its executed derivative; completion pins that derivative afterward. The root LP trial pins its executed source and controls before catalog access. The checked matching witness and dual inequalities establish the exact optimum independently of either optimizer search history.",
+    "DP result records its elapsed time before witness reconstruction; root checks every reconstructed witness pool directly. Invalid/empty marker attempts are preserved."
+  ]
+}

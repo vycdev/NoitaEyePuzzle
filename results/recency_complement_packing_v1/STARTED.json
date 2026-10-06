@@ -1,0 +1,31 @@
+{
+  "source": {
+    "path": "results/recency_complement_packing_v1/run.py",
+    "sha256": "e09c9b6308b8000b3428a3bf4b8eccba7427f859832ef9d4963132e81709ca39"
+  },
+  "lp_source": {
+    "path": "scripts/recency_packing_dual_audit.py",
+    "sha256": "a76547fb499684e42b8598e65d211d0d30f0ff6e222236913ac58f2470d64bfd"
+  },
+  "lp_controls": {
+    "path": "results/recency_packing_dual_v1/controls/result.json",
+    "sha256": "43b9cc2be026e072661fa0e5e4de22116d62bc8bd3ddad6b14558426073e1d5e"
+  },
+  "catalog_completion": {
+    "path": "results/recency_complement_root_v1/actual/COMPLETION.json",
+    "sha256": "aa68370b599be42f8f146ff53673547bf42009c21421dcc335ba19452d841533"
+  },
+  "catalog": {
+    "path": "results/recency_complement_root_v1/actual/result.json",
+    "sha256": "047959c26b6c998563300ead4541ad7cd09069505b6936ebf6acd9e3b7623d87"
+  },
+  "menu": {
+    "labels": 83,
+    "candidate_family": "every catalog eligible_pools size1..3",
+    "weight": "4-size",
+    "cap_seconds": 55,
+    "pivot_cap": 4096,
+    "certificate": "nonnegative label weights cover every eligible small pool; exact rational arithmetic",
+    "integer_optimum": "claim only if an integer packing attains the dual upper bound"
+  }
+}

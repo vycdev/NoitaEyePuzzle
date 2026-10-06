@@ -1,0 +1,96 @@
+{
+  "schema": "recency-decoder-moves-v1",
+  "scope": "synthetic-only",
+  "rule": "Depth-one consecutive same-label returns require an interior member in the endpoint's class; bodies reset independently.",
+  "counterexample": {
+    "labels": 4,
+    "bodies": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        2
+      ]
+    ],
+    "constraints": [
+      {
+        "body": 0,
+        "start": 0,
+        "end": 2,
+        "endpoint": 0,
+        "interior": [
+          1
+        ]
+      },
+      {
+        "body": 1,
+        "start": 0,
+        "end": 2,
+        "endpoint": 2,
+        "interior": [
+          3
+        ]
+      }
+    ],
+    "one_pool_partition": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "valid_multiclass_partition": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "legal_partition_count": 2,
+    "single_label_component_size": 1,
+    "single_label_graph_total_legal_states": 2,
+    "single_label_target_reachable": false,
+    "single_label_one_pool_degree": 0
+  },
+  "batch_control": {
+    "constructed_path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    "path_states_all_legal": true,
+    "batch_component_size": 2,
+    "batch_target_reachable": true,
+    "all_legal_partitions_reachable_in_this_fixture": true
+  },
+  "proof_scope": "Merging legal classes preserves every equality clause. Any legal partition is reached from one pool by successively splitting each target block into a fresh class; each intermediate is a coarsening of the target, hence legal. This proves connectivity for batch moves over the abstract legal-partition graph, not that a language-guided solver can discover the target splits.",
+  "limits": [
+    "Synthetic words only; no game data, private fixture, target snapshot, ninth body, or language corpus read.",
+    "This validates move topology and batch split legality; no full search or candidate decoding was run.",
+    "Single-label source moves mean relocating one label to an existing class or a new singleton; label swaps are not included in that graph.",
+    "Batch move assumes the proposed split subset is supplied; it does not solve the combinatorial split-discovery problem."
+  ]
+}

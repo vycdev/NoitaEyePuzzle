@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE_INDEPENDENT_SAVED_CERTIFICATE_AUDIT",
+  "input_pins": {
+    "catalog": {
+      "path": "results/recency_complement_root_v1/actual/result.json",
+      "sha256": "047959c26b6c998563300ead4541ad7cd09069505b6936ebf6acd9e3b7623d87"
+    },
+    "packing": {
+      "path": "results/recency_complement_packing_v1/RESULT.json",
+      "sha256": "9af6279e5322955bb15e5191697f99260ae476ff7dd17f0889cb2b999bfb7be9"
+    }
+  },
+  "catalog": {
+    "status": "COMPLETE",
+    "tested": 95367,
+    "eligible_counts": {
+      "1": 2,
+      "2": 7,
+      "3": 52
+    },
+    "eligible_candidate_count": 61
+  },
+  "lp": {
+    "status": "COMPLETE_EXACT_CERTIFICATE",
+    "candidate_count": 61,
+    "pool_order_matches_full_eligible_family": true,
+    "candidate_coverage": "all 61 eligible pools checked",
+    "dual": {
+      "length": 83,
+      "all_nonnegative_integers": true,
+      "sum": 15,
+      "candidate_inequalities_checked": 61,
+      "minimum_slack": 0
+    },
+    "primal": {
+      "entries": 61,
+      "integral_binary": true,
+      "selected_sets": 8,
+      "selected_subsets_catalog_eligible": true,
+      "selected_subsets_pairwise_disjoint": true,
+      "packing_weight": 15
+    },
+    "exact_integer_W": 15
+  },
+  "bound": {
+    "formula": "floor((83 + W)/4)",
+    "W": 15,
+    "result": 24
+  },
+  "limits": [
+    "Audit covers saved certificate consistency only; the eligible-catalog result's own correctness is assumed/pinned, not independently recounted from raw data here.",
+    "The bound does not establish a full 24-class partition or attainability.",
+    "No raw ciphertext, actual Eye input, private fixture, or ninth message was read."
+  ]
+}

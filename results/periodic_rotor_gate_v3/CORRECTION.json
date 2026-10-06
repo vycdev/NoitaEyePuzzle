@@ -1,0 +1,7 @@
+﻿{
+  "date": "2026-10-06",
+  "corrects": "results/periodic_rotor_gate_v2/DESIGN.md, section 'Structural test of the old coloring idea'",
+  "preserved_example": "The prior E=(0,1), order-2 swap example emits 0000 for ABAB. It remains a valid rotor illustration, but its phase-cooccurrence graph is edgeless and two-colorable; it does not demonstrate failure of the coloring relaxation.",
+  "new_witness": "See triangle_control.py and RECEIPT.md. With K=2, E(A)=0,E(B)=1, an order-three cycle (0 1 2) fixing 80 labels, and T=27, two independently phase-zero-reset bodies A^27 and B^27 yield phase supports {0,1}, {1,2}, {2,0}. The union conflict graph is a triangle and needs three colors despite the valid two-symbol encoder.",
+  "scope": "Synthetic model/control only; no actual input accessed. This establishes that the shared-base-map phase-cooccurrence coloring test is unsound as a general rejection test for this ciphertext-side rotor family; it does not identify the Eye mechanism or provide a key."
+}

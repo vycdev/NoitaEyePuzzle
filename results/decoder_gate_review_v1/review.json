@@ -1,0 +1,76 @@
+{
+  "schema": "decoder-gate-independent-review-v1",
+  "scope": "finite synthetic audit only; no full corpus, actual snapshot, private fixture, or protocol input read",
+  "sources_hashed": {
+    "results/recency_decoder_controls_v2/recency_decoder_gate_v2.py": "fbcf755abce7221e8090fae9520e8f0fd82efa20b33bc2cf5bbc46c39875c6c6",
+    "results/recency_decoder_controls_v2/result.json": "4aebc1f60dbea8266f77742005650094a478c6e677b850d51322c7daca516e02",
+    "results/recency_decoder_controls_v2/README.md": "36d26f5425822e769bd8164dfee03ea5e48ca2ad401e769303be01b986f63148",
+    "results/recency_decoder_moves_v1/recency_decoder_moves.py": "764dc14d43c561441e940ac8a833f8b98d9a1cce08750faa76c9823abde4d2fc",
+    "results/recency_decoder_moves_v1/attempt_04/result.json": "b4294754ffdba8347e095da61e6972c6d84092984d67e50a7c1b7b69d59a3ea0",
+    "results/recency_decoder_moves_v1/README.md": "4f7a1ade1ccc377f7bb84af728144ac17967204228b354557865c864b2bd7661"
+  },
+  "v2_source_pin_matches_result": true,
+  "v2_controls": {
+    "review": "Source includes every consecutive same-label return, including empty interior; physical oracle groups per-body by mapped class and rejects adjacent equal cipher labels.",
+    "independent_last_class_memory_cases": 29484,
+    "case_spec": "all words lengths 1..6 over 3 labels crossed with all 3^3 maps from labels to 3 classes",
+    "evaluator_equals_physical_simulator": true,
+    "per_body_phase_reset": "verified: [0],[0] passes with reset; [0,0] fails as a single body",
+    "plant_cursor_reset": "source initializes cursors inside body loop; result reports independent_body_phase_resets=true",
+    "markers": "No run-start marker or private-input receipt exists in the inspected v2 directory; source/result are synthetic-only and the result pins the executed source hash."
+  },
+  "moves_attempt04": {
+    "four_label_bodies": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        3,
+        2
+      ]
+    ],
+    "one_pool_legal": true,
+    "valid_target_partition": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "forced_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "single_label_reassignment_neighbors_from_one_pool": 0,
+    "pairwise_class_id_swap_outputs": [
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    ],
+    "batch_split_true_pairs_legal": true,
+    "result_source_consistent": true,
+    "scope_correction": "The n<=6 result enumerates partitions for its deterministic selected bodies, not every possible body family/pairing."
+  },
+  "findings": [
+    "No defect found in the corrected v2 clause evaluator, physical projection oracle, source pin, or per-body reset behavior under the requested synthetic scope.",
+    "The v1 move counterexample is valid for the displayed fixture; the result must remain scoped to the selected synthetic body family, not all possible ciphertext bodies.",
+    "No actual-data inference follows from this audit."
+  ]
+}

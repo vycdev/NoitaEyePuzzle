@@ -20,11 +20,21 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [independent review](results/recency_cardinality_checkpoint_v1/REVIEW_RESULT.json)
-strengthens the depth-one recency constraint to at most **26 observed plaintext
+The latest [independent review](results/partition_rotor_checkpoint_v1/REVIEW_RESULT.json)
+strengthens the depth-one recency constraint to at most **24 observed plaintext
 classes**. Both implementations agree on every one of 95,367 candidate pools
-of sizes one through three. This bounds characters actually used in these
-messages, not a language's entire alphabet; it supplies no plaintext or key.
+of sizes one through three. Requiring a legal complement leaves 61 candidates;
+a disjoint packing and exact upper certificate agree. This bounds characters
+actually used in these messages, not a language's entire alphabet; it supplies
+no plaintext or key. The earlier producer's invalid maximum-size summary is
+withdrawn; the independently checked candidate census supports the new bound.
+
+The decoder controls also expose a search trap: a valid one-pool key can have
+no legal single-label moves toward a valid multi-pool key. Coordinated moves
+must be demonstrated before running that constrained text search. A separate
+rotor control shows why a decoder-side coloring condition cannot be transferred
+to the standard rotating-output model. Both remain solver gates in the tree.
+
 A separate [known-key calibration](results/observable_reset_replay_v1/COMPLETION.json)
 now saves and exactly replays both fixed English and Finnish targets. Their
 22 and 19 used identities show why unused key entries cannot be a recovery
