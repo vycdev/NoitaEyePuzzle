@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case_id": "case_01",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "reference_path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "reference_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "normalized_length": 643025,
+      "training_end_exclusive": 385815,
+      "training_sha256": "2f86093952544d9fe128af707600fd4fab5a1fe82e86ee0524158cad2418bbba",
+      "training_quad_windows": 385812,
+      "observed_quad_types": 33329,
+      "weights_file": "case_01.weights.txt",
+      "weights_sha256": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730",
+      "weights_count": 456976,
+      "cipher_events": 914
+    },
+    {
+      "case_id": "case_02",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6",
+      "reference_path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "reference_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "normalized_length": 452976,
+      "training_end_exclusive": 271785,
+      "training_sha256": "9ea41a6e2c4bf8174f6ae7babd8177a2c25685d7a4cc7939f6c1fa998d7b5629",
+      "training_quad_windows": 271782,
+      "observed_quad_types": 22309,
+      "weights_file": "case_02.weights.txt",
+      "weights_sha256": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2",
+      "weights_count": 707281,
+      "cipher_events": 914
+    }
+  ],
+  "fixture_sha256": "9af956e5397cad3e852121422a728ddf79d5f05a50160fab0149aca129e38801",
+  "training_only_first60percent": true,
+  "target_known_answers_read": false
+}

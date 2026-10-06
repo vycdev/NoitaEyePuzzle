@@ -1,0 +1,72 @@
+{
+  "status": "PASS_PROGRESS_UNSOLVED",
+  "previous_goal_turn": "PROGRESS",
+  "recovery": [
+    {
+      "case_id": "case_01",
+      "constrained_characters": 131,
+      "constrained_key_entries": 10,
+      "baseline_characters": 912,
+      "baseline_key_entries": 82,
+      "baseline_wrong_key_score_advantage": 0.9838507169474724,
+      "constrained_score_gap_to_true_key": 2029.937058132171
+    },
+    {
+      "case_id": "case_02",
+      "constrained_characters": 191,
+      "constrained_key_entries": 14,
+      "baseline_characters": 913,
+      "baseline_key_entries": 82,
+      "baseline_wrong_key_score_advantage": 0.6448259924422928,
+      "constrained_score_gap_to_true_key": 1799.8199320180352
+    }
+  ],
+  "selection_frozen_and_unchanged": true,
+  "all_six_maps_physically_valid_and_independent_objectives_match": true,
+  "full_recovery_gate": "FAILED_FOR_BOTH_SELECTED_METHODS",
+  "interpretation": "The greedy legal-only search is far below an available correct-key score. Separately, a larger-budget existing solver finds legal wrong maps above the true-key score, so the unchanged objective cannot prefer the correct keys over those counterexamples.",
+  "budget_limit": "Different proposal budgets:150000constrained versus2400000baseline perlanguage; not an equal-cost comparison.",
+  "offset_decision": "Stop pair-only top4body-offset screen after synthetic discrimination failure; no Eye run.",
+  "provenance": [
+    "Solver inputs contain only sanitized ciphertext and weights trained on first60%of normalized reference sources. All8constructed cipher bodies are fitted; no withheld-body claim.",
+    "Native solver v1 is frozen for all6trials. Later accounting repair attempt02 is controls-only and was not substituted into this trial.",
+    "Initial independent legality evaluator wrongly tested plaintext adjacency; preservedv1 is invalid. Correctedv2 uses class-specific ciphertext memory and passes29484oracle cases.",
+    "Public research pages contain derived all-nine facts and report no complete decoder; those summaries are not an untouched validation set. No raw ninth was read."
+  ],
+  "new_eye_input_access": false,
+  "eye_plaintext_or_key": false,
+  "all_nine_decoder": false,
+  "next": "Define better exploration plus a text objective/candidate-uncertainty rule that can distinguish rare-symbol errors. Freeze fresh controls before reading their known answers. Do not rerun the unchanged greedy menu or weak offset screen.",
+  "goal_status": "ACTIVE",
+  "post_selection_truth_review": {
+    "status": "PASS",
+    "independent_accuracy_rows": 8,
+    "result_sha256": "04188b355401b1f3629c95a0b662f744eb30dff78823dfdd02f78144b7b550fe",
+    "all_source_and_input_pins_match": true,
+    "unchanged_selection": true,
+    "baseline_wrong_key_score_advantages": [
+      0.9838507169483819,
+      0.6448259924422928
+    ],
+    "provenance": [
+      "The first truth-audit attempt failed on a case_id schema assumption. Its exact pinned source is preserved; the separate v2 audit completed.",
+      "Peer audit pins were saved before truth JSON parsing; they hash the public truth file beforehand. This is a post-selection audit, not a blind experiment. Root solver selection and baseline runs were already frozen before known-answer evaluation."
+    ],
+    "new_eye_input_access": false
+  },
+  "tree": {
+    "nodes": 143,
+    "routes": 7,
+    "scoped_exclusions": 47,
+    "entry_conditions": 142,
+    "revisit_gates": 70
+  },
+  "checks": {
+    "page_tests": "9PASS",
+    "page_freshness": "PASS",
+    "review": "PASS",
+    "original_archive": "PASS"
+  },
+  "archive_members": 78,
+  "archive_bytes": 6277120
+}

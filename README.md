@@ -20,7 +20,18 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [independent review](results/clocked_split_checkpoint_v1/REVIEW_RESULT.json)
+The latest [recovery trial](results/recency_language_trial_v1/EVALUATION_RESULT.json)
+finds that legal pool splits alone do not produce a working text decoder.
+Six fixed constrained searches pass independent physics and score checks, but
+their selected English/Finnish outputs recover only **131/914 and 191/914**
+constructed characters. An established solver with a larger fixed budget
+recovers **912/914 and 913/914**, with one wrong key entry in each. Both wrong
+maps are physically legal and score above the true keys. This exposes a text
+objective problem as well as a search problem; exact recovery is not achieved.
+The tree records the failed gate and the changes required before repeating it.
+No new Eye-data run or Eye plaintext is claimed.
+
+The preceding [independent review](results/clocked_split_checkpoint_v1/REVIEW_RESULT.json)
 requires at least **37 code symbols** for a shared 83-position output wheel
 that advances once per symbol and resets to the same phase in every body.
 Independent implementations agree on all selected occurrence sets and the
@@ -30,8 +41,8 @@ fewer code symbols; it does not exclude every rotor or identify a language.
 A corrected constraint solver also discovers legal coordinated pool splits,
 escaping the previous single-label move trap on constructed examples. Fixed
 English and Finnish fixtures now replay every character and use all 83 labels.
-These are solver and encoder controls: **unknown-text recovery is still
-untested** for the new constrained solver. The tree links the accepted runs,
+The new full-text trial above now tests that constrained solver and fails its
+exact-recovery gate. The tree links the accepted runs,
 preserved corrections, sanitized solver input and next recovery gate.
 
 The preceding [independent review](results/partition_rotor_checkpoint_v1/REVIEW_RESULT.json)

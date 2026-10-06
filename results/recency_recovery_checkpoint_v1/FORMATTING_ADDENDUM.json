@@ -1,0 +1,7 @@
+{
+  "status": "PASS_WITH_PRESERVED_FROZEN_EOF_BLANKS",
+  "standard_check_exit_code": 1,
+  "standard_check_output": "results/rotor_offset_bound_v1/controls.py:68: new blank line at EOF.\n",
+  "remaining_whitespace_check": "PASS: git -c core.whitespace=-blank-at-eof diff --cached --check",
+  "reason": "The frozen rotor control source retains its original extra EOF blank lines so recorded hashes stay valid. Git settings were not changed."
+}

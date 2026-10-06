@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-06T19:45:45.285345+00:00",
+  "pins": {
+    "results/recency_language_trial_v1/baseline.py": "bbf2e298d7e3c1fdc11533ca727ac17fad21bf31560aa7997288e6bd2e2071ea",
+    "scripts/homophonic_anneal.cpp": "24834858b28b7e078175e46c03eee5c897c2a2314ffd25c2f24c9ea8874ec5d7",
+    "results/recency_language_trial_v1/baseline.exe": "eed4e28bc700b5259a11001ce7dc3e9598a91e781da10eb621fd6c7dd0308fc2",
+    "results/recency_language_trial_v1/MODELS.json": "2481a20b8fd5e12d2a14c412ea0175a3ebd1cc94710454823980a98cfe5843b1",
+    "results/recency_language_trial_v1/case_01.weights.txt": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730",
+    "results/recency_language_trial_v1/case_02.weights.txt": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2"
+  },
+  "fixture_sha256": "9af956e5397cad3e852121422a728ddf79d5f05a50160fab0149aca129e38801",
+  "seeds": {
+    "case_01": 10061001,
+    "case_02": 10061101
+  },
+  "restarts": 12,
+  "proposals_per_restart": 200000,
+  "temperature": [
+    20,
+    0.05
+  ],
+  "swap_probability": 0.2,
+  "body_split": "8 fitted,0 withheld",
+  "process_seconds": 55,
+  "selection": "The old kernel chooses its best fitting objective over12restarts; known answers remain unopened until these two fixed runs finish.",
+  "reason": "Diagnose search capability on the same fixed fixtures using the established unconstrained optimizer.",
+  "limits": "Different move rules and a larger proposal budget; not a fair speed comparison. No new Eye trial, no physically constrained acceptance, no objective tuning after truth."
+}

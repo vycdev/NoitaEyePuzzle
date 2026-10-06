@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "result": {
+    "schema": "recency-text-native-controls-v1",
+    "synthetic_binary_assignments_checked": 9252,
+    "dpll_cases": 3660,
+    "opposite_anchor_cases": 3406,
+    "native_legality_vs_eventwise_memory": "pass",
+    "return_gap_cnf_vs_physical_projection": "pass",
+    "dpll_vs_bruteforce": "pass",
+    "global_cap": "pass",
+    "objective_vs_manual": "pass",
+    "body_reset_and_nondouble_controls": "pass"
+  },
+  "scope": "Root replay of native harness before natural-text trial; this is a post-execution control receipt, not a preregistration.",
+  "solver_source_sha256": "e5285440d1261eebce788528b1f3b1968ec60309582921a23060c8033f8dedf9",
+  "solver_binary_sha256": "54b051db38e08422467667213939a5a94b8a6f45d33de40676cf879cba3d4917",
+  "harness_source_sha256": "fbe8f8a3e6f7644ee5807b56c5d912302747b4c2107b2115494cbcb278125254",
+  "harness_binary_sha256": "460f9acfc61997ff7134b5504931903428755aa2ebcfbbdad99aaca9b61b0722",
+  "limits": [
+    "The initial anchor loop can count several cap encounters as dpll_unknown without starting new searches; this does not exceed the global node budget.",
+    "After exhaustion, later split proposals can invoke a zero-node DPLL call that immediately returns UNKNOWN. They do no further DPLL search.",
+    "Native input extractions do not robustly handle malformed input. The frozen root wrapper supplies validated complete input."
+  ]
+}

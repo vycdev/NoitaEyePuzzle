@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Six fixed constrained searches produce legal maps but fail complete natural-text recovery: selected English/Finnish results recover 131/914 and 191/914 characters. An established solver with a larger fixed budget reaches 912/914 and 913/914; both wrong keys remain physically legal and score above the true keys. The new exact-recovery gate fails, exposing both search and objective weaknesses. A proposed body-offset rotor screen is stopped after weak synthetic discrimination. No new Eye-input screen or Eye plaintext."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "A shared 83-position output rotor needs at least 37 code symbols under the declared common-reset rule. Independent implementations agree on all selected occurrence sets and 538,002 settings. A corrected split solver escapes a synthetic one-pool trap, and fixed English/Finnish fixtures replay correctly; neither demonstrates unknown-text recovery. The first eight bodies are reused, markers omitted, and no ninth was accessed. The Eye messages remain unsolved."
     },
     {
@@ -3919,7 +3923,7 @@
       "rule": "With r=1, a pool may emit any member except its most recently emitted member. Each A-B-A with A!=B forces A and B into one pool; if the class denotes one character, that event triple has one repeated plaintext character.",
       "observed": "Uniform depth r>=2 is excluded under the declared fixed-pool rule. At r=1, five A-B-A witnesses force same-pool pairs. Complete small-pool and complement filtering, independently matched over all 95,367 candidates, now certifies at most 24 observed classes through a matching packing and exact upper certificate. One pool remains structurally compatible; no meaningful plaintext is recovered.",
       "limits": "The upper bound counts classes actually represented in the reused first eight bodies, not every character in a language alphabet. It does not prove that 24 classes are attainable. With one character per class, each witnessed A-B-A is three identical consecutive plaintext characters. No coherent text is established; markers are omitted and the ninth is not accessed in these tests.",
-      "next": "Retain the at-most-24 used-class constraint and all five equal-character triples. Discoverable splits now pass synthetic checks; demonstrate complete text recovery with a frozen objective and budget before another actual language search.",
+      "next": "Retain the at-most 24 used-class bound and five forced triples. Current greedy legal-partition search and quadgram objective fail full recovery on constructed controls; follow those gates before another Eye language run.",
       "evidence": [
         {
           "path": "results/recency_pool_root_review_v1/result.json",
@@ -4180,7 +4184,7 @@
       "rule": "A solver must demonstrate moves that reach a planted nontrivial partition. Whole legal-pool merges are safe; splitting requires both the selected subset and its remaining source pool to stay legal.",
       "observed": "For bodies 0,1,0 and 2,3,2, one pool and partition {0,1}|{2,3} are legal. No legal one-label reassignment leaves the one-pool state, and class-ID swaps there do nothing. A supplied batch split reaches the target. Merge closure and reversing known target merges prove abstract connectivity with suitable batch splits.",
       "limits": "The proof does not discover the target subsets. The n<=6 enumeration covers the specified deterministic fixtures, not all possible body families. This blocks the proposed move strategy, not the recency cipher family or every annealing method.",
-      "next": "The new coordinated split gate discovers legal subsets without the target key and escapes this trap. Full natural-text recovery still needs demonstration before an actual constrained language search.",
+      "next": "Coordinated splits escape this small trap, but the full-size greedy split/merge search still fails. Improving move reachability alone is insufficient; follow the recovery and text-objective gates.",
       "revisitWhen": "A solver generates coordinated splits without receiving the target key and passes nontrivial known-text recovery controls.",
       "evidence": [
         {
@@ -4241,7 +4245,7 @@
       "rule": "For each consecutive A...A return in the current pool projection, some interior label must share A's binary class. Try opposite label anchors to prevent the trivial one-class assignment; charge every search node to one global budget. A cap returns UNKNOWN.",
       "observed": "Corrected attempt05 passes 3,536 small cases: 458 SAT and 3,078 UNSAT. An independent event-memory oracle agrees on 12,800 mapping/fixture comparisons. It discovers the four-label trap split in two cumulative nodes and a legal split of a 914-event, 83-label synthetic plant in 78 nodes. Root and peer verify global caps.",
       "limits": "This discovers a legal binary split, not a semantic partition, plaintext or full key. No language objective was optimized. Attempt03 prose and budget accounting were wrong; attempt04 changed after its pin and is not the accepted run. The verified run is attempt05.",
-      "next": "Use discoverable split/merge proposals with a fixed language objective. Recover every observed key entry and complete constructed text under a frozen budget, using only sanitized solver input, before an Eye-data run.",
+      "next": "The split generator passes physical controls, but greedy split/merge text recovery fails in the child test. Improve exploration and the text objective together; do not repeat the same legal-only greedy search with more seeds.",
       "evidence": [
         {
           "path": "results/recency_split_solver_v1/attempt_05/result.json",
@@ -4264,22 +4268,26 @@
         {
           "id": "recency-single-label-move-trap",
           "label": "The search trap this proposal escapes"
+        },
+        {
+          "id": "recency-greedy-full-text-recovery",
+          "label": "Full-size recovery exposed the remaining search failure"
         }
       ],
-      "focus": true
+      "focus": false
     },
     {
       "id": "recency-natural-recovery-fixture",
       "parent": "recency-discoverable-split",
       "kind": "gate",
       "status": "calibration",
-      "title": "Complete natural-text fixtures exist; recovery is untested",
-      "description": "Fixed English and Finnish targets provide full-size physical controls for a future constrained decoder.",
+      "title": "Fixed natural-text fixtures expose recovery errors",
+      "description": "Full-size English and Finnish controls distinguish legal maps, approximate reading and exact key recovery.",
       "entryCondition": "A decoder is being evaluated for unknown-key recovery under fixed depth-one homophone pools.",
       "rule": "Use fixed 914-character targets and eight body lengths, a shared 83-label key and independently reset last-output memory per pool. Verify every target character and every observed label after the solver finishes; keep source offsets, counts, seeds and true keys out of solver input.",
-      "observed": "Both fixed targets expose all 83 labels and pass literal saved-key replay and independent per-class memory simulation. A sanitized input now contains only opaque case IDs, alphabets and ciphertext bodies. No key search has run on either target.",
-      "limits": "Known-key encoder feasibility only. The original public file reveals exact source offsets, character counts and pool sizes, so it is unsuitable as blinded solver input. The source hashes and target recipe preceded reads, but the executed builder was not STARTED-pinned; parser repairs are disclosed. Fit/holdout labels alone do not establish independence.",
-      "next": "Freeze solver code, objective and budget before opening sanitized input. Supply no truth or reconstructable metadata; then evaluate saved final candidates against complete targets without picking a new winner after scoring.",
+      "observed": "Both fixed 914-character targets expose all 83 labels and replay under their saved keys. Six constrained unknown-key runs now produce legal maps but fail exact text recovery. An established unconstrained baseline recovers all but 2 English and 1 Finnish characters; its selected wrong maps are physically legal and outscore the true keys. The child recovery and objective gates retain all outcomes.",
+      "limits": "Constructed controls only, with all 8 cipher bodies fitted and no ciphertext holdout. Original public metadata reveals the source offsets and pools; solver processes received only sanitized ciphertext and train-only weights. The original encoder builder was not STARTED-pinned, and parser repairs are disclosed. Near-complete reading is not the frozen exact-recovery criterion.",
+      "next": "Use the recorded errors to define an improved objective and search rule, then freeze a fresh control before judging recovery. Keep all old outcomes; do not choose different seeds or lower the exact threshold after seeing the answer.",
       "evidence": [
         {
           "path": "results/recency_natural_plant_v1/recency_natural_plant_v1_SCOPE_ADDENDUM.json",
@@ -4361,6 +4369,110 @@
         {
           "path": "results/clocked_rotor_peer_v1/ADDENDUM.md",
           "label": "Count and oracle corrections"
+        }
+      ]
+    },
+    {
+      "id": "recency-greedy-full-text-recovery",
+      "parent": "recency-natural-recovery-fixture",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Greedy legal split/merge search fails complete recovery",
+      "description": "An executed full-size calibration tests the decoder, rather than only the existence of legal splits.",
+      "entryCondition": "The proposed decoder starts from a legal two-pool split and accepts only score-improving legal splits, merges and whole-class letter swaps.",
+      "rule": "Freeze three seeds per target,50000 proposals and 500000 global DPLL nodes per seed. Fit all 8 bodies with train-only log(quadcount+1) times normalized entropy. Select the highest objective before comparing every 914 character and 83 observed key entries with truth.",
+      "observed": "All 6 runs finish, satisfy physical recency and match independent score recomputation. The selected English result recovers 131/914 characters and 10/83 key entries; Finnish 191/914 and 14/83. Neither recovers an entire body. Both remain far below the available true-key objective. Native functions pass 9252 assignment and 3660 DPLL controls; the corrected independent physical oracle passes 29484 cases.",
+      "limits": "This is a failed solver calibration, not an exclusion of recency, homophones or a language. Greedy improvements can get trapped even when legal moves connect states. All 8 constructed bodies are fitted. Diagnostic cap-counter caveats are preserved; no trial violates its budget. No Eye input is used.",
+      "next": "Replace the greedy exploration strategy and test a stronger text objective on a freshly frozen control. The near-complete baseline can motivate initialization choices, but its own selected errors show objective changes are also required.",
+      "revisitWhen": "A concrete change to exploration, initialization or objective is fixed before evaluation on a fresh complete control; extra seeds alone do not justify repeating this failed menu.",
+      "evidence": [
+        {
+          "path": "results/recency_language_trial_v1/RUN_STARTED.json",
+          "label": "Frozen search budget and selection"
+        },
+        {
+          "path": "results/recency_language_trial_v1/SELECTION.json",
+          "label": "Candidates selected before known answers"
+        },
+        {
+          "path": "results/recency_language_trial_v1/EVALUATION_RESULT.json",
+          "label": "All recovery outcomes and true-key scores"
+        },
+        {
+          "path": "results/recency_recovery_audit_v1/AUDIT_RESULT.json",
+          "label": "Independent legality, objective and cap audit"
+        },
+        {
+          "path": "results/recency_recovery_checkpoint_v1/TRUTH_REVIEW_CONFIRMATION.json",
+          "label": "Independent post-selection accuracy and true-key score confirmation"
+        }
+      ],
+      "related": [
+        {
+          "id": "recency-quadgram-objective-failure",
+          "label": "The same score can prefer a wrong legal key"
+        }
+      ]
+    },
+    {
+      "id": "recency-quadgram-objective-failure",
+      "parent": "recency-natural-recovery-fixture",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "The current text score can prefer a wrong legal key",
+      "description": "Near-complete baseline recovery supplies explicit counterexamples to exact selection by this objective alone.",
+      "entryCondition": "A decoder chooses its final plaintext solely by quadgram weight sum multiplied by normalized character entropy, even after enforcing recency.",
+      "rule": "The selected candidate must recover the complete target, and an incorrect physically legal map scoring above the true key demonstrates an objective-selection failure on that control.",
+      "observed": "The unchanged baseline runs 12 restarts of 200000 proposals per language. It recovers 912/914 English characters and 913/914 Finnish characters, with 82/83 key entries correct in each. Both selected maps satisfy every physical recency rule. Their scores exceed the true keys by 0.9838507169 and 0.6448259924, respectively; the exact-recovery gate therefore fails.",
+      "limits": "The larger baseline budget is a capability reference, not an equal-cost performance comparison. These two constructed errors establish a limitation of this objective, not that quadgrams are useless or that an Eye language has been identified. The two targets are now known evaluation data.",
+      "next": "Specify additional language context or a principled candidate-uncertainty rule, freeze it, and test complete recovery on fresh controls. More optimization of the unchanged objective cannot make these true keys outrank the already found wrong maps.",
+      "evidence": [
+        {
+          "path": "results/recency_language_trial_v1/BASELINE_STARTED.json",
+          "label": "Separate baseline protocol frozen before truth"
+        },
+        {
+          "path": "results/recency_language_trial_v1/EVALUATION_RESULT.json",
+          "label": "Legal wrong maps and exact score comparisons"
+        },
+        {
+          "path": "results/recency_language_trial_v1/EVALUATION_STARTED.json",
+          "label": "Post-selection evaluation inputs and limits"
+        },
+        {
+          "path": "results/recency_recovery_checkpoint_v1/TRUTH_REVIEW_CONFIRMATION.json",
+          "label": "Independent post-selection accuracy and true-key score confirmation"
+        }
+      ],
+      "focus": true
+    },
+    {
+      "id": "clocked-body-offset-pair-gate",
+      "parent": "arithmetic",
+      "kind": "gate",
+      "status": "deferred",
+      "title": "Unknown body offsets: the proposed pair test is too weak",
+      "description": "Allowing a different starting phase for each body changes the rotor model and requires a new discriminating test.",
+      "entryCondition": "The 83-cycle wheel and codebook are shared, but each body has its own arbitrary initial clock offset.",
+      "rule": "For a fixed body pair, minimize the selected-label translated-support bound over all 83 relative offsets. To justify an Eye-data run at K<=30, first demonstrate useful discrimination with fixed synthetic controls.",
+      "observed": "The necessary pair bound has small-modulus oracle controls. On 8 fixed uniform-label surrogates with matching body lengths, its four-label d=0 scores are 12..17. Minimizing over offsets can only lower them, so all 8 fail to discriminate at 30. Root repeats these values and supplies 20 valid bijective-encoder positives. No actual-input screen is run.",
+      "limits": "This stops the proposed pair-only top 4 test, not the arbitrary-offset rotor family. Eight synthetic surrogates are not a probability estimate or an actual-data result. The earlier 37 symbol common-reset bound does not transfer to this model. A producer truncated digest and noninjective planted-support example are corrected in the root review.",
+      "next": "Derive a compact constraint coupling more bodies or additional structure, then calibrate discrimination before using Eye input. Do not run the current insensitive menu or a direct 83^7 offset grid.",
+      "revisitWhen": "A stronger bounded cross-body constraint or an independently justified reset restriction passes physical controls and demonstrates useful discrimination.",
+      "evidence": [
+        {
+          "path": "results/rotor_offset_bound_v1/REPORT.md",
+          "label": "Pair-bound derivation and proposed finite menu"
+        },
+        {
+          "path": "results/recency_recovery_checkpoint_v1/OFFSET_REVIEW_RESULT.json",
+          "label": "Independent sensitivity replay and physical positives"
+        }
+      ],
+      "related": [
+        {
+          "id": "clocked-83-cycle-small-codebook",
+          "label": "The completed exclusion assumes common reset"
         }
       ]
     }

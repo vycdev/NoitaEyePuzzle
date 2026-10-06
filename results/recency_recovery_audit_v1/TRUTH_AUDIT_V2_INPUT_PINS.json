@@ -1,0 +1,79 @@
+{
+  "inputs": {
+    "baseline_case_01": {
+      "path": "results\\recency_language_trial_v1\\baseline_case_01.json",
+      "sha256": "7986a095422e12b40a735831cccf5b33b5292e6e28806ea361494e8e70edac09"
+    },
+    "baseline_case_02": {
+      "path": "results\\recency_language_trial_v1\\baseline_case_02.json",
+      "sha256": "211d0dd7412816e7105cbd3ad4faaf3e0ab1a34ff0735fc8b803897267bf27d0"
+    },
+    "candidate_case_01_10061001": {
+      "path": "results\\recency_language_trial_v1\\runs\\case_01_10061001.json",
+      "sha256": "24cb751f940866508e16e63a6b9030d638c8e2605270aae97313c55474c60c4b"
+    },
+    "candidate_case_01_10061002": {
+      "path": "results\\recency_language_trial_v1\\runs\\case_01_10061002.json",
+      "sha256": "dabe90ee47f09bd938926b0aa6f0c96b8a53cc22c79133f4efb9024ff7485e7e"
+    },
+    "candidate_case_01_10061003": {
+      "path": "results\\recency_language_trial_v1\\runs\\case_01_10061003.json",
+      "sha256": "fdc8e91fa33995e25d98244863443c6c4efa093abf70300206f94607d342365b"
+    },
+    "candidate_case_02_10061101": {
+      "path": "results\\recency_language_trial_v1\\runs\\case_02_10061101.json",
+      "sha256": "755d161a48ac98997e06f37e2fe28fe98a8844704e5ecd719f2087c44db89322"
+    },
+    "candidate_case_02_10061102": {
+      "path": "results\\recency_language_trial_v1\\runs\\case_02_10061102.json",
+      "sha256": "8d62e170d348c46a348bdb99be41ee0607e0cc46a027369f4e8ab5aa4119c0f3"
+    },
+    "candidate_case_02_10061103": {
+      "path": "results\\recency_language_trial_v1\\runs\\case_02_10061103.json",
+      "sha256": "f819030602d6fae9305371d79b3ad6b74cc5503b3153a2c3b53656d97a23004d"
+    },
+    "weights_case_01": {
+      "path": "results\\recency_language_trial_v1\\case_01.weights.txt",
+      "sha256": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730"
+    },
+    "weights_case_02": {
+      "path": "results\\recency_language_trial_v1\\case_02.weights.txt",
+      "sha256": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2"
+    }
+  },
+  "private_fixture_or_source_corpus_read": false,
+  "schema": "recency-recovery-truth-audit-pins-v2",
+  "scope": "post-selection public constructed fixture only",
+  "sources": {
+    "audit_source": {
+      "path": "results\\recency_recovery_audit_v1\\audit_truth_v2.py",
+      "sha256": "1fe1830a03da29a852e0cb6aa15396245b076fb08693146723c400dc1b709c73"
+    },
+    "authorized_public_truth": {
+      "path": "results\\recency_natural_plant_v1\\recency_natural_plant_v1_TRUTH_SEPARATE_DO_NOT_SUPPLY.json",
+      "sha256": "acf467a516db53900e3d10dbf95f8f781011d0d14cc788e90b6286ff7bbad1d9"
+    },
+    "frozen_evaluation_result": {
+      "path": "results\\recency_language_trial_v1\\EVALUATION_RESULT.json",
+      "sha256": "4fb627a68a5bcf7543cc2f5a765b5eb02412a971de05fbead111862504d9f254"
+    },
+    "frozen_selection": {
+      "path": "results\\recency_language_trial_v1\\SELECTION.json",
+      "sha256": "7236827740222ceb03e5ad90b6c32ad6fca1b39bf5f68e4801034a235486c03b"
+    },
+    "model_metadata": {
+      "path": "results\\recency_language_trial_v1\\MODELS.json",
+      "sha256": "2481a20b8fd5e12d2a14c412ea0175a3ebd1cc94710454823980a98cfe5843b1"
+    },
+    "objective_evaluator_v2": {
+      "path": "results\\recency_recovery_audit_v1\\recency_recovery_audit_v2.py",
+      "sha256": "7f7fe8ba1abd60168762eedd41dbb564e097f2267c7d7a1db44bc5eddeb77165"
+    },
+    "sanitized_ciphertext": {
+      "path": "results\\recency_natural_plant_v1\\recency_natural_plant_v1_SOLVER_INPUT.json",
+      "sha256": "9af956e5397cad3e852121422a728ddf79d5f05a50160fab0149aca129e38801"
+    }
+  },
+  "truth_sha256_actual": "acf467a516db53900e3d10dbf95f8f781011d0d14cc788e90b6286ff7bbad1d9",
+  "truth_sha256_expected": "acf467a516db53900e3d10dbf95f8f781011d0d14cc788e90b6286ff7bbad1d9"
+}

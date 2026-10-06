@@ -1,0 +1,25 @@
+{
+  "schema": "recency-recovery-audit-errata-v1",
+  "scope": "audit tooling and diagnostic notes",
+  "attempt_01": {
+    "file": "recency_recovery_audit_v1.py",
+    "sha256": "6ECE4260767EE08948BBD330A4249DF17EEDF8E6C64ABDC0B646DA64BB998EB9",
+    "status": "INVALID_LEGALITY_IMPLEMENTATION",
+    "reason": "It rejected adjacent equal mapped plaintext classes. Physical legality instead tracks the last ciphertext label seen within each mapped class and rejects only when that class's next event repeats its previous ciphertext label."
+  },
+  "attempt_02": {
+    "file": "recency_recovery_audit_v2.py",
+    "sha256": "7F7FE8BA1ABD60168762EEDD41DBB564E097F2267C7D7A1DB44BC5EDDEB77165",
+    "status": "CORRECTED",
+    "control_file": "recency_recovery_audit_v2_controls.json",
+    "control_sha256": "BF9682ECBA220D3E51FF8F85D994836643187A1AAD0F7FBE6EA6AB1D7CC1E092",
+    "control_result": "PASS: 29,484 event-memory checks matched the independent per-class ciphertext-projection oracle; body reset and distinguishing examples passed."
+  },
+  "native_solver_diagnostic": {
+    "status": "REPORTING_ONLY; ROOT KEPT FROZEN SOURCE UNCHANGED",
+    "details": [
+      "When the initial anchor search reaches its global DPLL node cap, the outer anchor loop continues and can increment dpll_unknown for remaining anchor indices. This inflates the diagnostic counter without exceeding the node cap or changing the returned map.",
+      "Split proposals after cap exhaustion call DPLL with zero remaining nodes and return UNKNOWN immediately; they perform no search. The frozen terminated_reason wording says DPLL is disabled after cap exhaustion, which describes the effective search behavior."
+    ]
+  }
+}
