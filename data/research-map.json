@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Broadened the exact 25-cell source test to arbitrary repeated reset characters: two implementations agree on zero matches across 96 scans and 57,521,904 offsets for the four named Kalevala/normalization variants. A known-key restricted-domain plant encodes all 25 output identities but is not natural-text recovery. A separate proof rules out zero-price old-first branch selection for the hold-bound optimizer. New branches retain assumptions, failed attempts and the disclosed overwritten control marker. No verified Eye plaintext or all-nine decoder."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Added four branches with explicit entry rules. A native shared-reset solver recovers two complete constructed texts, but all six actual language/phase trials remain inconclusive after complete-output inspection and independent saved-artifact checks. Pure register algebra gives 86 distinct three-command actions, not 83. A fixed-hold price bound now runs at full size, but its tested prices weaken the control; the actual bound remains 25. An integer-occupancy inequality improves a scalar example but none of 60 tested schedules. No verified Eye plaintext or all-nine decoder."
     },
     {
@@ -1658,6 +1662,14 @@
         {
           "path": "notes/BACON_ORIENTATION_SCREEN.md",
           "label": "Historical rule, finite test and remaining ambiguity"
+        },
+        {
+          "path": "results/historical_language_next_v1/review.json",
+          "label": "Bounded local review: no new specified mechanism"
+        },
+        {
+          "path": "results/historical_language_next_v1/ROOT_SCOPE_ADDENDUM.json",
+          "label": "Single-character versus string transliteration; provenance is not mandatory"
         }
       ],
       "description": "Runes, old scripts and forgotten languages",
@@ -2672,7 +2684,7 @@
       "rule": "Use lower tangents to the convex incidence bound I²/(I+2M). For fixed half-integer filler prices, minimize each tangent cost minus selected prices over m distinct fillers. Combine with the existing priced group floor, floor transitions to an integer scale, minimize once per length, add every filler price once and round up at the end. Downward transition rounding can weaken but not invalidate the bound.",
       "observed": "Earlier tiny controls improve 2 to exact 3 twice and an all-nonempty case 3 to exact 4. The scalable implementation passes 126 tiny comparisons; an independent implementation checks 90 half-grid vectors plus deliberately lossy rounding examples. A 906-event, 82-label physical plant with known support 27 completes one heterogeneous price vector in 38.484 seconds. It gives bound 5, below the unpriced grouped bound 20; taking the maximum retains 20. Uniform prices cancel and cannot strengthen this construction. No actual Eye price search followed; its existing bound remains 25.",
       "limits": "This establishes limited calibration and runtime, not useful full-size strengthening. The independent full-size check reviews saved artifacts and source; it does not rerun the full computation. Earlier failed preflights, source-pin changes, residue-mask repairs and timeouts are preserved. The priced objective is not guaranteed concave; label-use counts are not a proved global subgradient algorithm. Support 27 and all plaintext remain unresolved.",
-      "next": "Develop a deterministic heterogeneous price proposal and show a strict improvement on a full-size known-key control before any actual price search. Do not repeat uniform or the weak parity vector on Eye data.",
+      "next": "Avoid uniform, arbitrary parity and zero-price old-first branch policies. A new price proposal must retain filler-dependent information and demonstrate strict improvement on a full-size known-key control before any actual search.",
       "evidence": [
         {
           "path": "results/hold_cross_length_prices_design_v1/tangent_v1/addendum.json",
@@ -2723,6 +2735,10 @@
         {
           "id": "hold-support-at-most-24",
           "label": "Actual bound remains 25; support 27 remains open"
+        },
+        {
+          "id": "hold-zero-active-branch-prices",
+          "label": "Why the zero-price branch optimizer cannot help"
         }
       ],
       "entryCondition": "strengthening the fixed-hold lower bound by making group costs depend on the chosen filler labels."
@@ -2738,7 +2754,7 @@
       "rule": "Use the five fixed 25-cell permutations in the pinned Aki source. Expand each canonical trigram into its three base-five digits and apply the corresponding updates sequentially. Emit from cell 3 or 19 according to the three-trigram tap cycle. State carries within a body; initial contents and phase must be specified by each tested variant.",
       "observed": "The pinned source and its reading helper specify the exact movements and one-based trigram index. Its literal initializer has 25 distinct symbols, but the source does not establish whether it is an intended key. A bounded local duplicate check found no earlier test of this exact machine.",
       "limits": "Researcher implementation is not developer provenance or an authenticated decoder. Testing the literal reset cannot reject arbitrary reset contents. Omitting an initial marker can change both the register state and tap phase. The source calls this implementation simplified; testing its 25 cells does not test other register sizes or a broader mechanism.",
-      "next": "The finite source variants are excluded; a separately calibrated unknown-text search has completed six cases without verified plaintext. Keep the exact rules and alphabets explicit. Broader register mechanisms need a new prediction and matching controls.",
+      "next": "The named source variants have been tested under distinct resets and, in a separate branch, arbitrary repeated reset characters. Unknown text and changed register mechanisms remain open; keep their output, phase and reset rules explicit.",
       "evidence": [
         {
           "path": "results/eye_primary_followup_v1/automaton_supplement.json",
@@ -2949,6 +2965,10 @@
         {
           "id": "aki-trigram-algebra",
           "label": "Why the full-125 control domain matters"
+        },
+        {
+          "id": "aki-restricted-encoder-control",
+          "label": "Restricted-domain full-output-coverage feasibility, without key recovery"
         }
       ]
     },
@@ -2991,6 +3011,166 @@
         {
           "id": "interpretation",
           "label": "Language, script and non-text interpretations remain separate routes"
+        }
+      ]
+    },
+    {
+      "id": "aki-repeated-reset-calibration",
+      "parent": "aki-25cell-machine",
+      "title": "Allow different reset cells to contain the same character",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": false,
+      "entryCondition": "the initial 25-cell contents may repeat, while each tapped cell still emits exactly one character.",
+      "description": "Removing reset injectivity gives a broader, exact source-window test.",
+      "rule": "Carry reset identities through the pinned permutations. For a candidate source window, every occurrence of the same identity must carry the same character. Different identities may share characters. Comparing each repeated identity with its first occurrence is a necessary and sufficient equality basis for that one body and phase; no reverse inequality is required.",
+      "observed": "The producer agrees with 500 direct pairwise-oracle controls. Its 800,000-character source benchmark completes all 24 scans and recovers eight planted windows, including the final eligible start. The 914-event plant uses a deliberately repeated seven-character reset and every body contains all 83 input labels. An independent forward-map implementation passes 400 tiny oracle checks and uniquely recovers eight 13-character-reset plants across 6,462 starts.",
+      "limits": "These demonstrate exact source compatibility and noninjective reset handling, not language recovery or a common key. Allowing resets and phases independently per body is a rejection relaxation. Empty or multi-character cell outputs, different movements, other framings and changing reset contents remain separate hypotheses.",
+      "next": "Read the broader source-screen result in the child node. Unknown-text repeated-reset searches need matched positive controls and a strategy that prevents degenerate mappings.",
+      "evidence": [
+        {
+          "path": "scripts/aki_repeated_reset_source.py",
+          "label": "Equality-basis matcher and frozen protocol wrapper"
+        },
+        {
+          "path": "results/aki_repeated_reset_controls_v1/COMPLETION.json",
+          "label": "Producer tiny and full-size positive controls"
+        },
+        {
+          "path": "results/aki_repeated_reset_independent_v1/COMPLETION.json",
+          "label": "Independent forward-map and tiny-oracle controls"
+        },
+        {
+          "path": "results/aki_repeated_reset_root_review_v1/review.json",
+          "label": "Independent proof and source/protocol review"
+        }
+      ],
+      "related": [
+        {
+          "id": "aki-25cell-reset-reduction",
+          "label": "Earlier distinct-reset reduction is a narrower special case"
+        }
+      ]
+    },
+    {
+      "id": "aki-repeated-reset-kalevala-screen",
+      "parent": "aki-repeated-reset-calibration",
+      "title": "Either selected Kalevala edition, even with repeated reset characters",
+      "kind": "test",
+      "status": "excluded",
+      "focus": false,
+      "entryCondition": "every complete body is proposed to be a contiguous window of either named edition under the pinned 25-cell movements, with arbitrary one-character reset contents.",
+      "description": "A broader exact source screen removes the distinct-character premise of the earlier test.",
+      "rule": "Use canonical forward base-five triples and the pinned five 25-cell permutations. Allow arbitrary possibly repeated initial characters and phase 0, 1 or 2 independently per body. Require each full body to match a contiguous window in the selected English or Finnish Kalevala snapshot, using letters-only or collapsed-space normalization within its Gutenberg envelope. Omit initial markers.",
+      "observed": "Both implementations complete all four cases and all 96 body/phase scans without caps. All 57,521,904 eligible offsets have no compatible window. Their 96 identity tapes, full candidate maps, offset counts, input/source identities and normalized-content hashes agree exactly.",
+      "limits": "This tests only the fixed movements, canonical forward reading and named complete-source-window variants. It supplies no general language or register-family exclusion. Independent body resets/phases are allowed; a common key is not assumed. The first eight bodies are extensively reused, not blind, and the ninth and markers remain unexplained. The independent synthetic start record was overwritten by its actual start record; original control-marker bytes are unavailable, and a labeled root transcript plus disclosure are preserved. Actual case menus were frozen before input access. The independent bitset kernel additionally passed 307 differential controls after the actual audit.",
+      "next": "Close these four complete-source-window variants even when reset symbols may repeat. Keep unknown text, other sources, changed movements and different framing separate; do not repeat this menu unchanged.",
+      "evidence": [
+        {
+          "path": "results/aki_repeated_reset_eye_v1/STARTED.json",
+          "label": "Frozen four-case model and identities"
+        },
+        {
+          "path": "results/aki_repeated_reset_eye_v1/COMPLETION.json",
+          "label": "Completed producer screen"
+        },
+        {
+          "path": "results/aki_repeated_reset_independent_v1/ACTUAL_COMPLETION.json",
+          "label": "Independent four-case completion"
+        },
+        {
+          "path": "results/aki_repeated_reset_independent_v1/COMPARISON_v2.json",
+          "label": "All 96 tapes, counts, maps and normalized hashes agree"
+        },
+        {
+          "path": "results/aki_repeated_reset_eye_v1/ROOT_ACCEPTANCE.json",
+          "label": "Root acceptance, post-audit controls and preservation deviation"
+        }
+      ],
+      "related": [
+        {
+          "id": "aki-25cell-kalevala-screen",
+          "label": "Earlier narrower source exclusion with distinct reset symbols"
+        }
+      ]
+    },
+    {
+      "id": "aki-restricted-encoder-control",
+      "parent": "aki-unknown-text-calibration",
+      "title": "Can the restricted trigram domain encode all 25 output symbols?",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": false,
+      "entryCondition": "a positive control must use only observed-domain values 0 through 82 and exercise every distinct reset symbol.",
+      "description": "A complete known-key synthetic encoding is feasible; this is not an unknown-key recovery test.",
+      "rule": "Use a fixed identity reset over 25 symbols and eight repeated-alphabet texts with compatible phase-specific first characters. A beam of at most 64 register states searches only values 0 through 82, carrying state inside each body. Replay each resulting value sequence with a separately implemented simulator.",
+      "observed": "All 914 events are encoded and independently replayed exactly. Each body uses every one of the 25 output identities. The encoder uses 41 distinct input values in the range 0 through 65, all within the restricted domain. The first attempt with a random key could not emit its first requested character and is preserved; the second freezes compatible starts before execution.",
+      "limits": "The key is supplied to the encoder. No unknown key was recovered, the repeated-alphabet text is not natural language, and all 83 input values are not covered. The independent check replays saved values, not the beam search. This addresses restricted-domain feasibility and output coverage only; it does not close the difficulty gap in the language-search calibration.",
+      "next": "Construct a natural-text positive with comparable used-label coverage under the restricted domain, then measure unknown-key recovery before another actual language-search menu.",
+      "evidence": [
+        {
+          "path": "scripts/aki_restricted_encoder_v2.py",
+          "label": "Bounded restricted-domain beam encoder"
+        },
+        {
+          "path": "results/aki_restricted_encoder_controls_v2/STARTED.json",
+          "label": "Frozen known-key balanced-text protocol"
+        },
+        {
+          "path": "results/aki_restricted_encoder_controls_v2/result.json",
+          "label": "Complete 914-event synthetic encoding"
+        },
+        {
+          "path": "results/aki_restricted_encoder_root_review_v1/result.json",
+          "label": "Independent literal replay and 41-input-value coverage count"
+        }
+      ],
+      "related": [
+        {
+          "id": "aki-trigram-algebra",
+          "label": "One-step reachability explains the initial-character constraint"
+        }
+      ]
+    },
+    {
+      "id": "hold-zero-active-branch-prices",
+      "parent": "hold-tangent-prices",
+      "title": "Freezing the best branch at zero prices cannot improve the bound",
+      "kind": "test",
+      "status": "deferred",
+      "focus": false,
+      "entryCondition": "a price optimizer proposes to fix each transition to its maximizing zero-price branch, with the old group floor winning ties.",
+      "description": "An analytic dominance proof closes this optimization policy before any actual application.",
+      "rule": "At zero prices a tangent with nonnegative slope chooses the smallest total filler incidence I_min. Its value is at most f(I_min), while the old group floor already includes ceil(f(I_min)) with the same pair upper bound. The old-first tie rule therefore freezes every transition to the old floor. Optimizing those identity-blind branches cannot beat the unpriced grouped bound.",
+      "observed": "Independent proof/source review and 24 exact small cases covering 612 group records confirm zero-price equality with the unpriced method. The full-size diagnostic chose the old floor for all 89,387 transitions and retained bound 20. That run exceeded its 60-second cap at 74.375 seconds and is UNKNOWN_CAP; the general conclusion follows from the proof, not the capped run. An earlier path-use half-step gave a weaker bound of -11.",
+      "limits": "This closes only the zero-price old-first branch-selection policy. General nonzero heterogeneous pricing and deliberately different fixed tangent choices remain open. The diagnostic preserves failed attempts, stale output prose and a post-write print error. No new actual Eye calculation was made; the established support bound remains 25.",
+      "next": "Do not optimize this frozen old-floor model again. A new price policy must retain useful filler-dependent tangent information and demonstrate a strict full-size control improvement before an actual run.",
+      "evidence": [
+        {
+          "path": "results/hold_zero_branch_dominance_review_v1/review.json",
+          "label": "Independent dominance proof and small exact checks"
+        },
+        {
+          "path": "results/hold_price_search_design_v1/attempt_05/COMPLETION.json",
+          "label": "Over-cap full-size diagnostic, correctly marked UNKNOWN"
+        },
+        {
+          "path": "results/hold_price_search_design_v1/attempt_05/reconciliation.json",
+          "label": "Runtime, stale prose and post-write error disclosure"
+        },
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Derivation, failures and exact policy scope"
+        },
+        {
+          "path": "results/hold_zero_branch_dominance_review_v1/source_linkage_addendum.json",
+          "label": "Corrected source linkage and any-price dominance proof"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-constant-filler-prices",
+          "label": "Underlying identity-blind pricing dominance"
         }
       ]
     }

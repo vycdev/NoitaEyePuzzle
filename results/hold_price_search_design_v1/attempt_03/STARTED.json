@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_EVALUATION",
+  "source_hashes": {
+    "run_search.py": "86da1dddb92a0139cab759b4c02283763d0b164e85b8d4c57ea4b4127edc4b10",
+    "..\\..\\..\\scripts\\hold_priced_bound_v3.py": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+    "..\\..\\..\\scripts\\hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "..\\..\\..\\scripts\\hold_occupant_bound.py": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "..\\..\\..\\results\\hold_length_group_physical_v1\\check.py": "600934f555d5feb3995436f63e353cc5d01efa9700487b05f14e678cd77356c0",
+    "..\\..\\..\\scripts\\hold_normalized_screen.py": "139767b09eb7d75feeda505eebaedb87478c2bba052834acd669d3df5a0cfadf"
+  },
+  "attempt_02_completion_sha256": "fa4d0281a96477857d79696e4eaf2708b3d176ecd814a1c8b668c7bdf9f49c6f",
+  "reference_attempt08_completion_sha256": "1839f2c747aed5ba058874f0400d3bc60c30bc610cbf0c854263d4365622e7a9",
+  "seed": 2026100613,
+  "plant_seed": 2026100534,
+  "menu": "One constructed support27 n83 known-key physical plant, partition [7,7,17,17,17,17],906 events. Freeze, for every valid (L,copies,heavy-mask) transition, the maximizing zero-price branch among the old group floor and the lower/upper-incidence tangent endpoints; tie order old floor, then lower endpoint, then upper endpoint. This makes one valid concave min-of-affine surrogate. Run zero plus five simultaneous half-grid subgradient iterates, prices clipped to [-4,+4], retain the best surrogate exact fixed-point value; then score exactly one selected vector using the unchanged v3 full evaluator at scale1e6. 60s total cap. No actual/private/corpus input.",
+  "acceptance": "Report strict synthetic improvement only if full evaluator exceeds unpriced grouped20, and it remains <= planted support27; otherwise report no improvement."
+}

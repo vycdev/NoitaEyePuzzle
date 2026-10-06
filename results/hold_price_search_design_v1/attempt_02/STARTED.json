@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_EVALUATION",
+  "source_hashes": {
+    "run_search.py": "ddb28f45e6a7354d4f6e6d97d546315485e1f2b544286273b1fbe1b7dd059ab6",
+    "..\\..\\..\\scripts\\hold_priced_bound_v3.py": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+    "..\\..\\..\\scripts\\hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "..\\..\\..\\scripts\\hold_occupant_bound.py": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "..\\..\\..\\results\\hold_length_group_physical_v1\\check.py": "600934f555d5feb3995436f63e353cc5d01efa9700487b05f14e678cd77356c0",
+    "..\\..\\..\\scripts\\hold_normalized_screen.py": "139767b09eb7d75feeda505eebaedb87478c2bba052834acd669d3df5a0cfadf"
+  },
+  "reference_attempt08_completion_sha256": "1839f2c747aed5ba058874f0400d3bc60c30bc610cbf0c854263d4365622e7a9",
+  "seed": 2026100613,
+  "plant_seed": 2026100534,
+  "menu": "Exactly one candidate vector on the previously frozen synthetic support-27, 83-card physical plant (partition [7,7,17,17,17,17], 906 events). Candidate is generated from only normalized time sets, designated/filler ordering, and the zero-price grouped path: for each path group, break filler-identity ties by ascending label and count usage; set lambda=+1/2 when usage=0, -1/2 when usage>1, else 0. This is one half-step along restoration-minus-reuse subgradient of that active relaxed allocation. Score once with pinned v3 fixed-point evaluator at scale 1,000,000. No price tuning or other vectors; 60-second cap. No actual/private/corpus input.",
+  "acceptance": "Retain exact bound/fixedpoint/path inputs; claim improvement only if priced bound exceeds unpriced grouped bound 20 and does not exceed planted support27. Otherwise report weak/no improvement."
+}

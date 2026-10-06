@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_SAVED_ARTIFACT_COMPARISON",
+  "independent_actual_completion": "ACTUAL_COMPLETION.json",
+  "root_protocol": "../aki_repeated_reset_eye_v1/STARTED.json",
+  "root_completion": "../aki_repeated_reset_eye_v1/COMPLETION.json",
+  "fixed_cases": [
+    "english_letters_only",
+    "english_letters_collapsed_space",
+    "finnish_letters_only",
+    "finnish_letters_collapsed_space"
+  ],
+  "checks": [
+    "protocol source/input/menu identities and root completion result hashes",
+    "all 8 body names and lengths in each case",
+    "all 24 phases per case and all emitted identity tapes",
+    "all per-scan statuses, candidate-offset totals, checked-offset counts, matches, and complete mappings",
+    "raw and normalized source hashes and input hashes"
+  ],
+  "comparison_source": "COMPARISON.py",
+  "comparison_source_sha256": "9bbb6b59b33898fa70047384cd22c79a55ad975466c20a653355557ddaaed8fd",
+  "actual_input_or_corpus_read": false
+}

@@ -1,0 +1,11 @@
+{
+  "status": "DISCLOSED_RECONCILIATION",
+  "source_update_count": 1,
+  "started_menu_vectors": 2,
+  "result_policy_text_bug": "result.json contains stale source prose saying five updates; the frozen source constant is UPDATES=1 and STARTED freezes zero plus one update. The code/log executes only one update.",
+  "elapsed_seconds": 74.375,
+  "declared_cap_seconds": 60,
+  "numerical_result_retained": true,
+  "cap_interpretation": "Bound computation completed but exceeded the declared cap, so the attempt is UNKNOWN_CAP and not a passing bounded capability result.",
+  "post_result_process_error": "After writing result.json, driver print referenced fixed_branch_dual instead of fixed_branch_dual_bound and exited with KeyError; the saved result was already fully written."
+}

@@ -1,0 +1,6 @@
+{
+  "source": "results/aki_repeated_reset_independent_v1/check.py",
+  "source_sha256": "e995e64c2189848c4a0283aca208edc1119e3eb5835184d78ba263dc83da6a72",
+  "erratum": "The source comment says ALPHABET has 25 symbols, but the literal string ABCDEFGHJKLMNPQRSTUVWXYZ has length 24. The key expression ALPHABET[i // 2] for i=0..24 uses only indices 0..12, so the synthetic reset mapping actually uses 13 distinct characters. The noninjective-control claim remains true; only the alphabet-size comment was wrong.",
+  "source_not_modified": true
+}

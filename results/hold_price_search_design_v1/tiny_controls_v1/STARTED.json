@@ -1,0 +1,13 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_CONTROLS",
+  "source_hashes": {
+    "check.py": "3b39d9c51e946d02992ebdb07947deef46e9bc39e3a459a9ddaf0f989b32887f",
+    "..\\..\\..\\scripts\\hold_priced_bound_v3.py": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+    "..\\..\\..\\scripts\\hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "..\\..\\..\\scripts\\hold_occupant_bound.py": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "..\\..\\..\\results\\hold_price_search_design_v1\\attempt_05\\run_search.py": "9e219c134a0648f8df3cdff51a00f85f3a014b43e8664582fc9fd8bbc7cadf59"
+  },
+  "seed": 2026100614,
+  "menu": "Six deterministic random tiny cases n=3..7, labels times sampled independently from0..7 with probability1/3, including possible empty sets; three half-grid vectors per case: allzero, alternating +/-1 half-unit, and case-shifted repeating [-1,0,+1] half-units. Independently compute exact old-group-floor Lagrangian by explicit length/submask DP; compare each value to literal exact_assignment_optimum and unchanged full v3 evaluator. No actual/private/corpus input.",
+  "cap_seconds": 60
+}

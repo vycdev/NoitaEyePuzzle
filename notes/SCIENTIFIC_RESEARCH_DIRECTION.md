@@ -147,6 +147,29 @@ remain preserved. These results close only the four explicit source variants;
 they do not decode unknown text, establish a reset key, or explain the ninth
 message or its markers.
 
+The [repeated-reset extension](../results/aki_repeated_reset_eye_v1/COMPLETION.json)
+weakens the reset premise further: the 25 initial cells may contain repeated
+characters, so only equal register identities are required to agree at their
+source positions. Each body may still choose its own reset contents and phase;
+there is no common-reset or reverse-injection requirement. The exact screen
+tested English and Finnish snapshots with letters-only and collapsed-space
+normalization, all eight bodies and all three phases. It completed **96 scans
+and 57,521,904 eligible offsets with zero windows and no caps**. The
+[independent comparison](../results/aki_repeated_reset_independent_v1/COMPARISON_v2.json)
+matches all 96 tapes, counts and maps, along with input/source byte identities
+and normalized-source hashes. This excludes only those four source/normalization variants and the
+named 25-cell permutations with canonical forward triples under the stated
+normalizations. It does not exclude a language, another register size, other
+transducers, or the Eye mechanism generally.
+
+The independent bitset matcher later passed 307 synthetic differential checks
+against a direct forward-map oracle, including final-offset and cap cases.
+These checks followed the actual audit. An independent control start record
+was overwritten when its actual-audit marker was saved; the original control
+marker bytes are unavailable. The [bookkeeping disclosure](../results/aki_repeated_reset_independent_v1/BOOKKEEPING_ADDENDUM.json)
+and a labeled transcript preserve that limitation. Synthetic results remain
+intact, and actual case markers preceded their input reads.
+
 The [native unknown-reset calibration](../results/aki_native_language_controls_v1/COMPLETION.json)
 tested recovery without exposing the planted key or heldout tapes to the solver,
 on two constructed 914-event plants. The fixed English
@@ -172,6 +195,14 @@ automaton generated the Eye values. An earlier Python solver failed its
 synthetic blind-recovery control, and both public-text attempts reached the
 fixed process cap. The native calibration followed those failures, so this
 method was not an untouched, preregistered selection.
+
+The [restricted-domain encoder control](../results/aki_restricted_encoder_root_review_v1/result.json)
+separately establishes known-key feasibility under the 0..82 observation
+domain. A balanced 914-event synthetic text uses one shared 25-symbol key and
+the same identity reset at each body; the frozen encoder selected values only from
+0..65, replayed all eight bodies literally, and used all 25 output labels in
+each body. This does not exercise all 83 values, recover an unknown key, or
+test natural text. The earlier first-symbol failure is preserved separately.
 
 The [trigram action quotient](../results/aki_trigram_quotient_independent_v1/result.json)
 was independently replayed from the source permutations. All 125 triples

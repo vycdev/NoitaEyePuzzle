@@ -1,0 +1,13 @@
+{
+  "status": "PASS_SOURCE_LINKAGE_ADDENDUM",
+  "utc": "2026-10-06T16:43:29.816966+00:00",
+  "reviewed_source_path": "results/hold_price_search_design_v1/attempt_05/run_search.py",
+  "reviewed_source_sha256": "9e219c134a0648f8df3cdff51a00f85f3a014b43e8664582fc9fd8bbc7cadf59",
+  "correction": "The original review pinned the older results/hold_priced_scalable_v1/attempt_05 files, not this newer candidate-search runner. This addendum corrects source linkage; the earlier proof/control receipt is unchanged.",
+  "findings": [
+    "freeze_zero_branches orders candidates with old floor first and uses max(range(...), key=...) which preserves the first candidate on ties.",
+    "The exact zero-price dominance proof shows every tangent value is <= old_floor, so every transition freezes to kind old. The run_search.py candidate-order policy therefore cannot freeze any tangent branch.",
+    "With only identity-blind old-floor branches, any priced full path has exactly u filler slots across all groups (sum cycle lengths n minus each designated label used once k). Assign the u filler labels bijectively to those slots. Each transition independently chooses the m labels maximizing the price subtraction, so its adjusted cost is no greater than under this bijection. Adding sum_j p_j cancels the bijection assignment prices, yielding at most the unpriced cost of that path. Applying this to an unpriced-optimal path proves the full identity-blind price bound cannot exceed the unpriced grouped bound for any price vector."
+  ],
+  "scope": "Source linkage and proof only; no new controls, full-size pricing run, or actual data access."
+}

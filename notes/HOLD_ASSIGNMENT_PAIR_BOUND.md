@@ -350,3 +350,24 @@ unpriced grouped global bound, with independent validation of the resulting
 path and bound. Earlier failed and capped attempts remain preserved in their
 attempt directories; none is treated as a pass or used to change the frozen
 menu retroactively.
+
+The next [synthetic price-search attempts](../results/hold_price_search_design_v1/attempt_05/COMPLETION.json)
+did not pass that gate. A path-use half-step produced a bound of -11 instead
+of 20. A policy that freezes each transition's best branch at zero prices
+selected the old floor in all 89,387 transitions; it retained the zero vector
+and bound 20. That latter attempt took 74.375 seconds against its 60-second
+cap and is recorded as UNKNOWN_CAP. Stale output prose and a post-write print
+error are disclosed separately; its saved values are diagnostics only.
+
+There is a general reason to stop that zero-price branch-selection policy.
+At zero prices, each tangent has nonnegative slope, so minimizing its cost
+over the filler subset evaluates it at the smallest possible incidence,
+`I_min`. The tangent is at most `f(I_min)`, while the existing group floor is
+already at least `ceil(f(I_min))` with the same pair bound. Thus an old-first
+tie rule always selects the old floor, for every input. Fixing those choices
+reduces the search to the already dominated identity-blind price model.
+The [independent source proof and exact controls](../results/hold_zero_branch_dominance_review_v1/review.json)
+check 24 small cases and 612 group records. This prevents an ineffective
+optimization route; it does not rule out heterogeneous prices that activate
+tangents, other branch choices, or a stronger bound. The actual Eye bound is
+still **25**, and no new actual price run was made.

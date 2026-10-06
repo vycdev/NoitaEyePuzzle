@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_EVALUATION",
+  "source_hashes": {
+    "run_search.py": "9e219c134a0648f8df3cdff51a00f85f3a014b43e8664582fc9fd8bbc7cadf59",
+    "..\\..\\..\\scripts\\hold_priced_bound_v3.py": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+    "..\\..\\..\\scripts\\hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "..\\..\\..\\scripts\\hold_occupant_bound.py": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0",
+    "..\\..\\..\\results\\hold_length_group_physical_v1\\check.py": "600934f555d5feb3995436f63e353cc5d01efa9700487b05f14e678cd77356c0",
+    "..\\..\\..\\scripts\\hold_normalized_screen.py": "139767b09eb7d75feeda505eebaedb87478c2bba052834acd669d3df5a0cfadf"
+  },
+  "attempt_04_failure_sha256": "8f2571101c96148820c03335535345f0ca34cd5a03310bd66ef0d1045142915e",
+  "attempt_02_completion_sha256": "fa4d0281a96477857d79696e4eaf2708b3d176ecd814a1c8b668c7bdf9f49c6f",
+  "reference_attempt08_completion_sha256": "1839f2c747aed5ba058874f0400d3bc60c30bc610cbf0c854263d4365622e7a9",
+  "seed": 2026100613,
+  "plant_seed": 2026100534,
+  "menu": "Same frozen fixed-branch concave surrogate and physical plant as attempt04, but bounded menu is exactly two price vectors: zero and one simultaneous half-grid subgradient step from the minimizing path, clipped to +/-4. Retain best surrogate vector; score exactly one vector with unchanged v3 full evaluator at scale1e6. 60s total cap. No actual/private/corpus input.",
+  "acceptance": "Strict synthetic improvement only if full bound exceeds unpriced grouped20 and remains <= planted support27."
+}

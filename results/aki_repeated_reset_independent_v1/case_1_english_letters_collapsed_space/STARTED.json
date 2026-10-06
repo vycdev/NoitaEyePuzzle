@@ -1,0 +1,40 @@
+{
+  "status": "STARTED_BEFORE_INPUT_READ",
+  "case_index": 1,
+  "language": "english",
+  "normalization": "letters_collapsed_space",
+  "protocol_sha256": "2d174fe1021b65ea5ed5dba502f36638ad3d3f0a8743febe20a9929093f53e92",
+  "independent_source_sha256": "c00977860c7c4314455599aaa012242765f694ce1c143c386bb0505cc6079dfd",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_literal_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "source_path": "data/reference_texts/kalevala_english_pg5186.txt",
+  "source_sha256_expected": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+  "body_names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "phases": [
+    0,
+    1,
+    2
+  ],
+  "match_cap": 5000,
+  "seconds_case_cap": 60,
+  "model": "Independent Aki forward triples; arbitrary reset identities-to-characters, equality-only condition; each body and each phase tested separately; complete contiguous windows."
+}

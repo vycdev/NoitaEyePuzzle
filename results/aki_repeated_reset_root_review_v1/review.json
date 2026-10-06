@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SOURCE_PROTOCOL_REVIEW",
+  "source_path": "scripts/aki_repeated_reset_source.py",
+  "source_sha256": "1318f3e736b0d80df91b2dd4fcbafbcd8cc68ab966104a2a256fef7c1da6123b",
+  "started_path": "results/aki_repeated_reset_eye_v1/STARTED.json",
+  "started_sha256": "2d174fe1021b65ea5ed5dba502f36638ad3d3f0a8743febe20a9929093f53e92",
+  "controls_completion_path": "results/aki_repeated_reset_controls_v1/COMPLETION.json",
+  "controls_completion_sha256": "ffc10eacf94f737d55f069327e5a55b4c6290694be1901165817aa45cfff7f3e",
+  "controls_status": "PASS",
+  "scope_checked": [
+    "equality_edges compares each repeated label against its first occurrence; this is necessary and sufficient for a per-window many-to-one label-to-character map",
+    "Different labels are permitted to map to the same source character; no reverse-injectivity check is applied",
+    "No shared reset/key is imposed across bodies; every body and phase is scanned independently",
+    "Fixed-width contiguous source windows include final legal start; all four language\u00d7normalization cases each cover eight bodies\u00d7three phases",
+    "Input path/hash is pinned to the STARTED marker, verified after marker before row validation; source byte hashes are checked against frozen pins",
+    "60-second shared case deadline and 5000-match scan cap yield UNKNOWN_* statuses; aggregate is COMPLETE only when every scan completes"
+  ],
+  "limits": [
+    "Source/protocol review only; no actual input rows or corpus bytes read",
+    "No conclusion beyond named sources, normalizations, forward canonical triples, and frozen model"
+  ]
+}

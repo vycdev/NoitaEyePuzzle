@@ -1,0 +1,31 @@
+{
+  "status": "TRANSCRIBED_FROM_EARLIER_ROOT_TOOL_OUTPUT",
+  "original_bytes_recovered": false,
+  "original_json_fields": {
+    "status": "PRECORPUS_SYNTHETIC_CONTROL",
+    "protocol": "Independently validate the necessary relation repeated register identity => repeated character, without the reverse/injective constraint. Generate eight deterministic Aki-shaped traces with body lengths 115,115,114,114,114,114,114,114; input values collectively cover 0..82; use each body phase 0,1,2 cyclically; initial reset map deliberately collapses 25 register identities to 13 characters. Build a synthetic source containing every planted body, require all planted windows be found; compare matcher predicate against direct pairwise oracle on 400 fixed-seed random cases. No public corpus or actual input is read.",
+    "seed": 20261006,
+    "limits": {
+      "tiny_cases": 400,
+      "wall_seconds": 60
+    },
+    "sources": {
+      "pinned_transducer": {
+        "path": "scripts/aki_25cell_source_screen.py",
+        "sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5"
+      },
+      "prior_independent_transducer": {
+        "path": "results/aki_25cell_independent_screen_v1/screen.py",
+        "sha256": "5b5b72812f86cfa17c518939f060c6c375d4e249d699b10a177aa8d115b11fee"
+      },
+      "this_control_source": {
+        "path": "results/aki_repeated_reset_independent_v1/check.py",
+        "sha256": "e995e64c2189848c4a0283aca208edc1119e3eb5835184d78ba263dc83da6a72"
+      }
+    },
+    "actual_input_access": false,
+    "corpus_access": false,
+    "saved_screen_access": false
+  },
+  "scope": "This captures fields root read before the worker replaced the file. It is not an original byte snapshot or a newly frozen pre-execution protocol."
+}

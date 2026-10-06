@@ -1,0 +1,37 @@
+{
+  "status": "NO_NEW_SPECIFIED_MECHANISM",
+  "scope": {
+    "inspected": [
+      "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
+      "notes/MECHANISM_SOURCES.md",
+      "notes/HOMOPHONIC_KALEVALA_SCREEN.md",
+      "notes/COLLISION_PERIOD.md",
+      "scripts/cipher_models.py"
+    ],
+    "search": "Bounded exact-term search in notes/*.md and scripts/*.py,*.cpp for rune, futhark, syllabary, nomenclator, rebus, acrophonic, and hieroglyphic mechanisms.",
+    "excluded": ["actual or private input", "ninth message", "raw data", "corpus data", "closed YouTube material"]
+  },
+  "findings": [
+    {
+      "claim": "The project notes already state a falsifiable generic rune direction: a specified alphabet plus transliteration must account for complete messages consistently.",
+      "evidence": "notes/SCIENTIFIC_RESEARCH_DIRECTION.md, priority-experiments table: Historical runic writing row.",
+      "consequence": "No rune alphabet, transliteration, encoding convention, or message prediction is supplied by the bounded sources inspected. Choosing one now would be a new fitted menu rather than a source-grounded test."
+    },
+    {
+      "claim": "A stationary symbol-to-character search over complete source windows is already explicit, and its documented limitations include syllabic/word-level encodings.",
+      "evidence": "notes/HOMOPHONIC_KALEVALA_SCREEN.md, What is excluded; notes/SCIENTIFIC_RESEARCH_DIRECTION.md, priority-experiments table.",
+      "consequence": "A rune-label-to-rune-to-transliterated-character chain with fixed per-label meaning composes to a stationary label-to-character map when each rune has a fixed transliteration. That composition adds no distinct observable prediction over the existing stationary homophone model. A genuinely different syllabic codebook would need a bounded mapping and segmentation rule fixed in advance."
+    },
+    {
+      "claim": "A concrete finite arithmetic syllable model is already documented, including its limits.",
+      "evidence": "notes/COLLISION_PERIOD.md: the specified adjacent-plaintext sum, period-four key and collision bump; it expressly leaves arbitrary syllable alphabets open.",
+      "consequence": "Changing only the symbol units to vaguely named syllables would duplicate an open-ended family, not define a new test."
+    }
+  ],
+  "disposition": {
+    "recommendation": "Do not add a new historical-language experiment from this bounded review.",
+    "reason": "No inspected source provided a specific historical encoding rule whose output can be predicted for a complete message. Rune transliteration under a stationary map is observationally contained in the already tested stationary homophone formulation; syllabic or nomenclator proposals remain underdetermined without a fixed bounded codebook and segmentation.",
+    "next_test_if_new_evidence_appears": "Freeze a named source/edition, exact sign inventory, transliteration or codebook, segmentation, direction and framing before testing; require a complete-message prediction and a separate-message or held-out check. This is a gate for a future proposal, not an experiment performed here.",
+    "limitations": "The bounded search is not exhaustive over all project files, historical scripts, languages, or cipher families. No web review was needed because this record makes no substantive historical claim about any particular runic system."
+  }
+}

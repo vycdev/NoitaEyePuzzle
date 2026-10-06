@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_INDEPENDENT_ACTUAL_AUDIT",
+  "audit_source": {"path": "results/aki_repeated_reset_independent_v1/audit.py", "sha256": "c00977860c7c4314455599aaa012242765f694ce1c143c386bb0505cc6079dfd"},
+  "root_protocol": {"path": "results/aki_repeated_reset_eye_v1/STARTED.json", "sha256": "2d174fe1021b65ea5ed5dba502f36638ad3d3f0a8743febe20a9929093f53e92"},
+  "root_source": {"path": "scripts/aki_repeated_reset_source.py", "sha256": "1318f3e736b0d80df91b2dd4fcbafbcd8cc68ab966104a2a256fef7c1da6123b"},
+  "pinned_aki_source": {"path": "scripts/aki_25cell_source_screen.py", "sha256": "cb791c618fc17bc35a1134bfdfac26b8cbe84d2b2529dbebb33d8ddf614fe7c5"},
+  "prior_independent_transducer_source": {"path": "results/aki_25cell_independent_screen_v1/screen.py", "sha256": "5b5b72812f86cfa17c518939f060c6c375d4e249d699b10a177aa8d115b11fee"},
+  "positive_control_receipt": {"path": "results/aki_repeated_reset_controls_v1/COMPLETION.json", "sha256": "ffc10eacf94f737d55f069327e5a55b4c6290694be1901165817aa45cfff7f3e", "status": "PASS"},
+  "input": {"path": "scratch/luna_first_eight_input_v1.json", "expected_sha256_parsed_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa", "expected_rows": 8, "expected_total_events": 914},
+  "source_menu": {
+    "english": {"path": "data/reference_texts/kalevala_english_pg5186.txt", "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"},
+    "finnish": {"path": "data/reference_texts/kalevala_finnish_pg7000.txt", "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"}
+  },
+  "fixed_cases_order": [
+    ["english", "letters_only"],
+    ["english", "letters_collapsed_space"],
+    ["finnish", "letters_only"],
+    ["finnish", "letters_collapsed_space"]
+  ],
+  "body_names": ["east1", "west1", "east2", "west2", "east3", "west3", "east4", "west4"],
+  "body_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "per_case_menu": {"body_count": 8, "phases_per_body": [0, 1, 2], "match_cap_per_body_phase": 5000, "wall_cap_seconds": 60},
+  "independent_method": "The independently transcribed Aki operation emits register identity indices. For every contiguous window, require only equal register identity => equal normalized source character; do not require different identities to map to different characters. Bitset equality-gap filter retains every satisfying start; candidate windows and per-label mappings are saved.",
+  "normalization": "Read named source bytes, verify pinned hash, decode UTF-8 with optional BOM removal, isolate one ordered Gutenberg envelope, uppercase NFC, retain Unicode letters or retain letters plus collapsed whitespace, then NFC.",
+  "root_actual_result_access_before_run": false,
+  "input_or_source_text_read_before_this_started": false
+}

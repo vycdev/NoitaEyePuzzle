@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN_POST_AUDIT_SYNTHETIC_REGRESSION",
+  "source": {"path": "results/aki_repeated_reset_independent_v1/bitset_controls_v1/check.py", "sha256": "5c8f1f07ec49774d57409a9702edc91c19ebe7e8545c7fccbfdc771f3bca0134"},
+  "target_source": {"path": "results/aki_repeated_reset_independent_v1/audit.py", "sha256": "c00977860c7c4314455599aaa012242765f694ce1c143c386bb0505cc6079dfd"},
+  "naive_oracle_source": {"path": "results/aki_repeated_reset_independent_v1/check.py", "sha256": "e995e64c2189848c4a0283aca208edc1119e3eb5835184d78ba263dc83da6a72"},
+  "seed": 2026100627,
+  "fixed_menu": {"randomized_cases": 300, "tape_width": "1..18", "identity_pool": "0..8", "source_alphabet": "A..D", "source_length": "0..45", "named_cases": ["all-repeated", "all-unique identities over repeated text", "many-to-one mapping", "empty source", "single identity", "final legal start"], "cap_case": {"tape": [0], "source_length": 5002, "match_cap": 5000}},
+  "wall_limit_seconds": 60,
+  "actual_or_corpus_reads": false,
+  "purpose": "Compare exact frozen audit.EqualityIndex/find_windows outputs with check.starts naive forward-map enumeration, including mappings and cap behavior. This postdates the actual audit; it does not retroactively expand the original controls."
+}

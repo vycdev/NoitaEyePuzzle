@@ -45,6 +45,16 @@ This excludes only the specified 25-cell permutations with distinct initial
 symbols and the named source variants. It leaves unknown plaintext and other
 register rules open.
 
+A follow-up [repeated-reset screen](results/aki_repeated_reset_eye_v1/COMPLETION.json)
+removes the distinct-reset-symbol premise: repeated register identities must
+still agree on a source character, but different identities may now share one.
+Across English and Finnish, letters-only and collapsed-space normalization,
+eight bodies and all three phases, the screen found zero windows in 57,521,904
+offsets with no caps. Its [independent comparison](results/aki_repeated_reset_independent_v1/COMPARISON_v2.json)
+matches all 96 tapes, counts and maps and the pinned input/source identities.
+This closes only those specified 25-cell permutations and source variants; it
+does not exclude other register rules, languages or ciphers.
+
 A [native unknown-reset calibration](results/aki_native_language_controls_v1/COMPLETION.json)
 recovered all observed labels and both heldout bodies (228/228 characters)
 for constructed English and Finnish plants. It used artificial fixed
@@ -58,6 +68,13 @@ The [independent audit](results/aki_native_language_review_v1/result.json)
 replayed the saved plants and checked the fit/heldout boundary without
 rereading the public text. This is a capability control, not an Eye decoding.
 
+A separate [restricted-domain encoder control](results/aki_restricted_encoder_root_review_v1/result.json)
+shows that a known 25-symbol key can encode and replay a balanced 914-event
+synthetic text using only values 0..65, within the observed 0..82 domain. All
+25 output labels appear in each body. This is a known-key feasibility control,
+not unknown-key recovery or a natural-text result; it does not cover every
+value in 0..82.
+
 The [trigram action count](results/aki_trigram_quotient_independent_v1/result.json)
 is 86 distinct permutations over all 125 triples, versus 68 over the prefix
 0..82; the latter reaches only 24 origins at cell 3 and 23 at cell 19.
@@ -70,7 +87,7 @@ coherent message among the 48 decoded full texts; no key or plaintext was verifi
 Its [saved-output audit](results/aki_native_eye_saved_review_v1/attempt_02/review.json)
 confirmed saved tape/text consistency, without re-encrypting the original
 values or rebuilding the language model. The decision tree now records
-**107 nodes across seven routes**, including **36 scoped exclusions**.
+**111 nodes across seven routes**, including **37 scoped exclusions**.
 
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter

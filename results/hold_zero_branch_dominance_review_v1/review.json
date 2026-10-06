@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ANALYTIC_ZERO_PRICE_DOMINANCE",
+  "source_hashes": {
+    "scripts/hold_priced_bound_v3.py": "73b321e26061e254dc4aaf98d202527c696b8f29efa602c75a696bfba7b53dc9",
+    "scripts/hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "results/hold_priced_scalable_v1/attempt_05/run_controls.py": "615bcc8ab67c87c36e5171e5900c39d5b7e3cf90a267602de9f64a877993a341",
+    "results/hold_priced_scalable_v1/attempt_05/bounded_run.py": "0fe6cee9b0ea14ba9e41b08952a6c50d19f8ca53ceb6fad5f44a859ace8f26bb"
+  },
+  "controls_path": "results/hold_zero_branch_dominance_review_v1/controls.json",
+  "controls_sha256": "5dd127d7b28e1739375d772d19a43429637e6a1b6a26a89cacd2ea0299c7aa50",
+  "controls_status": "PASS_ZERO_PRICE_DOMINANCE_CONTROLS",
+  "proof": [
+    "For M>=0, f(I)=I^2/(I+2M) is convex on I>=0 and nondecreasing; the endpoint tangents returned by _moment_tangent_coeffs are exact tangents with nonnegative slope (including M=0 edge cases).",
+    "For a fixed length/copy/designated-mask group, zero prices make the affine filler cost proportional to the tangent slope times each filler incidence size. Minimizing over m distinct fillers therefore selects the m smallest sizes, exactly the group table I_min.",
+    "At the tangent point I_min the tangent equals f(I_min); the other endpoint tangent lies below f(I_min) by convexity. The group old_floor is at least ceil(f(I_min)) using the same I_min and pair_upper, hence dominates both tangent branches.",
+    "With zero prices adjusted_old=old_floor. Therefore every generated zero-price transition equals old_floor; the DP is identical to the unpriced grouped partition program. A fixed-branch optimizer whose zero-price tie selects old cannot activate a tangent branch or strengthen this baseline."
+  ],
+  "tiny_controls": {
+    "cases": 24,
+    "tangent_endpoint_records": 612,
+    "zero_price_dp_matches_grouped_baseline": true,
+    "elapsed_seconds": 0.01600000000325963
+  },
+  "limits": [
+    "This proves dominance of the zero-price/old-first branch policy only; it does not invalidate nonzero heterogeneous priced bounds or other price-generation methods.",
+    "No full-size or actual calculation was run.",
+    "The specifically named attempt_05/run_search.py was absent; available attempt_05/run_controls.py and bounded_run.py are pinned in STARTED instead.",
+    "An initial control invocation failed on an unnecessary unpinned dependency lookup; the corrected control passed and the failure was preserved in tool history."
+  ]
+}
