@@ -1,6 +1,6 @@
 # Scientific direction: language, historical texts and cipher structure
 
-Updated 2026-10-05 following the user's request to broaden the investigation.
+Updated 2026-10-06 following the user's request to broaden the investigation.
 
 ## Maintain a decision tree, not a single favored solution
 
@@ -34,8 +34,20 @@ every body shares its first output. The subsequent
 and independently establishes support at least 24. Both implementations agree
 on all 82 frame-time sets, eight frame sequences and 42,496 cycle-table cells.
 This excludes support at most 23 in the common-reset fixed-hold model; 27 remains
-open. The relaxed minimizing partition can reuse fillers between cycles,
-which identifies a specific weakness for the next mathematical constraint.
+open. That relaxed minimizing partition can reuse fillers between cycles.
+The subsequent [length-group implementation](../scripts/hold_length_group_bound.py)
+processes every length once, grouping all cycles of that length so their fillers
+must be distinct. Exact tiny controls and two physical 83-card plants pass;
+the [independent first-eight comparison](../results/hold_length_group_actual_independent_v1/attempt_05/comparison/attempt_02/comparison.json)
+raises the bound from 24 to **25**, excluding supports of at most 24 only within
+the declared model. All 82 time sets, 20,992 individual-table cells, 96,512
+group-table cells and the grouped partition agree. This audit did not retain
+independent per-body frame sequences or a baseline path, so those are not
+claimed as compared. The minimizing relaxed path uses five 2-cycles, a 35-cycle
+and a 37-cycle, at costs 9+8+8. Fillers may still be reused between different
+lengths; this is the remaining weakness. Support 27 remains open, and no key
+or content follows. The old bypassable group program remains deferred in its
+own node rather than having its failed global design overwritten.
 The competing
 [single-residue incidence bound](../results/hold_all_label_incidence_design_v1/DESIGN.md)
 is analytically capped at 19 by the input dimensions, below the established 20,
@@ -54,8 +66,23 @@ recover the full planted key/window witness and uniquely identify null label
 7, with two source-position witnesses. The matcher agrees with a separate
 exhaustive character-key oracle on 250 fixed-seed cases and three provable
 negatives. Original misdesigned fixtures and unfinished worker repairs remain
-preserved; they supply no successful calibration claim. This is synthetic
-only, without natural-text/full-size validation or an Eye run.
+preserved; they supply no successful calibration claim. These tiny controls
+have now been followed by a separate
+[full-size natural-text calibration](../results/homophonic_null_natural_v1/attempt_06/COMPLETION.json).
+Two fixed English/Finnish plants each contain 914 events, all 83 labels,
+96 nulls and 818 emitted characters. The indexed matcher receives ciphertext
+and the whole normalized source without the key, null identity or offsets;
+each run returns exactly the planted complete witness and unique null label
+82. Runs complete in 0.328 and 0.203 seconds within their frozen limits.
+An [independent saved-output audit](../results/homophonic_null_natural_review_v1/attempt_06_result_review.json)
+re-encodes all sixteen bodies from the recorded windows and keys. This checks
+the saved witnesses, without rerunning the full-corpus search. Earlier path,
+bitmap and metadata preflight failures remain preserved. A premature hash
+read of the public sources is explicitly disclosed as an ordering deviation;
+the calibration is exploratory, not blind or fully preregistered. No actual
+Eye source screen or language identification follows. The next step on this
+separate stationary route is a frozen, finite source/normalization menu with
+an independently checkable shared-key screen.
 
 The [local historical/script review](../results/historical_script_next_model_v1/review.json)
 found no new specified mechanism in the inspected notes. Its

@@ -1,0 +1,22 @@
+﻿{
+    "status":  "STARTED",
+    "scope":  "source/protocol review of attempt_02 only; no corpus text or solver execution",
+    "target":  "results/homophonic_null_natural_v1/attempt_02",
+    "expected_driver_sha256":  "ccb5c0cb8c06d49fd384ccc4b4b43c2a6353dabf0a3bcafdb31bab0e67618a42",
+    "files":  [
+                  "results/homophonic_null_natural_v1/attempt_02/calibrate.py",
+                  "results/homophonic_null_natural_v1/attempt_02/DESIGN.md",
+                  "results/homophonic_null_natural_v1/attempt_02/STARTED.json"
+              ],
+    "checks":  [
+                   "attempt-specific root resolution and hashes",
+                   "full plant and key/witness assertions",
+                   "matcher receives no planted truth",
+                   "complete source-window and shared-key search",
+                   "all candidate witnesses and ambiguity retained",
+                   "all caps/errors yield UNKNOWN"
+               ],
+    "actual_or_corpus_text_read":  false,
+    "driver_executed":  false,
+    "created_utc":  "2026-10-05T20:39:50.6494848Z"
+}

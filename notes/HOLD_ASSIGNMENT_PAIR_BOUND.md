@@ -221,20 +221,64 @@ ninth message or explain markers, and is not a general language/script
 exclusion. The earlier bound of 20 remains a separate completed experiment;
 the new value comes from the normalized suffix and stronger constraint.
 
-## Next constraint: couple cycles without keeping the cheaper bypass
+## Group all cycles of each length
 
-A [synthetic grouped-cycle proposal](../results/hold_cycle_group_design_v1/FOLLOWUP_DESIGN.md)
-counts distinct filler identities jointly across equal-length cycles. A local
-six-label example raises the floor for two length-three cycles from 2 to 4,
-with exact group minimum 6. However, the first implementation keeps arbitrary
-single-cycle transitions. Every added grouped transition costs at least the
-corresponding sequence of single-cycle transitions, so its global minimum
-always equals the old bound. The
+The first [grouped-cycle implementation](../results/hold_cycle_group_design_v1/group_bound_controls.py)
+kept single-cycle transitions available beside grouped transitions. Its local
+cut was valid but globally dominated by the cheaper single-cycle path. The
 [independent audit](../results/hold_cycle_group_review_v1/COMPLETION.json)
-confirms this dominance and all 24 exact tiny comparisons. No actual run was
-performed for this ineffective global implementation.
+confirmed that behavior; that implementation did not improve the global bound.
 
-The replacement design groups all cycles of each length into one transition
-and processes each length once. Its proof permits filler reuse between
-different length groups, so it remains a relaxation. This design has source
-review but no implementation, full-size controls or actual result yet.
+The corrected [once-per-length implementation](../scripts/hold_length_group_bound.py)
+processes each cycle length exactly once. For a group of `r` length-`L` cycles
+containing designated labels `H`, it assigns `m = rL - |H|` distinct filler
+labels within that group. The group moment bound uses all `H-H` pair maxima,
+the largest `m` filler cross-scores, and the largest `K` distinct filler-pair
+maxima, where `K = floor(m/L) * choose(L,2) + choose(m mod L,2)`. A min-plus
+allocation computes the group baseline over distributions of `H` among its
+cycles. The outer DP snapshots states before each length, preventing repeated
+use of that length. Filler identities may be reused between different lengths,
+so this remains a necessary-bound relaxation, not a full assignment solver.
+
+Independent [tiny controls](../results/hold_length_group_independent_v1/COMPLETION.json)
+cover 36 seeded cases with exact partition/address oracles. A fixed exhaustive
+four-label search found a strict global witness: the old bound is 1, the
+once-per-length bound is 2, and the exact optimum is 2. The producer's
+[controls](../results/hold_length_group_controls_v1/COMPLETION.json) also pass
+36 cases plus this witness. A separate [source and table audit](../results/hold_length_group_root_review_v1/attempt_03/COMPLETION.json)
+matched all individual and grouped table cells, bounds and traces on both
+36-case menus and the strict witness.
+
+The producer's two [physical calibrations](../results/hold_length_group_physical_v1/COMPLETION.json)
+use constructed 83-card keys with support 27. Across both, 906 recurrence
+checks pass; one plant with cycle lengths `7,7,17,17,17,17` raises the bound
+from 18 to 20, while the mixed-length plant leaves it at 21. An independent
+frame extraction replay of the first plant also gives 18 to 20 and checks all
+906 suffix events. These are synthetic capability checks only.
+
+For the isolated first eight bodies, the independently frozen
+[actual result](../results/hold_length_group_actual_independent_v1/attempt_05/COMPLETION.json)
+and producer result give baseline 24 and grouped bound 25. The input hash
+matches the brief; all eight first cards are 66, and dropping that shared
+event leaves 906 suffix events and 82 nonheld frame positions. The grouped
+minimizing path uses five length-2 cycles at cost 9, one length-35 cycle at
+cost 8 and one length-37 cycle at cost 8. The [artifact comparison](../results/hold_length_group_actual_independent_v1/attempt_05/comparison/attempt_02/comparison.json)
+matches all 82 frame-time sets, 20,992 individual-table cells and 96,512
+grouped-table cells, designated labels, bounds and the grouped path. The
+independent result did not retain per-body extracted sequences or a baseline
+path, so those were not independently compared; no input was reread for the
+comparison.
+
+A separate [baseline-path cell check](../results/hold_length_group_actual_independent_v1/attempt_05/comparison/pathcheck_v1/result.json)
+confirms that each of the producer's three baseline path entries matches its
+independently rebuilt individual-table cell. The entries cover 82 positions,
+cover designated labels once, and sum to 24. This establishes path validity
+against those cells only; it is not independent baseline-path equality or an
+independently recomputed minimum.
+
+Thus this result excludes support sizes at most **24** only under the declared
+fixed-hold model with the shared first-card normalization. A support of 25 is
+not a key witness, and support 27 remains open. The grouped path permits filler
+reuse across lengths and proves neither a realizable assignment nor a
+plaintext. These extensively reused first-eight bodies do not validate the
+ninth message or explain initial markers.

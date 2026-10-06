@@ -1,0 +1,19 @@
+{
+  "status": "PASS_PRECORPUS_SOURCE_AND_MARKER_REVIEW",
+  "reviewed_attempt": "results/homophonic_null_natural_v1/attempt_06",
+  "driver_sha256": "2f945e682e8fae9cdf05bce2dab595fa57421476853157f5a98001ece956b9c6",
+  "design_sha256": "9c4f2375f370fa5828cfcd6d354bde0d11a2a7d6d19f7702c3dec546fa09a0b0",
+  "started_sha256": "9322edba3a5e9e53294f800b310dc6602a8b7f11708b9353cf95625233eed1c9",
+  "review_receipt": "results/homophonic_null_natural_review_v1/ATTEMPT06_REVIEW_STARTED.json",
+  "scope": "One-pass source and STARTED consistency review. No corpus text, actual input, private fixture, numeric result or full driver run was accessed by reviewer.",
+  "findings": [
+    "The strict STARTED validator's required key names and values match the frozen record, including tiny_control_source_sha256. It checks both source paths/hashes/seeds, every recipe field, and all caps against source constants.",
+    "Repository-root binding resolves the attempt path to the repository containing the public manifest and checks the process working directory. The corrected E_d implementation encodes one bit per source offset and applies OR(mask_c AND (mask_c >> gap)), giving exactly the matching-offset bitset.",
+    "Fixture generation fixes the eight lengths, 12 null insertions at fixed positions per body, 914 total events and labels 0..82. The complete planted 82-label map is retained. Matcher calls receive ciphertext bodies and source only; offsets/key are used only after matching to test witness recovery.",
+    "The matcher enumerates all local starts and all observed null labels, then joins complete maps across all eight bodies. It retains all witnesses up to the declared cap and returns UNKNOWN_CAP on local, join, witness, or wall-time limits.",
+    "The source-normalization method matches the pinned nfc_letters policy. The prior public-file hash ordering deviation is explicitly disclosed; this remains an exploratory capability calibration, not a preread-frozen trial. No source text was opened in this review."
+  ],
+  "producer_reported_pre_corpus_gate": "Attempt_06 tiny known-answer controls passed with two exact witnesses; the indexed matcher agreed with the original helper and direct positional oracle, including the planted witness. This is producer-reported; reviewer did not rerun the control.",
+  "authorization_scope": "Proceed once with the fixed English and Finnish synthetic calibrations, each under an external 60-second process cap. Preserve any error or cap as UNKNOWN; do not retry or change settings.",
+  "full_natural_calibration_executed_by_reviewer": false
+}

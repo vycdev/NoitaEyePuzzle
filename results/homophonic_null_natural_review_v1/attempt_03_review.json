@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED_SOURCE_BUG_BEFORE_CORPUS_ACCESS",
+  "reviewed_attempt": "results/homophonic_null_natural_v1/attempt_03",
+  "driver_sha256": "a05274e40f54f5a0949a407614a1b6df43e3ad86023c68993d8e192fcc22caf7",
+  "design_sha256": "9c4f2375f370fa5828cfcd6d354bde0d11a2a7d6d19f7702c3dec546fa09a0b0",
+  "started_sha256": "9858e42f580c9a2ff364647feeb051ee250ea662345eb25cdfc37f80885942f0",
+  "review_receipt": "results/homophonic_null_natural_review_v1/ATTEMPT03_REVIEW_STARTED.json",
+  "scope": "Source/protocol review only. No driver run, corpus text, actual input, private fixture, or numeric results were read.",
+  "findings": [
+    "Attempt_03 correctly sets ROOT = HERE.parents[2] for its nested attempt directory; the repository root is the third ancestor from HERE (parents index 2). The earlier attempts' root-path failures are preserved and disclosed.",
+    "Blocking bitset bug remains: build_equal_gap_bits converts one Boolean per source offset to one byte per offset, then int.from_bytes interprets each byte as eight bits. A true equality at offset i becomes bit 8*i, but local_matches shifts and intersects as if it were bit i. This invalidates the equality index and can create false or missed local windows.",
+    "tiny_controls compares the indexed matcher with the pinned helper before raw public-source bytes are read, so a fresh corrected attempt must pass that gate before corpus access. I did not execute it.",
+    "The frozen recipe otherwise fixes 8 bodies / 914 ciphertext events / 818 plaintext letters / 83 labels, twelve null insertions per body, deterministic seeds, key allocation and all-window shared-key joins. The matcher receives only ciphertext/source, and all witnesses are retained up to caps; every declared cap raises UNKNOWN_CAP.",
+    "Attempt_03 discloses a prior public-corpus Get-FileHash before final source freeze. No text was opened/analyzed per its record. This makes the calibration exploratory rather than preread-frozen, but does not by itself invalidate a synthetic capability calibration."
+  ],
+  "required_repair": "Use a true one-bit-per-offset representation for every E_d equality mask, preserve all previous attempts, then freeze a fresh source and STARTED and review that exact source before any corpus read/run.",
+  "recommendation": "Do not run attempt_03 against either source."
+}

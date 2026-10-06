@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-05",
+  "updated": "2026-10-06",
   "scope": "A curated decision map of the repository, not an exhaustive catalogue of all cryptography and not a probability ranking.",
   "statuses": {
     "open": {
@@ -47,6 +47,10 @@
     "Predictions that distinguish the mechanism from overfitting and accidental resemblance."
   ],
   "history": [
+    {
+      "date": "2026-10-06",
+      "summary": "Independent implementations raise the fixed-hold support bound from 24 to 25 by coupling all cycles of each length. Supports of at most 24 are excluded only under the declared common-reset model; 27 remains open. Separately, a one-null-symbol matcher recovers both full-size constructed English and Finnish examples, including their complete keys and source offsets. This is calibration, not an Eye decoding. Failed attempts and the earlier public-source hash-ordering deviation are retained."
+    },
     {
       "date": "2026-10-05",
       "summary": "Independently verified a shared-first-card reduction and stronger fixed-hold support bound: all eight bodies start with 66; their normalized suffixes require at least 24 code positions. Supports of 23 or fewer are excluded only within the declared common-reset model. A 27-position key, all-nine decoder and plaintext remain unresolved. A separate one-null homophone matcher passes corrected tiny controls; a cycle-group shortcut is analytically unable to improve its global bound and is deferred."
@@ -850,9 +854,9 @@
       "kind": "test",
       "status": "compatible",
       "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
-      "observed": "Independent first-eight normalization and all-occupant checks require at least 24 code positions, excluding supports of 23 or fewer under the complete common-reset fixed-hold model. A 27-position model remains open. The earlier unnormalized bound was at least 20; the historical all-nine four-heavy bound was 18.",
-      "limits": "These necessary relaxations allow reuse of nondesignated labels between cycles and do not produce a base permutation, initial deck or plaintext. Only the isolated, extensively reused first eight bodies were used for the new bound; marker and ninth-message consistency are untested.",
-      "next": "Constrain the identities reused between cycles, with exact synthetic controls before another bounded actual test. The normalized 906-event screen is complete; repeating it unchanged will not resolve support 27.",
+      "observed": "Independent first-eight normalization and length-group checks require at least 25 code positions, excluding supports of 24 or fewer under the complete common-reset fixed-hold model. A 27-position model remains open. Earlier independently completed bounds were 20 and then 24; the historical all-nine four-heavy bound was 18.",
+      "limits": "The newest necessary relaxation uses distinct nondesignated labels within each group of equal-length cycles, but may reuse them between different lengths. It does not produce a base permutation, initial deck or plaintext. Only the isolated, extensively reused first eight bodies were used; markers and the ninth remain unexplained.",
+      "next": "Constrain filler identities across different lengths, or demonstrate complete-key recovery on full-size controls before a key search. Do not rerun the completed length-group bound unchanged.",
       "evidence": [
         {
           "path": "notes/GENERAL_ORBITS.md",
@@ -1550,7 +1554,13 @@
           "label": "SCIENTIFIC RESEARCH DIRECTION"
         }
       ],
-      "description": "Other escapes, nulls, or changing-length commands"
+      "description": "Other escapes, nulls, or changing-length commands",
+      "related": [
+        {
+          "id": "one-null-homophone",
+          "label": "Exactly one stationary null label has its own finite model and controls"
+        }
+      ]
     },
     {
       "id": "turtle-path",
@@ -2129,7 +2139,7 @@
       "focus": false,
       "description": "A stronger necessary support bound that includes the combined demands of nondesignated labels inside each cycle.",
       "rule": "For a length-L cycle with a fixed subset H of eight designated labels, choose L-|H| distinct fillers. Lower-bound total incidence by the smallest eligible set sizes; upper-bound pair intersections using the largest eligible cross and filler-pair maxima. Apply the square-sum bound, then minimize over relaxed cycle partitions.",
-      "observed": "Independent implementations agree on all 36 small cases and their exact address/partition oracles. The twelve-label singleton example improves from 8 to 12; a non-singleton cycle floor improves from 3 to its exact minimum 4. Two physical 83-card plants improve from 20 to 22 and 20 to 23, both below planted support 27; all per-cycle floors and 914 frame recurrences per plant pass. No actual Eye application has been run.",
+      "observed": "Independent implementations agree on all 36 small cases and their exact address/partition oracles. The twelve-label singleton example improves from 8 to 12; a non-singleton cycle floor improves from 3 to its exact minimum 4. Two physical 83-card plants improve from 20 to 22 and 20 to 23, both below planted support 27; all per-cycle floors and 914 frame recurrences per plant pass. These are synthetic results; the separately recorded actual application establishes the earlier bound of 24.",
       "limits": "The partition program still permits nondesignated labels to be reused between different cycles. Pair maxima need not be jointly attainable. This is a necessary lower bound, not a complete assignment, key or decoded message.",
       "next": "The separate child records the independently reproduced actual bound of 24. Further tightening must couple filler assignments across cycles; calibration or compatibility alone is not a key.",
       "evidence": [
@@ -2269,6 +2279,10 @@
         {
           "id": "hold-support-at-most-23",
           "label": "The resulting scoped support exclusion"
+        },
+        {
+          "id": "hold-support-at-most-24",
+          "label": "This condition also supports the newer bound of 25"
         }
       ]
     },
@@ -2282,7 +2296,7 @@
       "rule": "One common arbitrary reset deck, one fixed hold h, one common arbitrary base permutation B with B[h]=h; emit selected card, swap with h, apply B. All bodies use one arbitrary nonempty shared support of at most 23 positions excluding h. No guessed plaintext equality or known first plaintext.",
       "observed": "The first eight bodies pass the common-prefix condition. After the exact support-preserving normalization, independent implementations return lower bound 24, with baseline 20. All 82 nonheld coordinates are included. No cap/error or heuristic score is used as an exclusion.",
       "limits": "Support 24 is not a feasible-key witness. Support 27, other state updates, separate resets, larger or variable code sets and unrelated language encodings remain open. The normalized partition path can reuse fillers and is not a full assignment. These first eight are reused, not blind validation; markers/ninth/content remain unexplained.",
-      "next": "Close only this support-at-most-23 variant. New actual work needs a stronger cross-cycle constraint or demonstrated complete-key recovery capability.",
+      "next": "This exact variant remains excluded. The related length-group test strengthens the support floor to 25; do not rerun the completed 24-bound screen unchanged.",
       "evidence": [
         {
           "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
@@ -2298,7 +2312,7 @@
         },
         {
           "path": "results/hold_normalized_independent_v1/comparison_v1/comparison.json",
-          "label": "All frames, 42,496 table cells, bounds and paths agree"
+          "label": "Earlier 24-bound comparison: all frames, 42,496 table cells, bounds and paths agree"
         }
       ],
       "related": [
@@ -2309,6 +2323,10 @@
         {
           "id": "hold-support-at-most-19",
           "label": "Earlier, separately completed bound of 20"
+        },
+        {
+          "id": "hold-support-at-most-24",
+          "label": "Newer verified bound: at least 25 positions"
         }
       ]
     },
@@ -2318,12 +2336,12 @@
       "title": "Couple equal-length cycles without a cheaper bypass",
       "kind": "gate",
       "status": "deferred",
-      "focus": true,
+      "focus": false,
       "description": "A sound local constraint exposes why an apparently stronger global search can still make no progress.",
       "rule": "A group of r length-L cycles uses distinct filler labels internally. Bound their combined incidence and their distinct within-cycle pair overlaps, then apply the square-sum inequality over disjoint cycle positions. To strengthen a global minimum, all cycles of each length must be covered by the grouped constraint.",
       "observed": "A local two-cycle example improves its floor from 2 to 4, below exact minimum 6. Independent replay confirms 24 tiny comparisons. But the tested global program retains arbitrary single-cycle routes, so its new group transitions can always be bypassed and its result must equal baseline. No Eye run followed.",
-      "limits": "The proposed replacement processes each length once and includes all same-length cycles in one group. Its proof has source review, but that replacement is unimplemented and uncalibrated. It still permits filler reuse between different lengths. Local strengthening alone proves no stronger global Eye bound.",
-      "next": "Implement the once-per-length outer partition program, verify it against exact small assignments, and profile a full-size physical plant before any actual test. Do not run the current bypassable program on Eye data.",
+      "limits": "This node preserves the original bypassable implementation and its dominance result. The replacement now has a separate calibration and actual-result branch. It processes each length once, but still permits filler reuse between different lengths.",
+      "next": "Keep the bypassable program deferred. Follow the related replacement implementation and its independently checked actual bound; local strengthening alone is insufficient.",
       "evidence": [
         {
           "path": "results/hold_cycle_group_design_v1/FOLLOWUP_DESIGN.md",
@@ -2340,8 +2358,8 @@
       ],
       "related": [
         {
-          "id": "hold-support-at-most-23",
-          "label": "Current independently verified bound is 24"
+          "id": "hold-length-group-calibration",
+          "label": "Replacement: process each length exactly once"
         }
       ]
     },
@@ -2353,9 +2371,9 @@
       "status": "open",
       "description": "An empirical stationary homophone model with one empty-output label; no historical attribution is assumed.",
       "rule": "Exactly one observed label q always emits the empty string. Every other observed label emits one fixed character shared across bodies; multiple labels may emit the same character. Null positions are exactly the occurrences of q, with no free deletions, COPY or state changes.",
-      "observed": "This structural variation was outside the previous one-character and COPY models. Tiny known-source calibration recovers the planted null label, but no actual Eye fit or source screen has been run.",
+      "observed": "This structural variation was outside the previous one-character and COPY models. Tiny controls and two full-size natural-text plants recover complete shared-key witnesses, but no actual Eye fit or one-null source screen has been run.",
       "limits": "The declared calibration requires nonempty decoded bodies and at least two emitted characters overall. A compatible source window is not proof of origin, and an arbitrary null set or variable units are different models.",
-      "next": "Validate shared-key matching on full-size natural-text plants, retaining complete keys and all window/null ambiguities, before freezing a finite source screen.",
+      "next": "Freeze a finite source menu, normalization and shared-key policy before an independently checked Eye source screen. Keep source-window tests separate from unknown-text language inference.",
       "evidence": [
         {
           "path": "results/homophonic_null_design_v1/DESIGN.md",
@@ -2373,12 +2391,12 @@
       "title": "Recover the full known-source null witness",
       "kind": "gate",
       "status": "calibration",
-      "focus": true,
+      "focus": false,
       "description": "A corrected small positive and independent key-enumeration oracle establish limited matcher capability.",
       "rule": "Generate ciphertext from declared source windows and a fixed homophone key, insert null7 at fixed offsets, and require the exact null/positions/used-key witness. Compare the projected-label matcher with exhaustive character-key enumeration; retain every exact witness.",
       "observed": "The corrected control recovers the complete planted witness. Null label7 is unique, while two source-position witnesses remain. All 250 fixed-seed tiny oracle comparisons and three provable negatives pass. Original fixture/key errors and partial repairs are preserved without a PASS claim.",
       "limits": "Tiny constructed known-source examples only. No natural text or full-size 83-label recovery, no language inference, and no actual Eye input. The helper matcher and root oracle are different algorithms; the interrupted worker review is not claimed as completed independent validation.",
-      "next": "Add an independently reviewed full-size natural-text plant and matched ambiguity/negative controls. Calibrate runtime and complete-key recovery before an Eye source screen.",
+      "next": "Use the separate full-size natural-text calibration and its reviewed indexed matcher. These tiny results remain limited to their recorded fixtures.",
       "evidence": [
         {
           "path": "results/homophonic_null_corrected_controls_v1/COMPLETION.json",
@@ -2391,6 +2409,138 @@
         {
           "path": "results/homophonic_null_design_v1/PROVENANCE.json",
           "label": "Preserved fixture defects and unfinished repair"
+        }
+      ],
+      "related": [
+        {
+          "id": "one-null-natural-calibration",
+          "label": "Full-size source matching with one unknown null label"
+        }
+      ]
+    },
+    {
+      "id": "hold-length-group-calibration",
+      "parent": "arbitrary-hold-base",
+      "title": "Group all cycles of each length in one decision",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": false,
+      "description": "A replacement for the bypassable group program, checked on exact tiny cases and known-key physical examples.",
+      "rule": "Process each possible cycle length once. One transition contains all r cycles of that length, uses rL distinct labels, and assigns its designated labels exactly once. Combine the summed individual-cycle floor with a group incidence/intersection floor, then minimize over lengths, covered positions and designated-label masks.",
+      "observed": "Two implementations agree on 36 root and 36 independent tiny cases and a strict global example: old bound 1, grouped bound 2, exact minimum 2. Two 83-card plants with known support 27 give 18 to 20 and 21 to 21, with every physical recurrence and true group floor checked. An independent full-size replay also obtains 18 to 20.",
+      "limits": "Synthetic capability and soundness controls only. Filler identities can still repeat between different lengths; independent pairwise overlap maxima may be incompatible. Neither a lower bound nor the minimizing relaxed path is a key.",
+      "next": "Read the separate actual support-at-most-24 exclusion. Further tightening must address the remaining reuse between different lengths and pass exact and physical controls.",
+      "evidence": [
+        {
+          "path": "scripts/hold_length_group_bound.py",
+          "label": "Once-per-length bound and partition implementation"
+        },
+        {
+          "path": "results/hold_length_group_controls_v1/COMPLETION.json",
+          "label": "Producer tiny exact-oracle controls"
+        },
+        {
+          "path": "results/hold_length_group_root_review_v1/attempt_03/COMPLETION.json",
+          "label": "Independent table and partition comparison"
+        },
+        {
+          "path": "results/hold_length_group_physical_v1/COMPLETION.json",
+          "label": "Two full-size physical plants"
+        },
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Derivation, controls and model scope"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-cycle-group-design",
+          "label": "Why the first group program could not improve its bound"
+        },
+        {
+          "id": "hold-exact-assignment-design",
+          "label": "The complete assignment still requires unique label identities"
+        }
+      ]
+    },
+    {
+      "id": "hold-support-at-most-24",
+      "parent": "hold-length-group-calibration",
+      "title": "At most 24 code positions under the fixed-hold model",
+      "kind": "test",
+      "status": "excluded",
+      "description": "The independently reproduced lower bound is now 25; a 27-position key remains unresolved.",
+      "rule": "One common arbitrary reset deck, one fixed hold h, and one common arbitrary permutation B with B[h]=h. Emit the selected card, swap with h, apply B. All bodies use one arbitrary nonempty shared support of at most 24 positions excluding h; no guessed plaintext equality is assumed.",
+      "observed": "Independent implementations normalize the first eight bodies using their common first card 66 and obtain group bound 25, versus the preceding individual-cycle bound 24. The suffixes contain 906 events and all 82 nonheld frame positions. The relaxed path has five length-2 cycles, one length-35 cycle and one length-37 cycle, with costs 9+8+8. The saved-output comparison agrees on all 82 time sets, 20,992 individual-table cells, 96,512 group-table cells, both bounds and the grouped path.",
+      "limits": "This closes only support at most 24 within the stated common-reset fixed-hold model. Support 25 is not a feasible-key witness; support 27 remains open. Filler reuse between different lengths is still allowed. The first eight are reused, not blind validation; markers, the ninth and encoded content remain unexplained. This saved-output comparison does not include independent per-body frame sequences or a baseline path, which the current independent receipt did not retain.",
+      "next": "Stop this exact variant. A stronger test must constrain label reuse across different lengths or recover complete keys in controlled examples. Broader stateful and stationary routes remain open.",
+      "evidence": [
+        {
+          "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+          "label": "Exact assumptions and independently verified bound"
+        },
+        {
+          "path": "results/hold_length_group_actual_v1/COMPLETION.json",
+          "label": "Producer actual completion"
+        },
+        {
+          "path": "results/hold_length_group_actual_independent_v1/attempt_05/COMPLETION.json",
+          "label": "Independent result frozen before producer comparison"
+        },
+        {
+          "path": "results/hold_length_group_actual_independent_v1/attempt_05/comparison/attempt_02/comparison.json",
+          "label": "82 time sets, 117,504 table cells and the grouped path agree"
+        }
+      ],
+      "related": [
+        {
+          "id": "hold-prefix-first-eight",
+          "label": "Verified first-card condition for the reduction"
+        },
+        {
+          "id": "hold-support-at-most-23",
+          "label": "Earlier bound of 24, preserved with its own evidence"
+        }
+      ]
+    },
+    {
+      "id": "one-null-natural-calibration",
+      "parent": "one-null-homophone",
+      "title": "Recover one unknown null on full-size natural-text plants",
+      "kind": "gate",
+      "status": "calibration",
+      "focus": true,
+      "description": "Constructed source quotations test the one-null matcher at the current body count, event count and label count.",
+      "rule": "Generate eight bodies totaling 914 events with all 83 labels observed, exactly one shared null label and 82 fixed homophones. Give the matcher ciphertext and an entire normalized source, without the planted key, null identity or offsets. Enumerate eligible windows and require one consistent key across all bodies; caps remain inconclusive.",
+      "observed": "The English and Finnish plants each yield exactly one complete witness: null 82, the planted key and all eight source offsets. Each has 96 null events and 818 emitted characters. Indexed tiny controls agree exactly with both the earlier matcher and a direct positional oracle before corpus access. The full-size runs complete within their frozen 60-second limits. Independent saved-output checks re-encode all sixteen bodies and confirm the complete witnesses.",
+      "limits": "Two constructed public-text examples only, not Eye data or evidence for a language/source. Earlier failed preflights are retained. Public source files were hashed before the first intended start record; this ordering deviation is disclosed, so the run is not described as blind or fully preregistered. Independent source and saved-witness checks do not constitute an independent full-corpus rerun.",
+      "next": "Freeze an explicit source/normalization/orientation menu and an independently checkable shared-key protocol for an Eye source screen. No null-label hypothesis is accepted from calibration alone.",
+      "evidence": [
+        {
+          "path": "results/homophonic_null_natural_v1/attempt_06/STARTED.json",
+          "label": "Frozen recipe, sources and caps"
+        },
+        {
+          "path": "results/homophonic_null_natural_v1/attempt_06/calibrate.py",
+          "label": "Indexed full-source matcher and planted generator"
+        },
+        {
+          "path": "results/homophonic_null_natural_v1/attempt_06/COMPLETION.json",
+          "label": "Both complete witnesses and disclosed ordering deviation"
+        },
+        {
+          "path": "results/homophonic_null_natural_review_v1/attempt_06_review.json",
+          "label": "Independent source and preflight review"
+        },
+        {
+          "path": "results/homophonic_null_natural_review_v1/attempt_06_result_review.json",
+          "label": "Independent re-encoding of all sixteen saved bodies"
+        }
+      ],
+      "related": [
+        {
+          "id": "one-null-calibration",
+          "label": "Earlier exact tiny controls and fixture corrections"
         }
       ]
     }

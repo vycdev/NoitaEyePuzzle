@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-10-05T20:41:38.526653+00:00",
+  "source_sha256": "fa15c2778b607110ae4d14e203b75d30af4e959c255ffa001813f18c7f79a10e",
+  "dependencies": {
+    "scripts/hold_length_group_bound.py": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+    "scripts/hold_normalized_screen.py": "139767b09eb7d75feeda505eebaedb87478c2bba052834acd669d3df5a0cfadf",
+    "scripts/hold_occupant_bound.py": "beb119a63e88dc66e9840f1e0de443a3a3295cb0997bb04b92c8a3c7dda817d0"
+  },
+  "expected_input_sha256_from_literal_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "input": "scratch/luna_first_eight_input_v1.json",
+  "actual_input_access_yet": false,
+  "model": "Common arbitrary reset deck, fixed hold h, common B fixing h. Emit selected card, swap with hold, apply B. One common nonempty support excluding hold; arbitrary base cycle partition.",
+  "menu": "One shared-first-card normalization; drop exactly one event per body and reset suffix time0 with identity frame/hold=common firstcard. Include all82 nonheld positions. Eight designated labels, decreasing |T| with numeric ties. Compute old single-cycle and corrected once-per-length group DP; no tuning.",
+  "meaning": "Exact lower bound for a necessary relaxation. No key/full assignment witness. Fillers may still be reused across different length groups. Reject support<s only if completed bound=s. Unequal prefixes NOT_APPLICABLE; exceptions/caps UNKNOWN.",
+  "timeout_seconds": 60,
+  "external_timeout_required": true
+}

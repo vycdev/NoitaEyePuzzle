@@ -1,0 +1,55 @@
+{
+  "status": "PASS_SYNTHETIC_DESIGN_AUDIT",
+  "result_sha256": "03afcc0aa403ad3d1fd40e248c39f4661d8019615148cfa9d5083219ed0be93f",
+  "driver_sha256": "30cfadfbaaae38a0187f1b26fecafdfa9bef22bd914cb0f692cb1dc88cde24b3",
+  "design_sha256": "f091371facf9dc835bf05676c3a30817d82edd5e9219b7ff5b08c17951747f93",
+  "random_cases": 36,
+  "strict_search_assignments_until_first_witness": 142,
+  "strict_witness": {
+    "choice_masks": [
+      0,
+      2,
+      1,
+      5
+    ],
+    "times": {
+      "0": [],
+      "1": [
+        1
+      ],
+      "2": [
+        0
+      ],
+      "3": [
+        0,
+        2
+      ]
+    },
+    "old": 1,
+    "new": 2,
+    "exact": 2,
+    "designated": [
+      3,
+      1
+    ],
+    "outer_length_transition_counts": [
+      {
+        "length": 1,
+        "transitions": 11
+      },
+      {
+        "length": 2,
+        "transitions": 22
+      },
+      {
+        "length": 3,
+        "transitions": 8
+      },
+      {
+        "length": 4,
+        "transitions": 1
+      }
+    ]
+  },
+  "scope": "Independent mathematical/synthetic audit only; no actual or old numeric inputs."
+}

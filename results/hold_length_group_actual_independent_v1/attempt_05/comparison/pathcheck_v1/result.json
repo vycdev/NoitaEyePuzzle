@@ -1,0 +1,47 @@
+{
+  "status": "PASS_PATH_VALIDITY_ONLY",
+  "independent_result_sha256": "ad8bf5c7cab0040ef7c4591468daf0972e5c9a5b5c256b981bf33f70b2922707",
+  "producer_result_sha256": "721f86827c13ade79ee2700d02d35d3a1b7a4737cc52de1282ab62782a5a83c7",
+  "independent_dependency_sha256": "e4d1ad1045ca90d051561d7bdaeddc9e9923d59554ccdefbb1d344fafb86b340",
+  "path": [
+    {
+      "length": 8,
+      "mask": 255,
+      "designated_labels": [
+        17,
+        54,
+        57,
+        60,
+        8,
+        48,
+        75,
+        80
+      ],
+      "cost": 8,
+      "independent_table_cell": 8
+    },
+    {
+      "length": 37,
+      "mask": 0,
+      "designated_labels": [],
+      "cost": 8,
+      "independent_table_cell": 8
+    },
+    {
+      "length": 37,
+      "mask": 0,
+      "designated_labels": [],
+      "cost": 8,
+      "independent_table_cell": 8
+    }
+  ],
+  "checks": {
+    "table_cells_match": 3,
+    "cycle_positions_covered": 82,
+    "nondesignated_positions": 74,
+    "designated_labels_covered_once": true,
+    "cost_sum": 24,
+    "baseline_bound": 24
+  },
+  "scope": "Each producer baseline path entry is valid against the independently rebuilt individual table; the independent frozen actual result did not retain a baseline path, so this is not path equality or an independently recomputed minimum."
+}

@@ -1,0 +1,20 @@
+﻿{
+    "status":  "STARTED",
+    "scope":  "read-only synthetic result receipt/witness consistency audit; no full corpus text, actual input, private fixture, or solver execution",
+    "target":  "results/homophonic_null_natural_v1/attempt_06",
+    "files":  [
+                  "results/homophonic_null_natural_v1/attempt_06/COMPLETION.json",
+                  "results/homophonic_null_natural_v1/attempt_06/english_result.json",
+                  "results/homophonic_null_natural_v1/attempt_06/finnish_result.json"
+              ],
+    "checks":  [
+                   "completion provenance/source hash and statuses",
+                   "body sizes and label/null coverage",
+                   "literal re-encode from recorded source windows, planted key and fixed insertions",
+                   "planted complete witness among enumerated outputs",
+                   "unique null and no cap/error statuses"
+               ],
+    "no_corpus_text_read":  true,
+    "no_solver_execution":  true,
+    "created_utc":  "2026-10-06T14:10:43.1309491Z"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "review_sha256": "b1cecc324b48be755ae98d928ce488933e059de6837059b2d856888d33511e6e",
+  "driver_sha256": "604c0ca095cffe0f2890f9793c744c4e6d7c89b767144ee1e0edb4340b5710c0",
+  "independent_dependency_sha256": "b200d6b650c8f0aa7f65e6976d6d07950884d53a146f710aa652593b5cda9ab9",
+  "root_source_sha256": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+  "root_controls_sha256": "f17fb2fd368d4053cef0ac14f374c165ba63fdbee80de0f61b787706ec1e129c",
+  "independent_result_sha256": "03afcc0aa403ad3d1fd40e248c39f4661d8019615148cfa9d5083219ed0be93f",
+  "case_menus": {
+    "independent": 36,
+    "root": 36,
+    "strict_witness": 1
+  },
+  "global_results": {
+    "random_case_strict_improvements_independent": 3,
+    "random_case_strict_improvements_root": 2,
+    "all_bounds_le_exact": true,
+    "strict_witness": {
+      "old": 1,
+      "new": 2,
+      "exact": 2
+    }
+  },
+  "trace_validation": "Every checked root trace has each length at most once, covers exactly n slots, assigns each designated label exactly once, and sums to reported grouped bound.",
+  "scope": "Synthetic/source only; no actual input or physical benchmark. Attempt 01 preserved independent closure bug; attempt 02 preserved output-path parenthesization error; attempt03 is corrected PASS."
+}

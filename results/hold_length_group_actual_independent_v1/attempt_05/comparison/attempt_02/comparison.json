@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "independent_result_sha256": "ad8bf5c7cab0040ef7c4591468daf0972e5c9a5b5c256b981bf33f70b2922707",
+  "producer_result_sha256": "721f86827c13ade79ee2700d02d35d3a1b7a4737cc52de1282ab62782a5a83c7",
+  "producer_source_sha256": "fa15c2778b607110ae4d14e203b75d30af4e959c255ffa001813f18c7f79a10e",
+  "independent_implementation_sha256": "e4d1ad1045ca90d051561d7bdaeddc9e9923d59554ccdefbb1d344fafb86b340",
+  "comparisons": {
+    "frame_time_sets_match": true,
+    "frame_time_labels": 82,
+    "individual_table_cells_equal": 20992,
+    "individual_table_cells_compared": 20992,
+    "individual_valid_cells": 19199,
+    "group_table_cells_equal": 96512,
+    "group_table_cells_compared": 96512,
+    "group_valid_cells_independent": 89387,
+    "group_valid_cells_producer": 89387,
+    "designated_order_equal": true,
+    "nondesignated_order_equal": true,
+    "baseline_bound_equal": true,
+    "grouped_bound_equal": true,
+    "group_path_equal": true,
+    "canonical_group_path_independent": [
+      [
+        2,
+        5,
+        [
+          17,
+          54,
+          57,
+          60,
+          8,
+          48,
+          75,
+          80
+        ],
+        9
+      ],
+      [
+        35,
+        1,
+        [],
+        8
+      ],
+      [
+        37,
+        1,
+        [],
+        8
+      ]
+    ],
+    "canonical_group_path_producer": [
+      [
+        2,
+        5,
+        [
+          17,
+          54,
+          57,
+          60,
+          8,
+          48,
+          75,
+          80
+        ],
+        9
+      ],
+      [
+        35,
+        1,
+        [],
+        8
+      ],
+      [
+        37,
+        1,
+        [],
+        8
+      ]
+    ],
+    "group_path_cover_checks": {
+      "no_duplicate_lengths": true,
+      "positions": 82,
+      "designated_once": true,
+      "cost_sum": 25,
+      "bound": 25
+    },
+    "baseline_path": {
+      "independent_path_retained": false,
+      "producer_path_entries": 3,
+      "producer_path_cost_sum": 24,
+      "producer_baseline_bound": 24,
+      "producer_path_sum_valid": true
+    },
+    "per_body_frame_sequences_independently_retained": false,
+    "per_body_frame_sequences_producer_count": 8,
+    "per_body_frame_sequences_comparison": "NOT_AVAILABLE: independent frozen result retained pooled time sets and per-body sequences were not saved; no input reread per instruction."
+  },
+  "first_mismatches": [],
+  "scope": "Artifact comparison from frozen independent time sets and producer artifact. No actual input reread and no solver invocation beyond deterministic table recomputation from saved time sets; no actual run repeated. Baseline path/per-body sequence limitation disclosed.",
+  "elapsed_seconds": 1.687000000005355
+}

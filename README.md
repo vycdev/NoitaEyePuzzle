@@ -17,11 +17,19 @@ required rules, each status explains how to proceed, and a saved-progress panel
 shows the latest checkpoint. Filters explicitly flag a hidden selection.
 
 The latest [fixed-hold screen](notes/HOLD_ASSIGNMENT_PAIR_BOUND.md) independently
-requires at least **24 code positions**, excluding supports of 23 or fewer in
+requires at least **25 code positions**, excluding supports of 24 or fewer in
 the specified common-reset model. All eight bodies begin with card 66, allowing
-a support-preserving normalization to one known suffix hold. Both implementations
-agree on every frame, cycle-table cell and partition result. A 27-position model
-remains open; no key or plaintext follows.
+a support-preserving normalization to one known suffix hold. Grouping all cycles
+of each length raises the preceding bound of 24. Both implementations agree on
+all 82 time sets, 117,504 individual/group table cells and the grouped partition.
+A 27-position model remains open; no key or plaintext follows.
+
+A separate [one-null-symbol calibration](results/homophonic_null_natural_v1/attempt_06/COMPLETION.json)
+recovers the complete shared keys and source offsets of two constructed English
+and Finnish plants, each with 914 events and all 83 labels. An independent
+saved-output audit re-encodes both plants exactly. This is synthetic capability
+evidence; no one-null Eye source screen has run. Its earlier public-source
+hash-ordering deviation and failed preflight attempts are retained.
 
 The active goal is now a complete, independently verified decoder for all
 nine messages. The earlier investigation milestone did not meet that stricter

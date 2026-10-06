@@ -1,0 +1,19 @@
+# One stationary null label: natural-text capability calibration
+
+This is a synthetic capability calibration only, with exact public-source windows as known plaintext. It is not an Eye screen, and a pass does not validate the model for the Eye.
+
+## Frozen model and menu
+
+For each plant, all eight bodies share one many-to-one map from 82 non-null labels to one normalized character per label. Exactly one additional observed label emits the empty string in every body. No other operation, reset, or per-body key is allowed. The source is one exact normalized text per plant: Gutenberg Kalevala 5186 (English) and 7000 (Finnish). Normalize the inner Project Gutenberg envelope as NFC, uppercase, NFC again, and retain alphabetic Unicode code points only (`nfc_letters`).
+
+Each plant has eight plaintext windows of lengths 103,103,102,102,102,102,102,102 (818 characters total), selected by nonoverlapping rejection sampling from a fixed Python RNG seed on eligible normalized-source offsets. Seeds are 2026100601 (English) and 2026100602 (Finnish). Ciphertext body lengths are fixed at 115,115,114,114,114,114,114,114 (914 total): insert the one null label after plaintext-local indices 7,15,...,95 in every body (12 nulls/body). The null label is 82. Labels 0..81 are assigned by a deterministic feasible-capacity allocation over characters present in the eight selected windows: each character first receives one label; remaining labels are allocated one at a time to the character with greatest remaining occurrence capacity, lexical tie break. Abort as INFEASIBLE if there are more than 82 characters or fewer than 82 feasible character slots. Within each character's pool, labels are emitted cyclically across the concatenated bodies. This guarantees each assigned label appears at least once because pool size never exceeds that character's total window count. The producer verifies 914 events, all 83 labels present, 96 null occurrences, and exactly eight fixed source offsets before producing the ciphertext.
+
+## Matcher and capability criterion
+
+The matcher receives only source text and the ciphertexts. For each candidate null label it projects every body by deleting all occurrences of that label, then enumerates all contiguous source windows of the resulting length. A repeated-label equality constraint `cipher[i] == cipher[j]` is necessary and sufficient locally iff `source[start+i] == source[start+j]`. A cached bitset per source gap `d` represents every offset `t` where `source[t] == source[t+d]`; intersecting shifted gap bitsets yields exactly all locally compatible starts. Local maps are then joined across all eight bodies with equality on shared labels. Every observed label other than the candidate null must have a one-character map, every projected body must be nonempty, and the joint output must contain at least two distinct characters. The join never uses the planted null, key, or source offsets.
+
+Known-answer success requires the planted `(null_label, eight source offsets, complete 82-label key)` to occur among all complete matcher witnesses. Report all candidate null labels, exact counts and all witnesses up to the frozen cap (1,000 joint witnesses; 5,000 local starts per body/candidate; 2,000,000 join nodes). Hitting any cap or the 60-second process limit is UNKNOWN, never a negative. Separately report whether the null label is uniquely identified among all exact witnesses; ambiguity is retained, not resolved by selecting the planted answer.
+
+Before reading either public source, the frozen driver runs its tiny known-answer and direct-oracle controls against `results/homophonic_null_corrected_controls_v1/check.py` and the pinned original `fast_witnesses` helper. This validates the bitset predicate; it does not count as full-size capability.
+
+No actual ciphertext, private fixture, ninth message, or raw input is accessed. No new historical claim is made.

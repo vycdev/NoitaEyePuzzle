@@ -1,0 +1,19 @@
+{
+  "status": "PASS_PRECORPUS_SOURCE_REVIEW",
+  "reviewed_attempt": "results/homophonic_null_natural_v1/attempt_05",
+  "driver_sha256": "400ca102269ff7a1bc73363f12b236f31e32ab33a44a621bf56e35b38d058da6",
+  "design_sha256": "9c4f2375f370fa5828cfcd6d354bde0d11a2a7d6d19f7702c3dec546fa09a0b0",
+  "started_sha256": "d9df297a8a05276a63ad9ee6cf624f6c823820a6949a9aaa06da45f74e16b621",
+  "review_receipt": "results/homophonic_null_natural_review_v1/ATTEMPT05_REVIEW_STARTED.json",
+  "scope": "Source and protocol review only. No driver execution, corpus text, actual input, private fixture, or numeric result was read.",
+  "findings": [
+    "Nested source path is bound by finding the repository ancestor containing the public reference manifest; the driver also requires the process working directory to equal that root. This fixes the prior ancestor-index failures.",
+    "The E_d bitset is now correctly built with one bit per source offset: per-character position masks are packed into bytes, converted to integers, and combined as OR(mask AND mask-right-shifted-by-gap). Intersecting E_d shifted by the first occurrence position is the exact repeated-label equality condition.",
+    "The frozen STARTED paths, expected public source hashes, seeds, fixed recipe and caps are checked against the hardcoded menu before source bytes are read. Recipe values match the driver: eight bodies, 914 events, 818 plaintext positions, null label 82 at twelve fixed positions per body, full labels 0..82, and complete 82-label key.",
+    "The planted windows and key are used only to generate ciphertext and to verify the final witness after matching. match_all receives only ciphertext bodies, source text and deadline; it enumerates every observed null candidate, every local source start, and shared-key joins without planted-offset or planted-key pruning.",
+    "All completed witnesses are retained up to the frozen limits. Local-match, join-node, witness, or time caps raise UNKNOWN_CAP, never a negative. The top-level runner should still enforce the declared 60-second process limit externally, especially around file reads and preprocessing.",
+    "The source normalization matches the pinned nfc_letters policy: inner Gutenberg envelope, NFC, uppercase, NFC, then Unicode isalpha code points. The current STARTED discloses the earlier accidental public-file hash read before final freeze; this trial is exploratory and not preread-frozen, but that deviation does not by itself invalidate a capability calibration."
+  ],
+  "gate": "Producer may run frozen tiny synthetic controls before corpus access. If they pass, the two fixed English/Finnish processes may run once each with external 60-second caps; any cap/error is UNKNOWN. No settings change or retry is covered by this review.",
+  "controls_or_full_run_executed_by_reviewer": false
+}

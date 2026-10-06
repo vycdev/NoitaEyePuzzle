@@ -1,0 +1,13 @@
+﻿{
+  "schema": "hold-length-group-independent-v1",
+  "status": "STARTED",
+  "allowed_design_read": "results/hold_cycle_group_design_v1/FOLLOWUP_DESIGN.md",
+  "synthetic_menu": {
+    "seed": 2026100531,
+    "random_cases": "36 deterministic cases, n=2..7, designated_count=2, event-time universe 0..8, each event included with probability 1/3; compare old all-occupant partition DP, once-per-length grouped outer DP, and exact full partition/address oracle.",
+    "strictness_search": "Fixed exhaustive menu: n=4; each of four labels receives any one of the 8 subsets of {0,1,2}, in lexicographic product order (4096 assignments); designated_count=2 by descending event count then numeric label. Find first case where global grouped bound exceeds old all-occupant bound; exact-oracle verify that witness. No adaptation of menu or seeds."
+  },
+  "algorithm_contract": "For each length L process one transition group (r,H) using a snapshot of prior-length DP states. Group fillers are distinct within that same-length group; fillers may be reused across lengths. Include generalized H allocation baseline B(L,r,H), HH/cross/top-K filler pair upper terms with K=floor(m/L)*C(L,2)+C(m mod L,2).",
+  "criteria": "Require old <= new <= exact in all 36 random cases and witness; strict global witness must be reported if found. Outer DP length coverage must include each L at most once.",
+  "limits": "Synthetic only; no actual input, old numeric archive, ninth, private fixture, GUI or Git. Max 60 seconds."
+}

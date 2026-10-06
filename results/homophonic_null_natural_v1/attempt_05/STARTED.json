@@ -1,0 +1,20 @@
+{
+  "status":"STARTED",
+  "task":"synthetic full-size natural-text capability calibration for exactly one global null label",
+  "driver":"results/homophonic_null_natural_v1/attempt_05/calibrate.py",
+  "driver_sha256":"400ca102269ff7a1bc73363f12b236f31e32ab33a44a621bf56e35b38d058da6",
+  "design":"results/homophonic_null_natural_v1/attempt_05/DESIGN.md",
+  "design_sha256":"9c4f2375f370fa5828cfcd6d354bde0d11a2a7d6d19f7702c3dec546fa09a0b0",
+  "helper":"results/homophonic_null_design_v1/run_controls.py",
+  "helper_sha256":"56b9f31bfd5bda159e0eb9ae19863ae0d131040a8f4017d1e2c937abe7e34fd5",
+  "tiny_control_source":"results/homophonic_null_corrected_controls_v1/check.py",
+  "tiny_control_source_sha256":"44ff675051e16ff5ef80778579da738e25114e65e7dd437f11f0922dbfe25234",
+  "source_probe":"scripts/homophonic_source_screen.py",
+  "source_probe_sha256":"741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+  "source_inputs":{"english":{"path":"data/reference_texts/kalevala_english_pg5186.txt","sha256":"e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017","seed":2026100601},"finnish":{"path":"data/reference_texts/kalevala_finnish_pg7000.txt","sha256":"23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631","seed":2026100602}},
+  "fixed_recipe":{"normalization":"inner PG envelope; NFC, uppercase, NFC; alphabetic Unicode codepoints only","body_lengths":[115,115,114,114,114,114,114,114],"plaintext_lengths":[103,103,102,102,102,102,102,102],"offset_rule":"fixed Python random.Random(seed); sequentially sample offsets uniformly from eligible range and reject overlap; do not reseed or choose from matcher outcomes","key_rule":"shared 82-label key per plant; initialize one slot per observed plaintext character, then allocate remaining slots by greatest residual occurrence capacity with lexical tie break; assign labels by sorted character pools; global per-character round robin","null":{"label":82,"insert_after_plaintext_indices":[7,15,23,31,39,47,55,63,71,79,87,95],"count_per_body":12},"matcher":"one bit per source offset E_d built by per-character position masks E_d=OR_c(mask_c AND (mask_c >> d)); repeated-label constraints intersect shifted E_d masks; full shared-key joins; all starts/all q candidates; no truth-guided pruning","caps":{"seconds_per_process":60,"local_matches_per_body_per_q":5000,"join_nodes":2000000,"complete_witnesses":1000}},
+  "source_hash_ordering_deviation":"A prior preflight Get-FileHash command accidentally read the two public corpus byte streams before the final driver was frozen. The trial is exploratory, not preread-frozen. No source text was opened or analyzed, and no actual/private input was accessed.",
+  "prior_failed_attempts":["top-level source root path incorrect; tiny-control import failed before corpus file access","attempt_02 nested source root path incorrect; independent review found before corpus file access","attempt_03 E_d bits placed at byte-spaced offsets; caught by source review before corpus file access","attempt_04 used eager bytearray default allocation; corrected before run"],
+  "actual_input_access":false,"private_input_access":false,"ninth_or_raw_access":false,
+  "commands":"Run python results/homophonic_null_natural_v1/attempt_05/calibrate.py english and then finnish as separate capped processes after independent source review."
+}

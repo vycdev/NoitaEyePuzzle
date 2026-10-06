@@ -1,0 +1,11 @@
+﻿{
+  "schema": "hold-length-group-root-review-v1",
+  "status": "STARTED",
+  "producer_source": "scripts/hold_length_group_bound.py",
+  "producer_source_sha256_expected": "3e8fc4e0eb6ada9699f8dfbea0670f39257cde3a948acb77fc4f47f903684b29",
+  "independent_source": "results/hold_length_group_independent_v1/independent.py",
+  "independent_synthetic_result": "results/hold_length_group_independent_v1/synthetic_result.json",
+  "root_controls": "results/hold_length_group_controls_v1/result.json",
+  "menu": "Source review plus replay root controls and independent 36 small cases with self-contained formulas/oracle; compare grouped tables, whole bound and once-per-length trace. Max 60 seconds; no actual input or physical benchmark artifacts.",
+  "criteria": "Require hash pins, exact independent equality for table/bound/trace where exposed, all bounds <= exact; check no same-length duplicate transitions in a trace and no snapshot updates reused within length."
+}
