@@ -1,0 +1,13 @@
+{
+  "status": "PASS_WITH_DISCLOSED_FROZEN_SOURCE_EOF_LINES",
+  "plain_staged_whitespace_check_exit_code": 1,
+  "reported_findings": [
+    "results/offset_multibody_bound_v1/calibration.py:88: new blank line at EOF",
+    "results/offset_multibody_bound_v1/calibration_attempt02.py:97: new blank line at EOF"
+  ],
+  "reason_preserved": "These source bytes are part of the preserved experimental record; cosmetic edits would change their recorded hashes.",
+  "command_scoped_check": "git -c core.whitespace=-blank-at-eof diff --cached --check",
+  "command_scoped_exit_code": 0,
+  "global_git_configuration_changed": false,
+  "byte_verification": "All 154 archived originals match their local bytes and staged text-normalized or binary-exact blobs; the staged archive also matches. See STAGED_VERIFICATION.json."
+}

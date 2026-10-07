@@ -1,0 +1,32 @@
+{
+  "status": "CORRECTION_RECORDED",
+  "v1_preserved": true,
+  "issues": [
+    {
+      "file": "calibration.py",
+      "issue": "The positive-control unpack assigned the plaintext rows to pair_projection_pass instead of the generated cipher rows.",
+      "effect": "The planted positive assertion did not exercise the intended generated output stream."
+    },
+    {
+      "file": "calibration.py",
+      "issue": "The sampled 24-element support was used as a pool for independent q choices, so the realized image of q was not guaranteed to have size 24.",
+      "effect": "The report's claim of a positive with 24-element realized q image was not established by v1."
+    },
+    {
+      "file": "REPORT.md",
+      "issue": "The statement that dimensions, support, surrogate menu, and seeds were frozen before generation overstated the evidence: v1 had constants in source but no pre-run STARTED receipt.",
+      "effect": "The frozen protocol claim should apply only to attempt02, whose source hash and settings are recorded in STARTED_attempt02b.json."
+    }
+  ],
+  "corrected_run": {
+    "source": "calibration_attempt02.py",
+    "source_sha256": "e37b1def429fa393d04713c726a05f234385b8c233cb9ef8c57606764b086b76",
+    "started_pin": "STARTED_attempt02b.json",
+    "result": "RESULT_attempt02.json",
+    "status": "PASS",
+    "planted_cipher_rows_checked": true,
+    "realized_q_image_size": 24,
+    "uniform_surrogates": 8
+  },
+  "scope": "Synthetic controls only; no actual input, scratch data, or ninth body was read."
+}

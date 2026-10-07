@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-06T20:11:58.288985+00:00",
+  "pins": {
+    "results/context_search_trial_v1/run_context.py": "367b162688eba8fcaefce0c2e11317effca3cc64455db0fdf96a91a0a1d96d98",
+    "scripts/context_rerank_v1.py": "3b8416d6e54424fad20b85d8240b8fe51f45c217460183b8040418a4e6c72545",
+    "results/context_rerank_v1/PROTOCOL.md": "db3622f0acb24890a354b556abb47f96db777572e960c637c924bbf12a3c9986",
+    "results/context_search_trial_v1/baseline_case_01.json": "35613b18c1c35fa4349e3ea6019a7a1d0ce3af9bfc29131f3e9eaaa76bad4bd3",
+    "results/context_search_trial_v1/baseline_case_02.json": "b008fea334b4e86c41c1c4ca9bc36dcc79f5e7e7d3385017fc8b467858596c6b",
+    "results/context_search_trial_v1/baseline_case_03.json": "e63254de3984352afca33442fbb8cc8ec4af184bc3fe39e13915229e884ae7e5",
+    "results/context_search_trial_v1/baseline_case_04.json": "649484fe2bd984309edd23916b1cd3f0b449fb50b08fb5e8ce2d338499bdb270"
+  },
+  "expected_fixture_sha256": "d514f3e9e3d58d7dba8871dc5af5141b6e42518f07a44f71c65bea57c1e7b81f",
+  "models": {
+    "en.ngram.json.gz": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d",
+    "fi.ngram.json.gz": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+  },
+  "cases": [
+    "case_01",
+    "case_02",
+    "case_03",
+    "case_04"
+  ],
+  "menu": "All12baseline restart winners; twochannels of5steepest single-label changes; legalchannel onlyfromlegal starts; max32finalists.",
+  "selection": "Highest context likelihood among physically legal finalists; unconstrained winner reported separately. No truth reading or reselection.",
+  "process_cap_seconds": 300,
+  "scope": "Fresh constructed control recovery, fitted all8bodies. Model and source assumptions remain restricted."
+}

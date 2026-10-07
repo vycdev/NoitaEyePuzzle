@@ -1,0 +1,290 @@
+{
+  "status": "PASS_PROGRESS_UNSOLVED",
+  "previous_goal_turn": "PROGRESS",
+  "source_input_pin_checks": 54,
+  "selection_unchanged": true,
+  "by_method": {
+    "baseline": {
+      "exact_cases": 0,
+      "total_cases": 4,
+      "characters_correct": [
+        886,
+        911,
+        850,
+        900
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    "context_unrestricted": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        899,
+        914,
+        884,
+        914
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "context_legal": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        null,
+        914,
+        null,
+        914
+      ],
+      "legal": [
+        null,
+        true,
+        null,
+        true
+      ]
+    },
+    "soft_unrestricted": {
+      "exact_cases": 0,
+      "total_cases": 4,
+      "characters_correct": [
+        886,
+        911,
+        832,
+        900
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    "soft_legal": {
+      "exact_cases": 0,
+      "total_cases": 4,
+      "characters_correct": [
+        897,
+        911,
+        894,
+        909
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "combined_unrestricted": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        899,
+        914,
+        902,
+        914
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "combined_legal": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        909,
+        914,
+        902,
+        914
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "combined_wrong_english_score_advantage": 7.414845192776056,
+  "combined_finnish_gap_to_true": 7.706423540659216,
+  "exact_four_case_gate": "FAILED",
+  "new_eye_input_access": false,
+  "eye_solution": false,
+  "budget_comparison": "Baseline and softsearch each use12x200000proposals percase. Combined path adds both searches and contextrefinement; not an equal-cost comparison with baseline.",
+  "limits": "Four fixed targets in disjoint regions of two books, with shared training sources and all8cipherbodies fitted. No population success-rate estimate, blind Eyeholdout or language/family exclusion.",
+  "failed_attempts": "Original softserializer output was malformed and rawstdout was not saved; candidate results are unavailable. Sources/binary/markers remain frozen. Separate attempt02 fixes serialization and saves rawoutput before parsing. Initial independent audit schema attempt is separately preserved.",
+  "next": "Both unfinished controls admit wrong legal keys above the true-key context score. Preserve ambiguity and develop independent selection evidence; also design coordinated exploration for the verified Finnish one-label local trap. Freeze fresh controls before assessing changes.",
+  "rotor": {
+    "status": "PASS",
+    "difference_basis": [
+      18,
+      21,
+      26,
+      33,
+      35,
+      41,
+      48,
+      59,
+      60,
+      64,
+      69
+    ],
+    "coverage": 83,
+    "explicit_witnesses_checked": 83,
+    "independent_simple_basis": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      18,
+      27,
+      36,
+      45
+    ],
+    "valid_bijective_positives": 20,
+    "repeated_label_pairs_checked": 12274,
+    "conclusion": "Every possible observed pair difference is allowed by an 11-element Q. The necessary condition that all within-body repeated-label phase differences lie in Q-Q cannot exclude any stream at K<=30.",
+    "scope_limit": "The real model also requires common label coordinates, distinct x values, shared Q, and consistent body offsets. Those discarded constraints may discriminate; this is a limit of the relaxation, not a rotor-family exclusion.",
+    "producer_corrections": "v1 checked plaintext rather than ciphertext and did not guarantee image24. Corrected controls are separate; this root witness check does not depend on the invalid positive.",
+    "new_eye_input_access": false
+  },
+  "goal_status": "ACTIVE",
+  "independent_review": {
+    "status": "PASS",
+    "verified_source_and_input_pins": 46,
+    "independent_selected_recovery_rows": 28,
+    "combined_finalists_scored": 59,
+    "soft_records_with_independent_full_objective": 101,
+    "combined_truth_review_sha256": "db5ce7308053611f6bbc3b109c44f78d4d6d5dd14a8a153fef7d5e469bd26f3f",
+    "source_preservation_erratum": {
+      "topic": "attempt 01 source preservation",
+      "expected_source_sha256_in_first_pin_file": "f24044e2597bebf5bcc5614fb2bab5f985a5d9c6c8590ca3535fc6a0b0eddae9",
+      "verified_current_audit_py_sha256": "403e117e29fbc92a03cb034360273a9b09b14cdfc9371c754ce4e2242df5f455",
+      "status": "The original failed attempt's source was changed after its expected hash was recorded and the original exact file was not preserved. Do not claim attempt 01 executed the pinned source. The corrected attempt 02 source is preserved and matches its own pin; its result is authoritative."
+    },
+    "correction_to_root_review_wording": "The original failed independent audit source was changed after pinning and its exact executed version was not preserved. Later authoritative audit sources match their own pins. Original failed soft-native sources and binaries do match their pins.",
+    "scope": "Independent post-selection audit, not a blind experimental replication. Full objective checks supplement the earlier quad-only soft audit. No Eye input or ninth access."
+  },
+  "post_answer_landscape": {
+    "status": "POST_ANSWER_DIAGNOSTIC_COMPLETE",
+    "case_id": "case_03",
+    "complete_single_label_menu": 2324,
+    "legal_neighbors": 115,
+    "strictly_improving_legal_neighbors_at_1e_8": 0,
+    "best_legal_neighbor_delta": -0.29701982079404843,
+    "best_legal_neighbor_change": [
+      13,
+      9
+    ],
+    "true_key_score_gain": 7.706423540659216,
+    "known_wrong_labels": [
+      13,
+      29,
+      78
+    ],
+    "known_answer_subsets": [
+      {
+        "known_true_labels_restored": [],
+        "violations": 0,
+        "context_score_delta": 0.0
+      },
+      {
+        "known_true_labels_restored": [
+          13
+        ],
+        "violations": 0,
+        "context_score_delta": -21.19393593736322
+      },
+      {
+        "known_true_labels_restored": [
+          29
+        ],
+        "violations": 2,
+        "context_score_delta": -15.289959302868738
+      },
+      {
+        "known_true_labels_restored": [
+          78
+        ],
+        "violations": 3,
+        "context_score_delta": 11.90246672588546
+      },
+      {
+        "known_true_labels_restored": [
+          13,
+          29
+        ],
+        "violations": 2,
+        "context_score_delta": -36.48389524023196
+      },
+      {
+        "known_true_labels_restored": [
+          13,
+          78
+        ],
+        "violations": 3,
+        "context_score_delta": 7.682795935957074
+      },
+      {
+        "known_true_labels_restored": [
+          29,
+          78
+        ],
+        "violations": 0,
+        "context_score_delta": 11.926094330587603
+      },
+      {
+        "known_true_labels_restored": [
+          13,
+          29,
+          78
+        ],
+        "violations": 0,
+        "context_score_delta": 7.706423540659216
+      }
+    ],
+    "single_label_local_optimum_with_tolerance": true,
+    "recovery_claim": false,
+    "new_eye_input_access": false,
+    "selection_unchanged": true
+  },
+  "landscape_peer_review": {
+    "status": "PASS",
+    "subsets": 8,
+    "all_pins_match": true,
+    "peer_result_sha256": "19696d8126cf4342c8a672225dab392ffae74c8ee8dce7494fb7b7906553a37b",
+    "scope": "The eight known-answer subset scores and legality are independently reproduced. The complete2324neighbor census is root-only. This diagnostic is post-answer, not recovered plaintext."
+  },
+  "tree": {
+    "nodes": 148,
+    "routes": 7,
+    "scoped_exclusions": 47,
+    "entry_conditions": 147,
+    "revisit_gates": 73
+  },
+  "checks": {
+    "page_tests": "9PASS",
+    "page_freshness": "PASS",
+    "independent_review": "PASS"
+  },
+  "archive_members": 154,
+  "archive_bytes": 5232640
+}

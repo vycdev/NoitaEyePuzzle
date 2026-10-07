@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-06T20:15:31.832291+00:00",
+  "source_sha256": "568284986b61a207cfb7e7efd0b85683b2aaa1242f443b18456fa223fa575e55",
+  "reason": "The completed baseline-context path has no legal finalist for two of four ciphertext-only controls. The independently designed soft-search lane may supply legal starting maps.",
+  "adaptive_status": "This combination is specified after seeing context-only score/legality diagnostics but before soft results and before constructed truth is opened. It is not the original baseline-context experiment.",
+  "cases": [
+    "case_01",
+    "case_02",
+    "case_03",
+    "case_04"
+  ],
+  "candidate_menu": "All12baseline restart winners plus all per-restart best-pure-text and best-legal maps saved by the fixed soft annealer. Keep seed provenance; no selection by correctness. Omit only absent legal records.",
+  "refinement": "Unchanged scripts/context_rerank_v1.py, same twochannels, max5acceptedsteepest single-label replacements perseed/channel.",
+  "selection": "Highest context score among legal finalists; retain unconstrained winner separately; ties as frozen scorer.",
+  "process_cap_seconds_per_case": 300,
+  "acceptance": "Exact914characters and all83observed key entries, no threshold changes. Every method and everycase reported even when nolegalcandidateexists.",
+  "new_eye_input_access": false
+}

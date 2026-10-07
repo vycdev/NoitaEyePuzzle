@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-06T20:24:15.666766+00:00",
+  "pins": {
+    "results/context_search_trial_v1/run_combined.py": "866502c2753e5e07838d50f8049ec427e26eb98d9852e0e81c65466868209a3d",
+    "scripts/context_rerank_v1.py": "3b8416d6e54424fad20b85d8240b8fe51f45c217460183b8040418a4e6c72545",
+    "results/context_search_trial_v1/COMBINATION_PLAN.json": "46a03aaf1d6bc7ea695f8037016fe3517f2c4892a26f2e1c03d82893bb223f7d",
+    "results/context_search_trial_v1/baseline_case_01.json": "35613b18c1c35fa4349e3ea6019a7a1d0ce3af9bfc29131f3e9eaaa76bad4bd3",
+    "results/context_search_trial_v1/baseline_case_02.json": "b008fea334b4e86c41c1c4ca9bc36dcc79f5e7e7d3385017fc8b467858596c6b",
+    "results/context_search_trial_v1/baseline_case_03.json": "e63254de3984352afca33442fbb8cc8ec4af184bc3fe39e13915229e884ae7e5",
+    "results/context_search_trial_v1/baseline_case_04.json": "649484fe2bd984309edd23916b1cd3f0b449fb50b08fb5e8ce2d338499bdb270",
+    "results/context_search_trial_v1/soft_attempt02/soft_case_01.json": "46cc2f8d503a35b241e669d26344b14755725752913f536ef9526c4796692d29",
+    "results/context_search_trial_v1/soft_attempt02/soft_case_02.json": "fd164f14ac0bf717d6daf591bca306fe5453e6984a63a9a48d7fe1f8928fcf3c",
+    "results/context_search_trial_v1/soft_attempt02/soft_case_03.json": "95fd51978048ad07b4ad07d9f3f5d969525dfb69f42dc65933f32bb57c9324e4",
+    "results/context_search_trial_v1/soft_attempt02/soft_case_04.json": "256bec6904bd711af81fdb6c89f6e535b0ade285dfb61679575cf29ae10bdc5c"
+  },
+  "expected_fixture_sha256": "d514f3e9e3d58d7dba8871dc5af5141b6e42518f07a44f71c65bea57c1e7b81f",
+  "models": {
+    "en.ngram.json.gz": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d",
+    "fi.ngram.json.gz": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+  },
+  "cases": [
+    "case_01",
+    "case_02",
+    "case_03",
+    "case_04"
+  ],
+  "menu": {
+    "utc": "2026-10-06T20:15:31.832291+00:00",
+    "source_sha256": "568284986b61a207cfb7e7efd0b85683b2aaa1242f443b18456fa223fa575e55",
+    "reason": "The completed baseline-context path has no legal finalist for two of four ciphertext-only controls. The independently designed soft-search lane may supply legal starting maps.",
+    "adaptive_status": "This combination is specified after seeing context-only score/legality diagnostics but before soft results and before constructed truth is opened. It is not the original baseline-context experiment.",
+    "cases": [
+      "case_01",
+      "case_02",
+      "case_03",
+      "case_04"
+    ],
+    "candidate_menu": "All12baseline restart winners plus all per-restart best-pure-text and best-legal maps saved by the fixed soft annealer. Keep seed provenance; no selection by correctness. Omit only absent legal records.",
+    "refinement": "Unchanged scripts/context_rerank_v1.py, same twochannels, max5acceptedsteepest single-label replacements perseed/channel.",
+    "selection": "Highest context score among legal finalists; retain unconstrained winner separately; ties as frozen scorer.",
+    "process_cap_seconds_per_case": 300,
+    "acceptance": "Exact914characters and all83observed key entries, no threshold changes. Every method and everycase reported even when nolegalcandidateexists.",
+    "new_eye_input_access": false
+  },
+  "repair": "Soft attempt02 serializer repair; original failed attempts are preserved."
+}

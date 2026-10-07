@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-06",
+      "summary": "Four fresh constructed targets test soft-constraint annealing and a five-character context model. The combined legal selections recover 909, 914, 902 and 914 of 914 characters: two exact controls, compared with none for the baseline. A wrong legal English key still scores above truth, while the Finnish failure leaves a better true key undiscovered. The full recovery gate remains failed. A separate finite witness proves a proposed rotor difference-only screen cannot discriminate at a 30-symbol codebook. No new Eye-data run or plaintext. A post-answer census of all 2324 single-label replacements verifies the Finnish local trap. A known-answer two-label diagnostic escapes it but supplies a second wrong-key likelihood counterexample; it does not change the two-of-four recovery result."
+    },
+    {
+      "date": "2026-10-06",
       "summary": "Six fixed constrained searches produce legal maps but fail complete natural-text recovery: selected English/Finnish results recover 131/914 and 191/914 characters. An established solver with a larger fixed budget reaches 912/914 and 913/914; both wrong keys remain physically legal and score above the true keys. The new exact-recovery gate fails, exposing both search and objective weaknesses. A proposed body-offset rotor screen is stopped after weak synthetic discrimination. No new Eye-input screen or Eye plaintext."
     },
     {
@@ -3923,7 +3927,7 @@
       "rule": "With r=1, a pool may emit any member except its most recently emitted member. Each A-B-A with A!=B forces A and B into one pool; if the class denotes one character, that event triple has one repeated plaintext character.",
       "observed": "Uniform depth r>=2 is excluded under the declared fixed-pool rule. At r=1, five A-B-A witnesses force same-pool pairs. Complete small-pool and complement filtering, independently matched over all 95,367 candidates, now certifies at most 24 observed classes through a matching packing and exact upper certificate. One pool remains structurally compatible; no meaningful plaintext is recovered.",
       "limits": "The upper bound counts classes actually represented in the reused first eight bodies, not every character in a language alphabet. It does not prove that 24 classes are attainable. With one character per class, each witnessed A-B-A is three identical consecutive plaintext characters. No coherent text is established; markers are omitted and the ninth is not accessed in these tests.",
-      "next": "Retain the at-most 24 used-class bound and five forced triples. Current greedy legal-partition search and quadgram objective fail full recovery on constructed controls; follow those gates before another Eye language run.",
+      "next": "Keep the at-most 24 used-class bound and forced equalities. Soft-constraint search plus longer context now recovers two of four fresh controls exactly, but the remaining objective and search failures still block a new Eye-language trial.",
       "evidence": [
         {
           "path": "results/recency_pool_root_review_v1/result.json",
@@ -4383,7 +4387,7 @@
       "rule": "Freeze three seeds per target,50000 proposals and 500000 global DPLL nodes per seed. Fit all 8 bodies with train-only log(quadcount+1) times normalized entropy. Select the highest objective before comparing every 914 character and 83 observed key entries with truth.",
       "observed": "All 6 runs finish, satisfy physical recency and match independent score recomputation. The selected English result recovers 131/914 characters and 10/83 key entries; Finnish 191/914 and 14/83. Neither recovers an entire body. Both remain far below the available true-key objective. Native functions pass 9252 assignment and 3660 DPLL controls; the corrected independent physical oracle passes 29484 cases.",
       "limits": "This is a failed solver calibration, not an exclusion of recency, homophones or a language. Greedy improvements can get trapped even when legal moves connect states. All 8 constructed bodies are fitted. Diagnostic cap-counter caveats are preserved; no trial violates its budget. No Eye input is used.",
-      "next": "Replace the greedy exploration strategy and test a stronger text objective on a freshly frozen control. The near-complete baseline can motivate initialization choices, but its own selected errors show objective changes are also required.",
+      "next": "A separate soft-constraint annealer crosses invalid intermediate states and supplies legal maps on all four fresh controls. Combined context refinement recovers two exactly; follow the remaining objective and search failures rather than repeating the greedy split menu.",
       "revisitWhen": "A concrete change to exploration, initialization or objective is fixed before evaluation on a fresh complete control; extra seeds alone do not justify repeating this failed menu.",
       "evidence": [
         {
@@ -4425,7 +4429,7 @@
       "rule": "The selected candidate must recover the complete target, and an incorrect physically legal map scoring above the true key demonstrates an objective-selection failure on that control.",
       "observed": "The unchanged baseline runs 12 restarts of 200000 proposals per language. It recovers 912/914 English characters and 913/914 Finnish characters, with 82/83 key entries correct in each. Both selected maps satisfy every physical recency rule. Their scores exceed the true keys by 0.9838507169 and 0.6448259924, respectively; the exact-recovery gate therefore fails.",
       "limits": "The larger baseline budget is a capability reference, not an equal-cost performance comparison. These two constructed errors establish a limitation of this objective, not that quadgrams are useless or that an Eye language has been identified. The two targets are now known evaluation data.",
-      "next": "Specify additional language context or a principled candidate-uncertainty rule, freeze it, and test complete recovery on fresh controls. More optimization of the unchanged objective cannot make these true keys outrank the already found wrong maps.",
+      "next": "The longer-context child trial improves two controls to exact recovery, but its own legal English counterexample shows that likelihood alone still cannot guarantee the true key. Follow the context and candidate-uncertainty gate.",
       "evidence": [
         {
           "path": "results/recency_language_trial_v1/BASELINE_STARTED.json",
@@ -4444,7 +4448,13 @@
           "label": "Independent post-selection accuracy and true-key score confirmation"
         }
       ],
-      "focus": true
+      "focus": false,
+      "related": [
+        {
+          "id": "recency-context-objective-counterexample",
+          "label": "Longer context improves recovery but still misranks a legal key"
+        }
+      ]
     },
     {
       "id": "clocked-body-offset-pair-gate",
@@ -4457,7 +4467,7 @@
       "rule": "For a fixed body pair, minimize the selected-label translated-support bound over all 83 relative offsets. To justify an Eye-data run at K<=30, first demonstrate useful discrimination with fixed synthetic controls.",
       "observed": "The necessary pair bound has small-modulus oracle controls. On 8 fixed uniform-label surrogates with matching body lengths, its four-label d=0 scores are 12..17. Minimizing over offsets can only lower them, so all 8 fail to discriminate at 30. Root repeats these values and supplies 20 valid bijective-encoder positives. No actual-input screen is run.",
       "limits": "This stops the proposed pair-only top 4 test, not the arbitrary-offset rotor family. Eight synthetic surrogates are not a probability estimate or an actual-data result. The earlier 37 symbol common-reset bound does not transfer to this model. A producer truncated digest and noninjective planted-support example are corrected in the root review.",
-      "next": "Derive a compact constraint coupling more bodies or additional structure, then calibrate discrimination before using Eye input. Do not run the current insensitive menu or a direct 83^7 offset grid.",
+      "next": "The difference-only child test is also incapable of discrimination: an 11-point support permits every residue difference. A useful next test must preserve shared label coordinates, their bijection and cross-body offset consistency.",
       "revisitWhen": "A stronger bounded cross-body constraint or an independently justified reset restriction passes physical controls and demonstrates useful discrimination.",
       "evidence": [
         {
@@ -4473,6 +4483,185 @@
         {
           "id": "clocked-83-cycle-small-codebook",
           "label": "The completed exclusion assumes common reset"
+        }
+      ]
+    },
+    {
+      "id": "recency-soft-constraint-search",
+      "parent": "recency-natural-recovery-fixture",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Soft penalties find legal text candidates on four fresh controls",
+      "description": "The search can cross physically invalid intermediate maps while keeping the best valid candidate separately.",
+      "entryCondition": "The fixed-pool recency model is retained, but search acceptance may temporarily violate it.",
+      "rule": "Use 12 restarts of 200000 proposals per case, temperature 20 to 0.05, and a recency violation penalty increasing from 0 to 20. Select the highest pure text score among legal encountered maps. Compare four fixed English/Finnish controls using the same proposal budget as the baseline.",
+      "observed": "All four corrected runs finish and supply legal candidates. Their selected maps recover 897, 911, 894 and 909 of 914 characters, so none is exact. The baseline recovers 886, 911, 850 and 900; three baseline winners violate recency. Native controls check 729 small maps and 2000 incremental updates.",
+      "limits": "A proposal count comparison does not establish equal runtime or broad performance. The original serializer produced malformed JSON and its wrapper lost raw output; those attempts are invalid and preserved. A separate repaired serializer reruns the fixed seeds, saving raw output before parsing. No Eye input is used.",
+      "next": "Use the combined context trial to separate the benefit of legal initial maps from language selection. A remaining local trap needs coordinated or non-greedy refinement with fresh controls.",
+      "revisitWhen": "A specified move, penalty, or uncertainty rule addresses an identified failure and is frozen before evaluation on new controls.",
+      "evidence": [
+        {
+          "path": "results/context_search_trial_v1/soft_attempt02/SOFT_STARTED.json",
+          "label": "Frozen repaired-search protocol"
+        },
+        {
+          "path": "results/context_search_trial_v1/SOFT_FAILURE_RECEIPT.json",
+          "label": "Original failed attempts and preservation limits"
+        },
+        {
+          "path": "results/context_search_trial_v1/EVALUATION_RESULT.json",
+          "label": "Every selected recovery outcome"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/PEER_CONFIRMATION.json",
+          "label": "Independent objectives, 59 finalists and 28 recovery rows"
+        }
+      ]
+    },
+    {
+      "id": "recency-soft-context-recovery",
+      "parent": "recency-natural-recovery-fixture",
+      "kind": "gate",
+      "status": "inconclusive",
+      "focus": true,
+      "title": "Combined search recovers two of four new controls exactly",
+      "description": "Better exploration and longer language context produce measurable full-text recovery, with two remaining failures.",
+      "entryCondition": "Candidate maps come from the frozen baseline and soft-constraint searches, and language counts use only the first 60% of each reference book.",
+      "rule": "Train an interpolated character model with up to five preceding characters. Take fixed 914-character targets at 70% and 90% of each English/Finnish source. Refine all saved restart maps with at most five steepest one-label changes per channel. Freeze selections before comparing all 914 characters and 83 observed key entries.",
+      "observed": "The baseline solves 0 of 4 exactly. Context refinement from baseline seeds solves 2 exactly and has no legal finalist for the other 2. Adding soft-search seeds gives legal selections with 909, 914, 902 and 914 correct characters and 82, 83, 80 and 83 correct key entries. Exact bodies are 3, 8, 4 and 8 of 8. The full four-case gate fails.",
+      "limits": "These are four constructed targets from two books, with all eight cipher bodies fitted. Corpus regions are disjoint but phrases may repeat. The combined stage was specified after context-only legality diagnostics and before soft results or answers; that adaptive choice is recorded. It uses both searches plus refinement, so it is not equal-cost to baseline. No population success rate or Eye decoding is claimed.",
+      "next": "Both remaining controls have legal wrong maps above truth. The Finnish selection is also a strict one-label local maximum. Develop an explicit ambiguity/selection rule and coordinated exploration, then freeze new controls before judging further changes.",
+      "revisitWhen": "A new selection or exploration rule addresses these specific counterexamples and passes a freshly fixed complete-recovery test.",
+      "evidence": [
+        {
+          "path": "results/context_search_trial_v1/PREPARE_STARTED.json",
+          "label": "Fixed new targets, training regions and encoder"
+        },
+        {
+          "path": "results/context_search_trial_v1/COMBINATION_PLAN.json",
+          "label": "Recorded adaptive combination before soft results and truth"
+        },
+        {
+          "path": "results/context_search_trial_v1/SELECTION.json",
+          "label": "All method selections frozen before answers"
+        },
+        {
+          "path": "results/context_search_trial_v1/EVALUATION_RESULT.json",
+          "label": "Complete recovery comparison"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/REVIEW_RESULT.json",
+          "label": "Root verification and limits"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/PEER_CONFIRMATION.json",
+          "label": "Independent objectives, 59 finalists and 28 recovery rows"
+        }
+      ],
+      "related": [
+        {
+          "id": "recency-soft-constraint-search",
+          "label": "Soft constraints supply legal initial maps"
+        },
+        {
+          "id": "recency-context-objective-counterexample",
+          "label": "Why longer context still cannot select every true key"
+        }
+      ]
+    },
+    {
+      "id": "recency-context-objective-counterexample",
+      "parent": "recency-soft-context-recovery",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Longer context still prefers wrong legal keys",
+      "description": "The new score fixes two constructed targets but supplies a new explicit selection counterexample.",
+      "entryCondition": "The final candidate is chosen solely by the fixed interpolated character likelihood after physical legality filtering.",
+      "rule": "A wrong physically legal candidate scoring above the true key demonstrates that optimizing this score alone cannot identify the correct key on that control.",
+      "observed": "The selected English key has one incorrect label affecting five characters and scores 7.4148451928 above truth. The selected Finnish key has three wrong labels and initially scores 7.7064235407 below truth. A separate post-answer diagnostic repairs two of those labels, producing a legal key that still has one wrong label and scores 4.2196707899 above truth. Both unfinished controls therefore expose objective counterexamples; the Finnish selection also exposes a local search barrier.",
+      "limits": "The Finnish two-label counterexample was constructed using already known answers; it is a score diagnosis, not unknown-key recovery. Neither result rejects contextual language modeling, recency, either language, or other objectives. The targets are now known diagnostic data. More optimization of this unchanged score cannot make the true keys outrank these legal wrong keys.",
+      "next": "Represent ambiguity explicitly and add independently justified language or generator evidence before choosing among close legal keys. Design a coordinated-search test for the Finnish barrier without tuning to these known answers.",
+      "evidence": [
+        {
+          "path": "results/context_search_trial_v1/EVALUATION_RESULT.json",
+          "label": "True-key and selected-key scores"
+        },
+        {
+          "path": "scripts/context_rerank_v1.py",
+          "label": "Frozen context model and refinement rule"
+        },
+        {
+          "path": "results/context_trial_audit_v1/AUDIT_RESULT_attempt02.json",
+          "label": "Independent context-only finalist audit"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/LANDSCAPE_RESULT.json",
+          "label": "Post-answer neighborhood and legal counterexample"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/PEER_CONFIRMATION.json",
+          "label": "Independent objectives, 59 finalists and 28 recovery rows"
+        }
+      ]
+    },
+    {
+      "id": "clocked-offset-difference-limit",
+      "parent": "clocked-body-offset-pair-gate",
+      "kind": "gate",
+      "status": "deferred",
+      "title": "Pair differences alone cannot reject a small rotor codebook",
+      "description": "An exact finite witness proves that this offset-invariant relaxation loses all discrimination at the target size.",
+      "entryCondition": "Unknown body offsets are eliminated by retaining only repeated-label phase differences, which must lie in Q minus Q modulo 83.",
+      "rule": "To exclude a codebook of at most 30 elements, the necessary pair-difference condition must fail for every such Q.",
+      "observed": "The explicit 11-element set {18,21,26,33,35,41,48,59,60,64,69} has every residue in Q minus Q. Root checks all 83 difference witnesses and a separate simple 14-point construction. Therefore every possible stream passes this relaxation at K <= 30. Twenty independently generated bijective encoder positives verify the necessary-condition derivation.",
+      "limits": "This is a proof about the weakened test, not a feasible key for the full rotor model and not a cipher exclusion. The full model still requires a shared bijective coordinate assignment and consistent offsets. Invalid earlier positive-control bookkeeping is disclosed and does not support this result.",
+      "next": "Keep joint coordinate and offset constraints in any replacement test. Do not spend an Eye-data search on pair-difference support alone.",
+      "revisitWhen": "A bounded test retains additional shared-coordinate or cross-body constraints and demonstrates discrimination on fixed synthetic controls.",
+      "evidence": [
+        {
+          "path": "results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json",
+          "label": "Independent finite witness and physical controls"
+        },
+        {
+          "path": "results/offset_multibody_bound_v1/RESULT_attempt02.json",
+          "label": "Explicit difference witness pairs"
+        },
+        {
+          "path": "results/offset_multibody_bound_v1/ERRATA.json",
+          "label": "Preserved producer corrections"
+        }
+      ]
+    },
+    {
+      "id": "recency-context-local-barrier",
+      "parent": "recency-soft-context-recovery",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "A complete one-label neighborhood confirms a local trap",
+      "description": "The Finnish control separates a search barrier from the language score problem.",
+      "entryCondition": "Refinement starts from the frozen combined Finnish case 03 key and requires every accepted single-label change to be legal and score-improving.",
+      "rule": "Enumerate every one of the 83 times 28 alternative assignments under the fixed character model. A legal higher-scoring key beyond a neighborhood with no improving legal move proves this local strategy can stop too early.",
+      "observed": "Exactly 115 of 2324 one-label replacements are legal, and all score lower; the best loses 0.2970198208. The true key is legal and gains 7.7064235407. Restoring the already known true values at labels 29 and 78 together is legal and gains 11.9260943306, showing a coordinated escape. That map is still wrong and exceeds the true-key score by 4.2196707899.",
+      "limits": "This is post-answer analysis of one fixed constructed selection, not a solver that discovers the two labels, a new recovery result, or an Eye-data claim. Numerical margins are well above the 1e-8 comparison tolerance. It does not characterize every multi-label neighbor.",
+      "next": "Design coordinated or non-greedy moves that can discover escape candidates without known answers, while separately addressing the objective counterexamples. Validate both on fresh controls.",
+      "evidence": [
+        {
+          "path": "results/context_search_checkpoint_v1/LANDSCAPE_STARTED.json",
+          "label": "Post-answer diagnostic menu and disclosure"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/LANDSCAPE_RESULT.json",
+          "label": "Complete neighborhood and known-answer subset scores"
+        },
+        {
+          "path": "results/context_search_checkpoint_v1/LANDSCAPE_PEER_CONFIRMATION.json",
+          "label": "Independent verification of all eight post-answer subsets"
+        }
+      ],
+      "related": [
+        {
+          "id": "recency-context-objective-counterexample",
+          "label": "Escaping the trap still leaves a text-selection error"
         }
       ]
     }

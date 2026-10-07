@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-06T20:21:56.959067+00:00",
+  "pins": {
+    "results/context_search_trial_v1/run_soft_v2.py": "07d96053199746deb99bef8437e54e5d748e4447c7870feec7f5ed35bf382ea0",
+    "results/soft_recency_search_attempt02/soft_recency_anneal.cpp": "46c6eb3cb14d14f8e462e7a1a8f09407f530faa185e0e1b83d7f6d00fca490e6",
+    "results/soft_recency_search_attempt02/soft_recency_anneal.exe": "5c6a7d2043bc9ee0b31f70211d2d4ad9d92f143eb20253fcf3b3f638ea1f61b4",
+    "results/recency_language_trial_v1/case_01.weights.txt": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730",
+    "results/recency_language_trial_v1/case_02.weights.txt": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2"
+  },
+  "expected_fixture_sha256": "d514f3e9e3d58d7dba8871dc5af5141b6e42518f07a44f71c65bea57c1e7b81f",
+  "cases": [
+    "case_01",
+    "case_02",
+    "case_03",
+    "case_04"
+  ],
+  "seeds": [
+    10062001,
+    10062002,
+    10062003,
+    10062004
+  ],
+  "menu": {
+    "restarts": 12,
+    "proposals_per_restart": 200000,
+    "temperature": [
+      20,
+      0.05
+    ],
+    "swap_probability": 0.2,
+    "violation_penalty": "20*(proposal-1)/(P-1), reset schedule perrestart",
+    "process_cap_seconds": 60
+  },
+  "selection": "Highest purequadgram text objective among physicallylegal encountered candidates, including rejected proposals; separately retain unrestricted best. All8bodies fitted, no truth access."
+}

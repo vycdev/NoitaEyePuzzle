@@ -1,0 +1,170 @@
+{
+  "status": "PASS_PROGRESS_UNSOLVED",
+  "previous_goal_turn": "PROGRESS",
+  "source_input_pin_checks": 54,
+  "selection_unchanged": true,
+  "by_method": {
+    "baseline": {
+      "exact_cases": 0,
+      "total_cases": 4,
+      "characters_correct": [
+        886,
+        911,
+        850,
+        900
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    "context_unrestricted": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        899,
+        914,
+        884,
+        914
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "context_legal": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        null,
+        914,
+        null,
+        914
+      ],
+      "legal": [
+        null,
+        true,
+        null,
+        true
+      ]
+    },
+    "soft_unrestricted": {
+      "exact_cases": 0,
+      "total_cases": 4,
+      "characters_correct": [
+        886,
+        911,
+        832,
+        900
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    "soft_legal": {
+      "exact_cases": 0,
+      "total_cases": 4,
+      "characters_correct": [
+        897,
+        911,
+        894,
+        909
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "combined_unrestricted": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        899,
+        914,
+        902,
+        914
+      ],
+      "legal": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "combined_legal": {
+      "exact_cases": 2,
+      "total_cases": 4,
+      "characters_correct": [
+        909,
+        914,
+        902,
+        914
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "combined_wrong_english_score_advantage": 7.414845192776056,
+  "combined_finnish_gap_to_true": 7.706423540659216,
+  "exact_four_case_gate": "FAILED",
+  "new_eye_input_access": false,
+  "eye_solution": false,
+  "budget_comparison": "Baseline and softsearch each use12x200000proposals percase. Combined path adds both searches and contextrefinement; not an equal-cost comparison with baseline.",
+  "limits": "Four fixed targets in disjoint regions of two books, with shared training sources and all8cipherbodies fitted. No population success-rate estimate, blind Eyeholdout or language/family exclusion.",
+  "failed_attempts": "Original softserializer output was malformed and rawstdout was not saved; candidate results are unavailable. Sources/binary/markers remain frozen. Separate attempt02 fixes serialization and saves rawoutput before parsing. Initial independent audit schema attempt is separately preserved.",
+  "next": "Preserve alternative key hypotheses around high-scoring legal maps; improve selection beyond the context model, and design coordinated search moves for the remaining local barrier. Freeze fresh controls before judging either change. More of the same score optimization cannot fix the English counterexample.",
+  "rotor": {
+    "status": "PASS",
+    "difference_basis": [
+      18,
+      21,
+      26,
+      33,
+      35,
+      41,
+      48,
+      59,
+      60,
+      64,
+      69
+    ],
+    "coverage": 83,
+    "explicit_witnesses_checked": 83,
+    "independent_simple_basis": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      18,
+      27,
+      36,
+      45
+    ],
+    "valid_bijective_positives": 20,
+    "repeated_label_pairs_checked": 12274,
+    "conclusion": "Every possible observed pair difference is allowed by an 11-element Q. The necessary condition that all within-body repeated-label phase differences lie in Q-Q cannot exclude any stream at K<=30.",
+    "scope_limit": "The real model also requires common label coordinates, distinct x values, shared Q, and consistent body offsets. Those discarded constraints may discriminate; this is a limit of the relaxation, not a rotor-family exclusion.",
+    "producer_corrections": "v1 checked plaintext rather than ciphertext and did not guarantee image24. Corrected controls are separate; this root witness check does not depend on the invalid positive.",
+    "new_eye_input_access": false
+  },
+  "goal_status": "ACTIVE"
+}

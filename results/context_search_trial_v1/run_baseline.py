@@ -1,0 +1,76 @@
+"""Frozen equal-budget reference searches on the four new controls."""
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+OUT = Path(__file__).resolve().parent
+ROOT = OUT.parents[1]
+PRIOR = ROOT / 'results/recency_language_trial_v1'
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def save(name, obj):
+    with (OUT / name).open('x', encoding='utf-8', newline='\n') as handle:
+        json.dump(obj, handle, indent=2)
+        handle.write('\n')
+
+
+def main():
+    mode = sys.argv[1]
+    if mode == 'initialize':
+        prepared = json.loads((OUT / 'PREPARE_RESULT.json').read_bytes())
+        paths = [Path(__file__), ROOT / 'scripts/homophonic_anneal.cpp', PRIOR / 'baseline.exe',
+                 PRIOR / 'case_01.weights.txt', PRIOR / 'case_02.weights.txt']
+        save('BASELINE_STARTED.json', {
+            'utc': datetime.now(timezone.utc).isoformat(),
+            'pins': {p.relative_to(ROOT).as_posix(): sha(p.read_bytes()) for p in paths},
+            'expected_fixture_sha256': prepared['fixture_sha256'],
+            'cases': [f'case_{i:02d}' for i in range(1, 5)],
+            'seeds': [10062001, 10062002, 10062003, 10062004],
+            'menu': {'restarts': 12, 'proposals_per_restart': 200000,
+                     'temperature': [20, 0.05], 'swap_probability': 0.2, 'process_cap_seconds': 60},
+            'selection': 'Best fitting text objective selected by frozen native kernel; preserve all restart winners for context reranking. No truth access.',
+        })
+        print('BASELINE_READY')
+        return
+    started = json.loads((OUT / 'BASELINE_STARTED.json').read_bytes())
+    assert mode in started['cases']
+    for path, expected in started['pins'].items():
+        assert sha((ROOT / path).read_bytes()) == expected
+    save('BASELINE_EXECUTION_' + mode + '.json', {'utc': datetime.now(timezone.utc).isoformat()})
+    raw = (OUT / 'SOLVER_INPUT.json').read_bytes()
+    assert sha(raw) == started['expected_fixture_sha256']
+    case = next(c for c in json.loads(raw)['cases'] if c['case_id'] == mode)
+    ordinal = int(mode[-2:])
+    seed = 10062000 + ordinal
+    weight = PRIOR / ('case_01.weights.txt' if ordinal <= 2 else 'case_02.weights.txt')
+    payload = (f'HOMOPHONIC_ANNEAL_V1\n{len(case["alphabet"])}\n{seed} 12 200000\n20 0.05 0.2\n'
+               + weight.read_text(encoding='ascii') + '8 0\n'
+               + ''.join(str(len(b)) + ' ' + ' '.join(map(str, b)) + '\n' for b in case['ciphertext_bodies'])).encode('ascii')
+    begin = time.monotonic()
+    try:
+        process = subprocess.run([str(PRIOR / 'baseline.exe')], input=payload,
+                                 capture_output=True, timeout=60, cwd=ROOT)
+        result = {'status': 'COMPLETE' if process.returncode == 0 else 'UNKNOWN_EXECUTION_ERROR',
+                  'returncode': process.returncode, 'stderr': process.stderr.decode(errors='replace')}
+        if process.returncode == 0:
+            result['candidate'] = json.loads(process.stdout)
+            assert len(result['candidate']['restart_results']) == 12
+        else:
+            result['stdout'] = process.stdout.decode(errors='replace')
+    except subprocess.TimeoutExpired:
+        result = {'status': 'UNKNOWN_TIME_CAP'}
+    result.update(case_id=mode, seed=seed, elapsed_seconds=time.monotonic()-begin, stdin_sha256=sha(payload))
+    save('baseline_' + mode + '.json', result)
+    print(json.dumps({k: result[k] for k in ['case_id', 'status', 'elapsed_seconds']}))
+
+
+if __name__ == '__main__':
+    main()

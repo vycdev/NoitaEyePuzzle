@@ -20,7 +20,25 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [recovery trial](results/recency_language_trial_v1/EVALUATION_RESULT.json)
+The latest [four-control trial](results/context_search_trial_v1/EVALUATION_RESULT.json)
+tests soft-constraint annealing and a character model with five preceding
+characters of context. The combined method recovers **909, 914, 902 and 914 of
+914 characters**, including **two exact keys**, while the baseline recovers
+none exactly. Every combined selection is physically legal, but the full
+recovery gate still fails. A wrong English key scores above the true key;
+the Finnish failure leaves a better-scoring true key undiscovered. A separate
+post-answer census verifies its one-label local trap and a coordinated escape;
+that escape also exposes a wrong legal Finnish key above the true-key score. The
+selection rules, separate failed serializer attempt, independent checks and
+scope are preserved. These are constructed controls, with no new Eye-data run.
+
+A separate [finite witness](results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json)
+proves that a proposed body-offset rotor screen based only on pair differences
+cannot discriminate at a codebook size of 30: an 11-point set already permits
+every residue difference. A useful replacement must retain the shared
+coordinate and offset constraints.
+
+The earlier [recovery trial](results/recency_language_trial_v1/EVALUATION_RESULT.json)
 finds that legal pool splits alone do not produce a working text decoder.
 Six fixed constrained searches pass independent physics and score checks, but
 their selected English/Finnish outputs recover only **131/914 and 191/914**

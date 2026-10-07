@@ -1,0 +1,117 @@
+{
+  "format": "case03-known-key-subset-postselection-audit-v1",
+  "wrong_labels": [
+    13,
+    29,
+    78
+  ],
+  "selected_score": -1922.0451718225206,
+  "true_key_score": -1914.3387482818614,
+  "true_key_gain_vs_selected": 7.706423540659216,
+  "all_eight_subsets": [
+    {
+      "restored_labels": [],
+      "score": -1922.0451718225206,
+      "gain_vs_selected": 0.0,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": -7.706423540659216,
+      "physical_violations": 0,
+      "physical_legal": true
+    },
+    {
+      "restored_labels": [
+        13
+      ],
+      "score": -1943.2391077598838,
+      "gain_vs_selected": -21.19393593736322,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": -28.900359478022438,
+      "physical_violations": 0,
+      "physical_legal": true
+    },
+    {
+      "restored_labels": [
+        29
+      ],
+      "score": -1937.3351311253894,
+      "gain_vs_selected": -15.289959302868738,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": -22.996382843527954,
+      "physical_violations": 2,
+      "physical_legal": false
+    },
+    {
+      "restored_labels": [
+        78
+      ],
+      "score": -1910.1427050966352,
+      "gain_vs_selected": 11.90246672588546,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": 4.1960431852262445,
+      "physical_violations": 3,
+      "physical_legal": false
+    },
+    {
+      "restored_labels": [
+        13,
+        29
+      ],
+      "score": -1958.5290670627526,
+      "gain_vs_selected": -36.48389524023196,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": -44.190318780891175,
+      "physical_violations": 2,
+      "physical_legal": false
+    },
+    {
+      "restored_labels": [
+        13,
+        78
+      ],
+      "score": -1914.3623758865635,
+      "gain_vs_selected": 7.682795935957074,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": -0.02362760470214198,
+      "physical_violations": 3,
+      "physical_legal": false
+    },
+    {
+      "restored_labels": [
+        29,
+        78
+      ],
+      "score": -1910.119077491933,
+      "gain_vs_selected": 11.926094330587603,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": 4.2196707899283865,
+      "physical_violations": 0,
+      "physical_legal": true
+    },
+    {
+      "restored_labels": [
+        13,
+        29,
+        78
+      ],
+      "score": -1914.3387482818614,
+      "gain_vs_selected": 7.706423540659216,
+      "gain_of_true_key": 7.706423540659216,
+      "score_vs_true_key": 0.0,
+      "physical_violations": 0,
+      "physical_legal": true
+    }
+  ],
+  "special_29_78": {
+    "restored_labels": [
+      29,
+      78
+    ],
+    "score": -1910.119077491933,
+    "gain_vs_selected": 11.926094330587603,
+    "gain_of_true_key": 7.706423540659216,
+    "score_vs_true_key": 4.2196707899283865,
+    "physical_violations": 0,
+    "physical_legal": true
+  },
+  "scope": "Post-selection diagnostic conditioned on public constructed truth; not recovery evidence."
+}

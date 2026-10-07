@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-06T20:20:06.391465+00:00",
+  "status": "UNKNOWN_SERIALIZATION_ERROR",
+  "original_pins_match": {
+    "results/context_search_trial_v1/run_soft.py": true,
+    "results/soft_recency_search_v1/soft_recency_anneal.cpp": true,
+    "results/soft_recency_search_v1/soft_recency_anneal.exe": true,
+    "results/recency_language_trial_v1/case_01.weights.txt": true,
+    "results/recency_language_trial_v1/case_02.weights.txt": true
+  },
+  "cases": [
+    {
+      "case_id": "case_01",
+      "native_returncode": 0,
+      "wrapper_returncode": 1,
+      "json_error": "Extra data",
+      "error_character": 921
+    },
+    {
+      "case_id": "case_02",
+      "native_returncode": 0,
+      "wrapper_returncode": 1,
+      "json_error": "Extra data",
+      "error_character": 922
+    },
+    {
+      "case_id": "case_03",
+      "native_returncode": 0,
+      "wrapper_returncode": 1,
+      "json_error": "Extra data",
+      "error_character": 943
+    },
+    {
+      "case_id": "case_04",
+      "native_returncode": 0,
+      "wrapper_returncode": 1,
+      "json_error": "Extra data",
+      "error_character": 942
+    }
+  ],
+  "cause": "snapshot_json closes its object before the caller appends metadata and another closing brace; the output is malformed.",
+  "limits": "The v1 wrapper parsed before saving stdout. The four raw outputs were not persisted; no candidate maps or recovery results can be claimed from these attempts.",
+  "repair_policy": "Preserve v1source,binary,wrapper and STARTED/EXECUTION markers. Repair only serializer in a new source/binary; fresh wrapper saves stdout before parsing. Use the same fixed seeds and budgets. Known answers remain unopened."
+}
