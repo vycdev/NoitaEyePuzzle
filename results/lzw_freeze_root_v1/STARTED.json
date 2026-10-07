@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-07T18:22:15.656825+00:00",
+  "source_sha256": "ce5f9286d6ca5bb1536cea3c51a98735bf680ed736bd4752abc8e5f9b80fb46f",
+  "menu": {
+    "exhaustive": [
+      {
+        "m": 2,
+        "lengths": [
+          0,
+          10
+        ],
+        "capacities": [
+          2,
+          8
+        ]
+      },
+      {
+        "m": 3,
+        "lengths": [
+          0,
+          7
+        ],
+        "capacities": [
+          3,
+          9
+        ]
+      }
+    ],
+    "h": [
+      0,
+      1
+    ],
+    "random_seed": 2026100719,
+    "large": {
+      "m": [
+        60,
+        79,
+        83
+      ],
+      "capacity": 83,
+      "texts_per_m": 4,
+      "length": 2000
+    },
+    "fixed": "binary alternating repeated text with cap=m must exhibit repeated pairs; no-freeze equivalent large capacity must not."
+  },
+  "hypothesis": "A repeated pair with first zero-based start i after h hidden preceding codes requires C-m <= h+i in canonical LZW that appends at every nonterminal output until reaching C, then freezes permanently. No internal resets or relabeling. Generated data only."
+}

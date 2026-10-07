@@ -1,0 +1,18 @@
+﻿{
+  "status": "DESIGN_ONLY",
+  "model": "Plaintext selects a fixed deck slot; emit selected card; remove it; insert it at fixed depth k.",
+  "new_invariant": "Every ciphertext ABA with distinct adjacent labels forces the third plaintext slot to k-1 or k+1 according to the middle action side. Across all such motifs, at most two fixed plaintext symbols can occupy the third positions under an injective stationary slot key.",
+  "new_relaxation": "Three-way L/pivot/R label-membership automaton with exact set transitions and no within-side order; necessary-only candidate gate.",
+  "other_bounds": [
+    "A return after ciphertext gap Delta must occur at a slot within Delta-1 of k.",
+    "If all 83 output labels occur, the hull of selected slots P and k must span positions 0 through 82."
+  ],
+  "local_duplicate_search": "Bounded rg search of notes/ and scripts/ found no exact fixed-depth remove/reinsert branch; nearby rotate/swap, selected-to-last, and recency constraints are not equivalent at interior k.",
+  "controls": "Hand-traced 7-card positive left/right ABA and wrong-neighbor negative fixtures in controls.json; not executed.",
+  "eye_data_used": false,
+  "sources": [
+    "https://github.com/trapperl/noita-eye-puzzle/blob/main/harness/mech.py",
+    "https://github.com/trapperl/noita-eye-puzzle/blob/main/FINDINGS.md#42-correction-the-re-match-cap-does-not-exclude-the-family"
+  ],
+  "source_revision": "Exact commit SHA unavailable from inspected public pages; links are main-relative."
+}

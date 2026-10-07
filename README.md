@@ -20,7 +20,22 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [dictionary and anchored-search checkpoint](results/dictionary_anchor_checkpoint_v1/REVIEW_RESULT.json)
+The latest [dictionary extensions and insertion-deck checkpoint](results/dictionary_extensions_checkpoint_v1/RESULT.json)
+adds a distinct fixed-depth insertion mechanism. Its repeated-output ranks reduce
+to 82 routed side bits, with 92,732 literal rank checks and an independent affine
+proof. The [known-plaintext prototype](results/dictionary_extensions_checkpoint_v1/RECOVERY_REVIEW_RESULT.json)
+returns complete witnesses for 8 of 8 fixed generated targets; every returned
+witness is independently decoded in full. Known plaintext is supplied. This is
+not an Eye decoding, and no new Eye input was accessed.
+
+Separately, previously saved LZW pair certificates require frozen-table initial
+inventories of at least 60/59 forward or 79/78 reversed under the stated framing.
+Hidden resets must satisfy exact interval constraints. At least five internal
+resets are necessary across the eight bodies; a fixed period cannot exceed 47
+with a common phase or 68 with separate phases. Passing these conditions is not
+a complete compression model. **The Eye messages remain unsolved.**
+
+The preceding [dictionary and anchored-search checkpoint](results/dictionary_anchor_checkpoint_v1/REVIEW_RESULT.json)
 adds a distinct growing-dictionary branch. Independent checks find seven repeated
 adjacent code pairs across four bodies. These contradict greedy LZW when every
 nonterminal phrase adds an entry and there is no internal reset, freeze, deletion

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "source_sha256": "ce5f9286d6ca5bb1536cea3c51a98735bf680ed736bd4752abc8e5f9b80fb46f",
+  "exhaustive_roundtrip_cases": 37289,
+  "checked_repeat_records_with_h0_h1": 35672,
+  "large_generated_suites": [
+    {
+      "initial_entries": 60,
+      "capacity": 83,
+      "union_labels": 80,
+      "earliest_repeated_pair_start": 26,
+      "minimum_from_pair_and_support": 54
+    },
+    {
+      "initial_entries": 79,
+      "capacity": 83,
+      "union_labels": 83,
+      "earliest_repeated_pair_start": 5,
+      "minimum_from_pair_and_support": 78
+    },
+    {
+      "initial_entries": 83,
+      "capacity": 83,
+      "union_labels": 83,
+      "earliest_repeated_pair_start": 0,
+      "minimum_from_pair_and_support": 83
+    }
+  ],
+  "freeze_negative_control": "Repeated pairs exist when table is full initially; the unbounded no-repeat theorem would falsely reject this encoder.",
+  "scope": "Generated canonical encoders, independently literal decoder; no Eye/source-book data. Pair/support lower bound is necessary only, not sufficient."
+}

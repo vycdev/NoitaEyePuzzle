@@ -1,0 +1,17 @@
+{
+  "attempt1": {
+    "status": "FAILED",
+    "source": "attempt1/recover.py",
+    "receipt": "Execution raised KeyError: 0 while indexing the variable-label map during synthetic recovery."
+  },
+  "attempt2": {
+    "status": "FAILED",
+    "source": "attempt2/recover.py",
+    "receipt": "Execution raised KeyError: 0 while an affine coefficient referenced a label outside the initial side-bit variable set."
+  },
+  "attempt3": {
+    "status": "COMPLETE_WITH_LIMITATIONS",
+    "source": "attempt3/recover.py",
+    "receipt": "0 MATCH, 0 EXCLUDED, 8 UNKNOWN. The modular solver discarded the affine particular solution, so no sign vectors survived; it did not attempt a full deck witness. See attempt3/RESULT.json."
+  }
+}

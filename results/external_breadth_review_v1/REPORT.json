@@ -1,0 +1,42 @@
+﻿{
+  "review": "public-source-only breadth review",
+  "repository": "https://github.com/trapperl/noita-eye-puzzle",
+  "ref": "main",
+  "commit": null,
+  "commit_note": "The public pages exposed the main branch but no commit identifier; do not treat main as an immutable revision.",
+  "sources": [
+    {
+      "url": "https://github.com/trapperl/noita-eye-puzzle/blob/main/README.md",
+      "role": "Author summary; explicitly says the puzzle was not solved and presents the move-to-depth deck as the only shape not excluded at that point."
+    },
+    {
+      "url": "https://github.com/trapperl/noita-eye-puzzle/blob/main/FINDINGS.md",
+      "role": "Author findings and caveats; sections 4.2-4.3 restore the candidate after correcting an earlier rematch-rate test and state that it remains a guess without a derived layout or key."
+    },
+    {
+      "url": "https://github.com/trapperl/noita-eye-puzzle/blob/main/harness/mech.py",
+      "role": "Mechanism implementation; LookupDeck.enc selects i=key[p], emits deck[i], removes it, and reinserts it at fixed depth k for move_depth."
+    },
+    {
+      "url": "https://github.com/trapperl/noita-eye-puzzle/blob/main/harness/mech2.py",
+      "role": "Candidate evaluation menu includes move_depth with top, random, and spaced slot layouts."
+    }
+  ],
+  "commit": {
+    "value": null,
+    "reason": "No exact commit SHA was exposed by the inspected public pages. Source links are branch-relative."
+  },
+  "candidate": {
+    "name": "Non-rotating plaintext-indexed lookup deck with fixed-depth reinsertion",
+    "mechanism": "Use a keyed mapping from plaintext symbol p to a deck slot i. Emit the card at i, remove that card, and insert it at fixed depth k; the deck does not rotate to the emitted card. The implementation allows key layouts such as a prefix, random selected slots, or arithmetic-progression slots.",
+    "prediction": "A plaintext divergence perturbs deck order locally according to the two selected slots; later ciphertext can re-match. In the authors' corrected simulations this family can reproduce observed rematching patterns probabilistically, including a four-letter perturbation producing at least 11 matches in the next 20 with probability about 0.19-0.21 for the selected configurations. This prediction is specific to the stated fixed-depth operation and key/layout assumptions.",
+    "novelty_vs_local_map": "No exact move-to-depth lookup-deck leaf was found in data/research-map.json or the reviewed deck/stateful notes. The local map has broad stateful, rotate/shuffle, and held-card branches, but does not record this precise select-emit-remove-fixed-depth operation as a candidate. Treat as a new candidate leaf, not as evidence that the broader stateful parent is novel.",
+    "evidence_class": "Candidate compatibility evidence only. The authors report simulation fits and a probabilistic correction to their rematch test; they explicitly say no specific layout/depth is tied to the data, the fit is not compelling after trying many layouts, and the mechanism remains a guess. No key, decoder, or plaintext is supplied."
+  },
+  "unsupported_or_overstated_claims": [
+    "The README's phrase 'only shape not excluded' is only relative to the families and parameter menus they tested; it does not establish uniqueness among all stateful mechanisms.",
+    "The findings' state-count estimate and family exclusions depend on their transcription, model families, simulations, and statistical assumptions; the primary implementation is evidence of what they tested, not proof of the intended Noita cipher.",
+    "A best-fit random slot layout or a match to selected summary statistics is not a recovered key and does not validate decoded content."
+  ],
+  "next_test": "Freeze a precise 83-card decoder, rank-to-slot key policy, fixed insertion depth, reset and marker/framing rules. On synthetic known-key controls verify encryption/decryption and the predicted divergence/re-match trajectory; then test a predeclared ciphertext-only prediction that separates this operation from the local held-card and rotate/shuffle branches. Do not infer plaintext from aggregate-statistic fit."
+}

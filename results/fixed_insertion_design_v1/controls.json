@@ -1,0 +1,43 @@
+﻿{
+  "scope": "Prospective synthetic controls only; not executed and not Eye data.",
+  "model": {"deck_size": 7, "insertion_depth_k": 3, "positions": "zero-based", "insert_after_remove": true},
+  "positive_right_aba": {
+    "initial_deck": ["a", "b", "c", "d", "e", "f", "g"],
+    "fixed_injective_plaintext_to_rank": {"A": 1, "B": 5, "C": 4},
+    "plaintext": ["A", "B", "C"],
+    "expected_ciphertext": ["b", "f", "b"],
+    "expected_decks_after_events": [
+      ["a", "c", "d", "b", "e", "f", "g"],
+      ["a", "c", "d", "f", "b", "e", "g"],
+      ["a", "c", "d", "b", "f", "e", "g"]
+    ],
+    "expected_side_state_after_each_event": [
+      {"L": ["a", "c", "d"], "pivot": "b", "R": ["e", "f", "g"]},
+      {"L": ["a", "c", "d"], "pivot": "f", "R": ["b", "e", "g"]},
+      {"L": ["a", "c", "d"], "pivot": "b", "R": ["f", "e", "g"]}
+    ],
+    "invariant": "The middle rank is right of k, so the first output card b moves to k+1=4; the third plaintext symbol C must map to rank 4."
+  },
+  "positive_left_aba": {
+    "initial_deck": ["a", "b", "c", "d", "e", "f", "g"],
+    "fixed_injective_plaintext_to_rank": {"A": 1, "B": 0, "C": 2},
+    "plaintext": ["A", "B", "C"],
+    "expected_ciphertext": ["b", "a", "b"],
+    "expected_decks_after_events": [
+      ["a", "c", "d", "b", "e", "f", "g"],
+      ["c", "d", "b", "a", "e", "f", "g"],
+      ["c", "d", "a", "b", "e", "f", "g"]
+    ],
+    "invariant": "The middle rank is left of k, so b moves to k-1=2; the third plaintext symbol C must map to rank 2."
+  },
+  "negative_wrong_neighbor_rank": {
+    "initial_deck": ["a", "b", "c", "d", "e", "f", "g"],
+    "insertion_depth_k": 3,
+    "first_two_ranks": [1, 5],
+    "expected_first_two_ciphertext": ["b", "f"],
+    "third_rank_under_test": 5,
+    "expected_third_ciphertext": "e",
+    "rejected_claim": "The third event cannot output b at a rank other than k+1=4 after a right-side middle event."
+  },
+  "future_extension": "Add candidate plaintexts with multiple ABA motifs. A positive key fixture should assign all third-position plaintext symbols to the same one/two neighbor ranks; a negative fixture should require three distinct plaintext symbols there under an injective map."
+}

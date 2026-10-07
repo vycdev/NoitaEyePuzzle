@@ -1,0 +1,34 @@
+{
+  "utc": "2026-10-07T18:29:28.942025+00:00",
+  "source_sha256": "51e1119ba853beca0be8dd91f3fff5fee0a0a9e18ea98b90ac6bb76941764f74",
+  "model": "Emit card at selected rank, remove it, insert at fixed k without rotation. Initial deck is any permutation.",
+  "prediction": "After first output, unknown left/right bits belong to nonpivot labels. Exchange bit owners between old pivot and emitted card at each output. A repeated nonpivot card is at k plus its sign times one plus number of more recently output nonpivot cards on its current side. First occurrences remain unspecified.",
+  "menu": {
+    "exhaustive": [
+      {
+        "N": 3,
+        "all_permutations": true,
+        "all_k": true,
+        "all_output_sequences_length": 5
+      },
+      {
+        "N": 4,
+        "all_permutations": true,
+        "all_k": true,
+        "all_output_sequences_length": 4
+      }
+    ],
+    "random": {
+      "seed": 2026100721,
+      "N": [
+        5,
+        8,
+        83
+      ],
+      "trials_per_N": 100,
+      "output_length": 200
+    },
+    "include_immediate_repeats": true
+  },
+  "scope": "Generated data only. Full literal deck replay is the independent reference; no actual/snapshot/raw/ninth/private/book data or outside code execution."
+}

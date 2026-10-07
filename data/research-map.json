@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-07",
+      "summary": "A distinct fixed-depth insertion deck now has an exact 82-bit repeated-rank reduction and complete known-plaintext witnesses in 8/8 generated controls; first-occurrence binding and full scalar replay are checked. No Eye input or unknown text recovered. Saved LZW certificates separately require large frozen initial dictionaries and at least five hidden resets; fixed reset periods are sharply bounded. The coordinate review selected no new test."
+    },
+    {
+      "date": "2026-10-07",
       "summary": "Independent dictionary tests reject uninterrupted always-growing greedy LZW: four bodies contain seven repeated adjacent pairs. A separate reset/common-index rule sets initial-entry minima 43/42 forward and 57/56 reversed. A corrected peer traversal confirms every curve. The anchored source solver verifies 24 constructed message witnesses but still caps on English; Finnish uses 1.29% fewer nodes. No Eye plaintext or all-nine decoder."
     },
     {
@@ -1475,6 +1479,10 @@
         {
           "path": "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
           "label": "SCIENTIFIC RESEARCH DIRECTION"
+        },
+        {
+          "path": "results/coordinate_next_design_v2/REPORT.json",
+          "label": "Bounded novelty review; no new coordinate test selected"
         }
       ],
       "description": "Other transpositions or coordinate framings",
@@ -5302,7 +5310,7 @@
       "description": "Does a dictionary grow while the message is decoded?",
       "entryCondition": "A code becomes available when a deterministic extension rule adds its phrase to the current dictionary.",
       "rule": "Specify the initial phrase table, code-label convention, extension timing, reset policy and any maximum-size behavior. Growing availability does not require old code meanings to change.",
-      "observed": "Index availability and greedy encoder behavior give different necessary conditions. The tests below reject precise variants without identifying plaintext.",
+      "observed": "Index availability and greedy encoder behavior give different necessary conditions. The tests below reject precise variants without identifying plaintext. Saved pair certificates now constrain frozen dictionaries and hidden resets separately.",
       "limits": "These tests do not cover all compression, dictionary coding or byte packing. This branch differs from a fixed one-to-three-character table.",
       "next": "A surviving variant needs a defined control/reset/freeze mechanism with an independent prediction before another test.",
       "evidence": [
@@ -5410,6 +5418,163 @@
         }
       ],
       "revisitWhen": "A new solver or independently justified structural condition demonstrably clears the limiting recovery case under a separately frozen comparison."
+    },
+    {
+      "id": "lzw-frozen-inventory-bound",
+      "parent": "dynamic-code-dictionary",
+      "kind": "gate",
+      "status": "excluded",
+      "title": "A frozen LZW table needs a large initial inventory",
+      "description": "A frozen LZW table needs a large initial inventory",
+      "entryCondition": "A common injective code-label map is used across reset bodies; a greedy encoder appends at every nonterminal output until capacity C, then freezes permanently, with zero or one preceding code.",
+      "rule": "If a repeated pair first starts at zero-based i after h preceding codes, the first occurrence must already find the table full: m >= C-h-i. All 83 observed labels also require C >= 83. Combine this with the separate index-availability bound.",
+      "observed": "The earliest first repeated-pair starts are 23 forward and 4 reversed. At the smallest possible capacity C=83, initial inventories must be at least 60/59 forward and 79/78 reversed for h=0/1. Larger capacities strengthen the bound. Smaller inventories contradict this precise frozen-table model.",
+      "limits": "An initially full dictionary remains possible; this does not eliminate all frozen LZW or compression. A different label mapping, omitted-prefix length, reset or insertion schedule changes the model. Results derive from previously verified certificates, with no fresh Eye input.",
+      "next": "A proposed frozen-table decoder must supply its initial entries and capacity; compare the pair and index constraints before fitting content.",
+      "evidence": [
+        {
+          "path": "results/dictionary_extensions_checkpoint_v1/RESULT.json",
+          "label": "Independent saved-certificate derivation and complete comparisons"
+        },
+        {
+          "path": "results/lzw_freeze_design_v1/DESIGN.md",
+          "label": "Proof and timing convention"
+        },
+        {
+          "path": "results/lzw_freeze_root_v1/RESULT.json",
+          "label": "37,289 independent canonical encoder controls"
+        }
+      ],
+      "revisitWhen": "The common mapping, capacity policy, initialization or framing changes with a separately testable reason."
+    },
+    {
+      "id": "lzw-hidden-resets",
+      "parent": "dynamic-code-dictionary",
+      "kind": "method",
+      "status": "open",
+      "title": "Can hidden dictionary resets explain the repeated pairs?",
+      "description": "Can hidden dictionary resets explain the repeated pairs?",
+      "entryCondition": "The stream may restart a greedy dictionary between visible code labels; each segment otherwise always appends, with no freeze or code relabeling.",
+      "rule": "Specify where resets occur and how their positions are encoded or derived. A reset boundary may break a visible adjacent pair or separate two occurrences into different segments.",
+      "observed": "The pair certificates yield exact constraints on reset positions; some schedules survive that relaxation.",
+      "limits": "A schedule that avoids duplicate pairs does not establish a canonical encoder, key or plaintext. Undeclared resets add freedom and cannot be treated as evidence of a solution.",
+      "next": "Apply the interval constraints, then test a concrete reset mechanism and complete dictionary legality.",
+      "evidence": [
+        {
+          "path": "results/dictionary_extensions_checkpoint_v1/RESULT.json",
+          "label": "Independent saved-certificate derivation and complete comparisons"
+        }
+      ]
+    },
+    {
+      "id": "lzw-reset-intervals",
+      "parent": "lzw-hidden-resets",
+      "kind": "gate",
+      "status": "compatible",
+      "title": "Every repeated pair must be broken or separated by a reset",
+      "description": "Every repeated pair must be broken or separated by a reset",
+      "entryCondition": "Each reset segment must have unique ordered adjacent pairs under the always-growing greedy rule.",
+      "rule": "For identical pair starts i<j, at least one internal boundary b must satisfy i+1 <= b <= j+1. A boundary b lies between tokens b-1 and b. This includes resets inside either pair.",
+      "observed": "Both orientations require at least five internal resets across the eight bodies: one each in west2, east3 and east4, and two in west4. Independent dynamic programming agrees with interval minima on all 9,841 ternary words through length 8. The peer separately verifies all 10,922 segmentations of its binary controls.",
+      "limits": "Five is the exact minimum only for the repeated-pair relaxation. Other dictionary constraints may require more or reject every schedule. The peer saved its result before a summary-print error; independent comparison verifies the saved arithmetic.",
+      "next": "A periodic-reset proposal must also pass the shared period and phase gate below.",
+      "evidence": [
+        {
+          "path": "results/dictionary_extensions_checkpoint_v1/RESULT.json",
+          "label": "Independent saved-certificate derivation and complete comparisons"
+        },
+        {
+          "path": "results/lzw_reset_design_v2/DESIGN.md",
+          "label": "Boundary proof and preserved failed print"
+        }
+      ]
+    },
+    {
+      "id": "lzw-periodic-reset-limit",
+      "parent": "lzw-reset-intervals",
+      "kind": "test",
+      "status": "excluded",
+      "title": "Long fixed reset periods cannot satisfy the pair constraints",
+      "description": "Long fixed reset periods cannot satisfy the pair constraints",
+      "entryCondition": "Resets occur every P visible codes, with either one common phase or an independently chosen phase for each body.",
+      "rule": "Every body interval must contain a boundary congruent to its declared phase modulo P. Enumerate all phases for P=1..136; larger periods allow at most one boundary in west4, which needs two.",
+      "observed": "Independent calculations agree on all 18,632 direction-period-phase settings. A common phase permits only periods 1..47; independent body phases permit only 1..68. Thus P>=48 is excluded for a common phase, and P>=69 for separate phases. Surviving common-phase schedules need at least 16 total resets forward or 21 reversed; independent phases need at least 9.",
+      "limits": "Shorter periods merely pass the pair condition. These are not recovered reset positions or decoded text. Irregular schedules remain a separate hypothesis.",
+      "next": "Keep the excluded period ranges closed. A shorter or irregular schedule needs a concrete encoding rule and full phrase/index checks.",
+      "evidence": [
+        {
+          "path": "results/dictionary_extensions_checkpoint_v1/RESULT.json",
+          "label": "Independent saved-certificate derivation and complete comparisons"
+        }
+      ],
+      "revisitWhen": "The reset schedule ceases to be periodic, or the one-code-per-label, greedy-growth or phase-sharing premise changes."
+    },
+    {
+      "id": "fixed-depth-insertion-deck",
+      "parent": "stateful",
+      "kind": "method",
+      "status": "open",
+      "title": "Emit a selected card, then move it to one fixed depth",
+      "description": "Emit a selected card, then move it to one fixed depth",
+      "entryCondition": "A plaintext character selects one fixed deck position; the selected card is emitted and reinserted at a fixed depth without rotation.",
+      "rule": "Use a permutation of 83 cards, an injective plaintext-to-position key, a fixed insertion depth and an explicit body-reset policy. Remove the emitted card from its position and insert it at that depth, shifting intervening cards.",
+      "observed": "A primary public implementation defines this operation. A separate mathematical reduction and key-recovery prototype are now calibrated below. No Eye compatibility test or recovered plaintext is claimed.",
+      "limits": "The external authors report simulation compatibility, not a solution. Their inspected links are branch-relative, with no pinned commit. The operation is explicit here and distinct from the rotate/swap branches.",
+      "next": "Use the exact rank reduction and complete-key controls before designing a candidate-text or unknown-text search.",
+      "evidence": [
+        {
+          "path": "results/external_breadth_review_v1/REPORT.json",
+          "label": "Primary-source mechanism review and caveats"
+        },
+        {
+          "path": "results/fixed_insertion_design_v1/AFFINE_RANK_THEOREM.md",
+          "label": "Exact locally specified operation and proof"
+        }
+      ],
+      "focus": true
+    },
+    {
+      "id": "fixed-insertion-side-bits",
+      "parent": "fixed-depth-insertion-deck",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Repeated outputs reduce to 82 routed side bits",
+      "description": "Repeated outputs reduce to 82 routed side bits",
+      "entryCondition": "Begin after the first output; the last emitted card occupies the insertion position. Unknown initial order is split into left and right sides.",
+      "rule": "Give each nonpivot card one initial side bit, and exchange bit owners between the emitted card and old pivot. For a repeated card, its rank depends only on its side and the more recently emitted cards sharing that side. The rank is affine-linear in the 82 bits; equal known plaintext characters give homogeneous equations in their centered signs.",
+      "observed": "Literal full-permutation controls verify 92,732 repeated ranks across 28,950 exhaustive small traces and 300 random traces, including83-card decks. Independent controls verify the affine identity on 22 repeated outputs. This removes initial within-side order from the repeated-output equations.",
+      "limits": "First-occurrence ranks still need an initial-order witness. The rank reduction alone supplies neither an unknown plaintext nor a valid complete key.",
+      "next": "Solve the bit equations for a supplied plaintext candidate, reconstruct the first-occurrence order, and verify complete reencryption.",
+      "evidence": [
+        {
+          "path": "results/fixed_insertion_root_v1/RESULT.json",
+          "label": "Independent full-permutation checks"
+        },
+        {
+          "path": "results/fixed_insertion_design_v1/AFFINE_RANK_THEOREM.md",
+          "label": "Affine identity and safe modular rank triage"
+        }
+      ]
+    },
+    {
+      "id": "fixed-insertion-known-plaintext-recovery",
+      "parent": "fixed-insertion-side-bits",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Complete known-plaintext witnesses: 8 of 8 generated controls",
+      "description": "Complete known-plaintext witnesses: 8 of 8 generated controls",
+      "entryCondition": "All bodies share one initial deck, rank key and first output; the complete candidate plaintext is supplied to the solver.",
+      "rule": "Solve equal-character equations over a fixed prime, enumerate bounded sign candidates, complete missing character ranks through shared first-occurrence slot bindings, and require a full injective key and literal reencryption witness. Caps remain UNKNOWN.",
+      "observed": "The latest fixed eight-case trial returns 8 MATCH and 0 UNKNOWN. Independent scalar decoding verifies every returned full witness across the preserved trials. The menu includes 7- and 11-card controls, two 83-card cases with the 914-event body-length profile, and two longer83-card controls. Earlier attempts and capped completions are retained.",
+      "limits": "Known plaintext is supplied; unknown text has not been recovered. These implementation repairs reuse the same generated targets, so they are not blind validation. All recovery plants use central insertion depth. Unobserved initial-order details need not be uniquely identified. No actual Eye run.",
+      "next": "Verify a complete candidate-text rejection path and broaden the constructed recovery cases before applying a frozen, genuinely discriminating Eye test.",
+      "evidence": [
+        {
+          "path": "results/dictionary_extensions_checkpoint_v1/RECOVERY_REVIEW_RESULT.json",
+          "label": "Independent scalar full-witness review"
+        }
+      ],
+      "revisitWhen": "A new protocol addresses missing observability, candidate-text selection or the recorded cap with an independently verified complete witness."
     }
   ]
 }

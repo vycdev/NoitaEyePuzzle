@@ -1,0 +1,21 @@
+﻿{
+  "purpose": "Derive reset-boundary constraints from repeated ordered adjacent-pair certificates and compare interval hitting with exhaustive tiny segmentations.",
+  "root_certificate_source": "results/lzw_pair_root_v1/ACTUAL_RESULT.json",
+  "root_fields_allowed": "Read only the first top-level bodies array and its body, forward, reverse, pair, positions certificate fields; stop reading immediately at the array close. Never access actual snapshots or source inputs.",
+  "indexing": "Code token positions and pair starts are zero-based. A reset boundary b is between tokens b-1 and b, with internal b in 1..n-1.",
+  "interval_rule_under_review": "For repeated same-pair starts i<j, at least one reset boundary must be in inclusive interval [i+1,j+1].",
+  "synthetic_menu": {
+    "alphabet": [0, 1],
+    "all_sequence_lengths": [1, 7],
+    "checks": ["for every sequence and every internal-boundary subset, interval hitting iff every resulting segment has unique ordered adjacent pairs", "minimum interval-hitting count equals exhaustive minimum segmentation count", "explicit reset-crossing boundary examples"]
+  },
+  "assumptions_for_actual_certificate": [
+    "fixed injective code labels",
+    "greedy canonical LZW inside each reset segment",
+    "a fresh dictionary reset at every chosen boundary",
+    "append a new phrase after every nonterminal greedy phrase output",
+    "no full-table freeze or suppression, clear, deletion, code reuse, or within-segment relabeling"
+  ],
+  "output": "Exact pair-condition minimum internal reset count per body/direction, greedy interval-hitting certificate, periodic reset period/phase feasibility under common and per-body phases, and synthetic equivalence counts.",
+  "scope": "Design-only derivation plus generated controls; no actual screen/input access."
+}

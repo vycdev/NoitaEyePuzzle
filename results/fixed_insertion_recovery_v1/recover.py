@@ -1,0 +1,145 @@
+"""Synthetic known-plaintext recovery for fixed-insertion decks. No external fixtures."""
+import hashlib, itertools, json, random
+from datetime import datetime, timezone
+from pathlib import Path
+
+OUT=Path(__file__).resolve().parent
+P=1_000_000_007
+
+def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def save_new(name, obj):
+    with (OUT/name).open('x',encoding='utf-8',newline='\n') as f:
+        json.dump(obj,f,indent=2); f.write('\n')
+
+def encrypt(deck,k, ranks, plain):
+    d=deck[:]; out=[]
+    for ch in plain:
+        r=ranks[ch]; out.append(d[r]); d.pop(r); d.insert(k,out[-1])
+    return out
+
+def exprs(cipher,k):
+    """Rank affine forms a + sum b_i L_i; variable labels are initial nonpivot labels."""
+    n=len(set(cipher)); pivot=cipher[0]
+    # Insertion point and key deck size are supplied through full cipher alphabet.
+    labels=sorted(set(cipher)-{pivot}); owner={x:x for x in labels}; owner[pivot]=None
+    last={pivot:0}; forms=[]
+    for t,c in enumerate(cipher):
+        if t==0: forms.append(None)
+        elif c==pivot: forms.append((k,{}))
+        elif c in last:
+            s=[x for x,when in last.items() if x!=pivot and x!=c and when>last[c] and owner.get(x) is not None]
+            o=owner.get(c)
+            if o is None: forms.append((k,{}))
+            else:
+                coeff={x:-1 for x in s}; coeff[o]=coeff.get(o,0)-(len(s)+2)
+                forms.append((k+1+len(s),coeff))
+        else: forms.append(None)
+        old=pivot
+        owner[old],owner[c]=owner.get(c),owner.get(old)
+        pivot=c; last[c]=t
+    return labels,forms
+
+def gauss(A,b,n):
+    M=[[(v%P) for v in row]+[rhs%P] for row,rhs in zip(A,b)]
+    piv=[]; r=0
+    for col in range(n):
+        q=next((i for i in range(r,len(M)) if M[i][col]),None)
+        if q is None: continue
+        M[r],M[q]=M[q],M[r]; z=pow(M[r][col],P-2,P); M[r]=[(v*z)%P for v in M[r]]
+        for i in range(len(M)):
+            if i!=r and M[i][col]:
+                z=M[i][col]; M[i]=[(u-z*v)%P for u,v in zip(M[i],M[r])]
+        piv.append(col); r+=1
+    if any(not any(row[:n]) and row[n] for row in M): return None,None
+    free=[j for j in range(n) if j not in piv]; basis=[]
+    for f in free:
+        v=[0]*n; v[f]=1
+        for i,c in enumerate(piv): v[c]=(-M[i][f])%P
+        basis.append(v)
+    return piv,basis
+
+def recover(cipher_bodies, plain_bodies, n, k):
+    allc=[c for b in cipher_bodies for c in b]
+    labels, fs=exprs(allc,k); idx={x:i for i,x in enumerate(labels)}
+    # Ciphertext segmentation preserves body resets; all bodies share first output.
+    equations=[]; rhs=[]; observations={}; off=0
+    for cb,pb in zip(cipher_bodies,plain_bodies):
+        ll,ff=exprs(cb,k)
+        for c,ch,f in zip(cb,pb,ff):
+            if f is not None:
+                a,co=f
+                if ch in observations:
+                    a0,co0=observations[ch]; row=[0]*len(labels)
+                    for x,v in co.items(): row[idx[x]]+=v
+                    for x,v in co0.items(): row[idx[x]]-=v
+                    # Convert L=(x+1)/2: row*x = -2*delta_const - sum(row)
+                    equations.append(row); rhs.append((-2*(a-a0)-sum(row))%P)
+                else: observations[ch]=(a,co)
+        off+=len(cb)
+    piv,basis=gauss(equations,rhs,len(labels))
+    if piv is None: return {'status':'UNKNOWN','reason':'inconsistent modular equations'}
+    if len(basis)>17: return {'status':'UNKNOWN','reason':'nullity exceeds sign-enumeration cap','nullity':len(basis)}
+    candidates=[]
+    # Free coordinates are ±1; fixing first to +1 and considering both global signs covers reflection.
+    assignments=itertools.product((-1,1),repeat=max(0,len(basis)-1))
+    for tail in assignments:
+        vals=[1,*tail] if basis else []
+        x=[0]*len(labels)
+        for v,z in zip(basis,vals): x=[(a+z*b)%P for a,b in zip(x,v)]
+        for orient in (1,-1):
+            xx=[(orient*q)%P for q in x]
+            if any(q not in (1,P-1) for q in xx): continue
+            L={lab:((q+1)//2)%P for lab,q in zip(labels,xx)}
+            if sum(L.values())!=k: continue
+            # Every rank event must hold in ordinary integer arithmetic.
+            valid=True; ranks={}
+            for ch,(a,co) in observations.items():
+                rank=a-sum(v*L[x] for x,v in co.items())
+                if not 0<=rank<n: valid=False; break
+                ranks[ch]=rank
+            if valid and len(set(ranks.values()))==len(ranks): candidates.append((L,ranks))
+    if not candidates: return {'status':'UNKNOWN','reason':'no sign assignment survived'}
+    # Reconstruct any candidate key only when all known characters have a rank event.
+    used=set(''.join(plain_bodies));
+    if not used.issubset(observations): return {'status':'UNKNOWN','reason':'a used plaintext character has no repeated-rank event'}
+    for L,ranks in candidates:
+        if not set(ranks.values()).issubset(range(n)): continue
+        # Require observed ranks consistent with a permutation; fill unused ranks deterministically.
+        missing_chars=sorted(used-set(ranks)); missing_slots=[r for r in range(n) if r not in ranks.values()]
+        if len(missing_chars)>len(missing_slots): continue
+        key=dict(ranks); key.update(zip(missing_chars,missing_slots))
+        if len(set(key.values()))!=len(key): continue
+        initial=list(range(n)); initial[k]=cipher_bodies[0][0]
+        # Assign symbol slots from literal first-occurrence traces is underdetermined; validate by replay search is not asserted.
+        # Candidate rank maps are retained as hypotheses pending full deck witness.
+    return {'status':'UNKNOWN','reason':'side-bit hypotheses found; full slot/deck witness not established','hypotheses':len(candidates)}
+
+def main():
+    configs=[(7,4,3,[60]*4),(11,6,5,[80]*4),(83,26,41,[98,102,117,101,136,123,118,119]),(83,26,41,[800]*4)]
+    menu=[]
+    for ci,(n,m,k,lens) in enumerate(configs):
+        for rep in range(2): menu.append({'config':ci,'replicate':rep,'seed':2026100740+2*ci+rep,'N':n,'m':m,'k':k,'body_lengths':lens})
+    source=Path(__file__)
+    save_new('STARTED.json',{'utc':datetime.now(timezone.utc).isoformat(),'source_sha256':digest(source),'scope':'Synthetic known-plaintext only; no external material.','case_menu':menu,
+      'method':'Derive repeated-output affine ranks from ciphertext-routed side-bit owners; equal plaintext characters yield homogeneous equations in x=2L-1 modulo 1000000007. Enumerate sign nullspace only through dimension 17; require an exact full-deck replay witness for MATCH.'})
+    save_new('EXECUTION.json',{'utc':datetime.now(timezone.utc).isoformat(),'source_sha256':digest(source),'started':True})
+    results=[]
+    for case in menu:
+        rng=random.Random(case['seed']); n,m,k=case['N'],case['m'],case['k']
+        deck=list(range(n)); rng.shuffle(deck)
+        # Injective character key; include edge ranks and exclude fixed insertion rank among remaining choices.
+        pool=[r for r in range(n) if r!=k]; chosen=[0,n-1]
+        chosen=list(dict.fromkeys(chosen)); pool=[r for r in pool if r not in chosen]
+        chosen += rng.sample(pool,m-len(chosen)); rng.shuffle(chosen)
+        chars=[chr(65+i) for i in range(m)]; key=dict(zip(chars,chosen))
+        pbs=[]; cbs=[]
+        for length in case['body_lengths']:
+            plain=[chars[0]]+[rng.choice(chars) for _ in range(length-1)]
+            pbs.append(plain); cbs.append(encrypt(deck,k,key,plain))
+        ans=recover(cbs,pbs,n,k)
+        results.append({**{q:case[q] for q in ('config','replicate','seed','N','m','k')},'status':ans['status'],'reason':ans.get('reason'),'nullity':ans.get('nullity'),'hypotheses':ans.get('hypotheses')})
+    counts={s:sum(x['status']==s for x in results) for s in ('MATCH','EXCLUDED','UNKNOWN')}
+    save_new('RESULT.json',{'source_sha256':digest(source),'status':'COMPLETE','counts':counts,'cases':results,'limitations':['Synthetic results only; no evidence of compatibility with any external cipher.','Known plaintext is required; this does not recover unknown text.','No MATCH is claimed without full literal deck replay.']})
+    print(json.dumps({'counts':counts,'cases':len(results)}))
+
+if __name__=='__main__': main()

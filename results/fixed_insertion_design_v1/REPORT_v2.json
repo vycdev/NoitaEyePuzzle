@@ -1,0 +1,27 @@
+﻿{
+  "status": "DESIGN_AND_SYNTHETIC_CONTROL_PASS",
+  "candidate_model": "Emit the card at a fixed plaintext-selected slot; remove it; insert at fixed depth k without rotation.",
+  "exact_rank_result": "After the first event, every repeated nonpivot ciphertext label has an affine rank in 82 binary initial side bits. For side owner c and more-recent nonpivot set S: rank=k+1+|S|-sum(L_s for s in S)-(|S|+2)L_c, where k=sum(all 82 L_s). Owner routing and S derive from ciphertext history.",
+  "linearization": "With x_s=2L_s-1, rank=41+0.5*(sum_all x_s-sum_S x_s-(|S|+2)x_c). Equal plaintext symbols at repeated-output positions create homogeneous linear equations D x=0.",
+  "small_control": {
+    "attempt": "attempt_03",
+    "status": "PASS",
+    "synthetic_cases": 4,
+    "events": 42,
+    "affine_repeat_rank_checks": 22
+  },
+  "broader_root_control_receipt": "Root reports a separate generated-data control over 28,950 exhaustive small traces plus 300 random traces for N=5,8,83, totaling 92,732 repeat-rank checks; this was not independently rerun in this peer lane.",
+  "recovery_limit": "First-occurrence ranks still depend on initial within-side order. A complete witness needs every used plaintext rank, consistent first-occurrence order bindings, a full reencryption and explicit reset/framing.",
+  "local_novelty": "No exact fixed-depth remove/reinsert branch appeared in the bounded notes/scripts search; interior k differs from rotate-swap, move-to-front/back endpoints, and shuffled-pool recency.",
+  "eye_data_used": false,
+  "source_url": "https://github.com/trapperl/noita-eye-puzzle/blob/main/harness/mech.py",
+  "source_commit": null,
+  "source_revision_note": "No exact commit SHA was exposed by inspected public pages; source URL is main-relative.",
+  "artifacts": [
+    "DESIGN.md",
+    "AFFINE_RANK_THEOREM.md",
+    "controls.json",
+    "attempt_02/COMPLETION.json",
+    "attempt_03/COMPLETION.json"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-10-07T18:24:33.738790+00:00",
+  "menu": "MENU.json",
+  "menu_sha256": "a03e0792af2b3f342c83fcaf8259576a5517c4a866f925f375b200fbd619d433",
+  "protocol": "lzw_reset_design_v2",
+  "provenance": "v1 preserved; its parser stopped before extracting certificates because bodies was not the first key. v2 uses the explicitly authorized complete saved certificate JSON read; synthetic controls run before certificate calculations.",
+  "root_certificate_source": "results/lzw_pair_root_v1/ACTUAL_RESULT.json",
+  "root_read_scope": "complete saved certificate JSON authorized by parent; no actual snapshot/source input access",
+  "source": "design.py",
+  "source_sha256": "3f14f21f78007192fe517a05880972a163a437c990bd7fe1a040e38b8c45912a",
+  "status": "STARTED",
+  "synthetic_controls_frozen_before_execution": {
+    "all_strings_and_all_internal_boundary_subsets": true,
+    "alphabet": [
+      0,
+      1
+    ],
+    "checks": [
+      "interval-hitting iff direct segmentation pair uniqueness",
+      "greedy minimum equals exhaustive minimum",
+      "cross-reset example"
+    ],
+    "lengths_inclusive": [
+      1,
+      7
+    ]
+  }
+}

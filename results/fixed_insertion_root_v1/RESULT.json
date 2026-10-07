@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "source_sha256": "51e1119ba853beca0be8dd91f3fff5fee0a0a9e18ea98b90ac6bb76941764f74",
+  "exhaustive_traces": 28950,
+  "total_repeat_rank_checks": 92732,
+  "including_immediate_repeat_checks": 30903,
+  "random_suites": [
+    {
+      "N": 5,
+      "trials": 100,
+      "repeated_rank_checks": 19500,
+      "immediate_repeat_checks": 3899
+    },
+    {
+      "N": 8,
+      "trials": 100,
+      "repeated_rank_checks": 19200,
+      "immediate_repeat_checks": 2500
+    },
+    {
+      "N": 83,
+      "trials": 100,
+      "repeated_rank_checks": 12452,
+      "immediate_repeat_checks": 240
+    }
+  ],
+  "consequence": "For 83 cards, repeated-output ranks are computable from k and 82 initial side bits (with exactly k left), independent of the unknown within-side initial order. Owner routing and recency timestamps come from ciphertext. This is a reduction, not unknown-key recovery.",
+  "limits": [
+    "First-occurrence ranks still depend on unknown initial order.",
+    "A shared plaintext rank key and full stream consistency remain required.",
+    "These controls do not establish Eye compatibility, intent or plaintext."
+  ],
+  "eye_access": false
+}
