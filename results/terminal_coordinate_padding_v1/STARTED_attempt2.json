@@ -1,0 +1,10 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "Independent body stream: emit 2m pair-coordinate digits, apply any length-preserving transposition, then append minimum p in {0,1,2} copies of one globally fixed filler to reach a multiple of 3 and pack trigrams. For visible trigram count T, p=1 iff T is odd; even T allows p=0 or 2.",
+  "synthetic_menu": {"filler": 4, "units_per_body": [1,2,4,5,7,8], "source_digit_rule": "(seed+j) mod5 with seeds [0,1,2,3,4,0]", "planted_slot_permutation": [1,2,0], "marker_values": "synthetic only; one fixed marker trigram per body"},
+  "candidate_settings": "six within-trigram permutations x two full-stream directions x two uniform marker-count policies; this attempt tests the predeclared planted filler 4",
+  "decision_criterion": "recover the planted setting; an endpoint mutation control must leave no survivor for this fixed filler",
+  "source": "results/terminal_coordinate_padding_v1/synthetic_control_attempt2.py",
+  "source_sha256": "a564b2e88ee97f26c2756e384b02dd26be6b8e380c21528f20966027183109a0",
+  "actual_data_access": false
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "variable_unit_joint_motif_audit_started_v2",
+  "status": "STARTED",
+  "objective": "Independent synthetic-only replay audit of corrected v2 module, including the prior exact 69,936-case menu and cache ordering controls.",
+  "producer_source": {
+    "path": "results/variable_unit_joint_motif_v2/joint_motif_gate.py",
+    "sha256": "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1"
+  },
+  "producer_source_markers_checked": [
+    {"path": "results/variable_unit_joint_motif_v2/STARTED.json", "source_sha256": "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1"},
+    {"path": "results/variable_unit_joint_motif_v2/STARTED_RETRY_2.json", "source_sha256": "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1"}
+  ],
+  "audit_source": {
+    "path": "results/variable_unit_joint_motif_audit_v2/audit_driver.py",
+    "sha256": "a8b3af1a2e2da5ecae4c8800925d8a6f846c8f7a87863cecd19efd58e74f99c8"
+  },
+  "hypothesis": "The corrected regex predicate is extensionally equal to exhaustive literal tokenization for the fixed bounded menu. The corrected gate rejects malformed assignment values before consulting motif-projected caches, so malformed irrelevant keys cannot create call-order dependent results; valid irrelevant keys preserve cached answers while relevant-key changes are recomputed.",
+  "fixed_menu": {
+    "alphabet": "a.*",
+    "motifs": [[0,1,0],[0,1,0,1],[0,0,1,0]],
+    "source_lengths_exhaustive": [1,2,3,4,5],
+    "legal_unit_strings": ["a","*",".","aa","a*",".*","aaa"],
+    "assignment_policy": "all partial assignments over distinct labels in each motif; every assigned value is drawn from the legal-unit menu",
+    "exhaustive_count": 69696,
+    "seed": 20261007,
+    "random_cases": 240,
+    "random_generator": "Python random.Random(seed), same as prior independent audit: choose one motif; choose source length in 1..12; sample characters from a.*; independently bind each distinct label with probability 0.55 to a menu unit",
+    "expected_total_oracle_comparisons": 69936
+  },
+  "fixed_cache_cases": {
+    "bodies": [[0,1,0,2]],
+    "sources": ["aba"],
+    "valid_key": {"0":"a","1":"b"},
+    "valid_irrelevant_key": {"0":"a","1":"b","2":"c"},
+    "malformed_irrelevant_key": {"0":"a","1":"b","2":""},
+    "valid_then_malformed_expected": [true,false],
+    "malformed_then_valid_expected": [false,true],
+    "valid_irrelevant_then_relevant_change_then_restore_expected": [true,false,true]
+  },
+  "schema_cases": "Eight predeclared malformed make_gate inputs covering empty/mismatched dimensions, empty body, non-string source, out-of-range widths 0/4, and non-sequence bodies; each must raise ValueError.",
+  "acceptance_criteria": [
+    "69,936 exact-menu oracle comparisons and zero disagreements.",
+    "Both malformed-key call orders and valid-key cache transitions equal their pinned expectations.",
+    "All eight malformed public gate inputs raise ValueError.",
+    "Source SHA is rechecked before import; optimized Python is rejected."
+  ],
+  "data_boundary": "Synthetic only; no actual/book/private/raw/corpus/ninth input, producer final output, or unrelated results opened."
+}

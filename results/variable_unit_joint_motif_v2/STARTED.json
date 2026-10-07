@@ -1,0 +1,42 @@
+﻿{
+    "schema":  "variable_unit_joint_motif_started_v2",
+    "status":  "STARTED",
+    "source":  "joint_motif_gate.py",
+    "source_sha256":  "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1",
+    "execution":  {
+                      "driver":  "EXECUTION.py",
+                      "driver_sha256":  "d02f19626c47032b3d91e6f8698ba7cc4979539287c51bcd9a6405b904edf6c6",
+                      "seed":  20261007,
+                      "generator":  "same local one-to-three-character syllable-like uppercase token generator as v1 corrected run",
+                      "body_lengths":  [
+                                           98,
+                                           110,
+                                           105,
+                                           121,
+                                           98,
+                                           110,
+                                           105,
+                                           121
+                                       ],
+                      "event_count":  868,
+                      "label_count":  28,
+                      "source_length":  3200,
+                      "trials":  6,
+                      "max_unit_length":  3,
+                      "template_policy":  "per body, shortest local window meeting repeat thresholds3,2,1; max12; earliest start",
+                      "checks":  [
+                                     "same 69,704 tiny literal oracle comparisons and six generated plants as v1 corrected run",
+                                     "exact same-key unary-positive/joint-negative fixture aXabYa",
+                                     "valid then invalid and invalid then valid irrelevant-key cache call-order cases",
+                                     "public make_gate input validation for count, empty body and widths0/4"
+                                 ],
+                      "criteria":  [
+                                       "oracle/regex equality",
+                                       "all planted prefixes pass",
+                                       "cache results are call-order independent for valid/invalid assignments",
+                                       "malformed gate dimensions or widths raise ValueError"
+                                   ]
+                  },
+    "prior_failures":  "v1 failures retained in v1 folder; this v2 is an independent fresh source and run",
+    "no_input_access":  "Synthetic only; no actual/book/private/corpus/ninth input"
+}

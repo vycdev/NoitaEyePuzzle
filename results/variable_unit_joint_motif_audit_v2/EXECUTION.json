@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "python_optimize": 0,
+  "pinned_source_sha256": "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1",
+  "oracle_comparisons": 69936,
+  "oracle_mismatches": [],
+  "cache_orders": {
+    "valid_then_malformed_irrelevant": [
+      true,
+      false
+    ],
+    "malformed_irrelevant_then_valid": [
+      false,
+      true
+    ],
+    "valid_irrelevant_then_relevant_change_then_restore": [
+      true,
+      false,
+      true
+    ],
+    "direct_predicates": {
+      "valid": true,
+      "valid_irrelevant": true,
+      "relevant_changed": false,
+      "invalid_irrelevant": false
+    },
+    "valid_call_metrics": {
+      "calls": 5,
+      "cache_hits": 2,
+      "regex_evaluations": 2,
+      "motif_rejects": 2,
+      "regex_seconds": 8.110000635497272e-05
+    },
+    "malformed_first_metrics": {
+      "calls": 2,
+      "cache_hits": 0,
+      "regex_evaluations": 1,
+      "motif_rejects": 1,
+      "regex_seconds": 4.4000043999403715e-06
+    }
+  },
+  "schema_rejections": {
+    "cases": 8,
+    "all_value_error": true,
+    "per_case": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "seed": 20261007,
+  "random_cases": 240
+}

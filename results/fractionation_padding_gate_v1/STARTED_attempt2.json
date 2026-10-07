@@ -1,0 +1,10 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "One continuous pair-coordinate direction stream is formed across message boundaries; visible trigrams are contiguous groups of three direction digits, body boundaries may split coordinate pairs, and any transposition is a length-preserving permutation of the complete stream.",
+  "necessary_invariant": "For total visible trigram count T across all carried bodies, 3T digits must split into pairs, so T is even. Individual body parity is irrelevant.",
+  "synthetic_menu": {"positive_lengths": [101,101,101,101,102,102,102,102], "negative_lengths": [101,101,101,101,102,102,102,103], "purpose": "four odd positive bodies; positive aggregate even and negative aggregate odd"},
+  "decision_criterion": "positive aggregate even passes; negative aggregate odd fails; no key search or language scoring",
+  "source": "results/fractionation_padding_gate_v1/synthetic_control_attempt2.py",
+  "source_sha256": "8852222770922df83782d77bd3b5279ec3d538ec64615557c8673db3b864bada",
+  "actual_data_access": false
+}

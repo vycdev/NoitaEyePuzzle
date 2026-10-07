@@ -1,0 +1,23 @@
+﻿{
+  "status": "COMPLETE",
+  "finding": "Verified operational runic cryptogram rule: cipher runes encode a rune by (1) rune-row/ætt number and (2) position within that row; these two integers are drawn as branch counts attached to a stave. This is distinct from Pigpen geometry, Bacon, and ordinary runic transliteration.",
+  "source_supported": {
+    "url": "https://www.menota.org/HB4_ch18.xml",
+    "precise_section": "Chapter 18.3.13, 'Cipher runes', especially lines 767-794 in the opened page",
+    "details": "MENOTA states the order of coordinates: first the rune-row/ætt, then rune position in the row; rows are usually counted bottom-to-top and positions left-to-right. It gives Younger rune r as 3|5, represented by branches 3 for row and 5 for position, and gives a real Bryggen inscription facsimile with coordinates such as 2|4, transliterated a."
+  },
+  "artifact_research_crosscheck": {
+    "url": "https://www.researchgate.net/publication/398506041_New_runic_finds_from_medieval_Oslo",
+    "details": "Kristel Zilmer and Mark Oldham analyze cipher-rune interpretations on medieval Oslo artifacts. The article gives concrete readings including 2/4 = a and 3/2 = u, discusses alternate orientation readings and explicitly says fragmentation makes the potential message uncertain. This validates that the notation is used as an archaeological interpretation, not a universal uniquely recoverable cipher key."
+  },
+  "declared_eye_facing_hypothesis": {
+    "name": "Base-five tuple as Elder-Futhark 3x8 row/rank coordinate",
+    "rule": "For each visible orientation triple, expand the label to d0,d1,d2 in 0..4. Require d0 in 0..2 and r=5*d1+d2 in 0..7; decode as group=d0+1 and position=r+1 in a fixed declared 3x8 rune table. Treat any tuple outside these ranges as a null/invalid symbol, with no ad hoc repair. The left/right stroke depiction and exact rune ordering are declared model choices; historical support establishes paired row/rank coordinates, not that Noita uses this base-five packing or this alphabet order.",
+    "falsifiable_prediction": "Only 24 of 125 possible orientation triples are valid under this packing. Any complete Eye message containing a tuple with d0>2 or 5*d1+d2>7 falsifies the strict no-null/no-omission variant. Under the fixed table, repeated valid tuples must decode identically. A broader null policy would be a different hypothesis requiring independent justification."
+  },
+  "synthetic_control": {
+    "script": "results/runic_tally_source_v1/synthetic_control.py",
+    "outcome": "PASS: 24/24 coordinates in a declared toy 3x8 table roundtrip; perturbing the right-branch rank changes the decoded symbol. This checks only the arithmetic/control implementation, not historical order or Eye use."
+  },
+  "scope": "Exactly three targeted searches and three page opens were used. The original Pigpen artifact remains separate and is not described as runic. No Eye actual data, results JSON, raw/private material, ninth message, or author connection was inspected or inferred."
+}

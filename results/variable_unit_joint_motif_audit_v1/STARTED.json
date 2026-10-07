@@ -1,0 +1,43 @@
+{
+  "schema": "variable_unit_joint_motif_audit_started_v1",
+  "status": "STARTED",
+  "objective": "Independent synthetic-only audit of the frozen joint_motif_gate.py source; no actual, book, raw, private, ninth, or unrelated results data.",
+  "hypothesis": "For a local label sequence, regex_exists exactly decides whether some substring of each source can be parsed into one-to-three-character literal units, with each label mapped consistently and preassigned labels fixed; make_gate then preserves that predicate under relevant-assignment caching. The unary repeated-label screen is necessary but not sufficient for a joint motif.",
+  "distinguishing_predictions": [
+    "Exhaustive literal tokenization and regex_exists agree for all fixed menus and tiny source strings below, including regex metacharacters and partial assignments.",
+    "The pattern ABA with fixed units a,b matches zzaba at its final legal start (offset 2) and matches ababa at overlapping starts 0 and 2.",
+    "For body [0,1,0], source aXabYa, and fixed units {0:a,1:b}, each label's unary chain domain is nonempty while the joint ABA motif is absent.",
+    "Cache outcomes are independent of call order when assignment changes only on labels outside a selected motif, provided all assigned values satisfy the declared one-to-three-character unit domain. The audit also probes malformed irrelevant values against the source function's actual validation semantics."
+  ],
+  "producer_source": {
+    "path": "results/variable_unit_joint_motif_v1/joint_motif_gate.py",
+    "sha256": "a80712eb8191323b26d149be76a4e79b57f5b2438b358afeeec3a4942eeae1af"
+  },
+  "audit_source": {
+    "path": "results/variable_unit_joint_motif_audit_v1/audit_driver.py",
+    "sha256": "da42f417810de257a873a6532a4f7e90191740a6b1d74345617c5be17ba88f30"
+  },
+  "fixed_menu": {
+    "alphabet": "a.*",
+    "motifs": [[0,1,0],[0,1,0,1],[0,0,1,0]],
+    "source_lengths_exhaustive": [1,2,3,4,5],
+    "legal_unit_strings": ["a","*",".","aa","a*",".*","aaa"],
+    "assignment_policy": "all partial label assignments over each motif's distinct labels, with each bound value drawn from the legal_unit_strings menu",
+    "seeded_cases": 240,
+    "seed": 20261007,
+    "seeded_generator": "Python random.Random(seed); choose one fixed motif, source length uniformly by randrange(1,13), source chars independently from alphabet, and bind each distinct label independently with probability 0.55 to a menu unit"
+  },
+  "acceptance_criteria": [
+    "No oracle disagreement in the exhaustive and fixed-seed comparisons.",
+    "Final-offset and overlapping fixtures match as planted.",
+    "Every fixed-unit unary chain domain passes in the ABA counterexample while the joint motif fails.",
+    "Template policy matches manually pinned shortest-threshold and earliest-body tie expectations.",
+    "Any cache discrepancy or other failure is retained verbatim in separate EXECUTION.json."
+  ],
+  "execution_limits": {
+    "one_command_seconds_max": 60,
+    "python_optimization": "must be 0",
+    "import_rule": "audit_driver checks the producer source SHA256 against the pinned digest before import"
+  },
+  "data_boundary": "Synthetic fixtures only; no actual/books/raw/private/ninth/other results data"
+}

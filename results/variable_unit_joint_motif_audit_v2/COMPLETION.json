@@ -1,0 +1,16 @@
+{
+  "schema": "variable_unit_joint_motif_audit_completion_v2",
+  "status": "PASS",
+  "execution": "EXECUTION.json",
+  "oracle_comparisons": 69936,
+  "oracle_mismatches": 0,
+  "source_sha256_verified_before_import": "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1",
+  "audit_driver_sha256": "a8b3af1a2e2da5ecae4c8800925d8a6f846c8f7a87863cecd19efd58e74f99c8",
+  "cache_order_results": {
+    "valid_then_malformed_irrelevant": [true, false],
+    "malformed_irrelevant_then_valid": [false, true],
+    "valid_irrelevant_then_relevant_change_then_restore": [true, false, true]
+  },
+  "schema_rejections": "8/8 malformed make_gate inputs raised ValueError",
+  "scope": "Synthetic only; no actual/book/private/raw/corpus/ninth input opened."
+}

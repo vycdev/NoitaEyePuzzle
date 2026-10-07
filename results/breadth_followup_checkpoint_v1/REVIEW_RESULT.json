@@ -1,0 +1,58 @@
+{
+  "status": "PASS_SCOPED_REVIEW",
+  "utc": "2026-10-07T16:58:50.180890+00:00",
+  "previous_goal_turn": "PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "endpoint_comparison": {
+    "unique_cases": 90,
+    "endpoint_records": 360,
+    "differences": 0,
+    "modes": [
+      {
+        "marker": "omit",
+        "direction": "forward",
+        "settings": 30,
+        "passes": 0
+      },
+      {
+        "marker": "omit",
+        "direction": "reverse",
+        "settings": 30,
+        "passes": 6
+      },
+      {
+        "marker": "include",
+        "direction": "forward",
+        "settings": 30,
+        "passes": 0
+      }
+    ],
+    "unavailable": "reverse with included initial markers; values absent",
+    "interpretation": "Sixty forward settings excluded for this exact post-transposition common-filler convention. Six reverse settings match automatically because first body labels are shared. No plaintext/key evidence."
+  },
+  "metadata_limits": [
+    "The checker output key source_sha256 was populated by the pinned checker with the brief's expected input digest. This is a naming error; the actual input digest is f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa, while checker source SHA256 is c95fbbf3b66ab44a18090fb4abdaa94f9d283ba3ec9d4ea8ac136827f25e0a85 as pinned in STARTED_actual.json. Source remains unchanged and output is preserved.",
+    "validate_rows enforces eight names/order and exact body lengths, and accepts trigram labels 0..124 for synthetic compatibility. The authorized actual snapshot digest matched the brief exactly; root independently validated labels 0..82, so this broader source guard did not alter the actual rows or the 90-case result.",
+    "After EXECUTION_actual.json was written, Get-FileHash reported the matching input digest before the subsequent checker invocation read the input. The tool output was observed at that point; this note preserves that value in the artifact tree."
+  ],
+  "motif_review": {
+    "producer_oracle_comparisons": 69704,
+    "independent_oracle_comparisons": 69936,
+    "mismatches": 0,
+    "positive_plants": 6,
+    "events_per_plant": 868,
+    "labels_per_plant": 28,
+    "old_cache_bug_preserved": true,
+    "corrected_call_orders_verified": true,
+    "incremental_rejections_over_assigned_unary_in_six_wrong_maps": 0,
+    "interpretation": "A strict necessary local predicate exists; no practical whole-source speedup demonstrated. No solver integration or actual rerun."
+  },
+  "static_gates": {
+    "direct_runic_packing": "24 emissions cannot cover documented83, even after720 common invertible transforms. Only the declared fixed3x8 triple packing is closed.",
+    "carry": "First-eight prefix parity cannot exclude a complete all-nine carried stream.",
+    "source": "MENOTA HB4 chapter18.3.13 documents row/rank cipher runes; proposed Eye packing is separate."
+  },
+  "new_actual_input_access": false,
+  "eye_solution": false,
+  "artifact_pins": "REVIEW_STARTED.json"
+}

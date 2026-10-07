@@ -1,0 +1,558 @@
+{
+  "status": "PASS_SCOPED_STATIC_GATES",
+  "previous_goal_turn": "PROGRESS",
+  "runic_direct_coordinate": {
+    "complete_triple_space": 125,
+    "strict_valid_triples": 24,
+    "common_bijective_transform_settings": 720,
+    "published_first_eight_distinct_labels": 83,
+    "decision": "SCOPED_EXCLUSION_BY_CARDINALITY",
+    "proof": "Each proposed3x8 coordinate has exactly one valid triple. Common invertible label/slot transformations preserve24 possible emissions, which cannot account for83 observed distinct labels. Direction changes do not increase the emission alphabet.",
+    "source": "MENOTA chapter18.3.13 supports paired row/rank coordinates. The3x8 table and base-five packing are proposed conventions, not historical facts about Noita.",
+    "limits": "No direct rune ordering or allographs, nulls, extra homophones, state changes or different segmentation are covered. This does not exclude a runic plaintext encrypted by another mechanism."
+  },
+  "carry_prefix_counterexample": {
+    "prefix_digits": [
+      0,
+      1,
+      2
+    ],
+    "complete_digits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "decoded_coordinate_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "conclusion": "Odd prefix length is possible within a valid complete carried pair stream; first-eight parity cannot reject a nine-body carried stream without a justified boundary."
+  },
+  "minimum_terminal_padding": {
+    "fixed_filler": 4,
+    "cases": [
+      {
+        "plaintext_units": 1,
+        "padding_digits": 1,
+        "visible_triples": 1
+      },
+      {
+        "plaintext_units": 2,
+        "padding_digits": 2,
+        "visible_triples": 2
+      },
+      {
+        "plaintext_units": 3,
+        "padding_digits": 0,
+        "visible_triples": 2
+      },
+      {
+        "plaintext_units": 4,
+        "padding_digits": 1,
+        "visible_triples": 3
+      },
+      {
+        "plaintext_units": 5,
+        "padding_digits": 2,
+        "visible_triples": 4
+      },
+      {
+        "plaintext_units": 6,
+        "padding_digits": 0,
+        "visible_triples": 4
+      },
+      {
+        "plaintext_units": 7,
+        "padding_digits": 1,
+        "visible_triples": 5
+      },
+      {
+        "plaintext_units": 8,
+        "padding_digits": 2,
+        "visible_triples": 6
+      },
+      {
+        "plaintext_units": 9,
+        "padding_digits": 0,
+        "visible_triples": 6
+      },
+      {
+        "plaintext_units": 10,
+        "padding_digits": 1,
+        "visible_triples": 7
+      },
+      {
+        "plaintext_units": 11,
+        "padding_digits": 2,
+        "visible_triples": 8
+      },
+      {
+        "plaintext_units": 12,
+        "padding_digits": 0,
+        "visible_triples": 8
+      },
+      {
+        "plaintext_units": 13,
+        "padding_digits": 1,
+        "visible_triples": 9
+      },
+      {
+        "plaintext_units": 14,
+        "padding_digits": 2,
+        "visible_triples": 10
+      },
+      {
+        "plaintext_units": 15,
+        "padding_digits": 0,
+        "visible_triples": 10
+      },
+      {
+        "plaintext_units": 16,
+        "padding_digits": 1,
+        "visible_triples": 11
+      },
+      {
+        "plaintext_units": 17,
+        "padding_digits": 2,
+        "visible_triples": 12
+      },
+      {
+        "plaintext_units": 18,
+        "padding_digits": 0,
+        "visible_triples": 12
+      },
+      {
+        "plaintext_units": 19,
+        "padding_digits": 1,
+        "visible_triples": 13
+      },
+      {
+        "plaintext_units": 20,
+        "padding_digits": 2,
+        "visible_triples": 14
+      },
+      {
+        "plaintext_units": 21,
+        "padding_digits": 0,
+        "visible_triples": 14
+      },
+      {
+        "plaintext_units": 22,
+        "padding_digits": 1,
+        "visible_triples": 15
+      },
+      {
+        "plaintext_units": 23,
+        "padding_digits": 2,
+        "visible_triples": 16
+      },
+      {
+        "plaintext_units": 24,
+        "padding_digits": 0,
+        "visible_triples": 16
+      },
+      {
+        "plaintext_units": 25,
+        "padding_digits": 1,
+        "visible_triples": 17
+      },
+      {
+        "plaintext_units": 26,
+        "padding_digits": 2,
+        "visible_triples": 18
+      },
+      {
+        "plaintext_units": 27,
+        "padding_digits": 0,
+        "visible_triples": 18
+      },
+      {
+        "plaintext_units": 28,
+        "padding_digits": 1,
+        "visible_triples": 19
+      },
+      {
+        "plaintext_units": 29,
+        "padding_digits": 2,
+        "visible_triples": 20
+      },
+      {
+        "plaintext_units": 30,
+        "padding_digits": 0,
+        "visible_triples": 20
+      },
+      {
+        "plaintext_units": 31,
+        "padding_digits": 1,
+        "visible_triples": 21
+      },
+      {
+        "plaintext_units": 32,
+        "padding_digits": 2,
+        "visible_triples": 22
+      },
+      {
+        "plaintext_units": 33,
+        "padding_digits": 0,
+        "visible_triples": 22
+      },
+      {
+        "plaintext_units": 34,
+        "padding_digits": 1,
+        "visible_triples": 23
+      },
+      {
+        "plaintext_units": 35,
+        "padding_digits": 2,
+        "visible_triples": 24
+      },
+      {
+        "plaintext_units": 36,
+        "padding_digits": 0,
+        "visible_triples": 24
+      },
+      {
+        "plaintext_units": 37,
+        "padding_digits": 1,
+        "visible_triples": 25
+      },
+      {
+        "plaintext_units": 38,
+        "padding_digits": 2,
+        "visible_triples": 26
+      },
+      {
+        "plaintext_units": 39,
+        "padding_digits": 0,
+        "visible_triples": 26
+      },
+      {
+        "plaintext_units": 40,
+        "padding_digits": 1,
+        "visible_triples": 27
+      },
+      {
+        "plaintext_units": 41,
+        "padding_digits": 2,
+        "visible_triples": 28
+      },
+      {
+        "plaintext_units": 42,
+        "padding_digits": 0,
+        "visible_triples": 28
+      },
+      {
+        "plaintext_units": 43,
+        "padding_digits": 1,
+        "visible_triples": 29
+      },
+      {
+        "plaintext_units": 44,
+        "padding_digits": 2,
+        "visible_triples": 30
+      },
+      {
+        "plaintext_units": 45,
+        "padding_digits": 0,
+        "visible_triples": 30
+      },
+      {
+        "plaintext_units": 46,
+        "padding_digits": 1,
+        "visible_triples": 31
+      },
+      {
+        "plaintext_units": 47,
+        "padding_digits": 2,
+        "visible_triples": 32
+      },
+      {
+        "plaintext_units": 48,
+        "padding_digits": 0,
+        "visible_triples": 32
+      },
+      {
+        "plaintext_units": 49,
+        "padding_digits": 1,
+        "visible_triples": 33
+      },
+      {
+        "plaintext_units": 50,
+        "padding_digits": 2,
+        "visible_triples": 34
+      },
+      {
+        "plaintext_units": 51,
+        "padding_digits": 0,
+        "visible_triples": 34
+      },
+      {
+        "plaintext_units": 52,
+        "padding_digits": 1,
+        "visible_triples": 35
+      },
+      {
+        "plaintext_units": 53,
+        "padding_digits": 2,
+        "visible_triples": 36
+      },
+      {
+        "plaintext_units": 54,
+        "padding_digits": 0,
+        "visible_triples": 36
+      },
+      {
+        "plaintext_units": 55,
+        "padding_digits": 1,
+        "visible_triples": 37
+      },
+      {
+        "plaintext_units": 56,
+        "padding_digits": 2,
+        "visible_triples": 38
+      },
+      {
+        "plaintext_units": 57,
+        "padding_digits": 0,
+        "visible_triples": 38
+      },
+      {
+        "plaintext_units": 58,
+        "padding_digits": 1,
+        "visible_triples": 39
+      },
+      {
+        "plaintext_units": 59,
+        "padding_digits": 2,
+        "visible_triples": 40
+      },
+      {
+        "plaintext_units": 60,
+        "padding_digits": 0,
+        "visible_triples": 40
+      },
+      {
+        "plaintext_units": 61,
+        "padding_digits": 1,
+        "visible_triples": 41
+      },
+      {
+        "plaintext_units": 62,
+        "padding_digits": 2,
+        "visible_triples": 42
+      },
+      {
+        "plaintext_units": 63,
+        "padding_digits": 0,
+        "visible_triples": 42
+      },
+      {
+        "plaintext_units": 64,
+        "padding_digits": 1,
+        "visible_triples": 43
+      },
+      {
+        "plaintext_units": 65,
+        "padding_digits": 2,
+        "visible_triples": 44
+      },
+      {
+        "plaintext_units": 66,
+        "padding_digits": 0,
+        "visible_triples": 44
+      },
+      {
+        "plaintext_units": 67,
+        "padding_digits": 1,
+        "visible_triples": 45
+      },
+      {
+        "plaintext_units": 68,
+        "padding_digits": 2,
+        "visible_triples": 46
+      },
+      {
+        "plaintext_units": 69,
+        "padding_digits": 0,
+        "visible_triples": 46
+      },
+      {
+        "plaintext_units": 70,
+        "padding_digits": 1,
+        "visible_triples": 47
+      },
+      {
+        "plaintext_units": 71,
+        "padding_digits": 2,
+        "visible_triples": 48
+      },
+      {
+        "plaintext_units": 72,
+        "padding_digits": 0,
+        "visible_triples": 48
+      },
+      {
+        "plaintext_units": 73,
+        "padding_digits": 1,
+        "visible_triples": 49
+      },
+      {
+        "plaintext_units": 74,
+        "padding_digits": 2,
+        "visible_triples": 50
+      },
+      {
+        "plaintext_units": 75,
+        "padding_digits": 0,
+        "visible_triples": 50
+      },
+      {
+        "plaintext_units": 76,
+        "padding_digits": 1,
+        "visible_triples": 51
+      },
+      {
+        "plaintext_units": 77,
+        "padding_digits": 2,
+        "visible_triples": 52
+      },
+      {
+        "plaintext_units": 78,
+        "padding_digits": 0,
+        "visible_triples": 52
+      },
+      {
+        "plaintext_units": 79,
+        "padding_digits": 1,
+        "visible_triples": 53
+      },
+      {
+        "plaintext_units": 80,
+        "padding_digits": 2,
+        "visible_triples": 54
+      },
+      {
+        "plaintext_units": 81,
+        "padding_digits": 0,
+        "visible_triples": 54
+      },
+      {
+        "plaintext_units": 82,
+        "padding_digits": 1,
+        "visible_triples": 55
+      },
+      {
+        "plaintext_units": 83,
+        "padding_digits": 2,
+        "visible_triples": 56
+      },
+      {
+        "plaintext_units": 84,
+        "padding_digits": 0,
+        "visible_triples": 56
+      },
+      {
+        "plaintext_units": 85,
+        "padding_digits": 1,
+        "visible_triples": 57
+      },
+      {
+        "plaintext_units": 86,
+        "padding_digits": 2,
+        "visible_triples": 58
+      },
+      {
+        "plaintext_units": 87,
+        "padding_digits": 0,
+        "visible_triples": 58
+      },
+      {
+        "plaintext_units": 88,
+        "padding_digits": 1,
+        "visible_triples": 59
+      },
+      {
+        "plaintext_units": 89,
+        "padding_digits": 2,
+        "visible_triples": 60
+      },
+      {
+        "plaintext_units": 90,
+        "padding_digits": 0,
+        "visible_triples": 60
+      },
+      {
+        "plaintext_units": 91,
+        "padding_digits": 1,
+        "visible_triples": 61
+      },
+      {
+        "plaintext_units": 92,
+        "padding_digits": 2,
+        "visible_triples": 62
+      },
+      {
+        "plaintext_units": 93,
+        "padding_digits": 0,
+        "visible_triples": 62
+      },
+      {
+        "plaintext_units": 94,
+        "padding_digits": 1,
+        "visible_triples": 63
+      },
+      {
+        "plaintext_units": 95,
+        "padding_digits": 2,
+        "visible_triples": 64
+      },
+      {
+        "plaintext_units": 96,
+        "padding_digits": 0,
+        "visible_triples": 64
+      },
+      {
+        "plaintext_units": 97,
+        "padding_digits": 1,
+        "visible_triples": 65
+      },
+      {
+        "plaintext_units": 98,
+        "padding_digits": 2,
+        "visible_triples": 66
+      },
+      {
+        "plaintext_units": 99,
+        "padding_digits": 0,
+        "visible_triples": 66
+      },
+      {
+        "plaintext_units": 100,
+        "padding_digits": 1,
+        "visible_triples": 67
+      }
+    ],
+    "conclusion": "Packing a paired stream minimally into triples can produce an odd triple count. The lcm6 convention is only one variant. Under post-transposition constant terminal padding, odd triple counts force exactly one final filler digit."
+  },
+  "representation_audit": "Source code reads physically grouped orientation triples as25*d0+5*d1+d2. The values are not created by ranking observed symbols. This reversible reading does not identify their intended cipher semantics.",
+  "source_review_limits": [
+    "The Pigpen source attempt was not a runic branch/tent review and established no new Eye rule. Its PDF claim is limited to extracted text; an omitted diagram is not proof a key is absent.",
+    "The producer rune toy control pins a prose plan but no separate source-hash/EXECUTION marker. Root pins its current bytes before independent finite checks.",
+    "The rune toy checks group/rank indexing, not the proposed base5 Eye packing; the latter is checked independently here."
+  ],
+  "new_actual_input_access": false,
+  "eye_solution": false
+}

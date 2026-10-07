@@ -1,0 +1,11 @@
+﻿{
+  "status": "STARTED",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_expected_sha256_parsed_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "schema": {"row_count": 8, "names_order": ["east1","west1","east2","west2","east3","west3","east4","west4"], "body_lengths": [98,102,117,101,136,123,118,119], "values": "integer trigram labels 0..82"},
+  "menu": {"fillers": [0,1,2,3,4], "permutations": [[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]], "permutation_convention": "observed[j]=decoded[perm[j]]; invert each trigram before full-stream direction", "modes": [["omit_marker","forward"],["omit_marker","reverse"],["include_one_initial_marker","forward"]], "case_count": 90, "reverse_plus_include_marker": "unavailable and excluded"},
+  "result_rule": "Retain all 90 cases, odd-count body names and exact endpoint digits. Odd count is (body length + uniform included-marker count) mod 2. PASS iff all odd-body endpoints equal selected filler.",
+  "source": "results/terminal_padding_independent_v1/checker.py",
+  "source_sha256": "c95fbbf3b66ab44a18090fb4abdaa94f9d283ba3ec9d4ea8ac136827f25e0a85",
+  "actual_opened_or_hashed": false
+}

@@ -1,0 +1,21 @@
+﻿{
+  "status": "COMPLETE_SYNTHETIC_ONLY",
+  "hypothesis": "Global carried ADFGX-style stream: concatenate all body direction digits before coordinate pairing; trigram boundaries may split coordinate pairs. A length-preserving columnar transposition may permute the concatenated stream without changing length.",
+  "exact_rule": "Since each visible trigram contributes 3 direction digits and each plaintext unit contributes exactly 2 coordinate digits, the total visible trigram count T across all carried bodies must be even. No condition applies to each body separately.",
+  "duplicate_check": "The named historical report and breadth checkpoint exclude strict independently framed no-padding pairing and state carried/padded alternatives remain open. BREADTH_SCREEN tests block coordinate regrouping but not this global pair-coordinate stream plus columnar permutation. No exact duplicate of this global carry gate found in bounded notes/scripts search.",
+  "synthetic_evidence": {
+    "attempt1": "FAILED_CONTROL; original file/STARTED preserved. The fixture accidentally had six odd bodies while the guard expected four; no conclusion taken.",
+    "attempt2": {
+      "source": "synthetic_control_attempt2.py",
+      "started": "STARTED_attempt2.json",
+      "positive": {"body_count": 8, "odd_body_count": 4, "total_trigrams": 812, "decision": "PASS"},
+      "negative": {"body_count": 8, "total_trigrams": 813, "decision": "FAIL"},
+      "source_sha256": "see STARTED_attempt2.json"
+    }
+  },
+  "full_size_applicability": "The allowed checkpoint reports 914 total first-eight trigrams. 914 is even, so the global carry invariant passes. It can reconcile odd individual body lengths in this count-only sense, but cannot discriminate the observed full-size controls or identify a key/plaintext.",
+  "minimal_padding_assessment": "Operational terminal coordinate padding means append the fewest fixed direction digits at the global stream tail before transposition so the stream can both pair into coordinates and repack as complete trigrams (length multiple of lcm(2,3)=6), then strip those known tail pads after inverse transposition. This makes total output trigrams even by construction and therefore gives the same aggregate parity gate; it does not rescue odd independently framed bodies. Arbitrary per-body filler or body-specific padding counts are excluded as unconstrained fitting.",
+  "actual_test": false,
+  "limits": "Synthetic arithmetic controls only; no isolated body rows or other actual input were opened. Even aggregate parity is necessary, not sufficient, and does not test column order, square key, pad value semantics, or language.",
+  "next_action": "No actual screen is useful for this parity-only lane: the allowed aggregate 914 already passes. A further test would need a separately frozen operational framing model that predicts observable content beyond length; do not run actual data until root GO."
+}

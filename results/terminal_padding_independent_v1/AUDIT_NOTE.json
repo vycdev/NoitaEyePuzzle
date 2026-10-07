@@ -1,0 +1,7 @@
+﻿{
+  "note": "The checker output key source_sha256 was populated by the pinned checker with the brief's expected input digest. This is a naming error; the actual input digest is f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa, while checker source SHA256 is c95fbbf3b66ab44a18090fb4abdaa94f9d283ba3ec9d4ea8ac136827f25e0a85 as pinned in STARTED_actual.json. Source remains unchanged and output is preserved.",
+  "validation_scope": "validate_rows enforces eight names/order and exact body lengths, and accepts trigram labels 0..124 for synthetic compatibility. The authorized actual snapshot digest matched the brief exactly; root independently validated labels 0..82, so this broader source guard did not alter the actual rows or the 90-case result.",
+  "hash_order": "After EXECUTION_actual.json was written, Get-FileHash reported the matching input digest before the subsequent checker invocation read the input. The tool output was observed at that point; this note preserves that value in the artifact tree.",
+  "actual_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "checker_source_sha256": "c95fbbf3b66ab44a18090fb4abdaa94f9d283ba3ec9d4ea8ac136827f25e0a85"
+}

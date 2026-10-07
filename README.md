@@ -20,7 +20,27 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [decision checkpoint](results/breadth_channel_checkpoint_v1/REVIEW_RESULT.json)
+The latest [breadth follow-up](results/breadth_followup_checkpoint_v1/REVIEW_RESULT.json)
+checks a specific padding rule: append a common direction digit after
+transposition to complete the final visible triple. Independent implementations
+agree on all 90 endpoint tests. **All 60 forward settings fail**; six reversed
+settings pass because the bodies already share their first output. Those
+matches supply no new evidence for a key or plaintext. The unavailable reverse
+mode with initial markers included remains untested.
+
+A historical rune-coordinate rule now has a documented source. Its proposed
+direct 3-by-8 triple packing permits only 24 emissions, incompatible with the
+already recorded 83 distinct labels; this does not exclude encrypted runic
+content. Separate prefix controls prevent extending a complete-stream parity
+rule to an unfinished eight-message prefix.
+
+An exact joint-pattern check also passes independent controls after a cache
+validation repair. It can reject a shared-key assignment that passes separate
+label checks, but the measured benefit is narrow. It does not yet justify
+repeating the capped variable-length source search. The decision tree records
+these distinctions and the preserved failed attempts.
+
+The preceding [decision checkpoint](results/breadth_channel_checkpoint_v1/REVIEW_RESULT.json)
 adds independent results in three directions. A clocked wheel with arbitrary
 body offsets has **zero compatible source windows across 2,191,614 checks**
 for two fixed Kalevala editions and two directions of the first body. Both

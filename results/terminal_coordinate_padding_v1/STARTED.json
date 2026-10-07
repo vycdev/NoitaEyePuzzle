@@ -1,0 +1,11 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "Each independently framed plaintext body emits exactly 2m pair-coordinate direction digits; a length-preserving transposition completes first; then append the minimum p in {0,1,2} copies of one globally fixed filler direction digit to reach a multiple of 3 and group the resulting stream into visible trigrams. For body-visible trigram count T, p is determined by 3T=2m+p: p=1 iff T is odd, while even T permits p=0 or2.",
+  "cheap_signature": "For every odd-count body, after undoing one common within-trigram slot permutation and choosing one common full-stream direction, the final direction digit in that declared reading equals the same globally fixed filler value.",
+  "finite_menu": {"slot_permutations": "all six permutations of the three base-five digits within every trigram", "directions": ["forward whole-stream reading", "reverse whole-stream reading"], "marker_count": ["omit one initial marker count", "include one initial marker count uniformly across bodies"], "filler_values": [0,1,2,3,4]},
+  "scope": "Synthetic only. Actual body rows in the allowed work lane are marker-omitted. For forward reading, including one marker count changes the odd/even selection but not the terminal body digit. For reverse reading with a marker included, the tested terminal digit would be at the marker; marker values are unavailable here, so that branch is marked untestable on omitted-marker rows, not guessed.",
+  "decision_criterion": "A generated positive must retain its planted common filler under the 24 transform/count settings. A negative that changes all potentially tested endpoints in odd-count bodies must leave no surviving setting.",
+  "source": "results/terminal_coordinate_padding_v1/synthetic_control.py",
+  "source_sha256": "c2706f5626b907e1aba3fd6e146dcb518df1073b48288235cb3cdd015f7d7972",
+  "actual_data_access": false
+}

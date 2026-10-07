@@ -1,0 +1,21 @@
+{
+  "schema": "variable_unit_joint_motif_audit_completion_v1",
+  "status": "PASS_WITH_BUG",
+  "started_record": "STARTED.json",
+  "execution_record": "EXECUTION.json",
+  "source_sha256_verified_before_import": "a80712eb8191323b26d149be76a4e79b57f5b2438b358afeeec3a4942eeae1af",
+  "audit_driver_sha256": "da42f417810de257a873a6532a4f7e90191740a6b1d74345617c5be17ba88f30",
+  "oracle_comparisons": 69936,
+  "oracle_mismatches": 0,
+  "final_offset_literal_starts": [2],
+  "overlapping_literal_starts": [0, 2],
+  "unary_vs_joint_witness": {
+    "body": [0, 1, 0],
+    "source": "aXabYa",
+    "fixed_units": {"0": "a", "1": "b"},
+    "fixed_unit_unary_domains": {"0": true, "1": true},
+    "joint_motif_exists": false
+  },
+  "confirmed_bug": "make_gate caches by motif-relevant keys but regex_exists validates every supplied assignment. With body [0,1,0,2] and source aba, allowed({0:a,1:b}) then allowed({0:a,1:b,2:''}) returns [true,true] although the second direct regex_exists result is false. Reversing calls returns [false,false], although the second legal call should be true. Thus cache result depends on call order when an irrelevant assignment is malformed.",
+  "scope": "Synthetic only; no actual, book, raw, private, ninth, or other-results input opened."
+}

@@ -1,0 +1,86 @@
+{
+  "utc": "2026-10-07T16:44:13.154977+00:00",
+  "source_sha256": "3aa0fa3dc059f8c00ae42b744a86a83d9942e5b2a5195382213259170c3ee740",
+  "controls_sha256": "2bdf10d5d49d567192287aeeb72f2bf0b30a947a0e2de1f423e67517adfd3f96",
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "hypothesis": "Independent body emits2m coordinates; any length-preserving transposition finishes; minimum p=(-2m)%3 copies of one common filler are appended before visible triple packing. Odd triple counts imply exactly one final filler.",
+  "menu": {
+    "fillers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "perms": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "observable_modes": [
+      [
+        "omit",
+        "forward"
+      ],
+      [
+        "omit",
+        "reverse"
+      ],
+      [
+        "include",
+        "forward"
+      ]
+    ],
+    "permutation_convention": "observed[j]=decoded[perm[j]]",
+    "settings": 90,
+    "body_names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ]
+  },
+  "scope": "First-eight repeatedly reused, markers absent. Include+forward uses only length increment and body tail; include+reverse is not testable without marker values. Omit+reverse is predicted weak from the published shared first output. No source, language, all-nine solution or independent statistical evidence follows from compatibility.",
+  "decision": "All90 verdicts retained. No compatible setting closes only that precise framing mode; survivors supply only a necessary endpoint signature. No raw/ninth/private fixture access."
+}

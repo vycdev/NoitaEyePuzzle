@@ -1,0 +1,70 @@
+{
+  "status": "PASS_WITH_CACHE_SEMANTIC_BUG",
+  "python_optimize": 0,
+  "pinned_source_sha256": "a80712eb8191323b26d149be76a4e79b57f5b2438b358afeeec3a4942eeae1af",
+  "regex_oracle_comparisons": 69936,
+  "mismatches": [],
+  "final_offset_fixture": {
+    "text": "zzaba",
+    "expected_start": 2,
+    "matched": true
+  },
+  "overlap_fixture": {
+    "text": "ababa",
+    "expected_starts": [
+      0,
+      2
+    ],
+    "matched": true
+  },
+  "unary_joint_witness": {
+    "body": [
+      0,
+      1,
+      0
+    ],
+    "source": "aXabYa",
+    "key": {
+      "0": "a",
+      "1": "b"
+    },
+    "unary_domains_nonempty": true,
+    "fixed_unit_unary_domains": {
+      "0": true,
+      "1": true
+    },
+    "joint_motif_exists": false
+  },
+  "cache_semantics": {
+    "motif": [
+      0,
+      1,
+      0
+    ],
+    "legal_then_invalid": [
+      true,
+      true
+    ],
+    "invalid_then_legal": [
+      false,
+      false
+    ],
+    "direct_invalid": false,
+    "metrics_legal_first": {
+      "calls": 2,
+      "cache_hits": 1,
+      "regex_evaluations": 1,
+      "motif_rejects": 0,
+      "regex_seconds": 4.1000021155923605e-06
+    },
+    "metrics_invalid_first": {
+      "calls": 2,
+      "cache_hits": 1,
+      "regex_evaluations": 1,
+      "motif_rejects": 2,
+      "regex_seconds": 2.0999868866056204e-06
+    }
+  },
+  "random_seed": 20261007,
+  "random_cases": 240
+}

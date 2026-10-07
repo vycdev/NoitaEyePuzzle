@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "build": {
+    "nodes": 165,
+    "routes": 7,
+    "scoped_exclusions": 51
+  },
+  "checks": [
+    {
+      "command": "node tests/test_research_map.cjs",
+      "passed": 9,
+      "failed": 0
+    },
+    {
+      "command": "python scripts/build_research_map.py --check",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "browser_or_gui_used": false
+}

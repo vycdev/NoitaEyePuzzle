@@ -1,0 +1,11 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "Independently framed bodies each emit 2m coordinate digits, undergo length-preserving transposition, then receive minimum p in {0,1,2} copies of one globally fixed filler digit to reach a multiple of three before trigram grouping. Odd visible trigram count means p=1; even count means p=0 or2.",
+  "menu": "all five filler digits x six fixed within-trigram permutations x two full-stream directions x two uniform marker-count policies; reverse plus marker inclusion uses explicit synthetic marker values only",
+  "positive": "six bodies with m=[1,2,4,5,7,8], seeds=[0,1,2,3,4,0], common filler=4, common permutation=[2,0,1]",
+  "negative": "same body sizes and common permutation, but body fillers=[0,1,2,3,4,0]; synthetic marker digit triples are constant per body index",
+  "criterion": "positive menu must retain planted setting; negative must have no shared-filler survivor",
+  "source": "results/terminal_coordinate_padding_v1/synthetic_control_attempt3.py",
+  "source_sha256": "499a4b1522fe44f1dc302b0be36188df630df6c3afe790816c8919c2c206c81a",
+  "actual_data_access": false
+}

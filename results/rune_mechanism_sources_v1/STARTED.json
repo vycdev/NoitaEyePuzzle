@@ -1,0 +1,16 @@
+﻿{
+  "status": "STARTED",
+  "hypothesis": "A historical branch/tent (Masonic/Pigpen-style) cipher is an operational directional glyph substitution: a letter is encoded by its position in a fixed grid or X and by the subset of enclosing strokes meeting that position; the glyph can be tested as a finite fixed monoalphabetic substitution after declaring grid ordering, cell-to-letter order, orientation and punctuation policy.",
+  "prior_check": "Existing notes explicitly state Ogham was considered and historical rule surveys found no new specified Eye rule. This search targets a different geometrical stroke construction, not Ogham and not Bacon.",
+  "fixed_search_menu": [
+    "historical primary source Freemason cipher pigpen 18th century manuscript grid cipher",
+    "Pigpen cipher primary source museum collection historical manuscript",
+    "Freemason cipher 18th century book cipher grille primary source",
+    "Masonic cipher historical paper pigpen cipher encoding grid X source"
+  ],
+  "search_cap": 4,
+  "primary_open_cap": 4,
+  "acceptance_rule": "Only retain a source if its page directly documents a historical operational mapping (glyph construction and letter assignment), not merely modern resemblance or alphabet size. If not verified within caps, report UNKNOWN/duplicate. No Eye data will be read or tested.",
+  "falsifiable_eye_prediction_if_supported": "A fixed Pigpen glyph alphabet predicts a stationary one-glyph-per-letter substitution: every repeated ciphertext label must have the same plaintext letter, and each glyph maps to exactly one letter under one globally fixed grid key. It is rejected if any candidate decode requires the same glyph to change plaintext value or fails to supply all messages under one fixed mapping.",
+  "synthetic_control_plan": "Use a tiny independently specified grid alphabet: encode/decode a short synthetic plaintext by the declared cell/stroke construction and require exact roundtrip; negative control swaps two glyph/letter assignments and must fail exact expected decode. This validates the rule only, not any Eye relationship."
+}

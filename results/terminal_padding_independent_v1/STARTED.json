@@ -1,0 +1,12 @@
+﻿{
+  "status": "STARTED",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_expected_sha256_from_brief": "f53291ab7cb87338f99e9c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "schema": {"body_rows": "list of eight [name, values] rows", "names_order": ["east1","west1","east2","west2","east3","west3","east4","west4"], "body_lengths": [98,102,117,101,136,123,118,119], "value_range": "integer labels 0..82"},
+  "candidate_menu": {"fillers": [0,1,2,3,4], "permutations": [[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]], "permutation_convention": "observed[j]=decoded[perm[j]]; invert within each trigram before direction", "modes": [["omit_marker","forward"],["omit_marker","reverse"],["include_one_initial_marker","forward"]], "case_count": 90, "reverse_plus_include_marker": "UNAVAILABLE; excluded because marker values are not present in the marker-omitted rows"},
+  "decision": "For each of 90 cases, odd_count=(len(body)+include_marker_count)%2; list every odd body endpoint and PASS iff all endpoint digits equal the selected filler. Preserve all cases and all endpoint values.",
+  "source": "results/terminal_padding_independent_v1/checker.py",
+  "source_sha256": "c95fbbf3b66ab44a18090fb4abdaa94f9d283ba3ec9d4ea8ac136827f25e0a85",
+  "actual_opened_or_hashed": false,
+  "execution": "CONTROLS_ONLY_PENDING_ROOT_GO"
+}

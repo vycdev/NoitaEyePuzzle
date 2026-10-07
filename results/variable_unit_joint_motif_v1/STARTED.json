@@ -1,0 +1,37 @@
+﻿{
+    "schema":  "variable_unit_joint_motif_started_v1",
+    "status":  "STARTED",
+    "source":  "joint_motif_gate.py",
+    "source_sha256":  "a80712eb8191323b26d149be76a4e79b57f5b2438b358afeeec3a4942eeae1af",
+    "execution":  {
+                      "seed":  20261007,
+                      "generator":  "local seeded syllable-like uppercase strings",
+                      "body_lengths":  [
+                                           98,
+                                           110,
+                                           105,
+                                           121,
+                                           98,
+                                           110,
+                                           105,
+                                           121
+                                       ],
+                      "source_length":  3200,
+                      "trials":  6,
+                      "max_unit_length":  3,
+                      "template_policy":  "per body, shortest local window meeting repeat thresholds 3,2,1, maximum 12 labels, earliest start",
+                      "tests":  [
+                                    "literal exhaustive oracle for fixed edge cases and short generated texts",
+                                    "positive partial and full shared-key plants at fixed end-adjacent offsets",
+                                    "random wrong shared map compared with all-body unary-domain capacity",
+                                    "explicit unary-positive/joint-negative ABA counterexample"
+                                ],
+                      "acceptance_criteria":  [
+                                                  "regex predicate exactly equals exhaustive local-key oracle",
+                                                  "all planted partial keys accepted",
+                                                  "strict counterexample has every unary label domain nonempty and joint motif absent",
+                                                  "one command \u003c=60 seconds"
+                                              ],
+                      "no_input_access":  "No Eye, book, private, actual or ninth data"
+                  }
+}

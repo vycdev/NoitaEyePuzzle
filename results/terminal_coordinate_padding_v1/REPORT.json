@@ -1,0 +1,31 @@
+﻿{
+  "status": "COMPLETE_SYNTHETIC_ONLY",
+  "exact_rule": {
+    "framing": "Each body is independent. After exactly 2m pair-coordinate digits and a length-preserving transposition, append the minimum p in {0,1,2} copies of one globally fixed direction digit f so the stream length is divisible by 3, then group into complete visible trigrams.",
+    "length_equation": "3T=2m+p, p=(-2m) mod 3, 0<=p<=2.",
+    "necessary_signature": "Since 2m is even, odd T implies p=1. Therefore after one common within-trigram digit permutation and one common full-stream direction, every odd-count body must terminate in the same filler digit f. Even T gives p=0 or2 and no single-terminal-digit constraint.",
+    "key_independence": "This signature does not depend on the keyed square or column order; it only uses that the transposition is length-preserving and that padding is appended after it."
+  },
+  "scope_and_menu": {
+    "omitted_marker_rows": "For the body_rows available in the explicitly authorized snapshot (not opened here), count policy 'omit marker' is fully testable in principle: 6 slot permutations x 2 stream directions x 5 filler digits = 60 settings.",
+    "uniform_marker_count_inclusion": "Adding one initial-marker count uniformly flips which body lengths are odd. In forward reading the last digit still lies at the visible body tail, so counts alone suffice. In reverse reading the terminal digit refers to the initial marker; marker values are absent from marker-omitted rows, so this 30-setting branch cannot be evaluated without marker values. Do not invent them.",
+    "full_candidate_menu": "Synthetic tests exercised 6 permutations x 2 directions x 2 marker-count policies x 5 filler values = 120 settings, supplying explicit synthetic marker values for the otherwise unavailable reverse/include branch."
+  },
+  "duplicate_check": "The permitted notes describe block-coordinate regrouping and the strict historical two-coordinate/no-padding branch, not this post-transposition terminal filler rule. No exact duplicate was found in the bounded notes/scripts search.",
+  "synthetic_evidence": {
+    "attempt1": "FAILED_CONTROL, preserved: negative fixture only corrupted original odd-body endpoints, while marker-count inclusion selected a different set of odd bodies. The failure exposed the selection-scope bug; no conclusion taken.",
+    "attempt2": "PASS fixed filler 4 across all 24 permutation/direction/count settings; planted setting recovered and endpoint-mutation negative had no survivor.",
+    "attempt3": {
+      "source": "synthetic_control_attempt3.py",
+      "started": "STARTED_attempt3.json",
+      "positive": "6 bodies with trigram counts [1,2,3,4,5,6]; planted filler 4 and permutation [2,0,1] recovered among six menu survivors.",
+      "negative": "Per-body fillers [0,1,2,3,4,0] with both possible odd-body subsets having distinct fillers; zero common-filler survivors across all 120 settings.",
+      "source_sha256": "see STARTED_attempt3.json"
+    }
+  },
+  "reverse_signature_strength": "Documented notes say the first-eight screen verifies every body shares its first output under the common-reset fixed-hold branch (notes/SCIENTIFIC_RESEARCH_DIRECTION.md, around lines 111-114). Reversing a body makes that shared first trigram the terminal trigram. Under one common slot permutation, the relevant endpoint digit is then identical across bodies, so a common filler can appear to fit automatically whenever the selected odd-body set includes those bodies. This makes reverse-direction matches structurally weak as cross-body evidence; it is a deduction from the documented shared-first-output fact, not a new actual-data test.",
+  "actual_test": false,
+  "actual_data_access": false,
+  "limits": "Synthetic capability only. No first-eight rows, ninth body, raw input or marker values were opened. A passing signature would be necessary under this exact framing, not sufficient for ADFGX identification or plaintext recovery.",
+  "next_action": "If root authorizes an actual screen, test only marker-omitted body rows under the 60 fully observable settings first. Treat reverse matches as low-information due to the documented shared initial output; do not test reverse with marker inclusion until marker values are separately authorized and available."
+}
