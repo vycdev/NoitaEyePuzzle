@@ -1,0 +1,23 @@
+{
+  "status": "INVALID_FOR_REJECTION",
+  "exception": "AssertionError in verify.py before saved-positive replay",
+  "counterexample": {
+    "plaintext": [
+      "A",
+      "A"
+    ],
+    "ciphertext": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "oracle_container_type": "tuple",
+    "expected": "MATCH",
+    "actual": "EXCLUDED"
+  },
+  "cause": "Final replay compared generated list with accepted tuple input, causing false inequality. Input containers require normalization. Independent 16708-case oracle saw432 false exclusions.",
+  "scope": "No actual Eye input was accessed. Preserve source and receipts. Correct only in fresh exact_v2."
+}

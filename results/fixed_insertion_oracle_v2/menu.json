@@ -1,0 +1,14 @@
+{
+  "purpose": "Finite independent tiny-world oracle menu for the common-reset fixed-insertion solver",
+  "templates": [
+    {"n": 3, "plain_bodies": ["ABA", "AAB"]},
+    {"n": 3, "plain_bodies": ["ABB", "AAA"]},
+    {"n": 3, "plain_bodies": ["ABC", "ACB"]},
+    {"n": 3, "plain_bodies": ["ABB", "ABB"]},
+    {"n": 4, "plain_bodies": ["ABBA", "ABAB"]},
+    {"n": 4, "plain_bodies": ["ABCD", "ACBD"]},
+    {"n": 4, "plain_bodies": ["ABBB", "ACCC"]},
+    {"n": 4, "plain_bodies": ["AAAA", "ABCA"]}
+  ],
+  "enumeration": "For each template pair, enumerate all initial-deck permutations, all insertion ranks k in [0,n), and all injective maps from distinct used characters to deck ranks. Retain complete ciphertext-body pairs whose two first labels are 0. Compare every candidate pair with first label 0 in each body, with all later labels independently ranging over [0,n)."
+}

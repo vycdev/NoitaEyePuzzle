@@ -1,0 +1,27 @@
+{
+  "status": "STARTED",
+  "scope": "Source-only exhaustive candidate offset enumeration under the already recorded shared-prefix premise; no Eye input, registry, source tests, or cipher fitting.",
+  "source": {
+    "path": "data/raw/gutenberg_45046_finnish.txt",
+    "expected_bytes": 539923,
+    "expected_sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+    "decode": "UTF-8; preserve original newline characters",
+    "span": "whole archive including paratext"
+  },
+  "policies": [
+    {"name":"finnish_letters", "uppercase":"Python Unicode uppercase", "allowed":"A-Z and U+00C5 U+00C4 U+00D6", "folds":null, "spaces":false},
+    {"name":"finnish_spaces", "uppercase":"Python Unicode uppercase", "allowed":"A-Z and U+00C5 U+00C4 U+00D6", "folds":null, "spaces":true},
+    {"name":"folded_ascii_letters", "uppercase":"Python Unicode uppercase", "allowed":"A-Z", "folds":{"U+00C5":"A","U+00C4":"A","U+00D6":"O"}, "spaces":false},
+    {"name":"folded_ascii_spaces", "uppercase":"Python Unicode uppercase", "allowed":"A-Z", "folds":{"U+00C5":"A","U+00C4":"A","U+00D6":"O"}, "spaces":true}
+  ],
+  "candidate_rule": {"body_lengths":{"E1":98,"W1":102,"E2":117}, "prefix_length":24, "divergence_index":24, "divergence":"three characters pairwise different", "all_contiguous_offsets":true, "offsets_zero_based_normalized_units":true, "preserve_offset_multiplicity":true, "exclude_old_E2_repeat_filter":true, "exclude_old_action_window_equalities":true},
+  "generator": {
+    "file":"generate_pool.py",
+    "algorithm":"Normalize once per policy. Group each stream's all valid excerpt starts by the exact 24-character prefix and next character. For each shared prefix, count every ordered E1/W1/E2 offset triple whose next-character categories are all different; if total is within cap, enumerate every offset product. The exact count also supplies overflow reporting without truncation.",
+    "toy_controls":"Before reading the archive, compare indexed generation with independent naive Cartesian enumeration on deterministic random tiny strings; separately pin expected normalization outputs.",
+    "max_triples_per_policy":1000000,
+    "overflow":"Record the exact candidate count and UNKNOWN_POOL; do not emit a partial triple list."
+  },
+  "outputs":"Per-policy normalized length and SHA-256 plus complete ordered offset triples when within cap; no source text or excerpt contents.",
+  "limitations":"Candidates only under the previously recorded source prefix/divergence premise. This does not run a new Eye test or establish source identity."
+}

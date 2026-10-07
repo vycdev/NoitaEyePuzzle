@@ -1,0 +1,32 @@
+﻿{
+    "attempt":  "attempt_02",
+    "utc":  "2026-10-07T19:16:01.5960289Z",
+    "objective":  "Independently certify F3 nonzero-kernel exclusion for each distinct saved source-character equality pattern via a rowspace unit vector",
+    "allowed_inputs":  [
+                           "EVENTS.json",
+                           "KERNELS.json",
+                           "RESULT.json",
+                           "STARTED.json",
+                           "finnish_letters_verdicts.json",
+                           "finnish_spaces_verdicts.json",
+                           "folded_ascii_letters_verdicts.json",
+                           "folded_ascii_spaces_verdicts.json"
+                       ],
+    "source":  "verify_certificates.py",
+    "pins":  {
+                 "verify_certificates.py":  "c955004f959590d13b23b19c05f6ea9503ab75546771b24f0d7db39e8015a1be",
+                 "EVENTS.json":  "67bf3e01343b31b9708aa7a2053671073d7cbe3eb661baaf64fb6d3e6bd49933",
+                 "KERNELS.json":  "712211890de5dc36c5e7d7223de111af02dc971decdf85e90113a3642cc04ff4",
+                 "RESULT.json":  "6fe5d5cec1f26ac2553c0c44c68ba9030bbbe6f6b09ab0dc35ddccea6eb02b88",
+                 "STARTED.json":  "a1d8cf05635a409c689aa04b361c56af24b887b0d606e4188f6ae9fc2262f9a9",
+                 "finnish_letters_verdicts.json":  "dad1853902da0936cf417cddaf14121f3f0685581bfcd23fcbfec2f552c4f2eb",
+                 "finnish_spaces_verdicts.json":  "f46be1589e3779886af2b509868c627a3cb007d7f5b744048e9932d69c0e1ac4",
+                 "folded_ascii_letters_verdicts.json":  "9dd7899e5e2313c36013f1af77428e026dca3599df7726a2442770fe7560de99",
+                 "folded_ascii_spaces_verdicts.json":  "22139099a9659fe44e5693486c8484109e0bd22a454355b270f7857539b41fb8"
+             },
+    "method":  "Rebuild equality difference rows from decoded pattern bytes and EVENTS coefficient vectors; sparse scalar F3 elimination with row provenance; direct verification sum w_i D_i=e_j; verify case-to-kernel coverage",
+    "exclusions":  [
+                       "No gate.py/calibrate.py imports",
+                       "No raw Eye snapshot, private or ninth source, sourcebook, or any other data path"
+                   ]
+}

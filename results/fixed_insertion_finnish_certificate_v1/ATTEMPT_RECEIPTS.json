@@ -1,0 +1,93 @@
+﻿{
+    "created_utc":  "2026-10-07T19:25:11.4446426Z",
+    "probe":  {
+                  "attempt":  "probe-01",
+                  "status":  "completed",
+                  "source":  "probe.py",
+                  "output":  "PROBE_OUTPUT.txt",
+                  "purpose":  "Input schema discovery only"
+              },
+    "failed_attempts":  [
+                            {
+                                "attempt":  "attempt_02",
+                                "sidecar":  "attempt_02/FAILURE.json",
+                                "no_accepted_certificate_output":  true
+                            },
+                            {
+                                "attempt":  "attempt_03",
+                                "sidecar":  "attempt_03/FAILURE.json",
+                                "no_accepted_certificate_output":  true
+                            }
+                        ],
+    "successful_attempt":  {
+                               "attempt":  "attempt_04",
+                               "status":  "COMPLETE",
+                               "result":  "attempt_04/RESULT.json",
+                               "certificates":  "attempt_04/CERTIFICATES.json",
+                               "unit_certificates":  10175,
+                               "covered_kernel_ids":  10175,
+                               "unsupported_kernel_ids":  [
+
+                                                          ]
+                           },
+    "attempt04_pin_verification":  {
+                                       "all_match":  true,
+                                       "checked":  9,
+                                       "files":  [
+                                                     {
+                                                         "name":  "verify_certificates.py",
+                                                         "expected_sha256":  "0b1818526fbb2c2834cee79123e87c37c1f17ceb6ddf8b7d4717ef000c12c23b",
+                                                         "current_sha256":  "0b1818526fbb2c2834cee79123e87c37c1f17ceb6ddf8b7d4717ef000c12c23b",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "EVENTS.json",
+                                                         "expected_sha256":  "67bf3e01343b31b9708aa7a2053671073d7cbe3eb661baaf64fb6d3e6bd49933",
+                                                         "current_sha256":  "67bf3e01343b31b9708aa7a2053671073d7cbe3eb661baaf64fb6d3e6bd49933",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "KERNELS.json",
+                                                         "expected_sha256":  "712211890de5dc36c5e7d7223de111af02dc971decdf85e90113a3642cc04ff4",
+                                                         "current_sha256":  "712211890de5dc36c5e7d7223de111af02dc971decdf85e90113a3642cc04ff4",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "RESULT.json",
+                                                         "expected_sha256":  "6fe5d5cec1f26ac2553c0c44c68ba9030bbbe6f6b09ab0dc35ddccea6eb02b88",
+                                                         "current_sha256":  "6fe5d5cec1f26ac2553c0c44c68ba9030bbbe6f6b09ab0dc35ddccea6eb02b88",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "STARTED.json",
+                                                         "expected_sha256":  "a1d8cf05635a409c689aa04b361c56af24b887b0d606e4188f6ae9fc2262f9a9",
+                                                         "current_sha256":  "a1d8cf05635a409c689aa04b361c56af24b887b0d606e4188f6ae9fc2262f9a9",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "finnish_letters_verdicts.json",
+                                                         "expected_sha256":  "dad1853902da0936cf417cddaf14121f3f0685581bfcd23fcbfec2f552c4f2eb",
+                                                         "current_sha256":  "dad1853902da0936cf417cddaf14121f3f0685581bfcd23fcbfec2f552c4f2eb",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "finnish_spaces_verdicts.json",
+                                                         "expected_sha256":  "f46be1589e3779886af2b509868c627a3cb007d7f5b744048e9932d69c0e1ac4",
+                                                         "current_sha256":  "f46be1589e3779886af2b509868c627a3cb007d7f5b744048e9932d69c0e1ac4",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "folded_ascii_letters_verdicts.json",
+                                                         "expected_sha256":  "9dd7899e5e2313c36013f1af77428e026dca3599df7726a2442770fe7560de99",
+                                                         "current_sha256":  "9dd7899e5e2313c36013f1af77428e026dca3599df7726a2442770fe7560de99",
+                                                         "match":  true
+                                                     },
+                                                     {
+                                                         "name":  "folded_ascii_spaces_verdicts.json",
+                                                         "expected_sha256":  "22139099a9659fe44e5693486c8484109e0bd22a454355b270f7857539b41fb8",
+                                                         "current_sha256":  "22139099a9659fe44e5693486c8484109e0bd22a454355b270f7857539b41fb8",
+                                                         "match":  true
+                                                     }
+                                                 ]
+                                   }
+}

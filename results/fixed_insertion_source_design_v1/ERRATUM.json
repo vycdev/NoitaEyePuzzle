@@ -1,0 +1,19 @@
+{
+  "status": "withdrawn_and_corrected",
+  "supersedes": "PROTOCOL.md, final section 'Additional archived constraints safe to carry forward'",
+  "reason": "Equal plaintext characters at arbitrary corresponding positions do not imply equal ciphertext labels when the pre-event deck states differ. The original protocol is preserved; use PROTOCOL_V2.md.",
+  "counterexample": {
+    "operation": "Select the card at the character rank, emit it, remove it, then insert it at fixed index k.",
+    "initial_deck": ["A", "B", "C"],
+    "insertion_index_k": 1,
+    "injective_character_ranks": {"a": 1, "b": 0},
+    "body_1_plaintext": "a",
+    "body_1_ciphertext": "B",
+    "body_2_plaintext": "ba",
+    "body_2_ciphertext": "AA",
+    "compared_a_outputs": "B versus A",
+    "literal_encoder_verification": "A standalone PowerShell list-based encoder returned B and AA; the compared a events emitted B and A respectively."
+  },
+  "affine_correction": "Uncentered rank forms in L contain constants. Keep those constants through subtraction; the equality constraints become homogeneous in x=2L-1 only after the theorem's centering substitution, where the common centered constant cancels.",
+  "enumeration_correction": "Nullity 1 through 17 can be exhaustively enumerated by fixing one free coordinate to +1, enumerating the other free coordinates over {-1,+1}, and checking both orientations. A larger nullity or reached cap is unresolved, not rejected."
+}

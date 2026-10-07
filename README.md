@@ -23,7 +23,23 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [dictionary extensions and insertion-deck checkpoint](results/dictionary_extensions_checkpoint_v1/RESULT.json)
+The latest [fixed-insertion checkpoint](results/fixed_insertion_checkpoint_v1/RESULT.json)
+rejects all 18,318 possible first-trio excerpt triples from the pinned whole
+Finnish Gutenberg45046 archive under four normalizations and the common-reset,
+injective-rank insertion model. Independent source enumeration agrees, and
+10,175 independently constructed modular certificates cover every candidate;
+each certificate was separately multiplied against the original equations.
+This closes that precise source/model combination, not Finnish or the broader
+mechanism. No Eye plaintext has been recovered.
+
+The known-plaintext solver also recovers all 28 constructed controls, including
+endpoint insertion depths, and agrees with exhaustive tiny oracles on 17,149
+cases. A tuple/list replay bug in the first rejection version was caught and
+fixed before the actual screen. Failed attempts and the corrected source
+protocol are preserved. The decision tree records these controls separately
+from the new finite exclusion.
+
+The preceding [dictionary extensions and insertion-deck checkpoint](results/dictionary_extensions_checkpoint_v1/RESULT.json)
 adds a distinct fixed-depth insertion mechanism. Its repeated-output ranks reduce
 to 82 routed side bits, with 92,732 literal rank checks and an independent affine
 proof. The [known-plaintext prototype](results/dictionary_extensions_checkpoint_v1/RECOVERY_REVIEW_RESULT.json)
