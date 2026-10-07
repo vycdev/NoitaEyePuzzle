@@ -37,6 +37,10 @@
     function path(id) {
       return [...ancestors(id), byId.get(id)].filter(node => node && node.kind !== 'root');
     }
+    function step(id) {
+      return new Set([...ancestors(id), byId.get(id), ...(children.get(id) || [])]
+        .filter(Boolean).map(node => node.id));
+    }
     function coverage() {
       return data.nodes.filter(node => node.kind === 'route').map(route => {
         const members = data.nodes.filter(node => ancestors(node.id).some(parent => parent.id === route.id));
@@ -48,7 +52,7 @@
           shortlist: members.filter(node => node.focus === true) };
       });
     }
-    return { byId, children, root, ancestors, search, path, coverage };
+    return { byId, children, root, ancestors, search, path, step, coverage };
   }
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { createModel };
@@ -66,6 +70,7 @@
   try { pins = new Set(JSON.parse(localStorage.getItem(storageKey) || '[]').filter(id => model.byId.has(id))); }
   catch (_) { pins = new Set(); }
   let selected = model.byId.has(location.hash.slice(1)) ? location.hash.slice(1) : model.root.id;
+  let guided = true;
   const expanded = new Set([model.root.id, ...model.ancestors(selected).map(node => node.id)]);
   const filteredCollapsed = new Set();
 
@@ -82,13 +87,16 @@
     const scroll = $('tree').scrollTop;
     const filtered = $('search').value.trim() !== '' || $('status-filter').value !== 'all';
     const result = model.search($('search').value, $('status-filter').value, pins);
+    const visible = guided && !filtered ? model.step(selected) : result.visible;
+    $('guided-view').setAttribute('aria-pressed', String(guided));
+    $('full-view').setAttribute('aria-pressed', String(!guided));
     function branch(node) {
-      if (!result.visible.has(node.id)) return null;
+      if (!visible.has(node.id)) return null;
       const li = element('li');
       const row = element('div', 'node-row');
-      const kids = model.children.get(node.id).filter(child => result.visible.has(child.id));
-      const isOpen = filtered ? !filteredCollapsed.has(node.id) : expanded.has(node.id);
-      if (kids.length) {
+      const kids = model.children.get(node.id).filter(child => visible.has(child.id));
+      const isOpen = filtered ? !filteredCollapsed.has(node.id) : guided || expanded.has(node.id);
+      if (kids.length && (!guided || filtered)) {
         const toggle = element('button', 'expander', isOpen ? '−' : '+');
         toggle.type = 'button';
         toggle.setAttribute('aria-expanded', String(isOpen));
@@ -137,7 +145,9 @@
     $('tree').scrollTop = scroll;
     $('empty-state').hidden = result.matches.size !== 0;
     $('selection-filter-notice').hidden = !filtered || result.visible.has(selected);
-    $('filter-count').textContent = filtered ? result.matches.size + ' matching nodes · parent paths retained' : 'Select a route, then a method. The details panel stacks the rules along your branch.';
+    $('filter-count').textContent = filtered ? result.matches.size + ' matching nodes across the full tree · parent paths retained' : guided
+      ? model.children.get(selected).length + ' next choices · your path stays visible · conditions still need evidence'
+      : 'All branches available. The details panel stacks the rules along your branch.';
   }
   function renderDetails() {
     const node = model.byId.get(selected);
@@ -153,6 +163,8 @@
     $('detail-status').className = 'status ' + node.status;
     $('detail-status').textContent = data.statuses[node.status].label;
     $('detail-action').textContent = data.statuses[node.status].action;
+    $('entry-panel').hidden = node.kind === 'root';
+    $('detail-entry').textContent = node.entryCondition ? followWhen(node) : '';
     $('selection-announcement').textContent = 'Selected: ' + node.title + '. ' + data.statuses[node.status].label + '. Details and evidence updated.';
     for (const [target, field] of [['detail-title', 'title'], ['detail-description', 'description'],
       ['detail-rule', 'rule'], ['detail-observed', 'observed'], ['detail-limits', 'limits'], ['detail-next', 'next']]) {
@@ -235,12 +247,18 @@
   $('search').addEventListener('input', () => { filteredCollapsed.clear(); renderTree(); });
   $('status-filter').addEventListener('change', () => { filteredCollapsed.clear(); renderTree(); });
   $('reveal-selected').addEventListener('click', () => navigate(selected));
+  $('guided-view').addEventListener('click', () => { guided = true; navigate(selected); });
+  $('full-view').addEventListener('click', () => {
+    guided = false; expanded.add(selected); navigate(selected);
+  });
   $('expand-all').addEventListener('click', () => {
+    guided = false;
     filteredCollapsed.clear();
     model.children.forEach((kids, id) => { if (kids.length) expanded.add(id); });
     renderTree();
   });
   $('collapse-all').addEventListener('click', () => {
+    guided = false;
     $('search').value = ''; $('status-filter').value = 'all'; filteredCollapsed.clear();
     expanded.clear(); expanded.add(model.root.id); renderTree();
   });

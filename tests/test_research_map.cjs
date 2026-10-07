@@ -161,6 +161,17 @@ test('rule paths preserve scope and route coverage accounts for every descendant
   assert.equal(model.byId.get('variable-unit-overlap-bound').status, 'calibration');
 });
 
+test('guided steps retain ancestors and immediate choices without pulling in other branches', () => {
+  const model = makeModel();
+  assert.deepEqual([...model.step('eye-messages')], ['eye-messages',
+    ...data.nodes.filter(node => node.kind === 'route').map(node => node.id)]);
+  assert.deepEqual([...model.step('single-character')], ['eye-messages', 'stationary', 'single-character',
+    ...model.children.get('single-character').map(node => node.id)]);
+  assert.ok(!model.step('single-character').has('stateful'));
+  assert.deepEqual([...model.step('kalevala-single')],
+    ['eye-messages', 'stationary', 'single-character', 'kalevala-single']);
+});
+
 function findHtmlIds(html) {
   return [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 }
@@ -286,6 +297,21 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.ok(stationary, 'root route should render');
   stationary.dispatch('click');
   assert.equal(document.getElementById('detail-title').textContent, 'Does each symbol have a fixed meaning?');
+  assert.equal(document.getElementById('guided-view').getAttribute('aria-pressed'), 'true');
+  assert.ok(tree.querySelector('[data-node="single-character"]'), 'selecting a property exposes the next choices');
+  assert.equal(tree.querySelector('[data-node="stateful"]'), null, 'guided mode hides sibling routes');
+  assert.equal(document.getElementById('detail-entry').textContent, data.nodes.find(node => node.id === 'stationary').entryCondition);
+  assert.equal(document.getElementById('entry-panel').hidden, false);
+  document.getElementById('full-view').dispatch('click');
+  assert.ok(tree.querySelector('[data-node="stateful"]'), 'full tree restores alternative routes');
+  assert.ok(tree.querySelector('[data-node="single-character"]'), 'full tree keeps the selected branch expanded');
+  assert.equal(document.getElementById('full-view').getAttribute('aria-pressed'), 'true');
+  document.getElementById('guided-view').dispatch('click');
+  tree.querySelector('[data-node="eye-messages"]').dispatch('click');
+  assert.ok(tree.querySelector('[data-node="stateful"]'), 'going back to the root restores all route choices');
+  assert.equal(document.getElementById('entry-panel').hidden, true);
+  assert.equal(document.getElementById('detail-entry').textContent, '');
+  tree.querySelector('[data-node="stationary"]').dispatch('click');
   assert.equal(document.getElementById('detail-action').textContent, data.statuses.open.action);
   assert.ok(document.getElementById('child-options').textContent.includes(data.nodes.find(node => node.id === 'single-character').rule));
   assert.ok(document.getElementById('child-options').textContent.includes('Follow when: A fixed one-character mapping survives a whole-body consistency check.'));
@@ -296,6 +322,7 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('selection-filter-notice').hidden, true, 'selected ancestor is still in this result path');
   let variable = tree.querySelector('[data-node="variable-units"]');
   assert.ok(variable, 'search should expose the calibration node with its path');
+  assert.ok(document.getElementById('filter-count').textContent.includes('across the full tree'));
   variable.dispatch('click');
   assert.equal(document.getElementById('detail-title').textContent, 'Mixed one-, two-, and three-character units');
 
@@ -388,6 +415,13 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(search.value, '');
   assert.equal(document.getElementById('selection-filter-notice').hidden, true);
   assert.ok(tree.querySelector('[data-node="higher-state"]'));
+  search.value = 'HOMOPHONIC_NEWTON_SCREEN.md';
+  document.getElementById('status-filter').value = 'excluded';
+  search.dispatch('input');
+  document.getElementById('full-view').dispatch('click');
+  assert.equal(search.value, '', 'Full tree clears search to restore the overview');
+  assert.equal(document.getElementById('status-filter').value, 'all');
+  assert.ok(tree.querySelector('[data-node="higher-state"]'), 'Full tree reveals the selected branch after filtering');
 });
 
 function modelRootTitle() { return data.nodes.find(node => node.parent === null).title; }

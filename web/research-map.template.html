@@ -37,6 +37,8 @@
     <section class="workspace" aria-label="Interactive decision tree">
       <div class="tree-panel">
         <div class="panel-heading"><h2>Decision tree</h2><div class="tree-actions"><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse</button></div></div>
+        <div class="view-controls" role="group" aria-label="Tree navigation mode"><button id="guided-view" type="button" aria-pressed="true">Step by step</button><button id="full-view" type="button" aria-pressed="false">Full tree</button></div>
+        <p class="navigation-help">Choose a property or route, then inspect its methods and tests. Each step keeps the rules above it. Select an ancestor to go back; search always covers all branches.</p>
         <div class="controls">
           <label class="search-label"><span class="sr-only">Search hypotheses, rules and evidence</span><input id="search" type="search" placeholder="Search a method, property, or clue…" autocomplete="off"></label>
           <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
@@ -54,7 +56,8 @@
         <p id="detail-description" class="detail-description"></p>
         <div id="selection-filter-notice" class="selection-filter-notice" hidden><p>The selected branch is outside the current filter.</p><button id="reveal-selected" type="button">Show selected branch</button></div>
         <section class="decision-action"><h3>What to do with this result</h3><p id="detail-action"></p></section>
-        <section class="requirement"><h3>Must be true</h3><p id="detail-rule"></p></section>
+        <section id="entry-panel" class="entry-condition"><h3>Enter this branch when</h3><p id="detail-entry"></p></section>
+        <section class="requirement"><h3>Rule to test</h3><p id="detail-rule"></p></section>
         <details id="rule-path-panel" class="rule-path-panel" open>
           <summary>Rules along this branch</summary>
           <p class="small">Read each rule within its stated scope. These are conditions to test; following a branch does not mean its conditions have passed. Calibration gates describe the tool.</p>
