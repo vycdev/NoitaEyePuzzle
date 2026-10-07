@@ -1,0 +1,9 @@
+﻿STATUS: STARTED, v2 schema-only repair, before input hashing/reading
+Expected digest parsed from exact ^SHA256:\s*([a-f0-9]{64})$ line in scratch/luna_breadth_brief_v3.md: f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa
+Only actual input: scratch/luna_first_eight_input_v1.json. No other actual/private/raw/ninth input.
+Driver/source: capacity_screen.py SHA256 13bd8d78b92900174563e1cfac3e3d3282cea2822a8f2c4fcf149f29d2d527fb
+Schema repair: reader accepts only {'body_rows': [[name, values], ...]} with eight list pairs. No hypothesis, parameter, menu, or capacity algorithm change from v1.
+Complete hypothesis: one fixed injective label-to-index map shared across independently reset bodies; initial dictionary size m>=1; one append per code after first; h in {0,1} prior omitted code(s); first-seen depth d gives deadline cap=m+h+d-2. Index legality only.
+Complete menu/validation: forward [east1,west1,east2,west2,east3,west3,east4,west4]; reversed [west4,east4,west3,east3,west2,east2,west1,east1]; h={0,1}; each prefix depth t=1..136; validate exact names/order east1 west1 east2 west2 east3 west3 east4 west4, lengths [98,102,117,101,136,123,118,119], integer labels 0..82.
+Retain complete U(t) curves, formula minimizers, earliest-depth deadline matching minimum and index-legality witnesses; compare formula and matching independently. No language/plaintext/intent inference.
+Prior attempt preserved unchanged in results/dictionary_capacity_actual_peer_v1; causal error was generic body record discovery failed.

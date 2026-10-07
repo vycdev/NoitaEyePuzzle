@@ -1,0 +1,36 @@
+{
+  "utc": "2026-10-07T18:01:46.726382+00:00",
+  "source_sha256": "315f53a1ea5e4c54d1a77396e15faa3ed95c1babb5fbac0c4d8d1854ad866775",
+  "controls_sha256": "befb77bd68142a4128250245f6e248872ccf64d7b903dd1e49eabb4c46f582fc",
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "hypothesis": "Each independently considered body is a contiguous subsequence of one greedy LZW code stream; dictionary entries are appended without clear/deletion/freeze, and visible labels have a fixed injective mapping to individual code indices within that body.",
+  "menu": {
+    "bodies": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "statistic": "All repeated ordered adjacent label pairs with zero-based pair-start positions. Reversal merely reverses pairs and positions."
+  },
+  "decision": "Any repeated pair is a deterministic contradiction for that body, independently of initial dictionary size, initial ordering, labels, plaintext language or starting offset inside that append-only stream. It does not reject noncanonical decoders, resets/clears/frozen tables, context-varying labels, grouped code units or compression generally.",
+  "scope": "Repeatedly reused isolated first8 only, no raw/ninth/private access. No statistical novelty claimed."
+}

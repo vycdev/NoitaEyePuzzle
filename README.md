@@ -20,7 +20,22 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [placement-filter checkpoint](results/fullbody_checkpoint_v1/REVIEW_RESULT.json)
+The latest [dictionary and anchored-search checkpoint](results/dictionary_anchor_checkpoint_v1/REVIEW_RESULT.json)
+adds a distinct growing-dictionary branch. Independent checks find seven repeated
+adjacent code pairs across four bodies. These contradict greedy LZW when every
+nonterminal phrase adds an entry and there is no internal reset, freeze, deletion
+or code reuse. The page keeps other dictionary variants open and links the exact
+pair positions and proof. A separate shared-index/reset model requires initial
+inventories of at least 43/42 entries forward or 57/56 reversed, depending on
+whether one preceding code is allowed. Earlier peer implementation failures are
+preserved; the corrected checker agrees on every prefix-depth result.
+
+The anchored placement refinement verifies all 24 returned constructed message
+witnesses, but full English remains capped at 200,000 nodes. Finnish uses 2,114
+fewer nodes (1.29%) with the same exact result. This does not justify another Eye
+source search. **The messages remain unsolved.**
+
+The preceding [placement-filter checkpoint](results/fullbody_checkpoint_v1/REVIEW_RESULT.json)
 adds an exact necessary check across each complete body. On generated controls,
 it rejects 52 wrong partial keys that pass both older checks. All true planted
 placements survive. The full-source comparison, however, shows **no material

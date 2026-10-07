@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-07T18:00:59.170593+00:00",
+  "source_sha256": "315f53a1ea5e4c54d1a77396e15faa3ed95c1babb5fbac0c4d8d1854ad866775",
+  "hypothesis": "Whenever greedy LZW emits pair A,B it inserts phrase(A)+first(phrase(B)). At any later A,B that longer phrase is already present, contradicting greedy stopping at A. Assumes no clear, deletion, freeze or key change inside a body and one output label per code.",
+  "menu": {
+    "exhaustive_strings": [
+      [
+        "ab",
+        0,
+        14
+      ],
+      [
+        "abc",
+        0,
+        9
+      ]
+    ],
+    "checks": [
+      "literal encode/decode roundtrip",
+      "no repeated adjacent pairs",
+      "fixed injective numeric relabel preserves duplicates",
+      "reversal preserves duplicate count"
+    ],
+    "noncanonical_example": [
+      0,
+      0,
+      0
+    ]
+  },
+  "scope": "Generated only; standard binary packing/clear/EOF format not modeled. Index-decodable streams need not be canonical encoder outputs."
+}

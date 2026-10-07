@@ -1,0 +1,19 @@
+{
+  "affected_files": {
+    "ACTUAL_RESULT.json": {
+      "note": "Saved result metadata contains inherited v1 protocol string.",
+      "sha256": "6e5106e6159c0fb866f7a85459fda3199a9e8b702c54102d0de568d004fc14ca"
+    },
+    "screen.py": {
+      "note": "Driver output metadata contains inherited v1 protocol string.",
+      "sha256": "ef949b47b82c51d11bd12754896b6585c60b6c59b68f46a62ffd7f00ce92a6be"
+    }
+  },
+  "assumption_clarification": "The earlier synthetic proof omitted explicit no-freeze wording. The v2 STARTED scope explicitly requires one new dictionary phrase append after every nonterminal greedy phrase output and forbids full-table freeze/suppression, clear, reset, deletion, code reuse, and within-body relabeling. Those mandatory-append conditions are required by the adjacent-pair theorem.",
+  "created_utc": "2026-10-07",
+  "directory_protocol": "lzw_pair_actual_peer_v2",
+  "inherited_embedded_protocol_label": "lzw_pair_actual_peer_v1",
+  "interpretation": "Directory identity, STARTED.json, EXECUTION.json, peer comparison, and COMPLETION.json identify this run as v2. The v1 string is a copied metadata label only and has no effect on calculations, input selection, pair positions, or conclusions.",
+  "record_type": "metadata_erratum",
+  "scope": "Metadata correction only; no source, result, STARTED, execution record, input, or numeric output was changed or re-executed."
+}

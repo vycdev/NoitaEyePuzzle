@@ -1,0 +1,10 @@
+﻿{
+  "alphabet": ["A", "B"],
+  "initial_codes": {"A": 0, "B": 1},
+  "canonical_inputs": "Every string over {A,B} of each length 0 through 10, lexicographic product order",
+  "canonical_case_count": 2047,
+  "checks": ["canonical LZW decode(encode(text)) equals text", "no adjacent emitted-code pair repeats within any encoded body"],
+  "decoder_valid_noncanonical_stream": [0, 1, 0, 1],
+  "noncanonical_checks": ["permissive LZW decoder accepts stream including KwKwK if encountered", "decoded plaintext equals ABAB", "adjacent code pair (0,1) repeats"],
+  "scope": "Generated synthetic controls only; no repository puzzle data, source books, or other files are inputs."
+}

@@ -1,0 +1,47 @@
+{
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "menu": "MENU.json",
+  "menu_sha256": "94c35d6714fbc15401403f088d3e72db9c6201acf9c7c3fdf3452f6f9a3c9e94",
+  "protocol": "lzw_pair_actual_peer_v2",
+  "provenance": "v1 marker creation failed before input access; v1 files preserved unchanged",
+  "scope": {
+    "assumptions": [
+      "fixed injective visible-code labels",
+      "each body a contiguous stream portion",
+      "append a new phrase on every nonterminal greedy phrase output",
+      "no full-table freeze or suppression",
+      "no clear, reset, deletion, code reuse, or within-body relabeling"
+    ],
+    "bodies": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "input_reused": true,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "output": "all repeated ordered adjacent pairs and all zero-based start positions",
+    "statistical_holdout": false
+  },
+  "source": "screen.py",
+  "source_sha256": "ef949b47b82c51d11bd12754896b6585c60b6c59b68f46a62ffd7f00ce92a6be",
+  "status": "STARTED"
+}

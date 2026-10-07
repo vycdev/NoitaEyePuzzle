@@ -1,0 +1,8 @@
+﻿STATUS: STARTED, frozen before execution or access to the input JSON
+Expected digest parsed first from the single exact ^SHA256:\s*([a-f0-9]{64})$ line in scratch/luna_breadth_brief_v3.md: f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa
+Only actual input authorized: scratch/luna_first_eight_input_v1.json. No other actual/private/raw/ninth input.
+Driver/source: capacity_screen.py SHA256 28e29221421f3a2f5e6cb61fc272e7240cafd7597843d9d241d6f3da5f34303b
+Complete hypothesis: one fixed injective label-to-index map shared across independently reset bodies; initial dictionary size m>=1; one append per code after first; h in {0,1} prior omitted code(s); label first seen at local 1-based depth d has index deadline cap=m+h+d-2. This is an index-legality screen only.
+Complete body menu and required validation: forward [east1,west1,east2,west2,east3,west3,east4,west4]; reversed [west4,east4,west3,east3,west2,east2,west1,east1]; h=0,1; every prefix depth t=1..136. Validate exact forward names/order east1 west1 east2 west2 east3 west3 east4 west4; lengths [98,102,117,101,136,123,118,119]; integer labels 0..82.
+For each order,h retain full U(t) curve over union of each body prefix of depth t, formula minimizers, and deadline-matching witness. Independently derive minimum m by earliest-depth deadline matching, then compare with max(1,max_t(U(t)-h-t+1)); order variants are a traversal invariance check.
+No source/menu changes after this record or after input access. No language/plaintext or intended-compression inference.

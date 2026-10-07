@@ -1,0 +1,2 @@
+﻿EXECUTION MANIFEST — IMMUTABLE PRE-RUN RECORD
+Run the frozen capacity_screen.py once from workspace root. It first runs the synthetic direction-asymmetry assertions without reading the actual input. Only after those pass does it read scratch/luna_first_eight_input_v1.json, record observed SHA256 against STARTED's parsed expected digest, validate body_rows schema and fixed body metadata, compute the four cases, and write ACTUAL_RESULT.json. No changes to the source/menu after this manifest. Read the root result only after v3's complete result is hashed/frozen.

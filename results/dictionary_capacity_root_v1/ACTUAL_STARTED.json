@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-07T17:53:55.526428+00:00",
+  "source_sha256": "a85e16f7126b9ed9673e1e68394f7ef6131ecce47b8e4b2c0718d842b3da05a4",
+  "controls_sha256": "bdbf92e79e71e3c7502c7947644c099a73d908e42f17ba4ab89ea5fc9cdb33ad",
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "hypothesis": "One common injective output-label to dictionary-index mapping; independently reset initial dictionary of m>=1 entries per body; append one entry after each decoded code except first; allow the next-index special case; no visible control/null codes. Up to one preceding omitted code is covered explicitly.",
+  "menu": {
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "prior_code_counts": [
+      0,
+      1
+    ],
+    "initial_sizes": "all1..83 summarized by exact minimum",
+    "depths": "all prefix depths through maximum body length",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ]
+  },
+  "decision": "Record full prefix-union curves and exact sharp index-legality minima. Only initial inventories below each minimum are excluded under that specific common mapping/reset/prefix convention. No language or generic LZW exclusion; larger/specially initialized dictionaries, body-specific keys, carry, controls and other growth rules remain outside this test.",
+  "data_scope": "Isolated repeatedly reused first-eight bodies only; no raw/ninth/private access."
+}

@@ -1,0 +1,13 @@
+﻿{
+    "created_utc":  "2026-10-07T18:00:48.0735596Z",
+    "menu_sha256":  "3aeb22be2bec8b110fa6bb14a77b1dbd41478db2645fd9195136ab113b82ffcf",
+    "source_sha256":  "5f692a61a390b196bbe59a32a2d31cf55d9935ce6ffc5983b42670cd476709f7",
+    "proof":  "First pair occurrence inserts P(A)+first(P(B)); on any later occurrence this extension remains in dictionary and greedy parsing cannot emit A as a separate phrase.",
+    "edge_cases":  "End-of-body cannot truncate a pair; KwKwK is decoder synchronization, not an encoder exception; canonical prefill either lacks extension and first occurrence inserts it, or already has it and first pair cannot occur.",
+    "execution_sha256":  "6553b93ad77332fc70ef4615d40a6fcdcf5e7cf8f3e4e46dacd87997b7099db3",
+    "synthetic":  "2047 generated binary strings passed roundtrip and no-pair checks; decoder-valid noncanonical [0,1,0,1] yields ABAB and repeats pair (0,1).",
+    "claim":  "No repeated adjacent output-code pair in a canonical greedy append-only LZW body with fixed initial table and no resets/clears/deletion/code reuse.",
+    "limitations":  "Decoder-valid arbitrary streams may violate the theorem; resets, code reuse, non-greedy encoding, or a noncanonical table change the claim.",
+    "status":  "COMPLETE",
+    "protocol":  "lzw_pair_invariant_design_v1"
+}

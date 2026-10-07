@@ -1,0 +1,67 @@
+{
+  "status": "PASS_SCOPED_REVIEW",
+  "goal": "ACTIVE_UNSOLVED",
+  "half_oracle_comparisons": 8192,
+  "tiny_solver_cases": 120,
+  "fixed_solver_cases": 2,
+  "independent_predicate_cases": 17,
+  "benchmark": [
+    {
+      "case": "window_EN_new",
+      "status": "MATCHED_FINITE_SOURCE",
+      "nodes": 3581,
+      "seconds": 0.1359818000055384,
+      "used_labels": 65,
+      "anchor_metrics": {
+        "checks": 3490,
+        "rejects": 2342
+      }
+    },
+    {
+      "case": "window_FI_new",
+      "status": "MATCHED_FINITE_SOURCE",
+      "nodes": 1531,
+      "seconds": 0.0823503999854438,
+      "used_labels": 49,
+      "anchor_metrics": {
+        "checks": 1474,
+        "rejects": 564
+      }
+    },
+    {
+      "case": "whole_EN_new",
+      "status": "UNKNOWN_NODE_CAP",
+      "nodes": 200000,
+      "seconds": 18.42716200000723,
+      "used_labels": 65,
+      "anchor_metrics": {
+        "checks": 199957,
+        "rejects": 197305
+      }
+    },
+    {
+      "case": "whole_FI_new",
+      "status": "MATCHED_FINITE_SOURCE",
+      "nodes": 161377,
+      "seconds": 8.485309800016694,
+      "used_labels": 49,
+      "anchor_metrics": {
+        "checks": 161335,
+        "rejects": 160201
+      }
+    }
+  ],
+  "literal_messages_checked": 24,
+  "finnish_baseline_nodes": 163491,
+  "finnish_node_reduction": 2114,
+  "finnish_reduction_percent": 1.2930375372344656,
+  "full_english_still_unknown": true,
+  "material_recovery_gain_demonstrated": false,
+  "limits": [
+    "Reused public plants, not blind validation.",
+    "Unused dictionary entries not recovered.",
+    "Single timings do not establish a stable speedup.",
+    "No new variable-unit Eye search justified."
+  ],
+  "eye_solution": false
+}

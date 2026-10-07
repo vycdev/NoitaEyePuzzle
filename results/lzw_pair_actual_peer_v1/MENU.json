@@ -1,0 +1,18 @@
+﻿{
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "schema": "top-level object with body_rows list of [name, values] pairs",
+  "body_order": ["east1", "west1", "east2", "west2", "east3", "west3", "east4", "west4"],
+  "body_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "symbol_domain": [0, 82],
+  "directions": ["forward", "reverse"],
+  "observation": "For each body and direction, list every repeated ordered adjacent symbol pair with all zero-based pair start positions.",
+  "scope": "First eight only; input has been reused and is not a statistical blind holdout.",
+  "mechanism_assumptions": [
+    "canonical greedy LZW",
+    "fixed injective visible-code labels",
+    "each body is a contiguous stream portion",
+    "dictionary always appends one new phrase on each nonterminal greedy phrase output",
+    "no full-table freeze or suppression",
+    "no clear, deletion, code reuse, or within-body relabeling"
+  ]
+}

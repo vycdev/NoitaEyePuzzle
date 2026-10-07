@@ -1,0 +1,8 @@
+{
+    "phase":  "EXECUTION",
+    "started_manifest":  "STARTED.json",
+    "command":  "python compare.py",
+    "exit_code":  1,
+    "stderr":  "AssertionError: empty_prefix_invalid_boundary: gate (True, True, False) != scalar (False, True, False)",
+    "interpretation":  "Raw half_possible is an internal helper that assumes a valid anchor; public anchored_possible rejects the invalid boundary before using it. Preserve attempt and compare raw halves only for valid anchors in retry."
+}

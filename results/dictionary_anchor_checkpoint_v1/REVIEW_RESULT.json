@@ -1,0 +1,162 @@
+{
+  "status": "PASS_SCOPED_REVIEW",
+  "previous_goal_turn": "PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "input_sha256_agrees": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "capacity": {
+    "cases": [
+      {
+        "direction": "forward",
+        "prior_codes": 0,
+        "minimum_initial_entries": 43,
+        "maximizing_depths": [
+          35,
+          36
+        ]
+      },
+      {
+        "direction": "forward",
+        "prior_codes": 1,
+        "minimum_initial_entries": 42,
+        "maximizing_depths": [
+          35,
+          36
+        ]
+      },
+      {
+        "direction": "reverse",
+        "prior_codes": 0,
+        "minimum_initial_entries": 57,
+        "maximizing_depths": [
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "direction": "reverse",
+        "prior_codes": 1,
+        "minimum_initial_entries": 56,
+        "maximizing_depths": [
+          21,
+          22,
+          23
+        ]
+      }
+    ],
+    "all_curve_points_agree": 544,
+    "all_index_witnesses_agree": true,
+    "scope": "Index availability only; shared injective mapping, independently reset m-entry dictionaries, one append per code after first, h0/1 preceding codes. Smaller initial inventories fail. No canonical encoder or meaningful text follows at the bound."
+  },
+  "canonical_lzw": {
+    "scoped_exclusion": true,
+    "independent_body_direction_comparisons": 16,
+    "contradicted_bodies": [
+      "west2",
+      "east3",
+      "east4",
+      "west4"
+    ],
+    "forward_certificates": [
+      {
+        "body": "west2",
+        "pair": [
+          34,
+          25
+        ],
+        "positions": [
+          25,
+          53
+        ]
+      },
+      {
+        "body": "west2",
+        "pair": [
+          62,
+          13
+        ],
+        "positions": [
+          34,
+          65
+        ]
+      },
+      {
+        "body": "east3",
+        "pair": [
+          58,
+          56
+        ],
+        "positions": [
+          67,
+          116
+        ]
+      },
+      {
+        "body": "east3",
+        "pair": [
+          59,
+          41
+        ],
+        "positions": [
+          23,
+          94
+        ]
+      },
+      {
+        "body": "east4",
+        "pair": [
+          78,
+          26
+        ],
+        "positions": [
+          65,
+          92
+        ]
+      },
+      {
+        "body": "west4",
+        "pair": [
+          31,
+          54
+        ],
+        "positions": [
+          82,
+          113
+        ]
+      },
+      {
+        "body": "west4",
+        "pair": [
+          43,
+          66
+        ],
+        "positions": [
+          45,
+          74
+        ]
+      }
+    ],
+    "root_roundtrip_controls": 62291,
+    "independent_roundtrip_controls": 2047,
+    "proof": "First adjacent code pair A,B inserts phrase(A)+first(phrase(B)); if that pair recurs, the extension is still available and greedy parsing cannot stop at A.",
+    "mandatory_premises": [
+      "A visible label maps injectively to one code, fixed within each body.",
+      "Each body is a contiguous portion of a canonical greedy LZW stream.",
+      "Every nonterminal phrase output appends its extension; no freeze/full-table suppression.",
+      "No internal reset, clear, deletion, code reuse or relabeling."
+    ],
+    "limits": "Arbitrary initial dictionary size/ordering and body starting offset do not fix the contradiction. Internal resets, frozen tables, noncanonical decoder streams, grouped/packed code units and compression generally remain outside this exclusion."
+  },
+  "natural_review": "NATURAL_REVIEW_RESULT.json",
+  "eye_solution": false,
+  "new_variable_unit_eye_search": false,
+  "preserved_attempts": [
+    "Capacity peer v1 schema failure; v2 reversed body names, a union-invariant operation; v3 fixes traversal after a synthetic asymmetry control.",
+    "LZW pair peer v1 STARTED creation failed before input access. Fresh v2 succeeded; its result retains an inherited v1 protocol string, while source pins, directory and STARTED identify v2. No numerical effect.",
+    "Original peer LZW proof calls the table append-only without explicitly excluding a full-table freeze. Root and fresh peer actual protocols mandate every nonterminal append and explicitly forbid freeze.",
+    "Anchored peer attempts1-5 are preserved; attempt6 directly checks the root predicate. Raw half helper has a valid-boundary precondition."
+  ],
+  "source_note": "The mathematical no-control/no-freeze model is explicit. Official Go LZW reader source was inspected for decoder synchronization; it implements controls and a size limit, so the present exclusion does not reject that whole format. The linked Welch PDF returned403 to root and is not claimed as inspected.",
+  "data_limits": "Only the repeatedly reused isolated first-eight snapshot was authorized for the two new screens. This is not blind validation; older public research includes nine-derived observations.",
+  "next": "Do not repeat the capped source search. Further dictionary work needs an independently specified reset/freeze/grouping mechanism with a falsifiable prediction; wider language and coordinate branches remain open."
+}

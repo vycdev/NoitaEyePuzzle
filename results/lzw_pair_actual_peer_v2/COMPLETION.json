@@ -1,0 +1,18 @@
+{
+  "claim_tested": "Canonical greedy LZW with fixed injective labels, contiguous per-body streams, mandatory append after every nonterminal phrase output, and no freeze/suppression, clear, reset, deletion, code reuse, or within-body relabeling cannot emit a repeated ordered adjacent code pair within a body.",
+  "created_utc": "2026-10-07T18:08:36.515406+00:00",
+  "expected_and_actual_input_sha256_match": true,
+  "forward_repeated_pair_witnesses": 7,
+  "input_reused": true,
+  "limitations": "A repeated pair contradicts only the fully stated append-only canonical-greedy model. This reused first-eight screen is not a statistical holdout and does not identify an alternative encoder or plaintext.",
+  "peer_comparison_sha256": "64e8bb403598ac86f4ce57e4c094724dddc8e5b6fb1d8d97eea1580912ec217c",
+  "protocol": "lzw_pair_actual_peer_v2",
+  "result_sha256": "6e5106e6159c0fb866f7a85459fda3199a9e8b702c54102d0de568d004fc14ca",
+  "reverse_repeated_pair_witnesses": 7,
+  "root_peer_comparison_match": true,
+  "root_peer_comparisons": 16,
+  "root_peer_difference_count": 0,
+  "scope": "Both forward and reverse readings of exactly the eight named first-eight bodies; repeated ordered pairs and all zero-based start positions recorded.",
+  "statistical_holdout": false,
+  "status": "COMPLETE"
+}
