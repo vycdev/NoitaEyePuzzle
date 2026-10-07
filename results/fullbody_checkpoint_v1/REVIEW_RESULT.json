@@ -1,0 +1,120 @@
+{
+  "status": "PASS_SCOPED_REVIEW",
+  "previous_goal_turn": "PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "synthetic_gate": {
+    "tiny_masks": 123571,
+    "independent_masks": 24,
+    "independent_start_positions": 143,
+    "bounded_cache_random_masks": 512,
+    "generated_plants": 4,
+    "events_per_plant": 914,
+    "labels_per_plant": 83,
+    "true_partial_keys_per_plant": 9,
+    "wrong_maps": 80,
+    "new_rejections_after_two_old_checks_pass": 52
+  },
+  "natural_benchmark": {
+    "cases": [
+      {
+        "case": "window_EN_new",
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 2761,
+        "seconds": 0.06432579999091104,
+        "used_labels": 65,
+        "placement_gate_metrics": {
+          "calls": 36,
+          "body_evaluations": 133,
+          "cache_hits": 53,
+          "mask_builds": 55,
+          "rejections": 20,
+          "allowed_cache_hits": 0
+        }
+      },
+      {
+        "case": "window_FI_new",
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 1524,
+        "seconds": 0.043983599985949695,
+        "used_labels": 49,
+        "placement_gate_metrics": {
+          "calls": 23,
+          "body_evaluations": 99,
+          "cache_hits": 21,
+          "mask_builds": 41,
+          "rejections": 11,
+          "allowed_cache_hits": 0
+        }
+      },
+      {
+        "case": "whole_EN_base",
+        "status": "UNKNOWN_NODE_CAP",
+        "nodes": 200000,
+        "seconds": 30.36623009998584,
+        "used_labels": 65,
+        "placement_gate_metrics": null
+      },
+      {
+        "case": "whole_EN_new",
+        "status": "UNKNOWN_NODE_CAP",
+        "nodes": 200000,
+        "seconds": 30.841937800025335,
+        "used_labels": 65,
+        "placement_gate_metrics": {
+          "calls": 1599,
+          "body_evaluations": 1093,
+          "cache_hits": 44,
+          "mask_builds": 141,
+          "rejections": 987,
+          "allowed_cache_hits": 598
+        }
+      },
+      {
+        "case": "whole_FI_base",
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 163491,
+        "seconds": 8.412362799979746,
+        "used_labels": 49,
+        "placement_gate_metrics": null
+      },
+      {
+        "case": "whole_FI_new",
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 163444,
+        "seconds": 7.6045627999992575,
+        "used_labels": 49,
+        "placement_gate_metrics": {
+          "calls": 35,
+          "body_evaluations": 111,
+          "cache_hits": 21,
+          "mask_builds": 43,
+          "rejections": 23,
+          "allowed_cache_hits": 0
+        }
+      }
+    ],
+    "independently_checked_literal_messages": 32,
+    "same_used_key_and_spans": true,
+    "english_both_unknown_at_200000_nodes": true,
+    "finnish_node_reduction": 47,
+    "material_search_improvement_demonstrated": false,
+    "single_run_wall_times": "Descriptive only; no stable timing ratio or significance claim."
+  },
+  "source_only_branches": {
+    "wheel": "No new tractable invariant established. Joint eight-body translated-support optimization is unimplemented and uncalibrated.",
+    "finnish": "Ten finite word controls pass. Historical grammar supports simple-word vowel harmony, but independent word boundaries, normalization and exception handling are prerequisites. No Eye language test.",
+    "reference": "https://www.gutenberg.org/files/59795/59795-h/59795-h.htm"
+  },
+  "quarantine": {
+    "directory": "results/coordinate_triplet_design_v1",
+    "decision": "NOT_ADMITTED_AS_EXCLUSION",
+    "reason": "Worker accessed the isolated reused first-eight snapshot despite assignment prohibition, without synthetic controls. Original result and incident preserved; its wording does not alter accepted research conclusions."
+  },
+  "provenance_limits": [
+    "First compact peer STARTED pins producer but not oracle/driver hashes; its limited provenance remains disclosed. The later root512-case and solver controls have complete source pins.",
+    "Producer integration control attempt1 failed parsing; attempt2 remains unexecuted and was superseded by root controlled integration proof."
+  ],
+  "new_authorized_actual_search": false,
+  "eye_solution": false,
+  "next": "Do not repeat the capped Eye search. A cheaper placement check tied to the currently anchored span is a possible new design; it needs a separate prospective correctness and full-source capability test."
+}

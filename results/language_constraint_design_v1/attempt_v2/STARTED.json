@@ -1,0 +1,28 @@
+{
+  "status": "STARTED",
+  "hypothesis": "After a decoder and word boundaries are fixed independently, if the source is standard Finnish and each token is prospectively classified as a simple lexical word (not compound/loan/exception), every token has vowels from at most one of BACK={a,o,u} and FRONT={?,?,y}; e/i are neutral. This is a hard whole-message gate, not a language score.",
+  "falsifiable_rule": "Reject a complete decoded message if any independently classified simple-word token contains at least one BACK and one FRONT vowel. Require zero violations across all nine messages; do not infer or tune boundaries, token classes, or alphabet from this predicate.",
+  "fixed_synthetic_menu": {
+    "positive": [
+      "talo",
+      "talossa",
+      "ty?",
+      "ty?ss?",
+      "retki",
+      "vesi"
+    ],
+    "negative": [
+      "tal?ss?",
+      "ty?ss?a",
+      "kylassa",
+      "k?la"
+    ],
+    "decision": "all positives accepted and all negatives rejected"
+  },
+  "source_file": "results\\language_constraint_design_v1\\attempt_v2\\vowel_harmony_gate.py",
+  "source_sha256": "3d03c89929efddf0738a7ecf2ac8ba3642071dfc45ebb89b8aa14ff27bf9fb6e",
+  "source_fact": "C. N. E. Eliot, A Finnish Grammar, vowel classes and examples at lines 405-425: https://www.gutenberg.org/files/59795/59795-h/59795-h.htm",
+  "actual_input": "NOT OPENED or tested.",
+  "scope": "Orthographic simple-word constraint only; compounds, loanwords, dialects, unknown segmentation and alternate encodings are outside the rule.",
+  "prior_attempt_note": "Parent attempt file contains a failed synthetic invocation caused by PowerShell's lossy source encoding; preserved. This attempt uses UTF-8 bytes written directly by Python."
+}

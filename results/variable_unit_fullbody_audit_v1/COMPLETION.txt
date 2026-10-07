@@ -1,0 +1,5 @@
+﻿COMPLETED 2026-10-07T20:11:16+03:00
+Source SHA-256: ff810fbb990909abee51a17eeeb4d8534b6e7657d55e2324b5a1df5b0aa7bb19
+Oracle: independent scalar whole-body parser in oracle.py; fixed CASES menu established before execution.
+Scope: eight compact synthetic body/source fixtures covering empty source, boundaries, repeated labels, overlaps, variable unassigned widths, whitespace, regex-like/metacharacter literals, literal backslashes, and malformed values on irrelevant assignment keys. Exhaustively compared every possible start bit for valid assignments, and checked true shared-key starts are a subset of relaxed starts.
+Results: 24 exact bitset agreements over 143 source-start positions; 17 accepted and 9 rejected calls; 18 full shared-key witness starts checked for soundness. Cache call-order check confirmed malformed irrelevant values reject before any cache entry; subsequent valid projected assignments hit the intended cache. Source SHA verified both immediately before import/execution and after execution. No consequential defect found within this synthetic scope.

@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "results\\variable_unit_fullbody_solver_v1\\solver.py": "6ab651f160b4c5832e707a9f8cbdc2a9500155a4e5bf91137f6e0df62c812153",
+    "results\\variable_unit_fullbody_solver_v1\\gate.py": "5fedb64b46f50b89d54aa3ca1313cce807fc137196e4a21767d349e9d6126f48",
+    "results\\variable_unit_lazy_domains_v1\\attempt_02\\solver.py": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153",
+    "results\\fullbody_integration_review_v1\\solver_controls.py": "40455e62fea06663bbed98debfd320228b5b57f94a50e78a7db86cbe37cbf55d"
+  },
+  "cases": [
+    [
+      "positive",
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "abcd"
+      ],
+      true
+    ],
+    [
+      "joint_contradiction",
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "abcd",
+        "abdcabdc"
+      ],
+      false
+    ],
+    [
+      "second_body_match",
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "abcd",
+        "zzabcdzz"
+      ],
+      true
+    ]
+  ],
+  "width": 1,
+  "node_cap": 20000,
+  "cap_controls": 1,
+  "expectation": "Exact exhaustive shared-key existence; >=1 new gate call on every uncapped fixture. Compare baseline. Cap1 remains UNKNOWN1. Generated only."
+}

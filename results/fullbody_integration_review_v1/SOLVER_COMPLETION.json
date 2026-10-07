@@ -1,0 +1,250 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "positive",
+      "exhaustive_witnesses": 1,
+      "baseline": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "a",
+          "1": "b",
+          "2": "c",
+          "3": "d"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "label_count": 4,
+        "index_build_seconds": 7.619999814778566e-05,
+        "local_template_scan_seconds": 0.00013020000187680125,
+        "backtracking_seconds": 6.640001083724201e-05,
+        "local_template_body_index": 0,
+        "local_template_token_start": 0,
+        "local_template_token_width": 4,
+        "local_template_repeat_constraints": 0,
+        "local_template_threshold": 0,
+        "local_template_candidate_starts": 1,
+        "lazy_domain_units_tested": 4,
+        "lazy_domain_cache_hits": 0,
+        "lazy_domain_occurrence_checks": 4,
+        "chain_metrics": {
+          "lazy_state_visits": 4,
+          "lazy_fallbacks": 0,
+          "lazy_forced_fallbacks": 0,
+          "lazy_true": 4,
+          "lazy_false": 0
+        }
+      },
+      "integrated": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 6,
+        "key": {
+          "0": "a",
+          "1": "b",
+          "2": "c",
+          "3": "d"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ]
+        },
+        "label_count": 4,
+        "index_build_seconds": 2.1799991372972727e-05,
+        "local_template_scan_seconds": 9.599985787644982e-06,
+        "backtracking_seconds": 7.330000516958535e-05,
+        "local_template_body_index": 0,
+        "local_template_token_start": 0,
+        "local_template_token_width": 4,
+        "local_template_repeat_constraints": 0,
+        "local_template_threshold": 0,
+        "local_template_candidate_starts": 1,
+        "lazy_domain_units_tested": 4,
+        "lazy_domain_cache_hits": 0,
+        "lazy_domain_occurrence_checks": 4,
+        "chain_metrics": {
+          "lazy_state_visits": 4,
+          "lazy_fallbacks": 0,
+          "lazy_forced_fallbacks": 0,
+          "lazy_true": 4,
+          "lazy_false": 0
+        },
+        "placement_gate_metrics": {
+          "calls": 1,
+          "body_evaluations": 1,
+          "cache_hits": 0,
+          "mask_builds": 4,
+          "rejections": 0,
+          "allowed_cache_hits": 0
+        }
+      }
+    },
+    {
+      "name": "joint_contradiction",
+      "exhaustive_witnesses": 0,
+      "baseline": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 10,
+        "key": null,
+        "placements": null,
+        "label_count": 4,
+        "index_build_seconds": 2.720000338740647e-05,
+        "local_template_scan_seconds": 9.90001717582345e-06,
+        "backtracking_seconds": 6.479999865405262e-05,
+        "local_template_body_index": 0,
+        "local_template_token_start": 0,
+        "local_template_token_width": 4,
+        "local_template_repeat_constraints": 0,
+        "local_template_threshold": 0,
+        "local_template_candidate_starts": 1,
+        "lazy_domain_units_tested": 4,
+        "lazy_domain_cache_hits": 0,
+        "lazy_domain_occurrence_checks": 8,
+        "chain_metrics": {
+          "lazy_state_visits": 8,
+          "lazy_fallbacks": 0,
+          "lazy_forced_fallbacks": 0,
+          "lazy_true": 8,
+          "lazy_false": 0
+        }
+      },
+      "integrated": {
+        "status": "EXCLUDED_FINITE_SOURCE",
+        "nodes": 4,
+        "key": null,
+        "placements": null,
+        "label_count": 4,
+        "index_build_seconds": 1.5700003132224083e-05,
+        "local_template_scan_seconds": 7.499998901039362e-06,
+        "backtracking_seconds": 6.280001252889633e-05,
+        "local_template_body_index": 0,
+        "local_template_token_start": 0,
+        "local_template_token_width": 4,
+        "local_template_repeat_constraints": 0,
+        "local_template_threshold": 0,
+        "local_template_candidate_starts": 1,
+        "lazy_domain_units_tested": 4,
+        "lazy_domain_cache_hits": 0,
+        "lazy_domain_occurrence_checks": 8,
+        "chain_metrics": {
+          "lazy_state_visits": 8,
+          "lazy_fallbacks": 0,
+          "lazy_forced_fallbacks": 0,
+          "lazy_true": 8,
+          "lazy_false": 0
+        },
+        "placement_gate_metrics": {
+          "calls": 1,
+          "body_evaluations": 2,
+          "cache_hits": 0,
+          "mask_builds": 6,
+          "rejections": 1,
+          "allowed_cache_hits": 0
+        }
+      }
+    },
+    {
+      "name": "second_body_match",
+      "exhaustive_witnesses": 1,
+      "baseline": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "0": "a",
+          "1": "b",
+          "2": "c",
+          "3": "d"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            2,
+            6
+          ]
+        },
+        "label_count": 4,
+        "index_build_seconds": 1.9400002202019095e-05,
+        "local_template_scan_seconds": 7.700000423938036e-06,
+        "backtracking_seconds": 5.2499992307275534e-05,
+        "local_template_body_index": 0,
+        "local_template_token_start": 0,
+        "local_template_token_width": 4,
+        "local_template_repeat_constraints": 0,
+        "local_template_threshold": 0,
+        "local_template_candidate_starts": 1,
+        "lazy_domain_units_tested": 4,
+        "lazy_domain_cache_hits": 0,
+        "lazy_domain_occurrence_checks": 8,
+        "chain_metrics": {
+          "lazy_state_visits": 8,
+          "lazy_fallbacks": 0,
+          "lazy_forced_fallbacks": 0,
+          "lazy_true": 8,
+          "lazy_false": 0
+        }
+      },
+      "integrated": {
+        "status": "MATCHED_FINITE_SOURCE",
+        "nodes": 11,
+        "key": {
+          "0": "a",
+          "1": "b",
+          "2": "c",
+          "3": "d"
+        },
+        "placements": {
+          "0": [
+            0,
+            4
+          ],
+          "1": [
+            2,
+            6
+          ]
+        },
+        "label_count": 4,
+        "index_build_seconds": 1.3699987903237343e-05,
+        "local_template_scan_seconds": 6.300018867477775e-06,
+        "backtracking_seconds": 7.709997589699924e-05,
+        "local_template_body_index": 0,
+        "local_template_token_start": 0,
+        "local_template_token_width": 4,
+        "local_template_repeat_constraints": 0,
+        "local_template_threshold": 0,
+        "local_template_candidate_starts": 1,
+        "lazy_domain_units_tested": 4,
+        "lazy_domain_cache_hits": 0,
+        "lazy_domain_occurrence_checks": 8,
+        "chain_metrics": {
+          "lazy_state_visits": 8,
+          "lazy_fallbacks": 0,
+          "lazy_forced_fallbacks": 0,
+          "lazy_true": 8,
+          "lazy_false": 0
+        },
+        "placement_gate_metrics": {
+          "calls": 1,
+          "body_evaluations": 2,
+          "cache_hits": 0,
+          "mask_builds": 8,
+          "rejections": 0,
+          "allowed_cache_hits": 0
+        }
+      }
+    }
+  ],
+  "literal_key_assignments": 1137,
+  "cap_preserved": true,
+  "source_sha256": "6ab651f160b4c5832e707a9f8cbdc2a9500155a4e5bf91137f6e0df62c812153",
+  "gate_sha256": "5fedb64b46f50b89d54aa3ca1313cce807fc137196e4a21767d349e9d6126f48",
+  "scope": "Generated controls only; width3 predicate separately audited. No actual or books."
+}

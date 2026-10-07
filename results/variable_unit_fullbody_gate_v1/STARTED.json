@@ -1,0 +1,111 @@
+{
+  "utc": "2026-10-07T17:09:47.577221+00:00",
+  "source_sha256": "ff810fbb990909abee51a17eeeb4d8534b6e7657d55e2324b5a1df5b0aa7bb19",
+  "driver_sha256": "8833e28d62abfc423413ce50ad3a55afabf8d7acbac40b7a8af38e89288f7880",
+  "baseline_sha256": "58f1807963ba41ac1cba4cdc03300bca439484421cff02ccee23289f90facc60",
+  "motif_sha256": "eb6fddbcd7850742b4aa7c7802a2f420f911f8acb1bbabd96b8f4adacfd9e5d1",
+  "hypothesis": "Whole-body literal placements combine assignments from different labels while relaxing equality of unassigned occurrences. This is necessary for a shared-key full source witness, not a full parser.",
+  "menu": {
+    "tiny_alphabet": "ab",
+    "tiny_source_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "patterns": [
+      [
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "widths": [
+      1,
+      2,
+      3
+    ],
+    "assigned_units": [
+      "a",
+      "b",
+      "aa",
+      "ab",
+      "ba",
+      "bb",
+      "aaa",
+      "bab"
+    ],
+    "seeds": [
+      202610071,
+      202610072,
+      202610073,
+      202610074
+    ],
+    "plant_labels": 83,
+    "plant_body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "source_length": 100000,
+    "partial_key_counts": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      83
+    ],
+    "wrong_map_counts": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "wrong_maps_per_count": 4,
+    "plant_generator": "One 100000-character abcde-space random source per seed; 83 independent width1,2,3 cyclic units; independent repeat-free labels with first body initially0..82; eight encoded bodies inserted at offsets(10+bi)*1000. Wrong maps bind shuffled labels and change exactly the first bound label to a cyclic next alphabet character of same width; same wrong map tested by assigned unary, local motif and whole-body gates."
+  },
+  "decision": "Every true partial-key placement including the literal planted start must survive. Every tiny mask must equal the independent scalar relaxation. Compare all fixed wrong maps without claiming practical source recovery. No actual/books accessed."
+}

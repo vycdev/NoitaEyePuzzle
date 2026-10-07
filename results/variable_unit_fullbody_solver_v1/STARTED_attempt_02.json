@@ -1,0 +1,32 @@
+{
+  "state": "STARTED",
+  "scope": "generated in-memory tiny controls only; no repository data access",
+  "sources": {
+    "solver.py": "6AB651F160B4C5832E707A9F8CBDC2A9500155A4E5BF91137F6E0DF62C812153",
+    "gate.py": "5FEDB64B46F50B89D54AA3CA1313CCE807FC137196E4A21767D349E9D6126F48",
+    "controls_attempt_02.py": "CDD3CE3F38981EE84CDFF8240D012914F278BE542784C00B98297F067B464435",
+    "frozen_baseline_solver.py": "F6E712B83C0971D190429DABF4E990E1AB06005066AEE25E15CD48B062E4B153"
+  },
+  "settings": {
+    "seed": 20261007,
+    "max_unit_length": 1,
+    "node_cap": 20000,
+    "cap_contract_probe": 1,
+    "menu": [
+      {"name": "four_label_match", "bodies": [[0, 1, 2, 3]], "sources": ["abcd"]},
+      {"name": "four_label_exhausted", "bodies": [[0, 1, 2, 3], [0, 1, 2, 3]], "sources": ["abcd", "abdcabdc"]},
+      {"name": "four_label_alternate_match", "bodies": [[0, 1, 2, 3]], "sources": ["zzabcdzz"]},
+      {"name": "same_node_cap_contract", "bodies": [[0, 1, 2, 3]], "sources": ["abcd"], "cap": 1}
+    ],
+    "criteria": [
+      "Compare uncapped solver outcomes with exhaustive literal shared-key witness existence.",
+      "Require normal cases to complete below node cap, gate calls for first and second cases, and literal verification for matches.",
+      "Require baseline and integrated cap-1 result to be UNKNOWN_NODE_CAP at exactly one node."
+    ]
+  },
+  "prior_attempt": {
+    "STARTED.json": "Preserved. Its controls.py failed before solving due to a syntax error; no solver execution occurred.",
+    "control_review": "The initial negative fixture was also identified as insufficient to force a fourth-label gate call."
+  },
+  "execution": "not run; parent is performing an independent controlled integration proof"
+}

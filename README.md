@@ -20,7 +20,22 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [breadth follow-up](results/breadth_followup_checkpoint_v1/REVIEW_RESULT.json)
+The latest [placement-filter checkpoint](results/fullbody_checkpoint_v1/REVIEW_RESULT.json)
+adds an exact necessary check across each complete body. On generated controls,
+it rejects 52 wrong partial keys that pass both older checks. All true planted
+placements survive. The full-source comparison, however, shows **no material
+recovery gain**: both English searches reach 200,000 nodes, while both Finnish
+searches recover exactly and the new version uses only 47 fewer nodes.
+The capped Eye search remains closed pending a better capability test.
+
+A conditional Finnish vowel-harmony rule is recorded for future candidates
+with independently fixed word boundaries and exception policies. A delegated
+coordinate screen accessed Eye input against its design-only instructions;
+its [incident record](results/coordinate_triplet_design_v1/INCIDENT.json)
+overrides the original report’s exclusion wording. That output is preserved
+but does not change accepted conclusions.
+
+The preceding [breadth follow-up](results/breadth_followup_checkpoint_v1/REVIEW_RESULT.json)
 checks a specific padding rule: append a common direction digit after
 transposition to complete the final visible triple. Independent implementations
 agree on all 90 endpoint tests. **All 60 forward settings fail**; six reversed

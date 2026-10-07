@@ -1,0 +1,66 @@
+{
+  "utc": "2026-10-07T17:28:05.398097+00:00",
+  "hypothesis": "Whole-body necessary partial-key placement checks at every fourth new assignment improve complete source recovery under identical branch order/node cap. Public plants are reused benchmarks, not blind validation.",
+  "pins": {
+    "results/fullbody_natural_benchmark_v1/benchmark.py": "20bb2c387d7f565cd8c300ae54589612f8c12334c672663cf1002f2c785f1bff",
+    "results/variable_unit_lazy_domains_v1/attempt_02/solver.py": "f6e712b83c0971d190429dabf4e990e1ab06005066aee25e15cd48b062e4b153",
+    "results/variable_unit_fullbody_solver_v1/solver.py": "6ab651f160b4c5832e707a9f8cbdc2a9500155a4e5bf91137f6e0df62c812153",
+    "results/variable_unit_fullbody_solver_v1/gate.py": "5fedb64b46f50b89d54aa3ca1313cce807fc137196e4a21767d349e9d6126f48",
+    "scripts/homophonic_source_screen.py": "741d8fd10ddacc81ae6f2608509ceabafc81b8d7fc54c6c45adf1ae63aa55b74",
+    "scratch/variable_unit_natural_calibration_v2/EN_result.json": "b77f2d575704e075f6cb50ded6622c8ee994f27e707ab7ac31252d30c4ad9880",
+    "scratch/variable_unit_natural_calibration_v2/FI_result.json": "feb44a1535a77001b996fc41d251da72c5a0db4004501cb25749ec0c3a0a7b35",
+    "results/fullbody_natural_benchmark_v1/ADMISSION.json": "e5af9762c8e963937ac612f883bbc2c158e7d0cfc48d09e038722fb362e75265"
+  },
+  "corpora": {
+    "EN": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "length": 643025,
+      "start": 417966,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    },
+    "FI": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "length": 452976,
+      "start": 294434,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6"
+    }
+  },
+  "menu": [
+    [
+      "window",
+      "EN",
+      "new"
+    ],
+    [
+      "window",
+      "FI",
+      "new"
+    ],
+    [
+      "whole",
+      "EN",
+      "base"
+    ],
+    [
+      "whole",
+      "EN",
+      "new"
+    ],
+    [
+      "whole",
+      "FI",
+      "base"
+    ],
+    [
+      "whole",
+      "FI",
+      "new"
+    ]
+  ],
+  "width": 3,
+  "node_cap": 200000,
+  "wall_seconds_per_case": 60,
+  "policy": "Window controls must both recover exact used key, eight texts and offsets before whole-source cases. Retain all cases including timeout/cap/failure; no parameter changes. Baseline/new whole cases run sequentially. No actual Eye data."
+}
