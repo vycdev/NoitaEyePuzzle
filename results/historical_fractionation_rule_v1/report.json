@@ -1,0 +1,52 @@
+﻿{
+  "retrieval_date": "2026-10-07",
+  "status": "DISTINCT_UNTESTED_HISTORICAL_FRACTIONATION_VARIANT",
+  "source": {
+    "url": "https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_268/41784789082381.pdf",
+    "title": "German Military Ciphers from February to November 1918",
+    "primary_source_context": "The foreword says J. R. Childs wrote the report about December 1918 from his wartime signal-intelligence work; William F. Friedman added notes and signed a 1934 foreword. The NSA released this War Department record in 2014. It is contemporaneous cryptanalytic documentation of the deployed method, not an Eye-author source.",
+    "relevant_location": "Printed pages 13-14 (PDF pages 20-21), section III; foreword at PDF page 6.",
+    "retrieved": "2026-10-07",
+    "source_claims": [
+      "The early ADFGX form used five labels A,D,F,G,X as row/column coordinates in a 5x5 square; the resulting 25 digraphs substituted for plaintext letters, then a simple columnar transposition was applied.",
+      "The report says the keys changed daily. It records that V was added on June 1 to form six-label ADFGVX and expand the square to 6x6, including digits and J."
+    ]
+  },
+  "candidate_rule": {
+    "name": "ADFGX-style keyed square plus columnar transposition, direction-stream output",
+    "premises": [
+      "Treat each visible eye orientation as one of five direction labels 0..4, and unpack each observed trigram into its three base-5 digits before decryption.",
+      "Each plaintext unit belongs to a 25-symbol alphabet represented by one cell of a keyed 5x5 square; the unit emits its row and column digits, in that order.",
+      "For each body, concatenate coordinate digits, write them left-to-right in rows of width k, then read columns in the selected key order. Use the standard ragged final row with no padding or nulls.",
+      "Repack the transposed direction stream into consecutive groups of three only to represent the visible Eye trigrams. Each body resets independently. The initial hypothesis uses one common keyed square and one common transposition order across bodies; per-body keys would be a separate variant."
+    ],
+    "inverse": "Unpack each trigram to three direction digits; undo the keyed columnar transposition; pair the recovered digits; map each pair through the inverse keyed square.",
+    "finite_parameter_menu": {
+      "square": "Any permutation of the selected 25-symbol plaintext alphabet into 25 cells (25! possibilities); alphabet and normalization must be fixed before a language-scored search.",
+      "transposition_width": "k=2..m, where m is plaintext-unit count; each width has k! column orders. For a body with N trigrams under the no-padding rule, m=3N/2, so only even N is eligible.",
+      "framing": "No filler, nulls, carried partial digits, or cross-body stream. Adding any of these changes the variant and relaxes the stated invariant."
+    },
+    "cheap_falsifiable_invariant": "A body has 3N visible direction digits, while pair-coordinate substitution emits exactly 2m digits. Without padding/cross-body carry, 3N=2m, so every independently framed body must have even N. This length check can reject the strict variant before any key search; it was not run on Eye data in this lane."
+  },
+  "coverage_comparison": {
+    "existing": "notes/BREADTH_SCREEN.md tests fixed coordinate fractionation in which each plaintext character has an arbitrary coordinate triple and a block-period row/coordinate regrouping; it also documents body-local digit-slot permutations and leading-block offsets.",
+    "difference": "This ADFGX-style variant uses two coordinates per plaintext unit, followed by a keyed columnar permutation of the entire coordinate stream and only then groups directions into visible trigrams. The existing fixed coordinate/block menus do not apply a keyed columnar transposition to the paired-coordinate stream; the BREADTH_SCREEN discussion explicitly leaves arbitrary transposition outside its result.",
+    "historical_limit": "The source documents a historical five-label method, not the Eye authors' choice. Grouping the historical direction stream into Eye trigrams, the common-key policy, alphabet, and no-padding framing are new explicit hypotheses, not historical facts about Noita."
+  },
+  "synthetic_control": {
+    "file": "results/historical_fractionation_rule_v1/synthetic_control.py",
+    "command": "python results/historical_fractionation_rule_v1/synthetic_control.py",
+    "result": {
+      "plaintext": "ABCDEF",
+      "keyed_square_keyword": "ZEBRA",
+      "keyed_square": "ZEBRACDFGHIKLMNOPQSTUVWXY",
+      "column_order_zero_based": [2, 0, 1],
+      "cipher_trigrams": [0, 52, 34, 31],
+      "decoded": "ABCDEF",
+      "negative_control": "one-character plaintext is rejected by strict no-padding/trigram packing"
+    },
+    "scope": "Synthetic roundtrip and framing control only; no Eye, corpus, raw, or private data was read."
+  },
+  "next_test": "If root authorizes an Eye-data screen, first inspect only per-body visible-trigram lengths and evaluate the parity invariant. Stop the strict model if any independent body has odd N. If every body passes, freeze the plaintext alphabet/normalization and common-key policy before implementing full-direction-stream decryption; test synthetic positive and wrong-key controls before any language ranking. Do not open or decode the ninth body unless separately authorized.",
+  "limits": "No Eye-data run, no author-selection inference, and no global solution claim. The exact model is finite but key search is large (25! square arrangements times the stated column orders); the parity gate is the intended first discriminating test."
+}

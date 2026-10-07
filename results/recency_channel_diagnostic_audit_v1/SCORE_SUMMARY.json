@@ -1,0 +1,64 @@
+{
+  "format": "recency-channel-diagnostic-score-summary-v1",
+  "status": "PASS_POST_ANSWER_AUDIT",
+  "record_counts": {
+    "records": 40,
+    "null_map_records": 2,
+    "scored_records": 38,
+    "known_answer_subsets": 8,
+    "uniform_channel_finite_records": 24,
+    "coverage_first_channel_finite_records": 16
+  },
+  "sum_comparison_to_published_diagnostic": {
+    "context_score": {
+      "compared_records": 38,
+      "independent_sum": -67002.885492867848,
+      "published_sum": -67002.885492867848,
+      "absolute_sum_error": 0.0,
+      "maximum_record_error": 0.0
+    },
+    "uniform_channel_log_probability": {
+      "compared_records": 24,
+      "independent_sum": -30495.023594394519,
+      "published_sum": -30495.023594394435,
+      "absolute_sum_error": 8.36735125631094e-11,
+      "maximum_record_error": 7.503331289626658e-12
+    },
+    "coverage_first_channel_log_probability": {
+      "compared_records": 16,
+      "independent_sum": -19648.221869868612,
+      "published_sum": -19648.221869868612,
+      "absolute_sum_error": 0.0,
+      "maximum_record_error": 0.0
+    },
+    "uniform_joint_score": {
+      "compared_records": 24,
+      "independent_sum": -71474.238290750087,
+      "published_sum": -71474.238290750029,
+      "absolute_sum_error": 5.8207660913467407e-11,
+      "maximum_record_error": 7.73070496506989e-12
+    },
+    "coverage_first_joint_score": {
+      "compared_records": 16,
+      "independent_sum": -46566.029003962882,
+      "published_sum": -46566.029003962882,
+      "absolute_sum_error": 0.0,
+      "maximum_record_error": 0.0
+    }
+  },
+  "wrong_minus_true_margins_nats": {
+    "case01_combined_legal": {
+      "context": 7.414845192776056,
+      "context_plus_uniform_channel": 6.72169801221753,
+      "context_plus_coverage_first_channel": 6.3162329041069825
+    },
+    "case03_known_answer_subset_29_78": {
+      "context": 4.2196707899283865,
+      "context_plus_uniform_channel": -12.683239758338459,
+      "context_plus_coverage_first_channel": -11.831487547602592
+    }
+  },
+  "interpretation": "Within the frozen pool, case01's wrong English combined_legal key remains above truth under all three scores. The post-answer case03 [29,78] repair remains above truth on context alone but is below truth after either emission channel is included. These are known-answer diagnostics, not recovery.",
+  "natural_text_recovery_gate": "FAILED_UNCHANGED",
+  "eye_input_access": false
+}

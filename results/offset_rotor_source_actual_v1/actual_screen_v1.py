@@ -1,0 +1,89 @@
+﻿from __future__ import annotations
+import hashlib, json, re, subprocess, time, unicodedata
+from pathlib import Path
+ROOT = Path.cwd()
+OUT = ROOT / "scratch/offset_rotor_source_actual_v1"
+BINARY = OUT / "independent_screen_actual_v1.exe"
+INPUT = ROOT / "scratch/luna_first_eight_input_v1.json"
+EXPECTED_INPUT_SHA256 = "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa"
+BOOKS = {
+    "EN": (ROOT / "data/reference_texts/kalevala_english_pg5186.txt", "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"),
+    "FI": (ROOT / "data/reference_texts/kalevala_finnish_pg7000.txt", "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631", "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ"),
+}
+START = re.compile(r"\*\*\*\s*START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK[^\r\n]*\*\*\*", re.I)
+END = re.compile(r"\*\*\*\s*END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK[^\r\n]*\*\*\*", re.I)
+FI_INDEX = {"Å":26, "Ä":27, "Ö":28}
+
+def normalize(path, expected_hash, alphabet):
+    raw = path.read_bytes()
+    got = hashlib.sha256(raw).hexdigest()
+    if got != expected_hash:
+        raise ValueError(f"pinned book hash mismatch: {path.name} {got}")
+    text = raw.decode("utf-8-sig")
+    starts = list(START.finditer(text)); ends = list(END.finditer(text))
+    if not starts or not ends or ends[-1].start() <= starts[0].end():
+        raise ValueError(f"Gutenberg boundaries not found: {path.name}")
+    body = text[starts[0].end():ends[-1].start()]
+    normalized = unicodedata.normalize("NFC", unicodedata.normalize("NFC", body).upper())
+    letters = "".join(ch for ch in normalized if ch in alphabet)
+    return letters, {"raw_sha256":got,"normalized_length":len(letters),"normalized_utf8_sha256":hashlib.sha256(letters.encode("utf-8")).hexdigest(),"start_marker":starts[0].group(0),"end_marker":ends[-1].group(0)}
+
+def read_east1():
+    raw = INPUT.read_bytes()
+    got = hashlib.sha256(raw).hexdigest()
+    if got != EXPECTED_INPUT_SHA256:
+        raise ValueError(f"input hash mismatch: {got}")
+    data = json.loads(raw.decode("utf-8"))
+    if not isinstance(data, dict) or not isinstance(data.get("body_rows"), list):
+        raise ValueError("schema requires object with body_rows array")
+    rows = data["body_rows"]
+    if len(rows) != 98:
+        raise ValueError(f"body_rows length must be 98, got {len(rows)}")
+    if any(not isinstance(row, dict) for row in rows):
+        raise ValueError("each body_rows item must be an object")
+    keys = [set(row.keys()) for row in rows]
+    if any(k != keys[0] for k in keys):
+        raise ValueError("body_rows schema field names differ by row")
+    if "east1" not in keys[0]:
+        raise ValueError(f"body_rows schema missing east1; fields={sorted(keys[0])}")
+    cipher = [row["east1"] for row in rows]
+    if any(type(v) is not int or not 0 <= v <= 82 for v in cipher):
+        raise ValueError("east1 must contain 98 integer labels in [0,82]")
+    return cipher, {"input_sha256":got,"schema_top_level_keys":sorted(data.keys()),"body_rows_count":len(rows),"body_row_field_names":sorted(keys[0]),"east1_length":len(cipher),"east1_min":min(cipher),"east1_max":max(cipher),"east1_compact_json_sha256":hashlib.sha256(json.dumps(cipher,separators=(",",":" )).encode("ascii")).hexdigest()}
+
+def main():
+    cipher, input_meta = read_east1()
+    runs=[]
+    for lang in ("EN","FI"):
+        path, expected_book_hash, alphabet = BOOKS[lang]
+        source, norm = normalize(path, expected_book_hash, alphabet)
+        for direction, candidate in (("forward",source),("reverse",source[::-1])):
+            vals = [ord(ch)-65 if ch <= "Z" else FI_INDEX[ch] for ch in candidate]
+            payload = "83 98 98\n"+" ".join(map(str,cipher))+"\n"+str(len(vals))+"\n"+" ".join(map(str,vals))+"\n"
+            label = f"{lang}_{direction}"
+            started=time.perf_counter()
+            try:
+                proc=subprocess.run([str(BINARY)],input=payload.encode("ascii"),stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=60,check=False)
+                elapsed=time.perf_counter()-started
+                (OUT/f"{label}_raw_stdout.bin").write_bytes(proc.stdout)
+                (OUT/f"{label}_raw_stderr.bin").write_bytes(proc.stderr)
+                if proc.returncode != 0:
+                    status="ERROR"; offsets=None; observed_count=None
+                else:
+                    parsed=json.loads(proc.stdout)
+                    offsets=parsed["offsets"]; observed_count=parsed["window_count"]
+                    if observed_count != len(offsets): raise ValueError("binary window_count does not equal survivor offset count")
+                    status="COMPLETE"
+            except subprocess.TimeoutExpired as exc:
+                elapsed=time.perf_counter()-started
+                (OUT/f"{label}_raw_stdout.bin").write_bytes(exc.stdout or b"")
+                (OUT/f"{label}_raw_stderr.bin").write_bytes(exc.stderr or b"")
+                status="UNKNOWN_CAPPED_60S"; offsets=None; observed_count=None
+            record={"case":label,"language":lang,"direction":direction,"status":status,"elapsed_seconds":elapsed,"eligible_windows":max(0,len(vals)-98+1),"window_count":observed_count,"offsets":offsets,"normalized":norm,"input":input_meta,"cipher_length":len(cipher)}
+            (OUT/f"{label}_SURVIVORS.json").write_text(json.dumps(record,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+            runs.append(record)
+    result={"status":"FOUR_CASE_SCREEN_COMPLETE","cases":runs,"scope":"necessary-condition source-window screen for the four pinned language/direction cases only"}
+    (OUT/"EXECUTION_RESULTS.json").write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    print(json.dumps({"status":result["status"],"cases":[{"case":r["case"],"status":r["status"],"eligible_windows":r["eligible_windows"],"window_count":r["window_count"],"elapsed_seconds":r["elapsed_seconds"]} for r in runs]}))
+
+if __name__ == "__main__": main()

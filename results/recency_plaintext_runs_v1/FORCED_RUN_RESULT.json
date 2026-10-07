@@ -1,0 +1,60 @@
+{
+  "format": "recency-forced-plaintext-run-controls-v1",
+  "status": "GENERATED_CONTROLS_PASS",
+  "hypothesis": "stationary one-character map; fixed disjoint plaintext-class pools; depth-one recency; body-local memory reset",
+  "theorem": "Every literal consecutive ciphertext A,B,A with A!=B forces all three decoded characters equal. Overlapping such windows merge into a longer required equal-character run.",
+  "longer_gap_rule": "A...A with multiple interior labels requires at least one interior label to share the endpoint pool; do not union all interiors.",
+  "exhaustive_controls": {
+    "cipher_alphabet_size": 3,
+    "word_lengths": [
+      1,
+      6
+    ],
+    "all_set_partitions_checked": 5,
+    "legal_word_partition_cases": 363,
+    "aba_implication_checks": 474
+  },
+  "generated_cases": {
+    "stationary_match_XYX_but_recency_rejects": true,
+    "stationary_match_XXX_and_recency_accepts": true,
+    "overlapping_ABA_forces_five_equal_characters": true,
+    "longer_gap_ABCA_legal_when_one_interior_shares_class": true,
+    "body_boundary_does_not_create_cross_body_ABA": true,
+    "letters_only_normalization": "XXX",
+    "letters_with_collapsed_spaces_normalization": "X X X"
+  },
+  "named_source_test_assessment": {
+    "new_conditional_predicate_vs_stationary_mapping": "Yes. A complete stationary match can map ABA to XYX, while fixed depth-one recency rejects that window.",
+    "new_exclusion_for_already_closed_complete_named_source_menu": "No. A complete-window source menu already with zero stationary matches cannot gain a new exclusion from a stricter necessary filter; this invariant is redundant for the disposition of that already-closed menu.",
+    "broad_language_or_cipher_inference": "None. A finite run count is a falsifiable constraint on a proposed candidate/source window, not a language probability or family exclusion."
+  },
+  "corpus_access": {
+    "actual_eye_input": false,
+    "derived_actual_dataset": false,
+    "public_reference_texts": false,
+    "private_fixture_or_ninth": false
+  },
+  "future_finite_book_menu_frozen_before_any_text_read": {
+    "sources": [
+      {
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "role": "named English reference"
+      },
+      {
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "role": "named Finnish reference"
+      }
+    ],
+    "normalizations": [
+      "letters_only",
+      "letters_with_collapsed_spaces"
+    ],
+    "window_statistics": [
+      "body-specific contiguous window survivors under complete stationary-label consistency",
+      "survivors after requiring every frozen forced run span to have one repeated character",
+      "per-window longest forced equal-character run and exact matched spans"
+    ],
+    "normalization_and_boundaries": "Freeze normalization and preserve body boundaries; never join bodies or move forced offsets after seeing source matches.",
+    "interpretation": "Counts describe only these pinned finite books and menus; they are not broad language probabilities."
+  }
+}

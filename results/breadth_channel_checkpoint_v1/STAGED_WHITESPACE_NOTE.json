@@ -1,0 +1,10 @@
+{
+  "status": "PRESERVED_PINNED_SOURCES",
+  "check": "git diff --cached --check",
+  "findings": [
+    "results/historical_fractionation_rule_v1/synthetic_control.py:115: new blank line at EOF",
+    "results/offset_rotor_source_independent_cal_v2/calibrate_independent_v2.py:71: new blank line at EOF"
+  ],
+  "decision": "The two extra final blank lines are preserved because these are archived experiment sources with recorded hashes. They have no runtime effect. The application source diff is clean.",
+  "archive_note": "This staging receipt was created after the immutable original-byte archive and is not a member of it."
+}

@@ -1,0 +1,23 @@
+﻿{
+  "attempt": "offset_rotor_source_gate_v1_repair04",
+  "state": "STARTED",
+  "source": "results/offset_rotor_source_gate_v1/source_gate_v4.py",
+  "source_sha256": "725aab07be3089c69332c43b9190dd5d29dfb2422e7df7eed9f9ffcd66fdfba4",
+  "source_is_frozen": true,
+  "execution_menu": {
+    "stage_1": "run only synthetic_controls: exhaustive arbitrary-pair oracle at lengths 1-3; 100 seeded generated injective-witness cases at lengths 4-8; explicit positive/negative cycles, forced collision, final offset, fixed known-substring-before-plant, and 10,000-window synthetic throughput gate",
+    "stage_2_condition": "only if every stage_1 control passes and root explicitly authorizes public-source read/scan, verify source hashes, normalize, plant one body, scan every eligible 98-character offset inclusive of final offset",
+    "stage_2": [
+      {"language": "EN", "source": "data/reference_texts/kalevala_english_pg5186.txt", "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017", "seed": 2026100709, "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"},
+      {"language": "FI", "source": "data/reference_texts/kalevala_finnish_pg7000.txt", "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631", "seed": 2026100710, "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ"}
+    ],
+    "normalization": "UTF-8-SIG; strip first Gutenberg START through last END marker; NFC, uppercase, NFC; retain only exact fixed alphabet for each language",
+    "target": "planted source start=(7*normalized_length)//10; exactly 98 consecutive normalized letters; all 98 equations required",
+    "model": "unknown X is bijective on residues 0..82; Q is injective over fixed full 26/29-symbol alphabet; one fresh absorbed offset per body; cipher labels generated as X_inverse(i+Q[p] mod 83)",
+    "matcher": "all-position GF(83) weighted-potential consistency; reject only forced same-component injective collisions; ignore unresolved cross-component shifts",
+    "outputs": "counts and complete survivor offsets only, no source text; planted offset recovered iff present in survivors",
+    "limits": "one fixed body per source; no source-key solving, no language score; 60-second scan cap per source; no retries or parameter changes",
+    "prohibitions": "no actual/derived Eye data, private fixture, raw/ninth inputs, or GUI"
+  },
+  "repair_note": "fresh source after v1 harness modulus mismatch, v2 syntax error, and v3 oversized oracle; all prior failures preserved, no public-source content read"
+}

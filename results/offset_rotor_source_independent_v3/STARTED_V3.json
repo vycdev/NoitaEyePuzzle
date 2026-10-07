@@ -1,0 +1,16 @@
+{
+  "attempt":"offset_rotor_source_independent_v3",
+  "status":"PINNED_BEFORE_CONTROLS",
+  "source_files":{
+    "independent_gaussian_v3.py":"9F224F217F88CB1BC43A33BD57BD31B85A9F44FD9E3D5205C25BC153F2A90114",
+    "independent_screen_v3.cpp":"BE1727F0CCF0C5D37DE8CB0ACC0DA641C0271F864D5C6176D079980C2BDBF8D4"
+  },
+  "execution_menu":{
+    "gaussian":"python results/offset_rotor_source_independent_v3/independent_gaussian_v3.py",
+    "compile":"clang++ -O3 -std=c++17 results/offset_rotor_source_independent_v3/independent_screen_v3.cpp -o results/offset_rotor_source_independent_v3/independent_screen_v3.exe (TEMP/TMP set to attempt directory)",
+    "graph_self_test":"independent_screen_v3.exe --self-test",
+    "benchmark":"seeded synthetic 650098-symbol stream, 98-symbol candidate, 650001 windows; no source corpus"
+  },
+  "scope":"X_cipher-Q_plain=i mod 83; reject inconsistent cycles and forced same-node-type coordinate collisions; ignore intercomponent shifts; necessary compatibility only",
+  "restricted_data_access":"none"
+}

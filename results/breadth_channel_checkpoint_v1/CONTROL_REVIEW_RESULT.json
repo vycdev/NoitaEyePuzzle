@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "previous_goal_turn": "PROGRESS",
+  "forced_plaintext_runs": {
+    "assignments_checked": 5460,
+    "legal": 363,
+    "implications": 474,
+    "disposition": "New conditional predicate, but repeating already-empty stationary source menus would add no exclusion. No corpus scan authorized."
+  },
+  "historical_fractionation": {
+    "columnar_cases": 3978,
+    "all_125_trigrams_roundtrip": true,
+    "historical_example_matches": true,
+    "length_only_cases": [
+      {
+        "included_initial_trigrams": 0,
+        "odd_body_names": [
+          "east2",
+          "west2",
+          "west3",
+          "west4"
+        ],
+        "strict_two_coordinate_no_padding_model": "EXCLUDED"
+      },
+      {
+        "included_initial_trigrams": 1,
+        "odd_body_names": [
+          "east1",
+          "west1",
+          "east3",
+          "east4"
+        ],
+        "strict_two_coordinate_no_padding_model": "EXCLUDED"
+      }
+    ],
+    "scope": "Only independently framed two-coordinate substitution, length-preserving columnar transposition and complete triple packing, with no padding, nulls, omissions or cross-body carry. A common decision to include/exclude one initial trigram is allowed here; arbitrary body-specific marker handling is outside scope. Padded variants and other historical methods remain open.",
+    "length_metadata_source": "results/eye_context_exploration_v1/STARTED.json",
+    "length_metadata_sha256": "330b776c4948c48faf380f53f8d54b2f5be9eadaf22bed070e413574e699ffb7"
+  },
+  "rotor": {
+    "positive_consistent_and_rank": [
+      true,
+      113
+    ],
+    "negative_consistent_and_rank": [
+      false,
+      113
+    ],
+    "observed_generated_cipher_labels": 83,
+    "q_injective_size": 24,
+    "explicit_cycle_residual": 1,
+    "scope": "Independent sparse elimination confirms the corrected generated result. Requires candidate plaintext, not a ciphertext-only Eye exclusion. Original noninjective positive remains withdrawn for the stronger model."
+  },
+  "eye_sequence_access": false,
+  "eye_solution": false
+}

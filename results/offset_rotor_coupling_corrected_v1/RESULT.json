@@ -1,0 +1,108 @@
+{
+  "schema": "offset-rotor-shared-coordinate-cycle-audit-v1",
+  "status": "PASS_SYNTHETIC_ONLY",
+  "condition": "For known candidate plaintext ranks, every event imposes X_cipher - O_body - Q_plain = position mod 83; the complete system must be linearly consistent over F_83. This retains common cipher-label coordinates, one shared offset per body, and shared plaintext-rank coordinates.",
+  "necessary_not_sufficient": "Linear consistency is necessary; it does not enforce X bijection or |image(Q)|<=30. A surviving system is not a candidate decode.",
+  "old_relaxation": {
+    "basis": [
+      18,
+      21,
+      26,
+      33,
+      35,
+      41,
+      48,
+      59,
+      60,
+      64,
+      69
+    ],
+    "basis_size": 11,
+    "difference_coverage": 83
+  },
+  "explicit_cycle_counterexample": {
+    "events_body_pos_cipher_plain": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        1
+      ]
+    ],
+    "old_pair_projection_pass": true,
+    "additive_cycle_consistent": false,
+    "elimination_rank": 3,
+    "signed_equation_residual_mod_83": 1
+  },
+  "toy_exhaustive_oracle": {
+    "modulus": 5,
+    "event_count": 8,
+    "positive_linear_consistent": true,
+    "positive_exhaustive_feasible": true,
+    "positive_rank": 4,
+    "one_event_mutation_linear_consistent": false,
+    "one_event_mutation_exhaustive_feasible": false,
+    "negative_rank": 4,
+    "enumerated_injective_coordinate_maps": 20,
+    "enumerated_offset_and_q_assignments_per_map": 125
+  },
+  "synthetic_83_label": {
+    "seed": 2026100708,
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "total_events": 914,
+    "plaintext_class_count": 24,
+    "positive_key_bijective": true,
+    "positive_q_injective": true,
+    "positive_q_image_size": 24,
+    "positive_offsets": [
+      46,
+      36,
+      69,
+      73,
+      42,
+      55,
+      69,
+      24
+    ],
+    "positive_old_pair_projection_pass": true,
+    "positive_additive_system_consistent": true,
+    "positive_elimination_rank": 113,
+    "fixed_one_event_mutation": {
+      "body": 0,
+      "position": 0,
+      "cipher_label_increment_mod_83": 1
+    },
+    "negative_old_pair_projection_pass": true,
+    "negative_additive_system_consistent": false,
+    "negative_elimination_rank": 113
+  },
+  "surrogate_count": 0,
+  "scope": "No actual/derived Eye data evaluated. No cipher-family exclusion. Condition requires a plaintext candidate and therefore is a conditional structural check; applying it to Eye data needs candidate plaintexts or another source of known plaintext."
+}

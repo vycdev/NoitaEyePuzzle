@@ -1,0 +1,92 @@
+{
+  "schema": "recency-channel-likelihood-started-v1",
+  "status": "STARTED",
+  "hypothesis": "For fixed plaintext and fixed stationary map, uniform draws among labels in each mapped class pool, excluding the prior emitted label of that class after its first occurrence, yield the proposed product likelihood; independent body resets make the complete likelihood normalize for encodable plaintext.",
+  "fixed_menu": {
+    "main_mapping": [
+      0,
+      0,
+      1
+    ],
+    "main_plain_bodies": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "enumeration": "exhaust every ciphertext sequence over labels {0,1,2} across five positions (3^5=243)",
+    "closed_form": "product by body/class of 1/m for first occurrence and 1/(m-1) per later occurrence; check every enumerated sequence against eventwise probability",
+    "reset_mapping": [
+      0,
+      0
+    ],
+    "reset_plain_bodies": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "reset_emissions": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "joined_reset_negative": {
+      "plain_bodies": [
+        [
+          0,
+          0
+        ]
+      ],
+      "cipher_bodies": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "singleton_exhaustion": {
+      "mapping": [
+        0
+      ],
+      "plain_bodies": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "absent_pool_failure": {
+      "mapping": [
+        0
+      ],
+      "plain_bodies": [
+        [
+          1
+        ]
+      ]
+    },
+    "random_seeds": [],
+    "surrogate_count": 0
+  },
+  "decision_criteria": {
+    "pass": "All 243 sequences equal the closed form; fixed-P/map ciphertext probability sums exactly to 1; reset-separated emissions are allowed while the same joined emission is forbidden; singleton exhaustion and empty pool have zero successful-emission mass and failure mass 1.",
+    "failure": "Any mismatch in eventwise/formula likelihood, exhaustive normalization, reset behavior, or failure outcome.",
+    "scope": "Uniform choice is an added stochastic assumption, not implied by recency legality. No Eye/candidate/actual data reads."
+  },
+  "pinned_source": {
+    "path": "results/recency_channel_likelihood_review_v1/likelihood_audit.py",
+    "sha256": "b813bb41d65b4357834935812e71aa28dced0ac5a3fa3ed10c9ad6fe5abce0b4"
+  },
+  "created_before_controls": true
+}

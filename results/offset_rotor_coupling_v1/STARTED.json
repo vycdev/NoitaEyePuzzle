@@ -1,0 +1,99 @@
+{
+  "schema": "offset-rotor-coupling-started-v1",
+  "status": "STARTED",
+  "hypothesis": "The known-plaintext affine event equations X_cipher - O_body - Q_plain = position mod 83 admit a materially stronger necessary check than Q-Q pair differences: the full shared-coordinate/shared-offset/shared-Q linear system must be consistent over F_83.",
+  "fixed_menu": {
+    "explicit_83_cycle_counterexample": {
+      "events_body_pos_cipher_plain": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          1
+        ]
+      ],
+      "Q_difference_basis": [
+        18,
+        21,
+        26,
+        33,
+        35,
+        41,
+        48,
+        59,
+        60,
+        64,
+        69
+      ]
+    },
+    "mod5_exhaustive_oracle": {
+      "positive_events_generated_from_x": [
+        2,
+        4
+      ],
+      "body_offsets": [
+        0,
+        1
+      ],
+      "q_values": [
+        2,
+        1
+      ],
+      "one_event_mutation": "change final event cipher label 1 to 0",
+      "enumeration": "all injective x assignments, O0 fixed 0, all O1 and two Q values"
+    },
+    "synthetic_83_label": {
+      "positive_seed": 2026100708,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "total_events": 914,
+      "q_image_size": 24,
+      "body_offsets_drawn_uniform_mod_83": true,
+      "negative_mutation": {
+        "body": 0,
+        "position": 0,
+        "cipher_label_increment_mod_83": 1
+      }
+    },
+    "surrogate_count": 0
+  },
+  "fixed_condition": "Build one equation row per known-plaintext event: +X_c - O_b - Q_p = i in F_83. Check Gaussian-elimination consistency. This is necessary only; it omits injective X and |image(Q)|<=30, so PASS is not full model feasibility.",
+  "decision_criteria": {
+    "pass": "Prior Q has all 83 pair differences; pair projection accepts the explicit counterexample and both 83-label streams. The additive condition rejects the explicit cycle and fixed 83-label mutation, accepts the 83-label valid plant, and matches exhaustive mod-5 feasibility on both toy controls.",
+    "no_tuning": "If the fixed mutation is not rejected or any positive fails, report the exact outcome and stop; do not change seeds, positions, or mutation.",
+    "scope": "Synthetic only. No actual/derived Eye data or raw/ninth input. A plaintext candidate is required to instantiate Q_plain, so this does not directly test ciphertext-only Eye data."
+  },
+  "pinned_sources": {
+    "results/offset_multibody_bound_v1/calibration_attempt02.py": "e37b1def429fa393d04713c726a05f234385b8c233cb9ef8c57606764b086b76",
+    "results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json": "86cd7c23aebf80aa0c022784492f1302a844fb56a43c7240c68b88310948010e",
+    "notes/MODULAR_SHUFFLE_M50_FULL_KEY.md": "941e16414afb5f34d7aaf89b24b14f14ae05662970bd788b7133c0b01df11b2f",
+    "results/offset_rotor_coupling_v1/structural_condition.py": "98e028ff8308c0ac58493462b510055c6060ed4be36efdaab29e0a7ff7920555"
+  },
+  "created_before_generated_evaluation": true
+}

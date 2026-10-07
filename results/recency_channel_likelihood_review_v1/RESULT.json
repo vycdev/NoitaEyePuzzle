@@ -1,0 +1,55 @@
+{
+  "schema": "recency-channel-likelihood-review-v1",
+  "status": "PASS_SYNTHETIC_MATH_CHECKS",
+  "fixed_key_likelihood": "P(C|P,map)=product over bodies/classes of 1/m_s for the first occurrence and 1/(m_s-1) for each later occurrence, provided every emitted label maps to s and each later label differs from the prior label for s; otherwise probability 0.",
+  "formula_log": "-sum_{b,s:n_bs>0}[log(m_s)+(n_bs-1)log(m_s-1)] for encodable P and recency-legal C; m_s=1,n_bs>1 or m_s=0,n_bs>0 means failure/probability 0.",
+  "brute_enumeration": {
+    "cipher_alphabet_size": 3,
+    "mapping": [
+      0,
+      0,
+      1
+    ],
+    "plain_bodies": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "m_by_class": {
+      "0": 2,
+      "1": 1
+    },
+    "enumerated_sequences": 243,
+    "positive_probability_sequences": 4,
+    "sum_probability_over_cipher_sequences": "1",
+    "eventwise_closed_form_comparisons": 243,
+    "closed_form_example_probability": "1/4"
+  },
+  "reset_control": {
+    "separate_body_probability": "1/4",
+    "joined_body_probability_for_same_emissions": "0"
+  },
+  "impossible_pool_controls": {
+    "singleton_pool_repeated_class": {
+      "successful_ciphertext_mass": "0",
+      "successful_sequences": 0,
+      "enumerated_cipher_sequences": 1,
+      "failure_outcome_mass": "1"
+    },
+    "absent_plaintext_class_failure_outcome_mass": "1"
+  },
+  "assumptions_and_caveats": [
+    "Uniform selection among all labels in the mapped pool on first use and all labels except the previous label on later uses is an extra stochastic assumption; legality alone specifies only zero-probability forbidden repeats.",
+    "m_s counts the full ciphertext-label pool in the fixed map domain. If the model instead conditions on observed-label coverage or excludes unobserved labels, the normalization and m_s values change.",
+    "If conditioning on successful encoding or coverage, use the corresponding map-dependent normalizer; unencodable plaintext has a failure outcome rather than a finite ciphertext likelihood.",
+    "Comparing maps requires an explicit key/map prior. The joint ranking also needs a calibrated plaintext model P_L(P); maximizing over maps is not the same as marginalizing them.",
+    "No Eye data, candidate maps, plaintexts, private fixtures, raw input, or ninth message were read."
+  ],
+  "surrogate_count": 0
+}

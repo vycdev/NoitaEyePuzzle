@@ -1,0 +1,18 @@
+{
+ "attempt":"offset_rotor_source_actual_v2",
+ "status":"PINNED_BEFORE_ACTUAL_INPUT_JSON_READ_OR_HASH",
+ "hypothesis":"If east1 is a length-98 source-derived rotor ciphertext under the necessary condition X_cipher-Q_plain=i mod 83, at least one full-letter eligible length-98 window in a named Gutenberg source and direction must survive the independent graph consistency/injectivity screen.",
+ "decision_criterion":"All four complete cases with zero survivors exclude only these named sources, directions, normalization, and east1 candidate under this necessary condition; any cap is UNKNOWN.",
+ "menu":["EN A-Z Kalevala forward","EN A-Z Kalevala reversed","FI A-ZÅÄÖ Kalevala forward","FI A-ZÅÄÖ Kalevala reversed"],
+ "source_sha256":"BE1727F0CCF0C5D37DE8CB0ACC0DA641C0271F864D5C6176D079980C2BDBF8D4",
+ "binary_sha256":"A8DCA277121C6732E6DC0B89525F89BD0CC14C5FD1C8B8107830525F34023A1A",
+ "wrapper_sha256":"C28C1FAD72BCD62D291E717540EF910FECC2E2F81E134558BBFB8B0414DD4495",
+ "input_expected_sha256":"f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+ "book_raw_sha256":{"EN":"e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017","FI":"23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"},
+ "normalization":"UTF-8-SIG; content after first Gutenberg START marker through before last END marker; NFC-uppercase-NFC; exact EN A-Z and FI A-ZÅÄÖ",
+ "constraint":"X_cipher-Q_plain=i mod 83; east1 only; 98 positions; every eligible length-98 source window including final; reject inconsistent cycles and forced same-type coordinate collisions; ignore relative-component shifts",
+ "schema":"luna-first-eight-input-v1; eight named bodies east1,west1,east2,west2,east3,west3,east4,west4; each has 98 integer labels 0..82",
+ "cap_seconds_per_case":60,
+ "execution_command":"python scratch/offset_rotor_source_actual_v2/actual_screen_v2.py",
+ "private_fixture_or_raw_or_ninth_access":"none"
+}

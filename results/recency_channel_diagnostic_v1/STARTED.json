@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-07T15:29:52.993926+00:00",
+  "source_pins": {
+    "results/recency_channel_diagnostic_v1/diagnose.py": "39d6be526f241d75cbf20925b7679fadd4e63b90ef94bf08111f955b1dfd449f",
+    "results/context_search_trial_v1/evaluate.py": "1508bc6ad3c3c1cde443e68bb749cd323ccf2c53f60a0385fe807a2f275ed295",
+    "results/recency_natural_plant_v1/recency_natural_plant_v1.py": "6a48a03e05030f39a38f489e63305acb4c0e53ebedcade4aecfaaca46a280aef"
+  },
+  "expected_public_control_inputs": {
+    "SOLVER_INPUT.json": "d514f3e9e3d58d7dba8871dc5af5141b6e42518f07a44f71c65bea57c1e7b81f",
+    "CONSTRUCTED_TRUTH.json": "c18b9252312d0965acb0afa3977a522f645610a280b212a4965bc6cf3a87a81b",
+    "SELECTION.json": "f2c02df7226169900bfba4a514b7e7dc9aaadff5f9e1d8eebfd980af32bb5f50",
+    "en.ngram.json.gz": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d",
+    "fi.ngram.json.gz": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+  },
+  "menu": "All seven frozen method selections and the known true map for each of four controls; also all eight already disclosed known-answer repair subsets on Finnish case03 labels13,29,78. No optimization, new candidates beyond this menu, or Eye input.",
+  "models": [
+    "uniform within each pool, excluding its last output; body memory reset",
+    "global unused-symbol-first coverage, then the same uniform exclusion; body memory reset"
+  ],
+  "objective": "Unchanged full-body WB log likelihood plus the exact specified emission-channel log likelihood; no temperature, penalty or coefficient tuning.",
+  "decision": "Compare known-answer and wrong-key ranking only. This is post-answer diagnostic data and cannot pass a fresh recovery gate or identify an Eye encoder.",
+  "scope": "All four answers were already published. Original plants use global first-use coverage; ordinary uniform recency is an explicitly different emission assumption."
+}

@@ -1,0 +1,103 @@
+{
+  "status": "PASS_SCOPED_RESULTS",
+  "previous_goal_turn": "PROGRESS",
+  "goal_status": "ACTIVE_UNSOLVED",
+  "source_and_binary_pins_match": true,
+  "source_calibrations": [
+    {
+      "language": "en",
+      "survivor_offsets": [
+        450117
+      ],
+      "eligible_offsets": 642928
+    },
+    {
+      "language": "fi",
+      "survivor_offsets": [
+        317083
+      ],
+      "eligible_offsets": 452879
+    }
+  ],
+  "actual_cases": [
+    {
+      "language": "en",
+      "direction": "forward",
+      "eligible_offsets": 642928,
+      "survivor_offsets": [],
+      "normalized_utf8_sha256": "c9b859aae7b1832b381ef917f8ba415864c8f16901b5dfa6291f122292cd69b3",
+      "root_cipher_json_sha256": "91281cc28dac3370d4d000deb50d13eafec3f4ada278e4852bfd7eaa1a799925",
+      "peer_unreversed_cipher_json_sha256": "91281cc28dac3370d4d000deb50d13eafec3f4ada278e4852bfd7eaa1a799925",
+      "comparison": "same orientation"
+    },
+    {
+      "language": "en",
+      "direction": "reverse",
+      "eligible_offsets": 642928,
+      "survivor_offsets": [],
+      "normalized_utf8_sha256": "c9b859aae7b1832b381ef917f8ba415864c8f16901b5dfa6291f122292cd69b3",
+      "root_cipher_json_sha256": "396f68b9c7bbe91b894b887f536051a5372fdb848d2674b06b97befc395ed566",
+      "peer_unreversed_cipher_json_sha256": "91281cc28dac3370d4d000deb50d13eafec3f4ada278e4852bfd7eaa1a799925",
+      "comparison": "equivalent after reversing event index and converting source offset"
+    },
+    {
+      "language": "fi",
+      "direction": "forward",
+      "eligible_offsets": 452879,
+      "survivor_offsets": [],
+      "normalized_utf8_sha256": "a7e66afda5accbf0a2323f8445b4c3bdc5ba6c57c1c329cb61fcbd746c25fe18",
+      "root_cipher_json_sha256": "91281cc28dac3370d4d000deb50d13eafec3f4ada278e4852bfd7eaa1a799925",
+      "peer_unreversed_cipher_json_sha256": "91281cc28dac3370d4d000deb50d13eafec3f4ada278e4852bfd7eaa1a799925",
+      "comparison": "same orientation"
+    },
+    {
+      "language": "fi",
+      "direction": "reverse",
+      "eligible_offsets": 452879,
+      "survivor_offsets": [],
+      "normalized_utf8_sha256": "a7e66afda5accbf0a2323f8445b4c3bdc5ba6c57c1c329cb61fcbd746c25fe18",
+      "root_cipher_json_sha256": "396f68b9c7bbe91b894b887f536051a5372fdb848d2674b06b97befc395ed566",
+      "peer_unreversed_cipher_json_sha256": "91281cc28dac3370d4d000deb50d13eafec3f4ada278e4852bfd7eaa1a799925",
+      "comparison": "equivalent after reversing event index and converting source offset"
+    }
+  ],
+  "total_offsets": 2191614,
+  "rotor_source_disposition": "SCOPED_EXCLUSION_TWO_FIXED_EDITIONS_TWO_DIRECTIONS_EAST1_ONLY",
+  "reversal_review": {
+    "protocol_deviation": "Peer reversed the complete normalized source instead of the body. The literal oriented cipher inputs differ in reverse cases; we compare equivalent tests, not identical payloads.",
+    "proof": "For width L, reversing i gives X(c[L-1-i])-Q(p[i])=L-1-i. Set Xprime=(L-1)-X and Qprime=-Q modulo83 to recover the producer equation. Both transforms are bijective; cycle consistency and same-kind forced collisions are invariant. A reversed-source offset s corresponds to forward-source offset N-L-s.",
+    "exhaustive_small_controls": 819,
+    "full_converted_survivor_sets_agree": true
+  },
+  "channel_diagnostic": {
+    "post_answer_records": 40,
+    "recovery_gate": "FAILED_UNCHANGED",
+    "margins_nats": {
+      "case_01_combined_legal_wrong_minus_true": {
+        "context": 7.414845192776056,
+        "uniform_joint": 6.72169801221753,
+        "coverage_first_joint": 6.3162329041069825
+      },
+      "case_03_known_subset_29_78_wrong_minus_true": {
+        "context": 4.2196707899283865,
+        "uniform_joint": -12.683239758338459,
+        "coverage_first_joint": -11.831487547602592
+      }
+    },
+    "interpretation": "Wrong English key still outranks truth with either encoder likelihood. Known-answer Finnish comparison improves; no new recovery claim."
+  },
+  "historical_length_and_forced_runs": "See CONTROL_REVIEW_RESULT.json: length-only scoped parity exclusion, independent forced-run controls, corrected injective rotor plant.",
+  "preserved_limitations": [
+    "Python source-gate oracle/indentation/budget attempts and compiler temporary-directory failure preceded accepted controls.",
+    "The first root saved-artifact review failed to decode the Windows-1252 peer STARTED marker. Its source and failure are preserved; v2 reads that exact marker with its original encoding.",
+    "Independent actual v1 and v2 fail schema checks; v3 is a fresh pinned run, with a disclosed equivalent orientation change.",
+    "The original rotor positive lacked Q injectivity; corrected generated controls supersede it for the stronger model.",
+    "Original historical and forced-run producer controls lack separate pre-execution source pins; root pinned current sources before independent checks.",
+    "Calibration peer EXECUTION.json is a final result record; do not treat it as the immutable pre-read execution marker used in the actual v3 screen.",
+    "The likelihood math report overstates that comparing maps requires a prior: likelihood comparison alone does not, whereas a key posterior does."
+  ],
+  "ui_review": "Independent reviewer found explicit cumulative rules, scoped exclusions, recovery gates and revisit conditions. Reparented pair gate already declares arbitrary per-body offsets. All seven broad routes stay open.",
+  "eye_solution": false,
+  "new_actual_input_read_by_this_review": false,
+  "scope": "Repeatedly reused first-eight input, only east1 scanned. No private fixture, raw/ninth corpus or other candidate menu accessed. Broader rotor, historical, language and non-text routes remain open."
+}

@@ -1,0 +1,14 @@
+{
+  "attempt":"offset_rotor_source_independent_cal_v1",
+  "status":"PINNED_BEFORE_CALIBRATION_INPUT_OR_PUBLIC_BOOK_READ",
+  "source_sha256":"BE1727F0CCF0C5D37DE8CB0ACC0DA641C0271F864D5C6176D079980C2BDBF8D4",
+  "binary_sha256":"A8DCA277121C6732E6DC0B89525F89BD0CC14C5FD1C8B8107830525F34023A1A",
+  "wrapper_sha256":"0824B7092398FF48EC1115651BE0F455FCF4571BEEC18168719383D6888DF075",
+  "menu":["EN full-letter source vs first-body forward","FI full-letter source vs first-body forward"],
+  "input":"results/offset_rotor_source_native_v2/CALIBRATION_INPUT.json (sanitized; specified SHA ebeb9e164ea6d73b48bf02b348e15f4aca41a7c051d29c9f64c28996e13afb22)",
+  "books":{"EN":"data/reference_texts/kalevala_english_pg5186.txt (specified SHA e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017)","FI":"data/reference_texts/kalevala_finnish_pg7000.txt (specified SHA 23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631)"},
+  "execution":"python results/offset_rotor_source_independent_cal_v1/calibrate_independent_v1.py; max 60s per case; no producer result opened until independent EXECUTION and survivor records freeze",
+  "normalization":"UTF-8-SIG; first Gutenberg START through before last END; NFC-uppercase-NFC; exact language alphabet; compare normalized length and UTF-8 SHA256",
+  "constraint":"X_cipher-Q_plain=i mod 83; every length-98 eligible window incl final; necessary condition only",
+  "restricted_inputs":"none"
+}

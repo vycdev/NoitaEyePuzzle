@@ -145,6 +145,11 @@ test('rule paths preserve scope and route coverage accounts for every descendant
   assert.equal(coverage.reduce((sum, item) => sum + item.count, 0), data.nodes.length - 8);
   assert.equal(coverage.reduce((sum, item) => sum + item.excluded, 0),
     data.nodes.filter(node => node.status === 'excluded').length);
+  for (const item of coverage) {
+    assert.equal(Object.values(item.statuses).reduce((sum, count) => sum + count, 0), item.count);
+    assert.equal(item.statuses.excluded, item.excluded);
+    assert.equal(item.statuses.inconclusive, item.inconclusive);
+  }
   for (const node of data.nodes) {
     for (const related of node.related || []) {
       assert.ok(model.byId.has(related.id), `${node.id} links to an unknown branch`);

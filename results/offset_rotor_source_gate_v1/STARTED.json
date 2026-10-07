@@ -1,0 +1,22 @@
+﻿{
+  "attempt": "offset_rotor_source_gate_v1",
+  "state": "STARTED",
+  "source": "results/offset_rotor_source_gate_v1/source_gate.py",
+  "source_sha256": "5c3f827c8916a87097ad49824a5e490d892c32837b49fc6b7c4517c4915965d6",
+  "source_is_frozen": true,
+  "execution_menu": {
+    "stage_1": "run only synthetic_controls; exact small-prime brute oracle, cycles, collision, final-offset boundary, fixed known-substring control",
+    "stage_2_condition": "only if every stage_1 control passes, verify listed public source hashes, normalize exactly as pinned, plant one body, then scan every eligible 98-character offset inclusive of final offset",
+    "stage_2": [
+      {"language": "EN", "source": "data/reference_texts/kalevala_english_pg5186.txt", "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017", "seed": 2026100709, "alphabet_size": 26},
+      {"language": "FI", "source": "data/reference_texts/kalevala_finnish_pg7000.txt", "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631", "seed": 2026100710, "alphabet_size": 29}
+    ],
+    "normalization": "UTF-8-SIG; strip from first Gutenberg START marker through last END marker; NFC, uppercase, NFC; retain Unicode category L only; require exact listed alphabet size",
+    "target": "planted source start=floor(0.70*normalized_length); exactly 98 consecutive normalized letters; all 98 equations required",
+    "model": "unknown X is a bijection on residues 0..82; Q is injective over the full EN26/FI29 plaintext alphabet; one fresh absorbed offset per body; cipher labels generated as X_inverse(i+Q[p] mod 83)",
+    "matcher": "all-position GF(83) weighted-potential consistency; reject only forced same-component injective collisions; ignore unresolved cross-component shifts",
+    "outputs": "counts and complete survivor offsets only, no source text; planted offset recovered iff it occurs in all survivors",
+    "limits": "one fixed body per source; no source-key solving, no language score; 60-second scan cap per source; no retries or parameter changes",
+    "prohibitions": "no actual/derived Eye data, private fixture, raw/ninth inputs, or GUI"
+  }
+}

@@ -41,6 +41,8 @@
       return data.nodes.filter(node => node.kind === 'route').map(route => {
         const members = data.nodes.filter(node => ancestors(node.id).some(parent => parent.id === route.id));
         return { route, count: members.length,
+          statuses: Object.fromEntries(Object.keys(data.statuses).map(status =>
+            [status, members.filter(node => node.status === status).length])),
           excluded: members.filter(node => node.status === 'excluded').length,
           inconclusive: members.filter(node => node.status === 'inconclusive').length,
           shortlist: members.filter(node => node.focus === true) };
@@ -135,7 +137,7 @@
     $('tree').scrollTop = scroll;
     $('empty-state').hidden = result.matches.size !== 0;
     $('selection-filter-notice').hidden = !filtered || result.visible.has(selected);
-    $('filter-count').textContent = filtered ? result.matches.size + ' matching nodes · parent paths retained' : 'Expand a property; select a node to inspect its rule and evidence.';
+    $('filter-count').textContent = filtered ? result.matches.size + ' matching nodes · parent paths retained' : 'Select a route, then a method. The details panel stacks the rules along your branch.';
   }
   function renderDetails() {
     const node = model.byId.get(selected);
@@ -266,10 +268,12 @@
     const card = element('button', 'coverage-card');
     card.type = 'button'; card.dataset.route = item.route.id;
     card.append(element('strong', '', item.route.title),
-      element('span', '', item.count + ' nodes · ' + item.excluded + ' scoped exclusions · ' + item.inconclusive + ' inconclusive'),
+      element('span', '', item.count + ' ledger entries · ' + Object.entries(item.statuses)
+        .filter(([, count]) => count > 0)
+        .map(([status, count]) => count + ' ' + data.statuses[status].label.toLowerCase()).join(' · ')),
       element('span', 'coverage-next', item.shortlist.length
-        ? 'Shortlisted: ' + item.shortlist.map(node => node.title).join('; ')
-        : 'No next experiment shortlisted'));
+        ? 'Shortlisted: ' + item.shortlist.map(node => node.title + ' (' + kinds[node.kind].toLowerCase() + ')').join('; ')
+        : 'Next question: ' + item.route.next));
     card.addEventListener('click', () => navigate(item.route.id));
     $('route-coverage').append(card);
   });

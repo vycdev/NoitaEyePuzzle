@@ -1,0 +1,40 @@
+{
+  "format": "recency-constructed-encoder-scope-v1",
+  "status": "READ_ONLY_SOURCE_AUDIT",
+  "question": "What minimum pool size is allocated, and does unused-label-first selection reset per body?",
+  "findings": {
+    "minimum_pool_size": "Per present plaintext character, the minimum is 2 iff that character occurs more than once in at least one body; otherwise it is 1. It is not a blanket minimum of two for every pool.",
+    "unused_label_first_scope": "The first-use set is initialized once before the eight-body loop and is not reset. A label is preferred while it has not appeared previously anywhere in the complete target, so coverage state spans all eight bodies.",
+    "last_symbol_memory_scope": "The last-label dictionary is reset at the start of every body. After that class's unused labels are exhausted, selection is uniform from its pool excluding the most recent same-class label in the current body.",
+    "difference_from_uniform_depth_one": "The generic depth-one rule permits any pool member except the most recent same-class emission immediately. This constructed encoder first forces globally unused pool labels for target-wide coverage; only after a pool is exhausted does it use the ordinary within-body last-label exclusion. Its early emissions are therefore not uniform over pool-minus-last, and their novelty preference carries across body boundaries.",
+    "gate_scope": "This is a constructed-control encoder detail only. It is not a new recovery result and does not change the failed natural-text recovery gate."
+  },
+  "evidence": [
+    {
+      "path": "results/recency_natural_plant_v1/recency_natural_plant_v1.py",
+      "lines": [42],
+      "supports": "Per-character minimum pool allocation: 2 iff any body contains a repeated occurrence; else 1."
+    },
+    {
+      "path": "results/recency_natural_plant_v1/recency_natural_plant_v1.py",
+      "lines": [68, 73, 74, 78, 79, 80, 81, 84, 85, 86, 88, 89, 90],
+      "supports": "Global first-use state, per-body last-memory reset, unused-label-first sampling, exclusion of last same-class label in replacement mode, and state updates."
+    },
+    {
+      "path": "results/recency_natural_plant_v1/recency_natural_plant_v1.py",
+      "lines": [167, 168],
+      "supports": "Public construction metadata explicitly distinguishes target-wide first-use from per-body last-memory reset."
+    },
+    {
+      "path": "results/context_search_trial_v1/prepare.py",
+      "lines": [55],
+      "supports": "Preparation receipt summarizes unused-label-first coverage, ordinary replacement sampling, and per-body last-memory reset."
+    }
+  ],
+  "not_accessed": [
+    "results/context_search_trial_v1/CONSTRUCTED_TRUTH.json",
+    "results/context_search_trial_v1/SOLVER_INPUT.json",
+    "private fixtures",
+    "raw or ninth-message data"
+  ]
+}

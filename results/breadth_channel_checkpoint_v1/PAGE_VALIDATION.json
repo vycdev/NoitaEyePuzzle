@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "page": "research-map.html",
+  "ledger_entries": 158,
+  "broad_routes": 7,
+  "scoped_exclusions": 49,
+  "commands": [
+    {"command": "python scripts/build_research_map.py", "result": "PASS after the saved-artifact review completed; all linked evidence exists"},
+    {"command": "node tests/test_research_map.cjs", "result": "9 passed, 0 failed, on the updated 158-entry ledger and UI sources"},
+    {"command": "python scripts/build_research_map.py --check", "result": "PASS; standalone HTML matches ledger, template, styles and script"},
+    {"command": "git diff --check", "result": "PASS"}
+  ],
+  "ui_changes": [
+    "Shortlisted branches identify methods and validation gates.",
+    "Route cards include every nonzero status category and the route's next question when no branch is shortlisted.",
+    "The initial prompt explains that selecting a branch stacks its rules in the details panel."
+  ],
+  "review": "A separate read-only reviewer checked cumulative-rule usability and the new scientific scopes. The existing reparented pair gate explicitly allows arbitrary body offsets; common-reset assumptions were not inherited.",
+  "limitation": "DOM interaction tests and structural/build validation only; no GUI or visual browser inspection was used.",
+  "eye_solution": false
+}

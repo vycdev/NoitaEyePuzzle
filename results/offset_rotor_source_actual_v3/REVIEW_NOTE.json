@@ -1,0 +1,7 @@
+{
+  "attempt":"offset_rotor_source_actual_v3",
+  "protocol_note":"For reverse cases this wrapper reverses the entire normalized source while keeping east1 forward. Root's stated protocol reverses east1 while keeping the source forward. The necessary-condition survivor criterion is reversal invariant: for width L, map reverse-source offset s to forward-source offset N-L-s; use Xprime=(L-1)-X and Qprime=-Q mod 83. Therefore report reverse survivor sets after this conversion and do not claim oriented input hashes match.",
+  "forward_cases":"Cipher and source forward; source and east1 hashes match pinned versions.",
+  "reverse_cases":"Raw oriented pair differs from root protocol; converted offsets are the comparison convention.",
+  "all_four_independent_survivor_sets_frozen":true
+}

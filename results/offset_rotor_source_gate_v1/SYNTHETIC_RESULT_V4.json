@@ -1,0 +1,28 @@
+﻿{
+  "attempt": "offset_rotor_source_gate_v1_repair04",
+  "status": "SYNTHETIC_CONTROLS_PASS_STOPPED_BEFORE_PUBLIC_SOURCE_READ",
+  "source": "results/offset_rotor_source_gate_v1/source_gate_v4.py",
+  "source_sha256": "725aab07be3089c69332c43b9190dd5d29dfb2422e7df7eed9f9ffcd66fdfba4",
+  "menu_pin": "results/offset_rotor_source_gate_v1/STARTED_V4.json",
+  "controls": {
+    "small_prime": 5,
+    "exhaustive_arbitrary_pairs_lengths_1_to_3": 819,
+    "exact_injective_witness_cases": 585,
+    "exact_witness_false_rejections": 0,
+    "relaxed_survivors": 585,
+    "observed_false_positives_in_bounded_oracle": 0,
+    "seeded_valid_injective_witnesses_lengths_4_to_8": 100,
+    "seeded_witness_false_rejections": 0,
+    "positive_cycle": "passed",
+    "negative_cycle": "rejected",
+    "forced_same_component_injective_collision": "rejected",
+    "final_eligible_offset_boundary": "passed",
+    "fixed_known_substring_control_before_source_plant": "passed",
+    "synthetic_10000_window_seconds": 1.048902
+  },
+  "checker_semantics": "For the candidate body/window, impose X_c-Q_p=i mod 83 at every position. Reject inconsistent cycles and forced same-component equal coordinates within cipher or plaintext node types. Ignore unresolved relative shifts between components. A survivor is only compatible with this necessary condition; it is not a witness or proof of source identity.",
+  "normalization_pin": "UTF-8-SIG; first Gutenberg START to last END excluded; NFC-uppercase-NFC; exact fixed EN A-Z or FI A-ZÅÄÖ alphabet filter.",
+  "target_pin": "floor(0.70*N) computed as (7*N)//10; length 98; exact 98-position check.",
+  "public_source_scan": "NOT RUN; no public-book content read; stopped as directed by root.",
+  "eye_data_or_private_fixture_access": "none"
+}

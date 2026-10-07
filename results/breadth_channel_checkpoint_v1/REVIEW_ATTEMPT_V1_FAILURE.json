@@ -1,0 +1,9 @@
+{
+  "status": "PRESERVED_REVIEW_READER_FAILURE",
+  "source": "review_results.py",
+  "started": "REVIEW_STARTED.json",
+  "execution": "REVIEW_EXECUTION.json",
+  "error": "UnicodeDecodeError while reading independent actual STARTED.json as UTF-8. The original marker uses Windows-1252 for its Finnish alphabet.",
+  "effects": "Native source pins were checked. No actual Eye input was read. The subsequent ledger updater ran, but the HTML builder correctly refused its unresolved REVIEW_RESULT.json evidence link. Nine UI tests passed; freshness remained unverified until the corrected review completed.",
+  "repair": "Fresh review_results_v2.py reads only this known marker as Windows-1252, preserves every original byte and uses separate v2 start/execution markers. No experiment or actual input is rerun."
+}

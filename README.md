@@ -20,7 +20,30 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [exploratory checkpoint](results/eye_context_checkpoint_v1/REVIEW_RESULT.json)
+The latest [decision checkpoint](results/breadth_channel_checkpoint_v1/REVIEW_RESULT.json)
+adds independent results in three directions. A clocked wheel with arbitrary
+body offsets has **zero compatible source windows across 2,191,614 checks**
+for two fixed Kalevala editions and two directions of the first body. Both
+implementations recover the planted source windows before agreeing on the
+actual result. This closes that precise source menu; the broader wheel model
+remains open.
+
+A historical paired-coordinate cipher has a cheaper gate: without padding or
+cross-body carry, every independently framed body needs an even number of
+visible triples. The recorded lengths contradict both uniform choices about
+including the initial triple. Padded variants remain open. Separately, adding
+encoder likelihood to the language score still favors a wrong English key
+over the known true key. That post-answer diagnostic does not change the
+failed recovery gate or claim new plaintext.
+
+The page records these as separate branches with explicit assumptions,
+evidence and reopening conditions. Its route cards show every recorded
+status, including calibration and deferred work; their counts are not a
+percentage solved. Shortlisted branches identify whether they are methods or
+validation gates. Failed implementation attempts and corrected controls are
+preserved with the checkpoint.
+
+The preceding [exploratory checkpoint](results/eye_context_checkpoint_v1/REVIEW_RESULT.json)
 compares English and Finnish on the reused first eight bodies and two shuffled
 controls. All six fixed searches finish, but **none of the 180 reported
 candidate records satisfies the proposed recency rule**. The complete outputs provide
