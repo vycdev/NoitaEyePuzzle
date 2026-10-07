@@ -20,7 +20,22 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [four-control trial](results/context_search_trial_v1/EVALUATION_RESULT.json)
+The latest [exploratory checkpoint](results/eye_context_checkpoint_v1/REVIEW_RESULT.json)
+compares English and Finnish on the reused first eight bodies and two shuffled
+controls. All six fixed searches finish, but **none of the 180 reported
+candidate records satisfies the proposed recency rule**. The complete outputs provide
+no verified reading. This is a search failure, not a language or cipher
+exclusion: a trivial one-pool key is still physically possible. Two shuffled
+comparisons do not establish statistical significance. The tree records the
+fixed menu, independent checks and what must change before revisiting it.
+
+Generated controls validate coordinated moves for consecutive `A-B-A`
+constraints. They do not pass the natural-text recovery gate. A separate
+[primary-code review](results/primary_algorithm_branches_v1/report.json)
+classifies the inspected bytewise ARX implementation as a stationary
+substitution already represented in the tree, with no Eye-specific key.
+
+The preceding [four-control trial](results/context_search_trial_v1/EVALUATION_RESULT.json)
 tests soft-constraint annealing and a character model with five preceding
 characters of context. The combined method recovers **909, 914, 902 and 914 of
 914 characters**, including **two exact keys**, while the baseline recovers
@@ -30,7 +45,8 @@ the Finnish failure leaves a better-scoring true key undiscovered. A separate
 post-answer census verifies its one-label local trap and a coordinated escape;
 that escape also exposes a wrong legal Finnish key above the true-key score. The
 selection rules, separate failed serializer attempt, independent checks and
-scope are preserved. These are constructed controls, with no new Eye-data run.
+scope are preserved. These are constructed controls; the separate exploratory
+Eye run above leaves this exact-recovery gate failed.
 
 A separate [finite witness](results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json)
 proves that a proposed body-offset rotor screen based only on pair differences
@@ -47,7 +63,7 @@ recovers **912/914 and 913/914**, with one wrong key entry in each. Both wrong
 maps are physically legal and score above the true keys. This exposes a text
 objective problem as well as a search problem; exact recovery is not achieved.
 The tree records the failed gate and the changes required before repeating it.
-No new Eye-data run or Eye plaintext is claimed.
+That calibration checkpoint did not use new Eye input or recover Eye plaintext.
 
 The preceding [independent review](results/clocked_split_checkpoint_v1/REVIEW_RESULT.json)
 requires at least **37 code symbols** for a shared 83-position output wheel

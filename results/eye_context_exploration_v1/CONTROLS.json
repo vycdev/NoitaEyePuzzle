@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\context_rerank_v1.py",
+        "--self-test"
+      ],
+      "returncode": 0,
+      "stdout": "self-test passed\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\recency_component_refiner_v1.py",
+        "--self-test"
+      ],
+      "returncode": 0,
+      "stdout": "self-test passed\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_context_exploration_v1\\component_controls.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"assignments_checked\": 29511, \"legal_assignments\": 1638, \"word_lengths\": [0, 6], \"labels\": 3, \"plaintext_classes\": 3, \"body_reset_and_long_gap_controls\": \"PASS\", \"old_score\": -12.658523115528322, \"component_score\": -0.014963640866644139, \"component_changes\": 1, \"scope\": \"Generated physical and implemented-refinement controls, not full natural-text recovery or an Eye result.\"}\r\n",
+      "stderr": ""
+    }
+  ]
+}

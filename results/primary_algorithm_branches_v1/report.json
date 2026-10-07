@@ -1,0 +1,49 @@
+﻿{
+  "retrieval_date": "2026-10-07",
+  "status": "NO_NEW_LEAD",
+  "repository": "https://github.com/rafern/noita-eye-messages",
+  "revision": {
+    "ref": "main",
+    "commit_sha": null,
+    "note": "The retrieved source pages exposed main-branch files but no commit SHA. The source URLs below are branch-addressed, so they are not immutable citations."
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/rafern/noita-eye-messages/main/src/ciphers/arx.rs",
+      "retrieved": "2026-10-07",
+      "observations": [
+        "The file explicitly warns that this construction is equivalent to a homophonic substitution and is retained as a test bench/example, with a warning not to use it for cryptanalysis (lines 8-12).",
+        "ARXKey has up to eight rounds. Each round applies byte wrapping-add, rotate-right by 0..7 bits, then XOR; decryption reverses these operations (lines 15-16, 34-64, 125-138, 212-223).",
+        "get_output_unchecked reads only the current unit and key; it does not read prior units or mutate a running state (lines 125-139)."
+      ],
+      "inference": "For any fixed key, every round and their composition are permutations of the 256 byte values. Thus this implementation is a memoryless injective symbol map on byte inputs: it preserves equality/inequality patterns and frequency counts. It does not by itself supply a plaintext alphabet, byte encoding, key choice, or Eye-specific author attribution."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rafern/noita-eye-messages/main/src/ciphers/base.rs",
+      "retrieved": "2026-10-07",
+      "observations": [
+        "The generic cipher interface operates on byte units (u8) (lines 36-40).",
+        "The trait documentation says a stateful cipher depending on previous values, such as autokey, may need interior mutability for caching (lines 34-35)."
+      ],
+      "inference": "The interface can host stateful ciphers, but this ARX implementation does not use such state; it is the static substitution case."
+    },
+    {
+      "url": "https://github.com/rafern/noita-eye-messages/tree/main/src/ciphers",
+      "retrieved": "2026-10-07",
+      "observations": [
+        "The public source tree lists arx.rs, base.rs, and mod.rs."
+      ],
+      "inference": "Tree membership is not evidence that the routine was selected by an Eye author or that its parameters were fitted to the Eye messages."
+    }
+  ],
+  "distinct_branch_assessment": {
+    "result": "not distinct from existing stationary substitution branch",
+    "reason": "ARX's byte-level add/rotate/XOR cascade is an efficiently parameterized subset of all fixed injective byte substitutions. Existing monoalphabetic/static-map reasoning already covers its structural consequences. The source itself calls it substitution-equivalent. No Eye-facing encoding or parameter selector was found."
+  },
+  "finite_future_test": {
+    "condition": "Only if an independently proposed plaintext and byte encoding become available: enumerate the 524288 one-round keys (256 additions x 256 XOR values x 8 rotations) and test exact whole-message equality, then test the required repeated-byte => repeated-output and distinct-byte => distinct-output constraints across every included message. Freeze the encoding and key policy before the run.",
+    "why_not_done": "This task forbade actual Eye-data tests and no plaintext/encoding is supplied by this repository source. The one-round check would be a bounded subfamily test; it would not exclude two-to-eight-round keys."
+  },
+  "conclusion": "The repository contains a concrete, reproducible bytewise ARX implementation, but its code demonstrates only a stationary substitution family already subsumed by existing static-map/monoalphabetic analysis. It provides no authenticated Eye-specific selection or additional prediction, so no distinct decision-tree branch is justified.",
+  "limits": "Primary source inspection only. No test, corpus/data/message file, raw or ninth Eye input, or local dataset was accessed. No claim is made about undocumented code or later repository commits."
+}

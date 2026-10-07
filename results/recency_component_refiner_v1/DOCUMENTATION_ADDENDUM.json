@@ -1,0 +1,22 @@
+{
+  "format": "recency-component-documentation-addendum-v1",
+  "corrections": [
+    {
+      "original_statement": "The generated control [0,1,2,0] with plaintext values (A,A,B) is physically legal and confirms that the endpoints are not forced equal.",
+      "corrected_statement": "For the longer-gap word [0,1,2,0], the map map[0]=map[1] != map[2] is physically legal. The example shows that a longer return gap does not force every intervening label to share the endpoint class; unioning all interior labels would be unsound. The repeated cipher endpoint label 0 necessarily has one stationary map value at both occurrences.",
+      "reason": "The original phrase 'endpoints are not forced equal' was imprecise because the two endpoint positions contain the same cipher label. The counterexample only distinguishes an interior label from the class of that repeated label."
+    },
+    {
+      "original_statement": "avoiding the immediately repeated plaintext label",
+      "corrected_statement": "The depth-one rule avoids repeating the same ciphertext label in each plaintext class's projection.",
+      "reason": "The recency condition is on repeated ciphertext labels within the projection induced by a plaintext class, not on repeated plaintext labels."
+    }
+  ],
+  "scope": {
+    "source_changed": false,
+    "original_result_changed": false,
+    "actual_data_accessed": false,
+    "solver_or_model_run": false,
+    "effect_on_method_or_recovery_gate": "Documentation clarification only; no method result, candidate, status, or recovery gate changes."
+  }
+}

@@ -1,0 +1,44 @@
+﻿{
+  "retrieval_date": "2026-10-07",
+  "status": "NO_NEW_LEAD",
+  "scope": {
+    "prior_notes_checked": [
+      "notes/SOURCES.md",
+      "notes/VIDEO_WRITTEN_SOURCES.md",
+      "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
+      "results/current_primary_leads_v1/findings.json"
+    ],
+    "search_queries": [
+      "site:github.com Noita eye messages cipher developer Noita eyes generator",
+      "Noita Eyes puzzle developer interview Eye messages cipher Nolla",
+      "site:github.com \"Noita\" \"Eye Messages\" cipher research",
+      "Noita Eye messages developer statement \"eyes\" puzzle cipher"
+    ],
+    "limits": "Four search queries and four direct-page attempts; no raw/Ninth-message input, Eye corpus download, GUI, code execution, or cipher test. The direct-page cap did not permit inspection of candidate repository source files or commit records."
+  },
+  "sources": [
+    {
+      "url": "https://github.com/rafern/noita-eye-messages",
+      "retrieved": "2026-10-07",
+      "kind": "Public research repository (primary source for its own contents)",
+      "claim": "The repository describes itself only as experiments at cracking Noita eye messages. Its public root lists source/data directories and 80 commits, but the inspected page exposes no Eye-author attribution, selected cipher, key rule, plaintext, or validated decoder.",
+      "evidence_limit": "No commit dates, source implementation, or tests were inspected in this bounded pass; do not treat repository existence as evidence for an Eye mechanism."
+    },
+    {
+      "url": "https://github.com/rafern/noita-eye-messages/tree/main/src/ciphers",
+      "retrieved": "2026-10-07",
+      "kind": "Public research source tree",
+      "claim": "The visible tree contains arx.rs, base.rs and mod.rs. Filenames alone do not establish the implementation details, whether either routine was applied to Eye data, or an authenticated generator clue.",
+      "evidence_limit": "Source contents and commit history were not opened because the four-direct-page limit was reached."
+    },
+    {
+      "url": "https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/README.md",
+      "retrieved": "2026-10-07",
+      "kind": "Existing pinned research source; scope check only",
+      "claim": "The repository is already recorded locally as still at the 2026-07-31 head, and its status reports no validated plaintext or complete body decoder. No changed finding was established here.",
+      "evidence_limit": "Not counted as progress or a new clue; included to state why the known current-state lead is closed for this task."
+    }
+  ],
+  "conclusion": "No independently authenticated developer clue or newly documented, Eye-selected generating operation was verified in this bounded pass. The new rafern repository surfaced as a possible code lead, but without source/commit inspection there is no defensible mechanism claim. This is not an exhaustive repository census and does not imply the puzzle lacks a solution.",
+  "next_test": "If a later pass has source-page budget, inspect rafern's exact main-branch commit SHA and arx.rs implementation, then check its commit history and tests for an explicit Eye-facing parameterization or author-supplied rationale. Only promote it if that yields a fixed, reproducible operation selected for Eye messages; generic ARX code is insufficient."
+}

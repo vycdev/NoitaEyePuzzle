@@ -1,0 +1,78 @@
+{
+  "utc": "2026-10-07T14:51:08.996127+00:00",
+  "expected_actual_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "brief_normalized_utf8_sha256": "1ec1e0e7d8791ba4ead501065ae4909390ef900b67f029810adc47590cf6b2eb",
+  "pins": {
+    "results/eye_context_exploration_v1/explore.py": "eab53b867afe90bfece438b54bce6686126a7665c89d4fa8f3f25f11e21a46e3",
+    "results/eye_context_exploration_v1/component_controls.py": "a6a94438e3a3013a59cdf702d736db43b1efe28f49e71bbb4196afcc6add2d74",
+    "scripts/homophonic_anneal.cpp": "24834858b28b7e078175e46c03eee5c897c2a2314ffd25c2f24c9ea8874ec5d7",
+    "results/recency_language_trial_v1/baseline.exe": "eed4e28bc700b5259a11001ce7dc3e9598a91e781da10eb621fd6c7dd0308fc2",
+    "results/soft_recency_search_attempt02/soft_recency_anneal.cpp": "46c6eb3cb14d14f8e462e7a1a8f09407f530faa185e0e1b83d7f6d00fca490e6",
+    "results/soft_recency_search_attempt02/soft_recency_anneal.exe": "5c6a7d2043bc9ee0b31f70211d2d4ad9d92f143eb20253fcf3b3f638ea1f61b4",
+    "scripts/context_rerank_v1.py": "3b8416d6e54424fad20b85d8240b8fe51f45c217460183b8040418a4e6c72545",
+    "scripts/recency_component_refiner_v1.py": "7b669a4c385a8a6c09ca579a7815d8daae78145da3f1e892d9bd5709670c8175",
+    "results/recency_language_trial_v1/case_01.weights.txt": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730",
+    "results/recency_language_trial_v1/case_02.weights.txt": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2",
+    "results/context_search_trial_v1/en.ngram.json.gz": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d",
+    "results/context_search_trial_v1/fi.ngram.json.gz": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+  },
+  "hypothesis": "Forward numeric trigrams map through one shared83label-to-letter key; each fixed homophone pool avoids its most recent output label, with memory reset at each body. EN26 orFI29 letters-only content; initialmarkers omitted.",
+  "cases": [
+    "actual_en",
+    "actual_fi",
+    "shuffle_01_en",
+    "shuffle_01_fi",
+    "shuffle_02_en",
+    "shuffle_02_fi"
+  ],
+  "body_names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "native_menu": {
+    "seeds": {
+      "en": 10071001,
+      "fi": 10071002
+    },
+    "restarts": 12,
+    "proposals_per_restart": 200000,
+    "temperature": [
+      20,
+      0.05
+    ],
+    "swap_probability": 0.2,
+    "soft_penalty": "20*(proposal-1)/(P-1)",
+    "process_cap_seconds": 60
+  },
+  "context_stage": "Unchanged WB maxcontext5, unigramalpha0.5, 5acceptedsteepest changes; use allbaseline12 and everyavailable soft unrestricted/legalsavedrestartmap. Bothunrestricted andlegal-only channels; cap120seconds.",
+  "component_stage": "SameWBscore and5changecap; infercomponents onlyfromconsecutiveABA. Frozencomponent-only andsingle-plus-component channels. Seeds:contextbestunrestricted,contextbestlegalifpresent,softbestlegalifpresent,baselinebest. Atmost4seeds, noanswerselection; cap120seconds.",
+  "final_selection": "Highest context score among observed legal context/component finalists and explicitbestlegal records, ties bymap thenrecordid. Report unconstrained winner separately and preserve all outputs. No fragment-based selection.",
+  "shuffles": {
+    "count": 2,
+    "seeds": [
+      2026100701,
+      2026100702
+    ],
+    "attempts_per_body": 1000,
+    "rule": "Independently shuffle each original body preserving its full label multiset; reject adjacent identical labels. Keep first accepted draw. A cap isUNKNOWN; never reseed. Same search seed/budget perlanguage across actual and shuffles."
+  },
+  "calibration_status": "Exactfour-case fullrecovery gate remainsFAILED. Previouscombinedpipeline recovered2/4controls exactly. Atomiccomponentmove has generated controls only. This is justified exploratorycandidate generation, not a passed reliability gate.",
+  "decision": "Only a concrete, coherent complete8body interpretation under onefixedkey is a lead for subsequent fullmessage/marker/allnine verification. Missingkey,low score,partialwords orcaps areINCONCLUSIVE and do not exclude a language/cipher family. Shuffles are two descriptive controls, not a calibrated pvalue.",
+  "scope": "The firsteight are repeatedly reused, not a blindholdout. No raw/ninth access. Publicbackgroundmayinclude allnine-derivedfacts; ninth is not claimed statistically untouched."
+}

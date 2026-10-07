@@ -1,0 +1,70 @@
+{
+  "status": "PASS_PROGRESS_UNSOLVED",
+  "previous_goal_turn": "PROGRESS",
+  "goal_status": "ACTIVE",
+  "eye_solution": false,
+  "candidate_records_checked": 180,
+  "producer_output_pins_checked": 37,
+  "producer_dependency_pins_checked": 12,
+  "peer_pins_checked": 4,
+  "maximum_score_difference": 6.366462912410498e-12,
+  "cases": [
+    {
+      "case_id": "actual_en",
+      "candidate_count": 30,
+      "winner_score": -3224.329491072334,
+      "winner_violations": 52,
+      "legal_candidates": 0,
+      "constant_map_is_legal": true
+    },
+    {
+      "case_id": "actual_fi",
+      "candidate_count": 30,
+      "winner_score": -2948.5686216680638,
+      "winner_violations": 83,
+      "legal_candidates": 0,
+      "constant_map_is_legal": true
+    },
+    {
+      "case_id": "shuffle_01_en",
+      "candidate_count": 30,
+      "winner_score": -3364.373592437211,
+      "winner_violations": 106,
+      "legal_candidates": 0,
+      "constant_map_is_legal": true
+    },
+    {
+      "case_id": "shuffle_01_fi",
+      "candidate_count": 30,
+      "winner_score": -3023.439839961969,
+      "winner_violations": 82,
+      "legal_candidates": 0,
+      "constant_map_is_legal": true
+    },
+    {
+      "case_id": "shuffle_02_en",
+      "candidate_count": 30,
+      "winner_score": -3352.2636312671575,
+      "winner_violations": 107,
+      "legal_candidates": 0,
+      "constant_map_is_legal": true
+    },
+    {
+      "case_id": "shuffle_02_fi",
+      "candidate_count": 30,
+      "winner_score": -3093.631626346448,
+      "winner_violations": 94,
+      "legal_candidates": 0,
+      "constant_map_is_legal": true
+    }
+  ],
+  "exact_reported_score_map_id_selection_matches": true,
+  "conditional_shuffle_invariants_and_rng_replay": "PASS",
+  "natural_text_exact_recovery_gate": "FAILED_UNCHANGED",
+  "complete_actual_output_inspection": "All eight selected English outputs and all eight selected Finnish outputs were inspected, without dropping prefixes or selecting fragments. No coherent complete interpretation, fixed legal key, or Eye plaintext is verified. Wrong-language or non-text interpretations are not ruled out.",
+  "interpretation": "No legal finalist is a failure of the finite search to produce a useful key, not an execution error or UNSAT. The constant map is legal in every dataset; this was not a language solution and was not added post hoc to the frozen finalist pool.",
+  "controls": "Generated component-move controls pass, including an implemented local trap escape. They do not pass natural-text recovery. Two shuffled comparisons are descriptive only; differing repeated prefixes and other order structure can affect scores.",
+  "scope": "All first-eight bodies repeatedly reused; initial markers omitted. No raw/ninth input read. Public background is not claimed to leave the ninth statistically untouched. No language, script or cipher-family exclusion.",
+  "attempt_history": "Independent verifier v2-v4 failed on marker/self-path bookkeeping before candidate or dataset reads. Frozen sources and failure receipts are preserved. v5 is authoritative; a separate peer addendum clarifies wording and tie-check scope.",
+  "next": "Stop this exact search menu. Specify a materially different initialization or coordinated exploration that reaches useful legal maps, and independent evidence for ambiguous text selection, before a fresh fixed recovery test. Keep unrelated routes open."
+}

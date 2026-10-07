@@ -1,0 +1,245 @@
+{
+  "schema": "eye-context-independent-audit-started-v5",
+  "status": "STARTED",
+  "expected_input_sha256_from_literal_brief_field": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "fixed_menu": {
+    "cases": [
+      "actual_en",
+      "actual_fi",
+      "shuffle_01_en",
+      "shuffle_01_fi",
+      "shuffle_02_en",
+      "shuffle_02_fi"
+    ],
+    "candidate_records_per_case": 30,
+    "total_candidate_records": 180,
+    "datasets": [
+      "actual",
+      "shuffle_01",
+      "shuffle_02"
+    ],
+    "models": {
+      "en": {
+        "path": "results/context_search_trial_v1/en.ngram.json.gz",
+        "sha256": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d"
+      },
+      "fi": {
+        "path": "results/context_search_trial_v1/fi.ngram.json.gz",
+        "sha256": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+      }
+    },
+    "candidate_export": {
+      "path": "results/eye_context_checkpoint_v1/CANDIDATES.json",
+      "sha256": "0bac1d559b63f1f8236b49c79384fa694d0cbc15fabeffa1bf36693cf6c6f569"
+    },
+    "dataset_bundle": {
+      "path": "results/eye_context_exploration_v1/DATASETS.json",
+      "sha256": "06231596cac6d400ee506afe32273fc2724d4136bbfc5bac4577ef60b6fdf7cf"
+    },
+    "shuffle_seeds_and_attempts": [
+      {
+        "dataset": "shuffle_01",
+        "seed": 2026100701,
+        "attempts_by_body": [
+          2,
+          2,
+          6,
+          3,
+          1,
+          5,
+          2,
+          5
+        ]
+      },
+      {
+        "dataset": "shuffle_02",
+        "seed": 2026100702,
+        "attempts_by_body": [
+          2,
+          5,
+          7,
+          12,
+          3,
+          5,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  "fixed_checks": {
+    "score_rule": "recursive Witten-Bell, max context 5, unigram alpha 0.5, reset each body",
+    "score_tolerance_nats": 1e-08,
+    "recency_rule": "within each body and output-state subsequence, adjacent identical cipher labels are violations",
+    "component_rule": "union a and middle in each consecutive body window a,middle,a when a != middle; no equalities from longer gaps",
+    "require_exactly_five_actual_components": true,
+    "check_component_map_and_score_against_component_stage": true,
+    "check_all_180_scores_recency_flags_and_complete_eight_body_decodes": true,
+    "check_frozen_top_unconstrained_and_empty_legal_pool_selections": true,
+    "check_shuffle_body_marginals_and_no_adjacent_equal_labels": true,
+    "rng_replay_diagnostic": {
+      "generator": "Python random.Random(seed), one sequential stream per dataset",
+      "operation": "shuffle each source body repeatedly until no adjacent equal labels",
+      "attempt_cap_per_body": 1000,
+      "mismatch_or_cap": "UNKNOWN only; not a core audit failure"
+    },
+    "no_search_no_tuning": true
+  },
+  "decision_criteria": {
+    "core_pass": "all 37 frozen output pins match; scorer and verifier source hashes match; 180 maps, independent scores within 1e-8, legal flags, frozen selections and component maps reproduce; complete actual outputs validate; shuffle marginal and adjacency controls pass; actual has exactly five derived consecutive-ABA components.",
+    "core_failure": "pin, map, score, legality, selection, component, complete-decode, or shuffle invariant mismatch is a failure with a named row.",
+    "rng_replay": "report PASS when exact Python replay matches; otherwise UNKNOWN_ALGORITHM_OR_CAP.",
+    "scope": "Two shuffles are descriptive, not a calibrated p-value. Preserve the failed four-control recovery gate; no plaintext, language/family exclusion, or UNSAT claim."
+  },
+  "pinned_sources": {
+    "results/eye_context_audit_v1/audit_candidates.py": "5ab3bd993f99540d517beab461e857592c5add0b4b979f1f2e2c96ed0b31ca26",
+    "results/eye_context_audit_v1/verify_audit_v5.py": "087a9cf8d9b075cc30aa264fc72462587c7f156e8d25a547baa9114fcdd6d816"
+  },
+  "expected_output_pins": {
+    "results/eye_context_exploration_v1/actual_en/RESULT.json": "4476a7d32895d7c95a43c95511131331ee5ba4f86c4a7fb37f00a4efc572994e",
+    "results/eye_context_exploration_v1/actual_en/baseline.json": "593d38260b7ce38d164f664872ba1748ff4d751cd1d5a1e34c8fdfa2ed1a4551",
+    "results/eye_context_exploration_v1/actual_en/soft.json": "f2b30307cfc2a85d633920d03b365a795205864e8f35cb2b653e0115601e48d8",
+    "results/eye_context_exploration_v1/actual_en/context.json": "d9ec837a446fdbeb07930e877cdb97967d0c850fabf65f4ac2600dc4d9b799b0",
+    "results/eye_context_exploration_v1/actual_en/component.json": "44992d857d444de1cfb336162067408ba11389b313fc9024e8b4ff773110ede9",
+    "results/eye_context_exploration_v1/actual_fi/RESULT.json": "3f7551be89e382d8aca09e11b2ccffda0f9e7ffab4b5e1a5a13143e7731a7b65",
+    "results/eye_context_exploration_v1/actual_fi/baseline.json": "dfa49c11d471c48e95f91ec45d959e652a48bb83e716ab0a789465003b323212",
+    "results/eye_context_exploration_v1/actual_fi/soft.json": "8b57f5c1287debf73bdb899187b7dc01a8a2a0a4c5e96bff82874069d8a80fe3",
+    "results/eye_context_exploration_v1/actual_fi/context.json": "73127e2643d46e0ee237fcabbfd9632e96a11f3daa0769b223b68560c966817f",
+    "results/eye_context_exploration_v1/actual_fi/component.json": "7b19839156b179fec7587e324ec1e9e5a72ccf387a4ba58c6d837b40e7ec4126",
+    "results/eye_context_exploration_v1/shuffle_01_en/RESULT.json": "882eba8602ee8c287d8f05ac40f1e663e519c538b056d7738b14fac928ae1ee5",
+    "results/eye_context_exploration_v1/shuffle_01_en/baseline.json": "a1c97748015fd40a428856833a335d0cd445a4077bdbc1dc4037281caa7200e0",
+    "results/eye_context_exploration_v1/shuffle_01_en/soft.json": "3b3cfeb3a8548607c88ddb2a1377fbc18b0c1d48673139678e2bb52f93b38827",
+    "results/eye_context_exploration_v1/shuffle_01_en/context.json": "2f8ae1fe70c9493486e7e1385c7a72bd2c6f0865856fbac2cd5d1a9d7983fa88",
+    "results/eye_context_exploration_v1/shuffle_01_en/component.json": "07e5f5ba48e15b7df6069f36f2f34af0e011f4994a80b653ed82d3a8981bfa72",
+    "results/eye_context_exploration_v1/shuffle_01_fi/RESULT.json": "9239914ca2cc804db0c2c0b73b9158fcbdc327655e0cb44f1b55c1458dbb07dd",
+    "results/eye_context_exploration_v1/shuffle_01_fi/baseline.json": "e7314d9ac2bc5279ee5c09694424891279d199fcdf4a701daf484a1d241857d0",
+    "results/eye_context_exploration_v1/shuffle_01_fi/soft.json": "c878593f7f19c37b2a4e84329feed95fcd265461325dffc50b2669f9ce9632cf",
+    "results/eye_context_exploration_v1/shuffle_01_fi/context.json": "ad9165ecffd5e8f0e59cc700820aaea9ff40a20ba88dd71ff2ceead8af6872fd",
+    "results/eye_context_exploration_v1/shuffle_01_fi/component.json": "e32c8cd45ecbf59a63a1f5c650a3d75cb9d8b5bf0a063978a403e1c60e2daddc",
+    "results/eye_context_exploration_v1/shuffle_02_en/RESULT.json": "d4541d3685741e82d7808e807516ab11f5c6e6d468dd6ba6f990e4ac415c193e",
+    "results/eye_context_exploration_v1/shuffle_02_en/baseline.json": "d4f1b05f2017d66f6fee13033df5f889c736f753d48684103e46258138f9d170",
+    "results/eye_context_exploration_v1/shuffle_02_en/soft.json": "3aaf895b2c4b0b4f5d4018f64607879a05e1a824ba8e2fce17ca2c012b6ef5cb",
+    "results/eye_context_exploration_v1/shuffle_02_en/context.json": "a138a4300700bbd451204d5b7d6a7ff4eadd5bac416710203a8a0e5dedd445b3",
+    "results/eye_context_exploration_v1/shuffle_02_en/component.json": "890fd262e1f02e1c2cd6182bcee58f8b5825b980d66c84d0ccfc9fb9e627a837",
+    "results/eye_context_exploration_v1/shuffle_02_fi/RESULT.json": "2ae997cb45ce3069dbe0d5292b3a1042ad2fe2f0fb4e59529d2f743c9b7aa142",
+    "results/eye_context_exploration_v1/shuffle_02_fi/baseline.json": "c19c35a66eb598c65a7cfbf6f51c4511170a76f725be6955f18ab9c7829b8d71",
+    "results/eye_context_exploration_v1/shuffle_02_fi/soft.json": "15a679dbbbea5e1f7df9887887e36e0a442e6ed53eda9add5951002842c67ad2",
+    "results/eye_context_exploration_v1/shuffle_02_fi/context.json": "a5a6ac809a9be9fa3ceb172556efec417c1fdb97d7c8bfe6f191bfdbf0c3408c",
+    "results/eye_context_exploration_v1/shuffle_02_fi/component.json": "eaa3fd9d774aa0a1522fbfc74a855da6f688e548e2d27ea3cd093c4683aa66d0",
+    "results/eye_context_exploration_v1/STARTED.json": "330b776c4948c48faf380f53f8d54b2f5be9eadaf22bed070e413574e699ffb7",
+    "results/eye_context_exploration_v1/PREPARE_RESULT.json": "3d4c72bb22c2c400ad1f7e37ce2c641b8c67ac361733adc121c093ee4cd65212",
+    "results/eye_context_exploration_v1/DATASETS.json": "06231596cac6d400ee506afe32273fc2724d4136bbfc5bac4577ef60b6fdf7cf",
+    "results/eye_context_checkpoint_v1/CANDIDATES.json": "0bac1d559b63f1f8236b49c79384fa694d0cbc15fabeffa1bf36693cf6c6f569",
+    "results/eye_context_audit_v1/audit_candidates.py": "5ab3bd993f99540d517beab461e857592c5add0b4b979f1f2e2c96ed0b31ca26",
+    "results/context_search_trial_v1/en.ngram.json.gz": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d",
+    "results/context_search_trial_v1/fi.ngram.json.gz": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+  },
+  "frozen_summary": {
+    "status": "COMPLETE_PENDING_INDEPENDENT_AUDIT",
+    "cases": [
+      {
+        "case_id": "actual_en",
+        "status": "COMPLETE_EXPLORATORY",
+        "candidate_count": 30,
+        "legal_candidate_count": 0,
+        "best_unconstrained_id": "component_best_unconstrained",
+        "best_unconstrained_score": -3224.3294910723366,
+        "best_legal_id": null,
+        "best_legal_score": null,
+        "stage_seconds": {
+          "baseline": 1.2650000000139698,
+          "soft": 12.171999999991385,
+          "context": 45.594000000011874,
+          "component": 4.7189999999827705
+        }
+      },
+      {
+        "case_id": "actual_fi",
+        "status": "COMPLETE_EXPLORATORY",
+        "candidate_count": 30,
+        "legal_candidate_count": 0,
+        "best_unconstrained_id": "component_best_unconstrained",
+        "best_unconstrained_score": -2948.568621668066,
+        "best_legal_id": null,
+        "best_legal_score": null,
+        "stage_seconds": {
+          "baseline": 1.3589999999967404,
+          "soft": 10.078000000008615,
+          "context": 48.17200000002049,
+          "component": 5.296999999991385
+        }
+      },
+      {
+        "case_id": "shuffle_01_en",
+        "status": "COMPLETE_EXPLORATORY",
+        "candidate_count": 30,
+        "legal_candidate_count": 0,
+        "best_unconstrained_id": "component_best_unconstrained",
+        "best_unconstrained_score": -3364.373592437211,
+        "best_legal_id": null,
+        "best_legal_score": null,
+        "stage_seconds": {
+          "baseline": 1.187000000005355,
+          "soft": 10.344000000011874,
+          "context": 48.937000000005355,
+          "component": 4.2810000000172295
+        }
+      },
+      {
+        "case_id": "shuffle_01_fi",
+        "status": "COMPLETE_EXPLORATORY",
+        "candidate_count": 30,
+        "legal_candidate_count": 0,
+        "best_unconstrained_id": "component_best_unconstrained",
+        "best_unconstrained_score": -3023.4398399619718,
+        "best_legal_id": null,
+        "best_legal_score": null,
+        "stage_seconds": {
+          "baseline": 1.3589999999967404,
+          "soft": 11.437999999994645,
+          "context": 49.937000000005355,
+          "component": 5.73399999999674
+        }
+      },
+      {
+        "case_id": "shuffle_02_en",
+        "status": "COMPLETE_EXPLORATORY",
+        "candidate_count": 30,
+        "legal_candidate_count": 0,
+        "best_unconstrained_id": "component_best_unconstrained",
+        "best_unconstrained_score": -3352.263631267158,
+        "best_legal_id": null,
+        "best_legal_score": null,
+        "stage_seconds": {
+          "baseline": 1.125,
+          "soft": 10.296999999991385,
+          "context": 47.405999999988126,
+          "component": 5.75
+        }
+      },
+      {
+        "case_id": "shuffle_02_fi",
+        "status": "COMPLETE_EXPLORATORY",
+        "candidate_count": 30,
+        "legal_candidate_count": 0,
+        "best_unconstrained_id": "component_best_unconstrained",
+        "best_unconstrained_score": -3093.6316263464464,
+        "best_legal_id": null,
+        "best_legal_score": null,
+        "stage_seconds": {
+          "baseline": 1.25,
+          "soft": 10.860000000015134,
+          "context": 49.312000000005355,
+          "component": 6.452999999979511
+        }
+      }
+    ],
+    "all_producer_pins_match": true,
+    "selection_matches_frozen_rule": true,
+    "candidate_count": 180,
+    "natural_text_exact_recovery_gate": "FAILED_UNCHANGED",
+    "eye_solution": false,
+    "scope": "Reused first eight bodies without markers, two conditional within-body shuffles, two book-trained character models. Two shuffles are descriptive controls, not a calibrated significance test. No new raw/ninth input."
+  },
+  "attempt_note": "v2-v4 marker/source bookkeeping failures are preserved in completion receipts and all stopped before candidate/dataset access. This attempt explicitly reads STARTED_V5 and EXECUTION_V5; no menu, settings, maps or seeds changed."
+}

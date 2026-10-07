@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-07T15:12:07.766632+00:00",
+  "status": "PASS",
+  "commands": [
+    {
+      "command": "python scripts/build_research_map.py",
+      "exit_code": 0,
+      "nodes": 151,
+      "routes": 7,
+      "scoped_exclusions": 47
+    },
+    {
+      "command": "node tests/test_research_map.cjs",
+      "exit_code": 0,
+      "passed": 9,
+      "failed": 0
+    },
+    {
+      "command": "python scripts/build_research_map.py --check",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "scope": "Existing tree model and DOM-event tests plus ledger validation and generated-page freshness. No GUI or screenshot used."
+}

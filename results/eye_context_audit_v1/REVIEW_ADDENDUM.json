@@ -1,0 +1,40 @@
+{
+  "schema": "eye-context-audit-review-addendum-v1",
+  "clarification": "All six producer search stages completed. Zero legal finalists means the bounded search failed to encounter a useful legal candidate; it is not an execution failure and does not show legal maps are impossible. The actual body rows have no adjacent equal labels, so mapping every label to one output state is a direct physical-legal witness.",
+  "selection_scope": "This audit checks the frozen winner id and score against the pool maximum within 1e-8. It does not claim exact lexicographic tie-breaking; the root collector separately checks exact (-score, map, id) ordering.",
+  "descriptive_control_scope": "The two fixed conditional shuffles are descriptive controls, not a calibrated p-value.",
+  "failed_preinput_attempts": [
+    "COMPLETION_V2.json",
+    "COMPLETION_V3.json",
+    "COMPLETION_V4.json"
+  ],
+  "full_candidate_outcomes": "FULL_AUDIT_REPLAY_V5.json",
+  "attempt_history": [
+    {
+      "attempt": "v2",
+      "receipt": "results/eye_context_audit_v1/COMPLETION_V2.json",
+      "status": "failed before candidate/dataset read",
+      "reason": "KeyError from wrong source pin metadata key."
+    },
+    {
+      "attempt": "v3",
+      "receipt": "results/eye_context_audit_v1/COMPLETION_V3.json",
+      "status": "failed before candidate/dataset read",
+      "reason": "Self-hash lookup referenced prior verifier filename."
+    },
+    {
+      "attempt": "v4",
+      "receipt": "results/eye_context_audit_v1/COMPLETION_V4.json",
+      "status": "failed before candidate/dataset read",
+      "reason": "Verifier loaded STARTED_V2 instead of STARTED_V4."
+    },
+    {
+      "attempt": "v5",
+      "receipt": "results/eye_context_audit_v1/COMPLETION_V5.json",
+      "status": "complete pass",
+      "reason": "All pinned checks passed."
+    }
+  ],
+  "winner_scope_clarification": "All six producer search stages completed. Zero legal finalists means the bounded search failed to encounter a legal candidate; it is not an execution failure and does not establish that legal maps do not exist. The actual rows have no adjacent equal labels, so the all-labels-one-state map is a direct physical-legal witness.",
+  "selection_scope_clarification": "The independent audit verifies each frozen winner id and full score against the pool maximum within 1e-8. It does not independently apply exact lexicographic tie-breaking; the root collector separately verifies exact (-score, map, id) ordering."
+}
