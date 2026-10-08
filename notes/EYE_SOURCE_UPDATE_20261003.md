@@ -39,3 +39,20 @@ Exact-commit source copies and acquisition receipts remain in local scratch.
 This note summarizes the source review; it does not publish those documents
 or claim a complete census of community research. All nine Eyes remain
 unsolved by this repository.
+
+## October 8: source-access boundary
+
+A further video/context search did not return narration or a new encoding
+rule. It unexpectedly returned bulk public Eye transcriptions from
+[ComfyFish/eyetests](https://github.com/ComfyFish/eyetests), including alternate
+trigram readings. The [incident record](../results/public_source_exposure_v1/INCIDENT.json)
+documents the exposure. No comparison against reserved ninth data was made
+to resolve every overlap; possible ninth content is therefore treated as
+exposed to the root researcher, not as untouched future validation material.
+No private fixture was accessed. The completed first-eight state-count test
+predates the incident and already described that packet as reused.
+
+Separate read-only language/unit and grammar reviews found no new finite
+encoder or distinguishing family test in the allowed record. No new corpus
+menu, scoring run, or actual-input experiment followed. This source pass
+produced no deciphering result; the video narration remains uninspected.
