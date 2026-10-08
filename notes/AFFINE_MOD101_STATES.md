@@ -20,8 +20,8 @@ c_i = a (x_i - x_(i-1)) + b,
 x_i = f(plaintext_unit_i),  a != 0.
 ```
 
-The key `f` is any injective mapping to field values. There is no fixed ASCII
-alphabet, assumed phrase, or language score. The prior state `x_-1` is arbitrary;
+The key `f` is any fixed deterministic mapping to field values. There is no fixed
+ASCII alphabet, assumed phrase, or language score. The prior state `x_-1` is arbitrary;
 it may lie inside or outside the text codebook and is not counted as an extra
 plaintext unit. All scales, offsets, seeds and keyed mappings are quantified.
 
@@ -31,12 +31,15 @@ For each possible offset `b`, compute only the post-output residues
 R_i(b) = sum(c_0,...,c_i) - (i+1)b = a (x_i - x_-1).
 ```
 
-Two residues are equal exactly when the corresponding plaintext units are equal.
-Scale and seed therefore cannot change their number of distinct values. Taking
-the minimum over all 101 offsets is the **exact smallest abstract unit inventory**
-for one body. The converse is constructive: set scale 1, seed 0, and assign one
-unit to each distinct residue; differencing reproduces every output. Those
-abstract units are not recovered letters or meaningful text.
+Distinct residues require distinct plaintext units: for any deterministic map,
+`|{R_i}| = |{f(unit_i)}| <= |{unit_i}|`. With an injective map, equal residues also
+imply equal units; with a noninjective map they need not. Scale and seed cannot
+change the number of distinct field states. Taking the minimum over all 101
+offsets is the **exact smallest abstract unit inventory** for one body. The
+converse is constructive: set scale 1, seed 0, and assign one unit to each
+distinct residue; differencing reproduces every output. That attaining map is
+injective, which remains an allowed special case when general maps are allowed.
+Those abstract units are not recovered letters or meaningful text.
 
 | Body | Minimum units over all offsets | Minimizing offsets |
 | --- | ---: | --- |
@@ -61,9 +64,10 @@ The nested corpus bounds are:
 - **101 units** in the last model with zero offset, the direct raw-difference
   interpretation in which sums telescope without a length correction.
 
-Thus no keyed letter inventory of at most 66 units fits even the relaxed
-per-body model. This does not exclude a language, a larger token inventory,
-noninjective unit encodings, nonlinear output relabeling, or hidden state.
+Thus no fixed unit inventory of at most 66 types fits even the relaxed per-body
+model, including a many-to-one unit map. This does not exclude a language, a
+larger token inventory, contextual unit encodings, nonlinear output relabeling,
+or hidden state.
 Markers are omitted throughout; the published full-message checksums include
 markers, so their boundary interpretation is not silently imported here.
 
@@ -75,6 +79,34 @@ check 4,480 states and every offset's converse construction. An independent
 implementation verifies all 808 actual counts and the cross-body vectors,
 as recorded in the [review](../results/affine_difference_inventory_v1/REVIEW.json).
 These are property controls, not blind key-recovery calibration.
+
+**October 8 scope correction:** the original frozen protocol assumed injective
+unit maps. An earlier version of this note incorrectly listed noninjective
+unit maps as an escape from the inventory lower bound. The inequality above
+removes that unnecessary assumption; all saved counts and the attainable
+67/72/100/101 minima are unchanged. Two independent reviewers checked the
+extension without reading the packet again. The
+[correction receipt](../results/affine_difference_inventory_v1/UNIT_MAP_SCOPE_CORRECTION.json)
+preserves the distinction from the later window and complete-state theorems,
+where noninjectivity really does break the stated contradiction.
+
+## A strict 83-output difference code needs restricted transitions
+
+Let A be the used field-state set in E3. Every offset gives `|A|>=67` by the
+verified census. For every displacement d, the sets A and A+d each have at least 67
+elements in a field of size 101, so they intersect. Therefore `A-A=F101`.
+If every ordered pair of those states is a legal transition, the affine
+output `a(y-x)+b` takes every one of the 101 values, for every nonzero a and
+every b. No codebook with unrestricted succession can both fit the verified
+state count and guarantee a legal output alphabet of at most 83 labels.
+
+This is a pigeonhole proof over every codebook, including images of many-to-one
+unit maps; it needs no search or new raw-input run. It requires both unrestricted
+succession and a **global** range rule. The observed 83 labels alone do not
+establish the latter. A language or encoder may restrict which pairs are legal.
+For example, an interval of 42 states has 83 possible differences, but its
+state count is too small for the observed bodies under this raw-affine framing.
+The numerical identity `83=2*42-1` does not supply a viable model.
 
 ## Overlapping groups fail for every fixed length of two or more
 

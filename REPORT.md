@@ -7,19 +7,25 @@ and their original scopes; later dated corrections take precedence.
 ## October 8: mod-101 state differences tested against complete bodies
 
 A new exact test asks whether each output is an affine difference between
-keyed plaintext states. It quantifies over arbitrary injective codebooks,
+keyed plaintext states. It quantifies over arbitrary deterministic unit codebooks,
 nonzero scales, offsets and initial states without a plaintext guess. The
 first eight bodies require at least **67 units** even with independent message
 parameters, **72** with a common offset, and **100** with a common scale,
 offset and reset. The zero-offset common-reset model visits all **101** states.
 Independent replay agrees on every one of the 808 per-body offset counts.
+An independently reviewed scope correction shows that these lower bounds also
+hold for many-to-one unit maps: the number of distinct field states cannot
+exceed the number of unit types. The frozen counts are unchanged. Since any
+67-state set in F101 has every possible difference, a strict 83-output encoder
+also needs restricted state-pair transitions; unrestricted succession fails.
+That last claim needs a global output cap, not just the observed sample range.
 
 Interpreting those states as overlapping groups also fails: five bodies each
 force a codebook collision for every offset, for **every fixed window length
 of two or more and every underlying alphabet**. Independent BFS verifies all
 904 contradiction certificates in the 909 tested graphs. Separate keys and
 resets cannot repair those five bodywise failures. Nonoverlapping tokens,
-noninjective encodings, nonlinear output relabeling and extra state remain open.
+many-to-one window encodings, nonlinear output relabeling and extra state remain open.
 
 A further proof addresses a running scalar affine machine state. If updates
 are invertible, every selector is always legal and the encoder globally emits

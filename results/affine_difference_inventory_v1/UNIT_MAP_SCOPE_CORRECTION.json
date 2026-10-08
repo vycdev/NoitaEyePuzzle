@@ -1,0 +1,67 @@
+{
+  "status": "INDEPENDENTLY_REVIEWED_SCOPE_CORRECTION",
+  "recorded_utc": "2026-10-08T17:57:35.356037+00:00",
+  "new_actual_input_run": false,
+  "new_solver_run": false,
+  "historical_source_unchanged": true,
+  "prior_claim": "The inventory protocol and note assumed injective unit maps; the note incorrectly listed noninjective unit encodings as an escape from the small-inventory rejection.",
+  "corrected_claim": "The same67/72/100/101 lower bounds hold for arbitrary deterministic fixed unit maps, injective or not, under their respective body-parameter sharing assumptions.",
+  "proof": [
+    "At the true bias, R_i=a*(f(unit_i)-initial) with nonzero a. Distinct integrated residues count distinct image values of f.",
+    "Every deterministic map has at least as many distinct domain unit types as distinct image values. Thus the field-state census is a unit-inventory lower bound even when f is many-to-one.",
+    "The lower minima remain attainable as abstract unit inventories by the previously proved injective converse, an allowed special case. No semantic text or unique noninjective decoding follows."
+  ],
+  "nested_scopes": {
+    "67": "Maximum of bodywise minimum state counts; independent bias, scale, seed and embeddings.",
+    "72": "Minimum over one common bias of maximum body count; separate embeddings.",
+    "100": "Minimum pooled post-output state count with common scale, bias, reset and codebook.",
+    "101": "Previous pooled model at zero bias."
+  },
+  "global_range_boundary": {
+    "premises": "A raw affine F101 difference output, used field-state set A of size at least67, every ordered pair in A legal, and a strict global output alphabet of at most83.",
+    "proof": "For every d, |A|+|A+d|>=134>101, so A intersects A+d and d belongs to A-A. All101 differences occur on legal pairs and remain all101 under a nonzero affine output map, contradicting the global83 cap.",
+    "quantifiers": "All codebooks, every nonzero scale, every bias and seed; images of noninjective unit maps included.",
+    "limits": "Finite observed support does not establish a global cap. Restricted transitions, context-dependent coding, hidden state and nonlinear output remapping are outside the conjunction. This is not a language exclusion."
+  },
+  "separate_injectivity_roles": [
+    "Inventory: injectivity unnecessary for the unit-count lower bound; necessary only for inferring equal units from equal residues.",
+    "Sliding windows: different windows sharing one state evade the existing prefix/suffix collision theorem.",
+    "Complete Markov state: distinct full states sharing one potential evade observed-edge concatenation because equal residues need not identify the same complete state."
+  ],
+  "evidence": {
+    "results/affine_difference_inventory_v1/PROTOCOL.json": "7b80cb670425de3b955397403a28cf31af9ce04337ec48cb72bd4d02a498e2a2",
+    "results/affine_difference_inventory_v1/RESULT.json": "34bc97fc7991e68702baea463f565e34e9400d7095d754e5cd8681f899f4b20c",
+    "results/affine_difference_inventory_v1/REVIEW.json": "91a69c99b949ffbe8c0620533109064e8f0aa3d2a004d582a6e3ddd5ad5ea027"
+  },
+  "reviewers": [
+    {
+      "agent": "language_unit_family_design",
+      "owned_paths": [],
+      "allowlist": [
+        "AGENTS.md",
+        "README.md",
+        "notes/AFFINE_MOD101_STATES.md",
+        "notes/PLAINTEXT_DIFFERENCE_WHOLEWORD.md",
+        "notes/PLAINTEXT_DIFFERENCE_CAPACITIES.md",
+        "REPORT.md",
+        "data/research-map.json"
+      ],
+      "finding": "Derived noninjective lower-bound extension and arbitrary-codebook range obstruction without target packet access."
+    },
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "allowlist": [
+        "notes/AFFINE_MOD101_STATES.md",
+        "scripts/affine_difference_inventory.py",
+        "results/affine_difference_inventory_v1/PROTOCOL.json",
+        "results/affine_difference_inventory_v1/RESULT.json",
+        "results/affine_difference_inventory_v1/REVIEW.json",
+        "README.md",
+        "data/research-map.json:mod101-mechanism-gap"
+      ],
+      "finding": "Independently checked all nested scopes, attaining constructions, pigeonhole proof and distinct injectivity roles; no input or controls rerun."
+    }
+  ],
+  "novelty": "Elementary proof and correction of this repository; no community-first claim."
+}
