@@ -4,6 +4,32 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: the biased linear-deck escape cannot encode choices
+
+The raw range result below left bias 41 as an explicit escape. A new
+[classification proof](notes/BIASED_LINEAR_DECK.md) now covers linear whole-deck
+potential differences with **arbitrary constant biases per action**. Requiring
+the raw 83-label range on every S83 deck forces any nonzero difference to read
+one card, or its complement, after bias 41. For fixed potential weights the
+only possible nonconstant actions are one particular 83-cycle and its inverse.
+Using both can emit `41,41`; a constant-output action repeats on two uses.
+Universal no-repeat therefore permits at most one effective action, which
+cannot encode two distinguishable plaintext symbols.
+
+The proof classifies every coefficient multiplicity pattern using consecutive
+weighted-sum and sumset bounds, rather than enumerating keys. Frozen controls
+verify the finite algebra lemmas, subset-sum witnesses and explicit repeated
+output. Independent reviewers checked the proof and separate arithmetic code
+reproduces the selected control groups. No Eye input or recovery search ran.
+Nonlinear or time-varying potentials, nonlinear output maps, smaller reachable
+orbits, additional state and restricted action sequences remain outside scope.
+
+The earlier linear-deck review receipt had a sign error in its prose: the
+ordinary coefficient is **73 = -28 mod101**, not 28. The
+[explicit correction](results/linear_deck_range_v1/REVIEW.json) retains the
+original statement and independent recheck. Its frozen proof, executable,
+protocol and result were already correct and remain unchanged.
+
 ## October 8: a linear whole-deck checksum cannot supply raw outputs
 
 A different output law starts with `F(q)=sum_j w_j q(j)` modulo 101 and emits

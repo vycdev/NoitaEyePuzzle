@@ -1,0 +1,88 @@
+{
+  "status": "INDEPENDENT_PROOF_AND_SELECTED_CONTROL_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T19:41:20.545184+00:00",
+  "hashes": {
+    "scripts/linear_deck_bias_boundary.py": "68b188cc5921eda2440d3575fa3045e70d1e6bf4495ba869d188f47dad15fa8e",
+    "notes/BIASED_LINEAR_DECK.md": "47e436ccd276f7c62f143b42a862736841eaa657b231bfdb6292f2e6315ac741",
+    "results/linear_deck_bias_v1/PROTOCOL.json": "352779e0c7426196ef540fecb9e37331837a875d07cf1cec7ccc37062d52a7ec",
+    "results/linear_deck_bias_v1/RESULT.json": "ba0dff28e3b5b285ec9f076c82e627dae7704e6a1c6885106007ca27c76c27da"
+  },
+  "proof_reviews": [
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "finding": "Verified the block-sum classification across every coefficient support, mode/remainder cases, off-diagonal exception, unique cycle orientation and repeat41 witness. Its initial conclusion that GPP alone did not classify equality was correct; the new block argument supplies the missing inverse step."
+    },
+    {
+      "agent": "crc_packing_relation_review",
+      "owned_paths": [],
+      "finding": "Independently checked elementary subset-sum interval proof, normalized4-block lemma, non-AP3-block choice, remainder bounds, dense-pair exception, square-sum71 forcing signs, and positive/inverse action obstruction."
+    },
+    {
+      "agent": "fullbody_placement_audit",
+      "owned_paths": [],
+      "finding": "Reviewed frozen written proof and executable, verified source/proof/protocol hashes, independently computed selected finite controls and direct potential witnesses before reading target result. No blocker found."
+    }
+  ],
+  "independent_replay": {
+    "agent": "fullbody_placement_audit",
+    "method": "Separate in-memory arithmetic; target script neither imported nor executed by reviewer.",
+    "sequence": "Recorded independent outcomes before reading RESULT.json; subsequent comparison matched.",
+    "four_block_image_histogram": {
+      "6": 1,
+      "8": 2,
+      "9": 2,
+      "10": 4,
+      "11": 2,
+      "12": 88
+    },
+    "three_block_image_histogram": {
+      "4": 3,
+      "6": 96
+    },
+    "AP_ratios": [
+      2,
+      51,
+      100
+    ],
+    "AP_star_pair_checks": 3,
+    "dense_pair_image_histogram": {
+      "100": 1,
+      "101": 99
+    },
+    "minimum_ordinary_target_multiplicity": 64,
+    "centered_square_sum": 71,
+    "preserving_scales": [
+      1,
+      100
+    ],
+    "positive_coefficient_counts": {
+      "73": 82,
+      "74": 1
+    },
+    "negative_coefficient_counts": {
+      "27": 1,
+      "28": 82
+    },
+    "repeat_witnesses": "Offset41 gives positive then inverse41,41; offset42 gives inverse then positive41,41.",
+    "subset_witness_review": "Balanced-subset construction and every range/assertion reviewed; count95,366 independently verified by summing k(83-k)+1. These95,366 witnesses were not independently enumerated.",
+    "total_case_count_check": "99+3+95366+100+1+83=95652",
+    "mismatches": 0
+  },
+  "scope": "All fixed coefficient vectors, fixed position-permutation actions and constant biases per action. FullS83 deck domain; global0..82 canonical output range; all ordered action pairs legal with universally unequal neighboring outputs. At most one effective action; not a general deck exclusion.",
+  "input_access": "No Eye corpus, ninth-message packet, private fixture or historical truth artifact. Root sole writer; reviewers have no owned paths and exact file allowlists. Public algebra checks are not a blind planted-key recovery gate.",
+  "frozen_record_policy": "Original raw proof/source/protocol/result remain unchanged. Its review receipt has an explicit retained-wording sign erratum; new classification and controls have separate files and hashes.",
+  "novelty": "Uses published GPP and prime-order sumset bounds with an explicit inverse argument. No community-first claim.",
+  "publication_review": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "verdict": "PASS",
+    "paths": [
+      "README.md:opening",
+      "REPORT.md:first new section",
+      "data/research-map.json:mod101-mechanism-gap",
+      "results/linear_deck_bias_v1/REVIEW.json"
+    ],
+    "finding": "Action-dependent constant biases, fullS83/global range, universal no-repeat and fixed-weight action uniqueness are correctly scoped. Independent replay is distinguished from source/count review of subset witnesses. No material overclaim."
+  }
+}

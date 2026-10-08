@@ -4,13 +4,12 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a [linear deck range proof](notes/LINEAR_DECK_RANGE.md) rejects raw
-changes in a linear checksum as the output of an unrestricted 83-card deck:
-nonzero changes cannot always stay in 0..82. A published sumset theorem supplies
-the bound; independent proof review and synthetic replay agree. Nonlinear
-potentials and restricted states remain open. The earlier
-[label-readout theorem](notes/DECK_CHECKSUM_POTENTIAL.md) has different premises;
-neither result rejects deck ciphers generally or recovers Eye plaintext.
+Latest: the [biased linear-deck classification](notes/BIASED_LINEAR_DECK.md)
+closes the bias escape in the raw range proof. With a linear checksum, all
+deck arrangements allowed, and universal no-repeat, the model permits at most
+one effective action and cannot encode distinct plaintext choices. Independent
+reviews and algebra controls agree. Nonlinear potentials and restricted states
+or action sequences remain open; this does not reject deck ciphers generally.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the

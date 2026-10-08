@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-08",
+  "status": "FROZEN_BEFORE_FIRST_CONTROL_EXECUTION",
+  "question": "Can a linear F101 whole-deck potential, even with action-specific constant biases, give a branching full-S83 encoder with a global83-label range and universal no-adjacent-repeat outputs?",
+  "theorem": "No. Nonzero differences force bias41 and coefficients plus/minus(e_r-1/83); shared weights permit only an83-cycle or itsinverse. Allowingboth repeats41 at a valid deck. Zero-difference actions fail on two consecutive uses.",
+  "universal_parameters": [
+    "Every fixed weight vector inF101^83",
+    "Every set of fixed position-permutation actions",
+    "Every per-action constant bias",
+    "Every initial deck and fullS83 state",
+    "Every ordered action pair, including repeated actions"
+  ],
+  "assumptions": [
+    "One time-independent coordinate-linear potential",
+    "Literal potential difference plus a constant bias for each action",
+    "Every action and action pair legal on every deck",
+    "Canonical outputs always in0..82 and adjacent outputs always unequal"
+  ],
+  "falsifier": "A branching encoder satisfying all premises, or a flaw in the image-classification/action proof.",
+  "control_cases": [
+    "All99 normalized t!=0,1 inF101: four-position block has>=6 outputs; three-position block has6 except exactly the3 arithmetic-progression ratios, which have4.",
+    "All3 pairs among AP ratios -1,1/2,2 violate the common-origin AP condition.",
+    "Every k1..82 and every target0..k(83-k): explicitly construct balanced ordered subset witness; k1/82 images83, allothers101.",
+    "All100 nonzero normalized dense-pair ratios; enumerate all83*82 off-diagonal labelpairs. Opposite weights give100values, others101 with>=64 representations for each target.",
+    "Exact centered-interval square sum71 and all100 nonzero dilations, onlyplus/minus1 preserve it.",
+    "All83 rotated decks for the explicit positive/inverse83-cycle: direct potential computation, correct coefficient multiplicities, repeated-same-action inequality, opposite-action repeat41 witnesses."
+  ],
+  "success_rule": "All exact assertions pass within budget. Finite lemmas support the analytical classification; enumeration is not the universal proof or unknown-key recovery.",
+  "budget_seconds": 60,
+  "case_cap": 200000,
+  "cap_policy": "UNKNOWN; a cap/failure must not write a successful result.",
+  "seed": null,
+  "dependencies": "Python standard library only",
+  "command": "python scripts/linear_deck_bias_boundary.py",
+  "frozen_hashes": {
+    "scripts/linear_deck_bias_boundary.py": "68b188cc5921eda2440d3575fa3045e70d1e6bf4495ba869d188f47dad15fa8e",
+    "notes/BIASED_LINEAR_DECK.md": "47e436ccd276f7c62f143b42a862736841eaa657b231bfdb6292f2e6315ac741"
+  },
+  "primary_source": {
+    "url": "https://vadim.sdsu.edu/gpp.pdf",
+    "title": "Arithmetic-Progression-Weighted Subsequence Sums",
+    "authors": [
+      "David J. Grynkiewicz",
+      "Andreas Philipp",
+      "Vadim Ponomarenko"
+    ],
+    "locations": [
+      "Theorem1.1 for consecutive weights",
+      "Theorem2.1 for the prime-order sumset bound"
+    ]
+  },
+  "prior_information": "The raw theorem, required bias41, sharp cycle example and sign-receipt correction were already examined. This is an analytical extension, not fresh or blind validation. No actual Eye input is needed.",
+  "ownership": {
+    "root": [
+      "scripts/linear_deck_bias_boundary.py",
+      "notes/BIASED_LINEAR_DECK.md",
+      "results/linear_deck_bias_v1/PROTOCOL.json",
+      "results/linear_deck_bias_v1/RESULT.json",
+      "results/linear_deck_bias_v1/REVIEW.json",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewers": []
+  },
+  "review_allowlist": [
+    "AGENTS.md",
+    "notes/BIASED_LINEAR_DECK.md",
+    "notes/LINEAR_DECK_RANGE.md",
+    "scripts/linear_deck_bias_boundary.py",
+    "results/linear_deck_bias_v1/PROTOCOL.json",
+    "results/linear_deck_bias_v1/RESULT.json",
+    "results/linear_deck_bias_v1/REVIEW.json",
+    "results/linear_deck_range_v1/REVIEW.json"
+  ],
+  "novelty": "Application and extension of published additive-combinatorics bounds; no community-first claim."
+}

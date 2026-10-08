@@ -66,7 +66,7 @@
     ],
     "mismatches": 0,
     "comparison": "All counts and image histograms agree; all repeated-coordinate parity images agree. All-distinct parity cases counted without an exclusion claim.",
-    "numeric83": "Inverse83 is28, coefficient vector74 at0 and28 elsewhere; image size83, spill83..100; bias41 covers0..82 with unequal cyclic neighbors, shifting the length83 checksum by70mod101."
+    "numeric83": "Inverse83 is28; difference vector74 at0 and73 elsewhere; image size83, spill83..100; bias41 covers0..82 with unequal cyclic neighbors, shifting the length83 checksum by70mod101."
   },
   "proof_only_bias_boundary": {
     "scope": "Same fullS83 state space, nonzero coefficient difference, and one constant output bias b.",
@@ -94,5 +94,30 @@
       "results/linear_deck_range_v1/REVIEW.json"
     ],
     "finding": "No material overclaims: raw full-deck linear-change scope, separate label-readout theorem, necessary-only bias41 corollary, repeated-coordinate-only A83 extension and no new ninth claim all match. Receipt accurately records pre-result controls and exact hashes."
+  },
+  "numeric_receipt_correction": {
+    "recorded_utc": "2026-10-08T19:33:32.377137+00:00",
+    "original_receipt": "Inverse83 is28, coefficient vector74 at0 and28 elsewhere; image size83, spill83..100; bias41 covers0..82 with unequal cyclic neighbors, shifting the length83 checksum by70mod101.",
+    "error": "The ordinary coefficient was incorrectly written as28, the inverse83, instead of its negative73mod101. The incorrect written vector sums to47, not0.",
+    "correct_arithmetic": {
+      "inverse83": 28,
+      "exceptional_coefficient": 74,
+      "ordinary_coefficient": 73,
+      "ordinary_multiplicity": 82,
+      "sum_mod101": 0
+    },
+    "identified_by": "joint_finite_state_design",
+    "independently_rechecked_by": [
+      "root",
+      "fullbody_placement_audit"
+    ],
+    "reviewer_statement": "Earlier independent code checked the correct direct potential values. The recorded prose vector was wrong; this is a calculation/receipt error, not a source or result change.",
+    "impact": "Original frozen proof, source, protocol and RESULT are unchanged and their hashes still match. No case rerun or fresh validation claim.",
+    "bindings_rechecked": {
+      "scripts/linear_deck_range.py": true,
+      "notes/LINEAR_DECK_RANGE.md": true,
+      "results/linear_deck_range_v1/PROTOCOL.json": true,
+      "results/linear_deck_range_v1/RESULT.json": true
+    }
   }
 }
