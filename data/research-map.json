@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Joint-generator design establishes a model boundary: a complete transitive 83-card permutation state cannot itself carry a raw-label mod-101 potential. Independent proof reviews agree; this excludes the coupling, not GAK or the observed checksum lead. No generator was promoted and no new actual-input search ran. Public source discovery supplied no independent Eye operation."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "The user redirected the investigation away from repeated narrow exclusion/calibration work toward a short view of the leading hypotheses, established results, and dead ends. The seven existing routes remain intact. The current legal-seed version is deferred at 0/4 exact synthetic recoveries (below the requested 3/4 threshold); revisit only with a new concrete encoder hypothesis or family-level discriminant, not tuning. The pair-projection coordinate bound matches corrected v2 on its only saved tiny comparison and supplies no practical gain."
     },
     {
@@ -2586,9 +2590,9 @@
       "status": "deferred",
       "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
       "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
-      "observed": "A bounded source review found existing checks of packing, selected CRC variants, checksum equations and declared relabeling families. It identified no distinct specified generator to test; no new numeric experiment was run.",
-      "limits": "The whole modulo 101 family remains open. The review does not establish historical search completeness, author intent or encoded content. Authenticated provenance is useful but is not required for a finite mathematical or empirical test.",
-      "next": "Develop a concrete generator with a new prediction and synthetic controls. Another unrestricted search over residues, subsets or normalization choices would repeat the current uncertainty.",
+      "observed": "A bounded source review found existing checks of packing, selected CRC variants, checksum equations and declared relabeling families. It identified no distinct specified generator to test; no new numeric experiment was run. A later proof review rules out one entire coupling family: the raw-label mod-101 checksum cannot be a potential on the same complete transitive 83-card permutation state. Summing a proposed potential equation over the closed state space gives zero on one side and 70*(|H|/83), nonzero modulo 101, on the other. This requires no finite key/settings scan.",
+      "limits": "The whole modulo 101 family remains open. The review does not establish historical search completeness, author intent or encoded content. Authenticated provenance is useful but is not required for a finite mathematical or empirical test. Selected zero-sum paths do not require such a potential. This is not a GAK/deck-cipher or mod-101 exclusion. Separate checksum state, changed weights with length bookkeeping, or path restrictions evade the premise and still need a generative boundary rule.",
+      "next": "Specify one common plaintext/state/output rule and explain both the selected message closures and prefix-deduplicated trie closure. A deck-state potential with raw numeral increments is unavailable under the proved premises; adding a checksum coordinate alone does not explain the boundaries. Keep actual-input searches deferred until the model makes a distinguishing prediction.",
       "evidence": [
         {
           "path": "results/mod101_next_test_design_v1/review.json",
@@ -2597,6 +2601,10 @@
         {
           "path": "results/mod101_next_test_design_v1/SCOPE_ADDENDUM.json",
           "label": "Correction: mathematical tests do not require provenance"
+        },
+        {
+          "path": "results/mod101_next_test_design_v1/GENERATOR_BOUNDARY.json",
+          "label": "Whole-family state-potential obstruction, independent proof reviews and bounded public CRC-source audit"
         }
       ],
       "related": [

@@ -11,6 +11,16 @@ calibration without a viable decoder. Those activities are stopped. New tasks
 must supply a concrete generative explanation of the joint constraints or a
 family-level discriminant, under the [current agent rules](AGENTS.md).
 
+A subsequent joint-generator review proves that raw mod-101 accumulation cannot
+be a potential on the same complete transitive 83-card permutation state: the
+sum of potential differences over a fixed-action state permutation is zero,
+whereas the balanced raw readout sum is `70*(|H|/83)`, nonzero modulo 101.
+This constrains an entire coupling family without a key/settings scan. It does
+not exclude deck ciphers or infer a potential from the selected message sums.
+Two independent proof reviews agree. Extra checksum state or altered weights
+need their own boundary rule; no generator or actual-input run was promoted
+([proof and source audit](results/mod101_next_test_design_v1/GENERATOR_BOUNDARY.json)).
+
 The latest useful diagnosis is a failure of both ranking and search:
 
 | Fixed synthetic control | Selected minus true joint score | True key in finalists? | Interpretation |

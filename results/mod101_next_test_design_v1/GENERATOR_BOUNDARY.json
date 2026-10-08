@@ -1,0 +1,115 @@
+{
+  "status": "DESIGN_BOUNDARY_VERIFIED_NO_EYE_EXCLUSION",
+  "date": "2026-10-08",
+  "purpose": "Constrain a joint stateful/mod-101 generator before further recovery work; no new parameter scan.",
+  "prior_turn_classification": "PROGRESS: a59457f stopped failed searches, published independent score diagnosis and applied the user-directed research rules.",
+  "potential_theorem": {
+    "claim": "A raw-output checksum modulo 101 cannot be a potential on the same complete transitive 83-card GAK state.",
+    "assumptions": [
+      "H is a transitive subgroup of S83; q0 is any permutation of the 83 labels.",
+      "The state space Q=q0 H is a complete right coset, closed under each fixed plaintext action q -> q T_a with T_a in H.",
+      "The output c(q)=q(0) is the literal numeral in 0..82, or a global permutation of those numeric labels.",
+      "A proposed state-only potential F:Q -> F101 must satisfy F(q T_a)-F(q)=c(q T_a) for every state q and allowed action a. Pre-update emission c(q) has the same obstruction."
+    ],
+    "proof": [
+      "Fix one allowed action T. Right multiplication by T permutes Q, so sum_q (F(qT)-F(q))=0.",
+      "Transitivity makes each numeral 0..82 appear exactly r=|H|/83 times in the readout over Q.",
+      "The output sum is r*(0+1+...+82)=3403*r=70*r modulo 101.",
+      "Lagrange gives |H| dividing 83!. Since 101 is prime and greater than 83, neither |H| nor r is divisible by 101.",
+      "Thus 70*r is nonzero modulo 101, contradicting the telescoped potential equation."
+    ],
+    "quantifiers": "All transitive subgroups H<=S83, all right cosets, fixed actions in H, arbitrary nonlinear potentials F, and global permutations of labels 0..82. No key, shuffle menu, initial arrangement or search budget is enumerated.",
+    "general_form": "For a finite set Q, a bijection T and output weight w, existence of F(Tq)-F(q)=w(Tq) requires the sum of w on every T-cycle to be zero. In particular the sum over Q must vanish. A balanced 83-label state set with 101 not dividing its common readout multiplicity fails the raw-weight condition.",
+    "worked_example": "For the cyclic shift of an 83-card deck, 83 applications return the deck to its starting arrangement while emitting each label once. The raw checksum advances by 3403, or 70 modulo 101; it cannot be determined by the returned arrangement alone.",
+    "escape_routes": [
+      "Add a separate checksum state z: (q,z)->(qT,z+c(qT)) modulo 101. Then F(q,z)=z works, but the state is no longer only the deck arrangement.",
+      "Use weights c-41: the alphabet total becomes zero. This removes the mean obstruction only, not every cycle condition. Restoring the raw checksum requires 41 per emitted symbol and therefore length bookkeeping.",
+      "Impose the potential equation only along restricted legal paths rather than on the complete closed state space. The global argument then does not apply, but a return along any legal closed path still requires its own sum to vanish.",
+      "Use another output interpretation, a noninvertible transition system, or additional history. Each requires an explicit encoder/decoder and a new prediction."
+    ],
+    "limits": [
+      "Observed zero sums for selected messages or a prefix trie do not imply a state potential, so this theorem does not exclude GAK, deck ciphers or the observed mod-101 lead.",
+      "An independent checksum coordinate alone explains neither which three message boundaries close nor why a deduplicated prefix-trie sum closes.",
+      "No actual message, synthetic control, recovery search or reserved ninth raw input was read or run for this theorem.",
+      "The proof is an elementary finite-state telescoping/balance argument; no community-first discovery is claimed."
+    ],
+    "independent_reviews": [
+      {
+        "reviewer": "grammar_new_rule_design",
+        "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+        "focus": "Transitivity, coset closure, numeric sum, field characteristic and escape routes; read-only proof review."
+      },
+      {
+        "reviewer": "fullbody_placement_audit",
+        "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+        "focus": "Arbitrary nonlinear potential, before/after emission, label permutations and the absence of an Eye exclusion; read-only proof review."
+      }
+    ],
+    "written_scope_review": {
+      "reviewer": "fullbody_placement_audit",
+      "verdict": "PASS",
+      "files": [
+        "results/mod101_next_test_design_v1/GENERATOR_BOUNDARY.json",
+        "data/research-map.json:mod101-mechanism-gap",
+        "REPORT.md:October 8 direction change"
+      ],
+      "scope": "Written claims and escape routes agree with the independently reviewed theorem. No new input or experiment."
+    }
+  },
+  "generative_decision": {
+    "candidate_promoted": false,
+    "reason": "No reviewed source or design supplies one common plaintext/state/output equation and boundary policy that explains the joint observations without fitted per-message exceptions.",
+    "next_requirement": "A proposed joint generator must state how raw numeric labels couple to state, why only the specified message boundaries close, and how prefix-deduplicated edge counting arises. A checksum-only restatement or a separate accumulator without a boundary rule is insufficient.",
+    "actual_data_run": "NOT_JUSTIFIED",
+    "solver_tuning": "REMAINS_STOPPED"
+  },
+  "public_source_audit": {
+    "scope": "Read-only public documentation and indexed source discovery; no broad local search or source execution.",
+    "author_profile": "https://github.com/gummikana",
+    "authorship_limit": "The profile identifies Petri Purho. Eye authorship is reported in the cited public research note, which links a 2021 Discord developer statement; that Discord message was not directly readable here. This audit does not independently authenticate it.",
+    "authorship_report": "https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-eighth-petri-eye-attribution-2026-07-26.md",
+    "queries": [
+      {
+        "command": "gh repo list gummikana --limit 100 --json name,description,url,createdAt,pushedAt",
+        "returned_repositories": 29
+      },
+      {
+        "command": "gh search code crc --owner gummikana --limit 50 --json repository,path,url,textMatches",
+        "returned_files": 18,
+        "finding": "Returned matches are bundled stb image headers; not an Eye-specific checksum implementation."
+      },
+      {
+        "command": "gh search code lumikki --owner gummikana --limit 50 --json repository,path,url,textMatches",
+        "returned_files": 0,
+        "limit": "An empty indexed search is not proof of absence from every public revision or private construction tool."
+      },
+      {
+        "command": "gh search code hash --owner gummikana --limit 100 --json repository,path,url",
+        "finding": "Returned utility and bundled-library matches supplied no Eye-specific hashing rule."
+      },
+      {
+        "command": "gh search code lumikki --repo mvelzel/eye-vibe --limit 30 --json path,url",
+        "returned_files": 8,
+        "finding": "Published audit and log still distinguish later dictionary calibration from the unknown original reverse-lookup universe."
+      }
+    ],
+    "inspected_crc_source": {
+      "url": "https://github.com/gummikana/poro/blob/70162aca06ca5a1d4f92b8d01728e1764e4c6873/source/poro/external/stb_image_write.h",
+      "bytes": 17328,
+      "sha256": "c119d7773fd6393383c74da800ccb492c6e08317e911542deb3e8ea0ed739f8f",
+      "git_blob": "f19476625e8884ff978a4c5acc9b7fce9aec67d8",
+      "lines": "372-392",
+      "finding": "The bundled PNG implementation shifts right with reflected polynomial 0xedb88320 and complemented initialization/finalization. It does not supply the non-reflected CRC-32/BZIP2 interpretation needed for the selected lumikki match.",
+      "limit": "One pinned bundled library, not an audit of Noita executable hashing or every authoring tool. The source was read but not executed or copied into the repository."
+    },
+    "other_sources": [
+      "https://raw.githubusercontent.com/mvelzel/eye-vibe/main/docs/working-set/current-state.md",
+      "https://raw.githubusercontent.com/mvelzel/eye-vibe/main/docs/working-set/next-actions.md",
+      "https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/research-log.md",
+      "https://www.youtube.com/watch?v=RI9DDwTVcBI"
+    ],
+    "limits": "The mutable current-state/next-actions documents report an unsolved investigation and many retrospective facts; none is adopted here as a fresh holdout. The supplied YouTube page still returned no transcript. No independently selected Eye operation was recovered.",
+    "research_source_head_verified": "0ba8ca9ed4660d74f68abafa3e4743935222e885",
+    "head_verification_command": "gh api repos/mvelzel/eye-vibe/commits/main --jq .sha"
+  }
+}
