@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-08T06:22:26.766305+00:00",
+  "allowed_inputs_and_sources_sha256": {
+    "results/insertion_unknown_palette_order_v1/run.py": "5e37c508bbd0134e2b346cf500b5de0791b1efada4e53ffea256dac2180fc615",
+    "results/insertion_unknown_palette_order_v1/search.cpp": "6edcdefa4f2184c3a7986d947c1cc1a2e5b801228c56d954f525cc32f3d5b883",
+    "results/insertion_fullcoverage_side_v1/CONTROLS.json": "2d985eb735e30b7678a5cb326496e43ccc68ddc44e988f917435bd31081bde58",
+    "results/insertion_fullcoverage_side_v1/SELECTIONS.json": "3e1bf58fe3e737d208f6809171af49ae61989e4f1973b657054a87a152131a79",
+    "results/insertion_support_search_v3/search.cpp": "7256d0a51febe90bd8f07ff5a402e9e93c49f61c035cdfc49d675970cda2b7cb",
+    "results/insertion_support_search_v3/run.py": "6d5bd626c921999d49710290a706aaf863bf91af487243ef56def7dacd7abe21",
+    "results/fixed_insertion_exact_v2/solver.py": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86"
+  },
+  "menu": {
+    "case_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "N": 83,
+    "k": 41,
+    "m": [
+      20,
+      20,
+      26,
+      26,
+      30,
+      30
+    ],
+    "seeds": [
+      2026100930,
+      2026100931,
+      2026100932,
+      2026100933,
+      2026100934,
+      2026100935
+    ],
+    "restarts": 8,
+    "proposals_per_restart": 100000,
+    "temperature": "6*(1/120)^(step/99999)",
+    "move": "uniform random adjacent swap within a single supplied-side label order",
+    "objective": "event_count - sum of m largest rank-bin frequencies + 0.01 * occupied rank bins"
+  },
+  "scope": "Fresh synthetic-only method development on six reused positive controls. The supplied side-bit selections are fixed inputs; no planted deck, rank key, or plaintext is passed to the search executable. Inputs are not blinded and calibrations are reused. Failure or capped/nonmatch output is UNKNOWN, never exclusion. No actual, corpus, scratch, ninth, or private input."
+}

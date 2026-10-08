@@ -1,0 +1,19 @@
+{
+  "title": "Known-palette first-occurrence subset-order DFS",
+  "scope": "Six saved positive synthetic controls only; no actual ciphertext or plaintext.",
+  "N": 83,
+  "k": 41,
+  "control_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "solver_inputs": "For each control, ciphers, true post-first side partition, and full planted rank palette P are explicitly provided. The initial within-side order is withheld from the solver.",
+  "search": "Build left outer-to-inner and right outer-to-inner prefixes. At each first-occurrence event, U is the same-side label set not yet emitted before c, including c. Require q=|placed prefix intersect U| in P (left) or 82-P (right). Bound unplaced c by maximum feasible allowed q<=|U|-1.",
+  "cap": "200000 visited nodes per side; cap gives UNKNOWN. EXCLUDED only after exhaustive search. MATCH requires full literal replay of every t>=1 ciphertext event for all eight reset bodies.",
+  "truth handling": "The planted post-first side partition and complete planted rank palette are known calibration inputs; the planted initial order is withheld and is not required to match.",
+  "tiny_validation": "Run solver.py tiny_validate before full-size cases."
+}

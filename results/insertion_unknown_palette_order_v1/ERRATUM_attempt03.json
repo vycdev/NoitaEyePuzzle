@@ -1,0 +1,8 @@
+﻿{
+  "status": "ERRATUM",
+  "attempt": "attempt03",
+  "reason": "The C++ objective histogram contained only first-occurrence events. Repeated postfirst outputs were excluded from the optimized rank histogram, although they are fixed by the supplied side bits.",
+  "impact": "Attempt03 objective values, supports, and search conclusions do not measure the requested full postfirst objective. Preserve all attempt03 files as historical diagnostics; disregard them as evidence about the corrected objective.",
+  "correction": "attempt04 will initialize all 83 histogram bins with repeated-event counts derived from solver.exprs and supplied selected side bits, then optimize first-event ranks on top of those counts. Independent sorted top-m scoring is checked on every generated preflight move before any full-size case run.",
+  "scope": "Synthetic reused controls only; no actual, corpus, scratch, ninth, or private input."
+}

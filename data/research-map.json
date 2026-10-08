@@ -49,6 +49,14 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "A global cross-body coordinate screen verifies a necessary bound of at least 53 for all 914 widths B=1..914, excluding injective codebooks through size 52 under fixed body order, forward phase zero and six per-body axes. The registered cap was 30; no codebook of size 53+ was constructed, and noninjective mappings remain open. This does not use a full shared eight-axis witness. First eight reused, markers omitted, no ninth or plaintext. Other orders/phases/directions and B>914 remain open; the earlier body-truncated 64 bound does not apply."
+    },
+    {
+      "date": "2026-10-08",
+      "summary": "Insertion controls remain calibration only: unknown-k recovered repeated-event ranks in 3/6, supplied palette/sides gave 2/6 complete witnesses, and corrected unknown-palette annealing missed all six. Four unknown-order searches capped and two selected sides were invalid, not global exclusions. Actual forward k=41 search remains UNKNOWN at m=20/26/30; no Eye plaintext or all-nine decoder."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "The forward k=41 fixed-insertion side search returned UNKNOWN at m=20/26/30 (supports 62/60/58; 138/88/72 rows uncovered), with no model exclusion or plaintext. Stronger calibration now shows an exact joint side bound beats exact graph coloring in 10/64 tiny controls, but the larger joint search remains capped. First-eight data reused; next work needs a stronger calibrated search or first-occurrence constraint, not a repeated cap."
     },
     {
@@ -414,6 +422,98 @@
       "description": "Were coordinates or positions rearranged?",
       "branch": "Choose a property",
       "entryCondition": "the proposed mechanism rearranges positions or splits and recombines coordinates."
+    },
+    {
+      "id": "global-crossbody-coordinate-blocks",
+      "parent": "coordinates",
+      "kind": "method",
+      "status": "open",
+      "title": "Do coordinate blocks continue across body boundaries?",
+      "description": "A globally continuous coordinate stream can create blocks from digits belonging to different messages.",
+      "entryCondition": "The eight canonical body digit streams are concatenated in a fixed order before one global forward block sequence is applied; blocks may cross body boundaries.",
+      "rule": "For each body, apply one of the six permutations of its three input digit slots. Concatenate the eight transformed streams in the frozen order, then group globally from phase zero into width-B blocks. Ignore only the final incomplete global block. A shared codebook bound must account for all complete outputs, including cross-boundary blocks.",
+      "observed": "A verified two-body counterexample gives independently truncated output [1,5] but global output [6,0]. Therefore the existing leading-short-block per-body bound (including 64) cannot exclude this genuinely cross-boundary model.",
+      "limits": "This branch fixes body order, forward direction, phase zero, and one of six axes per body. Widths greater than 914 have no complete global block and are unconstrained. Other orders, phases, directions, marker rules, and transforms remain open; no marker or ninth body was read and no plaintext was recovered.",
+      "next": "The registered global-block menu and its controls are complete. Keep other coordinate variants open; any follow-up needs an explicit change to framing or model assumptions and a prediction not already settled by the necessary bound.",
+      "related": [
+        {
+          "id": "leading-short-block-framing",
+          "label": "Body-truncated leading-block model; its 64 bound does not transfer"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "results/representation_provenance_audit_v1/attempt_03/REPORT.md",
+          "label": "Boundary counterexample and correction to the truncated-block implication"
+        },
+        {
+          "path": "results/order_and_boundary_checkpoint_v1/VERIFICATION.json",
+          "label": "Verified [6,0] global versus [1,5] per-body counterexample"
+        }
+      ]
+    },
+    {
+      "id": "global-crossbody-axis-control-calibration",
+      "parent": "global-crossbody-coordinate-blocks",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Check global blocks and axis bounds on controls",
+      "description": "Verify cross-boundary decoding and grouped axis minimization on synthetic controls.",
+      "entryCondition": "A finite global-block screen needs controls for block boundaries, body axes, and positive outputs before applying its bound.",
+      "rule": "Compare the global decoder with an independent verifier across the declared width cases and joint axis assignments. Include full-size positive controls; these validate transformation and bound code only.",
+      "observed": "Independent controls pass 45 width cases and 7,020 joint axis assignments, with five full-size positives. The boundary counterexample confirms that a block crossing two bodies can differ from separately truncated body outputs.",
+      "limits": "Synthetic transform and bound controls only. They do not identify axes, codebook, key, language, or plaintext for the messages.",
+      "next": "Read the scoped screen child for the finite result; do not treat a calibration pass as an actual-data solution.",
+      "evidence": [
+        {
+          "path": "results/order_and_boundary_checkpoint_v1/GLOBAL_CONTROL_VERIFICATION.json",
+          "label": "45 width cases, 7,020 joint axis assignments and five full-size positives"
+        },
+        {
+          "path": "results/order_and_boundary_checkpoint_v1/VERIFICATION.json",
+          "label": "Global/per-body boundary counterexample and complete-control replay"
+        }
+      ]
+    },
+    {
+      "id": "global-crossbody-small-codebook-screen",
+      "parent": "global-crossbody-coordinate-blocks",
+      "kind": "test",
+      "status": "excluded",
+      "title": "Global cross-body blocks need at least 53 codewords",
+      "description": "A finite necessary-bound screen of every global block width for the fixed first-eight framing.",
+      "entryCondition": "Use the frozen order east1, west1, east2, west2, east3, west3, east4, west4; each body has one of six digit-slot permutations; decode forward from phase zero with shared injective codebook size at most 30.",
+      "rule": "For every width B=1..914, form complete global blocks across body boundaries and ignore the final incomplete block. Group outputs by the one-to-three body-axis variables they use. For each group enumerate every assignment of its axes (at most 6^3) and take its minimum support; the maximum group minimum is a necessary lower bound for any shared eight-body axis choice, not a full eight-axis witness.",
+      "observed": "All 914 widths have independently verified certificates; the minimum, across widths, of the maximum group-minimum bound is 53, above the declared codebook cap 30. The verifier checked 150,744 group-axis assignments and found no unknown width.",
+      "limits": "For the first eight bodies, the minimum necessary bound of 53 rules out injective codebooks of sizes 1..52 under the fixed-order, forward, phase-zero, per-body-axis global-block model. The registered screen used cap 30; no codebook of size 53 or more was constructed, and general noninjective plaintext mappings remain open. Group minima enumerate each group separately and do not supply a single shared eight-body axis assignment. The first eight were extensively reused; markers were omitted; no ninth body was read. Other order, phase, direction, and B>914 remain open. The original checker source was overwritten and unrecoverable; this claim relies on the separately pinned cli_audit_revision_v2 and its recorded verification.",
+      "next": "Keep the broader coordinates route open. A changed boundary, order, phase, direction, axis rule, or codebook mapping needs an explicit new prediction; this completed width screen and its controls need no rerun.",
+      "evidence": [
+        {
+          "path": "results/global_block_eye_screen_v1/STARTED.json",
+          "label": "Frozen first-eight model and 914-width menu"
+        },
+        {
+          "path": "results/global_block_eye_screen_v1/RESULT.json",
+          "label": "914 scoped exclusions; minimum reported bound 53"
+        },
+        {
+          "path": "results/global_block_eye_screen_v1/VERIFICATION.json",
+          "label": "Independent certificate replay: 150,744 group-axis assignments"
+        },
+        {
+          "path": "results/global_block_factor_gate_v1/SOURCE_RECOVERY_NOTE.md",
+          "label": "Disclosure that the original checker source is unrecoverable"
+        },
+        {
+          "path": "results/global_block_factor_gate_v1/cli_audit_revision_v2/RUN_SUMMARY.json",
+          "label": "Separately pinned accepted checker revision"
+        },
+        {
+          "path": "results/representation_provenance_audit_v1/attempt_03/REPORT.md",
+          "label": "Why the earlier body-truncated 64 bound does not apply here"
+        }
+      ],
+      "revisitWhen": "The body order, phase, direction, marker/axis rule, or codebook cap changes under a separately specified model, B>914 gains a complete-block premise, or an independent certificate/input audit finds an error."
     },
     {
       "id": "stateful",
@@ -3886,7 +3986,7 @@
       "entryCondition": "A body can start with q tokens serialized as three q-digit rows before full B-token blocks.",
       "rule": "Per body, permute input-trigram digit slots, optionally reverse the complete digit stream once, then deinterleave blocks. Choose B=1..n and q=0..B-1: q=0 starts aligned, q>0 creates an initial q-token block, then B-token blocks and an actual-width tail.",
       "observed": "Corrected candidate controls compare 1,056 full vectors with a scalar oracle. Independent scanner controls add 18,480 inverse round trips, 84 full-domain cases and a 180-record menu comparison. The actual 639,132-setting screen is now complete and independently matched; its separate child records the 64-triple necessary bound. No codebook or plaintext was recovered.",
-      "limits": "This is a leading short block, not a cut through an already serialized block. It does not allow arbitrary later block widths or within-body slot changes. Old plant/null support minima from attempt05 must not be cited. Transformation controls do not validate language recovery or establish Eye support bounds.",
+      "limits": "This is a leading short block, not a cut through an already serialized block. It does not allow arbitrary later block widths or within-body slot changes. Old plant/null support minima from attempt05 must not be cited. Transformation controls do not validate language recovery or establish Eye support bounds. This per-body truncated-block bound does not apply to global blocks crossing body boundaries; see the separate global-concatenation branch.",
       "next": "Do not repeat this completed menu. A new screen needs a different framing or codebook premise and a prediction beyond codebook support; any surviving support must still be followed by a constructed key and complete-message validation.",
       "evidence": [
         {
@@ -3910,6 +4010,10 @@
         {
           "id": "arbitrary-transposition",
           "label": "Other specified framings remain open"
+        },
+        {
+          "id": "global-crossbody-coordinate-blocks",
+          "label": "Global blocks may cross body boundaries; separate framing and bound"
         }
       ]
     },
@@ -4051,7 +4155,7 @@
       "entryCondition": "A body begins with a short coordinate block, then repeats one fixed block width under the registered digit order, direction and reset menu.",
       "rule": "Under the registered per-body digit-order, direction, width and leading-offset menu, one shared injective codebook has at most 30 triples.",
       "observed": "All 639,132 settings completed. Independent implementations agree on each setting and every full decoded-vector stream. Per-body minimum supports are 54, 56, 61, 53, 64, 62, 59 and 61, so any shared injective codebook under this model needs at least 64 triples. This is a necessary bound, not a constructed codebook.",
-      "limits": "The registered target was K<=30; the complete support minima also give the necessary bound K>=64. A shared 64-word codebook is not constructed. The first eight bodies are reused, initial markers are omitted, and the ninth remains untested here. Other framings, a full key and plaintext are not established.",
+      "limits": "The registered target was K<=30; the complete support minima also give the necessary bound K>=64. A shared 64-word codebook is not constructed. The first eight bodies are reused, initial markers are omitted, and the ninth remains untested here. Other framings, a full key and plaintext are not established. Its 64-triple lower bound is scoped to body-truncated blocks and does not exclude the global cross-boundary model.",
       "next": "Keep the registered K<=30 menu closed. A different framing or codebook premise needs its own complete-vector test; any surviving support still requires a constructed key and complete-message validation.",
       "revisitWhen": "A different framing or codebook premise is specified with a distinguishing prediction beyond the registered K<=30 menu.",
       "evidence": [
@@ -4066,6 +4170,12 @@
         {
           "path": "results/recency_framing_checkpoint_v1/REVIEW_RESULT.json",
           "label": "Root verification of every record digest and current frozen source"
+        }
+      ],
+      "related": [
+        {
+          "id": "global-crossbody-coordinate-blocks",
+          "label": "Different global cross-boundary model"
         }
       ]
     },
@@ -5841,6 +5951,45 @@
         {
           "path": "results/joint_constraints_checkpoint_v1/VERIFICATION.json",
           "label": "Root scalar replay of color certificates and generated rank selections"
+        }
+      ]
+    },
+    {
+      "id": "fixed-insertion-first-order-calibration",
+      "parent": "fixed-insertion-side-bits",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Side fits still need palette and first-occurrence witnesses",
+      "description": "Separate repeated-event rank fits from full encoder witnesses and from unknown-palette search outcomes.",
+      "entryCondition": "A side-bit or rank-palette relaxation is proposed as evidence for a fixed-insertion decoder; calibration must test planted ranks, palette coverage, and first-occurrence order separately.",
+      "rule": "A full witness must use one coherent side assignment and palette, identify first-occurrence ranks, and literally replay every emitted event. A support fit, selected-side failure, capped search, or incomplete event-rank match is not a global model exclusion.",
+      "observed": "On the six unknown-k controls, exact repeated-event rank recovery occurred in 3/6. One 26-symbol case fit 20 rank bins but matched 0/406 planted repeated-event ranks. With palette and sides supplied, order validation produced full witnesses in 2/6 controls, replaying 1,828 emits; their post-first rank agreements were 906/906 and 898/906. The unknown-palette order DFS capped in 4/6 cases and marked 2 selected sides invalid for their supplied inventory; neither result excludes the model. A corrected anneal scoring all 906 post-first events failed to fit all six cases, with supports 66, 67, 70, 66, 79 and 75. Root independently replayed all six anneal objectives across 5,436 literal events and checked all six mandatory-rank sets; four remain capped and two selected sides are invalid for their inventory. The earlier attempt03 omitted repeated-event counts and is superseded by the linked erratum.",
+      "limits": "These are generated or reused-control calibrations, not blind validation or actual-data exclusions. Supplied palettes/sides in the two full witnesses are not recovered keys. Capped and invalid-selected-side outcomes are not proofs that all side assignments fail.",
+      "next": "Keep fixed insertion open. Require a calibrated null/positive search and a complete first-occurrence/full-encoder witness before interpreting a rank fit; do not reuse the omitted-repeat objective.",
+      "evidence": [
+        {
+          "path": "results/insertion_unknown_depth_review_v1/attempt_07/RESULT.json",
+          "label": "Six-control unknown-k recovery and the 26-symbol control's 20-bin false fit"
+        },
+        {
+          "path": "results/order_and_boundary_checkpoint_v1/VERIFICATION.json",
+          "label": "Two supplied-palette/side full witnesses and 1,828 literal emits"
+        },
+        {
+          "path": "results/insertion_first_order_v1/attempt_03/RESULT.json",
+          "label": "Four capped unknown-palette DFS cases and two invalid selected sides"
+        },
+        {
+          "path": "results/insertion_unknown_palette_order_v1/attempt07/RESULT.json",
+          "label": "Corrected full-906-event anneal; all six supports exceed m"
+        },
+        {
+          "path": "results/order_and_boundary_checkpoint_v1/PALETTE_VERIFICATION.json",
+          "label": "Root replay of six anneal objectives, 5,436 events and six mandatory-rank sets"
+        },
+        {
+          "path": "results/insertion_unknown_palette_order_v1/ERRATUM_attempt03.json",
+          "label": "Correction: attempt03 omitted repeated events from its objective"
         }
       ]
     },

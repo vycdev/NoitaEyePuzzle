@@ -1,0 +1,65 @@
+{
+  "utc": "2026-10-08T06:06:21.362209+00:00",
+  "source_pins": {
+    "run.py": "583178ad1abddc09c9c422b9ce14cae36c21e90f43ff77023dcf35394f8bdbb8",
+    "search.cpp": "84c28d697b0fbeba87eaf5c717718ecb03b5b45b3a4dea922fcbf383d9f2fd67",
+    "solver.py": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86"
+  },
+  "compiler": "C:/Program Files/LLVM/bin/clang++.exe",
+  "menu": {
+    "N": 83,
+    "planted_k": [
+      0,
+      20,
+      41,
+      41,
+      62,
+      82
+    ],
+    "inventories": [
+      20,
+      26,
+      30,
+      20,
+      26,
+      30
+    ],
+    "plant_seeds": [
+      2026100900,
+      2026100901,
+      2026100902,
+      2026100903,
+      2026100904,
+      2026100905
+    ],
+    "optimizer_seeds": [
+      2026100910,
+      2026100911,
+      2026100912,
+      2026100913,
+      2026100914,
+      2026100915
+    ],
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123",
+    "deck": "shuffle 0..82 with seeded RNG",
+    "ranklist": "[0,82]+sample(1..81,m-2), then shuffle; zip alphabet prefix",
+    "bodies": "8 independent A+uniform alphabet-prefix bodies; reset common deck for each",
+    "optimizer": "8 restarts x 100000 proposals; fair iid bit initialization; proposal 1/2 single flip, otherwise swap opposite bits when both exist and else flip; T=6*(1/120)^(step/99999)",
+    "objective": "events outside top m occupied ranks + 0.01*occupied ranks",
+    "input": "only N, m, event count, coefficient rows; no k/deck/plaintext"
+  },
+  "affine_literal_selfcheck": {
+    "events_checked": 2,
+    "result": "PASS"
+  }
+}

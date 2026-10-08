@@ -1,0 +1,170 @@
+{
+  "scope": "synthetic only",
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "B_menu": [
+    1,
+    914
+  ],
+  "menu_rule": "all integer B in 1..914; focused menu 17,101,200,457,914 included",
+  "cap": 30,
+  "source_sha256": "d99205664811b47c49fdf3de4f15bb0172c50a395613b68b854437427a21b5d9",
+  "input_sha256": "8da63e2b5fe8be3cc6c77747bf96f2bedafbbe9bd5c8833b3c349c2052ae8871",
+  "checker_sha256": "336f0a1e5519234fe801ae4c8da9a6d7100b6825b31d3cb6b9fd568cf6c5d8c4",
+  "controls": [
+    {
+      "name": "two_body_crossing_partial",
+      "results": [
+        {
+          "B": 2,
+          "group_bound": 2,
+          "exact_global_min": 3,
+          "group_count": 2,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        },
+        {
+          "B": 3,
+          "group_bound": 3,
+          "exact_global_min": 3,
+          "group_count": 1,
+          "complete_output_triples": 3,
+          "tail_digits_ignored": 6,
+          "bound_le_exact": true
+        },
+        {
+          "B": 4,
+          "group_bound": 4,
+          "exact_global_min": 4,
+          "group_count": 1,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        }
+      ]
+    },
+    {
+      "name": "three_body_crossing_partial",
+      "results": [
+        {
+          "B": 2,
+          "group_bound": 2,
+          "exact_global_min": 3,
+          "group_count": 2,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        },
+        {
+          "B": 3,
+          "group_bound": 2,
+          "exact_global_min": 2,
+          "group_count": 1,
+          "complete_output_triples": 3,
+          "tail_digits_ignored": 6,
+          "bound_le_exact": true
+        },
+        {
+          "B": 4,
+          "group_bound": 2,
+          "exact_global_min": 4,
+          "group_count": 3,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        }
+      ]
+    }
+  ],
+  "fullsize_rows": 914,
+  "fullsize_excluded_count": 906,
+  "fullsize_unknown_count": 8,
+  "positive_gate_checks": [
+    {
+      "B": 17,
+      "cap": 20,
+      "bound": 20,
+      "decision": "UNKNOWN_NOT_EXCLUDED",
+      "body_input_sha256": "e2e6a18bde067f74499c0a26024595dc4c4682016b25b17e788896c59f000b01",
+      "roundtrip": "PASS",
+      "recovered_triples": 901
+    },
+    {
+      "B": 101,
+      "cap": 26,
+      "bound": 26,
+      "decision": "UNKNOWN_NOT_EXCLUDED",
+      "body_input_sha256": "14e613786ac26791b3886a6b312d9d6f115a7485aa02721df5f43228791fdcdb",
+      "roundtrip": "PASS",
+      "recovered_triples": 909
+    },
+    {
+      "B": 200,
+      "cap": 30,
+      "bound": 19,
+      "decision": "UNKNOWN_NOT_EXCLUDED",
+      "body_input_sha256": "7938c5d33a81fb43919ec6e7455bff8613d80fac27764f9e94241a07aa47ac90",
+      "roundtrip": "PASS",
+      "recovered_triples": 800
+    },
+    {
+      "B": 457,
+      "cap": 30,
+      "bound": 15,
+      "decision": "UNKNOWN_NOT_EXCLUDED",
+      "body_input_sha256": "b2d2228b88cd05164e7ee34842e72a42a94b7422f524485e0f238c4c5b07f1fa",
+      "roundtrip": "PASS",
+      "recovered_triples": 914
+    },
+    {
+      "B": 914,
+      "cap": 30,
+      "bound": 15,
+      "decision": "UNKNOWN_NOT_EXCLUDED",
+      "body_input_sha256": "461b8a36a9e623d3e5081e77e8ca03b2a8bee683c5249413a6c1154e376cb011",
+      "roundtrip": "PASS",
+      "recovered_triples": 914
+    }
+  ],
+  "positives": [
+    {
+      "B": 17,
+      "alphabet_cap": 20,
+      "recovered_triples": 901,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 101,
+      "alphabet_cap": 26,
+      "recovered_triples": 909,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 200,
+      "alphabet_cap": 30,
+      "recovered_triples": 800,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 457,
+      "alphabet_cap": 30,
+      "recovered_triples": 914,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 914,
+      "alphabet_cap": 30,
+      "recovered_triples": 914,
+      "roundtrip": "PASS"
+    }
+  ]
+}

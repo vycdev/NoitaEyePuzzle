@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-08T06:28:19.961419+00:00",
+  "pins": {
+    "results/insertion_unknown_palette_order_v1/attempt06/run.py": "51ed2d04a4c5b8a11ad7ec2906fb98b0d9bbaaa93daaf46c3557d9cd399babae",
+    "results/insertion_unknown_palette_order_v1/attempt06/search.cpp": "ff4fabcf1cb2e7f0becb35df2048db62a61188e8505d018489f6234c653b5755",
+    "results/insertion_fullcoverage_side_v1/CONTROLS.json": "2d985eb735e30b7678a5cb326496e43ccc68ddc44e988f917435bd31081bde58",
+    "results/insertion_fullcoverage_side_v1/SELECTIONS.json": "3e1bf58fe3e737d208f6809171af49ae61989e4f1973b657054a87a152131a79",
+    "results/insertion_support_search_v3/search.cpp": "7256d0a51febe90bd8f07ff5a402e9e93c49f61c035cdfc49d675970cda2b7cb",
+    "results/insertion_support_search_v3/run.py": "6d5bd626c921999d49710290a706aaf863bf91af487243ef56def7dacd7abe21",
+    "results/fixed_insertion_exact_v2/solver.py": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86"
+  },
+  "menu": {
+    "case_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "N": 83,
+    "k": 41,
+    "m": [
+      20,
+      20,
+      26,
+      26,
+      30,
+      30
+    ],
+    "seeds": [
+      2026100930,
+      2026100931,
+      2026100932,
+      2026100933,
+      2026100934,
+      2026100935
+    ],
+    "restarts": 8,
+    "proposals_per_restart": 100000,
+    "temperature": "6*(1/120)^(step/99999)",
+    "move": "uniform random adjacent swap within one supplied side order",
+    "objective": "all postfirst events: total - top-m rank-bin counts + 0.01 occupied bins; fixed repeated-event counts initialized from selected sidebits and solver.exprs; variable first-occurrence events updated by local adjacent swap"
+  },
+  "scope": "Fresh corrected synthetic-only attempt. Reused positive controls and side selections are calibrations, not blinded. Only ciphers,m,selected sidebits enter search; no truth deck/key/plaintext input. Failure is UNKNOWN; not exclusion or language decode."
+}

@@ -1,0 +1,79 @@
+{
+  "utc": "2026-10-08T06:33:10.069148+00:00",
+  "pins": {
+    "results/global_block_eye_screen_v1/run.py": "f3be168de59d6c38b0b10276d6185b9bf7573bcf4228fc31b00f54bf1d8f6b65",
+    "results/global_block_factor_gate_v1/cli_audit_revision_v2/global_block_factor_gate.cpp": "d99205664811b47c49fdf3de4f15bb0172c50a395613b68b854437427a21b5d9",
+    "results/global_block_factor_gate_v1/cli_audit_revision_v2/global_block_factor_gate.exe": "336f0a1e5519234fe801ae4c8da9a6d7100b6825b31d3cb6b9fd568cf6c5d8c4",
+    "results/global_block_factor_gate_v1/cli_audit_revision_v2/build_and_validate.py": "5dae11d3c50ac82271d74236103bd927bf725ea1c2c100bdc95b11be48056369",
+    "results/global_block_factor_gate_v1/cli_audit_revision_v2/RUN_SUMMARY.json": "980e8b0b530da47a2928b5e8bff192fe63f593bd0104d534b011f6e903077305",
+    "results/order_and_boundary_checkpoint_v1/verify_global_controls.py": "794d7aa91dd1b690f54ffbdcc512e7e963785bcbc1afe86e9f9bb76d4d368589",
+    "results/order_and_boundary_checkpoint_v1/GLOBAL_CONTROL_VERIFICATION.json": "4f241e9557dbfb3c57fd6d9c65b10b19ae66e843f97f2acc40a62107abd55fed"
+  },
+  "engine": "results/global_block_factor_gate_v1/cli_audit_revision_v2",
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "model": "Concatenate the eight bodies in their frozen order, each with one independent fixed input digit-slot permutation. Decode complete global coordinate blocks across body boundaries.",
+  "menu": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "body_axis_choices": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "B": "every integer 1..914 inclusive",
+    "initial_phase": 0,
+    "direction": "forward",
+    "shared_output_codebook_cap": 30,
+    "process_time_cap_seconds": 300
+  },
+  "bound": "Group decoded triples by the set of 1..3 body-axis variables used; for each group enumerate every axis combination. Maximum group minimum support is a necessary lower bound only.",
+  "trailing_policy": "Ignore the final incomplete GLOBAL block. This is a prefix test and does not assume the ninth body is absent or truncate blocks at body boundaries.",
+  "decision": "A verified group minimum >30 excludes that B only in this declared model. A bound <=30 is UNKNOWN, not a compatible complete axis/key witness. Errors/time caps are UNKNOWN.",
+  "limits": "First eight extensively reused; markers omitted; fixed body order/phase/direction. B>914 has no complete block in this prefix and is unconstrained. No claim about arbitrary ordering, other phases, directions, larger/noninjective codebooks, or language."
+}

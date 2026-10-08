@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "build_check": {
+    "command": "python scripts/build_research_map.py --check",
+    "nodes": 194,
+    "routes": 7,
+    "scoped_exclusions": 58
+  },
+  "node_tests": {
+    "command": "node tests/test_research_map.cjs",
+    "passed": 10,
+    "failed": 0
+  },
+  "global_screen_current_source_control_binary_pins": "PASS",
+  "source_sha256": {
+    "README.md": "f1182c2b440ae1259a504b90beace9b63342877dfbd08cfcfac8d7645bd54f17",
+    "data/research-map.json": "51ce36e8802c8534cf5e3629f4896dc772989bbb2094ce18cb85af2b3421c9ba",
+    "research-map.html": "1c28ac5fd80c49ffcb0d5a6fd73f322d62c19271f5fb96769b430517bb409b58",
+    "web/research-map.template.html": "b181fcaff3931b55701b41272cca8cd4413a9308328e7f15858490e77730eda8",
+    "web/research-map.css": "05f1473ed41256f369beca7cb2b5bed7e33f1297d3774e8fbfcfda2c088aab00",
+    "web/research-map.js": "fe581811f1c4b3d68a46f6188b8a9b3453fd95dff3e2753785075254ff95d1f1",
+    "scripts/build_research_map.py": "0b7a78807bce289980cad6b3b5839a6fd2180ef4dbfd08e53f0caff25356cbd9",
+    "tests/test_research_map.cjs": "3a8114961c8fbbe00479cf21f56bdd435cc685e04446451b17bcdf26dcb19cfb"
+  },
+  "visual_gui_inspection": false,
+  "goal_status": "ACTIVE_UNSOLVED"
+}

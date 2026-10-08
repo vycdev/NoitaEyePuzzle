@@ -1,0 +1,10 @@
+{
+  "title": "Joint anonymous palette and first-order DFS",
+  "scope": "Six saved synthetic positive controls; selected sidebits are solver inputs, planted deck and key withheld.",
+  "inputs": "Cipher bodies, inventory m, and sidebit vector from saved SELECTIONS. No plaintext, planted key, planted deck, true sidebits, or planted rank palette is passed to the solver.",
+  "repeat_gate": "Derive repeated-event rank set R by literal replay under selected sidebits and two arbitrary within-side orders; verify order invariance. If all 83 cipher labels are observed and 0<k<82, force endpoints 0 and 82 into R. If |R|>m, report INVALID_SELECTED_SIDE_FOR_INVENTORY for that side selection only.",
+  "search": "Expand a common rank palette from R while constructing left/right outer-to-inner order prefixes. For first-occurrence c, U is the set of same-side labels not yet emitted before c, including c; q=popcount(placed?U), rank q on left and 82-q on right. Add each such observed rank; prune only when palette support exceeds m. Most constrained/fewest-new-ranks deterministic branch order; memoize failed prefix/palette states.",
+  "cap": "200000 total DFS nodes per case. UNKNOWN on cap; EXCLUDED only after exhaustive search. MATCH requires complete literal replay of every event for all reset bodies with used-rank support <=m.",
+  "witness": "Anonymous rank palette, post-first deck, invert-pivot initial-deck witness using any rank in palette, and full rank traces. No symbol-to-rank or language-key recovery claim.",
+  "all_cases": "All six saved controls run with no resampling. Tiny palette-union brute oracle runs before full-size search."
+}

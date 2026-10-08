@@ -1,0 +1,123 @@
+{
+  "scope": "synthetic only",
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "B_menu": [
+    1,
+    914
+  ],
+  "menu_rule": "all integer B in 1..914; focused menu 17,101,200,457,914 included",
+  "cap": 30,
+  "source_sha256": "78158a0fa8e133707fb2e54aa43938b96c32d9d38bfe93377cb277ed72f8d3d2",
+  "input_sha256": "8da63e2b5fe8be3cc6c77747bf96f2bedafbbe9bd5c8833b3c349c2052ae8871",
+  "checker_sha256": "005cf599baa07d1a4542ece10224f93946dbabac526ab9bd09360b08226954dd",
+  "controls": [
+    {
+      "name": "two_body_crossing_partial",
+      "results": [
+        {
+          "B": 2,
+          "group_bound": 2,
+          "exact_global_min": 3,
+          "group_count": 2,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        },
+        {
+          "B": 3,
+          "group_bound": 3,
+          "exact_global_min": 3,
+          "group_count": 1,
+          "complete_output_triples": 3,
+          "tail_digits_ignored": 6,
+          "bound_le_exact": true
+        },
+        {
+          "B": 4,
+          "group_bound": 4,
+          "exact_global_min": 4,
+          "group_count": 1,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        }
+      ]
+    },
+    {
+      "name": "three_body_crossing_partial",
+      "results": [
+        {
+          "B": 2,
+          "group_bound": 2,
+          "exact_global_min": 3,
+          "group_count": 2,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        },
+        {
+          "B": 3,
+          "group_bound": 2,
+          "exact_global_min": 2,
+          "group_count": 1,
+          "complete_output_triples": 3,
+          "tail_digits_ignored": 6,
+          "bound_le_exact": true
+        },
+        {
+          "B": 4,
+          "group_bound": 2,
+          "exact_global_min": 4,
+          "group_count": 3,
+          "complete_output_triples": 4,
+          "tail_digits_ignored": 3,
+          "bound_le_exact": true
+        }
+      ]
+    }
+  ],
+  "fullsize_rows": 914,
+  "fullsize_excluded_count": 906,
+  "fullsize_unknown_count": 8,
+  "positives": [
+    {
+      "B": 17,
+      "alphabet_cap": 20,
+      "recovered_triples": 901,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 101,
+      "alphabet_cap": 26,
+      "recovered_triples": 909,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 200,
+      "alphabet_cap": 30,
+      "recovered_triples": 800,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 457,
+      "alphabet_cap": 30,
+      "recovered_triples": 914,
+      "roundtrip": "PASS"
+    },
+    {
+      "B": 914,
+      "alphabet_cap": 30,
+      "recovered_triples": 914,
+      "roundtrip": "PASS"
+    }
+  ]
+}

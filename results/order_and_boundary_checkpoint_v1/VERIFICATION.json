@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "index": 0,
+      "status": "MATCH",
+      "complete_encoder_events": 914,
+      "postfirst_rank_agreement_with_planted": 906,
+      "postfirst_event_count": 906,
+      "rank_inventory": 20,
+      "supplied_palette_size": 20,
+      "first_rank_chosen_for_witness": 0,
+      "first_rank_identified_from_ciphertext": false
+    },
+    {
+      "index": 1,
+      "status": "UNKNOWN"
+    },
+    {
+      "index": 2,
+      "status": "MATCH",
+      "complete_encoder_events": 914,
+      "postfirst_rank_agreement_with_planted": 898,
+      "postfirst_event_count": 906,
+      "rank_inventory": 26,
+      "supplied_palette_size": 26,
+      "first_rank_chosen_for_witness": 0,
+      "first_rank_identified_from_ciphertext": false
+    },
+    {
+      "index": 3,
+      "status": "UNKNOWN"
+    },
+    {
+      "index": 4,
+      "status": "UNKNOWN"
+    },
+    {
+      "index": 5,
+      "status": "UNKNOWN"
+    }
+  ],
+  "matches": 2,
+  "complete_encoder_events": 1828,
+  "boundary_counterexample": {
+    "global": [
+      6,
+      0
+    ],
+    "per_body": [
+      1,
+      5
+    ]
+  },
+  "limits": [
+    "Planted palette and sides are explicit solver inputs.",
+    "No actual data, plaintext recovery, or independent initial-rank identification.",
+    "Caps are not exclusions. The boundary counterexample invalidates a containment argument, not a cipher family."
+  ]
+}

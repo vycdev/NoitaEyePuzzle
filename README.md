@@ -28,7 +28,46 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [forward fixed-insertion side search](results/insertion_side_eye_exploration_v1/RESULT.json)
+The latest [global cross-body coordinate screen](results/global_block_eye_screen_v1/RESULT.json)
+verifies a necessary bound of at least 53 for every global block width B=1..914,
+excluding all those widths under the fixed body order, forward direction, phase
+zero, one of six digit-slot axes per body, and an injective codebook cap of 30.
+The certificate checks 150,744 group-axis assignments, but each group
+uses at most three body axes; these are not full shared eight-body axis
+witnesses. The first eight messages were reused, markers were omitted, no ninth
+body was read, and no plaintext was recovered. Other body orders, phases,
+directions, and widths above 914 remain open; widths above 914 have no complete
+global block in this prefix. The registered screen used cap 30; its stronger
+necessary bound also rules out injective codebooks of sizes 31 through 52 under
+the same framing. No codebook of size 53 or more was constructed, and general
+noninjective plaintext mappings remain open.
+
+This result uses blocks across body boundaries. A verified tiny example gives
+different outputs for per-body truncation (`[1,5]`) and global concatenation
+(`[6,0]`), so the earlier leading-short-block per-body bound of 64 does not
+exclude this model. Synthetic controls cover 45 width cases and 7,020 joint
+axis assignments, plus five full-size positives. The original checker source
+was overwritten and could not be recovered exactly; the screen is supported
+by the separately pinned [cli audit revision](results/global_block_factor_gate_v1/cli_audit_revision_v2/RUN_SUMMARY.json)
+and [independent certificate verification](results/global_block_eye_screen_v1/VERIFICATION.json),
+with the recovery caveat documented in [SOURCE_RECOVERY_NOTE](results/global_block_factor_gate_v1/SOURCE_RECOVERY_NOTE.md).
+The broader coordinate route remains open and the messages remain unsolved.
+
+Recent fixed-insertion controls still do not establish a key. Unknown-k search
+recovered exact repeated-event ranks in 3/6 controls; one 26-symbol control fit
+20 rank bins but matched 0/406 planted ranks. With palettes and sides supplied, two of six
+controls produced full witnesses, replaying 1,828 emits, with post-first rank
+agreement of 906/906 and 898/906. Unknown-palette order search capped in four
+cases and found two invalid selected sides, neither a global exclusion. The
+corrected anneal included all 906 post-first events and failed to fit all six
+controls (supports 66, 67, 70, 66, 79 and 75). A separate [root replay](results/order_and_boundary_checkpoint_v1/PALETTE_VERIFICATION.json)
+verified all six anneal objectives and 5,436 literal events, and checked all six
+mandatory-rank sets; four searches remain capped and two selected sides are
+invalid for their inventories. [The erratum](results/insertion_unknown_palette_order_v1/ERRATUM_attempt03.json)
+explains why the earlier objective that omitted repeated events is superseded.
+These are reused-control calibrations, not blind validation.
+
+The earlier [forward fixed-insertion side search](results/insertion_side_eye_exploration_v1/RESULT.json)
 returned UNKNOWN at inventories 20, 26 and 30. Its best supports were 62, 60
 and 58, with 138, 88 and 72 coefficient rows uncovered. This heuristic result
 excludes no model and recovers no plaintext. It reused the first eight messages;

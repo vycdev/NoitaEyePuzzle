@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "scope": "Generated tiny calibration only; no actual ciphertext or plaintext.",
+  "theorem": "First-occurrence rank equals subset count among never-emitted labels: left = unseen-left predecessors; right = N-1 minus unseen-right successors. Repeat ranks depend on the emitted-history routing and side assignment, not unknown initial order.",
+  "solver": "solver.py enumerates every within-side order of supplied post-first sidebits; each body independently resets to the same candidate deck; literal replay requires every observed rank to lie in supplied palette P.",
+  "sound_statuses": "MATCH returns complete compatible post-first decks and complete per-event rank/state traces. EXCLUDED is exhaustive. UNKNOWN indicates candidate cap before enumeration.",
+  "calibration": "20 deterministic generated positive/negative cases for N=3..7 matched an independent N!-permutation literal oracle; a multi-body shared-reset witness passed.",
+  "palette_note": "TINY_VALIDATION.json lists P ranks that do not occur at repeated-output events in each generated positive. These ranks are constrained only by first-occurrence events; repeated events cannot resolve their initial-order comparisons.",
+  "limitation": "P is explicit calibration input, not an unknown-key result. Full 83-label controls are not claimed or forced."
+}
