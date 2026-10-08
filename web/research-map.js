@@ -25,6 +25,7 @@
           .join(' ').toLocaleLowerCase();
         const statusMatch = filter === 'all' ||
           (filter === 'unresolved' && !['observed', 'excluded'].includes(node.status)) ||
+          (filter === 'stopped' && ['excluded', 'inconclusive', 'deferred'].includes(node.status)) ||
           (['excluded', 'inconclusive', 'calibration'].includes(filter) && node.status === filter) ||
           (filter === 'focus' && node.focus === true) ||
           (filter === 'bookmarked' && pins.has(node.id));
@@ -127,6 +128,9 @@
       title.append(symbol, document.createTextNode(node.title));
       top.append(title, statusBadge(node.status));
       button.append(top, element('span', 'node-rule', node.rule));
+      if ($('status-filter').value === 'stopped' && node.revisitWhen) {
+        button.append(element('span', 'node-revisit', 'Revisit only when: ' + node.revisitWhen));
+      }
       button.addEventListener('click', () => select(node.id, true));
       row.append(button); li.append(row);
       if (kids.length) {
@@ -204,7 +208,8 @@
       const button = element('button', 'child-option');
       button.type = 'button';
       button.dataset.child = child.id;
-      button.append(element('span', '', child.title), statusBadge(child.status),
+      button.append(element('span', 'kind-label', kinds[child.kind]),
+        element('span', '', child.title), statusBadge(child.status),
         element('span', 'child-rule', child.rule),
         element('span', 'follow-when', 'Follow when: ' + followWhen(child)));
       button.addEventListener('click', () => navigate(child.id));
@@ -250,6 +255,12 @@
   }
   $('search').addEventListener('input', () => { filteredCollapsed.clear(); renderTree(); });
   $('status-filter').addEventListener('change', () => { filteredCollapsed.clear(); renderTree(); });
+  $('review-stopped').addEventListener('click', () => {
+    $('search').value = ''; $('status-filter').value = 'stopped';
+    filteredCollapsed.clear(); renderTree();
+    $('status-filter').focus();
+    $('tree').scrollIntoView?.({ block: 'start' });
+  });
   $('reveal-selected').addEventListener('click', () => navigate(selected));
   $('compare-parent').addEventListener('click', () => {
     const parent = model.byId.get(selected).parent;
@@ -295,7 +306,8 @@
     const card = element('button', 'route-start-card');
     card.type = 'button'; card.dataset.route = route.id;
     card.append(element('span', 'route-number', String(index + 1).padStart(2, '0')),
-      element('strong', '', route.title), element('span', 'route-next', route.next));
+      element('strong', '', route.title),
+      element('span', 'route-next', 'Start here when: ' + followWhen(route).replace(/^Start here when\s+/i, '')));
     card.addEventListener('click', () => navigate(route.id));
     $('route-start-options').append(card);
   });

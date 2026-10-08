@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-08T06:57:51.055757+00:00",
+  "pins": {
+    "results\\insertion_unknown_depth_eye_v1\\run.py": "cc36762faabe5b7a21a78a8eaf6c699edc8b8bc3612f3907b5a4e6691b46c566",
+    "scratch\\luna_breadth_brief_v3.md": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806",
+    "results\\fixed_insertion_exact_v2\\solver.py": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+    "results\\insertion_unknown_depth_v1\\attempt_08\\search.cpp": "84c28d697b0fbeba87eaf5c717718ecb03b5b45b3a4dea922fcbf383d9f2fd67",
+    "results\\insertion_unknown_depth_v1\\attempt_08\\search.exe": "929d423bed6ff9af463ee9f60f5a214d9553e5bd6c55a04f4b919aa96756e954",
+    "results\\insertion_unknown_depth_review_v1\\attempt_07\\RESULT.json": "ccc7a299e66722cba8bc86e599a4b707e14de2397ce9dbaf3c84a622cecfb73b",
+    "results\\palette_factorization_checkpoint_v1\\VERIFICATION.json": "c9d607668c25f694a011fd174ac1aeb897780eae88df2e54417ffdee9bd0ccda"
+  },
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "hypothesis": "83-card fixed-depth insertion with unknown k in 0..82, common initial deck reset per complete body, one shared injective plaintext-to-rank map. Forward marker-omitted bodies with common first emitted label. Repeated-event rank relaxation only.",
+  "menu": {
+    "inventories": [
+      20,
+      26,
+      30
+    ],
+    "search_seeds": [
+      2026100960,
+      2026100961,
+      2026100962
+    ],
+    "direction": "forward only",
+    "restarts": 8,
+    "proposals_per_restart": 100000,
+    "proposal": "single bit flips and complementary swaps; k=sum(bits)",
+    "temperature": "6*(1/120)^(step/99999)",
+    "objective": "uncovered distinct coefficient rows outside top-m rank bins +0.01*occupied bins"
+  },
+  "calibration": "Independent saved-output review verifies all six unknown-depth plants: 3/6 exact repeated ranks, four full83coverage; one m26 control fits20 ranks but matches0/406 planted ranks. A side fit is not a complete key. Follow-up factorized order menus recovered two reused complete anonymous palette/deck controls from ciphertext and selected sides without supplied true palettes. Exploratory discovery only, no exclusion power.",
+  "decision": "Support<=m is a candidate side-bit relaxation only; it must still satisfy first-occurrence order, full encoder replay and content interpretation. No such witness found is UNKNOWN. No p-value, blind validation, or whole-family exclusion.",
+  "novelty": "Earlier Eye pass fixed k=41; this pass permits every insertion depth through single-bit moves. No unchanged rerun or larger cap.",
+  "scope": "First-eight snapshot reused; no raw/ninth/private fixture. Forward common-reset model only; no exclusions.",
+  "candidate_followup": "Only if support<=m, freeze a separate bounded first-occurrence completion using the selected sides; a full anonymous rank witness still needs plaintext interpretation."
+}

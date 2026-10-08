@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETE",
+  "model": "Existing Witten-Bell character model, no modifications.",
+  "result": [
+    {
+      "control": "positive",
+      "training_length": 80,
+      "score_generator_map": -0.7181624023826356,
+      "score_permuted_decoy": -0.718467572731964,
+      "generator_minus_decoy": 0.0003051703493284208,
+      "selected": "declared_generator_map",
+      "comment": "Training-supported rare-symbol transition separates the maps."
+    },
+    {
+      "control": "negative",
+      "training_length": 80,
+      "score_generator_map": -203.99465711296787,
+      "score_permuted_decoy": -203.99465711296787,
+      "generator_minus_decoy": 0.0,
+      "selected": "TIE_UNRESOLVED",
+      "comment": "Both absent symbols have the same smoothed probabilities; the scorer cannot select between maps."
+    }
+  ],
+  "interpretation": "A language model can resolve a rare-letter assignment only when its training data contain discriminating evidence. Unseen symbols are exchangeable under this model. An independent, target-appropriate corpus or lexicon can add that evidence; more local search on the same objective cannot.",
+  "prior_trial_audit": {
+    "word_lexicon": false,
+    "heldout_ngram": false,
+    "bayesian_map_or_encoder_prior": false,
+    "existing_context_model": "Counts of orders 1..6 from first floor(3N/5) normalized characters, max context 5, Witten-Bell interpolation, alpha=.5 unigram base.",
+    "search_limitation": "Five-pass steepest single-label refinement over frozen seeds; legal filtering enforces recency legality, not linguistic/map posterior confidence."
+  },
+  "prior_control_limits": [
+    "This is a deliberately tiny synthetic mechanism control, not evidence of language-wide recovery.",
+    "No old constructed target, heldout answer, Eye input, corpus target segment, or private data was loaded by this script."
+  ]
+}

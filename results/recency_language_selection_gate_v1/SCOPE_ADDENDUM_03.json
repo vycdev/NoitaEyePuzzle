@@ -1,0 +1,23 @@
+{
+  "status": "SCOPE_ADDENDUM",
+  "utc": "2026-10-08",
+  "applies_to": "results/recency_language_selection_gate_v1/RESULT_02.json",
+  "correction": "The earlier scorer audit was local to scripts/context_rerank_v1.py and should not be interpreted as an inventory of every later recency-channel extension in the workspace.",
+  "later_work_reviewed": [
+    {
+      "path": "results/recency_channel_diagnostic_v1/RESULT.json",
+      "finding": "Uniform and coverage-first label-emission channel likelihoods were scored on the previously frozen candidate pool."
+    },
+    {
+      "path": "results/recency_channel_diagnostic_audit_v1/SCORE_SUMMARY.json",
+      "finding": "Independent scoring reproduces the published channel sums; the wrong case01 English map remains +6.721698 nats under uniform and +6.316233 nats under coverage-first channel. Case03's corrected candidate falls below truth under either added channel."
+    },
+    {
+      "path": "results/recency_channel_likelihood_review_v1/RESULT.json",
+      "finding": "The fixed-key channel likelihood and caveats were audited. The channel diagnostic adds an emission likelihood, but no key/map prior or fitted coefficient; the review explicitly identifies the need for an explicit prior when comparing maps."
+    }
+  ],
+  "new_toy_control": "STARTED_03.json, EXECUTION_03.json, KEY_PRIOR_RESULT_03.json",
+  "conclusion": "An iid training-unigram key prior can resolve a synthetic tie, but the exact countercontrol reverses its winner when the training unigram is reversed. It therefore cannot be imported as a solver improvement without independently justifying the encoder's key-generation and conditioning assumptions.",
+  "no_new_eye_search": true
+}

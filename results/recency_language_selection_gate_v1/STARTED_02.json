@@ -1,0 +1,24 @@
+{
+  "status": "STARTED",
+  "utc": "2026-10-08T06:50:01.328954+00:00",
+  "scope": "Synthetic-only 4-symbol control; no ciphertext or truth from prior recency trials is an input.",
+  "scorer": "Existing context-rerank-v1 Witten-Bell model, alpha=0.5, max context 5; used as-is.",
+  "positive_training": "Repeated CD sequence, which supplies independent training evidence for C-D transitions.",
+  "negative_training": "Repeated AB sequence; C and D are both unseen and therefore exchangeable under the smoothed model.",
+  "ciphertext": "Twenty repetitions of label pair [0,1], fixed before scoring.",
+  "candidates": {
+    "declared_generator_map": {
+      "0": "C",
+      "1": "D"
+    },
+    "permuted_decoy_map": {
+      "0": "D",
+      "1": "C"
+    }
+  },
+  "selection": "Choose higher frozen model score; report exact tie as unresolved. No truth-based rescoring or threshold change.",
+  "pins": {
+    "scripts/context_rerank_v1.py": "3b8416d6e54424fad20b85d8240b8fe51f45c217460183b8040418a4e6c72545",
+    "results/recency_language_selection_gate_v1/control.py": "4a782da71e3ed498bdddf7e1580b317ca08e7188a6e493fa4d07dce89dface68"
+  }
+}

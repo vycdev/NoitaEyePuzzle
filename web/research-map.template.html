@@ -20,6 +20,7 @@
       <h2 id="route-start-title">Start with a property</h2>
       <p class="small">Property → method → required rule → evidence → next test. Choose any route; several may describe the same cipher.</p>
       <div id="route-start-options" class="route-start-options"></div>
+      <div class="repeat-check"><p>Before repeating a test, check why it stopped and what would justify another attempt.</p><button id="review-stopped" type="button">Review stopped tests</button></div>
     </section>
 
     <section class="overview" aria-label="Research overview">
@@ -47,7 +48,7 @@
         <p class="navigation-help">Choose a property or route, then inspect its methods and tests. Each step keeps the rules above it. Select an ancestor to go back; search always covers all branches.</p>
         <div class="controls">
           <label class="search-label"><span class="sr-only">Search hypotheses, rules and evidence</span><input id="search" type="search" placeholder="Search a method, property, or clue…" autocomplete="off"></label>
-          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="inconclusive">Inconclusive searches</option><option value="calibration">Synthetic calibration only</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
+          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="stopped">Before repeating a test</option><option value="excluded">Scoped exclusions</option><option value="inconclusive">Inconclusive searches</option><option value="calibration">Synthetic calibration only</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
         </div>
         <div id="filter-count" class="filter-count" aria-live="polite"></div>
         <nav id="tree" aria-label="Hypothesis branches"></nav>

@@ -1,0 +1,148 @@
+{
+  "status": "COMPLETE_EXACT_SYNTHETIC_CONTROLS",
+  "formula": "P(map, plaintext, ciphertext)=P_L(plaintext|training)*P(C|plaintext,map)*P(map|training); candidates are compared by exact rational arithmetic.",
+  "controls": [
+    {
+      "training_unigrams": {
+        "A": "4/5",
+        "B": "1/5"
+      },
+      "condition": "Key map uses both A and B at least once.",
+      "cipher_bodies": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "candidate_rows": [
+        {
+          "candidate": "generator_truth",
+          "map": [
+            0,
+            0,
+            1
+          ],
+          "decoded_bodies": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "language_probability": "16/625",
+          "channel_probability": "1/4",
+          "conditional_key_prior": "4/15",
+          "unnormalized_joint_posterior": "16/9375"
+        },
+        {
+          "candidate": "distractor",
+          "map": [
+            1,
+            1,
+            0
+          ],
+          "decoded_bodies": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "language_probability": "16/625",
+          "channel_probability": "1/4",
+          "conditional_key_prior": "1/15",
+          "unnormalized_joint_posterior": "4/9375"
+        }
+      ],
+      "truth_to_distractor_posterior_odds": "4/1",
+      "winner": "generator_truth"
+    },
+    {
+      "training_unigrams": {
+        "A": "1/5",
+        "B": "4/5"
+      },
+      "condition": "Key map uses both A and B at least once.",
+      "cipher_bodies": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "candidate_rows": [
+        {
+          "candidate": "generator_truth",
+          "map": [
+            0,
+            0,
+            1
+          ],
+          "decoded_bodies": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "language_probability": "16/625",
+          "channel_probability": "1/4",
+          "conditional_key_prior": "1/15",
+          "unnormalized_joint_posterior": "4/9375"
+        },
+        {
+          "candidate": "distractor",
+          "map": [
+            1,
+            1,
+            0
+          ],
+          "decoded_bodies": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "language_probability": "16/625",
+          "channel_probability": "1/4",
+          "conditional_key_prior": "4/15",
+          "unnormalized_joint_posterior": "16/9375"
+        }
+      ],
+      "truth_to_distractor_posterior_odds": "1/4",
+      "winner": "distractor"
+    }
+  ],
+  "interpretation": "The key prior changes the ranking 4:1 in either direction while the iid plaintext and channel likelihoods tie exactly. Aligned training unigram favors the constructed truth; reversed training unigram favors the distractor. Therefore this prior has no principled direction until the actual key-generation mechanism and its conditioning rule are independently justified.",
+  "source_audit_addendum": {
+    "prior_channel_work_exists": true,
+    "existing_channel_result": "Uniform and coverage-first emission-channel likelihoods were already scored over 40 frozen records; case 01 wrong English legal map remains above truth by 6.721698 and 6.316233 nats, respectively. Case 03 corrected candidate falls below truth under both channels.",
+    "existing_key_map_prior": "No map prior or fitted coefficient was used in those channel scores; likelihood review explicitly says comparing maps requires an explicit prior.",
+    "scope_correction": "The earlier phrase 'no key/encoder prior' described the original context reranker and omitted later channel diagnostics. It must not be read as a whole-workspace audit. This addendum accounts for those diagnostics; they add an emission channel, not a key prior."
+  },
+  "limits": [
+    "The toy's uniform emission law and iid key prior are assumptions, not a recovered cipher rule.",
+    "This demonstrates both benefit and failure of the proposed prior form, not that either prior matches the unknown mechanism.",
+    "No old calibration target, heldout truth, corpus text, Eye data, raw input, private fixture, or ninth message was read by this script."
+  ]
+}

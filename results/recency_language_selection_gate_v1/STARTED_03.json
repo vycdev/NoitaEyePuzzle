@@ -1,0 +1,41 @@
+{
+  "status": "STARTED",
+  "utc": "2026-10-08T06:54:21.471746+00:00",
+  "scope": "Fresh exact toy only; no ciphertext, plaintext or candidate from prior recency calibration is input.",
+  "question": "Can a declared iid-unigram key prior help when aligned with the generator, and hurt when the same assumption is contradicted?",
+  "plaintext_model": "iid P(A),P(B) from a declared training unigram; both candidate decodes have 2 A and 2 B, so this factor ties.",
+  "key_prior": "Three label assignments are iid from the same training unigram, conditioned on both symbols appearing at least once in the map.",
+  "channel": "Uniform first pick from a symbol's pool, then uniform pick excluding its immediately previous label; reset each body.",
+  "fixed_ciphertext_bodies": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "candidates": {
+    "generator_truth": [
+      0,
+      0,
+      1
+    ],
+    "distractor": [
+      1,
+      1,
+      0
+    ]
+  },
+  "controls": [
+    "training P(A)=4/5",
+    "training P(A)=1/5"
+  ],
+  "selection": "Compare exact P_L(P)*P(C|P,K)*P(K); no fitting and no truth-based candidate selection.",
+  "pins": {
+    "results/recency_language_selection_gate_v1/key_prior_control.py": "fdbd57382b69a82466f788484655ffc47da69aaf23f6c22c763d6266dd8c78da",
+    "results/recency_channel_likelihood_review_v1/RESULT.json": "d4f0318c0de210fed9e76da4f227eb1fb3f63d8916372863203ef1a939e7a03a",
+    "results/recency_channel_diagnostic_audit_v1/SCORE_SUMMARY.json": "0a3ef0ad387461cb77db4bd6d765225342a9836f2d4d833bb10b5d6da5d79db5"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 196, \"routes\": 7, \"scoped_exclusions\": 58}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/build_research_map.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 196, \"routes\": 7, \"scoped_exclusions\": 58}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (2.2326ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (3.352ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.6342ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (1.1146ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.3102ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (46.5953ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (1.5623ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.33ms)\n\u2714 page script references only IDs present in the HTML template (0.4341ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (49.3101ms)\n\u2139 tests 10\n\u2139 suites 0\n\u2139 pass 10\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 113.692\n",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    "web/research-map.js": "b236a476bd5f5eabe406deb3dff376643c8aed0db49e77b77b908e474c950131",
+    "web/research-map.css": "39e9d9dc26d2c60b4a618081fe529f260d967bae77122cc5727c425b38055323",
+    "web/research-map.template.html": "aa9e5640a7ef6d16fbd709cbd47b00f1728c364570507ebce5d1f4499a1bf37d",
+    "data/research-map.json": "8d862482c69bbf710cf54b3ab574865f7523e966c5ac9b38a323db7262b5ce33",
+    "research-map.html": "01f1eaf6919e998439c16114e82606a9686ad88f718dfacf379bd5715ca63acc",
+    "README.md": "cf326be397c9e9477f129ecd427ca9325abef5ed50a25b3055bf54f49e2dddc4",
+    "tests/test_research_map.cjs": "d86294b5f17afc65209d516a476090b87caabbf3f76c219998be2d6f73de91ad"
+  },
+  "visual_inspection": false,
+  "gui_used": false
+}

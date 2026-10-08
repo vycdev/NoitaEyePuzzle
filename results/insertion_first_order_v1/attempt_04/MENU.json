@@ -1,0 +1,9 @@
+{
+  "title": "Factorized known-palette first-occurrence menu search",
+  "scope": "Six saved synthetic controls, selected sidebits/cipher bodies/inventory only; no planted key or deck input.",
+  "theorem": "First-event rank additions belong to disjoint ranges [0,k-1] on left and [k+1,N-1] on right. Therefore the minimum number of distinct added ranks is the sum of independent left and right minima, beyond fixed repeated-event R.",
+  "menus": "Enumerate each side optional palette subset by cardinality then lexicographic rank, up to two additions per side and no more than m-|R|. Pair menus by total addition count then deterministic tuple order.",
+  "limits": "10000 nodes per fixed palette; 2,000,000 cumulative nodes per side per case. Any capped palette is UNKNOWN. EXCLUDED only if all required palette menus and order searches exhaust. If remaining inventory budget exceeds covered menu space, no-solution result is UNKNOWN_MENU_LIMIT. Minimum addition count is claimed only when all earlier candidates were resolved.",
+  "validation": "Before full controls, compare independent side minima with brute joint order/palette-union minima for generated N=3..7 cases.",
+  "witness": "Complete literal replay of all bodies including t=0; initial deck obtained by inverting pivot move at any palette rank. Anonymous palette/order witness only."
+}

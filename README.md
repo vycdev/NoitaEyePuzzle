@@ -15,7 +15,10 @@ and synthetic calibration from scoped exclusions.
 Switch to **Full tree** to compare all branches; search
 always covers the entire ledger. Select a method to
 see the rules along its whole branch, then follow narrower tests or related
-routes. A coverage overview compares recorded work across all seven routes.
+routes. The opening **Review stopped tests** shortcut surfaces excluded,
+inconclusive and deferred branches with their revisit conditions. Route cards
+show entry conditions, and child cards identify method or gate choices. A
+coverage overview compares recorded work across all seven routes.
 The maintained
 ledger is [data/research-map.json](data/research-map.json); after updating it,
 run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs`.
@@ -65,7 +68,29 @@ verified all six anneal objectives and 5,436 literal events, and checked all six
 mandatory-rank sets; four searches remain capped and two selected sides are
 invalid for their inventories. [The erratum](results/insertion_unknown_palette_order_v1/ERRATUM_attempt03.json)
 explains why the earlier objective that omitted repeated events is superseded.
-These are reused-control calibrations, not blind validation.
+These are reused-control calibrations, not blind validation. A subsequent
+factorized first-order completion calibration produced full witnesses in 2/6
+controls with selected sides supplied; two cases capped and two selected sides
+were invalid for their inventories. Independent checks replayed 1,828 full
+emits and 17 tiny cases (36,020 literal events). This establishes a calibrated
+completion component, not side recovery or an Eye key.
+
+The latest unknown-depth Eye search tested selected depths at inventories 20,
+26 and 30 under the fixed forward, common-reset, marker-omitted model. It reused
+the first eight messages. All three outcomes were UNKNOWN; independent replay
+checked 1,257 literal repeated events, with no full candidate and no exclusion.
+Do not repeat the unchanged schedule: revisit after a stronger search passes
+positive and null controls, or a calibrated first-occurrence constraint permits
+a complete replayable candidate. This result makes no claim about untouched
+inputs or the ninth message.
+
+An October 8 [bounded public-source delta](results/primary_decoder_delta_v1/report.json)
+used four targeted queries and five direct source opens. It found another
+researcher-authored analysis of the already-open fixed-insertion family, but no
+new completed decoder or authenticated Eye-facing rule. The newly surfaced
+repository used mutable URLs; this limited review is not a census or a broad
+source exclusion. The [scope addendum](results/primary_decoder_delta_v1/SOURCE_SCOPE_ADDENDUM.json)
+discloses the public nine-derived statistics reviewed.
 
 The earlier [forward fixed-insertion side search](results/insertion_side_eye_exploration_v1/RESULT.json)
 returned UNKNOWN at inventories 20, 26 and 30. Its best supports were 62, 60
@@ -256,6 +281,13 @@ that escape also exposes a wrong legal Finnish key above the true-key score. The
 selection rules, separate failed serializer attempt, independent checks and
 scope are preserved. These are constructed controls; the separate exploratory
 Eye run above leaves this exact-recovery gate failed.
+
+A bounded [recency-channel toy replay](results/recency_language_selection_review_v1/REPORT.json)
+shows how supplied training evidence can break a constructed tie. The assumed
+conditional key prior alone gives 4:1 odds and reverses when the training
+unigram is reversed. This is a sensitivity demonstration, not improved recovery
+of unknown or held-out text; the existing channel-likelihood caveat and recovery
+gate remain in place.
 
 A separate [finite witness](results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json)
 proves that a proposed body-offset rotor screen based only on pair differences

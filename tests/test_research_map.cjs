@@ -293,6 +293,27 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('family-count').textContent, '7');
   assert.ok(document.getElementById('latest-progress').textContent.includes(data.history[0].summary));
   const tree = document.getElementById('tree');
+  const starts = document.getElementById('route-start-options');
+  assert.equal(starts.children.length, 7);
+  assert.ok(starts.querySelector('[data-route="stationary"]').textContent.includes(
+    data.nodes.find(node => node.id === 'stationary').entryCondition));
+  document.getElementById('search').value = 'old query';
+  document.getElementById('review-stopped').dispatch('click');
+  assert.equal(document.getElementById('search').value, '');
+  assert.equal(document.getElementById('status-filter').value, 'stopped');
+  assert.equal(document.activeElement, document.getElementById('status-filter'));
+  for (const status of ['excluded', 'inconclusive', 'deferred']) {
+    const stopped = data.nodes.find(node => node.status === status);
+    const button = tree.querySelector('[data-node="' + stopped.id + '"]');
+    assert.ok(button, `${status} tests appear before repeating work`);
+    assert.ok(button.textContent.includes('Revisit only when: ' + stopped.revisitWhen));
+  }
+  const stoppedResult = makeModel().search('', 'stopped', new Set());
+  assert.deepEqual([...stoppedResult.matches].sort(), data.nodes
+    .filter(node => ['excluded', 'inconclusive', 'deferred'].includes(node.status)).map(node => node.id).sort());
+  starts.querySelector('[data-route="stationary"]').dispatch('click');
+  assert.equal(document.getElementById('status-filter').value, 'all', 'choosing a route leaves the stopped-test review');
+  document.getElementById('compare-routes').dispatch('click');
   const stationary = tree.querySelector('[data-node="stationary"]');
   assert.ok(stationary, 'root route should render');
   stationary.dispatch('click');

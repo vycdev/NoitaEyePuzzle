@@ -1,0 +1,71 @@
+﻿{
+  "status": "BOUNDED_NO_NEW_COMPLETED_DECODER_OR_AUTHORED_EYE_RULE",
+  "retrieved_on": "2026-10-08",
+  "scope": {
+    "prior_artifacts_read": [
+      "notes/MECHANISM_SOURCES.md",
+      "results/primary_mechanism_refresh_v2/report.json",
+      "results/primary_finite_lead_v1/report.json",
+      "data/research-map.json (mechanism-provenance node)"
+    ],
+    "web_queries": 4,
+    "queries": [
+      "Noita Eye messages decoder solved 2026 GitHub plaintext",
+      "site:github.com Noita eye messages decoder key plaintext",
+      "Noita Eye messages developer decoding rule Nolla 2026",
+      "site:github.com \"Noita\" \"Eye\" \"decoder\""
+    ],
+    "direct_source_opens": 5,
+    "opened_sources": [
+      "https://github.com/trapperl/noita-eye-puzzle",
+      "https://github.com/trapperl/noita-eye-puzzle/blob/main/FINDINGS.md",
+      "https://github.com/rafern/noita-eye-messages",
+      "https://github.com/mvelzel/eye-vibe",
+      "https://github.com/GarethLowe/Noita-Eyes/blob/claude/bootstrap-files-extract-myxfgl/NOTEBOOK.md"
+    ],
+    "excluded": [
+      "actual/raw/corpus/scratch/private/ninth input",
+      "closed YouTube retrieval",
+      "GUI access",
+      "external messages"
+    ]
+  },
+  "findings": [
+    {
+      "source": "https://github.com/trapperl/noita-eye-puzzle/blob/main/FINDINGS.md",
+      "kind": "researcher-authored analysis and scripts; mutable main URL; not an Eye-author source",
+      "observation": "The document says the puzzle remains unsolved. It evaluates roughly 1,500 cipher variants and reports a non-rotating single-card move-to-depth deck family as consistent with the listed fingerprints, while explicitly leaving slot layout and depth undetermined and calling the family a guess rather than a derivation. Its proposed next step is a constraint-based initial-key search; it does not report a decrypted message or recovered key.",
+      "delta": "No new lead for this workspace: the research map already has fixed-depth-insertion-deck and related calibrated tests. This is another candidate-family analysis, not an independently specified Eye-author operation, finite text/script rule, or completed decoder.",
+      "disposition": "duplicate open mechanism family; no new test or language inference warranted"
+    },
+    {
+      "source": "https://github.com/trapperl/noita-eye-puzzle",
+      "kind": "researcher-authored repository overview",
+      "observation": "The README explicitly says the project did not solve the puzzle and summarizes the same surviving non-rotating deck shape.",
+      "disposition": "consistent with FINDINGS.md; not independent corroboration or a new rule"
+    },
+    {
+      "source": "https://github.com/rafern/noita-eye-messages",
+      "kind": "previously reviewed researcher repository; current repository landing page",
+      "observation": "No newly surfaced decoder claim was visible in the opened landing page; no code file or newer immutable revision was opened in this delta.",
+      "disposition": "not counted as a new lead"
+    },
+    {
+      "source": "https://github.com/mvelzel/eye-vibe",
+      "kind": "previously known research workbench; current landing page",
+      "observation": "The opened page continued to show prior mechanism, asset and provenance results, with no newly identified completed decoder or authored generator rule in the inspected text.",
+      "disposition": "not counted as new evidence"
+    },
+    {
+      "source": "https://github.com/GarethLowe/Noita-Eyes/blob/claude/bootstrap-files-extract-myxfgl/NOTEBOOK.md",
+      "kind": "previously known researcher notebook; mutable branch URL",
+      "observation": "The inspected portions reiterate earlier candidate-hypothesis evaluations and unresolved status; no new authored operation or complete decoder was established.",
+      "disposition": "not counted as new evidence"
+    }
+  ],
+  "conclusion": {
+    "finding": "This bounded primary-source delta located no genuinely new completed decoder, authenticated Eye-facing authored operation, or explicit finite text/script rule since the recorded reviews.",
+    "limits": "Four targeted queries and five direct source opens are not a census of public research, private sources, Discord, or all repositories. Mutable branch URLs were inspected as displayed on retrieval date; no commit pin was recovered for the newly surfaced trapperl repository. This result does not establish global absence, infer a language, or close the puzzle.",
+    "next_discriminating_source": "A directly citable Eye-author procedure/key/generator or a public artifact supplying a complete reproducible decryption and its key-selection rule."
+  }
+}

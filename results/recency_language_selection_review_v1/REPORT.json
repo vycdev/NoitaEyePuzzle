@@ -1,0 +1,61 @@
+﻿{
+  "status": "REVIEW_COMPLETE",
+  "scope": {
+    "reviewed": [
+      "results/recency_language_selection_gate_v1/control.py",
+      "results/recency_language_selection_gate_v1/RESULT_02.json",
+      "results/recency_language_selection_gate_v1/key_prior_control.py",
+      "results/recency_language_selection_gate_v1/KEY_PRIOR_RESULT_03.json",
+      "results/recency_language_selection_gate_v1/SCOPE_ADDENDUM_03.json",
+      "scripts/context_rerank_v1.py (scoring implementation only)"
+    ],
+    "excluded": ["actual Eye/private/raw/ninth input", "old calibration truths", "network", "GUI", "referenced historical channel-result payloads"],
+    "replay": "Neither result-producing script was run because each creates frozen-path files. Recomputed the tiny examples independently in an ephemeral command using the frozen scorer implementation and direct rational arithmetic; wrote no intermediate files."
+  },
+  "verified": {
+    "language_model_control": {
+      "positive_CD_training": {
+        "generator_score": -0.7181624023826356,
+        "permuted_score": -0.718467572731964,
+        "difference": 0.0003051703493284208,
+        "winner": "declared_generator_map"
+      },
+      "negative_AB_training": {
+        "generator_score": -203.99465711296787,
+        "permuted_score": -203.99465711296787,
+        "difference": 0.0,
+        "winner": "tie"
+      },
+      "assessment": "Both reported numbers reproduce. On the positive toy, the training sequence explicitly contains the CD transition used by the declared map, producing a very small score advantage. In the negative toy, C and D are unseen and symmetric under the model, producing an exact tie."
+    },
+    "key_prior_control": {
+      "conditional_map_prior_normalizer": "12/25",
+      "training_P_A_4_5": {
+        "language_factor_both_maps": "16/625",
+        "channel_factor_both_maps": "1/4",
+        "truth_prior": "4/15",
+        "distractor_prior": "1/15",
+        "truth_to_distractor_odds": "4/1",
+        "winner": "generator_truth"
+      },
+      "training_P_A_1_5": {
+        "language_factor_both_maps": "16/625",
+        "channel_factor_both_maps": "1/4",
+        "truth_prior": "1/15",
+        "distractor_prior": "4/15",
+        "truth_to_distractor_odds": "1/4",
+        "winner": "distractor"
+      },
+      "assessment": "Exact factors, normalizer, and winners reproduce. The iid plaintext and channel terms tie; only the assumed conditional key prior changes the ranking. Reversing its training unigram reverses the winner."
+    },
+    "scope_addendum": "The addendum accurately narrows the earlier audit claim: it describes later channel-likelihood work without treating it as a map prior. Historical payloads and truth comparisons cited there were not independently audited in this review."
+  },
+  "conclusion": "These controls do not demonstrate solver capability improvement on an unknown or held-out cipher. They demonstrate how supplied training evidence can slightly favor a constructed mapping, and how a chosen key prior can move a toy ranking in either direction. The key-prior control is especially explicit: its language and channel likelihoods tie, while the assumed prior alone creates a 4:1 preference that flips when the training unigram flips.",
+  "limits": [
+    "The first control uses a deliberately constructed CD signal; it does not establish that a target-appropriate independent corpus or lexicon improves real-case recovery.",
+    "The second control assumes an iid key prior conditioned on using both symbols and a stated uniform recency emission law; neither assumption is established as the unknown cipher mechanism.",
+    "No evaluation against a held-out target, calibrated truth, or baseline solver success rate is present in these toy results.",
+    "The source addendum's reported historical channel comparisons remain assertions within that file, not findings of this bounded review."
+  ],
+  "preservation": "Existing files were not modified; only this new report was written."
+}
