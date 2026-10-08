@@ -1,0 +1,86 @@
+{
+  "status": "FROZEN_BEFORE_PERIODIC_NOREPEAT_INPUT_RUN",
+  "frozen_utc": "2026-10-08T18:09:20.143925+00:00",
+  "source": "scripts/periodic_norepeat.py",
+  "source_sha256": "26311250da269592c21a666f8fbd7f99855be5ad0ba93ef38e2c0e386ff6ee2b",
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "schema": "Exactly body_rows pairs in east1 west1 east2 west2 east3 west3 east4 west4 order, lengths98 102 117 101 136 123 118 119. Complete marker-omitted bodies, no crop. Indices zero-based within body."
+  },
+  "family": "c_i=F_(i mod83)(p_i), with arbitrary deterministic phase maps, every plaintext word over the declared alphabet legal, and universal prohibition of adjacent equal outputs across the complete phase cycle. Maps, alphabets and phase origins may differ by body. Injectivity and consecutive plaintext ranks are not required.",
+  "proof": [
+    "If neighboring phase images overlap at c, independently choose their two plaintext preimages to form an allowed word emitting c,c. Universal no-repeat therefore implies disjoint neighboring images, including phase82 to0.",
+    "Indices separated by any positive gap congruent to1 or82 modulo83 are neighboring phases. They cannot carry equal output labels.",
+    "Any within-body repeat at such a gap falsifies the whole family; a no-witness outcome is only NOT_REJECTED, not a full encoder."
+  ],
+  "universal_quantifiers": "Every phase map, wheel ordering, plaintext alphabet, codebook, per-body phase origin and reset; all constant nonzero83-cycle clock steps are included. No clock-step or wheel search is needed.",
+  "falsifier": "At least one exact within-body equal-label pair whose gap is1 or82 modulo83. With registered lengths and known absence of adjacent repeats, gaps82 and84 are possible nontrivial witnesses.",
+  "controls": {
+    "phase_map_assignments": 7290,
+    "positive_maps": 96,
+    "by_period": {
+      "3": [
+        6,
+        723
+      ],
+      "4": [
+        90,
+        6471
+      ]
+    },
+    "literal_oracle": "Enumerate every adjacent plaintext pair at every phase versus image intersection, including cyclic wrap.",
+    "small_positive_events": 5238,
+    "negative_controls": "Period5 transcripts with equal labels at gap4 or6 despite no observed adjacent repeat.",
+    "plant_seed": 2026100807,
+    "visible_83_cycle_encoders": 12,
+    "plant_events": 12000,
+    "scope": "Visible property controls; no blind key recovery or success-gate claim."
+  },
+  "motivation": {
+    "repository": "Azertinv/noita_eyes_cipher",
+    "commit": "359a5162d76bbc51f8fc5cc30e777eb16a829091",
+    "commit_date": "2022-10-13",
+    "reviewed_files": [
+      "README.md",
+      "cipher.py",
+      "scheduler.py"
+    ],
+    "urls": [
+      "https://github.com/Azertinv/noita_eyes_cipher/blob/359a5162d76bbc51f8fc5cc30e777eb16a829091/cipher.py",
+      "https://github.com/Azertinv/noita_eyes_cipher/blob/359a5162d76bbc51f8fc5cc30e777eb16a829091/scheduler.py"
+    ],
+    "finding": "Illustrative public generator uses fixed shuffled83-label wheel and constant clock40; it is position-only, not ciphertext feedback. Its no-repeat property is guaranteed for a consecutive alphabet of size<=40, which the source itself does not enforce. No Eye mechanism attribution, solution or mod101 claim.",
+    "not_executed": true,
+    "plaintexts_py_not_read": true
+  },
+  "prior_local_work": "The clocked83cycle node permits arbitrary codebooks and has a common-reset lowerbound37. Existing period83 additive-coordinate exclusions concern a different rank model. This test adds a universal no-repeat premise and tests a broader position-only phase family.",
+  "pre_input_design_change": "An unfrozen cyclic-interval-width draft was implemented and passed synthetic controls, but was replaced before protocol freeze or target-input access by this stronger phase-image theorem. No frozen source or actual result was replaced.",
+  "reviewers": [
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "review": "Independent phase-image proof and pre-freeze implementation review; no actual-input access."
+    },
+    {
+      "agent": "crc_packing_relation_review",
+      "owned_paths": [],
+      "review": "Independent phase-image proof, source-pinned generator classification, period83 and unrestricted-word caveats; no actual-input access."
+    }
+  ],
+  "budget": {
+    "actual_packet_reads": 1,
+    "periods_tested": [
+      83
+    ],
+    "all_within_body_equal_label_pairs": true,
+    "adaptive_changes": 0,
+    "key_recovery_runs": 0,
+    "expected_seconds_under": 30
+  },
+  "prior_information": "All-eight framing and broad equality/no-repeat facts are already examined. No claim the specific modular-gap fact is historically unexamined; this is retrospective family testing. No ninth raw input or fresh holdout. Existing all-nine checksum/trie facts do not select this period or serve as validation.",
+  "limits": "The sample alone does not prove universal no-repeat. Grammar-constrained words, input/history-dependent state, varying/nonperiod83 schedules, position-dependent alphabets with restricted reachability, and encoders permitting occasional repeats escape the universal premise. Without that premise no periodic-encoder exclusion follows.",
+  "command": "python scripts/periodic_norepeat.py --output results/periodic_norepeat_v1/RESULT.json",
+  "dependencies": "Python standard library only",
+  "preservation": "Stop on control/schema/hash/software failure. Source/protocol frozen; output exclusive-create. Independently replay saved witnesses and completeness before publication."
+}

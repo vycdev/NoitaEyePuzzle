@@ -1,0 +1,87 @@
+{
+  "status": "REJECTED",
+  "period": 83,
+  "source_sha256": "26311250da269592c21a666f8fbd7f99855be5ad0ba93ef38e2c0e386ff6ee2b",
+  "protocol_sha256": "6b1f6aa1dac87bd525133c960df2e3c359ad79810e8a356b3af593d96bae8829",
+  "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "controls": {
+    "phase_map_assignments": 7290,
+    "by_period": {
+      "3": {
+        "universally_no_repeat": 6,
+        "has_legal_repeat": 723
+      },
+      "4": {
+        "universally_no_repeat": 90,
+        "has_legal_repeat": 6471
+      }
+    },
+    "positive_maps": 96,
+    "positive_small_transcript_events": 5238,
+    "wrap_and_period_plus_one_negative_controls": "PASS",
+    "plant_seed": 2026100807,
+    "visible_83_cycle_encoders": 12,
+    "positive_83_cycle_transcript_events": 12000,
+    "scope": "Exhaustive map/image equivalence plus visible forward-encoder controls; no key-recovery or blinding claim."
+  },
+  "body_witness_count": 3,
+  "bodies": [
+    {
+      "body": "east1",
+      "witnesses": []
+    },
+    {
+      "body": "west1",
+      "witnesses": []
+    },
+    {
+      "body": "east2",
+      "witnesses": []
+    },
+    {
+      "body": "west2",
+      "witnesses": []
+    },
+    {
+      "body": "east3",
+      "witnesses": [
+        {
+          "i": 19,
+          "j": 101,
+          "label": 47,
+          "gap": 82,
+          "gap_mod_period": 82
+        }
+      ]
+    },
+    {
+      "body": "west3",
+      "witnesses": [
+        {
+          "i": 12,
+          "j": 96,
+          "label": 48,
+          "gap": 84,
+          "gap_mod_period": 1
+        },
+        {
+          "i": 23,
+          "j": 107,
+          "label": 11,
+          "gap": 84,
+          "gap_mod_period": 1
+        }
+      ]
+    },
+    {
+      "body": "east4",
+      "witnesses": []
+    },
+    {
+      "body": "west4",
+      "witnesses": []
+    }
+  ],
+  "family": "Position-only deterministic output maps of period83, arbitrary within-body phase origin and maps per body, every plaintext word legal, universal prohibition of adjacent equal outputs across the phase cycle. Injectivity is not required.",
+  "limits": "A no-repeat sample does not prove universal no-repeat. Restricted input grammars, feedback, nonperiodic schedules or periods not dividing83 are outside this rejection. Without the universal premise, this result excludes no periodic encoder. No raw ninth input, key, plaintext or new checksum explanation."
+}

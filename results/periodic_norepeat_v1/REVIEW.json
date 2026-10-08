@@ -1,0 +1,61 @@
+{
+  "status": "INDEPENDENT_FULL_PAIR_CENSUS_PASS",
+  "recorded_utc": "2026-10-08T18:12:12.198257+00:00",
+  "reviewer": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "allowlist": [
+      "AGENTS.md",
+      "scripts/periodic_norepeat.py",
+      "results/periodic_norepeat_v1/PROTOCOL.json",
+      "results/periodic_norepeat_v1/RESULT.json",
+      "results/coordinate_order_eye_v1/REPRESENTATION.json"
+    ],
+    "method": "Direct nested enumeration of all within-body event pairs, without importing or executing target source. Exact body_rows names/order/paths/lengths and byte hash checked."
+  },
+  "hashes": {
+    "scripts/periodic_norepeat.py": "26311250da269592c21a666f8fbd7f99855be5ad0ba93ef38e2c0e386ff6ee2b",
+    "results/periodic_norepeat_v1/PROTOCOL.json": "6b1f6aa1dac87bd525133c960df2e3c359ad79810e8a356b3af593d96bae8829",
+    "results/periodic_norepeat_v1/RESULT.json": "af6aa0a92245df140784d8f0cce8c5151d5fa0ed2243d9791ce4873976172355"
+  },
+  "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "pairs_checked": 52347,
+  "witnesses": [
+    {
+      "body": "east3",
+      "i": 19,
+      "j": 101,
+      "label": 47,
+      "gap": 82
+    },
+    {
+      "body": "west3",
+      "i": 12,
+      "j": 96,
+      "label": 48,
+      "gap": 84
+    },
+    {
+      "body": "west3",
+      "i": 23,
+      "j": 107,
+      "label": 11,
+      "gap": 84
+    }
+  ],
+  "other_matching_pairs": 0,
+  "proof_review": "Neighboring phase images must be disjoint if every plaintext pair is legal and every output path forbids doubles. The witnesses put one label in adjacent phase images regardless of per-body phase origin. Injectivity is unnecessary.",
+  "limits": "Period83 position-only maps, universal no-repeat, unrestricted plaintext pairs; sample no-repeat alone is not that premise. Separate maps/origins cannot repair these within-body witnesses. No exclusion without the universal premise; no ninth, text or key recovery.",
+  "publication_review": {
+    "agent": "joint_finite_state_design",
+    "owned_paths": [],
+    "paths": [
+      "README.md",
+      "REPORT.md:opening",
+      "notes/PERIODIC_NOREPEAT.md",
+      "data/research-map.json:period83-universal-norepeat,clocked-83-cycle,clocked-body-offset-wheel"
+    ],
+    "verdict": "PASS",
+    "finding": "Exact three witnesses, complete phase-map and universal-word premises, independent body origins, and broader wheel branches staying open all agree. No additional packet access. Minor map count spacing corrected before commit."
+  }
+}

@@ -4915,9 +4915,9 @@
       "description": "An unknown order of all 83 labels rotates one position per emitted symbol; a shared codebook identifies plaintext symbols before rotation.",
       "entryCondition": "The encoder uses one shared 83-cycle output permutation and the same initial clock phase for every body.",
       "rule": "Choose a bijection x from ciphertext labels to residues modulo 83 and shared injective codebook q. At body-relative position i, emit c_i=x^-1(i+q(p_i) mod83). Every occurrence of label a requires -i+x(a) to belong to the codebook.",
-      "observed": "The complete translated-support test requires at least 37 codebook residues for the reused first eight bodies. The unknown wheel order is allowed to be any bijection, not just numeric-affine coordinates. Larger codebooks remain untested.",
-      "limits": "This covers a single 83-cycle with common reset, including any fixed common nonzero clock step after coordinate rescaling. It does not cover arbitrary permutation cycle structure, body-specific starting offsets or input-dependent steps. No wheel, full key or text is recovered.",
-      "next": "Use the child result to stop the codebook-at-most-36 variant. Any changed reset or state rule needs a separate finite prediction; repeating numeric slope searches does not address the remaining variants.",
+      "observed": "The complete translated-support test requires at least 37 codebook residues for the reused first eight bodies. The unknown wheel order is allowed to be any bijection, not just numeric-affine coordinates. Larger codebooks remain untested. A new whole-family conditional test rejects the universal-no-repeat interpretation using three within-body repeats at gaps 82/84, even with separate phase origins and arbitrary codebooks.",
+      "limits": "This covers a single 83-cycle with common reset, including any fixed common nonzero clock step after coordinate rescaling. It does not cover arbitrary permutation cycle structure, body-specific starting offsets or input-dependent steps. No wheel, full key or text is recovered. This new rejection requires all plaintext pairs legal and universal no-repeat; the model remains open when occasional doubles are allowed.",
+      "next": "Do not use this period-83 position schedule as a universal explanation of forbidden doubles. Further work must state a new input/schedule rule or an independently testable prediction for an encoder that permits occasional repeats; no wheel-order or clock-step sweep.",
       "evidence": [
         {
           "path": "results/clocked_rotor_peer_v1/DESIGN.md",
@@ -4936,6 +4936,10 @@
         {
           "id": "hidden-additive-wheel",
           "label": "Input-dependent wheel steps are a different model"
+        },
+        {
+          "id": "period83-universal-norepeat",
+          "label": "Universal-no-repeat variant rejected by exact neighboring-phase witnesses"
         }
       ]
     },
@@ -5406,9 +5410,9 @@
       "description": "This changes the common-reset model: the wheel order and plaintext codebook stay shared, but each body may start anywhere.",
       "entryCondition": "One unknown 83-cycle advances once per emitted symbol; only the initial phase may differ between bodies.",
       "rule": "Choose one bijective label coordinate X, one injective plaintext codebook Q and an offset O_b for each body. Every event must satisfy X(c_i)-O_b-Q(p_i)=i modulo 83.",
-      "observed": "The former pair-support and difference-only relaxations fail their discrimination gates. A stronger shared-coordinate condition passes constructed controls and excludes two precise source-book variants for the first body in either direction.",
-      "limits": "The common-reset lower bound of 37 code symbols does not transfer here. The source exclusions do not rule out this general wheel model, other texts or a non-text interpretation.",
-      "next": "Require a new source prediction or a stronger ciphertext-only invariant before expanding the search. Retain the common shared coordinates rather than independently fitting every repeated pair.",
+      "observed": "The former pair-support and difference-only relaxations fail their discrimination gates. A stronger shared-coordinate condition passes constructed controls and excludes two precise source-book variants for the first body in either direction. A new whole-family conditional test rejects the universal-no-repeat interpretation using three within-body repeats at gaps 82/84, even with separate phase origins and arbitrary codebooks.",
+      "limits": "The common-reset lower bound of 37 code symbols does not transfer here. The source exclusions do not rule out this general wheel model, other texts or a non-text interpretation. This new rejection requires all plaintext pairs legal and universal no-repeat; the model remains open when occasional doubles are allowed.",
+      "next": "Do not use this period-83 position schedule as a universal explanation of forbidden doubles. Further work must state a new input/schedule rule or an independently testable prediction for an encoder that permits occasional repeats; no wheel-order or clock-step sweep.",
       "evidence": [
         {
           "path": "results/breadth_channel_checkpoint_v1/REVIEW_RESULT.json",
@@ -5423,6 +5427,10 @@
         {
           "id": "clocked-83-cycle",
           "label": "Separate common-reset model and its 37-symbol bound"
+        },
+        {
+          "id": "period83-universal-norepeat",
+          "label": "Universal-no-repeat variant rejected by exact neighboring-phase witnesses"
         }
       ]
     },
@@ -7141,6 +7149,56 @@
         {
           "path": "results/recency_run_language_diagnostic_v1/SCOPE_ERRATUM.md",
           "label": "Explicit correction of initial broad-search scope"
+        }
+      ]
+    },
+    {
+      "id": "period83-universal-norepeat",
+      "parent": "arithmetic",
+      "kind": "test",
+      "status": "excluded",
+      "title": "Period-83 position schedules cannot guarantee no doubles",
+      "description": "Three exact repeated-label pairs contradict disjoint neighboring phase images. No key search or equal-plaintext assumption.",
+      "entryCondition": "Outputs depend only on the current plaintext symbol and position modulo 83; all plaintext words are legal and every word must encode without adjacent equal outputs.",
+      "rule": "Allow arbitrary deterministic phase maps, alphabets and phase origins per body. Universal no-repeat forces neighboring phase output images to be disjoint; thus equal labels cannot occur at gaps congruent to +1 or -1 modulo 83. Includes every constant-clock 83-cycle wheel and arbitrary rank codebook.",
+      "observed": "The complete first-eight census finds exactly three witnesses: E3 label 47 at indices 19/101 (gap 82); W3 label 48 at 12/96 and label 11 at 23/107 (gap 84). Independent enumeration checks all 52,347 within-body pairs. Any one witness rejects this family, even with unrelated body maps and resets.",
+      "limits": "Universal no-repeat and unrestricted plaintext adjacency are encoder premises, not inferred from the sample. Feedback, restricted grammar, other periods and periodic encoders allowing occasional doubles remain open. Reused first-eight bodies; no ninth, holdout, key or plaintext recovery, and no mod-101 explanation.",
+      "next": "Keep this structural explanation closed. A viable position-only candidate must allow occasional doubles or change the declared input/schedule semantics; do not search more wheel orders or steps within this rejected family.",
+      "revisitWhen": "New evidence supports constrained plaintext adjacency, schedules not periodic at 83, history-dependent maps, occasional doubles, or a framing change; different wheel permutations, steps or reset phases do not evade the proof.",
+      "evidence": [
+        {
+          "path": "notes/PERIODIC_NOREPEAT.md",
+          "label": "Proof, three exact witnesses, scope and public generator relation"
+        },
+        {
+          "path": "scripts/periodic_norepeat.py",
+          "label": "Frozen property checker and exhaustive phase-map controls"
+        },
+        {
+          "path": "results/periodic_norepeat_v1/PROTOCOL.json",
+          "label": "Protocol frozen before target run"
+        },
+        {
+          "path": "results/periodic_norepeat_v1/RESULT.json",
+          "label": "Complete witness census"
+        },
+        {
+          "path": "results/periodic_norepeat_v1/REVIEW.json",
+          "label": "Independent 52,347-pair replay"
+        }
+      ],
+      "related": [
+        {
+          "id": "clocked-83-cycle",
+          "label": "Common-reset wheels without universal no-repeat remain open"
+        },
+        {
+          "id": "clocked-body-offset-wheel",
+          "label": "Independent phases do not repair universal-no-repeat witnesses"
+        },
+        {
+          "id": "periodic-ciphertext-rotor-gate",
+          "label": "General output permutations need their own period assumptions"
         }
       ]
     }

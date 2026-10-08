@@ -4,16 +4,15 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: [mod-101 state-difference tests](notes/AFFINE_MOD101_STATES.md) require
-at least 67 plaintext units and rule out injectively coded overlapping groups
-of every fixed length >=2 within that family. An injectively represented F101
-Markov state with a common output offset cannot guarantee no repeats on every
-legal path; per-body offsets remain open.
-Independent replay confirms these scoped results.
+Latest: three [exact repeat pairs](notes/PERIODIC_NOREPEAT.md) reject period-83
+position-only encoders that guarantee no doubles for every plaintext. Feedback
+and encoders permitting occasional doubles remain open. Separately, the
+[mod-101 state-difference bounds](notes/AFFINE_MOD101_STATES.md) now explicitly
+include many-to-one unit maps. Both results were independently checked.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the
-historical record. The tree has 217 entries across seven routes; its 63 exclusions
+historical record. The tree has 218 entries across seven routes; its 64 exclusions
 apply only to their stated models and assumptions.
 
 ## Established

@@ -4,6 +4,25 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: three repeat pairs reject universally repeat-free period-83 schedules
+
+E3 repeats label 47 at body indices 19 and 101; W3 repeats label 48 at 12 and
+96, and label 11 at 23 and 107. These gaps of 82 and 84 contradict every
+period-83 position-only encoder that forbids adjacent equal outputs for every
+plaintext word. Such an encoder must have disjoint output images at neighboring
+phases; the three pairs put one label in two neighboring images. Independent
+enumeration of all 52,347 within-body pairs confirms the complete witness list.
+
+The result covers arbitrary phase maps, wheel orders, rank codebooks and separate
+body phases, without a key search or assumed plaintext correspondence. It does
+require universal no-repeat and unrestricted plaintext adjacency; the observed
+absence of doubles alone does not establish those premises. Thus feedback,
+restricted grammars, other periods and encoders permitting occasional doubles
+remain open. This is a stronger conditional restriction on clocked wheels, not
+a decoder or an exclusion of all periodic ciphers. The
+[proof and source relation](notes/PERIODIC_NOREPEAT.md) link the frozen protocol,
+controls and independent review. No ninth raw input or stopped solver was used.
+
 ## October 8: mod-101 state differences tested against complete bodies
 
 A new exact test asks whether each output is an affine difference between
