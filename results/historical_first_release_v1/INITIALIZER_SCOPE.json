@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_BEFORE_RETAIL_INITIALIZER_DISASSEMBLY",
+  "frozen_utc": "2026-10-08T14:10:31.469492+00:00",
+  "question": "Are the four remaining high words zero in the October retail initializer, and do the bounded instruction paths support the complete known stored sequence?",
+  "input": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+  "input_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "known_before": "All150 low stores and146 nonzero high pairs matched. All-nine modern stored constants were already examined; no fresh ninth-message or plaintext claim. No instruction disassembly of this historical initializer has yet been read.",
+  "reference": "results/game_assets.json",
+  "reference_sha256": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
+  "tool": "C:/Program Files/LLVM/bin/llvm-objdump.exe",
+  "tool_sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a",
+  "start_va": "0x5a7c20",
+  "stop_va_exclusive": "0x5a8e20",
+  "command": "llvm-objdump.exe --disassemble --x86-asm-syntax=intel --start-address=0x5a7c20 --stop-address=0x5a8e20 <exact input>",
+  "output": "results/historical_first_release_v1/generated/retail_initializer.asm",
+  "budget": "One4608-byte VA window. No extra binary ranges, callee execution, WAK contents, dev-binary disassembly or additional downloads.",
+  "decision": "Review register-zero stores and intervening writes/branches/calls. Unknown values remain unknown. A verified stored sequence is source chronology, not a plaintext decoder or proof of whole-game runtime behavior.",
+  "reviewer_allowlist": [
+    "AGENTS.md",
+    "results/historical_first_release_v1/INITIALIZER_SCOPE.json",
+    "results/historical_first_release_v1/COMPARISON.json",
+    "results/historical_first_release_v1/generated/retail_initializer.asm",
+    "results/game_assets.json",
+    "results/noita_eye_initializer.asm",
+    "data/derived/ninji_render_function.c"
+  ]
+}

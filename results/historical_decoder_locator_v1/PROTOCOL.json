@@ -1,0 +1,46 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_HISTORICAL_LOCATOR",
+  "frozen_utc": "2026-10-08T13:45:52.443013+00:00",
+  "question": "Does the downloaded May2020 code contain the specific compiled modern base7 decoder shape even when its stored constants or relative call addresses differ?",
+  "source_sha256": {
+    "scripts/historical_decoder_locator.py": "5c8e368b4dd20a5b6faa92b8b24f56c47004f6a553f932d0551a992295a10b3e",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/compare_historical_payload.py": "5de108410b6489801102701a377d8edd2ce4ca239b7c791d632e9ea4f27f8028",
+    "scripts/mechanism_probe.py": "c28bc94fdea142d8cbe2bbb3c3479a9b57225ead638bfcc86f1d12f323af7efb",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3",
+    "results/noita_eye_initializer.asm": "49730280f5212e36fcd67787cc54642b99af238e074ba19943a72010ac8aa5fe"
+  },
+  "known_reference_code_sha256": "9abbb080dc84f09f13cdd7ed8a5a28d4dc685b45b179c7528a958ac675f89c7c",
+  "historical_input_allowlist": [
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe",
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe"
+  ],
+  "known_before_test": "Both files match the cached historical manifest. Modern low-word initializer scans already missed. Modern renderer/code and all-nine packed constants were previously examined. No new ninth-message prediction. No old .text division-pattern count has been inspected.",
+  "anchor": {
+    "modern_va_start": "0x61fd33",
+    "modern_va_end_exclusive": "0x61fd74",
+    "masked_fields": "Only three relative CALL displacement operands in the 65-byte modern decoder fragment.",
+    "combined_rule": "Masked fragment plus two nearby push0/push7/CALL candidates with the same computed destination, separated by15 bytes. Broader pair list is diagnostic only.",
+    "full_scan": "Each old .text section once, exact file hashes required. No WAK asset contents or other files."
+  },
+  "controls": [
+    "Reconstruct 4378 bytes from archived disassembly and verify recorded modern code SHA256.",
+    "Modern combined match at the known base7 routine.",
+    "Relocate whole reference VA by0x10000; candidate offset unchanged and helper target relocated.",
+    "Replace at least150 initializer immediate stores; locator output unchanged.",
+    "Change both pushed radix values to10; combined match absent.",
+    "Change second helper target; masked fragment alone must not count as combined.",
+    "Single division call does not form a pair."
+  ],
+  "run_commands": [
+    "python scripts/historical_decoder_locator.py controls",
+    "python scripts/historical_decoder_locator.py historical"
+  ],
+  "budget": "One control run and, only if it passes, one scan of the two selected historical executable .text sections. No post-miss pattern expansion or new game downloads. Expected runtime below30 seconds per run.",
+  "decisions": [
+    "Combined hit is a candidate requiring independent instruction/dataflow review, not proof of an Eye routine or decoder.",
+    "Miss remains UNKNOWN: calling conventions, register allocation, inlining, storage and optimizations can change the compiled shape. This is not an Eye-data absence proof or cipher-family exclusion.",
+    "Unit controls validate the specified locator, not general binary discovery or the3of4 cipher-key recovery gate. No game execution or plaintext/key recovery."
+  ],
+  "review_note": "An initial reviewer proposed six selector cases; root checked the source and corrected this to nine (0..8) before any locator freeze. The locator does not use selector count or decompiler names."
+}

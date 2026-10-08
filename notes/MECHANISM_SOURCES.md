@@ -246,6 +246,61 @@ specify which historical assets or function references it will examine before
 opening additional contents; neither another depot request nor a cipher sweep
 follows automatically from this fingerprint miss.
 
+### October release: the known packed data is already present
+
+The next manifest was selected from the pinned
+[historical index](https://github.com/acidflow-noita/noita-wayback-machine/blob/8b8a87508508b1e6b42bb0f1b7417359dcfeae96/README.md):
+public manifest `2326595580679356504`, indexed October 15, 2020 at 16:59:04 UTC.
+Its own metadata says **15:10:36 UTC**, a different timestamp. The
+[codewarrior0 question](https://puzzling.stackexchange.com/questions/119923/noita-eye-glyphs)
+attributes the Eye's addition to October 2020 without citing an introduction
+build. That motivated this fixed comparison; it did not establish the date by
+itself. No original first-sighting record or community novelty was established.
+
+The owner approved fresh Steam QR authentication. The client subsequently
+failed its auth polling; retrying its normal saved-token flow succeeded. The
+earlier saved-token attempt had returned AccessDenied. Persistent-session
+behavior was disclosed before the original saved-token attempt. Research code
+never read the authentication store. Temporary QR images were removed after
+the session; account identifiers and raw login output are not committed.
+
+The download returned **60,108,600 uncompressed bytes** in exactly three requested
+files. All file hashes, cached manifest CRC and **59 contiguous chunk hashes**
+match, independently replayed. The cached signature is empty and unverified.
+The retail executable matches all 150 low stores and all 146 nonzero high pairs.
+The dev executable's fingerprint is unknown. The WAK has 12,144 indexed entries;
+no asset contents were opened. See the
+[frozen protocol](../results/historical_first_release_v1/PROTOCOL.json) and
+[comparison](../results/historical_first_release_v1/COMPARISON.json).
+
+A separately frozen 4,608-byte retail disassembly window begins at `0x5a7c20`.
+The function returns at `0x5a8d39`. The four zero high words converge on the
+explicit store at `0x5a8b9c`. A compact, post-inspection local trace follows each
+selector 0..8 to the recorded calls and compares all nine ordered argument
+sequences to the pinned reference. Each of the **150 complete pairs matches**.
+Instruction bytes are checked against the downloaded executable; pointed-to
+locals and volatile registers are forgotten after each unexecuted call. An
+independent reviewer checked the selector paths, shared zero store and audit.
+This establishes caller-side constant sequences, without assuming callee
+copying, caller reachability or complete runtime output. It provides a dated
+source anchor; it does not recover any earlier cipher operation or plaintext.
+
+The [execution record](../results/historical_first_release_v1/EXECUTION_REVIEW.json)
+and [generated-file manifest](../results/historical_first_release_v1/GENERATED_MANIFEST.json)
+preserve exact hashes, dependency versions and regeneration commands. The
+[audit source](../scripts/audit_first_release_initializer.py) was written after
+instruction inspection and is verification code, not a fresh blind prediction.
+No game binary, WAK, auth artifact or generated disassembly is committed.
+
+The May-build locator follow-up remains unknown. Its known-modern 65-byte
+fragment, masking only relative call operands, had zero combined matches.
+One weaker pair in the dev binary takes three arguments and returns pointers
+used by NUL-terminated scans, unlike the specified division pattern. Only its
+frozen 384-byte window was disassembled, with a second capture of the same
+window to save output. See the
+[locator review](../results/historical_decoder_locator_v1/REVIEW.json).
+Compiler-specific misses cannot establish an introduction date or absence.
+
 ## Bounded discovery beyond the known repositories, 2026-10-02
 
 One batch of four targeted queries followed exactly three authored pages.

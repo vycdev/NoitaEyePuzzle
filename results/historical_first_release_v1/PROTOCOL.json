@@ -1,0 +1,61 @@
+{
+  "status": "FROZEN_BEFORE_FIRST_RELEASE_DOWNLOAD_AND_ANALYSIS",
+  "frozen_utc": "2026-10-08T13:55:50.628982+00:00",
+  "question": "Does the Oct15 2020 first-release payload contain the modern packed Eye initializer, bridging May2020 UNKNOWN and the known April2021 decompilation?",
+  "target": {
+    "app": 881100,
+    "depot": 881101,
+    "manifest": "2326595580679356504",
+    "index_date_utc": "2020-10-15T16:59:04Z",
+    "branch": "public",
+    "files": [
+      "noita.exe",
+      "noita_dev.exe",
+      "data/data.wak"
+    ]
+  },
+  "index_source": "https://github.com/acidflow-noita/noita-wayback-machine/blob/8b8a87508508b1e6b42bb0f1b7417359dcfeae96/README.md",
+  "selection_reason": "Codewarrior0 attributes Eye addition to October2020 without an introduction-build citation; public chronology is suggestive, not proof. The first release is a concrete comparison anchor. No automatic older/newer manifest search follows.",
+  "chronology_source": "https://puzzling.stackexchange.com/questions/119923/noita-eye-glyphs",
+  "payload_directory": "results/historical_first_release_v1/generated/payload-2326595580679356504",
+  "session_directory": "results/historical_first_release_v1/generated/download-session",
+  "tool_provenance": "results/historical_payload_access_v1/TOOL_PROVENANCE.json",
+  "filelist": "results/historical_payload_access_v1/files.txt",
+  "download_arguments": [
+    "-app",
+    "881100",
+    "-depot",
+    "881101",
+    "-manifest",
+    "2326595580679356504",
+    "-username",
+    "<owner account from successful approved login>",
+    "-remember-password",
+    "-dir",
+    "<absolute payload_directory>",
+    "-filelist",
+    "<absolute frozen filelist>",
+    "-loginid",
+    "88110084",
+    "-max-downloads",
+    "2",
+    "-validate"
+  ],
+  "authentication": "Use SteamRE normal saved-login flow following owner-approved QR. The remember-password option is required by this pinned client to select its saved token and also enables persistent-session settings; this effect was disclosed to the user before execution. Research code never opens authentication stores. No password is provided; terminate or report if fresh interaction is needed. Do not archive raw login output or account identifier.",
+  "source_sha256": {
+    "scripts/compare_first_release_payload.py": "f8fbd3ae47c167ddca15aa206fc70cbfac39f7a7ef1721d8e5068318e84985f2",
+    "scripts/compare_historical_payload.py": "5de108410b6489801102701a377d8edd2ce4ca239b7c791d632e9ea4f27f8028",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/mechanism_probe.py": "c28bc94fdea142d8cbe2bbb3c3479a9b57225ead638bfcc86f1d12f323af7efb",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+  },
+  "comparison_command": "python scripts/compare_first_release_payload.py",
+  "method": "Only GID, payload directory and manifest path are changed on the unchanged frozen comparison module; integrity checks, reference SHA and fingerprint interpretation are reused. Existing13 literal controls cover the unchanged parser. No threshold or cipher parameter is tuned.",
+  "budget": "One selected new manifest, exact three files. One comparison after successful download. No game execution, automatic version sweep, raw corpus or WAK-asset contents.",
+  "decisions": [
+    "Verify cached metadata/GID/file/chunk hashes before executable parsing. A cached signature remains unverified.",
+    "Exact byte equality is identity to the archived reference; recognized stores are a limited initializer fingerprint, not proof of runtime semantics.",
+    "A miss remains UNKNOWN; dates/generic new-secrets notes cannot establish global absence.",
+    "All-nine modern constants were already examined. No fresh ninth-body claim, key recovery or plaintext interpretation."
+  ]
+}

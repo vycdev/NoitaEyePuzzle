@@ -1,0 +1,37 @@
+{
+  "status": "MAY_COMPILED_DECODER_LOCATOR_UNKNOWN_WEAK_PAIR_REJECTED",
+  "recorded_utc": "2026-10-08T14:16:34.479130+00:00",
+  "source_sha256": "5c8e368b4dd20a5b6faa92b8b24f56c47004f6a553f932d0551a992295a10b3e",
+  "protocol_sha256": "cb272c239c46fdf8ba0955c7a6c19f2b0a6fa7df62223ae2824c19934e1c1a0d",
+  "control_result_sha256": "09003b987f1245dfedc26de59eb974ed29f86a1687696bb18dd9d8580d64bc97",
+  "historical_result_sha256": "f272812c6732a1af9583ecb42ddc5fdd501083bd1913ee6483667914ed74a905",
+  "followup_scope_sha256": "410812a6c202be51409c5a1f7c7b75bed22c98fe96e75da90cbfa48490d39a45",
+  "independent_reviewer": "fullbody_placement_audit",
+  "owned_paths": [],
+  "review": "Reviewer independently replayed the pinned source/control counts and exact two-file historical counts; one bounded weak-pair disassembly was then independently interpreted. No combined match in either old executable.",
+  "weak_pair": {
+    "first_va": "0xc327b3",
+    "second_va": "0xc327c4",
+    "callee_va": "0x1201106",
+    "argument_words": 3,
+    "caller_cleanup_bytes": 12,
+    "use": "Returned pointers tested and used in bytewise NUL-terminated scans. This differs from the modern four-word 64-bit division argument shape.",
+    "decision": "Reject this weak pair only as that specified decoder shape; callee identity is unknown."
+  },
+  "generated": {
+    "path": "results/historical_decoder_locator_v1/generated/weak_candidate.asm",
+    "bytes": 7942,
+    "sha256": "8497dddddbec96c8b21774841015497bf5726a28aa9984698be816a37a9a99a2"
+  },
+  "regenerate_disassembly": "& \"C:/Program Files/LLVM/bin/llvm-objdump.exe\" --disassemble --x86-asm-syntax=intel --start-address=0xc327b3 --stop-address=0xc32933 results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+  "capture_note": "Same384-byte window was first displayed, then repeated solely to save output. No additional code range examined.",
+  "dependencies": "Python3 standard library/pinned local modules and LLVM21.1.8 pinned in FOLLOWUP_SCOPE.json; no seeds.",
+  "unused_download": {
+    "path": "results/historical_decoder_locator_v1/generated/wheels/capstone-5.0.9-py3-none-win_amd64.whl",
+    "bytes": 1273459,
+    "sha256": "732cedbbb56d42e723f14d7af6387f1454194a820b4b96b56d1e53f865ef85d0",
+    "status": "Downloaded before finding LLVM; not installed or used.",
+    "regenerate": "python -m pip download --no-deps --only-binary=:all: --dest results/historical_decoder_locator_v1/generated/wheels capstone==5.0.9"
+  },
+  "limits": "No full historical decoder, absence claim, cipher-family exclusion or plaintext/key recovery. The locator is compiler-specific. Nearest SDL_main labels do not establish function identities. Earlier6-selector suggestion was corrected to9 before freeze."
+}

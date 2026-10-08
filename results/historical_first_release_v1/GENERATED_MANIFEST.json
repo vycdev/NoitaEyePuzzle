@@ -1,0 +1,51 @@
+{
+  "status": "IGNORED_ARTIFACT_MANIFEST",
+  "recorded_utc": "2026-10-08T14:16:34.479130+00:00",
+  "files": [
+    {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+      "bytes": 11377664,
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita_dev.exe",
+      "bytes": 14116864,
+      "sha256": "9fbbef4179516d4abfc57206dceb25759c00175c856f42a423a6d1b3a2f4a28f"
+    },
+    {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+      "bytes": 34614072,
+      "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f"
+    },
+    {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/.DepotDownloader/881101_2326595580679356504.manifest",
+      "bytes": 148560,
+      "sha256": "de5c1f771ab5622a8d84a4b28b5ecfd95cf87784f4fb5e1c047b05d6683ff84f"
+    },
+    {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/.DepotDownloader/881101_2326595580679356504.manifest.sha",
+      "bytes": 20,
+      "sha256": "bfdea269862bfca88de46bacac5e887fbb5e0c2ed7d8133712ef7e0b3a8f8ecb"
+    },
+    {
+      "path": "results/historical_first_release_v1/generated/retail_initializer.asm",
+      "bytes": 73839,
+      "sha256": "f97aacb12e8c283ec5d7c1496b3567cfc7cb41641291df09b134841804acfe27"
+    }
+  ],
+  "dependencies": {
+    "download": "SteamRE DepotDownloader3.4.0; exact distribution hashes in results/historical_payload_access_v1/TOOL_PROVENANCE.json; .NET9 runtime",
+    "disassembly": "LLVM llvm-objdump21.1.8; executable hash pinned in INITIALIZER_SCOPE.json",
+    "analysis": "Python3 standard library and pinned local modules; no random seeds"
+  },
+  "regenerate": {
+    "download_from_repository_root": "dotnet results/historical_payload_access_v1/generated/tool/DepotDownloader.dll -app 881100 -depot 881101 -manifest 2326595580679356504 -qr -dir results/historical_first_release_v1/generated/payload-2326595580679356504 -filelist results/historical_payload_access_v1/files.txt -loginid 88110084 -max-downloads 2 -validate",
+    "authentication": "Owner Steam approval required; official saved-token alternative replaces -qr with -username <owner> -remember-password, with persistent-session behavior. Do not record account identifiers or credentials.",
+    "disassembly_from_repository_root": "& \"C:/Program Files/LLVM/bin/llvm-objdump.exe\" --disassemble --x86-asm-syntax=intel --start-address=0x5a7c20 --stop-address=0x5a8e20 results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+    "disassembly_capture": "Capture subprocess stdout as bytes, as root did. Formatting/path prefix is LLVM/version dependent; input bytes are authoritative. Expected stdout SHA256 recorded above.",
+    "comparison": "python scripts/compare_first_release_payload.py",
+    "local_audit": "python scripts/audit_first_release_initializer.py",
+    "existing_receipts": "For an existing checkout, import core/analyzer and compare returned objects in memory. Entry points refuse to overwrite saved results."
+  },
+  "limits": "Downloaded game assets remain local and ignored. Cached manifest consistency is not verification of a Valve signature. Authentication artifacts are excluded."
+}

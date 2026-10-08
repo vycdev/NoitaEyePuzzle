@@ -6,6 +6,18 @@ and their original scopes; later dated corrections take precedence.
 
 ## October 8 historical payload checkpoint
 
+The October 15, 2020 retail executable contains the same **150 packed constants
+in the same nine ordered groups** as the modern reference. The three downloaded
+files and all 59 contiguous chunks match the selected cached manifest. An
+independent replay reproduces the comparison. A bounded local instruction trace
+then resolves all four zero high words through a shared explicit zero store;
+selectors 0..8 supply every expected pair in order at the identified call sites.
+The trace never executes the program or its callees. This establishes historical
+stored-data identity, not the callee's behavior, whole-game output, a plaintext
+decoder, or a community-first finding. The dev executable remains unidentified.
+See the [execution and review record](results/historical_first_release_v1/EXECUTION_REVIEW.json)
+and [reproducible local audit](scripts/audit_first_release_initializer.py).
+
 The owner-approved Steam QR flow obtained the selected May 20, 2020 build.
 All three file hashes and 71 contiguous chunks match its cached manifest;
 independent review agrees. Both executable comparisons remain **unknown** because
@@ -14,6 +26,13 @@ contains 10,609 entries; its assets were not inspected. This resolves access to
 older evidence but supplies no plaintext, key or proof that Eye data is absent.
 See [comparison and execution review](results/historical_payload_access_v1/EXECUTION_REVIEW.json)
 and the [source record](notes/MECHANISM_SOURCES.md#historical-payload-obtained-and-checked-october-8).
+
+A separately frozen compiled-decoder locator also missed the May executables.
+Its only weak pair was a three-argument, pointer-returning call sequence, not
+the specified four-word division pattern. This rejects that candidate only;
+it does not establish absence of Eye data. The
+[locator review](results/historical_decoder_locator_v1/REVIEW.json) records the
+scope and independent checks. No additional version sweep follows this result.
 
 ## October 8 direction change
 

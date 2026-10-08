@@ -1,0 +1,90 @@
+{
+  "status": "STATIC_COMPARISON_RECORDED_NOT_A_DECODER",
+  "binding": {
+    "manifest": {
+      "depot_id": 881101,
+      "manifest_gid": "2326595580679356504",
+      "created_utc": "2020-10-15T15:10:36+00:00",
+      "filenames_encrypted": false,
+      "mapping_count": 673,
+      "payload_crc_clear": 977372721,
+      "computed_payload_crc": 977372721,
+      "clear_crc_matches": true,
+      "signature_section_bytes": 0,
+      "signature_verified": false,
+      "manifest_sha256": "de5c1f771ab5622a8d84a4b28b5ecfd95cf87784f4fb5e1c047b05d6683ff84f"
+    },
+    "files": [
+      {
+        "file": "noita.exe",
+        "status": "MATCHES_CACHED_MANIFEST",
+        "bytes": 11377664,
+        "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+        "sha1": "f095f894d2012c355494bc397d1d75cc3d673c01",
+        "matching_chunks": 11
+      },
+      {
+        "file": "noita_dev.exe",
+        "status": "MATCHES_CACHED_MANIFEST",
+        "bytes": 14116864,
+        "sha256": "9fbbef4179516d4abfc57206dceb25759c00175c856f42a423a6d1b3a2f4a28f",
+        "sha1": "4dabc96d85180981eaf52791d90b3919a81a7392",
+        "matching_chunks": 14
+      },
+      {
+        "file": "data/data.wak",
+        "status": "MATCHES_CACHED_MANIFEST",
+        "bytes": 34614072,
+        "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+        "sha1": "9b59edc3ef9edca8d9c35fd2c3a89eb08e7de486",
+        "matching_chunks": 34
+      }
+    ],
+    "limit": "Cached manifest consistency, not a verified Valve signature; signature_verified remains false."
+  },
+  "binaries": {
+    "noita.exe": {
+      "status": "SUPPORTED_INSTRUCTION_FINGERPRINT_MATCH_ONLY",
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+      "captured": {
+        "all150_low_words_match": true,
+        "all146_nonzero_pairs_match": true,
+        "explicit_high_pair_count": 147,
+        "low_instruction_count": 150,
+        "first_low_file_offset": 1732731,
+        "last_low_file_offset": 1736597,
+        "initializer_file_offset": 1732640,
+        "initializer_va": 5930016
+      },
+      "limit": "Positive means recognized low stores and nonzero high pairs only. Zero-high initialization, control flow and full initializer semantics are unverified. A miss is not absence or proof of changed ciphertext."
+    },
+    "noita_dev.exe": {
+      "status": "UNKNOWN_NO_COMPLETE_FINGERPRINT",
+      "sha256": "9fbbef4179516d4abfc57206dceb25759c00175c856f42a423a6d1b3a2f4a28f",
+      "captured": {
+        "all150_low_words_match": false,
+        "raw_low_word_hits": 1,
+        "raw_nonzero_high_word_hits": 1
+      },
+      "limit": "Positive means recognized low stores and nonzero high pairs only. Zero-high initialization, control flow and full initializer semantics are unverified. A miss is not absence or proof of changed ciphertext."
+    }
+  },
+  "wak": {
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "bytes": 34614072,
+    "byte_identical_to_archived_reference": false,
+    "entry_count": 12144
+  },
+  "reference_sha256": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
+  "payload_bytes_read_for_integrity": true,
+  "payload_content_parsed": true,
+  "limits": [
+    "No code or game execution and no plaintext/key recovery.",
+    "All-nine modern packed constants were previously public; this is not a ninth-message holdout.",
+    "A differing WAK hash proves byte difference only; no archive asset contents inspected.",
+    "Unsupported signatures remain unknown; no inference of missing Eye data."
+  ],
+  "source_sha256": "f8fbd3ae47c167ddca15aa206fc70cbfac39f7a7ef1721d8e5068318e84985f2",
+  "comparison_source_sha256": "5de108410b6489801102701a377d8edd2ce4ca239b7c791d632e9ea4f27f8028",
+  "expected_manifest": "2326595580679356504"
+}

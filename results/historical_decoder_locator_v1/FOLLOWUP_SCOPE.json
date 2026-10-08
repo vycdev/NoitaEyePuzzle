@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_BEFORE_WEAK_CANDIDATE_DISASSEMBLY",
+  "frozen_utc": "2026-10-08T13:48:38.482570+00:00",
+  "input": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+  "input_sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9",
+  "reason": "Only one weak same-helper push0/push7 pair was found; independent replay confirmed coordinates. No combined modern-fragment hit.",
+  "tool": "C:/Program Files/LLVM/bin/llvm-objdump.exe",
+  "tool_sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a",
+  "va_window_start": "0xc327b3",
+  "va_window_end_exclusive": "0xc32933",
+  "command": "llvm-objdump.exe --disassemble --x86-asm-syntax=intel --start-address=0xc327b3 --stop-address=0xc32933 noita_dev.exe",
+  "output": "generated/weak_candidate.asm",
+  "budget": "One384-byte VA window beginning at the first candidate; no pattern retuning, function execution, WAK extraction or further binary ranges under this scope.",
+  "criteria": "Inspect actual instruction sequence for quotient/remainder-minus-one, loop backedge, reverse 64-bit traversal or ordinary non-Eye arithmetic. A local failure to identify the Eye renderer is not proof of game-wide absence. Uncertain alignment or semantics remain unknown.",
+  "known": "Candidate VAs0xc327b3/0xc327c4 target0x1201106. Modern all-nine code previously examined; no fresh ninth input."
+}

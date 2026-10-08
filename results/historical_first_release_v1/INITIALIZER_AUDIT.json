@@ -1,0 +1,111 @@
+{
+  "status": "ALL_NINE_LOCAL_CALL_ARGUMENT_SEQUENCES_MATCH",
+  "messages": [
+    {
+      "selector": 0,
+      "message": "east1",
+      "pair_count": 14,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [],
+      "local_instructions": 89
+    },
+    {
+      "selector": 1,
+      "message": "west1",
+      "pair_count": 15,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [
+        {
+          "pair_index": 14,
+          "high_store_va": "0x5a8b9c",
+          "call_va": "0x5a8baa"
+        }
+      ],
+      "local_instructions": 97
+    },
+    {
+      "selector": 2,
+      "message": "east2",
+      "pair_count": 17,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [],
+      "local_instructions": 111
+    },
+    {
+      "selector": 3,
+      "message": "west2",
+      "pair_count": 15,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [
+        {
+          "pair_index": 14,
+          "high_store_va": "0x5a8b9c",
+          "call_va": "0x5a8baa"
+        }
+      ],
+      "local_instructions": 101
+    },
+    {
+      "selector": 4,
+      "message": "east3",
+      "pair_count": 20,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [
+        {
+          "pair_index": 19,
+          "high_store_va": "0x5a8b9c",
+          "call_va": "0x5a8baa"
+        }
+      ],
+      "local_instructions": 133
+    },
+    {
+      "selector": 5,
+      "message": "west3",
+      "pair_count": 18,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [],
+      "local_instructions": 123
+    },
+    {
+      "selector": 6,
+      "message": "east4",
+      "pair_count": 17,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [],
+      "local_instructions": 119
+    },
+    {
+      "selector": 7,
+      "message": "west4",
+      "pair_count": 17,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [],
+      "local_instructions": 121
+    },
+    {
+      "selector": 8,
+      "message": "east5",
+      "pair_count": 17,
+      "ordered_pairs_match": true,
+      "zero_high_stores": [
+        {
+          "pair_index": 16,
+          "high_store_va": "0x5a8b9c",
+          "call_va": "0x5a8baa"
+        }
+      ],
+      "local_instructions": 122
+    }
+  ],
+  "pair_count": 150,
+  "asm_sha256": "f97aacb12e8c283ec5d7c1496b3567cfc7cb41641291df09b134841804acfe27",
+  "executable_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "source_sha256": "76ade339d1bcc9c78e522900e870e8b0f0a817b7e60fee792349f0e1c969b1f0",
+  "method": "Post-inspection bounded local store/branch trace; disassembled bytes checked against the pinned executable. Calls are recorded, not executed. Every low/high value is forgotten after each call.",
+  "limits": [
+    "Nine ordered sequences of150 packed constants are present at the identified call sites.",
+    "Callee implementations, pointer retention/copying, caller reachability and complete runtime output are not verified.",
+    "This is historical stored-data evidence, not plaintext/key recovery, a fresh ninth-message test, or a novelty claim."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "status": "OCTOBER_RETAIL_ALL_NINE_ORDERED_PACKED_ARGUMENTS_MATCH",
+  "recorded_utc": "2026-10-08T14:16:34.479130+00:00",
+  "authorization": "Owner requested continued research, agreed to a fresh October-build QR login and replied done after scanning. Fixed manifest and three-file list preserved.",
+  "download": {
+    "exit_code": 0,
+    "bytes_downloaded_reported_by_cli": 21285424,
+    "bytes_uncompressed": 60108600,
+    "files": 3,
+    "chunks": 59,
+    "target": {
+      "app": 881100,
+      "depot": 881101,
+      "manifest": "2326595580679356504"
+    },
+    "manifest_created_utc": "2020-10-15T15:10:36Z",
+    "index_date_utc": "2020-10-15T16:59:04Z",
+    "signature_verified": false
+  },
+  "authentication_sequence": [
+    "Previously saved token rejected with AccessDenied.",
+    "First refreshed QR session disconnected before successful completion; conversion initially failed because trailing quiet-zone whitespace was not removed. No malformed QR image was displayed.",
+    "A new session supplied QR images, refreshed at owner request. Steam accepted approval and returned app information; auth polling then failed with FileNotFound.",
+    "A single retry through the official saved-token flow with -remember-password succeeded and downloaded the three selected files."
+  ],
+  "authentication_scope": "Pinned official client may access its own per-user .NET isolated store. Research code did not inspect it. No password was requested in chat. Persistent-session option was disclosed before the initial saved-token attempt. No raw auth logs or account identifiers are committed. Two temporary ignored QR PNGs were removed after the session ended.",
+  "frozen_protocol_preserved": true,
+  "protocol_sha256": "349bec8b36acf02c197a45c53f20eb223a634ba156bdd88416292b4b5995e925",
+  "comparison_sha256": "d3604954f146a43c8c4992ab5a5aacd3c823bbc57d41bdb2475ba5e74c603491",
+  "initializer_scope_sha256": "759d3e40ce975efa923a6db1b8f2c58f23669875bb261f8ea761cfd3f234c13d",
+  "initializer_audit_sha256": "a11ac905d024cdf0a519943907890e20a0082a427b12a1eda57f14812bd344b5",
+  "source_preflight": "All five frozen source hashes matched. Before runpy execution, root additionally asserted exact protocol SHA256, app/depot/GID/file names/payload path/source-key allowlist and called checked_path on input/output paths. Frozen wrapper was unchanged. The wrapper alone trusts its protocol paths; the current verified values are correct.",
+  "independent_review": {
+    "reviewer": "fullbody_placement_audit",
+    "owned_paths": [],
+    "input_allowlist": [
+      "AGENTS.md",
+      "scripts/compare_first_release_payload.py",
+      "scripts/compare_historical_payload.py",
+      "scripts/game_assets.py",
+      "scripts/mechanism_probe.py",
+      "scripts/corpus.py",
+      "scripts/audit_first_release_initializer.py",
+      "results/game_assets.json",
+      "results/noita_eye_initializer.asm",
+      "data/derived/ninji_render_function.c",
+      "results/historical_payload_access_v1/EXECUTION_REVIEW.json",
+      "results/historical_payload_access_v1/HISTORICAL_COMPARISON.json",
+      "results/historical_first_release_v1/PROTOCOL.json",
+      "results/historical_first_release_v1/COMPARISON.json",
+      "results/historical_first_release_v1/INITIALIZER_SCOPE.json",
+      "results/historical_first_release_v1/INITIALIZER_AUDIT.json",
+      "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+      "results/historical_first_release_v1/generated/payload-2326595580679356504/noita_dev.exe",
+      "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+      "results/historical_first_release_v1/generated/payload-2326595580679356504/.DepotDownloader/881101_2326595580679356504.manifest",
+      "results/historical_first_release_v1/generated/payload-2326595580679356504/.DepotDownloader/881101_2326595580679356504.manifest.sha",
+      "results/historical_first_release_v1/generated/retail_initializer.asm"
+    ],
+    "comparison_replay": "Exact equality after removal of wrapper-added hash/GID fields; all three file and59 contiguous chunk checks pass. WAK index only.",
+    "initializer_review": "Read-only manual selector-path/zero-store review and audit-source review. All150 ordered low/high caller-side argument values match for selectors0..8; raw disassembly bytes are checked against the pinned executable. No material logic blocker."
+  },
+  "result": {
+    "retail": "150 complete packed pairs in nine ordered local call-argument sequences match the modern reference, including four shared explicit zero high words.",
+    "dev": "UNKNOWN_NO_COMPLETE_FINGERPRINT",
+    "wak_index_entries": 12144,
+    "scope": "Callee implementations, pointer copying, caller reachability and complete runtime decoding/output not verified. No game execution, WAK assets, plaintext recovery, new key run or fresh ninth-message prediction."
+  },
+  "followup_method": "Audit script was written after the frozen instruction window was inspected. It is reproducible post-inspection verification, not a newly blinded test. Previously known all-nine stored data was the reference.",
+  "solve_status": "Unsolved; no key/plaintext or community-first finding.",
+  "next": "Preserve the October stored-data anchor. Historical comparison supplies no alternate ciphertext; further research needs an independently specified encoder/generator or source-backed operation. No automatic version sweep."
+}
