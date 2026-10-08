@@ -1,0 +1,69 @@
+{
+  "status": "FROZEN_RETROSPECTIVE_VERIFICATION_PROTOCOL",
+  "frozen_utc": "2026-10-08T11:02:34.722340+00:00",
+  "source": "scripts/check_mod101_checksum_rank.py",
+  "source_sha256": "4b84bac49ded5c8d9e9f0362a82fa033df249a7988d24529fdb9b2c6f120b920",
+  "input_allowlist": {
+    "path": "results/construction.json",
+    "sha256": "c28e9fd7634fb748a8c2d88fe995ef077bd9ce281b8a1bd4d791babceaa61515",
+    "fields": [
+      "checksums.message_sums"
+    ]
+  },
+  "prior_exposure": "All nine message sums and their mod101 residues have already been read. There is no new blind packet or fresh holdout. This verifies a retrospective universal model-class obstruction, not key recovery.",
+  "family": "All rank<=2 3x3 aggregate tables over F101 whose matched diagonal is the three zero full-message residues and whose six off-diagonal entries use the remaining six residues exactly once, in arbitrary order. Includes M_ij=a_i*b_j*(u_i-u_j) for all scalars and latent endpoints.",
+  "proof": [
+    "For a zero-diagonal 3x3 matrix det=A+B for the two directed 3-cycle products.",
+    "Their product P=AB is the product of all six off-diagonal residues, independent of placement.",
+    "If rank<=2, then B=-A and -P=A^2.",
+    "The known six residues give P=35 and -P=66; 66^50=-1 mod101, so 66 is a nonsquare.",
+    "Thus every permitted placement has rank3. The scaled endpoint-difference table is a difference of two outer products, hence rank<=2, and cannot fit."
+  ],
+  "controls": [
+    "A zero-diagonal endpoint-difference table with endpoints0,1,2 must have rank2 and pass the necessary square condition.",
+    "A table with all six off-diagonal entries1 must have rank3 despite satisfying the square condition. This prevents claiming the converse."
+  ],
+  "budget": {
+    "actual_aggregate_assignments_max": 720,
+    "control_matrices": 2,
+    "message_bodies": 0,
+    "key_or_parameter_search": false
+  },
+  "verification": "Compute the nonresidue criterion, then independently use modular Gaussian elimination for every assignment of the six public residues. Do not use the determinant formula in the elimination implementation.",
+  "success_rule": "Arithmetic criterion is nonsquare, both controls pass, and all720 distinct placements have elimination rank3. Any disagreement is an implementation/proof failure, not an Eye exclusion.",
+  "command": "python scripts/check_mod101_checksum_rank.py --output results/mod101_next_test_design_v1/CHECKSUM_RANK_RESULT.json",
+  "independent_proof_reviews": [
+    {
+      "reviewer": "grammar_new_rule_design",
+      "verdict": "VALID_UNDER_STATED_TABLE_ASSUMPTIONS",
+      "scope": "Proof, residue product, Euler criterion, arbitrary ordering and scalar-zero cases."
+    },
+    {
+      "reviewer": "fullbody_placement_audit",
+      "verdict": "VALID_UNDER_STATED_TABLE_ASSUMPTIONS",
+      "scope": "Independent repeated-squaring arithmetic, outer-product factorization and scientific limits."
+    }
+  ],
+  "prior_art_check": {
+    "local": "No matching rank-two checksum-table argument found in targeted README/REPORT/research-map review.",
+    "remote_commit": "0ba8ca9ed4660d74f68abafa3e4743935222e885",
+    "files": [
+      "scripts/analyze_metadata_instruction.py",
+      "scripts/analyze_trie_checksum.py",
+      "src/eye_mystery/tenth_wide.py",
+      "docs/fifteenth-second-batch-results-2026-07-24.md"
+    ],
+    "limit": "Targeted read-only check, not a comprehensive novelty audit. No community-first claim."
+  },
+  "limits": [
+    "No evidence establishes that the nine messages are such a matched-pair table.",
+    "General modulo101 mechanisms, higher-rank or nonlinear tables, other framing and stateful ciphers remain open.",
+    "The existing trie sum is not used or explained. No plaintext, key or full encoder follows."
+  ],
+  "pre_execution_scope_clarification": {
+    "utc": "2026-10-08T11:04:44.249728+00:00",
+    "previous_protocol_sha256": "3f6d4ce3b5892fb049e7ab98b33da467bd402e3b9a1f67371d06a8edbea08680",
+    "scope": "The complete results/construction.json file is allowlisted for reading, parsing and hashing. The fields list limits analytic use, not byte access. It is a public derived summary, not a reserved raw input.",
+    "review": "fullbody_placement_audit confirmed no remaining mathematical, implementation, provenance or scope blocker after this clarification; no source changes or prior execution."
+  }
+}

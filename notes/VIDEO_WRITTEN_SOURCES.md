@@ -49,3 +49,18 @@ No caption endpoint was requested in this lane. No transcript, audio/video, thum
 Web search was used to locate the exact video/title, the named Shiu paper, and the viewer's recalled wording, including bounded domain searches for `site.kloonigames.com Noita eye/hermetic cipher` and `site.hempuli.com Noita eye puzzle`. Search-result snippets and other FuryForged videos were not treated as the target video's description or narration. No complete social account, Discord, comments, author archive or historical web census was attempted.
 
 The new usable result is access to the actual public description and twenty written comments, plus exact provenance for one named scientific reference. There is **no independently authored Eye selection** in that bounded material. The Shiu operation remains cryptographic background; the viewer timing/phrase theories remain unverified suggestions. The all-nine solve remains open.
+
+## October 8 caption-access follow-up
+
+A later text-only request found an English auto-generated caption track on the
+public watch page, but both `json3` and `srv3` requests returned HTTP 200 with
+empty bodies. One request using the public Show transcript button returned
+HTTP 400 with no transcript segments. No narration, audio/video or images were
+obtained. These failures do not establish that the video has no captions.
+
+The local access receipts are
+`scratch/video_caption_capture_20261008.json` and
+`scratch/video_transcript_button_capture_20261008.json`; they contain request
+metadata and response hashes, not a transcript. They are not committed corpus
+artifacts. Do not describe this as having watched or read the full video, and
+do not repeat these same endpoint attempts without a changed access method.

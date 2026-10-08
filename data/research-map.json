@@ -49,7 +49,7 @@
   "history": [
     {
       "date": "2026-10-08",
-      "summary": "Joint-generator design establishes a model boundary: a complete transitive 83-card permutation state cannot itself carry a raw-label mod-101 potential. Independent proof reviews agree; this excludes the coupling, not GAK or the observed checksum lead. No generator was promoted and no new actual-input search ran. Public source discovery supplied no independent Eye operation."
+      "summary": "Joint-generator design establishes a model boundary: a complete transitive 83-card permutation state cannot itself carry a raw-label mod-101 potential. Independent proof reviews agree; this excludes the coupling, not GAK or the observed checksum lead. No generator was promoted and no new actual-input search ran. Public source discovery supplied no independent Eye operation. A subsequent retrospective checksum-table proof excludes every rank<=2 zero-diagonal 3x3 aggregate using the nine published residues, regardless of off-diagonal assignment; a separate elimination check covers all 720 placements. This conditional matched-endpoint model boundary supplies no plaintext and does not close general modulo101 mechanisms."
     },
     {
       "date": "2026-10-08",
@@ -2590,9 +2590,9 @@
       "status": "deferred",
       "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
       "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
-      "observed": "A bounded source review found existing checks of packing, selected CRC variants, checksum equations and declared relabeling families. It identified no distinct specified generator to test; no new numeric experiment was run. A later proof review rules out one entire coupling family: the raw-label mod-101 checksum cannot be a potential on the same complete transitive 83-card permutation state. Summing a proposed potential equation over the closed state space gives zero on one side and 70*(|H|/83), nonzero modulo 101, on the other. This requires no finite key/settings scan.",
-      "limits": "The whole modulo 101 family remains open. The review does not establish historical search completeness, author intent or encoded content. Authenticated provenance is useful but is not required for a finite mathematical or empirical test. Selected zero-sum paths do not require such a potential. This is not a GAK/deck-cipher or mod-101 exclusion. Separate checksum state, changed weights with length bookkeeping, or path restrictions evade the premise and still need a generative boundary rule.",
-      "next": "Specify one common plaintext/state/output rule and explain both the selected message closures and prefix-deduplicated trie closure. A deck-state potential with raw numeral increments is unavailable under the proved premises; adding a checksum coordinate alone does not explain the boundaries. Keep actual-input searches deferred until the model makes a distinguishing prediction.",
+      "observed": "Two model-class boundaries are now verified. A raw-label mod101 checksum cannot be a state-only potential on a complete transitive 83-card permutation coset. Separately, any 3x3 table placing the three zero full-message residues on its diagonal and the remaining six residues once each off diagonal has rank 3 over F101: their negative product is 66, a nonsquare. This excludes all rank<=2 aggregate tables under that framing, including M_ij=a_i*b_j*(u_i-u_j) for arbitrary endpoints and row/column scales. Independent proof reviews agree; Gaussian elimination confirms all 720 placements. No actual-input recovery ran.",
+      "limits": "The whole modulo101 family remains open. The state-potential theorem assumes a complete closed state space; selected zero sums do not imply a potential. The rank theorem assumes a matched-pair table interpretation that has not been established; higher-rank/nonlinear aggregates or changed framing remain open. All nine sums were already exposed, so this is retrospective verification, not a fresh holdout. Neither result identifies a generator, plaintext or author intent, and neither excludes general GAK/deck ciphers. No community-first claim.",
+      "next": "Specify one common plaintext/state/output rule and explain both the selected message closures and prefix-deduplicated trie closure. Raw deck-state potentials and rank<=2 matched-endpoint checksum tables are unavailable under the proved premises. A separate checksum coordinate alone does not explain the boundaries. Keep recovery searches deferred until a substantive model makes a distinguishing prediction.",
       "evidence": [
         {
           "path": "results/mod101_next_test_design_v1/review.json",
@@ -2605,6 +2605,18 @@
         {
           "path": "results/mod101_next_test_design_v1/GENERATOR_BOUNDARY.json",
           "label": "Whole-family state-potential obstruction, independent proof reviews and bounded public CRC-source audit"
+        },
+        {
+          "path": "results/mod101_next_test_design_v1/CHECKSUM_RANK_PROTOCOL.json",
+          "label": "Rank-two checksum-table obstruction: assumptions, proof, reviews and frozen verification"
+        },
+        {
+          "path": "results/mod101_next_test_design_v1/CHECKSUM_RANK_RESULT.json",
+          "label": "Nonresidue arithmetic and independent elimination of all 720 placements"
+        },
+        {
+          "path": "results/mod101_next_test_design_v1/CHECKSUM_RANK_RECEIPT.json",
+          "label": "Execution receipt and source/input/protocol bindings"
         }
       ],
       "related": [

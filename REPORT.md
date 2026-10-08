@@ -21,6 +21,20 @@ Two independent proof reviews agree. Extra checksum state or altered weights
 need their own boundary rule; no generator or actual-input run was promoted
 ([proof and source audit](results/mod101_next_test_design_v1/GENERATOR_BOUNDARY.json)).
 
+A separate checksum-table argument constrains a possible three-state boundary
+interpretation. Put the three zero full-message residues on a 3-by-3 diagonal;
+the other six residues are `84,7,53,1,32,88`. Every placement has rank three
+over F101. For a zero-diagonal matrix, determinant zero would require the
+negative product of those six entries to be a square; here it is `66`, a
+nonsquare. Thus no table `M_ij = a_i*b_j*(u_i-u_j)` can fit, for any latent
+endpoints, row/column scales or assignment of the six other messages.
+Two independent proof reviews agree; separate Gaussian elimination confirms
+rank three for all 720 placements and two controls pass. This is retrospective
+use of published all-nine sums. The matched-pair table interpretation remains
+an assumption, and higher-rank/nonlinear constructions and general ciphers stay
+open ([frozen protocol](results/mod101_next_test_design_v1/CHECKSUM_RANK_PROTOCOL.json),
+[result](results/mod101_next_test_design_v1/CHECKSUM_RANK_RESULT.json)).
+
 The latest useful diagnosis is a failure of both ranking and search:
 
 | Fixed synthetic control | Selected minus true joint score | True key in finalists? | Interpretation |

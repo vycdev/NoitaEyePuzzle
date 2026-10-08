@@ -1,0 +1,50 @@
+{
+  "status": "VERIFIED_RANK_TWO_AGGREGATE_OBSTRUCTION",
+  "input": "results/construction.json:checksums.message_sums",
+  "input_file_sha256": "c28e9fd7634fb748a8c2d88fe995ef077bd9ce281b8a1bd4d791babceaa61515",
+  "source_sha256": "4b84bac49ded5c8d9e9f0362a82fa033df249a7988d24529fdb9b2c6f120b920",
+  "prime": 101,
+  "full_message_residues": {
+    "east1": 0,
+    "west1": 84,
+    "east2": 7,
+    "west2": 53,
+    "east3": 0,
+    "west3": 1,
+    "east4": 32,
+    "west4": 88,
+    "east5": 0
+  },
+  "zero_residue_messages": [
+    "east1",
+    "east3",
+    "east5"
+  ],
+  "off_diagonal_residues": [
+    84,
+    7,
+    53,
+    1,
+    32,
+    88
+  ],
+  "arithmetic": {
+    "product": 35,
+    "negative_product": 66,
+    "euler_criterion": 100,
+    "nonsquare": true
+  },
+  "independent_elimination": {
+    "assignments": 720,
+    "rank_counts": {
+      "3": 720
+    }
+  },
+  "controls": {
+    "difference_table_rank": 2,
+    "square_condition_not_sufficient_rank": 3,
+    "passed": true
+  },
+  "scope": "Any 3x3 aggregate table over F101 with the three zero full-message residues on the diagonal and the other six residues used once each off diagonal has rank 3. In particular, M_ij=a_i*b_j*(u_i-u_j) cannot fit for any parameters or assignment.",
+  "limits": "The diagonal/matched-pair interpretation is a hypothesis, not an established cipher fact. This does not exclude higher-rank, nonlinear, altered-framing or general mod101/deck encoders. All nine sums were already published and inspected: retrospective deterministic check, no fresh holdout, message-body read or recovery run."
+}
