@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Prepared a pinned command-line request for the May20 2020 Noita payload into ignored storage, limited to three named files. Source review exposed and corrected assumptions about upstream authentication-state persistence; helper syntax/default dry-run and release version checked. Owner Steam authentication is still required; no old payload or new cipher evidence obtained. Parallel model review found no justified recovery run on current evidence."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "Built and independently replayed a complete reversible synthetic cipher, then rejected it against real content constraints. Nine authored texts pass broad pattern checks with deliberately engineered checksums. Applying the existing orbit theorem to first-eight cores with exactly two trailer labels removed rejects every key in the frozen common-shuffle/27-rank moving-hold family: minimum 35 ranks needed. An independent 407-witness audit confirms. The marker sanity check adds no evidence. No ninth body analysis or actual key recovery; no retuning after rejection. Existing nodes updated."
     },
     {
@@ -2179,9 +2183,9 @@
       "kind": "method",
       "status": "open",
       "rule": "An origin claim must be tied to an authenticated Eye-facing procedure or source, not a second-hand attribution.",
-      "observed": "The bounded source review has not located a verified authored operation/key. The complete narration of the supplied video was unavailable here. A bounded October5 primary-source review found no complete decoder in the inspected projects; a wheel-reading proposal still lacks a specified key and full decoding. An October 6 four-query refresh found no verified decoder in the inspected sources; this is a bounded search, not a census. The October 7 review inspects the published ARX code and confirms a memoryless byte permutation, with no Eye-selected encoding or key; this adds no distinct mechanism. An October 8 bounded public-source delta used four targeted queries and five direct opens. It found another researcher-authored analysis of the already-open fixed-insertion family, but no new completed decoder or authenticated Eye-facing rule; the newly surfaced repository used mutable URLs. This is not a census or a broad source exclusion.",
-      "limits": "A gap in retrieved evidence is not proof that no source exists. The supplied video is not claimed to have been watched in full. This limited source search is not proof that no solution exists elsewhere. The October 8 delta inspected only the listed public sources; mutable URLs and disclosed public nine-derived statistics limit what can be inferred. It does not establish global absence or exclude private, uninspected, or future sources.",
-      "next": "Pursue a directly citable Eye-author procedure/key/generator or a public artifact with a complete reproducible decryption and key-selection rule; do not repeat the same bounded query set without a new lead.",
+      "observed": "The bounded source review has not located a verified authored operation/key. The complete narration of the supplied video was unavailable here. A bounded October5 primary-source review found no complete decoder in the inspected projects; a wheel-reading proposal still lacks a specified key and full decoding. An October 6 four-query refresh found no verified decoder in the inspected sources; this is a bounded search, not a census. The October 7 review inspects the published ARX code and confirms a memoryless byte permutation, with no Eye-selected encoding or key; this adds no distinct mechanism. An October 8 bounded public-source delta used four targeted queries and five direct opens. It found another researcher-authored analysis of the already-open fixed-insertion family, but no new completed decoder or authenticated Eye-facing rule; the newly surfaced repository used mutable URLs. This is not a census or a broad source exclusion. A pinned SteamRE CLI and a three-file May20 2020 depot request are now prepared locally. Syntax/hash/dry-run checks pass, but owner-interactive Steam authentication has not occurred and no historical payload has been downloaded.",
+      "limits": "A gap in retrieved evidence is not proof that no source exists. The supplied video is not claimed to have been watched in full. This limited source search is not proof that no solution exists elsewhere. The October 8 delta inspected only the listed public sources; mutable URLs and disclosed public nine-derived statistics limit what can be inferred. It does not establish global absence or exclude private, uninspected, or future sources. The manifest index is a selection source, not payload authentication. Ownership may not permit a disabled old manifest. Upstream CLI can persist local authentication state; no credentials should be sent to the assistant. Version-check startup behavior is disclosed in the preparation receipt.",
+      "next": "Await the owner-run historical download for app881100/depot881101/manifest9165522404945525395. If obtained, verify identity/hashes and freeze a static payload comparison before analysis. If access fails, record the actual error category and do not bypass entitlement or loop through unselected manifests. Keep other source searches tied to a new concrete lead.",
       "evidence": [
         {
           "path": "notes/MECHANISM_SOURCES.md",
@@ -2218,6 +2222,18 @@
         {
           "path": "results/primary_decoder_delta_v1/SOURCE_SCOPE_ADDENDUM.json",
           "label": "Disclosure of the bounded public nine-derived statistics reviewed"
+        },
+        {
+          "path": "results/historical_payload_access_v1/ACCESS_PROTOCOL.json",
+          "label": "Selected historical payload, exact access boundary and next verification gate"
+        },
+        {
+          "path": "results/historical_payload_access_v1/PREPARATION_RECEIPT.json",
+          "label": "Offline preparation checks; no authentication or game download"
+        },
+        {
+          "path": "scripts/Get-NoitaHistoricalPayload.ps1",
+          "label": "Owner-run bounded CLI helper; default dry-run only"
         }
       ],
       "description": "Authenticated operation, key or generator",

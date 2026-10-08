@@ -1,0 +1,21 @@
+{
+  "status": "OFFLINE_PREPARATION_CHECKS_PASS_NO_STEAM_AUTHENTICATION",
+  "helper_sha256": "eb9df7d660016cbb91c7a55c3e4c29ada501f6caea1c22f6a307793b834e75f4",
+  "checks": [
+    "PowerShell AST parse succeeds.",
+    "Default helper invocation validates pinned release-file hashes and prints fixed plan without authentication.",
+    "Official downloaded CLI --version returns v3.4.0+c553ef4d60c00a4f5fd16c9fe017f569001589ff.",
+    "Runtime reports .NET10.0.3 via LatestMajor roll-forward; installed net9 also available."
+  ],
+  "protocol_sha256": "a97142812c6685334b14ed8de1e4ce82c670df236feb725f89b82df8d09b580b",
+  "payload_downloaded": false,
+  "authenticated": false,
+  "game_executed": false,
+  "limits": "Authenticated download and payload identity checks remain unexecuted. These checks do not demonstrate manifest access.",
+  "version_check_scope_correction": {
+    "finding": "Pinned Program.cs calls AccountSettingsStore.LoadFromFile before handling --version. That loader checks per-user isolated storage and deserializes account.config if it exists.",
+    "actual_action": "One --version execution occurred before this startup order was inspected. No Steam login occurred and stdout contained only release/runtime strings. Whether a prior settings file existed was not checked.",
+    "boundary": "Do not claim the executable performed zero account-store access. No account values were displayed, retained in research output, or used by the assistant. No follow-up read/cleanup of the account store will be made.",
+    "source": "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Program.cs"
+  }
+}

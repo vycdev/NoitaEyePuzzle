@@ -1,0 +1,30 @@
+{
+  "status": "ACCESS_HELPER_PREPARED_WITH_DISCLOSED_AUTH_STATE_BEHAVIOR",
+  "reviewer": "crc_packing_relation_review",
+  "independent_source_checks": [
+    "Pinned filelist mode fails closed; missing list does not request all files.",
+    "Password is requested interactively when absent; helper supplies no password or remember-password argument.",
+    "Successful upstream authentication can save refresh tokens/guard data to per-user isolated storage regardless of helper working directory.",
+    "Old manifest access can be denied despite ownership and correct manifest ID."
+  ],
+  "helper_corrections": [
+    "Removed any claim of account-state isolation or no persistence.",
+    "Full ancestor reparse checks through the drive root, including receipt path.",
+    "Refuse existing nonempty payload/session folders before login.",
+    "Receipt uses create-new semantics and does not overwrite an existing file."
+  ],
+  "verified_execution": "Only PowerShell syntax/default dry-run and upstream version command; no authentication or payload retrieval. See PREPARATION_RECEIPT for version loader caveat.",
+  "parallel_model_review": {
+    "reviewer": "grammar_new_rule_design",
+    "finding": "Existing ciphertext-only fixed-hold constraints leave arbitrary-base alphabets>=24 open. Stronger suffix/marker-phase exclusions require registered identical plaintext actions; ciphertext equality alone does not supply them. No source-selected surviving operation or justified recovery run identified.",
+    "sources": [
+      "notes/GENERAL_ORBITS.md",
+      "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
+      "notes/CYCLE82.md",
+      "notes/SHIFTED_HOLDSWAP.md",
+      "notes/HEADER_PHASE_HOLDSWAP.md"
+    ],
+    "scope_incident": "Reviewer initially emitted full data/research-map.json instead of four authorized node projections; reported immediately. Ledger-only exposure, no message/raw/scratch/truth/answer files accessed. Later output restricted to named nodes and referenced notes. No blinded evaluation claim."
+  },
+  "limits": "Preparation for different source evidence, not puzzle progress from a new decoder or a new family exclusion."
+}

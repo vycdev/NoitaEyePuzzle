@@ -1,0 +1,57 @@
+{
+  "status": "PREPARED_AWAITING_OWNER_INTERACTIVE_STEAM_AUTHENTICATION",
+  "prepared_utc": "2026-10-08T12:26:34.851985+00:00",
+  "helper": "scripts/Get-NoitaHistoricalPayload.ps1",
+  "helper_sha256": "eb9df7d660016cbb91c7a55c3e4c29ada501f6caea1c22f6a307793b834e75f4",
+  "question": "Does the May20 2020 payload contain the same Eye initializer/constants or an earlier authoring-relevant implementation? No older game payload is present yet.",
+  "target": {
+    "app": "881100",
+    "depot": "881101",
+    "manifest": "9165522404945525395",
+    "indexed_utc": "2020-05-20 14:29:05",
+    "branch": "Default Public; historical index labels main",
+    "files": [
+      "noita.exe",
+      "noita_dev.exe",
+      "data/data.wak"
+    ]
+  },
+  "manifest_index": {
+    "repository": "https://github.com/acidflow-noita/noita-wayback-machine",
+    "commit": "8b8a87508508b1e6b42bb0f1b7417359dcfeae96",
+    "paths": [
+      "README.md",
+      "NoitaWaybackMachine.bat"
+    ],
+    "inspection": "Read only. Manifest/date/app/depot/branch agree between table and selection source. Its batch launcher is not used because it launches the game and requests remembered authentication.",
+    "evidence_limit": "Community index selects the request, not authenticated payload identity. Steam manifest content and hashes must be checked after retrieval."
+  },
+  "primary_sources": [
+    "https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/historical-eye-authoring-audit-2026-07-30.md",
+    "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/README.md",
+    "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Steam3Session.cs",
+    "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/AccountSettingsStore.cs"
+  ],
+  "access": {
+    "payload_destination": "results/historical_payload_access_v1/generated/payload-9165522404945525395",
+    "owner_command": ".\\scripts\\Get-NoitaHistoricalPayload.ps1 -Download",
+    "credentials": "Entered directly by owner in local console; never sent to assistant. Wrapper captures no login stdout/stderr and supplies no password argument.",
+    "token_persistence": "Pinned upstream code can save refresh tokens and guard data in Windows per-user .NET isolated storage even with remember-password omitted. Working directory does not isolate it. Research scripts must not inspect those stores.",
+    "budget": "One named manifest and fixed three-file allowlist. No fallback manifests, retries under different accounts, ownership bypass or game execution.",
+    "availability": "Valid ownership/login does not guarantee old manifest availability; developers can disable old downloads. Authentication has not been attempted."
+  },
+  "after_download_gate": [
+    "Inspect only the local receipt and exact requested game files; do not inspect authentication state.",
+    "Verify returned manifest GID/depot and selected file hashes when public-format cached download metadata is available. Until then historical identity remains unverified.",
+    "Freeze a separate static payload comparison before any old Eye-body analysis. All current all-nine packing/checksum facts are previously known; no claim of a fresh ninth-message holdout.",
+    "Distinguish unchanged static ciphertext, a changed initializer, missing data and unsupported parsing. A failed signature search alone cannot prove absence.",
+    "Never execute the old game or commit game binaries; retain compact hashes, provenance and comparison results."
+  ],
+  "novelty_limit": "This prepares access to different evidence. It is not a new cipher result or a decoder.",
+  "independent_reviews": {
+    "reviewer": "crc_packing_relation_review",
+    "filelist": "Pinned Program.cs enters filelist mode even if file read fails; inclusion test then fails closed rather than downloading all files.",
+    "corrections": "Disclosed .NET isolated-storage persistence; added full ancestor reparse checks, refusal of existing nonempty destinations/session, and create-new receipt write.",
+    "scope": "No credential/account-store reads or authenticated execution."
+  }
+}

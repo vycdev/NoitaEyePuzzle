@@ -140,6 +140,55 @@ This refresh covers named repositories and files, not all online research,
 Discord or private code. The lane stops without a new operation, parameter
 adaptation, Eye inference or calibration. The solve remains open.
 
+## Prepared historical payload access, October 8
+
+The [published historical audit](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/historical-eye-authoring-audit-2026-07-30.md)
+did not obtain a pre-1.0 depot payload. It established agreement between the
+April 2021 decompilation and the modern constants, leaving an earlier binary
+comparison open. The user's Steam ownership offers a legitimate access path;
+it does not guarantee that Steam still serves the requested old manifest.
+
+The prepared request selects app `881100`, depot `881101`, manifest
+`9165522404945525395`, indexed as May 20, 2020, 14:29:05 UTC. The exact mapping
+was checked in the [pinned historical index](https://github.com/acidflow-noita/noita-wayback-machine/blob/8b8a87508508b1e6b42bb0f1b7417359dcfeae96/README.md)
+and its selection source. Those are index evidence, not proof of downloaded
+payload identity. Only `noita.exe`, `noita_dev.exe` and `data/data.wak` are
+requested; the game's normal installation is not a destination.
+
+[Get-NoitaHistoricalPayload.ps1](../scripts/Get-NoitaHistoricalPayload.ps1)
+defaults to a dry-run plan. Its `-Download` mode is for the owner to run in a
+local PowerShell console from the repository folder:
+
+```powershell
+.\scripts\Get-NoitaHistoricalPayload.ps1 -Download
+```
+
+Steam password and Steam Guard interaction happen directly in that console,
+not in chat. The pinned SteamRE tool may save refresh tokens/guard data in
+Windows per-user .NET isolated storage even without `-remember-password`;
+the working folder does not isolate that state. Research scripts do not inspect
+it. The wrapper rejects redirected paths and existing nonempty destinations,
+validates the exact file allowlist and release-file hashes, captures no login
+output, and never launches the game. A completed command still requires a
+manifest/file audit before any historical or Eye-content conclusion.
+
+The official framework archive is 2,661,253 bytes, stored only in ignored
+`generated/`. Release `3.4.0` is pinned to source
+`c553ef4d60c00a4f5fd16c9fe017f569001589ff`; provenance is in
+[TOOL_PROVENANCE.json](../results/historical_payload_access_v1/TOOL_PROVENANCE.json).
+The upstream `--version` check succeeded, but later source inspection showed it
+loads its own account settings before printing. No Steam authentication occurred
+and no account values appeared in output; whether prior settings existed was
+not checked. Therefore the check is not described as zero account-store access.
+The wrapper's separate syntax/default dry-run checks also pass.
+
+**Current state: prepared, awaiting owner authentication; no historical game
+payload downloaded or analyzed.** See the
+[access protocol](../results/historical_payload_access_v1/ACCESS_PROTOCOL.json),
+[preparation receipt](../results/historical_payload_access_v1/PREPARATION_RECEIPT.json)
+and [review](../results/historical_payload_access_v1/REVIEW.json). This is access
+preparation, not a decoder or a new cryptographic finding.
+
 ## Bounded discovery beyond the known repositories, 2026-10-02
 
 One batch of four targeted queries followed exactly three authored pages.
