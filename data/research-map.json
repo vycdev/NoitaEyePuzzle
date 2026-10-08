@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Followed the proposed isomorph test through its alignment assumptions. The only equal-start first-eight comparison cannot fail the coarse 3d bound; nine others require time-offset treatment. Existing suffix-only certificates reject common-reset fixed-hold models conditionally. The stronger independent-reset two-equality proof requires column 0 and cannot be reused under the weaker premise. Two source/proof reviewers agree; no new corpus run, recovery, exclusion node or novelty claim."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "Resumed cipher work: a family-wide discrepancy theorem corrects a broad published deck-reconvergence argument. A fixed27-selector construction generates S83 and yields128 common outputs after a difference with unequal states and no adjacent repeats; independent position-map replay confirms. The uniform-selector bound is explicitly synthetic, not an Eye probability. No real-data/key run, checksum explanation, novelty claim or extra calibration node."
     },
     {
@@ -1449,8 +1453,8 @@
       "kind": "test",
       "status": "excluded",
       "rule": "For common reset, fixed h and B fixing h, condition on registered equality of plaintext actions at suffix columns only; omit each first action; convert action pairs to exact orbit-potential coincidences.",
-      "observed": "All 83 common-reset holds have independently checkable collision certificates under the conditional suffix-action equalities. A source-level GAK/AGL scope review and synthetic counterexamples confirm that shared ciphertext alone does not imply identical plaintext actions, which are required by the fixed-point application. This remains a conditional certificate, not an actual-cipher exclusion or a novelty result.",
-      "limits": "The equal-action premise is not established by equal ciphertext patterns. Not an independent-reset exclusion under the weaker premise and not a general GAK rejection. The shared-prefix correction is source-level and synthetic only; it makes no actual-data exclusion and establishes no novelty.",
+      "observed": "All 83 common-reset holds have independently checkable collision certificates under 162 conditional suffix-action equalities (first actions omitted), without a small-alphabet bound. Separately, full-action late30 equality fails the external-predecessor pattern; its two-equality rotating-frame proof allows independent resets but requires column 0. Dropping that first-action premise removes the independent-reset proof. The October 8 sparse-discrepancy application review connects these existing results to the new 3d bound; it adds no raw-input test or new exclusion.",
+      "limits": "Equal ciphertext patterns do not establish shared suffix actions. Independent reset decks remain open under the weaker suffix premise. The stronger two-equality certificate cannot be reused after column 0 is dropped. A common exact ciphertext prefix does imply common actions/states within the common-reset injective model, but a later pattern isomorphism need not do so. Not a general GAK rejection or novelty claim.",
       "next": "Seek an independently justified plaintext-action equality before applying the certificate; otherwise keep this conditional branch separate from cipher-level evidence.",
       "evidence": [
         {
@@ -1464,6 +1468,14 @@
         {
           "path": "results/stateful_next_invariant_v1/PRIOR_ART_CORRECTION_02.json",
           "label": "Correction: the public AGL exclusion depends on an independently justified plaintext-equality premise"
+        },
+        {
+          "path": "notes/HOLDSWAP_VERIFY.md",
+          "label": "Stronger full-action two-equality proof: independent resets, but column 0 required"
+        },
+        {
+          "path": "notes/DECK_DISCREPANCY.md",
+          "label": "Sparse-discrepancy application and timing/reset distinctions"
         }
       ],
       "description": "Fixed-hold common base with registered shared suffix actions",
@@ -1854,9 +1866,9 @@
       "kind": "method",
       "status": "open",
       "rule": "Define a compact transition/output rule and initialization policy that can be reproduced without message-specific patches.",
-      "observed": "Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching outputs after a difference while full states stay distinct and adjacent repeats remain absent. Independent position-map replay agrees. Thus large state-space size alone cannot justify a universal83^-L matching probability or exclude the broad deck family. No Eye input or key recovery was run.",
+      "observed": "Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching outputs after a difference while full states stay distinct and adjacent repeats remain absent. Independent position-map replay agrees. Thus large state-space size alone cannot justify a universal83^-L matching probability or exclude the broad deck family. No Eye input or key recovery was run. Application review: the 3d support test cannot discriminate the sole equal-start first-eight registered pair; the other nine have offsets requiring the existing rotating-frame method. No raw inputs were reopened.",
       "limits": "The quantitative bound requires common key/reset, stated fixed-base swaps and a common subsequent plaintext action stream. Its probability statement further assumes independent uniform selectors; it is not an Eye or natural-language likelihood. The deliberately constructed witness does not explain mod101, actual text or frequency profile, and does not override prior cycle-specific constraints. No novelty claim.",
-      "next": "Keep broad deck models open. Any actual recovery needs an explicit encoder/key distribution and independently justified plaintext correspondence, with calibrated exact recovery before real-data use. Do not infer full state equality from ciphertext agreement or tune the synthetic witness into an Eye claim.",
+      "next": "Use the existing conditional hold-suffix branch for isomorph models; do not infer shared actions from a pattern map or use 3d across unequal starts. A new actual-input test needs a justified correspondence or a plaintext-independent constraint. The broad family stays open; recovery remains gated.",
       "evidence": [
         {
           "path": "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
@@ -1885,6 +1897,10 @@
         {
           "path": "results/deck_discrepancy_v1/SOURCE_RECEIPT.json",
           "label": "Pinned public claim and ignored-source capture hashes"
+        },
+        {
+          "path": "results/deck_discrepancy_v1/ISOMORPH_SCOPE_REVIEW.json",
+          "label": "Isomorph application: equal-time capacity gate, offset caveat and existing conditional certificates"
         }
       ],
       "description": "Other nonlinear or hidden-state updates",

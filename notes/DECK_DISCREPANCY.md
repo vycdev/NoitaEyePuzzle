@@ -137,3 +137,92 @@ shared ciphertext passage using this theorem still requires independently
 justifying the shared-action premise and the common-key/reset convention.
 The result keeps a broad deck family from being dismissed for an invalid
 reason; it supplies neither a mechanism selection nor a decoder.
+
+## Applying the bound to the registered Eye isomorphs
+
+October 8 follow-up to the user's proposed isomorph test. This is an analytic
+scope review of existing observations, not a fresh corpus run. The engineered
+checksum layer of the earlier prototype adds no evidence for an Eye mechanism;
+the discrepancy theorem does not supply a natural mod-101 explanation either.
+
+The proposed necessary rule is valid with an explicit alignment. Suppose two
+windows begin at the same absolute action count `t`, use a common key/reset,
+and have identical plaintext actions throughout the windows. Their partial
+output substitution `pi` is then a restriction of their entry-state discrepancy.
+Define
+
+```text
+S = union of {a,b} over observed pairs pi(a)=b with a != b.
+ceil(|S|/3) <= d <= t-l,
+```
+
+where `l` is a common initial ciphertext-prefix length and `d` is the number
+of differing plaintext actions before the windows. Both endpoints of a
+nonfixed pair must move in a bijection. Given a common initial state and this
+family's injective decoder, the common ciphertext prefix implies common
+actions and identical states through that prefix. Later ciphertext differences
+do not count plaintext differences: two different states may emit the same
+label for different selectors, or different labels for the same selector.
+
+The rule falsifies that aligned model if `|S| > 3(t-l)`. It does not make an
+arbitrary ciphertext-pattern map an entry-state discrepancy. That requires the
+shared-action premise. Also, if markers update state differently before the
+bodies, the common-body-reset argument must be established separately.
+
+The [registered alignment table](AFFINE_ACTION.md#conditional-correspondence-families)
+has ten comparisons that avoid E5. Nine start at different absolute indices.
+The only equal-start pair is E1:40 / W1:40, length 9; indices include the marker.
+Under marker-separated common reset its body start is 39. The pinned public
+notebook reports a common 24-symbol initial body prefix. There are therefore
+15 prior slots that could differ. Any nine paired outputs force at most 18
+moved labels, so the support lower bound is at most 6. It cannot exceed the
+available 15, whatever those nine pairs are. This is a proof that this coarse
+test cannot reject that pair, not a proof of a compatible complete key.
+
+If only the actions after the first output are shared, use the state just
+after that first action as the anchor. The output map is still a restriction
+of one discrepancy, but up to 16 preceding actions could now differ. The
+same capacity argument remains inconclusive. The later
+[anchor correction](SHIFTED_HOLDSWAP.md) explains why this distinction matters.
+
+An unequal start cannot be charged as another three-label change. For example,
+in the full-S83 witness above, `F_81` moves all 83 positions: it combines the
+81-cycle with the disjoint hold swap. Two consecutive states along the very
+same repeated-selector trajectory therefore differ on all 83 labels. One
+unmatched action can do this with no aligned selector substitutions. Thus the
+other nine comparisons need an explicit time-offset treatment, not `3d` alone.
+
+## The time-offset treatment is already in the ledger
+
+The earlier [rotating-frame method](HOLDSWAP_VERIFY.md) handles those offsets
+exactly. It writes the position movement as a push permutation `B_old`; this
+note uses right composition by the pull permutation `B = inverse(B_old)`.
+These are the same transition family, since both emit the selected old card.
+The saved conditional results have distinct premises:
+
+| Assumed shared actions | Reset policy | Existing result |
+| --- | --- | --- |
+| Every action in the E4/W4 late30 window, including its first | Independent initial decks allowed | Already contradicted. Two equalities at columns 0 and 22 would make `B_old^3` map different rotating positions to the same position. The external-predecessor pattern also contradicts the full-action premise for a general fixed-slot permutation-action cipher. |
+| Only columns 1 through `L-1` in the registered windows | One common initial deck | The saved 162-equality orbit graph rejects all 83 candidate hold labels, without a small-alphabet assumption. |
+| Only those suffix actions | Independent initial decks | Not excluded by either certificate above. |
+
+The two-equality certificate uses
+`p(E4[68])=p(W4[71])` and `p(E4[90])=p(W4[93])`. Each message's rotating-frame
+coordinate pair is respectively equal and distinct for every admissible
+initial hold label. Independent reset gauges preserve those within-message
+relations, so a common bijection cannot satisfy both equations. However, the
+first equation is precisely column 0, which is removed in the weaker suffix
+interpretation. Reusing that proof after dropping the equation would be wrong.
+
+All these are conditional model tests. Ciphertext isomorphs do not establish
+their plaintext interpretation; an equal-pattern plaintext word with changed
+selectors is also not the identical-action word required here. The full-action
+and suffix-only distinctions, plus the predecessor conflicts, were already
+recorded in `SHIFTED_HOLDSWAP.md`. This review connects them to the new sparse
+bound; it claims neither a new exclusion nor a new independent Eye validation.
+
+Decision: retain these conditional rejections, keep broader deck models open,
+and do not run the guaranteed-nondiscriminating support calculation on raw
+bodies. A further isomorph test needs a new justified correspondence or a
+constraint that does not presume shared plaintext. See the
+[review receipt](../results/deck_discrepancy_v1/ISOMORPH_SCOPE_REVIEW.json).

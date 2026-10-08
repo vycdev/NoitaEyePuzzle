@@ -4,6 +4,30 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: applying the deck result to isomorphs
+
+The user's suggested `3d` test is a valid necessary condition when the output
+substitution is the discrepancy between two aligned deck states. It requires
+common actions within the compared windows. A common ciphertext prefix does
+bound prior action differences under a common reset and injective decoder.
+However, nine of the ten registered first-eight comparisons have unequal start
+indices; an unmatched action can move all 83 labels. The sole equal-start
+nine-symbol comparison can force a support lower bound of at most six prior
+differences, versus fifteen available slots. That coarse bound cannot reject it.
+No new raw-input calculation was needed to establish this limitation.
+
+The exact treatment of unequal starts already exists in the rotating-frame
+certificates. With all window actions equated, two E4/W4 equalities contradict
+bijectivity even with independent starting decks. Dropping the first-action
+equality gives a weaker hypothesis: its saved 162-equality graph rejects every
+hold with a common reset, but does not exclude independent resets. The
+first-action correction is essential because matching output patterns can
+survive a different action at their first column. These remain conditional
+results, not recovered plaintext or a new exclusion of all deck ciphers.
+The [application and scope review](notes/DECK_DISCREPANCY.md#applying-the-bound-to-the-registered-eye-isomorphs)
+records the derivation, source links and separate assumptions. Two read-only
+reviewers checked the algebra and scope; no old experiment was rerun.
+
 ## October 8: matching output does not require matching state
 
 A fixed-base swap deck family supplies a counterexample to a published broad

@@ -1,0 +1,153 @@
+{
+  "status": "ANALYTIC_APPLICATION_REVIEW_NO_NEW_CORPUS_RUN",
+  "recorded_utc": "2026-10-08T15:16:04.286465+00:00",
+  "basis_commit": "ca522d9",
+  "trigger": "User proposed using sparse discrepancy and shared starts to test deck-family isomorphs; also correctly rejected engineered checksum closure as independent evidence.",
+  "owned_paths": {
+    "root": [
+      "notes/DECK_DISCREPANCY.md",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html",
+      "results/deck_discrepancy_v1/ISOMORPH_SCOPE_REVIEW.json"
+    ],
+    "reviewers": []
+  },
+  "source_pins": [
+    {
+      "path": "notes/DECK_DISCREPANCY.md",
+      "sha256": "6b77c1487cafa05c8430d0a447341b26b1d170e1e965e8c55501a95c769f2a8a",
+      "bytes": 12801
+    },
+    {
+      "path": "notes/HOLDSWAP_VERIFY.md",
+      "sha256": "8a07b79131b98f31ee61ab298ecc034cd3eb70e32b7c988e220c8b4a12c1c3b4",
+      "bytes": 9204
+    },
+    {
+      "path": "notes/SHIFTED_HOLDSWAP.md",
+      "sha256": "31901f3a97f2a4ffa163a66a2a6e1338ecddbc5257367fa03fbfbbc42051136f",
+      "bytes": 6493
+    },
+    {
+      "path": "notes/AFFINE_ACTION.md",
+      "sha256": "9bce15598196c6f3e23fe0194393a45269da782873fd47c47ba67d05551a0c5e",
+      "bytes": 7991
+    },
+    {
+      "path": "scripts/holdswap_verify.py",
+      "sha256": "a551b48e5e838a27b3eb4ca4df1b7b17116b0c9c9672d8f32b13f4ca271c207e",
+      "bytes": 29593
+    },
+    {
+      "path": "results/deck_discrepancy_v1/SOURCE_RECEIPT.json",
+      "sha256": "827a994ebfe7f0e50a881457151c34a90fe4765ac02b146fe3b6b11d79c25d71",
+      "bytes": 1624
+    }
+  ],
+  "known_prior_evidence": "Published all-nine aggregate/registered-window analyses and historical certificates are already known. This source review is neither blind nor held out. No original corpus, isolated body packet, private fixture or answer files were opened for it.",
+  "theorem": {
+    "assumptions": [
+      "Same key and initial deck; marker convention consistent with a common body reset.",
+      "Equal absolute start t, l identical initial ciphertext outputs, fixed-hold injective decoder.",
+      "Common plaintext actions across the compared window so its partial output map restricts entry-state discrepancy."
+    ],
+    "forced_support": "Union of both endpoints of all nonfixed observed output-map pairs.",
+    "necessary": "ceil(s/3) <= d <= t-l; d counts prior differing selectors, not differing outputs.",
+    "falsifier": "s > 3*(t-l) rejects this aligned model.",
+    "suffix_anchor_caveat": "If first window action may differ, compare states immediately after it; increase the possible prior difference count by one."
+  },
+  "registered_first_eight_capacity_gate": {
+    "source": "notes/AFFINE_ACTION.md, five registered families with E5 removed",
+    "comparisons": 10,
+    "unequal_start_comparisons": 9,
+    "equal_start_pair": [
+      "E1:40",
+      "W1:40"
+    ],
+    "original_indices_include_marker": true,
+    "length": 9,
+    "marker_separate_body_start": 39,
+    "published_common_body_prefix_length": 24,
+    "prefix_source": "Pinned public NOTEBOOK.md line 300, captured/hash-pinned by SOURCE_RECEIPT.json",
+    "prior_difference_capacity_full_action": 15,
+    "prior_difference_capacity_suffix_anchor": 16,
+    "maximum_forced_support": 18,
+    "maximum_value_of_support_lower_bound": 6,
+    "decision": "Cannot reject by this bound, regardless of the nine actual label pairs; no body calculation warranted."
+  },
+  "offset_counterexample": {
+    "construction": "Frozen full-S83 witness: h82; B cycle0..80 and fixes81,82; F81=swap(82,81) B.",
+    "fact": "F81 moves all83 positions. Adjacent states along one repeated-selector trajectory have support83 despite zero aligned selector substitutions; one unmatched action is not a three-label change.",
+    "scope": "Analytic identity of already specified permutations, not a new sampled test."
+  },
+  "existing_certificates": [
+    {
+      "premise": "Full-action late30 equality, including column0",
+      "resets": "Independent initial decks permitted",
+      "evidence": "notes/HOLDSWAP_VERIFY.md",
+      "result": "Two equalities at E4/W4 original indices68/71 and90/93 imply a common bijection maps two distinct rotating positions to one; impossible. General predecessor check also contradicts full-action premise.",
+      "limitation": "The first equality is removed by suffix-only interpretation."
+    },
+    {
+      "premise": "Registered suffix-action equality, columns1..L-1",
+      "resets": "Common initial deck",
+      "evidence": "notes/SHIFTED_HOLDSWAP.md",
+      "result": "Existing162-equality graph rejectsall83 holds; no small alphabet assumption.",
+      "limitation": "Shared plaintext selectors remain assumed. The saved matched positive and review are historical, not rerun here."
+    },
+    {
+      "premise": "Registered suffix-action equality, columns1..L-1",
+      "resets": "Independent initial decks",
+      "result": "Not excluded by either cited certificate."
+    }
+  ],
+  "convention_check": "Old verifier pushes coordinates by B_old; discrepancy note right-composes B_new. B_new=inverse(B_old) makes operations and output timing identical.",
+  "reviews": [
+    {
+      "agent": "joint_finite_state_design",
+      "mode": "Read-only, no owned files",
+      "input_allowlist": [
+        "AGENTS.md",
+        "notes/DECK_DISCREPANCY.md",
+        "notes/HOLDSWAP_VERIFY.md",
+        "notes/HOLDSWAP.md",
+        "scripts/holdswap_verify.py",
+        "notes/SHIFTED_HOLDSWAP.md"
+      ],
+      "checked": [
+        "Push/pull equivalence",
+        "Independent-reset two-equality proof",
+        "Equal-start capacity bound",
+        "Later column0 correction and narrower suffix scope"
+      ],
+      "outcome": "PASS with full-action/suffix-only scopes kept separate"
+    },
+    {
+      "agent": "fullbody_placement_audit",
+      "mode": "Read-only, no owned files",
+      "input_allowlist": [
+        "AGENTS.md",
+        "notes/DECK_DISCREPANCY.md",
+        "notes/HOLDSWAP_VERIFY.md",
+        "notes/HOLDSWAP.md",
+        "data/research-map.json",
+        "README.md",
+        "REPORT.md",
+        "notes/SHIFTED_HOLDSWAP.md",
+        "notes/AFFINE_ACTION.md"
+      ],
+      "checked": [
+        "Common exact prefix implies shared actions under common reset",
+        "Pattern maps alone do not establish shared selectors",
+        "External predecessor timing",
+        "No new unconditional actual-data test justified"
+      ],
+      "outcome": "PASS with explicit alignment/reset premises"
+    }
+  ],
+  "preservation": "Frozen discrepancy source, PROTOCOL.json, RESULT.json, REVIEW.json and SOURCE_RECEIPT.json are unchanged. Historical certificates were not recomputed or overwritten.",
+  "decision": "Surface existing conditional family results; do not run a nondiscriminating support calculation, repeat a solver or treat forced mod101 trailers as predictive evidence.",
+  "solve_status": "Unsolved; no new plaintext, key, natural checksum mechanism or actual cipher exclusion."
+}

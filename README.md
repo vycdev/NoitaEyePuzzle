@@ -37,6 +37,9 @@ The arithmetic leads were already public and are reproduced here. See the
 [affine scope audit](results/affine_shared_prefix_scope_review_v1/SCOPE_REVIEW.md).
 A [synthetic full-S83 example](notes/DECK_DISCREPANCY.md) shows why long matching
 passages alone cannot dismiss deck ciphers: outputs can agree while states differ.
+The [isomorph audit](notes/DECK_DISCREPANCY.md#applying-the-bound-to-the-registered-eye-isomorphs)
+connects that result to existing conditional deck rejections; a shared-action
+interpretation and the reset policy determine which rejection applies.
 **All nine messages already contributed to the checksum analysis.** Rechecking
 message 9's published sum is not a fresh holdout. Any new test must distinguish
 previously examined facts from a genuinely unexamined prediction.
