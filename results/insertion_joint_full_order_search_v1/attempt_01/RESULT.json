@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETED_CALIBRATION_ONLY",
+  "scope": "Synthetic-only native C++ full initial permutation plus insertion-depth search; four fresh cases; four fixed restarts per case; 25,000 iterations/restart; 400,000 total iterations.",
+  "verification": "PASS: independent Python literal rank extraction and rank-trace re-encoding replay for all 16 saved candidate outputs; tiny round-trip controls pass 4,350 event checks for N=3..7.",
+  "cases": [
+    {"id": 0, "kind": "positive", "inventory_m": 20, "coverage": 83, "per_body_coverage": [83,83,83,83,83,83,83,83], "restart_supports": [82,82,82,82], "best_fit": false, "planted_deck_or_mirror_recovered": false},
+    {"id": 1, "kind": "iid_uniform_label_null", "inventory_m": 20, "coverage": 83, "per_body_coverage": [83,83,83,83,83,83,83,83], "restart_supports": [83,83,83,83], "best_fit": false},
+    {"id": 2, "kind": "positive", "inventory_m": 26, "coverage": 83, "per_body_coverage": [83,83,83,83,83,83,83,83], "restart_supports": [83,83,83,83], "best_fit": false, "planted_deck_or_mirror_recovered": false},
+    {"id": 3, "kind": "iid_uniform_label_null", "inventory_m": 20, "coverage": 83, "per_body_coverage": [83,83,83,83,83,83,83,83], "restart_supports": [83,83,83,83], "best_fit": false}
+  ],
+  "runtime_seconds": 93.273,
+  "comparison": {
+    "this_search": "No complete rank-support fit on either fresh positive; no fit on either null. Positive best support 82/83 versus null 83/83, so the measured discrimination is negligible at this schedule. No planted deck recovery.",
+    "existing_two_stage_attempt_04": "With selected sides supplied, the separate per-side first-order completion reported MATCH on 2/6 reused controls, capped on 2, and found two selected-side supports over inventory. These are different controls and a stronger information setting; results are not a head-to-head comparison.",
+    "existing_unknown_depth_calibration": "The reused first-eight heuristic returned no rank fit at inventories 20/26/30 (best support 61/65/59) and remains UNKNOWN. The fresh joint full-order calibration also supplies no capability improvement; its controls differ and it is a synthetic method test only."
+  },
+  "interpretation": "The current joint full-deck permutation anneal is not a useful calibrated search: it misses both planted controls and barely separates positives from iid nulls. No exclusion follows. Do not raise this identical schedule or run it on actual input without a materially stronger search and new calibration.",
+  "limitations": ["Only two positives and two iid nulls", "One fixed generator and iid null family", "Support objective is not plaintext recovery", "No actual ciphertext, raw/private/ninth/scratch data, GUI, network, or installation used", "Planted deck recovery assessed up to exact deck reversal and complementary insertion depth"]
+}

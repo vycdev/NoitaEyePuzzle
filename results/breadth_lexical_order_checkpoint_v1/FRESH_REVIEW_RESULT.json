@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case_id": "EN_065",
+      "correct_characters": 914,
+      "correct_key_entries": 83,
+      "exact": true,
+      "legal": true,
+      "selected_scores": {
+        "lexical": -1566.8519747975336,
+        "channel": -1135.6611355769849,
+        "joint": -2702.5131103745184
+      },
+      "true_scores": {
+        "lexical": -1566.8519747975336,
+        "channel": -1135.6611355769849,
+        "joint": -2702.5131103745184
+      },
+      "diagnostic": null
+    },
+    {
+      "case_id": "EN_085",
+      "correct_characters": 914,
+      "correct_key_entries": 83,
+      "exact": true,
+      "legal": true,
+      "selected_scores": {
+        "lexical": -1621.5288582608612,
+        "channel": -1124.113199578779,
+        "joint": -2745.64205783964
+      },
+      "true_scores": {
+        "lexical": -1621.5288582608612,
+        "channel": -1124.113199578779,
+        "joint": -2745.64205783964
+      },
+      "diagnostic": null
+    },
+    {
+      "case_id": "FI_065",
+      "correct_characters": 908,
+      "correct_key_entries": 82,
+      "exact": false,
+      "legal": true,
+      "selected_scores": {
+        "lexical": -1950.5503352750407,
+        "channel": -1358.0202360544304,
+        "joint": -3308.570571329471
+      },
+      "true_scores": {
+        "lexical": -1964.6242684167814,
+        "channel": -1354.606616152769,
+        "joint": -3319.2308845695507
+      },
+      "diagnostic": {
+        "scope": "Post-answer diagnosis only; original selection unchanged.",
+        "truth_minus_selected": {
+          "lexical": -14.073933141740781,
+          "channel": 3.4136199016613773,
+          "joint": -10.660313240079631
+        },
+        "legal_one_label_moves": 146,
+        "best_one_label_move": {
+          "score": -3308.570571329471,
+          "label": null,
+          "replacement": null
+        },
+        "wrong_labels": [
+          {
+            "label": 22,
+            "selected": "H",
+            "truth": "P",
+            "occurrences": 6
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "FI_085",
+      "correct_characters": 914,
+      "correct_key_entries": 83,
+      "exact": true,
+      "legal": true,
+      "selected_scores": {
+        "lexical": -1877.559655216772,
+        "channel": -1333.8428685493977,
+        "joint": -3211.40252376617
+      },
+      "true_scores": {
+        "lexical": -1877.559655216772,
+        "channel": -1333.8428685493977,
+        "joint": -3211.40252376617
+      },
+      "diagnostic": null
+    }
+  ],
+  "finalists_verified": 12,
+  "max_native_score_error": 2.7284841053187847e-11,
+  "exact_recoveries": 3,
+  "case_count": 4,
+  "scope": "Independent checks of saved selections, pins, all final objectives and legal moves. All eight bodies fitted in synthetic recovery; one book per language. Diagnostic neighborhood and truth score were read after selection and do not change recovery outcomes.",
+  "all_case_recovery_gate": "FAILED",
+  "eye_solution": false
+}

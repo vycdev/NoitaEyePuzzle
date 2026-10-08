@@ -1,0 +1,829 @@
+{
+  "status": "PASS",
+  "data_scope": "synthetic only; no actual data read",
+  "menu": {
+    "status": "frozen before controls",
+    "data_scope": "generated synthetic inputs only; no actual or saved message values",
+    "checker_model": "1..8 nonempty bodies; labels 0..124; forward; global phase zero; six independent body digit-slot permutations; ignore only trailing incomplete global block",
+    "full_size_body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "full_size_total_tokens": 914,
+    "widths": [
+      17,
+      49,
+      68,
+      101,
+      136
+    ],
+    "tiny_fixture": {
+      "body_count": 4,
+      "lengths": [
+        5,
+        6,
+        7,
+        4
+      ],
+      "value_rule": "(17*b + 29*i + 7*b*i + i*i) mod 125",
+      "exhaustive_orders": "4!",
+      "exhaustive_axes_per_order": "6^4"
+    },
+    "positive_controls": [
+      {
+        "name": "positive_B17",
+        "seed": 17017,
+        "width": 17,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B49",
+        "seed": 49049,
+        "width": 49,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B68",
+        "seed": 68068,
+        "width": 68,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B101",
+        "seed": 101101,
+        "width": 101,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B136",
+        "seed": 136136,
+        "width": 136,
+        "output_codebook_size": 30
+      }
+    ],
+    "null_controls": [
+      {
+        "name": "null_1",
+        "seed": 31001
+      },
+      {
+        "name": "null_2",
+        "seed": 31002
+      },
+      {
+        "name": "null_3",
+        "seed": 31003
+      },
+      {
+        "name": "null_4",
+        "seed": 31004
+      },
+      {
+        "name": "null_5",
+        "seed": 31005
+      }
+    ],
+    "rng": "Python random.Random, standard-library Mersenne Twister; one fresh seeded generator per listed control",
+    "null_semantics": "Each of 914 synthetic labels is drawn independently and uniformly from 0..124; each body is an independent segment of the 914-label stream.",
+    "positive_semantics": "Choose 30 distinct output labels uniformly without replacement; use every codeword at least once, fill remaining complete outputs by seeded uniform choices, shuffle; invert global block transposition and random body axes/order, then append seeded arbitrary digits for an incomplete suffix.",
+    "cap": 30,
+    "no_resampling": true
+  },
+  "tiny_independent_comparison": {
+    "status": "PASS",
+    "width_results": [
+      {
+        "B": 2,
+        "independent_factor_matrix_match": true,
+        "generic_dp_bound": 5,
+        "frozen_independent_dp_bound": 5,
+        "exhaustive_minimum_over_24_orders": 5,
+        "minimizing_order_zero_based": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "orders_compared": 24
+      },
+      {
+        "B": 3,
+        "independent_factor_matrix_match": true,
+        "generic_dp_bound": 3,
+        "frozen_independent_dp_bound": 3,
+        "exhaustive_minimum_over_24_orders": 3,
+        "minimizing_order_zero_based": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "orders_compared": 24
+      },
+      {
+        "B": 4,
+        "independent_factor_matrix_match": true,
+        "generic_dp_bound": 4,
+        "frozen_independent_dp_bound": 4,
+        "exhaustive_minimum_over_24_orders": 4,
+        "minimizing_order_zero_based": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "orders_compared": 24
+      },
+      {
+        "B": 5,
+        "independent_factor_matrix_match": true,
+        "generic_dp_bound": 4,
+        "frozen_independent_dp_bound": 4,
+        "exhaustive_minimum_over_24_orders": 4,
+        "minimizing_order_zero_based": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "orders_compared": 24
+      }
+    ]
+  },
+  "full_size_positives": [
+    {
+      "name": "positive_B17",
+      "seed": 17017,
+      "B": 17,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        3,
+        6,
+        2,
+        7,
+        5,
+        1,
+        0,
+        4
+      ],
+      "planted_axes_by_body": [
+        4,
+        0,
+        2,
+        3,
+        0,
+        2,
+        5,
+        1
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 901,
+      "incomplete_tail_tokens_ignored": 13,
+      "literal_full_global_roundtrip": "PASS",
+      "checker_order_min_bound": 30,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        0,
+        4,
+        5,
+        1,
+        3,
+        6,
+        2,
+        7
+      ]
+    },
+    {
+      "name": "positive_B49",
+      "seed": 49049,
+      "B": 49,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        0,
+        2,
+        7,
+        6,
+        5,
+        1,
+        3,
+        4
+      ],
+      "planted_axes_by_body": [
+        2,
+        1,
+        3,
+        3,
+        4,
+        4,
+        2,
+        2
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 882,
+      "incomplete_tail_tokens_ignored": 32,
+      "literal_full_global_roundtrip": "PASS",
+      "checker_order_min_bound": 29,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        0,
+        2,
+        7,
+        6,
+        5,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "positive_B68",
+      "seed": 68068,
+      "B": 68,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        2,
+        3,
+        7,
+        0,
+        1,
+        4,
+        6,
+        5
+      ],
+      "planted_axes_by_body": [
+        4,
+        0,
+        3,
+        5,
+        1,
+        5,
+        2,
+        0
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 884,
+      "incomplete_tail_tokens_ignored": 30,
+      "literal_full_global_roundtrip": "PASS",
+      "checker_order_min_bound": 29,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        2,
+        3,
+        7,
+        0,
+        1,
+        4,
+        6,
+        5
+      ]
+    },
+    {
+      "name": "positive_B101",
+      "seed": 101101,
+      "B": 101,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        4,
+        3,
+        2,
+        7,
+        1,
+        6,
+        5,
+        0
+      ],
+      "planted_axes_by_body": [
+        4,
+        5,
+        0,
+        3,
+        2,
+        2,
+        2,
+        3
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 909,
+      "incomplete_tail_tokens_ignored": 5,
+      "literal_full_global_roundtrip": "PASS",
+      "checker_order_min_bound": 30,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        4,
+        1,
+        2,
+        3,
+        6,
+        7,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "positive_B136",
+      "seed": 136136,
+      "B": 136,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        3,
+        4,
+        7,
+        0,
+        5,
+        6,
+        1,
+        2
+      ],
+      "planted_axes_by_body": [
+        0,
+        5,
+        4,
+        5,
+        2,
+        3,
+        0,
+        0
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 816,
+      "incomplete_tail_tokens_ignored": 98,
+      "literal_full_global_roundtrip": "PASS",
+      "checker_order_min_bound": 0,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "iid_nulls": [
+    {
+      "name": "null_1",
+      "seed": 31001,
+      "sampling": "914 independent uniform draws from 0..124",
+      "width_results": [
+        {
+          "B": 17,
+          "order_min_bound": 68,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            5,
+            4,
+            7,
+            3,
+            6
+          ]
+        },
+        {
+          "B": 49,
+          "order_min_bound": 61,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            7,
+            5,
+            3,
+            4,
+            6,
+            2
+          ]
+        },
+        {
+          "B": 68,
+          "order_min_bound": 48,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            3,
+            0,
+            5,
+            1,
+            4,
+            7,
+            6,
+            2
+          ]
+        },
+        {
+          "B": 101,
+          "order_min_bound": 64,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            3,
+            7,
+            1,
+            2,
+            4,
+            6,
+            5
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_2",
+      "seed": 31002,
+      "sampling": "914 independent uniform draws from 0..124",
+      "width_results": [
+        {
+          "B": 17,
+          "order_min_bound": 69,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            7,
+            3,
+            5,
+            4,
+            2,
+            6
+          ]
+        },
+        {
+          "B": 49,
+          "order_min_bound": 60,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            6,
+            0,
+            4,
+            3,
+            7,
+            2,
+            1,
+            5
+          ]
+        },
+        {
+          "B": 68,
+          "order_min_bound": 48,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            5,
+            0,
+            1,
+            2,
+            3,
+            7,
+            4,
+            6
+          ]
+        },
+        {
+          "B": 101,
+          "order_min_bound": 62,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            3,
+            7,
+            1,
+            2,
+            5,
+            6,
+            4
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_3",
+      "seed": 31003,
+      "sampling": "914 independent uniform draws from 0..124",
+      "width_results": [
+        {
+          "B": 17,
+          "order_min_bound": 69,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            4,
+            2,
+            7
+          ]
+        },
+        {
+          "B": 49,
+          "order_min_bound": 63,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            5,
+            0,
+            1,
+            2,
+            4,
+            3,
+            7,
+            6
+          ]
+        },
+        {
+          "B": 68,
+          "order_min_bound": 48,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            3,
+            2,
+            0,
+            1,
+            4,
+            5,
+            7,
+            6
+          ]
+        },
+        {
+          "B": 101,
+          "order_min_bound": 63,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_4",
+      "seed": 31004,
+      "sampling": "914 independent uniform draws from 0..124",
+      "width_results": [
+        {
+          "B": 17,
+          "order_min_bound": 70,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            2,
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "B": 49,
+          "order_min_bound": 61,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            2,
+            0,
+            1,
+            3,
+            7,
+            6,
+            4,
+            5
+          ]
+        },
+        {
+          "B": 68,
+          "order_min_bound": 47,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            5,
+            1,
+            2,
+            3,
+            4,
+            7,
+            6
+          ]
+        },
+        {
+          "B": 101,
+          "order_min_bound": 61,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            6,
+            2,
+            3,
+            5,
+            7,
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_5",
+      "seed": 31005,
+      "sampling": "914 independent uniform draws from 0..124",
+      "width_results": [
+        {
+          "B": 17,
+          "order_min_bound": 70,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            1,
+            5,
+            2,
+            3,
+            4,
+            0,
+            6,
+            7
+          ]
+        },
+        {
+          "B": 49,
+          "order_min_bound": 63,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            3,
+            1,
+            5,
+            6,
+            4,
+            7,
+            2
+          ]
+        },
+        {
+          "B": 68,
+          "order_min_bound": 49,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            5,
+            0,
+            1,
+            3,
+            2,
+            6,
+            7,
+            4
+          ]
+        },
+        {
+          "B": 101,
+          "order_min_bound": 64,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            3,
+            4,
+            2,
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Positive round trips and bound<=30 validate the necessary bound on planted encoders. Null results describe only this frozen synthetic menu; bound<=30 is inconclusive, and bound>30 is a scoped synthetic exclusion."
+}

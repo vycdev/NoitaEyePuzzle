@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\build_research_map.py\", line 101, in <module>\r\n    main()\r\n  File \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\build_research_map.py\", line 91, in main\r\n    html, summary = build()\r\n                    ^^^^^^^\r\n  File \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\build_research_map.py\", line 74, in build\r\n    summary = validate(data)\r\n              ^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\build_research_map.py\", line 31, in validate\r\n    raise ValueError('Missing condition for revisiting: ' + node['id'])\r\nValueError: Missing condition for revisiting: global-crossbody-unknown-order-width-screen\r\n"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "utc": "2026-10-08T07:24:35.954796+00:00",
+  "pins": {
+    "results/coordinate_order_eye_v1/run.py": "992ef7c57e0b9e4ad4ce3d05c439c60bb98f08c466948bd4e80fdbe225f450d5",
+    "results/coordinate_order_gate_v1/global_order_gate.py": "fd37f43c1d24ebdf8ea79ad4ac80ac7cf50325abebfd9a6df5054756b09f48f4",
+    "results/coordinate_order_review_v1": "49f9d8e8b9d0b54b2b3f7037ee1a17ac85dc5ffdf2d185d188f9cf5eede99acf",
+    "results/coordinate_order_gate_v1/STARTED.json": "aed067e16a33995ef0043f60eb5a14f1b3a6e8cc307cbffd97def84e8cac4246",
+    "results/coordinate_order_gate_v1/CONTROL_RESULTS.json": "38298649b0c88e74e409e108464d4817a4f33d10e9cd89f0b9914cc5809ef768"
+  },
+  "input_path": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "menu": {
+    "widths": "all integers1..136",
+    "order": "all40320 permutations of eight complete bodies",
+    "body_names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "axes": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "direction": "forward",
+    "phase": 0,
+    "injective_codebook_cap": 30
+  },
+  "model": "Concatenate whole marker-omitted bodies in any order with one of six fixed digit-slot axes per body. Decode complete global blocks, ignoring only the final incomplete block.",
+  "bound": "For each body and prefix residue, minimize support over six axes of all wholly-contained global blocks. Exact bottleneck subset DP minimizes their maximum over all body orders. Cross-body blocks are ignored by this necessary relaxation, not reset or truncated in the model.",
+  "decision": "Verified bound>30 excludes that width for every body order in this framing; <=30 meansUNKNOWN, never a compatible full witness. Widths>136 have no wholly-contained blocks and this bound is identically0.",
+  "data_scope": "Firsteight reused. No private or ninth raw input. Public nine-derived research has been read previously; no statistically untouched holdout is claimed.",
+  "limitations": "Does not cover other directions/phases/markers, noninjective plaintext mappings, or widths>136. No language or plaintext inference."
+}

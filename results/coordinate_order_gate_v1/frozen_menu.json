@@ -1,0 +1,34 @@
+{
+  "status": "frozen before controls",
+  "data_scope": "generated synthetic inputs only; no actual or saved message values",
+  "checker_model": "1..8 nonempty bodies; labels 0..124; forward; global phase zero; six independent body digit-slot permutations; ignore only trailing incomplete global block",
+  "full_size_body_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "full_size_total_tokens": 914,
+  "widths": [17, 49, 68, 101, 136],
+  "tiny_fixture": {
+    "body_count": 4,
+    "lengths": [5, 6, 7, 4],
+    "value_rule": "(17*b + 29*i + 7*b*i + i*i) mod 125",
+    "exhaustive_orders": "4!",
+    "exhaustive_axes_per_order": "6^4"
+  },
+  "positive_controls": [
+    {"name": "positive_B17", "seed": 17017, "width": 17, "output_codebook_size": 30},
+    {"name": "positive_B49", "seed": 49049, "width": 49, "output_codebook_size": 30},
+    {"name": "positive_B68", "seed": 68068, "width": 68, "output_codebook_size": 30},
+    {"name": "positive_B101", "seed": 101101, "width": 101, "output_codebook_size": 30},
+    {"name": "positive_B136", "seed": 136136, "width": 136, "output_codebook_size": 30}
+  ],
+  "null_controls": [
+    {"name": "null_1", "seed": 31001},
+    {"name": "null_2", "seed": 31002},
+    {"name": "null_3", "seed": 31003},
+    {"name": "null_4", "seed": 31004},
+    {"name": "null_5", "seed": 31005}
+  ],
+  "rng": "Python random.Random, standard-library Mersenne Twister; one fresh seeded generator per listed control",
+  "null_semantics": "Each of 914 synthetic labels is drawn independently and uniformly from 0..124; each body is an independent segment of the 914-label stream.",
+  "positive_semantics": "Choose 30 distinct output labels uniformly without replacement; use every codeword at least once, fill remaining complete outputs by seeded uniform choices, shuffle; invert global block transposition and random body axes/order, then append seeded arbitrary digits for an incomplete suffix.",
+  "cap": 30,
+  "no_resampling": true
+}

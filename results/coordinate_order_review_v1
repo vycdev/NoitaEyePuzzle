@@ -1,0 +1,28 @@
+# Coordinate-order gate v1 independent audit
+
+Audit scope: `results/coordinate_order_gate_v1` and the synthetic design/control artifacts in `results/coordinate_order_design_v1` only. No actual input, saved representation, raw/private source, ninth-body, or scratch material was read. No frozen source or control output was changed.
+
+## Verdict
+
+**PASS for using `order_min_bound` as a numeric necessary singleton-group bound**, subject to the declared model and the limitations below. It is sound to exclude a candidate width/model when the codebook cap is strictly below this number. A result at or below the cap is inconclusive. This is not a full multi-body support bound and does not itself prove a particular encoding.
+
+## Mathematical and implementation checks
+
+For a body beginning at global residue `r`, a wholly contained width-`B` window is a complete phase-zero global block exactly when its local start `t` has `r+t == 0 (mod B)`. The flattened transformed stream indices used by `factor_cache` select the three digits at offsets `0`, `B`, and `2B` for each column, which matches the row-split/column-zip decoder. Each such window contributes a singleton-body output. The full output set contains that singleton set, and the chosen body's axis support is at least its minimum across six axes. Consequently the maximum of these minima over bodies is a necessary lower bound for every fixed order and axis assignment.
+
+The order DP is exact for minimizing that bound: at any subset, the next body's residue depends only on the subset's total length modulo `B`; the transition applies the bottleneck operation `max`, and retaining the least prefix bottleneck cannot worsen any continuation. Thus its final scalar is exactly the minimum over all orders, not a heuristic. The factor sets are assigned once to their unique residue, and incomplete trailing global blocks are omitted as specified.
+
+The eight declared lengths sum to 914. The five positive-control widths and lengths match the frozen menu; all five independent literal round trips pass and their returned bounds are at most their planted 30-label codebook size. Tiny synthetic results match the independent factor matrix, independent DP, and all 24 order enumeration at widths 2–5. The prior tiny synthetic artifact also exhaustively checks all 24 orders and `6^4` axes against exact global support, including windows crossing body boundaries. I independently verified the SHA-256 pins in `STARTED.json`: checker, control harness, menu, and specification all match.
+
+## Tie-breaking caveat
+
+The returned `minimizing_order_zero_based` is a valid order attaining the reported minimum, but it is not guaranteed to be the lexicographically first global minimizing order. Keeping only the minimum-bottleneck prefix for each subset may discard a lexicographically earlier prefix with a larger prefix bottleneck that is later overtaken by a larger common bottleneck. A synthetic factor-table example (three bodies, width 4, lengths `[2,2,7]`) gives the same final minimum 2, while the routine returns `[1,0,2]` and exhaustive order enumeration's lexicographically first minimizer is `[0,1,2]`. This does not affect the numeric bound or validity of the witness; the source's local per-state tie description should not be read as a global lexicographic guarantee.
+
+## Limits for interpreting the result
+
+- Only windows wholly inside one body are used. Windows crossing body boundaries can add support and are intentionally ignored, so this may be much weaker than multi-body gates.
+- For `B=136`, the 136-token body can be placed at a nonzero prefix residue and have no complete singleton window; zero is therefore a valid weak bound. For `B>136`, all singleton factors are zero. The frozen null controls also show no cap-30 separation at `B=136` (0/5); the null results are descriptive synthetic controls, not calibration.
+- Results assume labels 0–124, forward decoding, global phase zero, six independent per-body digit-slot permutations, and arbitrary ignored incomplete tail. They do not cover other phases, transforms, or model variants.
+- `order_min_bound > cap` excludes only this declared model for that width. `order_min_bound <= cap` says nothing decisive.
+
+No actual-data evaluation is included or authorized by this audit.

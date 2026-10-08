@@ -31,7 +31,7 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [global cross-body coordinate screen](results/global_block_eye_screen_v1/RESULT.json)
+The fixed-order [global cross-body coordinate screen](results/global_block_eye_screen_v1/RESULT.json)
 verifies a necessary bound of at least 53 for every global block width B=1..914,
 excluding all those widths under the fixed body order, forward direction, phase
 zero, one of six digit-slot axes per body, and an injective codebook cap of 30.
@@ -54,6 +54,21 @@ was overwritten and could not be recovered exactly; the screen is supported
 by the separately pinned [cli audit revision](results/global_block_factor_gate_v1/cli_audit_revision_v2/RUN_SUMMARY.json)
 and [independent certificate verification](results/global_block_eye_screen_v1/VERIFICATION.json),
 with the recovery caveat documented in [SOURCE_RECOVERY_NOTE](results/global_block_factor_gate_v1/SOURCE_RECOVERY_NOTE.md).
+The newer [unknown-order singleton-bound screen](results/coordinate_order_eye_v1/RESULT.json)
+minimizes a necessary bound across all 40,320 whole-body orders and six axes per
+body. Independent verification recomputed all 136 widths, 74,528 factors and
+447,168 body-axis counts. Under forward direction, phase zero, omitted markers,
+first-eight inputs and an injective codebook cap of 30, widths 1..114 are
+excluded; their bound is at least 42 (so the declared model also excludes sizes
+through 41). Widths 115..136 return bound 0 and remain UNKNOWN; widths above 136
+have no singleton-body support in this relaxation. No full shared axis/key
+witness or ninth raw read was involved; public statistics derived from all
+nine are already known. Synthetic calibration retained all five planted
+controls at widths 17, 49, 68, 101 and 136, while 20/25 iid-null width
+cases exceeded cap 30; width 136 is a clear weakness. See the
+[independent algorithm review](results/coordinate_order_review_v1) for the
+factor-cache and subset-DP scope.
+
 The broader coordinate route remains open and the messages remain unsolved.
 
 Recent fixed-insertion controls still do not establish a key. Unknown-k search
@@ -73,7 +88,14 @@ factorized first-order completion calibration produced full witnesses in 2/6
 controls with selected sides supplied; two cases capped and two selected sides
 were invalid for their inventories. Independent checks replayed 1,828 full
 emits and 17 tiny cases (36,020 literal events). This establishes a calibrated
-completion component, not side recovery or an Eye key.
+completion component, not side recovery or an Eye key. A separate joint
+full-initial-deck and unknown-depth optimizer is deferred: its frozen schedule
+fit 0/4 controls and missed both planted positives despite a positive/null
+histogram gradient. The independent replay counted 14,624 candidate events and
+1,828 planted events; its 250 tiny order configurations generated 7,250
+configuration-event comparisons, not unique events. Attempt 01's 7,312-event
+benchmark is mismatched, so no head-to-head improvement is claimed. No actual
+input follow-up was run. See the [independent joint review](results/breadth_lexical_order_checkpoint_v1/JOINT_REVIEW_RESULT.json).
 
 The latest unknown-depth Eye search tested selected depths at inventories 20,
 26 and 30 under the fixed forward, common-reset, marker-omitted model. It reused
@@ -288,6 +310,29 @@ conditional key prior alone gives 4:1 odds and reverses when the training
 unigram is reversed. This is a sensitivity demonstration, not improved recovery
 of unknown or held-out text; the existing channel-likelihood caveat and recovery
 gate remain in place.
+
+A separate [lexical-selection diagnostic](results/lexical_selection_review_v1/RESULT_v3.json)
+uses half empirical word probabilities trained on the first 60% of each book
+and half character unigrams, with exact unspaced segmentation. In a fixed menu
+of 40 records that includes the truth, the truth beats the best legal wrong
+candidate by 17.18 and 12.54 nats for English cases 1 and 2, and 4.27 and
+11.97 nats for Finnish cases 3 and 4. This addresses known ranking errors only;
+it does not demonstrate unknown-text recovery or a key.
+
+A fresh [lexical-refinement recovery trial](results/lexical_recovery_trial_v1/attempt02/EVALUATION_RESULT.json)
+then tested four generated English/Finnish controls at source fractions 0.65
+and 0.85, with training fixed to each source's first 60%. Selections were
+frozen before truth access. The lexical method recovered three controls exactly,
+versus 0/4 for both cipher-only baseline and soft-legal selections; all four
+selected maps were legal. FI_065 reached 908/914 characters, 82/83 key entries
+and 7/8 bodies, so the full four-case gate failed. All eight bodies were fitted,
+not held out. The [independent review](results/breadth_lexical_order_checkpoint_v1/FRESH_REVIEW_RESULT.json)
+verified all finalists, pins and native scores. A post-answer audit found the
+truth 10.660313 nats below the FI_065 selected score, and all 146 legal one-label
+moves failed to improve that score, so the earlier post-answer 40-record
+ranking improvement did not transfer perfectly. The v1 serializer failure and v2 working
+binary remain preserved; this result does not establish reliable recovery on unseen messages or the
+Eye messages. No actual Eye language search was run.
 
 A separate [finite witness](results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json)
 proves that a proposed body-offset rotor screen based only on pair differences

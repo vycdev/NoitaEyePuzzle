@@ -1,0 +1,13 @@
+{
+  "purpose": "synthetic-only validation of phase-residue factors and subset bottleneck DP",
+  "body_count": 4,
+  "synthetic_lengths": [5, 6, 7, 4],
+  "synthetic_value_rule": "value(b,i) = (17*b + 29*i + 7*b*i + i*i) mod 125",
+  "widths": [2, 3, 4, 5],
+  "orders": "all 4! permutations",
+  "axes": "all 6^4 independent per-body digit-slot permutations",
+  "direction": "forward",
+  "phase": 0,
+  "tail_rule": "ignore only final incomplete global block",
+  "actual_data_access": false
+}

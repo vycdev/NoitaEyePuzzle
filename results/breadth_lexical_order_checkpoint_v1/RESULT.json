@@ -1,0 +1,32 @@
+{
+  "status": "VERIFIED_RESEARCH_PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "date": "2026-10-08",
+  "previous_goal_turn": "PROGRESS: committed and pushed decision-tree improvements and the independently verified palette/depth checkpoint at90ea771.",
+  "coordinate_order": {
+    "result": "Block widths1..114 are excluded for every one of40320 whole-body orders under the registered forward, phase-zero, marker-omitted, independent six-axis/body, shared injective codebook cap30 model.",
+    "verified": "Independent factor replay checks74528 minima,447168 body-axis/residue counts and136 order optima via threshold reachability plus attained order witnesses.",
+    "stronger_bound": "Every excluded width has necessary support at least42; the same framing therefore also excludes injective codebooks of sizes31..41. This is a necessary lower bound, not a constructed42-symbol key.",
+    "unknown": "Widths115..136 have singleton bound0; all larger widths also have no wholly-contained-body windows, so this relaxation gives0. Cross-body output groups still remain to test in the unknown-order model.",
+    "controls": "Five planted914-event encoders retain support<=30. Twenty of25 iid null/width combinations exceed30; B136 fails to distinguish all five nulls. Numeric DP bound is correct; returned witness is not guaranteed globally lexicographically first.",
+    "evidence": "results/coordinate_order_eye_v1/VERIFICATION.json"
+  },
+  "language": {
+    "model": "Half empirical training-word tokens, half smoothed single letters; marginalize all segmentations of unspaced candidate text. Train on the same first60% prefixes of one English and one Finnish book; condition on token boundaries at body lengths.",
+    "old_pool_diagnostic": "Independent replay confirms correct maps outrank every legal wrong map in the fixed40-record truth-included pool. This is post-answer diagnosis only.",
+    "fresh_trial": "On four new generated controls at source fractions0.65/0.85, baseline+soft candidates followed by frozen lexical+uniform-recency refinement recover3/4 complete keys and all bodies. Baseline and soft legal standalone selections each recover0/4 on these same controls.",
+    "remaining_failure": "FI_065 has908/914 correct characters and82/83 correct key entries. Label22 maps toH instead ofP six times. True-key joint score is10.660313 nats lower than the selected wrong map; all146 legal one-label moves fail to improve its objective.",
+    "verified": "Root checks selection/source pins, every saved finalist score/legality, all four recovery outcomes, and the post-answer one-label neighborhood. Max native score difference2.73e-11.",
+    "gate": "Full four-case recovery gate remains FAILED. All eight bodies fitted; one book/language. No actual Eye language search performed in this checkpoint.",
+    "evidence": "FRESH_REVIEW_RESULT.json"
+  },
+  "joint_deck_search": {
+    "result": "A new full initial-deck/depth search fails both fresh positive controls. Objective-best supports80/82 exceed inventories20/26; all16 candidate outputs replay correctly across14624 events.",
+    "decision": "Do not apply this schedule to Eye input. A fit remains a rank witness, not semantic decoding.",
+    "retained_errors": "Attempt01 used7312 events, not914; preserved with correction. Attempt02 fixes dimensions and adds a full-event overflow objective. The earlier564 first-event counter counts compared configurations, not individual events.",
+    "evidence": "JOINT_REVIEW_RESULT.json"
+  },
+  "preservation": "Original failed drafts, malformed soft-solver output/replay, corrected attempts, protocols, implementations and receipts are preserved. The fresh lexical trial's completed attempt02 uses the existing repaired soft binary; no candidate-value repair was made.",
+  "data_scope": "The new coordinate screen read the authorized first-eight body file once after freezing its source/menu/expected hash from the brief; verification replayed its saved representation. Other experiments use generated controls or previously published control candidates. No protected private fixture or ninth raw ciphertext read. Public nine-derived summaries were already known, so no untouched holdout is claimed.",
+  "completion": "No actual Eye plaintext, complete content key, all-nine mechanism or decoder. Goal remains active and unsolved."
+}

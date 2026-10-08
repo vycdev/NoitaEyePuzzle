@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "data_scope": "generated synthetic fixture only",
+  "menu": {
+    "purpose": "synthetic-only validation of phase-residue factors and subset bottleneck DP",
+    "body_count": 4,
+    "synthetic_lengths": [
+      5,
+      6,
+      7,
+      4
+    ],
+    "synthetic_value_rule": "value(b,i) = (17*b + 29*i + 7*b*i + i*i) mod 125",
+    "widths": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "orders": "all 4! permutations",
+    "axes": "all 6^4 independent per-body digit-slot permutations",
+    "direction": "forward",
+    "phase": 0,
+    "tail_rule": "ignore only final incomplete global block",
+    "actual_data_access": false
+  },
+  "body_lengths": [
+    5,
+    6,
+    7,
+    4
+  ],
+  "permutations": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "width_results": [
+    {
+      "B": 2,
+      "orders_exhausted": 24,
+      "axis_assignments_per_order_exhausted": 1296,
+      "order_axis_pairs": 31104,
+      "orders_with_cross_body_windows": 24,
+      "singleton_DP_min_over_orders": 5,
+      "exhaustive_min_singleton_bound": 5,
+      "max_singleton_bound_over_orders": 6,
+      "minimum_exact_global_support_over_orders_and_axes": 15,
+      "singleton_bound_never_exceeds_exact_global_support": true
+    },
+    {
+      "B": 3,
+      "orders_exhausted": 24,
+      "axis_assignments_per_order_exhausted": 1296,
+      "order_axis_pairs": 31104,
+      "orders_with_cross_body_windows": 24,
+      "singleton_DP_min_over_orders": 3,
+      "exhaustive_min_singleton_bound": 3,
+      "max_singleton_bound_over_orders": 6,
+      "minimum_exact_global_support_over_orders_and_axes": 16,
+      "singleton_bound_never_exceeds_exact_global_support": true
+    },
+    {
+      "B": 4,
+      "orders_exhausted": 24,
+      "axis_assignments_per_order_exhausted": 1296,
+      "order_axis_pairs": 31104,
+      "orders_with_cross_body_windows": 24,
+      "singleton_DP_min_over_orders": 4,
+      "exhaustive_min_singleton_bound": 4,
+      "max_singleton_bound_over_orders": 4,
+      "minimum_exact_global_support_over_orders_and_axes": 13,
+      "singleton_bound_never_exceeds_exact_global_support": true
+    },
+    {
+      "B": 5,
+      "orders_exhausted": 24,
+      "axis_assignments_per_order_exhausted": 1296,
+      "order_axis_pairs": 31104,
+      "orders_with_cross_body_windows": 24,
+      "singleton_DP_min_over_orders": 4,
+      "exhaustive_min_singleton_bound": 4,
+      "max_singleton_bound_over_orders": 5,
+      "minimum_exact_global_support_over_orders_and_axes": 13,
+      "singleton_bound_never_exceeds_exact_global_support": true
+    }
+  ],
+  "conclusion": "The cached phase-residue factors and subset bottleneck DP exactly reproduce the exhaustive minimum singleton-group bound over all body orders. This bound is no greater than the exact minimum global support for every tested order."
+}

@@ -1,0 +1,100 @@
+{
+  "utc": "2026-10-08T07:25:26.261363+00:00",
+  "pins": [
+    {
+      "path": "results/lexical_recovery_trial_v1/run.py",
+      "sha256": "a86fcbc3bc44af0a7c73a1fdde27e337da8e6ff3547abc78f3201dd6376ff591"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/prepare.py",
+      "sha256": "51a3485a7284859ccebf859a0d8c31228e561f46be172b4c4641fcd8890bc651"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/native_controls.py",
+      "sha256": "0f642550505a2d58084a28b6f59cdcd42c52301e036cb836bdd2d04bb827ebd2"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/lexical_refine.cpp",
+      "sha256": "ffbd527c696e46c0a128ba089921a03d0ebaa6108c5f527f1e7214d8b4968ee2"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/native_lexical_score.cpp",
+      "sha256": "902667aca269aa6149f83c3621119c5ec9fbf3831153359ba72e913f22e38fa0"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/native_lexical_score.exe",
+      "sha256": "94acc9a63301b527b10226e7d5cd43bb730e8350f8cb2e58ba29891009ef36d5"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/SOLVER_INPUT.json",
+      "sha256": "1670af96d8744985a2b17fa7fed47a85a69ae83635afa47d4e970848acd759e9"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/PREPARE_RESULT.json",
+      "sha256": "c672254141f4d518cb310a3c940cce7e662ba441cb71699ed864ba010a9e454d"
+    },
+    {
+      "path": "results/lexical_selection_diagnostic_v1/run.py",
+      "sha256": "9b627ec12173819ed14597a19abb9256582fb1ebfd19090f6cb55cf5ed7cb0bf"
+    },
+    {
+      "path": "results/lexical_selection_diagnostic_v1/en_token_probabilities.json",
+      "sha256": "04031661028f494b017a6496536bd6c681d6160ee703dad79d03e3105cfc8f93"
+    },
+    {
+      "path": "results/lexical_selection_diagnostic_v1/fi_token_probabilities.json",
+      "sha256": "cdff5818d645c12ce20182947f1386da22cef8ba60c9947714c20f47295b0738"
+    },
+    {
+      "path": "scripts/homophonic_anneal.cpp",
+      "sha256": "24834858b28b7e078175e46c03eee5c897c2a2314ffd25c2f24c9ea8874ec5d7"
+    },
+    {
+      "path": "results/recency_language_trial_v1/baseline.exe",
+      "sha256": "eed4e28bc700b5259a11001ce7dc3e9598a91e781da10eb621fd6c7dd0308fc2"
+    },
+    {
+      "path": "results/soft_recency_search_v1/soft_recency_anneal.exe",
+      "sha256": "588b364135618bc6cad2a24fab30ed6bca7fd5dfaf664722f15e162dd3ede2b9"
+    },
+    {
+      "path": "results/recency_language_trial_v1/case_01.weights.txt",
+      "sha256": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730"
+    },
+    {
+      "path": "results/recency_language_trial_v1/case_02.weights.txt",
+      "sha256": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2"
+    },
+    {
+      "path": "results/lexical_recovery_trial_v1/lexical_refine.exe",
+      "sha256": "cd3d4bd8b0a59b331511e38101c16e3c04be49a339629c53f038c1efcb8e5fa1"
+    }
+  ],
+  "case_order": [
+    "EN_065",
+    "EN_085",
+    "FI_065",
+    "FI_085"
+  ],
+  "seeds": [
+    2026100811,
+    2026100812,
+    2026100813,
+    2026100814
+  ],
+  "baseline_soft_menu": {
+    "restarts": 12,
+    "proposals_per_restart": 200000,
+    "per_process_cap_seconds": 60
+  },
+  "lexical_refinement": {
+    "top_unique_legal_maps": 4,
+    "greedy_best_improving_moves": 10,
+    "moves": "all legal single-label reassignments and all legal two-label swaps",
+    "objective": "sum over bodies of exact normalized lexical log likelihood plus uniform depth-one recency channel log probability (coefficient 1)",
+    "process_cap_seconds_per_case": 300
+  },
+  "selection": "Score all legal native restart maps; choose top4 unique by objective; refine each; highest legal final objective wins, ties lexicographic. Freeze all cases before truth access.",
+  "truth_access": false,
+  "scope": "Fresh synthetic Kalevala controls only. No Eye/private/raw/ninth/scratch data."
+}

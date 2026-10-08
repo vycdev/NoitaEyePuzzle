@@ -49,6 +49,14 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "A fresh frozen lexical-refinement trial recovered 3/4 generated English/Finnish controls versus 0/4 for both cipher-only baseline and soft-legal selections; all four maps were legal and selections preceded truth access. FI_065 remained at 908/914 characters, 82/83 key entries and 7/8 bodies, so the complete gate failed. All eight bodies were fitted, not held out. Post-answer review found the truth 10.660313 nats below the selected score and no improvement among 146 legal one-label moves. The v1 serializer failure and v2 working binary remain preserved; no Eye or language run was added."
+    },
+    {
+      "date": "2026-10-08",
+      "summary": "An unknown-body-order coordinate screen uses an exact singleton-body bound over all 40,320 orders and six axes per body. Under forward phase zero, omitted markers, first-eight inputs and cap 30, widths 1..114 are excluded; bounds are at least 42, while widths 115..136 remain UNKNOWN at bound 0 and widths above 136 provide no singleton support. No full axis/key witness or ninth raw read. Synthetic controls passed five planted widths and rejected 20/25 iid-null width cases; B136 is weak. A joint full-deck/depth optimizer is deferred after fitting 0/4 controls and missing both positives. A separate truth-included lexical menu improves four known rankings, with no unknown-text recovery claim."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "Factorized first-order completion produced full witnesses on 2/6 reused controls with selected sides supplied; independent checks covered 1,828 full emits and 17 tiny cases / 36,020 events. The fixed-forward, common-reset, marker-omitted unknown-depth search on the first eight returned UNKNOWN at inventories 20/26/30, with no full candidate or exclusion. An October 8 bounded public-source delta found no new decoder; mutable URLs and limited scope remain material."
     },
     {
@@ -434,11 +442,11 @@
       "status": "open",
       "title": "Do coordinate blocks continue across body boundaries?",
       "description": "A globally continuous coordinate stream can create blocks from digits belonging to different messages.",
-      "entryCondition": "The eight canonical body digit streams are concatenated in a fixed order before one global forward block sequence is applied; blocks may cross body boundaries.",
-      "rule": "For each body, apply one of the six permutations of its three input digit slots. Concatenate the eight transformed streams in the frozen order, then group globally from phase zero into width-B blocks. Ignore only the final incomplete global block. A shared codebook bound must account for all complete outputs, including cross-boundary blocks.",
-      "observed": "A verified two-body counterexample gives independently truncated output [1,5] but global output [6,0]. Therefore the existing leading-short-block per-body bound (including 64) cannot exclude this genuinely cross-boundary model.",
-      "limits": "This branch fixes body order, forward direction, phase zero, and one of six axes per body. Widths greater than 914 have no complete global block and are unconstrained. Other orders, phases, directions, marker rules, and transforms remain open; no marker or ninth body was read and no plaintext was recovered.",
-      "next": "The registered global-block menu and its controls are complete. Keep other coordinate variants open; any follow-up needs an explicit change to framing or model assumptions and a prediction not already settled by the necessary bound.",
+      "entryCondition": "The eight canonical body digit streams are concatenated in a whole-body order before one global forward block sequence is applied; the order may be fixed by a rule or searched over the full order space.",
+      "rule": "For each body, apply one of the six permutations of its three input digit slots. Concatenate the transformed streams in the declared whole-body order, then group globally from phase zero into width-B blocks, ignoring only a final incomplete global block. Any codebook bound must account for cross-boundary outputs and state whether its order scope is fixed or exhaustive.",
+      "observed": "A verified two-body counterexample gives independently truncated output [1,5] but global output [6,0], so the per-body leading-short-block bound does not cover this family. Scoped child screens now include the fixed-order bound and an exact unknown-order singleton bound: at codebook cap 30, widths 1..114 are excluded under the latter model, while widths 115..136 remain UNKNOWN.",
+      "limits": "The fixed-order and unknown-order children have distinct scopes; the unknown-order result is only a necessary singleton-body bound and supplies no full shared axis/key witness. Both use forward direction, phase zero and six digit-slot axes per body with markers omitted, and reuse the first eight messages. Other phases, directions, marker rules and transforms remain open. No ninth raw body was read; public statistics derived from all nine are already known. Widths above 136 have zero singleton-body support only in that relaxation.",
+      "next": "Use the fixed-order and unknown-order child nodes for their exact scopes. Keep widths 115..136 and broader coordinate variants open; a follow-up must change a stated assumption or strengthen the bound without interpreting zero singleton support as an exclusion.",
       "related": [
         {
           "id": "leading-short-block-framing",
@@ -476,6 +484,61 @@
         {
           "path": "results/order_and_boundary_checkpoint_v1/VERIFICATION.json",
           "label": "Global/per-body boundary counterexample and complete-control replay"
+        }
+      ]
+    },
+    {
+      "id": "global-crossbody-order-factor-cache-calibration",
+      "parent": "global-crossbody-coordinate-blocks",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Subset DP minimizes the singleton bound over body orders",
+      "description": "Factor-cache and subset-DP controls test an exact necessary bound after the eight body streams are concatenated in an unknown order.",
+      "entryCondition": "A coordinate-block proposal uses one whole-body order, forward global phase zero, six independent digit-slot axes per body, and ignores only a trailing incomplete global block.",
+      "rule": "For each width, factor singleton-body outputs by body residue and axis. The subset DP minimizes the maximum per-body singleton support over every whole-body order; this is a necessary lower bound for every order and axis assignment, not the full shared eight-body support.",
+      "observed": "Five full-size planted controls at widths 17, 49, 68, 101 and 136 all round-trip and survive the bound at codebook size 30. On 25 iid-null width cases, 20 exceed the cap 30; the five width-136 cases have bound 0 and are inconclusive. Independent review verified the factor construction and subset-DP minimum, including exhaustive tiny-order checks.",
+      "limits": "Synthetic controls only. Width 136 is a clear weakness: even planted size-30 controls can receive bound 0. A bound at or below the cap is inconclusive, and this singleton-body bound is not a full multi-body support certificate.",
+      "next": "Use the bound only as a necessary screen under the declared framing. Report widths whose bound is at most the codebook cap as unresolved; do not infer a full axis assignment or key from the minimizing order.",
+      "evidence": [
+        {
+          "path": "results/coordinate_order_gate_v1/CONTROL_RESULTS.json",
+          "label": "Five full-size planted controls and 25 iid-null width cases"
+        },
+        {
+          "path": "results/coordinate_order_review_v1",
+          "label": "Independent mathematical and implementation audit of factor cache and subset DP"
+        },
+        {
+          "path": "results/coordinate_order_design_v1/DESIGN.md",
+          "label": "Frozen factor-cache and order-DP design"
+        },
+        {
+          "path": "results/coordinate_order_design_v1/SYNTHETIC_CONTROL_RESULT.json",
+          "label": "Independent synthetic design controls"
+        }
+      ]
+    },
+    {
+      "id": "global-crossbody-unknown-order-width-screen",
+      "parent": "global-crossbody-coordinate-blocks",
+      "kind": "test",
+      "status": "excluded",
+      "title": "Unknown body order still requires at least 42 codewords through width 114",
+      "description": "An exact singleton-body bound screens every whole-body order at each tested width under the registered global coordinate-block model.",
+      "entryCondition": "Apply a shared injective codebook of at most 30 to the first eight body streams in an unknown whole-body order, with six independent digit-slot axes per body, forward direction, phase zero and markers omitted.",
+      "rule": "For each width B=1..136, compute the exact minimum necessary singleton-body support across all 40,320 body orders and all six-axis choices per body. Exclude only when this lower bound exceeds the declared codebook cap; incomplete trailing global blocks are ignored.",
+      "observed": "Independent verification covers all 136 widths, recomputing 74,528 factors and 447,168 body-axis residue counts. For every width B=1..114, the bound is at least 42, excluding codebooks through size 30 (and mathematically sizes through 41) under this model. No full shared axis assignment or key witness was found.",
+      "limits": "The actual registered cap was 30. Widths 115..136 have bound 0 and remain UNKNOWN. Widths above 136 have zero singleton-body support in this relaxation, which gives no exclusion. The first eight messages were reused; no ninth raw body was read. This does not test other directions, phases, marker handling, noninjective mappings or other transformations; public statistics derived from all nine are already known, so this is not a claim that no ninth-derived information exists.",
+      "next": "Keep widths 115 and above and broader coordinate variants open. A follow-up should add cross-body factors to the necessary bound, with new controls before another screen.",
+      "revisitWhen": "The body framing, direction, phase, marker treatment or injective codebook premise changes, or the bound is found defective. Do not repeat the unchanged width 1..114 menu; investigate widths 115 and above separately with a stronger bound.",
+      "evidence": [
+        {
+          "path": "results/coordinate_order_eye_v1/RESULT.json",
+          "label": "Exact unknown-order screen for widths 1..136 at cap 30"
+        },
+        {
+          "path": "results/coordinate_order_eye_v1/VERIFICATION.json",
+          "label": "Independent replay of 136 bounds, 74,528 factors and 447,168 axis counts"
         }
       ]
     },
@@ -5182,6 +5245,65 @@
       ]
     },
     {
+      "id": "recency-lexical-selection-diagnostic",
+      "parent": "recency-channel-score-diagnostic",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Lexical selection corrects known rankings in a fixed candidate menu",
+      "description": "A post-answer diagnostic tests an exact unspaced lexical segmentation score against a fixed menu where the truth is included.",
+      "entryCondition": "The same 40 known candidate records are scored using a token law that mixes an empirical word model with a character unigram model; each body is segmented exactly without spaces.",
+      "rule": "Use half weight for the empirical word distribution trained on the first 60% of the book and half for character unigrams, with exact unspaced segmentation and per-body boundary resets. Compare the known truth with the best legal wrong candidate in each of the four published cases.",
+      "observed": "Independent review rebuilt the token tables and exact segmentation recurrence. In the fixed 40-record menu, the truth scored above the best legal wrong candidate by 17.18 and 12.54 nats in English cases 1 and 2, and by 4.27 and 11.97 nats in Finnish cases 3 and 4. This addresses those known ranking errors only.",
+      "limits": "The known answers were deliberately included in a reused candidate pool. There is no unknown-text or held-out recovery result, no generalization claim, and no Eye key. The diagnostic assumes complete-word boundaries at each body edge, falls back to character unigrams for out-of-vocabulary words, and uses one book per language.",
+      "next": "The fresh frozen recovery child recovered three of four generated controls but failed the full gate; it does not establish Eye or held-out recovery. Preserve the post-answer ranking counterexample and require a new selection rule plus fresh complete-recovery controls.",
+      "evidence": [
+        {
+          "path": "results/lexical_selection_diagnostic_v1/RESULT.json",
+          "label": "Fixed-menu lexical selection diagnostic over 40 published candidate records"
+        },
+        {
+          "path": "results/lexical_selection_review_v1/RESULT_v3.json",
+          "label": "Independent audit of training cut, token tables and exact segmentation"
+        }
+      ]
+    },
+    {
+      "id": "recency-fresh-lexical-recovery-trial",
+      "parent": "recency-lexical-selection-diagnostic",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Lexical refinement recovers three of four fresh controls; full gate fails",
+      "description": "A frozen lexical refinement of cipher-only candidate maps improves exact recovery on four generated controls, but one legal wrong selection remains.",
+      "entryCondition": "Evaluate the post-answer lexical selection idea on four fresh generated English/Finnish controls at source fractions 0.65 and 0.85, with language-model training frozen to the first 60% of each source.",
+      "rule": "Build candidate seeds from the cipher-only baseline and soft search, take the top four legal maps, and apply up to ten one-label or two-label-swap refinement steps using the lexical plus uniform-recency objective. Freeze all selections before opening truth; compare exact text and key recovery against the same-control cipher-only baseline and soft-legal selections.",
+      "observed": "Selections were frozen before truth access, and all four final maps are legal. Lexical refinement recovered EN_065, EN_085 and FI_085 exactly (914/914 characters and 83/83 key entries); FI_065 recovered 908/914 characters, 82/83 key entries and 7/8 bodies. The baseline and soft-legal selections each recovered 0/4 exactly, so the complete four-case gate still FAILED. Independent review verified all 12 finalists, selected pins and native scores within 2.73e-11. After selection, the FI_065 diagnostic found label 22 assigned H rather than the true P across six events; the truth's joint score was 10.660313 nats below the selected map (word likelihood 14.073933 nats worse, channel likelihood 3.413620 nats better). All 146 legal one-label moves failed to improve the selected score, so this ranking counterexample is not merely a local search cap. The earlier improvement on a post-answer 40-record menu did not transfer perfectly.",
+      "limits": "These are four generated controls from one English and one Finnish book, with source fractions 0.65 and 0.85 and training fixed to each book's first 60%. All eight cipher bodies were fitted; this is not a blind all-body holdout. The post-answer diagnostic does not change the frozen result. The version-1 serializer failure remains preserved and version 2 is the working binary. No Eye plaintext, held-out recovery claim, or all-case recovery gate is established; no actual Eye language search was run in this checkpoint.",
+      "next": "Keep the recovery gate failed. Develop a selection rule that addresses the FI_065 ranking counterexample, then evaluate it on newly frozen complete-recovery controls. Exploratory actual-candidate work may be recorded separately but does not pass this gate.",
+      "evidence": [
+        {
+          "path": "results/lexical_recovery_trial_v1/attempt02/SELECTION.json",
+          "label": "Frozen four-control selections before truth access"
+        },
+        {
+          "path": "results/lexical_recovery_trial_v1/attempt02/EVALUATION_RESULT.json",
+          "label": "Four-control lexical recovery comparison"
+        },
+        {
+          "path": "results/breadth_lexical_order_checkpoint_v1/FRESH_REVIEW_RESULT.json",
+          "label": "Independent review of finalists, scores, selected pins and full gate"
+        },
+        {
+          "path": "results/lexical_recovery_trial_v1/soft_EN_065.raw_attempt01",
+          "label": "Preserved version-1 serializer failure output"
+        },
+        {
+          "path": "results/lexical_recovery_trial_v1/attempt02/lexical_refine.exe",
+          "label": "Working version-2 lexical refinement binary"
+        }
+      ],
+      "revisitWhen": "A revised selection rule must address the FI_065 post-answer ranking counterexample and pass a newly frozen complete-recovery evaluation on fresh controls; exploratory actual-candidate work alone does not change this status."
+    },
+    {
       "id": "runic-row-rank",
       "parent": "historical-scripts",
       "kind": "method",
@@ -5788,6 +5910,38 @@
           "label": "Affine identity and safe modular rank triage"
         }
       ]
+    },
+    {
+      "id": "fixed-insertion-joint-full-order-search-calibration",
+      "parent": "fixed-depth-insertion-deck",
+      "kind": "gate",
+      "status": "deferred",
+      "title": "Joint full-deck and insertion-depth search misses both planted positives",
+      "description": "A full-initial-deck optimizer jointly searches insertion depth and order, but its current schedule does not recover either calibrated positive.",
+      "entryCondition": "A proposed full-deck search estimates unknown insertion depth and initial deck order for the fixed-insertion mechanism, with complete generated streams available for replay.",
+      "rule": "Calibration requires an exact inventory fit and recovery of the planted deck or a declared equivalent on fresh positives, while the same frozen schedule rejects iid-null controls. A lower objective or positive/null histogram gradient without a complete fit is not success.",
+      "observed": "Attempt 02 independently replayed 14,624 candidate events and 1,828 planted events. Objective-selected candidates had support 80 and overflow 432 at m=20, and support 82 and overflow 425 at m=26; both positive controls missed their exact inventory and the search fit 0/4 cases and recovered no planted deck. Null controls had worse best overflow, but that gradient is not complete recovery. The tiny replay covered 250 order configurations and 7,250 configuration-event comparisons, not unique events. Attempt 01's 7,312-event benchmark is mismatched and cannot support a head-to-head improvement claim.",
+      "limits": "Synthetic calibration only; no actual-data follow-up was run. Search misses are UNKNOWN, not exclusions. The m=20 positive retained 80/83 label coverage. These controls do not establish that the schedule can recover complete decks or distinguish the mechanism on Eye data.",
+      "next": "Defer actual-data use. Revisit only after a same-dimension, frozen calibration recovers complete planted positives and rejects suitable null controls, with independent replay of full candidates.",
+      "evidence": [
+        {
+          "path": "results/insertion_joint_full_order_search_v1/attempt_02/RESULT.json",
+          "label": "Attempt 02 full-deck and unknown-depth search on two positives and two nulls"
+        },
+        {
+          "path": "results/insertion_joint_full_order_search_v1/attempt_02/VERIFICATION.json",
+          "label": "Independent replay of candidate event ranks and literal reencryption"
+        },
+        {
+          "path": "results/breadth_lexical_order_checkpoint_v1/JOINT_REVIEW_RESULT.json",
+          "label": "Independent root audit: 14,624 candidate events and 1,828 planted events"
+        },
+        {
+          "path": "results/insertion_joint_full_order_search_v1/attempt_01/ERRATUM.md",
+          "label": "Attempt 01 benchmark dimension mismatch: 7,312 events"
+        }
+      ],
+      "revisitWhen": "A frozen same-dimension calibration recovers complete fresh positive decks and rejects appropriate nulls under independent full-event replay; do not run the present schedule on actual input."
     },
     {
       "id": "fixed-insertion-known-plaintext-recovery",

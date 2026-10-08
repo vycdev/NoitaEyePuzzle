@@ -1,0 +1,9 @@
+# Synthetic control assessment
+
+The frozen control passed at B=2, 3, 4, and 5. For each width, the 4-body subset DP exactly matched the minimum singleton-group bound over all 24 body orders. It also stayed below the exact minimum global support under all `6^4` axis assignments for every order. Every order had at least one width-B window crossing a body boundary, so the controls exercise global framing rather than per-body resets.
+
+The resulting order-minimized singleton bounds were 5, 3, 4, and 4. On this small fixture, B=2 would separate cap 4 from cap 5; the other widths give bounds at or below 4. This shows the bound can discriminate at a small synthetic cap, while saying nothing about cap 30 or about the Eye values. The bound is deliberately conservative: for the synthetic fixture its minimum over orders was 3–5, while the minimum exact global support was 13–16.
+
+For the known first-eight lengths, a full-width candidate would memoize at most `8 * 6 * sum(B=1..136) = 447,168` body/residue/axis factor entries; widths above 136 have no wholly-contained body windows and hence zero singleton factors. The bottleneck DP uses at most `136 * 256 * 8` transitions. Factor generation examines only windows fully inside each body, with total work proportional to the sum over widths of body-local window outputs. A low-level implementation should be timed on synthetic full-size bodies before authorizing an actual run.
+
+No actual values were loaded, no actual factors were computed, and no order extension of the prior certificate is claimed here. The prior report's width-1 bound is order-invariant by the coordinate-permutation lemma, but this design's useful new target is the phase-residue DP for B=2..136. A separately approved run should pin its input provenance and exact source/menu hashes before exposing any actual result.

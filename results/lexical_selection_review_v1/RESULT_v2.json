@@ -1,0 +1,584 @@
+{
+  "status": "INDEPENDENT_AUDIT_COMPLETE",
+  "training": [
+    {
+      "language": "en",
+      "training_end": 385815,
+      "training_sha256": "2f86093952544d9fe128af707600fd4fab5a1fe82e86ee0524158cad2418bbba",
+      "word_tokens": 85562,
+      "word_types": 7227,
+      "max_word_length": 16
+    },
+    {
+      "language": "fi",
+      "training_end": 271785,
+      "training_sha256": "9ea41a6e2c4bf8174f6ae7babd8177a2c25685d7a4cc7939f6c1fa998d7b5629",
+      "word_tokens": 41029,
+      "word_types": 14287,
+      "max_word_length": 20
+    }
+  ],
+  "rebuild_checks": [
+    {
+      "language": "en",
+      "distribution_sum": 1.0,
+      "saved_table_matches_rebuild": true,
+      "prefix_matches_PREPARE_RESULT": true
+    },
+    {
+      "language": "fi",
+      "distribution_sum": 1.0,
+      "saved_table_matches_rebuild": true,
+      "prefix_matches_PREPARE_RESULT": true
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "case_01",
+      "candidate": "known_true_key",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3140.417302185192,
+      "source_score": -1703.1725826099864,
+      "uniform_joint": -4307.886078132412,
+      "coverage_first_joint": -4274.653578433296
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "baseline",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 4,
+      "lexical_score": -3102.128435684401,
+      "source_score": -1792.8943043480951,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "context_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 3,
+      "lexical_score": -3128.6736054023554,
+      "source_score": -1737.6663739460291,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "context_legal",
+      "status": "NO_MAP"
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "soft_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 4,
+      "lexical_score": -3102.128435684401,
+      "source_score": -1792.8943043480951,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "soft_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3112.723260035598,
+      "source_score": -1735.3568826814785,
+      "uniform_joint": -4337.022152780495,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "combined_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 3,
+      "lexical_score": -3128.6736054023554,
+      "source_score": -1737.6663739460291,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_01",
+      "candidate": "combined_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3138.886402256352,
+      "source_score": -1720.3482298258634,
+      "uniform_joint": -4307.048325384133,
+      "coverage_first_joint": -4274.221290793125
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "known_true_key",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3099.0226849145993,
+      "source_score": -1571.2713827084463,
+      "uniform_joint": -4252.1380768710405,
+      "coverage_first_joint": -4218.471712589295
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "baseline",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3094.9940901281034,
+      "source_score": -1583.8148545243384,
+      "uniform_joint": -4257.591527574452,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "context_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3099.0226849145993,
+      "source_score": -1571.2713827084463,
+      "uniform_joint": -4252.1380768710405,
+      "coverage_first_joint": -4218.471712589295
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "context_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3099.0226849145993,
+      "source_score": -1571.2713827084463,
+      "uniform_joint": -4252.1380768710405,
+      "coverage_first_joint": -4218.471712589295
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "soft_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3094.9940901281034,
+      "source_score": -1583.8148545243384,
+      "uniform_joint": -4257.591527574452,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "soft_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3094.9940901281034,
+      "source_score": -1583.8148545243384,
+      "uniform_joint": -4257.591527574452,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "combined_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3099.0226849145993,
+      "source_score": -1571.2713827084463,
+      "uniform_joint": -4252.1380768710405,
+      "coverage_first_joint": -4218.471712589295
+    },
+    {
+      "case_id": "case_02",
+      "candidate": "combined_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3099.0226849145993,
+      "source_score": -1571.2713827084463,
+      "uniform_joint": -4252.1380768710405,
+      "coverage_first_joint": -4218.471712589295
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_true_key",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3075.1096497795725,
+      "source_score": -1990.1091120216224,
+      "uniform_joint": -4399.4255431797,
+      "coverage_first_joint": -4361.737112428964
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "baseline",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 15,
+      "lexical_score": -3002.580162289857,
+      "source_score": -2097.546467240168,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "context_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 7,
+      "lexical_score": -3024.749782596611,
+      "source_score": -2024.3544544453284,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "context_legal",
+      "status": "NO_MAP"
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "soft_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 10,
+      "lexical_score": -2985.422742066084,
+      "source_score": -2121.70998009007,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "soft_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3038.9423092502807,
+      "source_score": -2007.219717683615,
+      "uniform_joint": -4439.974540856508,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "combined_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 1,
+      "lexical_score": -3044.744090666595,
+      "source_score": -1980.3469005382105,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "combined_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3046.582693415643,
+      "source_score": -1994.3749442990772,
+      "uniform_joint": -4435.516985474733,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3046.582693415643,
+      "source_score": -1994.3749442990772,
+      "uniform_joint": -4435.516985474733,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_13",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3049.45809801206,
+      "source_score": -1997.2554343055174,
+      "uniform_joint": -4421.489479522881,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_29",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 2,
+      "lexical_score": -3058.2424896736034,
+      "source_score": -2002.2704326515654,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_78",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 3,
+      "lexical_score": -3060.574448925195,
+      "source_score": -1989.3759455684014,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_13,29",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 2,
+      "lexical_score": -3061.1178942700203,
+      "source_score": -2005.1509226580056,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_13,78",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 3,
+      "lexical_score": -3063.449853521612,
+      "source_score": -1982.2136236691342,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_29,78",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3072.2342451831555,
+      "source_score": -1997.2714339208896,
+      "uniform_joint": -4413.453049131551,
+      "coverage_first_joint": -4374.912866170078
+    },
+    {
+      "case_id": "case_03",
+      "candidate": "known_answer_subset_13,29,78",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3075.1096497795725,
+      "source_score": -1990.1091120216224,
+      "uniform_joint": -4399.4255431797,
+      "coverage_first_joint": -4361.737112428964
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "known_true_key",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3048.538139729599,
+      "source_score": -1768.4455650161867,
+      "uniform_joint": -4402.896093122767,
+      "coverage_first_joint": -4363.61993869784
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "baseline",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 2,
+      "lexical_score": -3018.075718117256,
+      "source_score": -1812.4447896412212,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "context_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3048.538139729599,
+      "source_score": -1768.4455650161867,
+      "uniform_joint": -4402.896093122767,
+      "coverage_first_joint": -4363.61993869784
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "context_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3048.538139729599,
+      "source_score": -1768.4455650161867,
+      "uniform_joint": -4402.896093122767,
+      "coverage_first_joint": -4363.61993869784
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "soft_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 2,
+      "lexical_score": -3018.075718117256,
+      "source_score": -1812.4447896412212,
+      "uniform_joint": null,
+      "coverage_first_joint": null
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "soft_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": false,
+      "violations": 0,
+      "lexical_score": -3031.0162036732168,
+      "source_score": -1780.4129694449384,
+      "uniform_joint": -4400.168379176796,
+      "coverage_first_joint": -4361.0792292565675
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "combined_unrestricted",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3048.538139729599,
+      "source_score": -1768.4455650161867,
+      "uniform_joint": -4402.896093122767,
+      "coverage_first_joint": -4363.61993869784
+    },
+    {
+      "case_id": "case_04",
+      "candidate": "combined_legal",
+      "status": "DIAGNOSTIC",
+      "exact_key": true,
+      "violations": 0,
+      "lexical_score": -3048.538139729599,
+      "source_score": -1768.4455650161867,
+      "uniform_joint": -4402.896093122767,
+      "coverage_first_joint": -4363.61993869784
+    }
+  ],
+  "summaries": [
+    {
+      "case_id": "case_01",
+      "lexical_score": {
+        "truth": -3140.417302185192,
+        "best_legal_wrong": "soft_legal",
+        "wrong_minus_truth": 27.694042149594225,
+        "strict_wrong_above_truth": [
+          "soft_legal",
+          "combined_legal"
+        ]
+      },
+      "uniform_joint": {
+        "truth": -4307.886078132412,
+        "best_legal_wrong": "combined_legal",
+        "wrong_minus_truth": 0.8377527482789446,
+        "strict_wrong_above_truth": [
+          "combined_legal"
+        ]
+      },
+      "coverage_first_joint": {
+        "truth": -4274.653578433296,
+        "best_legal_wrong": "combined_legal",
+        "wrong_minus_truth": 0.43228764017112553,
+        "strict_wrong_above_truth": [
+          "combined_legal"
+        ]
+      }
+    },
+    {
+      "case_id": "case_02",
+      "lexical_score": {
+        "truth": -3099.0226849145993,
+        "best_legal_wrong": "baseline",
+        "wrong_minus_truth": 4.028594786495887,
+        "strict_wrong_above_truth": [
+          "baseline",
+          "soft_unrestricted",
+          "soft_legal"
+        ]
+      },
+      "uniform_joint": {
+        "truth": -4252.1380768710405,
+        "best_legal_wrong": "baseline",
+        "wrong_minus_truth": -5.453450703411363,
+        "strict_wrong_above_truth": []
+      },
+      "coverage_first_joint": {
+        "truth": -4218.471712589295,
+        "best_legal_wrong": null,
+        "wrong_minus_truth": null,
+        "strict_wrong_above_truth": []
+      }
+    },
+    {
+      "case_id": "case_03",
+      "lexical_score": {
+        "truth": -3075.1096497795725,
+        "best_legal_wrong": "soft_legal",
+        "wrong_minus_truth": 36.16734052929178,
+        "strict_wrong_above_truth": [
+          "soft_legal",
+          "combined_legal",
+          "known_answer_subset_",
+          "known_answer_subset_13",
+          "known_answer_subset_29,78"
+        ]
+      },
+      "uniform_joint": {
+        "truth": -4399.4255431797,
+        "best_legal_wrong": "known_answer_subset_29,78",
+        "wrong_minus_truth": -14.027505951850799,
+        "strict_wrong_above_truth": []
+      },
+      "coverage_first_joint": {
+        "truth": -4361.737112428964,
+        "best_legal_wrong": "known_answer_subset_29,78",
+        "wrong_minus_truth": -13.175753741114022,
+        "strict_wrong_above_truth": []
+      }
+    },
+    {
+      "case_id": "case_04",
+      "lexical_score": {
+        "truth": -3048.538139729599,
+        "best_legal_wrong": "soft_legal",
+        "wrong_minus_truth": 17.5219360563824,
+        "strict_wrong_above_truth": [
+          "soft_legal"
+        ]
+      },
+      "uniform_joint": {
+        "truth": -4402.896093122767,
+        "best_legal_wrong": "soft_legal",
+        "wrong_minus_truth": 2.7277139459702084,
+        "strict_wrong_above_truth": [
+          "soft_legal"
+        ]
+      },
+      "coverage_first_joint": {
+        "truth": -4363.61993869784,
+        "best_legal_wrong": "soft_legal",
+        "wrong_minus_truth": 2.5407094412721563,
+        "strict_wrong_above_truth": [
+          "soft_legal"
+        ]
+      }
+    }
+  ],
+  "dp": "Forward recurrence over token endings; normalized by renewal mass conditional on ending boundary. Per-body reset.",
+  "findings": [
+    "Training cut and normalized-prefix SHA-256 match PREPARE_RESULT for both languages.",
+    "Rebuilt token tables match saved tables to <1e-15; each sums to 1.",
+    "Scorer computes exact marginal over all segmentations conditioned on boundary at each body edge.",
+    "Post-answer menu includes truth and known-answer repairs; results cannot establish blind recovery or generalization.",
+    "One book per language and complete-word body-edge assumptions limit external validity; OOV fallback is letter unigrams."
+  ],
+  "eye_input_access": false,
+  "recovery_claim": false
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "language": "en",
+      "alphabet_size": 26,
+      "token_types": 7235,
+      "id_text_length": 80,
+      "single_body_python": -365.6731661988352,
+      "single_body_native": -365.6731661988353,
+      "native_numerator": -366.6864317145038,
+      "native_length_normalizer": -1.0132655156685006,
+      "two_body_python": -364.65990068695845,
+      "absolute_error": 1.1368683772161603e-13
+    },
+    {
+      "language": "fi",
+      "alphabet_size": 29,
+      "token_types": 14309,
+      "id_text_length": 80,
+      "single_body_python": -545.3482523594574,
+      "single_body_native": -545.3482523594574,
+      "native_numerator": -546.6864220222637,
+      "native_length_normalizer": -1.3381696628063202,
+      "two_body_python": -544.0100421107718,
+      "absolute_error": 0.0
+    }
+  ],
+  "native_source_and_binary_pins": {
+    "native_lexical_score.cpp": "902667aca269aa6149f83c3621119c5ec9fbf3831153359ba72e913f22e38fa0",
+    "native_lexical_score.exe": "94acc9a63301b527b10226e7d5cd43bb730e8350f8cb2e58ba29891009ef36d5",
+    "native_controls.py": "0f642550505a2d58084a28b6f59cdcd42c52301e036cb836bdd2d04bb827ebd2"
+  },
+  "normalization": "DP boundary normalizer included; body segmentation reset is separately reported and checked in Python.",
+  "scope": "Synthetic integer-ID strings only; includes Finnish \u00c5\u00c4\u00d6 encoding. No target plaintext or solver map read."
+}

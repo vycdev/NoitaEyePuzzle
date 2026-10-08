@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETED_CALIBRATION_MISS_UNKNOWN",
+  "dimensions": {"N": 83, "body_lengths": [98,102,117,101,136,123,118,119], "total_events": 914, "k_domain": [0,82]},
+  "schedule": {"restarts_per_case": 4, "iterations_per_restart": 25000, "total_iterations": 400000},
+  "objective": "overflow = 914 minus the sum of the m largest rank-bin counts; score = overflow + 0.01 * occupied-rank count. Exact fit still requires support <= m.",
+  "verification": "PASS: independent Python replay recomputed exactly 914 event ranks, literal rank-trace reencryption, the complete histogram, overflow and score for all 16 candidates. Tiny round-trip control PASS: 250 order configurations, 7,250 event comparisons (configuration-event comparisons, not unique events).",
+  "cases": [
+    {"id":0,"kind":"positive","m":20,"coverage":80,"body_coverage":[52,53,60,52,58,52,56,58],"support_by_restart":[81,79,78,80],"overflow_by_restart":[450,454,437,432],"fit":false,"best_planted_deck_or_mirror_recovery":false},
+    {"id":1,"kind":"iid_uniform_label_null","m":20,"coverage":83,"body_coverage":[56,61,59,56,61,64,61,66],"support_by_restart":[83,83,83,83],"overflow_by_restart":[545,540,549,550],"fit":false},
+    {"id":2,"kind":"positive","m":26,"coverage":83,"body_coverage":[62,71,73,64,75,72,68,68],"support_by_restart":[82,82,82,82],"overflow_by_restart":[430,428,425,430],"fit":false,"best_planted_deck_or_mirror_recovery":false},
+    {"id":3,"kind":"iid_uniform_label_null","m":26,"coverage":83,"body_coverage":[57,64,62,61,66,64,62,66],"support_by_restart":[83,83,83,83],"overflow_by_restart":[468,472,465,470],"fit":false}
+  ],
+  "measured_discrimination": "At m=20, positive best overflow 432 versus null best 540 (108 fewer); at m=26, positive best 425 versus null best 465 (40 fewer). Both positives miss their exact inventory caps by 58 and 56 occupied ranks respectively; no planted deck/mirror was recovered. The m=20 positive has only 80/83 output-label coverage and was retained without resampling.",
+  "comparison": "Attempt_01 had 7,312 events and is a mismatched benchmark, as documented by its ERRATUM; no same-dimension comparison is valid. Existing attempt_04 supplied-side completion matched 2/6 different reused controls, so that result is not a head-to-head comparison.",
+  "decision": "Do not run on actual input: despite a positive/null histogram gradient, neither positive control produces a complete rank fit or planted deck recovery. Search misses remain UNKNOWN, not exclusions.",
+  "scope": "Synthetic controls only. No actual/raw/private/ninth/scratch input, network, GUI, or installs used."
+}
