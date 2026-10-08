@@ -83,6 +83,17 @@
         <section><h3>What we found</h3><p id="detail-observed"></p></section>
         <section><h3>What this does not establish</h3><p id="detail-limits"></p></section>
         <section class="next-test"><h3>Next discriminating test</h3><p id="detail-next"></p></section>
+        <section id="subtree-progress" class="subtree-progress" hidden>
+          <h3>Recorded progress below this branch</h3>
+          <p class="small">Counts cover descendant entries only. The selected node’s status is shown above; these counts do not determine its status or show a percentage solved.</p>
+          <p id="subtree-entry-count" class="subtree-entry-count"></p>
+          <dl id="subtree-status-counts" class="subtree-status-counts"></dl>
+          <div id="subtree-shortlist-panel" class="subtree-shortlist-panel" hidden>
+            <h4>Shortlisted in the ledger</h4>
+            <p class="small">These are proposed checks, not running jobs.</p>
+            <ul id="subtree-shortlist"></ul>
+          </div>
+        </section>
         <section id="revisit-panel" class="revisit" hidden><h3>Revisit only when</h3><p id="detail-revisit"></p><ul id="revisit-links"></ul></section>
         <section id="child-options-panel"><h3>Choose the next branch</h3><p class="small">Hypotheses can combine. A child is a candidate to investigate, not a result implied by its parent; untested conditions have not passed a gate.</p><ul id="child-options"></ul></section>
         <section id="related-panel"><h3>Related branches</h3><p class="small">Connections to compare, not extra evidence for this result.</p><ul id="related-branches"></ul></section>

@@ -1,0 +1,31 @@
+{
+  "status": "POST_ANSWER_INTERPRETATION",
+  "score_change_proposal": {
+    "change": "Keep the frozen lexical segmentation model and add a character 5-gram likelihood trained on the same first-60% Finnish prefix, with its interpolation weight selected using a held-out slice of that prefix before any candidate maps are scored.",
+    "why": "The present fallback treats letters independently. The local posterior often assigns near-unit mass to a single-letter token, while the whole-word dictionary can also reward an accidental exact in-vocabulary word. A character n-gram channel models Finnish letter sequences and inflectional endings between those extremes.",
+    "freeze_rule": "Choose architecture and weight only on held-out training-prefix text, then freeze them before generating/scoring the next synthetic control. Do not tune on FI_065 truth or its H/P candidates."
+  },
+  "boundary_assessment": {
+    "normalizer": "The exact-boundary normalizer depends only on model and body length. Each H/P alternative has identical length, so this term cancels in every per-body comparison.",
+    "body_reset": "The model forces a segmentation boundary between bodies. One changed position is offset 1 in body 1; that error can interact with the body-start boundary. The largest adverse truth margin is in body 5 at offset 75 of 123, far from either edge, so body reset cannot account for the dominant effect."
+  },
+  "mechanism": "The selected H is favored by the model through a combination of (a) H having a higher unigram probability than P, (b) H yielding a near-certain single-letter segmentation at four changed contexts, and (c) the selected body-5 string having a Viterbi whole-word token HEITTELEV?T. The truth spelling at that site segments as P, EI, T, T, E, L, E, V, ?, T in the Viterbi path. Thus exact word memorization plus independent-letter fallback can create a sharp preference without a context-sensitive morphology model.",
+  "body_truth_minus_selected_nats": [
+    6.717379831198855,
+    -0.30560814424941896,
+    5.038835685450607,
+    0.0,
+    0.0,
+    -25.52454051414071,
+    0.0,
+    0.0
+  ],
+  "previous_audit_correction": {
+    "case_01": "English",
+    "case_02": "English",
+    "case_03": "Finnish",
+    "case_04": "Finnish",
+    "tiny_control": "PASS: 127 exhaustive strings over alphabet AB, lengths 0?6; explicit segmentation recursion agreed and normalized probabilities summed to 1."
+  },
+  "fresh_control": "Run the precommitted scoring change on a separately generated Finnish control with a different held-out source offset and seed. Report exact recovery, selected-vs-truth lexical and joint margins, and posterior/Viterbi error localization. The diagnostic must be frozen before truth access."
+}

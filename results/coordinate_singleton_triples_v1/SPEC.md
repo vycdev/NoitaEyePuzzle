@@ -1,0 +1,17 @@
+# Complete singleton-triple factor gate v1
+
+This synthetic-only prototype strengthens the earlier singleton-window factor by using every output position whose three source digits belong to one body, including positions in global blocks that cross a body boundary elsewhere.
+
+Let the complete concatenated digit stream have length `3N`. A complete width-`B` global block starts at `G=3Bk` with `G+3B<=3N`. For a body placed after `P` tokens with length `L`, its digit interval is `[A,E)=[3P,3(P+L))`. In block `G`, output column `j` has source digits `G+j`, `G+B+j`, and `G+2B+j`. All three belong to this body exactly when
+
+`max(0,A-G) <= j < min(B,E-G-2B)`.
+
+For each body `b`, width `B`, reachable absolute prefix `P` (a sum of lengths of a subset of the other bodies), and each of six body axes, collect the output symbols at every such `(G,j)` and record their support. Define `f[b,B,P]` as the minimum support over the six axes. This factor is exactly the support of the singleton dependency group for that body in the complete global output, minimized over its one body-axis variable.
+
+For any full body order `pi`, the singleton groups imply the necessary bound `L(pi,B)=max_b f[b,B,P_b]`, where `P_b` is the number of tokens preceding `b`. Minimize this bound over all orders with a bottleneck subset DP. A state mask has prefix length equal to the sum of its body lengths, so every transition cost `f[b,B,prefix_length(mask)]` is path-independent. The DP therefore exactly covers all `8!` orders. If its minimum is greater than a codebook cap, every order is excluded under this framing; otherwise the result is inconclusive. This is a lower bound from the singleton groups, not a complete shared-axis witness or a full multi-body bound.
+
+Unlike the earlier wholly-contained-window factor, the new factor depends on the absolute prefix because its columns are clipped by the actual complete global block starts and the final ignored suffix. The interval formula handles a block crossing either body edge while retaining columns whose three coordinates still lie inside the body. The complete-block count is exactly `floor(N/B)`, so a final incomplete global block contributes nothing. A body of `L` tokens can contain a three-coordinate output only if `2B <= 3L-1`; for lengths up to 136, the last possible width is `floor((408-1)/2)=203`.
+
+The production checker accepts explicit JSON containing `bodies` (1..8 nonempty arrays of labels 0..124) and `width`. It visits each complete global block and qualifying column once per reachable `(body,prefix,axis)`, caches all six support sets and the minimizing axis, and returns the full factor table plus a minimizing-order witness. The DP has at most 256 states and eight transitions per state.
+
+Controls are frozen before execution. Tiny controls exhaust all four-body orders and `6^4` axes at widths 2, 5, and 7, comparing the cached factor symbol sets against an independent literal global digit-owner replay; widths 5 and 7 also exercise an ignored final suffix. Full-size positives at B=115, 136, 170, and 203 use seeded random output codebooks of size 30, random orders and axes, inverse global block construction, and a literal decoder replay. Five matched iid null streams are evaluated at all four widths to show the bound's synthetic power and its blind spots. No actual, private, ninth-body, scratch, or saved Eye representation data is read.

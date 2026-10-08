@@ -1,0 +1,1124 @@
+{
+  "status": "PASS",
+  "data_scope": "synthetic only; no project data read",
+  "menu": {
+    "status": "frozen before controls",
+    "data_scope": "synthetic only; no actual, private, ninth-body, scratch, or saved Eye representation values",
+    "model": "up to 8 bodies; labels 0..124; forward phase-zero global blocks; six independent per-body digit-slot axes; ignore only the final incomplete global block",
+    "full_size_body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "tiny": {
+      "body_lengths": [
+        4,
+        5,
+        3,
+        6
+      ],
+      "value_rule": "(17*b + 29*i + 7*b*i + i*i) mod 125",
+      "widths": [
+        5,
+        7
+      ],
+      "orders": "all 4!",
+      "axes_per_order": "all 6^4",
+      "union_exact_cap_for_dp": 125,
+      "feasibility_cap": 30
+    },
+    "full_size_widths": [
+      136,
+      150
+    ],
+    "cap": 30,
+    "positive_controls": [
+      {
+        "name": "positive_B136",
+        "seed": 136136,
+        "width": 136,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B150",
+        "seed": 150150,
+        "width": 150,
+        "output_codebook_size": 30
+      }
+    ],
+    "iid_null_controls": [
+      {
+        "name": "null_1",
+        "seed": 58101
+      },
+      {
+        "name": "null_2",
+        "seed": 58102
+      },
+      {
+        "name": "null_3",
+        "seed": 58103
+      },
+      {
+        "name": "null_4",
+        "seed": 58104
+      },
+      {
+        "name": "null_5",
+        "seed": 58105
+      }
+    ],
+    "rng": "Python random.Random; one fresh fixed-seed generator per control",
+    "positive_rule": "Choose 30 distinct output labels uniformly without replacement; use each once, fill remaining complete outputs by seeded choices and shuffle. Invert global row/column transposition, split in seeded random body order, invert seeded body axes, append arbitrary seeded digits for incomplete suffix.",
+    "null_rule": "Each null is 914 independent uniform draws from 0..124, split by the frozen body lengths, and evaluated at B=136 and B=150.",
+    "resource_caps": {
+      "live_antichain_nodes": 100000,
+      "nodes_per_subset": 20000,
+      "candidate_transitions": 5000000,
+      "estimated_bytes_per_live_node": 512,
+      "estimated_bytes_per_factor_entry": 1024,
+      "estimated_memory_cap_bytes": 134217728
+    },
+    "no_resampling": true
+  },
+  "tiny_exhaustive_comparison": {
+    "status": "PASS",
+    "width_results": [
+      {
+        "B": 5,
+        "orders_exhausted": 24,
+        "axes_per_order_exhausted": 1296,
+        "order_axis_assignments": 31104,
+        "literal_factor_group_comparisons": 124416,
+        "complete_blocks": 3,
+        "ignored_tail_tokens": 3,
+        "brute_force_min_union_size": 0,
+        "antichain_min_union_size": 0,
+        "cap_30_status": "PARTIAL_SINGLETON_WITNESS",
+        "resource_status": {
+          "complete": true,
+          "capped_reason": null,
+          "transition_expansions": 5070,
+          "subsets_processed": 16,
+          "peak_live_antichain_nodes": 651,
+          "peak_nodes_in_one_subset": 399,
+          "factor_cache_entries": 32,
+          "estimated_factor_bytes": 32768,
+          "estimated_peak_memory_bytes": 366080,
+          "live_node_cap": 100000,
+          "frontier_node_cap": 20000,
+          "transition_cap": 5000000,
+          "estimated_memory_cap_bytes": 134217728,
+          "estimated_bytes_per_live_node": 512,
+          "estimated_bytes_per_factor_entry": 1024
+        },
+        "runtime_seconds": 0.023965600004885346
+      },
+      {
+        "B": 7,
+        "orders_exhausted": 24,
+        "axes_per_order_exhausted": 1296,
+        "order_axis_assignments": 31104,
+        "literal_factor_group_comparisons": 124416,
+        "complete_blocks": 2,
+        "ignored_tail_tokens": 4,
+        "brute_force_min_union_size": 0,
+        "antichain_min_union_size": 0,
+        "cap_30_status": "PARTIAL_SINGLETON_WITNESS",
+        "resource_status": {
+          "complete": true,
+          "capped_reason": null,
+          "transition_expansions": 516,
+          "subsets_processed": 16,
+          "peak_live_antichain_nodes": 49,
+          "peak_nodes_in_one_subset": 10,
+          "factor_cache_entries": 32,
+          "estimated_factor_bytes": 32768,
+          "estimated_peak_memory_bytes": 57856,
+          "live_node_cap": 100000,
+          "frontier_node_cap": 20000,
+          "transition_cap": 5000000,
+          "estimated_memory_cap_bytes": 134217728,
+          "estimated_bytes_per_live_node": 512,
+          "estimated_bytes_per_factor_entry": 1024
+        },
+        "runtime_seconds": 0.0006293999904301018
+      }
+    ]
+  },
+  "full_size_positives": [
+    {
+      "name": "positive_B136",
+      "seed": 136136,
+      "B": 136,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        3,
+        4,
+        7,
+        0,
+        5,
+        6,
+        1,
+        2
+      ],
+      "planted_axes_by_body": [
+        0,
+        5,
+        4,
+        5,
+        2,
+        3,
+        0,
+        0
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 816,
+      "ignored_incomplete_tail_tokens": 98,
+      "literal_global_roundtrip": "PASS",
+      "status": "PARTIAL_SINGLETON_WITNESS",
+      "singleton_union_size": 26,
+      "singleton_union_symbols": [
+        4,
+        5,
+        24,
+        26,
+        36,
+        37,
+        41,
+        45,
+        49,
+        51,
+        53,
+        54,
+        66,
+        67,
+        74,
+        76,
+        80,
+        82,
+        93,
+        94,
+        106,
+        107,
+        111,
+        113,
+        120,
+        122
+      ],
+      "feasible_order_zero_based": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        0,
+        3,
+        7
+      ],
+      "axis_and_prefix_witness": [
+        {
+          "body_index": 1,
+          "prefix_tokens": 0,
+          "axis": 5,
+          "singleton_group_symbols": [
+            4,
+            5,
+            24,
+            36,
+            37,
+            41,
+            45,
+            51,
+            54,
+            67,
+            74,
+            76,
+            80,
+            82,
+            93,
+            94,
+            106,
+            111,
+            113,
+            120
+          ],
+          "union_size_after": 20
+        },
+        {
+          "body_index": 2,
+          "prefix_tokens": 102,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 20
+        },
+        {
+          "body_index": 4,
+          "prefix_tokens": 219,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 20
+        },
+        {
+          "body_index": 5,
+          "prefix_tokens": 355,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 20
+        },
+        {
+          "body_index": 6,
+          "prefix_tokens": 478,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 20
+        },
+        {
+          "body_index": 0,
+          "prefix_tokens": 596,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 20
+        },
+        {
+          "body_index": 3,
+          "prefix_tokens": 694,
+          "axis": 5,
+          "singleton_group_symbols": [
+            4,
+            24,
+            26,
+            36,
+            37,
+            45,
+            49,
+            51,
+            53,
+            54,
+            66,
+            67,
+            74,
+            76,
+            80,
+            82,
+            93,
+            94,
+            106,
+            107,
+            120,
+            122
+          ],
+          "union_size_after": 26
+        },
+        {
+          "body_index": 7,
+          "prefix_tokens": 795,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 26
+        }
+      ],
+      "resource_status": {
+        "complete": true,
+        "capped_reason": null,
+        "transition_expansions": 44478,
+        "subsets_processed": 256,
+        "peak_live_antichain_nodes": 1966,
+        "peak_nodes_in_one_subset": 85,
+        "factor_cache_entries": 888,
+        "estimated_factor_bytes": 909312,
+        "estimated_peak_memory_bytes": 1915904,
+        "live_node_cap": 100000,
+        "frontier_node_cap": 20000,
+        "transition_cap": 5000000,
+        "estimated_memory_cap_bytes": 134217728,
+        "estimated_bytes_per_live_node": 512,
+        "estimated_bytes_per_factor_entry": 1024
+      },
+      "runtime_seconds": 0.1143797000113409
+    },
+    {
+      "name": "positive_B150",
+      "seed": 150150,
+      "B": 150,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        6,
+        7,
+        0,
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "planted_axes_by_body": [
+        4,
+        5,
+        2,
+        5,
+        2,
+        1,
+        3,
+        0
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 900,
+      "ignored_incomplete_tail_tokens": 14,
+      "literal_global_roundtrip": "PASS",
+      "status": "PARTIAL_SINGLETON_WITNESS",
+      "singleton_union_size": 3,
+      "singleton_union_symbols": [
+        41,
+        44,
+        83
+      ],
+      "feasible_order_zero_based": [
+        0,
+        2,
+        4,
+        5,
+        3,
+        6,
+        7,
+        1
+      ],
+      "axis_and_prefix_witness": [
+        {
+          "body_index": 0,
+          "prefix_tokens": 0,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 0
+        },
+        {
+          "body_index": 2,
+          "prefix_tokens": 98,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 0
+        },
+        {
+          "body_index": 4,
+          "prefix_tokens": 215,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 0
+        },
+        {
+          "body_index": 5,
+          "prefix_tokens": 351,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 0
+        },
+        {
+          "body_index": 3,
+          "prefix_tokens": 474,
+          "axis": 0,
+          "singleton_group_symbols": [
+            41,
+            44,
+            83
+          ],
+          "union_size_after": 3
+        },
+        {
+          "body_index": 6,
+          "prefix_tokens": 575,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 3
+        },
+        {
+          "body_index": 7,
+          "prefix_tokens": 693,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 3
+        },
+        {
+          "body_index": 1,
+          "prefix_tokens": 812,
+          "axis": 0,
+          "singleton_group_symbols": [],
+          "union_size_after": 3
+        }
+      ],
+      "resource_status": {
+        "complete": true,
+        "capped_reason": null,
+        "transition_expansions": 9660,
+        "subsets_processed": 256,
+        "peak_live_antichain_nodes": 457,
+        "peak_nodes_in_one_subset": 9,
+        "factor_cache_entries": 888,
+        "estimated_factor_bytes": 909312,
+        "estimated_peak_memory_bytes": 1143296,
+        "live_node_cap": 100000,
+        "frontier_node_cap": 20000,
+        "transition_cap": 5000000,
+        "estimated_memory_cap_bytes": 134217728,
+        "estimated_bytes_per_live_node": 512,
+        "estimated_bytes_per_factor_entry": 1024
+      },
+      "runtime_seconds": 0.0843872000114061
+    }
+  ],
+  "matched_iid_nulls": [
+    {
+      "name": "null_1",
+      "seed": 58101,
+      "width_results": [
+        {
+          "B": 136,
+          "status": "EXCLUDED_SINGLETON_UNION_OVER_CAP",
+          "singleton_union_size": null,
+          "feasible_order_zero_based": [],
+          "axis_and_prefix_witness": [],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 37638,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 1656,
+            "peak_nodes_in_one_subset": 54,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1757184,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.11168390000239015
+        },
+        {
+          "B": 150,
+          "status": "PARTIAL_SINGLETON_WITNESS",
+          "singleton_union_size": 3,
+          "feasible_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            3,
+            6,
+            7,
+            1
+          ],
+          "axis_and_prefix_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 474,
+              "axis": 0,
+              "singleton_group_symbols": [
+                5,
+                16,
+                76
+              ],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 575,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 693,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 812,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            }
+          ],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 6378,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 302,
+            "peak_nodes_in_one_subset": 7,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1063936,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.08826749998843297
+        }
+      ]
+    },
+    {
+      "name": "null_2",
+      "seed": 58102,
+      "width_results": [
+        {
+          "B": 136,
+          "status": "EXCLUDED_SINGLETON_UNION_OVER_CAP",
+          "singleton_union_size": null,
+          "feasible_order_zero_based": [],
+          "axis_and_prefix_witness": [],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 43134,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 1894,
+            "peak_nodes_in_one_subset": 64,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1879040,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.11776520000421442
+        },
+        {
+          "B": 150,
+          "status": "PARTIAL_SINGLETON_WITNESS",
+          "singleton_union_size": 3,
+          "feasible_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            3,
+            6,
+            7,
+            1
+          ],
+          "axis_and_prefix_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 474,
+              "axis": 0,
+              "singleton_group_symbols": [
+                5,
+                30,
+                86
+              ],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 575,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 693,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 812,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            }
+          ],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 6432,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 304,
+            "peak_nodes_in_one_subset": 7,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1064960,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.0857780999795068
+        }
+      ]
+    },
+    {
+      "name": "null_3",
+      "seed": 58103,
+      "width_results": [
+        {
+          "B": 136,
+          "status": "EXCLUDED_SINGLETON_UNION_OVER_CAP",
+          "singleton_union_size": null,
+          "feasible_order_zero_based": [],
+          "axis_and_prefix_witness": [],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 40116,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 1749,
+            "peak_nodes_in_one_subset": 52,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1804800,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.11239579998073168
+        },
+        {
+          "B": 150,
+          "status": "PARTIAL_SINGLETON_WITNESS",
+          "singleton_union_size": 3,
+          "feasible_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            3,
+            6,
+            7,
+            1
+          ],
+          "axis_and_prefix_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 474,
+              "axis": 0,
+              "singleton_group_symbols": [
+                7,
+                92,
+                115
+              ],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 575,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 693,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 812,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            }
+          ],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 6366,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 301,
+            "peak_nodes_in_one_subset": 7,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1063424,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.08614329999545589
+        }
+      ]
+    },
+    {
+      "name": "null_4",
+      "seed": 58104,
+      "width_results": [
+        {
+          "B": 136,
+          "status": "EXCLUDED_SINGLETON_UNION_OVER_CAP",
+          "singleton_union_size": null,
+          "feasible_order_zero_based": [],
+          "axis_and_prefix_witness": [],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 43614,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 1918,
+            "peak_nodes_in_one_subset": 81,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1891328,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.1282311999821104
+        },
+        {
+          "B": 150,
+          "status": "PARTIAL_SINGLETON_WITNESS",
+          "singleton_union_size": 3,
+          "feasible_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            3,
+            6,
+            7,
+            1
+          ],
+          "axis_and_prefix_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 474,
+              "axis": 0,
+              "singleton_group_symbols": [
+                17,
+                75,
+                99
+              ],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 575,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 693,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 812,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            }
+          ],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 6396,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 302,
+            "peak_nodes_in_one_subset": 8,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1063936,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.08419290001620539
+        }
+      ]
+    },
+    {
+      "name": "null_5",
+      "seed": 58105,
+      "width_results": [
+        {
+          "B": 136,
+          "status": "EXCLUDED_SINGLETON_UNION_OVER_CAP",
+          "singleton_union_size": null,
+          "feasible_order_zero_based": [],
+          "axis_and_prefix_witness": [],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 43692,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 1920,
+            "peak_nodes_in_one_subset": 72,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1892352,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.11226870000245981
+        },
+        {
+          "B": 150,
+          "status": "PARTIAL_SINGLETON_WITNESS",
+          "singleton_union_size": 3,
+          "feasible_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            3,
+            6,
+            7,
+            1
+          ],
+          "axis_and_prefix_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 0
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 474,
+              "axis": 0,
+              "singleton_group_symbols": [
+                24,
+                73,
+                85
+              ],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 575,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 693,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 812,
+              "axis": 0,
+              "singleton_group_symbols": [],
+              "union_size_after": 3
+            }
+          ],
+          "resource_status": {
+            "complete": true,
+            "capped_reason": null,
+            "transition_expansions": 6444,
+            "subsets_processed": 256,
+            "peak_live_antichain_nodes": 305,
+            "peak_nodes_in_one_subset": 7,
+            "factor_cache_entries": 888,
+            "estimated_factor_bytes": 909312,
+            "estimated_peak_memory_bytes": 1065472,
+            "live_node_cap": 100000,
+            "frontier_node_cap": 20000,
+            "transition_cap": 5000000,
+            "estimated_memory_cap_bytes": 134217728,
+            "estimated_bytes_per_live_node": 512,
+            "estimated_bytes_per_factor_entry": 1024
+          },
+          "runtime_seconds": 0.08254170001600869
+        }
+      ]
+    }
+  ],
+  "interpretation": "Empty complete antichain proves singleton-union exclusion at cap 30 only. A nonempty state is a partial singleton witness; multi-body outputs may still enlarge the full codebook. Capped runs are unknown."
+}

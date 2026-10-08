@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "source_pins": {
+    "results/contextual_lexical_trial_v1/contextual_score.py": "8f68818bcc730ce3180de7666cd622e447ae0853cf2664512d42e9796c07983e",
+    "results/contextual_lexical_trial_v1/contextual_refiner.cpp": "b384fc101f8b8030c1b356251b0405b1f5c2816fd84be0ab9af92e0bdda74498",
+    "results/contextual_lexical_trial_v1/contextual_refiner.exe": "5f998cdf0a13e1798d4d232983fe021b661af861a50bb81a398a2cb590b51673",
+    "results/contextual_lexical_trial_v1/native_controls.py": "bb3c4d4ac7501cb8c3274140927211e31bd0d136cc8ba408c563f1bb66dcec17",
+    "results/contextual_lexical_design_v1/score.py": "1ace71c5d9c84ae6b0c22c092878e0038a96f07c850f8ff0abf5ae32c21653b1",
+    "results/contextual_lexical_design_v1/ERRATUM.md": "135940d6bbaa964008356ca0f56e1804184f4b48546253579f8191ee97ba358c"
+  },
+  "design_toy_controls": {
+    "checks": [
+      "DP equals explicit channel-labelled token-path sum",
+      "fixed-length string mass is at most one",
+      "Witten-Bell continuation sums to one for every toy context through length five",
+      "bodies reset to empty character context"
+    ],
+    "enumerated_strings": 63,
+    "fixed_length_mass_by_length": [
+      1.0,
+      0.6666666666666667,
+      0.7777777777777778,
+      0.7407407407407408,
+      0.7530864197530865,
+      0.7489711934156379
+    ],
+    "lengths_checked": [
+      0,
+      5
+    ],
+    "max_fixed_length_mass": 1.0,
+    "scope": "synthetic exact arithmetic control only; no project, source, candidate, or truth data read",
+    "separate_body_product_example": 0.09548611111111112,
+    "status": "PASS",
+    "toy_alphabet": "ab"
+  },
+  "native_python_controls": {
+    "status": "PASS",
+    "alphabet_size": 29,
+    "strings": [
+      {
+        "text_as_ids": [
+          0
+        ],
+        "utf8_text": "A",
+        "python_log_raw_mass": -1.1255680986566379,
+        "native_log_raw_mass": -1.1255680986566379,
+        "abs_error": 0.0
+      },
+      {
+        "text_as_ids": [
+          0,
+          26,
+          1
+        ],
+        "utf8_text": "AÅB",
+        "python_log_raw_mass": -2.6173491438842458,
+        "native_log_raw_mass": -2.6173491438842458,
+        "abs_error": 0.0
+      },
+      {
+        "text_as_ids": [
+          27,
+          28,
+          0,
+          26
+        ],
+        "utf8_text": "ÄÖAÅ",
+        "python_log_raw_mass": -6.101252350639422,
+        "native_log_raw_mass": -6.101252350639422,
+        "abs_error": 0.0
+      },
+      {
+        "text_as_ids": [
+          26,
+          27,
+          28,
+          0,
+          26,
+          1
+        ],
+        "utf8_text": "ÅÄÖAÅB",
+        "python_log_raw_mass": -11.013454645283792,
+        "native_log_raw_mass": -11.013454645283792,
+        "abs_error": 0.0
+      }
+    ],
+    "one_char_overlap_raw_mass": 0.324468085106383,
+    "two_body_reset_log_mass": -4.059424968492541,
+    "one_body_concatenated_log_mass": -1.332150899635724,
+    "max_abs_error": 0.0,
+    "checks": [
+      "generic Python DP equals native DP",
+      "ÅÄÖ encoded as integer IDs",
+      "one-letter word edge and character edge are both retained",
+      "raw D[n] compared directly with no length normalizer",
+      "body context resets"
+    ]
+  },
+  "real_model_smoke_control": "contextual scorer controls passed",
+  "recovered_word_branch": {
+    "en": {
+      "old_token_types": 7235,
+      "word_types": 7227,
+      "recovered_word_mass": 0.5,
+      "max_word_length": 16,
+      "word_probability_sum": 1.0,
+      "removed_unigram_fallback_mass": 0.25
+    },
+    "fi": {
+      "old_token_types": 14309,
+      "word_types": 14287,
+      "recovered_word_mass": 0.5,
+      "max_word_length": 20,
+      "word_probability_sum": 1.0,
+      "removed_unigram_fallback_mass": 0.25
+    }
+  },
+  "claims": "Raw contextual D[n] matched Python/native; direct raw semantics retained; old renewal normalizer is valid by frozen erratum but omitted as a same-length constant."
+}

@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "synthetic_cases": 10,
+  "literal_order_axis_assignments": 12960,
+  "rows": [
+    {
+      "seed": 17,
+      "width": 1,
+      "exact_minimum": 13,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 17,
+      "width": 2,
+      "exact_minimum": 9,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 17,
+      "width": 3,
+      "exact_minimum": 8,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 17,
+      "width": 4,
+      "exact_minimum": 4,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 17,
+      "width": 5,
+      "exact_minimum": 7,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 61,
+      "width": 1,
+      "exact_minimum": 14,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 61,
+      "width": 2,
+      "exact_minimum": 8,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 61,
+      "width": 3,
+      "exact_minimum": 8,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 61,
+      "width": 4,
+      "exact_minimum": 4,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    },
+    {
+      "seed": 61,
+      "width": 5,
+      "exact_minimum": 8,
+      "accept_at_minimum": true,
+      "reject_below_minimum": true,
+      "literal_witness": true,
+      "forced_cap_unknown": true
+    }
+  ],
+  "source_recovery_independently_hash_verified": [
+    {
+      "revision": "revision_01",
+      "file": "frozen_controls_revision_01_RECOVERED.py",
+      "sha256": "7ef4dbb28fe0dfbd3e298922d3213b5b9a928c01098cabb90fbb259c57414531"
+    },
+    {
+      "revision": "revision_02",
+      "file": "frozen_controls_revision_02_RECOVERED.py",
+      "sha256": "f06026d4fcdb7bcae6e2d6214eda15a477181a49114ea59b312c2f044f212038"
+    }
+  ],
+  "proof": "At a fixed placed-body subset, future factors depend only on its length sum. If U1 is a subset of U2, every common future union added to U1 stays a subset of that added to U2. Discarding U2 preserves existence of a cap-feasible completion. Numeric subset order ensures all predecessor updates finish before a state propagates, retaining valid backpointers.",
+  "limitations": "Synthetic feasibility review, not an actual-input result. Nonempty final union covers only singleton-owned outputs. Full cipher and multi-body outputs unchecked; memory cap is an estimate."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS",
+  "source_sha256": "c589104402623f32fff2d3d367ac33f595601d991ae9b91f812f891e631b70ca",
+  "review_source_sha256": "78b8d9047ff41a5943e65219f9f637988f1ea451b098f4b40eb7d6eb1c2af932",
+  "menu": {
+    "lengths": [
+      5,
+      4,
+      6
+    ],
+    "seeds": [
+      17,
+      61
+    ],
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "values": "(seed + 17*b + 29*i + 7*b*i + i*i) % 125",
+    "checks": "all3! orders x6^3 axes, exact minimum, cap=min and min-1, witness, forced transition cap",
+    "scope": "synthetic only; no Eye/raw/private/scratch"
+  }
+}

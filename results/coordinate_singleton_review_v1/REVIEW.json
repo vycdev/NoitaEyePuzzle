@@ -1,0 +1,41 @@
+{
+  "status": "PASS_NUMERIC_BOUND",
+  "review_scope": "results/coordinate_singleton_triples_v1 and its synthetic control artifacts only",
+  "actual_data_read_or_run": false,
+  "frozen_artifacts_modified": false,
+  "source_pins": {
+    "revision_03": {
+      "global_singleton_gate.py": "MATCH",
+      "frozen_controls.py": "MATCH",
+      "frozen_menu.json": "MATCH",
+      "SPEC.md": "MATCH"
+    },
+    "prior_revisions": "STARTED_REVISION_02 and STARTED_REVISION_03 record control-source hashes, but the directory contains only the current harness plus ATTEMPT_01.md/ATTEMPT_02.md narrative notes; earlier harness source bytes are not preserved there. Thus the failure explanations are preserved as notes, not inspectable source snapshots."
+  },
+  "proof_checks": {
+    "digit_interval_formula": "For global block start G=3Bk and column j, the three source digits are G+j, G+B+j, G+2B+j. All lie in body interval [A,E) exactly when max(0,A-G) <= j < min(B,E-G-2B). The checker uses this half-open range and enumerates exactly floor(N/B) complete global blocks, thereby including singleton outputs in blocks that cross a body edge.",
+    "support_lower_bound": "For each placed body and axis, the factor is exactly the number of distinct outputs among that body's singleton-owned columns. Every such output is in the full output set. The chosen axis minimum is no greater than the support for the actual axis; therefore the maximum factor across bodies is a necessary lower bound for every order and axis assignment.",
+    "order_dp": "Every prefix token count is determined by the subset of bodies already placed, and the factor lookup uses that absolute prefix count. The bottleneck recurrence min(max(prefix_bound, next_factor)) therefore exactly minimizes the singleton bound over all orders.",
+    "old_whole_block_bound_dominance": "For a fixed order and body axis, every older wholly-contained width-token window is a subset of the new singleton-owned columns: all its columns have all three sources inside the body. Thus each new per-axis support contains the old support, and minimizing over axes preserves pointwise dominance. Taking max over bodies and min over orders preserves dominance of the new numeric order-minimum over the old bound.",
+    "width_ceiling": "A body of n tokens spans 3n digit positions. Three sources separated by 2B can fit inside it only if 2B <= 3n-1. With maximum n=136, B <= floor((408-1)/2)=203; all singleton factors are necessarily zero for B>203."
+  },
+  "control_review": {
+    "full_size_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+    "length_sum": 914,
+    "tiny_independent_literal_controls": "PASS: all 24 orders and 6^4 axes at B=2,5,7; cached singleton-group sets compared to owner-labelled literal global decoding; bound matches exhaustive order minimum and is at most exact global support.",
+    "full_size_positives": [
+      {"B": 115, "literal_roundtrip": "PASS", "order_min_bound": 27, "cap": 30},
+      {"B": 136, "literal_roundtrip": "PASS", "order_min_bound": 20, "cap": 30},
+      {"B": 170, "literal_roundtrip": "PASS", "order_min_bound": 0, "cap": 30},
+      {"B": 203, "literal_roundtrip": "PASS", "order_min_bound": 0, "cap": 30}
+    ],
+    "iid_nulls": "Synthetic descriptive controls only: cap-30 separation is 5/5 at B=115, 0/5 at B=136, 0/5 at B=170, and 0/5 at B=203.",
+    "source_menu_dimensions": "Frozen full-size lengths total 914 and match CONTROL_RESULTS.json."
+  },
+  "limitations": [
+    "This is a necessary singleton-triple support bound, not a full global support bound. It ignores interactions among outputs whose sources span multiple bodies.",
+    "The order minimum may be weak: the frozen positive bounds are zero at B=170 and B=203, and the null controls separate only at B=115.",
+    "The result applies only to the declared forward, global phase-zero framing with labels 0..124 and six independent per-body digit-slot axes; a cap at or above the bound is inconclusive.",
+    "The DP returns a valid minimizing order but is not guaranteed to return the lexicographically first global minimizer: a higher-bottleneck prefix can be lexicographically earlier yet later tied after a common larger bottleneck. This affects only witness tie preference, not the minimum numeric bound or witness validity."
+  ]
+}

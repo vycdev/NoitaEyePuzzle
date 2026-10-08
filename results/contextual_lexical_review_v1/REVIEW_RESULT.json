@@ -1,0 +1,167 @@
+{
+  "status": "PASS_WITH_METADATA_ERRATUM",
+  "scope": "Independent review of the frozen post-answer four-pair diagnostic only; no new candidates, optimization, or recovery claim.",
+  "source_pins": {
+    "results/contextual_lexical_trial_v1/contextual_score.py": "8f68818bcc730ce3180de7666cd622e447ae0853cf2664512d42e9796c07983e",
+    "results/contextual_lexical_trial_v1/diagnostic_v2.py": "f92d9ac628776b696b2d2fbe840b4d945c29ca6455db27a7c4e212cb7e1b812e",
+    "results/contextual_lexical_trial_v1/DIAGNOSTIC_RESULT.json": "d8244df325a43dfa38dd09ec1da693a89dfba7fa48873ce642c4476f9409e8e6",
+    "results/contextual_lexical_trial_v1/CONTROLS.json": "0a88e853f01790b3bc01ee79ccc29a460af5f98ec4ae38b45784a5048a855cd8",
+    "results/contextual_lexical_trial_v1/native_controls.py": "bb3c4d4ac7501cb8c3274140927211e31bd0d136cc8ba408c563f1bb66dcec17",
+    "results/contextual_lexical_trial_v1/contextual_refiner.cpp": "b384fc101f8b8030c1b356251b0405b1f5c2816fd84be0ab9af92e0bdda74498",
+    "results/contextual_lexical_trial_v1/contextual_refiner.exe": "5f998cdf0a13e1798d4d232983fe021b661af861a50bb81a398a2cb590b51673",
+    "scripts/context_rerank_v1.py": "3b8416d6e54424fad20b85d8240b8fe51f45c217460183b8040418a4e6c72545",
+    "results/contextual_lexical_design_v1/ERRATUM.md": "135940d6bbaa964008356ca0f56e1804184f4b48546253579f8191ee97ba358c",
+    "results/contextual_lexical_design_v1/NORMALIZER_CHECK.json": "c591fc183c5e62f994082d38a18d12135184f1da064865fa738120a6c2369c4b"
+  },
+  "frozen_menu_source_pin_count": 22,
+  "verified_frozen_menu_pins": true,
+  "token_probability_reconstruction": {
+    "en": {
+      "old_token_types": 7235,
+      "recovered_word_types": 7227,
+      "word_branch_mass": 0.5,
+      "character_branch_mass_removed_from_old_table": 0.5,
+      "sum_word_distribution": 1.0,
+      "max_old_probability_reconstruction_abs_error": 0.0,
+      "reported_removed_fallback_mass": 0.25,
+      "metadata_defect": "Reported value is 0.25, because recover_word_distribution multiplies an already half-weighted fallback sum by 0.5 again; the actual subtracted fallback sum is 0.5."
+    },
+    "fi": {
+      "old_token_types": 14309,
+      "recovered_word_types": 14287,
+      "word_branch_mass": 0.5,
+      "character_branch_mass_removed_from_old_table": 0.5,
+      "sum_word_distribution": 1.0,
+      "max_old_probability_reconstruction_abs_error": 0.0,
+      "reported_removed_fallback_mass": 0.25,
+      "metadata_defect": "Reported value is 0.25, because recover_word_distribution multiplies an already half-weighted fallback sum by 0.5 again; the actual subtracted fallback sum is 0.5."
+    }
+  },
+  "witten_bell_normalization": {
+    "en": {
+      "contexts_checked": 127526,
+      "includes_all_observed_contexts_and_empty_context": true,
+      "max_continuation_sum_abs_error": 2.220446049250313e-16
+    },
+    "fi": {
+      "contexts_checked": 94434,
+      "includes_all_observed_contexts_and_empty_context": true,
+      "max_continuation_sum_abs_error": 2.220446049250313e-16
+    }
+  },
+  "normalizer": {
+    "erratum_source_sha256": "135940d6bbaa964008356ca0f56e1804184f4b48546253579f8191ee97ba358c",
+    "synthetic_exact_check": {
+      "alphabet": "ab",
+      "claim": "For each n, sum_x contextual_raw(x) over |x|=n equals old renewal Z_n.",
+      "contextual_character_probabilities_differ_by_context": true,
+      "exhaustive_contextual_string_mass_by_length": [
+        1.0,
+        0.6666666666666667,
+        0.7777777777777778,
+        0.7407407407407408,
+        0.7530864197530865,
+        0.7489711934156379,
+        0.7503429355281208
+      ],
+      "lengths_checked": [
+        0,
+        6
+      ],
+      "renewal_Z_by_length": [
+        1.0,
+        0.6666666666666666,
+        0.7777777777777777,
+        0.7407407407407406,
+        0.7530864197530862,
+        0.7489711934156376,
+        0.7503429355281204
+      ],
+      "scope": "synthetic toy model only; no project, source, candidate, or truth data read",
+      "status": "PASS",
+      "strings_enumerated": 127,
+      "token_length_mass_q": {
+        "1": 0.6666666666666666,
+        "2": 0.3333333333333333
+      },
+      "word_counts": {
+        "a": 2,
+        "ab": 3,
+        "ba": 1
+      }
+    },
+    "conclusion": "Old renewal Z_n is valid. The word and char branches imply context-independent q_l; no contextual correction to length recurrence is needed."
+  },
+  "four_case_scores": [
+    {
+      "case_id": "EN_065",
+      "language": "en",
+      "true_minus_selected_raw_log_mass_nats": 0.0,
+      "ranking": "tie",
+      "selected_matches": 914,
+      "events": 914,
+      "key_entries_matched": 83,
+      "native_python_max_abs_error": 6.821210263296962e-13,
+      "same_per_body_lengths": true,
+      "normalization_cancels_from_pairwise_gap": true
+    },
+    {
+      "case_id": "EN_085",
+      "language": "en",
+      "true_minus_selected_raw_log_mass_nats": 0.0,
+      "ranking": "tie",
+      "selected_matches": 914,
+      "events": 914,
+      "key_entries_matched": 83,
+      "native_python_max_abs_error": 0.0,
+      "same_per_body_lengths": true,
+      "normalization_cancels_from_pairwise_gap": true
+    },
+    {
+      "case_id": "FI_065",
+      "language": "fi",
+      "true_minus_selected_raw_log_mass_nats": 8.879826687720879,
+      "ranking": "true_above_selected",
+      "selected_matches": 908,
+      "events": 914,
+      "key_entries_matched": 82,
+      "native_python_max_abs_error": 4.547473508864641e-13,
+      "same_per_body_lengths": true,
+      "normalization_cancels_from_pairwise_gap": true
+    },
+    {
+      "case_id": "FI_085",
+      "language": "fi",
+      "true_minus_selected_raw_log_mass_nats": 0.0,
+      "ranking": "tie",
+      "selected_matches": 914,
+      "events": 914,
+      "key_entries_matched": 83,
+      "native_python_max_abs_error": 4.547473508864641e-13,
+      "same_per_body_lengths": true,
+      "normalization_cancels_from_pairwise_gap": true
+    }
+  ],
+  "native_agreement": {
+    "native_controls_status": "PASS",
+    "native_control_max_abs_error": 0.0,
+    "four_pair_max_abs_error": 6.821210263296962e-13,
+    "four_pair_native_python_claim_checked": true
+  },
+  "FI_065_residual_oov_gap": {
+    "true_phrase": "PEITTELEVÄT",
+    "wrong_selected_phrase": "HEITTELEVÄT",
+    "true_phrase_word_token_probability": null,
+    "wrong_phrase_word_token_probability": 2.4373004460259817e-05,
+    "true_minus_wrong_isolated_log_mass_nats": -17.066722153503868,
+    "wrong_known_word_advantage_nats": 17.066722153503868,
+    "true_minus_selected_case_total_log_mass_nats": 8.879826687720879,
+    "interpretation": "The true OOV phrase is locally penalized by about 17.07 nats, while the true FI_065 map still scores 8.88 nats above the selected map over the full bodies. The lexical word channel retains a strong local OOV asymmetry."
+  },
+  "diagnostic_limits": [
+    "The menu already contains truth and is post-answer; this is score-direction evidence only.",
+    "Only four previously selected maps and their four known true maps were scored; no candidate search or optimization was run.",
+    "No Eye, raw/private, ninth, scratch, or newly generated target input was read.",
+    "No recovery, out-of-sample generalization, calibration, or confidence inference follows from this comparison."
+  ]
+}

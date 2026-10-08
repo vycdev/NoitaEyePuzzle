@@ -1,0 +1,11 @@
+# Singleton-union cap feasibility v1
+
+For each body/order-position/axis, the complete singleton-group factor is the set of all output labels whose three source digits lie in that one body. It includes outputs from blocks that cross a body boundary elsewhere. Given a cap `m`, the question is whether some order and one axis per body makes the union of all singleton-group supports have at most `m` labels.
+
+Use a 125-bit integer `U` for the union. At subset `S`, retain an antichain of reachable `U` values, each with an order/axis backpointer. To append body `b`, the prefix length is determined by `S`; for each of six axes, form `U' = U | factor[b,prefix(S),axis]`. Prune `U'` if its bit count exceeds `m`. At the same subset, discard `U2` whenever a retained `U1` is a subset of it. This dominance is exact: future factor choices depend only on `S`, and union is monotone, so every continuation from `U2` is also feasible from `U1` with no larger union.
+
+An empty completed state after a complete search proves that every order/axis choice has singleton-output union greater than `m`, so a shared codebook of size `m` is impossible. A nonempty completed state is only a partial singleton witness: outputs whose coordinates use multiple bodies may add new labels and still exceed the cap. A resource-capped run is `UNKNOWN`, never an exclusion.
+
+The checker computes exact factor bitsets from global block coordinates, uses the same absolute-prefix cache as the singleton-triple gate, and returns the full factors, antichain counts, minimizing/feasible witness, runtime, and resource status. Frozen resource limits are 100,000 live antichain nodes, 20,000 nodes in one subset, five million candidate transitions, and a conservative estimated-memory ceiling of 128 MiB. If any limit is reached, the result is capped/unknown. The estimate is 512 bytes per live antichain node plus 1,024 bytes per factor entry; the live-node limit is enforced directly.
+
+Controls are synthetic only. Tiny cases exhaust every order and all `6^4` axes at widths 5 and 7, comparing the antichain answer to literal global dependency-group enumeration. Full-size planted 30-codeword positives and five iid null fixtures are evaluated at B=136 and 150. The frozen seeds and resource caps are in `frozen_menu.json`.

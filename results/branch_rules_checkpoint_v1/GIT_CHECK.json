@@ -1,0 +1,14 @@
+{
+  "status": "ONLY_KNOWN_FROZEN_EOF_WARNINGS",
+  "command": [
+    "git",
+    "diff",
+    "--cached",
+    "--check"
+  ],
+  "exit_code": 2,
+  "stdout": "results/lexical_failure_mechanism_v1/diagnose_v2.py:64: new blank line at EOF.\nresults/lexical_failure_mechanism_v1/diagnose_v3.py:64: new blank line at EOF.\nresults/lexical_failure_mechanism_v1/diagnose_v4.py:64: new blank line at EOF.\n",
+  "stderr": "",
+  "reason_preserved": "Three frozen diagnostic source files have an extra EOF newline. Preserve their pinned original bytes; this is not a clean diff-check claim.",
+  "scope": "Post-archive receipt; not a member of original-byte archive."
+}

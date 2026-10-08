@@ -42,6 +42,37 @@
       return new Set([...ancestors(id), byId.get(id), ...(children.get(id) || [])]
         .filter(Boolean).map(node => node.id));
     }
+    function childGroups(id) {
+      const definitions = {
+        routes: { label: 'Decision properties', kinds: ['route'] },
+        requirements: { label: 'Properties and validation gates', kinds: ['property', 'gate'] },
+        methods: { label: 'Methods and hypotheses', kinds: ['method'] },
+        tests: { label: 'Bounded tests', kinds: ['test'] },
+        other: { label: 'Other branches', kinds: [] }
+      };
+      const knownKinds = new Set(Object.values(definitions).flatMap(definition => definition.kinds));
+      return Object.entries(definitions).map(([key, definition]) => ({
+        key, label: definition.label,
+        nodes: (children.get(id) || []).filter(node => key === 'other'
+          ? !knownKinds.has(node.kind) : definition.kinds.includes(node.kind))
+      })).filter(group => group.nodes.length);
+    }
+    function subtreeSummary(id) {
+      const descendants = [];
+      function collect(parentId) {
+        for (const child of children.get(parentId) || []) {
+          descendants.push(child);
+          collect(child.id);
+        }
+      }
+      collect(id);
+      return {
+        count: descendants.length,
+        statuses: Object.fromEntries(Object.keys(data.statuses).map(status =>
+          [status, descendants.filter(node => node.status === status).length])),
+        shortlist: descendants.filter(node => node.focus === true)
+      };
+    }
     function coverage() {
       return data.nodes.filter(node => node.kind === 'route').map(route => {
         const members = data.nodes.filter(node => ancestors(node.id).some(parent => parent.id === route.id));
@@ -53,7 +84,7 @@
           shortlist: members.filter(node => node.focus === true) };
       });
     }
-    return { byId, children, root, ancestors, search, path, step, coverage };
+    return { byId, children, root, ancestors, search, path, step, childGroups, subtreeSummary, coverage };
   }
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { createModel };
@@ -203,20 +234,47 @@
     });
     $('revisit-links').replaceChildren(revisit);
     const options = document.createDocumentFragment();
-    model.children.get(selected).forEach(child => {
-      const li = element('li');
-      const button = element('button', 'child-option');
-      button.type = 'button';
-      button.dataset.child = child.id;
-      button.append(element('span', 'kind-label', kinds[child.kind]),
-        element('span', '', child.title), statusBadge(child.status),
-        element('span', 'child-rule', child.rule),
-        element('span', 'follow-when', 'Follow when: ' + followWhen(child)));
-      button.addEventListener('click', () => navigate(child.id));
-      li.append(button); options.append(li);
+    model.childGroups(selected).forEach(group => {
+      const groupItem = element('li', 'child-kind-group');
+      groupItem.dataset.group = group.key;
+      groupItem.append(element('h4', 'child-kind-heading', group.label + ' (' + group.nodes.length + ')'));
+      const groupList = element('ul', 'child-kind-list');
+      group.nodes.forEach(child => {
+        const li = element('li');
+        const button = element('button', 'child-option');
+        button.type = 'button';
+        button.dataset.child = child.id;
+        button.append(element('span', 'kind-label', kinds[child.kind]),
+          element('span', '', child.title), statusBadge(child.status),
+          element('span', 'child-rule', child.rule),
+          element('span', 'follow-when', 'Follow when: ' + followWhen(child)));
+        button.addEventListener('click', () => navigate(child.id));
+        li.append(button); groupList.append(li);
+      });
+      groupItem.append(groupList); options.append(groupItem);
     });
     $('child-options').replaceChildren(options);
     $('child-options-panel').hidden = model.children.get(selected).length === 0;
+    const subtree = model.subtreeSummary(selected);
+    $('subtree-progress').hidden = subtree.count === 0;
+    $('subtree-entry-count').textContent = subtree.count + ' descendant ledger entries';
+    const subtreeStatuses = document.createDocumentFragment();
+    Object.entries(subtree.statuses).filter(([, count]) => count > 0).forEach(([status, count]) => {
+      const term = element('dt'); term.append(statusBadge(status));
+      subtreeStatuses.append(term, element('dd', '', String(count)));
+    });
+    $('subtree-status-counts').replaceChildren(subtreeStatuses);
+    $('subtree-shortlist-panel').hidden = subtree.shortlist.length === 0;
+    const shortlist = document.createDocumentFragment();
+    subtree.shortlist.forEach(item => {
+      const li = element('li');
+      const button = element('button', 'path-link subtree-shortlist-link', item.title);
+      button.type = 'button'; button.dataset.shortlist = item.id;
+      button.addEventListener('click', () => navigate(item.id));
+      li.append(element('span', 'kind-label', kinds[item.kind]), button, statusBadge(item.status));
+      shortlist.append(li);
+    });
+    $('subtree-shortlist').replaceChildren(shortlist);
     const related = document.createDocumentFragment();
     (node.related || []).forEach(link => {
       const li = element('li');

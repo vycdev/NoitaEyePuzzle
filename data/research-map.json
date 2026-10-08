@@ -49,6 +49,14 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Independent coordinate replay extends the scoped unknown-order singleton cap-30 exclusion through B=129; B=130..203 remain UNKNOWN and B>203 have no singleton support in this relaxation. The triple gate passed exhaustive/synthetic calibration; a union antichain gate passed ten synthetic cases and 12,960 literal assignments but has no actual-input result. No full witness, ninth raw read or plaintext; broader coordinate branches remain open."
+    },
+    {
+      "date": "2026-10-08",
+      "summary": "Post-answer lexical mechanism review explains FI_065 preference for H through a higher unigram probability and the in-vocabulary wrong form HEITTELEVÄT; no recovery claim. Frozen contextual reranking of four known selected/true pairs gives FI_065 truth an aggregate +8.879827-nat advantage but leaves a body-5 truth-minus-selected margin of -13.264870 nats; the other three cases tie. The exact renewal normalizer remains valid by the contextual-design erratum and is omitted only as a same-length constant. The fresh lexical gate remains failed at 3/4; broader branches remain open."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "A fresh frozen lexical-refinement trial recovered 3/4 generated English/Finnish controls versus 0/4 for both cipher-only baseline and soft-legal selections; all four maps were legal and selections preceded truth access. FI_065 remained at 908/914 characters, 82/83 key entries and 7/8 bodies, so the complete gate failed. All eight bodies were fitted, not held out. Post-answer review found the truth 10.660313 nats below the selected score and no improvement among 146 legal one-label moves. The v1 serializer failure and v2 working binary remain preserved; no Eye or language run was added."
     },
     {
@@ -444,9 +452,9 @@
       "description": "A globally continuous coordinate stream can create blocks from digits belonging to different messages.",
       "entryCondition": "The eight canonical body digit streams are concatenated in a whole-body order before one global forward block sequence is applied; the order may be fixed by a rule or searched over the full order space.",
       "rule": "For each body, apply one of the six permutations of its three input digit slots. Concatenate the transformed streams in the declared whole-body order, then group globally from phase zero into width-B blocks, ignoring only a final incomplete global block. Any codebook bound must account for cross-boundary outputs and state whether its order scope is fixed or exhaustive.",
-      "observed": "A verified two-body counterexample gives independently truncated output [1,5] but global output [6,0], so the per-body leading-short-block bound does not cover this family. Scoped child screens now include the fixed-order bound and an exact unknown-order singleton bound: at codebook cap 30, widths 1..114 are excluded under the latter model, while widths 115..136 remain UNKNOWN.",
-      "limits": "The fixed-order and unknown-order children have distinct scopes; the unknown-order result is only a necessary singleton-body bound and supplies no full shared axis/key witness. Both use forward direction, phase zero and six digit-slot axes per body with markers omitted, and reuse the first eight messages. Other phases, directions, marker rules and transforms remain open. No ninth raw body was read; public statistics derived from all nine are already known. Widths above 136 have zero singleton-body support only in that relaxation.",
-      "next": "Use the fixed-order and unknown-order child nodes for their exact scopes. Keep widths 115..136 and broader coordinate variants open; a follow-up must change a stated assumption or strengthen the bound without interpreting zero singleton support as an exclusion.",
+      "observed": "A verified two-body counterexample gives independently truncated output [1,5] but global output [6,0], so the per-body leading-short-block bound does not cover this family. Scoped unknown-order singleton screens now exclude widths B=1..129 at the registered cap 30; B=130..203 remain UNKNOWN and B>203 have no singleton support in this relaxation. These are necessary singleton bounds only, not full witnesses.",
+      "limits": "The fixed-order and unknown-order children have distinct scopes; the unknown-order results are necessary singleton tests and supply no full shared axis/key witness. The extended screen uses forward direction, phase zero, six independent digit-slot axes per body, omitted markers and the first eight bodies; no ninth raw body was read. B>203 has zero singleton-body support only in this relaxation. Other phases, directions, marker rules, mappings and coordinate transforms remain open; no coordinate family is excluded.",
+      "next": "Use the scoped children for B=1..129 and B=130..203. Keep B=130..203 and all broader coordinate variants open; a stronger cross-body bound or a changed declared assumption needs its own calibration and frozen test.",
       "related": [
         {
           "id": "leading-short-block-framing",
@@ -529,7 +537,7 @@
       "rule": "For each width B=1..136, compute the exact minimum necessary singleton-body support across all 40,320 body orders and all six-axis choices per body. Exclude only when this lower bound exceeds the declared codebook cap; incomplete trailing global blocks are ignored.",
       "observed": "Independent verification covers all 136 widths, recomputing 74,528 factors and 447,168 body-axis residue counts. For every width B=1..114, the bound is at least 42, excluding codebooks through size 30 (and mathematically sizes through 41) under this model. No full shared axis assignment or key witness was found.",
       "limits": "The actual registered cap was 30. Widths 115..136 have bound 0 and remain UNKNOWN. Widths above 136 have zero singleton-body support in this relaxation, which gives no exclusion. The first eight messages were reused; no ninth raw body was read. This does not test other directions, phases, marker handling, noninjective mappings or other transformations; public statistics derived from all nine are already known, so this is not a claim that no ninth-derived information exists.",
-      "next": "Keep widths 115 and above and broader coordinate variants open. A follow-up should add cross-body factors to the necessary bound, with new controls before another screen.",
+      "next": "The stronger singleton-triple screen now closes B=115..129 separately. Compare its unresolved B=130..203 branch and the calibrated union bound; do not repeat this original whole-block relaxation.",
       "revisitWhen": "The body framing, direction, phase, marker treatment or injective codebook premise changes, or the bound is found defective. Do not repeat the unchanged width 1..114 menu; investigate widths 115 and above separately with a stronger bound.",
       "evidence": [
         {
@@ -540,6 +548,10 @@
           "path": "results/coordinate_order_eye_v1/VERIFICATION.json",
           "label": "Independent replay of 136 bounds, 74,528 factors and 447,168 axis counts"
         }
+      ],
+      "revisitVia": [
+        "global-crossbody-singleton-triple-exclusion-115-129",
+        "global-crossbody-singleton-triple-unknown-130-203"
       ]
     },
     {
@@ -5276,9 +5288,9 @@
       "description": "A frozen lexical refinement of cipher-only candidate maps improves exact recovery on four generated controls, but one legal wrong selection remains.",
       "entryCondition": "Evaluate the post-answer lexical selection idea on four fresh generated English/Finnish controls at source fractions 0.65 and 0.85, with language-model training frozen to the first 60% of each source.",
       "rule": "Build candidate seeds from the cipher-only baseline and soft search, take the top four legal maps, and apply up to ten one-label or two-label-swap refinement steps using the lexical plus uniform-recency objective. Freeze all selections before opening truth; compare exact text and key recovery against the same-control cipher-only baseline and soft-legal selections.",
-      "observed": "Selections were frozen before truth access, and all four final maps are legal. Lexical refinement recovered EN_065, EN_085 and FI_085 exactly (914/914 characters and 83/83 key entries); FI_065 recovered 908/914 characters, 82/83 key entries and 7/8 bodies. The baseline and soft-legal selections each recovered 0/4 exactly, so the complete four-case gate still FAILED. Independent review verified all 12 finalists, selected pins and native scores within 2.73e-11. After selection, the FI_065 diagnostic found label 22 assigned H rather than the true P across six events; the truth's joint score was 10.660313 nats below the selected map (word likelihood 14.073933 nats worse, channel likelihood 3.413620 nats better). All 146 legal one-label moves failed to improve the selected score, so this ranking counterexample is not merely a local search cap. The earlier improvement on a post-answer 40-record menu did not transfer perfectly.",
+      "observed": "Selections were frozen before truth access, and all four final maps are legal. Lexical refinement recovered EN_065, EN_085 and FI_085 exactly (914/914 characters and 83/83 key entries); FI_065 recovered 908/914 characters, 82/83 key entries and 7/8 bodies. The baseline and soft-legal selections each recovered 0/4 exactly, so the complete four-case gate still FAILED. Independent review verified all 12 finalists, selected pins and native scores within 2.73e-11. After selection, the FI_065 diagnostic found label 22 assigned H rather than the true P across six events; the truth's joint score was 10.660313 nats below the selected map (word likelihood 14.073933 nats worse, channel likelihood 3.413620 nats better). All 146 legal one-label moves failed to improve the selected score, so this ranking counterexample is not merely a local search cap. The earlier improvement on a post-answer 40-record menu did not transfer perfectly. A separate post-answer mechanism review localizes the six FI_065 H/P errors: H benefits from its higher unigram probability and an accidental in-vocabulary word HEITTELEVÄT; the corresponding truth form PEITTELEVÄT is out of vocabulary. This explains a score preference, not the frozen selection outcome.",
       "limits": "These are four generated controls from one English and one Finnish book, with source fractions 0.65 and 0.85 and training fixed to each book's first 60%. All eight cipher bodies were fitted; this is not a blind all-body holdout. The post-answer diagnostic does not change the frozen result. The version-1 serializer failure remains preserved and version 2 is the working binary. No Eye plaintext, held-out recovery claim, or all-case recovery gate is established; no actual Eye language search was run in this checkpoint.",
-      "next": "Keep the recovery gate failed. Develop a selection rule that addresses the FI_065 ranking counterexample, then evaluate it on newly frozen complete-recovery controls. Exploratory actual-candidate work may be recorded separately but does not pass this gate.",
+      "next": "Keep the four-control exact-recovery gate failed. Evaluate any proposed context-sensitive scoring change on newly frozen complete-recovery controls before truth access; retain other language, cipher and key-generation branches as open.",
       "evidence": [
         {
           "path": "results/lexical_recovery_trial_v1/attempt02/SELECTION.json",
@@ -5299,9 +5311,13 @@
         {
           "path": "results/lexical_recovery_trial_v1/attempt02/lexical_refine.exe",
           "label": "Working version-2 lexical refinement binary"
+        },
+        {
+          "path": "results/lexical_failure_mechanism_v1/INTERPRETATION.json",
+          "label": "Post-answer FI_065 lexical failure mechanism and fresh-control proposal"
         }
       ],
-      "revisitWhen": "A revised selection rule must address the FI_065 post-answer ranking counterexample and pass a newly frozen complete-recovery evaluation on fresh controls; exploratory actual-candidate work alone does not change this status."
+      "revisitWhen": "A context-sensitive or other independently justified selection rule is frozen before truth access and passes a newly frozen complete-recovery evaluation; post-answer reranking and exploratory actual-candidate work alone do not change this status."
     },
     {
       "id": "runic-row-rank",
@@ -6308,6 +6324,157 @@
           "label": "Endpoint keys alone gave full coverage in only two of six controls"
         }
       ]
+    },
+    {
+      "id": "recency-contextual-lexical-diagnostic",
+      "parent": "recency-fresh-lexical-recovery-trial",
+      "kind": "test",
+      "status": "calibration",
+      "title": "Contextual lexical scoring lifts the known Finnish truth but leaves a body counterexample",
+      "description": "A frozen contextual character model scores only the four already-selected maps and their known true maps; it does not rerun selection.",
+      "entryCondition": "The lexical recovery selections and generated truths are already public. Compare exactly those four selected/true pairs using the frozen contextual lexical model; do not add candidates or optimize.",
+      "rule": "Use the fixed half-mass empirical whole-word branch plus half-mass order-five Witten–Bell character branch, summing exact word/character segmentation paths and resetting context for each body. Compare raw boundary mass only within each same-length case.",
+      "observed": "The known FI_065 truth has an aggregate contextual raw-log-mass advantage of 8.879827 nats over the selected map; the eight body differences are +10.525300, -5.637876, +17.257273, 0, 0, -13.264870, 0 and 0 nats. Thus body 5 remains a counterexample. At its disputed phrase, known wrong HEITTELEVÄT has an isolated raw log mass 17.066722 nats above out-of-vocabulary truth PEITTELEVÄT. EN_065, EN_085 and FI_085 tie. The actual scorer retains the intended 0.5 word/0.5 contextual-character mixture; the reported removed-fallback-mass value 0.25 is metadata-only and should be 0.5, as confirmed by exact token-table reconstruction. Native and Python scores agree within 6.83e-13. The contextual-design erratum confirms the old renewal length normalizer remains exact because token-length mass is context-independent; it is omitted here because comparisons are same-length.",
+      "limits": "This is post-answer score-direction diagnosis over four existing pairs, with no new maps or target generation, no fresh unknown-key recovery evaluation, and no Eye result. The aggregate Finnish advantage is not uniform across bodies and does not change the 3/4 fresh lexical recovery gate. Neither this result nor the earlier FI_065 failure rules out contextual models, other languages, ciphers or key-generation branches.",
+      "next": "Treat the score as a diagnostic only. A future selection rule must be fixed before truth access and tested on newly generated complete-recovery controls, with body-level counterexamples reported.",
+      "evidence": [
+        {
+          "path": "results/contextual_lexical_trial_v1/DIAGNOSTIC_RESULT.json",
+          "label": "Frozen contextual score diagnostic over four selected/true pairs"
+        },
+        {
+          "path": "results/contextual_lexical_trial_v1/DIAGNOSTIC_STARTED.json",
+          "label": "Frozen source and four-pair menu"
+        },
+        {
+          "path": "results/contextual_lexical_design_v1/ERRATUM.md",
+          "label": "Proof that context-independent token-length law preserves the renewal normalizer"
+        },
+        {
+          "path": "results/lexical_failure_mechanism_v1/INTERPRETATION.json",
+          "label": "FI_065 H/P lexical failure mechanism"
+        },
+        {
+          "path": "results/contextual_lexical_review_v1/REVIEW_RESULT.json",
+          "label": "Independent review of contextual score and same-length comparison"
+        },
+        {
+          "path": "results/contextual_lexical_review_v1/ERRATUM.md",
+          "label": "Metadata correction: removed fallback mass is 0.5; actual scoring mixture remains valid"
+        }
+      ],
+      "revisitWhen": "A new selection rule is specified without these truth maps, frozen before scoring, and evaluated on newly generated complete-recovery controls; alternatively revisit if a demonstrated error invalidates the contextual score or its normalization proof."
+    },
+    {
+      "id": "global-crossbody-singleton-triple-calibration",
+      "parent": "global-crossbody-coordinate-blocks",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Singleton-triple factors pass exhaustive and planted/null controls",
+      "description": "Synthetic controls validate the complete global-block singleton factor across body edges and identify width-dependent weaknesses.",
+      "entryCondition": "A candidate uses one globally continuous forward width-B block stream, whole-body permutations, one of six digit-slot axes per body, phase zero and an ignored final incomplete block.",
+      "rule": "Check cached singleton-triple factors against literal global digit ownership and exhaustive order/axis enumeration on tiny controls; verify seeded 30-symbol encoders round-trip and compare the bound with frozen iid-null fixtures.",
+      "observed": "Tiny controls exhaust all 24 orders and 6^4 axis assignments at B=2,5,7. Four planted full-size encoders round-trip; their minimized bounds at B=115,136,170,203 are 27,20,0,0. Five iid nulls have B115 bounds 45..51, B136 bounds 25..27 and zero at B170/B203. Exact source bytes were reconstructed and their hashes match the recovery receipt. A later independent replay verifies the actual B115..203 screen. This supersedes the earlier review source-recovery caveat on provenance only; it does not rerun or revise the older controls.",
+      "limits": "Synthetic calibration, not actual-input evidence. The bound is necessary singleton support only: low or zero bounds do not imply a full axis assignment or key. The planted bound is 20 at B136 and zero at B170/B203; no iid null is rejected at those three widths.",
+      "next": "Use this calibration to interpret only the scoped singleton screen. For any stronger union test, require literal small-case enumeration and frozen full-size positive/null controls; preserve the unresolved larger-width and broader-coordinate branches.",
+      "evidence": [
+        {
+          "path": "results/coordinate_singleton_triples_v1/COMPLETION.md",
+          "label": "Exhaustive tiny checks and planted/null behavior"
+        },
+        {
+          "path": "results/coordinate_singleton_triples_v1/CONTROL_RESULTS.json",
+          "label": "Frozen synthetic singleton-triple controls"
+        },
+        {
+          "path": "results/coordinate_singleton_triples_v1/recovery/RECOVERY_RECEIPT.json",
+          "label": "Exact recovered source hashes match receipt"
+        },
+        {
+          "path": "results/branch_rules_checkpoint_v1/COORDINATE_REVIEW_RESULT.json",
+          "label": "Independent actual-screen replay"
+        }
+      ],
+      "revisitWhen": "A changed block/phase/order/axis rule requires a new control menu, or independent review invalidates the exact factors or recovered-source receipt."
+    },
+    {
+      "id": "global-crossbody-singleton-triple-exclusion-115-129",
+      "parent": "global-crossbody-singleton-triple-calibration",
+      "kind": "test",
+      "status": "excluded",
+      "title": "Singleton bound excludes B=115..129 at cap 30",
+      "description": "The exact unknown-order necessary bound exceeds 30 for each width in this interval.",
+      "entryCondition": "Use the frozen first-eight body streams in an unknown whole-body order, forward phase zero, six independent axes, omitted markers, shared injective codebook cap 30 and ignored final incomplete global block.",
+      "rule": "For each B=115..129, minimize singleton-triple support over all 40,320 orders and six axes per body; exclude the declared model only when the minimum exceeds 30.",
+      "observed": "Independent replay covers all 15 widths in this interval as part of an 89-width B115..203 run. Bounds range from 31 to 47. Combined with the earlier B=1..114 screen, cap 30 is excluded for B=1..129 under the stated assumptions.",
+      "limits": "This is a scoped singleton necessary-bound exclusion only. It supplies no full eight-body axis assignment, codebook, key or plaintext and does not exclude coordinate transformations generally. The first eight messages were reused; no ninth raw body was read.",
+      "next": "Do not repeat this exact interval. Follow the sibling UNKNOWN node for B=130..203; keep broader coordinate choices open.",
+      "evidence": [
+        {
+          "path": "results/branch_rules_checkpoint_v1/COORDINATE_REVIEW_RESULT.json",
+          "label": "Independent bound replay for B115..203"
+        },
+        {
+          "path": "results/coordinate_singleton_eye_v1/RESULT.json",
+          "label": "Frozen actual singleton-bound output"
+        }
+      ],
+      "revisitWhen": "A declared framing, direction, phase, marker, axis, mapping or cap premise changes, or an independent factor/replay error is established."
+    },
+    {
+      "id": "global-crossbody-singleton-triple-unknown-130-203",
+      "parent": "global-crossbody-singleton-triple-calibration",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Singleton bound leaves B=130..203 UNKNOWN",
+      "description": "For each width in this range the singleton necessary bound is at or below cap 30.",
+      "entryCondition": "Use the same frozen first-eight, unknown-order, forward phase-zero, six-axis, omitted-marker and cap-30 model as the scoped singleton screen.",
+      "rule": "Apply the exact minimized singleton-triple bound at B=130..203; a bound at or below 30 is UNKNOWN, not an exclusion.",
+      "observed": "Independent replay verifies B=130..203 as UNKNOWN at the declared cap. Bounds in this interval do not exceed 30; B>203 has no singleton support in this relaxation.",
+      "limits": "The necessary singleton bound is too weak here. Zero or low singleton support does not imply a full eight-body witness or exclude the model. No ninth raw body or plaintext is used; broader coordinate variants remain open.",
+      "next": "Defer further actual-input screening until a stronger bound has passed calibration on positives and nulls, or a specific assumption changes.",
+      "evidence": [
+        {
+          "path": "results/branch_rules_checkpoint_v1/COORDINATE_REVIEW_RESULT.json",
+          "label": "Independent replay identifies B130..203 as unresolved"
+        },
+        {
+          "path": "results/coordinate_singleton_eye_v1/RESULT.json",
+          "label": "Frozen actual singleton-bound output"
+        }
+      ],
+      "revisitWhen": "A stronger bound first passes frozen positive/null calibration, or an explicit phase, order, direction, marker, axis, mapping or cap premise changes.",
+      "revisitVia": [
+        "global-crossbody-singleton-union-calibration"
+      ]
+    },
+    {
+      "id": "global-crossbody-singleton-union-calibration",
+      "parent": "global-crossbody-singleton-triple-calibration",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Antichain union gate passes exhaustive synthetic checks",
+      "description": "An exact union-of-singleton-outputs feasibility gate is calibrated on tiny exhaustive and full-size synthetic controls.",
+      "entryCondition": "The candidate model has the same global block framing, unknown whole-body order and six per-body axes; union feasibility is used only as a necessary cap test.",
+      "rule": "At each placed-body subset, retain an antichain of reachable singleton-label unions and prune unions exceeding cap 30. Validate against literal order/axis assignments on tiny cases; cap-minimum, one-below-minimum and forced-cap outcomes must agree.",
+      "observed": "Independent review passed ten synthetic cases and 12,960 literal order/axis assignments; exact minima, cap-minimum, one-below-minimum and forced-cap checks all passed. At B=136 all five nulls were excluded while the planted positive retained a singleton union of size 26. At B=150 all tested unions had size 3, so the gate was inconclusive there.",
+      "limits": "Synthetic-only feasibility calibration. A nonempty final union covers only singleton-owned outputs; multi-body outputs can enlarge the complete codebook. It supplies no actual-input result, full cipher witness, key or plaintext; resource-capped outcomes remain UNKNOWN.",
+      "next": "Require a separately frozen actual-input protocol and independent review before any actual test; report the union as a necessary condition only and keep all coordinate alternatives open.",
+      "evidence": [
+        {
+          "path": "results/coordinate_singleton_union_design_v1/DESIGN.md",
+          "label": "Frozen antichain union design and resource caps"
+        },
+        {
+          "path": "results/coordinate_singleton_union_design_v1/CONTROL_RESULTS.json",
+          "label": "Synthetic union controls"
+        },
+        {
+          "path": "results/branch_rules_checkpoint_v1/UNION_REVIEW_RESULT.json",
+          "label": "Independent review of ten cases and 12,960 exhaustive assignments"
+        }
+      ],
+      "revisitWhen": "A separate actual-input test is frozen before reading any new target data, or independent review invalidates the antichain proof or synthetic controls."
     }
   ]
 }

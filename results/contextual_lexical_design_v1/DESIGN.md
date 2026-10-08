@@ -1,0 +1,30 @@
+# Context-aware lexical fallback design
+
+## Frozen specification
+
+This is a proposed lexical rescoring channel, not a rerun of the failed fresh case and not a candidate-generation method. Freeze the existing lexical word-token distribution at one half and replace only the old smoothed-unigram character fallback with the already specified order-five Witten–Bell character model. Do not estimate or tune the mixture weight against the failure: it is fixed at 1/2 for each branch. The word counts and Witten–Bell counts must come from the same designated first-60%-of-normalized-training region used by the existing frozen sources; retain the existing normalization, word-boundary extraction, and complete-word rule. Count windows wholly inside the training region only. The source/menu for any later assessment must be committed and hashed before looking at its candidate rankings; this design itself reads no assessment menu.
+
+For alphabet `A`, training word counts `c_w`, and `W=sum_w c_w`, define the word branch `q_word(w)=c_w/W`. For a decoded prefix `x[:i]`, let `h_i` be its last at most five characters. Define the character branch `q_char(c|h_i)` by the frozen recursive Witten–Bell rule in `results/context_rerank_v1/PROTOCOL.md`: base `(u_c+0.5)/(U+0.5|A|)`; for an observed context `h`, `(c(h,c)+T(h)q_char(c|suffix(h)))/(N(h)+T(h))`; unseen contexts back off to the suffix. Here `N` is total continuation count and `T` the number of distinct observed continuation characters. Context starts empty at each body and follows decoded characters only, regardless of token segmentation.
+
+At position `i` in a fixed candidate decoded body `x` of length `n`, forward mass has these outgoing edges:
+
+* one character edge `i -> i+1` with weight `0.5*q_char(x[i]|h_i)`;
+* for every training word `w` matching `x[i:i+|w|]`, one word edge `i -> i+|w|` with weight `0.5*q_word(w)`.
+
+Initialize `D[0]=1`, all other positions to zero; process `i=0..n-1` and add `D[i]*edge_weight` to every endpoint. Return raw `D[n]` (or `-inf` for zero) and add logs across independently reset bodies. If a one-character training word and character edge cover the same span, retain both edges: they represent distinct latent branch choices whose masses must add. Prefix context is fixed by the observed candidate text, so position alone is a sufficient DP state even though the transition weights depend on position.
+
+## Probability interpretation and comparison
+
+At every token boundary, a generative step chooses the word branch with probability 1/2 and draws one empirical training word, or chooses the character branch with probability 1/2 and emits one character from the normalized Witten–Bell distribution conditioned on the last five emitted characters. It repeats until the emitted string has a token boundary at the end of the observed body. `D[n]` is therefore the probability mass of all branch-labelled token paths whose concatenation is exactly that body and ends at position `n`. The same string can have multiple paths, including a word-token path and a character-token path, and all are summed.
+
+For each fixed length `n`, summing `D[n]` over all alphabet strings of length `n` is the probability that the process lands on a token boundary exactly at `n`; it is at most one and can be strictly below one because a multi-character word can jump over `n`. Thus `D[n]` is a valid raw boundary mass, not a normalized conditional-on-length probability. Candidate bodies of the same length, under the same frozen model and reset convention, can be compared directly. For a set of bodies with equal respective lengths this remains true after multiplying body masses (summing log masses). Across different lengths, raw values are not directly comparable as conditional string likelihoods.
+
+The old renewal normalizer cannot be reused: its recurrence assumes every token has a candidate-independent token probability, whereas a one-character fallback here depends on the decoded prefix. A length normalizer would be `Z_n = sum_{x in A^n} D_x[n]`, independent of the candidate but generally prefix-context dependent. It could be computed by exhaustive string enumeration for tiny alphabets or a separately specified context-state DP that preserves the last-five-character state and multi-character word jumps; it must not be replaced by the old length-only renewal recurrence. This proposal does not calculate or apply `Z_n`, because the intended comparison is within fixed body lengths. If a future task compares different lengths, freeze and validate an explicit length-conditioned score before ranking.
+
+## Computation and reporting boundary
+
+This design is independent of the fresh failure; it does not read its result, inspect any private/raw/ninth/scratch material, or use generated-target truth. The supplied `score.py` is a pure synthetic demonstrator with hand-built counts and performs no file input. Its exact controls verify the recurrence and fixed-length mass bound, not the fit of a real corpus, recovery accuracy, or superiority over the prior scorer. A later evaluation must preserve source/menu hashes, training cut, language/alphabet and normalization, candidate pool, body boundaries, and tie rules before scoring. Report it as a post-hoc ranker on the frozen pool, with no recovery, generalization, calibration, or key-confidence claim. The cited failure indicates a selection weakness in one fresh case; it does not establish that context will repair it.
+
+## Tiny controls
+
+`score.py` exhaustively enumerates every binary-alphabet string of lengths zero through five for a small manually specified Witten–Bell count table and word-token table. For each string it checks equality between the one-dimensional forward DP and explicit recursive enumeration of every channel-labelled token path. It also checks that each fixed-length total is at most one and that at least one positive length has mass strictly below one, that Witten–Bell probabilities sum to one for every binary context through length five, and that the body-level reset uses the empty prefix context. No project text or candidate data is imported.

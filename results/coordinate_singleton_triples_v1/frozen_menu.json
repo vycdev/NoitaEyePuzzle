@@ -1,0 +1,31 @@
+{
+  "status": "frozen before controls",
+  "scope": "synthetic only; no actual, private, ninth-body, scratch, or saved Eye representation values",
+  "model": "up to 8 bodies; labels 0..124; concatenate selected body order, six independent digit-slot axes, forward phase zero; ignore only final incomplete global block",
+  "full_size_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "tiny": {
+    "lengths": [4, 5, 3, 6],
+    "value_rule": "(17*b + 29*i + 7*b*i + i*i) mod 125",
+    "widths": [2, 5, 7],
+    "orders": "all 4!",
+    "axes_per_order": "all 6^4"
+  },
+  "positive_controls": [
+    {"name": "positive_B115", "seed": 115115, "width": 115, "output_codebook_size": 30},
+    {"name": "positive_B136", "seed": 136136, "width": 136, "output_codebook_size": 30},
+    {"name": "positive_B170", "seed": 170170, "width": 170, "output_codebook_size": 30},
+    {"name": "positive_B203", "seed": 203203, "width": 203, "output_codebook_size": 30}
+  ],
+  "null_controls": [
+    {"name": "null_1", "seed": 45101},
+    {"name": "null_2", "seed": 45102},
+    {"name": "null_3", "seed": 45103},
+    {"name": "null_4", "seed": 45104},
+    {"name": "null_5", "seed": 45105}
+  ],
+  "rng": "Python random.Random; fresh seeded generator per control",
+  "positive_rule": "Choose 30 output labels uniformly without replacement; use every label at least once, fill remaining complete outputs with seeded choices and shuffle. Invert global row/column transposition, split in seeded random body order, invert seeded per-body axes, and append arbitrary seeded digits for an incomplete suffix.",
+  "null_rule": "For each null seed, make 914 independent uniform draws from 0..124 and split into the frozen body lengths; evaluate all four widths.",
+  "cap": 30,
+  "resampling": false
+}

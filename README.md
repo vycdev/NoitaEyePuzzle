@@ -17,8 +17,7 @@ always covers the entire ledger. Select a method to
 see the rules along its whole branch, then follow narrower tests or related
 routes. The opening **Review stopped tests** shortcut surfaces excluded,
 inconclusive and deferred branches with their revisit conditions. Route cards
-show entry conditions, and child cards identify method or gate choices. A
-coverage overview compares recorded work across all seven routes.
+show entry conditions, and child cards identify method or gate choices. Immediate child choices are grouped by node kind, and the selected node shows a descendant count and status summary. A coverage overview compares recorded work across all seven routes.
 The maintained
 ledger is [data/research-map.json](data/research-map.json); after updating it,
 run `python scripts/build_research_map.py` and `node tests/test_research_map.cjs`.
@@ -54,22 +53,31 @@ was overwritten and could not be recovered exactly; the screen is supported
 by the separately pinned [cli audit revision](results/global_block_factor_gate_v1/cli_audit_revision_v2/RUN_SUMMARY.json)
 and [independent certificate verification](results/global_block_eye_screen_v1/VERIFICATION.json),
 with the recovery caveat documented in [SOURCE_RECOVERY_NOTE](results/global_block_factor_gate_v1/SOURCE_RECOVERY_NOTE.md).
-The newer [unknown-order singleton-bound screen](results/coordinate_order_eye_v1/RESULT.json)
-minimizes a necessary bound across all 40,320 whole-body orders and six axes per
-body. Independent verification recomputed all 136 widths, 74,528 factors and
-447,168 body-axis counts. Under forward direction, phase zero, omitted markers,
-first-eight inputs and an injective codebook cap of 30, widths 1..114 are
-excluded; their bound is at least 42 (so the declared model also excludes sizes
-through 41). Widths 115..136 return bound 0 and remain UNKNOWN; widths above 136
-have no singleton-body support in this relaxation. No full shared axis/key
-witness or ninth raw read was involved; public statistics derived from all
-nine are already known. Synthetic calibration retained all five planted
-controls at widths 17, 49, 68, 101 and 136, while 20/25 iid-null width
-cases exceeded cap 30; width 136 is a clear weakness. See the
-[independent algorithm review](results/coordinate_order_review_v1) for the
-factor-cache and subset-DP scope.
+The [unknown-order singleton-triple screen](results/coordinate_singleton_eye_v1/RESULT.json)
+minimizes a necessary bound over all 40,320 whole-body orders and six axes per
+body. The exact model uses forward global blocks from phase zero, omitted
+markers, all 8! orders, one digit-slot axis per body, and a shared injective
+codebook cap of 30; only the final incomplete global block is ignored. The earlier [screen](results/coordinate_order_eye_v1/RESULT.json) excludes B=1..114. The [independent replay](results/branch_rules_checkpoint_v1/COORDINATE_REVIEW_RESULT.json)
+extends this through B=129: it verifies 89 widths B=115..203, 79,032
+factors and 474,192 axis counts; bounds for B=115..129 are 31..47. Thus the two
+scoped screens close B=1..129 only under these assumptions. Widths B=130..203
+remain UNKNOWN; B>203 have no singleton support in this relaxation. The first
+eight messages were reused; no ninth raw body was read and no plaintext or full
+shared axis/key witness was found. This does not exclude the coordinate family
+or broader coordinate rules.
 
-The broader coordinate route remains open and the messages remain unsolved.
+The [singleton-triple calibration](results/coordinate_singleton_triples_v1/COMPLETION.md)
+passes exhaustive tiny order/axis controls and four planted encoders, while
+showing a width-dependent null screen. A separate
+[singleton-union calibration](results/coordinate_singleton_union_design_v1/COMPLETION.md),
+independently reviewed in [UNION_REVIEW_RESULT](results/branch_rules_checkpoint_v1/UNION_REVIEW_RESULT.json),
+passes 10 synthetic cases over 12,960 literal order/axis assignments. It rejects
+all five frozen nulls at B=136 while retaining the planted positive with union size
+26; at B=150 all tested unions have size 3 and are inconclusive. This union is
+still a necessary singleton check: multi-body outputs can enlarge the codebook.
+Any actual-input test needs its own frozen protocol. No recovery of a key or
+plaintext is claimed. The broader coordinate route remains open and the messages
+remain unsolved.
 
 Recent fixed-insertion controls still do not establish a key. Unknown-k search
 recovered exact repeated-event ranks in 3/6 controls; one 26-symbol control fit
@@ -330,9 +338,30 @@ not held out. The [independent review](results/breadth_lexical_order_checkpoint_
 verified all finalists, pins and native scores. A post-answer audit found the
 truth 10.660313 nats below the FI_065 selected score, and all 146 legal one-label
 moves failed to improve that score, so the earlier post-answer 40-record
-ranking improvement did not transfer perfectly. The v1 serializer failure and v2 working
-binary remain preserved; this result does not establish reliable recovery on unseen messages or the
-Eye messages. No actual Eye language search was run.
+ranking improvement did not transfer perfectly. The [mechanism review](results/lexical_failure_mechanism_v1/INTERPRETATION.json)
+finds that H benefits from a higher unigram probability and that one wrong
+body spells the in-vocabulary word `HEITTELEVÄT`, while the true
+`PEITTELEVÄT` is out of vocabulary. This diagnoses the frozen score; it is
+not a new recovery result.
+
+A frozen [contextual lexical diagnostic](results/contextual_lexical_trial_v1/DIAGNOSTIC_RESULT.json)
+then rescored only the four already-selected maps and their known truths.
+The FI_065 truth leads by **8.880 nats** in aggregate, but loses by **13.265
+nats** in body 5; the other three pairs tie. The disputed wrong Finnish word
+`HEITTELEVÄT` has 17.067 nats more isolated raw mass than the OOV truth form.
+An [independent review](results/contextual_lexical_review_v1/REVIEW_RESULT.json)
+confirms the actual 0.5 word / 0.5 contextual-character mixture is valid; only
+a metadata field was wrong, reporting removed fallback mass as 0.25 instead of
+0.5, as documented in the [metadata erratum](results/contextual_lexical_review_v1/ERRATUM.md).
+The [design erratum](results/contextual_lexical_design_v1/ERRATUM.md)
+corrects the normalizer concern: because the contextual character distribution sums to
+one at every context, token-length mass is context-independent and the old
+renewal normalizer remains exact. The diagnostic omits it only because each
+comparison is between same-length maps. These are post-answer score diagnostics;
+they do not change the **3/4** exact-recovery gate or establish recovery on new
+text or the Eye. Other language, cipher and key-generation branches remain open.
+The v1 serializer failure and v2 working binary remain preserved; no actual Eye
+language search was run.
 
 A separate [finite witness](results/context_search_checkpoint_v1/ROTOR_REVIEW_RESULT.json)
 proves that a proposed body-offset rotor screen based only on pair differences

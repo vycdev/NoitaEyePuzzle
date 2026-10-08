@@ -1,0 +1,4170 @@
+{
+  "status": "PASS",
+  "data_scope": "synthetic only; no project data read",
+  "menu": {
+    "status": "frozen before controls",
+    "scope": "synthetic only; no actual, private, ninth-body, scratch, or saved Eye representation values",
+    "model": "up to 8 bodies; labels 0..124; concatenate selected body order, six independent digit-slot axes, forward phase zero; ignore only final incomplete global block",
+    "full_size_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "tiny": {
+      "lengths": [
+        4,
+        5,
+        3,
+        6
+      ],
+      "value_rule": "(17*b + 29*i + 7*b*i + i*i) mod 125",
+      "widths": [
+        2,
+        5,
+        7
+      ],
+      "orders": "all 4!",
+      "axes_per_order": "all 6^4"
+    },
+    "positive_controls": [
+      {
+        "name": "positive_B115",
+        "seed": 115115,
+        "width": 115,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B136",
+        "seed": 136136,
+        "width": 136,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B170",
+        "seed": 170170,
+        "width": 170,
+        "output_codebook_size": 30
+      },
+      {
+        "name": "positive_B203",
+        "seed": 203203,
+        "width": 203,
+        "output_codebook_size": 30
+      }
+    ],
+    "null_controls": [
+      {
+        "name": "null_1",
+        "seed": 45101
+      },
+      {
+        "name": "null_2",
+        "seed": 45102
+      },
+      {
+        "name": "null_3",
+        "seed": 45103
+      },
+      {
+        "name": "null_4",
+        "seed": 45104
+      },
+      {
+        "name": "null_5",
+        "seed": 45105
+      }
+    ],
+    "rng": "Python random.Random; fresh seeded generator per control",
+    "positive_rule": "Choose 30 output labels uniformly without replacement; use every label at least once, fill remaining complete outputs with seeded choices and shuffle. Invert global row/column transposition, split in seeded random body order, invert seeded per-body axes, and append arbitrary seeded digits for an incomplete suffix.",
+    "null_rule": "For each null seed, make 914 independent uniform draws from 0..124 and split into the frozen body lengths; evaluate all four widths.",
+    "cap": 30,
+    "resampling": false
+  },
+  "tiny_exhaustive_literal_controls": {
+    "status": "PASS",
+    "width_results": [
+      {
+        "B": 2,
+        "orders_exhausted": 24,
+        "axes_exhausted_per_order": 1296,
+        "order_axis_pairs": 31104,
+        "literal_singleton_group_comparisons": 124416,
+        "literal_crossing_block_singleton_events_seen": 0,
+        "crossing_block_case_expected": false,
+        "complete_blocks_per_order": 9,
+        "ignored_tail_tokens": 0,
+        "dp_bound": 4,
+        "exhaustive_minimum_over_orders": 4,
+        "minimizing_order_zero_based": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "minimum_exact_global_support_over_orders_and_axes": 13,
+        "bound_le_exact_global_support": true
+      },
+      {
+        "B": 5,
+        "orders_exhausted": 24,
+        "axes_exhausted_per_order": 1296,
+        "order_axis_pairs": 31104,
+        "literal_singleton_group_comparisons": 124416,
+        "literal_crossing_block_singleton_events_seen": 57024,
+        "crossing_block_case_expected": true,
+        "complete_blocks_per_order": 3,
+        "ignored_tail_tokens": 3,
+        "dp_bound": 0,
+        "exhaustive_minimum_over_orders": 0,
+        "minimizing_order_zero_based": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "minimum_exact_global_support_over_orders_and_axes": 10,
+        "bound_le_exact_global_support": true
+      },
+      {
+        "B": 7,
+        "orders_exhausted": 24,
+        "axes_exhausted_per_order": 1296,
+        "order_axis_pairs": 31104,
+        "literal_singleton_group_comparisons": 124416,
+        "literal_crossing_block_singleton_events_seen": 67392,
+        "crossing_block_case_expected": true,
+        "complete_blocks_per_order": 2,
+        "ignored_tail_tokens": 4,
+        "dp_bound": 0,
+        "exhaustive_minimum_over_orders": 0,
+        "minimizing_order_zero_based": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "minimum_exact_global_support_over_orders_and_axes": 10,
+        "bound_le_exact_global_support": true
+      }
+    ]
+  },
+  "full_size_positives": [
+    {
+      "name": "positive_B115",
+      "seed": 115115,
+      "B": 115,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        6,
+        1,
+        3,
+        5,
+        7,
+        4,
+        2,
+        0
+      ],
+      "planted_axes_by_body": [
+        5,
+        3,
+        1,
+        0,
+        5,
+        1,
+        4,
+        1
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 805,
+      "ignored_incomplete_tail_tokens": 109,
+      "literal_global_roundtrip": "PASS",
+      "order_min_bound": 27,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        4
+      ],
+      "minimizing_order_witness": [
+        {
+          "body_index": 1,
+          "prefix_tokens": 0,
+          "digit_interval": [
+            0,
+            306
+          ],
+          "min_support": 27,
+          "min_axis": 3,
+          "min_axis_support_symbols": [
+            2,
+            5,
+            7,
+            10,
+            11,
+            16,
+            17,
+            28,
+            35,
+            39,
+            44,
+            48,
+            51,
+            60,
+            61,
+            66,
+            69,
+            70,
+            75,
+            80,
+            85,
+            92,
+            100,
+            101,
+            105,
+            119,
+            122
+          ]
+        },
+        {
+          "body_index": 0,
+          "prefix_tokens": 102,
+          "digit_interval": [
+            306,
+            600
+          ],
+          "min_support": 20,
+          "min_axis": 3,
+          "min_axis_support_symbols": [
+            17,
+            24,
+            25,
+            27,
+            37,
+            48,
+            52,
+            59,
+            83,
+            84,
+            88,
+            89,
+            91,
+            97,
+            98,
+            101,
+            105,
+            111,
+            115,
+            120
+          ]
+        },
+        {
+          "body_index": 2,
+          "prefix_tokens": 200,
+          "digit_interval": [
+            600,
+            951
+          ],
+          "min_support": 22,
+          "min_axis": 1,
+          "min_axis_support_symbols": [
+            0,
+            3,
+            8,
+            13,
+            25,
+            26,
+            27,
+            28,
+            29,
+            35,
+            52,
+            53,
+            54,
+            55,
+            71,
+            74,
+            85,
+            96,
+            101,
+            116,
+            117,
+            118
+          ]
+        },
+        {
+          "body_index": 3,
+          "prefix_tokens": 317,
+          "digit_interval": [
+            951,
+            1254
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 5,
+          "prefix_tokens": 418,
+          "digit_interval": [
+            1254,
+            1623
+          ],
+          "min_support": 11,
+          "min_axis": 2,
+          "min_axis_support_symbols": [
+            4,
+            7,
+            10,
+            32,
+            55,
+            75,
+            76,
+            92,
+            95,
+            111,
+            120
+          ]
+        },
+        {
+          "body_index": 6,
+          "prefix_tokens": 541,
+          "digit_interval": [
+            1623,
+            1977
+          ],
+          "min_support": 19,
+          "min_axis": 1,
+          "min_axis_support_symbols": [
+            1,
+            3,
+            14,
+            16,
+            24,
+            46,
+            50,
+            57,
+            63,
+            64,
+            81,
+            82,
+            84,
+            92,
+            98,
+            99,
+            102,
+            117,
+            118
+          ]
+        },
+        {
+          "body_index": 7,
+          "prefix_tokens": 659,
+          "digit_interval": [
+            1977,
+            2334
+          ],
+          "min_support": 21,
+          "min_axis": 1,
+          "min_axis_support_symbols": [
+            2,
+            10,
+            11,
+            17,
+            39,
+            44,
+            51,
+            54,
+            60,
+            66,
+            69,
+            70,
+            73,
+            75,
+            85,
+            100,
+            101,
+            105,
+            119,
+            122,
+            123
+          ]
+        },
+        {
+          "body_index": 4,
+          "prefix_tokens": 778,
+          "digit_interval": [
+            2334,
+            2742
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        }
+      ],
+      "factor_prefix_counts_by_body": [
+        104,
+        118,
+        104,
+        120,
+        104,
+        102,
+        120,
+        116
+      ]
+    },
+    {
+      "name": "positive_B136",
+      "seed": 136136,
+      "B": 136,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        3,
+        4,
+        7,
+        0,
+        5,
+        6,
+        1,
+        2
+      ],
+      "planted_axes_by_body": [
+        0,
+        5,
+        4,
+        5,
+        2,
+        3,
+        0,
+        0
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 816,
+      "ignored_incomplete_tail_tokens": 98,
+      "literal_global_roundtrip": "PASS",
+      "order_min_bound": 20,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        3,
+        1,
+        7
+      ],
+      "minimizing_order_witness": [
+        {
+          "body_index": 0,
+          "prefix_tokens": 0,
+          "digit_interval": [
+            0,
+            294
+          ],
+          "min_support": 18,
+          "min_axis": 3,
+          "min_axis_support_symbols": [
+            16,
+            23,
+            27,
+            38,
+            39,
+            46,
+            47,
+            49,
+            57,
+            63,
+            81,
+            88,
+            92,
+            93,
+            98,
+            107,
+            110,
+            117
+          ]
+        },
+        {
+          "body_index": 2,
+          "prefix_tokens": 98,
+          "digit_interval": [
+            294,
+            645
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 4,
+          "prefix_tokens": 215,
+          "digit_interval": [
+            645,
+            1053
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 5,
+          "prefix_tokens": 351,
+          "digit_interval": [
+            1053,
+            1422
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 6,
+          "prefix_tokens": 474,
+          "digit_interval": [
+            1422,
+            1776
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 3,
+          "prefix_tokens": 592,
+          "digit_interval": [
+            1776,
+            2079
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 1,
+          "prefix_tokens": 693,
+          "digit_interval": [
+            2079,
+            2385
+          ],
+          "min_support": 20,
+          "min_axis": 5,
+          "min_axis_support_symbols": [
+            4,
+            5,
+            24,
+            36,
+            37,
+            41,
+            45,
+            51,
+            54,
+            67,
+            74,
+            76,
+            80,
+            82,
+            93,
+            94,
+            106,
+            111,
+            113,
+            120
+          ]
+        },
+        {
+          "body_index": 7,
+          "prefix_tokens": 795,
+          "digit_interval": [
+            2385,
+            2742
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        }
+      ],
+      "factor_prefix_counts_by_body": [
+        104,
+        118,
+        104,
+        120,
+        104,
+        102,
+        120,
+        116
+      ]
+    },
+    {
+      "name": "positive_B170",
+      "seed": 170170,
+      "B": 170,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        6,
+        1,
+        7,
+        5,
+        3,
+        4,
+        0,
+        2
+      ],
+      "planted_axes_by_body": [
+        3,
+        5,
+        1,
+        5,
+        2,
+        3,
+        3,
+        4
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 850,
+      "ignored_incomplete_tail_tokens": 64,
+      "literal_global_roundtrip": "PASS",
+      "order_min_bound": 0,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        6,
+        3,
+        7
+      ],
+      "minimizing_order_witness": [
+        {
+          "body_index": 0,
+          "prefix_tokens": 0,
+          "digit_interval": [
+            0,
+            294
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 2,
+          "prefix_tokens": 98,
+          "digit_interval": [
+            294,
+            645
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 1,
+          "prefix_tokens": 215,
+          "digit_interval": [
+            645,
+            951
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 4,
+          "prefix_tokens": 317,
+          "digit_interval": [
+            951,
+            1359
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 5,
+          "prefix_tokens": 453,
+          "digit_interval": [
+            1359,
+            1728
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 6,
+          "prefix_tokens": 576,
+          "digit_interval": [
+            1728,
+            2082
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 3,
+          "prefix_tokens": 694,
+          "digit_interval": [
+            2082,
+            2385
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 7,
+          "prefix_tokens": 795,
+          "digit_interval": [
+            2385,
+            2742
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        }
+      ],
+      "factor_prefix_counts_by_body": [
+        104,
+        118,
+        104,
+        120,
+        104,
+        102,
+        120,
+        116
+      ]
+    },
+    {
+      "name": "positive_B203",
+      "seed": 203203,
+      "B": 203,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "planted_order_zero_based": [
+        1,
+        5,
+        3,
+        0,
+        2,
+        4,
+        7,
+        6
+      ],
+      "planted_axes_by_body": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        2,
+        0,
+        3
+      ],
+      "output_codebook_size": 30,
+      "complete_outputs": 812,
+      "ignored_incomplete_tail_tokens": 102,
+      "literal_global_roundtrip": "PASS",
+      "order_min_bound": 0,
+      "bound_le_codebook_size": true,
+      "minimizing_order_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6,
+        7
+      ],
+      "minimizing_order_witness": [
+        {
+          "body_index": 0,
+          "prefix_tokens": 0,
+          "digit_interval": [
+            0,
+            294
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 1,
+          "prefix_tokens": 98,
+          "digit_interval": [
+            294,
+            600
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 2,
+          "prefix_tokens": 200,
+          "digit_interval": [
+            600,
+            951
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 3,
+          "prefix_tokens": 317,
+          "digit_interval": [
+            951,
+            1254
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 5,
+          "prefix_tokens": 418,
+          "digit_interval": [
+            1254,
+            1623
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 4,
+          "prefix_tokens": 541,
+          "digit_interval": [
+            1623,
+            2031
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 6,
+          "prefix_tokens": 677,
+          "digit_interval": [
+            2031,
+            2385
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        },
+        {
+          "body_index": 7,
+          "prefix_tokens": 795,
+          "digit_interval": [
+            2385,
+            2742
+          ],
+          "min_support": 0,
+          "min_axis": 0,
+          "min_axis_support_symbols": []
+        }
+      ],
+      "factor_prefix_counts_by_body": [
+        104,
+        118,
+        104,
+        120,
+        104,
+        102,
+        120,
+        116
+      ]
+    }
+  ],
+  "matched_iid_nulls": [
+    {
+      "name": "null_1",
+      "seed": 45101,
+      "width_results": [
+        {
+          "B": 115,
+          "order_min_bound": 48,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            4
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 48,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                1,
+                4,
+                6,
+                10,
+                11,
+                13,
+                16,
+                17,
+                18,
+                20,
+                22,
+                28,
+                29,
+                30,
+                33,
+                37,
+                38,
+                43,
+                45,
+                47,
+                48,
+                56,
+                58,
+                59,
+                60,
+                62,
+                69,
+                71,
+                74,
+                80,
+                84,
+                85,
+                87,
+                88,
+                90,
+                92,
+                95,
+                98,
+                99,
+                100,
+                106,
+                111,
+                113,
+                115,
+                117,
+                121,
+                123,
+                124
+              ]
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 22,
+              "min_axis": 5,
+              "min_axis_support_symbols": [
+                3,
+                6,
+                10,
+                24,
+                33,
+                38,
+                44,
+                47,
+                48,
+                53,
+                54,
+                62,
+                63,
+                71,
+                73,
+                76,
+                79,
+                87,
+                108,
+                111,
+                113,
+                118
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 24,
+              "min_axis": 4,
+              "min_axis_support_symbols": [
+                1,
+                2,
+                12,
+                13,
+                15,
+                16,
+                32,
+                36,
+                37,
+                43,
+                45,
+                47,
+                56,
+                61,
+                62,
+                82,
+                94,
+                98,
+                102,
+                106,
+                111,
+                112,
+                114,
+                116
+              ]
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 11,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                8,
+                13,
+                24,
+                29,
+                46,
+                52,
+                55,
+                61,
+                62,
+                99,
+                108
+              ]
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                1977
+              ],
+              "min_support": 19,
+              "min_axis": 4,
+              "min_axis_support_symbols": [
+                4,
+                11,
+                16,
+                19,
+                34,
+                42,
+                43,
+                49,
+                57,
+                64,
+                72,
+                75,
+                78,
+                84,
+                98,
+                103,
+                112,
+                114,
+                116
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 659,
+              "digit_interval": [
+                1977,
+                2334
+              ],
+              "min_support": 26,
+              "min_axis": 3,
+              "min_axis_support_symbols": [
+                3,
+                9,
+                13,
+                18,
+                25,
+                26,
+                38,
+                43,
+                45,
+                47,
+                55,
+                60,
+                61,
+                63,
+                69,
+                70,
+                77,
+                83,
+                88,
+                91,
+                102,
+                103,
+                112,
+                121,
+                122,
+                123
+              ]
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 778,
+              "digit_interval": [
+                2334,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 27,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            1,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 20,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                2,
+                6,
+                21,
+                23,
+                24,
+                33,
+                35,
+                43,
+                50,
+                65,
+                67,
+                70,
+                81,
+                84,
+                86,
+                87,
+                88,
+                120,
+                121,
+                124
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                1053
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "digit_interval": [
+                1053,
+                1422
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 474,
+              "digit_interval": [
+                1422,
+                1776
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 592,
+              "digit_interval": [
+                1776,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 27,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                0,
+                5,
+                9,
+                13,
+                17,
+                18,
+                22,
+                28,
+                32,
+                33,
+                36,
+                37,
+                39,
+                51,
+                57,
+                62,
+                68,
+                73,
+                80,
+                87,
+                90,
+                94,
+                95,
+                98,
+                111,
+                114,
+                124
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 170,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            1,
+            4,
+            5,
+            6,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1359
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 453,
+              "digit_interval": [
+                1359,
+                1728
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 576,
+              "digit_interval": [
+                1728,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 203,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            6,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                2031
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 677,
+              "digit_interval": [
+                2031,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_2",
+      "seed": 45102,
+      "width_results": [
+        {
+          "B": 115,
+          "order_min_bound": 45,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            4
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 45,
+              "min_axis": 5,
+              "min_axis_support_symbols": [
+                1,
+                2,
+                8,
+                12,
+                13,
+                16,
+                17,
+                18,
+                20,
+                21,
+                22,
+                26,
+                28,
+                34,
+                35,
+                41,
+                44,
+                46,
+                50,
+                54,
+                55,
+                56,
+                60,
+                64,
+                65,
+                69,
+                74,
+                79,
+                84,
+                85,
+                86,
+                88,
+                94,
+                95,
+                96,
+                97,
+                100,
+                106,
+                107,
+                108,
+                109,
+                112,
+                113,
+                120,
+                121
+              ]
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 23,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                6,
+                8,
+                9,
+                18,
+                26,
+                28,
+                34,
+                43,
+                62,
+                66,
+                78,
+                80,
+                87,
+                90,
+                94,
+                96,
+                100,
+                103,
+                104,
+                115,
+                119,
+                120,
+                122
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 26,
+              "min_axis": 4,
+              "min_axis_support_symbols": [
+                3,
+                4,
+                6,
+                13,
+                23,
+                34,
+                35,
+                36,
+                38,
+                39,
+                60,
+                61,
+                62,
+                76,
+                77,
+                80,
+                89,
+                92,
+                97,
+                100,
+                103,
+                104,
+                108,
+                112,
+                113,
+                123
+              ]
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 13,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                3,
+                20,
+                28,
+                33,
+                36,
+                66,
+                69,
+                80,
+                82,
+                91,
+                99,
+                121,
+                124
+              ]
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                1977
+              ],
+              "min_support": 19,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                1,
+                4,
+                5,
+                16,
+                21,
+                29,
+                30,
+                36,
+                39,
+                40,
+                44,
+                50,
+                70,
+                73,
+                90,
+                97,
+                110,
+                113,
+                115
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 659,
+              "digit_interval": [
+                1977,
+                2334
+              ],
+              "min_support": 29,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                1,
+                9,
+                13,
+                28,
+                34,
+                36,
+                38,
+                39,
+                40,
+                42,
+                46,
+                47,
+                52,
+                57,
+                63,
+                68,
+                70,
+                75,
+                82,
+                88,
+                92,
+                95,
+                99,
+                102,
+                106,
+                107,
+                113,
+                115,
+                124
+              ]
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 778,
+              "digit_interval": [
+                2334,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 27,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            1,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 19,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                5,
+                10,
+                20,
+                22,
+                27,
+                30,
+                45,
+                51,
+                61,
+                66,
+                67,
+                79,
+                86,
+                90,
+                91,
+                98,
+                99,
+                107,
+                116
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                1053
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "digit_interval": [
+                1053,
+                1422
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 474,
+              "digit_interval": [
+                1422,
+                1776
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 592,
+              "digit_interval": [
+                1776,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 27,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                1,
+                3,
+                9,
+                15,
+                16,
+                18,
+                22,
+                23,
+                34,
+                37,
+                43,
+                47,
+                48,
+                51,
+                57,
+                59,
+                65,
+                75,
+                78,
+                80,
+                82,
+                91,
+                92,
+                98,
+                106,
+                114,
+                123
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 170,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            1,
+            4,
+            5,
+            6,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1359
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 453,
+              "digit_interval": [
+                1359,
+                1728
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 576,
+              "digit_interval": [
+                1728,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 203,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            6,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                2031
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 677,
+              "digit_interval": [
+                2031,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_3",
+      "seed": 45103,
+      "width_results": [
+        {
+          "B": 115,
+          "order_min_bound": 45,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            4
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 45,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                3,
+                5,
+                14,
+                17,
+                19,
+                20,
+                22,
+                23,
+                24,
+                29,
+                31,
+                33,
+                34,
+                35,
+                40,
+                42,
+                43,
+                46,
+                48,
+                50,
+                51,
+                55,
+                57,
+                62,
+                64,
+                69,
+                72,
+                77,
+                78,
+                82,
+                83,
+                86,
+                87,
+                88,
+                92,
+                100,
+                103,
+                106,
+                110,
+                111,
+                113,
+                116,
+                117,
+                121,
+                122
+              ]
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 23,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                0,
+                5,
+                9,
+                19,
+                28,
+                30,
+                39,
+                43,
+                46,
+                52,
+                55,
+                58,
+                66,
+                69,
+                70,
+                78,
+                92,
+                96,
+                110,
+                112,
+                114,
+                118,
+                119
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 25,
+              "min_axis": 3,
+              "min_axis_support_symbols": [
+                0,
+                3,
+                8,
+                9,
+                14,
+                37,
+                44,
+                52,
+                54,
+                60,
+                65,
+                70,
+                76,
+                77,
+                88,
+                93,
+                96,
+                101,
+                102,
+                109,
+                113,
+                115,
+                119,
+                123,
+                124
+              ]
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 11,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                15,
+                16,
+                34,
+                38,
+                45,
+                52,
+                60,
+                88,
+                118,
+                120,
+                121
+              ]
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                1977
+              ],
+              "min_support": 19,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                6,
+                7,
+                13,
+                31,
+                33,
+                37,
+                47,
+                49,
+                53,
+                54,
+                61,
+                68,
+                72,
+                73,
+                75,
+                90,
+                100,
+                104,
+                107
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 659,
+              "digit_interval": [
+                1977,
+                2334
+              ],
+              "min_support": 30,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                4,
+                5,
+                9,
+                13,
+                14,
+                16,
+                17,
+                18,
+                20,
+                28,
+                36,
+                37,
+                38,
+                42,
+                56,
+                59,
+                61,
+                64,
+                71,
+                72,
+                74,
+                77,
+                79,
+                89,
+                90,
+                95,
+                100,
+                108,
+                115,
+                120
+              ]
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 778,
+              "digit_interval": [
+                2334,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 25,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            1,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 18,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                12,
+                28,
+                29,
+                34,
+                48,
+                57,
+                63,
+                64,
+                65,
+                73,
+                76,
+                81,
+                97,
+                110,
+                113,
+                117,
+                121,
+                123
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                1053
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "digit_interval": [
+                1053,
+                1422
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 474,
+              "digit_interval": [
+                1422,
+                1776
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 592,
+              "digit_interval": [
+                1776,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 25,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                1,
+                14,
+                15,
+                34,
+                45,
+                48,
+                54,
+                56,
+                62,
+                65,
+                72,
+                74,
+                75,
+                78,
+                83,
+                89,
+                96,
+                103,
+                107,
+                112,
+                115,
+                116,
+                119,
+                121,
+                124
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 170,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            1,
+            4,
+            5,
+            6,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1359
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 453,
+              "digit_interval": [
+                1359,
+                1728
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 576,
+              "digit_interval": [
+                1728,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 203,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            6,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                2031
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 677,
+              "digit_interval": [
+                2031,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_4",
+      "seed": 45104,
+      "width_results": [
+        {
+          "B": 115,
+          "order_min_bound": 51,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            5
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 51,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                3,
+                6,
+                10,
+                11,
+                14,
+                15,
+                17,
+                18,
+                20,
+                21,
+                23,
+                24,
+                25,
+                29,
+                30,
+                31,
+                33,
+                34,
+                42,
+                45,
+                47,
+                50,
+                51,
+                54,
+                55,
+                61,
+                63,
+                65,
+                66,
+                67,
+                68,
+                71,
+                72,
+                73,
+                76,
+                77,
+                82,
+                84,
+                88,
+                91,
+                92,
+                93,
+                97,
+                102,
+                106,
+                108,
+                113,
+                115,
+                116,
+                117,
+                119
+              ]
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 22,
+              "min_axis": 4,
+              "min_axis_support_symbols": [
+                0,
+                8,
+                14,
+                15,
+                23,
+                24,
+                25,
+                27,
+                33,
+                34,
+                35,
+                38,
+                40,
+                42,
+                52,
+                74,
+                80,
+                82,
+                94,
+                96,
+                103,
+                116
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 26,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                8,
+                9,
+                13,
+                18,
+                20,
+                21,
+                34,
+                37,
+                43,
+                48,
+                49,
+                53,
+                60,
+                61,
+                62,
+                63,
+                65,
+                79,
+                80,
+                89,
+                103,
+                105,
+                108,
+                115,
+                116,
+                117
+              ]
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1662
+              ],
+              "min_support": 42,
+              "min_axis": 5,
+              "min_axis_support_symbols": [
+                1,
+                2,
+                3,
+                11,
+                12,
+                16,
+                21,
+                23,
+                24,
+                28,
+                29,
+                41,
+                43,
+                48,
+                51,
+                54,
+                58,
+                59,
+                62,
+                65,
+                68,
+                74,
+                75,
+                81,
+                82,
+                83,
+                84,
+                86,
+                87,
+                88,
+                90,
+                93,
+                97,
+                101,
+                105,
+                109,
+                110,
+                111,
+                112,
+                116,
+                119,
+                120
+              ]
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 554,
+              "digit_interval": [
+                1662,
+                2016
+              ],
+              "min_support": 46,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                6,
+                7,
+                10,
+                13,
+                15,
+                16,
+                17,
+                18,
+                19,
+                26,
+                28,
+                29,
+                32,
+                36,
+                39,
+                42,
+                45,
+                51,
+                52,
+                58,
+                60,
+                61,
+                64,
+                68,
+                70,
+                71,
+                73,
+                76,
+                79,
+                81,
+                82,
+                84,
+                85,
+                87,
+                96,
+                97,
+                99,
+                103,
+                105,
+                109,
+                110,
+                114,
+                115,
+                118,
+                120,
+                121
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 672,
+              "digit_interval": [
+                2016,
+                2373
+              ],
+              "min_support": 50,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                1,
+                3,
+                8,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                26,
+                27,
+                30,
+                31,
+                33,
+                34,
+                35,
+                40,
+                42,
+                43,
+                44,
+                45,
+                49,
+                50,
+                54,
+                57,
+                58,
+                61,
+                65,
+                67,
+                69,
+                71,
+                72,
+                73,
+                77,
+                79,
+                81,
+                82,
+                84,
+                90,
+                91,
+                92,
+                93,
+                94,
+                96,
+                98,
+                100,
+                107,
+                118,
+                121
+              ]
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 791,
+              "digit_interval": [
+                2373,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 25,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            1,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 18,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                4,
+                6,
+                9,
+                14,
+                20,
+                21,
+                30,
+                43,
+                46,
+                65,
+                70,
+                78,
+                83,
+                88,
+                91,
+                93,
+                99,
+                112
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                1053
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "digit_interval": [
+                1053,
+                1422
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 474,
+              "digit_interval": [
+                1422,
+                1776
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 592,
+              "digit_interval": [
+                1776,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 25,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                3,
+                4,
+                16,
+                22,
+                23,
+                27,
+                29,
+                31,
+                40,
+                45,
+                52,
+                54,
+                61,
+                63,
+                64,
+                68,
+                71,
+                72,
+                76,
+                81,
+                90,
+                94,
+                97,
+                117,
+                123
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 170,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            1,
+            4,
+            5,
+            6,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1359
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 453,
+              "digit_interval": [
+                1359,
+                1728
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 576,
+              "digit_interval": [
+                1728,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 203,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            6,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                2031
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 677,
+              "digit_interval": [
+                2031,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "null_5",
+      "seed": 45105,
+      "width_results": [
+        {
+          "B": 115,
+          "order_min_bound": 50,
+          "exceeds_cap_30": true,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            4
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 50,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                2,
+                5,
+                12,
+                14,
+                17,
+                18,
+                23,
+                27,
+                31,
+                32,
+                33,
+                36,
+                40,
+                41,
+                43,
+                44,
+                48,
+                51,
+                54,
+                55,
+                57,
+                62,
+                63,
+                65,
+                66,
+                69,
+                71,
+                73,
+                79,
+                81,
+                82,
+                83,
+                84,
+                86,
+                88,
+                90,
+                91,
+                99,
+                100,
+                101,
+                103,
+                104,
+                105,
+                106,
+                110,
+                113,
+                118,
+                120,
+                123,
+                124
+              ]
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 22,
+              "min_axis": 1,
+              "min_axis_support_symbols": [
+                5,
+                12,
+                15,
+                16,
+                29,
+                36,
+                37,
+                42,
+                43,
+                61,
+                64,
+                69,
+                76,
+                77,
+                90,
+                93,
+                98,
+                110,
+                121,
+                122,
+                123,
+                124
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 24,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                1,
+                3,
+                7,
+                10,
+                24,
+                26,
+                27,
+                36,
+                45,
+                48,
+                52,
+                57,
+                66,
+                71,
+                72,
+                78,
+                82,
+                89,
+                91,
+                98,
+                99,
+                107,
+                117,
+                124
+              ]
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 9,
+              "min_axis": 5,
+              "min_axis_support_symbols": [
+                22,
+                57,
+                58,
+                59,
+                77,
+                89,
+                91,
+                114,
+                116
+              ]
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                1977
+              ],
+              "min_support": 19,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                5,
+                6,
+                13,
+                14,
+                19,
+                20,
+                22,
+                30,
+                35,
+                40,
+                57,
+                66,
+                67,
+                83,
+                95,
+                100,
+                101,
+                119,
+                121
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 659,
+              "digit_interval": [
+                1977,
+                2334
+              ],
+              "min_support": 28,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                1,
+                6,
+                7,
+                10,
+                15,
+                20,
+                24,
+                26,
+                41,
+                42,
+                61,
+                63,
+                65,
+                68,
+                74,
+                76,
+                78,
+                79,
+                80,
+                82,
+                83,
+                85,
+                92,
+                113,
+                120,
+                121,
+                122,
+                123
+              ]
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 778,
+              "digit_interval": [
+                2334,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 136,
+          "order_min_bound": 26,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            1,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 17,
+              "min_axis": 2,
+              "min_axis_support_symbols": [
+                8,
+                11,
+                21,
+                27,
+                28,
+                36,
+                39,
+                54,
+                58,
+                83,
+                90,
+                98,
+                99,
+                107,
+                113,
+                115,
+                116
+              ]
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                1053
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 351,
+              "digit_interval": [
+                1053,
+                1422
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 474,
+              "digit_interval": [
+                1422,
+                1776
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 592,
+              "digit_interval": [
+                1776,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 26,
+              "min_axis": 0,
+              "min_axis_support_symbols": [
+                12,
+                16,
+                19,
+                20,
+                21,
+                29,
+                30,
+                46,
+                51,
+                56,
+                57,
+                60,
+                61,
+                63,
+                70,
+                72,
+                79,
+                82,
+                89,
+                94,
+                96,
+                99,
+                106,
+                108,
+                112,
+                123
+              ]
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 170,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            2,
+            1,
+            4,
+            5,
+            6,
+            3,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                645
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 215,
+              "digit_interval": [
+                645,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1359
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 453,
+              "digit_interval": [
+                1359,
+                1728
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 576,
+              "digit_interval": [
+                1728,
+                2082
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 694,
+              "digit_interval": [
+                2082,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        },
+        {
+          "B": 203,
+          "order_min_bound": 0,
+          "exceeds_cap_30": false,
+          "minimizing_order_zero_based": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            6,
+            7
+          ],
+          "minimizing_order_witness": [
+            {
+              "body_index": 0,
+              "prefix_tokens": 0,
+              "digit_interval": [
+                0,
+                294
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 1,
+              "prefix_tokens": 98,
+              "digit_interval": [
+                294,
+                600
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 2,
+              "prefix_tokens": 200,
+              "digit_interval": [
+                600,
+                951
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 3,
+              "prefix_tokens": 317,
+              "digit_interval": [
+                951,
+                1254
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 5,
+              "prefix_tokens": 418,
+              "digit_interval": [
+                1254,
+                1623
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 4,
+              "prefix_tokens": 541,
+              "digit_interval": [
+                1623,
+                2031
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 6,
+              "prefix_tokens": 677,
+              "digit_interval": [
+                2031,
+                2385
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            },
+            {
+              "body_index": 7,
+              "prefix_tokens": 795,
+              "digit_interval": [
+                2385,
+                2742
+              ],
+              "min_support": 0,
+              "min_axis": 0,
+              "min_axis_support_symbols": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Positive bounds must be <=30; null bound>30 rejects only that frozen iid synthetic case. A bound<=30 is inconclusive. No actual-data claim is made."
+}

@@ -1,4 +1,4 @@
-﻿'use strict';
+'use strict';
 
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -172,6 +172,43 @@ test('guided steps retain ancestors and immediate choices without pulling in oth
     ['eye-messages', 'stationary', 'single-character', 'kalevala-single']);
 });
 
+test('child groups preserve direct parent choices and subtree counts keep statuses separate', () => {
+  const model = makeModel();
+  const groupLabels = {
+    routes: 'Decision properties',
+    requirements: 'Properties and validation gates',
+    methods: 'Methods and hypotheses',
+    tests: 'Bounded tests',
+    other: 'Other branches'
+  };
+  for (const parent of data.nodes) {
+    const groups = model.childGroups(parent.id);
+    const groupedChildren = groups.flatMap(group => group.nodes);
+    assert.deepEqual(groupedChildren.map(node => node.id).sort(),
+      model.children.get(parent.id).map(node => node.id).sort(), `${parent.id} keeps all direct children`);
+    for (const group of groups) {
+      assert.equal(group.label, groupLabels[group.key]);
+      assert.ok(group.nodes.every(node => node.parent === parent.id), `${parent.id} grouping does not change parent links`);
+    }
+  }
+  assert.deepEqual(model.childGroups('eye-messages').map(group => group.key), ['routes']);
+  assert.deepEqual(model.childGroups('stationary').map(group => group.key), ['methods', 'tests']);
+  assert.deepEqual(model.childGroups('representation').map(group => group.key), ['requirements', 'methods']);
+
+  const selectedId = 'stationary';
+  const descendants = data.nodes.filter(node => model.ancestors(node.id).some(parent => parent.id === selectedId));
+  const summary = model.subtreeSummary(selectedId);
+  assert.equal(summary.count, descendants.length);
+  for (const status of Object.keys(data.statuses)) {
+    assert.equal(summary.statuses[status], descendants.filter(node => node.status === status).length);
+  }
+  assert.equal(Object.values(summary.statuses).reduce((sum, count) => sum + count, 0), summary.count);
+  assert.deepEqual(summary.shortlist.map(node => node.id).sort(),
+    descendants.filter(node => node.focus === true).map(node => node.id).sort());
+  assert.ok(summary.shortlist.every(node => node.focus === true));
+  assert.ok(!summary.shortlist.some(node => node.id === selectedId), 'the selected node is not counted as its own descendant');
+});
+
 function findHtmlIds(html) {
   return [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 }
@@ -240,7 +277,7 @@ class FakeElement {
   focus() { this.ownerDocument.activeElement = this; }
   querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
   querySelectorAll(selector) {
-    const attr = selector.match(/^\[data-(node|toggle|child|route|related|revisit)="([^"]+)"\]$/);
+    const attr = selector.match(/^\[data-(node|toggle|child|route|related|revisit|group|shortlist)="([^"]+)"\]$/);
     const id = selector.match(/^#([a-zA-Z][a-zA-Z0-9_-]*)$/);
     const found = [];
     const visit = node => {
@@ -293,6 +330,34 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('family-count').textContent, '7');
   assert.ok(document.getElementById('latest-progress').textContent.includes(data.history[0].summary));
   const tree = document.getElementById('tree');
+  const childOptions = document.getElementById('child-options');
+  const rootSummary = makeModel().subtreeSummary('eye-messages');
+  assert.equal(document.getElementById('subtree-progress').hidden, false);
+  assert.equal(document.getElementById('subtree-entry-count').textContent,
+    rootSummary.count + ' descendant ledger entries');
+  assert.ok(pageTemplate.includes('do not determine its status'));
+  assert.ok(pageTemplate.includes('show a percentage solved'));
+  const rootStatuses = document.getElementById('subtree-status-counts');
+  const rootNonzeroStatuses = Object.entries(rootSummary.statuses).filter(([, count]) => count > 0);
+  assert.equal(rootStatuses.children.length, rootNonzeroStatuses.length * 2);
+  rootNonzeroStatuses.forEach(([status, count], index) => {
+    assert.equal(rootStatuses.children[index * 2].textContent, data.statuses[status].label);
+    assert.equal(rootStatuses.children[index * 2 + 1].textContent, String(count));
+  });
+  assert.ok(childOptions.querySelector('[data-group="routes"]'));
+  assert.ok(childOptions.textContent.includes('Decision properties (' + data.nodes.filter(node => node.kind === 'route').length + ')'));
+  const focusDescendants = data.nodes.filter(node => makeModel().ancestors(node.id).some(parent => parent.id === 'eye-messages') && node.focus === true);
+  const shortlistPanel = document.getElementById('subtree-shortlist-panel');
+  assert.equal(shortlistPanel.hidden, focusDescendants.length === 0);
+  assert.ok(pageTemplate.includes('These are proposed checks, not running jobs.'));
+  const shortlistList = document.getElementById('subtree-shortlist');
+  assert.equal(shortlistList.children.length, focusDescendants.length);
+  const shortlistLinks = focusDescendants.map(node => shortlistList.querySelector('[data-shortlist="' + node.id + '"]'));
+  assert.ok(shortlistLinks.every(Boolean));
+  shortlistLinks[0].dispatch('click');
+  assert.equal(document.getElementById('detail-title').textContent,
+    data.nodes.find(node => node.id === shortlistLinks[0].dataset.shortlist).title);
+  tree.querySelector('[data-node="eye-messages"]').dispatch('click');
   const starts = document.getElementById('route-start-options');
   assert.equal(starts.children.length, 7);
   assert.ok(starts.querySelector('[data-route="stationary"]').textContent.includes(
@@ -336,6 +401,16 @@ test('actual page script renders, selects details, filters, and pins through DOM
   assert.equal(document.getElementById('detail-action').textContent, data.statuses.open.action);
   assert.ok(document.getElementById('child-options').textContent.includes(data.nodes.find(node => node.id === 'single-character').rule));
   assert.ok(document.getElementById('child-options').textContent.includes('Follow when: A fixed one-character mapping survives a whole-body consistency check.'));
+  assert.ok(childOptions.querySelector('[data-group="methods"]'));
+  assert.ok(childOptions.querySelector('[data-group="tests"]'));
+  assert.ok(childOptions.textContent.includes('Methods and hypotheses'));
+  assert.ok(childOptions.textContent.includes('Bounded tests'));
+  assert.ok(childOptions.querySelector('[data-child="single-character"]'), 'grouping preserves child navigation');
+  const stationarySummary = makeModel().subtreeSummary('stationary');
+  assert.equal(document.getElementById('subtree-entry-count').textContent,
+    stationarySummary.count + ' descendant ledger entries');
+  assert.equal(document.getElementById('subtree-status-counts').children.length,
+    Object.values(stationarySummary.statuses).filter(count => count > 0).length * 2);
 
   const search = document.getElementById('search');
   search.value = 'full-book Finnish plant';
