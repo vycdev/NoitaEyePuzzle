@@ -1,0 +1,37 @@
+{
+  "status": "MARKER_RULE_COMPATIBLE_ONLY",
+  "source_sha256": "b2e266c4e7761352d867ef63a4c52089567fba59d4a8639910fc903a58ba6aa3",
+  "input_path": "data/derived/messages.json",
+  "access_scope": "Parsed all-nine derived JSON container; selected only nine values[0] and first eight values[1]. Ninth body not indexed, displayed, hashed or analyzed. This is not a fresh message9 holdout.",
+  "projection": {
+    "markers": {
+      "east1": 50,
+      "west1": 80,
+      "east2": 36,
+      "west2": 76,
+      "east3": 63,
+      "west3": 34,
+      "east4": 27,
+      "west4": 77,
+      "east5": 33
+    },
+    "first_body_labels_first_eight": {
+      "east1": 66,
+      "west1": 66,
+      "east2": 66,
+      "west2": 66,
+      "east3": 66,
+      "west3": 66,
+      "east4": 66,
+      "west4": 66
+    }
+  },
+  "projection_sha256": "c0145a8d1fd4683ea174d8c2a1f75b14f36e0a7478dbd6c3f523763c8a62970a",
+  "controls": {
+    "disjoint_pass": true,
+    "cross_record_collision_rejected": true
+  },
+  "cross_record_collisions": [],
+  "universal_rule": "Any common initial deck, distinct alphabet and marker slot sets, and the literal marker/no-state-update policy imply disjoint marker and first-core-label sets. One collision rejects every key in that framing family.",
+  "limits": "Only a necessary framing condition. Compatible output is not validation of this core, trailer rule, plaintext or key. Different marker handling is outside this family. Previously known all-nine aggregate facts informed the construction."
+}

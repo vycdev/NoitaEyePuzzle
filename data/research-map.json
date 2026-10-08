@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Built and independently replayed a complete reversible synthetic cipher, then rejected it against real content constraints. Nine authored texts pass broad pattern checks with deliberately engineered checksums. Applying the existing orbit theorem to first-eight cores with exactly two trailer labels removed rejects every key in the frozen common-shuffle/27-rank moving-hold family: minimum 35 ranks needed. An independent 407-witness audit confirms. The marker sanity check adds no evidence. No ninth body analysis or actual key recovery; no retuning after rejection. Existing nodes updated."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "A primary-source proof audit finds an explicit counterexample to a broad non-associative loop-cipher claim and supplies a corrected action-based theorem. Two independent proof reviews and complete eight-state permutation closure agree. The narrower multiplication-closed-subset conclusion remains valid. This changes how that source may be used, not the Eye solve status; hidden-state GAK stays open and no recovery or raw-input run occurred."
     },
     {
@@ -653,9 +657,9 @@
       "kind": "route",
       "status": "open",
       "rule": "Specify what changes state, operation order, allowed plaintext ranks, and whether/how each body resets.",
-      "observed": "Some deck variants contradict return constraints; other relaxations survive without a key. Cumulative-cube language searches found no verified plaintext. A growing-dictionary branch now separates index availability from canonical greedy encoding; narrow tests below reject particular reset and always-growing models. A source-level loop-cipher audit now gives an explicit counterexample to the published broad non-associativity premise: selected plaintext maps can remain translations even when unused table rows break associativity. The narrower multiplication-closed-subset conclusion is repairable. Complete closure verifies the eight-state example; no Eye input or recovery ran.",
+      "observed": "Some deck variants contradict return constraints; other relaxations survive without a key. Cumulative-cube language searches found no verified plaintext. A growing-dictionary branch now separates index availability from canonical greedy encoding; narrow tests below reject particular reset and always-growing models. A source-level loop-cipher audit now gives an explicit counterexample to the published broad non-associativity premise: selected plaintext maps can remain translations even when unused table rows break associativity. The narrower multiplication-closed-subset conclusion is repairable. Complete closure verifies the eight-state example; no Eye input or recovery ran. A concrete synthetic encoder/decoder now combines a fixed-hold swap/shuffle core with marker/trailer framing; nine known texts roundtrip and reproduce the five broad summaries. Checksum agreement is imposed, not evidence of the Eye mechanism; the frozen construction was then rejected by core return distances for every key. See the hold-swap branch.",
       "limits": "Equal ciphertext patterns do not establish equal plaintext actions. A shared output map does not force equal states at corresponding positions. The repaired action theorem assumes a finite fully observed state, fixed invertible plaintext maps and equality patterns independent of the initial state for every finite plaintext-symbol word. With transitivity and 83 states its action is cyclic. Hidden-state ciphertext projections and unproved Eye plaintext/isomorphism premises are outside this conclusion.",
-      "next": "Judge a proposed encoder by the permutations actually selected by plaintext, rather than associativity of unused table rows. For a fully observed-state model, check the universal isomorphism and transitivity premises before applying the cyclic-action consequence. For hidden-state models, require a distinct generator or family-level discriminant; do not restart stopped solver tuning.",
+      "next": "The concrete two-trailer moving-hold construction is rejected. Require a substantively different mechanism or family-level discriminant for further work; do not tune around the failed frozen candidate or restart stopped recovery searches.",
       "evidence": [
         {
           "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
@@ -1054,13 +1058,45 @@
       "kind": "property",
       "status": "open",
       "rule": "Specify whether the hold moves, the base permutation cycles, the allowed plaintext support and resets.",
-      "observed": "See the conditional tests and surviving relaxations below.",
-      "limits": "A contradiction under an extra equality or alphabet premise does not reject the unrestricted family.",
-      "next": "Inspect each premise before selecting a new test; avoid reopening the same closed parameter menu.",
+      "observed": "Built and independently replayed a concrete 83-card swap/shuffle encoder with markers and two-label checksum trailers: nine authored texts roundtrip and meet the five broad summaries. Its checksum agreement was imposed. Applying the existing orbit theorem to first-eight Eye cores after exactly two trailer labels are removed rejects every moving-hold key with at most 27 common ranks; surviving moving cycles need at least 35. Thus the frozen construction is rejected as an Eye mechanism, despite its synthetic success.",
+      "limits": "Rejection assumes one common coordinate permutation, forbidden hold, common rank set, and the exact marker/core/two-trailer framing. Arbitrary initial decks are allowed. Fixed holds, different within-body operations and larger codebooks remain outside this specific construction result. The earlier marker sanity check adds no independent evidence. No actual-key recovery or ninth-body analysis ran.",
+      "next": "Retain the rejected construction and its reproducible decoder as evidence that matching broad summaries is insufficient. Do not tune this seed, alphabet or trailer count after failure. Any new proposal must give a substantively different mechanism or family discriminant, and recovery still requires the fresh 3/4 exact-key gate.",
       "evidence": [
         {
           "path": "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
           "label": "SCIENTIFIC RESEARCH DIRECTION"
+        },
+        {
+          "path": "scripts/joint_deck_cipher.py",
+          "label": "Complete synthetic encoder and decoder"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/PROTOCOL.json",
+          "label": "Frozen mechanism, sample texts, budget, criteria and limits"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/RESULT.json",
+          "label": "Nine exact roundtrips and joint-pattern synthetic witness"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/INDEPENDENT_REPLAY.json",
+          "label": "Independent key, ciphertext, checksum and plaintext regeneration"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/MARKER_RESULT.json",
+          "label": "Marker sanity check on 17 projected values; no independent evidence"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/REVIEW.json",
+          "label": "Mechanics review and next content constraint"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/ORBIT_RESULT.json",
+          "label": "All keys in the frozen moving-hold, 27-rank, two-trailer family rejected"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/ORBIT_REVIEW.json",
+          "label": "Independent407-witness audit confirms minimum35 ranks"
         }
       ],
       "description": "Swap a selected card with a held position",
@@ -1203,13 +1239,25 @@
       "kind": "test",
       "status": "excluded",
       "rule": "Emit at plaintext position p, swap p with distinguished hold h, then apply common base permutation B; h is forbidden as plaintext; use repeat gaps before the hold orbit returns. The tested common plaintext-coordinate support is at most 34.",
-      "observed": "Observed return gaps force moving-hold cycle lengths 37, 69, or 74 and at least 35, 66, or 70 common plaintext coordinates respectively; moving holds with <=34 coordinates are excluded.",
+      "observed": "Observed return gaps force moving-hold cycle lengths 37, 69, or 74 and at least 35, 66, or 70 common plaintext coordinates respectively; moving holds with <=34 coordinates are excluded. A later concrete two-trailer construction was checked using only the first eight marker-omitted arrays with exactly two labels removed from each end-of-record. Admissible moving cycle lengths are 37,59,63,69,74 with lower bounds 35,56,59,64,68 ranks; thus its 27-rank version is also rejected. All 83 planted true-cycle controls pass, and an independent 407-witness audit agrees.",
       "limits": "Fixed hold remains open; a common code set of >=35 coordinates, message-specific B/h, extra swaps, internal resets and other traversals are not excluded.",
       "next": "If a common alphabet bound <=34 is independently justified, retain this as a decisive scoped exclusion; otherwise test fixed-hold and arbitrary-base branches separately.",
       "evidence": [
         {
           "path": "notes/DECK_ORBIT.md",
           "label": "DECK ORBIT"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/ORBIT_PROTOCOL.json",
+          "label": "Frozen test for exact two-trailer framing"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/ORBIT_RESULT.json",
+          "label": "Cropped first-eight witnesses and all-cycle bound"
+        },
+        {
+          "path": "results/joint_deck_construction_v1/ORBIT_REVIEW.json",
+          "label": "Independent whole-family rejection review"
         }
       ],
       "description": "Moving hold and one base-permutation orbit",

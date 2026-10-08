@@ -1,0 +1,57 @@
+{
+  "status": "INDEPENDENT_ORBIT_REJECTION_CONFIRMED",
+  "reviewer": "fullbody_placement_audit",
+  "method": "Separate scalar previous-occurrence tracker on the exact first-eight body_rows, removing last2. No producer imports or execution; all407 consecutive-return witnesses checked for no intervening equal label.",
+  "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "result_sha256": "c91292c6bec0844354b36f8dcadf3171423d8236d9bd680efea55f6513cdaf60",
+  "source_protocol_result_receipt_bindings": "All match frozen pins",
+  "core_lengths": [
+    96,
+    100,
+    115,
+    99,
+    134,
+    121,
+    116,
+    117
+  ],
+  "distinct_consecutive_return_distances": 88,
+  "all_witnesses_checked": 407,
+  "archived_first_witnesses_checked": 77,
+  "no_period_candidates": [
+    [
+      1,
+      0
+    ],
+    [
+      37,
+      35
+    ],
+    [
+      59,
+      56
+    ],
+    [
+      63,
+      59
+    ],
+    [
+      69,
+      64
+    ],
+    [
+      74,
+      68
+    ]
+  ],
+  "interpretation": "Candidate pairs are [cycle length,minimum common ranks]. Frozen F82=41 excludes L1; every moving candidate needs at least35 ranks, exceeding27. Thus no key/plaintext in the frozen framing family can fit even the first eight bodies.",
+  "controls_scope": "83 planted cycle controls passed producer checks; independent result arithmetic does not import those shared helpers.",
+  "marker_scope_correction": "A marker state update before the core only changes its arbitrary initial deck and does not evade this theorem.",
+  "independent_algorithm": [
+    "For each of eight arrays, core=body[:-2]; track last index by label.",
+    "For each repetition at index i with prior index p, assert label absent from core[p+1:i]; collect gap i-p.",
+    "For each L1..83, reject if L occurs as a gap; otherwise common rank demand is the number of distinct gaps smaller than L.",
+    "Require L>=2 and demand<=27 for the prototype; no candidate survives."
+  ],
+  "limits": "Existing theorem applied to new framing; no novelty claim, no key recovery and no ninth input. Alternative core operations or rank/framing assumptions are not covered."
+}

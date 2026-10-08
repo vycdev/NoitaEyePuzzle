@@ -1,7 +1,8 @@
 # Noita Eye Messages
 
-**Unsolved; updated October 8, 2026.** No recovered plaintext, complete encoder,
-or validated decoder. No community-first discovery is established.
+**Unsolved; updated October 8, 2026.** No recovered Eye plaintext, key or validated
+Eye decoder. A reversible synthetic construction was built and rejected as an
+Eye mechanism. No community-first discovery is established.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the
@@ -33,7 +34,21 @@ The arithmetic leads were already public and are reproduced here. See the
 message 9's published sum is not a fresh holdout. Any new test must distinguish
 previously examined facts from a genuinely unexamined prediction.
 
-## Stopped work and the latest useful result
+## Built, tested and rejected
+
+A [working encoder and decoder](scripts/joint_deck_cipher.py) combines an 83-card
+swap/shuffle cipher with record markers and two-label checksum trailers. Its one
+frozen batch roundtrips **9/9 authored texts**, preserves shared headers, has no
+adjacent repeats, uses all 83 labels with approximately flat frequencies, and
+reproduces both kinds of mod-101 closure. Independent replay agrees exactly.
+**The checksum agreement is deliberately engineered, not evidence of the Eye
+mechanism.** More decisively, real return distances reject every key in this
+construction's common-shuffle, 27-rank, two-trailer family: any surviving moving
+hold would need **at least 35 ranks**. No key recovery ran.
+[Construction and limits](results/joint_deck_construction_v1/PROTOCOL.json) /
+[whole-family rejection](results/joint_deck_construction_v1/ORBIT_RESULT.json).
+
+## Stopped work
 
 The legal-seed solver recovered **0/4 planted keys exactly**, with every selected
 key off by one label. Independent score replay shows its objective prefers the

@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_NECESSARY_MARKER_FAMILY_CHECK",
+  "frozen_utc": "2026-10-08T11:54:03.436228+00:00",
+  "source": "scripts/check_joint_marker_prediction.py",
+  "source_sha256": "b2e266c4e7761352d867ef63a4c52089567fba59d4a8639910fc903a58ba6aa3",
+  "parent_protocol_sha256": "6f17139cb6055456016439b4f9cb27d6ec5a3342d3744ce3ca92029e66059083",
+  "prediction": "All nine leading markers are disjoint from first-body labels of first eight messages, because common initial deck marker slots and plaintext ranks are disjoint and markers do not update body state.",
+  "quantifiers": "Every deck, every fixed body permutation, every plaintext in the specified alphabet, every allowed trailer; no parameter search.",
+  "prior_information": "Known all-nine sums, trie closure, lengths, distinct markers and shared headers informed the prototype. This is not a pristine holdout or community-first claim. No marker/first-output collision comparison was performed in this construction exercise before this freeze.",
+  "input_projection": {
+    "path": "data/derived/messages.json",
+    "fields": [
+      "messages.<nine canonical names>.values[0]",
+      "messages.<first eight canonical names>.values[1]"
+    ],
+    "parser_disclosure": "The complete JSON container is loaded into the process. No other fields or ninth body indices are used, emitted, hashed or analyzed. No raw files or private answer files are opened."
+  },
+  "controls": "Synthetic disjoint sets must pass; synthetic cross-record collision must reject.",
+  "success_failure_rule": "Any collision rejects this exact marker family for every key. No collision means necessary rule compatible only; neither outcome recovers plaintext or validates the cipher.",
+  "budget": "One 17-integer projection and pairwise comparison; no recovery or reserved ninth body prediction.",
+  "command": "python scripts/check_joint_marker_prediction.py --output results/joint_deck_construction_v1/MARKER_RESULT.json"
+}

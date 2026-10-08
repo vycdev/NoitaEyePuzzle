@@ -1,0 +1,20 @@
+{
+  "status": "INDEPENDENT_MECHANICS_AND_SCOPE_REVIEW_PASS",
+  "reviewers": [
+    "grammar_new_rule_design",
+    "fullbody_placement_audit"
+  ],
+  "source_sha256": "71c65685f69c5354059f5466655d522f94086e32992b6e92785a9f1592df1f1c",
+  "pre_execution": "Grammar reviewer found no mechanical encoder/decoder or checksum defect. Fullbody reviewer confirmed card parking; root clarified externally bounded panels require no cross-panel no-repeat. Both required engineered-checksum caveat.",
+  "post_execution": "Grammar reviewer independently regenerated key, decoded/re-encoded all nine texts, rebuilt trie by prefix tuple union, regenerated all legal trailer pools and first accepted batch. Standalone replay is committed.",
+  "marker_review": "Fullbody reviewer confirmed exact projection and disjoint-slot theorem; observed markers exclude66. Compatibility only; no recovery, validation or pristine holdout claim.",
+  "additional_model_prediction_not_tested_on_eye_data": {
+    "rule": "Let j=B^-1(41). For any core position t>=2, ciphertext[t]==ciphertext[t-2] iff plaintext_rank[t]==j. If j is outside ranks0..26, no lag-two repeats occur.",
+    "proof": "After emission the card is at41. The next selectable swap cannot touch41, so the fixed shuffle moves it to j. Unique deck labels give the equivalence.",
+    "review": "Independently confirmed by fullbody_placement_audit.",
+    "limit": "Without plaintext labels, this does not directly reject the ciphertext-only family. No known-plaintext branch was tested; do not count it as empirical evidence."
+  },
+  "claim_limit": "A working synthetic construction meeting the five broad summaries, not a recovered Eye encoder or evidence that final Eye labels are trailers. No new community-first claim.",
+  "marker_evidence_correction": "The compatibility check adds no evidence once common first-body label66 and within-record no-adjacent-repeat are known for all panels: these already imply every marker differs from66. The recorded projection did not examine ninth body index1, and historical shared-prefix knowledge already connects it to the other starts. Preserve the frozen comparison as an implementation sanity check, not a new independent prediction.",
+  "final_candidate_status": "REJECTED_BY_REAL_CORE_RETURN_DISTANCES; see ORBIT_PROTOCOL/RESULT/REVIEW. Synthetic construction success is retained as reproducible history, not Eye compatibility."
+}

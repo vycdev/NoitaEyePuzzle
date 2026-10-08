@@ -11,6 +11,99 @@ calibration without a viable decoder. Those activities are stopped. New tasks
 must supply a concrete generative explanation of the joint constraints or a
 family-level discriminant, under the [current agent rules](AGENTS.md).
 
+A concrete reversible encoder/decoder was built, then rejected as an Eye
+mechanism by its content constraints. **It demonstrates a joint-pattern
+possibility on authored texts; no key in its 27-rank, common-shuffle,
+two-trailer family fits even the first eight Eye bodies.** The mod-101 layer is deliberately
+engineered from already-known observations and supplies no independent evidence
+about the actual mechanism. The deck core is a fixed-hold swap followed by a
+fixed permutation, within the previously studied stateful families; no novelty
+claim is made for that core.
+
+The [implementation](scripts/joint_deck_cipher.py) resets one keyed 83-card deck
+for each separately bounded record. Lowercase letters and space select ranks
+0..26. Emit `D[r]`, swap positions `r` and 82, then set
+`Dnew[i] = Dswapped[B[i]]`, with `B[41] = 82`. The emitted card therefore parks
+at rank 41, outside the plaintext alphabet, so the next output cannot repeat it.
+Decryption locates each emitted card's unique selectable rank before applying
+the same update. Record `i` has marker `D0[30+i]`, which does not update body
+state, and exactly two literal check labels at the end. Panel boundaries and
+order are supplied externally; markers need not be unique elsewhere in a body.
+
+Legal trailer pairs force the full sums of records 0,4,8 to be zero modulo 101
+and the other six to be nonzero, while preventing repeats at the core/trailer
+boundary and within the pair. The encoder then selects deterministic trailer
+batches until the marker-omitted prefix-trie edge sum also closes modulo 101.
+This is a batch checksum operation, not a checksum potential on the deck state;
+it does not meet the premise of the obstruction below. The frozen cap was
+10,000 batches, with no key/text retuning permitted after execution.
+
+The single frozen key and nine visible authored texts passed: exact 9/9
+roundtrips, all 83 symbols, no within-record adjacent repeats, and all three
+declared shared headers. The first accepted trailer batch was number 157
+(zero-based trial 156). The synthetic trie has **769 edges**, sum 32522=322*101;
+the actual corpus has 918 edges, which this construction does not reproduce.
+Full synthetic residues are `0,21,97,99,0,67,97,33,0`. Across 1,056 labels the
+index of coincidence is 0.012148; the most frequent label occurs 20 times
+(1.572 times the uniform mean). The unframed encrypted cores alone use all 83
+labels with IoC 0.012125. Flatness passed a predeclared broad descriptive gate,
+not a likelihood test. The source, settings and criteria were frozen before
+execution; an independent implementation regenerated the key, all ciphertexts,
+the first accepted trailer batch, trie, histograms and plaintexts exactly
+([protocol](results/joint_deck_construction_v1/PROTOCOL.json),
+[output](results/joint_deck_construction_v1/RESULT.json),
+[independent replay](results/joint_deck_construction_v1/INDEPENDENT_REPLAY.json)).
+
+One prospective necessary rule was frozen before an exact real-data projection:
+with the declared common reset and disjoint marker/plaintext slots, no marker
+can equal any first body label. The nine leading markers are
+`50,80,36,76,63,34,27,77,33`; all first-eight body starts are 66, so no collision
+occurs. This leaves the rule compatible; it neither validates the core/trailers
+nor recovers a key. In fact, common body starts and the already-known prohibition
+on adjacent repeats imply marker disjointness, so this comparison adds no
+independent evidence. It is a sanity check, not a further lead. The extractor parsed the all-nine derived JSON
+container but indexed only those 17 values. It did not index, display, hash or
+analyze ninth-body values. The earlier all-nine aggregate knowledge remains
+explicit; this is not a fresh message 9 holdout
+([frozen rule and access scope](results/joint_deck_construction_v1/MARKER_PROTOCOL.json),
+[result](results/joint_deck_construction_v1/MARKER_RESULT.json)).
+
+The decisive test uses the existing [moving-hold orbit bound](notes/DECK_ORBIT.md)
+on the new framing. Let `F = B^-1` move old deck coordinates to new ones. The
+prototype has `F(82)=41`, so the hold's cycle length `L` is at least two. Between
+consecutive appearances of a card, a return at distance `d<L` forces plaintext
+coordinate `F^d(82)`; distinct such distances require distinct selectable ranks.
+A return at distance `L` is impossible because it would select the forbidden
+hold. This theorem covers every key and plaintext, including arbitrary
+independent initial decks, with one common coordinate map and rank alphabet.
+
+The original whole-body bound cannot automatically be applied when final labels
+are reinterpreted as checksums. A separate source/protocol freeze specified the
+already archived first-eight marker-omitted arrays, removing **exactly two final
+labels** before collecting consecutive return distances. The test accepts all
+83 planted true hold cycles, including framing/cropping controls and a separate
+fixed-hold control. On the cropped Eye cores, no moving hold cycle admits 27
+ranks; the lower bound is **35 ranks**. A fixed hold cannot rescue the frozen
+prototype because it contradicts `F(82)=41`. This rejects the entire stated
+construction family, rather than its single example seed. Marker updates before
+a body cannot evade this bound: they only change its allowed initial deck.
+Different within-body operations, rank alphabets or framing remain outside the
+conclusion. This applies an existing theorem; it is not a new mathematical result
+([frozen family test](results/joint_deck_construction_v1/ORBIT_PROTOCOL.json),
+[rejection and witnesses](results/joint_deck_construction_v1/ORBIT_RESULT.json)).
+An independent scalar replay checked all 407 consecutive-return witnesses,
+all 83 cycle bounds and the frozen hashes. The moving cycles not directly
+forbidden by a return are 37,59,63,69,74; they require at least 35,56,59,64,68
+ranks respectively ([independent review](results/joint_deck_construction_v1/ORBIT_REVIEW.json)).
+
+The working synthetic example does not reproduce the exact Eye lengths, all
+repeated substrings, the 918-edge trie size or the `lumikki` match. It does not
+establish that any two final Eye labels are checksums. All synthetic keys/texts
+were visible; there was no planted-key recovery gate and no actual-input key
+recovery run. The candidate is rejected under its frozen assumptions; its seed,
+alphabet, trailer count and thresholds were not tuned after rejection. The
+stopped recovery searches remain stopped.
+
 A subsequent joint-generator review proves that raw mod-101 accumulation cannot
 be a potential on the same complete transitive 83-card permutation state: the
 sum of potential differences over a fixed-action state permutation is zero,

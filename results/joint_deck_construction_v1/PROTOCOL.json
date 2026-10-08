@@ -1,0 +1,50 @@
+{
+  "status": "FROZEN_SYNTHETIC_CONSTRUCTION_PROTOCOL",
+  "frozen_utc": "2026-10-08T11:52:35.387238+00:00",
+  "source": "scripts/joint_deck_cipher.py",
+  "source_sha256": "71c65685f69c5354059f5466655d522f94086e32992b6e92785a9f1592df1f1c",
+  "input_scope": "Only source literals: one fixed key seed, one trailer seed, nine visible authored English texts. No Eye data or external files read by producer.",
+  "task": "Construct and roundtrip a concrete reversible cipher reproducing five broad observed patterns jointly; not recover the Eye cipher or claim statistical support.",
+  "key": "83-card permutation and fixed position permutation from SHA256-sorted ranks, pinned seeds in source; force B[41]=82; lowercase letters and space at ranks0..26.",
+  "core": "Emit D[r], swap r and82, Dnew[i]=Dswapped[B[i]]. Common reset for each record. Previous output parks at41, outside alphabet.",
+  "framing": "Nine externally bounded and ordered nonempty records; marker D0[30+i], encrypted text, exactly two literal check labels. Marker/trailer do not update the body deck. Marker values may occur in body/trailer; positions parse the records.",
+  "checksum": "Enumerate legal trailer pairs forcing full-record residues zero exactly for indices0,4,8. Select deterministic pairs in each of at most10000 batches until marker-stripped prefix-trie edge sum is zero mod101. Failure at cap is not family exclusion.",
+  "success_rule": {
+    "exact_plaintext_roundtrips": 9,
+    "range": "0..82",
+    "adjacency": "No equal neighbors within each panel, including marker/core/trailer boundaries. No cross-panel claim.",
+    "headers": "All three literal source headers preserved within declared groups.",
+    "checksum": "Exactly diagonal full sums zero and marker-stripped trie closes mod101.",
+    "flatness_descriptive_only": {
+      "minimum_coverage": 75,
+      "maximum_ioc": 0.02,
+      "maximum_count_divided_by_uniform_mean": 3
+    }
+  },
+  "budget": {
+    "key_seeds": 1,
+    "authored_text_batches": 1,
+    "trailer_batches": 10000,
+    "actual_recovery_runs": 0
+  },
+  "retuning_rule": "No new seed, text edit, budget increase, or threshold change after the run. Keep failures. Software repairs must retain prior source/protocol and be declared.",
+  "independent_review": "grammar_new_rule_design pre-execution read-only source review found no mechanical defect. Fullbody reviewer checked core and framing; clarified separately bounded panels do not require cross-panel no-repeat.",
+  "falsifiable_family_prediction": "For every common initial deck, any alphabet limited to slots0..26 and markers from disjoint slots30..38 imply no leading marker equals any first core output across records. Marker collision rejects this exact framing family regardless of deck/permutation/text/trailers.",
+  "eye_test_not_yet_executed": {
+    "input_allowlist": [
+      "data/derived/messages.json: messages.<nine canonical names>.values[0]",
+      "data/derived/messages.json: messages.<first eight canonical names>.values[1]"
+    ],
+    "unexamined_prediction": "Pairwise set disjointness between all nine leading markers and first body labels of first eight records; no ninth body value is needed.",
+    "known_prior_information": "All-nine lengths, aggregate sums and trie facts, distinct markers, shared body prefixes and prior broad analyses are already known. This is a prospective rule check in this construction exercise, not a pristine blind holdout or novelty claim.",
+    "access_limit": "A separate exact projection may parse the derived JSON container, but must not index, emit, hash, or analyze ninth body values or any other fields. Do not use corpus.load or raw files. Record this projection access explicitly.",
+    "rejection_rule": "Any cross-record collision rejects the fixed marker-slot policy for every core/key in the stated family. No collision means only compatible; it does not validate or recover the key."
+  },
+  "command": "python scripts/joint_deck_cipher.py --output results/joint_deck_construction_v1/RESULT.json",
+  "limitations": [
+    "No planted key recovery: keys and text are visible, not blind.",
+    "Checksums are imposed using known observations, so agreement is not independent evidence.",
+    "No attempt to match all Eye lengths, exact edge count, return distributions, lumikki or all repeated substrings.",
+    "One synthetic witness does not identify the actual cipher; all Eye plaintexts remain unknown."
+  ]
+}

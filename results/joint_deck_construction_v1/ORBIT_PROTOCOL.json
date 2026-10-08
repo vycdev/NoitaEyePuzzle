@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_WHOLE_FAMILY_TEST_OF_NEW_TWO_TRAILER_CONSTRUCTION",
+  "frozen_utc": "2026-10-08T12:06:16.505131+00:00",
+  "source": "scripts/check_joint_deck_orbit.py",
+  "source_sha256": "d10e0e66f9ff04edde138de7af2b14cf5b011d68f20c65959c0a874f264ec2ff",
+  "bound_source": "scripts/deck_orbit_bound.py",
+  "bound_source_sha256": "a833078635fbd83f376ac3f4da0115df5a009310fddaeccbaba1de8715200cb4",
+  "parent_protocol_sha256": "6f17139cb6055456016439b4f9cb27d6ec5a3342d3744ce3ca92029e66059083",
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "scope": "First eight marker-omitted bodies only, lengths98,102,117,101,136,123,118,119. Remove exactly final two labels, no other shifts or scan. Do not read ninth body. Schema extractor must fail closed unless exactly those eight arrays occur in order."
+  },
+  "model": "Common deck coordinate permutation F=B^-1, forbidden hold h82, common selectable rank set0..26, arbitrary reset decks, F82=41, marker preceding body and exactly two final literal check labels. All plaintexts/keys under this family quantified.",
+  "theorem": [
+    "Every permutation has hold-cycle length L in1..83; prototype F82=41 forces L>=2.",
+    "Before its consecutive return at gap d<L, an emitted card follows F^d(h), forcing that coordinate into the common rank alphabet. Distinct d<L force distinct ranks.",
+    "A consecutive return at d=L would select the forbidden hold and is impossible.",
+    "For each L2..83, observed gap L rejects it; otherwise more than27 distinct gaps below L reject it. No surviving L rejects every key, not a sampled parameter menu."
+  ],
+  "success_failure_rule": "Controls must accept all83 planted true hold cycles and reject gap2 for L2. If real cropped cores leave no possible moving hold cycle for<=27 ranks, reject the whole frozen construction family. Survivors mean only compatible. A schema/control/software failure yields no conclusion.",
+  "budget": {
+    "planted_cycles": 83,
+    "controls_per_cycle": 2,
+    "plaintext_events_per_control": 300,
+    "actual_input_projections": 1,
+    "parameter_fitting": false,
+    "key_recovery_runs": 0
+  },
+  "control_seed": 831010827,
+  "independent_pre_execution_proof_reviews": [
+    "grammar_new_rule_design",
+    "fullbody_placement_audit"
+  ],
+  "scope_clarification": "A marker update before the body is allowed insofar as it only changes an already arbitrary initial deck. Markers/trailers are not included in the core gap statistics. No within-body resets, changing F/h, or per-message codebooks.",
+  "prior_information": "The older full-body orbit result already excludes moving-hold codebooks<=34. It does not automatically apply when exactly two labels are reinterpreted as literal trailers; this test checks that new framing using first eight bodies. This is application of an existing theorem, not a novel theorem.",
+  "command": "python scripts/check_joint_deck_orbit.py --output results/joint_deck_construction_v1/ORBIT_RESULT.json"
+}
