@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-08",
+  "status": "FROZEN_BEFORE_FIRST_CONTROL_EXECUTION",
+  "question": "Can nontrivial raw changes in a linear F101 potential on a full 83-card deck remain globally in 0..82?",
+  "theorem": "No: each globally range-admissible fixed action preserves the coefficient vector and emits zero at every deck.",
+  "universal_parameters": [
+    "Every coefficient vector in F101^83",
+    "Every fixed position permutation T",
+    "Every initial deck and all S83 states"
+  ],
+  "assumptions": [
+    "Literal raw potential-difference output, without bias or nonlinear relabeling",
+    "Full permutation state space; the same action legal at every deck"
+  ],
+  "falsifier": "A nonzero-output construction meeting all premises, or a proof/application error.",
+  "primary_source": {
+    "authors": [
+      "David J. Grynkiewicz",
+      "Andreas Philipp",
+      "Vadim Ponomarenko"
+    ],
+    "title": "Arithmetic-Progression-Weighted Subsequence Sums",
+    "url": "https://vadim.sdsu.edu/gpp.pdf",
+    "arxiv": "https://arxiv.org/abs/1102.5351",
+    "location": "Theorem 1.1, printed page 2"
+  },
+  "small_cases": [
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "small_control_rule": "Enumerate every zero-sum coefficient vector and every permutation. Nonzero vectors must have at least n image values, have symmetric image, and fail containment in 0..n-1. Repeated-coordinate vectors must have identical even/odd/full images. All-distinct parity cases are counted without asserting their exclusion.",
+  "numeric83_control": "Check inverse83, symmetric alphabet size, coefficient and direct-potential formulas on all83 rotations for w_j=j/83,T(j)=j+1. The raw range has83 values and spills outside0..82; bias41 covers0..82 and changes checksum sums.",
+  "success_rule": "Every exact assertion passes without a cap or exception. This is bookkeeping validation, not the universal proof or key recovery.",
+  "budget_seconds": 30,
+  "case_cap": 1000,
+  "cap_policy": "UNKNOWN; no successful result may be written on a cap or failure.",
+  "seed": null,
+  "dependencies": "Python standard library only",
+  "command": "python scripts/linear_deck_range.py",
+  "frozen_hashes": {
+    "scripts/linear_deck_range.py": "98ea5b5a474d2e227a7e2f0abee5892e0ac641c38452593a6aacd6d956b08d2a",
+    "notes/LINEAR_DECK_RANGE.md": "f261dab4850d9bf590a3d438b4ec5a2645f6e6781f6234c5b743c1b30c804104"
+  },
+  "input_access": "No Eye packet, private fixture, historical answer artifact or reserved ninth input. Prior all-nine checksum facts motivate the model only; no fresh holdout claim.",
+  "ownership": {
+    "root": [
+      "scripts/linear_deck_range.py",
+      "notes/LINEAR_DECK_RANGE.md",
+      "results/linear_deck_range_v1/PROTOCOL.json",
+      "results/linear_deck_range_v1/RESULT.json",
+      "results/linear_deck_range_v1/REVIEW.json",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewers": []
+  },
+  "review_allowlist": [
+    "AGENTS.md",
+    "scripts/linear_deck_range.py",
+    "notes/LINEAR_DECK_RANGE.md",
+    "results/linear_deck_range_v1/PROTOCOL.json",
+    "results/linear_deck_range_v1/RESULT.json",
+    "results/linear_deck_range_v1/REVIEW.json"
+  ],
+  "novelty": "Application of a published theorem to a proposed mechanism, with no community-first claim. No actual-input recovery or stopped solver."
+}

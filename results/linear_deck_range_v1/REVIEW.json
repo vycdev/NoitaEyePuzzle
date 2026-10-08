@@ -1,0 +1,98 @@
+{
+  "status": "INDEPENDENT_PROOF_AND_SYNTHETIC_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T19:23:36.421989+00:00",
+  "hashes": {
+    "scripts/linear_deck_range.py": "98ea5b5a474d2e227a7e2f0abee5892e0ac641c38452593a6aacd6d956b08d2a",
+    "notes/LINEAR_DECK_RANGE.md": "f261dab4850d9bf590a3d438b4ec5a2645f6e6781f6234c5b743c1b30c804104",
+    "results/linear_deck_range_v1/PROTOCOL.json": "baac7ea2f4193ae3901b6661201e007633ba54aa4a383812f4efc277b0041006",
+    "results/linear_deck_range_v1/RESULT.json": "23acd609979effbb18d05890d7febc033142b2a927b95d7edf9741cf061d5b5f"
+  },
+  "proof_reviews": [
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+      "finding": "Independently checked GPP Theorem1.1 application for all coefficient multiplicities, zero-sum symmetry, fullS83 obstruction and repeated-coordinate A83 extension. All-distinct A83 case is not supplied by this theorem."
+    },
+    {
+      "agent": "crc_packing_relation_review",
+      "owned_paths": [],
+      "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+      "finding": "Independently checked the primary theorem, the 83-value lower bound, 65-value intersection and sharp one-exception coefficient example. No corpus access."
+    },
+    {
+      "agent": "fullbody_placement_audit",
+      "owned_paths": [],
+      "verdict": "PASS_WRITTEN_PROOF_SOURCE_AND_BINDINGS",
+      "finding": "Reviewed written proof, script and frozen protocol; verified hashes and actual 83-card bias escape. No general nonlinear, biased or restricted-orbit exclusion."
+    }
+  ],
+  "independent_replay": {
+    "agent": "fullbody_placement_audit",
+    "method": "Own in-memory exhaustive zero-sum coefficient vectors and deck permutations; no import or execution of target script.",
+    "sequence": "Recorded independent counts before reading RESULT.json, then compared.",
+    "cases": 368,
+    "groups": [
+      {
+        "n": 3,
+        "prime": 5,
+        "vectors": 25,
+        "decks": 6,
+        "image_size_histogram": {
+          "1": 1,
+          "3": 12,
+          "4": 12
+        },
+        "nonzero": 24,
+        "repeated": 13,
+        "all_distinct": 12
+      },
+      {
+        "n": 4,
+        "prime": 7,
+        "vectors": 343,
+        "decks": 24,
+        "image_size_histogram": {
+          "1": 1,
+          "4": 24,
+          "5": 18,
+          "6": 36,
+          "7": 264
+        },
+        "nonzero": 342,
+        "repeated": 223,
+        "all_distinct": 120
+      }
+    ],
+    "mismatches": 0,
+    "comparison": "All counts and image histograms agree; all repeated-coordinate parity images agree. All-distinct parity cases counted without an exclusion claim.",
+    "numeric83": "Inverse83 is28, coefficient vector74 at0 and28 elsewhere; image size83, spill83..100; bias41 covers0..82 with unequal cyclic neighbors, shifting the length83 checksum by70mod101."
+  },
+  "proof_only_bias_boundary": {
+    "scope": "Same fullS83 state space, nonzero coefficient difference, and one constant output bias b.",
+    "conclusion": "Every globally83-range-admissible nonzero difference requires b=41 and image exactly C-41.",
+    "proof": [
+      "GPP gives |S|>=83. Containment S+b in C of size83 forces equality S+b=C.",
+      "S=-S implies sum over its distinct elements is0 inF101.",
+      "Thus83b=sum(C)=3403=70mod101, so b=41."
+    ],
+    "reviewer": "crc_packing_relation_review",
+    "timing": "Proof-only corollary checked after original frozen controls. No extra test packet, coefficient search, or fresh-validation claim.",
+    "limit": "Necessary condition only; it does not classify all exact83-value images or explain endpoint/trie choices."
+  },
+  "access": "Root sole implementation writer; reviewers read-only with exact named allowlists. No Eye packet, reserved ninth input, private fixture or historical truth access. Public synthetic checks are not a blind planted-key gate.",
+  "limits": "Raw linear potential differences, fixed action legal on allS83 deck states. Repeated-coordinate A83 extension only. Observed finite range does not imply universal legality/range. Selected checksum sums do not establish a potential. No plaintext, key, decoder or general deck exclusion.",
+  "novelty": "Uses a published additive-combinatorics theorem; no community-first claim.",
+  "publication_review": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "verdict": "PASS",
+    "paths": [
+      "README.md:opening",
+      "REPORT.md:first October8 section",
+      "data/research-map.json:mod101-mechanism-gap",
+      "results/linear_deck_range_v1/REVIEW.json"
+    ],
+    "finding": "No material overclaims: raw full-deck linear-change scope, separate label-readout theorem, necessary-only bias41 corollary, repeated-coordinate-only A83 extension and no new ninth claim all match. Receipt accurately records pre-result controls and exact hashes."
+  }
+}

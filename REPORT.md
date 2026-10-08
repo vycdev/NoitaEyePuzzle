@@ -4,6 +4,25 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: a linear whole-deck checksum cannot supply raw outputs
+
+A different output law starts with `F(q)=sum_j w_j q(j)` modulo 101 and emits
+`F(qT)-F(q)` directly. For every coefficient vector and fixed permutation
+action, requiring this output to stay in 0..82 on **all S83 decks** forces it
+to be identically zero. A published weighted-sumset theorem gives at least 83
+values for any nonconstant difference vector; complementing the deck makes
+the image symmetric, while only 65 raw labels can belong to a symmetric image.
+The [proof and record](notes/LINEAR_DECK_RANGE.md) specify every assumption.
+
+Independent reviewers checked the theorem's application; separate code
+reproduces all 368 small exhaustive controls. An 83-card example verifies that
+adding bias 41 escapes the range obstruction, while changing checksum sums.
+A [reviewed proof-only corollary](results/linear_deck_range_v1/REVIEW.json) shows
+that 41 is the only possible constant bias for a nonzero difference image.
+The result does not cover nonlinear potentials, smaller reachable orbits,
+state-dependent legality or arbitrary relabeling. The A83 extension covers
+repeated coefficients only. No Eye input or key-recovery run was used.
+
 ## October 8: centering or reweighting labels cannot rescue the deck potential
 
 The earlier raw-output potential obstruction left `c-41` as a possible escape.
