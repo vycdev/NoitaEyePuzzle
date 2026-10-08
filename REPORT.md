@@ -27,10 +27,20 @@ at most 83 labels, the verified 67-state lower bound leaves only translation
 actions with static outputs. This depends on a global encoder range rule;
 the observed sample range alone does not establish that premise.
 
+Allowing arbitrary nonlinear transitions and state-dependent choices still
+rejects a complete Markov state with an injective F101 potential, a common
+output offset and a universal no-repeat guarantee. Equal-output observed
+edges with matching destination/source states could otherwise be composed
+into a forbidden repeated-output path. E2 and E3 alone reject all common
+offsets. Independent replay verifies all 808 decisions and 733 certificates.
+Independent offsets per body are **not rejected**; additional hidden state or
+noninjective potentials also escape. The no-repeat guarantee is a model
+premise, not inferred solely from this sample.
+
 These are family constraints on a possible natural source of mod-101 closure,
 not a decoder or a fresh holdout. The [proofs and exact scopes](notes/AFFINE_MOD101_STATES.md)
 link frozen protocols, compact results, exhaustive small controls and independent
-reviews. Both numerical tests use the existing first-eight packet only.
+reviews. All three numerical tests use the existing first-eight packet only.
 
 ## October 8: applying the deck result to isomorphs
 

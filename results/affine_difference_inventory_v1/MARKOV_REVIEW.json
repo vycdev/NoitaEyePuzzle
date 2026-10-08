@@ -1,0 +1,84 @@
+{
+  "status": "INDEPENDENT_PREFIX_SUM_PAIR_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T17:49:22.219168+00:00",
+  "reviewer": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "allowlist": [
+      "AGENTS.md",
+      "scripts/mod101_markov_norepeat.py",
+      "results\\affine_difference_inventory_v1\\MARKOV_PROTOCOL.json",
+      "results\\affine_difference_inventory_v1\\MARKOV_RESULT.json",
+      "results/coordinate_order_eye_v1/REPRESENTATION.json"
+    ],
+    "method": "Independent direct prefix-boundary sums and exhaustive equal-color event-pair scan, without importing or running target implementation."
+  },
+  "hashes": {
+    "scripts/mod101_markov_norepeat.py": "efd92644c1d83aa8dadc424ffd7cb970f891adc9c66d212970245d7719fc5e57",
+    "results/affine_difference_inventory_v1/MARKOV_PROTOCOL.json": "ce117a403e5de6621a4fe284cc134df3c8a32deb769060ac87b045a65770e637",
+    "results/affine_difference_inventory_v1/MARKOV_RESULT.json": "81df7d4bd639dcc7600da89085f7064b79522c8a191f53bb2ad3fde55681ffa6"
+  },
+  "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "framing": "Exact eight body_rows names, paths and lengths match protocol; markers omitted, no trailer crop.",
+  "decisions_checked": 808,
+  "certificates_checked": 733,
+  "null_cases_exhaustively_checked": 75,
+  "common_bias_model": "REJECTED",
+  "independent_bias_model": "NOT_REJECTED",
+  "smallest_common_bias_cover": {
+    "size": 2,
+    "bodies": [
+      "east2",
+      "east3"
+    ],
+    "survivors": [
+      [
+        27,
+        58,
+        67,
+        74,
+        79,
+        82,
+        94,
+        100
+      ],
+      [
+        10,
+        34,
+        51,
+        84,
+        85
+      ]
+    ],
+    "reason": "Disjoint survivor sets; no single body rejects every bias. This is a descriptive compact certificate extracted after the frozen full test, not a changed success criterion."
+  },
+  "example": {
+    "body": "east1",
+    "bias": 0,
+    "witness": [
+      31,
+      31,
+      0,
+      18
+    ],
+    "meaning": "An observed output-zero self-loop at normalized state18 can repeat at that same complete state."
+  },
+  "limits": [
+    "Complete Markov state has an injective F101 potential. Extra hidden history and noninjective potentials evade equality-of-state inference.",
+    "Universal no-repeat is an encoder premise, not a fact proved for unseen paths by the sample.",
+    "Common output offset required for corpus rejection; independent offsets per body not rejected.",
+    "Reused first-eight property test, no ninth holdout, plaintext/key recovery, or community-first claim."
+  ],
+  "publication_review": {
+    "agent": "joint_finite_state_design",
+    "owned_paths": [],
+    "paths": [
+      "README.md",
+      "REPORT.md:opening section",
+      "data/research-map.json:mod101-mechanism-gap",
+      "notes/AFFINE_MOD101_STATES.md"
+    ],
+    "verdict": "PASS",
+    "scope": "Both bias quantifiers, complete-state/injective-potential/universal-no-repeat premises, zero-based witness framing and distinction from affine group reduction verified. README clarified to state injective F101 Markov representation and every-legal-path guarantee explicitly. No new input read."
+  }
+}

@@ -176,15 +176,66 @@ premises. If the 83-label limit is only empirical, this proof cannot be applied.
 Two independent reviewers checked this reduction; it needs no further raw
 input or numerical sweep beyond the already verified E3 bound.
 
+## A complete scalar state cannot enforce no repeats with one common offset
+
+The next test removes the affine-action and always-legal-selector assumptions.
+Let the **complete Markov state** have an injective potential `Phi` into F101,
+with output `c = q (Phi(next)-Phi(current)) + b`, where `q != 0`. Transitions
+may be arbitrary, nonlinear, noninvertible and legal only at selected states.
+Assume every legal path forbids adjacent repeated output. This is an explicit
+encoder guarantee; the observed lack of repeats alone does not establish it.
+The state must include all history or external policy affecting which actions
+are legal. In particular, a hidden previous-output register would change the model.
+
+Integration recovers `R_i = q (Phi(state_after_i)-Phi(initial))`, with `R_-1=0`.
+If two events `i,j` have the same output and `R_i=R_(j-1)`, event i ends at
+exactly the state where event j starts. Their observed legal transitions can
+therefore be composed into a legal repeated-output path, a contradiction.
+The events need not be adjacent in the observation. They can even be the
+same event: output `c=b` is a self-loop and its legal transition can repeat.
+No assumed plaintext correspondence or unique selector decoding is needed.
+
+All 101 common offsets are rejected. A two-body certificate suffices:
+
+| Body | Offsets without an observed-edge contradiction |
+| --- | --- |
+| E2 | 27, 58, 67, 74, 79, 82, 94, 100 |
+| E3 | 10, 34, 51, 84, 85 |
+
+Those sets are disjoint. The result permits arbitrary independent initial
+states, scales and transition relations in the bodies. It does require one
+common output offset. **Separately chosen offsets for each body survive this
+test:** every body has at least one offset without a contradiction. Passing
+this necessary condition does not supply an encoder or meaningful plaintext.
+At zero offset, a particularly simple witness is E1 event 31 (zero-based):
+output zero leaves normalized state 18 unchanged, so that legal transition
+could immediately repeat.
+
+The [protocol](../results/affine_difference_inventory_v1/MARKOV_PROTOCOL.json)
+and source were frozen before the new calculation. Controls exhaust all 512
+directed graphs on F3 and compare against literal two-step path enumeration;
+24 walks through valid nonlinear graphs check 2,880 events. These controls
+may use all 101 output labels: the theorem does not need the 83-label cap.
+Independent pairwise prefix-sum replay verifies all 808 decisions, including
+733 contradiction certificates and 75 cases without an observed-edge clash.
+See the [result](../results/affine_difference_inventory_v1/MARKOV_RESULT.json)
+and [review](../results/affine_difference_inventory_v1/MARKOV_REVIEW.json).
+
+Noninjective potentials, additional state, changing offsets, nonlinear output
+relabeling and a statistical rather than universal no-repeat rule remain
+outside this rejection. It is not an exclusion of general mod-101 or finite-state
+ciphers. Like the preceding tests, it uses the reused first-eight packet only.
+
 ## Reproduction and remaining scope
 
 ```powershell
 python scripts/affine_difference_inventory.py --controls-only
 python scripts/affine_difference_overlap.py --controls-only
+python scripts/mod101_markov_norepeat.py --controls-only
 ```
 
 To reproduce actual records, run the commands in the respective protocols
-with a fresh output path. Both scripts refuse to overwrite an existing result,
+with a fresh output path. All three scripts refuse to overwrite an existing result,
 pin the input bytes and validate the eight-body framing. The inventory's
 independent review additionally binds its extracted paths to the explicitly
 named body rows. Only Python's standard library is required.

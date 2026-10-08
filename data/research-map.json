@@ -2794,9 +2794,9 @@
       "status": "deferred",
       "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
       "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
-      "observed": "Existing deck-potential and rank-two checksum-table obstructions remain valid under their premises. New raw affine F101 state-difference tests require at least67 injectively coded text units even with independent body parameters,72 with a common offset,100 with common scale/offset/reset, and101 at zero bias/common reset. All808 counts were independently replayed. An extension rejects injective sliding-window states for every fixed length>=2 and every alphabet; see child. A separate affine-group proof reduces globally83-output, always-legal invertible affine machine actions to static-output translations. No plaintext or key recovered.",
-      "limits": "Raw labels are literal affine state differences; arbitrary nonlinear output permutations are outside the new census. Post-marker framing is explicit and no fresh ninth claim is made. The affine-machine reduction needs a GLOBAL83-output cap, invertible updates and every selector legal at every reachable state; sample range alone does not establish these. General nonlinear/hidden-state mechanisms, state-dependent legality, nonoverlapping tokens and different framing remain open. Earlier potential/rank exclusions retain their own assumptions; no general GAK or mod101 rejection.",
-      "next": "Seek a concrete nonlinear or state-dependent generation rule that predicts both selected message closures and trie closure. A larger arbitrary token inventory alone restates the data; do not tune the rejected sliding-window model or restart stopped key searches. Keep the full checksum mechanism deferred until it makes an independent prediction.",
+      "observed": "Existing deck-potential and rank-two checksum-table obstructions remain valid under their premises. New raw affine F101 state-difference tests require at least67 injectively coded text units even with independent body parameters,72 with a common offset,100 with common scale/offset/reset, and101 at zero bias/common reset. All808 counts were independently replayed. An extension rejects injective sliding-window states for every fixed length>=2 and every alphabet; see child. A separate affine-group proof reduces globally83-output, always-legal invertible affine machine actions to static-output translations. No plaintext or key recovered. A complete scalar Markov state with an injective F101 potential and universal no-repeat guarantee is also rejected for every common offset, even with arbitrary nonlinear transitions and state-dependent legality: E2/E3 have disjoint surviving-bias sets. Independent replay verifies808 decisions and733 pair certificates. Independent offsets per body are not rejected.",
+      "limits": "Raw labels are literal affine state differences; arbitrary nonlinear output permutations are outside the new census. Post-marker framing is explicit and no fresh ninth claim is made. The affine-machine reduction needs a GLOBAL83-output cap, invertible updates and every selector legal at every reachable state; sample range alone does not establish these. General nonlinear/hidden-state mechanisms, state-dependent legality, nonoverlapping tokens and different framing remain open. Earlier potential/rank exclusions retain their own assumptions; no general GAK or mod101 rejection. The Markov rejection requires injectivity of the COMPLETE-state potential and universal no-repeat; added history/noninjective potentials evade it. It needs a common bias but allows per-body transition maps, scales and resets.",
+      "next": "Seek a concrete generator with additional state or a noninjective potential that predicts both selected message closures and trie closure. Per-body biases alone leave the new necessary test open but are not an explanation. Do not tune rejected models or restart stopped key searches; keep the checksum mechanism deferred until it makes an independent prediction.",
       "evidence": [
         {
           "path": "results/mod101_next_test_design_v1/review.json",
@@ -2833,6 +2833,18 @@
         {
           "path": "results/affine_difference_inventory_v1/AFFINE_STATE_REVIEW.json",
           "label": "Independent affine-group reduction, with global range premise"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/MARKOV_PROTOCOL.json",
+          "label": "Frozen complete-state no-repeat test: arbitrary transitions and both bias quantifiers"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/MARKOV_RESULT.json",
+          "label": "All808 decisions: common bias rejected, separate biases not rejected"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/MARKOV_REVIEW.json",
+          "label": "Independent pair replay and two-body certificate"
         }
       ],
       "related": [

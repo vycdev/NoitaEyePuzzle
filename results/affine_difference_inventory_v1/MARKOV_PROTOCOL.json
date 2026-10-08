@@ -1,0 +1,75 @@
+{
+  "status": "FROZEN_BEFORE_MARKOV_INPUT_RUN",
+  "frozen_utc": "2026-10-08T17:47:07.844944+00:00",
+  "source": "scripts/mod101_markov_norepeat.py",
+  "source_sha256": "efd92644c1d83aa8dadc424ffd7cb970f891adc9c66d212970245d7719fc5e57",
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "schema": "Exactly body_rows pairs, east1 west1 east2 west2 east3 west3 east4 west4, lengths 98 102 117 101 136 123 118 119. Complete marker-omitted bodies, no trailer crop."
+  },
+  "family": "Complete Markov states have an injective potential Phi into F101; output c=q*(Phi(next)-Phi(current))+b with nonzero q. Transition relation arbitrary, including nonlinear/noninvertible maps and state-dependent legality. Every legal path universally avoids adjacent equal outputs. State includes every history component, clock and external legality controller.",
+  "universal_parameters": "All transition relations, all injective potentials, all nonzero scales, all initial states; fixed bias b ranges over every element of F101. Bodywise witnesses allow unrelated transitions/scales/resets in each body.",
+  "certificate": "Integrate R_-1=0,R_i=R_(i-1)+c_i-b. If c_i=c_j and R_i=R_(j-1), the observed legal edge i ends at the start of legal edge j, forcing a legal repeated-color path. i=j is permitted and rejects self-loops c_i=b.",
+  "models": [
+    {
+      "name": "common_bias",
+      "falsifier": "Every b has at least one body with a composable equal-output pair."
+    },
+    {
+      "name": "independent_bias",
+      "falsifier": "At least one body has a composable equal-output pair for every b."
+    }
+  ],
+  "premises": "Universal no-repeat is a candidate encoder guarantee, not inferred from the observed sample. No 83-label bound is required for the theorem. Injectivity of the complete-state potential is essential.",
+  "controls": {
+    "F3_graphs": 512,
+    "literal_two_step_oracle": {
+      "repeat_free": 16,
+      "has_repeat": 496
+    },
+    "selfloops": 5,
+    "nonadjacent_negative": [
+      0,
+      3,
+      1,
+      1
+    ],
+    "plant_seed": 2026100805,
+    "nonlinear_positive_graphs": 8,
+    "graph_edges": 34958,
+    "positive_walks": 24,
+    "events": 2880,
+    "range_caveat": "Positive controls may use all F101 output labels. These validate the broader no-repeat property, not a joint Eye encoder or key recovery."
+  },
+  "pre_execution_reviewers": [
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "allowlist": [
+        "AGENTS.md",
+        "notes/AFFINE_MOD101_STATES.md",
+        "scripts/mod101_markov_norepeat.py"
+      ],
+      "result": "Proof and source sound; self-loops, independent scale/reset, both bias quantifiers and controls checked without opening actual input."
+    },
+    {
+      "agent": "constrained_coding_design",
+      "owned_paths": [],
+      "result": "Independent theoretical review of complete-state edge-concatenation criterion before implementation; no actual-input access."
+    }
+  ],
+  "budget": {
+    "actual_packet_reads": 1,
+    "body_bias_tests": 808,
+    "key_recovery_runs": 0,
+    "adaptive_changes": 0,
+    "expected_seconds_under": 30
+  },
+  "success": "Report exact surviving-bias sets under both quantifiers and deterministic witness for every rejected body/bias. Passing is necessary only; no plaintext or full encoder follows. Independent algebraic replay required before interpreting actual results.",
+  "prior_information": "Extensively reused first-eight packet; previous minimum-state census and sliding-window rejection motivated this complete-machine-state test. Published checksum/trie observations already used all nine. No fresh holdout, ninth input or community-first claim.",
+  "limits": "Noninjective potentials or additional hidden history permit distinct full states at the same residue and evade this test. Nonlinear output relabeling, changing bias, or a statistical rather than universal no-repeat rule also escape.",
+  "command": "python scripts/mod101_markov_norepeat.py --output results/affine_difference_inventory_v1/MARKOV_RESULT.json",
+  "dependencies": "Python standard library only",
+  "preservation": "Source/protocol frozen; stop on any control/schema/hash/software failure. Output refuses overwriting."
+}
