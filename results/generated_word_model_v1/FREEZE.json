@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_CONTROLS_AND_TRAINING_MODEL_BUILD",
+  "design_sha256": "0FE9BCD0AE232FC16B1EC26BFDF35B2E6CF255E667831034F6C3A643968B98BA",
+  "model_source_sha256": "2496AE84C507CCFB2747BCC8733866D34D42A729006857F9FCA67A6D2F8BFD07",
+  "freeze_revision_note": "The initial source and its failed control are preserved in INITIAL_CONTROL_FAILURE.json. One intermediate frozen revision exposed a brute-recursion typo; that failure is preserved in SECOND_CONTROL_FAILURE.json. This current source is pinned before rerunning controls.",
+  "builder_source_sha256": "06B1604AABB7E24ABBE446AF7C9F197F7753FE4CBE0AAE7338554F2A73B50770",
+  "builder_revision_note": "Initial pin-check issues are preserved in BUILDER_INITIAL_FAILURE.json, BUILDER_SECOND_FAILURE.json, and BUILDER_THIRD_FAILURE.json. The current builder normalizes uppercase/lowercase digest text for all pin comparisons.",
+  "training_input_pins": {
+    "results/lexical_selection_diagnostic_v1/RESULT.json": "B42F26B3635BAE51CC7841AB2670812485C9E934109143DED82ED07662487FDC",
+    "results/lexical_selection_diagnostic_v1/en_token_probabilities.json": "04031661028F494B017A6496536BD6C681D6160EE703DAD79D03E3105CFC8F93",
+    "results/lexical_selection_diagnostic_v1/fi_token_probabilities.json": "CDFF5818D645C12CE20182947F1386DA22CEF8BA60C9947714C20F47295B0738",
+    "results/context_search_trial_v1/en.ngram.json.gz": "7C54910B78E64F5B106636CEA54A89E21500FBF5584729B375D72D7845B5F38D",
+    "results/context_search_trial_v1/fi.ngram.json.gz": "C4EA6435A55CF09B3CB9C6E78BEBCDEBED2EEF81A094EBE3623F5E1576DA532D",
+    "results/lexical_selection_diagnostic_v1/run.py": "9B627EC12173819ED14597A19ABB9256582FB1EBFD19090F6CB55CF5ED7CB0BF"
+  },
+  "prohibited_inputs": [
+    "no candidate menus or prior wrong/truth maps",
+    "no fresh contextual recovery targets or truth",
+    "no Eye, raw/private, ninth, or scratch data",
+    "no source plaintext files"
+  ],
+  "future_outputs": ["SYNTHETIC_CONTROLS.json", "TRAINED_MODELS.json", "BUILD_RESULT.json"]
+}

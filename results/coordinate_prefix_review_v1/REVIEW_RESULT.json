@@ -1,0 +1,112 @@
+{
+  "review_status": "PASS_SYNTHETIC_AND_SOURCE_REVIEW",
+  "scope": "Source and frozen synthetic controls only; no actual data or actual-data script execution.",
+  "review_script_sha256": "35434bd12ef3004f064ce35bcdfb5f6704e963c59fb8f20931cab7eb5c8ee951",
+  "source_sha256": "9ddb6258e6a9e16efc59d615e11d7bc4e3e446eb1f03a61a658de0b056406ec9",
+  "menu_sha256": "659dede0ce7b3d0afbb2d76e25ffb6402816897f7e8de1fdd1d8706e00c649ad",
+  "source_checks": {
+    "triples generated in global-block then column order": true,
+    "cursor consumes each now-complete triple using latest coordinate q2": true,
+    "pruning only after support exceeds cap": true,
+    "all unused body indices and six axes traversed": true,
+    "node/time budget interruptions mark search non-exhaustive": true,
+    "only exhausted empty search is exclusion": true,
+    "incomplete final block omitted": true
+  },
+  "synthetic_input": {
+    "body_lengths": [
+      5,
+      4,
+      6
+    ],
+    "token_digit_range": [
+      0,
+      4
+    ],
+    "all_inputs_valid": true,
+    "data_generated_deterministically_in_review_script": true
+  },
+  "exact_minimum_tests": [
+    {
+      "width": 1,
+      "assignments_independent_bruteforce": 1296,
+      "minimum_support": 8,
+      "cap_min_status": "FULL_COORDINATE_WITNESS",
+      "cap_min_witness_support": 8,
+      "cap_min_minus_1_status": "EXCLUDED_UNDER_CAP",
+      "cap_min_minus_1_nodes": 1530,
+      "complete_outputs": 15,
+      "global_digit_count": 45,
+      "trailing_incomplete_digits": 0
+    },
+    {
+      "width": 2,
+      "assignments_independent_bruteforce": 1296,
+      "minimum_support": 11,
+      "cap_min_status": "FULL_COORDINATE_WITNESS",
+      "cap_min_witness_support": 11,
+      "cap_min_minus_1_status": "EXCLUDED_UNDER_CAP",
+      "cap_min_minus_1_nodes": 1530,
+      "complete_outputs": 14,
+      "global_digit_count": 45,
+      "trailing_incomplete_digits": 3
+    },
+    {
+      "width": 3,
+      "assignments_independent_bruteforce": 1296,
+      "minimum_support": 10,
+      "cap_min_status": "FULL_COORDINATE_WITNESS",
+      "cap_min_witness_support": 10,
+      "cap_min_minus_1_status": "EXCLUDED_UNDER_CAP",
+      "cap_min_minus_1_nodes": 1530,
+      "complete_outputs": 15,
+      "global_digit_count": 45,
+      "trailing_incomplete_digits": 0
+    },
+    {
+      "width": 4,
+      "assignments_independent_bruteforce": 1296,
+      "minimum_support": 9,
+      "cap_min_status": "FULL_COORDINATE_WITNESS",
+      "cap_min_witness_support": 9,
+      "cap_min_minus_1_status": "EXCLUDED_UNDER_CAP",
+      "cap_min_minus_1_nodes": 1170,
+      "complete_outputs": 12,
+      "global_digit_count": 45,
+      "trailing_incomplete_digits": 9
+    },
+    {
+      "width": 5,
+      "assignments_independent_bruteforce": 1296,
+      "minimum_support": 12,
+      "cap_min_status": "FULL_COORDINATE_WITNESS",
+      "cap_min_witness_support": 12,
+      "cap_min_minus_1_status": "EXCLUDED_UNDER_CAP",
+      "cap_min_minus_1_nodes": 1530,
+      "complete_outputs": 15,
+      "global_digit_count": 45,
+      "trailing_incomplete_digits": 0
+    }
+  ],
+  "forced_node_cap": {
+    "status": "CAPPED_UNKNOWN",
+    "stop_reason": "node_cap",
+    "nodes": 1,
+    "classified_as_exclusion": false
+  },
+  "fullsize_positive_budget_note": {
+    "B457": {
+      "planted_witness_verified_in_frozen_controls": true,
+      "search_status": "CAPPED_UNKNOWN"
+    },
+    "B914": {
+      "planted_witness_verified_in_frozen_controls": true,
+      "search_status": "CAPPED_UNKNOWN"
+    },
+    "interpretation": "Both remain UNKNOWN; budget failures do not refute planted witnesses."
+  },
+  "limitations": [
+    "Review covers implementation invariants and small synthetic exhaustive cases, not actual-data execution or independent validation of all full-size generator internals.",
+    "No plaintext recovery claim is tested or implied."
+  ]
+}

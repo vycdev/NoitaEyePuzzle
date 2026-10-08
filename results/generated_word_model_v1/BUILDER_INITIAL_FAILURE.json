@@ -1,0 +1,7 @@
+{
+  "status": "PRESERVED_INITIAL_TRAINING_BUILD_PIN_CHECK_FAILURE",
+  "builder_source_sha256": "F1F61A7B395BA356E50886C51826361DB1209DA6CAE8645C5528135E4967600E",
+  "failure": "The source pin checker compared uppercase PowerShell SHA-256 text with lowercase Python hashlib output using case-sensitive string equality.",
+  "repair": "The revised builder lowercases the frozen expected digest before comparison; the input bytes and expected digest were unchanged.",
+  "no_candidate_or_target_data_read": true
+}

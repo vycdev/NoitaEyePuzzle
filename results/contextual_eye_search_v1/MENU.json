@@ -1,0 +1,91 @@
+{
+  "schema": "contextual_eye_search_v1_menu",
+  "languages": [
+    "EN",
+    "FI"
+  ],
+  "cases": [
+    {
+      "case_id": "EN",
+      "language": "English",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "seed": 2026100851,
+      "bodies": [
+        "east1",
+        "west1",
+        "east2",
+        "west2",
+        "east3",
+        "west3",
+        "east4",
+        "west4"
+      ],
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ]
+    },
+    {
+      "case_id": "FI",
+      "language": "Finnish",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+      "seed": 2026100852,
+      "bodies": [
+        "east1",
+        "west1",
+        "east2",
+        "west2",
+        "east3",
+        "west3",
+        "east4",
+        "west4"
+      ],
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ]
+    }
+  ],
+  "source_representation": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "expected_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "expected_metadata_sha256": "results/coordinate_order_eye_v1/RESULT.json"
+  },
+  "model": "Fixed 0.5 empirical word distribution from frozen first-60% token probabilities plus 0.5 order-five Witten-Bell character model from frozen first-60% counts; no fitting.",
+  "search": {
+    "baseline": "results/recency_language_trial_v1/baseline.exe",
+    "soft": "results/soft_recency_search_attempt02/soft_recency_anneal.exe",
+    "restarts": 12,
+    "proposals_per_restart": 200000,
+    "per_process_timeout_seconds": 60,
+    "seed_policy": "One specified seed per language; fixed seed written to solver input."
+  },
+  "refinement": {
+    "binary": "results/contextual_lexical_trial_v1/contextual_refiner.exe",
+    "legal_unique_inputs_top_k": 4,
+    "max_improving_steps": 10,
+    "moves": "All legal one-label reassignments and two-label swaps; choose best strict improvement, deterministic lexicographic tie handling.",
+    "timeout_seconds": 300
+  },
+  "selection": "Highest objective among legal refined finalists; objective raw contextual log boundary mass across eight body resets plus uniform depth-one recency log probability (coefficient 1); lexicographic integer map tie break.",
+  "outputs": [
+    "All baseline/soft candidates and restart records",
+    "All unique legal refiner inputs and all final refined finalists",
+    "Chosen map per language with full decoded eight-body text",
+    "Per-body raw contextual log mass, recency-channel log probability, joint objective, legality and body lengths",
+    "Stable selection hash before interpretation"
+  ],
+  "scope": "Exploratory application to eight saved bodies; all eight are fitted, no holdout, language ranking is not proof of language or key."
+}

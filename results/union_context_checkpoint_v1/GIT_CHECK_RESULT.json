@@ -1,0 +1,11 @@
+{
+  "command": "git diff --cached --check",
+  "exit_code": 1,
+  "findings": [
+    "results/contextual_eye_search_v1/prepare.py:41: new blank line at EOF.",
+    "results/contextual_eye_search_v1/prepare_v2b.py:25: new blank line at EOF.",
+    "results/coordinate_prefix_review_v1/review_controls.py:98: new blank line at EOF."
+  ],
+  "interpretation": "Only trailing blank lines in frozen experiment sources. Preserve their pinned original bytes; do not rewrite historical source to silence whitespace warnings. Page build, consistency and all 11 navigation tests passed separately.",
+  "preservation": "This receipt was created after the original-byte archive and is not a member of it."
+}

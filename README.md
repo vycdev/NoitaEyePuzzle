@@ -30,6 +30,37 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
+## Latest checkpoint (2026-10-08)
+
+Independent union and prefix certificates now exclude the exact unknown-order,
+first-eight global coordinate model for every width B=1..300, with forward
+phase zero, omitted markers, six digit-slot axes per body, a shared injective
+codebook of at most 30, and only the final incomplete global block ignored.
+The [union review](results/union_context_checkpoint_v1/UNION_EYE_REVIEW_RESULT.json)
+excludes B=130 and B=135..139; its other 16 singleton paths replay to full
+global support 121..125, not cap-30 candidates. The
+[prefix review](results/union_context_checkpoint_v1/PREFIX_REVIEW_RESULT.json)
+certifies all order/axis assignments for B=131..134 and B=140..300. This
+closes only that finite first-eight model; B=301 onward, other framing choices
+and all-nine ordering remain open. No ninth raw message was read; public facts
+derived from all nine are already known.
+
+A separate contextual method recovers four of four **generated controls**,
+but fits all eight bodies and provides no held-out result ([run summary](results/contextual_fresh_recovery_v1/RUN_SUMMARY.json),
+[independent review](results/contextual_fresh_review_v1/REVIEW_RESULT_v13.json)).
+Its exploratory actual Eye search found no legal finalist in English or Finnish
+among 24 unique maps per language and remains UNKNOWN. Independent review
+verified all 48 maps illegal, with none satisfying five A-B-A same-class
+constraints; this is a candidate-pool failure, not a language or method
+exclusion. The 24-class packing result is an upper bound, not a required
+alphabet size. Revisit only with a new legal-seed rule, not the same seeds,
+budget or scorer ([producer summary](results/contextual_eye_search_v1/RUN_SUMMARY_v2.json),
+[independent audit](results/contextual_eye_review_v1/REVIEW_RESULT_v2.json),
+[scope correction](results/contextual_eye_review_v1/SCOPE_CORRECTION.json)).
+The generated-word model has only synthetic normalization and segmentation
+checks; it has not scored candidates or target text. A bounded breadth review
+proposed no new discriminating test and closes no family.
+
 The fixed-order [global cross-body coordinate screen](results/global_block_eye_screen_v1/RESULT.json)
 verifies a necessary bound of at least 53 for every global block width B=1..914,
 excluding all those widths under the fixed body order, forward direction, phase

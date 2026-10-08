@@ -1,0 +1,8 @@
+{
+  "status": "PRESERVED_INITIAL_SYNTHETIC_CONTROL_FAILURE",
+  "source_sha256": "0064DBADECAB631B59A17F52A0A81AD6360FB290B747DC8EABC70627234A5D3A",
+  "control": "sum(g_1..g_L) + reported_tail = 1",
+  "failure": "Initial length_masses implementation advanced the alive-state vector one extra character before measuring the survival tail.",
+  "repair": "The frozen revision measures survival from the state after exactly L generated characters; no model law or mixture parameter changed.",
+  "no_project_targets_read": true
+}

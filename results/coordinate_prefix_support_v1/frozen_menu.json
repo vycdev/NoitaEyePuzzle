@@ -1,0 +1,37 @@
+{
+  "status": "frozen before controls",
+  "data_scope": "synthetic only; no Eye, raw, private, scratch, ninth-body, or saved representation inputs",
+  "model": "up to 8 bodies; labels 0..124; unknown full body order; one of 6 digit-slot axes per body; forward global phase-zero width-B blocks; ignore only final incomplete global block",
+  "full_size_body_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "tiny": {
+    "body_lengths": [3, 4, 5, 6],
+    "value_rule": "(17*b + 29*i + 7*b*i + i*i) mod 125",
+    "widths": [2, 5, 7],
+    "cap": 6,
+    "orders": "all 4!",
+    "axes_per_order": "all 6^4"
+  },
+  "full_size_widths": [136, 200, 300, 457, 914],
+  "cap": 30,
+  "positive_controls": [
+    {"name": "positive_B136", "seed": 136136, "width": 136, "output_codebook_size": 30},
+    {"name": "positive_B200", "seed": 200200, "width": 200, "output_codebook_size": 30},
+    {"name": "positive_B300", "seed": 300300, "width": 300, "output_codebook_size": 30},
+    {"name": "positive_B457", "seed": 457457, "width": 457, "output_codebook_size": 30},
+    {"name": "positive_B914", "seed": 914914, "width": 914, "output_codebook_size": 30}
+  ],
+  "iid_null_controls": [
+    {"name": "null_1", "seed": 69101},
+    {"name": "null_2", "seed": 69102},
+    {"name": "null_3", "seed": 69103},
+    {"name": "null_4", "seed": 69104},
+    {"name": "null_5", "seed": 69105}
+  ],
+  "rng": "Python random.Random, one fixed-seed generator per control",
+  "positive_rule": "Choose 30 distinct output labels uniformly without replacement; use every codeword at least once, fill remaining complete outputs by seeded choices and shuffle. Invert the registered global block transpose, split by seeded random body order, invert seeded per-body axes, then append arbitrary seeded digits for the incomplete suffix.",
+  "null_rule": "Each null is 914 independent uniform draws from 0..124, split by the frozen body lengths and screened at all five widths.",
+  "node_cap_per_case": 100000,
+  "time_cap_seconds_per_case": 30,
+  "branch_order": "body index ascending, then axis index ascending",
+  "no_resampling": true
+}

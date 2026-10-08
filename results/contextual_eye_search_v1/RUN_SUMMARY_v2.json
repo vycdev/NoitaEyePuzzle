@@ -1,0 +1,115 @@
+{
+  "status": "COMPLETE_SEARCH_NO_LEGAL_FINALISTS",
+  "prepared_receipt": "PREPARED_v2b.json",
+  "started_receipt": "STARTED_v2.json",
+  "review_path": "results/contextual_fresh_review_v1/REVIEW_RESULT_v13.json",
+  "review_status": "PASS",
+  "case_execution_markers": [
+    "EXECUTION_EN_v2.json",
+    "EXECUTION_FI_v2.json",
+    "EXECUTION_SELECT_v2.json"
+  ],
+  "seeds": [
+    2026100851,
+    2026100852
+  ],
+  "model_and_schedule": {
+    "objective": "Fixed 0.5 empirical word + 0.5 order-five Witten-Bell; raw boundary mass + uniform depth-one recency log probability coefficient 1",
+    "baseline_soft": "12 restarts ? 200,000 proposals, 60-second process cap",
+    "refinement": "Top 4 unique legal maps; up to 10 best improving single-label/two-label-swap steps; 300-second process cap",
+    "tuning": "none"
+  },
+  "source_integrity": {
+    "prepared_pin_count": 29,
+    "all_prepared_pins_match": true,
+    "started_menu_sha256": "c9f1280346b041bb1e3dd8b5e86e11a4d3e0047f791e700ec424adc65da1b537",
+    "representation_sha256_expected": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "representation_hash_checked_by_driver": true
+  },
+  "cases": [
+    {
+      "language": "EN",
+      "seed": 2026100851,
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "execution_status": "COMPLETE",
+      "solver_statuses": {
+        "baseline": "COMPLETE",
+        "soft": "COMPLETE",
+        "refiner": "COMPLETE"
+      },
+      "runtime_seconds": {
+        "baseline": 1.2820000000065193,
+        "soft": 7.827999999979511,
+        "refiner": 0.42199999999138527,
+        "case_total": 10.60999999998603
+      },
+      "unique_candidate_maps_combined": 24,
+      "legal_unique_refiner_inputs": 0,
+      "finalist_count": 0,
+      "selection_status": "UNKNOWN_NO_FINALIST",
+      "objective_and_decoded_text": "unavailable: no legal refiner finalist; no map selected",
+      "source_stdin_sha256": "f5d7e307fa4292d1366f204ccdfc6a82afc80bfd4bdb94eae9ff178b8041ea3e"
+    },
+    {
+      "language": "FI",
+      "seed": 2026100852,
+      "lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "execution_status": "COMPLETE",
+      "solver_statuses": {
+        "baseline": "COMPLETE",
+        "soft": "COMPLETE",
+        "refiner": "COMPLETE"
+      },
+      "runtime_seconds": {
+        "baseline": 1.2809999999881256,
+        "soft": 9.046999999991385,
+        "refiner": 0.35999999998603016,
+        "case_total": 11.530999999988126
+      },
+      "unique_candidate_maps_combined": 24,
+      "legal_unique_refiner_inputs": 0,
+      "finalist_count": 0,
+      "selection_status": "UNKNOWN_NO_FINALIST",
+      "objective_and_decoded_text": "unavailable: no legal refiner finalist; no map selected",
+      "source_stdin_sha256": "9ee8f9649e4dacc9fe49b8b8ea148235f3f674f6be145ac7f13655d7910c40ac"
+    }
+  ],
+  "selection": {
+    "status": "FROZEN_WITH_UNKNOWN_CASES",
+    "selected_maps": 0,
+    "reason": "No legal unique maps among the supplied candidate pool in either language; refiner completed with an empty finalist set."
+  },
+  "audited_outputs": {
+    "selection": "SELECTION_v2.json",
+    "decoded_finalists": "FROZEN_FINALISTS_WITH_TEXT_v2.json",
+    "native_refiners": [
+      "refiner_EN_v2.json",
+      "refiner_FI_v2.json"
+    ],
+    "candidate_records": [
+      "baseline_EN_v2.json",
+      "soft_EN_v2.json",
+      "baseline_FI_v2.json",
+      "soft_FI_v2.json"
+    ]
+  },
+  "scope": "Saved eight-body representation only; all eight bodies fitted; exploratory search, no holdout. No language/key/plaintext conclusion."
+}

@@ -1,0 +1,9 @@
+# Prefix DFS for shared-codebook feasibility
+
+This synthetic-only screen searches the complete global coordinate model with unknown body order and one of six digit-slot axes per body. A search terminal with output support at most 30 is a full order/axis/codebook-support witness for the coordinate transform; it is not plaintext recovery.
+
+Precompute every complete global output triple as digit coordinates `(q0,q1,q2)` in output order. A DFS node contains the ordered body prefix, its chosen axes, the transformed digit prefix, the cursor into those triples, and the 125-bit union of outputs already decoded. When a new body is appended, extend the digit prefix and decode every not-yet-decoded triple with `q2 < prefix_digit_length`. Because `q2` is the latest coordinate, the output is now known. Add its label to the union and prune immediately when the union has more than 30 labels. The output triple list contains only blocks satisfying `G+3B<=3N`; the final incomplete block is never decoded.
+
+The search retains ordered prefix/axis choices. It does not coalesce by subset or antichain. Empty completion of the DFS tree is a proof that every body order and axis assignment exceeds the cap. Hitting the 100,000-extension node cap or 30-second case timer is `UNKNOWN`. Finding a terminal with support at most 30 returns a full coordinate order/axis witness and support alphabet; it does not establish language or a plaintext mapping.
+
+The tiny controls compare every order and all `6^4` axes against a separate brute-force full decoder at widths 2, 5, and 7, with a small cap to exercise pruning and incomplete tails. Full-size positives at B=136, 200, 300, 457, and 914 test literal inverse/forward round trips and verify that the planted path never exceeds the cap at any prefix. Five iid null inputs use the same widths. All seeds, order of branch enumeration, node caps, and time caps are frozen in `frozen_menu.json` before trials.

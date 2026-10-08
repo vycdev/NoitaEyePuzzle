@@ -1,0 +1,94 @@
+{
+  "status": "FROZEN_BEFORE_SAVED_REPRESENTATION_READ",
+  "utc": "2026-10-08T08:11:48.713733+00:00",
+  "pins": {
+    "results/coordinate_singleton_union_eye_v1/run.py": "c672ae3a336201a7e35595e3f36d60d49a91c26c2afcf87de15df8b7272091c3",
+    "results/coordinate_singleton_union_eye_v1/frozen_menu.json": "7493b3ded25ac8be1cf4f9fde1ec7a50e341c96e01dceb0fbe4e7c050d8a7a24",
+    "results/coordinate_singleton_union_design_v1/singleton_union_gate.py": "c589104402623f32fff2d3d367ac33f595601d991ae9b91f812f891e631b70ca",
+    "results/coordinate_singleton_union_design_v1/STARTED.json": "7b819f6b1805e5efc1cc3067f9a39b6412ae62c4c2aa68f8bfa448cc5e1fbd60",
+    "results/coordinate_singleton_union_design_v1/frozen_controls.py": "d56d744bd4418ac17c940cb342cb2ea1b345854f74a36c4af0adf41ad2d67876",
+    "results/coordinate_singleton_union_design_v1/frozen_menu.json": "ecf552e1181bb94e4df9280783db23bc25eac536c315b983a3fa23c803cb431b",
+    "results/coordinate_singleton_union_design_v1/DESIGN.md": "e39c511c099311beff7070bec865037d38d3b7ba771de671b8c2acdb3f48f98e",
+    "results/coordinate_singleton_union_design_v1/CONTROL_RESULTS.json": "cf2c1a8e6b3d2e13096871905e55d1671a6828d4c55340c585cd8e8432dfd6b4",
+    "results/branch_rules_checkpoint_v1/UNION_REVIEW_RESULT.json": "1ce1ea28ad791cc4b0d344eda154082675d853cb804df45620bb9b41df2868ca",
+    "results/coordinate_order_eye_v1/RESULT.json": "a7a64f033604370c00ec6d3633b530d77f62fb13df68ae8d443d2b7216ec1bcc"
+  },
+  "menu": {
+    "status": "frozen before saved representation read",
+    "widths": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "cap": 30,
+    "body_names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "label_domain": [
+      0,
+      82
+    ],
+    "representation_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "prior_result_metadata_path": "results/coordinate_order_eye_v1/RESULT.json",
+    "representation_sha256_from_prior_result_metadata": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "checker_path": "results/coordinate_singleton_union_design_v1/singleton_union_gate.py",
+    "checker_sha256": "c589104402623f32fff2d3d367ac33f595601d991ae9b91f812f891e631b70ca",
+    "design_started_path": "results/coordinate_singleton_union_design_v1/STARTED.json",
+    "review_path": "results/branch_rules_checkpoint_v1/UNION_REVIEW_RESULT.json",
+    "review_status_required": "PASS",
+    "resource_caps": {
+      "live_node_cap": 100000,
+      "frontier_node_cap": 20000,
+      "transition_cap": 5000000,
+      "memory_cap_bytes": 134217728
+    },
+    "decision_rule": "Only EXCLUDED_SINGLETON_UNION_OVER_CAP with resource complete=true is an exclusion. Capped runs are UNKNOWN. PARTIAL_SINGLETON_WITNESS is not a complete cipher witness.",
+    "scope": "Saved representation replay only; no raw/scratch/private/ninth input. Exact cap-feasibility of singleton-owned output union under forward global phase zero and six per-body axes. Full multi-body output support is unchecked."
+  },
+  "algorithm": "Exact cap feasibility for singleton-output union with subset antichain dominance, as in pinned checker.",
+  "resource_policy": {
+    "live_node_cap": 100000,
+    "frontier_node_cap": 20000,
+    "transition_cap": 5000000,
+    "memory_cap_bytes": 134217728
+  },
+  "decision": "Only EXCLUDED_SINGLETON_UNION_OVER_CAP with resource complete=true is an exclusion. Capped runs are UNKNOWN. PARTIAL_SINGLETON_WITNESS is not a complete cipher witness.",
+  "limitations": "Saved representation replay only; no raw/scratch/private/ninth input. Exact cap-feasibility of singleton-owned output union under forward global phase zero and six per-body axes. Full multi-body output support is unchecked.",
+  "width_scope_rationale": "Prior certified singleton max-min bound is zero at B=152..203, so some order has an empty singleton group in every body and singleton union is also zero there. For B>203 no body can contain all three sources, by the 136-token body length ceiling."
+}

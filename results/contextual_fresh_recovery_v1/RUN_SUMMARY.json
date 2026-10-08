@@ -1,0 +1,200 @@
+{
+  "status": "COMPLETE_FROZEN_FRESH_SYNTHETIC_RECOVERY",
+  "selection_truth_protocol": {
+    "selection_frozen_before_truth": "FROZEN_BEFORE_TRUTH_ACCESS",
+    "truth_opened_after_freeze": true,
+    "all_eight_bodies_fitted_no_holdout": true,
+    "n_cases": 4,
+    "pin_count": 30,
+    "all_frozen_pins_match": true
+  },
+  "model": "Fixed 0.5 empirical word + 0.5 order-five Witten-Bell character; contextual raw boundary mass + uniform depth-one recency objective; no fitted weights.",
+  "run_protocol": "Baseline and repaired soft each 12 restarts ? 200,000 proposals, 60 s cap; contextual native refiner top 4 unique legal maps, up to 10 best improving single-label/two-label swaps, 300 s cap.",
+  "aggregate": {
+    "contextual_exact_cases": 4,
+    "baseline_exact_cases": 1,
+    "soft_legal_best_exact_cases": 2,
+    "timeouts_or_unknowns": 0,
+    "mean_case_wall_seconds": 14.652249999999185
+  },
+  "cases": [
+    {
+      "case_id": "EN_675",
+      "seed": 2026100831,
+      "source_fraction": 0.675,
+      "runtime_seconds": {
+        "baseline": 1.2809999999881256,
+        "soft": 9.90700000000652,
+        "refiner": 3.0780000000086147
+      },
+      "contextual_refiner": {
+        "characters": 914,
+        "key_entries": 83,
+        "bodies_exact": 8,
+        "legal": true,
+        "complete_recovery": true,
+        "joint_objective": -2664.376333154996
+      },
+      "standalone": {
+        "baseline_unconstrained": {
+          "characters": 907,
+          "key_entries": 80,
+          "legal": false,
+          "complete_recovery": false
+        },
+        "soft_unconstrained": {
+          "characters": 907,
+          "key_entries": 80,
+          "legal": false,
+          "complete_recovery": false
+        },
+        "soft_legal_best": {
+          "characters": 914,
+          "key_entries": 83,
+          "legal": true,
+          "complete_recovery": true
+        }
+      },
+      "statuses": {
+        "baseline": "COMPLETE",
+        "soft": "COMPLETE",
+        "refiner": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "EN_875",
+      "seed": 2026100832,
+      "source_fraction": 0.875,
+      "runtime_seconds": {
+        "baseline": 1.2809999999881256,
+        "soft": 10.109000000025844,
+        "refiner": 0.6559999999881256
+      },
+      "contextual_refiner": {
+        "characters": 914,
+        "key_entries": 83,
+        "bodies_exact": 8,
+        "legal": true,
+        "complete_recovery": true,
+        "joint_objective": -2476.2982804140097
+      },
+      "standalone": {
+        "baseline_unconstrained": {
+          "characters": 914,
+          "key_entries": 83,
+          "legal": true,
+          "complete_recovery": true
+        },
+        "soft_unconstrained": {
+          "characters": 914,
+          "key_entries": 83,
+          "legal": true,
+          "complete_recovery": true
+        },
+        "soft_legal_best": {
+          "characters": 914,
+          "key_entries": 83,
+          "legal": true,
+          "complete_recovery": true
+        }
+      },
+      "statuses": {
+        "baseline": "COMPLETE",
+        "soft": "COMPLETE",
+        "refiner": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "FI_675",
+      "seed": 2026100833,
+      "source_fraction": 0.675,
+      "runtime_seconds": {
+        "baseline": 1.5309999999881256,
+        "soft": 9.594000000011874,
+        "refiner": 2.4059999999881256
+      },
+      "contextual_refiner": {
+        "characters": 914,
+        "key_entries": 83,
+        "bodies_exact": 8,
+        "legal": true,
+        "complete_recovery": true,
+        "joint_objective": -3293.5266465023033
+      },
+      "standalone": {
+        "baseline_unconstrained": {
+          "characters": 856,
+          "key_entries": 73,
+          "legal": false,
+          "complete_recovery": false
+        },
+        "soft_unconstrained": {
+          "characters": 876,
+          "key_entries": 75,
+          "legal": false,
+          "complete_recovery": false
+        },
+        "soft_legal_best": {
+          "characters": 905,
+          "key_entries": 81,
+          "legal": true,
+          "complete_recovery": false
+        }
+      },
+      "statuses": {
+        "baseline": "COMPLETE",
+        "soft": "COMPLETE",
+        "refiner": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "FI_875",
+      "seed": 2026100834,
+      "source_fraction": 0.875,
+      "runtime_seconds": {
+        "baseline": 1.687999999994645,
+        "soft": 10.219000000011874,
+        "refiner": 1.4690000000118744
+      },
+      "contextual_refiner": {
+        "characters": 914,
+        "key_entries": 83,
+        "bodies_exact": 8,
+        "legal": true,
+        "complete_recovery": true,
+        "joint_objective": -3188.144787464821
+      },
+      "standalone": {
+        "baseline_unconstrained": {
+          "characters": 892,
+          "key_entries": 80,
+          "legal": false,
+          "complete_recovery": false
+        },
+        "soft_unconstrained": {
+          "characters": 899,
+          "key_entries": 81,
+          "legal": false,
+          "complete_recovery": false
+        },
+        "soft_legal_best": {
+          "characters": 913,
+          "key_entries": 82,
+          "legal": true,
+          "complete_recovery": false
+        }
+      },
+      "statuses": {
+        "baseline": "COMPLETE",
+        "soft": "COMPLETE",
+        "refiner": "COMPLETE"
+      }
+    }
+  ],
+  "scoring_failure_note": "Contextual selected map was fully correct on all four fitted controls. Baseline and soft standalone procedures were imperfect at lower-context cases; soft legal best missed 2/83 and 1/83 key entries on FI_675 and FI_875. Two baseline/soft unrestricted outputs per Finnish cases were recency-illegal. These fitted controls provide no holdout/generalization estimate.",
+  "artifacts": {
+    "evaluation": "EVALUATION_RESULT.json",
+    "frozen_selection": "SELECTION.json",
+    "frozen_protocol": "STARTED.json"
+  }
+}

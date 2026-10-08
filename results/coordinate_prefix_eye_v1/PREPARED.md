@@ -1,0 +1,7 @@
+# Prepared actual prefix screen — not frozen or executed
+
+The candidate menu contains exactly 165 widths: 131–134 and 140–300 inclusive. It uses the unchanged synthetic-reviewed checker (`prefix_coordinate_dfs.py`, SHA-256 `9ddb6258e6a9e16efc59d615e11d7bc4e3e446eb1f03a61a658de0b056406ec9`), support cap 30, and independent 100,000-node / 30-second per-width limits. It does not alter direction, phase, marker treatment, or the coordinate model. Any search cap stays unknown; only an exhaustive empty tree excludes under this model.
+
+The prior `coordinate_order_eye_v1/RESULT.json` metadata declares representation hash `45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3`. This preparation read that metadata only; the representation payload was not opened. The driver will validate that hash before decoding the saved first-eight representation, and it will not access raw inputs.
+
+Before a run, root reviews the actual menu/driver, records any protocol review in this folder as needed, and issues GO for this exact screen. Then `run.py freeze` pins the driver, menu, algorithm, existing `PASS_SYNTHETIC_AND_SOURCE_REVIEW` review bytes, GO marker, and prior result metadata into exclusive `STARTED.json`. Only then may `run.py execute` write exclusive `EXECUTION.json`, read the representation once, and screen widths. Per-width files allow resumptions after revalidating frozen pins. The current folder intentionally has no GO marker or STARTED file, and no actual-data search has been run.

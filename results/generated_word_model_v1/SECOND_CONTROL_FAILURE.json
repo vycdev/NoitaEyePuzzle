@@ -1,0 +1,8 @@
+{
+  "status": "PRESERVED_INTERMEDIATE_SYNTHETIC_CONTROL_FAILURE",
+  "source_sha256": "FFF013CA417C6828BD68668D8B39BAD717FDD90A499C6CE46881B6333ED6FA16",
+  "control": "forward DP equals recursive explicit segmentation sum",
+  "failure": "The test-only recursive enumerator referred to an undefined start index instead of the current suffix prefix.",
+  "repair": "The enumerator now recurses over text[:j] and text[j:] for each token boundary; scorer recurrence unchanged.",
+  "no_project_targets_read": true
+}

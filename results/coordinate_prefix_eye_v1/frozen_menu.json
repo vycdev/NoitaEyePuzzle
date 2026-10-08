@@ -1,0 +1,22 @@
+{
+  "status": "prepared; not frozen or executed",
+  "data_scope": "Only the already-saved first-eight representation at the pinned path; no raw/private/scratch/ninth input",
+  "representation_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "expected_representation_sha256_from_prior_RESULT_metadata": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "body_names": ["east1", "west1", "east2", "west2", "east3", "west3", "east4", "west4"],
+  "body_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "alphabet": "Each saved scalar token is 0..82 and is converted to its three base-5 digits, most significant first.",
+  "widths": [131, 132, 133, 134],
+  "additional_width_interval_inclusive": [140, 300],
+  "width_count": 165,
+  "coordinate_model": "Concatenate the eight whole bodies in arbitrary order, independently permute each body's three digit slots using one of six axes, apply the frozen global phase-zero forward coordinate block transform, and ignore only the incomplete final global block.",
+  "codebook_support_cap": 30,
+  "node_cap_per_width": 100000,
+  "time_cap_seconds_per_width": 30,
+  "resource_cap_status": "CAPPED_UNKNOWN, never exclusion",
+  "proof_status": "EXCLUDED_UNDER_CAP only if the DFS exhausts every order/axis assignment without a terminal; any terminal is a full coordinate order/axis/support witness, not plaintext recovery.",
+  "algorithm_source": "results/coordinate_prefix_support_v1/prefix_coordinate_dfs.py",
+  "algorithm_source_sha256": "9ddb6258e6a9e16efc59d615e11d7bc4e3e446eb1f03a61a658de0b056406ec9",
+  "run_protocol": "Root GO and review status PASS_SYNTHETIC_AND_SOURCE_REVIEW are mandatory before freeze/execute. The review pins the unchanged algorithm source; STARTED also pins this actual menu, driver, and review bytes. No source/menu changes after STARTED pins. One representation file read per execution; existing per-width outputs may be resumed after hash/status validation.",
+  "no_resampling": true
+}

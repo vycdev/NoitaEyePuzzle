@@ -1,0 +1,64 @@
+{
+  "status": "SCOPE_CORRECTION_TO_REVIEW_NOTE",
+  "supersedes": "The note?s claim that five disjoint must-differ pairs imply only a two-class minimum, and any interpretation that the 24-class upper bound explains failure.",
+  "source_result": "results/contextual_eye_review_v1/REVIEW_RESULT_v2.json",
+  "source_result_sha256": "87a0129b224de41edc4b6e03187ca4cdc391613d3679eadb6bdeb4c6e5be3a5c",
+  "data_reuse": "Counts below are derived only from the already-frozen candidate_diagnostics in REVIEW_RESULT_v2.json. No representation was reopened; no candidate repair/search was run.",
+  "correct_witness_logic": "Each named pair is an A-B-A recency witness in the observed cipher event order. For physical legality, the repeated label A must map to the same plaintext class as intervening label B; if A and B map to different classes, the second A repeats that class?s last output label. Thus each witness requires equality of the pair?s map values.",
+  "witness_pairs": [
+    [
+      0,
+      37
+    ],
+    [
+      11,
+      71
+    ],
+    [
+      12,
+      21
+    ],
+    [
+      13,
+      60
+    ],
+    [
+      19,
+      43
+    ]
+  ],
+  "candidate_counts": [
+    {
+      "language": "EN",
+      "candidate_count": 24,
+      "candidates_satisfying_all_five_witness_equalities": 0,
+      "per_witness_equal_class_counts": {
+        "0-37": 1,
+        "11-71": 3,
+        "12-21": 1,
+        "13-60": 3,
+        "19-43": 8
+      },
+      "maximum_used_classes": 20,
+      "all_candidates_at_or_below_24_classes": true,
+      "candidates_with_unused_alphabet_symbols": 24
+    },
+    {
+      "language": "FI",
+      "candidate_count": 24,
+      "candidates_satisfying_all_five_witness_equalities": 0,
+      "per_witness_equal_class_counts": {
+        "0-37": 2,
+        "11-71": 3,
+        "12-21": 1,
+        "13-60": 5,
+        "19-43": 2
+      },
+      "maximum_used_classes": 18,
+      "all_candidates_at_or_below_24_classes": true,
+      "candidates_with_unused_alphabet_symbols": 24
+    }
+  ],
+  "class_bound_correction": "24 is an upper bound from a separate packing certificate, not a required number of used classes. Every reviewed candidate already uses at most 24 classes (EN maximum 20; FI maximum 18), so exceeding the bound is not the failure. A maximum alphabet size does not require every alphabet symbol to be used; all 24 candidates per language leave at least one symbol unused.",
+  "failure_interpretation": "Zero legal candidates remain a candidate-pool failure: none of the 24 EN or 24 FI maps simultaneously satisfy all five witness equalities and the full chronological depth-one constraints. This does not exclude either language or the method."
+}
