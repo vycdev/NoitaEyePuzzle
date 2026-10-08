@@ -4,11 +4,13 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: three [exact repeat pairs](notes/PERIODIC_NOREPEAT.md) reject period-83
-position-only encoders that guarantee no doubles for every plaintext. Feedback
-and encoders permitting occasional doubles remain open. Separately, the
-[mod-101 state-difference bounds](notes/AFFINE_MOD101_STATES.md) now explicitly
-include many-to-one unit maps. Both results were independently checked.
+Latest: a [deck/checksum theorem](notes/DECK_CHECKSUM_POTENTIAL.md) closes the
+centered-label escape in the earlier potential model, and covers every fixed
+nonconstant label weighting. It requires a complete transitive deck state and
+always-legal fixed actions; it does not reject deck ciphers generally. Three
+proof reviews and exact synthetic controls agree. The earlier
+[period-83 repeat test](notes/PERIODIC_NOREPEAT.md) and
+[state-difference bounds](notes/AFFINE_MOD101_STATES.md) retain their own scopes.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the

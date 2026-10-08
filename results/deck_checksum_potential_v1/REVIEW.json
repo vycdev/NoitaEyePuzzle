@@ -1,0 +1,60 @@
+{
+  "status": "INDEPENDENT_PROOF_AND_SYNTHETIC_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T18:41:44.005547+00:00",
+  "hashes": {
+    "scripts/deck_checksum_potential.py": "7fd43858f2d47ef03dbbac1458d28b08061d785372ace6b087320bbaf7aaa405",
+    "notes/DECK_CHECKSUM_POTENTIAL.md": "c41af9e8c6f509f88050247eb0ce0d66c9999dda47e92ea2ee334316a6aaafed",
+    "results/deck_checksum_potential_v1/PROTOCOL.json": "cbf18729b151e08759f3ae0c1420f0e8d624dcdfaf0f890728491fe20570a7af",
+    "results/deck_checksum_potential_v1/RESULT.json": "727a6eceedd20fa66b09ffda3349de69636f788d67a9b0e1b84c4e9c51f1dc03"
+  },
+  "proof_reviews": [
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+      "finding": "Checked arbitrary common nonconstant label weight, full coset averaging, irreducible augmentation kernel, equivariant projection, recurrence and single-cycle converse. Zero weight is the trivial exception."
+    },
+    {
+      "agent": "crc_packing_relation_review",
+      "owned_paths": [],
+      "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+      "finding": "Independent adversarial check of composition conventions, arbitrary nonlinear and noninjective label weights, nonlinear potential projection and uniqueness of action. No hidden numeric-injectivity assumption."
+    },
+    {
+      "agent": "fullbody_placement_audit",
+      "owned_paths": [],
+      "verdict": "PASS_WRITTEN_PROOF_SOURCE_AND_BINDINGS",
+      "finding": "Reviewed frozen written proof and source, verified arithmetic and hash bindings, and confirmed controls are not the universal proof or an Eye exclusion."
+    }
+  ],
+  "independent_replay": {
+    "agent": "fullbody_placement_audit",
+    "method": "Own in-memory exact edge-potential path consistency; no import or execution of target source; not Gaussian elimination.",
+    "sequence": "Recorded independent criterion and completed enumeration before reading RESULT.json.",
+    "scope": "N3/F5, every transitive action subset of S3, all125 label weight vectors, identity deck and hold0.",
+    "transitive_action_sets": 56,
+    "cases": 7000,
+    "potentials_exist": 104,
+    "potentials_impossible": 6896,
+    "mismatches": 0,
+    "comparison": "Saved corresponding counts agree exactly. Other control groups were source-reviewed, not independently rerun."
+  },
+  "access": "Reviewers had no owned paths; exact allowlists provided in task messages and protocol. No Eye input or private/truth artifact read. These public synthetic controls are not a blind planted-key gate.",
+  "limits": "Full transitive q0H, every action legal, one common fixed label weighting and post-update hold readout, potential equation on all states/actions. Selected Eye sums do not establish those premises. No general deck exclusion or decoder.",
+  "publication_review": {
+    "agent": "joint_finite_state_design",
+    "owned_paths": [],
+    "verdict": "PASS",
+    "paths": [
+      "README.md:opening",
+      "REPORT.md:opening",
+      "notes/DECK_CHECKSUM_POTENTIAL.md",
+      "data/research-map.json:mod101-mechanism-gap",
+      "results/deck_checksum_potential_v1/PROTOCOL.json",
+      "results/deck_checksum_potential_v1/RESULT.json",
+      "results/deck_checksum_potential_v1/REVIEW.json",
+      "scripts/deck_checksum_potential.py"
+    ],
+    "finding": "Common fixed weight, complete coset, all-state legality/equation, trivial zero exception and exact single-cycle boundary match. Synthetic counts are not presented as the universal proof or an Eye exclusion."
+  }
+}

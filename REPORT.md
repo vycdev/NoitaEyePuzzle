@@ -4,6 +4,39 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: centering or reweighting labels cannot rescue the deck potential
+
+The earlier raw-output potential obstruction left `c-41` as a possible escape.
+A new proof closes that escape and covers **every fixed nonconstant weighting
+of the 83 labels into F101**, including nonlinear and many-to-one functions.
+On a complete transitive 83-card state coset, with fixed post-update readout
+and every fixed action always legal, a common label-weight checksum can be a
+deck-state potential only when all actions are the same single 83-cycle and
+the alphabet weight sums to zero. The identically zero weight is trivial.
+Arbitrary nonlinear potentials are covered; no key menu is searched.
+
+Three independent reviewers checked the proof, including the single-cycle
+converse. A frozen script passes 19,242 synthetic potential-consistency checks;
+independent code reproduces all 7,000 exhaustive three-card weight/action cases.
+The proof uses finite-group averaging and the irreducibility of the 82-dimensional
+augmentation module over F101. Controls check finite examples, not the entire
+family. The [proof and reproducible record](notes/DECK_CHECKSUM_POTENTIAL.md)
+preserve the earlier frozen result and make no novelty claim.
+
+This is a restriction on one way to explain the checksum, **not an exclusion
+of deck ciphers**. Selected message or trie sums do not imply the required
+all-state potential equation. Extra state, restricted legality, action-dependent
+weights and other output mechanisms remain outside the theorem. No Eye packet,
+reserved ninth input, plaintext recovery or stopped solver was used.
+
+A [reviewed extension bound](results/deck_checksum_potential_v1/STATE_EXTENSION.json)
+also shows that preserving every base action and its label-only weight requires
+at least **101 distinct extended states above each deck arrangement** to carry
+the checksum potential. Lifted transitions need not be invertible. A separate
+F101 accumulator attains this exact bound, but still does not explain the
+message boundaries or trie closure. This is a proof-only corollary, not another
+actual-input test.
+
 ## October 8: three repeat pairs reject universally repeat-free period-83 schedules
 
 E3 repeats label 47 at body indices 19 and 101; W3 repeats label 48 at 12 and

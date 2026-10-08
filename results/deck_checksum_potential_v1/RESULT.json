@@ -1,0 +1,53 @@
+{
+  "status": "PASS_SYNTHETIC_CONTROLS_NOT_AN_EYE_EXCLUSION",
+  "source_sha256": "7fd43858f2d47ef03dbbac1458d28b08061d785372ace6b087320bbaf7aaa405",
+  "protocol_sha256": "cbf18729b151e08759f3ae0c1420f0e8d624dcdfaf0f890728491fe20570a7af",
+  "arithmetic": {
+    "3": {
+      "prime": 5,
+      "multiplicative_order": 2
+    },
+    "5": {
+      "prime": 7,
+      "multiplicative_order": 4
+    },
+    "7": {
+      "prime": 17,
+      "multiplicative_order": 6
+    },
+    "83": {
+      "prime": 101,
+      "multiplicative_order": 82,
+      "18_squared_mod83": 75,
+      "18_to_41_mod83": 82,
+      "inverse83_mod101": 28
+    }
+  },
+  "counts": {
+    "n3_all_action_sets_all_weights:exists": 104,
+    "n3_all_action_sets_all_weights:impossible": 6896,
+    "n3_all_resets_holds:exists": 36,
+    "n3_all_resets_holds:impossible": 972,
+    "n5_all_single_pair_centered:exists": 24,
+    "n5_all_single_pair_centered:impossible": 5520,
+    "n5_all_single_pair_sparse:exists": 24,
+    "n5_all_single_pair_sparse:impossible": 5520,
+    "n7_full_symmetric:exists": 1,
+    "n7_full_symmetric:impossible": 1,
+    "n83_centered:exists": 12,
+    "n83_centered:impossible": 12,
+    "n83_constant_nonzero:impossible": 24,
+    "n83_quadratic:exists": 12,
+    "n83_quadratic:impossible": 12,
+    "n83_raw:impossible": 24,
+    "n83_sparse:exists": 12,
+    "n83_sparse:impossible": 12,
+    "n83_zero:exists": 24
+  },
+  "total_cases": 19242,
+  "ordered_case_digest_sha256": "d39af6c9daab59f3b692940eaeb22f64a3c0d120c747c3072bed64894db71cd2",
+  "failures": 0,
+  "capped_cases": 0,
+  "actual_eye_input_read": false,
+  "limit": "Finite controls audit equations; the universal claim is the written proof."
+}

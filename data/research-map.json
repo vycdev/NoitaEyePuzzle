@@ -2794,9 +2794,9 @@
       "status": "deferred",
       "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
       "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
-      "observed": "Existing deck-potential and rank-two checksum-table obstructions remain valid under their premises. New raw affine F101 state-difference tests require at least67 distinct plaintext-unit types even for noninjective deterministic unit maps even with independent body parameters,72 with a common offset,100 with common scale/offset/reset, and101 at zero bias/common reset. All808 counts were independently replayed. An extension rejects injective sliding-window states for every fixed length>=2 and every alphabet; see child. A separate affine-group proof reduces globally83-output, always-legal invertible affine machine actions to static-output translations. No plaintext or key recovered. A complete scalar Markov state with an injective F101 potential and universal no-repeat guarantee is also rejected for every common offset, even with arbitrary nonlinear transitions and state-dependent legality: E2/E3 have disjoint surviving-bias sets. Independent replay verifies808 decisions and733 pair certificates. Independent offsets per body are not rejected. A reviewed correction extends the same inventory lower bounds to many-to-one unit maps. Also, any used state set of size>=67 has all101 differences, so unrestricted state-pair transitions cannot enforce a strict83-output alphabet.",
-      "limits": "Raw labels are literal affine state differences; arbitrary nonlinear output permutations are outside the new census. Post-marker framing is explicit and no fresh ninth claim is made. The affine-machine reduction needs a GLOBAL83-output cap, invertible updates and every selector legal at every reachable state; sample range alone does not establish these. General nonlinear/hidden-state mechanisms, state-dependent legality, nonoverlapping tokens and different framing remain open. Earlier potential/rank exclusions retain their own assumptions; no general GAK or mod101 rejection. The Markov rejection requires injectivity of the COMPLETE-state potential and universal no-repeat; added history/noninjective potentials evade it. It needs a common bias but allows per-body transition maps, scales and resets. A many-to-one FIXED unit map does not evade the inventory lower bound; it can use more units. Noninjective window maps and complete-state potentials still evade their separate collision arguments. The all-pairs range boundary requires unrestricted succession and a GLOBAL output cap, not finite observed support.",
-      "next": "Seek a concrete generator with additional state or a noninjective potential that predicts both selected message closures and trie closure. Per-body biases alone leave the new necessary test open but are not an explanation. Do not tune rejected models or restart stopped key searches; keep the checksum mechanism deferred until it makes an independent prediction.",
+      "observed": "Existing deck-potential and rank-two checksum-table obstructions remain valid under their premises. New raw affine F101 state-difference tests require at least67 distinct plaintext-unit types even for noninjective deterministic unit maps even with independent body parameters,72 with a common offset,100 with common scale/offset/reset, and101 at zero bias/common reset. All808 counts were independently replayed. An extension rejects injective sliding-window states for every fixed length>=2 and every alphabet; see child. A separate affine-group proof reduces globally83-output, always-legal invertible affine machine actions to static-output translations. No plaintext or key recovered. A complete scalar Markov state with an injective F101 potential and universal no-repeat guarantee is also rejected for every common offset, even with arbitrary nonlinear transitions and state-dependent legality: E2/E3 have disjoint surviving-bias sets. Independent replay verifies808 decisions and733 pair certificates. Independent offsets per body are not rejected. A reviewed correction extends the same inventory lower bounds to many-to-one unit maps. Also, any used state set of size>=67 has all101 differences, so unrestricted state-pair transitions cannot enforce a strict83-output alphabet. A new proof closes the centered-label deck-potential escape: for ANY fixed nonconstant F101 weighting of the 83 labels on a complete transitive deck coset, all always-legal fixed actions must be the same 83-cycle if the checksum is a deck-state potential. Three proof reviews and 19,242 exact synthetic controls agree; independent code reproduces 7,000 cases. A reviewed corollary requires at least 101 extended states per deck if added state preserves all base actions and label-only weights; an F101 accumulator attains the bound but explains no boundary choices.",
+      "limits": "Raw labels are literal affine state differences; arbitrary nonlinear output permutations are outside the new census. Post-marker framing is explicit and no fresh ninth claim is made. The affine-machine reduction needs a GLOBAL83-output cap, invertible updates and every selector legal at every reachable state; sample range alone does not establish these. General nonlinear/hidden-state mechanisms, state-dependent legality, nonoverlapping tokens and different framing remain open. Earlier potential/rank exclusions retain their own assumptions; no general GAK or mod101 rejection. The Markov rejection requires injectivity of the COMPLETE-state potential and universal no-repeat; added history/noninjective potentials evade it. It needs a common bias but allows per-body transition maps, scales and resets. A many-to-one FIXED unit map does not evade the inventory lower bound; it can use more units. Noninjective window maps and complete-state potentials still evade their separate collision arguments. The all-pairs range boundary requires unrestricted succession and a GLOBAL output cap, not finite observed support. The stronger deck theorem still needs one common label-only weighting, fixed post-update readout, full transitive coset and a potential equation for every state/action. Selected zero sums do not imply this premise; no general deck exclusion. The identically zero weight is trivial.",
+      "next": "Seek a concrete joint generator with a specified boundary/trie rule outside the rejected state-only models. Merely centering or nonlinearly reweighting deck labels cannot rescue the full-coset potential. Extra state or restricted legality must make an independent prediction; do not restart stopped key searches.",
       "evidence": [
         {
           "path": "results/mod101_next_test_design_v1/review.json",
@@ -2849,6 +2849,30 @@
         {
           "path": "results/affine_difference_inventory_v1/UNIT_MAP_SCOPE_CORRECTION.json",
           "label": "Correction: many-to-one unit maps obey inventory bounds; all-codebook unrestricted-transition range proof"
+        },
+        {
+          "path": "notes/DECK_CHECKSUM_POTENTIAL.md",
+          "label": "All label-only weights: complete transitive deck-potential theorem and exact one-action boundary"
+        },
+        {
+          "path": "results/deck_checksum_potential_v1/PROTOCOL.json",
+          "label": "Frozen synthetic control protocol and exact family quantifiers"
+        },
+        {
+          "path": "results/deck_checksum_potential_v1/RESULT.json",
+          "label": "19,242 exact synthetic controls, including positive and many-to-one weights"
+        },
+        {
+          "path": "results/deck_checksum_potential_v1/REVIEW.json",
+          "label": "Three proof reviews and independent 7,000-case replay"
+        },
+        {
+          "path": "results/deck_checksum_potential_v1/PORTABILITY.json",
+          "label": "Lossless LF normalization and independently reconstructed original byte hashes"
+        },
+        {
+          "path": "results/deck_checksum_potential_v1/STATE_EXTENSION.json",
+          "label": "Exact 101-fold auxiliary-state lower bound with independent proof review"
         }
       ],
       "related": [

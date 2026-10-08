@@ -1,0 +1,30 @@
+{
+  "status": "INDEPENDENTLY_REVIEWED_EXACT_EXTENSION_BOUND",
+  "date": "2026-10-08",
+  "claim": "Any total deterministic extension retaining the rejected base deck transitions and label-only output weights needs at least 101 distinct states over every base deck to admit a checksum potential. The bound is attained by a separate F101 accumulator.",
+  "base_premises": "The transitive complete-coset family in notes/DECK_CHECKSUM_POTENTIAL.md, at least 2 distinct fixed actions, and a common nonconstant label weight into F101.",
+  "extension_premises": [
+    "Projection pi:X->Q respects every fixed base action.",
+    "Every base action has a deterministic legal lift at EVERY extended state.",
+    "The emitted weight still depends only on the projected base edge, not on extra state.",
+    "F:X->F101 has increment equal to that emitted weight on every lifted action.",
+    "No invertibility of lifted transitions is required."
+  ],
+  "universal_parameters": "Every extension and every fiber, without a key/state-size search.",
+  "proof": [
+    "The forward-action graph on Q is strongly connected: inverses of the finite permutation generators are positive powers, so their positive semigroup is H.",
+    "If every directed closed walk had zero total weight, path integrals from a root would define a base-state potential. Path independence follows by appending the same return path to two root-to-state paths. The base theorem therefore supplies a nonzero-weight closed walk C at some deck q_star.",
+    "For any deck q, choose P:q->q_star and R:q_star->q. The closed walks PR and PCR have weights t and t+s, with s nonzero. At least one has nonzero weight; call it W and its weight u.",
+    "Starting at any extended state over q, iterate the word W. All lifts exist. At every word boundary the projection is again q; the next 101 boundary potentials are F(x)+k*u for k=0..100. These are distinct in F101, so the fiber over q has at least 101 states.",
+    "The construction X=Q times F101, (q,z)->(qT,z+lambda((qT)(h))), realizes exactly 101 states per deck with potential F(q,z)=z. All base actions are lifted and outputs remain unchanged."
+  ],
+  "falsifier": "A total deterministic extension satisfying these premises, a valid potential, and fewer than 101 states in any reachable deck fiber.",
+  "limits": "This is a state-capacity requirement, not a new encoder explaining the Eye corpus. The accumulator construction does not predict which message endpoints or trie sums close. Allowing extra state to alter outputs or action legality changes the premises. No Eye input or recovery experiment was used.",
+  "independent_review": {
+    "agent": "crc_packing_relation_review",
+    "owned_paths": [],
+    "verdict": "VALID_UNDER_STATED_ASSUMPTIONS",
+    "finding": "Verified strong connectivity, nonzero directed closed walk at every base state, 101 distinct fiber potentials under possibly noninvertible lifts, and exact accumulator upper bound."
+  },
+  "relation_to_frozen_controls": "A proof-only corollary added after the frozen synthetic controls. Those controls are not presented as testing this extension theorem."
+}

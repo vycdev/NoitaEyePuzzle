@@ -1,0 +1,37 @@
+{
+  "status": "LOSSLESS_LINE_ENDING_NORMALIZATION_VERIFIED",
+  "reason": "Git canonicalizes text to LF; the initial Windows JSON writes used CRLF, so byte hashes would differ on a fresh clone.",
+  "logical_change": "None to theorem, cases, settings, budget, seed or counts. Only explicit LF output and hash bindings changed. Replay is of known synthetic controls, not fresh validation.",
+  "old_sha256": {
+    "source": "03745b43fb5b86b13b3a4c71f83185ceece4fab4937b4332c8b57c231b070cb1",
+    "protocol": "0e4bd151be86ea9bb3fd0105df0eb69ae0e1c965675da3e1793cb967511aacb2",
+    "result": "ad561f000b0c580bb53a9d6132134fe66e95d00c4bdf54210acdbe276ff069f0",
+    "review": "59ab0da4a3ccff866af8cbaf6681632e2eb16292dfba95a7e7426163d9364f16"
+  },
+  "new_sha256": {
+    "source": "7fd43858f2d47ef03dbbac1458d28b08061d785372ace6b087320bbaf7aaa405",
+    "protocol": "cbf18729b151e08759f3ae0c1420f0e8d624dcdfaf0f890728491fe20570a7af",
+    "result": "727a6eceedd20fa66b09ffda3349de69636f788d67a9b0e1b84c4e9c51f1dc03",
+    "review": "57f5b1dc0ce17c9c6d8145636bdc738b853368c0d029d49d1cb5749b44b25ccd"
+  },
+  "source_restore": {
+    "replace": "encoding='utf-8', newline='\\n')\n    print(json.dumps(result, indent=2))",
+    "with": "encoding='utf-8')\n    print(json.dumps(result, indent=2))",
+    "line_endings": "Keep LF."
+  },
+  "json_restore": "Parse canonical JSON; restore source_sha256 and protocol_sha256 from old_sha256 wherever present. For REVIEW restore its hashes source/protocol/result to the old values (proof hash unchanged). Serialize json.dumps(indent=2) plus newline, then convert LF to CRLF. Key order is unchanged.",
+  "reconstruction_check": "Root reconstructed all four old files exactly in memory and compared bytes, not just hashes.",
+  "result_check": "Every result field except source_sha256 and protocol_sha256 is identical, including ordered case digest and all19242 outcomes.",
+  "command": "python scripts/deck_checksum_potential.py",
+  "frozen_before_replay": [
+    "Source with explicitLF",
+    "Protocol containing normalized source hash"
+  ],
+  "actual_input_access": false,
+  "independent_review": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "verdict": "PASS",
+    "finding": "Independently reconstructed every original byte hash from the current files using the recorded transformations; all four old and new hashes agree. No controls rerun; not fresh validation."
+  }
+}
