@@ -4,6 +4,23 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: matching output does not require matching state
+
+A fixed-base swap deck family supplies a counterexample to a published broad
+claim that a large deck state makes long output reconvergence effectively
+impossible. One differing plaintext action creates a discrepancy moving only
+three card labels. Common subsequent actions preserve that discrepancy, so
+the full states can stay different while outputs match. A frozen construction
+with 27 selectors generates the full group S83 and produces **128 matching
+outputs after a differing output**, with no adjacent repeats. Under separately
+specified independent uniform common selectors, the probability of 13 matches
+is bounded below by `(24/27)^13`, about 0.216; this is not an Eye likelihood.
+
+The [proof and synthetic checks](notes/DECK_DISCREPANCY.md) clarify a whole-family
+boundary without a new key search or real-data run. The model is not an Eye
+candidate and does not explain its checksum observations. Earlier scoped deck
+exclusions remain intact; no plaintext, key or novelty claim follows.
+
 ## October 8 historical payload checkpoint
 
 The October 15, 2020 retail executable contains the same **150 packed constants

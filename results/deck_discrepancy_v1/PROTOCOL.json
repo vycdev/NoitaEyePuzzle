@@ -1,0 +1,30 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_EXECUTION",
+  "frozen_utc": "2026-10-08T14:50:22.429104+00:00",
+  "source_sha256": "95bb596a87b95bce5b29bbc286f23371bca08110ab438a06a2ba2fb5a11f91db",
+  "control_seed": 2026100801,
+  "witness_seed": 2026100802,
+  "input_allowlist": [
+    "scripts/deck_discrepancy.py",
+    "results/deck_discrepancy_v1/PROTOCOL.json"
+  ],
+  "command": "python scripts/deck_discrepancy.py",
+  "budget": "One fixed invocation, under60seconds expected; exhaustive N3..6 permutations fixinghold and distinct branchselectors,9commonsteps;64 generated83-card traces of64steps; one128-match constructed witness. Stop on any assertion failure, no seed/menu retuning.",
+  "family": "Deck D is a position-to-label bijection. Update D->D Fp, Fp=swap(h,p) composed with common B; B(h)=h; plaintext selectors are a fixed set of distinct nonheld positions. Emit new D(h). Common initial deck and key; only aligned plaintext action changes differ between two branches.",
+  "theorems": [
+    "One changed action creates a3-cycle label discrepancy. Shared later actions preserve it.",
+    "d aligned changed actions create discrepancy support at most min(N,3d).",
+    "With m distinct selectors and discrepancy supports, at least max(0,m-s) next common selectors give equal output.",
+    "Independently uniform common selectors imply probability of Lmatches at least max(0,1-s/m)^L, by conditional multiplication, without assuming independent output matches."
+  ],
+  "success_rule": "All specified literal permutation controls pass; the fixed83-card construction generates every star transposition, has distinct branch output and128 subsequent equal outputs, no adjacent repeats and permanently distinct full states.",
+  "failure_rule": "Any failed mathematical/control assertion stops the run; no real-data claim. A source bug is preserved/corrected explicitly if found.",
+  "interpretation": "Family-level correction to a claimed universal state-space/reconvergence restriction. Synthetic construction is deliberately selected to demonstrate possibility; probability lower bound is a separate analytic claim under a stated uniform-selector model.",
+  "limits": [
+    "No Eye/raw/held-out/private/language input; no unknown-key recovery or3of4 recovery-gate claim.",
+    "The construction is not an Eye encoder candidate: it does not predict mod101, actual frequency profile or actual plaintext.",
+    "Applying the conditional rule to real shared ciphertext would require independent justification for common plaintext actions and key/reset assumptions.",
+    "No community novelty claim; earlier local notes already cautioned against turning sampled resynchronization into impossibility.",
+    "No public external code is executed; source captures remain ignored with hashes in SOURCE_RECEIPT.json."
+  ]
+}

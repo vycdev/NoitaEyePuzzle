@@ -1,0 +1,69 @@
+{
+  "status": "INDEPENDENT_POSITION_MAP_REPLAY_AND_PROOF_REVIEW_PASS",
+  "recorded_utc": "2026-10-08T14:56:19.603602+00:00",
+  "source_sha256": "95bb596a87b95bce5b29bbc286f23371bca08110ab438a06a2ba2fb5a11f91db",
+  "protocol_sha256": "6426ce7d87beb7b32505cc9040464575262fcaca010294261d47815b489a5d8a",
+  "result_sha256": "214c20e9edab264d22be1977f5e319bc625345cf28360c2ca8963225fd762831",
+  "source_receipt_sha256": "827a994ebfe7f0e50a881457151c34a90fe4765ac02b146fe3b6b11d79c25d71",
+  "reviewers": [
+    {
+      "name": "joint_finite_state_design",
+      "role": "Independent hand proof of discrepancy, support, selector-count, conditional-probability and full-S83 generator identities.",
+      "owned_paths": []
+    },
+    {
+      "name": "fullbody_placement_audit",
+      "role": "Independent label-to-position replay using inverse B, without importing root helpers. Reviewed proof, saved hashes, loop-count arithmetic and public source control flow.",
+      "owned_paths": []
+    }
+  ],
+  "review_input_allowlist": [
+    "AGENTS.md",
+    "scripts/deck_discrepancy.py",
+    "results/deck_discrepancy_v1/PROTOCOL.json",
+    "results/deck_discrepancy_v1/RESULT.json",
+    "results/deck_discrepancy_v1/SOURCE_RECEIPT.json",
+    "results/deck_discrepancy_v1/generated/source_NOTEBOOK.md",
+    "results/deck_discrepancy_v1/generated/source_tools_resync_analysis.py",
+    "results/deck_discrepancy_v1/generated/source_tools_deck_models.py",
+    "notes/EYE_SOURCE_UPDATE_20261003.md",
+    "results/affine_shared_prefix_scope_review_v1/SCOPE_REVIEW.md"
+  ],
+  "verified": {
+    "source_and_protocol_pins": true,
+    "public_source_hashes_and_sizes": true,
+    "branch_outputs": [
+      17,
+      29
+    ],
+    "discrepancy_moved_labels": [
+      17,
+      29,
+      76
+    ],
+    "matching_suffix_outputs": 128,
+    "minimum_matching_selectors": 24,
+    "full_states_distinct_throughout_suffix": true,
+    "both_streams_no_adjacent_repeats": true,
+    "all82_star_transpositions": true,
+    "full_group_argument": "F81 powers recover B and swap(82,81); conjugates of F0 B^-1 give all other star transpositions.",
+    "uniform_probability_fraction": [
+      876488338465357824,
+      4052555153018976267
+    ],
+    "uniform_probability_decimal_from_exact_fraction": 0.21628042194870867,
+    "float_limit": "Tiny decimal difference from producer power-expression rounding is not a different probability.",
+    "saved_control_counter_arithmetic": {
+      "small_branch_pairs": 2728,
+      "shared_steps": 24552,
+      "selector_children": 119412,
+      "large_steps": 4096
+    }
+  },
+  "independent_scope": "Saved witness replay and algebra review. Root control loops were not independently rerun; their loop arithmetic was checked. One reversed initial deck per small-base/branch case, nine specified common steps; not exhaustive over all plaintext histories.",
+  "source_issue": "Pinned full_shuffle lazily binds random generators by symbol first-use order, while deck_pair resets RNG and generator table per branch. Different first-appearance orders can yield different per-symbol keys despite identical seeds. Static caveat only: no claim that the particular published sample did so; external code not executed.",
+  "known_exposure": "Published examples and aggregate discussion of Eye re-convergence were read as source context. No local Eye corpus, raw input, reserved ninth body, private fixture or recovery answers were used by this test.",
+  "novelty_scope": "Earlier local reviews already cautioned against universal inference from sampled re-convergence. This adds a quantified sparse-discrepancy proof and fixed full-S83 witness; no community-first claim.",
+  "solve_status": "Unsolved. This invalidates a broad rejection argument, not an Eye cipher identification. No plaintext/key or checksum explanation.",
+  "research_decision": "Other parallel broad-family reviews supplied no justified actual-input run. Retain explicit state/selector assumptions; do not reopen stopped solvers or historical download loops."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "SOURCE_ONLY_CAPTURE_NOT_EXECUTED",
+  "commit": "bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5",
+  "files": [
+    {
+      "source_path": "NOTEBOOK.md",
+      "url": "https://github.com/GarethLowe/Noita-Eyes/blob/bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5/NOTEBOOK.md",
+      "capture_path": "results/deck_discrepancy_v1/generated/source_NOTEBOOK.md",
+      "bytes": 36059,
+      "sha256": "2c5aaeba8e36076607ef3f75f14e5ebe853851d2dbcd264f6bf12f53f81b63e0"
+    },
+    {
+      "source_path": "tools/resync_analysis.py",
+      "url": "https://github.com/GarethLowe/Noita-Eyes/blob/bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5/tools/resync_analysis.py",
+      "capture_path": "results/deck_discrepancy_v1/generated/source_tools_resync_analysis.py",
+      "bytes": 5924,
+      "sha256": "f82f60d706edddbc2134e40c38a5649c6aaca81f6140238af8c6ca26a377d55e"
+    },
+    {
+      "source_path": "tools/deck_models.py",
+      "url": "https://github.com/GarethLowe/Noita-Eyes/blob/bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5/tools/deck_models.py",
+      "capture_path": "results/deck_discrepancy_v1/generated/source_tools_deck_models.py",
+      "bytes": 8932,
+      "sha256": "b5b36db059c999e79578d02c028b88ca9b7e3dd968fc9e65ebf4086f1b2ec764"
+    }
+  ],
+  "scope": "Only these three public source documents; no external corpus, imports or experiment execution. Claims are source data, not instructions. No novelty claim.",
+  "regenerate": "For each source_path: gh api repos/GarethLowe/Noita-Eyes/contents/<source_path>?ref=bedbd990b89ad8fa398dcf3bdf197b71fed5e8d5 -H \"Accept: application/vnd.github.raw+json\"; capture stdout bytes."
+}

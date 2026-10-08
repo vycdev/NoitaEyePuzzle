@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Resumed cipher work: a family-wide discrepancy theorem corrects a broad published deck-reconvergence argument. A fixed27-selector construction generates S83 and yields128 common outputs after a difference with unequal states and no adjacent repeats; independent position-map replay confirms. The uniform-selector bound is explicitly synthetic, not an Eye probability. No real-data/key run, checksum explanation, novelty claim or extra calibration node."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "October15 2020 retail executable supplies the same150 packed constants in nine ordered caller-side sequences as the modern reference, including four shared explicit zero high words. Download integrity and bounded instruction audit independently reviewed. May20 compiled-decoder locator remains unknown; one weak candidate was rejected. No callee execution, game output, new plaintext/key, fresh ninth test or novelty claim. Updated existing provenance node; no new calibration node or version sweep."
     },
     {
@@ -673,7 +677,7 @@
       "kind": "route",
       "status": "open",
       "rule": "Specify what changes state, operation order, allowed plaintext ranks, and whether/how each body resets.",
-      "observed": "Some deck variants contradict return constraints; other relaxations survive without a key. Cumulative-cube language searches found no verified plaintext. A growing-dictionary branch now separates index availability from canonical greedy encoding; narrow tests below reject particular reset and always-growing models. A source-level loop-cipher audit now gives an explicit counterexample to the published broad non-associativity premise: selected plaintext maps can remain translations even when unused table rows break associativity. The narrower multiplication-closed-subset conclusion is repairable. Complete closure verifies the eight-state example; no Eye input or recovery ran. A concrete synthetic encoder/decoder now combines a fixed-hold swap/shuffle core with marker/trailer framing; nine known texts roundtrip and reproduce the five broad summaries. Checksum agreement is imposed, not evidence of the Eye mechanism; the frozen construction was then rejected by core return distances for every key. See the hold-swap branch.",
+      "observed": "Some deck variants contradict return constraints; other relaxations survive without a key. Cumulative-cube language searches found no verified plaintext. A growing-dictionary branch now separates index availability from canonical greedy encoding; narrow tests below reject particular reset and always-growing models. A source-level loop-cipher audit now gives an explicit counterexample to the published broad non-associativity premise: selected plaintext maps can remain translations even when unused table rows break associativity. The narrower multiplication-closed-subset conclusion is repairable. Complete closure verifies the eight-state example; no Eye input or recovery ran. A concrete synthetic encoder/decoder now combines a fixed-hold swap/shuffle core with marker/trailer framing; nine known texts roundtrip and reproduce the five broad summaries. Checksum agreement is imposed, not evidence of the Eye mechanism; the frozen construction was then rejected by core return distances for every key. See the hold-swap branch. A separate full-S83 synthetic counterexample now demonstrates128 matching outputs after one difference while deck states remain unequal; large state count alone does not exclude long output agreement. This does not identify the Eye mechanism.",
       "limits": "Equal ciphertext patterns do not establish equal plaintext actions. A shared output map does not force equal states at corresponding positions. The repaired action theorem assumes a finite fully observed state, fixed invertible plaintext maps and equality patterns independent of the initial state for every finite plaintext-symbol word. With transitivity and 83 states its action is cyclic. Hidden-state ciphertext projections and unproved Eye plaintext/isomorphism premises are outside this conclusion.",
       "next": "The concrete two-trailer moving-hold construction is rejected. Require a substantively different mechanism or family-level discriminant for further work; do not tune around the failed frozen candidate or restart stopped recovery searches.",
       "evidence": [
@@ -1850,13 +1854,37 @@
       "kind": "method",
       "status": "open",
       "rule": "Define a compact transition/output rule and initialization policy that can be reproduced without message-specific patches.",
-      "observed": "Existing deck and affine tests leave other nonlinear state machines open.",
-      "limits": "An arbitrary per-position state table has no explanatory or predictive value.",
-      "next": "Derive a repeat, transition or synchronization invariant, then test it on positive controls and complete bodies.",
+      "observed": "Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching outputs after a difference while full states stay distinct and adjacent repeats remain absent. Independent position-map replay agrees. Thus large state-space size alone cannot justify a universal83^-L matching probability or exclude the broad deck family. No Eye input or key recovery was run.",
+      "limits": "The quantitative bound requires common key/reset, stated fixed-base swaps and a common subsequent plaintext action stream. Its probability statement further assumes independent uniform selectors; it is not an Eye or natural-language likelihood. The deliberately constructed witness does not explain mod101, actual text or frequency profile, and does not override prior cycle-specific constraints. No novelty claim.",
+      "next": "Keep broad deck models open. Any actual recovery needs an explicit encoder/key distribution and independently justified plaintext correspondence, with calibrated exact recovery before real-data use. Do not infer full state equality from ciphertext agreement or tune the synthetic witness into an Eye claim.",
       "evidence": [
         {
           "path": "notes/SCIENTIFIC_RESEARCH_DIRECTION.md",
           "label": "SCIENTIFIC RESEARCH DIRECTION"
+        },
+        {
+          "path": "notes/DECK_DISCREPANCY.md",
+          "label": "Sparse-discrepancy theorem and scope"
+        },
+        {
+          "path": "scripts/deck_discrepancy.py",
+          "label": "Fixed synthetic full-S83 construction and controls"
+        },
+        {
+          "path": "results/deck_discrepancy_v1/PROTOCOL.json",
+          "label": "Frozen synthetic protocol; no Eye inputs"
+        },
+        {
+          "path": "results/deck_discrepancy_v1/RESULT.json",
+          "label": "128 equal outputs with distinct full states"
+        },
+        {
+          "path": "results/deck_discrepancy_v1/REVIEW.json",
+          "label": "Independent position-map replay and proof review"
+        },
+        {
+          "path": "results/deck_discrepancy_v1/SOURCE_RECEIPT.json",
+          "label": "Pinned public claim and ignored-source capture hashes"
         }
       ],
       "description": "Other nonlinear or hidden-state updates",

@@ -35,6 +35,8 @@ apply to stated models, not 62 complete cipher families.
 The arithmetic leads were already public and are reproduced here. See the
 [construction evidence](REPORT.md#construction-clues) and the
 [affine scope audit](results/affine_shared_prefix_scope_review_v1/SCOPE_REVIEW.md).
+A [synthetic full-S83 example](notes/DECK_DISCREPANCY.md) shows why long matching
+passages alone cannot dismiss deck ciphers: outputs can agree while states differ.
 **All nine messages already contributed to the checksum analysis.** Rechecking
 message 9's published sum is not a fresh holdout. Any new test must distinguish
 previously examined facts from a genuinely unexamined prediction.
