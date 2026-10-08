@@ -1,0 +1,21 @@
+{
+  "attempt": "peer-v1",
+  "status": "STARTED",
+  "purpose": "Independent interval proof for the fixed finite single-CLEAR pair predicate.",
+  "hypothesis": "For every body and direction, each consecutive pair of occurrences at starts i<j requires the CLEAR label somewhere in inclusive data positions [i,j+1]. A candidate survives iff it lies in the label-set intersection of every such window. This is equivalent to splitting the token sequence at CLEAR and requiring every retained run to have no repeated directed adjacent pair.",
+  "candidate_menu": {"kind": "all 83 integer labels", "values": "0 through 82 inclusive"},
+  "fixed_settings": {
+    "input": "scratch/luna_first_eight_input_v1.json",
+    "expected_sha256_literal_from_brief": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+    "directions": ["forward", "reverse"],
+    "hidden_initial_code_settings": [0, 1],
+    "hidden_initial_code_effect": "none on adjacent-pair predicate",
+    "seeds": "none; deterministic exhaustive predicate",
+    "resets": "no hidden resets or freezes",
+    "body_selection": "all rows in declared body_rows; no tuning after input read"
+  },
+  "decision_criterion": "For each direction, empty intersection over all interval label sets proves all 83 candidate CLEAR labels excluded. Produce an exact minimum-cardinality subset of windows with empty candidate intersection. Otherwise report surviving labels.",
+  "synthetic_equivalence": {"status": "PASS", "alphabet": "abc", "maximum_sequence_length": 8, "checks": 29520, "overlap_and_endpoint_cases_included": true},
+  "source": {"path": "results/lzw_clear_peer_v1/verify.py", "sha256": "22BF17A8F5496FD2A7F9A8AC90705AD7F2DC578B94F83B53359E5D2017CEE06D"},
+  "process_note": "Before this actual-data attempt's own verdict was computed, the first 40 lines of results/lzw_clear_root_v1/RESULT.json were inadvertently read. This attempt's analysis will be computed independently from the authorized snapshot and saved before any further root-result inspection. The earlier read is retained as a process deviation, not used as input to the interval verdict."
+}

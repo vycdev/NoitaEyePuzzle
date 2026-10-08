@@ -1,0 +1,7 @@
+﻿{
+    "attempt":  "attempt_04",
+    "terminal_error":  "KeyError: \u0027initial_deck\u0027",
+    "stage":  "Null-control metadata validation at control index 6 after all six positive controls passed",
+    "no_accepted_verification_output":  true,
+    "explanation":  "Null controls omit initial_deck and rank_key rather than storing null; verifier indexed the optional fields. No RESULT.json was written."
+}

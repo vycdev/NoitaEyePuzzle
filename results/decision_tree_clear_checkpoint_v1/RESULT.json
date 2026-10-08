@@ -1,0 +1,131 @@
+{
+  "status": "VERIFIED_SCOPED_RESEARCH_PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "utc": "2026-10-08T05:22:20.411585+00:00",
+  "clear_model": {
+    "verdict": "All 83 single fixed observed CLEAR labels excluded",
+    "settings": 332,
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "hidden_initial_data_codes": [
+      0,
+      1
+    ],
+    "assumptions": "Canonical greedy always-growing LZW data dictionary; injective fixed data-index labeling; one CLEAR symbol resets to common initial dictionary and emits nothing; no other controls, freeze, eviction, reuse or hidden internal resets. Markers omitted; no retained EOF.",
+    "proof": "Every repeated directed pair requires CLEAR in its inclusive spanning window. Four windows suffice to leave no candidate label. Minimum among the seven saved windows is four in each direction.",
+    "certificate_intersection_sizes": [
+      83,
+      24,
+      6,
+      1,
+      0
+    ],
+    "controls": {
+      "status": "PASS",
+      "source_sha256": "316015bc428ed0bbdef45f95aadb03549f3c44a2160d28a972912b1b2171ad15",
+      "abstract_bound_vectors": 3905,
+      "canonical_string_roundtrips": 9841,
+      "clear_and_hidden_prefix_cases": 167306,
+      "random_bijective_plants": 16
+    },
+    "reproduction": "Different interval implementation agrees on all 332 settings; separate root arithmetic replay reconstructs saved positions, checks every window and enumerates all 99 subsets through cardinality four in each direction.",
+    "scope": "First eight bodies already reused; no solution, no language inference, no new ninth-body or private-fixture access."
+  },
+  "rank_graph": {
+    "verdict": "Calibration only; no actual screen warranted at intended inventories",
+    "generated_cases": 12,
+    "bodies_per_case": 8,
+    "events_per_case": 914,
+    "plant_inventories": [
+      20,
+      20,
+      26,
+      26,
+      30,
+      30
+    ],
+    "plant_clique_lower_bounds": [
+      10,
+      9,
+      9,
+      9,
+      8,
+      10
+    ],
+    "null_clique_lower_bounds": [
+      11,
+      11,
+      13,
+      11,
+      12,
+      12
+    ],
+    "separate_saved_control_verification": {
+      "status": "PASS_INDEPENDENT_SAVED_CONTROL_REVIEW",
+      "controls": 12,
+      "positive_replayed_events": 5484,
+      "all_control_event_rows_reconstructed": 4892,
+      "edge_certificates_checked_exactly": 53624,
+      "reported_cliques_checked": 12
+    },
+    "decision": "Every null lower bound remains below 20, so no null is rejected at inventory 20, 26 or 30. Require stronger calibrated constraints before testing Eye data.",
+    "limits": "Greedy cliques are valid lower bounds, not maximum cliques or exact inventory values. Sample score separation alone is not a sound exclusion criterion."
+  },
+  "provenance_disclosures": [
+    "CLEAR peer saw a root-result prefix before its own verdict: independent implementation/reproduction, not blinded verification.",
+    "CLEAR peer v1/v2 source files were overwritten; only their original hashes and attempt receipts remain. Peer v3 had a pre-input STARTED but no pre-input EXECUTION; later execution summaries are post-hoc. See RETENTION_ERRATUM.json.",
+    "Graph v1 used two bodies instead of eight; v2 m30 plants actually used 26 symbols and omitted a pre-generation runner pin. An in-place corrected rerun was interrupted, original v2 outputs and runner restored to recorded hashes, and the correct experiment performed in fresh v3.",
+    "Design-stage 780 grouped-segment comparisons were not the claimed arbitrary bound-vector oracle. Root separately tested all 3,905 abstract bound vectors; design erratum preserved.",
+    "Archive preserves the original bytes presently available, including corrections and failures; it cannot recover overwritten peer v1/v2 source bytes."
+  ],
+  "page": {
+    "file": "research-map.html",
+    "nodes": 185,
+    "routes": 7,
+    "scoped_exclusions": 57,
+    "features": [
+      "step-by-step property path",
+      "full tree",
+      "cumulative rules",
+      "entry conditions",
+      "status guidance",
+      "evidence links",
+      "revisit conditions",
+      "search and local pins"
+    ]
+  },
+  "source_pins_verified": [
+    {
+      "receipt": "results/lzw_clear_root_v1/STARTED.json",
+      "source": "results/lzw_clear_root_v1/test.py",
+      "sha256": "316015bc428ed0bbdef45f95aadb03549f3c44a2160d28a972912b1b2171ad15"
+    },
+    {
+      "receipt": "results/lzw_clear_peer_v1/RESULT_v2.json",
+      "source": "results/lzw_clear_peer_v1/verify.py",
+      "sha256": "8128983f44be49b11793da421098efc677c07d7b26c388165ae8909a3ab255bf"
+    },
+    {
+      "receipt": "results/fixed_insertion_rank_graph_v3/STARTED.json",
+      "source": "results/fixed_insertion_rank_graph_v3/run_controls.py",
+      "sha256": "da4d957c90c70e90a0616a22554e7ff77d5f8beb1e453421e3cb802c8a7d61d0"
+    },
+    {
+      "receipt": "results/fixed_insertion_rank_graph_v3/STARTED.json",
+      "source": "results/fixed_insertion_exact_v2/solver.py",
+      "sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86"
+    }
+  ],
+  "official_operation_references": [
+    {
+      "url": "https://go.dev/src/compress/lzw/reader.go",
+      "use": "Primary example of dictionary CLEAR operation; the tested generic stream does not claim to be this byte format."
+    },
+    {
+      "url": "https://go.dev/src/compress/lzw/writer.go",
+      "use": "Primary greedy encoder with CLEAR; finite-table details are not imported into the tested always-growing model."
+    }
+  ]
+}

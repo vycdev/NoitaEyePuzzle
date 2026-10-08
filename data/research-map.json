@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-07",
+  "updated": "2026-10-08",
   "scope": "A curated decision map of the repository, not an exhaustive catalogue of all cryptography and not a probability ranking.",
   "statuses": {
     "open": {
@@ -49,7 +49,15 @@
   "history": [
     {
       "date": "2026-10-07",
-      "summary": "A new finite source test closes all 18,318 first-trio excerpt triples in one Finnish archive under four normalizations and the fixed-insertion model. Independent row-combination certificates cover every case. The known-plaintext solver now has28 complete constructed controls and 17,149 exact tiny-oracle comparisons; a tuple/list replay bug was caught and repaired before the actual test. No Eye plaintext or all-nine decoder."
+      "summary": "All 83 choices for one fixed LZW CLEAR symbol fail the declared model; a four-window certificate verifies the exclusion. Separately, an insertion-deck graph test was calibrated on 12 generated cases. Its bounds are too weak to reject null controls at the intended alphabet sizes, so an Eye-data screen is deferred. Broader dictionary and deck methods remain open. No Eye plaintext or all-nine decoder."
+    },
+    {
+      "date": "2026-10-07",
+      "summary": "A finite screen rejects all 83 fixed visible CLEAR labels in greedy always-growing LZW, forward/reverse and with zero/one hidden initial data code (332 settings). Independent root-certificate replay passes all 332 settings and verifies four-window minimality in each direction. Peer reproduction was not blind; early root-result access is disclosed, and failed peer source bytes are unavailable. Only the first eight bodies were reused; no ninth body or Eye plaintext."
+    },
+    {
+      "date": "2026-10-07",
+      "summary": "A new finite source test closes all 18,318 first-trio excerpt triples in one Finnish archive under four normalizations and the fixed-insertion model. Independent row-combination certificates cover every case. The known-plaintext solver now has 28 complete constructed controls and 17,149 exact tiny-oracle comparisons; a tuple/list replay bug was caught and repaired before the actual test. No Eye plaintext or all-nine decoder."
     },
     {
       "date": "2026-10-07",
@@ -5456,13 +5464,13 @@
       "parent": "dynamic-code-dictionary",
       "kind": "method",
       "status": "open",
-      "title": "Can hidden dictionary resets explain the repeated pairs?",
-      "description": "Can hidden dictionary resets explain the repeated pairs?",
-      "entryCondition": "The stream may restart a greedy dictionary between visible code labels; each segment otherwise always appends, with no freeze or code relabeling.",
-      "rule": "Specify where resets occur and how their positions are encoded or derived. A reset boundary may break a visible adjacent pair or separate two occurrences into different segments.",
-      "observed": "The pair certificates yield exact constraints on reset positions; some schedules survive that relaxation.",
+      "title": "Can dictionary resets explain the repeated pairs?",
+      "description": "Can dictionary resets explain the repeated pairs?",
+      "entryCondition": "The dictionary may restart during the stream via an explicit control label or a separately derived boundary schedule; between resets, each segment otherwise always appends, with no freeze or code relabeling.",
+      "rule": "Specify where resets occur and how their positions are encoded or derived. A reset can break a repeated-pair constraint by deleting a pair endpoint or by placing two intact occurrences in different reset-free segments.",
+      "observed": "The pair certificates constrain reset positions. A new finite screen rejects every single fixed observed CLEAR label in the tested greedy, always-growing model; other reset rules remain open.",
       "limits": "A schedule that avoids duplicate pairs does not establish a canonical encoder, key or plaintext. Undeclared resets add freedom and cannot be treated as evidence of a solution.",
-      "next": "Apply the interval constraints, then test a concrete reset mechanism and complete dictionary legality.",
+      "next": "Specify a different reset mechanism and its prediction before testing it; do not repeat the closed single-CLEAR menu.",
       "evidence": [
         {
           "path": "results/dictionary_extensions_checkpoint_v1/RESULT.json",
@@ -5492,6 +5500,50 @@
           "label": "Boundary proof and preserved failed print"
         }
       ]
+    },
+    {
+      "id": "lzw-single-clear-label-screen",
+      "parent": "lzw-hidden-resets",
+      "kind": "test",
+      "status": "excluded",
+      "title": "No single observed label can serve as CLEAR",
+      "description": "A finite screen of one fixed visible CLEAR label in an otherwise greedy, always-growing LZW dictionary.",
+      "entryCondition": "One fixed observed label is proposed as CLEAR; every other label has one injective data-index meaning. Each CLEAR resets the common initial dictionary and emits no content.",
+      "rule": "For all eight complete bodies, omit markers and test forward and reversed streams with zero or one hidden initial data code. CLEAR is the only reset; every other nonterminal phrase adds one entry, with no freeze, eviction, code reuse or additional hidden reset. A candidate survives only if its CLEAR occurrences break every repeated-pair constraint, either deleting a pair endpoint or separating the two intact occurrences into different reset-free segments.",
+      "observed": "All 83 labels fail in both directions and for both hidden-prefix settings (332 settings). Four repeated-pair windows have an empty intersection in each direction, so no single label can break every repeated-pair constraint. An independent peer implementation reproduces the result; this was not blinded because the peer saw a prefix of the root result early.",
+      "limits": "This excludes only one fixed observed CLEAR label under the stated greedy always-growing model and framing. The first-eight snapshot was reused; no ninth body was read. This is not an exclusion of other reset schedules or dictionary rules, and no Eye plaintext was recovered.",
+      "next": "Keep the broader hidden-reset branch open. Test only a separately specified reset/control rule with a distinct prediction; do not rerun this 83-label menu.",
+      "evidence": [
+        {
+          "path": "results/lzw_clear_root_v1/RESULT.json",
+          "label": "Root scan of all 332 settings"
+        },
+        {
+          "path": "results/lzw_clear_peer_v1/RESULT_v2.json",
+          "label": "Independent interval implementation and empty-intersection certificates"
+        },
+        {
+          "path": "results/lzw_clear_peer_v1/CERTIFICATE_AUDIT.json",
+          "label": "Brute-force minimality audit of the four-window certificates"
+        },
+        {
+          "path": "results/lzw_clear_peer_v1/ROOT_COMPARISON.json",
+          "label": "332/332 reproduction comparison; not blinded"
+        },
+        {
+          "path": "results/decision_tree_clear_checkpoint_v1/VERIFY_RESULT.json",
+          "label": "Independent replay of all 332 settings and four-window minimality"
+        },
+        {
+          "path": "results/lzw_clear_peer_v1/INCIDENT_ATTEMPT_RECEIPTS.json",
+          "label": "Attempt receipts and provenance corrections; failed peer source bytes unavailable"
+        },
+        {
+          "path": "results/lzw_clear_peer_v1/RETENTION_ERRATUM.json",
+          "label": "Correction: failed peer source bytes are unavailable; no pre-run execution receipt"
+        }
+      ],
+      "revisitWhen": "A concrete different reset/control rule changes the single-CLEAR premise, or an independently demonstrated certificate or input error invalidates this result."
     },
     {
       "id": "lzw-periodic-reset-limit",
@@ -5618,6 +5670,54 @@
           "label": "Preserved failed version and precise correction"
         }
       ]
+    },
+    {
+      "id": "fixed-insertion-rank-graph-calibration",
+      "parent": "fixed-insertion-side-bits",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Graph lower bounds do not yet reject null streams",
+      "description": "Calibrate a pairwise incompatibility graph on known-rank plants and iid null controls before applying it to Eye data.",
+      "entryCondition": "A graph-based constraint is proposed to test whether an injective plaintext-rank key of a declared inventory size can explain repeated-output events.",
+      "rule": "Create one vertex per deduplicated repeated-rank coefficient row. Join two rows only when an exact signed subset-sum proves they cannot share a plaintext rank. A clique gives a lower bound on the required rank inventory; a greedy clique is not a maximum-clique proof or an exact inventory.",
+      "observed": "Across six generated plants with inventories 20, 20, 26, 26, 30 and 30, greedy clique lower bounds were 10, 9, 9, 9, 8 and 10. Six iid null controls gave 11, 11, 13, 11, 12 and 12. Although these sample score ranges separate, every null lower bound is at most 20, so none soundly rejects any intended inventory (20, 26 or 30). Each case used eight bodies and 914 events. A separate verifier reconstructed all 4,892 eligible rank rows, replayed 5,484 planted events, checked all 53,624 claimed edges and validated every reported clique.",
+      "limits": "Generated controls only. Clique values are lower bounds from deterministic greedy search, not maximum cliques or exact rank inventories. The sample does not show that the graph can distinguish true plants from null streams at the intended inventories.",
+      "next": "Defer any actual-data screen until stronger joint constraints or complete-coloring bounds are calibrated to reject null controls at inventories 20, 26 and 30. Keep the fixed-insertion mechanism open.",
+      "evidence": [
+        {
+          "path": "results/fixed_insertion_rank_graph_v3/REPORT.json",
+          "label": "Six plants and six iid null controls; eight bodies and 914 events each"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_v3/STARTED.json",
+          "label": "Frozen pre-generation menu and validation protocol"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_review_v1/attempt_06/RESULT.json",
+          "label": "Separate saved-control verification of every rank row, edge and clique"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_review_v1/ATTEMPT_RECEIPTS.json",
+          "label": "Verification attempts, schema errors and final source pins"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_v1/ERRATUM.md",
+          "label": "v1 correction: two-body menu and fixed A rank"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_v2/MENU_CORRECTION.json",
+          "label": "v2 correction: initial m=30 controls had only 26 symbols"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_v2/ERRATUM.md",
+          "label": "v2 scope and source-freeze correction"
+        },
+        {
+          "path": "results/fixed_insertion_rank_graph_v2/INCIDENT.md",
+          "label": "Restoration hashes and corrected-run incident history"
+        }
+      ],
+      "revisitWhen": "A calibrated joint or complete-coloring bound rejects iid null controls at the intended inventories without rejecting the planted controls."
     },
     {
       "id": "fixed-insertion-finnish-45046",

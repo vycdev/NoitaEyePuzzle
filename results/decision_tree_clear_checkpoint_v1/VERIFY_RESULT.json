@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "pins": {
+    "results/lzw_clear_root_v1/RESULT.json": "8465629c3267eb9b1641519a7dffda81e907331a9321567e6923e7ff6fc06c37",
+    "results/lzw_clear_peer_v1/RESULT_v2.json": "f2bad7b49a66b9092adfa1a8dcc3f4bc232609595c9a2d5eb4c7cb985ba5fad8",
+    "results/lzw_clear_peer_v1/CERTIFICATE_AUDIT.json": "01c6539c546c16e384e40745ec27b2c69fefb3144a7abf73c99d8a1fde0da2d5",
+    "source": "646a00415311de086805b1f28ad5c2c0a948b72b35b40c7eedfd8ddfb9f26252"
+  },
+  "settings_replayed": 332,
+  "reconstructed_events_each_direction": 914,
+  "directions": {
+    "forward": {
+      "windows": 7,
+      "certificate_minimum": 4,
+      "subsets_checked_through_minimum": 99,
+      "intersection_sizes": [
+        83,
+        24,
+        6,
+        1,
+        0
+      ]
+    },
+    "reverse": {
+      "windows": 7,
+      "certificate_minimum": 4,
+      "subsets_checked_through_minimum": 99,
+      "intersection_sizes": [
+        83,
+        24,
+        6,
+        1,
+        0
+      ]
+    }
+  },
+  "scope": "Independent arithmetic replay of saved results. First-eight data already reused; no raw input, ninth corpus, or private fixture accessed. All results conditional on the declared single-CLEAR greedy LZW model."
+}

@@ -23,6 +23,34 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
+The latest [fixed-insertion graph calibration](results/fixed_insertion_rank_graph_v3/REPORT.json)
+uses six generated plants with rank inventories 20, 20, 26, 26, 30 and 30,
+plus six iid null controls, all across eight bodies and 914 events per case.
+Greedy-clique lower bounds were 8–10 on plants and 11–13 on nulls, but every
+null bound is at most 20, so none rejects a null at any intended inventory.
+The sample ranges separate, but these are lower bounds, not maximum cliques or
+exact inventories. This is calibration only: defer any Eye-data screen until
+stronger joint constraints or complete-coloring bounds reject null controls at
+inventories 20, 26 and 30. The v1 and v2 corrections remain linked from the
+ledger because their earlier menus or provenance were invalid.
+A [separate verifier](results/fixed_insertion_rank_graph_review_v1/attempt_06/RESULT.json)
+checked all 4,892 eligible rank rows, 53,624 claimed edges and 12 reported cliques,
+and replayed all 5,484 planted events.
+
+The [single-CLEAR LZW screen](results/lzw_clear_root_v1/RESULT.json)
+rejects all 83 possible fixed visible CLEAR labels under the declared greedy,
+always-growing dictionary model, in both directions and with zero or one hidden
+initial data code (332 settings total). Four repeated-pair windows have an empty
+intersection in each direction, so no candidate label can break every
+repeated-pair constraint. [Independent certificate replay](results/decision_tree_clear_checkpoint_v1/VERIFY_RESULT.json)
+passes all 332 settings and checks four-window minimality in both directions.
+The peer reproduction was not blinded: early access to a root-result prefix is
+disclosed, and the failed peer source bytes are unavailable; [the retention
+erratum](results/lzw_clear_peer_v1/RETENTION_ERRATUM.json) corrects earlier
+wording. The test reuses the first eight bodies; no ninth body was read, and no
+Eye plaintext was recovered. This closes only the stated single-CLEAR variant;
+the hidden-reset branch remains open for other rules.
+
 The latest [fixed-insertion checkpoint](results/fixed_insertion_checkpoint_v1/RESULT.json)
 rejects all 18,318 possible first-trio excerpt triples from the pinned whole
 Finnish Gutenberg45046 archive under four normalizations and the common-reset,

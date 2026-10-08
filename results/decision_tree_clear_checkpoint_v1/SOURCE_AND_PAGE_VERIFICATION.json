@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "source_pins": [
+    {
+      "receipt": "results/lzw_clear_root_v1/STARTED.json",
+      "source": "results/lzw_clear_root_v1/test.py",
+      "sha256": "316015bc428ed0bbdef45f95aadb03549f3c44a2160d28a972912b1b2171ad15"
+    },
+    {
+      "receipt": "results/lzw_clear_peer_v1/RESULT_v2.json",
+      "source": "results/lzw_clear_peer_v1/verify.py",
+      "sha256": "8128983f44be49b11793da421098efc677c07d7b26c388165ae8909a3ab255bf"
+    },
+    {
+      "receipt": "results/fixed_insertion_rank_graph_v3/STARTED.json",
+      "source": "results/fixed_insertion_rank_graph_v3/run_controls.py",
+      "sha256": "da4d957c90c70e90a0616a22554e7ff77d5f8beb1e453421e3cb802c8a7d61d0"
+    },
+    {
+      "receipt": "results/fixed_insertion_rank_graph_v3/STARTED.json",
+      "source": "results/fixed_insertion_exact_v2/solver.py",
+      "sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86"
+    }
+  ],
+  "page": {
+    "file": "research-map.html",
+    "nodes": 185,
+    "routes": 7,
+    "scoped_exclusions": 57,
+    "features": [
+      "step-by-step property path",
+      "full tree",
+      "cumulative rules",
+      "entry conditions",
+      "status guidance",
+      "evidence links",
+      "revisit conditions",
+      "search and local pins"
+    ]
+  },
+  "hashes": {
+    "data/research-map.json": "6438b1fd540344ddb1bbe9cec4afea9bab6951040da39f0659b69724aeaa325c",
+    "research-map.html": "381e533e500fa1a222e03421a3979e68439406acb16d342157c41950aba4f523",
+    "README.md": "458f91f96040235b1f87c534de46afe5d8c99a6e8d7435fa4b90bb3934bf51bd"
+  },
+  "existing_tests": "All 10 existing ledger and DOM-interaction tests passed during this turn. Static build validation checks node scope, reachability and evidence paths. No GUI opened."
+}

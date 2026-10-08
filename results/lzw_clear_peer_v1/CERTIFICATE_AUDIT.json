@@ -1,0 +1,225 @@
+{
+  "status": "PASS",
+  "method": "enumerate all subsets by increasing cardinality of the full interval-window list",
+  "peer_result_sha256": "f2bad7b49a66b9092adfa1a8dcc3f4bc232609595c9a2d5eb4c7cb985ba5fad8",
+  "directions": {
+    "forward": {
+      "saved_certificate_cardinality": 4,
+      "brute_force_minimum": {
+        "cardinality": 4,
+        "one_minimum_index_set": [
+          0,
+          2,
+          5,
+          6
+        ]
+      },
+      "intersection_trace": [
+        {
+          "window_index": 4,
+          "body": "east4",
+          "pair": [
+            78,
+            26
+          ],
+          "first": 65,
+          "repeat": 92,
+          "data_window": [
+            65,
+            93
+          ],
+          "intersection_after_this_window": [
+            3,
+            4,
+            7,
+            18,
+            22,
+            26,
+            31,
+            33,
+            40,
+            42,
+            43,
+            49,
+            56,
+            57,
+            59,
+            60,
+            62,
+            63,
+            65,
+            67,
+            75,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "window_index": 5,
+          "body": "west4",
+          "pair": [
+            43,
+            66
+          ],
+          "first": 45,
+          "repeat": 74,
+          "data_window": [
+            45,
+            75
+          ],
+          "intersection_after_this_window": [
+            26,
+            43,
+            56,
+            57,
+            63,
+            75
+          ]
+        },
+        {
+          "window_index": 6,
+          "body": "west4",
+          "pair": [
+            31,
+            54
+          ],
+          "first": 82,
+          "repeat": 113,
+          "data_window": [
+            82,
+            114
+          ],
+          "intersection_after_this_window": [
+            63
+          ]
+        },
+        {
+          "window_index": 0,
+          "body": "west2",
+          "pair": [
+            34,
+            25
+          ],
+          "first": 25,
+          "repeat": 53,
+          "data_window": [
+            25,
+            54
+          ],
+          "intersection_after_this_window": []
+        }
+      ],
+      "independently_verified_empty": true
+    },
+    "reverse": {
+      "saved_certificate_cardinality": 4,
+      "brute_force_minimum": {
+        "cardinality": 4,
+        "one_minimum_index_set": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "intersection_trace": [
+        {
+          "window_index": 4,
+          "body": "east4",
+          "pair": [
+            26,
+            78
+          ],
+          "first": 24,
+          "repeat": 51,
+          "data_window": [
+            24,
+            52
+          ],
+          "intersection_after_this_window": [
+            3,
+            4,
+            7,
+            18,
+            22,
+            26,
+            31,
+            33,
+            40,
+            42,
+            43,
+            49,
+            56,
+            57,
+            59,
+            60,
+            62,
+            63,
+            65,
+            67,
+            75,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "window_index": 6,
+          "body": "west4",
+          "pair": [
+            66,
+            43
+          ],
+          "first": 43,
+          "repeat": 72,
+          "data_window": [
+            43,
+            73
+          ],
+          "intersection_after_this_window": [
+            26,
+            43,
+            56,
+            57,
+            63,
+            75
+          ]
+        },
+        {
+          "window_index": 5,
+          "body": "west4",
+          "pair": [
+            54,
+            31
+          ],
+          "first": 4,
+          "repeat": 35,
+          "data_window": [
+            4,
+            36
+          ],
+          "intersection_after_this_window": [
+            63
+          ]
+        },
+        {
+          "window_index": 0,
+          "body": "west2",
+          "pair": [
+            13,
+            62
+          ],
+          "first": 34,
+          "repeat": 65,
+          "data_window": [
+            34,
+            66
+          ],
+          "intersection_after_this_window": []
+        }
+      ],
+      "independently_verified_empty": true
+    }
+  }
+}

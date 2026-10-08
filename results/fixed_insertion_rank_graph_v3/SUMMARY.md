@@ -1,0 +1,7 @@
+# Corrected eight-body synthetic rank-graph calibration
+
+V3 satisfies the frozen menu: six positive plants and six iid-uniform null cases, each with eight independently reset bodies of lengths 98, 102, 117, 101, 136, 123, 118, and 119 (914 events per case). Positive alphabet sizes are 20, 20, 26, 26, 30, and 30. Each positive uses a shared shuffled deck, plaintext A starts every body, and all m key ranks are sampled injectively from 0..82; A's rank is random. The eight positive bodies share their first ciphertext label. Each null case has fixed first cipher label 0.
+
+The runner checked the full input menu before graph construction. It also checked eligible affine ranks against literal positive replay, independently verified every claimed inequality edge by bitset subset-sum, and confirmed every edge separates the planted true ranks it represents. Full rows, adjacency hex, clique vertex IDs, and edge certificates are in controls.json. The run completed with source and runner hashes in STARTED.json and EXECUTION.json unchanged.
+
+Greedy clique lower bounds are 8-10 for positive m=20/26/30 plants and 11-13 for iid nulls. These ranges are separated on this finite menu: a bound of at most 10 separates fixed-rank inventory caps of 10 or fewer from all six null tapes. The positive bounds remain below planted m, so they do not exclude the planted alphabets. This is a generated-control observation, not a statistical guarantee or actual-data screen. Clique sizes are valid lower bounds, not globally maximum cliques.

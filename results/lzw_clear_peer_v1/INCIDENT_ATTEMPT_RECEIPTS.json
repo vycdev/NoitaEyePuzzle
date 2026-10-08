@@ -1,0 +1,13 @@
+{
+  "incident": {
+    "status": "DISCLOSED",
+    "description": "Before any actual-data verdict was computed, the first 40 lines of results/lzw_clear_root_v1/RESULT.json were inadvertently read. This ended any claim of blinded verification. Subsequent results are an independent implementation/reproduction from the authorized snapshot, not outcome-independent. The root result did not feed the interval verdict or certificate.",
+    "scope": "Only the root RESULT.json prefix was accessed before the own verdict. No other actual corpus, raw corpus, private fixture, or books were accessed by this agent."
+  },
+  "attempts": [
+    {"attempt":"peer-v1","status":"PROCESS_DEVIATION","marker":"STARTED.json","source_sha256":"22BF17A8F5496FD2A7F9A8AC90705AD7F2DC578B94F83B53359E5D2017CEE06D","actual_input_opened":false,"source_bytes":"UNAVAILABLE; overwritten by later attempts; see RETENTION_ERRATUM.json."},
+    {"attempt":"peer-v2","status":"FAILED_SCHEMA_ASSUMPTION","marker":"STARTED_v2.json","source_sha256":"4984EB6C9BAF129068815FDDF3B721223E5B6F5D3CD0F9F20AED5350AFF7BB62","input_sha256":"f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa","note":"Parser did not accept body_rows entries encoded as [name, token_list]. The source bytes are unavailable; see RETENTION_ERRATUM.json."},
+    {"attempt":"peer-v3","status":"COMPLETE","marker":"STARTED_v3.json","source_sha256":"8128983F44BE49B11793DA421098EFC677C07D7B26C388165AE8909A3AB255BF","input_sha256":"f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa","result":"RESULT_v2.json","execution":"EXECUTION_v2.json","note":"See RETENTION_ERRATUM.json for output-name mismatch and receipt timing. EXECUTION_v2 is post-run."}
+  ],
+  "retention_erratum": "RETENTION_ERRATUM.json"
+}

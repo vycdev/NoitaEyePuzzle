@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS",
+  "scope": "Generated controls only; no Eye corpus, rawdata, privatefixture, sourcebook, or ninth-message access.",
+  "model": "One observed fixed label is CLEAR. Each occurrence emits no plaintext and resets a canonical greedy LZW decoder. All other labels share one injective label-to-code-index map across bodies and reset segments. Each body starts with the same initial dictionary size m. No end code is present.",
+  "frozen_control_protocol": {
+    "seed": 20261007,
+    "alphabet_sizes_m": [2, 3, 4, 5],
+    "body_count": 8,
+    "segments_per_body": 4,
+    "source_symbols_per_segment": 48,
+    "clear_label_sweep": "all 83 labels, with a bijection of the synthetic data code-index labels onto the other labels",
+    "positive_acceptance": "Literal encoder/decoder round-trip; each clear emits no plaintext; pair uniqueness and derived shared-map minimum m hold for the emitted stream.",
+    "negative_controls": [
+      "Insert one duplicate directed adjacent data-label pair within a segment; pair test must reject it.",
+      "Move one rare data label to a segment's first event while the declared m is below the shared-map minimum; index-capacity relaxation must reject it.",
+      "Treat a data label as CLEAR in a stream whose known generator uses a different clear label; no claim that every wrong candidate must reject, only verify literal segmentation and predicate implementation against the frozen model."
+    ],
+    "no_eye_test": true
+  },
+  "necessary_invariants": {
+    "pair": "Within every reset-free segment, no ordered adjacent pair of emitted data labels may repeat under canonical greedy LZW with a stable injective code-label mapping.",
+    "availability": "For local data-event position t, the code index must be <= m+t-1 (t=0 gives <=m-1). CLEAR is not a data event; it resets t and the dictionary.",
+    "shared_mapping_minimum": "For fixed CLEAR candidate, remove CLEAR events and split bodies into segments. For every non-CLEAR label a let d(a) be its minimum local data-event position over all occurrences and segments. Sort d_(0)<=...<=d_(k-1). The exact minimum m satisfying only injectivity and availability is max(1, max_j(j+1-d_(j)))."
+  },
+  "created": "2026-10-07",
+  "inputs": []
+}

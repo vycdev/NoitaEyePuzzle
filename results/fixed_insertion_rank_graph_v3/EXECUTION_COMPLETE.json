@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETED",
+  "source_sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+  "runner_sha256": "da4d957c90c70e90a0616a22554e7ff77d5f8beb1e453421e3cb802c8a7d61d0",
+  "controls_sha256": "5736c7e943b19fbbd87254eb1f98f1da3de849466bf2c1b39a948ab082863d16",
+  "report_sha256": "06f54643dbf0253ff5c34966203ebf36fa2278dc9adc810f4a958e8fcef9b83f",
+  "menu_validated": true,
+  "menu_case_count": 12,
+  "events_per_case": 914,
+  "positive_clique_lower_bounds": [
+    10,
+    9,
+    9,
+    9,
+    8,
+    10
+  ],
+  "null_clique_lower_bounds": [
+    11,
+    11,
+    13,
+    11,
+    12,
+    12
+  ],
+  "all_claimed_edges_dp_verified": true,
+  "positive_affine_literal_replay_verified": true,
+  "global_maximum_claim": false,
+  "report_menu_preflight_field_note": "The runner executes and passes all menu assertions before graph_for is called; this is encoded in run_controls.py. REPORT.json does not contain a separate boolean field for the preflight, so this receipt records the verified source behavior."
+}

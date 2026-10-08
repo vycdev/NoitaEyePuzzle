@@ -1,0 +1,22 @@
+﻿{
+  "scope": "synthetic prospective calibration only; no actual Eye data, source text, books, scratch, or raw data",
+  "source": "results/fixed_insertion_exact_v2/solver.py",
+  "source_sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+  "pinned_symbol": "exprs",
+  "menu": {
+    "positive_alphabets": [20, 26, 30],
+    "N": 83,
+    "k": 41,
+    "positive_cases": 6,
+    "positive_seeds": [2026100750, 2026100751, 2026100752, 2026100753, 2026100754, 2026100755],
+    "negative_cases": 6,
+    "negative_seeds": [2026100760, 2026100761, 2026100762, 2026100763, 2026100764, 2026100765],
+    "body_lengths_cycle": [98, 102, 117, 101, 136, 123, 118, 119],
+    "body_policy": "two common-reset bodies per control; both begin with plaintext A and shared initial deck; thus common first ciphertext label is enforced",
+    "positive_key": "sparse random injective rank map with A at rank 41; remaining symbols drawn from uppercase alphabet",
+    "negative_tapes": "iid uniform labels with fixed common first ciphertext label",
+    "graph": "eligible repeated-event affine rows deduplicated; edge iff exact subset-sum proves rows cannot be equal for any sign vector",
+    "clique_heuristic": "for every start vertex ascending, repeatedly add maximum-degree current candidate vertex, tie by smallest vertex id; retain largest found clique",
+    "verification": "independent exact subset-sum dynamic-programming reference for every claimed edge; verify each planted true event rank respects each edge; report clique lower bound only"
+  }
+}

@@ -1,0 +1,25 @@
+﻿{
+  "status": "FROZEN_BEFORE_GENERATION",
+  "source": "results/fixed_insertion_exact_v2/solver.py",
+  "source_sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+  "pinned_symbol": "exprs",
+  "runner": "results/fixed_insertion_rank_graph_v3/run_controls.py",
+  "runner_sha256": "da4d957c90c70e90a0616a22554e7ff77d5f8beb1e453421e3cb802c8a7d61d0",
+  "menu": {
+    "N": 83,
+    "k": 41,
+    "positive_alphabet_sizes_by_seed_order": [20, 20, 26, 26, 30, 30],
+    "positive_seeds": [2026100750, 2026100751, 2026100752, 2026100753, 2026100754, 2026100755],
+    "null_seeds": [2026100760, 2026100761, 2026100762, 2026100763, 2026100764, 2026100765],
+    "body_lengths_each_case": [98, 102, 117, 101, 136, 123, 118, 119],
+    "body_count_each_case": 8,
+    "total_events_each_case": 914,
+    "positive_symbol_pool": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123 sliced to m, with A first in every body",
+    "positive_key": "all m ranks sampled uniformly without replacement from 0..82; A rank random; sparse injective key",
+    "positive_deck_and_resets": "one seeded shuffled deck per case, shared across eight independently reset bodies; common first output follows common first plaintext A",
+    "null": "iid uniform labels; first cipher label fixed to 0 in all eight bodies",
+    "graph": "deduplicated eligible repeated-rank coefficient rows; edge iff exact signed subset-sum excludes equal rank",
+    "clique": "every ascending start vertex; add maximum-degree current candidate, tie smallest id; retain best; lower-bound only",
+    "validation": "all 12 generated inputs and all menu assertions validated before graph calculation; independent bitset DP validates edges; positive affine event ranks checked against literal replay; planted ranks checked against every edge"
+  }
+}

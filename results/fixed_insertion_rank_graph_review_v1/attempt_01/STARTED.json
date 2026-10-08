@@ -1,0 +1,25 @@
+﻿{
+    "attempt":  "attempt_01",
+    "utc":  "2026-10-07T19:58:22.6072430Z",
+    "purpose":  "Schema probe before independent graph-control verifier",
+    "allowed_inputs":  [
+                           "controls.json",
+                           "REPORT.json",
+                           "STARTED.json",
+                           "EXECUTION.json",
+                           "SUMMARY.md"
+                       ],
+    "pins":  {
+                 "probe.py":  "56583e11e0ea3fa05eeac78ce4247d63002e3d1d79ab9f43fd88d47d2366106a",
+                 "controls.json":  "5736c7e943b19fbbd87254eb1f98f1da3de849466bf2c1b39a948ab082863d16",
+                 "REPORT.json":  "06f54643dbf0253ff5c34966203ebf36fa2278dc9adc810f4a958e8fcef9b83f",
+                 "STARTED.json":  "055dba0e3ea4b86a1c4568854ec7d6dbefcc861b7e621038e274ec09836cd652",
+                 "EXECUTION.json":  "957e5cc43c7081948b0ef40103c8439023fc571c4b3d37dcd7b3a310c764ebd0",
+                 "SUMMARY.md":  "33218e5cf08cc4732584060f3af53abad5a4c03d62a7656c68bbb71cbcd26585"
+             },
+    "action":  "Read only generated graph control outputs and their saved summary/manifest",
+    "exclusions":  [
+                       "No graph runner import or execution",
+                       "No actual, scratch, raw, private, or sourcebook paths"
+                   ]
+}

@@ -1,0 +1,22 @@
+﻿{
+  "scope": "synthetic prospective calibration only; no actual Eye data, source text, books, scratch, or raw data",
+  "source": "results/fixed_insertion_exact_v2/solver.py",
+  "source_sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+  "pinned_symbol": "exprs",
+  "menu": {
+    "N": 83,
+    "k": 41,
+    "positive_alphabet_sizes_by_seed_order": [20, 20, 26, 26, 30, 30],
+    "positive_seeds": [2026100750, 2026100751, 2026100752, 2026100753, 2026100754, 2026100755],
+    "negative_seeds": [2026100760, 2026100761, 2026100762, 2026100763, 2026100764, 2026100765],
+    "body_lengths_each_case": [98, 102, 117, 101, 136, 123, 118, 119],
+    "body_count_each_case": 8,
+    "total_body_events_each_case": 914,
+    "body_policy": "eight independently reset bodies per case, each starting from the same case initial deck; all first ciphertext labels are common within case",
+    "positive_key": "plaintext symbols A.. use rng.sample(range(83), m) in order for a random injective rank map; generated symbol streams begin with A; rank(A) is random",
+    "negative_tapes": "iid uniform labels with fixed common first ciphertext label 0 in all eight bodies",
+    "graph": "eligible repeated-event affine coefficient rows across all eight bodies, deduplicated by exact row; edge iff exact subset-sum proves no sign vector can make row ranks equal",
+    "clique_heuristic": "for every start vertex ascending, repeatedly add maximum-degree current-candidate vertex with smallest-id tie break until no candidates; retain largest found clique",
+    "verification": "assert exactly eight body lengths and sum 914 in each case; positive literal replay and affine-rank check; independent bitset subset-sum verification of every claimed edge; verify planted true ranks respect all graph edges; report greedy clique lower bound only"
+  }
+}

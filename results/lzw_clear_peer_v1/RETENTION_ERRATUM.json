@@ -1,0 +1,18 @@
+{
+  "status": "ERRATUM",
+  "date": "2026-10-07",
+  "source_retention": {
+    "finding": "Only one verify.py is present. It is the peer-v3 source, whose current SHA-256 is 8128983F44BE49B11793DA421098EFC677C07D7B26C388165AE8909A3AB255BF.",
+    "peer_v1_pinned_sha256": "22BF17A8F5496FD2A7F9A8AC90705AD7F2DC578B94F83B53359E5D2017CEE06D",
+    "peer_v2_pinned_sha256": "4984EB6C9BAF129068815FDDF3B721223E5B6F5D3CD0F9F20AED5350AFF7BB62",
+    "availability": "The exact peer-v1 and peer-v2 source bytes are unavailable; verify.py was overwritten between attempts and no backups were made.",
+    "claim_correction": "Earlier wording that failed sources were retained unchanged was inaccurate. Their STARTED markers and pinned hashes remain, but the source files themselves do not."
+  },
+  "receipt_timing": {
+    "STARTED_v3": "Created before the successful attempt read the input. It pinned source hash 8128983F44BE49B11793DA421098EFC677C07D7B26C388165AE8909A3AB255BF, input digest, hypothesis, menu, and settings.",
+    "pre_run_execution_receipt": "None. No EXECUTION receipt was created before input access.",
+    "post_run_receipt": "EXECUTION_v2.json was written by the successful script after input hashing/parsing and analysis; it is a post-run receipt, not a pre-run pin.",
+    "naming_mismatch": "STARTED_v3 said the outputs would be RESULT_v3.json and EXECUTION_v3.json, while frozen source hardcoded RESULT_v2.json and EXECUTION_v2.json. EXECUTION_v3.json was created afterward as a supplementary post-hoc summary and must not be treated as contemporaneous execution evidence."
+  },
+  "scope": "This erratum corrects provenance claims only. It does not alter or rerun the actual-data analysis, and no additional corpus data was opened."
+}

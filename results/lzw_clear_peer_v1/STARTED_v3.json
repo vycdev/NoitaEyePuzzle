@@ -1,0 +1,11 @@
+{
+  "attempt": "peer-v3",
+  "status": "STARTED",
+  "hypothesis": "For every body and direction, each consecutive pair of occurrences at starts i<j requires the CLEAR label somewhere in inclusive data positions [i,j+1]. A candidate survives iff it lies in the label-set intersection of every such window. This is equivalent to splitting the token sequence at CLEAR and requiring every retained run to have no repeated directed adjacent pair.",
+  "candidate_menu": {"kind": "all 83 integer labels", "values": "0 through 82 inclusive"},
+  "fixed_settings": {"input":"scratch/luna_first_eight_input_v1.json","expected_sha256":"f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa","directions":["forward","reverse"],"hidden_initial_codes":[0,1],"hidden_initial_codes_effect":"none on pair predicate","seeds":"none","resets":"none","body_selection":"all eight [body_name, token_sequence] entries in body_rows"},
+  "decision_criterion":"Empty intersection of all interval label sets excludes all 83 candidates; provide an exact minimum-cardinality subset of windows with empty intersection, or report survivors.",
+  "synthetic_equivalence":{"status":"PASS","alphabet":"abc","max_length":8,"checks":29520,"overlap_and_endpoints":true},
+  "source":{"path":"results/lzw_clear_peer_v1/verify.py","sha256":"8128983F44BE49B11793DA421098EFC677C07D7B26C388165AE8909A3AB255BF"},
+  "run":"Run verify.py once after this marker; it checks the pinned input SHA-256, performs the frozen analysis, and writes separately named RESULT_v3.json and EXECUTION_v3.json."
+}

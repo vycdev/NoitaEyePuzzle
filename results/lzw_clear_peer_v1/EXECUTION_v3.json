@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "receipt_timing": "POSTHOC_SUPPLEMENTARY_SUMMARY; created after input read and analysis, not a pre-run execution receipt",
+  "attempt": "peer-v3",
+  "input": "scratch/luna_first_eight_input_v1.json",
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "source": "results/lzw_clear_peer_v1/verify.py",
+  "source_sha256": "8128983F44BE49B11793DA421098EFC677C07D7B26C388165AE8909A3AB255BF",
+  "result": "results/lzw_clear_peer_v1/RESULT_v2.json",
+  "output_name_note": "STARTED_v3.json had specified RESULT_v3.json and EXECUTION_v3.json; frozen source actually wrote RESULT_v2.json and EXECUTION_v2.json.",
+  "synthetic_equivalence": {"status":"PASS","checks":29520},
+  "directions": {"forward":{"candidate_intersection":[],"minimum_certificate_windows":4},"reverse":{"candidate_intersection":[],"minimum_certificate_windows":4}},
+  "root_comparison": {"file":"results/lzw_clear_peer_v1/ROOT_COMPARISON.json","settings":332,"matches":332,"mismatches":0,"interpretation":"independent implementation/reproduction, not blinded verification"},
+  "certificate_audit": {"file":"results/lzw_clear_peer_v1/CERTIFICATE_AUDIT.json","status":"PASS","minimum_proven_by":"brute-force enumeration of all subsets in increasing cardinality"}
+}

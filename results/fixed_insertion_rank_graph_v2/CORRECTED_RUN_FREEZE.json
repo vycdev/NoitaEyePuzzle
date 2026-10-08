@@ -1,0 +1,46 @@
+{
+  "status": "FROZEN_BEFORE_CORRECTED_REGENERATION",
+  "reason": "The initial v2 run used a 26-symbol alphabet in the requested m=30 cases; invalid initial artifacts are retained separately.",
+  "runner": "results/fixed_insertion_rank_graph_v2/run_controls.py",
+  "runner_sha256": "e9099aee62102dd85dc81b147b411b2275eb17b20c191bf38105271a58c218de",
+  "upstream_source": "results/fixed_insertion_exact_v2/solver.py",
+  "upstream_source_sha256": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+  "corrected_alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123",
+  "positive_alphabet_sizes": [
+    20,
+    20,
+    26,
+    26,
+    30,
+    30
+  ],
+  "body_lengths_each_case": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "body_count": 8,
+  "events_per_case": 914,
+  "seeds_positive": [
+    2026100750,
+    2026100751,
+    2026100752,
+    2026100753,
+    2026100754,
+    2026100755
+  ],
+  "seeds_null": [
+    2026100760,
+    2026100761,
+    2026100762,
+    2026100763,
+    2026100764,
+    2026100765
+  ],
+  "preserved_invalid_first_run": "controls_initial_invalid_m30.json and REPORT_initial_invalid_m30.json"
+}
