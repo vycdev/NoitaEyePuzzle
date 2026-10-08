@@ -4,12 +4,12 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: the [biased linear-deck classification](notes/BIASED_LINEAR_DECK.md)
-closes the bias escape in the raw range proof. With a linear checksum, all
-deck arrangements allowed, and universal no-repeat, the model permits at most
-one effective action and cannot encode distinct plaintext choices. Independent
-reviews and algebra controls agree. Nonlinear potentials and restricted states
-or action sequences remain open; this does not reject deck ciphers generally.
+Latest: a [checksum state-count test](notes/CHECKSUM_STATE_SPLITS.md) needs
+**at least 141 complete states** on the first eight bodies, even with a
+noninjective checksum. It assumes one deterministic decoder, common reset
+after the omitted marker, a shared mod-101 difference law and universal
+no-repeat. Independent replay agrees for all 101 biases. This rejects that
+101-state family; it supplies no plaintext or general cipher exclusion.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the

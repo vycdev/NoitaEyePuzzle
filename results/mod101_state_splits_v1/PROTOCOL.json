@@ -1,0 +1,92 @@
+{
+  "date": "2026-10-08",
+  "status": "FROZEN_BEFORE_CONTROLS_AND_NEW_PACKET_RUN",
+  "family": "One shared output-driven deterministic decoder with <=101 complete states, common post-marker reset, arbitrary possibly noninjective F101 potential, common nonzero scale and common bias, arbitrary nonlinear/state-dependent transitions, universally no adjacent equal outputs.",
+  "universal_parameters": [
+    "All potentials including noninjective maps",
+    "All deterministic state/output next-state functions and state-dependent legal outputs",
+    "All plaintext alphabets",
+    "All common nonzero scales and initial potential values",
+    "Every common bias0..100"
+  ],
+  "property": "Output-prefix trie nodes with different integrated residues need different states; a same-residue pair with cross incoming/outgoing label equality needs at least two states at that residue. L_b=occupied_residues+residues_with_a_conflict_pair.",
+  "target_cap": 101,
+  "decision": "Reject cap101 only if min over every bias of L_b exceeds101. Otherwise INCONCLUSIVE_CAP101; no adaptive stronger clique bound or solver.",
+  "certificate": "Per bias: one node representative for each occupied residue, and one ordered conflicting pair [residue,incoming_destination,outgoing_source,label,outgoing_destination] per split residue.",
+  "frozen_hashes": {
+    "scripts/mod101_state_splits.py": "58910f7e17cad3c6694b57751d049db4e8ef3da8d225cda91df94b9bf967fd99",
+    "notes/CHECKSUM_STATE_SPLITS.md": "407a507ce636ae0c65bf6bf89010e58780eb4542738156e5ba29f0fd133d0c43"
+  },
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "framing": "Exactly body_rows; complete marker-omitted bodies, no trailer crop, no ninth body, common reset after marker is a model premise."
+  },
+  "budget_seconds": 60,
+  "actual_packet_reads": 1,
+  "biases": 101,
+  "key_recovery_runs": 0,
+  "adaptive_changes": 0,
+  "controls": [
+    "All192 F3 graph/bias candidates with potential(0,0,1), all paths throughlength4 fromeachreset in deterministic globallyrepeat-free graphs; bound<=3",
+    "F5 six-state cycle(0,0,1,3,2,4) withbias0, two traversals; expectedD5+B1=6",
+    "F101 three-state cycle(0,0,1) withbias1 and six prefix lengths; expectedD2+B1=3"
+  ],
+  "failure_policy": "Stop on any control, hash, schema or budget failure. A cap is UNKNOWN. Output refuses overwriting.",
+  "commands": [
+    "python scripts/mod101_state_splits.py --controls-only",
+    "python scripts/mod101_state_splits.py --output results/mod101_state_splits_v1/RESULT.json"
+  ],
+  "dependencies": "Python standard library only",
+  "seed": null,
+  "prior_information": "The first-eight packet is extensively reused. Prior inventories gave100/101 pooled states under common reset and scalar injective tests failed every common bias. These motivate the state-splitting question but do not establish its result. All-nine checksum/trie facts are already known; no fresh holdout claim.",
+  "pre_execution_theory_reviewers": [
+    "joint_finite_state_design",
+    "constrained_coding_design"
+  ],
+  "ownership": {
+    "root": [
+      "scripts/mod101_state_splits.py",
+      "notes/CHECKSUM_STATE_SPLITS.md",
+      "results/mod101_state_splits_v1/PROTOCOL.json",
+      "results/mod101_state_splits_v1/RESULT.json",
+      "results/mod101_state_splits_v1/REVIEW.json",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewers": []
+  },
+  "review_allowlist": [
+    "AGENTS.md",
+    "scripts/mod101_state_splits.py",
+    "notes/CHECKSUM_STATE_SPLITS.md",
+    "results/mod101_state_splits_v1/PROTOCOL.json",
+    "results/mod101_state_splits_v1/RESULT.json",
+    "results/mod101_state_splits_v1/REVIEW.json",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json"
+  ],
+  "limits": "Common reset and output-driven determinism justify prefix identity. Common scale/bias/potential are required for pooling. Every relevant memory component counts in Q. No exact state minimum or valid decoder follows from graph coloring alone. Independent resets/biases, other output laws, larger state spaces and statistical no-repeat remain open.",
+  "novelty": "No community-first claim; a necessary property test, not plaintext or key recovery."
+}

@@ -4,6 +4,31 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: noninjective checksum states still need at least 141 states
+
+A new [state-splitting bound](notes/CHECKSUM_STATE_SPLITS.md) removes the
+injectivity assumption from a shared-reset checksum model. It permits arbitrary
+nonlinear transitions, state-dependent legality and multiple complete states
+with the same F101 potential. It retains one deterministic ciphertext decoder,
+a common post-marker reset, a common affine potential-difference output law,
+and a guarantee of no repeated outputs on every legal path.
+
+For each possible output bias, the first-eight output-prefix trie supplies
+occupied checksum residues and residues whose observed incoming/outgoing
+labels require at least two distinct states. Summing those charges gives a
+lower bound of **141 or more states for every bias**. The minimum bound is
+141 at bias 83; the raw-difference case, bias 0, requires at least 152.
+The trie has 826 nodes and 825 edges. The registered cap of 101 complete
+states is therefore rejected, even with a noninjective potential.
+
+Independent code reproduces every bias count and checks the certificates in
+the [result](results/mod101_state_splits_v1/RESULT.json) and
+[review](results/mod101_state_splits_v1/REVIEW.json). These are lower bounds,
+not exact minima or constructed decoders. Independent resets or biases,
+different output laws, larger state spaces and merely statistical repeat
+avoidance remain open. Only the extensively reused first-eight packet was
+read; there is no fresh ninth-message, plaintext or key-recovery claim.
+
 ## October 8: the biased linear-deck escape cannot encode choices
 
 The raw range result below left bias 41 as an explicit escape. A new

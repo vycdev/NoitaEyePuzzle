@@ -1,0 +1,102 @@
+{
+  "status": "INDEPENDENT_ALL_BIAS_AND_CERTIFICATE_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T19:58:27.190596+00:00",
+  "hashes": {
+    "scripts/mod101_state_splits.py": "58910f7e17cad3c6694b57751d049db4e8ef3da8d225cda91df94b9bf967fd99",
+    "notes/CHECKSUM_STATE_SPLITS.md": "407a507ce636ae0c65bf6bf89010e58780eb4542738156e5ba29f0fd133d0c43",
+    "results/mod101_state_splits_v1/PROTOCOL.json": "d869c1ac50ccfc445c455c62721ee93313058c340e20505be29b51d282d194e9",
+    "results/mod101_state_splits_v1/RESULT.json": "5bdbd14b379701126da3d74e512c72cf5b417d9eeb0cb14005a4b582bda5b447"
+  },
+  "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "pre_execution_reviews": [
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "finding": "Validated distinct-residue and same-residue conflict charges, common output-prefix identity, arbitrary noninjective potential and all-bias quantifier; exact state minimum and graph-coloring decoder claims explicitly disallowed."
+    },
+    {
+      "agent": "constrained_coding_design",
+      "owned_paths": [],
+      "finding": "Independently verified D+B bound, fixed cap101 rule, deterministic-prefix premise and noninjective positive controls without reading actual traces."
+    },
+    {
+      "agent": "fullbody_placement_audit",
+      "owned_paths": [],
+      "finding": "Reviewed frozen written proof/source/protocol and hash bindings before opening the packet or result; no blocker."
+    }
+  ],
+  "independent_replay": {
+    "agent": "fullbody_placement_audit",
+    "method": "Own prefix-trie reconstruction, integrated-residue grouping and incoming/outgoing collision scan; no import or execution of target implementation.",
+    "sequence": "Recorded independent all-bias counts, digest and minimum before reading RESULT; then checked every saved certificate.",
+    "framing": "Exactly the8 protocol-named marker-omitted complete bodies and lengths; no ninth or trailer crop.",
+    "trie_nodes": 826,
+    "trie_edges": 825,
+    "bias_rows": 101,
+    "D100_biases": [
+      1,
+      20,
+      39
+    ],
+    "D101_all_other_biases": true,
+    "canonical_count_digest_sha256": "4a31cb297af7853444bb808ab66d158f49369c942a480fc838fc2cd097059a99",
+    "digest_format": "UTF8 compact JSON [[bias,D,B,L],...] in ascending bias order followed by LF.",
+    "representatives_verified": 10198,
+    "conflict_certificates_verified": 5398,
+    "certificate_completeness": "Every occupied and split residue matches the independent sets; no missing or extra entries.",
+    "minimum_lower_bound": 141,
+    "minimizing_biases": [
+      83
+    ],
+    "biases_not_excluded_at_cap101": [],
+    "raw_bias0": {
+      "occupied": 101,
+      "split": 51,
+      "lower_bound": 152
+    },
+    "minimum_bias83": {
+      "occupied": 101,
+      "split": 40,
+      "lower_bound": 141
+    },
+    "mismatches": 0
+  },
+  "independent_controls": {
+    "F3_candidates": 192,
+    "F3_admitted_graphs": 108,
+    "F3_reset_cases": 324,
+    "F3_paths_including_empty": 1056,
+    "F3_bound_histogram": {
+      "1": 108,
+      "2": 126,
+      "3": 90
+    },
+    "F3_digest": "79b3f83cb25cd21f51705163f610506b066299f3ff645cd90744d54a3fb21339",
+    "F5_six_state_cycle_bound": 6,
+    "F101_noninjective_three_state_cycle_bound": 3,
+    "comparison": "All independently replayed control counts and checks match."
+  },
+  "decision": "The preregistered <=101 complete-state family is rejected for every common output bias. The observed certified floor141 is a lower bound, not a proven exact minimum or a constructed141-state decoder.",
+  "scope": "One deterministic ciphertext decoder and common reset AFTER omitted markers; shared arbitrary noninjective F101 potential, nonzero scale and bias; universal no-repeat on all legal paths; arbitrary nonlinear transitions and state-dependent legality. Every relevant history/policy register counts in the complete state.",
+  "outside_scope": [
+    "Independent reset states/potential offsets",
+    "Body-specific output biases or scales",
+    "Other output laws",
+    "Larger complete state spaces",
+    "Statistical rather than universal repeat avoidance"
+  ],
+  "access": "Root sole implementation writer. Reviewers have no owned paths and exact file allowlists. Only the pinned extensively reused first-eight packet was accessed. No private fixture, historical truth artifact, ninth input or key-recovery run.",
+  "novelty": "No community-first claim. Prospective protocol followed by retrospective property verification on reused observations; no blind or held-out validation claim.",
+  "publication_review": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "verdict": "PASS",
+    "paths": [
+      "README.md:opening",
+      "REPORT.md:first section",
+      "data/research-map.json:mod101-mechanism-gap",
+      "results/mod101_state_splits_v1/REVIEW.json"
+    ],
+    "finding": "141 is only a lower bound under common post-marker reset, shared potential/scale/bias and universal no-repeat. The101-state rejection does not become a general cipher exclusion, exact minimum, decoder, plaintext or fresh-ninth claim. Receipt accurately records all independently verified rows and certificates."
+  }
+}
