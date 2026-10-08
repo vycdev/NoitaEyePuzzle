@@ -1,0 +1,14 @@
+﻿{
+    "schema":  "overlap-tiny-oracle-started-v1",
+    "status":  "STARTED",
+    "source":  "results/nondictionary_mechanism_gate_v1/attempt_01/overlap_tiny_oracle_v1.py",
+    "source_sha256":  "6DCEC29FBB6F20D50C342C16889718539B2EBC36901CA9AED410729E40788E75",
+    "menu":  {
+                 "mechanism":  "fixed-width L=2 overlapping word code, overlap r=1",
+                 "mapping":  "one shared injective label-to-word map",
+                 "constraints":  "each within-body adjacent pair (a,b) requires suffix_1(word[a])=prefix_1(word[b]); loops allowed",
+                 "controls":  "connected two-label graph containing loops; disconnected alternating two-label counterexample",
+                 "actual_data":  false
+             },
+    "execution":  "completed; see SCOPE_NOVELTY.json"
+}

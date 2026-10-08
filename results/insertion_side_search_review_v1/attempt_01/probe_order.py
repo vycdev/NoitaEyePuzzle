@@ -1,0 +1,5 @@
+﻿import json
+from pathlib import Path
+p=Path(r'C:\Users\Vycto\Documents\GitHub\NoitaEyePuzzle\results\insertion_side_eye_exploration_v1')
+rep=json.loads((p/'REPRESENTATION.json').read_text(encoding='utf-8-sig')); res=json.loads((p/'RESULT.json').read_text(encoding='utf-8-sig')); inv=json.loads((p/'inventory_20.json').read_text(encoding='utf-8-sig'))
+print('tags',len(rep['side_tag_labels']),rep['side_tag_labels'][:15],rep['side_tag_labels'][-15:]); print('rowlen',len(rep['vertices'][0]['coefficients']),rep['vertices'][0]['coefficients'][:5]); print('bits',len(inv['side_bits']),sum(inv['side_bits']),inv['side_bits'][:15]); print('savedrank',res['cases'][0]['ranks_by_vertex'][:5]); row=rep['vertices'][0]['coefficients'];bits=inv['side_bits']; print('simple',row[0]+sum(a*b for a,b in zip(row[1:],bits))); print('minus',row[0]-sum(a*b for a,b in zip(row[1:],bits))); print('bit complement',row[0]+sum(a*(1-b) for a,b in zip(row[1:],bits))); print('mapped bits dot',row[0]+sum(a*bits[rep['side_tag_labels'].index(l)] for a,l in zip(row[1:],rep['side_tag_labels'])))

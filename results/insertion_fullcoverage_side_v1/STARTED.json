@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-08T05:46:25.648329+00:00",
+  "pins": {
+    "run.py": "19035265d29999acd64c8d518c8ee580120959d043f8aaa6ab6dc4e517290714",
+    "search.cpp": "7256d0a51febe90bd8f07ff5a402e9e93c49f61c035cdfc49d675970cda2b7cb",
+    "solver.py": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+    "search.exe": "1b0d8b7f99ec0bb65cc4f253943d0d7e8542dbf00a7c0324f014a0f9475904d2"
+  },
+  "menu": {
+    "N": 83,
+    "k": 41,
+    "positive_seeds": [
+      2026100840,
+      2026100841,
+      2026100842,
+      2026100843,
+      2026100844,
+      2026100845
+    ],
+    "optimizer_seeds": [
+      2026100850,
+      2026100851,
+      2026100852,
+      2026100853,
+      2026100854,
+      2026100855
+    ],
+    "inventories": [
+      20,
+      20,
+      26,
+      26,
+      30,
+      30
+    ],
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123",
+    "deck": "shuffle 0..82 with seeded RNG",
+    "ranklist": "[0,82]+sample(1..81,m-2), then shuffle; zip to alphabet prefix",
+    "bodies": "eight independently drawn A+uniform alphabet-prefix strings",
+    "optimizer": "unchanged v3 binary; unique coefficient rows only",
+    "scope": "synthetic prospective full-label-coverage calibration"
+  },
+  "tiny_evaluation_selfcheck": {
+    "eligible_events_checked": 2,
+    "known_rank_matches": 2,
+    "result": "PASS"
+  }
+}

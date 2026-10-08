@@ -23,7 +23,37 @@ which hypothesis to test; moving down a branch does not mean its rules passed.
 Excluded, capped and deferred tests also state **what must change before
 revisiting them**, with links to stronger tests where available.
 
-The latest [fixed-insertion graph calibration](results/fixed_insertion_rank_graph_v3/REPORT.json)
+The latest [forward fixed-insertion side search](results/insertion_side_eye_exploration_v1/RESULT.json)
+returned UNKNOWN at inventories 20, 26 and 30. Its best supports were 62, 60
+and 58, with 138, 88 and 72 coefficient rows uncovered. This heuristic result
+excludes no model and recovers no plaintext. It reused the first eight messages;
+the ninth was not read. Do not repeat the same capped schedule: the next useful
+step needs a stronger calibrated search or a first-occurrence constraint that
+can lead to a complete, independently replayable witness.
+
+The [joint side-bound calibration](results/insertion_joint_gate_v1/attempt_02/REPORT.md)
+shows a useful small-case gain: exact side enumeration beats exact graph
+coloring in 10 of 64 generated tiny cases, where the graph chromatic number is
+2 and the joint minimum rank count is 3. On the larger twelve-graph menu, the
+proper coloring certificates use at most 13 colors, but every shared-sign joint
+search reached its 5,000-node cap and returned UNKNOWN. This has not established
+useful full-size discrimination.
+
+The [side-optimizer controls](results/insertion_prospective_side_v1/ERRATUM.json)
+recovered exact repeated-event ranks in 4/6 fresh plants, but none had all 83
+labels. An endpoint-key follow-up also recovered exact ranks in 4/6; only 2/6
+covered all 83 labels, and both passed the rank/side checks. These results
+calibrate recovery of repeated-event ranks and sides, not a complete key.
+
+The [canonical LZW consistency calibration](results/dictionary_forward_consistency_v1/RESULT_v3.json)
+checked 5,912 generated fixed-index streams. Availability plus unique adjacent
+pairs is insufficient: `[0,1,0,3]` decodes, but its last transition repeats an
+extension phrase, so greedy re-encoding differs. The earlier decoder-only claim
+was corrected in the linked [erratum](results/dictionary_forward_consistency_v1/ERRATUM_DESIGN.md).
+Unknown label-to-index mappings and resets remain unresolved; this is not an
+Eye-data result.
+
+The earlier [fixed-insertion graph calibration](results/fixed_insertion_rank_graph_v3/REPORT.json)
 uses six generated plants with rank inventories 20, 20, 26, 26, 30 and 30,
 plus six iid null controls, all across eight bodies and 914 events per case.
 Greedy-clique lower bounds were 8–10 on plants and 11–13 on nulls, but every

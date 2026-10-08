@@ -1,0 +1,14 @@
+﻿{
+  "utc": "2026-10-08",
+  "source": "ERRATUM_DESIGN.md",
+  "hypothesis": "For standard greedy LZW with a prefix-closed single-character seed dictionary, a decoder transition must append a phrase not already in the dictionary; equivalently, the decoded text must greedy-reencode to the proposed code stream.",
+  "finite_menu": {
+    "generated_only": true,
+    "seed_dictionary": {"0": "0", "1": "1"},
+    "maximum_emitted_codes": 6,
+    "enumeration": "All integer sequences of lengths 1 through 6 where each code at position t is less than the dictionary size then available; include nextIndex KwKwK.",
+    "checks": ["decode then greedy re-encode exact equality", "transition extension phrase novelty iff round-trip exact equality", "explicit [0,1,0,3] witness"],
+    "actual_data": "none"
+  },
+  "decision": "Pin execution and exhaustively enumerate the finite menu; report scope as fixed-index synthetic calibration only."
+}

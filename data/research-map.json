@@ -48,6 +48,14 @@
   ],
   "history": [
     {
+      "date": "2026-10-08",
+      "summary": "The forward k=41 fixed-insertion side search returned UNKNOWN at m=20/26/30 (supports 62/60/58; 138/88/72 rows uncovered), with no model exclusion or plaintext. Stronger calibration now shows an exact joint side bound beats exact graph coloring in 10/64 tiny controls, but the larger joint search remains capped. First-eight data reused; next work needs a stronger calibrated search or first-occurrence constraint, not a repeated cap."
+    },
+    {
+      "date": "2026-10-08",
+      "summary": "Fresh fixed-insertion plants recovered exact repeated-event ranks in 4/6, with no full 83-label coverage; the endpoint-key follow-up recovered 4/6 exact ranks, and only 2/6 had full coverage (both passed rank/side checks). Separately, 5,912 generated fixed-index LZW streams calibrate extension novelty; decoder availability plus unique adjacent pairs is insufficient. These are calibrations only, not Eye exclusions."
+    },
+    {
       "date": "2026-10-07",
       "summary": "All 83 choices for one fixed LZW CLEAR symbol fail the declared model; a four-window certificate verifies the exclusion. Separately, an insertion-deck graph test was calibrated on 12 generated cases. Its bounds are too weak to reject null controls at the intended alphabet sizes, so an Eye-data screen is deferred. Broader dictionary and deck methods remain open. No Eye plaintext or all-nine decoder."
     },
@@ -5322,13 +5330,17 @@
       "description": "Does a dictionary grow while the message is decoded?",
       "entryCondition": "A code becomes available when a deterministic extension rule adds its phrase to the current dictionary.",
       "rule": "Specify the initial phrase table, code-label convention, extension timing, reset policy and any maximum-size behavior. Growing availability does not require old code meanings to change.",
-      "observed": "Index availability and greedy encoder behavior give different necessary conditions. The tests below reject precise variants without identifying plaintext. Saved pair certificates now constrain frozen dictionaries and hidden resets separately.",
+      "observed": "Precise variants have scoped necessary conditions. Generated fixed-index controls show canonical greedy encoding also requires each proposed extension phrase to be novel; an earlier decoder-only claim was too broad and is corrected in the linked design erratum. Unknown label-to-index maps and reset behavior remain unresolved.",
       "limits": "These tests do not cover all compression, dictionary coding or byte packing. This branch differs from a fixed one-to-three-character table.",
       "next": "A surviving variant needs a defined control/reset/freeze mechanism with an independent prediction before another test.",
       "evidence": [
         {
           "path": "results/dictionary_anchor_checkpoint_v1/REVIEW_RESULT.json",
           "label": "Independent checkpoint review and exact certificates"
+        },
+        {
+          "path": "results/dictionary_forward_consistency_v1/ERRATUM_DESIGN.md",
+          "label": "Correction: decoder acceptance alone does not test canonical greedy encoding"
         }
       ]
     },
@@ -5383,6 +5395,41 @@
         }
       ],
       "revisitWhen": "An independently specified control, reset, freeze, label-change or code-grouping rule breaks the stated invariant; merely changing the initial dictionary size does not."
+    },
+    {
+      "id": "canonical-lzw-extension-novelty-calibration",
+      "parent": "dynamic-code-dictionary",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Canonical LZW needs extension novelty beyond availability and pair uniqueness",
+      "description": "A fixed-index stream can decode legally yet fail to be the output of the canonical greedy encoder.",
+      "entryCondition": "A fixed code-index sequence is checked for canonical greedy LZW encoding under a declared seed dictionary.",
+      "rule": "At every transition from previous phrase p to current phrase q, the encoder would add p plus the first symbol of q. That extension must be novel in the current dictionary. Decoder availability and uniqueness of adjacent code pairs are necessary checks but do not replace this transition test.",
+      "observed": "Across 5,912 available fixed-index sequences through length six with seed alphabet {0,1}, exact decode/re-encode and the transition-novelty predicate agree; 1,510 sequences pass as canonical. Counterexample [0,1,0,3] has available codes and unique adjacent pairs, decodes to 01010, but its last transition proposes the already-added phrase 01; greedy re-encoding yields [0,1,2,0].",
+      "limits": "Generated fixed-index controls only. This does not screen an unknown shared label-to-index map or reset schedule and makes no claim about the Eye messages. The earlier decoder-acceptance conclusion is superseded only for canonical encoder consistency; retain its narrower decoder-only scope.",
+      "next": "Keep the broad dictionary branch open. Any unknown-map screen needs a finite, declared index domain and reset policy, calibrated positive and null controls, and an independently checked complete search.",
+      "evidence": [
+        {
+          "path": "results/dictionary_forward_consistency_v1/RESULT_v3.json",
+          "label": "5,912 sequence roundtrip and transition-novelty checks"
+        },
+        {
+          "path": "results/dictionary_forward_consistency_v1/ERRATUM_DESIGN.md",
+          "label": "Correction of the earlier decoder-only claim"
+        },
+        {
+          "path": "results/dictionary_forward_consistency_v1/RESULT_v2.json",
+          "label": "Superseded decoder-acceptance result retained with its narrower scope"
+        },
+        {
+          "path": "results/dictionary_forward_consistency_v1/DESIGN_v2.md",
+          "label": "Finite unknown-map search requirements and no actual-data claim"
+        },
+        {
+          "path": "results/joint_constraints_checkpoint_v1/VERIFICATION.json",
+          "label": "Root exhaustive replay of all 5,912 available streams"
+        }
+      ]
     },
     {
       "id": "variable-unit-anchored-placement",
@@ -5680,9 +5727,9 @@
       "description": "Calibrate a pairwise incompatibility graph on known-rank plants and iid null controls before applying it to Eye data.",
       "entryCondition": "A graph-based constraint is proposed to test whether an injective plaintext-rank key of a declared inventory size can explain repeated-output events.",
       "rule": "Create one vertex per deduplicated repeated-rank coefficient row. Join two rows only when an exact signed subset-sum proves they cannot share a plaintext rank. A clique gives a lower bound on the required rank inventory; a greedy clique is not a maximum-clique proof or an exact inventory.",
-      "observed": "Across six generated plants with inventories 20, 20, 26, 26, 30 and 30, greedy clique lower bounds were 10, 9, 9, 9, 8 and 10. Six iid null controls gave 11, 11, 13, 11, 12 and 12. Although these sample score ranges separate, every null lower bound is at most 20, so none soundly rejects any intended inventory (20, 26 or 30). Each case used eight bodies and 914 events. A separate verifier reconstructed all 4,892 eligible rank rows, replayed 5,484 planted events, checked all 53,624 claimed edges and validated every reported clique.",
-      "limits": "Generated controls only. Clique values are lower bounds from deterministic greedy search, not maximum cliques or exact rank inventories. The sample does not show that the graph can distinguish true plants from null streams at the intended inventories.",
-      "next": "Defer any actual-data screen until stronger joint constraints or complete-coloring bounds are calibrated to reject null controls at inventories 20, 26 and 30. Keep the fixed-insertion mechanism open.",
+      "observed": "Across six generated plants with inventories 20, 20, 26, 26, 30 and 30, greedy clique lower bounds were 10, 9, 9, 9, 8 and 10. Six iid null controls gave 11, 11, 13, 11, 12 and 12. Although these sample score ranges separate, every null lower bound is at most 20, so none soundly rejects any intended inventory (20, 26 or 30). Each case used eight bodies and 914 events. A separate verifier checked all rows, edges and cliques. Later, proper coloring certificates for all twelve graphs used at most 13 colors, but all twelve bounded shared-sign joint checks hit the 5,000-node cap and returned UNKNOWN.",
+      "limits": "Generated controls only. Clique values are lower bounds from deterministic greedy search, not maximum cliques or exact rank inventories; coloring counts are valid upper bounds, not exact chromatic numbers. The sample does not show that the graph or capped joint search can distinguish true plants from null streams at the intended inventories.",
+      "next": "Keep the fixed-insertion mechanism open. Defer any actual-data graph screen until a stronger joint or complete-coloring bound is calibrated to reject iid null controls at inventories 20, 26 and 30 without rejecting planted controls.",
       "evidence": [
         {
           "path": "results/fixed_insertion_rank_graph_v3/REPORT.json",
@@ -5715,9 +5762,115 @@
         {
           "path": "results/fixed_insertion_rank_graph_v2/INCIDENT.md",
           "label": "Restoration hashes and corrected-run incident history"
+        },
+        {
+          "path": "results/insertion_joint_gate_v1/RESULT.json",
+          "label": "Twelve proper graph colorings and bounded joint checks; all UNKNOWN at 5,000 nodes"
+        },
+        {
+          "path": "results/joint_constraints_checkpoint_v1/VERIFICATION.json",
+          "label": "Root scalar replay of color certificates and generated rank selections"
         }
       ],
       "revisitWhen": "A calibrated joint or complete-coloring bound rejects iid null controls at the intended inventories without rejecting the planted controls."
+    },
+    {
+      "id": "fixed-insertion-joint-side-bound",
+      "parent": "fixed-insertion-side-bits",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Joint side bounds beat exact graph coloring on tiny controls",
+      "description": "A shared side assignment can impose constraints beyond an abstract graph coloring.",
+      "entryCondition": "A supplied plaintext control allows exhaustive comparison between side-bit assignments and the exact graph chromatic number.",
+      "rule": "For each legal shared side vector, compute the distinct repeated-event ranks and minimize that count. This is a necessary inventory bound. Compare it with the exact chromatic number of the pairwise incompatibility graph; do not treat a greedy clique or a capped search as exact.",
+      "observed": "Exact enumeration covered 64 generated tiny cases (N=5 and N=7); 10 had a strict gain over exact graph coloring. In each gaining case the graph chromatic number was 2 while the joint minimum distinct-rank count was 3. Independent checks covered all assignments and 4,750 literal event ranks. On the larger twelve-graph menu, every joint search returned UNKNOWN at the 5,000-node cap.",
+      "limits": "Tiny generated controls only. The gain has not demonstrated useful discrimination at N=83 or on actual data. The larger capped searches supply no exclusions. The initial 25-node full-size cap is shorter than the 82-variable depth, so it did not provide a useful recovery trial; only the exact tiny comparison establishes additional power.",
+      "next": "Use joint bounds on actual data only after a larger frozen method rejects calibrated null controls and retains planted controls under complete or soundly bounded search.",
+      "evidence": [
+        {
+          "path": "results/insertion_joint_gate_v1/attempt_02/RESULT.json",
+          "label": "Exact enumeration of 64 N=5 and N=7 controls"
+        },
+        {
+          "path": "results/insertion_joint_gate_v1/attempt_02/REPORT.md",
+          "label": "Ten strict gains over exact graph coloring and independent 4,750-rank audit"
+        },
+        {
+          "path": "results/insertion_joint_gate_v1/attempt_02/STARTED.json",
+          "label": "Frozen tiny-control menu"
+        },
+        {
+          "path": "results/insertion_joint_gate_v1/RESULT.json",
+          "label": "Larger twelve-graph checks capped at 5,000 nodes"
+        }
+      ]
+    },
+    {
+      "id": "fixed-insertion-side-optimizer-calibration",
+      "parent": "fixed-insertion-side-bits",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "What does the side optimizer recover on fresh plants?",
+      "description": "Separate repeated-event rank recovery, full label coverage and complete key recovery.",
+      "entryCondition": "A heuristic search estimates the shared side bits and rank palette from generated fixed-insertion controls.",
+      "rule": "Count exact repeated-event rank recovery up to one global orientation or its mirror. Report full 83-label coverage separately; neither criterion proves first-occurrence order, a complete key or full decoder recovery.",
+      "observed": "In the six fresh uniform plants, exact repeated-event ranks were recovered in 4/6, but none covered all 83 cipher labels. An endpoint-key follow-up also recovered exact ranks in 4/6; only 2/6 had all-83-label coverage, and both of those passed the repeated-rank/side checks.",
+      "limits": "Constructed controls only. Rank or side recovery is not full-key or plaintext recovery; the endpoint follow-up had only two full-coverage plants and no null controls.",
+      "next": "Require first-occurrence ordering and full encoder replay before claiming a key. Treat the separate actual-data search below as UNKNOWN unless a complete witness is found.",
+      "evidence": [
+        {
+          "path": "results/insertion_prospective_side_v1/RESULT.json",
+          "label": "First six fresh uniform plants"
+        },
+        {
+          "path": "results/insertion_prospective_side_v1/ERRATUM.json",
+          "label": "Correction of 4/6 rank recovery and null-search interpretation"
+        },
+        {
+          "path": "results/insertion_prospective_side_v1/RANK_AUDIT.json",
+          "label": "Post-selection rank audit and its separately checked correction"
+        },
+        {
+          "path": "results/insertion_fullcoverage_side_v1/STARTED.json",
+          "label": "Frozen endpoint-key full-coverage follow-up menu"
+        },
+        {
+          "path": "results/insertion_fullcoverage_side_v1/RESULT.json",
+          "label": "Endpoint-key follow-up: 4/6 exact ranks, 2/6 full coverage"
+        },
+        {
+          "path": "results/joint_constraints_checkpoint_v1/VERIFICATION.json",
+          "label": "Root scalar replay of color certificates and generated rank selections"
+        }
+      ]
+    },
+    {
+      "id": "fixed-insertion-eye-forward-side-search",
+      "parent": "fixed-insertion-side-optimizer-calibration",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Forward side search found no witness at inventories 20, 26 or 30",
+      "description": "A capped heuristic search on the first eight messages returned candidate side supports but no feasible complete witness.",
+      "entryCondition": "Test the forward, marker-omitted k=41 fixed-insertion relaxation with a common reset and shared injective plaintext-to-rank map, after side-optimizer calibration.",
+      "rule": "Search the repeated-event coefficient rows for a shared side assignment whose distinct rank support fits the declared inventory m. A candidate must still satisfy first-occurrence order, full deck replay and content interpretation before it counts as a decoder.",
+      "observed": "For m=20, 26 and 30 the best supports were 62, 60 and 58, leaving 138, 88 and 72 coefficient rows uncovered. All three runs returned UNKNOWN_NO_WITNESS_FOUND. This is no model exclusion and no plaintext recovery.",
+      "limits": "Heuristic forward-only exploration at one insertion depth; the first-eight snapshot was reused. First-occurrence bindings and full encoder replay remain untested, and the ninth body was not read.",
+      "next": "Do not repeat the same capped schedule. Revisit after a stronger calibrated search or a tested first-occurrence constraint changes the search and supplies a complete, independently replayable witness.",
+      "evidence": [
+        {
+          "path": "results/insertion_side_eye_exploration_v1/STARTED.json",
+          "label": "Frozen forward k=41 menu and candidate-search limits"
+        },
+        {
+          "path": "results/insertion_side_eye_exploration_v1/RESULT.json",
+          "label": "Three UNKNOWN results and uncovered coefficient-row counts"
+        },
+        {
+          "path": "results/insertion_side_search_review_v1/attempt_06/RESULT.json",
+          "label": "Independent reconstruction of all 419 eligible events and all three selections"
+        }
+      ],
+      "revisitWhen": "A stronger optimizer passes fresh plant/null controls or a first-occurrence constraint adds a separately calibrated discriminator and permits complete witness checking."
     },
     {
       "id": "fixed-insertion-finnish-45046",
@@ -5756,6 +5909,33 @@
         {
           "path": "results/fixed_insertion_source_design_v1/ERRATUM.json",
           "label": "Withdrawn unsafe equality claim; corrected protocol retained"
+        }
+      ]
+    },
+    {
+      "id": "fixed-insertion-rank-span",
+      "parent": "fixed-depth-insertion-deck",
+      "kind": "property",
+      "status": "observed",
+      "title": "All 83 labels require access to both deck endpoints",
+      "description": "A necessary rank-span condition under one shared reset deck.",
+      "entryCondition": "All 83 labels occur and the same rank key and initial deck are used in every body, with an interior insertion depth.",
+      "rule": "Only positions between the insertion depth and the extreme selectable ranks can move or emit. For 0<k<82, observing every label therefore requires selectable ranks 0 and 82.",
+      "observed": "An exhaustive reachability check covers all 242 nonempty rank menus and insertion depths for deck sizes 2 through 5. Every reachable label set equals the predicted interval. The saved first-eight representation contains all 83 labels, so the endpoint condition applies within this common-reset model.",
+      "limits": "Having both endpoint ranks is necessary but does not guarantee all labels appear in a finite message. Endpoint insertion depths obey a different one-sided condition. Body-specific initial decks or extra header ranks change the premises. This does not require both endpoints among the repeated-event ranks.",
+      "next": "Use first-occurrence ordering and the endpoint requirement together when constructing a complete key. Keep coverage-matched generated controls separate from controls that never emit some cards.",
+      "evidence": [
+        {
+          "path": "results/joint_constraints_checkpoint_v1/VERIFICATION.json",
+          "label": "Proof statement and 242 exact reachability checks"
+        },
+        {
+          "path": "results/insertion_side_eye_exploration_v1/REPRESENTATION.json",
+          "label": "Saved authorized first-eight representation"
+        },
+        {
+          "path": "results/insertion_fullcoverage_side_v1/RESULT.json",
+          "label": "Endpoint keys alone gave full coverage in only two of six controls"
         }
       ]
     }

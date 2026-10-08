@@ -1,0 +1,246 @@
+{
+  "status": "PASS",
+  "rank_span": {
+    "cases": 242,
+    "reachable_states": 7770,
+    "theorem": "Positions outside the interval spanning k and every selectable rank never move or emit. Repeatedly selecting an extreme rank cycles its interval with k, so every initial card inside the interval is reachable. Common reset preserves the same unreachable labels.",
+    "consequence": "For an interior insertion depth and all N labels observed under one reset deck, the selectable rank set must contain 0 and N-1. This does not imply either rank appears at a repeated-output event."
+  },
+  "canonical_lzw": {
+    "available_streams": 5912,
+    "novel_and_canonical": 1510,
+    "agreements": 5912
+  },
+  "graph_coloring": {
+    "color_counts": [
+      10,
+      9,
+      9,
+      9,
+      8,
+      10,
+      11,
+      11,
+      13,
+      11,
+      13,
+      12
+    ],
+    "edges_checked": 53624,
+    "scope": "Every saved graph admits at most13 colors; not a physical-side assignment."
+  },
+  "prospective_side": [
+    {
+      "index": 0,
+      "kind": "positive",
+      "inventory": 20,
+      "observed_labels": 71,
+      "support": 52,
+      "uncovered_deduplicated_rows": 133,
+      "eligible_events": 449,
+      "correct_event_ranks_up_to_global_mirror": 40,
+      "exact_event_ranks": false,
+      "key_min": 8,
+      "key_max": 78
+    },
+    {
+      "index": 1,
+      "kind": "positive",
+      "inventory": 20,
+      "observed_labels": 66,
+      "support": 18,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 493,
+      "correct_event_ranks_up_to_global_mirror": 493,
+      "exact_event_ranks": true,
+      "key_min": 5,
+      "key_max": 81
+    },
+    {
+      "index": 2,
+      "kind": "positive",
+      "inventory": 26,
+      "observed_labels": 70,
+      "support": 23,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 439,
+      "correct_event_ranks_up_to_global_mirror": 439,
+      "exact_event_ranks": true,
+      "key_min": 4,
+      "key_max": 73
+    },
+    {
+      "index": 3,
+      "kind": "positive",
+      "inventory": 26,
+      "observed_labels": 80,
+      "support": 22,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 395,
+      "correct_event_ranks_up_to_global_mirror": 395,
+      "exact_event_ranks": true,
+      "key_min": 2,
+      "key_max": 81
+    },
+    {
+      "index": 4,
+      "kind": "positive",
+      "inventory": 30,
+      "observed_labels": 80,
+      "support": 26,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 418,
+      "correct_event_ranks_up_to_global_mirror": 418,
+      "exact_event_ranks": true,
+      "key_min": 0,
+      "key_max": 79
+    },
+    {
+      "index": 5,
+      "kind": "positive",
+      "inventory": 30,
+      "observed_labels": 78,
+      "support": 51,
+      "uncovered_deduplicated_rows": 44,
+      "eligible_events": 450,
+      "correct_event_ranks_up_to_global_mirror": 53,
+      "exact_event_ranks": false,
+      "key_min": 1,
+      "key_max": 81
+    },
+    {
+      "index": 6,
+      "kind": "null",
+      "inventory": 20,
+      "observed_labels": 83,
+      "support": 57,
+      "uncovered_deduplicated_rows": 132,
+      "eligible_events": 430
+    },
+    {
+      "index": 7,
+      "kind": "null",
+      "inventory": 20,
+      "observed_labels": 83,
+      "support": 59,
+      "uncovered_deduplicated_rows": 140,
+      "eligible_events": 439
+    },
+    {
+      "index": 8,
+      "kind": "null",
+      "inventory": 26,
+      "observed_labels": 83,
+      "support": 60,
+      "uncovered_deduplicated_rows": 104,
+      "eligible_events": 424
+    },
+    {
+      "index": 9,
+      "kind": "null",
+      "inventory": 26,
+      "observed_labels": 83,
+      "support": 63,
+      "uncovered_deduplicated_rows": 95,
+      "eligible_events": 424
+    },
+    {
+      "index": 10,
+      "kind": "null",
+      "inventory": 30,
+      "observed_labels": 83,
+      "support": 61,
+      "uncovered_deduplicated_rows": 79,
+      "eligible_events": 405
+    },
+    {
+      "index": 11,
+      "kind": "null",
+      "inventory": 30,
+      "observed_labels": 83,
+      "support": 59,
+      "uncovered_deduplicated_rows": 84,
+      "eligible_events": 423
+    }
+  ],
+  "endpoint_key_side": [
+    {
+      "index": 0,
+      "kind": "positive",
+      "inventory": 20,
+      "observed_labels": 83,
+      "support": 16,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 446,
+      "correct_event_ranks_up_to_global_mirror": 446,
+      "exact_event_ranks": true,
+      "key_min": 0,
+      "key_max": 82
+    },
+    {
+      "index": 1,
+      "kind": "positive",
+      "inventory": 20,
+      "observed_labels": 82,
+      "support": 15,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 354,
+      "correct_event_ranks_up_to_global_mirror": 354,
+      "exact_event_ranks": true,
+      "key_min": 0,
+      "key_max": 82
+    },
+    {
+      "index": 2,
+      "kind": "positive",
+      "inventory": 26,
+      "observed_labels": 83,
+      "support": 20,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 413,
+      "correct_event_ranks_up_to_global_mirror": 413,
+      "exact_event_ranks": true,
+      "key_min": 0,
+      "key_max": 82
+    },
+    {
+      "index": 3,
+      "kind": "positive",
+      "inventory": 26,
+      "observed_labels": 82,
+      "support": 22,
+      "uncovered_deduplicated_rows": 0,
+      "eligible_events": 339,
+      "correct_event_ranks_up_to_global_mirror": 339,
+      "exact_event_ranks": true,
+      "key_min": 0,
+      "key_max": 82
+    },
+    {
+      "index": 4,
+      "kind": "positive",
+      "inventory": 30,
+      "observed_labels": 82,
+      "support": 60,
+      "uncovered_deduplicated_rows": 77,
+      "eligible_events": 391,
+      "correct_event_ranks_up_to_global_mirror": 47,
+      "exact_event_ranks": false,
+      "key_min": 0,
+      "key_max": 82
+    },
+    {
+      "index": 5,
+      "kind": "positive",
+      "inventory": 30,
+      "observed_labels": 71,
+      "support": 52,
+      "uncovered_deduplicated_rows": 50,
+      "eligible_events": 497,
+      "correct_event_ranks_up_to_global_mirror": 49,
+      "exact_event_ranks": false,
+      "key_min": 0,
+      "key_max": 82
+    }
+  ]
+}

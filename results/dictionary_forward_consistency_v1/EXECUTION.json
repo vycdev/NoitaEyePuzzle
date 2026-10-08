@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-08",
+  "design_sha256": "832f7af1b88ced50a0ca400ca00273ce787f23523c87c0f8901ed291a517261f",
+  "controls_source_sha256": "19dc2d2804925b953a0464a0bf42c1c7b9dd94b9802c5747f832f593ce7a72e9",
+  "menu": {
+    "control_only": true,
+    "seed_sizes": [
+      2,
+      3
+    ],
+    "reset_policy": "declared segment starts reset dictionary to the same seed phrases",
+    "dictionary_policy": "append-only, greedy, no freeze/eviction/other opcodes",
+    "index_domain": "0 through m+L-1 for each tiny generated control with seed size m and emitted length L",
+    "mapping": "enumerate all injective assignments from labels to domain indices",
+    "controls": "generated known-plaintext encoder plants under shuffled labels, plus arbitrary generated label streams for rejection checks",
+    "actual_data": "none"
+  },
+  "decision": "Run only the pinned tiny generated controls exactly as specified; save all generated outcomes in a new file. No archived inputs."
+}

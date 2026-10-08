@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_BEFORE_RUN",
+  "scope": "saved synthetic graph controls only; no ciphertext source data",
+  "input": "results/fixed_insertion_rank_graph_v3/controls.json",
+  "input_schema_positive": [
+    "ciphertext_bodies",
+    "rank_key",
+    "initial_deck",
+    "true_event_ranks"
+  ],
+  "input_schema_null": [
+    "cipher_bodies"
+  ],
+  "permitted_inputs": [
+    "results/fixed_insertion_design_v1/AFFINE_RANK_THEOREM.md",
+    "results/fixed_insertion_exact_v2/solver.py",
+    "results/fixed_insertion_rank_graph_v3/STARTED.json",
+    "results/fixed_insertion_rank_graph_v3/REPORT.json",
+    "results/fixed_insertion_rank_graph_v3/controls.json",
+    "results/fixed_insertion_rank_graph_v3/run_controls.py",
+    "results/fixed_insertion_rank_graph_review_v1/attempt_06/RESULT.json",
+    "data/research-map.json"
+  ],
+  "method_menu": {
+    "stage1": "deterministic greedy DSATUR: select max saturation, then max degree, then smallest vertex id; assign smallest available color",
+    "stage2": "bounded DFS over the shared 82 signs x with exact cardinality sum(x)=2k-82 and joint distinct-rank count <= m; ranks are (82+b dot x)/2 from each eligible affine event row; early interval bounds only; complete sign assignment required for EXCLUDED",
+    "search_order": "variable with greatest total absolute coefficient incidence, tie smallest index; branch -1 then +1",
+    "node_cap": 25,
+    "caps": "any unfinished DFS is UNKNOWN; no extrapolation from heuristic/coloring",
+    "controls": "all 6 saved positive and 6 saved iid-null controls; m=20,20,26,26,30,30 for positive; null m values 20,26,30 tested against each of their six controls",
+    "no_actual_data": true
+  },
+  "source_sha256": "2f86c8d587bf958d49f4d15e8832b677d0f1725d5a51e6a3fb156056e22a870c",
+  "input_sha256": "5736c7e943b19fbbd87254eb1f98f1da3de849466bf2c1b39a948ab082863d16"
+}

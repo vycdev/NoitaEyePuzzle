@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_CALIBRATION",
+  "result_sha256": "dab2c4e524ddb9fe42e3007f1b8a91514e660481af19c3e7b080f7cc1f909cba",
+  "started_sha256": "0fa742c76c4828eac4dec44011dbcc35862be479f068da1f84c5b19cf99f97e7",
+  "execution_sha256": "f29920b35ea7ddee559a3e15315fe278628ca904e73e5d0ec34318990c8518b8",
+  "controls": {
+    "arbitrary_label_streams": 3279,
+    "all_decodable_under_free_injective_relabeling": true,
+    "positive_encoder_plants": 3,
+    "fixed_map_unavailable_index_negative": "REJECT"
+  },
+  "finding": "The exact greedy decoder constructs every phrase extension from the prior phrase and current first symbol; KwKwK handles code==nextIndex. Consequently, without external constraints on seed phrases, alphabet, plaintext, or fixed index placement, these equations are decoder definitions and do not independently reject an available code stream. A shared reset map can still enforce cross-segment index-availability/timing constraints, but those are the already-known availability family; no stronger consequence found.",
+  "limitations": "Tiny generated calibration only; no Eye labels or archived message input accessed. The negative control is ordinary index availability, not a new structural exclusion. One first attempt exceeded its search budget and is retained in FAILED_ATTEMPT.json plus controls_attempt1.py."
+}

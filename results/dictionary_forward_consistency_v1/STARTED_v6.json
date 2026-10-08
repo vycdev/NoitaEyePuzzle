@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-08",
+  "source": "canonical_controls_v6.py",
+  "hypothesis": "For standard greedy LZW with a prefix-closed single-character seed dictionary, a decoder transition must append a phrase not already in the dictionary; equivalently, the decoded text must greedy-reencode to the proposed code stream.",
+  "finite_menu": {
+    "generated_only": true,
+    "seed_dictionary": {
+      "0": "0",
+      "1": "1"
+    },
+    "maximum_emitted_codes": 6,
+    "enumeration": "All integer sequences of lengths 1 through 6 where each code at position t is less than the dictionary size then available; include nextIndex KwKwK.",
+    "checks": [
+      "decode then greedy re-encode exact equality",
+      "transition extension phrase novelty iff round-trip exact equality",
+      "explicit [0,1,0,3] witness"
+    ],
+    "actual_data": "none"
+  },
+  "decision": "Pin execution and exhaustively enumerate the finite menu; report scope as fixed-index synthetic calibration only.",
+  "prior_attempt": "FAILED_ATTEMPT_v5.json",
+  "design": "ERRATUM_DESIGN.md",
+  "prior_execution": "EXECUTION_v4.json",
+  "design_sha256": "b4e2dd376fc0d68fed671018db0c606ce3dfa5a8b14c71365cd5cadfecc17e87",
+  "source_sha256": "e5f50bb9f1c2c6a25ca1d14e993074096584565c6e2b9ca64db6ecb9f4c383bc",
+  "execution_sha256": "2410d6d7b240a3d8fdf31dbc7643cbdac080d2de40096b84b805df0ca33128b9"
+}

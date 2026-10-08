@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-08T05:39:51.711709+00:00",
+  "pins": {
+    "run.py": "6d5bd626c921999d49710290a706aaf863bf91af487243ef56def7dacd7abe21",
+    "search.cpp": "7256d0a51febe90bd8f07ff5a402e9e93c49f61c035cdfc49d675970cda2b7cb",
+    "controls.json": "5736c7e943b19fbbd87254eb1f98f1da3de849466bf2c1b39a948ab082863d16"
+  },
+  "menu": {
+    "case_indices": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8
+    ],
+    "N": 83,
+    "k": 41,
+    "rng_seeds": [
+      2026100800,
+      2026100801,
+      2026100802,
+      2026100803,
+      2026100804,
+      2026100805
+    ],
+    "restarts": 8,
+    "swaps_per_restart": 100000,
+    "temperature": "6 * (1/120)^(step/99999)",
+    "inventories": [
+      20,
+      26,
+      30,
+      20,
+      26,
+      30
+    ],
+    "objective": "minimize events outside the most frequent m ranks plus 0.01 times distinct ranks; no plaintext or planted side bits supplied to executable"
+  },
+  "scope": "Exploratory method on reused generated controls. Not blinded, not actual data. First-occurrence order and full decoding are outside this relaxation. Failure is UNKNOWN, never exclusion."
+}

@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN_BEFORE_ENUMERATION",
+  "scope": "generated tiny synthetic tapes only",
+  "cases": {
+    "deck_sizes": [
+      5,
+      7
+    ],
+    "cases_per_size": 32,
+    "bodies_per_case": 3,
+    "body_length": 6,
+    "common_first_cipher_label": 0,
+    "other_labels": "independent uniform draws from 0..N-1",
+    "seeds": {
+      "N5": 2026100805,
+      "N7": 2026100807
+    },
+    "insertion_depth": "k=(N-1)//2, fixed across three reset bodies"
+  },
+  "definitions": {
+    "vertices": "distinct coefficient vectors b from eligible repeated-event ranks r=(N-1+b dot x)/2",
+    "edge": "two vertices are adjacent iff no unconstrained sign vector x in {-1,+1}^{N-1} makes their centered ranks equal",
+    "graph_score": "exact chromatic number, checked by exhaustive DSATUR branch-and-bound",
+    "joint_score": "minimum number of distinct eligible repeated-event ranks over all sign vectors with exactly k positive side bits",
+    "comparison": "success iff joint_score > exact_graph_chromatic_number",
+    "verification": "for every minimizing side assignment, compare formula ranks event-by-event with literal N-card permutation replay; construct a post-first deck with those sides, pivot at k, and any fixed within-side order"
+  },
+  "reporting": [
+    "all case scores",
+    "side assignment count attaining minimum",
+    "full minimizer sign witness",
+    "number of side assignments with rank count <= graph chromatic number",
+    "exact coloring witness",
+    "literal permutation oracle checks"
+  ],
+  "no_actual_data": true,
+  "generator_source_sha256": "af6af77d5058c2a14433dc68e85eb231e91e2ac0db791ca311737af372a9d59c",
+  "controls_sha256": "ee579a992e95f97f87d3c62fa064e3776c94daef59abc8d38094679a1d442ba8",
+  "analysis_source_sha256": "a212ee834952e7839012180b5f232c8f7223a0d45844f21984ab867b38fb8545",
+  "independent_verifier_source_sha256": "56953828b5377a918648aecc3670f047b913ea200e7964f18ffc1a136088fc5f"
+}

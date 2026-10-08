@@ -1,0 +1,253 @@
+{
+  "status": "ERRATUM_TO_RESULT_JSON",
+  "frozen_files_unchanged": [
+    "run.py",
+    "RESULT.json"
+  ],
+  "corrections": {
+    "repeated_event_rank_recovery": "4/6 positive cases, cases indexed 1, 2, 3, and 4 recovered all repeated-event ranks under one global orientation or its global mirror. Cases 0 and 5 did not. This corrects the earlier final message that said 3/6.",
+    "null_controls": "The six null searches heuristically failed to find a rank palette within the declared inventory m. This is not an infeasibility proof and must not be reported as infeasible or excluded.",
+    "RESULT_json_event_fields": "The event-rank fields in frozen RESULT.json are erroneous; use RANK_AUDIT.json. The positive feasible-palette count 4/6 is an optimizer-found palette relaxation result, not a full-key recovery result."
+  },
+  "coverage_and_key_bounds": {
+    "observed_cipher_label_count_means": "Number of distinct ciphertext labels appearing in the generated bodies, out of 83 possible labels.",
+    "model_bound": "For an interior fixed insertion position k=41, if all 83 ciphertext labels are emitted from a common initial 83-card deck, the model key rank bounds are 0 through 82. Some sampled keys may assign symbols to ranks outside labels observable in these finite bodies.",
+    "cases": [
+      {
+        "index": 0,
+        "kind": "positive",
+        "seed": 2026100810,
+        "inventory": 20,
+        "observed_cipher_label_count": 71,
+        "observed_cipher_label_coverage": "71/83",
+        "unobserved_cipher_labels": 12,
+        "planted_key_rank_bounds": {
+          "key_rank_min": 8,
+          "key_rank_max": 78,
+          "assigned_key_rank_count": 20
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ],
+        "repeated_event_rank_recovery_exact_global_mirror": false,
+        "correct_event_ranks": 40,
+        "rank_events": 449
+      },
+      {
+        "index": 1,
+        "kind": "positive",
+        "seed": 2026100811,
+        "inventory": 20,
+        "observed_cipher_label_count": 66,
+        "observed_cipher_label_coverage": "66/83",
+        "unobserved_cipher_labels": 17,
+        "planted_key_rank_bounds": {
+          "key_rank_min": 5,
+          "key_rank_max": 81,
+          "assigned_key_rank_count": 20
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ],
+        "repeated_event_rank_recovery_exact_global_mirror": true,
+        "correct_event_ranks": 493,
+        "rank_events": 493
+      },
+      {
+        "index": 2,
+        "kind": "positive",
+        "seed": 2026100812,
+        "inventory": 26,
+        "observed_cipher_label_count": 70,
+        "observed_cipher_label_coverage": "70/83",
+        "unobserved_cipher_labels": 13,
+        "planted_key_rank_bounds": {
+          "key_rank_min": 4,
+          "key_rank_max": 73,
+          "assigned_key_rank_count": 26
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ],
+        "repeated_event_rank_recovery_exact_global_mirror": true,
+        "correct_event_ranks": 439,
+        "rank_events": 439
+      },
+      {
+        "index": 3,
+        "kind": "positive",
+        "seed": 2026100813,
+        "inventory": 26,
+        "observed_cipher_label_count": 80,
+        "observed_cipher_label_coverage": "80/83",
+        "unobserved_cipher_labels": 3,
+        "planted_key_rank_bounds": {
+          "key_rank_min": 2,
+          "key_rank_max": 81,
+          "assigned_key_rank_count": 26
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ],
+        "repeated_event_rank_recovery_exact_global_mirror": true,
+        "correct_event_ranks": 395,
+        "rank_events": 395
+      },
+      {
+        "index": 4,
+        "kind": "positive",
+        "seed": 2026100814,
+        "inventory": 30,
+        "observed_cipher_label_count": 80,
+        "observed_cipher_label_coverage": "80/83",
+        "unobserved_cipher_labels": 3,
+        "planted_key_rank_bounds": {
+          "key_rank_min": 0,
+          "key_rank_max": 79,
+          "assigned_key_rank_count": 30
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ],
+        "repeated_event_rank_recovery_exact_global_mirror": true,
+        "correct_event_ranks": 418,
+        "rank_events": 418
+      },
+      {
+        "index": 5,
+        "kind": "positive",
+        "seed": 2026100815,
+        "inventory": 30,
+        "observed_cipher_label_count": 78,
+        "observed_cipher_label_coverage": "78/83",
+        "unobserved_cipher_labels": 5,
+        "planted_key_rank_bounds": {
+          "key_rank_min": 1,
+          "key_rank_max": 81,
+          "assigned_key_rank_count": 30
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ],
+        "repeated_event_rank_recovery_exact_global_mirror": false,
+        "correct_event_ranks": 53,
+        "rank_events": 450
+      },
+      {
+        "index": 6,
+        "kind": "null",
+        "seed": 2026100820,
+        "inventory": 20,
+        "observed_cipher_label_count": 83,
+        "observed_cipher_label_coverage": "83/83",
+        "unobserved_cipher_labels": 0,
+        "planted_key_rank_bounds": {
+          "key_rank_min": null,
+          "key_rank_max": null,
+          "assigned_key_rank_count": null
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ]
+      },
+      {
+        "index": 7,
+        "kind": "null",
+        "seed": 2026100821,
+        "inventory": 20,
+        "observed_cipher_label_count": 83,
+        "observed_cipher_label_coverage": "83/83",
+        "unobserved_cipher_labels": 0,
+        "planted_key_rank_bounds": {
+          "key_rank_min": null,
+          "key_rank_max": null,
+          "assigned_key_rank_count": null
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ]
+      },
+      {
+        "index": 8,
+        "kind": "null",
+        "seed": 2026100822,
+        "inventory": 26,
+        "observed_cipher_label_count": 83,
+        "observed_cipher_label_coverage": "83/83",
+        "unobserved_cipher_labels": 0,
+        "planted_key_rank_bounds": {
+          "key_rank_min": null,
+          "key_rank_max": null,
+          "assigned_key_rank_count": null
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ]
+      },
+      {
+        "index": 9,
+        "kind": "null",
+        "seed": 2026100823,
+        "inventory": 26,
+        "observed_cipher_label_count": 83,
+        "observed_cipher_label_coverage": "83/83",
+        "unobserved_cipher_labels": 0,
+        "planted_key_rank_bounds": {
+          "key_rank_min": null,
+          "key_rank_max": null,
+          "assigned_key_rank_count": null
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ]
+      },
+      {
+        "index": 10,
+        "kind": "null",
+        "seed": 2026100824,
+        "inventory": 30,
+        "observed_cipher_label_count": 83,
+        "observed_cipher_label_coverage": "83/83",
+        "unobserved_cipher_labels": 0,
+        "planted_key_rank_bounds": {
+          "key_rank_min": null,
+          "key_rank_max": null,
+          "assigned_key_rank_count": null
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ]
+      },
+      {
+        "index": 11,
+        "kind": "null",
+        "seed": 2026100825,
+        "inventory": 30,
+        "observed_cipher_label_count": 83,
+        "observed_cipher_label_coverage": "83/83",
+        "unobserved_cipher_labels": 0,
+        "planted_key_rank_bounds": {
+          "key_rank_min": null,
+          "key_rank_max": null,
+          "assigned_key_rank_count": null
+        },
+        "all83_card_model_key_rank_bounds": [
+          0,
+          82
+        ]
+      }
+    ]
+  },
+  "scope": "Synthetic prospective calibration only; no actual data, full-key recovery, or exact 80/82 solver."
+}

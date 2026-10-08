@@ -1,0 +1,19 @@
+﻿{
+  "schema": "nondictionary-mechanism-scope-novelty-v1",
+  "status": "NO_NEW_ACTUAL_RESEARCH_EXCLUSION; MODEL_ALREADY_SUBSUMED",
+  "candidate": "Shared injective label-to-fixed-length-word map with exact suffix/prefix overlap at every within-body adjacency, one codebook, separate body resets, loops permitted.",
+  "overlap_theorem": "Let w be word length, r the overlap (1<=r<w), K the plaintext alphabet size, and N the number of labels. An observed adjacency (a,b) equates the r suffix positions of word[a] to the r prefix positions of word[b]. If the bipartite graph on all H_a/T_b vertices is connected, every prefix boundary position is label-independent and every suffix boundary position is label-independent. If 2r>=w these regions cover the whole word, so all labels have identical words and injectivity fails for N>1. If 2r<w, only w-2r middle positions can distinguish labels; hence N<=K^(w-2r). This bound is attained by constant boundary characters and distinct middle words, so no further contradiction follows from this invariant alone.",
+  "specific_L2_consequence": "For w=2,r=1 and a connected adjacency graph, both word positions are fixed across labels; an injective codebook with two or more labels is impossible. Self-loop edges do not alter the theorem.",
+  "novelty_review": {
+    "already_recorded_branch": "overlap-family",
+    "existing_scope": "notes/OVERLAP_FAMILY_BOUND.md and data/research-map.json state the all-width/all-overlap theorem, connected 166-vertex head/tail graph for 83 labels, separate bodies, and exact bound. The decision-tree limits also explicitly distinguish loop-free directed-edge identity from loops.",
+    "conclusion": "The proposed L=2..8 fixed-width overlap model is already covered. L=2/r=1 is within 2r>=w; other (L,r) values are covered by the same theorem. This is not a new cipher exclusion. The tiny controls below only verify the loop-allowed model against the connectivity caveat."
+  },
+  "fresh_tiny_controls": {
+    "source": "results/nondictionary_mechanism_gate_v1/attempt_01/overlap_tiny_oracle_v1.py",
+    "execution": "results/nondictionary_mechanism_gate_v1/attempt_01/EXECUTION.json",
+    "result_stdout": "{\"connected_with_loops\": {\"edges\": [[0, 0], [0, 1], [1, 0], [1, 1]], \"injective_exists\": false}, \"controls_pass\": 2, \"corpus_access\": false, \"disconnected_counterexample\": {\"edges\": [[0, 1], [1, 0]], \"injective_exists\": true, \"words\": [[0, 1], [1, 0]}}"
+  },
+  "actual_data_menu": "None. No Eye input is authorized or needed for this novelty audit. Root may separately decide whether to reuse the prior graph certificate as an exact prediction for an already authorized sanitized stream; this task made no such access.",
+  "prior_result_preserved": "results/nondictionary_mechanism_gate_v1/RESULT.json was not changed."
+}

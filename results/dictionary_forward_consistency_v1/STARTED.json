@@ -1,0 +1,20 @@
+{
+  "phase": "DESIGN_PIN",
+  "utc": "2026-10-08",
+  "source_sha256": "832f7af1b88ced50a0ca400ca00273ce787f23523c87c0f8901ed291a517261f",
+  "hypothesis": "A shared injective code-label to integer-index mapping plus exact append-only greedy LZW decoding may impose phrase-expansion equalities and KwKwK legality conditions across reset segments.",
+  "finite_menu": {
+    "control_only": true,
+    "seed_sizes": [
+      2,
+      3
+    ],
+    "reset_policy": "declared segment starts reset dictionary to the same seed phrases",
+    "dictionary_policy": "append-only, greedy, no freeze/eviction/other opcodes",
+    "index_domain": "0 through m+L-1 for each tiny generated control with seed size m and emitted length L",
+    "mapping": "enumerate all injective assignments from labels to domain indices",
+    "controls": "generated known-plaintext encoder plants under shuffled labels, plus arbitrary generated label streams for rejection checks",
+    "actual_data": "none"
+  },
+  "decision": "Only run tiny controls after pinning source and separate EXECUTION. Report full mapping survivors and oracle agreement; no Eye test."
+}

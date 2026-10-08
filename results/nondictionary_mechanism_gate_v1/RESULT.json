@@ -1,0 +1,28 @@
+﻿{
+  "schema": "nondictionary-mechanism-gate-result-v1",
+  "status": "PASS_SYNTHETIC_CONTROLS; PURE_MODEL_CAPACITY_REJECTED",
+  "mechanism": "standard 5x5 Playfair, J merged with I",
+  "frozen_menu": {
+    "encoding": "one shared injective visible-label-to-Playfair-letter map",
+    "pair_phase": "pairs start at position 0 independently in each body",
+    "reset": "reset at every body boundary",
+    "padding": "none",
+    "body_policy": "all bodies must have even length"
+  },
+  "invariant": "Every complete Playfair ciphertext digraph contains distinct symbols. The encoder maps the 25x24 ordered distinct plaintext pairs bijectively onto 25x24 ordered distinct ciphertext pairs; therefore a repeated-symbol pair is impossible. A shared injective labeling into the 25-symbol square can name at most 25 distinct visible labels.",
+  "controls": {
+    "synthetic_positive_pairs": ["AB -> PD", "TH -> ZB", "IN -> RK", "XQ -> GW"],
+    "synthetic_negative": {"pair": "AA", "reason": "repeated symbols cannot be in the image of a Playfair digraph transform"},
+    "reset_framing": "two synthetic even-length bodies are paired independently from offset zero",
+    "capacity": {"visible_labels_premise": 83, "Playfair_symbols": 25, "injective_map_possible": false}
+  },
+  "finding": "The specified direct, injectively labeled Playfair mechanism cannot cover the ledger's stated 83 distinct visible labels. This is a finite alphabet-capacity rejection, not a ciphertext inspection or recovery.",
+  "scope_limits": [
+    "No actual Eye input was read, copied, hashed, or searched in this task.",
+    "No raw Eye or ninth-body material was accessed.",
+    "This does not reject a homophonic/noninjective outer layer, a larger polygraphic code, a different framing, or other two-symbol systems.",
+    "The count of 83 is inherited only as a stated inventory total from the permitted project overview, not re-enumerated here."
+  ],
+  "next_discriminating_test": "If the direct model is considered further, verify the per-body reset-aligned unequal-pair predicate against an already-authorized sanitized token stream, and require a concrete injective map before considering language decoding. If that count cannot be treated as established from the overview, the immediate decisive non-corpus step is to locate the existing inventory certificate and confirm its provenance, without reopening the underlying corpus.",
+  "source": "results/nondictionary_mechanism_gate_v1/playfair_gate_v1.py"
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-08",
+  "design_sha256": "b4e2dd376fc0d68fed671018db0c606ce3dfa5a8b14c71365cd5cadfecc17e87",
+  "control_source_sha256": "d812681b6237a52f9495604f5a3fbe31e796ea941e626bfe6f46c92df26a2fdc",
+  "menu": {
+    "generated_only": true,
+    "seed_dictionary": {
+      "0": "0",
+      "1": "1"
+    },
+    "maximum_emitted_codes": 6,
+    "enumeration": "All integer sequences of lengths 1 through 6 where each code at position t is less than the dictionary size then available; include nextIndex KwKwK.",
+    "checks": [
+      "decode then greedy re-encode exact equality",
+      "transition extension phrase novelty iff round-trip exact equality",
+      "explicit [0,1,0,3] witness"
+    ],
+    "actual_data": "none"
+  },
+  "decision": "Exhaustively execute the pinned tiny generated menu. No archived input."
+}

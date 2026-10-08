@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-08",
+  "design_sha256": "70fd244896ed7f2f5d9b6c43737a201d4a766f32864108d17918ee8e62b779cd",
+  "source_sha256": "177ae4b4fd15c6b9077d8a59023d65b34a2154a8a2176fe878cc492ac5f8f57b",
+  "execution_sha256": "f29920b35ea7ddee559a3e15315fe278628ca904e73e5d0ec34318990c8518b8",
+  "hypothesis": "A fixed injective label-to-index map and greedy LZW phrase equations may create code-independent consistency constraints beyond index availability.",
+  "menu": {
+    "seed_sizes": [
+      2,
+      3
+    ],
+    "single_segment_lengths": [
+      1,
+      7
+    ],
+    "label_alphabet": [
+      91,
+      17,
+      63
+    ],
+    "arbitrary_stream_count": 3279,
+    "plant_cases": [
+      "m2:ABABABA",
+      "m2:BAAABAB",
+      "m3:ABCABCABCA"
+    ],
+    "negative": "fixed map pins first code to unavailable index 2 when m=2"
+  },
+  "decision": "Generated tiny controls only. Test whether unconstrained phrase equations reject any sequence; do not access actual messages."
+}

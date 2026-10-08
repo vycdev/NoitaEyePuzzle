@@ -1,0 +1,106 @@
+{
+  "status": "VERIFIED_RESEARCH_PROGRESS",
+  "goal": "ACTIVE_UNSOLVED",
+  "previous_goal_turn": "PROGRESS: scoped CLEAR exclusion and graph calibration committed as184936b",
+  "actual_search": {
+    "scope": "Reused first-eight bodies, omitted markers, forward only, common reset, fixed insertion depth41",
+    "cases": [
+      {
+        "inventory": 20,
+        "seed": 2026100860,
+        "support": 62,
+        "uncovered_rows": 138,
+        "status": "UNKNOWN_NO_WITNESS_FOUND"
+      },
+      {
+        "inventory": 26,
+        "seed": 2026100861,
+        "support": 60,
+        "uncovered_rows": 88,
+        "status": "UNKNOWN_NO_WITNESS_FOUND"
+      },
+      {
+        "inventory": 30,
+        "seed": 2026100862,
+        "support": 58,
+        "uncovered_rows": 72,
+        "status": "UNKNOWN_NO_WITNESS_FOUND"
+      }
+    ],
+    "eligible_events": 419,
+    "unique_rank_forms": 406,
+    "verification": "Independent saved-input reconstruction and rank-selection replay matches every coefficient row and event; all source/executable pins checked.",
+    "conclusion": "No candidate palette found. All3 are UNKNOWN; no exclusion, recovered plaintext, full key or ninth-message inference."
+  },
+  "method_progress": {
+    "graph_ceiling": {
+      "color_counts": [
+        10,
+        9,
+        9,
+        9,
+        8,
+        10,
+        11,
+        11,
+        13,
+        11,
+        13,
+        12
+      ],
+      "edges_checked": 53624,
+      "scope": "Every saved graph admits at most13 colors; not a physical-side assignment."
+    },
+    "exact_joint_gain": {
+      "controls": 64,
+      "strict_gains": 10,
+      "sizes": [
+        5,
+        7
+      ],
+      "comparison": "exact graph chromatic number2 versus shared-side rank minimum3"
+    },
+    "unknown_side_search": {
+      "old_objective": "Support-only optimizer failed on3 reused plants; smoother top-m objective recovered all repeated ranks on all3 reused plants, though one side assignment differed in unobservable bits.",
+      "fresh_uniform_menu": {
+        "exact_repeated_rank_cases": 4,
+        "plants": 6,
+        "full83coverage_cases": 0
+      },
+      "endpoint_key_menu": {
+        "exact_repeated_rank_cases": 4,
+        "plants": 6,
+        "full83coverage_cases": 2,
+        "exact_among_full83": 2
+      },
+      "scope": "Supplied inventory and fixed depth41. First-occurrence order and complete plaintext/key remain unresolved. Null heuristic failures are not exclusions."
+    },
+    "rank_span": {
+      "cases": 242,
+      "reachable_states": 7770,
+      "theorem": "Positions outside the interval spanning k and every selectable rank never move or emit. Repeatedly selecting an extreme rank cycles its interval with k, so every initial card inside the interval is reachable. Common reset preserves the same unreachable labels.",
+      "consequence": "For an interior insertion depth and all N labels observed under one reset deck, the selectable rank set must contain 0 and N-1. This does not imply either rank appears at a repeated-output event."
+    },
+    "canonical_lzw": {
+      "available_streams": 5912,
+      "novel_and_canonical": 1510,
+      "agreements": 5912
+    },
+    "lzw_witness": "Available codes[0,1,0,3] with two single-character seeds have no repeated pair but decode to01010 and greedily reencode as[0,1,2,0]. Phrase-extension uniqueness is strictly stronger for a fixed index map. Unknown index mapping remains unresolved."
+  },
+  "corrections_and_limits": [
+    "Playfair alphabet capacity and fixed-width overlap ideas were duplicates; no new exclusion is credited.",
+    "The initial25-node full-size joint DFS cannot reach82 decisions; its UNKNOWN outcomes establish no recovery capability. Tiny exhaustive joint comparisons supply the valid gain.",
+    "The first dictionary report considered decoder acceptance only and was too broad; canonical phrase-extension novelty corrects it. Errata and failed attempts are preserved.",
+    "The first prospective side report had an erroneous event-rank metric; post-selection corrections and root scalar literal replay establish the published4/6 count. Source and selections were not changed.",
+    "All83cards in a model do not imply all83labels appear in a generated message. Coverage is now reported separately.",
+    "First native compilation failed on a sandbox temporary-object rename; the same algorithm succeeded in a fresh attempt with a workspace-local compiler temporary directory.",
+    "One shell preparation command failed before execution. Successful v3 preparation is saved as prepare_support_v3.py.",
+    "Heuristic searches do not prove minima or exclusions. No actual ninth message or private fixture was accessed."
+  ],
+  "next_actions": [
+    "Add first-occurrence order and endpoint-rank constraints to a complete witness recovery method.",
+    "Calibrate a search that can vary insertion depth before testing that wider model; do not repeat the same fixed-depth search unchanged.",
+    "Use canonical dictionary phrase uniqueness when testing a separately specified reset or frozen-table model."
+  ]
+}

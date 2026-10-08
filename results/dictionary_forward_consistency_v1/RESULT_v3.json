@@ -1,0 +1,64 @@
+{
+  "status": "COMPLETE_SYNTHETIC_VERIFICATION",
+  "source_started": "STARTED_v6.json",
+  "execution": "EXECUTION_v6.json",
+  "controls": "CONTROLS_RESULT_v5.json",
+  "source_sha256": "e5f50bb9f1c2c6a25ca1d14e993074096584565c6e2b9ca64db6ecb9f4c383bc",
+  "controls_sha256": "a6f04bd8d74384e432fa687031cc6ab2edc87a845928407b4dbd91f220911f6f",
+  "counts": {
+    "available_sequences_checked": 5912,
+    "canonical_valid_sequences": 1510,
+    "transition_novelty_sequences": 1510,
+    "roundtrip_vs_novelty_agreements": 5912,
+    "sequences_with_kwkwk": 4166
+  },
+  "fixed_map_counterexample": {
+    "codes": [
+      0,
+      1,
+      0,
+      3
+    ],
+    "decoded": "01010",
+    "greedy_reencode": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "distinct_adjacent_pairs": true,
+    "all_codes_available": true,
+    "trace": [
+      {
+        "transition": 1,
+        "previous_code": 0,
+        "current_code": 1,
+        "mode": "known",
+        "extension": "01",
+        "new_index": 2,
+        "novel": true
+      },
+      {
+        "transition": 2,
+        "previous_code": 1,
+        "current_code": 0,
+        "mode": "known",
+        "extension": "10",
+        "new_index": 3,
+        "novel": true
+      },
+      {
+        "transition": 3,
+        "previous_code": 0,
+        "current_code": 3,
+        "mode": "known",
+        "extension": "01",
+        "new_index": 4,
+        "novel": false
+      }
+    ]
+  },
+  "mathematical_consequence": "Within one reset segment, for fixed code-index identities, each transition a?b inserts phrase D[a] concatenated with first(D[b]). Every such phrase must be novel. Thus if the same predecessor a has two distinct successors b,c, their phrases must have different first symbols; otherwise the second transition repeats an extension already inserted. All phrase first symbols belong to the m-symbol seed alphabet, so the distinct-successor graph at each predecessor has a proper coloring by at most m first-symbol classes (equivalently outdegree ?m). Repeated adjacent pairs are only the b=c special case. This is a fixed-map necessary condition; an unknown shared label?index map and reset boundaries still require a separate finite search and no Eye claim follows.",
+  "scope": "Generated controls only; fixed seed {0,1}, all available index sequences through length six; no actual archive data accessed.",
+  "correction": "Supersedes the broad claim in RESULT_v2: that claim considered decoder acceptance alone and omitted greedy canonical re-encoding / extension uniqueness. Retain RESULT_v2 and its data untouched."
+}

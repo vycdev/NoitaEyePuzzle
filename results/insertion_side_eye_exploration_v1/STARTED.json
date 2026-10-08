@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-08T05:50:15.022103+00:00",
+  "pins": {
+    "results\\insertion_side_eye_exploration_v1\\run.py": "63a5a471205649cefa0eb9ca899a10bfe19fe895f7a6278c3e684cc5ece2f6ab",
+    "scratch\\luna_breadth_brief_v3.md": "ea60e081b311247c8a96d982b7d82a8765519d1cb4b46b5a2fa97c9bd5db9806",
+    "results\\fixed_insertion_exact_v2\\solver.py": "7bff47c0645e1580ad8e5e3ffc671c08e45b44c99748a9a300631fdf75461d86",
+    "results\\insertion_support_search_v3\\search.cpp": "7256d0a51febe90bd8f07ff5a402e9e93c49f61c035cdfc49d675970cda2b7cb",
+    "results\\insertion_support_search_v3\\search.exe": "1b0d8b7f99ec0bb65cc4f253943d0d7e8542dbf00a7c0324f014a0f9475904d2"
+  },
+  "expected_input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "hypothesis": "83-card fixed-depth insertion at k=41, common initial deck reset per complete body, one shared injective plaintext-to-rank map. Forward marker-omitted bodies with common first emitted label. Repeated-event rank relaxation only.",
+  "menu": {
+    "inventories": [
+      20,
+      26,
+      30
+    ],
+    "search_seeds": [
+      2026100860,
+      2026100861,
+      2026100862
+    ],
+    "direction": "forward only",
+    "restarts": 8,
+    "swaps_per_restart": 100000,
+    "temperature": "6*(1/120)^(step/99999)",
+    "objective": "uncovered distinct coefficient rows outside top-m rank bins +0.01*occupied bins"
+  },
+  "calibration": "Fresh initial menu recovered every repeated-event rank in 4/6 plants, but none covered83labels. New endpoint-key menu recovered4/6; exactly2/6 covered83labels and both had exact ranks/sides. These small controls justify an exploratory candidate search only, not a complete solver or an exclusion test.",
+  "decision": "Support<=m is a candidate side-bit relaxation only; it must still satisfy first-occurrence order, full encoder replay and content interpretation. No such witness found is UNKNOWN. No p-value, blind validation, or whole-family exclusion.",
+  "scope": "First-eight snapshot reused; no raw/ninth/private fixture. Reverse is unsupported because distinct first labels cannot share the same post-first side-vector frame."
+}
