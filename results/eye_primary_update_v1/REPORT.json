@@ -1,0 +1,62 @@
+﻿{
+  "title": "Targeted primary-source update: public 2026 Eye analyses",
+  "access_date": "2026-10-08",
+  "scope": "Targeted web review of author-maintained public GitHub research documents and current community wiki pages. No game corpus/raw messages, private fixtures, local scratch, ninth-message content, or external communications were accessed. No actual-data tests were run.",
+  "sources": [
+    {
+      "url": "https://github.com/trapperl/noita-eye-puzzle",
+      "document": "Repository overview; linked FINDINGS.md",
+      "dated_claim": "FINDINGS.md identifies itself as results of one analysis session in September 2026 and labels status unsolved. It reports a broad random-key mechanism simulation, an exhaustive arithmetic-progression slot-layout sweep for a non-rotating move-to-depth deck, and a corrected interpretation of the sibling rematch rate.",
+      "claims": [
+        "The author says the surviving candidate is a non-rotating deck: plaintext chooses one of a sparse set of slots, the card at that slot is emitted, and that card is reinserted at a fixed depth.",
+        "The prior claim that the family could not attain the observed rematch rate is explicitly corrected: authors report simulated probabilities of at least the E1/W1 and E4/E5 rematches of 0.48/0.50 and 0.21/0.19 in the tested configurations.",
+        "The author says a CP-SAT key formulation solves one 60-symbol synthetic example in 27 seconds but is underdetermined, and does not solve three 100-symbol synthetic messages in 600 seconds; the real instance is described as 1,027 steps.",
+        "The suggested reformulation represents card positions through cumulative counts of outputs on either side of the fixed insertion depth; no successful implementation or real-data key is reported."
+      ],
+      "evidence_type": "Author's primary research report, not an independently audited result; synthetic experiments are described, and the report explicitly does not claim a solution.",
+      "url_findings": "https://raw.githubusercontent.com/trapperl/noita-eye-puzzle/main/FINDINGS.md"
+    },
+    {
+      "url": "https://github.com/hansborr/noita-eye-puzzle-scratchpad",
+      "document": "Author-maintained README and architecture overview",
+      "dated_claim": "Current repository documents a completed nine-experiment workbench; README states the puzzle remains unsolved and reports no surviving simple-cipher attack candidate.",
+      "claims": [
+        "The author distinguishes the engine storage representation (base-7 integer packing with a row delimiter) from the rendered-orientation/base-5-trigram layer.",
+        "The author says its storage layer has no symbol-to-meaning table, and that a mapping would need an in-game-lore or developer source; this is the repository author's interpretation, not a developer disclosure.",
+        "The README says structural tests disfavor monoalphabetic and fixed-keystream additive ciphers and favor a plaintext-dependent/self-modifying permutation direction, but decode is blocked and no solution is claimed."
+      ],
+      "evidence_type": "Author's software documentation and result summary; claims are not a developer statement or independent reproduction by this review.",
+      "urls": [
+        "https://raw.githubusercontent.com/hansborr/noita-eye-puzzle-scratchpad/main/README.md",
+        "https://raw.githubusercontent.com/hansborr/noita-eye-puzzle-scratchpad/main/ARCHITECTURE.md"
+      ]
+    },
+    {
+      "url": "https://noita.wiki.gg/wiki/Eye_Messages",
+      "document": "Current community wiki overview",
+      "dated_claim": "Crawled in October 2026; page presents the Eye Messages as unsolved and says they are known to contain information.",
+      "claims": [
+        "It repeats the common honeycomb/trigram reading: five orientations grouped in triples yield 0..124, with the accepted reading order using 0..82.",
+        "The page's unsolved status agrees with both author repositories above."
+      ],
+      "evidence_type": "Community-maintained secondary reference, not an original developer source; used only as a status cross-check."
+    }
+  ],
+  "ledger_comparison": {
+    "contradiction": "No verified solution or developer disclosure surfaced. The two author repositories both say unsolved, consistent with the ledger's unsolved status. The external move-to-depth candidate substantially overlaps the ledger's fixed-depth insertion-deck branch; it does not identify a new cipher family.",
+    "novelty": "The useful incremental lead is an independently articulated solver representation for the same broad insertion-deck family: encode each card's position using cumulative counts of outputs falling on either side of the insertion depth, rather than a free position at every time step. This is a concrete algorithmic reformulation, not new Eye evidence, a recovered key, or proof that the local model and external implementation have identical framing/key assumptions.",
+    "qualification": "The author's exact slot/map and initial-deck assumptions must be reconciled with the local fixed-depth insertion model before importing its prediction. Their rematch correction is based on their random-key synthetic simulations; it does not establish a specific layout, deck, key, or plaintext."
+  },
+  "testable_lead": {
+    "hypothesis": "The external candidate class: one shared non-rotating deck; each plaintext unit selects one fixed slot from a sparse slot map; emit the card at that slot and insert it at one fixed depth, with the stated common initial/reset policy.",
+    "finite_disconfirming_property": "A complete candidate must replay every cipher output under the exact same slot map, initial deck, fixed insertion depth, and declared reset/framing policy. An exact solver that exhausts its finite domain without a witness rejects only that fully stated setting; a timeout is UNKNOWN.",
+    "next_step": "Before any Eye run, map the external per-card cumulative-count state equations onto the local fixed-depth insertion equations and prove transition-by-transition equivalence on short generated decks. If equivalent, compare that encoding against the existing joint full-order search on fresh same-dimension planted positives and nulls, recording exact runtimes/nodes and independent full replay. Only a material, predeclared positive/null capability gain would justify considering an authorized first-eight actual search. No actual run is proposed by this update.",
+    "permission_boundary": "This review did not access or authorize the message corpus. Any later actual run must follow the existing first-eight/marker policy and continue to leave the ninth message, raw/private material, and plaintext claims untouched unless separately authorized."
+  },
+  "nonclaims": [
+    "The simulation's probabilistic rematch result does not verify the underlying plaintext perturbation assumptions for sibling messages.",
+    "The reported 1,027-step count does not identify or validate a key.",
+    "The current wiki's developer-confirmation language was not traced to an original developer statement in this review, so it is not promoted as fact.",
+    "No Reddit 42 interpretation, closed YouTube transcript, or unsupported solution claim was used."
+  ]
+}

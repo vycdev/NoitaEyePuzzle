@@ -1,0 +1,19 @@
+{
+  "status": "PARTIAL_CONTROL_PASS_DRIVER_FAILURE_AFTER_COMPLETED_BATCH",
+  "attempt": "attempt_05",
+  "started_sha256": "2bcb6f4b8b2b90ae674c24d696e30d2f2e9ad05b915d740d8fca8dba41d11ccb",
+  "driver_sha256": "615529bf2af33875c751c37beebd5f486a3733beb6160b91c2143b95a12eb5b3",
+  "traceback_file": "tool output in parent turn; failure at run_audit.py line 172",
+  "completed_before_failure": {
+    "scalar_chronology_maps": 81,
+    "coarsening_witness_inclusions": 486,
+    "repair_input_maps": 81,
+    "native_tiny_oracle_score_comparisons": 5,
+    "native_unique_batch_maps": 5003,
+    "duplicate_request_dedup_and_cache_reuse": "PASS",
+    "same_partition_color_identity_score_difference": "PASS",
+    "raw_native_output_returned_for_existing_model_fixture": "yes; driver failed indexing float return as row object before comparison"
+  },
+  "failure": "Audit driver read NativeScorer.score_batch result (float) as if it were the cached response object; producer native scorer had returned successfully. No trial input or truth was opened.",
+  "no_rerun": "The 5,000-map pipe-capacity batch is not repeated in continuation."
+}

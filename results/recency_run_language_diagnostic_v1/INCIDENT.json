@@ -1,0 +1,31 @@
+{
+  "status": "WHOLE_SESSION_ZERO_TRUTH_ACCESS_CLAIM_INVALID",
+  "command": "rg -n \"Kalevala|training|sha256|normalize|NFC|cut|first|60|REFERENCE|alphabet\" results/recency_natural_plant_v1",
+  "command_context": "The same shell command also ran Get-Content on results/contextual_fresh_recovery_v1/prepare.py and Get-ChildItem on results/recency_natural_plant_v1. The recursive rg was not restricted to named source-code files.",
+  "searched_path": "results/recency_natural_plant_v1 (recursive)",
+  "prohibited_path_returned_in_search_output": "results/recency_natural_plant_v1/recency_natural_plant_v1_TRUTH_SEPARATE_DO_NOT_SUPPLY.json",
+  "accessed_categories_exposed": [
+    "matching truth-side trace fields for cipher_label",
+    "matching truth-side trace fields for position",
+    "matching truth-side trace fields for phase"
+  ],
+  "content_handling": "No truth content is quoted or reread in this incident record. The search output itself contained matching lines from the prohibited truth artifact; this is incidental access and invalidates any whole-session zero-truth-access claim.",
+  "timing": {
+    "relative_to_new_diagnostic_source_freeze": "Before results/recency_run_language_diagnostic_v1/SOURCE_FREEZE.json was created.",
+    "relative_to_public_reference_scan": "Before either authorized public reference was read or the training-prefix window scan ran.",
+    "relative_to_candidate_menu_or_scoring": "No candidate menu was opened and no candidate/truth score was calculated; the incident occurred during source discovery."
+  },
+  "scanner_inputs": [
+    "results/contextual_fresh_recovery_v1/prepare.py",
+    "results/recency_natural_plant_v1/recency_natural_plant_v1.py",
+    "data/reference_texts/kalevala_english_pg5186.txt",
+    "data/reference_texts/kalevala_finnish_pg7000.txt"
+  ],
+  "scanner_source_and_result": {
+    "scanner": "results/recency_run_language_diagnostic_v1/scan.py",
+    "result": "results/recency_run_language_diagnostic_v1/RESULT.json",
+    "protocol": "results/recency_run_language_diagnostic_v1/PROTOCOL.md",
+    "source_freeze": "results/recency_run_language_diagnostic_v1/SOURCE_FREEZE.json"
+  },
+  "scope_note": "The frozen scanner used only the listed normalization/code and public reference inputs, but the task session itself accessed search output from a prohibited truth file. Preserve and disclose the original result; an independent zero-access rerun is required for that claim."
+}

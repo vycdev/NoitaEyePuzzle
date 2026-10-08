@@ -1,0 +1,5 @@
+# Scope erratum
+
+The frozen scanner and reported counts use only the pinned `prepare.py`, `recency_natural_plant_v1.py`, and the two pinned public reference texts. However, during initial source discovery, a recursive `rg` command was run across the entire `results/recency_natural_plant_v1` directory. Its output included matching trace lines from `recency_natural_plant_v1_TRUTH_SEPARATE_DO_NOT_SUPPLY.json` (position/phase/cipher-label fields). Those search hits were not used in the protocol, code, source selection, or counts, and no truth map or plaintext body was opened or scored. Nevertheless, this constitutes incidental access to a prohibited truth artifact during the task session. The earlier broad statement that no truth artifact was read is too strong and should be read subject to this correction.
+
+No additional reads of that directory were made after this scope issue was identified. The source-only diagnostic and all computed statistics remain reproducible under `SOURCE_FREEZE.json`; a reviewer who requires a zero-access run should rerun the frozen scanner in a fresh session using only the listed source-code and public-reference inputs.

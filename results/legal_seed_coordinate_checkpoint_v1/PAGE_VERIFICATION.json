@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 216, \"routes\": 7, \"scoped_exclusions\": 62}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/build_research_map.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 216, \"routes\": 7, \"scoped_exclusions\": 62}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (2.2288ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (4.1419ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (0.9603ms)\n✔ focus and pinned filters select only their own matches while retaining paths (1.2018ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.3208ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (57.7154ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (1.5948ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.3ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (1.9524ms)\n✔ page script references only IDs present in the HTML template (0.4354ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (61.0965ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 141.1139\n",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    "README.md": "708f599dfd49f43032f932a2e7623eda4ed7987c80cfffb0fee4d7fbd524aee0",
+    "data/research-map.json": "a5d6f7b43d6de2e3113678e3943774a2350738176776f6169f3f855f5fd9bdab",
+    "research-map.html": "6a81584e550690e317309d8231bc6319ee2752a2a04390ece5fe7b1443583b09",
+    "web/research-map.css": "24ce4422c0a25e4f31f6e7d317042bd2724ed268d558658c95f80910e5cd00ff",
+    "web/research-map.js": "7fb752b58b36ef9d8422a67b14aef6ae50f813f1dcf312b704679360b8772f31",
+    "web/research-map.template.html": "317da7972f5bfa22e3d47cab39059e730c6340f7e7b6dfa2d4e6ce3e954d6923",
+    "tests/test_research_map.cjs": "4a0755f7a1a2c16d0ca5f36c95439162ff93e7a2051629574d82877641feb9a3",
+    "scripts/build_research_map.py": "0b7a78807bce289980cad6b3b5839a6fd2180ef4dbfd08e53f0caff25356cbd9"
+  },
+  "nodes": 216,
+  "routes": 7,
+  "scoped_exclusions": 62,
+  "visual_inspection": false,
+  "gui_used": false,
+  "scope": "Build, ledger validation, and existing offline model/DOM tests. No screenshot or GUI verification."
+}

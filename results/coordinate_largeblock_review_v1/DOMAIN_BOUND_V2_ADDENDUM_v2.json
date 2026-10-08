@@ -1,0 +1,41 @@
+﻿{
+  "review": "domain_bound_v2 corrected addendum",
+  "supersedes": "DOMAIN_BOUND_V2_ADDENDUM.json only for the tiny-prefix field interpretation; the original is preserved unchanged.",
+  "erratum": {
+    "prior_file": "results/coordinate_largeblock_review_v1/DOMAIN_BOUND_V2_ADDENDUM.json",
+    "prior_error": "The values 5641, 5641, and 5567 were mislabeled as minimum_exact_completion_support. They are counts of prefix states where the lower bound was strictly below the exact minimum completion support.",
+    "corrected_source": "pilot_v1/run_pilot.py:audit_all_prefixes returns strictly_below_exact_completion_min; the saved PILOT_RESULTS.json uses that exact key. It does not report the minimum support value.",
+    "old_addendum_sha256": "107f1eccbb6ab28e5ed5d99af51b2aa76ad8d16941d3fc86eff79e0e8854404b"
+  },
+  "status": "PASS_BOUND_SOUNDNESS_WITH_LIMITATIONS",
+  "scope": "Saved source/results only; no representation, raw/private/ninth data, or large-case reruns were accessed.",
+  "bound_review": "For each unresolved triple, V2 constructs the full possible label domain. If the domain intersects mandatory support M, it discards that domain. Otherwise it retains the residual domain. Greedy packing of pairwise-disjoint residual domains proves each packed domain requires a distinct additional label, so |M| plus the packed count is a sound lower bound. Greedy packing need not be maximum and can weaken pruning.",
+  "tiny_prefix_audit": {
+    "exact_field_meaning": "strictly_below_exact_completion_min is the number of checked prefix states whose computed lower bound is strictly less than the minimum full support among completions extending that prefix. It is a count, not a support cardinality or minimum support value.",
+    "rows": [
+      {"width": 2, "prefix_states_checked": 36745, "prefix_states_bound_strictly_below_exact_completion_min": 5641, "maximum_slack": 12, "sound": true},
+      {"width": 5, "prefix_states_checked": 36745, "prefix_states_bound_strictly_below_exact_completion_min": 5641, "maximum_slack": 10, "sound": true},
+      {"width": 7, "prefix_states_checked": 36745, "prefix_states_bound_strictly_below_exact_completion_min": 5567, "maximum_slack": 9, "sound": true}
+    ],
+    "conclusion": "Producer code exhaustively enumerates every completion and induced prefix in these tiny fixtures, then checks bound <= exact minimum completion support for each prefix. These results support soundness on those enumerated state spaces only. The minima of exact support are not reported in the saved schema, so no such numeric support minima are claimed here."
+  },
+  "pilot_assessment": {
+    "cases": ["positive width 301", "positive width 914", "matched null width 301", "matched null width 914"],
+    "outcome": "All four stopped at the frozen 100000-node cap with CAPPED_UNKNOWN, no witness, and exhaustive=false.",
+    "limits": "Positive fixtures round-tripped and had planted support 30; this validates fixture construction, not search recovery. Null cases are unresolved. These pilots establish no exclusion, search witness, or actual-run eligibility."
+  },
+  "full_suite": "The V2 full-control attempt was interrupted before completion and wrote no CONTROL_RESULTS.json. No full-suite result is available; no large case was rerun for this audit.",
+  "pins_sha256": {
+    "v2_source": "12a974b302d6e662909016e7c5b7feeeaf1eb92aedef2a581b77741d501c6d6f",
+    "v2_full_control_harness": "76a210ca27d826868f223ccf0e696021f4e5238d5067c64affafc924ef24bf90",
+    "v2_full_menu": "454fc97716a0727748f5bc22f1c6120fb79f1c909e24c5fe383819c720ff96a9",
+    "v2_design": "a97583683a809f8554f8c96f716496a1e64b7672c7c7bee0ad0f2087b8dcd945",
+    "v2_started": "494877398b0d1fc24fe1b5ddc1a787c8b1f9b8eef0950a7920b0b4c9bb77e382",
+    "pilot_source": "12a974b302d6e662909016e7c5b7feeeaf1eb92aedef2a581b77741d501c6d6f",
+    "pilot_runner": "0d26c8d6839c2897a060d8d0782cf6d724374805b21f37b01a4b67bb82203c9e",
+    "pilot_menu": "4a64bbdca833a0c016bb682b9bf539fa7621e85bb0c41bdb035c7c9db3003595",
+    "pilot_results": "c9967badc3d8f7562a7db93949d5ffa0aaa8f3fa0b2e76fa13ae92192b4f0a19",
+    "pilot_started": "26b0a72e3cf393986687c31fcbf5b676a7016a7df57c4ec36fce519cb992a266",
+    "interruption_note": "f76760d66387c594d0a90c82fa87cf55cb4bff84e424e51f8ab8af9da1a30098"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_TOY_VALIDATION_AND_SOURCE_SCAN",
+  "protocol_sha256": "D1D07BB6CB17E9D2B91A6ACDBB0143DED9850681DBA37A902B7DBD42DDB8E63A",
+  "scanner_sha256": "83A47AAEE9AE85D0AF6374A870E6F609098CB9ABECB46472D27FEC3252DF68DA",
+  "revision_note": "Two initial toy assertions are preserved in TOY_CONTROL_FAILURE.json and TOY_CONTROL_FAILURE_2.json. The current validator compares the full optimized and literal window arrays, and asserts that the only AAA run crossing the first body edge contributes zero at start zero, before any reference scan.",
+  "source_code_pins": {
+    "results/contextual_fresh_recovery_v1/prepare.py": "A0281E5F75E4374C8B47446EB247264B0ED657346ABADA1E84C3DAB43AE3A052",
+    "results/recency_natural_plant_v1/recency_natural_plant_v1.py": "6A48A03E05030F39A38F489E63305ACB4C0E53EBEDCADE4AECFAACA46A280AEF"
+  },
+  "reference_source_pins": {
+    "data/reference_texts/kalevala_english_pg5186.txt": "E98322160B0161120F0D0CEDA251CA7F12A38915D33DB6D9517734F4489D6017",
+    "data/reference_texts/kalevala_finnish_pg7000.txt": "23E57FDC123B738F49E31A68CEEF2B74B77A83BAA0359FFD820F682905283631"
+  },
+  "window_and_body_lengths": [98, 102, 117, 101, 136, 123, 118, 119],
+  "training_prefix_rule": "normalized[:floor(3*len(normalized)/5)]",
+  "event_rule": "all overlapping XXX starts internal to each split body; no boundary-straddling triples",
+  "prohibited": [
+    "no candidate or truth maps",
+    "no contextual_fresh_recovery_v1 targets or truth",
+    "no actual representation, raw/private, or ninth inputs",
+    "no scratch data"
+  ]
+}

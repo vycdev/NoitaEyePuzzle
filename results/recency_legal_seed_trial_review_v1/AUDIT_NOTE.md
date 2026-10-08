@@ -1,0 +1,7 @@
+﻿# Independent attempt 06 outcome audit
+
+`REVIEW_RESULT_v3.json` records the completed audit, with the all-case selection seal checked first in `SELECTION_AUDIT_v3.json`. The review independently recomputed chronological depth-one legality and the uniform recency channel for each finalist. It checked finalist joint-score arithmetic and selected-map argmax ordering **conditional on the saved native `text_score` values**. It did not independently recompute the contextual text scores. The inherited attempt_16 scorer review is calibration evidence, not a full rescore of these trial finalists. See `SCOPE_CORRECTION.json` for the complete audit scope and receipt-path correction.
+
+The selected maps were physically legal, but none was exact. English cases matched 913/914 and 912/914 body characters; Finnish matched 911/914 and 910/914. Each selected map matched 82/83 key entries. Exact-body counts were 7/8, 7/8, 5/8, and 5/8 respectively. Denominators were independently checked as 914 characters, 83 key entries, and 8 bodies per case.
+
+EN_925 remains search-limited: its shared repair scoring cap left all hard-legal chains skipped (`UNKNOWN_SHARED_SCORE_CAP`). Its 16 frozen finalists are auditable, but do not establish that the search exhausted reachable legal maps. The other three cases completed repair and hard-legal search. This is a four-control synthetic calibration outcome, with all bodies fitted and no holdout; it does not support an actual-data or hidden-text claim.

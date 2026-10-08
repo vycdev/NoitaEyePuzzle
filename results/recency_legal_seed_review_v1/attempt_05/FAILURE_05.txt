@@ -1,0 +1,2 @@
+﻿FIFTH INDEPENDENT EXECUTION ATTEMPT REACHED THE EXISTING-MODEL NATIVE CONTROL, THEN FAILED IN AUDIT DRIVER ACCESS.
+The native score_batch call returned a finite float; the driver attempted to index that float as a response row before reading the proper scorer.cache[map] object. All assertions before that line passed, including the persistent 5,000-map batch, independent synthetic scores, duplicate deduplication/cache reuse, exact tiny legality/merge/repair controls, and identity-sensitive score check. This attempt remains preserved and its large batch will not be rerun.

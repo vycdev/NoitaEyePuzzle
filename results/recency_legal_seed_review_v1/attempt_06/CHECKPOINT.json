@@ -1,0 +1,12 @@
+{
+  "status": "PARTIAL_PASS_RUNNER_HELPER_FAILURE",
+  "attempt06_started_sha256": "6b8cc7c662b52a8a186c85ca6e17bb43741716f100d705be2416711a85c06a5d",
+  "attempt06_driver_sha256": "b76bf75835c5cc0e76b405f1ebadd30b478197c4c3f5135b3027311ba9c9052d",
+  "passed_before_failure": [
+    "native C++ score equals frozen existing EN ContextualModel for one high-probability word token, THE, and TTE on an illegal map; max error was below 2e-10",
+    "expired NativeScorer absolute deadline rejects before writing a score request",
+    "real hard_legal_anneal score_cap=1 returns UNKNOWN_SCORE_CAP and preserves known legal chain best"
+  ],
+  "failed": "runner helper hit UnboundLocalError because nested import importlib made it local before first use; no run_case smoke completed",
+  "no_rerun": "Do not repeat model comparison, deadline, hard-legal cap, or attempt05 5000-map native batch in continuation."
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PRETRIAL_FINDINGS_PENDING_CORRECTED_VERSION_REVIEW",
+  "input_scope": "Source and synthetic audit artifacts only. No fresh recovery targets have been generated for the proposed trial at this review point.",
+  "findings": [
+    {
+      "scope": "Unfrozen initial attempt_03 runner",
+      "issues": [
+        "Writing a large batch before draining child stdout can deadlock both pipes.",
+        "score_batch returns raw floats, not full response objects; final body diagnostics must use cached response rows.",
+        "Execution receipt must precede loading or hashing generated solver input.",
+        "Fallback and known legal finalists must survive score/time caps without additional scoring."
+      ],
+      "followup": "Designer implemented a persistent interleaved scorer, deadline handling, cached finalization and fallback preservation before freezing the runner. Independent runner controls check those changes."
+    },
+    {
+      "scope": "Attempt_03 throughput benchmark",
+      "issue": "The 16-map timer included model loading and process startup, so multiplying it to estimate marginal 200000-map cost was invalid.",
+      "correction": "Separate warmup/steady-state measurement reports 481.203 maps per second on 256 fixed synthetic maps. This is scorer-only throughput, not complete search throughput. Budgets were not enlarged."
+    },
+    {
+      "scope": "Frozen attempt_04 runner",
+      "issue": "Initial-ranking timeout can cache successful raw scores before the accounting increment; the independent reproduction reports two completed scores but a repair count of one.",
+      "evidence": "results/recency_legal_seed_review_v1/attempt_12/COMPLETION.json",
+      "required_correction": "Count completed cached responses on both success and exception paths."
+    },
+    {
+      "scope": "Frozen attempt_04 evaluate.py",
+      "issue": "It compares integer map entries to truth character strings and reconstructs decoded text using the truth key, making its text-exact metric tautological.",
+      "required_correction": "Convert selected integers through the case alphabet, decode with the selected map, then compare selected key/text against separate truth. Check exact, partly wrong, all-wrong, non-ASCII and no-selection controls."
+    }
+  ],
+  "next": "A new immutable version and focused independent retests must resolve these findings before the full recovery trial. Earlier numerical/kernel checks can transfer only when their exact sources are unchanged.",
+  "no_recovery_claim": true
+}

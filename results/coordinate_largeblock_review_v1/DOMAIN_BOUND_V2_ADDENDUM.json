@@ -1,0 +1,37 @@
+﻿{
+  "review": "domain_bound_v2 addendum",
+  "status": "PASS_BOUND_SOUNDNESS_WITH_LIMITATIONS",
+  "scope": "Saved source/results only; no representation, raw/private/ninth data, or large-case reruns were accessed.",
+  "reviewed_at": "2026-10-08",
+  "core_finding": "The corrected bound is sound as a lower bound. For each unresolved triple, it constructs the full possible label domain. If that domain intersects already-mandatory support M, it discards the domain because that output may already be covered by M. Otherwise it retains the residual domain. Greedy packing of pairwise-disjoint residual domains proves each packed domain requires a distinct additional label, so |M| plus the packed count is a valid lower bound. Greedy packing may be weaker than a maximum packing, which affects pruning strength, not soundness.",
+  "v1_note": "V1's preserved erratum is valid: retaining domains that already hit M after subtracting M can create empty residuals and overstate the forced-new-label count. V1 must not be used for pruning. V2 fixes this by discarding hit domains before packing.",
+  "tiny_prefix_audit": {
+    "interpretation": "For each stated width, the saved control exhaustively checked 36,745 L/R prefix states against exact minimum completion support; the reported minimum is across those prefix minima, not a claim about a large-width instance.",
+    "widths": [
+      {"width": 2, "prefix_states_checked": 36745, "minimum_exact_completion_support": 5641, "maximum_slack": 12, "sound": true},
+      {"width": 5, "prefix_states_checked": 36745, "minimum_exact_completion_support": 5641, "maximum_slack": 10, "sound": true},
+      {"width": 7, "prefix_states_checked": 36745, "minimum_exact_completion_support": 5567, "maximum_slack": 9, "sound": true}
+    ],
+    "assessment": "Supports the bound on the enumerated tiny-prefix state spaces only; it does not establish completeness or practical effectiveness at widths 301 or 914."
+  },
+  "pilot_assessment": {
+    "cases": ["positive width 301", "positive width 914", "matched null width 301", "matched null width 914"],
+    "outcome": "All four stopped at the frozen 100000-node cap with CAPPED_UNKNOWN, no witness, and exhaustive=false.",
+    "limits": "The positive constructions round-tripped with planted support 30. Those facts validate the pilot fixtures, not recovery by the search. The null cases are likewise unresolved. These pilots support no exclusion, witness, or actual-run eligibility claim."
+  },
+  "full_suite": "The V2 full-control attempt was interrupted before completion and wrote no CONTROL_RESULTS.json. No full-suite result is available; no large case was rerun for this audit.",
+  "source_pins_sha256": {
+    "v2_source": "12a974b302d6e662909016e7c5b7feeeaf1eb92aedef2a581b77741d501c6d6f",
+    "v2_control_harness": "76a210ca27d826868f223ccf0e696021f4e5238d5067c64affafc924ef24bf90",
+    "v2_full_menu": "454fc97716a0727748f5bc22f1c6120fb79f1c909e24c5fe383819c720ff96a9",
+    "v2_design": "a97583683a809f8554f8c96f716496a1e64b7672c7c7bee0ad0f2087b8dcd945",
+    "v2_started": "494877398b0d1fc24fe1b5ddc1a787c8b1f9b8eef0950a7920b0b4c9bb77e382",
+    "pilot_source": "12a974b302d6e662909016e7c5b7feeeaf1eb92aedef2a581b77741d501c6d6f",
+    "pilot_runner": "0d26c8d6839c2897a060d8d0782cf6d724374805b21f37b01a4b67bb82203c9e",
+    "pilot_menu": "4a64bbdca833a0c016bb682b9bf539fa7621e85bb0c41bdb035c7c9db3003595",
+    "pilot_results": "c9967badc3d8f7562a7db93949d5ffa0aaa8f3fa0b2e76fa13ae92192b4f0a19",
+    "pilot_started": "26b0a72e3cf393986687c31fcbf5b676a7016a7df57c4ec36fce519cb992a266",
+    "interruption_note": "f76760d66387c594d0a90c82fa87cf55cb4bff84e424e51f8ab8af9da1a30098"
+  },
+  "review_file_sha256": "results/coordinate_largeblock_review_v1/AUDIT_RESULTS_REVISION_03.json: f0602ccd17d2d02d77aaf90a4361cc3a4e0245d157a93442aeb6387820c247ee"
+}

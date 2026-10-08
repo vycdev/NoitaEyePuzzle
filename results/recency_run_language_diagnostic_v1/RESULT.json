@@ -1,0 +1,180 @@
+{
+  "status": "TRAINING_PREFIX_RUN_DIAGNOSTIC_COMPLETE",
+  "toy_validation": {
+    "status": "PASS",
+    "toy_source_characters": 937,
+    "toy_windows": 24,
+    "optimized_matches_literal_all_windows": true,
+    "optimized_matches_literal_by_letter": true,
+    "body_boundary_crossing_AAA_excluded_at_start_zero": true,
+    "start_zero_internal_triples": 895
+  },
+  "training_fraction": "first floor(3N/5) normalized source codepoints",
+  "required_run_threshold": 5,
+  "event_definition": "Within-body, overlapping XXX start positions in each 914-codepoint source window split by the fixed eight body lengths; boundary-straddling positions excluded.",
+  "source_selected_scope": "These Kalevala sources have already been used in related language/model and control work; this is descriptive source-selected calibration only.",
+  "languages": {
+    "en": {
+      "language": "English",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "source_reference_sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "normalized_source_characters": 643025,
+      "training_prefix_characters": 385815,
+      "training_prefix_end_exclusive": 385815,
+      "training_prefix_sha256_utf8": "2f86093952544d9fe128af707600fd4fab5a1fe82e86ee0524158cad2418bbba",
+      "window_length": 914,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "window_count": 384902,
+      "xxx_count_histogram": {
+        "0": 334309,
+        "1": 43602,
+        "2": 5761,
+        "3": 31,
+        "4": 1,
+        "5": 6,
+        "6": 74,
+        "7": 28,
+        "8": 63,
+        "9": 53,
+        "10": 37,
+        "11": 63,
+        "12": 44,
+        "13": 72,
+        "14": 49,
+        "15": 53,
+        "16": 81,
+        "17": 169,
+        "18": 261,
+        "19": 145
+      },
+      "windows_with_at_least_5_xxx": 1198,
+      "fraction_windows_with_at_least_5_xxx": 0.003112480579472177,
+      "maximum_xxx_count": 19,
+      "mean_xxx_count_per_window": 0.1883648305282903,
+      "all_window_xxx_occurrences_by_letter": [
+        {
+          "letter": "E",
+          "count": 2694
+        },
+        {
+          "letter": "F",
+          "count": 2694
+        },
+        {
+          "letter": "I",
+          "count": 13234
+        },
+        {
+          "letter": "L",
+          "count": 14368
+        },
+        {
+          "letter": "O",
+          "count": 3592
+        },
+        {
+          "letter": "S",
+          "count": 26940
+        },
+        {
+          "letter": "X",
+          "count": 8980
+        }
+      ],
+      "threshold_window_xxx_occurrences_by_letter": [
+        {
+          "letter": "I",
+          "count": 8333,
+          "threshold_windows_containing_letter": 1198
+        },
+        {
+          "letter": "X",
+          "count": 8948,
+          "threshold_windows_containing_letter": 1154
+        }
+      ],
+      "source_normalization": "remove only outer Gutenberg START/END marker lines; NFC before and after upper(); retain only fixed alphabet codepoints; delete all other characters without replacement",
+      "normalized_body_codepoints_before_filter": 842314,
+      "interpretation": "Descriptive overlapping-window frequency only; not independent observations or a language p-value."
+    },
+    "fi": {
+      "language": "Finnish",
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+      "source_reference_sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "normalized_source_characters": 452976,
+      "training_prefix_characters": 271785,
+      "training_prefix_end_exclusive": 271785,
+      "training_prefix_sha256_utf8": "9ea41a6e2c4bf8174f6ae7babd8177a2c25685d7a4cc7939f6c1fa998d7b5629",
+      "window_length": 914,
+      "body_lengths": [
+        98,
+        102,
+        117,
+        101,
+        136,
+        123,
+        118,
+        119
+      ],
+      "window_count": 270872,
+      "xxx_count_histogram": {
+        "0": 234204,
+        "1": 28208,
+        "2": 7571,
+        "3": 889
+      },
+      "windows_with_at_least_5_xxx": 0,
+      "fraction_windows_with_at_least_5_xxx": 0.0,
+      "maximum_xxx_count": 3,
+      "mean_xxx_count_per_window": 0.1698846687734428,
+      "all_window_xxx_occurrences_by_letter": [
+        {
+          "letter": "A",
+          "count": 31430
+        },
+        {
+          "letter": "E",
+          "count": 2694
+        },
+        {
+          "letter": "I",
+          "count": 898
+        },
+        {
+          "letter": "U",
+          "count": 1796
+        },
+        {
+          "letter": "W",
+          "count": 219
+        },
+        {
+          "letter": "Y",
+          "count": 3592
+        },
+        {
+          "letter": "Ä",
+          "count": 5388
+        }
+      ],
+      "threshold_window_xxx_occurrences_by_letter": [],
+      "source_normalization": "remove only outer Gutenberg START/END marker lines; NFC before and after upper(); retain only fixed alphabet codepoints; delete all other characters without replacement",
+      "normalized_body_codepoints_before_filter": 616331,
+      "interpretation": "Descriptive overlapping-window frequency only; not independent observations or a language p-value."
+    }
+  },
+  "limits": [
+    "Overlapping windows are strongly dependent; the fraction is not a binomial sample proportion or language p-value.",
+    "This does not measure independent plaintext likelihood, exclude other languages, or establish evidence about the actual representation.",
+    "No candidate, truth, fresh recovery, Eye/raw/private/ninth, scratch, or target artifacts were read."
+  ]
+}

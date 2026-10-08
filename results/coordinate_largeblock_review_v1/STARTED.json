@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN_BEFORE_INDEPENDENT_AUDIT_RUNS",
+  "pins": {
+    "results/coordinate_largeblock_review_v1/audit_checker.cpp": "b6fe26c42ddef930e970adcfa9d54c4e06ab1cbf868f0e51b17bfb5b132d06a6",
+    "results/coordinate_largeblock_review_v1/run_audit.py": "2d45ac64a411d3ec0fbaf10d699938d0ce802e8f9a5e207747835fb907313073",
+    "results/coordinate_largeblock_review_v1/frozen_menu.json": "9d1fc796b9a3035d54c8db548ac709dad8921ad629cfc116fbe9c2e83aad2a95",
+    "results/coordinate_largeblock_design_v1/bidirectional_coordinate_dfs.py": "2829aae96fcff049e639fe9bc16ba936b81184c6dc15a7f91095133d82b5e9df",
+    "results/coordinate_largeblock_design_v1/run_controls.py": "a1e202138ac5effbb0c4e4f33f5bc31cd52e8e6227a44182b26bc26fa3c7b474",
+    "results/coordinate_largeblock_design_v1/frozen_menu.json": "454fc97716a0727748f5bc22f1c6120fb79f1c909e24c5fe383819c720ff96a9",
+    "results/coordinate_largeblock_design_v1/DESIGN.md": "b3d319520724db1ae1e9ef57fab75990e93c98467a8f7e6534491c757c898ee5",
+    "results/coordinate_largeblock_design_v1/STARTED.json": "9b1341e79033bd6e649c92f98e30c703123e37ca235ca2797104b1fb2fa9c0c1",
+    "results/coordinate_largeblock_design_v1/CONTROL_RESULTS.json": "218f2bad188ec5aa54d0389479c3e632990e22e6757c1af2e9e8fec84794ba82"
+  },
+  "environment": {
+    "compiler": "C:/Program Files/LLVM/bin/clang++.exe",
+    "temporary_directory": "results/coordinate_largeblock_review_v1/tmp",
+    "actual_data_access": false,
+    "actual_run": false
+  },
+  "method": "Independent native scalar brute force plus two-ended DFS that recomputes current resolved support from scratch at every node and counts completions covered by pruned subtrees.",
+  "tests": {
+    "widths": [2, 5, 7],
+    "cap_cases": ["125 full traversal", "exact brute-force minimum", "one below minimum", "node cap 1"],
+    "tail_cases": [5, 7]
+  }
+}

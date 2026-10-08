@@ -1,0 +1,120 @@
+{
+  "status": "PASS_WITH_WITNESS_FLAG_CAVEAT",
+  "scope": "Synthetic-only independent audit; no actual input read or run.",
+  "native_tiny": {
+    "mode": "tiny",
+    "widths": [
+      {
+        "B": 2,
+        "brute_min": 13,
+        "brute_terminals": 31104,
+        "dfs_terminals": 31104,
+        "unique_terminal_assignments": 31104,
+        "covered_completions_at_cap125": 31104,
+        "cap_min_status": "WITNESS_FOUND",
+        "cap_min_covered": 31104,
+        "cap_below_status": "EXCLUDED",
+        "cap_below_covered": 31104,
+        "node_cap_status": "CAPPED_UNKNOWN",
+        "node_cap_covered": 0,
+        "tail_invariant": true
+      },
+      {
+        "B": 5,
+        "brute_min": 11,
+        "brute_terminals": 31104,
+        "dfs_terminals": 31104,
+        "unique_terminal_assignments": 31104,
+        "covered_completions_at_cap125": 31104,
+        "cap_min_status": "WITNESS_FOUND",
+        "cap_min_covered": 31104,
+        "cap_below_status": "EXCLUDED",
+        "cap_below_covered": 31104,
+        "node_cap_status": "CAPPED_UNKNOWN",
+        "node_cap_covered": 0,
+        "tail_invariant": true
+      },
+      {
+        "B": 7,
+        "brute_min": 10,
+        "brute_terminals": 31104,
+        "dfs_terminals": 31104,
+        "unique_terminal_assignments": 31104,
+        "covered_completions_at_cap125": 31104,
+        "cap_min_status": "WITNESS_FOUND",
+        "cap_min_covered": 31104,
+        "cap_below_status": "EXCLUDED",
+        "cap_below_covered": 31104,
+        "node_cap_status": "CAPPED_UNKNOWN",
+        "node_cap_covered": 0,
+        "tail_invariant": true
+      }
+    ]
+  },
+  "python_producer_cap_modes": [
+    {
+      "B": 2,
+      "at_min_status": "FULL_COORDINATE_WITNESS",
+      "at_min_exhaustive_flag": true,
+      "at_min_terminals_visited": 1,
+      "full_terminal_space": 31104,
+      "below_min_status": "EXCLUDED_UNDER_CAP",
+      "below_min_exhaustive": true,
+      "node_cap_status": "CAPPED_UNKNOWN",
+      "node_cap_exhaustive": false
+    },
+    {
+      "B": 5,
+      "at_min_status": "FULL_COORDINATE_WITNESS",
+      "at_min_exhaustive_flag": true,
+      "at_min_terminals_visited": 1,
+      "full_terminal_space": 31104,
+      "below_min_status": "EXCLUDED_UNDER_CAP",
+      "below_min_exhaustive": true,
+      "node_cap_status": "CAPPED_UNKNOWN",
+      "node_cap_exhaustive": false
+    },
+    {
+      "B": 7,
+      "at_min_status": "FULL_COORDINATE_WITNESS",
+      "at_min_exhaustive_flag": true,
+      "at_min_terminals_visited": 1,
+      "full_terminal_space": 31104,
+      "below_min_status": "EXCLUDED_UNDER_CAP",
+      "below_min_exhaustive": true,
+      "node_cap_status": "CAPPED_UNKNOWN",
+      "node_cap_exhaustive": false
+    }
+  ],
+  "native_stdin_witness_replay": {
+    "status": "WITNESS_FOUND",
+    "search_complete": false,
+    "reported_order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "reported_axes_by_body": [
+      4,
+      1,
+      0,
+      5
+    ],
+    "replayed_support_size": 13,
+    "reported_support_size": 13
+  },
+  "checks": {
+    "scalar_brute_minimum_matches_control": true,
+    "two_ended_dfs_matches_scalar_minimum": true,
+    "all_order_axis_terminal_count_and_uniqueness": true,
+    "pruned_subtrees_account_for_every_completion_at_cap_and_below": true,
+    "node_cap_returns_unknown_with_partial_coverage": true,
+    "incomplete_tail_is_ignored": true
+  },
+  "limitations": [
+    "Python producer search() returns exhaustive=true after an early FULL_COORDINATE_WITNESS even though it stops at the first witness; that flag means no resource cap was hit, not that the full search tree was traversed.",
+    "The independent C++ checker recomputes current support from scratch at each node and counts covered completions, but this audit ran it only on tiny synthetic fixtures; it is not an actual-data certificate.",
+    "The producer control positives at large widths all cap at the node budget, so synthetic positive round trips validate encoding/decoding but do not demonstrate search recovery at those sizes."
+  ]
+}

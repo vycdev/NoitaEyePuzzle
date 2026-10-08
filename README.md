@@ -61,6 +61,40 @@ The generated-word model has only synthetic normalization and segmentation
 checks; it has not scored candidates or target text. A bounded breadth review
 proposed no new discriminating test and closes no family.
 
+A later synthetic coordinate calibration tested a two-ended L/R order traversal
+and a corrected domain-packing bound. Tiny exact checks pass, but the L/R suite
+caps on all 30 full-size positive/null cases and the v2 endpoint pilot caps on
+all four cases; there was no demonstrated large-width gain and no actual run.
+The method remains deferred until stronger pruning or recovery is demonstrated,
+not until its budget is enlarged ([design outcome](results/coordinate_largeblock_design_v1/COMPLETION.md),
+[independent audit](results/coordinate_largeblock_review_v1/AUDIT_RESULTS_REVISION_03.json),
+[v2 endpoint pilot](results/coordinate_largeblock_design_v1/domain_bound_v2/pilot_v1/PILOT_RESULTS.json),
+[corrected independent bound addendum](results/coordinate_largeblock_review_v1/DOMAIN_BOUND_V2_ADDENDUM_v2.json)).
+
+A synthetic merge-repair review confirms that coarsening cannot add depth-one
+recency violations and repairs all 945 tested map/word cases; it demonstrates
+no full recovery ([review](results/recency_merge_repair_review_v1/REVIEW_RESULT.json)).
+A fresh legal-seed search selected physically legal finalists on four fixed synthetic controls, but exact recovery was 0/4. The selected maps match 82/83 key entries and 910..913/914 characters, with 5/8 or 7/8 exact bodies. Three controls completed hard-legal chains; EN_925 remains search-limited because its shared score cap skipped every hard-legal chain. The independent audit recomputes chronology and channel probability, and checks ranking only conditional on saved finalist text scores; it does not rescore the full contextual text objective ([scope correction](results/recency_legal_seed_trial_review_v1/SCOPE_CORRECTION.json)). All eight bodies were fitted, so this is calibration only: no holdout, actual-data inference or full recovery ([independent audit](results/recency_legal_seed_trial_review_v1/REVIEW_RESULT_v3.json), [producer evaluation](results/recency_legal_seed_design_v1/attempt_06/EVALUATION_RESULT.json), [cap-control review](results/recency_legal_seed_review_v1/attempt_17_CAP_CONTROL_OBSERVATION.md)).
+
+A separate post-hoc scan of overlapping windows in two selected public-source
+first-60% prefixes after letters-only normalization records 1,198 of 384,902
+English windows and 0 of 270,872 Finnish windows at the five-XXX threshold.
+Each of the five known A-B-A events requires an XXX triple in one-character
+depth-one pools; count those triples only within each of the eight split bodies,
+never across a body boundary. This is descriptive only, not a p-value or language/mechanism
+exclusion. The producer reported that its earlier broad recursive search exposed matching
+trace fields from a truth-containing file, invalidating its whole-session
+zero-truth-access claim. The independent scanner used only its named public
+references and read no truth artifact; this does not erase the incident ([census](results/legal_seed_coordinate_checkpoint_v1/RUN_COUNT_REVIEW_RESULT.json),
+[incident](results/recency_run_language_diagnostic_v1/INCIDENT.json),
+[scope erratum](results/recency_run_language_diagnostic_v1/SCOPE_ERRATUM.md)).
+
+A public cumulative-side-count proposal for the fixed-insertion deck was
+compared with the existing equations and is already represented in that route.
+The comparison checks 45 synthetic configurations and 3,105 first/repeat rank
+equations; it adds no new constraint or actual-data test ([review](results/insertion_count_formulation_review_v1/REVIEW.md),
+[primary-source update](results/eye_primary_update_v1/REPORT.json)).
+
 The fixed-order [global cross-body coordinate screen](results/global_block_eye_screen_v1/RESULT.json)
 verifies a necessary bound of at least 53 for every global block width B=1..914,
 excluding all those widths under the fixed body order, forward direction, phase

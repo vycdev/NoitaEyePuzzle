@@ -1,0 +1,7 @@
+{
+  "status": "PRESERVED_TOY_VALIDATOR_FAILURE",
+  "scanner_source_sha256": "C39096C28040C05AD9A578B8FF312F3C2194447E518960689DA87A6EBA86FD88",
+  "failure": "The toy validator's closed-form start-zero expectation did not account for B filler triples disrupted on both sides of the AAA run crossing the first body boundary.",
+  "impact": "The toy assertion stopped execution before either reference source was read.",
+  "repair": "Remove the brittle closed-form total and retain the stronger literal-versus-optimized equality check for all windows and per-letter counts, plus an explicit assertion that no A triple is counted at start zero."
+}

@@ -1,0 +1,131 @@
+{
+  "status": "COMPLETE_INDEPENDENT_PREFIX_SUM_CENSUS",
+  "results": [
+    {
+      "language": "EN",
+      "normalized_source_length": 643025,
+      "prefix_length": 385815,
+      "prefix_sha256": "2f86093952544d9fe128af707600fd4fab5a1fe82e86ee0524158cad2418bbba",
+      "window_count": 384902,
+      "histogram": {
+        "0": 334309,
+        "1": 43602,
+        "2": 5761,
+        "3": 31,
+        "4": 1,
+        "5": 6,
+        "6": 74,
+        "7": 28,
+        "8": 63,
+        "9": 53,
+        "10": 37,
+        "11": 63,
+        "12": 44,
+        "13": 72,
+        "14": 49,
+        "15": 53,
+        "16": 81,
+        "17": 169,
+        "18": 261,
+        "19": 145
+      },
+      "windows_at_least_five": 1198,
+      "fraction_at_least_five": 0.003112480579472177,
+      "maximum": 19,
+      "letter_attribution": {
+        "E": {
+          "sum_over_all_windows": 2694,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "F": {
+          "sum_over_all_windows": 2694,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "I": {
+          "sum_over_all_windows": 13234,
+          "sum_over_threshold_windows": 8333,
+          "threshold_windows_containing_letter": 1198
+        },
+        "L": {
+          "sum_over_all_windows": 14368,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "O": {
+          "sum_over_all_windows": 3592,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "S": {
+          "sum_over_all_windows": 26940,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "X": {
+          "sum_over_all_windows": 8980,
+          "sum_over_threshold_windows": 8948,
+          "threshold_windows_containing_letter": 1154
+        }
+      }
+    },
+    {
+      "language": "FI",
+      "normalized_source_length": 452976,
+      "prefix_length": 271785,
+      "prefix_sha256": "9ea41a6e2c4bf8174f6ae7babd8177a2c25685d7a4cc7939f6c1fa998d7b5629",
+      "window_count": 270872,
+      "histogram": {
+        "0": 234204,
+        "1": 28208,
+        "2": 7571,
+        "3": 889
+      },
+      "windows_at_least_five": 0,
+      "fraction_at_least_five": 0.0,
+      "maximum": 3,
+      "letter_attribution": {
+        "A": {
+          "sum_over_all_windows": 31430,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "E": {
+          "sum_over_all_windows": 2694,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "I": {
+          "sum_over_all_windows": 898,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "U": {
+          "sum_over_all_windows": 1796,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "W": {
+          "sum_over_all_windows": 219,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "Y": {
+          "sum_over_all_windows": 3592,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        },
+        "Ä": {
+          "sum_over_all_windows": 5388,
+          "sum_over_threshold_windows": 0,
+          "threshold_windows_containing_letter": 0
+        }
+      }
+    }
+  ],
+  "no_actual_input_read": true,
+  "no_truth_artifact_read_by_this_review": true,
+  "producer_incident": "Producer disclosed a broad search exposing old synthetic trace metadata. This independent scanner used only the two named public texts and does not erase that incident.",
+  "interpretation": "Post-hoc descriptive census of overlapping windows in two previously selected sources. Not a p-value, language exclusion, independent plaintext evidence, or general recency exclusion. The literal fixed-source windows lacking five XXX positions cannot realize five ABA windows under one-character depth-one pools."
+}

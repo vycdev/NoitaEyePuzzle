@@ -1,0 +1,12 @@
+﻿{
+  "schema": "attempt05_independent_targeted_review_v1",
+  "producer_freeze": "results/recency_legal_seed_design_v1/attempt_05/SOURCE_FREEZE.json",
+  "cases": [
+    {"name":"initial_seed_ranking_partial_timeout","body":[0,1,2],"frontend_map":[1,0,0],"expected_raw_calls":2,"expected_cache_entries":2,"expected_repair_unique_count":2,"fallback_preserved":true},
+    {"name":"evaluator_exact","alphabet":["Ä","?","B"],"truth_key":["Ä","?","B"],"selected_map":[0,1,2]},
+    {"name":"evaluator_one_wrong","alphabet":["Ä","?","B"],"truth_key":["Ä","?","B"],"selected_map":[1,1,2]},
+    {"name":"evaluator_all_wrong","alphabet":["Ä","?","B"],"truth_key":["Ä","?","B"],"selected_map":[1,2,0]},
+    {"name":"evaluator_no_selection","selected":null,"expected_status":"UNKNOWN_NO_SELECTION"}
+  ],
+  "scope":"Tiny invented controls only; no target or generated truth file. Reuse prior kernel/native evidence."
+}

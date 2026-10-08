@@ -1,0 +1,1126 @@
+{
+  "pins": {
+    "source_sha256": "4647d03bc585d526c2fcf0a706ef13f8ccd6655fd69f4b1e0d017324cdc2d078",
+    "controls_sha256": "fb67fea773353ba755be817270f8887a0f2aa95caebb24448308fd898249fbb8",
+    "menu_sha256": "454fc97716a0727748f5bc22f1c6120fb79f1c909e24c5fe383819c720ff96a9",
+    "design_sha256": "b22a0b38f8dfd8feb6dfa6a48b29fe931d2333918b1efa95137355abc25be1c4",
+    "python": "3.12.10",
+    "frozen_before_controls": true
+  },
+  "tiny": [
+    {
+      "width": 2,
+      "brute_min_support": 13,
+      "brute_terminals": 31104,
+      "dfs_min_support": 13,
+      "dfs_terminals": 31104,
+      "at_min": {
+        "status": "FULL_COORDINATE_WITNESS",
+        "witness": {
+          "order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "axes_by_body": [
+            4,
+            1,
+            0,
+            5
+          ],
+          "support": [
+            1,
+            9,
+            18,
+            19,
+            24,
+            39,
+            41,
+            57,
+            60,
+            71,
+            76,
+            94,
+            117
+          ]
+        },
+        "stats": {
+          "nodes": 3794,
+          "pruned": 3242,
+          "domain_pruned": 296,
+          "terminals": 1,
+          "max_depth": 4,
+          "triples_decoded": 15328
+        },
+        "elapsed_seconds": 0.01600000000325963,
+        "stop_reason": "",
+        "complete_outputs": 18,
+        "minimum_support_seen": 13,
+        "exhaustive": true
+      },
+      "below_min": {
+        "status": "EXCLUDED_UNDER_CAP",
+        "witness": null,
+        "stats": {
+          "nodes": 14784,
+          "pruned": 12804,
+          "domain_pruned": 2042,
+          "terminals": 0,
+          "max_depth": 3,
+          "triples_decoded": 52242
+        },
+        "elapsed_seconds": 0.09399999998277053,
+        "stop_reason": "",
+        "complete_outputs": 18,
+        "minimum_support_seen": null,
+        "exhaustive": true
+      },
+      "seconds": 0.48499999998603016
+    },
+    {
+      "width": 5,
+      "brute_min_support": 11,
+      "brute_terminals": 31104,
+      "dfs_min_support": 11,
+      "dfs_terminals": 31104,
+      "at_min": {
+        "status": "FULL_COORDINATE_WITNESS",
+        "witness": {
+          "order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "axes_by_body": [
+            0,
+            4,
+            2,
+            5
+          ],
+          "support": [
+            0,
+            12,
+            15,
+            34,
+            35,
+            38,
+            42,
+            58,
+            74,
+            83,
+            116
+          ]
+        },
+        "stats": {
+          "nodes": 765,
+          "pruned": 646,
+          "domain_pruned": 0,
+          "terminals": 1,
+          "max_depth": 4,
+          "triples_decoded": 4837
+        },
+        "elapsed_seconds": 0.0,
+        "stop_reason": "",
+        "complete_outputs": 15,
+        "minimum_support_seen": 11,
+        "exhaustive": true
+      },
+      "below_min": {
+        "status": "EXCLUDED_UNDER_CAP",
+        "witness": null,
+        "stats": {
+          "nodes": 22686,
+          "pruned": 19389,
+          "domain_pruned": 2343,
+          "terminals": 0,
+          "max_depth": 3,
+          "triples_decoded": 116488
+        },
+        "elapsed_seconds": 0.1090000000258442,
+        "stop_reason": "",
+        "complete_outputs": 15,
+        "minimum_support_seen": null,
+        "exhaustive": true
+      },
+      "seconds": 0.4840000000258442
+    },
+    {
+      "width": 7,
+      "brute_min_support": 10,
+      "brute_terminals": 31104,
+      "dfs_min_support": 10,
+      "dfs_terminals": 31104,
+      "at_min": {
+        "status": "FULL_COORDINATE_WITNESS",
+        "witness": {
+          "order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "axes_by_body": [
+            0,
+            2,
+            4,
+            3
+          ],
+          "support": [
+            0,
+            11,
+            14,
+            31,
+            37,
+            49,
+            61,
+            63,
+            78,
+            91
+          ]
+        },
+        "stats": {
+          "nodes": 793,
+          "pruned": 671,
+          "domain_pruned": 21,
+          "terminals": 1,
+          "max_depth": 4,
+          "triples_decoded": 3965
+        },
+        "elapsed_seconds": 0.015000000013969839,
+        "stop_reason": "",
+        "complete_outputs": 14,
+        "minimum_support_seen": 10,
+        "exhaustive": true
+      },
+      "below_min": {
+        "status": "EXCLUDED_UNDER_CAP",
+        "witness": null,
+        "stats": {
+          "nodes": 10392,
+          "pruned": 9144,
+          "domain_pruned": 4392,
+          "terminals": 0,
+          "max_depth": 3,
+          "triples_decoded": 46546
+        },
+        "elapsed_seconds": 0.0779999999795109,
+        "stop_reason": "",
+        "complete_outputs": 14,
+        "minimum_support_seen": null,
+        "exhaustive": true
+      },
+      "seconds": 0.4529999999795109
+    }
+  ],
+  "positives": [
+    {
+      "width": 301,
+      "seed": 301301,
+      "planted": {
+        "planted_order": [
+          7,
+          3,
+          2,
+          5,
+          4,
+          1,
+          6,
+          0
+        ],
+        "planted_axes_by_body": [
+          3,
+          2,
+          4,
+          2,
+          3,
+          3,
+          0,
+          4
+        ],
+        "codebook": [
+          120,
+          18,
+          97,
+          13,
+          58,
+          119,
+          7,
+          96,
+          106,
+          122,
+          23,
+          117,
+          102,
+          6,
+          111,
+          57,
+          91,
+          10,
+          30,
+          74,
+          15,
+          27,
+          75,
+          3,
+          123,
+          89,
+          61,
+          114,
+          113,
+          24
+        ],
+        "roundtrip": true
+      },
+      "search": {
+        "status": "CAPPED_UNKNOWN",
+        "witness": null,
+        "stats": {
+          "nodes": 81407,
+          "pruned": 78697,
+          "domain_pruned": 15863,
+          "terminals": 0,
+          "max_depth": 4,
+          "triples_decoded": 2665403
+        },
+        "elapsed_seconds": 30.0,
+        "stop_reason": "time_cap",
+        "complete_outputs": 903,
+        "minimum_support_seen": null,
+        "exhaustive": false
+      }
+    },
+    {
+      "width": 350,
+      "seed": 350350,
+      "planted": {
+        "planted_order": [
+          1,
+          6,
+          3,
+          5,
+          0,
+          7,
+          2,
+          4
+        ],
+        "planted_axes_by_body": [
+          1,
+          1,
+          0,
+          4,
+          3,
+          2,
+          1,
+          5
+        ],
+        "codebook": [
+          64,
+          91,
+          107,
+          50,
+          114,
+          30,
+          1,
+          124,
+          19,
+          115,
+          89,
+          113,
+          2,
+          9,
+          92,
+          82,
+          10,
+          24,
+          45,
+          120,
+          123,
+          36,
+          16,
+          95,
+          86,
+          66,
+          56,
+          84,
+          6,
+          35
+        ],
+        "roundtrip": true
+      },
+      "search": {
+        "status": "CAPPED_UNKNOWN",
+        "witness": null,
+        "stats": {
+          "nodes": 100000,
+          "pruned": 95866,
+          "domain_pruned": 0,
+          "terminals": 0,
+          "max_depth": 4,
+          "triples_decoded": 3517991
+        },
+        "elapsed_seconds": 5.344000000011874,
+        "stop_reason": "node_cap",
+        "complete_outputs": 700,
+        "minimum_support_seen": null,
+        "exhaustive": false
+      }
+    },
+    {
+      "width": 457,
+      "seed": 457457,
+      "planted": {
+        "planted_order": [
+          4,
+          3,
+          1,
+          2,
+          7,
+          5,
+          6,
+          0
+        ],
+        "planted_axes_by_body": [
+          2,
+          4,
+          1,
+          1,
+          1,
+          3,
+          0,
+          4
+        ],
+        "codebook": [
+          25,
+          123,
+          87,
+          49,
+          32,
+          110,
+          57,
+          90,
+          118,
+          10,
+          122,
+          15,
+          61,
+          4,
+          66,
+          102,
+          51,
+          45,
+          70,
+          99,
+          93,
+          33,
+          103,
+          22,
+          106,
+          72,
+          80,
+          114,
+          47,
+          9
+        ],
+        "roundtrip": true
+      },
+      "search": {
+        "status": "CAPPED_UNKNOWN",
+        "witness": null,
+        "stats": {
+          "nodes": 100000,
+          "pruned": 95866,
+          "domain_pruned": 4848,
+          "terminals": 0,
+          "max_depth": 4,
+          "triples_decoded": 3406139
+        },
+        "elapsed_seconds": 11.812999999994645,
+        "stop_reason": "node_cap",
+        "complete_outputs": 914,
+        "minimum_support_seen": null,
+        "exhaustive": false
+      }
+    },
+    {
+      "width": 600,
+      "seed": 600600,
+      "planted": {
+        "planted_order": [
+          2,
+          0,
+          4,
+          6,
+          7,
+          1,
+          3,
+          5
+        ],
+        "planted_axes_by_body": [
+          3,
+          0,
+          4,
+          2,
+          2,
+          4,
+          4,
+          2
+        ],
+        "codebook": [
+          101,
+          98,
+          102,
+          95,
+          12,
+          34,
+          70,
+          33,
+          54,
+          72,
+          109,
+          108,
+          35,
+          15,
+          49,
+          57,
+          21,
+          75,
+          3,
+          48,
+          78,
+          82,
+          94,
+          42,
+          121,
+          122,
+          69,
+          93,
+          80,
+          99
+        ],
+        "roundtrip": true
+      },
+      "search": {
+        "status": "CAPPED_UNKNOWN",
+        "witness": null,
+        "stats": {
+          "nodes": 100000,
+          "pruned": 91895,
+          "domain_pruned": 0,
+          "terminals": 0,
+          "max_depth": 6,
+          "triples_decoded": 3339868
+        },
+        "elapsed_seconds": 7.562000000005355,
+        "stop_reason": "node_cap",
+        "complete_outputs": 600,
+        "minimum_support_seen": null,
+        "exhaustive": false
+      }
+    },
+    {
+      "width": 914,
+      "seed": 914914,
+      "planted": {
+        "planted_order": [
+          2,
+          5,
+          3,
+          7,
+          1,
+          4,
+          6,
+          0
+        ],
+        "planted_axes_by_body": [
+          3,
+          5,
+          4,
+          1,
+          5,
+          4,
+          3,
+          1
+        ],
+        "codebook": [
+          40,
+          45,
+          113,
+          29,
+          47,
+          17,
+          86,
+          43,
+          27,
+          54,
+          44,
+          116,
+          55,
+          12,
+          104,
+          62,
+          58,
+          78,
+          63,
+          61,
+          79,
+          80,
+          93,
+          15,
+          82,
+          108,
+          57,
+          34,
+          30,
+          69
+        ],
+        "roundtrip": true
+      },
+      "search": {
+        "status": "CAPPED_UNKNOWN",
+        "witness": null,
+        "stats": {
+          "nodes": 100000,
+          "pruned": 94519,
+          "domain_pruned": 0,
+          "terminals": 0,
+          "max_depth": 5,
+          "triples_decoded": 3478412
+        },
+        "elapsed_seconds": 10.21799999999348,
+        "stop_reason": "node_cap",
+        "complete_outputs": 914,
+        "minimum_support_seen": null,
+        "exhaustive": false
+      }
+    }
+  ],
+  "nulls": [
+    {
+      "seed": 69101,
+      "runs": [
+        {
+          "width": 301,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 89946,
+              "pruned": 86919,
+              "domain_pruned": 14643,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 2768426
+            },
+            "elapsed_seconds": 30.0,
+            "stop_reason": "time_cap",
+            "complete_outputs": 903,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 350,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3364449
+            },
+            "elapsed_seconds": 5.171999999991385,
+            "stop_reason": "node_cap",
+            "complete_outputs": 700,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 457,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 7536,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3406384
+            },
+            "elapsed_seconds": 14.844000000011874,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 600,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 91895,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 6,
+              "triples_decoded": 3406619
+            },
+            "elapsed_seconds": 7.842999999993481,
+            "stop_reason": "node_cap",
+            "complete_outputs": 600,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 914,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 94519,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 5,
+              "triples_decoded": 3315492
+            },
+            "elapsed_seconds": 9.437999999994645,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        }
+      ]
+    },
+    {
+      "seed": 69102,
+      "runs": [
+        {
+          "width": 301,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 84211,
+              "pruned": 81418,
+              "domain_pruned": 15328,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 2654414
+            },
+            "elapsed_seconds": 30.0,
+            "stop_reason": "time_cap",
+            "complete_outputs": 903,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 350,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3322707
+            },
+            "elapsed_seconds": 5.655999999988126,
+            "stop_reason": "node_cap",
+            "complete_outputs": 700,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 457,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 4680,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3384280
+            },
+            "elapsed_seconds": 11.469000000011874,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 600,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 91895,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 6,
+              "triples_decoded": 3094937
+            },
+            "elapsed_seconds": 8.155999999988126,
+            "stop_reason": "node_cap",
+            "complete_outputs": 600,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 914,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 94519,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 5,
+              "triples_decoded": 3339311
+            },
+            "elapsed_seconds": 9.65700000000652,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        }
+      ]
+    },
+    {
+      "seed": 69103,
+      "runs": [
+        {
+          "width": 301,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 78131,
+              "pruned": 75562,
+              "domain_pruned": 15086,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 2516591
+            },
+            "elapsed_seconds": 30.0,
+            "stop_reason": "time_cap",
+            "complete_outputs": 903,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 350,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3392777
+            },
+            "elapsed_seconds": 4.875,
+            "stop_reason": "node_cap",
+            "complete_outputs": 700,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 457,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 7637,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3444135
+            },
+            "elapsed_seconds": 13.672000000020489,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 600,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 91895,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 6,
+              "triples_decoded": 3409716
+            },
+            "elapsed_seconds": 6.421999999991385,
+            "stop_reason": "node_cap",
+            "complete_outputs": 600,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 914,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 94519,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 5,
+              "triples_decoded": 3413083
+            },
+            "elapsed_seconds": 8.280999999988126,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        }
+      ]
+    },
+    {
+      "seed": 69104,
+      "runs": [
+        {
+          "width": 301,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 96003,
+              "pruned": 92844,
+              "domain_pruned": 17048,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3031489
+            },
+            "elapsed_seconds": 30.0,
+            "stop_reason": "time_cap",
+            "complete_outputs": 903,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 350,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3322210
+            },
+            "elapsed_seconds": 5.01600000000326,
+            "stop_reason": "node_cap",
+            "complete_outputs": 700,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 457,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 6077,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3364117
+            },
+            "elapsed_seconds": 11.01600000000326,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 600,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 91895,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 6,
+              "triples_decoded": 3292885
+            },
+            "elapsed_seconds": 6.2960000000020955,
+            "stop_reason": "node_cap",
+            "complete_outputs": 600,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 914,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 94519,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 5,
+              "triples_decoded": 3351749
+            },
+            "elapsed_seconds": 8.09399999998277,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        }
+      ]
+    },
+    {
+      "seed": 69105,
+      "runs": [
+        {
+          "width": 301,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 96718,
+              "domain_pruned": 17713,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3191722
+            },
+            "elapsed_seconds": 29.14000000001397,
+            "stop_reason": "node_cap",
+            "complete_outputs": 903,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 350,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3347392
+            },
+            "elapsed_seconds": 4.51600000000326,
+            "stop_reason": "node_cap",
+            "complete_outputs": 700,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 457,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 95866,
+              "domain_pruned": 5280,
+              "terminals": 0,
+              "max_depth": 4,
+              "triples_decoded": 3365632
+            },
+            "elapsed_seconds": 10.171999999991385,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 600,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 91895,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 6,
+              "triples_decoded": 3155974
+            },
+            "elapsed_seconds": 6.125,
+            "stop_reason": "node_cap",
+            "complete_outputs": 600,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        },
+        {
+          "width": 914,
+          "search": {
+            "status": "CAPPED_UNKNOWN",
+            "witness": null,
+            "stats": {
+              "nodes": 100000,
+              "pruned": 94519,
+              "domain_pruned": 0,
+              "terminals": 0,
+              "max_depth": 5,
+              "triples_decoded": 3337972
+            },
+            "elapsed_seconds": 7.828000000008615,
+            "stop_reason": "node_cap",
+            "complete_outputs": 914,
+            "minimum_support_seen": null,
+            "exhaustive": false
+          }
+        }
+      ]
+    }
+  ]
+}

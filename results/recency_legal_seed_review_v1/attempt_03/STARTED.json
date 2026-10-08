@@ -1,0 +1,389 @@
+{
+  "status": "AUDIT_SOURCES_AND_COMPLETE_MENU_FROZEN_BEFORE_EXECUTION",
+  "created_utc": "2026-10-08T09:20:35.664778+00:00",
+  "source_freeze_sha256": "4c29e55b6670d0891a297181585018d3dd13016baedfa6640c16dc2eb0a832e3",
+  "source_pin_sha256": "08b253c00335e15111ec0c937f4d7c39e130994c88229cdc973dfee8d7cf9c1d",
+  "menu_path": "results/recency_legal_seed_review_v1/attempt_03/MENU.json",
+  "menu_sha256": "00a7ea31d8dfa62d6e291b2348cf77cf047e66fe1b3d3fd0bdb3d1292d1041e5",
+  "menu": {
+    "schema": "independent_recency_legal_seed_review_v1",
+    "scope": "synthetic-only; never opens generated trial targets, actual ciphertext, private sources, truth, or ninth material",
+    "legal_cases": {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "initial_colorings": 3,
+      "property": "scalar chronological projection legality must equal producer predicate; merging class identities cannot add violation witnesses"
+    },
+    "unsat_case": {
+      "bodies": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "property": "adjacent identical ciphertext labels are irreparable"
+    },
+    "repair_cap_case": {
+      "body": [
+        0,
+        1,
+        0,
+        2,
+        3,
+        2
+      ],
+      "map": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "node_cap": 1
+    },
+    "tiny_text_model": {
+      "alphabet": "ABCD",
+      "unigrams": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "ngrams": [
+        [
+          [
+            0,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1
+          ],
+          2
+        ]
+      ],
+      "words": [
+        [
+          [
+            0
+          ],
+          0.15
+        ],
+        [
+          [
+            1
+          ],
+          0.1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          0.25
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          0.2
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          0.2
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          0.1
+        ]
+      ],
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ]
+      ],
+      "maps": [
+        "all 0",
+        "first four colors 0,1,2,3 then 0",
+        "first four colors 1,0,3,2 then 0"
+      ],
+      "native_batch_unique_maps": 5000,
+      "purpose": "independent scalar WB and token-path DP equality; word and character edges, context backoff, repeated characters, illegal map raw score, same-partition character identity score changes"
+    },
+    "existing_model_texts": [
+      "highest-probability frozen EN token of length 2..8",
+      "THE",
+      "TTE"
+    ],
+    "runner_smokes": [
+      {
+        "case": "frontend unique map count exceeds case repair budget by 2",
+        "expected": "UNKNOWN_SHARED_SCORE_CAP with legal all-one finalist preserved"
+      },
+      {
+        "case": "hard-legal kernel score_cap=1 and runner returns injected UNKNOWN_SCORE_CAP after one chain",
+        "expected": "bounded UNKNOWN status; known legal finalist survives finalization"
+      },
+      {
+        "case": "native scorer deadline already expired",
+        "expected": "NATIVE_SCORE_TIME_CAP before request; process closes"
+      }
+    ],
+    "execution_limit_seconds": 60,
+    "checks": [
+      "complete chronological legality and violation witness equivalence",
+      "ABA components and all legal component partitions on tiny body",
+      "legal split/merge graph reachability on tiny colors",
+      "identity-aware language-score equality",
+      "shared case score and proposal accounting, low-cap outcomes, timeout and finalization",
+      "native synthetic score equality and persistent scorer pipe load greater than 64 KiB",
+      "frozen contextual model Python/native raw boundary mass equality for nonempty-word text and illegal maps"
+    ]
+  },
+  "pins": [
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/freeze.py",
+      "sha256": "7ca7c3bd52d51c9067bb3703431266dfb93c9c418556d562f273a4cb5feecac5"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/merge_repair.py",
+      "sha256": "b08e6c8d68e98f6371968e58cff4029ab35bf7a60b2ed8a1c2897c8c4570a056"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/contextual_text_scorer.cpp",
+      "sha256": "da48343f469d44ad1436edfab8571ab71ff1673d0b3148cfa8c50094e87ef6b2"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/contextual_text_scorer.exe",
+      "sha256": "bad1a8422d05c83d7c2bf9801cda625d911bac0b40328b1e56fef56365b72719"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/TRIAL_MENU.json",
+      "sha256": "4e243888db3972b69b24420a4dac49cc029a69f64e1ee1b7e49f6133be02f700"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/DESIGN.md",
+      "sha256": "6007298e0702423bebf77ba431015a7aba0bc8923ae34c51b6d2b214e4c08687"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/native_scorer_control.py",
+      "sha256": "e4a0426a6557c6144f9051b7700af2c538ea0f3dcb91c54d5284dc3070ea2194"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/NATIVE_CONTROL_INPUT.txt",
+      "sha256": "dacc8124e279715948a5c180c1a3368a989056ca26f5eec13f149f3e94bcce4f"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/contextual_model.py",
+      "sha256": "e5d181609e8baf6ded49096a076dd702848a2413fb12ff7b10534f88331ccb76"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/prepare.py",
+      "sha256": "2d74fb927b2a173e31417d25707c79748de8fc07ed378406ecf29d6c70878d75"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/run.py",
+      "sha256": "0a6524486368a925f4eace495e110c69fbeeee4dc5d29c80fb5f57e321c25244"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/evaluate.py",
+      "sha256": "8e666d2be264cb416840aad1ed68c0a3da70d3ae6b241a2ce3be3c450392583b"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/throughput_benchmark.py",
+      "sha256": "2ff0d4e159c57db5c7efb527a12e4156a51981fc669ea98063eca5d71ccfcc3b"
+    },
+    {
+      "path": "results/contextual_lexical_trial_v1/contextual_refiner.cpp",
+      "sha256": "b384fc101f8b8030c1b356251b0405b1f5c2816fd84be0ab9af92e0bdda74498"
+    },
+    {
+      "path": "results/contextual_lexical_trial_v1/contextual_refiner.exe",
+      "sha256": "5f998cdf0a13e1798d4d232983fe021b661af861a50bb81a398a2cb590b51673"
+    },
+    {
+      "path": "results/lexical_selection_diagnostic_v1/run.py",
+      "sha256": "9b627ec12173819ed14597a19abb9256582fb1ebfd19090f6cb55cf5ed7cb0bf"
+    },
+    {
+      "path": "results/lexical_selection_diagnostic_v1/en_token_probabilities.json",
+      "sha256": "04031661028f494b017a6496536bd6c681d6160ee703dad79d03e3105cfc8f93"
+    },
+    {
+      "path": "results/lexical_selection_diagnostic_v1/fi_token_probabilities.json",
+      "sha256": "cdff5818d645c12ce20182947f1386da22cef8ba60c9947714c20f47295b0738"
+    },
+    {
+      "path": "results/context_search_trial_v1/en.ngram.json.gz",
+      "sha256": "7c54910b78e64f5b106636cea54a89e21500fbf5584729b375d72d7845b5f38d"
+    },
+    {
+      "path": "results/context_search_trial_v1/fi.ngram.json.gz",
+      "sha256": "c4ea6435a55cf09b3cb9c6e78bebcdebed2eef81a094ebe3623f5e1576da532d"
+    },
+    {
+      "path": "scripts/context_rerank_v1.py",
+      "sha256": "3b8416d6e54424fad20b85d8240b8fe51f45c217460183b8040418a4e6c72545"
+    },
+    {
+      "path": "scripts/homophonic_anneal.cpp",
+      "sha256": "24834858b28b7e078175e46c03eee5c897c2a2314ffd25c2f24c9ea8874ec5d7"
+    },
+    {
+      "path": "results/recency_language_trial_v1/baseline.exe",
+      "sha256": "eed4e28bc700b5259a11001ce7dc3e9598a91e781da10eb621fd6c7dd0308fc2"
+    },
+    {
+      "path": "results/recency_language_trial_v1/case_01.weights.txt",
+      "sha256": "6bd50a0f0116d9ca1b3af09f4cee13fd08d66475f51356112a4f97addd0db730"
+    },
+    {
+      "path": "results/recency_language_trial_v1/case_02.weights.txt",
+      "sha256": "7980ced90ec5637fda9cc7524476ec688466addfd8a994db39a3663761d1b0c2"
+    },
+    {
+      "path": "results/soft_recency_search_attempt02/soft_recency_anneal.cpp",
+      "sha256": "46c6eb3cb14d14f8e462e7a1a8f09407f530faa185e0e1b83d7f6d00fca490e6"
+    },
+    {
+      "path": "results/soft_recency_search_attempt02/soft_recency_anneal.exe",
+      "sha256": "5c6a7d2043bc9ee0b31f70211d2d4ad9d92f143eb20253fcf3b3f638ea1f61b4"
+    },
+    {
+      "path": "results/recency_natural_plant_v1/recency_natural_plant_v1.py",
+      "sha256": "6a48a03e05030f39a38f489e63305acb4c0e53ebedcade4aecfaaca46a280aef"
+    },
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "results/recency_legal_seed_design_v1/attempt_03/SOURCE_FREEZE.json",
+      "sha256": "4c29e55b6670d0891a297181585018d3dd13016baedfa6640c16dc2eb0a832e3"
+    },
+    {
+      "path": "results/recency_legal_seed_review_v1/attempt_03/MENU.json",
+      "sha256": "00a7ea31d8dfa62d6e291b2348cf77cf047e66fe1b3d3fd0bdb3d1292d1041e5"
+    },
+    {
+      "path": "results/recency_legal_seed_review_v1/attempt_03/oracle.py",
+      "sha256": "db1bd5869f345011ee202ad4a3607c32fcdfba1fe37b4570210deff6b4460a89"
+    },
+    {
+      "path": "results/recency_legal_seed_review_v1/attempt_03/run_audit.py",
+      "sha256": "3d23f0dcc1ebdb620653e1de449f521e11ccebde92adbb52d9edc54a213d9de2"
+    }
+  ],
+  "execution_scope": "Independent synthetic-only audit; no full trial, target, actual ciphertext, truth, private/ninth source, or GUI access."
+}

@@ -1,0 +1,85 @@
+{
+  "status": "PASS_SYNTHETIC_THEOREM_AND_ORACLE_CHECKS",
+  "synthetic_only": true,
+  "exhaustive_menu": {
+    "words": 1092,
+    "word_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "alphabet_size": 3,
+    "partitions_of_three": 5
+  },
+  "merge_properties": {
+    "coarsening_pairs_checked": 13104,
+    "violation_sets_monotone_nonincreasing": true,
+    "maps_repaired_for_all_no_adjacent_repeat_cases": 945,
+    "repair_cases": 945,
+    "total_greedy_merges": 660,
+    "targeted_interval_merge_fixes_checked": 756,
+    "termination_bound": "Each merge reduces class count, removes at least one violation, and adds none. At most C-1 merges and at most the initial violation count."
+  },
+  "adjacent_exact_repeat_control": {
+    "word": [
+      0,
+      0
+    ],
+    "partitions_tested": 5,
+    "all_maps_irreparable": true,
+    "all_one_legality_condition": "No body contains adjacent identical event labels."
+  },
+  "aba_control": {
+    "word": [
+      0,
+      1,
+      0
+    ],
+    "legal_two-label_partitions": [
+      [
+        0,
+        0
+      ]
+    ],
+    "conclusion": "A-B-A forces both labels into one class; whole-class merges preserve this; legal splits must retain the must-link."
+  },
+  "split_trap_control": {
+    "word": [
+      0,
+      1,
+      0,
+      2,
+      3,
+      2
+    ],
+    "all_one_legal": true,
+    "legal_single_label_vs_rest_splits": [],
+    "legal_multi_label_bipartitions": [
+      [
+        0,
+        1
+      ]
+    ],
+    "example_partition": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "legal_refinement_coarsening_checks": 3
+  },
+  "design": {
+    "merge_candidates": "For a first violation A...A, merge A’s class with any distinct class represented in the open interval. Each such merge fixes the witness and creates no violations.",
+    "deterministic_smallest_loss": "With a fixed language score S_text defined for arbitrary maps, score every witness-fixing merge and choose minimum loss S_text(old)-S_text(new); tie-break by lexicographically smallest canonical map. Apply the hard recency objective only after legality, because illegal maps have channel score -infinity. This is a proposal rule, not a global optimum/recovery guarantee.",
+    "legal_split": "Enumerate nontrivial bipartitions of must-link components in a class; accept only if the chronological oracle confirms legality in every body. Do not restrict to singleton moves.",
+    "split_reachability": "Every legal refinement is reachable through legal bipartitions because each intermediate coarsening of a legal target remains legal. Strictly score-improving-only search is incomplete; retain non-improving legal states if coverage matters.",
+    "scope": "Synthetic theorem and tiny exhaustive controls only; no actual map/candidate recovery or ranking."
+  }
+}

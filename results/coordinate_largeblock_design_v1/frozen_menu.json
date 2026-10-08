@@ -1,0 +1,16 @@
+{
+  "status": "frozen before synthetic controls",
+  "scope": "Synthetic-only; no actual representation, Eye/raw/private/scratch/ninth data",
+  "model": "Exactly eight bodies, any order, one of six fixed per-body digit-slot axes, global forward phase-zero blocks, ignore only final incomplete block; shared output-support cap 30",
+  "body_lengths": [98,102,117,101,136,123,118,119],
+  "tiny": {"body_lengths":[3,4,5,6],"labels":"(17*b+29*i+7*b*i+i*i) mod125","widths":[2,5,7],"cap":125,"expected_terminals":"24*6^4 = 31104 per width"},
+  "full_widths":[301,350,457,600,914],
+  "positive_controls":[{"width":301,"seed":301301},{"width":350,"seed":350350},{"width":457,"seed":457457},{"width":600,"seed":600600},{"width":914,"seed":914914}],
+  "positive_codebook_size":30,
+  "iid_null_seeds":[69101,69102,69103,69104,69105],
+  "node_cap_per_case":100000,
+  "time_cap_seconds_per_case":30,
+  "body_choice_order":"ascending body index; axis index ascending",
+  "side_schedule":"left,right,left,right,left,right,left,right (fixed independent of body choices)",
+  "no_resampling":true
+}

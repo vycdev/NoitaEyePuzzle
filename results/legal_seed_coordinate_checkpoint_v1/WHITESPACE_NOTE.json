@@ -1,0 +1,13 @@
+{
+  "status": "FROZEN_SOURCE_WARNINGS_PRESERVED",
+  "command": "git diff --cached --check",
+  "exit_code": 1,
+  "warnings": [
+    "results/recency_legal_seed_review_v1/attempt_02/run_audit.py:235: new blank line at EOF.",
+    "results/recency_legal_seed_review_v1/attempt_03/run_audit.py:236: new blank line at EOF.",
+    "results/recency_legal_seed_review_v1/attempt_04/run_audit.py:236: new blank line at EOF.",
+    "results/recency_legal_seed_review_v1/attempt_05/run_audit.py:241: new blank line at EOF."
+  ],
+  "disposition": "Preserve historically frozen audit source bytes instead of rewriting them for cosmetic whitespace. Current page build and all11 existing tests passed; original-byte archive and staged Git-normalized counterparts verified for460files.",
+  "archive_scope": "This receipt is created after archive creation and is not an archive member."
+}

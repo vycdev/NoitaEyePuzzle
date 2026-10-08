@@ -1,0 +1,38 @@
+{
+  "status": "SCOPE_CORRECTION_TO_REVIEW_RESULT_V3",
+  "preserves": [
+    "STARTED_v3.json",
+    "EXECUTION_v3.json",
+    "SELECTION_AUDIT_v3.json",
+    "TRUTH_AUDIT_EXECUTION_v3.json",
+    "REVIEW_RESULT_v3.json",
+    "review_v3.py"
+  ],
+  "result_path": "results/recency_legal_seed_trial_review_v1/REVIEW_RESULT_v3.json",
+  "result_sha256": "d70d749c90ba6e26f3b7d4729bf72837db7ef2e92a682245f8c65a4bbd656d44",
+  "actual_review_source_path": "results/recency_legal_seed_trial_review_v1/review_v3.py",
+  "actual_review_source_sha256": "00d56bd3875b674e98dba99e42c04be40796902b83903175741892d71846f98a",
+  "receipt_path_mismatch": {
+    "receipt": "STARTED_v3.json",
+    "recorded_source_path": "results/recency_legal_seed_trial_review_v1/review.py",
+    "correction": "The source_path field names review.py, but the recorded source_sha256 matches review_v3.py. EXECUTION_v3.json and REVIEW_RESULT_v3.json also record the review_v3.py hash."
+  },
+  "independently_verified": [
+    "Chronological depth-one legality for each finalist and selected map.",
+    "Uniform recency channel log probability recomputed from the selected integer map and ciphertext bodies.",
+    "Finalist joint score arithmetic and argmax ordering conditional on each finalist?s saved text_score, with lexicographic map tie-break.",
+    "Decoding selected maps through the input alphabet, per-body character comparisons, key-label character comparisons, and denominators (914 characters, 83 key entries, 8 bodies).",
+    "Selection and finalist source hashes were checked before input/truth access; input and truth byte hashes matched PREPARE_RESULT metadata."
+  ],
+  "not_independently_verified": [
+    "Raw contextual text scores were read from finalist text_score fields; review_v3.py did not recompute those raw scores. Therefore the finalist ranking is independently checked only conditional on the stored native text scores, not a full independent replay of the joint objective."
+  ],
+  "inherited_calibration_scope": "The prior attempt_16 review passed native scorer controls and source checks, but those controls do not independently rescore this trial?s finalists.",
+  "access_chronology": [
+    "Initial review.py freeze wrote STARTED.json and EXECUTION.json before any trial input, candidate, or truth access; no data stage was run from that source.",
+    "review_v2.py wrote STARTED_v2.json and EXECUTION_v2.json before data access. Its selection-stage attempt stopped at the GO-status assertion because the permitted GO receipt used GO_FROZEN_SELECTION; it did not proceed to selection files, candidates, solver input, or truth.",
+    "review_v3.py was frozen with STARTED_v3.json and EXECUTION_v3.json. After root GO, its selection stage verified all four selection/case-result/finalist hashes and wrote SELECTION_AUDIT_v3.json before evaluation.",
+    "Only the subsequent v3 evaluate stage opened SOLVER_INPUT.json and TRUTH_SEPARATE.json, after selection verification. No search or candidate mutation occurred."
+  ],
+  "interpretation": "The 0/4 exact synthetic outcome and reported plaintext/key counts remain based on independent decoding comparisons. Do not describe text-score ranking as a fully independent scorer replay."
+}

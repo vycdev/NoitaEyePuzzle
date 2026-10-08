@@ -1,0 +1,102 @@
+{
+  "schema": "recency_legal_seed_design_v1_full_control_menu",
+  "status": "FROZEN_V5_RUNNER_AND_EVALUATOR_CORRECTIONS_PENDING_TARGETED_REVIEW_AND_ROOT_GO",
+  "case_order": [
+    "EN_725",
+    "EN_925",
+    "FI_725",
+    "FI_925"
+  ],
+  "cases": [
+    {
+      "case_id": "EN_725",
+      "language": "EN",
+      "fraction": 0.725,
+      "seed": 2026100861
+    },
+    {
+      "case_id": "EN_925",
+      "language": "EN",
+      "fraction": 0.925,
+      "seed": 2026100862
+    },
+    {
+      "case_id": "FI_725",
+      "language": "FI",
+      "fraction": 0.725,
+      "seed": 2026100863
+    },
+    {
+      "case_id": "FI_925",
+      "language": "FI",
+      "fraction": 0.925,
+      "seed": 2026100864
+    }
+  ],
+  "target": {
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "total_characters": 914,
+    "coverage": 83,
+    "allocation": "Existing 83-label capped-Hamilton allocation",
+    "encoder": "Existing depth-one recency encoder; one shared map; independent body resets",
+    "resampling": false,
+    "normalization": "Pinned source normalization used by existing synthetic plant; offsets floor(fraction * normalized length)."
+  },
+  "training": {
+    "source": "Existing frozen EN/FI first-60% models and token probabilities only",
+    "objective": "Fixed 0.5 empirical word + 0.5 order-five Witten-Bell character raw boundary mass; plus uniform depth-one recency log probability coefficient 1",
+    "fitting": false
+  },
+  "proposal_frontends": {
+    "baseline": "results/recency_language_trial_v1/baseline.exe",
+    "soft": "results/soft_recency_search_attempt02/soft_recency_anneal.exe",
+    "budget_per_frontend_case": {
+      "restarts": 12,
+      "proposals_per_restart": 200000,
+      "timeout_seconds": 60
+    },
+    "purpose": "Produce language-scored assignments for the new legalizer only; no progress claim for repeating this frontend budget."
+  },
+  "repair": {
+    "method": "Whole-class coarsening beam over ABA mismatches and witnessed violations; exact projection legality checks after each move.",
+    "native_text_scoring": "One persistent per-case native scorer process; one map request is flushed and its response read before the next request. A background stdout reader and shared absolute deadline prevent dual-pipe deadlock.",
+    "distinct_input_maps_per_case": 8,
+    "budget_semantics": "At most 20000 unique raw-contextual-text scorer evaluations total per case, including initial/fallback scoring; no scorer call is retried under this version.",
+    "beam_width": 128,
+    "scored_state_cap_case": 20000,
+    "repair_cap_semantics": "Counts unique raw-text maps across all seed repairs, including seed and fallback maps; shared scorer cache prevents recounting.",
+    "merge_identity": "Both source-to-target orientations are separate candidate maps; merge every label in one current class into the other class symbol.",
+    "return": "Up to 16 distinct legal minimum-observed-merge-depth repairs ranked by contextual text mass; preserve pruning/cap status; all-one legal fallback if no adjacent repeated input label.",
+    "accounting": "Unique scorer calls, attempts, and cache size are reported independently; partial responses cached before timeout count against the shared repair score budget, including initial seed ranking."
+  },
+  "hard_legal_search": {
+    "chains": 8,
+    "proposals_per_chain": 25000,
+    "total_proposals_per_case": 200000,
+    "timeout_seconds": 300,
+    "moves": "With probability 0.5, attempt to choose a source-map character class closed under ABA components and recolor its whole group to one of its original symbols. If no guided move is available, fall back to random. Otherwise choose a current class uniformly, choose any nonempty subset size from 1 through all ABA components in that class uniformly, select a uniform subset of that size, and recolor to a uniformly chosen different alphabet symbol. There is no component-count cap. Check full physical legality and ABA closure for every proposal.",
+    "temperature_schedule": "Fixed geometric 4.0 to 0.05 over the proposal index within each chain. Accept delta >= 0; otherwise accept with exp(delta/T). Proposal is asymmetric and this is heuristic exploration, not stationary MCMC or a sampling claim.",
+    "per_case_score_cap": 200000,
+    "score_cap_semantics": "Counts unique maps scored by the joint text-plus-channel objective across all chains, including legal starts and finalists; one cache is shared across the case.",
+    "checkpoint_policy": "No resume. At normal completion or timeout, save completed chains and any timed-out chain partial best; continuation requires a new source/menu version and pins.",
+    "timeout_policy": "One 300-second wall-clock deadline per case, beginning after the baseline/soft frontends and covering contextual seed ranking, all repairs, and all legal chains. Every native map-score request uses that same deadline. Preserve completed repairs/chains and a timed-out chain partial best; mark UNKNOWN_TIME_CAP and never resume under this version.",
+    "seeds": "Deterministically derived from the case seed and chain index only.",
+    "chain_start_policy": "Use distinct legal starts when available; if fewer than eight, cycle available starts with independent deterministic chain seeds. No chains when input is unsatisfiable or no legal scored start exists."
+  },
+  "selection": {
+    "pool": "All legal repair outputs + each chain best + top 16 unique legal proposal states per chain, capped to top 16 globally. Preserve all-one fallback if legal. Report every frontend map legality/text/joint score, initially-illegal count, repaired-to-legal count, legal diversity and repair text-score loss.",
+    "rule": "Highest frozen joint objective, then lexicographically smallest integer map",
+    "truth_access": "Only after all selections and finalist hashes freeze"
+  },
+  "scope": "Four fitted synthetic Kalevala controls. All eight bodies are fitted; no holdout. No actual Eye data, plaintext or private key inference.",
+  "outcomes": "A proved adjacent repeated input label is UNSAT_INPUT; any other run with no legal finalist is UNKNOWN_NO_FINALIST, never COMPLETE. Evaluator decodes only with selected integer map converted through the case alphabet, and compares those characters, map entries, and bodies to separately stored truth."
+}

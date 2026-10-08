@@ -1,0 +1,12 @@
+{
+  "status": "frozen before independent audit runs",
+  "scope": "Synthetic only; inspect the two-ended coordinate DFS and controls. No actual input or representation.",
+  "tiny": {"body_lengths": [3, 4, 5, 6], "widths": [2, 5, 7], "expected_terminals_per_width": 31104, "label_rule": "(17*b+29*i+7*b*i+i*i) mod 125"},
+  "resource_semantics_cases": ["cap_at_exact_minimum", "cap_one_below_minimum", "node_cap_before_completion"],
+  "tail_cases": [5, 7],
+  "compiler": "C:/Program Files/LLVM/bin/clang++.exe",
+  "native_checker": "audit_checker.cpp",
+  "python_runner": "run_audit.py",
+  "reviewed_source_dir": "results/coordinate_largeblock_design_v1",
+  "no_actual_run": true
+}

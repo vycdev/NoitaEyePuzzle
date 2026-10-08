@@ -1,0 +1,7 @@
+{
+  "status": "PRESERVED_TOY_VALIDATOR_FAILURE",
+  "scanner_source_sha256": "EE5781BFA948E102B59783E9C40218E1AE6FBDAD277A2AAB160A3FAE2897B514",
+  "failure": "The validator assumed the toy source was all-B filler, but the first implementation used a periodic ABC pattern before inserting boundary AAA.",
+  "impact": "The toy assertion stopped execution before either reference source was read.",
+  "repair": "Use all-B filler with one AAA placed across the first body boundary; optimized and literal scans are compared before any source scan."
+}

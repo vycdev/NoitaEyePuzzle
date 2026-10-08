@@ -1,0 +1,11 @@
+﻿{
+  "schema": "attempt04_targeted_runner_review_v1",
+  "frozen_producer": "results/recency_legal_seed_design_v1/attempt_04",
+  "cases": [
+    {"name":"partial_timeout_during_seed_ranking","body":[0,1,2],"frontend_map":[1,0,0],"fake_scorer":"fallback request succeeds; next request caches one map then raises NATIVE_SCORE_TIME_CAP"},
+    {"name":"partial_timeout_inside_shared_repair_batch","body":[0,1,0,2,3,2],"frontend_map":[0,1,2,3],"fake_scorer":"fallback and frontend scoring succeed; repair batch caches one successor then raises NATIVE_SCORE_TIME_CAP"},
+    {"name":"adjacent_repeat_unsat","body":[0,0,1],"frontend_map":[0,0,0],"expected_case_status":"UNSAT_INPUT"}
+  ],
+  "preserved_evidence": ["attempt05 successful native 5000-map batch, dedupe and tiny score comparisons", "attempt06 existing-model score equality, expired deadline and hard-legal score-cap controls", "attempt07 attempt03 runner cap/finalization/timeout/UNSAT reproducers"],
+  "no_rerun": ["no 5000-map batch", "no unchanged numerical or kernel tests", "no full synthetic trial", "no target or truth access"]
+}

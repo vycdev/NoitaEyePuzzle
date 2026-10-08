@@ -1,0 +1,40 @@
+﻿{
+  "schema": "independent_recency_legal_seed_review_v1",
+  "scope": "synthetic-only; never opens generated trial targets, actual ciphertext, private sources, truth, or ninth material",
+  "legal_cases": {
+    "bodies": [[0,1,0,2,3,2], [0,1,2,3,0]],
+    "initial_colorings": 3,
+    "property": "scalar chronological projection legality must equal producer predicate; merging class identities cannot add violation witnesses"
+  },
+  "unsat_case": {"bodies": [[0,0,1]], "property": "adjacent identical ciphertext labels are irreparable"},
+  "repair_cap_case": {"body": [0,1,0,2,3,2], "map": [0,1,2,3], "node_cap": 1},
+  "tiny_text_model": {
+    "alphabet": "ABCD",
+    "unigrams": [[0,4],[1,2],[2,3],[3,1]],
+    "ngrams": [
+      [[0,0],2], [[0,1],2], [[1,0],1], [[1,2],3], [[2,3],1],
+      [[0,1,0],1], [[1,0,1],2], [[0,1,2,3,0,1],2]
+    ],
+    "words": [[[0],0.15],[[1],0.10],[[0,1],0.25],[[1,0],0.20],[[0,1,0],0.20],[[2,3],0.10]],
+    "bodies": [[0,1,0,2,3,2,1,0], [1,0,1,2,3,0], [0,1,2,0]],
+    "maps": ["all 0", "first four colors 0,1,2,3 then 0", "first four colors 1,0,3,2 then 0"],
+    "native_batch_unique_maps": 5000,
+    "purpose": "independent scalar WB and token-path DP equality; word and character edges, context backoff, repeated characters, illegal map raw score, same-partition character identity score changes"
+  },
+  "existing_model_texts": ["highest-probability frozen EN token of length 2..8", "THE", "TTE"],
+  "runner_smokes": [
+    {"case": "frontend unique map count exceeds case repair budget by 2", "expected": "UNKNOWN_SHARED_SCORE_CAP with legal all-one finalist preserved"},
+    {"case": "hard-legal kernel score_cap=1 and runner returns injected UNKNOWN_SCORE_CAP after one chain", "expected": "bounded UNKNOWN status; known legal finalist survives finalization"},
+    {"case": "native scorer deadline already expired", "expected": "NATIVE_SCORE_TIME_CAP before request; process closes"}
+  ],
+  "execution_limit_seconds": 60,
+  "checks": [
+    "complete chronological legality and violation witness equivalence",
+    "ABA components and all legal component partitions on tiny body",
+    "legal split/merge graph reachability on tiny colors",
+    "identity-aware language-score equality",
+    "shared case score and proposal accounting, low-cap outcomes, timeout and finalization",
+    "native synthetic score equality and persistent scorer pipe load greater than 64 KiB",
+    "frozen contextual model Python/native raw boundary mass equality for nonempty-word text and illegal maps"
+  ]
+}

@@ -1,0 +1,28 @@
+﻿{
+  "schema": "independent_recency_legal_seed_v6_review_v1",
+  "status": "PASS",
+  "eligible_for_full_synthetic_trial": true,
+  "producer_source_freeze_sha256": "f715c8d592430ff8a33c84911846585e5072d28cfd0b5a10a9764d8ef87bbb2c",
+  "producer_evaluator_sha256": "530085563a269367c242c425f29f555af37c7fa90f8029a26ae589952ecd463e",
+  "independent_post_freeze_evaluator_controls": "results/recency_legal_seed_review_v1/attempt_16/COMPLETION.json",
+  "independent_attempt05_initial_timeout_regression": "results/recency_legal_seed_review_v1/attempt_15/COMPLETION.json",
+  "inherited_kernel_and_native_evidence": [
+    "results/recency_legal_seed_review_v1/attempt_05/CHECKPOINT.json",
+    "results/recency_legal_seed_review_v1/attempt_06/CHECKPOINT.json",
+    "results/recency_legal_seed_review_v1/attempt_07/COMPLETION.json",
+    "results/recency_legal_seed_review_v1/attempt_12/COMPLETION.json"
+  ],
+  "transferred_pin_scope": "Attempt06 SOURCE_FREEZE and exact evaluator, runner, trial menu, and freeze helper hashes verified by independent STARTED/EXECUTION. Root reports freeze_v6 independently confirmed unchanged attempt05 runner/native/kernel/menu/generator/dependency pins. No generated target or truth data opened.",
+  "review_basis": {
+    "evaluator": "PASS: 83 ciphertext labels map to A/B/Ä; exact gives 83/83 keys and 96/96 body chars; high-frequency label 0 changed gives 82/83 and 46/96; cyclic all-wrong gives 0/83 and 0/96; null returns UNKNOWN_NO_SELECTION; short/out-of-domain/bool maps reject.",
+    "runner": "PASS: attempt05 initial-ranking mid-batch timeout reports 2 raw calls, 2 cache entries, repair_unique_score_count=2, and preserves known legal fallback.",
+    "kernel_native": "PASS on reused independent synthetic receipts: chronological legality/coarsening, ABA merge/repair controls, large native batch dedupe, existing contextual-model score agreement, and cap/finalist behavior. Attempt04 shared-timeout and UNSAT corrections also passed focused controls."
+  },
+  "prior_defects_and_disclosures": [
+    "Attempt03 runner had partial-batch accounting and UNSAT/no-finalist status defects; exact reproductions are preserved in attempt07.",
+    "Attempt04 fixed shared-repair accounting and UNSAT propagation but still undercounted initial-ranking cache delta; attempt12 reproduces it.",
+    "Attempt04 evaluator compared integer mappings to truth characters and derived decoded text from truth; attempt05 corrected these issues but remained invalid for 83 labels mapped to a smaller alphabet. The attempt05 evaluator was not accepted or executed for approval.",
+    "Root reports its initial attempt06 evaluator unit controls ran before formal freeze after an obsolete freeze helper failed. This review does not rely on those controls: independent attempt16 evaluator controls were executed after exact attempt06 pins were frozen and verified."
+  ],
+  "scope_limit": "This PASS authorizes only proceeding to the fixed synthetic trial gate. It is not a recovery result, holdout proof, or actual-data conclusion. No full trial, target, generated truth, actual ciphertext, raw/ninth/private data was accessed by this audit."
+}
