@@ -1,0 +1,78 @@
+{
+  "status": "INDEPENDENT_BFS_CERTIFICATE_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T17:29:59.463738+00:00",
+  "reviewer": "fullbody_placement_audit",
+  "owned_paths": [],
+  "input_allowlist": [
+    "scripts/affine_difference_overlap.py",
+    "results/affine_difference_inventory_v1/OVERLAP_PROTOCOL.json",
+    "results/affine_difference_inventory_v1/OVERLAP_RESULT.json",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json"
+  ],
+  "bindings": {
+    "scripts/affine_difference_overlap.py": "61b3cc26e1c2b589b208d5b39333ec0457984a30b7610f8ec8ffa6fb42aa68e2",
+    "results/affine_difference_inventory_v1/OVERLAP_PROTOCOL.json": "d2656b50c8863be201c344a26ef3bb5f257847a226d694c10eecf2d6226d426e",
+    "results/affine_difference_inventory_v1/OVERLAP_RESULT.json": "5dbe026c8bb9c36290660f19cb0469a5cefddedfc648f6417a0cb7b296a18a01",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3"
+  },
+  "method": "Independent prefix integration, bipartite adjacency sets with transition-position provenance, BFS components and explicit left/left plus right/right paths. No producer DSU or imports.",
+  "verified": {
+    "body_graphs": 808,
+    "pooled_graphs": 101,
+    "collision_pairs_with_both_paths": 904,
+    "noncollision_graphs_with_distinct_component_pairs": 5,
+    "state_component_counts_and_collision_pairs_match": true,
+    "exact_eight_paths_names_lengths_and_input_sha_match": true
+  },
+  "bodywise_surviving_offsets": {
+    "east1": [
+      57
+    ],
+    "west1": [
+      80
+    ],
+    "east2": [],
+    "west2": [
+      22,
+      31,
+      91
+    ],
+    "east3": [],
+    "west3": [],
+    "east4": [],
+    "west4": []
+  },
+  "shared_offset_survivors": [],
+  "pooled_survivors": [],
+  "short_certificate": {
+    "message": "east1",
+    "bias": 1,
+    "distinct_integrated_states": [
+      9,
+      11
+    ],
+    "left_path": [
+      "L9",
+      "R71",
+      "L11"
+    ],
+    "right_path": [
+      "R9",
+      "L71",
+      "R11"
+    ],
+    "within_body_transition_indices": {
+      "L9-R71": 26,
+      "L11-R71": 7,
+      "L71-R9": 25,
+      "L71-R11": 8
+    },
+    "scope": "Illustrates one contradiction. Whole-family rejection uses all101 offsets for a rejecting body; this one certificate alone is not that exclusion."
+  },
+  "proof_reviews": [
+    "joint_finite_state_design: all fixed lengths L>=2; L2 converse; source orientation, endpoint copies and nested-model statuses",
+    "language_unit_family_design: independent prefix/suffix proof and corrected independent-offset quantifier"
+  ],
+  "interpretation": "Five bodies each reject every bias; therefore the stated affine-difference family of injectively coded, one-step sliding plaintext windows is impossible for every fixed L>=2 and every alphabet. Independent per-body scales, offsets, resets and codebooks are allowed in this rejection.",
+  "limits": "No raw ninth, unknown-key recovery or new semantic plaintext. Retrospective first-eight calculation. Nonoverlapping/variable-length units, noninjective codes, nonlinear output relabeling, internal resets and hidden state remain outside the theorem."
+}

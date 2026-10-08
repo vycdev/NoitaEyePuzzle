@@ -1,0 +1,127 @@
+{
+  "status": "INDEPENDENT_FORMULA_REPLAY_PASS",
+  "recorded_utc": "2026-10-08T17:14:05.642712+00:00",
+  "reviewer": "fullbody_placement_audit",
+  "owned_paths": [],
+  "input_allowlist": [
+    "scripts/affine_difference_inventory.py",
+    "results/affine_difference_inventory_v1/PROTOCOL.json",
+    "results/affine_difference_inventory_v1/RESULT.json",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "results/joint_deck_construction_v1/ORBIT_RESULT.json",
+    "results/joint_deck_construction_v1/ORBIT_REVIEW.json"
+  ],
+  "method": "Independent direct prefix sums minus index times offset, no producer helper imports. Exact body_rows positions and source names checked, all808 body counts and both101-value aggregate vectors compared; first-minimizer per-body and common b1 constructions re-encrypted all outputs.",
+  "bindings": {
+    "scripts/affine_difference_inventory.py": "fee866b9b68485dce1aa30eb59954e9a6f35dd55490b8a096788320fe8b7ece9",
+    "results/affine_difference_inventory_v1/PROTOCOL.json": "7b80cb670425de3b955397403a28cf31af9ce04337ec48cb72bd4d02a498e2a2",
+    "results/affine_difference_inventory_v1/RESULT.json": "34bc97fc7991e68702baea463f565e34e9400d7095d754e5cd8681f899f4b20c",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3"
+  },
+  "body_minima": [
+    55,
+    56,
+    60,
+    54,
+    67,
+    62,
+    64,
+    63
+  ],
+  "minimizing_offsets": [
+    [
+      73
+    ],
+    [
+      88
+    ],
+    [
+      33
+    ],
+    [
+      80
+    ],
+    [
+      53,
+      63
+    ],
+    [
+      23
+    ],
+    [
+      14,
+      25,
+      69
+    ],
+    [
+      93,
+      98
+    ]
+  ],
+  "independent_offsets_minimum": 67,
+  "common_offset_minimum": 72,
+  "common_offset_minimizers": [
+    2,
+    3,
+    11,
+    13,
+    19,
+    30,
+    40,
+    78,
+    89
+  ],
+  "common_scale_offset_reset_minimum": 100,
+  "common_scale_offset_reset_minimizers": [
+    1,
+    20,
+    39
+  ],
+  "raw_zero_bias_common_reset_inventory": 101,
+  "path_and_name_binding": {
+    "paths": [
+      "$.body_rows[0][1]",
+      "$.body_rows[1][1]",
+      "$.body_rows[2][1]",
+      "$.body_rows[3][1]",
+      "$.body_rows[4][1]",
+      "$.body_rows[5][1]",
+      "$.body_rows[6][1]",
+      "$.body_rows[7][1]"
+    ],
+    "packet_names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "report_aliases": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ]
+  },
+  "pre_execution_schema_review": "Reviewer initially requested explicit path assertions in producer. Existing independent ORBIT audit binds the exact same immutable bytes to these paths; reviewer reassessed missing assertion as defense-in-depth, not a blocker for this pinned input. Independent actual review then explicitly checked paths and names. Frozen source/protocol not changed.",
+  "reviewer_harness_correction": "An initial assertion compared packet names east1/west1 directly to aliases E1/W1; explicit alias mapping resolved that presentation mismatch. No numerical algorithm, producer artifact, protocol or actual input changed.",
+  "controls_scope": "Producer property controls passed before input; reviewer checked count arithmetic and independently replayed actual mathematical projection, not every producer control loop.",
+  "interpretation": "Exact minima for independently embedded abstract units; common-field model requires stated common a,b/reset. Not a language identification, complete key recovery, natural checksum explanation, new ninth validation or community-first claim."
+}

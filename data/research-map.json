@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "Resumed beyond the audit checkpoint. Exact raw affine F101 differences require67 independently mapped units,72 with common offset,100 with common reset/key. Injective sliding plaintext groups fail for every fixed length>=2, all alphabets and all offsets, even with independent body keys. Independent replay covers808 inventory counts and904 overlap certificates. A group proof leaves only static outputs for globally83-symbol, always-legal invertible affine machine actions. These are scoped family constraints on reused first-eight data, not plaintext or a natural explanation of every checksum boundary."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "Followed the proposed isomorph test through its alignment assumptions. The only equal-start first-eight comparison cannot fail the coarse 3d bound; nine others require time-offset treatment. Existing suffix-only certificates reject common-reset fixed-hold models conditionally. The stronger independent-reset two-equality proof requires column 0 and cannot be reused under the weaker premise. Two source/proof reviewers agree; no new corpus run, recovery, exclusion node or novelty claim."
     },
     {
@@ -717,7 +721,7 @@
       "kind": "route",
       "status": "open",
       "rule": "Declare the field, state/input variables, memory order, key period, phase and numerical plaintext codebook.",
-      "observed": "Bounded autonomous, feedback and periodic families have scoped contradictions; other difference-model searches are inconclusive.",
+      "observed": "Existing autonomous, feedback and periodic families have scoped contradictions. Raw affine F101 differences now have exact plaintext-inventory bounds and an all-length overlapping-window rejection, independently replayed. Unknown nonlinear output relabeling and other difference models remain open.",
       "limits": "A recurrence with no plaintext input is a different hypothesis from an input-driven cipher. Numeric-label relabeling may change an arithmetic model.",
       "next": "Select the specific recurrence or key schedule and derive its invariant before testing.",
       "evidence": [
@@ -728,6 +732,10 @@
         {
           "path": "notes/PLAINTEXT_DIFFERENCE_WHOLEWORD.md",
           "label": "PLAINTEXT DIFFERENCE WHOLEWORD"
+        },
+        {
+          "path": "notes/AFFINE_MOD101_STATES.md",
+          "label": "New raw mod101 state-difference family tests"
         }
       ],
       "description": "Is there an arithmetic or periodic rule?",
@@ -2786,9 +2794,9 @@
       "status": "deferred",
       "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
       "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
-      "observed": "Two model-class boundaries are now verified. A raw-label mod101 checksum cannot be a state-only potential on a complete transitive 83-card permutation coset. Separately, any 3x3 table placing the three zero full-message residues on its diagonal and the remaining six residues once each off diagonal has rank 3 over F101: their negative product is 66, a nonsquare. This excludes all rank<=2 aggregate tables under that framing, including M_ij=a_i*b_j*(u_i-u_j) for arbitrary endpoints and row/column scales. Independent proof reviews agree; Gaussian elimination confirms all 720 placements. No actual-input recovery ran.",
-      "limits": "The whole modulo101 family remains open. The state-potential theorem assumes a complete closed state space; selected zero sums do not imply a potential. The rank theorem assumes a matched-pair table interpretation that has not been established; higher-rank/nonlinear aggregates or changed framing remain open. All nine sums were already exposed, so this is retrospective verification, not a fresh holdout. Neither result identifies a generator, plaintext or author intent, and neither excludes general GAK/deck ciphers. No community-first claim.",
-      "next": "Specify one common plaintext/state/output rule and explain both the selected message closures and prefix-deduplicated trie closure. Raw deck-state potentials and rank<=2 matched-endpoint checksum tables are unavailable under the proved premises. A separate checksum coordinate alone does not explain the boundaries. Keep recovery searches deferred until a substantive model makes a distinguishing prediction.",
+      "observed": "Existing deck-potential and rank-two checksum-table obstructions remain valid under their premises. New raw affine F101 state-difference tests require at least67 injectively coded text units even with independent body parameters,72 with a common offset,100 with common scale/offset/reset, and101 at zero bias/common reset. All808 counts were independently replayed. An extension rejects injective sliding-window states for every fixed length>=2 and every alphabet; see child. A separate affine-group proof reduces globally83-output, always-legal invertible affine machine actions to static-output translations. No plaintext or key recovered.",
+      "limits": "Raw labels are literal affine state differences; arbitrary nonlinear output permutations are outside the new census. Post-marker framing is explicit and no fresh ninth claim is made. The affine-machine reduction needs a GLOBAL83-output cap, invertible updates and every selector legal at every reachable state; sample range alone does not establish these. General nonlinear/hidden-state mechanisms, state-dependent legality, nonoverlapping tokens and different framing remain open. Earlier potential/rank exclusions retain their own assumptions; no general GAK or mod101 rejection.",
+      "next": "Seek a concrete nonlinear or state-dependent generation rule that predicts both selected message closures and trie closure. A larger arbitrary token inventory alone restates the data; do not tune the rejected sliding-window model or restart stopped key searches. Keep the full checksum mechanism deferred until it makes an independent prediction.",
       "evidence": [
         {
           "path": "results/mod101_next_test_design_v1/review.json",
@@ -2813,6 +2821,18 @@
         {
           "path": "results/mod101_next_test_design_v1/CHECKSUM_RANK_RECEIPT.json",
           "label": "Execution receipt and source/input/protocol bindings"
+        },
+        {
+          "path": "notes/AFFINE_MOD101_STATES.md",
+          "label": "Raw affine differences: exact inventory, all-length overlap rejection and affine-state boundary"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/REVIEW.json",
+          "label": "Independent808-count replay:67/72/100-unit bounds"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/AFFINE_STATE_REVIEW.json",
+          "label": "Independent affine-group reduction, with global range premise"
         }
       ],
       "related": [
@@ -2823,6 +2843,42 @@
       ],
       "entryCondition": "A modulo-101 checksum is proposed, but its finite generator and framing must be specified.",
       "revisitWhen": "A finite modulo-101 generator, residue interpretation, framing, and distinguishing prediction are specified."
+    },
+    {
+      "id": "mod101-sliding-window-states",
+      "parent": "mod101-mechanism-gap",
+      "title": "Affine mod-101 differences of overlapping plaintext groups",
+      "kind": "test",
+      "status": "excluded",
+      "rule": "Each output is a*(g(window_i)-g(window_previous))+b modulo101, with nonzero a and injective g; one fixed window lengthL>=2 advances exactly one plaintext symbol per output. Every alphabet, key, length, scale, offset and seed is allowed; no internal resets.",
+      "observed": "E2,E3,W3,E4,W4 each force a window-code collision for all101 offsets. Independent BFS checks all808 body graphs and101 pooled graphs, including904 explicit collision paths. Each contradiction equates both prefix and suffix of two distinct states, rejecting every length>=2 at once. Independent parameters per body cannot repair those five failures.",
+      "limits": "First-eight marker-omitted bodies only; no ninth/holdout/key recovery. Nonoverlapping or variable-length units, noninjective state codes, arbitrary nonlinear output relabeling and hidden state are outside this family. The overlap theorem itself predates this integrated-state application.",
+      "next": "Keep this full sliding-window family closed under its stated semantics; investigate a different state meaning or output rule instead of more window lengths or offsets.",
+      "description": "A plaintext-independent collision certificate for all fixed overlapping group lengths.",
+      "entryCondition": "The mod101 state is proposed to be an injectively encoded sliding plaintext group, with one-position advancement and literal affine state-difference outputs.",
+      "revisitWhen": "A substantive change to overlap/advance, injectivity, framing, internal state or output mapping changes the model; different window lengths/alphabet sizes do not.",
+      "evidence": [
+        {
+          "path": "notes/AFFINE_MOD101_STATES.md",
+          "label": "All-length proof and scope"
+        },
+        {
+          "path": "scripts/affine_difference_overlap.py",
+          "label": "Frozen overlap implementation and exhaustive tiny oracle"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/OVERLAP_PROTOCOL.json",
+          "label": "Protocol frozen after inventory result and before new overlap test"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/OVERLAP_RESULT.json",
+          "label": "Every offset and collision pair"
+        },
+        {
+          "path": "results/affine_difference_inventory_v1/OVERLAP_REVIEW.json",
+          "label": "Independent BFS replay of904 contradiction certificates"
+        }
+      ]
     },
     {
       "id": "hidden-wheel-unknown-q-recovery",

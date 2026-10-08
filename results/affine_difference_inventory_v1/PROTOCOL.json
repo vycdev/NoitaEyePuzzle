@@ -1,0 +1,105 @@
+{
+  "status": "FROZEN_BEFORE_ACTUAL_INPUT_CENSUS",
+  "frozen_utc": "2026-10-08T17:08:34.567056+00:00",
+  "source": "scripts/affine_difference_inventory.py",
+  "source_sha256": "fee866b9b68485dce1aa30eb59954e9a6f35dd55490b8a096788320fe8b7ece9",
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "order": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4"
+    ],
+    "framing": "Full marker-omitted bodies; no trailing crop, no internal resets. Extract exactly eight integer arrays with pinned lengths; fail on any mismatch."
+  },
+  "family": "c_i=a_m*(x_i-x_(i-1))+b_m in F101, x_i=f_m(u_i) for post-output plaintext units and arbitrary injective f_m. Prior x_-1 arbitrary, may belong or not belong to the text codebook; it is NOT counted as an extra text unit.",
+  "quantifiers": "All nonzero field scales, all field offsets, all initial states, arbitrary injective codebooks and complete plaintext-unit sequences. No content source, motif equality, fixed letter numbering or language scoring.",
+  "invariant": "R_i(b)=sum(c_0..c_i)-(i+1)*b=a_m*(x_i-x_-1). Its equality partition is exactly that of post-output plaintext units. Arbitrary nonzero scale and seed preserve cardinality.",
+  "converse": "For each b choose a=1, initial=0 and x_i=R_i(b); take distinct states as abstract units. This reconstructs all c and proves exact minimal per-body inventory. It does not recover semantic plaintext.",
+  "metrics": [
+    {
+      "name": "independent_offsets_minimum_inventory",
+      "formula": "max_m min_b |{R_m,i(b)}|",
+      "meaning": "Exact least shared abstract inventory cardinality with per-message offsets, scales, resets and injective embeddings allowed."
+    },
+    {
+      "name": "common_offset_bodywise_lower_bound",
+      "formula": "min_b max_m |{R_m,i(b)}|",
+      "meaning": "Exact least abstract inventory if b is common but each body may use its own embedding/scale/reset; also a necessary lower bound on a stricter common field-codebook model."
+    },
+    {
+      "name": "common_scale_offset_and_reset_exact_minimum",
+      "formula": "min_b |union_m {R_m,i(b)}|",
+      "meaning": "Exact least common field-codebook cardinality with ONE offset, scale and post-marker reset across all bodies."
+    },
+    {
+      "name": "raw_difference_common_reset_inventory",
+      "formula": "|union_m {R_m,i(0)}|",
+      "meaning": "Same common-reset model with zero bias, where raw sums telescope. Full-message checksum observations include markers and are not automatically equivalent to this framing."
+    }
+  ],
+  "falsifier": "A specified inventory cap K below the relevant census bound rejects every key/plaintext in that family. With no cap the unrestricted family is always representable, so report minimum required inventories, not a blanket cipher/language exclusion.",
+  "no_adjacent_repeats_consequence": "Within this model no equal adjacent ciphertext implies no three successive state values in arithmetic progression. It is not assumed for every possible plaintext string and is not explained by the model.",
+  "control_settings": {
+    "small_fields_and_max_lengths": [
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "oracle": "Forward-enumerate every stateword, initial state, nonzero scale and bias; compare smallest used state count for every resulting ciphertext with analytic integration.",
+    "expected_cipher_words": 1143,
+    "expected_forward_encodings": 84534,
+    "field101_seed": 2026100803,
+    "field101_plants": 32,
+    "length_each": 140,
+    "all_offset_converse_replays": 101,
+    "checks": "Exact planted-state equality partition, external seed, translation invariance, one-unit/tied-offset/boundary/negative cases. Minimum need not equal true planted inventory."
+  },
+  "budget": {
+    "actual_packet_reads": 1,
+    "bodies": 8,
+    "offsets_per_body": 101,
+    "recovery_runs": 0,
+    "adaptive_changes": 0,
+    "expected_seconds_under": 30
+  },
+  "pre_execution_reviews": [
+    "crc_packing_relation_review: independent proof and constructive converse; marker framing caveat",
+    "language_unit_family_design: distinct from named F83 relabeled-difference work; exact bound scope",
+    "joint_finite_state_design: all three metrics, prior state and marker conventions"
+  ],
+  "pre_freeze_control_result": "PASS:1143 exhaustive cipherwords,84534 forward encodings,32 F101 plants,4480 state comparisons. These are property controls, not blind recovery calibration.",
+  "prior_information": "All-nine checksum sums and trie facts already public; first eight bodies extensively reused. This is a retrospective family property calculation, not a fresh message9 test or statistically independent validation. Named prior F83 unknown-relabeling/fixed-Q and raw ciphertext-feedback tests are different models.",
+  "excluded_access": [
+    "Original all-nine corpus",
+    "Ninth raw body",
+    "Private language fixture",
+    "Recovery answers",
+    "run_all.py"
+  ],
+  "preservation": "Source/protocol immutable for this run. On failure preserve artifacts and report error; no adaptive budget/settings/representation changes.",
+  "command": "python scripts/affine_difference_inventory.py --output results/affine_difference_inventory_v1/RESULT.json",
+  "dependencies": "Python standard library only",
+  "novelty": "No community-first claim. Test computes a family boundary, not a candidate encoder explaining all observations."
+}

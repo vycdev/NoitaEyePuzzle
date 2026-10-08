@@ -4,9 +4,13 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
+Latest: [mod-101 state-difference tests](notes/AFFINE_MOD101_STATES.md) require
+at least 67 plaintext units and rule out injectively coded overlapping groups
+of every fixed length >=2 within that family. Independent replay confirms both.
+
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the
-historical record. The tree has 216 entries across seven routes; its 62 exclusions
+historical record. The tree has 217 entries across seven routes; its 63 exclusions
 apply to stated models, not 62 complete cipher families.
 
 ## Established

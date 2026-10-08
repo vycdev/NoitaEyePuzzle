@@ -1,0 +1,39 @@
+{
+  "status": "INDEPENDENT_GROUP_PROOF_REVIEW_PASS",
+  "recorded_utc": "2026-10-08T17:33:35.443565+00:00",
+  "new_actual_input_run": false,
+  "reviewers": [
+    {
+      "agent": "crc_packing_relation_review",
+      "owned_paths": [],
+      "review": "Full-orbit unique decoding and output range; proper-orbit fixed point and multiplier subgroup; global legal-pair range caveat; homothety code formula checked without target execution."
+    },
+    {
+      "agent": "joint_finite_state_design",
+      "owned_paths": [],
+      "review": "Independent group-orbit proof, positive-word reachability, every divisor and range step; static translations remain; state-dependent legality and noninvertible actions excluded from scope."
+    }
+  ],
+  "family": "Scalar s inF101, fixed invertible affine selector actions T_p(s)=A_p*s+B_p, A_p!=0; output q*(T_p(s)-s)+b with q!=0; every selector legal at every reachable state, unique one-step selector decoding; at most83 distinct legal outputs globally.",
+  "premise_source": {
+    "path": "results/affine_difference_inventory_v1/RESULT.json",
+    "sha256": "34bc97fc7991e68702baea463f565e34e9400d7095d754e5cd8681f899f4b20c",
+    "fact": "E3 post-output state support at least67 for every bias, invariant under nonzero scale and seed translation."
+  },
+  "proof": [
+    "Finite permutation actions generate a group; inverses are positive powers, so its reset orbit is reachable by legal selector words.",
+    "A full101-state orbit plus any action with A!=1 produces101 output values. Hence global range83 forces all actions to have A1 and static selector readout.",
+    "A proper orbit group contains no nonzero translation, since such a translation is transitive onF101. Its multiplier projection has trivial kernel and embeds intoF101*, so its order divides100.",
+    "Average g(0) over the group inF101 to get a common fixed pointz; every action is a homothety aroundz. Orbit size is1 or a divisorof100.",
+    "The verified lowerbound67 forces a proper orbit to have100 states. Any nonidentity homothety then produces100 distinct output labels, too many; allidentity actions would haveone-state orbit. Properorbit impossible."
+  ],
+  "conclusion": "Within stated family, only translations with state-independent selector outputs remain. No genuine affine feedback mechanism can explain the body while globally restricting output to83labels.",
+  "limits": [
+    "The global range bound is a candidate-encoder premise, not inferred solely from the sample.",
+    "A fixed selector book always legal at every reachable state is essential. Restricted paths/state-dependent selector legality evade the group-orbit inference.",
+    "Actions must be invertible affine maps. Noninvertible transitions, nonlinear output remapping and additional hidden state are not tested.",
+    "Stationary substitution or homophones are not excluded by this reduction. No plaintext, key or natural explanation of trie/message boundaries follows.",
+    "Uses an already-verified first-eight result retrospectively; no fresh raw input, ninth holdout or novelty claim."
+  ],
+  "publication_note": "notes/AFFINE_MOD101_STATES.md"
+}

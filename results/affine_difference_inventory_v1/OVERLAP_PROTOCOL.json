@@ -1,0 +1,96 @@
+{
+  "status": "FROZEN_BEFORE_OVERLAP_INPUT_RUN",
+  "frozen_utc": "2026-10-08T17:23:49.339727+00:00",
+  "source": "scripts/affine_difference_overlap.py",
+  "source_sha256": "61b3cc26e1c2b589b208d5b39333ec0457984a30b7610f8ec8ffa6fb42aa68e2",
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119
+    ],
+    "schema": "Exactly body_rows pairs [name,integer_array], eight in declared order; markers omitted, no further cropping."
+  },
+  "family": "c_i=a*(g(w_i)-g(w_(i-1)))+b mod101 with arbitrary nonzero scale, offset, injective g from fixed-length sliding plaintext windows to F101. Every output advances window by exactly one underlying symbol. Prior state before first output is arbitrary. Every L>=2 and every underlying alphabet are quantified.",
+  "integration": "For each possible b, R_i=sum(c_0..c_i)-(i+1)b is an invertible affine relabeling of the state/window code. Nonzero a and arbitrary initial state preserve equality and can be eliminated bodywise.",
+  "graph": "For every observed state r create distinct L(r) suffix and R(r) prefix vertices, including isolated side copies. Each adjacent state pair u,v within a body adds an undirected edge L(u)--R(v).",
+  "certificate": "Two distinct states u,v with connected L(u),L(v) and connected R(u),R(v) have equal suffix and prefix strings of lengthL-1, hence equal full windows for every L>=2; injectivity contradicted. The two left/right components need not be identical to each other.",
+  "converse_for_L2": "If component pairs are all distinct, assign tuple(r)=(component(R(r)),component(L(r))). This is an injective abstract bigram embedding respecting all within-body transitions. It is not a semantic plaintext claim or a longer-L converse.",
+  "models": [
+    {
+      "name": "independent_body_parameters",
+      "falsifier": "At least one body has a certified collision for every b0..100. Permits unrelated maps/scales/seeds/offsets per body, so its rejection also covers common-key restrictions."
+    },
+    {
+      "name": "common_offset_independent_embeddings",
+      "falsifier": "No single b survives every body; other parameters remain separate."
+    },
+    {
+      "name": "common_scale_offset_reset_mapping",
+      "falsifier": "Each b has a collision in pooled state graph; requires one common scale, offset, post-marker seed and tuple map. No cross-boundary transitions are added."
+    }
+  ],
+  "budget": {
+    "actual_packet_reads": 1,
+    "body_graphs": 808,
+    "pooled_graphs": 101,
+    "all_offsets": 101,
+    "key_recovery_runs": 0,
+    "adaptive_changes": 0,
+    "expected_seconds_under": 30
+  },
+  "controls": {
+    "small_word_alphabet": 3,
+    "lengths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "exhaustive_words": 363,
+    "oracle": "Enumerate all equality partitions of all bigram coordinate variables, independently of DSU, and check injectivity/overlap.",
+    "possible": 207,
+    "impossible": 156,
+    "plant_seed": 2026100804,
+    "sliding_plants": 56,
+    "tested_plant_lengths": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "plant_state_events": 3360,
+    "other": "Loops, duplicate transitions, disconnected boundary states, isolated side copies, bidirected triangle and arbitrary affine state relabeling. Finite positive controls support the universal proof; not all-L empirical enumeration."
+  },
+  "pre_execution_reviewers": [
+    "joint_finite_state_design: proof and source; three model statuses clarified before freezing",
+    "language_unit_family_design: independent all-L proof, L2 converse, independent-b versus common-b quantifiers"
+  ],
+  "prior_information": "Prior inventory census revealed minimum67 independent,72 commonb,100 commonreset and101 zero-bias states. This motivated testing overlapping groups as a larger-unit alternative. Same extensively reused first-eight input; no freshness, ninth holdout, language or novelty claim.",
+  "preexisting_method": "The direct-label overlap theorem was already used in notes/LUNA_BREADTH_CHECKPOINT.md and scripts/luna_overlap_verify.py. This tests affine-integrated states and exhausts the bias family, not a new overlap theorem.",
+  "preservation": "Immutable source/protocol for this run; stop on controls/schema/hash/software error. Save per-offset collision pairs and counts; independent graph-path replay required before interpretation.",
+  "limits": "Nonoverlapping/variable-length units, noninjective state codes, nonlinear output relabeling, internal resets and additional hidden state are outside this model. A graph pass is only a necessary family pass; no shared natural-language encoder is recovered.",
+  "command": "python scripts/affine_difference_overlap.py --output results/affine_difference_inventory_v1/OVERLAP_RESULT.json",
+  "dependencies": "Python standard library only"
+}

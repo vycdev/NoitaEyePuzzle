@@ -4,6 +4,34 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8: mod-101 state differences tested against complete bodies
+
+A new exact test asks whether each output is an affine difference between
+keyed plaintext states. It quantifies over arbitrary injective codebooks,
+nonzero scales, offsets and initial states without a plaintext guess. The
+first eight bodies require at least **67 units** even with independent message
+parameters, **72** with a common offset, and **100** with a common scale,
+offset and reset. The zero-offset common-reset model visits all **101** states.
+Independent replay agrees on every one of the 808 per-body offset counts.
+
+Interpreting those states as overlapping groups also fails: five bodies each
+force a codebook collision for every offset, for **every fixed window length
+of two or more and every underlying alphabet**. Independent BFS verifies all
+904 contradiction certificates in the 909 tested graphs. Separate keys and
+resets cannot repair those five bodywise failures. Nonoverlapping tokens,
+noninjective encodings, nonlinear output relabeling and extra state remain open.
+
+A further proof addresses a running scalar affine machine state. If updates
+are invertible, every selector is always legal and the encoder globally emits
+at most 83 labels, the verified 67-state lower bound leaves only translation
+actions with static outputs. This depends on a global encoder range rule;
+the observed sample range alone does not establish that premise.
+
+These are family constraints on a possible natural source of mod-101 closure,
+not a decoder or a fresh holdout. The [proofs and exact scopes](notes/AFFINE_MOD101_STATES.md)
+link frozen protocols, compact results, exhaustive small controls and independent
+reviews. Both numerical tests use the existing first-eight packet only.
+
 ## October 8: applying the deck result to isomorphs
 
 The user's suggested `3d` test is a valid necessary condition when the output
