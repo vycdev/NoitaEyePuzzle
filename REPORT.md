@@ -1,4 +1,54 @@
-# Noita Eye Messages: research report, 2026-10-01
+# Noita Eye Messages: research report
+
+**Current status: October 8, 2026; unsolved.** Read the [one-page brief](README.md)
+first. The detailed sections below retain the investigation's historical findings
+and their original scopes; later dated corrections take precedence.
+
+## October 8 direction change
+
+The investigation had accumulated narrow exclusions and repeated solver
+calibration without a viable decoder. Those activities are stopped. New tasks
+must supply a concrete generative explanation of the joint constraints or a
+family-level discriminant, under the [current agent rules](AGENTS.md).
+
+The latest useful diagnosis is a failure of both ranking and search:
+
+| Fixed synthetic control | Selected minus true joint score | True key in finalists? | Interpretation |
+| --- | ---: | --- | --- |
+| EN_725 | +7.968 | Yes | Objective prefers the wrong key. |
+| EN_925 | -24.659 | No | Better true key missed; repair cap skipped all hard-legal chains. |
+| FI_725 | +35.317 | No | Objective prefers the wrong key; true key also missed. |
+| FI_925 | -23.372 | No | Better true key missed. |
+
+This is a post-answer comparison, not a new selection or recovery. The
+[independent Python replay](results/selection_state_checkpoint_v1/SCORE_PAIR_REPLAY_RESULT.json)
+recomputes the selected and true maps' full text and chronological channel scores;
+it agrees with the [producer diagnosis](results/legal_seed_error_diagnostic_v1/DIAGNOSTIC_RESULT.json).
+It does not independently rescore every historical finalist. Exact recovery
+remains 0/4, below the adopted 3/4 threshold. No new actual-input run followed.
+
+The coordinate pair-projection bound supplies no demonstrated gain over corrected
+v2 on the saved comparison ([decision](results/coordinate_largeblock_next_gate_v1/GATE_DECISION.md)).
+The synthetic affine audit confirms that matching ciphertext after differing
+predecessors need not imply identical plaintext actions. The conditional
+fixed-point lemma remains sound; this evidence does not exclude AGL or decode
+any Eye Message ([scope audit](results/affine_shared_prefix_scope_review_v1/SCOPE_REVIEW.md),
+[corrected prior-art assessment](results/stateful_next_invariant_v1/PRIOR_ART_CORRECTION_02.json)).
+
+Two qualifications to the external review matter. Only three individual message
+sums were reported as zero modulo 101, alongside the prefix-trie closure; the
+sum analysis already included all nine messages. Message 9 therefore is not a
+fresh holdout for that statistic. A new model must specify an unexamined
+prediction before any reserved raw-input access. Also, the report's old October 1
+headline was stale, but its detailed record had received later additions.
+Neither the mod-101 nor the `lumikki` lead is claimed as a community-first finding.
+
+The README is now a short brief. Generated artifacts have a staging size check;
+large historical artifacts remain in Git history. No history rewrite or scratch
+purge was performed. Concurrent implementation will use separate worktrees and
+explicit input packets; worktrees alone do not hide answers.
+
+## Historical detailed record (begun October 1)
 
 **The mystery remains unsolved.** The strongest supported explanation is a
 structured, fixed numerical payload rendered as eyes. The 83-symbol reading

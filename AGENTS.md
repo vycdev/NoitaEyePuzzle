@@ -1,0 +1,70 @@
+# Eye Messages research rules
+
+The goal is a complete, reproducible explanation and decoder for all nine Eye
+Messages. The puzzle remains unsolved. These rules implement the user's October 8
+research steering; they do not pause the overall goal.
+
+## Choose work that can change the conclusion
+
+- New research tasks must either construct a concrete encoder accounting jointly
+  for the 83-symbol range, no adjacent repeats, shared headers, approximately flat
+  output and mod-101 observations, or derive/test a property of an entire clearly
+  defined cipher family. State what would falsify the proposal, which parameters
+  are universally quantified and which assumptions remain. Another bounded menu
+  of settings is not a family-level exclusion.
+- Do not extend narrow parameter exclusions or repeat solver tuning. The current
+  legal-seed and large-block coordinate searches are stopped/deferred. Reopening
+  requires a substantively new model or family-level discriminant, not new seeds,
+  more budget or another scoring tweak.
+- Before an actual-input recovery run, require at least 3 of 4 fresh planted keys
+  recovered exactly within the frozen budget. Count capped runs as failures for
+  this gate and UNKNOWN for exclusion. Report exact plaintext recovery separately;
+  equivalent keys need a predeclared equivalence rule. Passing is necessary, not
+  sufficient: require matched nulls and independently checked predictions too.
+- Freeze source, settings, budget and success/failure rule before opening the
+  test packet. Select and seal outputs before the evaluator reveals answers.
+  All-eight-body fitting is calibration, not held-out validation. Post-answer
+  diagnosis cannot be called fresh validation or justify tuning on that suite.
+- Read relevant community work before claiming novelty. State assumptions in
+  proofs; equal ciphertext is not automatically equal plaintext. Negative results
+  apply only to their stated family and quantifiers.
+
+## Protect inputs and concurrent work
+
+- Never read, hash or search `scratch/finnish_language_fixture_private.json`.
+  Do not run broad recursive searches over scratch, results, raw or truth folders.
+  Use exact allowlisted paths. Do not run `run_all.py` during this investigation.
+- Published facts using all nine messages are already known. In particular, the
+  existing mod-101 sums/trie analysis is not eligible as a fresh message-9 test.
+  Before reserved raw-input access, record exactly what prediction is unexamined
+  and what prior all-nine information the protocol used.
+- Give concurrent implementation agents separate task worktrees; integrate their
+  reviewed changes explicitly. Read-only reviewers may share a checkout with
+  exact named files. Record each agent's owned paths and input allowlist.
+- Worktrees prevent editing collisions, not answer access. For new blind tests,
+  export only the input packet into solver worktrees, excluding historical truth
+  artifacts. Keep answers in a separate evaluator location outside those worktrees;
+  use process/file permissions when technical isolation is needed. Do not claim
+  blinding merely because the agent was told not to look at nearby files.
+- Preserve historical answer artifacts and audit receipts without moving or
+  deleting them casually. Report accidental exposure immediately, mark the
+  affected claim, and replace the compromised control before claiming blindness.
+
+## Keep the record usable and small
+
+- Keep README.md to a short current brief. Put exact assumptions and evidence in
+  the research ledger and detailed report. Update existing nodes before adding
+  another calibration node. Preserve corrections alongside frozen historical data.
+- Commit compact scripts, protocols, receipts and summaries. Put new large
+  generated outputs in an ignored `generated/` subdirectory, with a committed
+  SHA-256/size manifest and exact regeneration command, dependencies and seeds.
+  Do not commit duplicate archives, executables, caches or plaintext bulk dumps.
+- Run `python scripts/check_artifact_budget.py` on the staged changes. It rejects
+  results blobs over 1 MiB, generated binary/archive additions, or over 5 MiB of
+  newly added results in one commit. Historical tracked blobs remain untouched;
+  the check is prospective. Do not rewrite Git history or purge scratch as routine
+  cleanup. Git history preserves previous source revisions.
+- After ledger edits, run `python scripts/build_research_map.py` and
+  `node tests/test_research_map.cjs`. Do not rerun unrelated experiments.
+- For GitHub comments, reviews or issue updates, use `gh` so posts are attributed
+  to the user's account. External posting still requires user authorization.

@@ -1,0 +1,9 @@
+# Pair-projection gate result
+
+The pair-projection rule is sound. For each fixed coordinate pair, each observed digit-pair pattern requires some full output label with that projection. If no mandatory completed-output label in M has that pair, a new codebook label is needed. Different pair patterns for the same projection cannot share a label. Hence `|M| + uncovered_pair_patterns` is a lower bound for that projection; taking the maximum over the three projections remains safe.
+
+The frozen independent oracle exhaustively enumerated all 31,104 order/axis assignments at each width B=2, 5, and 7, and checked the rule at all 36,745 reachable L/R prefixes per width against the literal minimum support of every completion. The pair lower bound never exceeded the exact completion minimum. It was strictly below the exact minimum for 5,641 prefixes at each width. These tiny results validate soundness; they do not establish large-width usefulness.
+
+The targeted B=7 gain prefix assigns body0 with identity axis. Its mandatory support has four labels, so ordinary support pruning at cap 4 does not prune. The observed first-two-digit projection has seven distinct patterns; four are already projected by mandatory outputs, leaving a pair lower bound of seven. Literal enumeration of all 1,296 completions found minimum support 15. Thus the pair rule safely prunes this prefix and strictly improves on resolved-support-only pruning in the toy fixture.
+
+This fixture uses a toy cap of 4 and does not demonstrate useful pruning at the production cap 30, nor any benefit at widths 301–914. The prior large-block controls showed all-cap outcomes for the interval and domain-bound approaches; this task performed no large-block controls or actual-data runs. Relevant ledger inspection found no existing large-block decision entry to amend; no prior artifact or ledger was changed.

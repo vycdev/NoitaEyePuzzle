@@ -1,0 +1,68 @@
+{
+  "pins": {
+    "source_sha256": "a3a27d7e69dbf6bcbf6bfd454e02f2006615fa5db9315238dbf29964daf2e2d2",
+    "controls_sha256": "b51a0075c18a6a901f8ceb0d3e104a7848f0282cbc2039fde8e96792a65b478b",
+    "menu_sha256": "41829f936bdf1551fbd6412fe946e7a779a6a0ba3b10e814d4f3149fc86a1964",
+    "design_sha256": "a6c770a97e62c50aa2bdc7821a7b5a6beccdf7891e5d3684866940b8d810e47e",
+    "python": "3.12.10",
+    "frozen_before_controls": true
+  },
+  "tiny_prefix_audits": [
+    {
+      "width": 2,
+      "full_assignments": 31104,
+      "prefix_states_checked": 36745,
+      "global_min_support": 13,
+      "strictly_below_exact_completion_min": 5641,
+      "maximum_slack": 13,
+      "sound": true
+    },
+    {
+      "width": 5,
+      "full_assignments": 31104,
+      "prefix_states_checked": 36745,
+      "global_min_support": 14,
+      "strictly_below_exact_completion_min": 5641,
+      "maximum_slack": 14,
+      "sound": true
+    },
+    {
+      "width": 7,
+      "full_assignments": 31104,
+      "prefix_states_checked": 36745,
+      "global_min_support": 12,
+      "strictly_below_exact_completion_min": 5641,
+      "maximum_slack": 12,
+      "sound": true
+    }
+  ],
+  "strict_gain_fixture": {
+    "width": 7,
+    "prefix": [
+      [
+        0,
+        0
+      ]
+    ],
+    "mandatory_support": [
+      0,
+      5,
+      10,
+      25
+    ],
+    "mandatory_count": 4,
+    "per_pair_bounds": {
+      "01": 7,
+      "02": 4,
+      "12": 4
+    },
+    "pair_projection_bound": 7,
+    "cap": 4,
+    "literal_completions": 1296,
+    "literal_min_completion_support": 15,
+    "baseline_support_prune": false,
+    "pair_rule_prunes": true
+  },
+  "synthetic_only": true,
+  "actual_input_read": false
+}

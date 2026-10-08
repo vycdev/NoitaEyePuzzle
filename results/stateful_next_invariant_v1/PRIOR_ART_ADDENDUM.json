@@ -1,0 +1,29 @@
+﻿{
+  "date_accessed": "2026-10-08",
+  "purpose": "Prior-art comparison and correction to the AGL cycle-spectrum proposal in REPORT.json. Original report is preserved unchanged.",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/hansborr/noita-eye-puzzle-scratchpad/main/research/findings/agl-exclusion.md",
+      "source_type": "Author-maintained primary research note; live repository, accessed 2026-10-08. No precise publication date is stated in the note.",
+      "paraphrase_under_200_words": "The note claims a rigorous exclusion of two point-stabilizer AGL(1,83)-GAK families: C83:C82 and C83:C41. Its model fixes one shared running-key/plaintext-to-group map, right-multiplication updates, and ciphertext as the image of reference point 0. It uses the fixed-point fact that a nonidentity affine map over F83 fixes at most one point. A pair of messages with different predecessor outputs but then a shared run containing at least two distinct symbols would require the same nonidentity discrepancy to fix two points, which is impossible. The author says the all-nine global prefix supplies such a witness and that the full AGL discrepancy menus were enumerated. The note explicitly limits the result: no non-point-stabilizer readout, multiple/nonshared running keys, or recoverable plaintext claim. It reports AGL as excluded under this model, not a solved cipher.",
+      "comparison": "This fixed-point/shared-run obstruction is stronger and more direct than the proposed cycle-spectrum predicate for the same AGL point-stabilizer family. The proposed no-3-cycle test is subsumed as a possible group-action consequence and should not be promoted as a new AGL test without finding a materially different scope. The source's proof must still be independently audited before being treated as ledger evidence."
+    },
+    {
+      "url": "https://github.com/Lymm37/eye-messages/wiki/The-Transitivity-Restriction-(6-Groups-for-83)",
+      "source_type": "Lymm37 primary community research wiki; page says edited Nov 9, 2025; accessed 2026-10-08.",
+      "paraphrase_under_200_words": "The page lists six transitive degree-83 groups in its model: C83, D166, C83:C41, C83:C82, A83 and S83. It says cyclic is inconsistent with chaining conflicts and reports the D166 case excluded from possible element orders. It leaves the two affine groups not completely ruled out, noting that they generally fail to give shared sections after a differing first character unless initial states are tuned for immediate resynchronization. This is an earlier, weaker status than the later hansborr AGL note, which claims the common-key point-stabilizer cases are excluded using an all-nine two-symbol varying shared prefix.",
+      "comparison": "Corrects the prior report's reliance on a secondary tracker to describe AGL as unresolved: Lymm's own page records the historical open/tentative stance, while hansborr's primary note makes a later scoped exclusion claim."
+    }
+  ],
+  "scope_corrections": {
+    "cycle_predicate": "The synthetic affine cycle-spectrum verifier confirms a group-theoretic fact, but the proposed predicate adds no practical AGL discriminator beyond hansborr's reported two-fixed-point shared-run contradiction. Do not promote the AGL test as new or run it on ciphertext without identifying a scope the existing exclusion does not cover.",
+    "conditional_assumptions": [
+      "Hansborr's proof assumes repeated plaintext in the shared sections, a single shared plaintext-to-group key across messages, right-multiplication updates, point-stabilizer readout, and one global ciphertext/coset labeling. These are model assumptions, not facts established by the report itself.",
+      "Different per-message initial states do not automatically evade the stated proof: if the same key is then applied to a shared plaintext continuation, associativity preserves the state discrepancy; different predecessor outputs make it nonidentity. The proof does not cover different per-message keys, per-message symbol relabelings, or a different hidden-subgroup/readout model.",
+      "The fixed-point count and cycle spectrum are invariant under one global relabeling/conjugation of ciphertext points. The affine numeric coordinate formula is a representation choice; the fixed-point property is the invariant. Arbitrary independent relabeling by message is outside scope."
+    ],
+    "status": "Prior-art claim found; not independently verified in this task and not accepted as settled ledger evidence. No actual extractor was run or designed here."
+  },
+  "next_action": "If this is to affect the project ledger, independently audit the shared-prefix transcription, state-discrepancy bridge, and key/reset assumptions from the public note against already-authorized archived evidence without exporting cipher text. The current cycle-spectrum proposal should remain an unpromoted mathematical note pending that review.",
+  "input_boundary": "Web sources only. No local actual/raw/ciphertext export, corpus, private/protected fixture, truth folder, scratch input, or ninth-message input was accessed. No test run."
+}

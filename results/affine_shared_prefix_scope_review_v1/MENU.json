@@ -1,0 +1,10 @@
+﻿{
+  "schema":"affine_shared_prefix_scope_review_menu_v1",
+  "source":"https://raw.githubusercontent.com/hansborr/noita-eye-puzzle-scratchpad/main/research/findings/agl-exclusion.md",
+  "fixed_cases":[
+    {"N":7,"key":{"A":[2,1],"B":[3,2],"C":[2,3],"D":[3,4],"E":[4,6],"F":[5,5]},"plaintext_left":"ACE","plaintext_right":"BDF","expected_cipher_left":[1,0,3],"expected_cipher_right":[2,0,3]},
+    {"N":83,"key":{"A":[2,1],"B":[3,2],"C":[2,41],"D":[3,27],"E":[4,21],"F":[5,37]},"plaintext_left":"ACE","plaintext_right":"BDF","expected_cipher_left":[1,0,1],"expected_cipher_right":[2,0,1]}
+  ],
+  "checks":["full affine group literal composition, right updates, identity/inverses, reference-0 readout and coset fibers","finite point lemma for all nonidentity affine elements at N=7 and N=83","each control uses one fixed common key; all six used key actions have distinct nonzero translation cosets and nontrivial multipliers","different predecessor ciphertext symbols followed by two equal but varying ciphertext symbols while plaintext actions differ","conditional identical-plaintext suffix contrast: shared varying outputs impossible after differing predecessor under the same key"] ,
+  "prohibited_inputs":"No workspace ciphertext, actual/local cipher, or public note example values are test data."
+}

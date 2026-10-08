@@ -1,0 +1,9 @@
+# Pair-projection support lower bound
+
+For each output label `v`, let `π_ab(v)` be its projection onto two of the three base-5 digit coordinates. If a partial assignment has mandatory completed-output support `M`, then every full codebook contains `M`. For one fixed coordinate pair `(a,b)`, collect pair patterns observed among all outputs whose two corresponding scalar positions are assigned. Any full output codebook must contain a label projecting to every observed pattern. Patterns already projected by some member of `M` are covered. Each remaining distinct pair pattern requires at least one additional codebook label, and different patterns cannot share a label because a label has only one `(a,b)` projection. Thus `|M| + |P_ab \ π_ab(M)|` is a lower bound on full support. The maximum over the three coordinate pairs remains a lower bound.
+
+This retains a pairwise correlation that ordinary resolved-output support does not use. It is distinct from singleton per-coordinate minima. It may overlap in effect with a general allowed-domain packing bound, but it can exceed a greedy packing implementation that chooses overlapping domains poorly. No production-scale benefit is inferred from a tiny fixture.
+
+Controls use a fixed four-body synthetic fixture. The independent oracle enumerates every body order and all per-body axes, decodes the literal complete global blocks, and computes exact minimum support. Every reachable L/R prefix at widths 2, 5, and 7 is checked to ensure the pair bound never exceeds its exact minimum completion support. A separate predeclared B7 prefix has mandatory support 4 but pair bound 7; with cap 4 it is pruned by the new rule while ordinary support pruning cannot prune it. All 1,296 completions of that fixed prefix are checked by literal brute force.
+
+This is a synthetic rule check only. It does not access actual ciphertext or authorize any actual run.

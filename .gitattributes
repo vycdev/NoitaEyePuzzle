@@ -1,3 +1,9 @@
 * text=auto eol=lf
 data/raw/** -text
 data/reference_texts/** -text
+# Preserve pinned bytes, recognizing CRLF without permitting trailing spaces.
+results/affine_shared_prefix_scope_review_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/coordinate_largeblock_next_gate_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/legal_seed_error_diagnostic_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/selection_state_checkpoint_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/stateful_next_invariant_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "The user redirected the investigation away from repeated narrow exclusion/calibration work toward a short view of the leading hypotheses, established results, and dead ends. The seven existing routes remain intact. The current legal-seed version is deferred at 0/4 exact synthetic recoveries (below the requested 3/4 threshold); revisit only with a new concrete encoder hypothesis or family-level discriminant, not tuning. The pair-projection coordinate bound matches corrected v2 on its only saved tiny comparison and supplies no practical gain."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "A fresh depth-one legal-seed search yields legal selected maps but 0/4 exact synthetic recoveries. Each matches 82/83 key entries and 910..913/914 characters; three controls completed hard-legal chains, while EN_925 remains search-limited because the shared score cap skipped every hard-legal chain. The independent audit checks selected-map legality and exactness metrics using saved text scores, not a fresh full-objective rescore. All eight bodies were fitted; this is calibration only, with no actual-data inference or community-novelty claim."
     },
     {
@@ -1357,13 +1361,21 @@
       "kind": "test",
       "status": "excluded",
       "rule": "For common reset, fixed h and B fixing h, condition on registered equality of plaintext actions at suffix columns only; omit each first action; convert action pairs to exact orbit-potential coincidences.",
-      "observed": "All 83 common-reset holds have independently checkable collision certificates under the conditional suffix-action equalities.",
-      "limits": "The equal-action premise is not established by equal ciphertext patterns. Not an independent-reset exclusion under the weaker premise and not a general GAK rejection.",
+      "observed": "All 83 common-reset holds have independently checkable collision certificates under the conditional suffix-action equalities. A source-level GAK/AGL scope review and synthetic counterexamples confirm that shared ciphertext alone does not imply identical plaintext actions, which are required by the fixed-point application. This remains a conditional certificate, not an actual-cipher exclusion or a novelty result.",
+      "limits": "The equal-action premise is not established by equal ciphertext patterns. Not an independent-reset exclusion under the weaker premise and not a general GAK rejection. The shared-prefix correction is source-level and synthetic only; it makes no actual-data exclusion and establishes no novelty.",
       "next": "Seek an independently justified plaintext-action equality before applying the certificate; otherwise keep this conditional branch separate from cipher-level evidence.",
       "evidence": [
         {
           "path": "notes/SHIFTED_HOLDSWAP.md",
           "label": "SHIFTED HOLDSWAP"
+        },
+        {
+          "path": "results/affine_shared_prefix_scope_review_v1/SCOPE_REVIEW.md",
+          "label": "GAK/AGL shared-prefix scope review; shared ciphertext does not establish shared plaintext"
+        },
+        {
+          "path": "results/stateful_next_invariant_v1/PRIOR_ART_CORRECTION_02.json",
+          "label": "Correction: the public AGL exclusion depends on an independently justified plaintext-equality premise"
         }
       ],
       "description": "Fixed-hold common base with registered shared suffix actions",
@@ -6689,8 +6701,8 @@
       "description": "A left/right assignment path represents every whole-body order; a corrected domain lower bound passes tiny exact checks but does not resolve the large positive controls within the frozen budget.",
       "entryCondition": "Use one globally continuous forward phase-zero coordinate stream with the first eight bodies in any whole-body order, six digit-slot axes per body, omitted markers, shared injective codebook cap 30, and only a final incomplete global block ignored.",
       "rule": "At each step assign the next unused body to the left or right end of the remaining body interval, selecting one of six axes. Decode outputs once their coordinates lie outside the unassigned middle interval; prune only when monotone support exceeds 30. The v2 domain bound packs pairwise disjoint unresolved output-label domains as a sound lower bound. Node/time interruption is UNKNOWN; only a completed empty search excludes.",
-      "observed": "Tiny L/R controls pass at B=2,5,7: all 31,104 order/axis assignments per width and exact minimum supports 13,11,10 match literal enumeration. The full synthetic L/R suite hits the 100,000-node cap in all 30 positive/null cases. Corrected domain-v2 prefix audits pass 36,745 states at each tiny width; an independent addendum confirms the bound is sound but can be weak because its greedy packing is not maximum. Its four endpoint positive/null pilot searches at B=301 and 914 also all hit the node cap. At B=301 the bound pruned some extensions; at B=914 it pruned none. No usable large-width capability gain was demonstrated.",
-      "limits": "Synthetic-only; no actual input or corpus was run. Domain-v1 had a documented discard defect and is not relied upon; v2 fixes it. The corrected independent audit covers narrow tiny-prefix states and saved pilot results, not the interrupted full suite or large-case reruns; its erratum clarifies that strict-slack values count prefix states, not support sizes. A witness-found status is not evidence that search exhausted all assignments: status is authoritative, and a cap is UNKNOWN.",
+      "observed": "Tiny L/R controls pass at B=2,5,7: all 31,104 order/axis assignments per width and exact minimum supports 13,11,10 match literal enumeration. The full synthetic L/R suite hits the 100,000-node cap in all 30 positive/null cases. Corrected domain-v2 prefix audits pass 36,745 states at each tiny width; an independent addendum confirms the bound is sound but can be weak because its greedy packing is not maximum. Its four endpoint positive/null pilot searches at B=301 and 914 also all hit the node cap. At B=301 the bound pruned some extensions; at B=914 it pruned none. No usable large-width capability gain was demonstrated. A later pair-projection lower bound is sound and prunes one tiny B=7 prefix beyond resolved-support-only pruning, but on that same prefix corrected v2 domain packing gives the same bound, 7. Exact maximum-domain packing subsumes each fixed pair family; the greedy v2 implementation is not proven to dominate in every state. The initial cross-projection dominance claim was corrected, and this result shows no practical or large-width gain.",
+      "limits": "Synthetic-only; no actual input or corpus was run. Domain-v1 had a documented discard defect and is not relied upon; v2 fixes it. The corrected independent audit covers narrow tiny-prefix states and saved pilot results, not the interrupted full suite or large-case reruns; its erratum clarifies that strict-slack values count prefix states, not support sizes. A witness-found status is not evidence that search exhausted all assignments: status is authoritative, and a cap is UNKNOWN. The pair-rule comparison is one tiny-prefix comparison only; it adds no large-width capability, actual-data result, or basis for promoting a separate gate.",
       "next": "Keep this method deferred. Do not increase the node/time budget or repeat the same seeds/schedule as a substitute for capability. Revisit only after materially stronger pruning or recovery is demonstrated on frozen large-size positives and matched nulls with independent replay.",
       "revisitWhen": "A new bound or search rule demonstrates materially stronger large-size positive recovery and useful null discrimination under frozen controls, independently verified; changing only the budget or repeating the same controls is insufficient.",
       "evidence": [
@@ -6713,6 +6725,14 @@
         {
           "path": "results/coordinate_largeblock_review_v1/DOMAIN_BOUND_V2_ADDENDUM_v2.json",
           "label": "Corrected independent v2 bound review; prefix-count field erratum and capped pilot scope"
+        },
+        {
+          "path": "results/coordinate_largeblock_next_gate_v1/GATE_DECISION.md",
+          "label": "Pair-projection gate decision: no practical gain over corrected v2 and no further run"
+        },
+        {
+          "path": "results/coordinate_largeblock_next_gate_v1/V2_COMPARE_ERRATA.md",
+          "label": "Correction to the initial pair-domain dominance proof"
         }
       ]
     },
@@ -6744,15 +6764,15 @@
       "id": "recency-legal-seed-fresh-control-trial",
       "parent": "recency-merge-repair-calibration",
       "kind": "test",
-      "status": "calibration",
+      "status": "deferred",
       "title": "Fresh legal-seed search is legal but misses all four synthetic controls",
-      "description": "A frozen legal-seed recovery trial produces physically legal selected maps on four fixed synthetic controls, but none is exact.",
+      "description": "This frozen legal-seed version produces legal selected maps but misses the required recovery threshold on all four fixed synthetic controls.",
       "entryCondition": "Evaluate the frozen depth-one legal-seed search on four fixed synthetic controls: English and Finnish at source fractions 0.725 and 0.925. Independently verify each selected map for event-order legality and exactness; a capped hard-legal-chain search remains UNKNOWN.",
       "rule": "Record the producer-selected finalist from each frozen case and independently replay its complete event chronology to check physical legality, key accuracy, text accuracy and exact-body count. The independent v3 audit uses saved finalist text scores while recomputing chronological channel contributions and ranking; it does not independently rescore the full text objective. A cap that skips hard-legal search is UNKNOWN, even if existing finalists can be ranked.",
-      "observed": "All four selected finalists are physically recency-legal and independently verified, but exact recovery is 0/4. EN_725 matches 82/83 key entries, 913/914 characters and 7/8 bodies; EN_925 matches 82/83, 912/914 and 7/8; FI_725 matches 82/83, 911/914 and 5/8; FI_925 matches 82/83, 910/914 and 5/8. Three controls completed the hard-legal chain search. EN_925 has 16 frozen auditable finalists, but its shared score cap skipped every hard-legal chain, so this is not an exhaustive search result. The v3 audit verifies selected-map legality and metrics but not a fresh full-text-objective reconstruction.",
-      "limits": "Four fixed synthetic controls only. All eight bodies were fitted in every case; there is no holdout, actual-Eye inference, full recovery, or mechanism exclusion. EN_925 remains search-limited; ranking existing finalists does not show that reachable legal maps were exhausted. The independent reviewer recomputed chronological legality and channel probability, but checked finalist ranking only conditional on stored native text scores, without rescoring the full contextual text objective. The scope correction also records a STARTED_v3 source-path mismatch: its hash matches review_v3.py. These calibration results establish no community novelty.",
-      "next": "Use this only as a synthetic calibration checkpoint. Any recovery claim requires a fresh protocol that improves exact recovery while preserving independent complete chronological legality and reports capped cases as UNKNOWN.",
-      "revisitWhen": "A materially improved, truth-independent legal-seed or repair-and-selection rule passes new frozen full-recovery controls, with all hard-legal search work completed or any cap explicitly left UNKNOWN.",
+      "observed": "The selected key differs from the planted key at one label in each of the four controls. The planted map appears in the 16 frozen finalists only for EN_725; it is absent for EN_925, FI_725 and FI_925. Under the recorded joint objective, the selected wrong key scores above truth by 7.968 for EN_725 and 35.317 for FI_725. For EN_925 and FI_925, truth scores above the selected finalist but is absent from the menu. Thus EN_725 is a finalist-ranking miss; the other three are candidate-menu misses, with FI_725 also showing a score preference for the wrong key. These are post-answer comparisons only and changed neither search nor selection. Three controls completed hard-legal chains; EN_925 has 16 auditable finalists but its shared score cap skipped every hard-legal chain, so that case remains UNKNOWN rather than exhausted.",
+      "limits": "Four fixed synthetic controls only. All eight bodies were fitted in every case; there is no holdout, actual-Eye inference, full recovery, or mechanism exclusion. The independent reviewer recomputed chronology and channel probability, and checked ranking only conditional on saved native text scores, without rescoring the full contextual text objective. The post-answer error analysis is diagnostic only and does not validate the proposed encoder or establish community novelty.",
+      "next": "Stop tuning or rerunning this frozen legal-seed version. It achieved 0/4 exact recoveries against the requested 3/4 minimum; the diagnostic separates a finalist-ranking miss in EN_725 from candidate-menu misses in the other three cases, but supplies no new recovery.",
+      "revisitWhen": "A new concrete depth-one encoder/selection hypothesis or a family-level discriminant is proposed and yields a falsifiable prediction; parameter, seed, budget, or scorer tuning of this same version is not a revisit condition.",
       "evidence": [
         {
           "path": "results/recency_legal_seed_design_v1/attempt_06/EVALUATION_RESULT.json",
@@ -6789,6 +6809,14 @@
         {
           "path": "results/recency_legal_seed_trial_review_v1/SCOPE_CORRECTION.json",
           "label": "Audit-scope correction and STARTED_v3 source-path/hash receipt correction"
+        },
+        {
+          "path": "results/legal_seed_error_diagnostic_v1/DIAGNOSTIC_RESULT.json",
+          "label": "Post-answer failure diagnosis: one-label mismatch in each selected map; no search or selection changes"
+        },
+        {
+          "path": "results/selection_state_checkpoint_v1/SCORE_PAIR_REPLAY_RESULT.json",
+          "label": "Selected-versus-truth score-pair replay; recorded objective favors selected EN_725 finalist by 7.968"
         }
       ]
     },

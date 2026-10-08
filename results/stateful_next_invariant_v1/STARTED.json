@@ -1,0 +1,13 @@
+﻿{
+  "started_utc": "2026-10-08",
+  "scope": "Synthetic-only finite control of an affine-group cycle-type invariant. No Eye/corpus/raw data or protected fixtures are read.",
+  "hypothesis_under_review": "A GAK whose state group is a transitive affine subgroup C_83 semidirect C_d on 83 cosets, with d in {2,41,82}; point stabilizer is the hidden subgroup.",
+  "prediction": "Every induced context permutation is an affine map x -> a*x+b on F_83. Its cycles are all length 83 for nonzero translations, or one fixed point plus cycles of length ord(a), where ord(a) divides d and d divides 82. Thus no element induces a 3-cycle or any cycle length outside {1,2,41,82,83}.",
+  "finite_controls": [
+    "Enumerate all 83*82 affine maps in AGL(1,83), compute exact cycle partitions, and compare to the theorem's formula.",
+    "Retain positive witnesses for identity, nonzero translation, multiplier order 2, multiplier order 41, and multiplier order 82 where representatives exist.",
+    "Use a null permutation with one 3-cycle and 80 fixed points; it must fail the affine-cycle predicate."
+  ],
+  "actual_data_gate": "No actual-data run in this task. An Eye test would require a frozen inventory of community isomorph chains and exact proof that each closed cycle uses one common context transformation. Any later actual scan needs an explicit authorized first-eight input protocol and an independent chain extractor/replay.",
+  "execution": "After this STARTED.json was written, run only the local synthetic verifier in this directory; preserve its stdout as SYNTHETIC_RESULT.json."
+}

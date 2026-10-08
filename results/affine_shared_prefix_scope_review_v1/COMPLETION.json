@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "groups": {
+    "7": {
+      "group_order": 42,
+      "multiplier_count": 6,
+      "literal_composition_pair_checks": 1764,
+      "identity_inverse_readout_coset_fiber_checks": "PASS",
+      "readout_fiber_size": 6,
+      "nonidentity_fixed_point_histogram": {
+        "0": 6,
+        "1": 35
+      },
+      "same_suffix_control_outputs": [
+        [
+          6,
+          6
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "differing_predecessor_discrepancy": [
+        4,
+        0
+      ]
+    },
+    "83": {
+      "group_order": 6806,
+      "multiplier_count": 82,
+      "literal_composition_pair_checks": 46321636,
+      "identity_inverse_readout_coset_fiber_checks": "PASS",
+      "readout_fiber_size": 82,
+      "nonidentity_fixed_point_histogram": {
+        "0": 82,
+        "1": 6723
+      },
+      "same_suffix_control_outputs": [
+        [
+          82,
+          82
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "differing_predecessor_discrepancy": [
+        23,
+        0
+      ]
+    }
+  },
+  "common_key_controls": {
+    "7": {
+      "key_actions": {
+        "A": [
+          2,
+          1
+        ],
+        "B": [
+          3,
+          2
+        ],
+        "C": [
+          2,
+          3
+        ],
+        "D": [
+          3,
+          4
+        ],
+        "E": [
+          4,
+          6
+        ],
+        "F": [
+          5,
+          5
+        ]
+      },
+      "left_plaintext": "ACE",
+      "right_plaintext": "BDF",
+      "left_ciphertext": [
+        1,
+        0,
+        3
+      ],
+      "right_ciphertext": [
+        2,
+        0,
+        3
+      ],
+      "different_predecessor": true,
+      "shared_suffix_ct": [
+        0,
+        3
+      ],
+      "shared_suffix_varies": true,
+      "shared_suffix_plaintext_actions_differ": true,
+      "nonidentity_multipliers_used": true,
+      "distinct_nonzero_action_cosets": 6
+    },
+    "83": {
+      "key_actions": {
+        "A": [
+          2,
+          1
+        ],
+        "B": [
+          3,
+          2
+        ],
+        "C": [
+          2,
+          41
+        ],
+        "D": [
+          3,
+          27
+        ],
+        "E": [
+          4,
+          21
+        ],
+        "F": [
+          5,
+          37
+        ]
+      },
+      "left_plaintext": "ACE",
+      "right_plaintext": "BDF",
+      "left_ciphertext": [
+        1,
+        0,
+        1
+      ],
+      "right_ciphertext": [
+        2,
+        0,
+        1
+      ],
+      "different_predecessor": true,
+      "shared_suffix_ct": [
+        0,
+        1
+      ],
+      "shared_suffix_varies": true,
+      "shared_suffix_plaintext_actions_differ": true,
+      "nonidentity_multipliers_used": true,
+      "distinct_nonzero_action_cosets": 6
+    }
+  },
+  "scope_findings": [
+    "The fixed-point implication is valid only conditionally: after two states differ at a predecessor, if both then right-multiply by the same plaintext-key elements, their discrepancy stays constant; two distinct matched readouts force that nonidentity affine map to fix two points, impossible for prime N.",
+    "The two fixed common-key controls show that shared ciphertext alone does not establish shared plaintext: different suffix actions can produce two equal, varying readouts after distinct predecessor readouts, at both N=7 and N=83.",
+    "The public note’s fixed-point lemma itself applies to every nonidentity affine map. Its §5 enumeration restricts to maps with b!=0 (moves reference point 0), but a differing predecessor readout p!=0 only implies d(p)!=p; it does not imply d(0)!=0. Maps (a,0) with a!=1 can move p while fixing 0 and are omitted from that enumeration. This omission does not invalidate the universal fixed-point lemma, but the enumeration is not literally exhaustive over every discrepancy allowed by a differing predecessor.",
+    "Therefore shared-prefix CT structure alone cannot support the exclusion step without independent evidence that plaintext actions are identical throughout the matched segment and the common-key/right-update/point-readout model applies. This review makes no claim about any particular corpus or new community discovery."
+  ]
+}

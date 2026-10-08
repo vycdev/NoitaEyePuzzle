@@ -1,0 +1,51 @@
+﻿{
+    "date":  "2026-10-08",
+    "outcome":  "one finite stateful-group invariant identified; synthetic control passed; no Eye test run",
+    "candidate":  {
+                      "name":  "Cycle spectrum for affine GAK actions of degree 83",
+                      "hypothesis":  "State group G is one of the transitive affine semidirect groups C_83 ⋊ C_d acting on the 83 ciphertext cosets, with point stabilizer/hidden subgroup C_d and d in {2,41,82}. The d=2 dihedral case is already excluded by the cited community chaining proof; d=41 and d=82 are the motivating unresolved cases. The general constraint applies to every GAK context element represented in this natural degree-83 action.",
+                      "finite_prediction":  "For the chaining-graph action (right multiplication of right cosets Hg by a context element), the degree-83 coset action of C_83 ⋊ C_d is permutation-isomorphic to the natural affine action on F_83. For x ↦ a*x+b: if a=1,b=0, all 83 points are fixed; if a=1,b≠0, there is one 83-cycle; if a≠1, there is one fixed point and the other 82 points split into cycles of length ord_83(a), which divides d. Therefore every induced context permutation has cycle lengths only in {1,2,41,82,83}; no context can induce a 3-cycle. This claim is specifically about the right-coset chaining action, not the separate fixed-hidden-state left action σ described on another Lymm page.",
+                      "data_disconfirmation":  "If an exact isomorph-chain alignment forces a closed directed k-cycle under one and the same context transformation, where k∉{1,2,41,82,83}, the affine GAK model is impossible. For d=41 or 2, additionally reject any forced multiplier cycle order not dividing d. A partial graph cycle counts only if its edges are independently established to share the same repeated-plaintext context; merging contexts by visual or guessed plaintext similarity is invalid.",
+                      "why_useful":  "The current community GAK description leaves non-cyclic hidden-state groups open, and its specific dihedral proof already demonstrates the general method of deriving element-order restrictions from forced chaining cycles. Applying the exact cycle spectrum to the still-open affine degree-83 actions supplies a small, language-free, finite necessary check. It can reject these affine groups without recovering plaintext or assuming recency statistics, if the observed chain constraints force a forbidden cycle.",
+                      "novelty_caution":  "This is not claimed as a novel theorem or a new cipher family. It is a candidate scoped extension/application of the cycle-order method already used in the Lymm dihedral proof. The source\u0027s semidirect-product fixed-hidden-state left action is a different action and must not be conflated with the chaining action. Compare with the complete Lymm37 chaining and six-transitive-groups results before any novelty claim."
+                  },
+    "proof":  [
+                  "For a=1, translations are identity or a full cycle because 83 is prime.",
+                  "For a≠1, f(x)=a*x+b has unique fixed point x*=b/(1−a). Translating coordinates by x* conjugates f to y↦a*y. Every nonzero y has orbit length ord_83(a); there are 82 nonzero points, so the cycle partition is one fixed point plus 82/ord_83(a) cycles of that length.",
+                  "Every subgroup multiplier has order dividing d, so restricting to C_83 ⋊ C_d only removes possible cycle lengths.",
+                  "The Lymm GAK source distinguishes the right-multiplication action associated with chaining from the separate fixed-hidden-state left action. The cycle-spectrum test applies only when the chain edges are justified as one common context under that right-coset action.",
+                  "The Lymm GAK source distinguishes the right-multiplication action associated with chaining from the separate fixed-hidden-state left action. The cycle-spectrum test applies only when chain edges are justified as one common context under that right-coset action."
+              ],
+    "synthetic_protocol":  {
+                               "frozen_before_execution":  "results/stateful_next_invariant_v1/STARTED.json",
+                               "menu":  "Enumerate all 6,806 affine maps on F_83; compare exact cycle partitions to the theorem; retain identity, translation, order-2/order-41/order-82 multiplier positives; reject a permutation with one 3-cycle and 80 fixed points.",
+                               "execution_source":  "results/stateful_next_invariant_v1/verify_affine_cycles.py",
+                               "result":  "results/stateful_next_invariant_v1/SYNTHETIC_RESULT.json",
+                               "outcome":  "All 6,806 affine maps match the formula; possible cycle lengths are exactly the union {1,2,41,82,83}; all requested positive witnesses pass; the 3-cycle null is rejected.",
+                               "limitation":  "This proves the elementary model predicate and its behavior on an artificial positive/null pair only. It does not show that the Eye chain data force a forbidden cycle or that the shared-plaintext assumption for any selected alignment is true."
+                           },
+    "next_step":  "Before any Eye data access, inspect the published Lymm37 chaining definitions/results and specify an extractor that labels each forced edge by its exact shared context. Then freeze a finite chain inventory and directions, test every candidate affine subgroup C_83 ⋊ C_d, and independently replay each purported forced cycle. A no-cycle or incomplete-chain outcome is compatible/unknown, never support for a group. Any actual run requires a separately frozen, authorized first-eight input protocol; this task did not access local actual/raw/corpus data or protected fixtures.",
+    "sources":  [
+                    {
+                        "url":  "https://github-wiki-see.page/m/Lymm37/eye-messages/wiki/Group-Autokey-%28GAK%29",
+                        "accessed":  "2026-10-08",
+                        "source_claim":  "Defines GAK with state group G, hidden subgroup H and index |G|/|H|=|C|; state updates cumulatively; identifies deck permutations as a general realization; says some degree-83 GAK options have been ruled out but not all."
+                    },
+                    {
+                        "url":  "https://github-wiki-see.page/m/Lymm37/eye-messages/wiki/Group-Ciphertext%E2%80%90Autokey-%28GCTAK%29",
+                        "accessed":  "2026-10-08",
+                        "source_claim":  "Defines GCTAK as the trivial-hidden-subgroup case and explains chaining conflicts for noncommuting contexts; cyclic group of order 83 is the only group of that order."
+                    },
+                    {
+                        "url":  "https://github-wiki-see.page/m/Lymm37/eye-messages/wiki/Proof-that-the-eyes-cannot-be-a-dihedral-GAK-cipher",
+                        "accessed":  "2026-10-08",
+                        "source_claim":  "Lymm37 uses forced isomorph chaining cycles plus element-order restrictions to exclude the D_166/C_2 degree-83 GAK case, conditional on selected repeated plaintext passages having the same underlying text."
+                    },
+                    {
+                        "url":  "https://unsolved-puzzles.github.io/unsolved-puzzles/noita/eye-puzzle.html",
+                        "accessed":  "2026-10-08",
+                        "source_claim":  "Secondary community tracker says remaining AGL subgroups and A_83 have not been definitively ruled out because the mechanism is unknown. Used as a lead-discovery pointer only, not as proof."
+                    }
+                ],
+    "input_boundary":  "Read only data/research-map.json, notes/SCIENTIFIC_RESEARCH_DIRECTION.md, notes/DECK_ORBIT.md, and public research pages named above. Executed only the synthetic affine permutation verifier. No local actual/raw/corpus, private/protected fixture, truth folder, or ninth message was opened; no GUI or external message was used."
+}
