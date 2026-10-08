@@ -1,0 +1,165 @@
+{
+  "status": "INDEPENDENT_LOCATOR_AND_GLYPH_RECONSTRUCTION_PASS_NO_DECODER",
+  "recorded_utc": "2026-10-08T19:07:15.822786+00:00",
+  "reviewer": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "method": "Independent PE-header parsing, exact pinned binary hashes, direct seven-word scans and VA translation; no import or execution of target locator. Independent bitmap arithmetic and instruction interpretation."
+  },
+  "hashes": {
+    "scripts/locate_historical_eye_renderer.py": "24d3877de0f4549599f452f8100c96420f968d2899716cdc3bd17f4049923ede",
+    "results/historical_renderer_v1/SCOPE.json": "14cc359b4eb37aa4a03961248738993045012e9e33cbd539158573e1295be54f",
+    "results/historical_renderer_v1/CALLEE_SCOPE.json": "6ecddbd85a12324dd3506fc6ed1bc563f12c7c942ad88667a5c324add281e716",
+    "results/historical_renderer_v1/LOCATOR_PROTOCOL.json": "99f03e7abaf6616c9c6d205cd09b8171e8b8f570169e8b3bd586950bf0c704ad",
+    "results/historical_renderer_v1/LOCATOR_RESULT.json": "1499948d486b1dc9a6f28f46badee3d897437e9fad2ca4bf47852788a0943e69"
+  },
+  "locator_finding": "October single anchor starts at immediate-byte VA0x5a778d, not function entry. All seven words are present in its1024-byte window. Both May .text sections have zero hits for every word; both remain UNKNOWN_NO_GLYPH_ANCHOR.",
+  "postprocessor_roles": {
+    "0x5a7b20": "Called with already decoded/reversed digit string; constructs glyph vector, invokes string parser and downstream rendering.",
+    "0x5a7740": "Five explicit encoded bitmap qwords, XOR/add transform,11x7 glyph pixel construction.",
+    "0x5a79b0": "Selects digit0..4 glyphs, treats ASCII5 as newline and offsets alternate rows."
+  },
+  "glyph_transform": {
+    "formula": "value=((encoded XOR0x00c3250eb6c51db5)+0x003163f62062820b) mod2^64",
+    "used_bits": "Bits1..55; loop shifts before testing,11 columns for rows1..5.",
+    "unused_bits": "Bit0 and bits56..63 are zero in every decoded word. These45 positions across five words carry no additional nonzero data.",
+    "boundary_rows": "Rows0 and6 independently set pixels4,5,6; other pixels start zero.",
+    "calculation_check": "Root compared uint64 arithmetic with explicit low32/addcarry/high32 operations. Independent reviewer obtained all same qwords and unused-bit masks.",
+    "decoded": [
+      {
+        "digit": 0,
+        "encoded_u64": "0x00c3019aaefabcb8",
+        "decoded_u64": "0x0031888a38a22318",
+        "unused_low_bit": 0,
+        "unused_high_byte": 0,
+        "pixels": [
+          "....###....",
+          "..##...##..",
+          ".#...#...#.",
+          "#...###...#",
+          ".#...#...#.",
+          "..##...##..",
+          "....###...."
+        ]
+      },
+      {
+        "digit": 1,
+        "encoded_u64": "0x00c3011d4681bcf8",
+        "decoded_u64": "0x0031880a10a72358",
+        "unused_low_bit": 0,
+        "unused_high_byte": 0,
+        "pixels": [
+          "....###....",
+          "..##.#.##..",
+          ".#..###..#.",
+          "#....#....#",
+          ".#.......#.",
+          "..##...##..",
+          "....###...."
+        ]
+      },
+      {
+        "digit": 2,
+        "encoded_u64": "0x00c3001ae684bcb8",
+        "decoded_u64": "0x0031890a70a42318",
+        "unused_low_bit": 0,
+        "unused_high_byte": 0,
+        "pixels": [
+          "....###....",
+          "..##...##..",
+          ".#....#..#.",
+          "#....###..#",
+          ".#....#..#.",
+          "..##...##..",
+          "....###...."
+        ]
+      },
+      {
+        "digit": 3,
+        "encoded_u64": "0x00c700dd46f8bcb8",
+        "decoded_u64": "0x003589ca10a02318",
+        "unused_low_bit": 0,
+        "unused_high_byte": 0,
+        "pixels": [
+          "....###....",
+          "..##...##..",
+          ".#.......#.",
+          "#....#....#",
+          ".#..###..#.",
+          "..##.#.##..",
+          "....###...."
+        ]
+      },
+      {
+        "digit": 4,
+        "encoded_u64": "0x00c3015d4afbbcb8",
+        "decoded_u64": "0x0031884a1ca12318",
+        "unused_low_bit": 0,
+        "unused_high_byte": 0,
+        "pixels": [
+          "....###....",
+          "..##...##..",
+          ".#..#....#.",
+          "#..###....#",
+          ".#..#....#.",
+          "..##...##..",
+          "....###...."
+        ]
+      }
+    ],
+    "regenerate_python": "For each encoded_u64 in decoded, v=((int(encoded_u64,16)^0x00c3250eb6c51db5)+0x003163f62062820b)&((1<<64)-1); read pixels from (v>>(1+11*y+x))&1 for y in range(5), x in range(11)."
+  },
+  "generated_artifacts": [
+    {
+      "path": "results/historical_renderer_v1/generated/october_string_renderer.asm",
+      "bytes": 4969,
+      "sha256": "e95bc68e9735972a321f2a1a0ffa601ff7ebdf5dfad40b6cabc91fed8e748182",
+      "start_va": "0x5a7b20",
+      "stop_va_exclusive": "0x5a7c20",
+      "instruction_rows": 80,
+      "checked_instruction_bytes": 256,
+      "regenerate_powershell": "& 'C:/Program Files/LLVM/bin/llvm-objdump.exe' --disassemble --x86-asm-syntax=intel --start-address=0x5a7b20 --stop-address=0x5a7c20 results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe | Set-Content -LiteralPath results/historical_renderer_v1/generated/october_string_renderer.asm -Encoding UTF8"
+    },
+    {
+      "path": "results/historical_renderer_v1/generated/october_glyph_init.asm",
+      "bytes": 11404,
+      "sha256": "b968ecba6bd1458367be38baa951ecf99e83e3bc59274fb5f14bebd18cfe1c9f",
+      "start_va": "0x5a7740",
+      "stop_va_exclusive": "0x5a79b0",
+      "instruction_rows": 173,
+      "checked_instruction_bytes": 624,
+      "regenerate_powershell": "& 'C:/Program Files/LLVM/bin/llvm-objdump.exe' --disassemble --x86-asm-syntax=intel --start-address=0x5a7740 --stop-address=0x5a79b0 results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe | Set-Content -LiteralPath results/historical_renderer_v1/generated/october_glyph_init.asm -Encoding UTF8"
+    },
+    {
+      "path": "results/historical_renderer_v1/generated/october_string_parse.asm",
+      "bytes": 9463,
+      "sha256": "db95316ec9d87cd0af1c02d963044de922db09baf386f7b45d8d739d6668c22e",
+      "start_va": "0x5a79b0",
+      "stop_va_exclusive": "0x5a7b20",
+      "instruction_rows": 153,
+      "checked_instruction_bytes": 368,
+      "regenerate_powershell": "& 'C:/Program Files/LLVM/bin/llvm-objdump.exe' --disassemble --x86-asm-syntax=intel --start-address=0x5a79b0 --stop-address=0x5a7b20 results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe | Set-Content -LiteralPath results/historical_renderer_v1/generated/october_string_parse.asm -Encoding UTF8"
+    }
+  ],
+  "generated_dependencies": "Pinned LLVM tool in SCOPE.json; PowerShell Set-Content UTF8 as recorded. All generated disassembly instruction bytes independently rebound to the pinned executable by root; total1248 bytes, contiguous within each declared range. No seeds.",
+  "prior_locator_relation": "The earlier historical_decoder_locator_v1 searched a base7 division-code fragment. This separate frozen pass used newly inspected October glyph data. It does not revise the earlier miss or justify post-miss pattern expansion. Both leave May unknown.",
+  "limits": [
+    "A renderer anchor alone would not establish Eye message presence or identify an earlier constructor.",
+    "The glyph XOR/add constants operate on five pixel masks, not on message digits; no body key follows.",
+    "No game execution, WAK asset extraction, new download, raw-body decode or fresh ninth-message test.",
+    "No claim of community-first discovery or global absence of hidden channels. Only these explicit unused bitmap bits were checked."
+  ],
+  "next": "Do not widen or tune the missed historical signatures. This source pass supplies no alternate ciphertext or body encoder.",
+  "publication_review": {
+    "agent": "fullbody_placement_audit",
+    "owned_paths": [],
+    "verdict": "PASS",
+    "paths": [
+      "notes/MECHANISM_SOURCES.md:October 8 tracing the glyph builder",
+      "REPORT.md:October 8 historical payload checkpoint",
+      "data/research-map.json:mechanism-provenance",
+      "results/historical_renderer_v1/REVIEW.json"
+    ],
+    "finding": "Written claims scope the zero unused bits to five pixel masks and preserve UNKNOWN for May. No body key, absence or introduction date is inferred; no widened locator follows."
+  }
+}

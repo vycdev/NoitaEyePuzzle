@@ -301,6 +301,50 @@ window to save output. See the
 [locator review](../results/historical_decoder_locator_v1/REVIEW.json).
 Compiler-specific misses cannot establish an introduction date or absence.
 
+## October 8: tracing the glyph builder
+
+The October initializer calls `0x5a7b20` with the already decoded and reversed
+digit string. Two bounded follow-up windows identify a glyph builder at
+`0x5a7740` and a digit/row parser at `0x5a79b0`. All **1,248 inspected instruction
+bytes** were rebound to the pinned executable; no game code was executed.
+
+The builder stores five explicit 64-bit words and transforms each by
+
+```text
+bitmap = ((encoded XOR 0x00c3250eb6c51db5) + 0x003163f62062820b) mod 2^64
+```
+
+The results, in digit order, are `0031888a38a22318`, `0031880a10a72358`,
+`0031890a70a42318`, `003589ca10a02318`, and `0031884a1ca12318` (hex).
+They reconstruct the five 11-by-7 eye pictures. Interior rows use bits 1..55
+because the loop shifts **before** testing; boundary rows are set separately.
+Bit 0 and bits 56..63 are zero in every decoded word. These 45 unused bit
+positions supply no additional nonzero data. This is a check of these specific
+bitmap words, not a general absence claim about hidden channels.
+
+A frozen locator searched the two already downloaded May executables for the
+five encoded low words and both low-word transform constants, requiring all
+seven in one 1,024-byte `.text` window. The October positive control has one
+anchor, whose first immediate byte is at `0x5a778d`; that is not a function
+entry. Neither May executable has even one of these seven exact words in
+`.text`. Both remain **UNKNOWN_NO_GLYPH_ANCHOR**. Different storage or code can
+evade the locator; a match would still require caller and instruction review.
+
+An independent reviewer reproduced the PE offsets, all word hits, transformed
+bitmaps and unused-bit calculation. The
+[compact review](../results/historical_renderer_v1/REVIEW.json) includes exact
+hashes, pixel masks and regeneration commands for the ignored disassembly.
+The [locator source](../scripts/locate_historical_eye_renderer.py) and
+[frozen protocol](../results/historical_renderer_v1/LOCATOR_PROTOCOL.json)
+reproduce this pass. The earlier base-7 decoder locator is a separate frozen
+test; neither miss is upgraded to absence or an introduction date.
+
+These XOR/add constants construct pictures downstream of stored-message
+decoding. They do not establish a body cipher or key. The historical pass
+supplies no alternate ciphertext, and does not justify widening the missed
+patterns. No new download, WAK asset, plaintext test or ninth-message holdout
+was used; no community-first finding is claimed.
+
 ## Bounded discovery beyond the known repositories, 2026-10-02
 
 One batch of four targeted queries followed exactly three authored pages.

@@ -171,6 +171,15 @@ it does not establish absence of Eye data. The
 [locator review](results/historical_decoder_locator_v1/REVIEW.json) records the
 scope and independent checks. No additional version sweep follows this result.
 
+A further fixed pass traced the October glyph builder and reconstructed its
+five 11-by-7 eye bitmaps. Its XOR/add constants operate on pixel masks downstream
+of message decoding; all nine unused bits in each decoded bitmap word are zero.
+The seven-word glyph anchor matches October but misses both May `.text` sections,
+which remain unknown. Independent review confirms the hits, arithmetic and
+scope. See the [source analysis](notes/MECHANISM_SOURCES.md#october-8-tracing-the-glyph-builder)
+and [compact reproducible record](results/historical_renderer_v1/REVIEW.json).
+This supplies no alternate ciphertext or body key; no pattern expansion follows.
+
 ## October 8 direction change
 
 The investigation had accumulated narrow exclusions and repeated solver

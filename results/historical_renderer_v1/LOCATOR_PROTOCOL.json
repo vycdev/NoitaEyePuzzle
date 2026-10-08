@@ -1,0 +1,42 @@
+{
+  "status": "FROZEN_BEFORE_MAY_GLYPH_ANCHOR_SCAN",
+  "recorded_utc": "2026-10-08T19:01:49.510674+00:00",
+  "question": "Do the already downloaded May executables contain the five October glyph low words and both low-word transform constants within one1024-byte text window?",
+  "source_sha256": {
+    "scripts/locate_historical_eye_renderer.py": "24d3877de0f4549599f452f8100c96420f968d2899716cdc3bd17f4049923ede",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+  },
+  "inputs": {
+    "october_retail_control": {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    "may_retail": {
+      "path": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe",
+      "sha256": "b3ae7b41d771c0d039458c1341e0f7f2e708a3a67891eda253e3abcbb3ffcbe2"
+    },
+    "may_dev": {
+      "path": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+      "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9"
+    }
+  },
+  "prior_exposure": "May complete bytes were previously read for manifest integrity and150-word message fingerprint, not this glyph-anchor question. October anchor chosen after examining bounded source. Retrospective source localization, not a blind cipher or ninth-message test.",
+  "budget": "One .text scan per exact pinned executable,7 fixed words, at most64 hits per word; no alternate encodings or widened windows on failure.",
+  "success_rule": "October positive control must locate its known glyph-builder region. A May match is a candidate only and requires separate bounded disassembly/context verification. Any miss or cap remains UNKNOWN.",
+  "scope_limits": [
+    "A glyph helper can predate Eye messages and be shared by other content.",
+    "No prior algorithm or changed ciphertext is inferred from a raw match.",
+    "No game execution, GUI, credentials, WAK assets, new download or solver."
+  ],
+  "command": "python scripts/locate_historical_eye_renderer.py",
+  "dependencies": "Python standard library; imports existing PE parser without running its main function.",
+  "ownership": {
+    "root": [
+      "scripts/locate_historical_eye_renderer.py",
+      "results/historical_renderer_v1/LOCATOR_PROTOCOL.json",
+      "results/historical_renderer_v1/LOCATOR_RESULT.json"
+    ],
+    "reviewers": "Read-only ownednone."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_BEFORE_BOUNDED_RENDERER_DISASSEMBLY",
+  "recorded_utc": "2026-10-08T18:59:06.986155+00:00",
+  "purpose": "Locate an earlier actual Eye implementation via its renderer rather than assuming the modern packed-constant signature. The May2020 implementation remains UNKNOWN.",
+  "question": "What bounded routine is called at0x5a8cee after October stored-data decoding, and does it supply a defensible cross-version anchor?",
+  "input": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+  "input_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "tool": "C:/Program Files/LLVM/bin/llvm-objdump.exe",
+  "tool_sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a",
+  "start_va": "0x5a7b20",
+  "stop_va_exclusive": "0x5a7c20",
+  "selection_evidence": "Existing frozen retail_initializer.asm shows call0x5a7b20 after string reversal at0x5a8cee, analogous to process_weird_eye_string in public ninji source. Initializer itself starts0x5a7c20.",
+  "budget": "One256-byte instruction window. Any adaptive callee or May search requires a separately recorded scope before access.",
+  "output": "results/historical_renderer_v1/generated/october_string_renderer.asm",
+  "input_allowlist": [
+    "AGENTS.md",
+    "results/historical_first_release_v1/generated/retail_initializer.asm",
+    "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+    "results/historical_first_release_v1/INITIALIZER_SCOPE.json",
+    "results/historical_first_release_v1/EXECUTION_REVIEW.json",
+    "results/historical_payload_access_v1/EXECUTION_REVIEW.json",
+    "results/historical_payload_access_v1/HISTORICAL_COMPARISON.json",
+    "data/derived/ninji_render_function.c"
+  ],
+  "known_before": "October packed arguments match all150 modern constants; May raw literal/fingerprint misses are unknown. Public all-nine stored data and checksum facts already known. No new Eye plaintext or ninth-message claim.",
+  "decision_rule": "Name a candidate renderer only from reviewed control/data flow. A signature search could find a candidate, not prove semantic equivalence; a miss cannot prove absence. No automatic version sweep.",
+  "limits": "Static executable bytes only; no game execution, GUI, credential stores, WAK assets, corpus decode, cipher solver or external messages.",
+  "ownership": {
+    "root": [
+      "results/historical_renderer_v1/SCOPE.json",
+      "results/historical_renderer_v1/generated/october_string_renderer.asm"
+    ],
+    "reviewers": "Read-only, no owned paths."
+  }
+}

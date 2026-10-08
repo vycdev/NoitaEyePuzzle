@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN_BEFORE_CALLEE_DISASSEMBLY",
+  "recorded_utc": "2026-10-08T18:59:53.026686+00:00",
+  "input": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+  "input_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "tool": "C:/Program Files/LLVM/bin/llvm-objdump.exe",
+  "tool_sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a",
+  "selection": "The bounded0x5a7b20 caller first calls0x5a7740 on a local vector, then0x5a79b0 with the decoded string and that vector. Inspect these direct callees to identify glyph data or parser anchors. These roles are provisional until reviewed.",
+  "ranges": [
+    {
+      "start": "0x5a7740",
+      "stop_exclusive": "0x5a79b0",
+      "bytes": 624,
+      "output": "results/historical_renderer_v1/generated/october_glyph_init.asm"
+    },
+    {
+      "start": "0x5a79b0",
+      "stop_exclusive": "0x5a7b20",
+      "bytes": 368,
+      "output": "results/historical_renderer_v1/generated/october_string_parse.asm"
+    }
+  ],
+  "budget": "Exactly these992 bytes, no May input or referenced data reads yet.",
+  "known_before": "Caller handles decoded string and three helpers; exact callee roles and any cross-version signatures unexamined.",
+  "limits": "An existing renderer may be shared with ordinary glyphs and does not alone establish Eye message presence. No game execution, raw-input decode, fresh ninth-message claim or generator inference from names alone."
+}

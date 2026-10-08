@@ -1,0 +1,144 @@
+{
+  "status": "STATIC_LOCATOR_COMPLETE_NOT_A_DECODER",
+  "protocol_sha256": "99f03e7abaf6616c9c6d205cd09b8171e8b8f570169e8b3bd586950bf0c704ad",
+  "source_sha256": {
+    "scripts/locate_historical_eye_renderer.py": "24d3877de0f4549599f452f8100c96420f968d2899716cdc3bd17f4049923ede",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+  },
+  "anchors": {
+    "glyph0_low": "0xaefabcb8",
+    "glyph1_low": "0x4681bcf8",
+    "glyph2_low": "0xe684bcb8",
+    "glyph3_low": "0x46f8bcb8",
+    "glyph4_low": "0x4afbbcb8",
+    "xor_low": "0xb6c51db5",
+    "add_low": "0x2062820b"
+  },
+  "executables": {
+    "october_retail_control": {
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+      "bytes": 11377664,
+      "image_base": "0x400000",
+      "text_section": {
+        "name": ".text",
+        "rva": 4096,
+        "raw_offset": 1024,
+        "raw_size": 9244160,
+        "virtual_size": 9243790
+      },
+      "word_hits": {
+        "glyph0_low": [
+          1731496
+        ],
+        "glyph1_low": [
+          1731469
+        ],
+        "glyph2_low": [
+          1731483
+        ],
+        "glyph3_low": [
+          1731524
+        ],
+        "glyph4_low": [
+          1731510
+        ],
+        "xor_low": [
+          1731555
+        ],
+        "add_low": [
+          1731574,
+          1731591,
+          1731605,
+          1731619,
+          1731633
+        ]
+      },
+      "candidate_windows": [
+        {
+          "first_file_offset": 1731469,
+          "first_va": "0x5a778d",
+          "hits": {
+            "glyph0_low": [
+              1731496
+            ],
+            "glyph1_low": [
+              1731469
+            ],
+            "glyph2_low": [
+              1731483
+            ],
+            "glyph3_low": [
+              1731524
+            ],
+            "glyph4_low": [
+              1731510
+            ],
+            "xor_low": [
+              1731555
+            ],
+            "add_low": [
+              1731574,
+              1731591,
+              1731605,
+              1731619,
+              1731633
+            ]
+          }
+        }
+      ],
+      "status": "CANDIDATE_GLYPH_ANCHOR"
+    },
+    "may_retail": {
+      "sha256": "b3ae7b41d771c0d039458c1341e0f7f2e708a3a67891eda253e3abcbb3ffcbe2",
+      "bytes": 18172416,
+      "image_base": "0x400000",
+      "text_section": {
+        "name": ".text",
+        "rva": 4096,
+        "raw_offset": 1024,
+        "raw_size": 16008704,
+        "virtual_size": 16008516
+      },
+      "word_hits": {
+        "glyph0_low": [],
+        "glyph1_low": [],
+        "glyph2_low": [],
+        "glyph3_low": [],
+        "glyph4_low": [],
+        "xor_low": [],
+        "add_low": []
+      },
+      "candidate_windows": [],
+      "status": "UNKNOWN_NO_GLYPH_ANCHOR"
+    },
+    "may_dev": {
+      "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9",
+      "bytes": 18643968,
+      "image_base": "0x400000",
+      "text_section": {
+        "name": ".text",
+        "rva": 4096,
+        "raw_offset": 1024,
+        "raw_size": 16373760,
+        "virtual_size": 16373290
+      },
+      "word_hits": {
+        "glyph0_low": [],
+        "glyph1_low": [],
+        "glyph2_low": [],
+        "glyph3_low": [],
+        "glyph4_low": [],
+        "xor_low": [],
+        "add_low": []
+      },
+      "candidate_windows": [],
+      "status": "UNKNOWN_NO_GLYPH_ANCHOR"
+    }
+  },
+  "limits": [
+    "Exact embedded words within a1024-byte window, not semantic equivalence.",
+    "A miss does not establish absent Eye code or changed ciphertext.",
+    "No game execution, archive asset access or message-body analysis."
+  ]
+}
