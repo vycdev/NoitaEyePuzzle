@@ -182,8 +182,8 @@ and no account values appeared in output; whether prior settings existed was
 not checked. Therefore the check is not described as zero account-store access.
 The wrapper's separate syntax/default dry-run checks also pass.
 
-**Current state: prepared, awaiting owner authentication; no historical game
-payload downloaded or analyzed.** See the
+**State at initial preparation: awaiting owner authentication; no historical
+payload had been downloaded or analyzed.** See the
 [access protocol](../results/historical_payload_access_v1/ACCESS_PROTOCOL.json),
 [preparation receipt](../results/historical_payload_access_v1/PREPARATION_RECEIPT.json)
 and [review](../results/historical_payload_access_v1/REVIEW.json). This is access
@@ -206,10 +206,45 @@ prepared command is:
 python scripts/compare_historical_payload.py --analyze --output results/historical_payload_access_v1/HISTORICAL_COMPARISON.json
 ```
 
-This command has **not** been run against historical files. The controls use
-literal synthetic bytes and are not key-recovery calibration. Previously public
-all-nine constants supply the modern reference; there is no fresh ninth-message
-holdout. Further access scaffolding is unnecessary while the payload is absent.
+The controls use literal synthetic bytes and are not key-recovery calibration.
+Previously public all-nine constants supply the modern reference; there is no
+fresh ninth-message holdout. The historical command subsequently ran once after
+the successful download described below.
+
+### Historical payload obtained and checked, October 8
+
+The user requested assistant execution, then approved a Steam mobile QR login.
+`Get-NoitaHistoricalPayload.ps1 -Download -Qr` downloaded the same three selected
+files successfully: **72,750,749 uncompressed bytes**. Two preceding sessions
+ended before authentication completed. The final session exited successfully;
+the temporary QR image was removed. Login output included the QR and ordinary
+account-name output in the tool/chat transcript, but no raw login output, account
+identifier or authentication token is committed to the repository. The frozen
+pre-QR access protocol is preserved; the source change and execution are recorded
+in [EXECUTION_REVIEW.json](../results/historical_payload_access_v1/EXECUTION_REVIEW.json).
+
+All four comparison source hashes still matched their freeze. The
+[historical comparison](../results/historical_payload_access_v1/HISTORICAL_COMPARISON.json)
+verified depot `881101`, manifest `9165522404945525395`, the cached manifest SHA1
+and clear CRC, all three file sizes/hashes, and **71/71 contiguous chunk hashes**.
+A second agent independently reproduced these checks. The manifest's creation
+time is **2020-05-20 14:14:02 UTC**; the community index's 14:29:05 timestamp is a
+separate field. The cached manifest has no signature bytes; this is consistency
+with the requested downloaded manifest, not cryptographic signature verification.
+
+Both executables return **UNKNOWN_NO_COMPLETE_FINGERPRINT**. An independent
+`.text` scan found 235/269 stores using the recognized low-word instruction form,
+but none storing an expected modern low word. Whole-file raw literal hits are
+only 1 low word in each executable and 2/1 nonzero high words respectively.
+These misses do not establish whether Eye data is absent, changed or represented
+differently. The WAK has 10,609 indexed entries and differs from the archived
+modern WAK; no asset contents were inspected. No game execution, plaintext/key
+recovery or fresh ninth-message test occurred.
+
+The download dependency is resolved. The next source/layout investigation must
+specify which historical assets or function references it will examine before
+opening additional contents; neither another depot request nor a cipher sweep
+follows automatically from this fingerprint miss.
 
 ## Bounded discovery beyond the known repositories, 2026-10-02
 

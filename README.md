@@ -16,6 +16,9 @@ apply to stated models, not 62 complete cipher families.
 - The orthodox reading uniquely yields labels 0..82 among the 36 tested digit
   orders. Shared prefixes, no adjacent repeats and recurring equality patterns
   are real constraints; equal ciphertext does not prove equal plaintext.
+- The May 20, 2020 payload is now obtained: all three files and 71 chunks match
+  its cached manifest. The modern initializer scanner cannot identify its Eye
+  data; this is **unknown**, not evidence of absence. [Static comparison](results/historical_payload_access_v1/HISTORICAL_COMPARISON.json).
 - Provenance, scripts and scoped checks are recorded in the
   [data guide](data/README.md) and [report](REPORT.md).
 

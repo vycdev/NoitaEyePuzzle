@@ -4,6 +4,17 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 8 historical payload checkpoint
+
+The owner-approved Steam QR flow obtained the selected May 20, 2020 build.
+All three file hashes and 71 contiguous chunks match its cached manifest;
+independent review agrees. Both executable comparisons remain **unknown** because
+the supported modern initializer fingerprint is not recovered. The WAK index
+contains 10,609 entries; its assets were not inspected. This resolves access to
+older evidence but supplies no plaintext, key or proof that Eye data is absent.
+See [comparison and execution review](results/historical_payload_access_v1/EXECUTION_REVIEW.json)
+and the [source record](notes/MECHANISM_SOURCES.md#historical-payload-obtained-and-checked-october-8).
+
 ## October 8 direction change
 
 The investigation had accumulated narrow exclusions and repeated solver

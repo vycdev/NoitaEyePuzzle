@@ -1,0 +1,80 @@
+{
+  "status": "DOWNLOAD_COMPLETE_MANIFEST_BINDING_VERIFIED_INITIALIZER_REMAINS_UNKNOWN",
+  "recorded_utc": "2026-10-08T13:27:12.490159+00:00",
+  "authorization": "User asked the assistant to run the prepared helper, then approved the Steam mobile QR login and replied done. This supersedes the original owner-run-only access plan, not the frozen static comparison.",
+  "executed_command": ".\\scripts\\Get-NoitaHistoricalPayload.ps1 -Download -Qr",
+  "executed_helper_sha256": "8cc7a462268f8714c41e1d151dab85f511f3d14f655f1107c7e09db40c3fdd14",
+  "helper_after_comment_clarification_sha256": "70f3e3ba92aa68d23b80f612d0f31d0a6c1e9395c8721e78537c745d25ff29a6",
+  "request": {
+    "app": 881100,
+    "depot": 881101,
+    "manifest": "9165522404945525395",
+    "files": [
+      "noita.exe",
+      "noita_dev.exe",
+      "data/data.wak"
+    ]
+  },
+  "access_result": {
+    "exit_code": 0,
+    "requested_files_present": 3,
+    "bytes_uncompressed": 72750749,
+    "bytes_downloaded_reported_by_cli": 19231376,
+    "prior_attempts": "Two sessions ended before authentication completed. A new session generated a directly attached QR; the owner approved it and the same selected manifest downloaded successfully."
+  },
+  "authentication_scope": "No password was supplied to the assistant. SteamRE handled authentication and may read/write its own per-user isolated store; research code did not inspect it. The QR challenge and ordinary CLI account-name output appeared in the tool/chat transcript. No raw login output or account identifiers are committed here. The temporary ignored QR PNG was removed after the session ended; no refresh/access token values were printed by the inspected normal-output source.",
+  "original_protocol_preserved": "ACCESS_PROTOCOL.json retains the pre-QR source hash and then-pending state. It is not presented as the source used for QR authentication.",
+  "source_review": {
+    "reviewer": "crc_packing_relation_review",
+    "result": "Fixed app/depot/manifest/three-file allowlist preserved. -Qr alone stays a dry run; -Download -Qr omits username/password arguments; original local password branch is preserved. No remember-password flag supplied. Comments now acknowledge PTY challenge display instead of implying uncaptured output.",
+    "primary_sources": [
+      "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Program.cs",
+      "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Steam3Session.cs"
+    ]
+  },
+  "frozen_comparison": {
+    "command": "python scripts/compare_historical_payload.py --analyze --output results/historical_payload_access_v1/HISTORICAL_COMPARISON.json",
+    "all_four_source_hashes_reverified": true,
+    "exit_code": 0,
+    "elapsed_seconds": 3.6167123,
+    "result_sha256": "89a1f5fbff3ec28bbf500f582851a568962e78588a4d1d730d7082ecb66212ff",
+    "protocol_sha256": "d3a7ffe3e9900f2b15ae2ad0ca46b33a6dd7521c1f65c098ae5ba5e8a3350f28",
+    "local_receipt_sha256": "c6edf27f3ce264e0980c648ae9359472ade4ba40aa953cf07a58a17052bd2d84"
+  },
+  "independent_verification": {
+    "reviewer": "fullbody_placement_audit",
+    "manifest_cache_sha1_match": true,
+    "depot_and_gid_match": true,
+    "clear_payload_crc_match": true,
+    "matching_files": 3,
+    "contiguous_matching_chunks": 71,
+    "chunks_by_file": {
+      "noita.exe": 18,
+      "noita_dev.exe": 18,
+      "data/data.wak": 35
+    },
+    "manifest_created_utc": "2020-05-20T14:14:02Z",
+    "community_index_timestamp_utc": "2020-05-20T14:29:05Z",
+    "timestamp_limit": "Manifest creation and community-index time are distinct fields; the index timestamp is not substituted for manifest metadata.",
+    "signature_verified": false,
+    "independent_text_scan": {
+      "noita.exe": {
+        "all_C7_45_B4_stores": 235,
+        "expected_low_store_matches": 0,
+        "raw_expected_low_hits": 1,
+        "raw_nonzero_high_hits": 2
+      },
+      "noita_dev.exe": {
+        "all_C7_45_B4_stores": 269,
+        "expected_low_store_matches": 0,
+        "raw_expected_low_hits": 1,
+        "raw_nonzero_high_hits": 1
+      }
+    },
+    "wak_index_entries": 10609,
+    "scope": "Read-only manifest/file hashes, PE fingerprint and WAK index. No game execution, account-store inspection, WAK asset extraction, raw corpus or reserved ninth-body access."
+  },
+  "interpretation": "Both old executables remain UNKNOWN_NO_COMPLETE_FINGERPRINT. The supported modern initializer signature was not recovered. This does not distinguish changed Eye data, a different encoding/layout or missing data. Different WAK bytes likewise establish no Eye-specific difference.",
+  "next": "Access blocker resolved. Any further source/layout audit must declare exact inputs and interpretation before examining additional archive contents; a signature miss must not be upgraded to absence. No new manifests or uncalibrated cipher recovery are launched by this checkpoint.",
+  "solve_status": "Unsolved. No plaintext, key, decoder, fresh ninth-message prediction or community-first discovery."
+}

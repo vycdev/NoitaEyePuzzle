@@ -1,14 +1,15 @@
 <#
 Prepare or run a bounded, owner-authenticated historical Noita download.
 Default mode checks the pinned tool and prints the plan. Only -Download logs in.
-Run -Download yourself in a local PowerShell console; do not send credentials to chat.
+Use -Download -Qr for owner-approved Steam mobile login without a password.
+Without -Qr, run -Download in a local console; do not send credentials to chat.
 The game is never launched. This wrapper never reads Steam account stores.
 DepotDownloader itself can read/write authentication state in Windows per-user
 .NET isolated storage, even without -remember-password. Its working folder does
-not isolate that store. Only the owner should run the authenticated mode.
+not isolate that store. The owner must approve authentication.
 #>
 [CmdletBinding()]
-param([switch]$Download)
+param([switch]$Download, [switch]$Qr)
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
@@ -65,7 +66,7 @@ foreach ($taskPath in @($taskDestination, $taskSession)) {
     }
 }
 $taskPlan = [ordered]@{
-    mode = $(if ($Download) { 'owner_interactive_download' } else { 'dry_run_no_authentication' })
+    mode = $(if (-not $Download) { 'dry_run_no_authentication' } elseif ($Qr) { 'owner_approved_qr_download' } else { 'owner_interactive_download' })
     app = '881100'
     depot = '881101'
     manifest = $taskManifest
@@ -73,13 +74,13 @@ $taskPlan = [ordered]@{
     requested_files = $taskExpectedFiles
     destination = $taskDestination
     tool_release = 'SteamRE DepotDownloader 3.4.0'
-    authentication = 'Owner enters account name here, then password/Steam Guard directly in downloader. No password argument or remember-password flag. Downloader may still persist refresh tokens/guard data in Windows per-user .NET isolated storage.'
+    authentication = $(if ($Qr) { 'Owner scans the terminal QR using Steam mobile and approves login. No username/password argument or remember-password flag. Downloader may still persist refresh tokens/guard data in Windows per-user .NET isolated storage.' } else { 'Owner enters account name here, then password/Steam Guard directly in downloader. No password argument or remember-password flag. Downloader may still persist refresh tokens/guard data in Windows per-user .NET isolated storage.' })
     working_directory = $taskSession
     execution = 'Download only; never launch Noita. Research wrapper does not inspect Steam account stores or downloader authentication state.'
 }
 $taskPlan | ConvertTo-Json -Depth 4 | Write-Output
 if (-not $Download) { return }
-if ([Console]::IsInputRedirected) {
+if (-not $Qr -and [Console]::IsInputRedirected) {
     throw 'Use a local interactive PowerShell console for Steam authentication.'
 }
 if (Test-Path -LiteralPath $taskReceiptPath) {
@@ -90,17 +91,24 @@ foreach ($taskPath in @($taskDestination, $taskSession)) {
         throw "Destination/session folder already contains files; preserve and audit it before another attempt: $taskPath"
     }
 }
-$taskAccount = Read-Host 'Steam account name (enter locally; do not paste into chat)'
-if ([string]::IsNullOrWhiteSpace($taskAccount)) { throw 'Account name is required.' }
+$taskAccount = $null
+if (-not $Qr) {
+    $taskAccount = Read-Host 'Steam account name (enter locally; do not paste into chat)'
+    if ([string]::IsNullOrWhiteSpace($taskAccount)) { throw 'Account name is required.' }
+}
 New-Item -ItemType Directory -Path $taskSession, $taskDestination -Force | Out-Null
 $taskArgs = @($taskTool, '-app', '881100', '-depot', '881101', '-manifest', $taskManifest,
-    '-username', $taskAccount, '-dir', $taskDestination, '-filelist', $taskFileList,
+    '-dir', $taskDestination, '-filelist', $taskFileList,
     '-loginid', '88110083', '-max-downloads', '2', '-validate')
+if ($Qr) { $taskArgs += '-qr' }
+else { $taskArgs += @('-username', $taskAccount) }
 $taskExit = $null
 Push-Location -LiteralPath $taskSession
 try {
     # Direct console invocation preserves private password/Steam Guard interaction.
-    # Do not capture or archive downloader stdout/stderr, which can include account data.
+    # QR mode may be supervised through a PTY to display its challenge to the owner.
+    # Output can contain the account name. Do not archive raw login output or QR
+    # challenges in research records; remove temporary QR images after the session.
     & $taskDotnet @taskArgs
     $taskExit = $LASTEXITCODE
 }
