@@ -25,7 +25,7 @@
           .join(' ').toLocaleLowerCase();
         const statusMatch = filter === 'all' ||
           (filter === 'unresolved' && !['observed', 'excluded'].includes(node.status)) ||
-          (filter === 'excluded' && node.status === 'excluded') ||
+          (['excluded', 'inconclusive', 'calibration'].includes(filter) && node.status === filter) ||
           (filter === 'focus' && node.focus === true) ||
           (filter === 'bookmarked' && pins.has(node.id));
         if (statusMatch && (!needle || haystack.includes(needle))) matches.add(node.id);
@@ -163,6 +163,10 @@
     $('detail-status').className = 'status ' + node.status;
     $('detail-status').textContent = data.statuses[node.status].label;
     $('detail-action').textContent = data.statuses[node.status].action;
+    $('alternative-actions').hidden = node.parent === null;
+    $('compare-parent').textContent = node.parent === model.root.id ? 'Compare other properties' : 'Compare variants in parent branch';
+    $('compare-routes').hidden = node.parent === model.root.id;
+    $('outcome-guide').hidden = node.kind === 'root' || node.kind === 'route';
     $('entry-panel').hidden = node.kind === 'root';
     $('detail-entry').textContent = node.entryCondition ? followWhen(node) : '';
     $('selection-announcement').textContent = 'Selected: ' + node.title + '. ' + data.statuses[node.status].label + '. Details and evidence updated.';
@@ -247,6 +251,11 @@
   $('search').addEventListener('input', () => { filteredCollapsed.clear(); renderTree(); });
   $('status-filter').addEventListener('change', () => { filteredCollapsed.clear(); renderTree(); });
   $('reveal-selected').addEventListener('click', () => navigate(selected));
+  $('compare-parent').addEventListener('click', () => {
+    const parent = model.byId.get(selected).parent;
+    if (parent) navigate(parent);
+  });
+  $('compare-routes').addEventListener('click', () => navigate(model.root.id));
   $('guided-view').addEventListener('click', () => { guided = true; navigate(selected); });
   $('full-view').addEventListener('click', () => {
     guided = false; expanded.add(selected); navigate(selected);
@@ -282,6 +291,14 @@
   $('test-count').textContent = data.nodes.filter(node => ['method', 'test'].includes(node.kind)).length;
   $('excluded-count').textContent = data.nodes.filter(node => node.status === 'excluded').length;
   $('build-label').textContent = 'Ledger v' + data.version + ' · works offline';
+  data.nodes.filter(node => node.kind === 'route').forEach((route, index) => {
+    const card = element('button', 'route-start-card');
+    card.type = 'button'; card.dataset.route = route.id;
+    card.append(element('span', 'route-number', String(index + 1).padStart(2, '0')),
+      element('strong', '', route.title), element('span', 'route-next', route.next));
+    card.addEventListener('click', () => navigate(route.id));
+    $('route-start-options').append(card);
+  });
   model.coverage().forEach(item => {
     const card = element('button', 'coverage-card');
     card.type = 'button'; card.dataset.route = item.route.id;

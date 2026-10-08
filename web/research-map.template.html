@@ -16,6 +16,12 @@
   </header>
 
   <main id="main-content">
+    <section class="route-start" aria-labelledby="route-start-title">
+      <h2 id="route-start-title">Start with a property</h2>
+      <p class="small">Property → method → required rule → evidence → next test. Choose any route; several may describe the same cipher.</p>
+      <div id="route-start-options" class="route-start-options"></div>
+    </section>
+
     <section class="overview" aria-label="Research overview">
       <div><strong id="family-count">—</strong><span>research routes</span></div>
       <div><strong id="test-count">—</strong><span>tracked tests / methods</span></div>
@@ -41,7 +47,7 @@
         <p class="navigation-help">Choose a property or route, then inspect its methods and tests. Each step keeps the rules above it. Select an ancestor to go back; search always covers all branches.</p>
         <div class="controls">
           <label class="search-label"><span class="sr-only">Search hypotheses, rules and evidence</span><input id="search" type="search" placeholder="Search a method, property, or clue…" autocomplete="off"></label>
-          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
+          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="inconclusive">Inconclusive searches</option><option value="calibration">Synthetic calibration only</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
         </div>
         <div id="filter-count" class="filter-count" aria-live="polite"></div>
         <nav id="tree" aria-label="Hypothesis branches"></nav>
@@ -55,9 +61,18 @@
         <h2 id="detail-title"></h2>
         <p id="detail-description" class="detail-description"></p>
         <div id="selection-filter-notice" class="selection-filter-notice" hidden><p>The selected branch is outside the current filter.</p><button id="reveal-selected" type="button">Show selected branch</button></div>
-        <section class="decision-action"><h3>What to do with this result</h3><p id="detail-action"></p></section>
+        <section class="decision-action"><h3>What to do with this result</h3><p id="detail-action"></p><div id="alternative-actions" class="alternative-actions"><button id="compare-parent" type="button">Compare alternatives</button><button id="compare-routes" type="button">All seven routes</button></div></section>
         <section id="entry-panel" class="entry-condition"><h3>Enter this branch when</h3><p id="detail-entry"></p></section>
         <section class="requirement"><h3>Rule to test</h3><p id="detail-rule"></p></section>
+        <details id="outcome-guide" class="outcome-guide">
+          <summary>How a test changes this branch</summary>
+          <dl>
+            <dt>Fits the rule</dt><dd>Retain this candidate and test the next requirement. A necessary condition alone does not identify the cipher.</dd>
+            <dt>Contradicts the rule</dt><dd>Close only the assumptions actually disproved. Compare the other variants in the parent branch.</dd>
+            <dt>Search runs out</dt><dd>Keep the question open. Record the limit and what must improve before trying again.</dd>
+            <dt>Synthetic control passes</dt><dd>The tool has passed that control. The Eye Messages still need a separate test.</dd>
+          </dl>
+        </details>
         <details id="rule-path-panel" class="rule-path-panel" open>
           <summary>Rules along this branch</summary>
           <p class="small">Read each rule within its stated scope. These are conditions to test; following a branch does not mean its conditions have passed. Calibration gates describe the tool.</p>

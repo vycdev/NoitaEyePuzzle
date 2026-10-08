@@ -7,6 +7,12 @@
   <style>:root{color-scheme:light;--bg:#f6f7f5;--surface:#fff;--ink:#172926;--muted:#596964;--line:#dce3df;--accent:#1f6354;--soft:#edf3ef;--blue:#315f85;--amber:#845e16;--red:#9d443b;--purple:#6d5485}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #78aab8;outline-offset:3px}a{color:var(--accent);text-underline-offset:3px}button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:7px 11px}button:hover{background:var(--soft)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(30px,4vw,46px);font-weight:600;letter-spacing:-1.7px;line-height:1.15;margin-bottom:0}h2{font-size:18px;font-weight:600;letter-spacing:-.3px}h3{font-size:12px;letter-spacing:.075em;text-transform:uppercase;font-weight:650;color:var(--muted);margin-bottom:7px}p{margin-bottom:14px}.page-header,main{max-width:1480px;margin:auto;padding:0 36px}.page-header{padding-top:36px;padding-bottom:26px}.eyebrow{font-size:11px;font-weight:650;letter-spacing:.15em;color:var(--muted);margin-bottom:20px}.divider{color:#a1ada7;margin:0 10px}.heading-line{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:13px}.unsolved{background:#e9ede9;border:1px solid #d3ddd6;padding:4px 11px;border-radius:20px;color:#4b6155;font-size:12px;font-weight:600}.intro{font-size:16px;color:var(--muted);max-width:850px;margin-bottom:13px}.meta{display:flex;flex-wrap:wrap;gap:8px 23px;font-size:12px;color:var(--muted)}.meta span+span:before{content:"·";position:relative;left:-11px;color:#98a39d}.overview{display:flex;align-items:center;gap:32px;padding:21px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}.overview>div{display:flex;align-items:baseline;gap:8px;white-space:nowrap}.overview strong{font-size:25px;font-weight:550;letter-spacing:-1px;font-variant-numeric:tabular-nums}.overview span{font-size:12px;color:var(--muted)}.overview p{margin:0 0 0 auto;max-width:390px;font-size:12px;color:var(--muted)}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:25px;align-items:start}.tree-panel{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 21px 12px}.panel-heading h2{margin:0}.tree-actions{display:flex;gap:7px}.tree-actions button{font-size:12px;padding:5px 9px}.controls{display:flex;gap:9px;padding:0 20px}.search-label{flex:1;min-width:130px}.controls input,.controls select{width:100%;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);padding:9px 10px;font-size:13px}.controls input::placeholder{color:#7a8780}.filter-count{font-size:11px;color:var(--muted);padding:8px 21px;min-height:33px}#tree{padding:0 18px 23px;max-height:780px;overflow:auto;scrollbar-width:thin;scrollbar-color:#c5d1c9 transparent}#tree ul{list-style:none;padding:0;margin:0}#tree ul.children{margin-left:21px;padding-left:20px;border-left:1px solid #d5dfd8}#tree li{position:relative;padding-top:7px}#tree ul.children>li:before{content:"";position:absolute;left:-20px;top:34px;width:18px;border-top:1px solid #d5dfd8}.node-row{display:flex;align-items:stretch;gap:5px}.expander{border:0;background:transparent;padding:0;flex:0 0 23px;align-self:center;width:23px;height:35px;font-size:19px;color:var(--muted)}.expander:hover{background:var(--soft)}.expander-space{flex:0 0 23px}.node-button{display:block;text-align:left;width:100%;min-width:0;padding:10px 12px;border:1px solid var(--line);background:var(--surface);border-radius:6px;position:relative}.node-button:hover{background:#f6f9f6;border-color:#b7cbbf}.node-button.selected{background:#edf5f0;border-color:#61977f;box-shadow:inset 3px 0 #38745d}.node-top{display:flex;align-items:center;gap:8px;justify-content:space-between}.node-title{font-size:13px;font-weight:550;line-height:1.35}.node-symbol{color:var(--muted);font-size:12px;margin-right:6px}.node-rule{display:block;margin-top:5px;color:var(--muted);font-size:11px;line-height:1.4}.node-type{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}.node-pinned:after{content:"PINNED";display:block;color:var(--accent);font-size:9px;letter-spacing:.08em;margin-top:5px}.status{font-size:10px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border-radius:4px;line-height:1.35;background:#edf0ed;color:#526159}.status:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;flex-shrink:0}.status.excluded{background:#f8ebe7;color:var(--red)}.status.inconclusive{background:#fbf1dd;color:var(--amber)}.status.calibration{background:#eaf0f7;color:var(--blue)}.status.compatible{background:#f0ebf5;color:var(--purple)}.status.observed{background:#e6f1ea;color:#386b4c}.status.deferred{background:#efefed;color:#686e65}#empty-state{padding:30px;color:var(--muted);font-size:13px}#details{position:sticky;top:20px;min-width:0;padding:4px 0}.breadcrumb{font-size:11px;color:var(--muted);margin-bottom:21px;line-height:1.7}.breadcrumb button{border:0;background:transparent;padding:0;color:var(--muted);text-align:left;font-size:inherit}.breadcrumb span{margin:0 6px;color:#9ea99f}.detail-topline{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:9px}.kind-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}#detail-title{font-size:25px;line-height:1.2;letter-spacing:-.65px;margin-bottom:11px}.detail-description{color:var(--muted);font-size:13px;margin-bottom:18px}#details section{margin-top:18px}#details section p{font-size:13px;line-height:1.65;margin:0}.requirement{padding:14px 16px;background:#eaf0eb;border-left:3px solid #749a83;border-radius:0 5px 5px 0}.requirement h3{color:#426652}.next-test{border-top:1px solid var(--line);padding-top:16px}#detail-evidence{list-style:none;padding:0;margin:0}#detail-evidence li{font-size:12px;margin:6px 0;overflow-wrap:anywhere}#detail-evidence a:before{content:"↗";margin-right:6px}.detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.detail-actions button{font-size:12px}.detail-actions button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}#action-message{font-size:11px;color:var(--muted);align-self:center}.local-note{font-size:10px;color:var(--muted);margin-top:10px}.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;border-top:1px solid var(--line);padding-top:25px;margin-top:34px}.bottom-grid h2{font-size:16px}.bottom-grid dl{display:grid;grid-template-columns:145px 1fr;gap:8px 14px;margin:0}.bottom-grid dt,.bottom-grid dd{margin:0;font-size:12px}.bottom-grid dd{color:var(--muted)}.small{font-size:11px;color:var(--muted);margin-top:16px;max-width:540px}#completion-gates{padding-left:21px;margin:0;color:var(--muted);font-size:12px}#completion-gates li{padding-left:6px;margin-bottom:6px}.history{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}#history{padding-left:17px;margin:0;font-size:12px;color:var(--muted)}#history li{margin:7px 0}footer{display:flex;justify-content:space-between;gap:15px;padding:28px 0 34px;font-size:11px;color:var(--muted);flex-wrap:wrap}footer a{color:var(--muted)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.no-js{margin:30px}
 .coverage-section{margin:0 0 24px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.route-start{margin:0 0 24px}.route-start h2{margin-bottom:5px}.route-start>.small{max-width:none;margin:0 0 14px}
+.route-start-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:9px}
+.route-start-card{display:grid;grid-template-columns:25px 1fr;gap:5px 9px;text-align:left;padding:13px;align-content:start}
+.route-start-card strong{font-size:13px;line-height:1.45}.route-number{font-size:11px;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:2px}.route-next{grid-column:2;font-size:11px;color:var(--muted);line-height:1.5}
+.alternative-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.alternative-actions[hidden]{display:none}.alternative-actions button{font-size:11px}
+.outcome-guide{margin-top:12px}.outcome-guide summary{font-size:12px;color:var(--accent)}.outcome-guide dl{margin:10px 0;padding-left:12px;border-left:2px solid var(--line)}.outcome-guide dt{font-size:11px;font-weight:650;margin-top:9px}.outcome-guide dd{font-size:11px;color:var(--muted);margin:2px 0 0}
 .checkpoint{padding:16px 19px;margin:0 0 20px;background:var(--soft);border:1px solid var(--line);border-radius:8px}.checkpoint h2{font-size:14px;margin-bottom:7px}.checkpoint p{font-size:13px;margin-bottom:6px}.checkpoint .small{font-size:10px}
 .decision-action{border:1px solid var(--line);padding:12px;border-radius:6px}.selection-filter-notice{padding:12px;background:#fbf1dd;border-radius:6px;font-size:12px}.selection-filter-notice p{margin-bottom:8px}.selection-filter-notice button{font-size:12px}
 .child-rule{font-size:11px;color:var(--muted);line-height:1.5}
@@ -46,6 +52,12 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
   </header>
 
   <main id="main-content">
+    <section class="route-start" aria-labelledby="route-start-title">
+      <h2 id="route-start-title">Start with a property</h2>
+      <p class="small">Property → method → required rule → evidence → next test. Choose any route; several may describe the same cipher.</p>
+      <div id="route-start-options" class="route-start-options"></div>
+    </section>
+
     <section class="overview" aria-label="Research overview">
       <div><strong id="family-count">—</strong><span>research routes</span></div>
       <div><strong id="test-count">—</strong><span>tracked tests / methods</span></div>
@@ -71,7 +83,7 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
         <p class="navigation-help">Choose a property or route, then inspect its methods and tests. Each step keeps the rules above it. Select an ancestor to go back; search always covers all branches.</p>
         <div class="controls">
           <label class="search-label"><span class="sr-only">Search hypotheses, rules and evidence</span><input id="search" type="search" placeholder="Search a method, property, or clue…" autocomplete="off"></label>
-          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
+          <label><span class="sr-only">Filter the tree</span><select id="status-filter"><option value="all">All branches</option><option value="unresolved">Unresolved</option><option value="excluded">Scoped exclusions</option><option value="inconclusive">Inconclusive searches</option><option value="calibration">Synthetic calibration only</option><option value="focus">Shortlisted branches &amp; gates</option><option value="bookmarked">My pinned tests</option></select></label>
         </div>
         <div id="filter-count" class="filter-count" aria-live="polite"></div>
         <nav id="tree" aria-label="Hypothesis branches"></nav>
@@ -85,9 +97,18 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
         <h2 id="detail-title"></h2>
         <p id="detail-description" class="detail-description"></p>
         <div id="selection-filter-notice" class="selection-filter-notice" hidden><p>The selected branch is outside the current filter.</p><button id="reveal-selected" type="button">Show selected branch</button></div>
-        <section class="decision-action"><h3>What to do with this result</h3><p id="detail-action"></p></section>
+        <section class="decision-action"><h3>What to do with this result</h3><p id="detail-action"></p><div id="alternative-actions" class="alternative-actions"><button id="compare-parent" type="button">Compare alternatives</button><button id="compare-routes" type="button">All seven routes</button></div></section>
         <section id="entry-panel" class="entry-condition"><h3>Enter this branch when</h3><p id="detail-entry"></p></section>
         <section class="requirement"><h3>Rule to test</h3><p id="detail-rule"></p></section>
+        <details id="outcome-guide" class="outcome-guide">
+          <summary>How a test changes this branch</summary>
+          <dl>
+            <dt>Fits the rule</dt><dd>Retain this candidate and test the next requirement. A necessary condition alone does not identify the cipher.</dd>
+            <dt>Contradicts the rule</dt><dd>Close only the assumptions actually disproved. Compare the other variants in the parent branch.</dd>
+            <dt>Search runs out</dt><dd>Keep the question open. Record the limit and what must improve before trying again.</dd>
+            <dt>Synthetic control passes</dt><dd>The tool has passed that control. The Eye Messages still need a separate test.</dd>
+          </dl>
+        </details>
         <details id="rule-path-panel" class="rule-path-panel" open>
           <summary>Rules along this branch</summary>
           <p class="small">Read each rule within its stated scope. These are conditions to test; following a branch does not mean its conditions have passed. Calibration gates describe the tool.</p>
@@ -141,7 +162,7 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
           .join(' ').toLocaleLowerCase();
         const statusMatch = filter === 'all' ||
           (filter === 'unresolved' && !['observed', 'excluded'].includes(node.status)) ||
-          (filter === 'excluded' && node.status === 'excluded') ||
+          (['excluded', 'inconclusive', 'calibration'].includes(filter) && node.status === filter) ||
           (filter === 'focus' && node.focus === true) ||
           (filter === 'bookmarked' && pins.has(node.id));
         if (statusMatch && (!needle || haystack.includes(needle))) matches.add(node.id);
@@ -279,6 +300,10 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
     $('detail-status').className = 'status ' + node.status;
     $('detail-status').textContent = data.statuses[node.status].label;
     $('detail-action').textContent = data.statuses[node.status].action;
+    $('alternative-actions').hidden = node.parent === null;
+    $('compare-parent').textContent = node.parent === model.root.id ? 'Compare other properties' : 'Compare variants in parent branch';
+    $('compare-routes').hidden = node.parent === model.root.id;
+    $('outcome-guide').hidden = node.kind === 'root' || node.kind === 'route';
     $('entry-panel').hidden = node.kind === 'root';
     $('detail-entry').textContent = node.entryCondition ? followWhen(node) : '';
     $('selection-announcement').textContent = 'Selected: ' + node.title + '. ' + data.statuses[node.status].label + '. Details and evidence updated.';
@@ -363,6 +388,11 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
   $('search').addEventListener('input', () => { filteredCollapsed.clear(); renderTree(); });
   $('status-filter').addEventListener('change', () => { filteredCollapsed.clear(); renderTree(); });
   $('reveal-selected').addEventListener('click', () => navigate(selected));
+  $('compare-parent').addEventListener('click', () => {
+    const parent = model.byId.get(selected).parent;
+    if (parent) navigate(parent);
+  });
+  $('compare-routes').addEventListener('click', () => navigate(model.root.id));
   $('guided-view').addEventListener('click', () => { guided = true; navigate(selected); });
   $('full-view').addEventListener('click', () => {
     guided = false; expanded.add(selected); navigate(selected);
@@ -398,6 +428,14 @@ summary{cursor:pointer;font-size:13px;font-weight:600}summary:focus-visible{outl
   $('test-count').textContent = data.nodes.filter(node => ['method', 'test'].includes(node.kind)).length;
   $('excluded-count').textContent = data.nodes.filter(node => node.status === 'excluded').length;
   $('build-label').textContent = 'Ledger v' + data.version + ' · works offline';
+  data.nodes.filter(node => node.kind === 'route').forEach((route, index) => {
+    const card = element('button', 'route-start-card');
+    card.type = 'button'; card.dataset.route = route.id;
+    card.append(element('span', 'route-number', String(index + 1).padStart(2, '0')),
+      element('strong', '', route.title), element('span', 'route-next', route.next));
+    card.addEventListener('click', () => navigate(route.id));
+    $('route-start-options').append(card);
+  });
   model.coverage().forEach(item => {
     const card = element('button', 'coverage-card');
     card.type = 'button'; card.dataset.route = item.route.id;

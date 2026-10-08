@@ -7,7 +7,12 @@ the properties they require. Each node records its rule, finding, exact scope,
 evidence and next discriminating test. The page works offline and supports
 search, status filters, collapsible branches and local pins. It opens in a
 step-by-step view: choose a property to see its immediate child choices and the
-rules along the path. Switch to **Full tree** to compare all branches; search
+rules along the path. Seven starting cards make the alternatives visible before
+entering the tree. Each selection offers a direct return to its parent variants
+or to all routes, and a short guide explains what a passed, contradicted, capped,
+or synthetic test permits us to conclude. Filters separate inconclusive searches
+and synthetic calibration from scoped exclusions.
+Switch to **Full tree** to compare all branches; search
 always covers the entire ledger. Select a method to
 see the rules along its whole branch, then follow narrower tests or related
 routes. A coverage overview compares recorded work across all seven routes.
