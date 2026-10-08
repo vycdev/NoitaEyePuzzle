@@ -1,0 +1,70 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_CONTROL_EXECUTION_AND_HISTORICAL_INPUT_ACCESS",
+  "frozen_utc": "2026-10-08T12:49:41.411582+00:00",
+  "source_sha256": {
+    "scripts/compare_historical_payload.py": "5de108410b6489801102701a377d8edd2ce4ca239b7c791d632e9ea4f27f8028",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/mechanism_probe.py": "c28bc94fdea142d8cbe2bbb3c3479a9b57225ead638bfcc86f1d12f323af7efb",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+  },
+  "question": "Does the one selected May 20, 2020 payload match the archived modern file bytes or recognized initializer instruction fingerprint?",
+  "historical_files_present_at_freeze": false,
+  "target": {
+    "app": 881100,
+    "depot": 881101,
+    "manifest": "9165522404945525395"
+  },
+  "input_allowlist": [
+    "results/game_assets.json",
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe",
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/data/data.wak",
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/.DepotDownloader/881101_9165522404945525395.manifest",
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/.DepotDownloader/881101_9165522404945525395.manifest.sha"
+  ],
+  "reference_sha256": "1bbb70e8fc97d9eba9c94298c70e030d955377607375e436cb80fbf4d7ba5412",
+  "controls": {
+    "command": "python scripts/compare_historical_payload.py --self-check --output results/historical_payload_access_v1/COMPARISON_CONTROLS.json",
+    "budget": "One run of the 13 literal synthetic cases, expected below 30 seconds. On failure preserve the failure and revise explicitly; no payload access.",
+    "success": "All source assertions pass; exact repeat by a separate read-only reviewer. These are deterministic integrity/parser controls, not blinded cipher recovery.",
+    "cases": [
+      "supported PE32 fingerprint",
+      "relocated PE32 fingerprint",
+      "mutated low word -> UNKNOWN",
+      "mutated nonzero high word -> UNKNOWN",
+      "words without low-store signature -> UNKNOWN",
+      "not PE -> UNKNOWN",
+      "unsupported x64/PE32+ fields -> UNKNOWN",
+      "whole-byte identity",
+      "unverified register zero-high stores stay fingerprint-only",
+      "valid cached-manifest file/chunk binding",
+      "bad full file hash rejected",
+      "wrong manifest GID rejected",
+      "bad cached manifest checksum rejected"
+    ]
+  },
+  "analysis_command": "python scripts/compare_historical_payload.py --analyze --output results/historical_payload_access_v1/HISTORICAL_COMPARISON.json",
+  "analysis_gate": "Run only after owner-provided payload is available, controls pass and source/dependency hashes are rechecked against this protocol. No authenticated download is initiated by this script.",
+  "decision_rules": [
+    "Cached manifest SHA1, depot/GID, clear payload CRC, selected mapping uniqueness, filename SHA1, file SHA1/size and complete contiguous chunk SHA1 coverage must pass before executable or WAK parsing.",
+    "Payload bytes are read for integrity checks before binding is complete. A failed binding explicitly reports this and no executable/WAK parsing.",
+    "Whole SHA256 equality establishes byte identity only to the pinned archived reference.",
+    "Recognized 150 low stores in order and 146 nonzero high pairs establish a limited instruction fingerprint. Four zero-high initializations, execution/control flow and full semantics remain unverified.",
+    "Unsupported layout, mutation or signature miss is UNKNOWN. This gate cannot distinguish changed Eye constants from compiler layout changes and cannot prove Eye-data absence.",
+    "WAK comparison uses only byte hash/size and index parsing. Differing archive bytes do not establish a changed Eye asset; no asset contents are inspected.",
+    "Missing/ambiguous requested files or metadata remain unverified. noita_dev.exe is optional only when absent from both manifest and disk."
+  ],
+  "source_format_evidence": [
+    "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/ContentDownloader.cs",
+    "https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Util.cs"
+  ],
+  "source_format_note": "Pinned downloader saves modern .manifest plus raw SHA1 .manifest.sha in the selected install directory/.DepotDownloader. Cache consistency is not a verified Valve signature.",
+  "scope_limits": [
+    "Previously public all-nine modern packed constants are used; no fresh ninth-message holdout or new plaintext/body analysis.",
+    "No network, game execution, directory scans, authentication-store reads or writes, raw corpus, private truth files or current installed game reads.",
+    "Imports have no top-level data reads. Protocol/source verification is performed externally and recorded; the script does not enforce its own source hash.",
+    "Path checks reject observed reparse/symlink components but do not guarantee atomic protection against concurrent replacement. Output is a new file directly in the evidence directory.",
+    "A parser exception or binding-format incompatibility must remain UNKNOWN pending separately recorded format review, never an exclusion.",
+    "Preparing this gate is not a new cryptographic finding. Do not create further scaffolding while the selected payload remains unavailable."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "SYNTHETIC_STATIC_GATE_CONTROLS_PASS",
+  "cases": {
+    "supported": "SUPPORTED_INSTRUCTION_FINGERPRINT_MATCH_ONLY",
+    "relocated_supported": "SUPPORTED_INSTRUCTION_FINGERPRINT_MATCH_ONLY",
+    "low_mutation": "UNKNOWN_FORMAT_OR_SIGNATURE",
+    "nonzero_high_mutation": "UNKNOWN_NO_COMPLETE_FINGERPRINT",
+    "literal_data_without_low_store": "UNKNOWN_NO_COMPLETE_FINGERPRINT",
+    "not_pe": "UNKNOWN_FORMAT_OR_SIGNATURE",
+    "unsupported_x64": "UNKNOWN_FORMAT_OR_SIGNATURE",
+    "byte_identity": true,
+    "unknown_zero_high_value_is_not_promoted_to_semantic_identity": true,
+    "valid_manifest_bindings": true,
+    "bad_file_hash": "REJECTED_BEFORE_CONTENT_ANALYSIS",
+    "wrong_manifest_id": "REJECTED_BEFORE_CONTENT_ANALYSIS",
+    "bad_cache_checksum": "REJECTED_BEFORE_CONTENT_ANALYSIS"
+  },
+  "input_scope": "Literal synthetic PE32/PE32+ and manifest fixtures only; no game, corpus, authentication or historical files opened.",
+  "limits": "These are parser/integrity controls, not key-recovery calibration or historical payload evidence.",
+  "source_sha256": "5de108410b6489801102701a377d8edd2ce4ca239b7c791d632e9ea4f27f8028"
+}

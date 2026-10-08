@@ -189,6 +189,28 @@ payload downloaded or analyzed.** See the
 and [review](../results/historical_payload_access_v1/REVIEW.json). This is access
 preparation, not a decoder or a new cryptographic finding.
 
+The follow-on [static comparison protocol](../results/historical_payload_access_v1/COMPARISON_PROTOCOL.json)
+is now frozen, with [13 synthetic controls](../results/historical_payload_access_v1/COMPARISON_CONTROLS.json)
+passing. It first verifies cached manifest identity, file hashes and complete
+chunk coverage, then reports whole-file identity, a limited initializer
+instruction fingerprint, or **unknown**. Payload bytes are read for integrity
+checks before binding finishes; executable/WAK parsing waits for a successful
+binding. An unsupported instruction layout cannot prove missing Eye data.
+Four zero-high initializations and full execution semantics remain outside the
+fingerprint check. WAK contents are not inspected beyond the archive index.
+
+After the selected files arrive and the source hashes are rechecked, the
+prepared command is:
+
+```powershell
+python scripts/compare_historical_payload.py --analyze --output results/historical_payload_access_v1/HISTORICAL_COMPARISON.json
+```
+
+This command has **not** been run against historical files. The controls use
+literal synthetic bytes and are not key-recovery calibration. Previously public
+all-nine constants supply the modern reference; there is no fresh ninth-message
+holdout. Further access scaffolding is unnecessary while the payload is absent.
+
 ## Bounded discovery beyond the known repositories, 2026-10-02
 
 One batch of four targeted queries followed exactly three authored pages.

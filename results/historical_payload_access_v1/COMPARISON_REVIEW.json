@@ -1,0 +1,24 @@
+{
+  "status": "PASS_SYNTHETIC_COMPARISON_GATE_ONLY_AWAITING_HISTORICAL_PAYLOAD",
+  "recorded_utc": "2026-10-08T12:51:11.413876+00:00",
+  "protocol_sha256": "d3a7ffe3e9900f2b15ae2ad0ca46b33a6dd7521c1f65c098ae5ba5e8a3350f28",
+  "controls_sha256": "71679b6d766487a4c80dfb52cba1f9f79df5cdf27427297c4eaf90c8dc793294",
+  "root_control_run": {
+    "exit_code": 0,
+    "elapsed_seconds": 0.3509197,
+    "named_cases_passed": 13,
+    "historical_analysis_executed": false
+  },
+  "independent_reviewer": "fullbody_placement_audit",
+  "independent_replay": "All four source hashes matched the frozen protocol. With PYTHONDONTWRITEBYTECODE=1, one in-memory self_check() exactly matched the saved controls after removing source_sha256; 13 cases passed.",
+  "reviewer_scope": "Only named scripts and frozen protocol/control files. No historical payload, archived reference or installed game files were statted or read; no analyze() or CLI invocation; no file writes.",
+  "pre_execution_corrections": [
+    "Separated payload_bytes_read_for_integrity from payload_content_parsed. Binding failure can consume file bytes for hash checks but never parses executables/WAK.",
+    "Output now requires a new file directly in the fixed evidence directory, with exclusive-create semantics.",
+    "Path checks use direct lstat on lexical components through the drive root, rejecting observed reparse/symlink components; concurrent path replacement remains outside the guarantee.",
+    "Recorded external source/dependency hashes before execution. Source pins are verified externally, not self-enforced."
+  ],
+  "interpretation": "A positive recognized initializer is a fingerprint of ordered low stores and nonzero high pairs only. Four zero-high initializations, control flow and execution semantics remain unverified. Unsupported layouts/mutations remain UNKNOWN; cached manifest consistency is not a verified Valve signature.",
+  "current_dependency": "The exact historical release executable, WAK and local download receipt remained absent at preparation. No authenticated download was initiated. Existing owner-input question remains pending.",
+  "research_conclusion": "No new Eye ciphertext, plaintext, key, decoder, family exclusion or independent message-9 prediction. Preparation complete; do not repeat synthetic controls without a source change or manufacture further scaffolding while payload is absent."
+}
