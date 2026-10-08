@@ -355,6 +355,26 @@ control. Generic controls still require oracle coordinates, and the unknown-map
 control's special orbit is absent as an established Eye crib. No Eye key,
 codebook, coordinate map or body plaintext has been recovered.
 
+An October 8 audit of the [published loop-cipher proof](https://github.com/Lymm37/eye-messages/wiki/Proof-that-non%E2%80%90associativity-breaks-perfect-isomorphism/7a2525cf5da371db4f0b884cddaafcaba5132dbb)
+finds a counterexample to its broad premise. A left inverse of an element in
+a general loop need not induce the inverse left-translation permutation.
+An explicit eight-element Latin-table modification meets the stated premise,
+yet its three selected plaintext maps are ordinary translations and preserve
+all repetition patterns. Complete permutation closure verifies all words,
+rather than sampling word lengths. Two independent mathematical reviews agree.
+
+A repaired action-based statement is available: for a finite, fully observed
+state and fixed invertible plaintext maps, equality patterns independent of
+the initial state for **every finite plaintext-symbol word** make the generated
+permutation group semiregular. With transitivity it is regular, hence cyclic
+on 83 states. Multiplication closure of the selected loop elements also repairs
+the source's narrower subloop conclusion, without an inverse-property law.
+The example therefore corrects the broad proof; it does not supply a new
+noncommutative Eye cipher. Hidden-state GAK is outside the fully observed-state
+premise, and perfect isomorphism of the Eye Messages is still unproved
+([protocol and proof](results/stateful_next_invariant_v1/LOOP_SCOPE_PROTOCOL.json),
+[checked counterexample](results/stateful_next_invariant_v1/LOOP_SCOPE_RESULT.json)).
+
 An [unconditional one82-cycle bound](notes/CYCLE82.md) handles an arbitrary
 cycle order, arbitrary common reset deck and arbitrary common codebook.
 Each rotating-frame label supplies its observed step residues; translated

@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-08",
+      "summary": "A primary-source proof audit finds an explicit counterexample to a broad non-associative loop-cipher claim and supplies a corrected action-based theorem. Two independent proof reviews and complete eight-state permutation closure agree. The narrower multiplication-closed-subset conclusion remains valid. This changes how that source may be used, not the Eye solve status; hidden-state GAK stays open and no recovery or raw-input run occurred."
+    },
+    {
+      "date": "2026-10-08",
       "summary": "Joint-generator design establishes a model boundary: a complete transitive 83-card permutation state cannot itself carry a raw-label mod-101 potential. Independent proof reviews agree; this excludes the coupling, not GAK or the observed checksum lead. No generator was promoted and no new actual-input search ran. Public source discovery supplied no independent Eye operation. A subsequent retrospective checksum-table proof excludes every rank<=2 zero-diagonal 3x3 aggregate using the nine published residues, regardless of off-diagonal assignment; a separate elimination check covers all 720 placements. This conditional matched-endpoint model boundary supplies no plaintext and does not close general modulo101 mechanisms."
     },
     {
@@ -649,9 +653,9 @@
       "kind": "route",
       "status": "open",
       "rule": "Specify what changes state, operation order, allowed plaintext ranks, and whether/how each body resets.",
-      "observed": "Some deck variants contradict return constraints; other relaxations survive without a key. Cumulative-cube language searches found no verified plaintext. A growing-dictionary branch now separates index availability from canonical greedy encoding; narrow tests below reject particular reset and always-growing models.",
-      "limits": "Equal ciphertext patterns do not establish equal plaintext actions. A shared output map does not force equal states at corresponding positions.",
-      "next": "Favor a ciphertext-only prediction or a solver improvement that recovers full synthetic controls before another large key search.",
+      "observed": "Some deck variants contradict return constraints; other relaxations survive without a key. Cumulative-cube language searches found no verified plaintext. A growing-dictionary branch now separates index availability from canonical greedy encoding; narrow tests below reject particular reset and always-growing models. A source-level loop-cipher audit now gives an explicit counterexample to the published broad non-associativity premise: selected plaintext maps can remain translations even when unused table rows break associativity. The narrower multiplication-closed-subset conclusion is repairable. Complete closure verifies the eight-state example; no Eye input or recovery ran.",
+      "limits": "Equal ciphertext patterns do not establish equal plaintext actions. A shared output map does not force equal states at corresponding positions. The repaired action theorem assumes a finite fully observed state, fixed invertible plaintext maps and equality patterns independent of the initial state for every finite plaintext-symbol word. With transitivity and 83 states its action is cyclic. Hidden-state ciphertext projections and unproved Eye plaintext/isomorphism premises are outside this conclusion.",
+      "next": "Judge a proposed encoder by the permutations actually selected by plaintext, rather than associativity of unused table rows. For a fully observed-state model, check the universal isomorphism and transitivity premises before applying the cyclic-action consequence. For hidden-state models, require a distinct generator or family-level discriminant; do not restart stopped solver tuning.",
       "evidence": [
         {
           "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
@@ -660,6 +664,18 @@
         {
           "path": "notes/DECK_ORBIT.md",
           "label": "DECK ORBIT"
+        },
+        {
+          "path": "results/stateful_next_invariant_v1/LOOP_SCOPE_PROTOCOL.json",
+          "label": "Pinned primary proof, broad counterexample, repaired theorem and independent reviews"
+        },
+        {
+          "path": "results/stateful_next_invariant_v1/LOOP_SCOPE_RESULT.json",
+          "label": "Complete eight-action closure, premise witness and expanded-alphabet control"
+        },
+        {
+          "path": "results/stateful_next_invariant_v1/LOOP_SCOPE_RECEIPT.json",
+          "label": "Frozen-source execution receipt; no Eye inputs"
         }
       ],
       "description": "Does decoding depend on a changing state?",

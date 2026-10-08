@@ -44,3 +44,9 @@ A complete second default run reproduces all 61,651 result bytes exactly in UTF-
 The lowercase Lumikki CRC-32/BZIP2 halfword association remains retrospective, with an unknown original lookup universe; it is not a key or independently specified source selector. These counts address only this frozen edition, boundaries, normalization units and conditional character equalities. Alternate sources, rewritten/translated passages, other framing and plaintext interpretations remain open. No Eye plaintext or reencryption has been recovered.
 
 Result `results/lumikki_alignment_probe.json` SHA256: `e62805bde4167aa748d6a95f642652555c45edc596562b2da23dc6eb76e8fafc`.
+
+An October 8 packing review adds no new test: fixing the stored high word
+necessarily fixes part of the base-7 rendered prefix, regardless of the low
+word. This follows from storage arithmetic already verified above. The selected
+CRC match supplies no additional relation to another chunk or message without
+a separately specified construction rule. No word-list or seed search followed.
