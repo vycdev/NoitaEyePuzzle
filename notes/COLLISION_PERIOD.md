@@ -11,6 +11,13 @@ This result does not require repeated motifs to encode equal plaintext. It permi
 
 The concrete operation comes from GarethLowe's primary research notebook, the 2026-08-10 H6 entry on [branch `claude/bootstrap-files-extract-myxfgl`](https://github.com/GarethLowe/Noita-Eyes/blob/claude/bootstrap-files-extract-myxfgl/NOTEBOOK.md). The notebook's tested variant has scale one and uses Finnish syllable codes over Z83. Its statistical claims are not adopted here. The independently implemented finite test concerns the small consecutive-code version of that operation, enlarged to all 82 nonzero scales.
 
+October 9 decoder qualification: the [full-alphabet inverse analysis](COLLISION_BUMP_AMBIGUITY.md)
+shows that the source's scale-one repair has exactly 2^J preimages per fixed key,
+where J counts successive +1 transitions. Thus the still-generatable 83-code
+version is not a uniquely reversible cipher on unrestricted unit strings.
+This does not alter the small-codebook exclusions below or exclude a model
+with separately specified source restrictions or extra terminal information.
+
 ## Sound relaxation and signed integration
 
 Let `sign_i = (-1)^i`, `s = a^-1 mod 83`, and `r_i = sum_(j<=i) sign_j*c_j`. Write the collision correction as `epsilon_i in {0,1}`, so the raw value is `c_i-epsilon_i`. For `i>=1`, a correction can occur only when `c_i=c_(i-1)+1 mod 83`. Let `E_i` be the signed correction sum over positions `1..i`. Every correction path is included in the independently relaxed prefix interval

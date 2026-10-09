@@ -721,9 +721,9 @@
       "kind": "route",
       "status": "open",
       "rule": "Declare the field, state/input variables, memory order, key period, phase and numerical plaintext codebook.",
-      "observed": "Existing autonomous, feedback and periodic families have scoped contradictions. Raw affine F101 differences now have exact plaintext-inventory bounds and an all-length overlapping-window rejection, independently replayed. Unknown nonlinear output relabeling and other difference models remain open.",
-      "limits": "A recurrence with no plaintext input is a different hypothesis from an input-driven cipher. Numeric-label relabeling may change an arithmetic model.",
-      "next": "Select the specific recurrence or key schedule and derive its invariant before testing.",
+      "observed": "Existing autonomous, feedback and periodic families have scoped contradictions. Raw affine F101 differences have exact plaintext-inventory bounds and an all-length overlapping-window rejection. The public full-alphabet collision-bump encoder has exactly 2^J plaintext preimages per fixed known key/reset, where J counts later +1 ciphertext transitions. Historical marker-removed counts imply 1,024 numeric collections under that framing; the proof and synthetic replay are independently checked.",
+      "limits": "This invertibility failure concerns the exact repeat-repair rule over unrestricted ranks, not a language-restricted source or every arithmetic cipher. The 1,024 count reuses old observations without reading or decrypting an Eye packet. A recurrence with no plaintext input differs from an input-driven cipher; unknown nonlinear relabeling and other difference models remain open.",
+      "next": "A constructive arithmetic proposal must specify its inverse or the extra source/state information that resolves ambiguity, along with a prediction beyond the patterns used to design it.",
       "evidence": [
         {
           "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
@@ -736,6 +736,18 @@
         {
           "path": "notes/AFFINE_MOD101_STATES.md",
           "label": "New raw mod101 state-difference family tests"
+        },
+        {
+          "path": "notes/COLLISION_BUMP_AMBIGUITY.md",
+          "label": "Exact inverse multiplicity of the public collision-bump rule"
+        },
+        {
+          "path": "results/collision_bump_ambiguity_v1/RESULT.json",
+          "label": "Frozen synthetic controls and historical count consequence"
+        },
+        {
+          "path": "results/collision_bump_ambiguity_v1/REVIEW.json",
+          "label": "Independent invertibility proof and replay"
         }
       ],
       "description": "Is there an arithmetic or periodic rule?",

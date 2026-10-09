@@ -4,6 +4,30 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: a published repeat-repair encoder loses decoding information
+
+The public arithmetic proposal `enc_pt_p4_fix` adds the current and previous
+plaintext ranks and a key modulo 83, then increments any output that would
+repeat the last label. An [exact inverse count](notes/COLLISION_BUMP_AMBIGUITY.md)
+shows that the unrestricted 83-symbol version is not uniquely reversible:
+every ciphertext transition to the previous label plus one introduces a binary
+choice, giving **exactly 2^J whole-string plaintexts for each fixed key/reset**.
+This holds for any key schedule and length, with the source's unbumped first
+output. Later ciphertext does not resolve those choices.
+
+The previously recorded counts total ten such transitions across the nine
+marker-removed bodies. Under that framing and independent known resets, they
+imply **1,024 numeric plaintext collections per fixed shared key**. This reuses
+historical counts; no Eye packet was opened or decrypted. Language restrictions
+or additional plaintext-dependent output might distinguish those collections.
+The result does not reject all arithmetic ciphers or show that the proposal
+cannot generate the observed ciphertext.
+
+An [independent review and replay](results/collision_bump_ambiguity_v1/REVIEW.json)
+checks the proof, 15,112 complete synthetic inverse fibers, the restricted-rank
+criterion, and a collision against the exact pinned public encoder. This is
+an invertibility requirement for constructive proposals, not recovered content.
+
 ## October 9: E1/W1 need at least two plaintext differences in a deck model
 
 An [exact test](notes/DECK_PLAINTEXT_CHANGES.md) rejects a published suggestion

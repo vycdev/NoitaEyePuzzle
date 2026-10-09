@@ -1,0 +1,39 @@
+{
+  "status": "PASS_INDEPENDENT_PROOF_AND_REPLAY",
+  "reviewers": ["constrained_coding_design", "fullbody_placement_audit"],
+  "ownership": "Root wrote implementation, protocol, notes and this receipt. Both reviewers owned no paths. The replay compared the existing result without modifying it.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "scripts/collision_bump_ambiguity.py",
+    "notes/COLLISION_BUMP_AMBIGUITY.md",
+    "notes/COLLISION_PERIOD.md",
+    "results/collision_bump_ambiguity_v1/PROTOCOL.json",
+    "results/collision_bump_ambiguity_v1/SOURCE.json",
+    "results/collision_bump_ambiguity_v1/RESULT.json",
+    "results/collision_bump_ambiguity_v1/generated/h6_hybrid.py"
+  ],
+  "algebra_review": {
+    "initialization": "The exact public encoder uses initial previous plaintext zero and previous ciphertext None. The first output is unbumped. The inverse theorem also permits any fixed known initial previous plaintext.",
+    "inverse_count": "For every modulus N >= 2, fixed known key schedule/reset and repeat-free ciphertext, each later +1 transition contributes exactly one independent binary raw-value choice. Recursive inversion gives exactly 2^J distinct complete plaintexts over Z_N.",
+    "all_key_witness": "Starting both streams at zero, opposite alternations of u=k0-k1 and v=u+1 produce equal ciphertext for every length at least two under the source's zero reset.",
+    "restricted_support": "Universal next-symbol injectivity over every possible state holds exactly when allowed ranks contain no adjacent residues on the N-cycle; the largest such support is floor(N/2). Reachability for a particular restricted source remains a separate condition."
+  },
+  "independent_replay": {
+    "command": "python scripts/collision_bump_ambiguity.py",
+    "runs": 1,
+    "existing_result_matched_exactly": true,
+    "protocol_source_hashes_verified": 4,
+    "plaintext_words_checked": 36579,
+    "exact_inverse_fibers_checked": 15112,
+    "restricted_supports_checked": 508,
+    "public_source_witness_agreed": true
+  },
+  "historical_count_scope": "The earlier marker-removed body table totals ten opportunities. Under independent known per-body resets, 2^10 = 1024 numeric plaintext collections for a fixed shared key. Neither reviewer opened an Eye packet, recounted the observations, or treated these historical facts as fresh validation.",
+  "limitations": [
+    "Visible synthetic algebra checks, not blinded unknown-key recovery.",
+    "One fixed 83-symbol witness exercises the isolated public function; full-source imports, data loaders and battery are not executed.",
+    "No conclusion that the 1024 numeric collections are natural language.",
+    "Language restrictions, observed terminal plaintext-dependent state and other cipher rules remain outside the claim.",
+    "No recovered Eye plaintext, key, or validated decoder; no community-first novelty claim."
+  ]
+}

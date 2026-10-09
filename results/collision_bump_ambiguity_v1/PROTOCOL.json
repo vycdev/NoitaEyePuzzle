@@ -1,0 +1,62 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_CHECKS",
+  "created_utc": "2026-10-09T09:25:37.286643+00:00",
+  "source_sha256": {
+    "scripts/collision_bump_ambiguity.py": "2d7c4a7051ebe7441fefbf7e076a63dcbf9a4573f663407fa664de50c609abd4",
+    "notes/COLLISION_BUMP_AMBIGUITY.md": "0bc70a01cefe9bb3f579fb0c74e0fddceef61722f9b00010e6283a6c51396026",
+    "notes/COLLISION_PERIOD.md": "ff2f3a61dbc309b5349e3cb533c9dee5fa32eb40b295f7b6e0106bf6ca38c291",
+    "results/collision_bump_ambiguity_v1/generated/h6_hybrid.py": "04ce60cf6a90a5733afb69e6d7d47f8bef0a11588f3ae03ca086301ce4d68d88"
+  },
+  "public_source_path": "results/collision_bump_ambiguity_v1/generated/h6_hybrid.py",
+  "finite_cases": [
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "support_moduli": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "budget_seconds": 45,
+  "witness_key": [
+    5,
+    17,
+    31,
+    47
+  ],
+  "witness_length": 12,
+  "historical_opportunity_counts": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    2
+  ],
+  "historical_provenance": "Already published table in notes/COLLISION_PERIOD.md, full body order E1,W1,E2,W2,E3,W3,E4,W4,E5. No raw corpus is opened by this test.",
+  "claim": "For full allowed plaintext alphabet Z_N, every repeat-free ciphertext has exactly2^J preimages per fixed known key schedule and initial previous plaintext, with first output unbumped.",
+  "falsifier": "Any complete small encoder fiber differing from the inverse formula, violation of2^J, restricted-support criterion failure or mismatch with the isolated source encoder. Cap means unverified, never exclusion.",
+  "ownership": "Root sole writer; constrained_coding_design reviews algebra; independent reviewer receives only exact named source, notes and receipts. No blind claim.",
+  "interpretation": "Universal ambiguity of unrestricted symbol strings; no arbitrary language rejection, no learned key, no Eye decryption and no new held-out evidence. Small-codebook exclusions remain separate.",
+  "commands": [
+    "python scripts/collision_bump_ambiguity.py --fetch-source",
+    "python scripts/collision_bump_ambiguity.py"
+  ]
+}
