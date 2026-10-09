@@ -1,0 +1,117 @@
+{
+  "status": "INDEPENDENT_ALIGNED_PROFILE_REPLAY_PASS_CONDITIONAL_ONLY",
+  "date": "2026-10-09",
+  "ownership": {
+    "root": [
+      "scripts/aligned_hold_plaintext.py",
+      "scripts/verify_aligned_hold_profile.py",
+      "notes/ALIGNED_HOLD_PLAINTEXT.md",
+      "results/aligned_hold_plaintext_v1/PROTOCOL.json",
+      "results/aligned_hold_plaintext_v1/CONTROLS.json",
+      "results/aligned_hold_plaintext_v1/RESULT.json",
+      "results/aligned_hold_plaintext_v1/REVIEW.json",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewers": "Read-only exact allowlists; no owned paths."
+  },
+  "chronology": [
+    "Existing rotating-frame notes and pinned Lymm formal README reviewed; no novelty claim.",
+    "joint_finite_state_design independently reviewed the family consequence, then the frozen script/note/protocol and passing controls before packet access.",
+    "Root extracted the fixed first-eight packet after controls and source review passed.",
+    "fullbody_placement_audit independently reconstructed all column partitions with literal physical hold-only swaps for every initial hold except the common first output. Producer source and result stayed outside its allowlist until its digest/counts were reported.",
+    "Reviewer initially reported135 columns after omitting the trivial common-first column; adding that independently known column gives136 and the exact full digest. No result fitting or method change.",
+    "Root retained the independent physical replay method in a separate verifier written after seeing the result. This post-result verifier imports no producer; its provenance is verification, not blind validation."
+  ],
+  "family_scope": "All decks, common fixed holds, base permutations fixing that hold, selector inventories and legal words, with common body reset and shared first output. Exact same-time selector equality/inequality; character interpretation additionally needs a stationary injective unit map.",
+  "source_review": {
+    "agent": "joint_finite_state_design",
+    "verdict": "PASS; inverse-map composition, post-first anchor, iff scope, controls, compression and source pins correct. No packet accessed."
+  },
+  "correctness_controls": {
+    "status": "PASS_CORRECTNESS_ONLY",
+    "tiny_keys": 156,
+    "tiny_word_pairs": 316464,
+    "tiny_column_comparisons": 1265856,
+    "visible_83_keys": 4,
+    "visible_83_events": 3656,
+    "visible_83_columns": 544,
+    "invalid_inputs_rejected": 5,
+    "eye_input_reads": 0
+  },
+  "independent_replay": {
+    "agent": "fullbody_placement_audit",
+    "method": "Independently parsed and hashed the first-eight packet. For every hold except66, started an identity deck, located each output card, recorded its position then swapped it with the fixed hold, with no base permutation. Compared canonical partitions within each time only. No producer import or source before counts/digest were reported.",
+    "holds": 82,
+    "events": 914,
+    "complete_columns": 136,
+    "complete_pair_comparisons": 2985,
+    "selector_equalities": 247,
+    "selector_equal_cipher_unequal": 28,
+    "selector_unequal_cipher_equal": 26,
+    "column_partition_sha256": "c1e1fda7b978550e15453568bb5bc29287819c85b50d562703fa7837507d2e87",
+    "post_first_only": {
+      "columns": 135,
+      "pair_comparisons": 2957,
+      "selector_equalities": 219,
+      "column_partition_sha256": "ba798bf1e07925f4f193b94e4f1bdc151cc08d420ae27eecaff65d28fb47bbf7"
+    },
+    "E1_W1_different_full_positions_through50": [
+      26,
+      27,
+      28,
+      29,
+      34,
+      35,
+      36,
+      37
+    ],
+    "E1_W1_raw_equal_selector_different_body_index": 96,
+    "producer_result_sha256": "ddd617a3069df7804e0dfdf80027dcb74aab9211298e8d70d5869a74ee7bacb6"
+  },
+  "sha256": {
+    "scripts/aligned_hold_plaintext.py": "bacc20c566473e5e366b8e49e9863d24921c314d96514f86e1556ba3ce4b22f2",
+    "scripts/verify_aligned_hold_profile.py": "48d6de07b6ee2cd960a7c35ae60c0bc55d914dca625c2a5601d126ba6b037f4f",
+    "notes/ALIGNED_HOLD_PLAINTEXT.md": "2709fa41f92587d5ee6944cbbcfb6e1f7873678fc0c3d4781a28dee01f4b9545",
+    "results/aligned_hold_plaintext_v1/PROTOCOL.json": "f3be8cc79e787f0f8138bad78b8339d01467a353fdf04f70bfe5eb654a63b6fe",
+    "results/aligned_hold_plaintext_v1/CONTROLS.json": "4ab2392bfa3de554e42420225cc67d8f0c47bc61d927d4db8f17b4da01ee6ab8",
+    "results/aligned_hold_plaintext_v1/RESULT.json": "ddd617a3069df7804e0dfdf80027dcb74aab9211298e8d70d5869a74ee7bacb6"
+  },
+  "reproduction": {
+    "verify_command": "python scripts/verify_aligned_hold_profile.py",
+    "dependencies": "Python standard library; original pinned first-eight packet and receipts. No solver, downloaded code or private inputs.",
+    "original_execution_commands": [
+      "python scripts/aligned_hold_plaintext.py controls",
+      "python scripts/aligned_hold_plaintext.py extract"
+    ],
+    "receipt_policy": "Producer refuses overwrite. Read-only verifier checks saved column runs and every pair summary without importing the producer.",
+    "fresh_replay": "python -c \"import sys,shutil; from pathlib import Path; sys.path.insert(0,'scripts'); import aligned_hold_plaintext as m; p=Path('results/aligned_hold_plaintext_v1'); d=p/'generated/replay_01'; d.mkdir(parents=True); shutil.copyfile(p/'PROTOCOL.json',d/'PROTOCOL.json'); m.OUT=d; sys.argv=['replay','controls']; m.main(); sys.argv=['replay','extract']; m.main()\""
+  },
+  "limits": [
+    "Conditional on the defined swap/common-base family and common marker-separated reset, not a selection of that family.",
+    "Selector equality becomes character equality only with the stated injective stationary codebook. No letters, plaintext strings, key, language or numerical closure explained.",
+    "Relations compare the same aligned time only; no cross-time symbol identification or guessed shared isomorph text.",
+    "Known-key correctness fixtures do not satisfy or claim the3of4 unknown-key recovery gate.",
+    "Reused first-eight data, not a holdout. No ninth raw, language archive, private fixture, truth artifact or stopped solver accessed.",
+    "These pair comparisons are dependent; no statistical significance, likelihood gain or extra independent evidence count is claimed."
+  ],
+  "decision": "Retain the full conditional equality profile as a necessary plaintext/source-alignment constraint. A contradictory source fails for this whole family; a compatible source still needs a physical key and separately gated recovery. No source scan or actual key recovery is opened by this receipt.",
+  "publication_review": {
+    "agent": "joint_finite_state_design",
+    "verdict": "PASS",
+    "scope": "Read producer/result/review/verifier and selected README/report/map sections; no packet.",
+    "finding": "Counts, run expansion, all82-hold verifier and pair ordering match. Fixed-hold/common-reset/common-base and stationary-unit-map conditions are preserved. No key/letter/source, broadXGAK, p-value or holdout overclaim."
+  },
+  "verification": {
+    "literal_frame_verifier": "PASS:82holds,136columns,28pairs",
+    "research_map_build": {
+      "nodes": 219,
+      "routes": 7,
+      "scoped_exclusions": 64
+    },
+    "research_map_tests": "11passed;0failed",
+    "diff_check": "PASS"
+  }
+}

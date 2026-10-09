@@ -4,6 +4,37 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: exact aligned plaintext relations under the fixed-hold family
+
+The existing rotating-frame identity supplies a stronger source constraint
+than copied prefixes alone. With a common reset, fixed hold, one common base
+permutation fixing that hold and a shared first output, visible label swaps
+determine the equality partition of selectors at **every aligned column**.
+All keys, base permutations and selector inventories are covered. This is a
+consequence of prior algebra, not a community-first theorem. No later-isomorph
+plaintext equality is assumed. The [proof and frozen protocol](notes/ALIGNED_HOLD_PLAINTEXT.md)
+state the exact family and indexing.
+
+The first eight marker-omitted bodies yield 136 columns and 2,985 pairwise
+aligned comparisons, of which 247 require equal selectors. Relative to direct
+ciphertext equality, **28 comparisons become equal and 26 become unequal**.
+For E1/W1, the differing full-message positions through 50 are exactly
+**26,27,28,29,34,35,36,37**; their identical ciphertext at full position98
+nevertheless requires different selectors. These are conditional selector
+relations. Character equality additionally requires one stationary injective
+unit-to-selector map. No letters, language, key or source have been recovered.
+
+Controls pass 1,265,856 tiny equality comparisons across 316,464 paired words
+and four known-key 83-card fixtures totaling 3,656 events. These test correctness,
+not unknown-key recovery. An independent physical rotating-frame replay agrees
+for all82 possible initial held labels. The complete partition profile is
+retained compactly in the [result](results/aligned_hold_plaintext_v1/RESULT.json),
+with [independent verification](results/aligned_hold_plaintext_v1/REVIEW.json).
+This reused first-eight extraction is not a holdout or evidence for selecting
+the family. A proposed text/alignment that violates one partition is impossible
+under these premises; a passing text still needs a complete cipher/key witness.
+No new source scan or stopped solver was run.
+
 ## October 9: the October placement caller supplies no selective checksum rule
 
 Following the verified initializer's sole direct-call byte reference located

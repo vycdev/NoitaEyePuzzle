@@ -9,12 +9,13 @@ Lymm's July 31 formal source already covers the deck-representation conclusion
 and left-inverse caveat discussed in our local theory work. Our checked
 implementations remain useful, but those points are not new community findings.
 
-The [source-prefix screen](notes/SOURCE_PREFIX_TREE.md) finds eight anthology
-windows matching all **28 shared-prefix lengths**, without assuming later
-isomorphs mean identical plaintext. Independent replay confirms the offsets.
-Four selected windows are Gutenberg paratext: this is structural compatibility,
-not a source identification or proposed plaintext. Earlier cipher-specific
-source exclusions retain their narrower scopes.
+An [aligned plaintext profile](notes/ALIGNED_HOLD_PLAINTEXT.md) now gives exact
+same-position selector relations **conditional on the fixed-hold/common-reset
+family**. It changes 54 comparisons relative to direct ciphertext equality,
+without guessed isomorph plaintext. Independent replay agrees for all 82
+possible initial held labels. No letters or key are identified. The earlier
+[source-prefix match](notes/SOURCE_PREFIX_TREE.md) remains structural only;
+four selected anthology windows are paratext.
 
 The [recursive packet](notes/RECURSIVE_PACKET_RECOVERY.md) and
 [unknown-wheel](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)

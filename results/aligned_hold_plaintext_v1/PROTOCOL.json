@@ -1,0 +1,65 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_PROFILE_EXTRACTION",
+  "date": "2026-10-09",
+  "frozen_files": {
+    "scripts/aligned_hold_plaintext.py": "bacc20c566473e5e366b8e49e9863d24921c314d96514f86e1556ba3ce4b22f2",
+    "notes/ALIGNED_HOLD_PLAINTEXT.md": "2709fa41f92587d5ee6944cbbcfb6e1f7873678fc0c3d4781a28dee01f4b9545"
+  },
+  "input": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "visible_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "tiny_sizes": [
+    3,
+    4
+  ],
+  "tiny_length": 4,
+  "visible_83_seeds": [
+    9610093101,
+    9610093102,
+    9610093103,
+    9610093104
+  ],
+  "control_budget_seconds": 45,
+  "family": "All initial decks, fixed holds, common base permutations fixing the hold, and legal selector words under a common body reset and shared first output. No alphabet-size cap or cycle partition chosen.",
+  "falsifier": "A proposed plaintext/source for this family fails if any complete aligned column has a different equality partition, assuming a stationary injective plaintext-unit-to-selector map. No guessed isomorph plaintext is imposed.",
+  "success_rule": "Every known-key tiny/full-size relation matches actual selector equality. Any failure or45second cap forbids actual extraction. On pass export every aligned column from the fixed first-eight packet, no window selection or re-framing.",
+  "prior": "All-nine public facts and first-eight ciphertext have already been used. The rotating-frame recurrence is existing work. This all-column consequence is a retrospective conditional constraint, not new plaintext letters, blind recovery or held-out validation.",
+  "no_access": [
+    "ninth raw message",
+    "source text archives",
+    "private fixtures",
+    "truth folders"
+  ],
+  "ownership": {
+    "root": [
+      "scripts/aligned_hold_plaintext.py",
+      "notes/ALIGNED_HOLD_PLAINTEXT.md",
+      "results/aligned_hold_plaintext_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists."
+  },
+  "commands": [
+    "python scripts/aligned_hold_plaintext.py controls",
+    "python scripts/aligned_hold_plaintext.py extract"
+  ],
+  "dependencies": "Python standard library only; no solver or downloaded source execution."
+}
