@@ -1,0 +1,110 @@
+{
+  "status": "PASS_PROOF_AND_INDEPENDENT_CONTROLS",
+  "date": "2026-10-09",
+  "files": {
+    "scripts/deck_block_potential.py": "f14dad2fc95a2c2f5249f5d4e44397edc6ecbb5297d1223e0524f79f061cae81",
+    "notes/DECK_BLOCK_POTENTIAL.md": "d0f04657b9d3d33f4f9aea4fd61712da0f507a02d8517942be0d8e4a487bdf8b",
+    "results/deck_block_potential_v1/PROTOCOL.json": "f803b54075966aa68e870aa14d2dc7b72178c2884047cd0bc0762f8a44663c85",
+    "results/deck_block_potential_v1/RESULT.json": "74f224f80006efa2e430f67c8ed88057275a3954cba64f5ba2cf684216fca79a"
+  },
+  "proof_reviews": [
+    {
+      "reviewer": "joint_finite_state_design",
+      "scope": "Independent projection/block recurrence and generating-family review; supplied the triple-plus-pairs positive. Corrected the distinction between a41-pool bound and an82-label bound. Agent initially misread the planned no-generation corollary as a label-count claim; the corpus application actually uses the existing78-pool bound."
+    },
+    {
+      "reviewer": "crc_packing_relation_review",
+      "scope": "Independent algebra: coefficient exception at pre-readout r becomes exceptional forward predecessor T^-1(r); unique cycles, mean condition, and full-group-generation corollary. Root clarified that active means ever-read: unread blocks may move."
+    },
+    {
+      "reviewer": "fullbody_placement_audit",
+      "scope": "Read frozen source/proof/protocol; independently reconstructed finite-state potential consistency and pool classification without importing or executing producer and before any RESULT access. Independently checked the positive construction and moving unread block."
+    }
+  ],
+  "independent_counts": [
+    {
+      "n": 3,
+      "p": 5,
+      "partitions": 5,
+      "action_pairs": 147,
+      "repeat_free_pairs": 12,
+      "potential_tests": 60,
+      "potentials_exist": 0
+    },
+    {
+      "n": 3,
+      "p": 7,
+      "partitions": 5,
+      "action_pairs": 147,
+      "repeat_free_pairs": 12,
+      "potential_tests": 84,
+      "potentials_exist": 0
+    },
+    {
+      "n": 4,
+      "p": 5,
+      "partitions": 15,
+      "action_pairs": 4758,
+      "repeat_free_pairs": 960,
+      "potential_tests": 4800,
+      "potentials_exist": 4
+    },
+    {
+      "n": 4,
+      "p": 7,
+      "partitions": 15,
+      "action_pairs": 4758,
+      "repeat_free_pairs": 960,
+      "potential_tests": 6720,
+      "potentials_exist": 4
+    }
+  ],
+  "independent_boundary": {
+    "pools": 41,
+    "local_potential_equations": 86,
+    "roundtrip_outputs": 166,
+    "distinct_labels": 83,
+    "each_label_count": 2,
+    "no_adjacent_repeats": true,
+    "generated_group_order": "3*2^40",
+    "full_block_group_order": "6*2^40",
+    "one_tour_raw_sum_mod101": 70,
+    "one_tour_centered_sum_mod101": 0,
+    "unread_block_control_states": 24,
+    "unread_block_potential_exists": true
+  },
+  "comparison_limits": "Independent reviewer verified counts, classification and stated positive properties; producer accepted-row digests and output-byte digest were not independently compared. Finite checks support, not replace, the universal proof.",
+  "analytic_corollary_after_controls": {
+    "claim": "At most42 cyclic pools even after removing universal no-adjacent-repeat.",
+    "proof": "The pool reduction uses the potential equation and all block-compatible states; no-repeat is used only to forbid singleton pools. Every read pool has numeric mean b. A singleton can therefore contain only label b, and distinct labels modulo101 permit at most one such pool. All other pools contain at least two labels: K<=1+floor((83-1)/2)=42. If no singleton is active, K<=41. The existing78-pool lower bound contradicts either case.",
+    "order_and_scope": "Root noticed this after the visible frozen controls finished. fullbody_placement_audit checked it independently as an analytic corollary. Frozen controls still enumerate only universally repeat-free cases; they are not a fresh test of the weakened premise. Frozen source and proof remain unchanged.",
+    "premises": "Common fixed label membership across bodies; fixed block-preserving actions and action-specific readouts; every action legal everywhere; one potential and common bias valid on EVERY within-block rearrangement. Body resets may vary within that product state space. Full-group generation is NOT required.",
+    "independent_analytic_reviewers": [
+      "fullbody_placement_audit",
+      "crc_packing_relation_review"
+    ],
+    "prior_bound_scope": "The existing78-pool argument uses pairwise alternation within a fixed cyclic pool. It allows singleton pools and does not assume universal no-repeat; the recorded input happens to contain no adjacent repeats. Its scope therefore supports the weakened42-pool corollary."
+  },
+  "eye_application": {
+    "existing_bound": 78,
+    "new_model_max_pools": 42,
+    "new_raw_packet_reads": 0,
+    "fresh_holdout_claim": false,
+    "prior_result": "results/cyclic_pool_pair_actual_v1/COMPLETION.json",
+    "prior_independent_replay": "results/cyclic_pool_pair_independent_v1/comparison_v1/attempt_04/COMPLETION.json",
+    "scope": "Retrospective reuse of the independently verified first-eight cyclic-pool certificate, not a new source or plaintext run."
+  },
+  "limitations": [
+    "Does not exclude general XGAK or infer the checksum equation from selected observed sums.",
+    "A potential confined to a smaller reachable orbit, changing memberships, state-dependent actions/legality, extra state or another checksum mechanism can escape.",
+    "No boundary/trie explanation, plaintext, key, or community-first discovery."
+  ],
+  "source": {
+    "title": "Extended Group Autokey (XGAK)",
+    "url": "https://github.com/Lymm37/eye-messages/wiki/Extended-Group-Autokey-%28XGAK%29",
+    "accessed": "2026-10-09",
+    "page_displayed_last_edit": "2025-12-24",
+    "version_hash_captured": false,
+    "scope": "Direct primary-page read supports fixed per-letter permutation/readout definition only; checksum premises and proof are ours."
+  }
+}

@@ -1,15 +1,16 @@
 # Noita Eye Messages
 
-**Unsolved; updated October 8, 2026.** No recovered Eye plaintext, key or validated
+**Unsolved; updated October 9, 2026.** No recovered Eye plaintext, key or validated
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a [checksum state-count test](notes/CHECKSUM_STATE_SPLITS.md) needs
-**at least 141 complete states** on the first eight bodies, even with a
-noninjective checksum. It assumes one deterministic decoder, common reset
-after the omitted marker, a shared mod-101 difference law and universal
-no-repeat. Independent replay agrees for all 101 biases. This rejects that
-101-state family; it supplies no plaintext or general cipher exclusion.
+Latest: a [block-deck checksum reduction](notes/DECK_BLOCK_POTENTIAL.md)
+limits the stated family to **at most 42 cyclic symbol pools**, while the
+already checked first-eight data requires **at least 78**. It allows nonlinear
+potentials and a different readout position per action, but requires one
+checksum law on every rearrangement within fixed card groups. The
+[reviewed 42-pool corollary](results/deck_block_potential_v1/REVIEW.json) even
+allows repeated outputs. This is a conditional exclusion, not an Eye decoder.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the

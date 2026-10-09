@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_BEFORE_CONTROL_EXECUTION",
+  "date": "2026-10-09",
+  "family": "Block-preserving fixed permutation/readout actions, universal potential equation on every block-compatible deck, common numeric bias, all action words repeat-free.",
+  "quantifiers": "Every partition and label assignment on83cards; arbitrary nonlinear potential; all fixed actions and readouts. Additional full-group generation is needed only for82-label corollary.",
+  "frozen_files": {
+    "scripts/deck_block_potential.py": "f14dad2fc95a2c2f5249f5d4e44397edc6ecbb5297d1223e0524f79f061cae81",
+    "notes/DECK_BLOCK_POTENTIAL.md": "d0f04657b9d3d33f4f9aea4fd61712da0f507a02d8517942be0d8e4a487bdf8b"
+  },
+  "controls": {
+    "exhaustive": "n=3,4; primes5,7; all canonical set partitions, all block-compatible decks and two-action choices with distinct readouts r<s; all universal-repeat-free pairs; all biases. Solve potential consistency directly on every connected component, then check pool classification.",
+    "position_symmetry": "Identity reference deck plus all labelled position partitions represents arbitrary reference label assignments up to a renaming of positions; all within-block orders are included.",
+    "boundary": "83cards: triple0,41,82 and pairs i,82-i for i1..40. Every local within-block permutation; two visible complete tours; direct encoder/decoder roundtrip. Demonstrates83labels possible without full-group generation.",
+    "unread": "Seven-card pair0,6; pair1,5; unread triple2,3,4, moved by one action. Direct consistency over all24 block-compatible states at p11,b3."
+  },
+  "budget_seconds": 60,
+  "success_rule": "All assertions and direct potential/classification comparisons pass within60seconds; otherwise controls fail, no verified publication. A pass supports the proof, not unknown-key recovery.",
+  "actual_input_policy": "No new Eye packet or ninth read; only preexisting public bound and exact completion receipts cited. This is a retrospective mathematical application, not held-out validation.",
+  "prior_evidence": {
+    "results/cyclic_pool_pair_actual_v1/COMPLETION.json": "35ba110718b6929528744d1d9f8e191be21220b655bbe3cb0a4130d8ab4e5d6d",
+    "results/cyclic_pool_pair_independent_v1/comparison_v1/attempt_04/COMPLETION.json": "53d901945ee5fe3a9cd20a72b766038923bb607e694f897921a37d69f31592fb"
+  },
+  "owned_paths": {
+    "root": [
+      "scripts/deck_block_potential.py",
+      "notes/DECK_BLOCK_POTENTIAL.md",
+      "results/deck_block_potential_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists; no implementation agents share writes."
+  },
+  "command": "python scripts/deck_block_potential.py --output results/deck_block_potential_v1/RESULT.json",
+  "dependencies": "Python standard library only",
+  "seed": "None: deterministic finite enumeration",
+  "limits": "Not a general XGAK exclusion; no body/trie boundary rule, language identification, key or plaintext; no community-first claim."
+}

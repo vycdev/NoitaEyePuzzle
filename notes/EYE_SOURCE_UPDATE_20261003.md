@@ -56,3 +56,15 @@ Separate read-only language/unit and grammar reviews found no new finite
 encoder or distinguishing family test in the allowed record. No new corpus
 menu, scoring run, or actual-input experiment followed. This source pass
 produced no deciphering result; the video narration remains uninspected.
+
+## October 9: primary mechanism review
+
+A direct read of Lymm's [Extended Group Autokey definition](https://github.com/Lymm37/eye-messages/wiki/Extended-Group-Autokey-%28XGAK%29)
+confirmed action-dependent deck readouts and motivated the
+[block-deck potential reduction](DECK_BLOCK_POTENTIAL.md). The checksum equation
+is our additional hypothesis, not an assertion in that source.
+
+The supplied video's public page now exposed an English automatic-caption
+track. Its caption request returned an empty body; the page's transcript
+endpoint returned HTTP400, failed precondition. No narration text or video
+images were inspected, and no audio or video was downloaded.

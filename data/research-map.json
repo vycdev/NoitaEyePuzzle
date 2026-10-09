@@ -2818,9 +2818,9 @@
       "status": "deferred",
       "description": "Reported checksum regularities are a possible construction clue. They have not supplied a decoder.",
       "rule": "A new test must fix a finite generator, residue interpretation, framing and a distinguishing prediction before examining its actual outcome.",
-      "observed": "The latest first-eight test removes checksum-potential injectivity under a common post-marker reset. Every shared bias requires at least141 complete deterministic decoder states: minimum bound141 at b83, raw b0 bound152. Independent code verifies all101 bias rows,10,198 occupied-residue representatives and5,398 incompatible-pair certificates. This rejects the registered101-state family, without an exact minimum or decoder. Earlier affine unit-inventory bounds are67/72/100/101 under their respective parameter-sharing rules; injective overlapping windows and complete injective Markov states have separate contradictions. Globally83-output invertible affine state actions reduce to static translations. The label-readout deck-potential theorem permits only one effective83-cycle for a nonconstant common weight; its auxiliary-state extension needs101 states per deck. The distinct linear whole-deck family, even with per-action constant biases, also cannot branch while universally avoiding adjacent repeats. Detailed proofs, scopes and independent checks remain in the linked records. No plaintext or key recovered.",
-      "limits": "The new141-state floor needs one common post-marker reset, deterministic next state from state+output, a shared potential/scale/bias and universal no-repeat. It counts all hidden memory and external legality policy as complete state; independent resets/biases and larger machines remain open. Its bound is necessary, not an exact state minimum or a decoder construction. Earlier results have different premises: fixed-unit inventories, injective sliding-window maps, or injective complete-state potentials; their stronger sharing assumptions are not interchangeable. The label-readout theorem requires a full transitive deck coset, fixed hold and common label weighting. The linear whole-deck classification requires fullS83 states, fixed linear potential, raw differences plus constant action biases, and every action pair legal. Nonlinear/time-varying potentials, nonlinear output maps, smaller orbits, additional state and restricted action sequences escape the respective proofs. Finite sample range/no-repeat does not establish global encoder guarantees. No new ninth-message validation or general cipher rejection.",
-      "next": "A new joint encoder must specify its boundary/trie rule and account for the state bounds under its actual reset policy. The common-reset potential-difference family needs at least141 states here, while fixed linear full-deck potentials cannot branch under universal no-repeat. Do not infer a decoder from graph coloring or reopen stopped solvers without a substantive new model.",
+      "observed": "Latest: action-dependent-readout decks with a common numeric potential law on every within-block rearrangement reduce to cyclic pools. At most42 pools are possible (41 if universally repeat-free); the existing first-eight certificate requires78. This is an analytic application of old evidence, with no new packet read. Independent code reproduces11,664 small potential tests and the83-label positive boundary. The earlier first-eight test removes checksum-potential injectivity under a common post-marker reset. Every shared bias requires at least141 complete deterministic decoder states: minimum bound141 at b83, raw b0 bound152. Independent code verifies all101 bias rows,10,198 occupied-residue representatives and5,398 incompatible-pair certificates. This rejects the registered101-state family, without an exact minimum or decoder. Earlier affine unit-inventory bounds are67/72/100/101 under their respective parameter-sharing rules; injective overlapping windows and complete injective Markov states have separate contradictions. Globally83-output invertible affine state actions reduce to static translations. The label-readout deck-potential theorem permits only one effective83-cycle for a nonconstant common weight; its auxiliary-state extension needs101 states per deck. The distinct linear whole-deck family, even with per-action constant biases, also cannot branch while universally avoiding adjacent repeats. Detailed proofs, scopes and independent checks remain in the linked records. No plaintext or key recovered.",
+      "limits": "The block-deck reduction requires fixed label membership and fixed actions/readouts, all actions legal, and one common potential/bias valid on every block-compatible state, not merely the reachable subset. It allows arbitrary nonlinear potentials. The42-pool corollary drops universal no-repeat; the separate82-label cap needs full-group generation. The new141-state floor needs one common post-marker reset, deterministic next state from state+output, a shared potential/scale/bias and universal no-repeat. It counts all hidden memory and external legality policy as complete state; independent resets/biases and larger machines remain open. Its bound is necessary, not an exact state minimum or a decoder construction. Earlier results have different premises: fixed-unit inventories, injective sliding-window maps, or injective complete-state potentials; their stronger sharing assumptions are not interchangeable. The label-readout theorem requires a full transitive deck coset, fixed hold and common label weighting. The linear whole-deck classification requires fullS83 states, fixed linear potential, raw differences plus constant action biases, and every action pair legal. Nonlinear/time-varying potentials, nonlinear output maps, smaller orbits, additional state and restricted action sequences escape the respective proofs. Finite sample range/no-repeat does not establish global encoder guarantees. No new ninth-message validation or general cipher rejection.",
+      "next": "A new checksum/deck mechanism must escape the full-block-state potential premise or specify a different state/update law and independently motivated boundary/trie rule. Do not rerun cyclic-pool recovery: the42-pool upper bound already conflicts with78. Preserve broader deck models and the distinct141-state result; no stopped solver restarts without a substantive new model.",
       "evidence": [
         {
           "path": "results/mod101_next_test_design_v1/review.json",
@@ -2945,12 +2945,32 @@
         {
           "path": "results/mod101_state_splits_v1/REVIEW.json",
           "label": "Independent trie reconstruction, all-bias replay and certificate verification"
+        },
+        {
+          "path": "notes/DECK_BLOCK_POTENTIAL.md",
+          "label": "Action-dependent readouts: block-deck reduction and positive boundary"
+        },
+        {
+          "path": "results/deck_block_potential_v1/PROTOCOL.json",
+          "label": "Frozen finite consistency controls; no Eye inputs"
+        },
+        {
+          "path": "results/deck_block_potential_v1/RESULT.json",
+          "label": "11,664 potential checks and a reversible83-label cyclic construction"
+        },
+        {
+          "path": "results/deck_block_potential_v1/REVIEW.json",
+          "label": "Independent replay and post-control42-pool analytic corollary"
         }
       ],
       "related": [
         {
           "id": "mechanism-provenance",
           "label": "Generator and construction evidence"
+        },
+        {
+          "id": "cyclic-homophone-pools",
+          "label": "Existing78-pool certificate rejects the reduced family"
         }
       ],
       "entryCondition": "A modulo-101 checksum is proposed, but its finite generator and framing must be specified.",
@@ -4059,19 +4079,27 @@
       "description": "A fixed decoder can coexist with a cycling encoder: several symbols represent one character, and the encoder takes turns emitting them.",
       "entryCondition": "Follow when the proposed encoder selects each character's homophones cyclically, with one advance per occurrence and no internal reset.",
       "rule": "Disjoint symbol pools with shared membership; each plaintext-class occurrence emits the next pool member and advances exactly once. Cycle order and starting phase may differ by body.",
-      "observed": "The first-eight compatibility graph forces at least 78 distinct pools. The child test excludes pool counts of 77 or fewer under this exact selection rule.",
+      "observed": "The first-eight compatibility graph forces at least 78 distinct pools. The child test excludes pool counts of 77 or fewer under this exact selection rule. A later block-deck potential proof reduces a separate action-dependent-readout family to at most42 such pools, so this same certificate rejects it without another corpus run.",
       "limits": "Random selection, skipped advances, internal resets, overlapping pools and changing maps are outside this model. A larger pool count has no demonstrated key or content.",
       "next": "Do not repeat a small-alphabet cyclic-pool search. A surviving variant needs an explicit changed selection rule or a justified larger plaintext inventory with a new prediction.",
       "evidence": [
         {
           "path": "notes/HOMOPHONES.md",
           "label": "Cyclic-pool model and earlier conditional motif tests"
+        },
+        {
+          "path": "results/deck_block_potential_v1/REVIEW.json",
+          "label": "Block-deck checksum family reduced to at most42 pools"
         }
       ],
       "related": [
         {
           "id": "stateful",
           "label": "Other encoder state updates can obey different constraints"
+        },
+        {
+          "id": "mod101-mechanism-gap",
+          "label": "Block-deck potential reduction uses this certificate"
         }
       ],
       "tags": [

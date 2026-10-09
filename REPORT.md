@@ -1,8 +1,42 @@
 # Noita Eye Messages: research report
 
-**Current status: October 8, 2026; unsolved.** Read the [one-page brief](README.md)
+**Current status: October 9, 2026; unsolved.** Read the [one-page brief](README.md)
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
+
+## October 9: block-deck checksums reduce to already-excluded cyclic pools
+
+The [new reduction](notes/DECK_BLOCK_POTENTIAL.md) permits action-dependent
+readout positions and an arbitrary nonlinear checksum potential. Its important
+premise is that one common potential-difference law holds on every arrangement
+within a fixed partition of the cards. Averaging projects that law onto card
+coordinates. The resulting coefficients force each group of emitted cards to
+advance in one fixed cycle, leaving the other emitted groups unchanged.
+Unread card groups may still move; the actions need not generate the full
+product of symmetric groups for this reduction.
+
+The frozen proof gives at most **41 pools** under universal no-repeat. A
+separately reviewed analytic corollary, noticed after the visible controls,
+removes that assumption: every pool must have mean equal to the common bias,
+so only one singleton pool is possible, giving at most **42 pools**. The
+existing independently verified first-eight certificate requires **78**.
+This rejects the stated family without a new packet read or guessed plaintext.
+The [review](results/deck_block_potential_v1/REVIEW.json) records that chronology;
+the frozen controls do not claim to test the later weakened premise.
+
+Independent code reproduces all four small-case censuses, totaling 11,664
+potential-consistency tests. A positive 83-card construction roundtrips 166
+outputs and confirms the limits: 41 pools can emit all 83 labels without
+adjacent repeats. Its centered sum closes naturally, but its raw one-tour sum
+is 70 modulo 101; it predicts neither the Eye boundaries nor their trie sum.
+Only the additional full-group-generation premise forces at most 82 emitted
+labels. These distinct conclusions must not be conflated.
+
+The primary [XGAK definition](https://github.com/Lymm37/eye-messages/wiki/Extended-Group-Autokey-%28XGAK%29)
+motivated the variable readout. The checksum law is an additional assumption,
+not a community claim or an observed universal property. Smaller reachable
+orbits, changing card groups, extra state and other checksum mechanisms remain
+open. No Eye plaintext, key or community-first discovery is established.
 
 ## October 8: noninjective checksum states still need at least 141 states
 
