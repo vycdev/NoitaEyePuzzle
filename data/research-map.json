@@ -1896,6 +1896,49 @@
       "revisitWhen": "A new state-command prediction is established before language optimization."
     },
     {
+      "id": "recursive-packet-patterns",
+      "parent": "stateful",
+      "title": "Recursive packet shuffle: no forbidden short window found",
+      "kind": "method",
+      "status": "compatible",
+      "description": "A published practice-cipher operation survives a fixed test of short equality patterns. No complete Eye key or plaintext follows.",
+      "entryCondition": "An input rank0..41 selects an83-card output, then reverses the order of packets of increasing lengths p+1,p+2,..., preserving order within each packet.",
+      "rule": "Emit then shuffle exactly as the pinned practice#5 source. Initial deck may be any permutation. Test all canonical no-adjacent-repeat equality patterns through length8 by tracking positions of seen labels; no language or shared-plaintext premise.",
+      "observed": "Of1156 patterns,1001 have source-verified rank-word witnesses,142 are proved impossible and13 cap UNKNOWN. The negative set reduces to four contiguous patterns:01201,0121201,01203013,01231032. Independent full-deck enumeration verifies all four and their coverage of all142 negatives. None occurs in the reused first-eight bodies: independent scans agree on3480 windows and zero hits. Literal tiny controls cover2442 rank words,253 pattern decisions and97 operation comparisons.",
+      "limits": "Survival is a necessary-condition check only, not a globally consistent key, decoder, plaintext, likelihood advantage or mod101 explanation. The source concerns a separate practice puzzle. All initial label permutations and allowed rank words are covered by each forbidden-pattern claim; internal resets inside a window are outside scope. Thirteen capped cases exclude nothing. All-nine public facts are exposed; no fresh holdout or novelty claim.",
+      "next": "The frozen short-pattern test is finished. Do not increase its length or budget, change selectors, or infer recovery from the surviving constraint. Further work needs a distinct justified prediction or recovery method that passes the existing fresh-key gate.",
+      "evidence": [
+        {
+          "path": "notes/RECURSIVE_PACKET_PATTERNS.md",
+          "label": "Source operation, exact abstraction and frozen decision"
+        },
+        {
+          "path": "scripts/recursive_packet_patterns.py",
+          "label": "Reproducible encoder-pattern search and conditional input scan"
+        },
+        {
+          "path": "results/recursive_packet_patterns_v1/PROTOCOL.json",
+          "label": "Source manifest, input scope and budgets"
+        },
+        {
+          "path": "results/recursive_packet_patterns_v1/PATTERNS.json",
+          "label": "Witness counts, proven negatives and UNKNOWN cases"
+        },
+        {
+          "path": "results/recursive_packet_patterns_v1/PRE_SCAN_REVIEW.json",
+          "label": "Independent full-deck verification of all negative certificates"
+        },
+        {
+          "path": "results/recursive_packet_patterns_v1/EYE_RESULT.json",
+          "label": "Zero forbidden windows in the reused first-eight packet"
+        },
+        {
+          "path": "results/recursive_packet_patterns_v1/SCAN_REVIEW.json",
+          "label": "Independent scan, limits and exact source download command"
+        }
+      ]
+    },
+    {
       "id": "higher-state",
       "parent": "stateful",
       "title": "Other nonlinear or hidden-state updates",

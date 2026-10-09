@@ -1,0 +1,33 @@
+{
+  "status": "PASS_INDEPENDENT_FULL_DECK_NEGATIVE_CERTIFICATES",
+  "reviewers": ["joint_finite_state_design", "fullbody_placement_audit"],
+  "ownership": "Root sole writer; reviewers own no paths and read no Eye packet.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "scripts/recursive_packet_patterns.py",
+    "notes/RECURSIVE_PACKET_PATTERNS.md",
+    "results/recursive_packet_patterns_v1/PROTOCOL.json",
+    "results/recursive_packet_patterns_v1/CONTROLS.json",
+    "results/recursive_packet_patterns_v1/PATTERNS.json",
+    "results/recursive_packet_patterns_v1/generated/practice_cipher5.py"
+  ],
+  "sha256": {
+    "scripts/recursive_packet_patterns.py": "a37ac1b2b60c4b0a04cacbfd784c3cd2a84be59cc2ea31f9f1100af2cad6866b",
+    "notes/RECURSIVE_PACKET_PATTERNS.md": "1361cad972b1a5bb2869e07701936eb0ff37c15051965d3946a94f5514c0b612",
+    "results/recursive_packet_patterns_v1/PROTOCOL.json": "9b2f4f05651a3ce656cb8bd9331f7f45210263cfd412010ffc3576ebf899fced",
+    "results/recursive_packet_patterns_v1/CONTROLS.json": "7b96081a9c1f72e3719733c333176aa81fdedbdd997196be21b3bfda6d7dbc00",
+    "results/recursive_packet_patterns_v1/PATTERNS.json": "e04f12f68c4f91ea972107ba51663927b182578410b994406e144ace9f7199e9"
+  },
+  "theory_review": "After any first selector the emitted card is at82. Since the first shuffle is invertible and initial deck arbitrary, every such post-first deck is reachable with first selector0. Label permutation invariance then permits identity-key equality-pattern witnesses. Positions of seen labels are sufficient: repeats force a rank, new labels may use any untracked selectable position.",
+  "independent_method": "Derive minimal forbidden contiguous factors by canonicalizing substrings. For each basis word use complete83-card decks, selector0 first, enumerate every free selector for a new label, and force the position of each repeated label. No producer import. In particular ABCAB exhausts all1764 pairs of free selectors.",
+  "basis": [[0,1,2,0,1],[0,1,2,1,2,0,1],[0,1,2,0,3,0,1,3],[0,1,2,3,1,0,3,2]],
+  "nodes_by_basis": [1826,5332,7125,75746],
+  "independent_search_nodes": 90029,
+  "basis_words_feasible": 0,
+  "all_142_saved_negatives_covered": true,
+  "unknown_cases_kept_separate": 13,
+  "verification_budget_seconds": 30,
+  "reviewer_reported_elapsed_seconds": 0.36,
+  "gate_note": "The original script binds PATTERNS to the protocol but does not authenticate its bytes against a separate receipt. Root therefore checks every hash in this review immediately before invoking the unchanged frozen Eye scan. These are integrity checks under sole-writer execution, not a claim that filesystem artifacts are immutable.",
+  "limits": "Specific source operation, selectors0..41, no internal reset inside a scanned window. No key recovery, identified language, mod101 mechanism or novelty claim. Capped pattern searches prove nothing."
+}

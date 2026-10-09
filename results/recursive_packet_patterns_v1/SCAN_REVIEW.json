@@ -1,0 +1,25 @@
+{
+  "status": "PASS_INDEPENDENT_BASIS_AND_FULL_NEGATIVE_SCAN",
+  "reviewer": "fullbody_placement_audit",
+  "ownership": "Root sole writer; reviewer owns no paths.",
+  "additional_input_allowlist": [
+    "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "results/recursive_packet_patterns_v1/PRE_SCAN_REVIEW.json",
+    "results/recursive_packet_patterns_v1/EYE_RESULT.json"
+  ],
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "eye_result_sha256": "529d2127969e83590d4370e7390e2b2e5cda4a3c0bd8503d1f08787f3a143b38",
+  "bodies": 8,
+  "events": 914,
+  "lengths": [98,102,117,101,136,123,118,119],
+  "basis_specific_windows": 3464,
+  "basis_hits": 0,
+  "full_negative_set_windows": 3480,
+  "full_negative_set_hits": 0,
+  "all_142_saved_negatives_have_verified_basis_substring": true,
+  "method": "Independent equality-class canonicalization; scan each of the four verified basis words, then separately scan every unique length in the saved negative set. Both scans remain inside each body. Counts and zero hits match the producer.",
+  "conclusion": "The fixed short-pattern test does not falsify this published shuffle. It establishes no globally consistent key, plaintext, source, mod101 mechanism or meaningful likelihood advantage. Do not increase the window length or search budget after this result.",
+  "exposure": "Previously reused first-eight packet, all-nine public facts known. No fresh holdout, blinding or ninth raw access claim.",
+  "source_reproduction_command": "python -c \"from pathlib import Path; from urllib.request import urlretrieve; p=Path('results/recursive_packet_patterns_v1/generated/practice_cipher5.py'); p.parent.mkdir(parents=True,exist_ok=True); urlretrieve('https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/practice_cipher5.py',p)\"",
+  "source_validation": "PROTOCOL.json records the exact 13130-byte source, SHA-256 and Git blob. Each script mode verifies frozen source hashes before execution. Only the reviewed shuffle function is executed, never the full downloaded module."
+}

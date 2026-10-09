@@ -4,6 +4,28 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: a recursive shuffle survives an exact short-pattern test
+
+A [published practice-cipher encoder](notes/RECURSIVE_PACKET_PATTERNS.md)
+selects one of 42 ranks from an 83-card deck, then reverses the order of
+successively larger packets. We tested that exact operation for every initial
+deck, without assuming a language or shared plaintext. This is a separate
+practice puzzle's mechanism, not an identified Eye cipher.
+
+An exact tracked-position search proves 142 short equality patterns impossible.
+They reduce to four forbidden contiguous patterns, beginning with **ABCAB**.
+Independent full-deck enumeration verifies all four. Of 1,156 patterns through
+length eight, 1,001 have verified encoding witnesses and 13 hit their fixed
+search cap; those 13 remain UNKNOWN. Tiny exhaustive encoder controls agree.
+
+None of the forbidden patterns appears in the first eight bodies: independent
+scans agree on **3,480 checked windows and zero hits**. This is only a surviving
+necessary condition; it supplies no common key, plaintext or mod-101 explanation.
+The predefined short-pattern test ends here, without a larger window or budget.
+See the [frozen protocol](results/recursive_packet_patterns_v1/PROTOCOL.json),
+[negative certificates](results/recursive_packet_patterns_v1/PRE_SCAN_REVIEW.json)
+and [independent input scan](results/recursive_packet_patterns_v1/SCAN_REVIEW.json).
+
 ## October 9: the period-four collision rule needs at least 73 plaintext units
 
 An [arbitrary-codebook test](notes/COLLISION_PERIOD_INVENTORY.md) removes the

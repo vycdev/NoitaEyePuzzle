@@ -25,7 +25,7 @@ intentional; [its discovery-selection limits remain explicit](notes/COUNTER_DECK
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the
-historical record. The tree has 218 entries across seven routes; its 64 exclusions
+historical record. The tree has 219 entries across seven routes; its 64 exclusions
 apply only to their stated models and assumptions.
 
 ## Established

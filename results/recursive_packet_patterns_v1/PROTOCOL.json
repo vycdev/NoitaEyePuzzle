@@ -1,0 +1,49 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_PATTERN_ENUMERATION",
+  "created_utc": "2026-10-09T10:25:53.047487+00:00",
+  "source_sha256": {
+    "scripts/recursive_packet_patterns.py": "a37ac1b2b60c4b0a04cacbfd784c3cd2a84be59cc2ea31f9f1100af2cad6866b",
+    "notes/RECURSIVE_PACKET_PATTERNS.md": "1361cad972b1a5bb2869e07701936eb0ff37c15051965d3946a94f5514c0b612",
+    "results/recursive_packet_patterns_v1/generated/practice_cipher5.py": "16509821f53f832ae1f0bf4b852727dddc053a239d3958720dbf1c908911647a"
+  },
+  "n": 83,
+  "selectors": 42,
+  "max_length": 8,
+  "nodes_per_pattern": 200000,
+  "control_sizes": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "control_max_length": 6,
+  "control_seconds": 60,
+  "pattern_seconds": 120,
+  "eye_seconds": 10,
+  "source": {
+    "repository": "mvelzel/eye-vibe",
+    "commit": "0ba8ca9ed4660d74f68abafa3e4743935222e885",
+    "path": "src/eye_mystery/practice_cipher5.py",
+    "git_blob": "1d41351bbcf7aed46b7add052f850679b8b1fbb2",
+    "bytes": 13130,
+    "url": "https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/practice_cipher5.py",
+    "scope": "A separate solved practice puzzle. Only the reviewed recursive shuffle function is executed via AST isolation; no practice decryption or Eye recovery."
+  },
+  "packet_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "hash_provenance": "Existing collision_period_inventory_v1/PROTOCOL.json. Packet not reopened before this freeze.",
+  "prior_knowledge": "All-nine public facts and previous first-eight results are historical. No ninth holdout. The practice source has been read. The lag-two return relation was derived and enumerated before this protocol; no longer pattern feasibility or Eye window test was performed.",
+  "unexamined_question": "Does this exact published shuffle forbid any canonical no-adjacent-repeat equality pattern through length8, for all initial keys? Only if yes, does a proved forbidden window occur in the fixed reused first-eight packet?",
+  "universal_parameters": "Every initial 83-card permutation and every plaintext rank word over0..41, emit then recursive increasing-packet reversal. No assumed correspondence of plaintext across bodies.",
+  "decision": "Any oracle mismatch/control cap forbids continuation. Enumerate fixed patterns once. Capped cases are UNKNOWN. If no forbidden pattern is proved, stop without Eye access; do not increase width/budget or change selectors. If one is proved, a matching actual window rejects the entire stated encoder family. No match is only NOT_FALSIFIED.",
+  "not_recovery": "No unknown-key recovery, character identification, actual plaintext candidate, mod101 explanation, globally minimal construction, or fresh-validation claim.",
+  "ownership": "Root sole writer. joint_finite_state_design theory reviewer; final reviewer read-only with exact source/protocol/result paths. No private files or raw ninth input.",
+  "reproduce": [
+    "Download source URL byte-for-byte to its ignored generated/ path and verify Git blob/SHA-256.",
+    "python scripts/recursive_packet_patterns.py controls",
+    "python scripts/recursive_packet_patterns.py patterns",
+    "Only if eye_access_allowed: python scripts/recursive_packet_patterns.py eye"
+  ],
+  "dependencies": "Python >=3.10; standard library only."
+}
