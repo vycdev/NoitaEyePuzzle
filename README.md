@@ -4,11 +4,12 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Recovery checkpoint: the [exact wheel solver](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
-recovered **0/4 fresh planted keys**. All four runs reached the frozen time limit
-without a candidate. Independent re-encoding verifies the synthetic inputs.
-This solver version is stopped; no Eye recovery or follow-on null test ran.
-The timeouts exclude no wheel cipher or key.
+Recovery checkpoint: the [recursive packet solver](notes/RECURSIVE_PACKET_RECOVERY.md)
+recovered **0/4 fresh planted states** under its declared key equivalence.
+All four runs hit the frozen outer timeout without a candidate. This version
+is stopped; no matched-null or Eye recovery run followed. The earlier
+[exact wheel solver](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
+also stopped at 0/4. These timeouts exclude neither cipher family.
 
 An [exact plaintext constraint](notes/DECK_PLAINTEXT_CHANGES.md) now rejects a
 published one-letter-difference proposal for E1/W1: fixed-insertion decks require

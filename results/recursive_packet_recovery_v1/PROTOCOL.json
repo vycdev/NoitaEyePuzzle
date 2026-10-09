@@ -1,0 +1,52 @@
+{
+  "status": "FROZEN_BEFORE_TINY_CONTROLS_AND_FRESH_PACKET_GENERATION",
+  "created_utc": "2026-10-09T10:54:02.650942+00:00",
+  "source_sha256": {
+    "scripts/recursive_packet_recovery.py": "32f98c8fe3f1ae487566f23da745c6270aaa2f4e62ac36d20b131ff79243b466",
+    "scripts/recursive_packet_gate.py": "e54eed92335bab8441ad15aeb27a6381e339d8c848094b7cae446a8cd1df6482",
+    "notes/RECURSIVE_PACKET_RECOVERY.md": "9df0455b8b1f088f4de8434ac000131c74fb072974010e2e0717fc55aa660e02",
+    "results/exact_wheel_gate_v1/requirements.txt": "fb0eeaeb8703ad55f37ff1e75fcf587362535bdf22b7e01a304aa7c5eeb41bea"
+  },
+  "n": 83,
+  "k": 42,
+  "header_length": 8,
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "withheld_length": 113,
+  "ortools_version": "9.14.6206",
+  "solver_seed": 20261009,
+  "control_seed": 202610095,
+  "control_seconds": 60,
+  "build_seconds": 30,
+  "solve_seconds": 60,
+  "uniqueness_seconds": 30,
+  "outer_seconds": 125,
+  "memory_mb": 2048,
+  "max_proto_bytes": 134217728,
+  "fixture_law": "Four fresh independent64-bitseeds fromsecrets, random83-cardkeys,8uniform42-rankcommonheader units, uniform42-ranktails. Firsttwo tails use distinctuniform initialranks to ensuremaximalcommonprefix8. Traininglengths sum914; withheld ninthlength113. Require distinctkeys/seeds; no resampling.",
+  "key_equivalence": "The entire positional deck after the maximalcommonciphertextprefix. Identical state gives identical futuredecoding. No claim of initialkey/prefixplaintextidentifiability or unique recovery before a proof.",
+  "success": "A process must finish within outerbudget with OPTIMAL feasibility, exact postprefixdeck, uniqueness INFEASIBLE after excludingthatdeck, exact alltrainingplaintextsuffixes, exact withheldninthsuffix. Report initialkey, prefix and fullplaintext equality separately. Atleast3of4 required.",
+  "caps": "Any process/build/solver/uniquenesscap failscapability and is UNKNOWNforexclusion. No seeds,budget,alphabet,source or scorer tuning after failedbatch.",
+  "prior_information": "Published recursivepracticecipher#5 operation and allninepublicEye facts known. The actualEye shortpatternscreen wasNOT_FALSIFIED. This new capabilitybatch uses no Eyecontent or original ninthholdout. No capabilityinferredfromthatwindowpass.",
+  "input_access": "Only freshlyexported syntheticciphertext packets. Existingexactwheel generated/_deps reused as libraryinstallation; no priorwheel experiment rerun or truth read.",
+  "ownership": "Root sole implementation/evaluator writer; coordinate_order_design and joint_finite_state_design read-only reviewers with exact scripts/note allowlists. Solver gets exportedworker/protocol/packets in separate temporarycwd; answers outside thatcwd and repository. NoOS-isolation or model-wideblindnessclaim.",
+  "selection": "Seal all4outputfilehashes and input/runtime/run-record hashes before evaluator opens answers; no candidate selection after answer access. Freshofficialgate forbids suppliedseeds; historicalreplays use distinct outputdirectory and are labelednonfresh.",
+  "next": "If fewerthan3successes, stopthisversion and run neither matchednulls noractualEye recovery. Passing is necessaryonly: a separate matched-null protocol and independent prediction review remain required before any actual-input protocol.",
+  "reproduction": [
+    "python -m pip install --target results/exact_wheel_gate_v1/generated/_deps -r results/exact_wheel_gate_v1/requirements.txt",
+    "python scripts/recursive_packet_recovery.py controls --deps results/exact_wheel_gate_v1/generated/_deps --protocol results/recursive_packet_recovery_v1/PROTOCOL.json --output results/recursive_packet_recovery_v1/CONTROLS.json",
+    "python scripts/recursive_packet_gate.py prepare --deps results/exact_wheel_gate_v1/generated/_deps",
+    "python scripts/recursive_packet_gate.py run",
+    "python scripts/recursive_packet_gate.py seal",
+    "python scripts/recursive_packet_gate.py evaluate",
+    "Historicalreplay: copyPROTOCOL.json andCONTROLS.json into afreshdirectory; add --out PATH toeachgatecommand and --seeds FOUR_PUBLISHED_SEEDS toprepare. Nevercallreplayfresh."
+  ]
+}

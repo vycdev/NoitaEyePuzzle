@@ -4,6 +4,35 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the recursive packet recovery gate stops at 0/4
+
+A new [exact recovery formulation](notes/RECURSIVE_PACKET_RECOVERY.md) couples
+card positions between observed returns and uses a 219-row packet transition
+table. It retains common-header reachability and every repeated-label
+constraint; it does not extend the earlier short-window test or use a text
+score. Tiny literal-key enumeration agrees on all 73 control packets.
+
+The fresh full-size gate recovered **0/4** planted checkpoint states. Every
+case hit its fixed 125-second outer timeout without producing a candidate.
+No uniqueness or plaintext prediction check was reached. Outputs were sealed
+before the evaluator opened the external answer file. This is a capability
+failure, with UNKNOWN cipher feasibility, not a rejection of this family.
+
+The checkpoint is the whole deck after the common eight-event header. Initial
+keys have a proved first-selector ambiguity; comparing this state was a
+predeclared suffix-decoder equivalence, not a relaxation chosen after failure.
+Initial keys, header ranks and full plaintext were separate metrics. Their
+false result flags here reflect absent candidates, not proposed wrong texts.
+
+The version is stopped under the three-of-four rule. No matched nulls or Eye
+recovery ran, and no larger budget or further seeds follow. See the
+[frozen protocol](results/recursive_packet_recovery_v1/PROTOCOL.json),
+[selection seal](results/recursive_packet_recovery_v1/SEALED.json) and
+[evaluation](results/recursive_packet_recovery_v1/RESULT.json).
+An [independent post-seal audit](results/recursive_packet_recovery_v1/EVALUATION_REVIEW.json)
+verified the hashes and re-encoded all 4,108 fixture events with a separate
+full-array implementation. It found no discrepancies.
+
 ## October 9: a recursive shuffle survives an exact short-pattern test
 
 A [published practice-cipher encoder](notes/RECURSIVE_PACKET_PATTERNS.md)

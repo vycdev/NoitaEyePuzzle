@@ -1898,15 +1898,15 @@
     {
       "id": "recursive-packet-patterns",
       "parent": "stateful",
-      "title": "Recursive packet shuffle: no forbidden short window found",
+      "title": "Recursive packet shuffle: recovery stops at 0/4",
       "kind": "method",
-      "status": "compatible",
-      "description": "A published practice-cipher operation survives a fixed test of short equality patterns. No complete Eye key or plaintext follows.",
+      "status": "deferred",
+      "description": "An exact recovery method failed its fresh planted-state gate. The earlier short-pattern necessary condition still survives.",
       "entryCondition": "An input rank0..41 selects an83-card output, then reverses the order of packets of increasing lengths p+1,p+2,..., preserving order within each packet.",
       "rule": "Emit then shuffle exactly as the pinned practice#5 source. Initial deck may be any permutation. Test all canonical no-adjacent-repeat equality patterns through length8 by tracking positions of seen labels; no language or shared-plaintext premise.",
-      "observed": "Of1156 patterns,1001 have source-verified rank-word witnesses,142 are proved impossible and13 cap UNKNOWN. The negative set reduces to four contiguous patterns:01201,0121201,01203013,01231032. Independent full-deck enumeration verifies all four and their coverage of all142 negatives. None occurs in the reused first-eight bodies: independent scans agree on3480 windows and zero hits. Literal tiny controls cover2442 rank words,253 pattern decisions and97 operation comparisons.",
-      "limits": "Survival is a necessary-condition check only, not a globally consistent key, decoder, plaintext, likelihood advantage or mod101 explanation. The source concerns a separate practice puzzle. All initial label permutations and allowed rank words are covered by each forbidden-pattern claim; internal resets inside a window are outside scope. Thirteen capped cases exclude nothing. All-nine public facts are exposed; no fresh holdout or novelty claim.",
-      "next": "The frozen short-pattern test is finished. Do not increase its length or budget, change selectors, or infer recovery from the surviving constraint. Further work needs a distinct justified prediction or recovery method that passes the existing fresh-key gate.",
+      "observed": "A new exact occurrence-interval solver passed73 tiny complete-key-set comparisons (962literal initialkeys) but recovered0/4 fresh full-size checkpoint states. Each125-second outer-capped process produced no candidate. No uniqueness or plaintext prediction check was reached; no matched nulls or Eye recovery ran. The declared metric was the entire deck after the shared8-event header, with initialkey/prefix/fullplaintext separately scored. Outputs were sealed before evaluator answers were read. Earlier: Of1156 patterns,1001 have source-verified rank-word witnesses,142 are proved impossible and13 cap UNKNOWN. The negative set reduces to four contiguous patterns:01201,0121201,01203013,01231032. Independent full-deck enumeration verifies all four and their coverage of all142 negatives. None occurs in the reused first-eight bodies: independent scans agree on3480 windows and zero hits. Literal tiny controls cover2442 rank words,253 pattern decisions and97 operation comparisons.",
+      "limits": "Survival is a necessary-condition check only, not a globally consistent key, decoder, plaintext, likelihood advantage or mod101 explanation. The source concerns a separate practice puzzle. All initial label permutations and allowed rank words are covered by each forbidden-pattern claim; internal resets inside a window are outside scope. Thirteen capped cases exclude nothing. All-nine public facts are exposed; no fresh holdout or novelty claim. The fresh gate uses unrestricted42-rank synthetic text and a predeclared suffix-state key equivalence because a common first emission admits42 distinct initial-selector/key preimages. Checkpoint equality does not claim initialkey or fullplaintext recovery. Outer timeouts are capability failures and UNKNOWN for cipher feasibility.",
+      "next": "Stop this exact recovery version after0/4; do not addseeds, time or scoring adjustments. Do not extend the finished short-pattern window test. Reopening requires a substantively different recovery mechanism or independently justified source constraint; the cipher family is not excluded.",
       "evidence": [
         {
           "path": "notes/RECURSIVE_PACKET_PATTERNS.md",
@@ -1935,8 +1935,45 @@
         {
           "path": "results/recursive_packet_patterns_v1/SCAN_REVIEW.json",
           "label": "Independent scan, limits and exact source download command"
+        },
+        {
+          "path": "notes/RECURSIVE_PACKET_RECOVERY.md",
+          "label": "Exact interval model, key equivalence and stopping rule"
+        },
+        {
+          "path": "scripts/recursive_packet_recovery.py",
+          "label": "Compact exact solver and complete tiny-key-set oracle"
+        },
+        {
+          "path": "scripts/recursive_packet_gate.py",
+          "label": "Input export, external evaluator and selection sealing"
+        },
+        {
+          "path": "results/recursive_packet_recovery_v1/PROTOCOL.json",
+          "label": "Frozen source,914-event fixtures and budgets"
+        },
+        {
+          "path": "results/recursive_packet_recovery_v1/SOURCE_REVIEW.json",
+          "label": "Independent source review, corrections and preparation incident"
+        },
+        {
+          "path": "results/recursive_packet_recovery_v1/RUN_RECORD.json",
+          "label": "Four capped processes; no candidate outputs"
+        },
+        {
+          "path": "results/recursive_packet_recovery_v1/SEALED.json",
+          "label": "Selections sealed before answer comparison"
+        },
+        {
+          "path": "results/recursive_packet_recovery_v1/RESULT.json",
+          "label": "0 of 4; no null or Eye recovery run"
+        },
+        {
+          "path": "results/recursive_packet_recovery_v1/EVALUATION_REVIEW.json",
+          "label": "Independent hashes and re-encoding of all 4,108 fixture events"
         }
-      ]
+      ],
+      "revisitWhen": "A materially different recovery method or source constraint adds information beyond the frozen interval CSP; any actual-input recovery still requires the existing fresh-key capability, matched-null and independent-prediction gates."
     },
     {
       "id": "higher-state",

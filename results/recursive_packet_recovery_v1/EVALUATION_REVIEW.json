@@ -1,0 +1,61 @@
+{
+  "status": "PASS_INDEPENDENT_POST_SEAL_AUDIT",
+  "reviewer": "fullbody_placement_audit",
+  "ownership": "Read-only reviewer owns no paths; root records the review. Answer access was authorized only after all four outputs were sealed.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/RECURSIVE_PACKET_RECOVERY.md",
+    "scripts/recursive_packet_recovery.py",
+    "scripts/recursive_packet_gate.py",
+    "results/recursive_packet_recovery_v1/PROTOCOL.json",
+    "results/recursive_packet_recovery_v1/CONTROLS.json",
+    "results/recursive_packet_recovery_v1/SOURCE_REVIEW.json",
+    "results/recursive_packet_recovery_v1/EXCHANGE.json",
+    "results/recursive_packet_recovery_v1/RUN_RECORD.json",
+    "results/recursive_packet_recovery_v1/SEALED.json",
+    "results/recursive_packet_recovery_v1/RESULT.json"
+  ],
+  "external_exchange": "C:\\Users\\Vycto\\AppData\\Local\\Temp\\NoitaRecursiveGate_t06cz9h5",
+  "external_allowlist": [
+    "RUNTIME.json", "SEALED.json", "evaluator/answers.json",
+    "solver/worker.py", "solver/protocol.json",
+    "solver/case0.input.json", "solver/case0.output.json", "solver/case0.log",
+    "solver/case1.input.json", "solver/case1.output.json", "solver/case1.log",
+    "solver/case2.input.json", "solver/case2.output.json", "solver/case2.log",
+    "solver/case3.input.json", "solver/case3.output.json", "solver/case3.log"
+  ],
+  "hashes_verified": {
+    "worker_sha256": "32f98c8fe3f1ae487566f23da745c6270aaa2f4e62ac36d20b131ff79243b466",
+    "harness_sha256": "e54eed92335bab8441ad15aeb27a6381e339d8c848094b7cae446a8cd1df6482",
+    "protocol_sha256": "ed217af3f7ee1e775769f1ce78d49bc32fc06c74de094784f8f9c00846ae3d64",
+    "runtime_sha256": "ea187d7e574b8954ffce6bbdfcf0b4e3c694941de82965e2050fcbd57ed3f53c",
+    "run_record_sha256": "a704e56f33259cd7d59e57be5df0da7020c4d504a784a1242efba19b3e682de1",
+    "seal_sha256": "3515e0d8a5fe38472193fc31331ea06b54eff544151e99b65f1795b124cd0a4e",
+    "answers_sha256": "b8a92924a46500aa74d787129010cbcfe1f277011f890a1775e88e08cd7b05bd",
+    "result_sha256": "397bf948e8a47796b958ee1f3898bc4eddc437c764bea0022a9faa5407906c01",
+    "all_case_inputs_outputs_logs": "Match the runtime, run record and selection seal."
+  },
+  "independent_reencoding": {
+    "implementation": "Separate full-array packet shuffle; no producer import and no solver rerun.",
+    "cases": 4,
+    "training_records_per_case": 8,
+    "training_events_per_case": 914,
+    "maximal_common_ciphertext_prefix_per_case": 8,
+    "withheld_events_per_case": 113,
+    "total_events_reencoded": 4108,
+    "all_training_and_withheld_ciphertexts_match": true
+  },
+  "gate_audit": {
+    "successes": 0,
+    "required": 3,
+    "all_statuses": "OUTER_CAP",
+    "output_bytes_each": 78,
+    "candidate_count": 0,
+    "all_logs_empty": true,
+    "matched_nulls_run": false,
+    "eye_recovery_run": false,
+    "interpretation": "False exactness flags mean no predictions existed, not four incorrect plaintext guesses. No uniqueness or withheld prediction was reached. The logs do not identify which internal phase consumed the timeout."
+  },
+  "decision": "Stop this solver version under the frozen capability rule. The family remains UNKNOWN, not excluded. No budget, seed or scoring extension is justified by this failure.",
+  "limits": "No actual Eye inputs, protected private fixture or historical answer artifacts were accessed by this review. Separate directories are not OS isolation or model-wide blindness. No novelty or puzzle solution is claimed."
+}

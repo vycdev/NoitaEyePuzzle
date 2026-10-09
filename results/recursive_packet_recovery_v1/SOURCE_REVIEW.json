@@ -1,0 +1,25 @@
+{
+  "status": "PASS_SOURCE_AND_PREPARATION_REVIEW_BEFORE_FRESH_PACKET_GENERATION",
+  "reviewers": ["coordinate_order_design", "joint_finite_state_design"],
+  "ownership": "Root sole writer; reviewers own no paths and read no fresh inputs or answers during source review.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/RECURSIVE_PACKET_PATTERNS.md",
+    "notes/RECURSIVE_PACKET_RECOVERY.md",
+    "scripts/recursive_packet_recovery.py",
+    "scripts/recursive_packet_gate.py",
+    "results/recursive_packet_recovery_v1/PROTOCOL.json",
+    "results/recursive_packet_recovery_v1/CONTROLS.json"
+  ],
+  "protocol_sha256": "ed217af3f7ee1e775769f1ce78d49bc32fc06c74de094784f8f9c00846ae3d64",
+  "model_review": "Occurrence intervals are exact: require nonemission at intermediate selectors, apply the fixed position permutation, require equality at the next occurrence, then restart the label at82. Shared selector prefixes and AllDifferent initial positions couple the paths. The219-row packet table, inverse table, backward header reachability and forbidden-full-state uniqueness check are correct.",
+  "equivalence_review": "Forty-two initial-selector aliases are guaranteed when the first ciphertext label is shared. With a shared two-event prefix, a nonsingleton f-fiber can give further globally coalescing alternatives. Equal full post-common-prefix decks imply equal subsequent decoding. That is a valid declared suffix-equivalence metric, not proof of its identifiability or full plaintext recovery.",
+  "lifecycle_review": "Fresh official generation forbids supplied seeds and requires four distinct keys/seeds. Deterministic replay uses a separate output root and is explicitly nonfresh. Capped processes cannot count even if a candidate file exists. All selections and runtime/run-record metadata are sealed before answer reads. Withheld inputs remain outside the solver working directory.",
+  "control_receipt": {"status": "PASS_EXACT_KEY_SET_ORACLE", "packets": 73, "literal_initial_keys": 962},
+  "review_corrections": [
+    "An initial estimate mistakenly treated914events as per-body rather than total. It was withdrawn: the dense upper count is75862 position cells, not608000; variable counts alone prove no runtime limit.",
+    "Both reviewers initially conflated worker.decode, returning(ranks,deck), with gate.decode, returningranks. Exact source inspection and a visible three-card roundtrip confirmed the gate returns a list. Both tuple-shape bug claims were withdrawn; no incorrect tuple-index change was made."
+  ],
+  "setup_incident": "First sandboxed prepare failed at creation of the solver subdirectory inside the sandbox temporary directory, before any keys/seeds/packets were generated. An inappropriate dependent run invocation then failed because EXCHANGE.json did not exist; no worker ran. The unchanged prepare command succeeded with authorized filesystem access in the normal user temporary directory. This is the first and only generated four-case batch.",
+  "limits": "One new exact formulation and one frozen capability batch, not a reopening of stopped wheel/legal-seed solvers. No Eye packet access or recovery. No operating-system isolation or model-wide blindness claim."
+}
