@@ -4,11 +4,11 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a [paired-key construction](notes/HOLD_SOURCE_AMBIGUITY.md) shows why
-legality alone need not identify an arbitrary-base deck key from uniform plaintext.
-Two keys have identical ciphertext laws but decode different text. Independent
-literal checks agree. That recovery setup needs an independent source constraint;
-the deck family remains open, and the stopped solver's 0/4 result is unchanged.
+Latest: the [fixed-insertion model](notes/INSERTION_FORCED_EQUALITIES.md) forces
+three additional plaintext matches: E1/W1 at body positions 45, 47 and 48
+(one-based, marker removed), for every depth and initial deck. Independent
+literal reconstruction agrees. These conditional equalities reveal no letters
+and are too sparse to justify restarting a recovery search.
 
 The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
 Among 189 synthetic no-counter batches with the same final closure, 169 also

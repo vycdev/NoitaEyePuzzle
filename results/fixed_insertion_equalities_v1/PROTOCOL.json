@@ -1,0 +1,22 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_ACTUAL_EQUALITY_EXTRACTION",
+  "date": "2026-10-09",
+  "source_sha256": {
+    "scripts/fixed_insertion_equalities.py": "1ae07503f0c3975c78da81d1e1b751d0403868e7d07ebf2fd72ddaeabb9ec038",
+    "notes/INSERTION_FORCED_EQUALITIES.md": "1f1d056a3b52cbcaff3b50539643cfa82ef3a4a1364510c6601494dcbe7b30fa"
+  },
+  "access_scope_sha256": "81ad9ed7e5c4fc7ab6dff20398dfeafae661ccfc9fb7f1776938c561bd71298b",
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "packet_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "prior_access": "Only JSON schema was inspected in this turn; eight bodies are historically exposed/reused. Prior summaries give914 events and common first label66. This is not a fresh input or held-out test.",
+  "family": "Fixed-depth remove/insert, all k=0..82, all common reset decks, same first output, stationary injective rank codebook without inventory bound.",
+  "unexamined_question": "Do universally identical repeated-event affine rows impose any plaintext equalities not already implied by common literal prefixes?",
+  "control_budget_seconds": 30,
+  "actual_budget_seconds": 30,
+  "controls": "All n=2..5, length4 ciphertext words beginning0 (including immediate repeats), all initial permutations, all insertion depths. Compare every modeled repeated rank to literal replay. Compare all available row pairs to Boolean-cube truth.",
+  "actual_rule": "Compute all repeated-event rows, exact row-identity groups, and all groups merging distinct literal-prefix equivalence classes. No depth/framing/source alternatives or changes after outcomes.",
+  "success_failure": "Any synthetic mismatch FAIL and no actual run; cap UNKNOWN. Actual zero extra classes is a completed noninformative extraction, not a family exclusion. Positive classes are conditional constraints only, never a recovered key or source.",
+  "review": "coordinate_order_design independently checked all-k Boolean-cube proof and reset assumptions before implementation; independent source/control and actual-row checks follow with exact file allowlists.",
+  "ownership": "Root sole writer; reviewers read-only with named paths. No blind recovery or technical isolation claimed.",
+  "reproduction": "Python >=3.10 stdlib; python scripts/fixed_insertion_equalities.py controls; then python scripts/fixed_insertion_equalities.py eye. No seeds."
+}

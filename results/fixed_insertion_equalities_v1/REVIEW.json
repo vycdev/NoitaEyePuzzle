@@ -1,0 +1,75 @@
+{
+  "status": "INDEPENDENT_SMALL_CENSUS_AND_ACTUAL_BASIS_RECONSTRUCTION_PASSED",
+  "date": "2026-10-09",
+  "reviewers": {
+    "coordinate_order_design": "Pre-implementation proof plus read-only source/scope review; no packet or producer result access.",
+    "fullbody_placement_audit": "Independent literal controls before producer-control access; independent actual row reconstruction before producer-result access; then exact comparison."
+  },
+  "independent_controls": {
+    "cipher_words": 224,
+    "initial_deck_depth_traces": 81662,
+    "literal_rank_checks": 87218,
+    "boolean_cube_row_pair_checks": 82
+  },
+  "independent_actual": {
+    "bodies": 8,
+    "total_events": 914,
+    "modeled_repeated_events": 419,
+    "basis_rank_evaluations": 34777,
+    "distinct_rows": 406,
+    "nonsingleton_classes": 9,
+    "nonprefix_pairs": [
+      [
+        [
+          "east1",
+          44
+        ],
+        [
+          "west1",
+          44
+        ]
+      ],
+      [
+        [
+          "east1",
+          46
+        ],
+        [
+          "west1",
+          46
+        ]
+      ],
+      [
+        [
+          "east1",
+          47
+        ],
+        [
+          "west1",
+          47
+        ]
+      ]
+    ]
+  },
+  "method": "Independently reconstruct rows from literal remove/insert ranks on the all-zero and each singleton side assignment. No producer imports or owner-routing implementation reuse. For small controls also evaluate all Boolean assignments and all initial decks/depths.",
+  "universal_scope": "83 basis points reconstruct an affine row; universal equality over the full cube depends on the proved affine rank theorem. Actual packet check is not an exhaustive traversal of all2^82 side vectors. First occurrences and inventory/source restrictions excluded from completeness.",
+  "reviewer_harness_correction": "Initial inline small-control harness failed at n=2, word(0,0,1,0) because it did not replay intervening events from the post-first deck. Reviewer corrected that harness, then completed the full census. No producer source, frozen protocol or actual packet was changed or accessed at that stage.",
+  "chronology": "Source/protocol pinned; root controls passed; independent synthetic replay passed; root actual extraction ran once; independent actual reconstruction returned matching counts/pairs before reading RESULT and CONTROLS. Visible verification and reused actual data, not blind validation.",
+  "source_sha256": {
+    "scripts/fixed_insertion_equalities.py": "1ae07503f0c3975c78da81d1e1b751d0403868e7d07ebf2fd72ddaeabb9ec038",
+    "notes/INSERTION_FORCED_EQUALITIES.md": "1f1d056a3b52cbcaff3b50539643cfa82ef3a4a1364510c6601494dcbe7b30fa"
+  },
+  "receipt_sha256": {
+    "ACCESS_SCOPE.json": "81ad9ed7e5c4fc7ab6dff20398dfeafae661ccfc9fb7f1776938c561bd71298b",
+    "PROTOCOL.json": "273d3220dfe0f7882f7378c1b071e0786b244bc849aff3120f62df5e01688b05",
+    "CONTROLS.json": "6a0d0564b02eb915fe742b88f8093ff34ee4d9158e8315927230d57f2098fc82",
+    "RESULT.json": "78244ea2e32365b1b8de6c642227182fecd125a286731fbb8e98b43b2b7211d6"
+  },
+  "source_reference": {
+    "url": "https://raw.githubusercontent.com/trapperl/noita-eye-puzzle/main/harness/mech.py",
+    "read_date": "2026-10-09",
+    "role": "Reconfirmed emit selected card, remove then insert at fixed depth. Live primary code, not an immutable revision; no other mechanism settings executed."
+  },
+  "decision": "Retain three conditional candidate-text checks; insufficient for language selection or recovery. No model exclusion, decoded letters, source, key or mod101 explanation. No stopped search reopened.",
+  "access": "Exact named first-eight packet only, verified hash. No ninth/raw/private fixture access or broad searches. Root sole implementation writer; reviewers read-only."
+}

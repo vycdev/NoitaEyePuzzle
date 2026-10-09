@@ -6441,9 +6441,9 @@
       "description": "Emit a selected card, then move it to one fixed depth",
       "entryCondition": "A plaintext character selects one fixed deck position; the selected card is emitted and reinserted at a fixed depth without rotation.",
       "rule": "Use a permutation of 83 cards, an injective plaintext-to-position key, a fixed insertion depth and an explicit body-reset policy. Remove the emitted card from its position and insert it at that depth, shifting intervening cards.",
-      "observed": "The exact side-bit reduction supports complete known-plaintext recovery on 28 constructed controls. A screen comparing source excerpts against the first three Eye bodies excludes all 18,318 candidate triples from the pinned Gutenberg 45046 archive under four normalizations. This leaves the broader mechanism open; no Eye plaintext or key has been recovered. A comparison of the public cumulative-count proposal with the saved fixed-insertion equations confirms that this representation is already present locally; the external proposal adds no new constraint family or actual-data result.",
-      "limits": "The external authors report simulation compatibility, not a solution. Their inspected links are branch-relative, with no pinned commit. The operation is explicit here and distinct from the rotate/swap branches. The cumulative side-count formulation is not a novel mechanism after comparison and supplies no new Eye evidence, key or plaintext.",
-      "next": "Use the calibrated constraints to design a finite unknown-content test or an independently motivated candidate source. Do not repeat the closed Finnish 45046 menu. Do not promote the cumulative-count proposal as a new test; its equations overlap the existing insertion formulation, and no actual run was performed.",
+      "observed": "The exact side-bit reduction supports complete known-plaintext recovery on 28 constructed controls. A screen comparing source excerpts against the first three Eye bodies excludes all 18,318 candidate triples from the pinned Gutenberg 45046 archive under four normalizations. This leaves the broader mechanism open; no Eye plaintext or key has been recovered. A comparison of the public cumulative-count proposal with the saved fixed-insertion equations confirms that this representation is already present locally; the external proposal adds no new constraint family or actual-data result. A ciphertext-only extraction now finds three universally equal repeated-event rank pairs beyond literal common prefixes: E1/W1 at marker-removed, zero-based indices44,46,47. Across all insertion depths and common reset decks, these must decode to matching symbols. Independent literal basis reconstruction of all419 rows gives the same class counts and three pairs.",
+      "limits": "The external authors report simulation compatibility, not a solution. Their inspected links are branch-relative, with no pinned commit. The operation is explicit here and distinct from the rotate/swap branches. The cumulative side-count formulation is not a novel mechanism after comparison and supplies no new Eye evidence, key or plaintext. The new equalities are conditional on the fixed-insertion/shared-reset model, not inferred letters or validated plaintext. Completeness covers repeated-event ranks over all depths and unrestricted inventories; first occurrences and additional source/inventory constraints can add information. Only three pairs extend the prefix baseline, too few to select a source or justify recovery.",
+      "next": "Keep the three forced equalities as cheap checks for an independently specified candidate plaintext. Do not restart unknown-content recovery, first-order palette tuning or the closed Finnish45046 menu on the strength of these sparse relations. A new concrete source/model prediction and the existing recovery gate remain necessary.",
       "evidence": [
         {
           "path": "results/external_breadth_review_v1/REPORT.json",
@@ -6460,6 +6460,14 @@
         {
           "path": "results/eye_primary_update_v1/REPORT.json",
           "label": "Targeted primary-source update; overlap with the existing insertion family and no actual test proposed"
+        },
+        {
+          "path": "notes/INSERTION_FORCED_EQUALITIES.md",
+          "label": "Key-independent plaintext equality test and scope"
+        },
+        {
+          "path": "results/fixed_insertion_equalities_v1/REVIEW.json",
+          "label": "Independent literal controls and reconstruction of all419 actual rows"
         }
       ],
       "focus": true

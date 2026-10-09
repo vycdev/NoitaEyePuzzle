@@ -4,6 +4,40 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: three key-independent content constraints for fixed insertion
+
+The [fixed-insertion equality extraction](notes/INSERTION_FORCED_EQUALITIES.md)
+asks what this mechanism forces about plaintext without fitting a key or
+assuming matching passages. Identical affine rank rows must select the same
+plaintext symbol for every insertion depth and initial deck. The result uses
+a common reset deck and first output, and a stationary injective rank codebook;
+first occurrences and additional source/inventory restrictions are outside its
+completeness claim. The specified operation agrees with the community's
+[move-depth implementation](https://github.com/trapperl/noita-eye-puzzle/blob/main/harness/mech.py).
+
+Of 914 events in the already-used eight-body packet, 419 have an exact
+repeated-event row. They produce 406 distinct rows and nine nonsingleton classes.
+Only three classes add anything beyond the common literal-prefix baseline:
+**E1 and W1 must match at body positions 45, 47 and 48**, using one-based indices
+after marker removal. This infers equality, not the characters at those positions.
+The ninth message was not opened, and these reused data are not a holdout.
+
+Independent small controls reproduce 81,662 literal deck/depth traces and
+87,218 repeated-rank checks. A second actual-data calculation reconstructs all
+419 rows directly from physical ranks on the zero side vector and 82 singleton
+vectors, without the producer's owner-routing recurrence. Its 34,777 basis
+evaluations recover the same classes. This is not enumeration of all 2^82
+side assignments; the universal result relies on the affine theorem. See the
+[result](results/fixed_insertion_equalities_v1/RESULT.json) and
+[review](results/fixed_insertion_equalities_v1/REVIEW.json), which also records
+a corrected error in the reviewer's initial small-control harness.
+
+Decision: retain these three cheap, conditional checks for independently
+specified candidate plaintext. They are too sparse to select a source or
+support key recovery, and passing them would not validate a candidate. No
+language menu, stopped solver or first-order palette search was reopened.
+This does not exclude the insertion family, explain mod-101 or decode content.
+
 ## October 9: a concrete ambiguity blocks legality-only deck recovery
 
 The proposed arbitrary-base search would fit one shuffle and codebook jointly
