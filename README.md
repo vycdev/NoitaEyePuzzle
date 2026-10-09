@@ -4,6 +4,11 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
+[Attribution correction](notes/SOURCES.md#october-9-lymms-formal-source-already-covers-two-local-theory-points):
+Lymm's July 31 formal source already covers the deck-representation conclusion
+and left-inverse caveat discussed in our local theory work. Our checked
+implementations remain useful, but those points are not new community findings.
+
 Recovery checkpoint: the [recursive packet solver](notes/RECURSIVE_PACKET_RECOVERY.md)
 recovered **0/4 fresh planted states** under its declared key equivalence.
 All four runs hit the frozen outer timeout without a candidate. This version

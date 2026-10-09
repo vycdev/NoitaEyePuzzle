@@ -1,0 +1,45 @@
+{
+  "status": "ATTRIBUTION_AND_SCOPE_CORRECTED_NO_RECOVERY_ROUTE",
+  "date": "2026-10-09",
+  "revision": "184bea7e633e8cddd46ad56fa51bc9969d5c0da8",
+  "commit_date_from_github": "2026-07-31T09:49:57Z",
+  "reviewers": ["root", "joint_finite_state_design"],
+  "ownership": "Root is sole writer. Independent reviewer owns no paths.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/PERFECT_ISOMORPHISM_MACHINE.md",
+    "notes/LYMM_LOOP_ISSUE_DRAFT.md",
+    "results/lymm_formal_source_review_v1/SOURCES.json",
+    "results/lymm_formal_source_review_v1/generated/IsomorphicCipher_README.md",
+    "results/lymm_formal_source_review_v1/generated/TransitionReversible.lean",
+    "results/lymm_formal_source_review_v1/generated/Representation.lean",
+    "results/lymm_formal_source_review_v1/generated/NonAssociativity.lean",
+    "results/lymm_formal_source_review_v1/generated/Coalescence.lean"
+  ],
+  "integrity": "All five source sizes and SHA-256 values independently match SOURCES.json. The acquisition also checked each Git blob SHA-1 against the API record.",
+  "findings": [
+    {
+      "theorems": ["Cipher.perfect_implies_coherent_of_stateTransitionReversible", "Cipher.coherent_has_XGAK_realization"],
+      "assumptions": "Finite state and ciphertext sets, bijective steps for each plaintext symbol, and universal perfect isomorphism give coherence. With a reference state, coherence yields an exact XGAK behavior representation. No transitivity assumption.",
+      "correction": "The representation conclusion of the local finite transitive classifier is covered by this earlier, broader source result. The local classifier and independent finite controls are not unknown-key recovery."
+    },
+    {
+      "theorem": "LeftInverseLoopData.nonassociative_breaks_perfectIsomorphism",
+      "assumptions": "Bijective left translations, two-sided identity, the full left inverse property, the selected nonassociating triple, and plaintext elements including an anchor, q1, q2 and the left inverse of q1*q2.",
+      "correction": "The eight-element local example lacks the full inverse property. It addresses the cited wiki wording, not this formal theorem. The distinction was already explicit in the author's source; do not present it as an unrecognized community gap."
+    },
+    {
+      "theorem": "Cipher.outputs_inactive_of_visible_merge",
+      "assumptions": "Perfect isomorphism, the same plaintext action at two states, an equal successor state, and unequal outputs on the merging action.",
+      "conclusion": "Both differing labels are absent from every future continuation from that successor.",
+      "limit": "Ciphertext matches alone establish neither the same action nor the same hidden state. This yields no new ciphertext-only recovery rule in the current investigation."
+    }
+  ],
+  "source_code_executed": false,
+  "formal_project_compiled": false,
+  "eye_inputs_read": false,
+  "solver_rerun": false,
+  "external_posting": false,
+  "decision": "Correct attribution in the existing theory node and notes; preserve frozen results and the untracked issue draft. Do not add a duplicate theorem branch or open another solver gate from this source review.",
+  "limitations": "This is a bounded source and mathematical-assumption review, not independent Lean kernel verification, a complete community census, or a decipherment result. The puzzle remains unsolved."
+}

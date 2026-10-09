@@ -1,5 +1,46 @@
 # Research sources and evidentiary status
 
+## October 9: Lymm's formal source already covers two local theory points
+
+The July 31 commit
+[`184bea7`](https://github.com/Lymm37/eye-messages/tree/184bea7e633e8cddd46ad56fa51bc9969d5c0da8)
+contains a formalization not cited in our earlier wiki-based reviews. Root and
+an independent reviewer inspected five exact files and verified their captured
+hashes. We did not compile Lean or execute the downloaded sources. The
+[source manifest](../results/lymm_formal_source_review_v1/SOURCES.json) records
+file identities and acquisition commands; the
+[review](../results/lymm_formal_source_review_v1/REVIEW.json) records the limits.
+
+`Cipher.perfect_implies_coherent_of_stateTransitionReversible` assumes finite
+state and ciphertext sets, bijective transitions for every plaintext symbol,
+and universal perfect isomorphism. It concludes coherent perfect isomorphism
+**without transitivity**. `Cipher.coherent_has_XGAK_realization` then constructs
+a deck representation preserving every state's behavior. These are statements
+in the pinned [transition source](https://github.com/Lymm37/eye-messages/blob/184bea7e633e8cddd46ad56fa51bc9969d5c0da8/isomorphic-ciphers-lean/IsomorphicCipher/XGAK/TransitionReversible.lean)
+and [representation source](https://github.com/Lymm37/eye-messages/blob/184bea7e633e8cddd46ad56fa51bc9969d5c0da8/isomorphic-ciphers-lean/IsomorphicCipher/XGAK/Representation.lean).
+Our transitive finite-machine classifier remains a checked implementation with
+a narrower domain; its representation conclusion is not new to this source.
+Neither theorem recovers unknown actions from Eye ciphertext, and similar
+ciphertext passages do not establish the universal premise.
+
+The [non-associativity module](https://github.com/Lymm37/eye-messages/blob/184bea7e633e8cddd46ad56fa51bc9969d5c0da8/isomorphic-ciphers-lean/IsomorphicCipher/Beyond/NonAssociativity.lean)
+explicitly distinguishes an element's left inverse from the stronger law
+`leftInv(q) * (q * x) = x` for every state. Its obstruction assumes that law,
+the stated nonassociating triple, and the necessary elements in the plaintext
+map. Our eight-element counterexample fails the stronger law: it refutes the
+cited wiki's broader wording, **not this formal theorem**. The caveat therefore
+was already present in the author's work before our October 8 review. Keep the
+explicit local example and frozen receipts, but do not present the missing-law
+observation as a newly discovered community gap or send the old issue draft
+without this source context. No external posting occurred.
+
+Finally, the [coalescence module](https://github.com/Lymm37/eye-messages/blob/184bea7e633e8cddd46ad56fa51bc9969d5c0da8/isomorphic-ciphers-lean/IsomorphicCipher/Beyond/Coalescence.lean)
+restricts two states merging under the **same plaintext action**: unequal
+outputs on that step must be absent from every common continuation. It does
+not infer that action or merge from matching ciphertext. No independently
+applicable Eye constraint, key, plaintext, or recovery procedure follows from
+this source pass. No new theory branch or synthetic solver gate was opened.
+
 ## October 9: scope of a published successful chaining solver
 
 The [pinned workbench's GCTAK gate](https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/9751313b6a68758e5f033689014514b88bf0bc7f/src/attack/gak_attack/mod.rs)

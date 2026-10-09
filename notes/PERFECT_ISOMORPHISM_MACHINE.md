@@ -8,6 +8,13 @@ This completes an audit of the pre-existing, untracked
 The tracked adaptation is [perfect_isomorphism_machine.py](../scripts/perfect_isomorphism_machine.py).
 No authorship or community-first claim is made for the earlier draft.
 
+**Source correction, October 9:** Lymm's July 31 formalization already contains
+a broader finite reversible-state representation result, without our
+transitivity restriction. The [source audit](SOURCES.md#october-9-lymms-formal-source-already-covers-two-local-theory-points)
+identifies the exact theorems. The classifier and its controls below remain
+valid within their stated domain; their representation conclusion is not a
+new community result. We inspected the formal source but did not compile it.
+
 ## The family and the question
 
 Let Q be a finite, nonempty set of states and A a finite, nonempty input
@@ -24,7 +31,10 @@ This is the definition used by Lymm's
 [Perfect Isomorphism](https://github.com/Lymm37/eye-messages/wiki/Perfect-Isomorphism)
 page. The [XGAK description](https://github.com/Lymm37/eye-messages/wiki/Extended-Group-Autokey-(XGAK))
 allows a fixed shuffle and readout position for each input symbol and leaves
-its coverage of all perfectly isomorphic ciphers open. The result below
+its coverage of all perfectly isomorphic ciphers open in that wiki discussion.
+The later-inspected formal source distinguishes coherent from word-dependent
+perfect isomorphism and resolves the finite reversible-state case more broadly.
+The local result below
 addresses only the finite, total, transitive permutation-transition family.
 It does not settle that unrestricted question or show the Eyes satisfy its
 premises. The same input word is given in the definition; it is never inferred

@@ -4,6 +4,25 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: attribution correction after reading Lymm's formal source
+
+The [primary-source audit](notes/SOURCES.md#october-9-lymms-formal-source-already-covers-two-local-theory-points)
+found that Lymm's July 31 formalization already states the finite reversible-
+state perfect-isomorphism-to-deck result, without the transitivity assumption
+in our local classifier. It also explicitly requires the full left inverse
+property in its non-associativity obstruction. Our local loop counterexample
+addresses the cited wiki's broader wording, not that qualified theorem.
+Those two conceptual points should not be presented as advances beyond the
+community source. The executable local classifier and explicit counterexample
+remain valid in their recorded scopes; frozen historical receipts are retained.
+
+Root and an independent reviewer checked the five captured files and their
+hashes. No Lean compilation, cipher execution, Eye input scan or recovery run
+occurred. The source's state-merging theorem requires a shared plaintext action
+and a known merge; it adds no ciphertext-only decoding rule here. This corrects
+attribution and avoids duplicating published theory; it is not deciphering
+progress. See the [review](results/lymm_formal_source_review_v1/REVIEW.json).
+
 ## October 9: the recursive packet recovery gate stops at 0/4
 
 A new [exact recovery formulation](notes/RECURSIVE_PACKET_RECOVERY.md) couples
@@ -273,6 +292,10 @@ the English/Finnish legal-seed solver's 0/4 score, explain mod-101, identify a
 language, or establish ambiguity for the actual Eye plaintext.
 
 ## October 9: constructive classification of a finite machine family
+
+Later source correction: Lymm's formalization already proves a broader
+representation result; see the attribution section above. The following
+paragraphs describe our narrower executable classifier and its checks.
 
 A [completed classifier audit](notes/PERFECT_ISOMORPHISM_MACHINE.md) establishes
 an exact deck representation for finite, total machines whose input actions
@@ -1133,6 +1156,9 @@ noncommutative Eye cipher. Hidden-state GAK is outside the fully observed-state
 premise, and perfect isomorphism of the Eye Messages is still unproved
 ([protocol and proof](results/stateful_next_invariant_v1/LOOP_SCOPE_PROTOCOL.json),
 [checked counterexample](results/stateful_next_invariant_v1/LOOP_SCOPE_RESULT.json)).
+Later source correction: the author's July 31 formal module already states
+the necessary left inverse property explicitly. This example does not refute
+that module, and the caveat is not a new discovery beyond the author's work.
 
 An [unconditional one82-cycle bound](notes/CYCLE82.md) handles an arbitrary
 cycle order, arbitrary common reset deck and arbitrary common codebook.
