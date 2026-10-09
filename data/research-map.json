@@ -3108,7 +3108,7 @@
       "status": "inconclusive",
       "description": "A synthetic capability test for learning both a hidden cyclic order and 27 unknown allowed nonzero steps. No actual Eye input was used.",
       "rule": "Before an actual optimization run, recover at least 3/4 fresh full-size planted keys exactly within a frozen budget under the predeclared affine equivalence. Caps fail the gate and remain UNKNOWN for exclusion. Require separately checked plaintext recovery, independent predictions and matched nulls; withheld predictions alone cannot replace exact key recovery.",
-      "observed": "The old annealer recovered 0/2 affine-equivalent keys; uncovered edges fell 495 to 281 and 483 to 311, with withheld coverage 56/113 and 46/113. Its unchanged replay reproduced those metrics. A new exact joint-coordinate/support formulation passed 233 tiny oracle comparisons but recovered 0/4 fresh full-size keys: all four first solves hit the 60-second cap with UNKNOWN and no candidate. No uniqueness or prediction check was reached. After sealing, an independent audit verified hashes and re-encoded every training/withheld event in all four plants; all 83 labels and 27 steps were observed in each training packet.",
+      "observed": "The old annealer recovered 0/2 affine-equivalent keys; uncovered edges fell 495 to 281 and 483 to 311, with withheld coverage 56/113 and 46/113. Its unchanged replay reproduced those metrics. A new exact joint-coordinate/support formulation passed 233 tiny oracle comparisons but recovered 0/4 fresh full-size keys: all four first solves hit the 60-second cap with UNKNOWN and no candidate. No uniqueness or prediction check was reached. After sealing, an independent audit verified hashes and re-encoded every training/withheld event in all four plants; all 83 labels and 27 steps were observed in each training packet. A source audit of an external successful GCTAK control found 6/8-state, three-letter repeated-phrase defaults. Its observed-edge-only complete-map recovery would need 2241 distinct transitions for 83 states and 27 actions, exceeding the 906-transition benchmark; it cannot be ported unchanged as this recovery gate.",
       "limits": "Failed synthetic recovery gates, not Eye-data results or exclusions of arbitrary step sets. The exact solver returned no key or prediction; zero correct-output counters represent missing predictions. The uniform numeric-step plants impose no repeated-header or natural-language source law. Solver/evaluator separation was procedural, not OS-enforced. Timeouts establish neither infeasibility nor ambiguity.",
       "next": "The exact solver version is stopped: no Eye run, matched-null follow-up, extra seeds, increased budget or tuning on this suite. Reopening requires substantively new structural inference and a fresh frozen capability gate, followed by independent predictions and matched nulls.",
       "evidence": [
@@ -3139,6 +3139,10 @@
         {
           "path": "scripts/exact_wheel.py",
           "label": "Frozen exact solver and tiny oracle controls"
+        },
+        {
+          "path": "results/community_gctak_scope_v1/REVIEW.json",
+          "label": "Published chaining solver: source scope and observation-coverage limit"
         }
       ],
       "related": [

@@ -1,5 +1,34 @@
 # Research sources and evidentiary status
 
+## October 9: scope of a published successful chaining solver
+
+The [pinned workbench's GCTAK gate](https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/9751313b6a68758e5f033689014514b88bf0bc7f/src/attack/gak_attack/mod.rs)
+defaults to groups of order 6 and 8, three plaintext symbols and forty repeats
+of a twelve-symbol phrase. Its solver receives the phrase length and group
+order. These are useful synthetic controls; their success does not establish
+recovery for unknown Eye content. We inspected source, not a rerun of its tests.
+
+The [completion routine](https://github.com/hansborr/noita-eye-puzzle-scratchpad/blob/9751313b6a68758e5f033689014514b88bf0bc7f/src/attack/gak_attack/solver/mod.rs#L599)
+adds only observed transition edges and retains only complete action maps.
+For any regular group action on N states, distinct plaintext actions have
+disjoint edge sets: different group elements cannot send the same state to
+the same successor. Thus m complete true action maps require at least m*N
+distinct observed transitions. For N=83 and m=27 that is **2,241**, exceeding
+our 906-transition benchmark even if its eight initial states supplied extra
+edges. This prevents using that procedure unchanged for full-map recovery;
+it does not exclude the cipher or algorithms that infer unobserved edges.
+
+The separate hidden-state module targets four cards and a three-state rotor.
+The separate Lymm deck interface **does** support 83 cards and 26 plaintext
+letters, but requires known plaintext. Those scopes must remain distinct.
+Root and an independent reviewer checked the six named files; sibling solver
+implementations and success rates were not comprehensively audited. No Eye
+recovery, new calibration or solver tuning followed. The
+[scope receipt](../results/community_gctak_scope_v1/REVIEW.json) pins all six
+sources and provides verification/fetch commands; source copies stay ignored.
+
+## Initial source catalogue
+
 Accessed 2026-10-01. Exact snapshots and hashes are in `data/raw/manifest.json`.
 
 | Source | Use | Status |

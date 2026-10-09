@@ -1,0 +1,121 @@
+{
+  "status": "SOURCE_SCOPE_REVIEW_COMPLETE_NO_RECOVERY_RUN",
+  "date": "2026-10-09",
+  "source_repository": "hansborr/noita-eye-puzzle-scratchpad",
+  "source_revision": "9751313b6a68758e5f033689014514b88bf0bc7f",
+  "question": "Does the published successful GCTAK recovery method provide a ready alternative to our stopped unknown-wheel solver?",
+  "source_files": [
+    {
+      "path": "mod.rs",
+      "bytes": 25709,
+      "sha256": "f9493c7dfb5050207127323b8250963b91e5850f825925ba8b8aa690e8023387",
+      "git_blob_sha1": "8de2ff62b55c0b596dfe49b5f183bd4cd693d96c"
+    },
+    {
+      "path": "solver/mod.rs",
+      "bytes": 34829,
+      "sha256": "6b71e419dd8f320f314816000fcac5d6addce254b7f50d09b2544d1e5a97d2c7",
+      "git_blob_sha1": "09290a561adfaa74cd69e1d4296d56b23fe0205f"
+    },
+    {
+      "path": "generator/mod.rs",
+      "bytes": 22137,
+      "sha256": "091cb3ca6b16895b33fc9963f325a7da4d99cd76f56bc128112441351a96b422",
+      "git_blob_sha1": "b9fd81984107adf58c8b289ce21683a072d701fa"
+    },
+    {
+      "path": "hidden_state_solver/mod.rs",
+      "bytes": 16569,
+      "sha256": "d08269222d3e8aa36a983360091c93a5eb838c097906efedce6c39a8090fac26",
+      "git_blob_sha1": "5b11bdd1ea14f1b266f6d959bd83181206d4be4a"
+    },
+    {
+      "path": "lymm_deck/mod.rs",
+      "bytes": 4171,
+      "sha256": "1c5b00031dfcc336f9774fe4795b329ecf8d90f7d6c59e048946e12ee8da95e0",
+      "git_blob_sha1": "6894ab5389dbad61127b5011a20000348177a618"
+    },
+    {
+      "path": "lymm_deck/spec.rs",
+      "bytes": 6610,
+      "sha256": "fb47c6df2656cd33d80a6db7b273ce41e1e5ab33b69be9040752562e66afa514",
+      "git_blob_sha1": "18af7279774c9b3d67a4e8ef0af559076bbb3f61"
+    }
+  ],
+  "gctak_defaults": {
+    "state_group_orders": [
+      6,
+      8
+    ],
+    "plaintext_symbols": 3,
+    "phrase_length": 12,
+    "phrase_repeats": 40,
+    "mixing_symbols_between_repeats": 1,
+    "solver_supplied_sizes": [
+      "phrase_length",
+      "state_group_order"
+    ]
+  },
+  "reviewed_functions": [
+    "generate_fixture",
+    "repeated_phrase_template",
+    "solve_gctak",
+    "aligned_phrase_starts",
+    "recover_letter_permutations",
+    "complete_permutation"
+  ],
+  "method": "The largest repeated equality-pattern group seeds aligned plaintext columns. Consistent partial action maps are merged. Completion uses only observed adjacent edges; only maps with every source state are retained.",
+  "observation_bound": {
+    "quantifiers": "Any finite regular group action on N states with m distinct plaintext actions, any key/label permutation/source sequence, for a learner that returns action maps using observed transitions only.",
+    "proof": "Distinct group elements send each state to distinct successors, so their action maps have disjoint edge sets. Each complete action map has N edges. Recovering all m true maps therefore requires at least m*N distinct observed transitions. All maps created, merged or completed by this source implementation use only observed transitions.",
+    "states": 83,
+    "actions": 27,
+    "required_distinct_edges": 2241,
+    "benchmark_observed_transitions": 906,
+    "generous_limit_including_eight_initial_edges": 914,
+    "conclusion": "This unchanged procedure cannot recover all 27 complete action maps on the existing benchmark, even if eight initial transitions were also supplied.",
+    "limits": "This is an observation-coverage limit of this method. It is not an information-theoretic limit on the hidden wheel, an exclusion of a cipher family, or a proof that no partial map could help another algorithm."
+  },
+  "separate_methods": {
+    "hidden_state_solver": "The inspected module targets C3 x S4, with four cards, a three-state rotor, eight plaintext symbols and twelve visible outputs; it does not supply an 83-state method.",
+    "lymm_deck": "Separate known-plaintext swap-recovery interface, with defaults 83 cards and 26 plaintext letters. It must not be described as merely another tiny control; its interface requires labeled plaintext. Its implementation and recovery success rates were not independently replayed here."
+  },
+  "review": {
+    "root": "Read the pinned source and verified all six captures against Git blob SHA-1 plus SHA-256/size.",
+    "independent_reviewer": "fullbody_placement_audit",
+    "publication_review": "The reviewer subsequently checked this receipt, the fetch helper and the new source-note/report sections. Scope and publication wording agreed with the review; no changes were requested.",
+    "independently_checked": [
+      "GCTAK fixture defaults and supplied sizes",
+      "observed-edge-only completion and complete-map filter",
+      "regular-action edge-disjointness and 2241-edge necessary count",
+      "separate small hidden-state and full-size known-plaintext module scopes"
+    ],
+    "not_performed": [
+      "Execution of the Rust solvers or claimed recovery controls",
+      "Actual Eye key or plaintext recovery",
+      "A new planted recovery suite",
+      "Complete repository audit"
+    ],
+    "access": "Root and reviewers used only the six named source captures for this method audit. A preceding public source search also opened ComfyFish's alternative-reading output and Lymm's issue1; public transcriptions may include the already exposed ninth message. No holdout claim is made; no local Eye input packet or private answer artifact was read.",
+    "source_capture_note": "The first three API-to-file copies acquired an extra trailing newline through the patch writer. Removing exactly that byte reproduced their reported Git blob hashes before these receipts were written. No frozen research result was changed."
+  },
+  "decision": "Do not port or tune this method as an 83/27 unknown-plaintext recovery pipeline on the strength of its small repeated-phrase controls. Retain the full-size known-plaintext interface as a separate conditional resource. A method that infers unobserved action edges or uses an independently justified source model still needs our fresh exact-recovery gate.",
+  "storage": {
+    "capture_directory": "results/community_gctak_scope_v1/generated",
+    "verify_command": "python scripts/fetch_gctak_audit_sources.py",
+    "regenerate_command": "python scripts/fetch_gctak_audit_sources.py --fetch",
+    "dependencies": "Python >=3.10 standard library; network needed only to fetch missing sources.",
+    "timing": "The replay helper was written after source inspection. Its offline hash verification was run; the consolidated network mode was not rerun to duplicate the captures."
+  },
+  "ownership": {
+    "root": [
+      "scripts/fetch_gctak_audit_sources.py",
+      "results/community_gctak_scope_v1/REVIEW.json",
+      "notes/SOURCES.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewers": "Read-only; no concurrent implementation writers."
+  }
+}

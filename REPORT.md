@@ -4,6 +4,23 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: a published chaining control does not transfer at Eye scale
+
+A [source audit](notes/SOURCES.md#october-9-scope-of-a-published-successful-chaining-solver)
+checked an existing workbench's reported GCTAK recovery before considering a
+port. Its default controls have 6 or 8 states, three plaintext symbols and
+forty repetitions of one phrase; the solver receives that phrase's length.
+Its completion method uses observed edges only. Since distinct regular group
+actions have disjoint edges, 27 complete maps on 83 states require at least
+**2,241 distinct transitions**, exceeding our 906-transition recovery benchmark.
+This is an implementation coverage limit, not a cipher-family exclusion.
+
+The workbench also contains a separate 83-card known-plaintext interface;
+that was not mistaken for an unknown-plaintext solution. An independent source
+review agrees on these scopes and the edge-count argument. No Rust solver,
+Eye recovery or new calibration ran. This closes the proposed unchanged port,
+while preserving the broader cipher route and our existing recovery gate.
+
 ## October 9: the supplied video's caption-access gap is resolved
 
 The [full available English automatic-caption track](notes/VIDEO_WRITTEN_SOURCES.md#october-9-full-caption-track-obtained-and-reviewed)
