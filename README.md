@@ -9,13 +9,13 @@ Lymm's July 31 formal source already covers the deck-representation conclusion
 and left-inverse caveat discussed in our local theory work. Our checked
 implementations remain useful, but those points are not new community findings.
 
-An [aligned plaintext profile](notes/ALIGNED_HOLD_PLAINTEXT.md) now gives exact
+The [aligned plaintext profile](notes/ALIGNED_HOLD_PLAINTEXT.md) gives exact
 same-position selector relations **conditional on the fixed-hold/common-reset
-family**. It changes 54 comparisons relative to direct ciphertext equality,
-without guessed isomorph plaintext. Independent replay agrees for all 82
-possible initial held labels. No letters or key are identified. The earlier
-[source-prefix match](notes/SOURCE_PREFIX_TREE.md) remains structural only;
-four selected anthology windows are paratext.
+family**. Applying it to the existing [Finnish anthology hypothesis](notes/ALIGNED_FINNISH_SOURCE.md)
+rejects all 4,056 first-trio candidates under the frozen character and framing
+rules. This settles one source/model intersection, not Finnish or deck ciphers
+generally, and supplies no decoded text. The broader [prefix-only test](notes/SOURCE_PREFIX_TREE.md)
+remains compatible; the two tests impose different cipher assumptions.
 
 The [recursive packet](notes/RECURSIVE_PACKET_RECOVERY.md) and
 [unknown-wheel](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)

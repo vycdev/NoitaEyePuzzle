@@ -1,0 +1,48 @@
+{
+  "status": "FROZEN_BEFORE_NEW_SOURCE_TEST_CONTROLS_AND_EXECUTION",
+  "date": "2026-10-09",
+  "frozen_files": {
+    "scripts/aligned_finnish_source.py": "5e47dfabc7991ef03be30fc21abef665121a7e4877e95ed993f3eac7bb8eac67",
+    "notes/ALIGNED_FINNISH_SOURCE.md": "d2e1dd2389a3b610727c68e116031ec0221b6bba6080fa672a523e457d66f9e9"
+  },
+  "profile": "results/aligned_hold_plaintext_v1/RESULT.json",
+  "profile_sha256": "ddd617a3069df7804e0dfdf80027dcb74aab9211298e8d70d5869a74ee7bacb6",
+  "source": "data/raw/gutenberg_45046_finnish.txt",
+  "source_sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+  "normalized_sha256": "85267fcc3aeae79748b954373ff8a39e5ea54a5d0f8fe180f421b16315c61268",
+  "normalization": "Original Finnish letters: UTF8 decode; uppercase; retain ASCII A-Z and U+00C5/U+00C4/U+00D6 only. Includes paratext and cross-boundary windows.",
+  "names": [
+    "east1",
+    "west1",
+    "east2"
+  ],
+  "lengths": [
+    98,
+    102,
+    117
+  ],
+  "control_budget_seconds": 45,
+  "screen_budget_seconds": 60,
+  "candidate_cap": 100000,
+  "success_rule": "Indexed search agrees exactly with direct Cartesian oracle on13608binary and3267ternary cases; normalization control passes. Otherwise do not access source/profile.",
+  "decisions": {
+    "zero": "Reject this fixed source/normalization/framing intersection for every key/base/hold/codebook in the stated family. Not Finnish as a language or the family alone.",
+    "positive": "Necessary profile compatibility only; report one unranked offset/hash witness. No cipher/key recovery or decoded-text claim.",
+    "cap": "UNKNOWN; no larger budget, source or normalization menu."
+  },
+  "family": "Common-reset fixed-hold swap plus common permutation fixing the hold; stationary injective character-to-selector map; all keys, base cycles and selector inventories. All aligned first-trio equalities and inequalities, with no later-isomorph premise.",
+  "prior_exposure": "Archive, prior source tests and all-nine public data already known. Older Finnish-letter prefix-only triple count4056 was seen in the ledger but is not used as an assumed answer. New profile136columns already extracted and independently reviewed. No held-out or blinding claim.",
+  "ownership": {
+    "root": [
+      "scripts/aligned_finnish_source.py",
+      "notes/ALIGNED_FINNISH_SOURCE.md",
+      "results/aligned_finnish_source_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists; no owned paths."
+  },
+  "commands": [
+    "python scripts/aligned_finnish_source.py controls",
+    "python scripts/aligned_finnish_source.py screen"
+  ],
+  "dependencies": "Python standard library only; no solver or downloaded code executed."
+}

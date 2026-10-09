@@ -1,0 +1,159 @@
+{
+  "status": "PASS_INDEPENDENT_COMPLETE_SOURCE_REPLAY_SCOPED_ONLY",
+  "date": "2026-10-09",
+  "ownership": {
+    "root": [
+      "scripts/aligned_finnish_source.py",
+      "notes/ALIGNED_FINNISH_SOURCE.md",
+      "results/aligned_finnish_source_v1/PROTOCOL.json",
+      "results/aligned_finnish_source_v1/CONTROLS.json",
+      "results/aligned_finnish_source_v1/RESULT.json",
+      "results/aligned_finnish_source_v1/REVIEW.json",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewers": "Read-only exact named inputs; no owned paths."
+  },
+  "input_allowlists": {
+    "language_unit_family_design": [
+      "AGENTS.md",
+      "notes/ALIGNED_HOLD_PLAINTEXT.md",
+      "notes/SOURCE_PREFIX_TREE.md",
+      "notes/WHOLE_FINNISH_SOURCE.md",
+      "results/aligned_hold_plaintext_v1/PROTOCOL.json",
+      "results/aligned_hold_plaintext_v1/RESULT.json",
+      "notes/ALIGNED_FINNISH_SOURCE.md",
+      "scripts/aligned_finnish_source.py",
+      "results/aligned_finnish_source_v1/PROTOCOL.json",
+      "results/aligned_finnish_source_v1/CONTROLS.json"
+    ],
+    "fullbody_placement_audit": [
+      "AGENTS.md",
+      "notes/ALIGNED_HOLD_PLAINTEXT.md",
+      "notes/ALIGNED_FINNISH_SOURCE.md",
+      "results/aligned_finnish_source_v1/PROTOCOL.json",
+      "results/aligned_hold_plaintext_v1/RESULT.json",
+      "data/raw/gutenberg_45046_finnish.txt"
+    ],
+    "first_occurrence_order_gate": [
+      "AGENTS.md",
+      "README.md",
+      "notes/COUNTER_DECK_FRAMING.md",
+      "notes/COUNTER_DECK_NULL.md",
+      "notes/ALIGNED_HOLD_PLAINTEXT.md",
+      "notes/ALIGNED_FINNISH_SOURCE.md",
+      "results/aligned_finnish_source_v1/PROTOCOL.json"
+    ]
+  },
+  "chronology": [
+    "Design reviewed before implementation and freeze. Protocol pins source, note, profile, archive, normalization, budgets and decision rules before controls or new archive screen.",
+    "Root passed controls. language_unit_family_design reviewed frozen implementation and then the control receipt and hash bindings before actual archive access.",
+    "Root ran the frozen source screen, measuring the whole command externally at 0.5628552 seconds, below the 60-second budget.",
+    "fullbody_placement_audit independently re-normalized and enumerated source windows without access to the producer source or result. Historical prefix count 4056 was already known; no blindness claim.",
+    "Independent counts and the entire first-failure histogram agree. The reviewer did not import producer code.",
+    "first_occurrence_order_gate separately reviewed research value: this finishes a bounded existing source hypothesis, but is not content identification or progress toward a complete joint encoder."
+  ],
+  "pre_input_source_review": {
+    "agent": "language_unit_family_design",
+    "verdict": "PASS",
+    "finding": "All eligible windows retained. Shared prefix and branch filter cover early columns exactly. Remaining pair constraints stop at the shorter record. Repeated-prefix optimization is safe when a defined branch inequality exists. Candidate caps cannot yield a false exclusion.",
+    "timer_caveat": "Timer checks are cooperative. A long bucket-building phase could return UNKNOWN late, but the final deadline check prevents a successful result after the deadline. Frozen source was preserved; external elapsed time was also required below budget."
+  },
+  "controls": {
+    "status": "PASS",
+    "binary_cases": 13608,
+    "ternary_cases": 3267,
+    "total_cases": 16875,
+    "compatible_cases": 12040,
+    "normalization": "PASS, including uppercase expansion of U+00DF to SS",
+    "source_or_profile_reads": 0,
+    "scope": "Known-answer correctness checks against direct Cartesian enumeration; not the unknown-key recovery gate."
+  },
+  "independent_replay": {
+    "agent": "fullbody_placement_audit",
+    "method": "Construct the allowed normalization set from ASCII letters and chr(197), chr(196), chr(214). Hash raw and normalized source and pinned profile. Expand profile partitions and independently index all complete windows separately for lengths 98,102,117 by their common 24-character prefix. Enumerate all distinct next-character bucket triples and their full offset Cartesian products. Test all remaining pair masks in order (0,1),(0,2),(1,2), starting at column25. No producer imports.",
+    "source_sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+    "profile_sha256": "ddd617a3069df7804e0dfdf80027dcb74aab9211298e8d70d5869a74ee7bacb6",
+    "normalized_units": 414691,
+    "normalized_sha256": "85267fcc3aeae79748b954373ff8a39e5ea54a5d0f8fe180f421b16315c61268",
+    "common_prefix_length": 24,
+    "branch_partition": "all three distinct",
+    "candidate_triples": 4056,
+    "survivors": 0,
+    "first_failure_pair_index_column_count": [
+      [
+        0,
+        25,
+        256
+      ],
+      [
+        0,
+        26,
+        228
+      ],
+      [
+        0,
+        27,
+        202
+      ],
+      [
+        0,
+        28,
+        3006
+      ],
+      [
+        0,
+        29,
+        312
+      ],
+      [
+        0,
+        30,
+        52
+      ]
+    ],
+    "initial_replay_discrepancy": "PowerShell mangled the reviewer's inline non-ASCII allowed-letter literals. The first normalization had 388476 units and SHA256 f3d3be9d6cfde84eeb2de7f7243effaad96ad43cd15a357547ec71e622cd87f3; raw bytes still matched. That run was not accepted. Constructing the exact predeclared Unicode code points resolved the discrepancy; no source/model/framing change and no producer read were used to force agreement.",
+    "replay_code_retained": false,
+    "replay_code_note": "The independent calculation was an in-memory shell script. The committed producer and its exhaustive controls reproduce the source result; this receipt retains the independent method and counts, not a second duplicate matcher."
+  },
+  "sha256": {
+    "scripts/aligned_finnish_source.py": "5e47dfabc7991ef03be30fc21abef665121a7e4877e95ed993f3eac7bb8eac67",
+    "notes/ALIGNED_FINNISH_SOURCE.md": "d2e1dd2389a3b610727c68e116031ec0221b6bba6080fa672a523e457d66f9e9",
+    "results/aligned_finnish_source_v1/PROTOCOL.json": "13a37c01697ed99d7aeda6ead7ec2a9cec2ce94fa0d4f8d7f2037c2d84f2ea8b",
+    "results/aligned_finnish_source_v1/CONTROLS.json": "f5196d197c150d0c63ffa002346d20d4e93f86d3680535fe392cf9ca7d993fd5",
+    "results/aligned_finnish_source_v1/RESULT.json": "a43159254e6e2db990615b5cec4bb41d6a88f5e7e7ad6873e926ae465de0d6a3"
+  },
+  "reproduction": {
+    "original_commands": [
+      "python scripts/aligned_finnish_source.py controls",
+      "python scripts/aligned_finnish_source.py screen"
+    ],
+    "receipt_policy": "Official receipts refuse overwrite. Use a fresh ignored generated directory for a historical replay.",
+    "fresh_replay": "python -c \"import sys,shutil; from pathlib import Path; sys.path.insert(0,'scripts'); import aligned_finnish_source as m; p=Path('results/aligned_finnish_source_v1'); d=p/'generated/replay_01'; d.mkdir(parents=True); shutil.copyfile(p/'PROTOCOL.json',d/'PROTOCOL.json'); m.OUT=d; sys.argv=['replay','controls']; m.main(); sys.argv=['replay','screen']; m.main()\"",
+    "dependencies": "Python standard library; pinned profile and original archive. No solver, random seeds, downloaded code or private inputs."
+  },
+  "limits": [
+    "Zero excludes only this source/normalization/contiguous-window framing for every key/base/hold/codebook in the common-reset fixed-hold family with a stationary injective character map.",
+    "No general Finnish-language or cipher-family exclusion; no letters, key, content, source identity or mod101 intent recovered.",
+    "Prior source and first-eight/all-nine public observations are reused; no holdout or blind claim. No ninth raw input, private fixture, truth artifact or stopped solver accessed.",
+    "Prefix-only compatibility under a broader encoder family and the previous fixed-insertion source exclusion retain their original scopes."
+  ],
+  "decision": "Close this frozen source-specific test without another normalization/book menu. Retain the exact aligned profile as a conditional constraint; no actual unknown-key recovery is authorized by this result. The joint encoder still lacks a specified content and boundary rule for individual and trie closures.",
+  "publication_review": {
+    "agent": "language_unit_family_design",
+    "verdict": "PASS",
+    "scope": "Frozen script/note pins, protocol, controls, result and review; README/report and existing arbitrary-hold-base ledger node. No archive or raw input.",
+    "finding": "All hashes and counts agree. Source/model intersection only; broader family stays compatible. No decoded text, Finnish-language exclusion, novelty or holdout claim."
+  },
+  "verification": {
+    "research_map_build": {
+      "nodes": 219,
+      "routes": 7,
+      "scoped_exclusions": 64
+    },
+    "research_map_tests": "11 passed; 0 failed",
+    "diff_check": "PASS"
+  }
+}

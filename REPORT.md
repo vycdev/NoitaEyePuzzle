@@ -4,6 +4,37 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the aligned profile rejects one existing anthology hypothesis
+
+The [frozen source test](notes/ALIGNED_FINNISH_SOURCE.md) applies every aligned
+equality and inequality for E1/W1/E2 to the already archived Gutenberg 45046
+Finnish anthology. It covers every initial deck, fixed hold, common base
+permutation and stationary injective character-to-selector map in the stated
+common-reset family. The source edition, letters-with-diacritics normalization,
+marker omission and complete contiguous windows are fixed assumptions.
+Paratext, overlapping windows and cross-boundary material remain included.
+
+The matcher agrees with direct Cartesian enumeration on **16,875** tiny source
+cases. The archive has 414,691 normalized units. All **4,056** triples satisfying
+the initial 24-character prefix and branch pattern fail the full aligned
+profile; their first failures are E1/W1 body indices 25 through 30. The complete
+run took 0.563 seconds measured externally, within its frozen 60-second budget.
+See the [result](results/aligned_finnish_source_v1/RESULT.json) and
+[independent replay](results/aligned_finnish_source_v1/REVIEW.json).
+
+This closes only the specified archive/framing intersection for this deck
+family. It does not exclude the family itself, Finnish, or a different source.
+The earlier prefix-only compatible witness belongs to a broader encoder family;
+the earlier fixed-insertion source exclusion belongs to another defined family.
+Neither is contradicted or silently extended. This is a retrospective source
+compatibility result, **not decoder progress**, source identification or a
+holdout. This frozen test ends here, without another normalization or book scan.
+
+The constructive gap remains: the counter-deck needs an independently specified
+content and boundary rule explaining the three individual closures alongside
+the trie closure. Its existing prediction has weak synthetic discrimination;
+this source result adds no evidence that mod101 is an intentional feature.
+
 ## October 9: exact aligned plaintext relations under the fixed-hold family
 
 The existing rotating-frame identity supplies a stronger source constraint

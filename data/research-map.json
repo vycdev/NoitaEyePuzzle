@@ -1373,9 +1373,9 @@
       "kind": "test",
       "status": "compatible",
       "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
-      "observed": "Independent first-eight normalization and length-group checks require at least 25 code positions, excluding supports of 24 or fewer under the complete common-reset fixed-hold model. A 27-position model remains open. Earlier independently completed bounds were 20 and then 24; the historical all-nine four-heavy bound was 18. A concrete 83-card, 27-selector pair now proves that distinct bases can have identical ciphertext laws under iid uniform selectors for every length, while decoding different plaintext. A new recorded consequence of the existing rotating-frame identity gives the complete aligned selector-equality profile without guessed isomorph plaintext:136 first-eight columns,2985 pair comparisons,247 equalities. Relative to direct ciphertext equality,28 comparisons become equal and26 unequal. Independent literal-frame replay agrees for all82 possible initial holds. E1/W1 differ exactly at full positions26..29 and34..37 through position50 under this family.",
-      "limits": "The newest necessary relaxation uses distinct nondesignated labels within each group of equal-length cycles, but may reuse them between different lengths. It does not produce a base permutation, initial deck or plaintext. Only the isolated, extensively reused first eight bodies were used; markers and the ninth remain unexplained. A legal global fit alone is not key identification: uniform-source distribution equivalence can survive arbitrary amounts of ciphertext. The pair is synthetic and does not establish ambiguity of the actual Eye plaintext. The aligned profile additionally anchors after a shared first output and assumes common body resets; it identifies only same-time selector relations. Character equality requires a stationary injective unit map. It identifies no letters or key, makes no cross-time equality claim, and is not evidence selecting this cipher family or a fresh holdout.",
-      "next": "Do not launch legality-only arbitrary-base recovery. A new recovery proposal needs a specified source law or independent plaintext constraint that distinguishes keys, then the existing fresh-control recovery gate. Support 27 remains unresolved; do not resume price tuning or unchanged lower-bound runs. Use the recorded full aligned partition as a necessary source/alignment constraint when a source is independently specified; passing still requires a common physical key and the existing recovery gate. No language/archive scan was performed in this extraction.",
+      "observed": "Independent first-eight normalization and length-group checks require at least 25 code positions, excluding supports of 24 or fewer under the complete common-reset fixed-hold model. A 27-position model remains open. Earlier independently completed bounds were 20 and then 24; the historical all-nine four-heavy bound was 18. A concrete 83-card, 27-selector pair now proves that distinct bases can have identical ciphertext laws under iid uniform selectors for every length, while decoding different plaintext. A new recorded consequence of the existing rotating-frame identity gives the complete aligned selector-equality profile without guessed isomorph plaintext:136 first-eight columns,2985 pair comparisons,247 equalities. Relative to direct ciphertext equality,28 comparisons become equal and26 unequal. Independent literal-frame replay agrees for all82 possible initial holds. E1/W1 differ exactly at full positions26..29 and34..37 through position50 under this family. Applying the complete aligned profile to the frozen Gutenberg 45046 Finnish-letter source law rejects all 4,056 prefix/branch-compatible E1/W1/E2 triples; no source text or key is recovered.",
+      "limits": "The newest necessary relaxation uses distinct nondesignated labels within each group of equal-length cycles, but may reuse them between different lengths. It does not produce a base permutation, initial deck or plaintext. Only the isolated, extensively reused first eight bodies were used; markers and the ninth remain unexplained. A legal global fit alone is not key identification: uniform-source distribution equivalence can survive arbitrary amounts of ciphertext. The pair is synthetic and does not establish ambiguity of the actual Eye plaintext. The aligned profile additionally anchors after a shared first output and assumes common body resets; it identifies only same-time selector relations. Character equality requires a stationary injective unit map. It identifies no letters or key, makes no cross-time equality claim, and is not evidence selecting this cipher family or a fresh holdout. The source result excludes only one archive, character normalization and contiguous-window framing under this family, including paratext. It is not a Finnish-language exclusion, a family exclusion or evidence for mod101 intent.",
+      "next": "Do not launch legality-only arbitrary-base recovery. A new recovery proposal needs a specified source law or independent plaintext constraint that distinguishes keys, then the existing fresh-control recovery gate. Support 27 remains unresolved; do not resume price tuning or unchanged lower-bound runs. Use the recorded full aligned partition as a necessary source/alignment constraint when a source is independently specified; passing still requires a common physical key and the existing recovery gate. The separately frozen anthology test is now complete; do not extend it with normalization or book menus. Its zero result is source-specific compatibility work, not decoder progress. The joint encoder still needs a specified content and boundary law.",
       "evidence": [
         {
           "path": "notes/GENERAL_ORBITS.md",
@@ -1400,6 +1400,30 @@
         {
           "path": "results/aligned_hold_plaintext_v1/REVIEW.json",
           "label": "Tiny/full-size correctness controls and independent82-hold replay"
+        },
+        {
+          "path": "notes/ALIGNED_FINNISH_SOURCE.md",
+          "label": "Frozen single-source test of every aligned equality and inequality"
+        },
+        {
+          "path": "scripts/aligned_finnish_source.py",
+          "label": "Complete prefix/bucket enumeration with Cartesian controls"
+        },
+        {
+          "path": "results/aligned_finnish_source_v1/PROTOCOL.json",
+          "label": "Fixed source, normalization, family and budgets"
+        },
+        {
+          "path": "results/aligned_finnish_source_v1/CONTROLS.json",
+          "label": "16,875 exact small source cases; normalization checked"
+        },
+        {
+          "path": "results/aligned_finnish_source_v1/RESULT.json",
+          "label": "All 4,056 source triples fail; no key recovery"
+        },
+        {
+          "path": "results/aligned_finnish_source_v1/REVIEW.json",
+          "label": "Independent complete enumeration and scope review"
         }
       ],
       "description": "Fixed hold with arbitrary base cycle partition",
