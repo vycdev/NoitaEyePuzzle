@@ -1,8 +1,209 @@
 # Noita Eye Messages: research report
 
-**Current status: October 9, 2026; unsolved.** Read the [one-page brief](README.md)
-first. The detailed sections below retain the investigation's historical findings
-and their original scopes; later dated corrections take precedence.
+## Final report — October 9, 2026
+
+**Unsolved; the finite decision phase is complete and research is stopped.**
+No Eye plaintext, key or validated decoder has been recovered. The user replaced
+the open-ended solve objective with [two decision questions](notes/SOLVE_GOAL.md).
+The final verdict for each is **UNDETERMINED**. Neither the overall selection
+test nor the historical build supplies the declared positive trigger for a
+follow-up plan. This is a stopping decision, not proof that the puzzle has no
+solution. No new research follows without user authorization.
+
+### 1. Mod-101: strongly sensitive to selection and the prior
+
+The [frozen family](notes/SELECTION_PHASE.md) contains 19,254 integer feature
+expressions: sums, signed/absolute differences, alternating sums and XOR;
+independent marker/first-body-symbol inclusion; both directions; messages,
+rows, message subsets and prefix tries. The largest family adds all subset
+tries, split rows and offsets 0..6. Every modulus 2..257 is searched, with
+prime-only and fixed-101 comparisons. Nested SMALL, MEDIUM and LARGE families
+make the sensitivity explicit; their exact group definitions are in the protocol.
+
+Each null applies one common random permutation of labels 0..82 to the whole
+corpus. This exactly preserves lengths, equality patterns, shared headers,
+no adjacent repeats, and the frequency multiset. We ran 20,000 null corpora
+with unrestricted labels and 20,000 with all nine marker labels fixed.
+The same draws serve every family/modulus comparison. They are conditional
+random-label nulls, not a model of every plausible cipher or author.
+
+The common ranking score is a negative log binomial tail for the number of
+closing features, plus a closing nonconstant/nonduplicate paired-trie bonus.
+Its reference probability is 1/m for arithmetic and the exact count of divisible
+7-bit values for XOR. This is a ranking convention; overlapping checks are not
+assumed independent for inference. The empirical null maximum is the test.
+The published three of nine full-message closures plus the markerless trie
+closure give target score **14.0743298795**. All-nine exposure was disclosed;
+this is not a fresh ninth-message test or a new community discovery.
+
+Each cell below is **unrestricted / marker-fixed null exceedances**, out of
+20,000 for each policy, at least as high as that target:
+
+| Statistic family | All moduli 2..257 | Prime moduli 2..257 | Fixed 101 |
+| --- | ---: | ---: | ---: |
+| SMALL | 2 / 2 | 1 / 0 | 0 / 0 |
+| MEDIUM | 15,284 / 16,226 | 5,273 / 5,356 | 26 / 28 |
+| LARGE | 20,000 / 20,000 | 7,820 / 7,698 | 35 / 39 |
+
+- **Without a prior selecting 101: DOES NOT SURVIVE this broad family.**
+  Prime-only exceedance rates are **39.10% / 38.49%**; Wilson 95% intervals
+  **38.43–39.78% / 37.82–39.17%**. All-modulus rates are 100% under this ranking.
+  The small all-modulus family instead gives add-one p=0.000150 under both
+  policies. That contrast is the selection problem, not independent evidence.
+- **With 101 fixed beforehand: SURVIVES the declared family.** Broad-family
+  add-one estimates are **0.001800 / 0.002000** (about 0.18–0.20%). The raw-rate
+  Wilson 95% intervals are **0.126–0.243% / 0.143–0.266%**. The wand rule
+  `Random(0,100) < 83` is a possible reason to consider 101 in advance; its
+  presence in May is established, but its use for Eye authoring or the original
+  statistic selection is not. Fixed 101 is the most favorable conditional prior
+  case, not a measured prior weight or a Bayesian posterior.
+
+**Overall: UNDETERMINED**, by the predeclared rule: broad all-modulus failure
+with fixed-101 survival means prior sensitivity. Neither comparison reconstructs
+the original researcher's unknown search history. Composite-modulus dependence
+can produce large scores under the heuristic; even the broad prime-only family
+fails. The earlier p≈0.0002 was conditional on a narrower selection family and
+should not be quoted as an overall discovery probability.
+
+The first implementation overcounted distinct expressions that define the same
+modular event. Independent review found this. The [frozen correction](notes/SELECTION_PHASE_CORRECTION.md)
+preserves the original family, trials, seeds and target, deduplicates recognized
+modular events, and reruns the same protocol. Only [V2 results](results/selection_phase_v2/RESULT.json)
+are authoritative; V1 is preserved as diagnostic history. Thirty enumerated
+maxima, 52,736 event-key truth-table checks and three regressions pass. The same
+reviewer [accepted the correction with limits](results/selection_phase_v2/REVIEW.json).
+Nonlinear equivalence detection remains incomplete: duplicate-trie suppression
+means duplicates recognized by the implemented normal forms, not a complete
+classification of nonlinear identities. This is another reason to keep the
+conclusion conditional on the specified family and score.
+
+### 2. May 2020: archives settled, message presence unresolved
+
+The already available May 20 and October 15 payloads were hash-bound before
+the [complete comparison and structural scan](notes/MAY_PHASE.md). Cached
+manifest integrity was checked previously; distributor signatures remain
+unverified. No new download, login or game execution was needed.
+
+| Complete archive comparison | Files |
+| --- | ---: |
+| May index | 10,609 |
+| October index | 12,144 |
+| Common and byte-identical | 9,289 |
+| Common but different | 1,112 |
+| October-only | 1,743 |
+| May-only | 208 |
+
+Every member's path, size and SHA-256 was compared. The complete 12,352-path
+inventory is regenerated from the pinned archives; [INDEX.json](results/may_phase_v1/INDEX.json)
+records its 4,595,906-byte size and hash, plus each candidate asset's May status.
+The known native placement dependency `data/weather_gfx/background_cave_02.png`
+is identical in both archives. Six later-only 9x5 eye images are individual
+decorations; the base image appears as a CaveStructure in forest/hills2. They
+do not contain the message sequences or identify different May ciphertext.
+
+The identified October message path is in native code: placement caller,
+packed-message initializer, five 11x7 constructed glyphs, row parser and
+renderer. No separate message entity, external glyph sprite or Lua placement/
+rendering script was identified on that reviewed path. The archive's 80 broad
+name candidates and 4,057 text-member scans do not establish global absence of
+other paths. See [asset identification](results/may_phase_v1/ASSET_IDENTIFICATION.json).
+
+Five frozen instruction motifs ignore literal values, addresses and register
+identities: digit decoder, glyph builder, pixel loop, row parser and newline
+branch. All five match once at their known October locations; all five have
+zero matches in both May executables. Every executable section was scanned.
+Decoded coverage equals the virtual .text size in each binary; small unsupported
+instruction-normalizer gaps and zero alignment tails are disclosed in the
+[detailed result](results/may_phase_v1/INTERPRETATION.md). There was no timeout
+or capped result. Different instruction order, compiler output, storage or
+algorithm can evade this finite matcher. **Verdict: UNDETERMINED**, not ABSENT.
+No actual May message data was identified, so identity/difference is unresolved.
+
+One [independent reviewer](results/may_phase_v1/REVIEW.json) reconstructed every
+archive record, checked input/section/asset bindings, and exercised the actual
+scanner with 364 rejected single-token mutations and 3,810 overlap cases.
+The producer's mutation flag alone checked list inequality; the review supplies
+the missing scanner-level check. Whole disassembly runs were not repeated.
+
+### Established facts and the scope of exclusions
+
+The modern game's storage decode and 150 constants reproduce ordinary greedy
+base-7 packing. October's 150 ordered caller-side low/high arguments match the
+modern reference, including four explicit zero highs; this is stored-data
+identity, with complete October runtime output/reachability unverified. The
+orthodox reading uniquely yields labels 0..82 among the 36 tested digit orders.
+Shared headers, no adjacent repeats and repeated equality patterns are real
+constraints, but do not by themselves identify plaintext or the encoder.
+
+The [historical research tree](research-map.html) preserves all 64 scoped
+exclusions and their individual certificates. The body bounds below use the
+previously examined first eight marker-omitted messages. Representative results:
+
+| Model and exact scope | Established limit |
+| --- | --- |
+| Static ordered alphabet deleting a fixed number of recent distinct symbols; arbitrary per-body orders, fixed rank books and history lengths | E3's 67 labels and `13,60,13` require history≤1 and at least 34 ranks. A common order/book/history needs 42. Adaptive histories/decks and larger books remain open. [Proof](notes/RANK_DELETION_SUPPORT.md). |
+| Raw F101 output `a*(x_i-x_previous)+b`, with nonzero a and deterministic unit mapping, fixed within each body | At least 67 units even with independently embedded bodies; 72 with common bias; 100 with common scale, bias, post-marker reset and field codebook. These are inventory bounds, not a language-wide exclusion. [Scope](notes/AFFINE_MOD101_STATES.md). |
+| Injectively coded overlapping plaintext windows of any fixed length≥2 advancing one unit per output, with the same affine-difference form | Five first-eight bodies contradict every bias even with independent body keys. Variable/nonoverlapping units, noninjective window maps, hidden state and nonlinear output relabeling remain outside the theorem. [Scope](notes/AFFINE_MOD101_STATES.md). |
+| Fixed-hold/common-reset deck family, stationary injective character selectors, fixed normalization and complete aligned windows from Gutenberg 45046 | All 4,056 candidate triples fail. This excludes that source/framing intersection, not Finnish or deck ciphers generally. [Scope](notes/ALIGNED_FINNISH_SOURCE.md). |
+
+Checksum-potential theorems retain their separate full-state, action-legality,
+readout and reset premises in the ledger; they do not exclude arbitrary stateful
+ciphers. Legal-seed, unknown-wheel and recursive-packet solvers recovering
+0/4 planted keys establish failed recovery gates, not cipher impossibility.
+Coordinate search and clocked-deletion remain deferred. No new exclusions or
+solver runs were added in this decision phase.
+
+### Lead status, reproduction and reopening
+
+| Lead | Final status |
+| --- | --- |
+| Mod-101 | Conditional signal if 101 was selected in advance; not robust to the broad unconditioned selection family. No validated generator. |
+| Historical build | October stored arguments agree with current; May message presence/data unresolved after the complete finite checks. |
+| `lumikki` CRC-32/BZIP2 | Reproduces mvelzel's public match to E1's first high word. No independent link to encoding, key or plaintext. |
+| Deck/stateful construction | Broad family remains open. Counter-deck predicts one endpoint event only weakly: 169/189 matched no-counter batches also pass, a 1.12x conditional advantage. It does not explain selective message closures or establish minimum total state. |
+| Runes/languages/source texts | No recovered source or content. Historical tests apply only to their declared editions, representations and encoder premises. |
+
+The mod-101 and `lumikki` clues are credited to **mvelzel**, not new discoveries
+by these agents. Lymm's formal source already covers the relevant local deck
+theory points; the broader wiki-wording critique is not a disproof of his
+qualified theorem. Its issue draft remains unsent. All nine messages have been
+exposed; no fresh ninth-message validation is claimed.
+
+Reproduce the corrected statistical result with Python 3.12 and Clang 21.1.8:
+
+```powershell
+powershell -File scripts/reproduce_selection_modular.ps1
+```
+
+The wrapper creates a new ignored replay directory, rebuilds the packet and
+controls, then runs both 20,000-trial policies with fixed seeds 20261009101 and
+20261009102. It preserves the original diagnostic receipt without rerunning that
+superseded Monte Carlo. Exact source/input hashes and generated-file manifests
+are in results/selection_phase_v1 and results/selection_phase_v2. Repeated use
+requires a new `-ReplayDirectory`; no overwrite or private answer input is used.
+
+For Step 2, use the [five reproduction commands](results/may_phase_v1/INTERPRETATION.md#reproduction)
+with the pinned local payload/reference caches and LLVM 21.1.8. All large
+outputs and game binaries stay ignored. Rebuild/check the public ledger with
+`python scripts/build_research_map.py` and `node tests/test_research_map.cjs`;
+run `python scripts/check_artifact_budget.py` on staged changes. Do not run
+the unrelated full experiment pipeline.
+
+Reopening would require new evidence that changes this decision: an authenticated
+Eye authoring/encoding operation, identified different historical message data,
+or independent provenance justifying the statistic/modulus choice and enabling
+a genuinely unexamined prediction. A new code/solver claim must still pass
+the declared fresh planted-recovery gate and independent checks. More seeds,
+parameter slices, language scores, or another fitted checksum mechanism are
+not sufficient. **Any reopening requires a new user instruction.**
+
+---
+
+## Historical record — inactive research directions
+
+Everything below preserves earlier findings and their original assumptions.
+Statements about an active solve goal or a next experiment are superseded by
+the final decision above. Later dated corrections retain precedence.
 
 ## October 9: recent-symbol suppression fails with small static rank books
 

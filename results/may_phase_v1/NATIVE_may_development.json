@@ -1,0 +1,70 @@
+{
+  "capped_motifs": [],
+  "command": [
+    "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "--disassemble",
+    "--disassemble-zeroes",
+    "--x86-asm-syntax=intel",
+    "--section=.text",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_payload_access_v1\\generated\\payload-9165522404945525395\\noita_dev.exe"
+  ],
+  "counters": {
+    "discontinuities": 1,
+    "instruction_bytes": 16373290,
+    "instruction_rows": 7863858,
+    "padding_rows": 4145719,
+    "unknown_bytes": 937,
+    "unknown_rows": 245
+  },
+  "exit_code": 0,
+  "hit_counts": {
+    "digit_decoder": 0,
+    "glyph_builder": 0,
+    "newline_branch": 0,
+    "pixel_loop": 0,
+    "row_parser": 0
+  },
+  "hits": {
+    "digit_decoder": [],
+    "glyph_builder": [],
+    "newline_branch": [],
+    "pixel_loop": [],
+    "row_parser": []
+  },
+  "input": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+  "seconds": 66.48500000000058,
+  "sections": [
+    {
+      "decoded_raw_bytes": 16373290,
+      "executable": true,
+      "name": ".text",
+      "raw_offset": 1024,
+      "raw_size": 16373760,
+      "rva": 4096,
+      "va": 4198400,
+      "virtual_size": 16373290
+    }
+  ],
+  "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9",
+  "stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timed_out": false,
+  "unknown_mnemonics": {
+    "addr16": 2,
+    "empty": 34,
+    "movss": 30,
+    "pshufd": 5,
+    "pslldq": 1,
+    "psrldq": 44,
+    "punpckldq": 3,
+    "rep": 4,
+    "repne": 12,
+    "shufps": 55,
+    "unpckhpd": 20,
+    "unpckhps": 8,
+    "unpcklpd": 25,
+    "unpcklps": 2
+  }
+}

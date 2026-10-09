@@ -1,0 +1,273 @@
+{
+  "cave_structure_references": [
+    {
+      "attributes": {
+        "aabb_max_x": "507",
+        "aabb_max_y": "5",
+        "aabb_min_x": "5",
+        "aabb_min_y": "0",
+        "count_max": "3",
+        "count_min": "0",
+        "image_file": "data/biome_impl/caves/eye.png",
+        "strength_max": "1.55",
+        "strength_min": "1.45"
+      },
+      "member": "data/biome/forest.xml",
+      "tag": "CaveStructure"
+    },
+    {
+      "attributes": {
+        "aabb_max_x": "507",
+        "aabb_max_y": "5",
+        "aabb_min_x": "5",
+        "aabb_min_y": "0",
+        "count_max": "3",
+        "count_min": "0",
+        "image_file": "data/biome_impl/caves/eye.png",
+        "strength_max": "1.55",
+        "strength_min": "1.45"
+      },
+      "member": "data/biome/hills2.xml",
+      "tag": "CaveStructure"
+    }
+  ],
+  "historical_role_evidence": [
+    "results/historical_first_release_v1/COMPARISON.json",
+    "results/historical_renderer_v1/REVIEW.json",
+    "results/historical_eye_callers_v1/REVIEW.json"
+  ],
+  "identified_later_native_roles": {
+    "external_dependency": "data/weather_gfx/background_cave_02.png",
+    "glyphs": "October noita.exe 0x5a7740 constructs five 11x7 bitmaps; no external glyph PNG on the reviewed call path",
+    "message_storage_decoder": "October noita.exe 0x5a7c20, digit-decoder motif 0x5a8bf3; all150 packed words previously compared to current",
+    "placement": "October noita.exe 0x5a8d40 selects message IDs0..8 and calls initializer at0x5a8fe9",
+    "renderer": "October noita.exe 0x5a7b20",
+    "row_parser": "October noita.exe 0x5a79b0"
+  },
+  "index_receipt": {
+    "bytes": 61528,
+    "sha256": "c52bd12fc1cba2fa4ddfbcdcfe2efcdee92f6e4cae3882af66413549eff34045"
+  },
+  "interpretation": [
+    "Six caves/eye*.png assets are 9x5 single-eye images absent in May. eye.png is referenced by CaveStructure entries in forest/hills2; variants have no complete-path Lua/XML references in this inventory.",
+    "The filename search also returns boss parts, particle effects, a logo, frog eyes and buried-eye teleport assets. They are not automatically the nine Eye Messages.",
+    "No dedicated external entity, sprite, or placement/rendering script is identified on the established native message path. The background dependency is present and identical in May.",
+    "The later-only eye decorations do not identify May ciphertext or prove a difference in message data. Complete-path text searches can miss generated references; no global asset nonexistence claim is made."
+  ],
+  "literal_asset_references": [
+    {
+      "member": "data/biome/forest.xml",
+      "references": [
+        "data/biome_impl/caves/eye.png"
+      ]
+    },
+    {
+      "member": "data/biome/hills2.xml",
+      "references": [
+        "data/biome_impl/caves/eye.png"
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_centipede/boss_centipede_minion.xml",
+      "references": [
+        "data/entities/animals/boss_centipede/minion_physics_eye.xml"
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_centipede/minion_physics_eye.xml",
+      "references": [
+        "data/entities/animals/boss_centipede/minion_physics_eye.png"
+      ]
+    },
+    {
+      "member": "data/entities/buildings/teleport_snowcave_buried_eye.xml",
+      "references": [
+        "data/scripts/buildings/teleport_snowcave_buried_eye.lua"
+      ]
+    },
+    {
+      "member": "data/entities/buildings/teleport_snowcave_buried_eye_return.xml",
+      "references": [
+        "data/scripts/buildings/teleport_snowcave_buried_eye_return.lua"
+      ]
+    },
+    {
+      "member": "data/entities/particles/treble_eye.xml",
+      "references": [
+        "data/particles/treble_eye.xml"
+      ]
+    },
+    {
+      "member": "data/entities/props/physics_logo.xml",
+      "references": [
+        "data/props_gfx/logo_eye.png"
+      ]
+    },
+    {
+      "member": "data/particles/eye.xml",
+      "references": [
+        "data/particles/eye.png"
+      ]
+    },
+    {
+      "member": "data/particles/treble_eye.xml",
+      "references": [
+        "data/particles/treble_eye.png"
+      ]
+    },
+    {
+      "member": "data/scripts/biomes/snowcave.lua",
+      "references": [
+        "data/biome_impl/snowcave/buried_eye.png",
+        "data/entities/buildings/teleport_snowcave_buried_eye.xml"
+      ]
+    },
+    {
+      "member": "data/scripts/biomes/snowcave_secret_chamber.lua",
+      "references": [
+        "data/entities/buildings/teleport_snowcave_buried_eye_return.xml"
+      ]
+    },
+    {
+      "member": "data/scripts/status_effects/effect_trip_03.lua",
+      "references": [
+        "data/entities/particles/treble_eye.xml"
+      ]
+    }
+  ],
+  "literal_totals": {
+    "background_cave_02": 60
+  },
+  "name_candidate_count": 80,
+  "name_candidate_status": {
+    "different": 4,
+    "identical": 35,
+    "october_only": 41
+  },
+  "png_dimensions": [
+    {
+      "name": "data/biome_impl/caves/eye.png",
+      "width_height": [
+        9,
+        5
+      ]
+    },
+    {
+      "name": "data/biome_impl/caves/eye_01.png",
+      "width_height": [
+        9,
+        5
+      ]
+    },
+    {
+      "name": "data/biome_impl/caves/eye_02.png",
+      "width_height": [
+        9,
+        5
+      ]
+    },
+    {
+      "name": "data/biome_impl/caves/eye_03.png",
+      "width_height": [
+        9,
+        5
+      ]
+    },
+    {
+      "name": "data/biome_impl/caves/eye_04.png",
+      "width_height": [
+        9,
+        5
+      ]
+    },
+    {
+      "name": "data/biome_impl/caves/eye_05.png",
+      "width_height": [
+        9,
+        5
+      ]
+    },
+    {
+      "name": "data/biome_impl/snowcave/buried_eye.png",
+      "width_height": [
+        169,
+        250
+      ]
+    },
+    {
+      "name": "data/biome_impl/snowcave/buried_eye_visual.png",
+      "width_height": [
+        169,
+        250
+      ]
+    },
+    {
+      "name": "data/entities/animals/boss_centipede/minion_physics_eye.png",
+      "width_height": [
+        192,
+        20
+      ]
+    },
+    {
+      "name": "data/entities/animals/boss_limbs/eyea.png",
+      "width_height": [
+        288,
+        96
+      ]
+    },
+    {
+      "name": "data/entities/animals/boss_limbs/eyeb.png",
+      "width_height": [
+        288,
+        96
+      ]
+    },
+    {
+      "name": "data/entities/animals/ending_placeholder/boss_limbs/eyea.png",
+      "width_height": [
+        288,
+        96
+      ]
+    },
+    {
+      "name": "data/entities/animals/ending_placeholder/boss_limbs/eyeb.png",
+      "width_height": [
+        288,
+        96
+      ]
+    },
+    {
+      "name": "data/particles/eye.png",
+      "width_height": [
+        11,
+        11
+      ]
+    },
+    {
+      "name": "data/particles/treble_eye.png",
+      "width_height": [
+        1216,
+        32
+      ]
+    },
+    {
+      "name": "data/props_gfx/logo_eye.png",
+      "width_height": [
+        170,
+        129
+      ]
+    },
+    {
+      "name": "data/ragdolls/frog_big/eyes.png",
+      "width_height": [
+        16,
+        16
+      ]
+    }
+  ],
+  "source": {
+    "bytes": 4250,
+    "sha256": "93c529e81fad446b6987ca0230857b2a3906813cdc7c9d079810c884ea658bc8"
+  },
+  "source_kind": "post-comparison descriptive asset identification; not a fresh hypothesis test"
+}

@@ -1,0 +1,10 @@
+{
+  "reviewer": "fullbody_placement_audit",
+  "status": "CORRECTION_REQUIRED",
+  "verified": ["frozen input/source/executable hashes", "target score", "Wilson intervals", "add-one estimates", "nested counts"],
+  "finding": "Integer-expression deduplication overcounts identical modular zero events. At modulus2, the observed 126-feature absolute subset group reduces to six parity forms (five for the next subset size).",
+  "witness_groups": [411, 412, 1007, 1008],
+  "witness_score": "127 * log(2) = 88.02969193111305",
+  "required_repair": "Deduplicate modular zero-residue functions separately by modulus and label policy, remove modular constants, suppress duplicate/constant trie bonuses, retain the same family/seeds/counts. Keep the binomial value a ranking score; the permutation maximum calibrates residual dependence.",
+  "disposition": "Preserve V1 as diagnostic; its UNDETERMINED is not the final Step1 verdict. Same reviewer checks correction; no second reviewer commissioned."
+}

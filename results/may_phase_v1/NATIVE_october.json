@@ -1,0 +1,122 @@
+{
+  "capped_motifs": [],
+  "command": [
+    "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+    "--disassemble",
+    "--disassemble-zeroes",
+    "--x86-asm-syntax=intel",
+    "--section=.text",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\noita.exe"
+  ],
+  "counters": {
+    "discontinuities": 1,
+    "instruction_bytes": 9243790,
+    "instruction_rows": 2933940,
+    "padding_rows": 329726,
+    "unknown_bytes": 1570,
+    "unknown_rows": 373
+  },
+  "exit_code": 0,
+  "hit_counts": {
+    "digit_decoder": 1,
+    "glyph_builder": 1,
+    "newline_branch": 1,
+    "pixel_loop": 1,
+    "row_parser": 1
+  },
+  "hits": {
+    "digit_decoder": [
+      {
+        "calls": [
+          "call\t0xc18570",
+          "call\t0xc18570",
+          "call\t0x7fd7b0"
+        ],
+        "end_va": 5934132,
+        "first_two_calls_agree": true,
+        "start_va": 5934067
+      }
+    ],
+    "glyph_builder": [
+      {
+        "calls": [
+          "call\t0x7921f0",
+          "call\t0x7937f0",
+          "call\tdword ptr [0xcd24f0]",
+          "call\tdword ptr [0xcd24ec]",
+          "call\t0xc18b3e",
+          "call\tdword ptr [0xcd2500]"
+        ],
+        "end_va": 5929387,
+        "first_two_calls_agree": false,
+        "start_va": 5928768
+      }
+    ],
+    "newline_branch": [
+      {
+        "calls": [],
+        "end_va": 5929654,
+        "first_two_calls_agree": false,
+        "start_va": 5929612
+      }
+    ],
+    "pixel_loop": [
+      {
+        "calls": [],
+        "end_va": 5929313,
+        "first_two_calls_agree": false,
+        "start_va": 5929264
+      }
+    ],
+    "row_parser": [
+      {
+        "calls": [
+          "call\tdword ptr [0xcd24f0]",
+          "call\tdword ptr [0xcd24ec]",
+          "call\t0xc18b3e",
+          "call\t0x801fe0"
+        ],
+        "end_va": 5929749,
+        "first_two_calls_agree": false,
+        "start_va": 5929392
+      }
+    ]
+  },
+  "input": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+  "positive_control": true,
+  "seconds": 28.70300000000043,
+  "sections": [
+    {
+      "decoded_raw_bytes": 9243790,
+      "executable": true,
+      "name": ".text",
+      "raw_offset": 1024,
+      "raw_size": 9244160,
+      "rva": 4096,
+      "va": 4198400,
+      "virtual_size": 9243790
+    }
+  ],
+  "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "timed_out": false,
+  "unknown_mnemonics": {
+    "addr16": 1,
+    "empty": 48,
+    "movss": 108,
+    "pshufd": 4,
+    "pslldq": 1,
+    "psrldq": 74,
+    "punpckldq": 3,
+    "rep": 3,
+    "repne": 3,
+    "shufps": 82,
+    "unpckhpd": 14,
+    "unpckhps": 4,
+    "unpcklpd": 25,
+    "unpcklps": 3
+  }
+}

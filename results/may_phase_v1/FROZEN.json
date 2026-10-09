@@ -1,0 +1,91 @@
+{
+  "command": "llvm-objdump --disassemble --disassemble-zeroes --x86-asm-syntax=intel --section=<each executable section> <input>",
+  "inputs": {
+    "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak": {
+      "bytes": 34614072,
+      "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f"
+    },
+    "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe": {
+      "bytes": 11377664,
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/data/data.wak": {
+      "bytes": 35934365,
+      "sha256": "9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26"
+    },
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe": {
+      "bytes": 18172416,
+      "sha256": "b3ae7b41d771c0d039458c1341e0f7f2e708a3a67891eda253e3abcbb3ffcbe2"
+    },
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe": {
+      "bytes": 18643968,
+      "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9"
+    }
+  },
+  "llvm": {
+    "bytes": 20092928,
+    "sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a"
+  },
+  "motifs": {
+    "digit_decoder": [
+      "decoder",
+      5934067,
+      5934132
+    ],
+    "glyph_builder": [
+      "glyph",
+      5928768,
+      5929387
+    ],
+    "newline_branch": [
+      "parser",
+      5929612,
+      5929654
+    ],
+    "pixel_loop": [
+      "glyph",
+      5929264,
+      5929313
+    ],
+    "row_parser": [
+      "parser",
+      5929392,
+      5929760
+    ]
+  },
+  "per_binary_seconds": 1200,
+  "per_motif_hit_cap": 64,
+  "references": {
+    "results/historical_first_release_v1/generated/retail_initializer.asm": {
+      "bytes": 73839,
+      "sha256": "f97aacb12e8c283ec5d7c1496b3567cfc7cb41641291df09b134841804acfe27"
+    },
+    "results/historical_renderer_v1/generated/october_glyph_init.asm": {
+      "bytes": 11404,
+      "sha256": "b968ecba6bd1458367be38baa951ecf99e83e3bc59274fb5f14bebd18cfe1c9f"
+    },
+    "results/historical_renderer_v1/generated/october_string_parse.asm": {
+      "bytes": 9463,
+      "sha256": "db95316ec9d87cd0af1c02d963044de922db09baf386f7b45d8d739d6668c22e"
+    }
+  },
+  "sources": {
+    "notes/MAY_PHASE.md": {
+      "bytes": 4346,
+      "sha256": "7d4b0e35d458593ae9a81038a76ebbf5655c44ccad77be277ea50e9fe3107d26"
+    },
+    "scripts/corpus.py": {
+      "bytes": 8938,
+      "sha256": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+    },
+    "scripts/game_assets.py": {
+      "bytes": 10734,
+      "sha256": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180"
+    },
+    "scripts/may_phase.py": {
+      "bytes": 17379,
+      "sha256": "55f453c16f3c49cd878bd616009955bfb1c98a9eadf55ecbc7800b09f9be7db2"
+    }
+  },
+  "verdict_rule": "PRESENT requires identified May message data; otherwise UNDETERMINED. A finite structural miss does not prove ABSENT."
+}

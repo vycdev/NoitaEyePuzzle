@@ -1,0 +1,44 @@
+{
+  "status": "PASS_WITH_LIMITS",
+  "reviewer": "/root/may_phase_review",
+  "owned_paths": [],
+  "verdict": "UNDETERMINED",
+  "independent_checks": {
+    "complete_inventory_rows": 12352,
+    "method": "Independent bounded WAK parser, every member hash, duplicate/bounds/overlap checks; independent PE headers and reference byte binding. Producer parser not used for independent archive comparison.",
+    "inventory_match": true,
+    "candidate_reference_dimension_counts_match": true,
+    "frozen_hashes_match": true,
+    "only_text_executable": true,
+    "virtual_section_coverage_matches_receipts": true,
+    "raw_alignment_tails_all_zero": true,
+    "actual_scanner_memory_harness_positive_motifs": 5,
+    "single_token_mutations_rejected": 364,
+    "exhaustive_overlap_cases_agree_with_naive": 3810,
+    "padding_gap_unknown_and_64_hit_cap_controls_pass": true,
+    "full_disassembly_rerun": false
+  },
+  "qualifications": [
+    "The producer changed_mnemonic_rejected flag checks token-list inequality. Independent memory-only execution of the actual scanner supplies the missing end-to-end rejection check; no source change or rescan needed.",
+    "A finite exact normalized structural miss cannot establish absent May messages. Unknown syntax, compiler/algorithm differences, static disassembly and runtime-reachability limits remain.",
+    "An initial reviewer caveat based on the older partial COMPARISON.json was withdrawn after reading INITIALIZER_SCOPE.json and EXECUTION_REVIEW.json. The later receipt verifies all150 ordered caller-side low/high pairs, including four zero highs. Stored-data identity is supported; complete runtime output and reachability remain unverified."
+  ],
+  "bindings": {
+    "notes/MAY_PHASE.md": "7d4b0e35d458593ae9a81038a76ebbf5655c44ccad77be277ea50e9fe3107d26",
+    "scripts/may_phase.py": "55f453c16f3c49cd878bd616009955bfb1c98a9eadf55ecbc7800b09f9be7db2",
+    "scripts/may_phase_assets.py": "93c529e81fad446b6987ca0230857b2a3906813cdc7c9d079810c884ea658bc8",
+    "results/may_phase_v1/FROZEN.json": "44ff3ec51013fec7e192aa10a826c08fa37e75a4cdd24ee1770c604ef314f2a8",
+    "results/may_phase_v1/INDEX.json": "c52bd12fc1cba2fa4ddfbcdcfe2efcdee92f6e4cae3882af66413549eff34045",
+    "results/may_phase_v1/NATIVE_CONTROLS.json": "82f09f672c6ba8328ea193f05ee628103ac995bddc98a458ff3deabe9a603c89",
+    "results/may_phase_v1/NATIVE_october.json": "ff41dd844de71e0969d803bded4208741daa75b3f00b784cf9026cb4b814cecd",
+    "results/may_phase_v1/NATIVE_may_retail.json": "e9f571c13d661d21a190b49239abec71bd888b88de63cc24df5cc6d1b77f12d0",
+    "results/may_phase_v1/NATIVE_may_development.json": "9cf5d3fcebb25480be1d9df49ffed291e752501c13c89dd5e1c95c272c5c0003",
+    "results/may_phase_v1/RESULT.json": "202d968dc7948d19dc7d170d2e151b0ac20264ddda3653034b41955cee808a80",
+    "results/may_phase_v1/ASSET_IDENTIFICATION.json": "b95afbc119c5af966e28b4e715bca814957dfeec6721ba73fb4a720cfe5c98c5",
+    "results/may_phase_v1/INTERPRETATION.md": "e7ab1dfb6a21d03b0c119cf9c54726e68165ffe9b3ee4e27d2bd424ff807d742",
+    "results/may_phase_v1/generated/complete_inventory.json": "f1d978b764dfadee65868fb84255c0184cc50e48c29fbd6bb46e854dcc914443",
+    "results/historical_first_release_v1/INITIALIZER_SCOPE.json": "759d3e40ce975efa923a6db1b8f2c58f23669875bb261f8ea761cfd3f234c13d",
+    "results/historical_first_release_v1/EXECUTION_REVIEW.json": "2993c40d7cd4c6d80c20b5b7817b21e03dd3bb94ac1bc6186ebeede8e540b9ce"
+  },
+  "decision_effect": "No identified May message data, no different-May-data trigger. Final report and stop under SOLVE_GOAL.md."
+}

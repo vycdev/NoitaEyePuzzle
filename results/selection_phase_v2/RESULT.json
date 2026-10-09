@@ -1,0 +1,292 @@
+{
+  "overall_verdict": "UNDETERMINED",
+  "complete": true,
+  "target_score": 14.074329879506692,
+  "comparisons": [
+    {
+      "family": "SMALL",
+      "modulus_policy": "all_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 2,
+          "trials": 20000,
+          "p_add_one": 0.00014999250037498125,
+          "wilson_95": [
+            2.7424035272726838e-05,
+            0.0003645736136206778
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 2,
+          "trials": 20000,
+          "p_add_one": 0.00014999250037498125,
+          "wilson_95": [
+            2.7424035272726838e-05,
+            0.0003645736136206778
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "SMALL",
+      "modulus_policy": "primes_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 1,
+          "trials": 20000,
+          "p_add_one": 9.99950002499875e-05,
+          "wilson_95": [
+            8.826282272974824e-06,
+            0.0002831905702260402
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 0,
+          "trials": 20000,
+          "p_add_one": 4.999750012499375e-05,
+          "wilson_95": [
+            0,
+            0.00019203605610462553
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "SMALL",
+      "modulus_policy": "fixed_101",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 0,
+          "trials": 20000,
+          "p_add_one": 4.999750012499375e-05,
+          "wilson_95": [
+            0,
+            0.00019203605610462553
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 0,
+          "trials": 20000,
+          "p_add_one": 4.999750012499375e-05,
+          "wilson_95": [
+            0,
+            0.00019203605610462553
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "MEDIUM",
+      "modulus_policy": "all_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 15284,
+          "trials": 20000,
+          "p_add_one": 0.7642117894105295,
+          "wilson_95": [
+            0.758266479316304,
+            0.7700320488316502
+          ],
+          "observed_max_score": 23.85832624032254
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 16226,
+          "trials": 20000,
+          "p_add_one": 0.8113094345282735,
+          "wilson_95": [
+            0.8058177827142077,
+            0.8166626556372616
+          ],
+          "observed_max_score": 23.85832624032254
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "MEDIUM",
+      "modulus_policy": "primes_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 5273,
+          "trials": 20000,
+          "p_add_one": 0.26368681565921703,
+          "wilson_95": [
+            0.25758935087217105,
+            0.26980142457154965
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 5356,
+          "trials": 20000,
+          "p_add_one": 0.26783660816959154,
+          "wilson_95": [
+            0.2617080587669414,
+            0.2739811227775136
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "MEDIUM",
+      "modulus_policy": "fixed_101",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 26,
+          "trials": 20000,
+          "p_add_one": 0.0013499325033748313,
+          "wilson_95": [
+            0.0008873454127417631,
+            0.0019041913496169907
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 28,
+          "trials": 20000,
+          "p_add_one": 0.0014499275036248187,
+          "wilson_95": [
+            0.0009688317334873483,
+            0.002022666621660184
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "LARGE",
+      "modulus_policy": "all_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 20000,
+          "trials": 20000,
+          "p_add_one": 1.0,
+          "wilson_95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "observed_max_score": 23.85832624032254
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 20000,
+          "trials": 20000,
+          "p_add_one": 1.0,
+          "wilson_95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "observed_max_score": 23.85832624032254
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "LARGE",
+      "modulus_policy": "primes_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 7820,
+          "trials": 20000,
+          "p_add_one": 0.3910304484775761,
+          "wilson_95": [
+            0.38425869326312984,
+            0.39778317059710105
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 7698,
+          "trials": 20000,
+          "p_add_one": 0.38493075346232686,
+          "wilson_95": [
+            0.37817929926031835,
+            0.391664907439797
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "LARGE",
+      "modulus_policy": "fixed_101",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 35,
+          "trials": 20000,
+          "p_add_one": 0.001799910004499775,
+          "wilson_95": [
+            0.0012586299858426053,
+            0.0024327339440656536
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 39,
+          "trials": 20000,
+          "p_add_one": 0.00199990000499975,
+          "wilson_95": [
+            0.001426864289798028,
+            0.00266442282568779
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    }
+  ],
+  "manifest": [
+    {
+      "path": "results/selection_phase_v2/FROZEN.json",
+      "sha256": "493113c74a7f139d39a6805825718e18e00888b6b638266ae97ba7694df8164e",
+      "size": 1764
+    },
+    {
+      "path": "results/selection_phase_v2/CONTROLS.json",
+      "sha256": "af318eff80beaca8546edcccaf602183d4489be8428b7a97578567602e5763e0",
+      "size": 238
+    },
+    {
+      "path": "results/selection_phase_v2/RUN.json",
+      "sha256": "f6971c2825277b0e9f6949d18162b2ce17614d892106d7ac62e1ab6dcf9e6fe1",
+      "size": 544
+    },
+    {
+      "path": "results/selection_phase_v2/generated/selection_phase_modular.exe",
+      "sha256": "aed48a411a2625f278d8890a993e530d1ce38f1c6861f69dc85e745ef9892544",
+      "size": 421888
+    }
+  ],
+  "limits": "The original family and score are retained with reviewed modular deduplication. The binomial-tail expression is a ranking score; all inference uses the permutation maximum. This is a disclosed repair after V1 exposure, not fresh validation. Symbolic nonlinear normalization is not a complete equivalence decision procedure on S83.",
+  "reproduction": "Build the V1 packet with its replay script, compile selection_phase_modular.cpp, run corrected freeze and controls in a fresh output tree, run the corrected executable against the same packet, then this script report. Preserve original/corrected receipts."
+}

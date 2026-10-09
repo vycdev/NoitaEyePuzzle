@@ -1,0 +1,333 @@
+{
+  "overall_verdict": "UNDETERMINED",
+  "complete": true,
+  "target_score": 14.074329879506692,
+  "comparisons": [
+    {
+      "family": "SMALL",
+      "modulus_policy": "all_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 2,
+          "trials": 20000,
+          "p_add_one": 0.00014999250037498125,
+          "wilson_95": [
+            2.7424035272726838e-05,
+            0.0003645736136206778
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 2,
+          "trials": 20000,
+          "p_add_one": 0.00014999250037498125,
+          "wilson_95": [
+            2.7424035272726838e-05,
+            0.0003645736136206778
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "SMALL",
+      "modulus_policy": "primes_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 1,
+          "trials": 20000,
+          "p_add_one": 9.99950002499875e-05,
+          "wilson_95": [
+            8.826282272974824e-06,
+            0.0002831905702260402
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 0,
+          "trials": 20000,
+          "p_add_one": 4.999750012499375e-05,
+          "wilson_95": [
+            0,
+            0.00019203605610462553
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "SMALL",
+      "modulus_policy": "fixed_101",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 0,
+          "trials": 20000,
+          "p_add_one": 4.999750012499375e-05,
+          "wilson_95": [
+            0,
+            0.00019203605610462553
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 0,
+          "trials": 20000,
+          "p_add_one": 4.999750012499375e-05,
+          "wilson_95": [
+            0,
+            0.00019203605610462553
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "MEDIUM",
+      "modulus_policy": "all_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 16932,
+          "trials": 20000,
+          "p_add_one": 0.8466076696165191,
+          "wilson_95": [
+            0.8415390581366265,
+            0.8515278224692818
+          ],
+          "observed_max_score": 88.02969193111305
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 17692,
+          "trials": 20000,
+          "p_add_one": 0.8846057697115144,
+          "wilson_95": [
+            0.8800979332657071,
+            0.8889543525999373
+          ],
+          "observed_max_score": 88.02969193111305
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "MEDIUM",
+      "modulus_policy": "primes_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 15620,
+          "trials": 20000,
+          "p_add_one": 0.7810109494525274,
+          "wilson_95": [
+            0.7752146709360147,
+            0.7866774048004544
+          ],
+          "observed_max_score": 88.02969193111305
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 16601,
+          "trials": 20000,
+          "p_add_one": 0.8300584970751462,
+          "wilson_95": [
+            0.8247814319457728,
+            0.8351918050535924
+          ],
+          "observed_max_score": 88.02969193111305
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "MEDIUM",
+      "modulus_policy": "fixed_101",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 26,
+          "trials": 20000,
+          "p_add_one": 0.0013499325033748313,
+          "wilson_95": [
+            0.0008873454127417631,
+            0.0019041913496169907
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 28,
+          "trials": 20000,
+          "p_add_one": 0.0014499275036248187,
+          "wilson_95": [
+            0.0009688317334873483,
+            0.002022666621660184
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    },
+    {
+      "family": "LARGE",
+      "modulus_policy": "all_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 20000,
+          "trials": 20000,
+          "p_add_one": 1.0,
+          "wilson_95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "observed_max_score": 88.02969193111305
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 20000,
+          "trials": 20000,
+          "p_add_one": 1.0,
+          "wilson_95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "observed_max_score": 88.02969193111305
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "LARGE",
+      "modulus_policy": "primes_2_to_257",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 20000,
+          "trials": 20000,
+          "p_add_one": 1.0,
+          "wilson_95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "observed_max_score": 88.02969193111305
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 20000,
+          "trials": 20000,
+          "p_add_one": 1.0,
+          "wilson_95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "observed_max_score": 88.02969193111305
+        }
+      ],
+      "verdict": "DOES NOT SURVIVE"
+    },
+    {
+      "family": "LARGE",
+      "modulus_policy": "fixed_101",
+      "results": [
+        {
+          "label_policy": "unrestricted",
+          "exceedances": 35,
+          "trials": 20000,
+          "p_add_one": 0.001799910004499775,
+          "wilson_95": [
+            0.0012586299858426053,
+            0.0024327339440656536
+          ],
+          "observed_max_score": 14.074329879506692
+        },
+        {
+          "label_policy": "markers_fixed",
+          "exceedances": 39,
+          "trials": 20000,
+          "p_add_one": 0.00199990000499975,
+          "wilson_95": [
+            0.001426864289798028,
+            0.00266442282568779
+          ],
+          "observed_max_score": 14.074329879506692
+        }
+      ],
+      "verdict": "SURVIVES"
+    }
+  ],
+  "manifest": [
+    {
+      "path": "scripts/selection_phase.py",
+      "size": 14190,
+      "sha256": "1952c22adce2511df2b322a51ea955c14f621234707f22761469f8cbe0f2a85c"
+    },
+    {
+      "path": "scripts/selection_phase.cpp",
+      "size": 6487,
+      "sha256": "ce57f7d010a901339d4080550b67a2c0d958833e0f7f6ffc1ade9132d06bd0a2"
+    },
+    {
+      "path": "scripts/selection_phase_report.py",
+      "size": 4119,
+      "sha256": "6bfc4c82784d347232564f8e9f8443880b0e705a0b741e81ba4cd0f46e0daad2"
+    },
+    {
+      "path": "notes/SELECTION_PHASE.md",
+      "size": 7599,
+      "sha256": "9902aa88844ea18c72ff30cf6451a22020f635604cde83b19ecf8f6ea5f1e364"
+    },
+    {
+      "path": "results/selection_phase_v1/FROZEN.json",
+      "size": 653,
+      "sha256": "33864ef1620696a0eaa74d187747b22ae28e6f57b96c5b43e15b3c6dcb13b0d9"
+    },
+    {
+      "path": "results/selection_phase_v1/CONTROLS.json",
+      "size": 214,
+      "sha256": "f3b0ced62959b141dc16977639b366a85956c3e59a23f579689fabda0333c5b0"
+    },
+    {
+      "path": "results/selection_phase_v1/PACKET.json",
+      "size": 43995,
+      "sha256": "3c215abff6e4628d563ed1ecf6ae6706f916d58182a977485b2c58e104c940b6"
+    },
+    {
+      "path": "results/selection_phase_v1/RUN.json",
+      "size": 559,
+      "sha256": "8c7ae5f6b9619aeb35bc4655e7b4326e9846c9f592f2a273bb3db3c67a056997"
+    },
+    {
+      "path": "results/selection_phase_v1/generated/packet.txt",
+      "size": 25188666,
+      "sha256": "e790108d7a7e52261ae8a923b56008862ed3c8d73d5c0b593c7322a0102192f8"
+    },
+    {
+      "path": "results/selection_phase_v1/generated/selection_phase.exe",
+      "size": 394240,
+      "sha256": "d0fb84e7ce6878c73a97585e100d0dd6c894baa62a87f7765f73832da4d9aa30"
+    }
+  ],
+  "limits": "Conditional numerical-label randomization and explicit selection families. The ranking score is not an independence-based p-value. Fixed101 is a favorable prior sensitivity, not proof of author intent. Historical choices outside these families and choice of the orthodox alphabet are not corrected.",
+  "reproduction": [
+    "powershell -File scripts/reproduce_selection_phase.ps1",
+    "The wrapper copies only the allowlisted frozen sources/input into a new retained replay directory.",
+    "Its exact underlying commands are:",
+    "python scripts/selection_phase.py freeze",
+    "clang++ -O3 -std=c++17 scripts/selection_phase.cpp -o results/selection_phase_v1/generated/selection_phase.exe",
+    "python scripts/selection_phase.py controls",
+    "python scripts/selection_phase.py prepare",
+    "Run generated/selection_phase.exe generated/packet.txt run and capture stdout to RUN.json.",
+    "python scripts/selection_phase_report.py"
+  ],
+  "dependencies": "Python >=3.10 standard library; C++17 standard library; no new packages."
+}

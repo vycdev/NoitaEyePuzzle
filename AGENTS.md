@@ -1,8 +1,42 @@
+# Active goal — October 9, 2026 replacement
+
+**Decision phase complete; research stopped.** Both final verdicts are
+UNDETERMINED and neither positive follow-up trigger was met. REPORT.md and
+README.md record the final stopping decision. Do not resume historical next
+actions, solver work or source searches without a new user instruction.
+The phase specification below is retained as the authoritative completed scope.
+
+The user has replaced the open-ended goal of decoding all nine messages.
+Work only on the following finite decision phase, in order, on one thread at
+a time. The authoritative scope and stopping rules are in
+[`notes/SOLVE_GOAL.md`](notes/SOLVE_GOAL.md).
+
+1. Freeze a generous selection family before computation, then assess mod-101
+   against structure-preserving null corpora. Include sums, differences,
+   alternating sums and XOR; marker/first-symbol choices; messages, rows,
+   subsets and prefix tries; both reading directions; every modulus 2..257.
+   Compare smaller and larger families and report with/without a prior for 101
+   from the wand rule. Verdict: SURVIVES, DOES NOT SURVIVE or UNDETERMINED.
+2. Compare the complete May and later WAK indexes; identify later Eye entities,
+   sprites and placement/rendering scripts and check May presence and identity.
+   Search May executable code structurally for the decoder and glyph builder.
+   Verdict: ABSENT, PRESENT AND IDENTICAL, PRESENT AND DIFFERENT or UNDETERMINED.
+   Stop and ask the user if another download or Steam login is required.
+3. If mod-101 survives or May contains different message data, write ONE focused
+   plan with a falsifiable prediction, then stop for approval before executing it.
+   Otherwise write the final report, update README, commit, push and stop.
+
+No tangential audits, new source reviews, cipher families or solver work. No new
+threads. One independent review per result; add reviewers only if it finds a
+problem. No external posting; the Lymm issue draft remains unsent. All other
+rules below still apply. This phase's explicit scope supersedes the older
+requirement that every new task construct or exclude a cipher family.
+
 # Eye Messages research rules
 
-The goal is a complete, reproducible explanation and decoder for all nine Eye
-Messages. The puzzle remains unsolved. These rules implement the user's October 8
-research steering; they do not pause the overall goal.
+The puzzle remains unsolved. The finite goal above supersedes the previous
+open-ended solve objective. These rules retain the user's October 8 research
+safeguards, subject to the October 9 replacement scope above.
 
 ## Choose work that can change the conclusion
 

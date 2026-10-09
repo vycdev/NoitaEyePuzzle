@@ -1,4 +1,77 @@
-# Active stopping condition
+# Active goal: settle viability, then stop
+
+Effective October 9, 2026, by explicit user instruction. This replaces the
+open-ended goal of decoding all nine Eye Messages. The puzzle is still unsolved.
+
+## Step 1 — Does the mod-101 lead survive selection?
+
+Before computing, freeze a generous family of statistics plausibly tried by a
+researcher: sums, differences, alternating sums and XOR; with and without
+markers and first symbols; per message, per row, message subsets and prefix
+tries; both reading directions; every modulus (including every prime) 2..257.
+Apply the complete family to null corpora preserving the known structure through
+label relabeling: no adjacent repeats, shared headers and message lengths.
+Report the frequency with which any candidate looks at least as striking as
+the observed mod-101 closures. Predeclare the common extremeness measure.
+Repeat under nested smaller/larger families. Report both an unrestricted
+modulus search and a prior motivated by the game's Random(0,100) < 83 wand rule.
+Verdict: **SURVIVES**, **DOES NOT SURVIVE** or **UNDETERMINED**, with numbers,
+Monte Carlo uncertainty and the limits of reconstructing historical selection.
+
+## Step 2 — Were Eye Messages in the May 2020 build?
+
+Compare the complete May data.wak file index with the October 2020 or current
+index. Identify later Eye entities, sprites and placement/rendering scripts;
+check each one's May presence and byte identity. Also examine May executable
+code for the decoder and glyph builder by structure, rather than only modern
+constants. Verdict: **ABSENT**, **PRESENT AND IDENTICAL**,
+**PRESENT AND DIFFERENT** or **UNDETERMINED**. Distinguish unknown code matches
+from evidence of absence. If another download or Steam login is required,
+stop and ask the user; do not initiate it autonomously.
+
+## Step 3 — Decision and stopping rule
+
+If Step 1 is SURVIVES, or May contains different message data, write exactly
+one focused follow-up plan with a falsifiable prediction. Then stop and wait
+for user approval before starting it. Otherwise rewrite the top of REPORT.md
+as a final report: established facts, exclusions with exact scope, lead status,
+reproduction commands and evidence that would justify reopening. Update README,
+commit, push and stop. UNDETERMINED is not a positive result under this rule.
+
+## Execution constraints
+
+- Work only on these steps, one thread at a time. No tangential audits, new
+  source reviews, cipher families or solver work; no new threads.
+- One independent review per result. More reviewers only if the first finds a
+  problem. Review sequentially after the result.
+- Retain all other AGENTS.md safeguards, exact input allowlists, freezes,
+  artifact limits and research-map checks. No private fixture or run_all.py.
+- No external posts. The Lymm draft remains unsent. Repository commit/push is
+  authorized; no comments, issues or reviews are authorized.
+- The earlier E1/W1 exchanged-fragment proposal is cancelled without an input
+  run. No previous research agent may continue its old assignment.
+
+## Phase status
+
+**Decision phase complete; research stopped, October 9, 2026.** Scope was
+recorded before computation. Step 1 is UNDETERMINED overall: the broad family
+fails without a fixed-101 prior but survives with it. Step 2 is UNDETERMINED:
+complete archives compared, five structural motifs absent from both May
+executables, no May message data identified. Each result passed its one
+independent review with disclosed limits. Neither positive trigger is met.
+
+The final report and README record the stopping branch. No follow-up research
+plan is being executed; all earlier proposed next actions below are inactive.
+See results/selection_phase_v2/RESULT.json and results/may_phase_v1/REVIEW.json.
+Repository commit/push implements this stopping branch; it authorizes no more research.
+
+---
+
+## Superseded historical goal and checkpoints
+
+Everything below is preserved historical context, not an active instruction.
+
+### Former stopping condition
 
 The user rejected the unsolved-case investigation milestone and instructed:
 
