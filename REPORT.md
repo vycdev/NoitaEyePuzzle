@@ -4,6 +4,29 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the 83/101 wand selector is present in the May payload
+
+A [two-member source audit](notes/MECHANISM_SOURCES.md#may-2020-wand-selector-the-83101-rule-predates-the-release)
+finds the known `Random(0,100) < 83` wand rule in the integrity-checked May 20,
+2020 archive. Mvelzel's public source report had established a February 2021
+copy; the old payload closes that particular chronology gap. This does not
+date Eye construction or establish that the rule was used for the cipher.
+
+The source selects a modifier or draw-many **type**, then separately obtains
+a card identifier. It does not emit the random roll as a cipher label. The
+nearby capacity-26 clamp is conditional, and the capacity-9 eligibility rule
+has separate force-unshuffle paths. The generator's projectile branch can
+reuse the same card; it supplies no universal adjacent-repeat prohibition.
+These are source semantics, with native-helper/RNG reachability unexamined.
+No Eye decoder, key or plaintext follows from the numerical correspondence.
+
+The scope was fixed before the two archive members were read. They total
+24,676 bytes; archive and member identities were independently checked.
+The [receipt](results/historical_wand_selector_v1/RESULT.json) and
+[review](results/historical_wand_selector_v1/REVIEW.json) preserve metadata
+and exact limitations without distributing game source. No new cipher settings,
+Eye-input experiment, calibration node or whole-archive content scan was added.
+
 ## October 9: the constructive baseline remains unselected
 
 The user's requested deck-plus-counter experiment has already been implemented

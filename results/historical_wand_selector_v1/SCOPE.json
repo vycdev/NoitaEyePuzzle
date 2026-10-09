@@ -1,0 +1,42 @@
+{
+  "schema": "historical-wand-selector-scope-v1",
+  "date": "2026-10-09",
+  "status": "FIXED_BEFORE_SELECTED_MAY_MEMBER_ACCESS",
+  "purpose": "Test whether the authored 83-of-101 wand selector reported by mvelzel was already present in the authenticated May 2020 payload, and inspect its literal input/output role. This is source chronology, not a proposed Eye decoder.",
+  "source_selector": {
+    "repository": "mvelzel/eye-vibe",
+    "revision": "0ba8ca9ed4660d74f68abafa3e4743935222e885",
+    "report": "docs/procedural-wand-architecture.md",
+    "report_git_blob": "86b846d1b147dfe37e2ef6e67e6acf2dcbc1fb69",
+    "path_source": "scripts/analyze_wand_selector.py",
+    "path_source_git_blob": "41331fc49b0e024a99f55cc0e9e88e517babdde1",
+    "prior_fact": "The current generator uses Random(0,100) < 83 for action-type choice; the report's earliest independently timestamped public copy was February 2021. Its numerical correspondence and proposed tree interpretation were already known."
+  },
+  "archive": "results/historical_payload_access_v1/generated/payload-9165522404945525395/data/data.wak",
+  "expected_sha256": "9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26",
+  "expected_bytes": 35934365,
+  "expected_entries": 10609,
+  "members": [
+    "data/scripts/gun/procedural/gun_procedural.lua",
+    "data/scripts/gun/gun_enums.lua"
+  ],
+  "max_member_bytes_total": 102400,
+  "operations": [
+    "Verify the whole archive against the existing authenticated-payload receipt; whole-file streaming for integrity only.",
+    "Parse the index, resolve the two exact names, then read only their contents within the size cap.",
+    "Record member hashes, offsets and sizes; locate the exact 83 threshold, capacity-26 clamp, capacity-9 eligibility and modifier/draw-many enums.",
+    "Manually trace the threshold's enclosing branch: whether the random value is serialized or merely chooses a later action type. Record syntax and interpretation separately.",
+    "Independently replay the two named members and review source semantics with a second reader. Do not execute or redistribute game code."
+  ],
+  "decision": {
+    "present": "Establish that this particular source operation existed in the May payload. Presence neither attributes the Eye mechanism nor proves the Eye cipher was constructed after it.",
+    "absent": "The exact operation is not established in these named members. Do not expand into alternate files or versions without a separate source clue.",
+    "decode_promotion": "Requires a complete Eye-facing source operation with recoverable content and a discriminating prediction. Numeric co-occurrence alone supplies neither."
+  },
+  "stop_rule": "Complete the two-member chronology/operation audit. No alternate thresholds, spell-name mappings, trie-control assignments, new decoder settings, whole-archive text searches, game execution or additional download.",
+  "input_limits": "No Eye corpus or private fixture access. Existing all-nine arithmetic facts are known; no holdout or community-novelty claim.",
+  "ownership": {
+    "root": ["scripts/historical_wand_selector.py", "results/historical_wand_selector_v1/", "notes/MECHANISM_SOURCES.md", "README.md", "REPORT.md", "data/research-map.json", "research-map.html"],
+    "reviewers": "Read-only exact scope, script, result and the two named members of the bound archive."
+  }
+}

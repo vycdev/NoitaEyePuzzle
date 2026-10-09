@@ -457,3 +457,50 @@ The local selected-evidence capture is
 It records queries, triage and scope rather than complete page bytes. Linked
 hubs, further repositories, Discord and video narration were not followed.
 No new cipher configuration or inference was derived from this discovery.
+
+## May 2020 wand selector: the 83/101 rule predates the release
+
+October 9, 2026. The [public wand-architecture report](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/procedural-wand-architecture.md)
+already identified a `Random(0,100) < 83` action-type choice and the nearby
+26/9 capacity conditions. Its earliest independently timestamped public copy
+was February 2021. The newly inspected May payload supplies earlier, separate
+source evidence; no priority claim about that evidence is made.
+
+The [scope](../results/historical_wand_selector_v1/SCOPE.json) selected exactly
+`data/scripts/gun/procedural/gun_procedural.lua` and
+`data/scripts/gun/gun_enums.lua` before member access, using paths from the
+public report's companion script. The archive's 35,934,365 bytes again match
+SHA-256 `9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26`.
+Its [existing manifest binding](../results/historical_payload_access_v1/EXECUTION_REVIEW.json)
+records creation at **2020-05-20 14:14:02 UTC**; the community index's 14:29:05
+is a different timestamp. This is an owner-downloaded payload matching its
+cached manifest, not a verified digital signature or a date for Eye authorship.
+
+The [two selected members](../results/historical_wand_selector_v1/RESULT.json)
+total 24,676 bytes. In `generate_gun`, line 842 contains the active 83 threshold.
+Its two branches call `GetRandomActionWithType` with modifier or draw-many
+type, followed by `AddGunAction` with the separately chosen card identifier.
+The enum file defines these types as 2 and 3. The roll itself is neither kept
+as the card value nor emitted by this branch. Thus the familiar 83/101 number
+pair already existed before the October release, but it is a type-selection
+rule, not a supplied 83-symbol codebook or mod-101 checksum.
+
+The capacity-26 clamp at line 736 sits inside
+`Random(0,10000) <= 9999`; it is not an unconditional maximum. The capacity-9
+test at line 503 is one unshuffle eligibility path; lines 725-726 separately
+force unshuffle for a parameter or perk. Those qualifications matter before
+treating these numbers as exact dimensions of a hypothetical cipher.
+The projectile branch can reuse `bullet_card` on successive loop iterations;
+there is no explicit adjacent-repeat prevention in this construction loop.
+This describes Lua control flow, not a proof of which native RNG seeds reach
+each possible path. Native helper implementations were not opened or run.
+
+The [independent review](../results/historical_wand_selector_v1/REVIEW.json)
+checks the archive/index, both member hashes and these source roles. The
+reproduction command is
+`python scripts/historical_wand_selector.py --output <fresh-result-path>`.
+Only hashes, locations and interpretation are committed; no game source is
+redistributed. No Eye corpus, plaintext scoring, key recovery or ninth-message
+test was used. May Eye presence remains unknown. The chronology gap for this
+specific wand rule is closed; a connection to Eye encoding remains missing.
+No spell-name mapping or hidden-record permutation search follows from it.

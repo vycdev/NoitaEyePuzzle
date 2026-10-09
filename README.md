@@ -35,6 +35,8 @@ supply that missing explanation. The overall research goal remains active.
 - The game's decode function and all 150 constants reproduce ordinary greedy
   base-7 storage. October 2020 constants match the modern reference; the May
   build remains unknown. [Historical evidence](notes/MECHANISM_SOURCES.md).
+- The [known 83/101 wand rule exists in the May 2020 source](notes/MECHANISM_SOURCES.md#may-2020-wand-selector-the-83101-rule-predates-the-release).
+  It selects spell types, not cipher labels; no Eye encoding link is established.
 - The orthodox reading uniquely gives labels 0..82 among the 36 tested digit
   orders. Shared prefixes, no adjacent repeats and repeated equality patterns
   constrain mechanisms; equal ciphertext does not establish equal plaintext.

@@ -1,0 +1,49 @@
+{
+  "schema": "historical-wand-selector-review-v1",
+  "date": "2026-10-09",
+  "status": "INDEPENDENT_MEMBER_REPLAY_AND_SEMANTIC_REVIEW_PASS",
+  "reviewer": "fullbody_placement_audit",
+  "read_only": true,
+  "source_execution": false,
+  "scope_sha256": "a559e8264677d75b78dd20e1e731c65a052cb942868a134a5b7a3afd9ffa485a",
+  "result_sha256": "fb15ffadf73ffc9f055d4bc0f65cff0e04671d532a936717cba661b343cc253c",
+  "source_sha256": "405b4caf58f5cf1aa0c143178ca63a8bf5786220ff7f9888ad901ad61474f753",
+  "prior_manifest_binding": {
+    "path": "results/historical_payload_access_v1/EXECUTION_REVIEW.json",
+    "sha256": "d6a85dc68a8676a087da55a6758d6db2889b95ade4b396a0df5ffab25bbe904d",
+    "manifest_created_utc": "2020-05-20T14:14:02Z",
+    "signature_verified": false,
+    "reuse": "Existing download/manifest binding, not a new authentication or manifest audit."
+  },
+  "independent_checks": {
+    "archive_bytes": 35934365,
+    "archive_sha256": "9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26",
+    "header_version": 0,
+    "header_entry_count": 10609,
+    "index_bytes": 565401,
+    "selected_paths_unique_in_index": true,
+    "selected_member_bytes": 24676,
+    "all_selected_member_metadata_matches": true,
+    "implementation": "Reviewer separately located the two indexed paths and read their bounded member ranges; did not import the producer script or execute Lua."
+  },
+  "semantics": {
+    "threshold_line": 842,
+    "effect": "The 83 threshold chooses ACTION_TYPE_MODIFIER or ACTION_TYPE_DRAW_MANY for GetRandomActionWithType; AddGunAction receives the separately returned card ID. The roll is not emitted or retained as a symbol.",
+    "enums": {
+      "modifier": 2,
+      "draw_many": 3
+    },
+    "capacity26": "Line736 is guarded at735 by Random(0,10000)<=9999, so not an unconditional maximum.",
+    "capacity9": "Line503 is one eligibility condition; lines725-726 separately force unshuffle for a parameter or perk.",
+    "no_repeat": "Lines849-855 can reuse bullet_card through Lua control flow, with replacement conditional on random_bullets==1. No explicit adjacent-repeat exclusion is present. Actual native RNG-seed reachability is not proved.",
+    "checksum": "No mod101 checksum or Eye-facing transform is identified in the selected branch."
+  },
+  "decision": "The known numerical/type-selection rule existed in the May2020 payload. This closes that chronology gap relative to the cited February2021 public source, not the Eye mechanism gap. No new spell mapping, control-record assignment, parameter search or key-recovery run is justified.",
+  "limits": [
+    "No Eye construction date or May Eye presence established.",
+    "No native helper implementations inspected or executed.",
+    "No archive-wide absence claim, all-nine holdout, plaintext or novelty claim.",
+    "No game source redistributed."
+  ],
+  "reproduce": "python scripts/historical_wand_selector.py --output <fresh-result-path>"
+}
