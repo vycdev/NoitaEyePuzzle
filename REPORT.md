@@ -4,6 +4,34 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: constructive classification of a finite machine family
+
+A [completed classifier audit](notes/PERFECT_ISOMORPHISM_MACHINE.md) establishes
+an exact deck representation for finite, total machines whose input actions
+permute the states transitively and whose output equality patterns are
+independent of initial state for every input word. Arbitrary hidden states
+and noninjective output functions are allowed. The construction either returns
+one deck position per used output label or a concrete input word and two
+starting states that violate perfect isomorphism. It is a known-machine
+classifier; it does not recover transition tables from ciphertext.
+
+The frozen census covers 26,577 tables: 486 admit a deck representation, 18,720
+have replayed countercertificates, and 7,371 lie outside the transitive class.
+An independent direct equality-pattern checker reproduces all counts. Root
+checks every accepted representation's output and transition identities, plus
+six larger controls. One has 166 internal states but only 83 distinct observable
+decks. These are visible synthetic models, not recovered keys. See
+[results](results/perfect_isomorphism_machine_v1/RESULT.json) and
+[independent review](results/perfect_isomorphism_machine_v1/REVIEW.json).
+
+This narrows the representation question within the stated family, without
+establishing that the Eyes belong to it. Internal-state transitivity does not
+force a transitive action on deck positions, so the result does not justify
+restricting every XGAK model to the six transitive groups of degree 83. No
+mod-101 explanation, language selection or actual-input recovery follows.
+The earlier untracked draft was preserved unchanged; its audited adaptation
+is committed separately. No community-first claim is made.
+
 ## October 9: bounded inspection of the May archive's source assets
 
 The downloaded May WAK was previously checked only at its index. A filename

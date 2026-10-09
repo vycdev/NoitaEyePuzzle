@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "counts": {
+    "oracle_product_states_explored": 57957,
+    "machines": 26577
+  },
+  "census": {
+    "1": {
+      "EXACT_DECK_REPRESENTATION": 9
+    },
+    "2": {
+      "EXACT_DECK_REPRESENTATION": 99,
+      "NOT_PERFECTLY_ISOMORPHIC": 144,
+      "OUTSIDE_CLASS_NOT_TRANSITIVE": 81
+    },
+    "3": {
+      "EXACT_DECK_REPRESENTATION": 378,
+      "NOT_PERFECTLY_ISOMORPHIC": 18576,
+      "OUTSIDE_CLASS_NOT_TRANSITIVE": 7290
+    }
+  },
+  "census_rows_sha256": "3340f630e606c9e6845be37dd78a0a08e27127042b9b9b02fd55bcab28f7a844",
+  "larger_controls": [
+    {
+      "name": "hidden_bit_3",
+      "state_count": 6,
+      "output_alphabet_size": 3,
+      "observational_state_count": 3,
+      "one_step_reversible": true,
+      "no_adjacent_repeats_for_any_word": true,
+      "model_sha256": "3f47bd3433270ee7238e2523c4e3fdce89d5442a3f4e79d4d746565073d47c45"
+    },
+    {
+      "name": "hidden_bit_83",
+      "state_count": 166,
+      "output_alphabet_size": 83,
+      "observational_state_count": 83,
+      "one_step_reversible": true,
+      "no_adjacent_repeats_for_any_word": true,
+      "model_sha256": "5aad467cf3665c41a2d43d66ea64ccd43a59177cafad8d9706464e1311a7d8f6"
+    },
+    {
+      "name": "overlapping_images",
+      "state_count": 3,
+      "output_alphabet_size": 3,
+      "observational_state_count": 3,
+      "one_step_reversible": true,
+      "no_adjacent_repeats_for_any_word": false,
+      "common_post_update_slot_in_this_representation": false,
+      "model_sha256": "276af2cc91e936e728fcd09906ed8bf9415b085de49b0a02a24e99ee64452d7d"
+    },
+    {
+      "name": "constant_readout",
+      "state_count": 3,
+      "output_alphabet_size": 1,
+      "observational_state_count": 1,
+      "one_step_reversible": true,
+      "no_adjacent_repeats_for_any_word": false,
+      "model_sha256": "d812031c081df598836d3636cedb6a2a0d5ff94f36db386655e48d601eb0c2e6"
+    },
+    {
+      "name": "s3_without_identity",
+      "state_count": 6,
+      "output_alphabet_size": 6,
+      "observational_state_count": 6,
+      "one_step_reversible": true,
+      "no_adjacent_repeats_for_any_word": true,
+      "model_sha256": "03c31b4ce26b6189247719614efc15dbc84e4d3ce51386c0b8c7914a8206dd0a"
+    },
+    {
+      "name": "s3_with_identity",
+      "state_count": 6,
+      "output_alphabet_size": 6,
+      "observational_state_count": 6,
+      "one_step_reversible": true,
+      "no_adjacent_repeats_for_any_word": false,
+      "model_sha256": "734c378b3aa44f75026ecde648949634603171daa39f1200f78756245e8dddb4"
+    }
+  ],
+  "boundary_controls": "PASS",
+  "scope": "Synthetic known-machine classification and representation only; no Eye input or key recovery."
+}

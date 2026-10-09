@@ -1,0 +1,69 @@
+{
+  "status": "INDEPENDENT_CENSUS_AND_PROOF_REVIEW_PASSED",
+  "date": "2026-10-09",
+  "reviewers": {
+    "joint_finite_state_design": "Independent proof and final source/scope review; no experiment rerun.",
+    "fullbody_placement_audit": "Independent direct equality-pattern census, recorded before RESULT access; then exact count comparison and source/fixture review."
+  },
+  "independent_census": {
+    "1": {
+      "EXACT_DECK_REPRESENTATION": 9
+    },
+    "2": {
+      "EXACT_DECK_REPRESENTATION": 99,
+      "NOT_PERFECTLY_ISOMORPHIC": 144,
+      "OUTSIDE_CLASS_NOT_TRANSITIVE": 81
+    },
+    "3": {
+      "EXACT_DECK_REPRESENTATION": 378,
+      "NOT_PERFECTLY_ISOMORPHIC": 18576,
+      "OUTSIDE_CLASS_NOT_TRANSITIVE": 7290
+    }
+  },
+  "total_machines": 26577,
+  "accepted": 486,
+  "rejected_with_countercertificate": 18720,
+  "outside_transitive_class": 7371,
+  "independent_method": "Separate BFS over pairs of initial/current states and their growing output partial bijection; did not import or execute root classifier/checker to obtain census. Complete finite product exhaustion checks all input word lengths for each tiny machine.",
+  "root_checks": "Literal certificates replayed for every rejection; output and transition equivariance, direct one-step-decoding/no-repeat flags and known-model decoding checked on every accepted tiny machine and six larger fixtures.",
+  "larger_review": "Independent reviewer checked fixture definitions and flags analytically/source-level; not claimed as a second execution of all six fixtures or a second census-row digest.",
+  "proof_review": [
+    "Two arbitrary readouts can occur at selected positions in one positive input word using finite-order permutation inverses.",
+    "Partial equality of distinct readout functions contradicts perfect isomorphism. Transitivity gives exactly one deck slot per used output label.",
+    "Fixed pre-update readout positions and slot permutations reproduce all transitions and outputs. Known-state reversibility is a separate flag.",
+    "Transitivity on internal states need not imply transitivity on output deck slots. Constant distinct action outputs on a transitive state cycle give a counterexample. This two-state/two-action case is within the tiny census, though not separately named as a larger control."
+  ],
+  "limits": [
+    "Finite, total, transitive permutation-transition machines only; state-dependent legality/nonbijective transitions/word-only isomorphism outside scope.",
+    "No actual Eye data, source language, key or plaintext recovered; synthetic known-model decoding does not pass an unknown-key gate.",
+    "Existing untracked draft preserved; no authorship or community-first claim. No external posting."
+  ],
+  "source_sha256": {
+    "scripts/perfect_isomorphism_machine.py": "2adfdae7aca8d3957e53a31018e5ea49ea2983c64b1f2307cf8c5e17a2ac920e",
+    "scripts/check_perfect_isomorphism_machine.py": "e9ac00ee18a6ffa54d7d853730daefc1b541efbc1055044920ddd0e57f8f3eee",
+    "notes/PERFECT_ISOMORPHISM_MACHINE.md": "66d03e73a2b1e8189d519191cae3846d10dcc94a8e40ec8c41707570f523d284"
+  },
+  "protocol_sha256": "071968f656c881453c350bc2ac01da9fbe3eecebe33e09c332aef7c3476181cf",
+  "result_sha256": "4337a0b4c28d6bc98691fd1f3a283715601704dfe9baa6a3260680a57152a559",
+  "original_draft_unchanged": true,
+  "sources": [
+    {
+      "url": "https://github.com/Lymm37/eye-messages/wiki/Perfect-Isomorphism",
+      "page_edit_date": "2025-12-04",
+      "read_date": "2026-10-09",
+      "role": "Equality-pattern definition and explicitly open general XGAK coverage question; live page, not an immutable capture."
+    },
+    {
+      "url": "https://github.com/Lymm37/eye-messages/wiki/Extended-Group-Autokey-(XGAK)",
+      "page_edit_date": "2025-12-24",
+      "read_date": "2026-10-09",
+      "role": "Fixed input-dependent shuffle/readout definition; narrower theorem agrees with this representation."
+    },
+    {
+      "url": "https://github.com/Lymm37/eye-messages/wiki/Isomorphic-Cipher-Hierarchy",
+      "page_edit_date": "2025-12-04",
+      "read_date": "2026-10-09",
+      "role": "Distinguishes broad isomorphism classes; our theorem does not assert actual Eyes satisfy the strong universal premise."
+    }
+  ]
+}

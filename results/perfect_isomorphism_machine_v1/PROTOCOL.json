@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_EXECUTION",
+  "date": "2026-10-09",
+  "family": "Finite total Mealy machine; input transitions permutations generating one transitive state orbit; arbitrary output functions. Strong perfect isomorphism over all initial states and all finite input words.",
+  "quantifiers": "Every finite state/input size and every table satisfying the family premises. The theorem is universal; finite controls support its implementation, not an enumeration of all machines.",
+  "falsifier": "A counterexample to the proof, any mismatch against the direct equality-pattern oracle, failed literal countercertificate, failed output/transition equivariance, or flag/decoder mismatch.",
+  "source_sha256": {
+    "scripts/perfect_isomorphism_machine.py": "2adfdae7aca8d3957e53a31018e5ea49ea2983c64b1f2307cf8c5e17a2ac920e",
+    "scripts/check_perfect_isomorphism_machine.py": "e9ac00ee18a6ffa54d7d853730daefc1b541efbc1055044920ddd0e57f8f3eee",
+    "notes/PERFECT_ISOMORPHISM_MACHINE.md": "66d03e73a2b1e8189d519191cae3846d10dcc94a8e40ec8c41707570f523d284"
+  },
+  "earlier_draft": {
+    "path": "scripts/isomorphism_deck.py",
+    "sha256": "e490f4725cf01c1496b6261d152ef6774a35342238d00a72f2f35284e21d67eb",
+    "disposition": "Pre-existing untracked draft inspected read-only; remains unchanged and unstaged. Tracked adaptation changes only provenance/API comments. No authorship/novelty claim."
+  },
+  "controls": {
+    "tiny_census": "All N=1,2,3 state machines with two ordered input permutations and output rows over labels0,1,2. Exactly 9+324+26244=26577 tables, including nontransitive boundary cases.",
+    "oracle": "BFS for every unordered pair of initial states, tracking current state pair and accumulated partial output bijection; exhaust all reachable product states or find mapping conflict. This tests all word lengths, independently of readout-function closure.",
+    "accepted_checks": "Every state/input output and transition identity; literal no-repeat and one-step-reversibility flags; known-model decoder replay on a fixed word at every initial state if reversible.",
+    "rejected_checks": "Literal positive-word countercertificate replay at its equal and unequal initial states.",
+    "larger": "Six named controls: 6-state/3-label and166-state/83-label hidden-bit quotients; overlapping readout images; constant output; S3 right actions with and without identity. Two explicit nonbijective/nontransitive boundary controls.",
+    "independence": "Math/source reviewed by joint_finite_state_design and fullbody_placement_audit before execution. Synthetic fixtures visible, not a blind key-recovery suite."
+  },
+  "budget_seconds": 90,
+  "success_rule": "Complete all26577 tiny tables, six larger controls and two boundaries within budget, with every assertion true. Caps are UNKNOWN; no increased budget/retry tuning.",
+  "inputs": "No Eye packet, raw corpus, ninth message, hidden truth or private fixture access. Tables are generated from literal code.",
+  "owned_paths": {
+    "root": [
+      "scripts/perfect_isomorphism_machine.py",
+      "scripts/check_perfect_isomorphism_machine.py",
+      "notes/PERFECT_ISOMORPHISM_MACHINE.md",
+      "results/perfect_isomorphism_machine_v1/"
+    ],
+    "reviewers": "Read-only exact named source/protocol files; no implementation writes."
+  },
+  "reproduction": "Python >=3.10 standard library. python scripts/check_perfect_isomorphism_machine.py --verify; no seeds, network, GUI or game execution."
+}

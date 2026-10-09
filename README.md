@@ -4,9 +4,10 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a [bounded May archive inspection](notes/MECHANISM_SOURCES.md#may-archive-source-inspection-october-9)
-found biome, potion and sprite definitions in twelve selected assets, with no
-Eye-message authoring rule identified. This leaves the May build unresolved.
+Latest: an [exact machine-to-deck classifier](notes/PERFECT_ISOMORPHISM_MACHINE.md)
+now handles a stated family of finite state machines. An independent checker
+agrees on all 26,577 small cases. This is a conditional representation theorem,
+not an Eye key or decoder; universal perfect isomorphism is an unproved premise.
 
 The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
 Among 189 synthetic no-counter batches with the same final closure, 169 also
