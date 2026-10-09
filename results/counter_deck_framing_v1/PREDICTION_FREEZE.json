@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN_BEFORE_FIRST_EIGHT_ACCESS_FOR_THIS_PREDICTION",
+  "date": "2026-10-09",
+  "frozen_files": {
+    "scripts/counter_deck_prefix_prediction.py": "8c29caf235fca8b1693f597a956df3f3782128cb75da0b47ffe02a47f6c9cdb2",
+    "results/counter_deck_framing_v1/PROTOCOL.json": "254934c010ebc75bfa5df075642bd0ce371298677b4fe4b5673bd039a4a964aa"
+  },
+  "rule_source": "Previously frozen PROTOCOL.json prediction; no change to order, boundary rule or decision after synthetic fixture outputs.",
+  "controls": "Five literal tiny trie-edge cases, covering shared edges, duplicate records, zero labels and an earlier return.",
+  "read_allowlist": [
+    "results/coordinate_order_eye_v1/REPRESENTATION.json"
+  ],
+  "prior_knowledge": "See original protocol: final all-nine trie closure already used in choosing model; all-nine full sums known; raw ninth public exposure already logged. This is reused first-eight data, not a fresh holdout.",
+  "comparison": "Independent second implementation will count trie nodes from a nested dictionary, with identical input hash/order, and compare residue/edge rows.",
+  "success_rule": "Any zero among the eight fixed cumulative trie residues rejects the first-return batch rule. Otherwise NOT_FALSIFIED only; no evidential preference without matched null.",
+  "budget_seconds": 30,
+  "command": "python scripts/counter_deck_prefix_prediction.py --output results/counter_deck_framing_v1/PREDICTION_RESULT.json"
+}

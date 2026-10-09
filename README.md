@@ -4,13 +4,13 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a [block-deck checksum reduction](notes/DECK_BLOCK_POTENTIAL.md)
-limits the stated family to **at most 42 cyclic symbol pools**, while the
-already checked first-eight data requires **at least 78**. It allows nonlinear
-potentials and a different readout position per action, but requires one
-checksum law on every rearrangement within fixed card groups. The
-[reviewed 42-pool corollary](results/deck_block_potential_v1/REVIEW.json) even
-allows repeated outputs. This is a conditional exclusion, not an Eye decoder.
+Latest: a [working counter-deck baseline](notes/COUNTER_DECK_FRAMING.md)
+closes a batch at the first record boundary where its prefix-trie sum returns
+to zero. Four synthetic batches roundtrip with supplied keys, without check
+symbols. Its frozen prediction survives the first-eight check: no earlier
+record prefix closes. **That is weak agreement, not validation.** Flatness,
+the nine-record boundary and the three individual full-message closures remain
+unexplained. The note also assesses mod101's selection uncertainty.
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the

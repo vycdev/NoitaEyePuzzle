@@ -4,6 +4,43 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: constructive counter-deck baseline and frozen prediction
+
+Following the user's redirection, the next work constructs a mechanism rather
+than extending checksum exclusions. The [executable baseline](notes/COUNTER_DECK_FRAMING.md)
+uses a fixed swap/shuffle deck with27 selectors and a counter that adds only
+new edges of the output-prefix trie. Record boundaries are external. A batch
+ends at the first boundary where that counter returns to zero; no checksum
+symbols, padding or terminal targets are added. The decoder reconstructs the
+same stopping event. A finite source can still end with an open batch.
+
+Four frozen visible-key fixtures close after138,208,2 and57 records and
+roundtrip all44,705 outputs. Independent code matches every ciphertext hash,
+record count and trie-edge count. Headers agree and no record contains an
+adjacent repeat. This is a known-key demonstration, not4/4 recovered keys.
+The short batch uses77labels; the other three use83. Frequency maxima around
+3percent versus a1.2percent uniform reference show that a flat Eye-like
+profile is not established. No seed or framing rule was tuned after this run.
+
+Before reading the packet, the protocol froze one necessary prediction: under
+canonical E1,W1,E2,W2,E3,W3,E4,W4,E5 order, none of the eight earlier body-trie
+boundaries closes. The reused first-eight residues are
+**51,19,55,62,53,74,2,23**. Independent nested-trie code agrees on every edge
+count, sum and residue. The model is **not falsified by this test**; no raw
+ninth data was opened. A matched no-counter model might commonly pass too,
+so this does not establish an evidential advantage or a new holdout result.
+
+The already known final trie closure motivated the framing rule. Individual
+marker-inclusive message checksums remain unexplained, as do a nine-record
+ending and the language/key. The counter also needs the seen-prefix trie;
+this is not a proof of the smallest possible mechanism. The statistical note
+limits p approximately0.0002 to its declared relabeling search and makes the
+unknown historical search selection and dependence of the sums explicit.
+See [frozen protocol](results/counter_deck_framing_v1/PROTOCOL.json),
+[synthetic results](results/counter_deck_framing_v1/RESULT.json),
+[prediction result](results/counter_deck_framing_v1/PREDICTION_RESULT.json), and
+[independent review](results/counter_deck_framing_v1/REVIEW.json).
+
 ## October 9: block-deck checksums reduce to already-excluded cyclic pools
 
 The [new reduction](notes/DECK_BLOCK_POTENTIAL.md) permits action-dependent

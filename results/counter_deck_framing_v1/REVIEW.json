@@ -1,0 +1,110 @@
+{
+  "status": "PASS_KNOWN_KEY_REPLAY_AND_PREDICTION_CHECK",
+  "date": "2026-10-09",
+  "files": {
+    "scripts/counter_deck_framing.py": "16e631838b90649d4074a623dd0cf0416da8bcf245919ea18da8b88137774dfc",
+    "notes/COUNTER_DECK_FRAMING.md": "a1482b873baca6cc7e3727b4cd191b577d5510d93905630f17de4fc881c7ceaa",
+    "results/counter_deck_framing_v1/PROTOCOL.json": "254934c010ebc75bfa5df075642bd0ce371298677b4fe4b5673bd039a4a964aa",
+    "results/counter_deck_framing_v1/RESULT.json": "d5332e84f524274f97171178c8839d2bd8ed71401eee3b123a0cf0b0186add8b",
+    "scripts/counter_deck_prefix_prediction.py": "8c29caf235fca8b1693f597a956df3f3782128cb75da0b47ffe02a47f6c9cdb2",
+    "results/counter_deck_framing_v1/PREDICTION_FREEZE.json": "34cad30f03592d4b52ed621867334241b3bb44e270caa69a3bfaeaf17df41a5b",
+    "results/counter_deck_framing_v1/PREDICTION_RESULT.json": "52a165f7424ed645fb136cc4a88dc29b717c6ad01df52704d244a6fe9a9416d4"
+  },
+  "independent_reviewer": "fullbody_placement_audit",
+  "independence": "Reviewer wrote a separate encoder/decoder/trie implementation; did not import or execute producer and reported fixture outputs before reading RESULT. Separately used nested-dictionary trie for first-eight prediction before reading PREDICTION_RESULT; producer uses prefix tuples. Source/protocol hashes checked.",
+  "fixture_comparison": [
+    {
+      "seed": 8309101,
+      "records": 138,
+      "events": 15297,
+      "trie_edges": 14073,
+      "distinct_labels": 83,
+      "residue": 0,
+      "ciphertext_sha256": "64a2f197c71dfea3ef3f0bb3a3bcd1b2f7d9396451ed49b8b53f94bbdd6580c7"
+    },
+    {
+      "seed": 8309102,
+      "records": 208,
+      "events": 22920,
+      "trie_edges": 21063,
+      "distinct_labels": 83,
+      "residue": 0,
+      "ciphertext_sha256": "c3e0dbcb352bbd2d0db378b33febe00c538ab17d86b0f6fb350dd557a92cc7f2"
+    },
+    {
+      "seed": 8309103,
+      "records": 2,
+      "events": 267,
+      "trie_edges": 259,
+      "distinct_labels": 77,
+      "residue": 0,
+      "ciphertext_sha256": "9ad5b1b924260f2f035df70f66237d50c05d29ed8ffa1227c5f275389281bdc2"
+    },
+    {
+      "seed": 8309104,
+      "records": 57,
+      "events": 6221,
+      "trie_edges": 5737,
+      "distinct_labels": 83,
+      "residue": 0,
+      "ciphertext_sha256": "70005933b0126c57a04b86ceb7ce5dbca3ae01a9aec6fc899826cfe71ac2353e"
+    }
+  ],
+  "fixture_verified": "Each fixture exactly decodes with its supplied key, shares its eight-output header, has no within-record adjacent repeats, and has no prior zero at record boundaries. Known keys were provided; this is not unknown-key recovery and does not qualify a solver for an Eye run.",
+  "frequency_limits": "No flatness threshold was frozen or claimed passed. Largest observed label fractions are about2.96..3.37 percent against a1.20percent uniform reference. The short seed8309103 batch sees77labels. Exact independent ciphertext hashes verify the producer histogram indirectly.",
+  "prediction_comparison": {
+    "decision": "NOT_FALSIFIED",
+    "cumulative_edge_counts": [
+      98,
+      176,
+      269,
+      368,
+      499,
+      617,
+      726,
+      825
+    ],
+    "new_edges": [
+      98,
+      78,
+      93,
+      99,
+      131,
+      118,
+      109,
+      99
+    ],
+    "sums": [
+      3990,
+      7089,
+      10862,
+      15010,
+      20354,
+      24819,
+      29797,
+      33959
+    ],
+    "residues": [
+      51,
+      19,
+      55,
+      62,
+      53,
+      74,
+      2,
+      23
+    ],
+    "input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "synthetic_controls": 5,
+    "producer_packet_reads": 1,
+    "independent_packet_reads": 1,
+    "raw_ninth_reads": 0
+  },
+  "prediction_limits": "First-eight data is reused, not blind. Final all-nine trie closure motivated the stopping rule. No earlier zero only fails to reject that rule; no matched-null likelihood advantage is established. Cannot claim this feature was unexamined by every community researcher.",
+  "evidence_weight_review": {
+    "reviewer": "language_unit_family_design",
+    "result": "No concrete framing errors: correctly distinguishes full-message sums from marker-omitted trie, conditional significance from global search correction, and prediction from validation."
+  },
+  "outcome": "Executable construction with no checksum trailers and one frozen necessary-condition test; no all-nine mechanism, unknown key, plaintext, global minimality, verified frequency fit or explanation of exactlythree full-message zeros.",
+  "next": "Assess discriminating power against a no-counter model matched for record order, framing and headers and conditioned on already-used final closure. Do not tune the stopping rule after the prefix result or treat a lack of contradiction as mechanism selection."
+}

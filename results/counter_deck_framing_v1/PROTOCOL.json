@@ -1,0 +1,59 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_EXECUTION_AND_ACTUAL_PREDICTION_TEST",
+  "date": "2026-10-09",
+  "frozen_files": {
+    "scripts/counter_deck_framing.py": "16e631838b90649d4074a623dd0cf0416da8bcf245919ea18da8b88137774dfc",
+    "notes/COUNTER_DECK_FRAMING.md": "a1482b873baca6cc7e3727b4cd191b577d5510d93905630f17de4fc881c7ceaa"
+  },
+  "fixture_seeds": [
+    8309101,
+    8309102,
+    8309103,
+    8309104
+  ],
+  "fixture_spec": "Known shuffled key per seed; source RNG seed+1000000; fixed eight-unit header; uniform27-unit tails; lengths uniform80..140; stop batch at first record-boundary zero of distinct-edge trie sum.",
+  "budget": {
+    "seconds_total": 60,
+    "records_per_fixture": 4096
+  },
+  "success_rule": "Four batches close within caps and exactly roundtrip all visible source units; no within-record repeats; shared headers and independently reproducible trie counters. A cap is CAPPED, not an exclusion. Frequency summaries are diagnostic only; no unknown-key recovery claim.",
+  "prediction": {
+    "order": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "framing": "Marker-omitted bodies; separate record boundaries as published.",
+    "claim": "All proper record-prefix trie residues for k1..8 are nonzero.",
+    "falsifier": "Any k1..8 has residue0; no reordering, skipped check, new minimum length or altered counter update may rescue this frozen rule.",
+    "result_if_pass": "Not falsified; weak necessary-condition agreement only, no likelihood ratio or blind validation.",
+    "prospective_input": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "expected_input_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "prior_knowledge": "All-nine final trie sum37774=374*101, all-nine full-message sums (three zeros), 83-symbol reading, common prefixes and prior first-eight analyses are already known. Public ciphertext exposure removes any raw ninth holdout claim. First-eight proper-prefix residues have not been run under this new protocol; complete historical/community search histories are unknown.",
+    "execution": "NOT_RUN: the demonstration source opens only itself, its note and protocol; no Eye packet."
+  },
+  "minimality": "One101-valued counter plus the existing fixed deck, the seen-prefix trie and external record boundaries. Compact specification, not proved globally minimal.",
+  "not_explained": [
+    "Why exactly E1,E3,E5 full-message sums close",
+    "An independently justified body-marker accounting rule",
+    "A nine-record termination guarantee",
+    "Unknown plaintext, language or key",
+    "Flatness for every fixed key/source"
+  ],
+  "command": "python scripts/counter_deck_framing.py --output results/counter_deck_framing_v1/RESULT.json",
+  "dependencies": "Python standard library only",
+  "owned_paths": {
+    "root": [
+      "scripts/counter_deck_framing.py",
+      "notes/COUNTER_DECK_FRAMING.md",
+      "results/counter_deck_framing_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists; no raw input."
+  }
+}
