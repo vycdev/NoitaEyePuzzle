@@ -721,9 +721,9 @@
       "kind": "route",
       "status": "open",
       "rule": "Declare the field, state/input variables, memory order, key period, phase and numerical plaintext codebook.",
-      "observed": "Existing autonomous, feedback and periodic families have scoped contradictions. Raw affine F101 differences have exact plaintext-inventory bounds and an all-length overlapping-window rejection. The public full-alphabet collision-bump encoder has exactly 2^J plaintext preimages per fixed known key/reset, where J counts later +1 ciphertext transitions. Historical marker-removed counts imply 1,024 numeric collections under that framing; the proof and synthetic replay are independently checked.",
-      "limits": "This invertibility failure concerns the exact repeat-repair rule over unrestricted ranks, not a language-restricted source or every arithmetic cipher. The 1,024 count reuses old observations without reading or decrypting an Eye packet. A recurrence with no plaintext input differs from an input-driven cipher; unknown nonlinear relabeling and other difference models remain open.",
-      "next": "A constructive arithmetic proposal must specify its inverse or the extra source/state information that resolves ambiguity, along with a prediction beyond the patterns used to design it.",
+      "observed": "Existing autonomous, feedback and periodic families have scoped contradictions. Raw affine F101 differences have plaintext-inventory and overlapping-window bounds. The public full-alphabet collision-bump encoder has exactly 2^J preimages per fixed key/reset; old marker-removed counts imply 1,024 numeric collections. A separate all-key phase test of its period-four rule requires at least 73 plaintext units across the first eight bodies, with arbitrary numeric code assignments and nonzero scale. The frozen cap40 family is rejected.",
+      "limits": "The 73-unit bound assumes common previous-plaintext and phase-zero body resets with first outputs unbumped. It is a necessary phase-inventory bound, not an exact minimum full codebook, a key or recovered text. Independent resets, other schedules and the source's 83-syllable alphabet remain outside that rejection. The unrestricted inverse ambiguity does not exclude language-restricted sources. All inputs/facts are historical; unknown nonlinear relabeling and other arithmetic rules remain open.",
+      "next": "Do not extend this small-book period-four route with more settings. A constructive arithmetic proposal needs a specified inverse or independently supplied source/state restrictions and a prediction beyond the patterns used to design it.",
       "evidence": [
         {
           "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
@@ -748,6 +748,18 @@
         {
           "path": "results/collision_bump_ambiguity_v1/REVIEW.json",
           "label": "Independent invertibility proof and replay"
+        },
+        {
+          "path": "notes/COLLISION_PERIOD_INVENTORY.md",
+          "label": "All-key inventory bound with arbitrary plaintext code assignments"
+        },
+        {
+          "path": "results/collision_period_inventory_v1/RESULT.json",
+          "label": "At least 73 units under common phase-zero resets"
+        },
+        {
+          "path": "results/collision_period_inventory_v1/REVIEW.json",
+          "label": "Independent phase-bound review"
         }
       ],
       "description": "Is there an arithmetic or periodic rule?",

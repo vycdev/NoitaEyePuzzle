@@ -1,0 +1,40 @@
+{
+  "status": "PASS_INDEPENDENT_ALGEBRA_AND_DIRECT_INVERSION",
+  "reviewers": ["constrained_coding_design", "fullbody_placement_audit"],
+  "ownership": "Root sole writer. Reviewers owned no paths. Independent inversion ran in memory and printed no candidate plaintexts.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "scripts/collision_period_inventory.py",
+    "notes/COLLISION_PERIOD_INVENTORY.md",
+    "notes/COLLISION_PERIOD.md",
+    "notes/COLLISION_BUMP_AMBIGUITY.md",
+    "results/collision_period_inventory_v1/PROTOCOL.json",
+    "results/collision_period_inventory_v1/CONTROLS.json",
+    "results/collision_period_inventory_v1/RESULT.json",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json"
+  ],
+  "protocol_sha256": "76613ddb375720dc528bd882c5330b0483be645201a5bc0ff10870e32bfa67e1",
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "source_and_packet_hashes_verified": true,
+  "algebra": "For i=4t+r, R_i-tD = a*p_initial + K_r + (-1)^r*a*p_i modulo83. Each phase therefore preserves rank cardinality across common-reset bodies. Minimizing over every drift and correction path is a necessary lower bound for every nonzero scale and arbitrary code assignment.",
+  "independent_method": "For each D in 0..82 use canonical key (D,0,0,0) and reset 0. Enumerate the admissible correction choices separately per body and directly apply p_i=c_i-epsilon_i-p_previous-k_(i mod 4). For all 256 body-branch combinations take the largest of four phase-union cardinalities, then minimize. Common phase translations leave this quantity unchanged across keys with the same D. Ordinary sets and scalar inversion replace the primary bitmasks and alternating integral.",
+  "independent_result": {
+    "bodies": 8,
+    "events": 914,
+    "drifts_checked": 83,
+    "branch_combinations_per_drift": 256,
+    "all_drift_minima_match": true,
+    "minimum": 73,
+    "drift_minimum_histogram": {"73": 2, "74": 8, "75": 29, "76": 29, "77": 12, "78": 3},
+    "decision": "The predeclared cap40 family is rejected."
+  },
+  "control_review": "Reviewed the saved receipt and its protocol binding: 120146 literal encoder cases, 292 complete small-packet minima and 2192 large-modulus scale/reset identities. The reviewer did not rerun that suite; independent computation targeted all 83 actual drift minima.",
+  "review_correction": "The reviewer initially said actual() omitted the controls' protocol-hash check. Exact source reinspection confirmed that check immediately after the status assertion, and the reviewer withdrew the comment. No source or protocol change was needed.",
+  "limits": [
+    "Common previous-plaintext reset, common body-local phase zero and first output unbumped are essential premises.",
+    "Arbitrary code assignments broaden the rank assumption, but this family is not a superset of the older independent-reset consecutive-codebook test.",
+    "73 is a lower bound, not a demonstrated exact minimum complete codebook or a recovered key.",
+    "The source's 83-syllable proposal is not rejected by this cap40 result.",
+    "The eight bodies and all-nine public facts are historical; no ninth input, fresh holdout, blindness, language identification or mod101 premise."
+  ]
+}

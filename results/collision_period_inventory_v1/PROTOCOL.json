@@ -1,0 +1,55 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_INPUT",
+  "created_utc": "2026-10-09T09:39:53.844206+00:00",
+  "source_sha256": {
+    "scripts/collision_period_inventory.py": "45d52f8b8df9813ca3bc45a80d7c3ed5e5ac309c1d06154e8d0a8766c77ad6e7",
+    "notes/COLLISION_PERIOD_INVENTORY.md": "7f3c97d71c2f8fbbcb94bf529d24f3b11a167919dfa95c595c9108eaa1004a66"
+  },
+  "packet_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "hash_provenance": "Existing results/deck_plaintext_change_v1/PROTOCOL.json; input not reopened before this freeze.",
+  "body_names": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4"
+  ],
+  "historical_opportunities": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1
+  ],
+  "prior_information": "All-nine public facts and the old opportunity table are known. Eight reused bodies only; ninth excluded from this computation, not held out.",
+  "unexamined_question": "Minimum over all drifts and correction paths of the largest per-phase plaintext inventory for the common-reset period-four collision rule.",
+  "codebook_cap": 40,
+  "control_moduli": [
+    2,
+    3
+  ],
+  "control_seed": 202610091,
+  "large_control_scales": [
+    1,
+    2,
+    12,
+    82
+  ],
+  "control_budget_seconds": 60,
+  "actual_budget_seconds": 30,
+  "universal_parameters": "Every nonzero F83 scale, four-term key, common previous-plaintext reset and arbitrary injective rank subset. All admissible correction paths; body-local phase zero, first output unbumped.",
+  "falsifier": "Any literal-encoder oracle mismatch, scale/reset identity failure or cap forbids Eye execution. If the all-drift/path phase bound exceeds40 the declared cap40 family fails. Otherwise inconclusive. No later parameter, cap, reset, framing or source tuning.",
+  "interpretation": "Necessary bound only. Four phase offsets are not coupled to find a complete codebook. No unknown-key recovery, identified characters, held-out claim or mod101 premise.",
+  "ownership": "Root sole writer; constrained_coding_design algebra reviewer; final reviewer read-only with exact named files and the same packet after controls pass.",
+  "reproduction": [
+    "python scripts/collision_period_inventory.py controls",
+    "python scripts/collision_period_inventory.py eye"
+  ]
+}

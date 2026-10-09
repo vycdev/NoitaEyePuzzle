@@ -4,6 +4,31 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the period-four collision rule needs at least 73 plaintext units
+
+An [arbitrary-codebook test](notes/COLLISION_PERIOD_INVENTORY.md) removes the
+consecutive-rank assumption from the small-alphabet interpretation of the
+published period-four collision rule. Alternating sums cancel the previous
+plaintext term; grouping by key phase cancels the remaining unknown offsets.
+Across the eight reused bodies, every one of the 83 possible key drifts and
+256 correction paths requires **at least 73 distinct plaintext units**.
+
+The bound covers all four-term keys, nonzero scales, common previous-plaintext
+resets and arbitrary injective numeric code assignments. Bodies must share
+phase-zero resets and unbumped first outputs. These reset assumptions differ
+from the older consecutive-codebook test; this is not a blanket strengthening
+of all its premises. No mod-101 condition or assumed shared plaintext is used.
+
+The frozen codebook cap of 40 is rejected. The source's 83-syllable version
+remains possible, and its full-alphabet decoding ambiguity remains a separate
+issue. This lower bound neither identifies units nor constructs a key. No
+further period, framing or language search follows from this result.
+
+The controls compare 292 complete small-packet minima from 120,146 literal
+encoder cases and check 2,192 large-modulus scale/reset identities. See the
+[frozen result](results/collision_period_inventory_v1/RESULT.json) and
+[independent review](results/collision_period_inventory_v1/REVIEW.json).
+
 ## October 9: a published repeat-repair encoder loses decoding information
 
 The public arithmetic proposal `enc_pt_p4_fix` adds the current and previous
