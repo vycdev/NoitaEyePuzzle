@@ -383,6 +383,57 @@ The May build's Eye status is still unknown:
 twelve inspected assets are not the complete archive or executable. No new
 download, game execution, key recovery or fresh ninth-message test occurred.
 
+## October 9: tracing the placement caller
+
+This pass followed an actual October caller dependency. It did not retune the
+failed payload, division or glyph signatures. The two earlier May executables
+remain unknown; no game was run or additional version downloaded.
+
+The verified October initializer starts at `0x5a7c20`. A frozen scan of E8/E9
+relative byte forms in `.text`, plus literal address references in `.text`,
+`.rdata` and `.data`, found one candidate: the call at `0x5a8fe9`. Disassembly
+confirms its target and the caller beginning at `0x5a8d40`. The caller's code
+ends at `0x5a8ffb`; later neighboring code in the bounded window is not used.
+
+The local ID/index iterates from zero through eight. Its explicit side check
+skips even IDs when the saved original ECX argument is -1, and odd IDs when it
+is +1. Selected IDs use the same coordinate-search and constructor-call path.
+There is no dedicated control-flow branch for IDs 0,4,8 (E1,E3,E5). This is
+limited to the inspected caller: it does not prove global behavioral equality,
+identify a plaintext, or explain why those three full-message sums close.
+
+At `0x5a8f12`, EDX receives the literal at `0xcf4ba8`:
+`data/weather_gfx/background_cave_02.png`. The following call to `0x43e500`
+returns an AL value that gates entry into the initializer path. We have not
+decoded that callee or proved runtime reachability; describing a terrain-path
+predicate is a static interpretation, consistent with the earlier published
+spawning description. ECX/EDX at the initializer call come from coordinate
+calculations, while the local ID is the stack argument. No body transform or
+key is supplied by this caller inspection.
+
+Before any May lookup, a second scope fixed that exact NUL-terminated ASCII
+path and its absolute32 code references. The October positive control has
+one path and one pointer reference (`0x5a8f13`, the operand byte). Both May
+executables have zero path hits in `.text`, `.rdata` and `.data`; all three
+sections exist. Different storage, generated strings or a changed interface
+remain possible. A terrain string alone would not establish Eye presence.
+No miss has been promoted to absence, and the search is not widened.
+
+An independent reviewer parsed the PE sections, verified all three executable
+hashes, reproduced the exact hits and reviewed the caller's control flow.
+Root also rebound every disassembly row to the pinned executable: 263 rows,
+1,027 bytes. LLVM completed the last instruction starting inside the requested
+1,024-byte interval, so its output includes three additional bytes; those
+belong to the uninterpreted neighboring constructor. The frozen scope remains
+unchanged and this tool behavior is disclosed in the review.
+
+Scripts, exact scopes, the ignored disassembly's hash and replay commands are
+in the [review](../results/historical_eye_callers_v1/REVIEW.json). This provides
+a checked placement path, not a decoder or a community-first claim. There is
+no new Eye input, checksum fitting, key-recovery run or fresh holdout. Without
+a separate source clue, this missed interface supplies no reason for another
+May signature or version search.
+
 ## Bounded discovery beyond the known repositories, 2026-10-02
 
 One batch of four targeted queries followed exactly three authored pages.

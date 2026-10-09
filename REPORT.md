@@ -4,6 +4,24 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the October placement caller supplies no selective checksum rule
+
+Following the verified initializer's sole direct-call byte reference located
+its [placement caller](notes/MECHANISM_SOURCES.md#october-9-tracing-the-placement-caller).
+Independent review confirms a loop over IDs 0..8 with a side/parity check and
+a terrain-path predicate before the call. There is **no dedicated branch for
+IDs 0,4,8**, the E1/E3/E5 messages whose full sums close modulo101. This scopes
+one actual source path; it does not explain the arithmetic or exclude an
+offline authoring rule.
+
+The exact terrain path occurs once in October, with one code-pointer reference.
+It is absent from the three inspected sections of both May executables. That
+miss remains **UNKNOWN**, not an introduction date or proof of absent Eyes.
+No alternate string, encoding or build was tried. The
+[review and reproduction record](results/historical_eye_callers_v1/REVIEW.json)
+preserves the scopes, pinned inputs and instruction-byte checks. No body key,
+plaintext, new cipher test or game execution resulted.
+
 ## October 9: the full prefix tree leaves the Finnish archive compatible
 
 A [new exact source matcher](notes/SOURCE_PREFIX_TREE.md) checks all eight

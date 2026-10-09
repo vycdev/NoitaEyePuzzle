@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN_BEFORE_OCTOBER_CONSTRUCTOR_REFERENCE_SCAN",
+  "date": "2026-10-09",
+  "question": "Which October call or pointer candidates target the verified Eye initializer, and does a reviewed caller expose an independently named engine interface usable for historical comparison?",
+  "input": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+  "input_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "target_va": "0x5a7c20",
+  "target_evidence": "results/historical_first_release_v1/INITIALIZER_SCOPE.json and EXECUTION_REVIEW.json identify the verified stored-data initializer entry.",
+  "sections": [
+    ".text",
+    ".rdata",
+    ".data"
+  ],
+  "candidate_cap": 16,
+  "method": "Scan E8/E9 relative-displacement byte forms in .text and the exact target uint32 in the three named sections. These are candidates only until instruction/data-flow inspection.",
+  "decision": "If no independently meaningful engine interface is established from a bounded October caller, do not search May. Any May comparison needs a separately frozen semantic anchor. Misses do not prove absence.",
+  "next_access": "At most16 candidates reported. Record exact disassembly windows before reading those bytes. No automatic recursive callgraph, signature variants, May reads, WAK access, downloads, or game execution.",
+  "prior": "All-nine modern/October stored constants, old May locator failures, glyph reconstruction and twelve-member WAK pass are known. This is source archaeology, not blind ciphertext prediction or key recovery.",
+  "source_sha256": {
+    "scripts/eye_native_callers.py": "ab0ec82f99913bb49f3c8adcc3b4d46ecf25a41f23e5d23aa9d82f8242a6992a",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+  },
+  "ownership": {
+    "root": [
+      "scripts/eye_native_callers.py",
+      "results/historical_eye_callers_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists; no owned paths."
+  },
+  "command": "python scripts/eye_native_callers.py",
+  "dependencies": "Python standard library and the two pinned local modules; no seeds."
+}

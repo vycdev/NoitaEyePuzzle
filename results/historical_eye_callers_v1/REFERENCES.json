@@ -1,0 +1,48 @@
+{
+  "status": "CANDIDATES_ONLY",
+  "controls_passed": 6,
+  "candidate_count": 1,
+  "sections": [
+    {
+      "section": {
+        "name": ".text",
+        "rva": 4096,
+        "raw_offset": 1024,
+        "raw_size": 9244160,
+        "virtual_size": 9243790
+      },
+      "relative_byte_candidates": [
+        {
+          "va": "0x5a8fe9",
+          "opcode": "0xe8",
+          "bytes": "e832ecffff"
+        }
+      ],
+      "absolute_byte_candidates": []
+    },
+    {
+      "section": {
+        "name": ".rdata",
+        "rva": 9248768,
+        "raw_offset": 9245184,
+        "raw_size": 1276928,
+        "virtual_size": 1276838
+      },
+      "relative_byte_candidates": [],
+      "absolute_byte_candidates": []
+    },
+    {
+      "section": {
+        "name": ".data",
+        "rva": 10526720,
+        "raw_offset": 10522112,
+        "raw_size": 223744,
+        "virtual_size": 314260
+      },
+      "relative_byte_candidates": [],
+      "absolute_byte_candidates": []
+    }
+  ],
+  "scope_sha256": "666cbac01004da0d516010105fabb39b4c685108d5b85c9b6cbf8c67a68e2489",
+  "limits": "Byte matches, not verified instructions, pointer uses, or runtime reachability. No negative absence inference and no May input."
+}

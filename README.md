@@ -49,6 +49,8 @@ apply only to their stated models and assumptions.
 - A static check of the October 15, 2020 retail initializer matches all **150
   packed constants, in nine ordered groups**, to the modern reference. File/chunk
   integrity and the local instruction paths were independently reviewed.
+  Its [placement caller](notes/MECHANISM_SOURCES.md#october-9-tracing-the-placement-caller)
+  has a side/parity check, with no special branch for the three closing IDs.
   The May build remains **unknown**, not evidence of absence.
   [Historical audit](results/historical_first_release_v1/EXECUTION_REVIEW.json).
 - Provenance, scripts and scoped checks are recorded in the

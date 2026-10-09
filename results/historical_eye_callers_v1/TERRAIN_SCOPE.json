@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN_BEFORE_MAY_TERRAIN_INTERFACE_LOOKUP",
+  "date": "2026-10-09",
+  "ascii_literal": "data/weather_gfx/background_cave_02.png",
+  "literal_sha256": "b654c48631a750ab5fc3ea0c6bc83cc124f9e1539b498d15d360a9c3663fa54e",
+  "inputs": {
+    "october_control": {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    "may_retail": {
+      "path": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe",
+      "sha256": "b3ae7b41d771c0d039458c1341e0f7f2e708a3a67891eda253e3abcbb3ffcbe2"
+    },
+    "may_dev": {
+      "path": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+      "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9"
+    }
+  },
+  "source_sha256": {
+    "scripts/historical_terrain_anchor.py": "ecf5993adb0406e5031ec2ef884f60c25881c65826e6d360665f7f12ae3d6d9d",
+    "scripts/eye_native_callers.py": "ab0ec82f99913bb49f3c8adcc3b4d46ecf25a41f23e5d23aa9d82f8242a6992a",
+    "scripts/game_assets.py": "77757a987be2f2ba60268877afefd13ec1f31e8885627e5237a327189eeae180",
+    "scripts/corpus.py": "f181ddfac2318e56cce598e9bf19a5be28845ff552bad3b0d9d46ee5b2f5f5c3"
+  },
+  "literal_cap": 16,
+  "reference_cap": 32,
+  "method": "Exact NUL-terminated ASCII bytes in .rdata/.data/.text, followed by exact absolute32 VA references in .text. No changes to literal, encoding, sections or input builds on miss. October control must recover literal0xcf4ba8 and operand0x5a8f13.",
+  "selection": "Known October constructor caller branches on comparison to this terrain path before passing its0..8 ID and generated coordinates to the Eye initializer. This named terrain-facing dependency was established before May lookup.",
+  "interpretation": "Only a location candidate; the asset may be shared. Manual review required before asserting a matching placement routine. A miss remains UNKNOWN. Any subsequent disassembly scope is saved first.",
+  "prior_exposure": "May binaries previously read for integrity, payload/decoder/glyph checks. No new held-out claim. The terrain interface was selected from October, not May.",
+  "command": "python scripts/historical_terrain_anchor.py",
+  "dependencies": "Python standard library and exact pinned local modules; no seeds.",
+  "ownership": {
+    "root": [
+      "scripts/historical_terrain_anchor.py",
+      "results/historical_eye_callers_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists."
+  }
+}

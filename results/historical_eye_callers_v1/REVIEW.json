@@ -1,0 +1,110 @@
+{
+  "status": "OCTOBER_PLACEMENT_CALLER_REVIEWED_MAY_INTERFACE_UNKNOWN",
+  "date": "2026-10-09",
+  "ownership": {
+    "root": [
+      "scripts/eye_native_callers.py",
+      "scripts/historical_terrain_anchor.py",
+      "results/historical_eye_callers_v1/SCOPE.json",
+      "results/historical_eye_callers_v1/REFERENCES.json",
+      "results/historical_eye_callers_v1/DISASSEMBLY_SCOPE.json",
+      "results/historical_eye_callers_v1/DISASSEMBLY_BINDING.json",
+      "results/historical_eye_callers_v1/LITERAL_SCOPE.json",
+      "results/historical_eye_callers_v1/LITERAL_RESULT.json",
+      "results/historical_eye_callers_v1/TERRAIN_SCOPE.json",
+      "results/historical_eye_callers_v1/TERRAIN_RESULT.json",
+      "results/historical_eye_callers_v1/REVIEW.json",
+      "notes/MECHANISM_SOURCES.md",
+      "README.md",
+      "REPORT.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewer": "fullbody_placement_audit; read-only exact path allowlists; no owned paths"
+  },
+  "chronology": [
+    "Source and reference scope saved before October reference scan. Six literal synthetic scanner controls passed.",
+    "Sole reference selected a1024-byte disassembly window, saved before execution. Existing prior disassembly identified its prologue.",
+    "Literal scope saved before reading the named string operand.",
+    "Exact terrain path, sections, old builds and caps frozen before May lookup. October control passed; no lookup variants followed May misses.",
+    "Independent reviewer checked pins, PE mapping, exact byte matches and caller control flow. Root independently rebound all263 disassembly rows."
+  ],
+  "findings": {
+    "direct_call": "0x5a8fe9: e8 32 ec ff ff targets0x5a7c20. Sole E8/E9 and literal-address candidate under frozen scan, not a completeness claim for indirect or computed calls.",
+    "caller_range": [
+      "0x5a8d40",
+      "0x5a8ffb"
+    ],
+    "selector": "Local ID0..8; skip even for saved side-1, odd for saved side+1. No dedicated0/4/8 equality branch in this caller.",
+    "terrain_gate": "Literal path at0xcf4ba8 supplied by mov edx at0x5a8f12 to callee0x43e500; test al and jne0x5a8f6a gates initializer path. Callee semantics and runtime reachability not proved.",
+    "literal": "data/weather_gfx/background_cave_02.png",
+    "october": "One exact NUL-terminated literal and one pointer operand0x5a8f13.",
+    "may": "Zero literal hits in .text/.rdata/.data in both pinned binaries. Those sections exist in all three inputs. UNKNOWN; changed path, generated/different storage or absent Eyes are not distinguished."
+  },
+  "independent_review": {
+    "agent": "fullbody_placement_audit",
+    "method": "Independent PE parsing and scans, without importing producer. Verified all three executable hashes and frozen source hashes. Reviewed call bytes, terrain gate and parity loop.",
+    "result": "Matches exact October/May counts and scoped control-flow reading. No further May scope justified without another independent anchor."
+  },
+  "disassembly_boundary_disclosure": "Requested interval0x5a8d40..0x5a9140; LLVM completed the final instruction, ending0x5a9143. All1027 emitted bytes matched the binary. Extra three bytes are in the uninterpreted neighboring constructor. Frozen scope was not rewritten.",
+  "generated": [
+    {
+      "path": "results/historical_eye_callers_v1/generated/october_caller.asm",
+      "bytes": 16578,
+      "sha256": "126ecb667aad8ef7162b09e11617fa6fe151ee3bf008d13eb206adb91c239a6b"
+    }
+  ],
+  "sha256": {
+    "scripts/eye_native_callers.py": "ab0ec82f99913bb49f3c8adcc3b4d46ecf25a41f23e5d23aa9d82f8242a6992a",
+    "scripts/historical_terrain_anchor.py": "ecf5993adb0406e5031ec2ef884f60c25881c65826e6d360665f7f12ae3d6d9d",
+    "results/historical_eye_callers_v1/SCOPE.json": "666cbac01004da0d516010105fabb39b4c685108d5b85c9b6cbf8c67a68e2489",
+    "results/historical_eye_callers_v1/REFERENCES.json": "7e7c952c31c680691cd3e288e2dc0061db267bfb9be09d945c3dd69b36a824d3",
+    "results/historical_eye_callers_v1/DISASSEMBLY_SCOPE.json": "e78f9974630400f4ab27cea51deb269f120882a1f68d95acd57701d2b7654a6b",
+    "results/historical_eye_callers_v1/DISASSEMBLY_BINDING.json": "7f4fa3c5d491d184c9606d22f5d1fab0503672ee9d55890d001c0f49c870077d",
+    "results/historical_eye_callers_v1/LITERAL_SCOPE.json": "9f2ee1c7d4e9a91dfd88969e4540112803dc4b254fc688ffa1b209d2c39441d7",
+    "results/historical_eye_callers_v1/LITERAL_RESULT.json": "29dc1e49f7d510bf425edba4b343fc50241f104961babc4cb484830f671f4262",
+    "results/historical_eye_callers_v1/TERRAIN_SCOPE.json": "65102669c737013976ac7542a46628a90c6d72beb2a4c81e42c77b03990ee7c0",
+    "results/historical_eye_callers_v1/TERRAIN_RESULT.json": "556328db7abc7b923ffc5815d531a266b36bf0456eb3277d8d191e655d29fd3a"
+  },
+  "reproduction": {
+    "initial_commands": [
+      "python scripts/eye_native_callers.py",
+      "python scripts/historical_terrain_anchor.py"
+    ],
+    "receipt_policy": "Initial commands refuse to overwrite receipts. For historical replay, use a fresh ignored directory; the unchanged producer source and original ROOT stay pinned.",
+    "fresh_reference_replay": "python -c \"import sys,shutil; from pathlib import Path; sys.path.insert(0,'scripts'); import eye_native_callers as c; import historical_terrain_anchor as t; p=Path('results/historical_eye_callers_v1'); d=p/'generated/replay_01'; d.mkdir(); [shutil.copyfile(p/n,d/n) for n in ['SCOPE.json','TERRAIN_SCOPE.json']]; c.OUT=d; t.OUT=d; c.main(); t.main()\"",
+    "disassembly_arguments": [
+      "C:\\Program Files\\LLVM\\bin\\llvm-objdump.exe",
+      "--disassemble",
+      "--x86-asm-syntax=intel",
+      "--start-address=0x5a8d40",
+      "--stop-address=0x5a9140",
+      "results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\noita.exe"
+    ],
+    "disassembly_capture": "Capture subprocess stdout as bytes, without PowerShell text recoding; output hash/size in generated manifest. Tool hash pinned in DISASSEMBLY_SCOPE.json.",
+    "dependencies": "Python standard library and pinned game_assets/corpus modules; LLVM21.1.8 at pinned path/hash for disassembly. Original ignored three game binaries must be available. No random seeds.",
+    "disassembly_working_directory": "Repository root; preserve native Windows path spellings in arguments because LLVM prints the input path in its output header."
+  },
+  "limits": [
+    "No decoded Eye plaintext, cipher/key, or new community-first claim.",
+    "No game execution, authentication, download, WAK body access or Eye ciphertext input.",
+    "Static caller evidence cannot establish whole-engine reachability or an introduction date.",
+    "No special0/4/8 branch only describes this caller; offline authoring, data-dependent behavior elsewhere and different versions remain outside scope.",
+    "Original Steam manifest binding has no verified Valve signature."
+  ],
+  "decision": "Preserve this concrete placement-path evidence. Do not tune terrain strings, broaden binary signatures or launch a version sweep following the May miss. Continue cipher/source research only with a distinct model or source clue.",
+  "publication_review": {
+    "agent": "fullbody_placement_audit",
+    "verdict": "No material overclaim in new README/report/source note/receipts. Caller-only scope and LLVM final-instruction completion are explicit.",
+    "scope_slip": "Reviewer used Get-Content on the entire public research-map JSON while intending to inspect only mechanism-provenance. Neighboring ledger metadata appeared in output. No raw, private or held-out input was read; no blinded recovery/validation is claimed in this work."
+  },
+  "verification": {
+    "research_map_build": {
+      "nodes": 219,
+      "routes": 7,
+      "scoped_exclusions": 64
+    },
+    "research_map_tests": "11 passed;0 failed",
+    "diff_check": "PASS"
+  }
+}

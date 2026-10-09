@@ -1,0 +1,13 @@
+{
+  "status": "FROZEN_BEFORE_CALLER_DISASSEMBLY",
+  "start_va": "0x5a8d40",
+  "stop_va_exclusive": "0x5a9140",
+  "bytes": 1024,
+  "selection": "Sole E8 reference at0x5a8fe9. Previously archived retail_initializer.asm shows the caller prologue at0x5a8d40. This window includes it and the call, with no recursive callee expansion.",
+  "input": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+  "input_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "tool": "C:/Program Files/LLVM/bin/llvm-objdump.exe",
+  "tool_sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a",
+  "output": "results/historical_eye_callers_v1/generated/october_caller.asm",
+  "decision": "Identify literal/named anchors and state/selector arguments; not a runtime proof. A further source slice requires a named dependency and new recorded scope."
+}
