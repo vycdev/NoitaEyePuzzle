@@ -10,6 +10,11 @@ without a candidate. Independent re-encoding verifies the synthetic inputs.
 This solver version is stopped; no Eye recovery or follow-on null test ran.
 The timeouts exclude no wheel cipher or key.
 
+An [exact plaintext constraint](notes/DECK_PLAINTEXT_CHANGES.md) now rejects a
+published one-letter-difference proposal for E1/W1: fixed-insertion decks require
+a difference at full position 26 and another somewhere in 29..34. No letters
+are identified, and the cipher family remains open.
+
 The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
 Among 189 synthetic no-counter batches with the same final closure, 169 also
 pass its no-earlier-zero test (**89.4%**). Independent code agrees on all 20,000

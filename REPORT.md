@@ -4,6 +4,29 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: E1/W1 need at least two plaintext differences in a deck model
+
+An [exact test](notes/DECK_PLAINTEXT_CHANGES.md) rejects a published suggestion
+that E1 and W1 share their marker-separated plaintext through full-message
+position 50 except for one symbol at position 26. Under a common-reset deck with fixed action
+permutations and post-update fixed readout, a shared subsequent plaintext run
+must give one consistent label substitution. At full positions **28 and 34**,
+E1 emits **40,40**, while W1 emits **30,25**. No such substitution can do that.
+
+This forces a differing action somewhere in **29..34**. The earlier ciphertext
+divergence already forces another at or before 26, so there are at least two
+by position 34. Fixed insertion's injective per-state decoder additionally
+places the first difference exactly at 26. This conclusion covers all keys and
+depths of that family; it does not identify letters or reject the family.
+
+Frozen controls pass 63,488 paired synthetic encryptions and 1,365 abstract
+segmentation comparisons. Independent all-cut dynamic programming agrees that
+the 49-event body prefix needs at least two arbitrary discrepancy changes;
+that relaxation does not establish a physical key with two edits. The source,
+input hash, labels and indexing are independently checked in the
+[review receipt](results/deck_plaintext_change_v1/REVIEW.json).
+No recovery, language search, new holdout or mod-101 assumption is involved.
+
 ## October 9: close a duplicated pairwise-graph route
 
 The fixed-insertion [pairwise incompatibility graph](notes/INSERTION_GRAPH_LIMIT.md)

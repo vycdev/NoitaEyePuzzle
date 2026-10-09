@@ -1,0 +1,52 @@
+{
+  "status": "PASS_INDEPENDENT_PROOF_SOURCE_AND_ACTUAL_DATA_REVIEW",
+  "reviewers": [
+    "constrained_coding_design",
+    "fullbody_placement_audit"
+  ],
+  "owned_paths": [],
+  "root_role": "Sole writer; records reviewers returned findings.",
+  "allowlisted_inputs": [
+    "AGENTS.md",
+    "notes/DECK_DISCREPANCY.md",
+    "notes/EYE_SOURCE_UPDATE_20261003.md",
+    "notes/DECK_PLAINTEXT_CHANGES.md",
+    "scripts/deck_plaintext_change_bound.py",
+    "results/deck_plaintext_change_v1/PROTOCOL.json",
+    "results/deck_plaintext_change_v1/CONTROLS.json",
+    "results/deck_plaintext_change_v1/RESULT.json",
+    "results/deck_plaintext_change_v1/SOURCE.json",
+    "results/deck_plaintext_change_v1/generated/FINDINGS.md",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json"
+  ],
+  "receipt_sha256": {
+    "PROTOCOL.json": "f8e273259046cd70f601d4881c682552082259dc04594cbf2fc404029a14f433",
+    "CONTROLS.json": "bcc79cca1c8015318e4e4aa07acf831cdebb74d054be17e3c160b345033c14fb",
+    "RESULT.json": "6ac1d79882c82a4b6f6fdf9789c16e5ef11c0ff4f9b73e6e207dcbef66e5a315",
+    "SOURCE.json": "27ad393d7bc1de1ad8c3f13794bf089e879fe809b3be093848ce8200b6bf8000"
+  },
+  "independent_actual_check": "Reviewer did not import producer. Rebuilt partial-bijection compatibility from the two raw arrays and used all-cut dynamic programming over every contiguous segmentation of the declared prefix. Minimum 2, independently matching greedy starts [24,32].",
+  "witness": {
+    "full_positions": [
+      28,
+      34
+    ],
+    "E1_labels": [
+      40,
+      40
+    ],
+    "W1_labels": [
+      30,
+      25
+    ],
+    "body_indices": [
+      26,
+      32
+    ]
+  },
+  "general_family_conclusion": "At least one differing action occurs at or before full26, and another within full29..34. Therefore at least two by full34 under common reset and post-update fixed readout. Arbitrary action permutations allowed; no language or codebook-size assumption.",
+  "fixed_insertion_addition": "Its injective per-state decoder plus equal initial ciphertext forces identical initial actions/states through full25 and a first differing action at full26.",
+  "scope_correction_preserved": "Initial reviewer shorthand called full26 the first action difference for the broad model. Both reviewers corrected this: existence by26 holds generally; exact location26 needs injective per-state decoding. The two-change lower bound is unchanged.",
+  "source_audit": "Exact-commit FINDINGS.md size, SHA-256 and Git blob match SOURCE.json; section4.2 explicitly makes the one-letter-at26 through50 claim.",
+  "limitations": "Reused first-eight input and known all-nine public information, no fresh holdout. Frozen synthetic checker was reviewed; independent actual-data DP is a separate implementation. Neither segmentation nor a two-change lower bound is a physical key witness, character identification or general deck rejection. No ninth input, language scoring or key recovery."
+}

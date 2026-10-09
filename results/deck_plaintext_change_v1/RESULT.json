@@ -1,0 +1,56 @@
+{
+  "minimum_arbitrary_bijection_changes": 2,
+  "identity_prefix_length": 24,
+  "relaxed_segment_starts": [
+    24,
+    32
+  ],
+  "conflicts": [
+    {
+      "kind": "one_source_two_images",
+      "indices": [
+        26,
+        32
+      ],
+      "pairs": [
+        [
+          40,
+          30
+        ],
+        [
+          40,
+          25
+        ]
+      ]
+    }
+  ],
+  "status": "ONE_CHANGE_CLAIM_REJECTED",
+  "prefix_identity_before_claimed_change": true,
+  "claimed_suffix_conflict": {
+    "kind": "one_source_two_images",
+    "indices": [
+      26,
+      32
+    ],
+    "pairs": [
+      [
+        40,
+        30
+      ],
+      [
+        40,
+        25
+      ]
+    ]
+  },
+  "pair": [
+    "E1",
+    "W1"
+  ],
+  "body_prefix_length": 49,
+  "changed_body_index": 24,
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "indexing": "Zero-based body indices; add 2 for one-based full-message positions including marker.",
+  "scope": "Retrospective test of the published one-change claim under a common-reset, post-update fixed-readout deck. Lower bound only; segment starts are not inferred plaintext edit locations. No general deck exclusion or decoder.",
+  "protocol_sha256": "f8e273259046cd70f601d4881c682552082259dc04594cbf2fc404029a14f433"
+}

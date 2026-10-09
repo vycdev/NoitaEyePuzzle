@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_CLAIM_TEST",
+  "created_utc": "2026-10-09T08:57:15.803347+00:00",
+  "source_sha256": {
+    "scripts/deck_plaintext_change_bound.py": "bcc5a590aecc6395bf3400962606bab5c07bcc7572712240c354e91f09cb02c6",
+    "notes/DECK_PLAINTEXT_CHANGES.md": "7b37ad53aaa86864874118be6d7971e3526489a8186a0adf9ae40b58bf72bc73"
+  },
+  "packet_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "hash_provenance": "Existing fixed_insertion_equalities_v1/PROTOCOL.json; actual packet not reopened in this turn before freezing.",
+  "prior_information": "All-nine public statistics, shared starts and stated rematch positions are known. First-eight packet is historical/reused; no holdout or blind recovery claim.",
+  "unexamined_question": "Does E1/W1 from full positions26 through50 obey the single partial bijection required by the published exactly-one-change claim? What is the arbitrary-discrepancy-change lower bound through position50?",
+  "body_prefix_length": 49,
+  "changed_body_index": 24,
+  "abstract_max_length": 5,
+  "deck_controls": [
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "control_budget_seconds": 45,
+  "actual_budget_seconds": 5,
+  "success_failure_rule": "Any control mismatch or cap forbids actual execution. On actual input, identity before body24 plus a partial bijection from body24 through48 is necessary for the exact claim. Conflict rejects only that claim in the fixed-readout common-reset family. Passing is compatible only, not a key, source or plaintext.",
+  "no_adaptation": "No alternative endpoints, framings, pair selection, key search or language scoring after the result.",
+  "ownership": "Root sole writer. constrained_coding_design read-only proof reviewer; later reviewers get exact named files and same reused packet.",
+  "reproduction": [
+    "python scripts/deck_plaintext_change_bound.py controls",
+    "python scripts/deck_plaintext_change_bound.py claim"
+  ]
+}
