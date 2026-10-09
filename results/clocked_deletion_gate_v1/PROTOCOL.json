@@ -1,0 +1,71 @@
+{
+  "schema": "clocked-deletion-recovery-v1",
+  "status": "PROTOCOL_BEFORE_CONTROLS_AND_FRESH_PACKETS",
+  "family": "Static arbitrary order of 83 labels; remove previous visible output; select (q+t) mod82; restore full order each event; public seed first; phase0; shared 27-set Q; all inputs legal.",
+  "equivalence": "Only renaming plaintext action IDs is quotiented: recover the order and unordered numeric Q exactly. No other order, phase or unused-rank equivalence.",
+  "source_law": {
+    "keys": 4,
+    "order": "uniform shuffled83-label list",
+    "Q": "uniform27-subset of0..81",
+    "public_seed": "one uniform label shared by all records of a case",
+    "header_units": 8,
+    "tails": "iid uniform over Q",
+    "fitting_lengths_including_seed": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ],
+    "withheld_length_including_seed": 114,
+    "fresh_seeds": "Four independent secrets.randbits(64), kept with evaluator until outputs sealed."
+  },
+  "solver": {
+    "package": "ortools==9.14.6206",
+    "dependency_path": "results/exact_wheel_gate_v1/generated/_deps",
+    "threads_per_case": 1,
+    "concurrent_cases": 4,
+    "random_seed": 20261009,
+    "first_seconds": 60,
+    "uniqueness_seconds": 30,
+    "outer_seconds": 120,
+    "objective": null,
+    "restarts": 0,
+    "block": "Whole order and every rank-set Boolean, including unused ranks."
+  },
+  "controls": {
+    "cases": 158,
+    "literal_roundtrips": 7776,
+    "budget_seconds": 60,
+    "require": "Complete tiny-order/rank-set oracle agreement, including second-key status; unique, multiple and infeasible cases all exercised. Fail/cap prohibits fixture preparation."
+  },
+  "gate": {
+    "threshold": "At least3of4 exact unique normalized keys; exact fitted numeric plaintext and all113 withheld output predictions per passing case.",
+    "cap": "Capability failure; UNKNOWN feasibility, not family exclusion.",
+    "multiple_keys": "Capability failure; no post-result equivalence expansion.",
+    "fail_action": "Stop this version: no Eye run, added seeds, larger budget or tuning on the suite.",
+    "pass_action": "Independent matched-null and prediction gate still required before any actual recovery."
+  },
+  "ownership": {
+    "root": [
+      "scripts/clocked_deletion.py",
+      "scripts/clocked_deletion_gate.py",
+      "notes/CLOCKED_DELETION_RECOVERY.md",
+      "results/clocked_deletion_gate_v1/"
+    ],
+    "reviewers": "Read-only exact paths, no owned files."
+  },
+  "separation": "Fresh minimal solver and evaluator directories outside repository. Only worker and inputs exported; no historical truth. No OS permission barrier or technical blinding claim. Seal all outputs before reading answers.",
+  "input_policy": "Synthetic only. No Eye corpus, ninth actual message, language archive, private fixture, prior answer artifact or run_all.py.",
+  "commands": [
+    "python scripts/clocked_deletion.py controls --deps results/exact_wheel_gate_v1/generated/_deps --output results/clocked_deletion_gate_v1/CONTROLS.json",
+    "python scripts/clocked_deletion_gate.py prepare --base <fresh-external-directory> --freeze results/clocked_deletion_gate_v1/FROZEN.json",
+    "python scripts/clocked_deletion_gate.py run --base <same-directory> --deps results/exact_wheel_gate_v1/generated/_deps",
+    "python scripts/clocked_deletion_gate.py seal --base <same-directory>",
+    "python scripts/clocked_deletion_gate.py evaluate --base <same-directory> --output results/clocked_deletion_gate_v1/RESULT.json"
+  ],
+  "limits": "No mod101 explanation, inferred language, joint Eye mechanism or novelty claim. Algebra covers full defined family; four planted trials measure this solver capability only."
+}

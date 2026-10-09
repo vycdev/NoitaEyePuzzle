@@ -1,129 +1,78 @@
 # Noita Eye Messages
 
-**Unsolved; updated October 9, 2026.** No recovered Eye plaintext, key or validated
-Eye decoder. A reversible synthetic construction was built and rejected as an
-Eye mechanism. No community-first discovery is established.
+**Unsolved; October 9, 2026.** No recovered Eye plaintext, key or validated
+Eye decoder. No community-first discovery is established.
 
-[Attribution correction](notes/SOURCES.md#october-9-lymms-formal-source-already-covers-two-local-theory-points):
-Lymm's July 31 formal source already covers the deck-representation conclusion
-and left-inverse caveat discussed in our local theory work. Our checked
-implementations remain useful, but those points are not new community findings.
+## Current decision
 
-The [aligned plaintext profile](notes/ALIGNED_HOLD_PLAINTEXT.md) gives exact
-same-position selector relations **conditional on the fixed-hold/common-reset
-family**. Applying it to the existing [Finnish anthology hypothesis](notes/ALIGNED_FINNISH_SOURCE.md)
-rejects all 4,056 first-trio candidates under the frozen character and framing
-rules. This settles one source/model intersection, not Finnish or deck ciphers
-generally, and supplies no decoded text. The broader [prefix-only test](notes/SOURCE_PREFIX_TREE.md)
-remains compatible; the two tests impose different cipher assumptions.
+The requested [deck-plus-counter construction](notes/COUNTER_DECK_FRAMING.md)
+has been built and tested. Its counter closes a batch at the first record
+boundary where the sum of new prefix-trie edges is zero modulo 101. It produces
+labels 0..82, forbids adjacent repeats and preserves shared headers. It is a
+reference construction, not a complete explanation: the three individual
+message closures, marker accounting and observed frequency profile remain
+unexplained. It stores a deck and prefix trie as well as a 101-valued counter;
+**no global minimality is proved**.
 
-The [recursive packet](notes/RECURSIVE_PACKET_RECOVERY.md) and
-[unknown-wheel](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
-solvers remain stopped at **0/4** planted recoveries. Their timeouts do not
-exclude either cipher family; no new Eye recovery ran.
+Its prediction was that none of the first eight record boundaries had already
+closed. That passed, but [the comparison without a counter](notes/COUNTER_DECK_NULL.md)
+also passed in **169 of 189** simulated batches with final closure (89.4%).
+For that event, under that synthetic source law, the advantage is only **1.12x**.
+We will not repair this weak prediction by changing order, boundaries or budgets.
+The [clocked-deletion draft's](notes/CLOCKED_DELETION_RECOVERY.md) full-size
+recovery gate is deferred: it remains unrun and does not explain mod-101.
 
-An [exact plaintext constraint](notes/DECK_PLAINTEXT_CHANGES.md) now rejects a
-published one-letter-difference proposal for E1/W1: fixed-insertion decks require
-a difference at full position 26 and another somewhere in 29..34. No letters
-are identified, and the cipher family remains open.
+The next constructive proposal must specify the complete encoding and framing
+rule, what memory and key it uses, and an observation that could falsify it.
+It must address the three individual closures and the trie closure together,
+and distinguish consequences of its mechanism from deliberately fitted facts.
+Treating a closure as coincidence is allowed if its probability model and
+selection limits are explicit. More checksum loopholes or solver tuning do not
+supply that missing explanation. The overall research goal remains active.
 
-The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
-Among 189 synthetic no-counter batches with the same final closure, 169 also
-pass its no-earlier-zero test (**89.4%**). Independent code agrees on all 20,000
-trials. The prototype remains a reference construction, not a selected Eye
-mechanism; its three individual-message closures, frequency fit and plaintext
-remain unexplained. This comparison does not settle whether mod101 itself is
-intentional; [its discovery-selection limits remain explicit](notes/COUNTER_DECK_FRAMING.md).
+## What is established
 
-Open the [research decision tree](research-map.html) for hypotheses, evidence,
-exact scopes and stopped branches. The [detailed report](REPORT.md) retains the
-historical record. The tree has 219 entries across seven routes; its 64 exclusions
-apply only to their stated models and assumptions.
+- The game's decode function and all 150 constants reproduce ordinary greedy
+  base-7 storage. October 2020 constants match the modern reference; the May
+  build remains unknown. [Historical evidence](notes/MECHANISM_SOURCES.md).
+- The orthodox reading uniquely gives labels 0..82 among the 36 tested digit
+  orders. Shared prefixes, no adjacent repeats and repeated equality patterns
+  constrain mechanisms; equal ciphertext does not establish equal plaintext.
+- The mod-101 and `lumikki` CRC clues reproduce **mvelzel's public findings**.
+  The reported p approximately 0.0002 corrects the declared relabeling search,
+  not the unknown history of choosing sums and tries. Overlapping statistics
+  are not independent replications. [Evidence and attribution](REPORT.md#construction-clues).
+- Lymm's formal work already covers the local deck-representation and
+  left-inverse observations. [Attribution correction](notes/SOURCES.md#october-9-lymms-formal-source-already-covers-two-local-theory-points).
 
-## Established
+## Three leads and what each lacks
 
-- The published game function and all 150 stored constants are reproduced by
-  ordinary greedy base-7 packing. This explains storage, not the earlier cipher.
-- The orthodox reading uniquely yields labels 0..82 among the 36 tested digit
-  orders. Shared prefixes, no adjacent repeats and recurring equality patterns
-  are real constraints; equal ciphertext does not prove equal plaintext.
-- A static check of the October 15, 2020 retail initializer matches all **150
-  packed constants, in nine ordered groups**, to the modern reference. File/chunk
-  integrity and the local instruction paths were independently reviewed.
-  Its [placement caller](notes/MECHANISM_SOURCES.md#october-9-tracing-the-placement-caller)
-  has a side/parity check, with no special branch for the three closing IDs.
-  The May build remains **unknown**, not evidence of absence.
-  [Historical audit](results/historical_first_release_v1/EXECUTION_REVIEW.json).
-- Provenance, scripts and scoped checks are recorded in the
-  [data guide](data/README.md) and [report](REPORT.md).
+| Lead | Missing evidence |
+| --- | --- |
+| Mod-101 construction | A predictive mechanism explaining the individual and trie closures, with its selection uncertainty acknowledged. |
+| Stateful/deck ciphers | A concrete recoverable generator explaining the numeric labels and content as well as structural patterns. |
+| `lumikki` authoring clue | An independently supported connection from the selected CRC match to generation or plaintext. |
 
-## Three leads worth keeping
+## Settled tests and stopped work
 
-| Lead | Evidence | Missing step |
-| --- | --- | --- |
-| **Mod-101 construction** | Three message sums and the 918-edge prefix-trie sum close modulo 101. Relabeling controls give p approximately 0.0002 after the declared search correction. | A specified encoder that predicts the closure alongside the other structural patterns. The correction does not cover every historical search. |
-| **Stateful/deck mechanisms** | Feedback can explain forbidden repeats and repeated structure. Community group-theory work supplies useful conditional restrictions. | One mechanism that also accounts for the numeric labels and mod-101 behavior. Shared ciphertext alone does not justify the identical-plaintext premise of an affine fixed-point exclusion. |
-| **`lumikki` authoring clue** | CRC-32/BZIP2 matches E1's first high word with the documented byte-order conversion. | Evidence connecting that match to generation or content. The selected word, variant and byte order prevent a naive chance estimate; this is not a recovered key. |
+The [trailer-based toy cipher](results/joint_deck_construction_v1/PROTOCOL.json)
+roundtrips authored texts but is [rejected in its stated family](results/joint_deck_construction_v1/ORBIT_RESULT.json).
+The [Finnish anthology test](notes/ALIGNED_FINNISH_SOURCE.md) rejects 4,056
+candidates under the fixed-hold/common-reset assumptions; it does not reject
+Finnish or deck ciphers generally. Neither result supplies decoded text.
 
-The arithmetic leads were already public and are reproduced here. See the
-[construction evidence](REPORT.md#construction-clues) and the
-[affine scope audit](results/affine_shared_prefix_scope_review_v1/SCOPE_REVIEW.md).
-A [synthetic full-S83 example](notes/DECK_DISCREPANCY.md) shows why long matching
-passages alone cannot dismiss deck ciphers: outputs can agree while states differ.
-The [isomorph audit](notes/DECK_DISCREPANCY.md#applying-the-bound-to-the-registered-eye-isomorphs)
-connects that result to existing conditional deck rejections; a shared-action
-interpretation and the reset policy determine which rejection applies.
-**All nine messages already contributed to the checksum analysis.** Rechecking
-message 9's published sum is not a fresh holdout. Any new test must distinguish
-previously examined facts from a genuinely unexamined prediction.
+Legal-seed, [unknown-wheel](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
+and [recursive-packet](notes/RECURSIVE_PACKET_RECOVERY.md) solvers remain stopped
+at **0/4 exact planted recoveries**. Coordinate search is deferred. Timeouts
+are not cipher exclusions. The [working rules](AGENTS.md) require at least 3/4
+fresh exact recoveries before considering real-input recovery, with matched
+nulls and independently checked predictions also required. All nine messages
+have already contributed to the checksum analysis; message 9 is not a holdout.
 
-## Built, tested and rejected
-
-A [working encoder and decoder](scripts/joint_deck_cipher.py) combines an 83-card
-swap/shuffle cipher with record markers and two-label checksum trailers. Its one
-frozen batch roundtrips **9/9 authored texts**, preserves shared headers, has no
-adjacent repeats, uses all 83 labels with approximately flat frequencies, and
-reproduces both kinds of mod-101 closure. Independent replay agrees exactly.
-**The checksum agreement is deliberately engineered, not evidence of the Eye
-mechanism.** More decisively, real return distances reject every key in this
-construction's common-shuffle, 27-rank, two-trailer family: any surviving moving
-hold would need **at least 35 ranks**. No key recovery ran.
-[Construction and limits](results/joint_deck_construction_v1/PROTOCOL.json) /
-[whole-family rejection](results/joint_deck_construction_v1/ORBIT_RESULT.json).
-
-## Stopped work
-
-The legal-seed solver recovered **0/4 planted keys exactly**, with every selected
-key off by one label. Independent score replay shows its objective prefers the
-wrong key in **two** cases. The true key was absent from the finalists in **three**
-cases, including one of those objective failures. All eight synthetic bodies
-were fitted, with none held out.
-More search alone cannot fix the objective failures.
-[Diagnosis and replay](results/selection_state_checkpoint_v1/SCORE_PAIR_REPLAY_RESULT.json).
-
-That solver version is stopped. The large-block coordinate search is also
-deferred: all full-size controls capped, and the latest proposed bound tied the
-existing bound on its one comparison. Historical exclusions remain valid only
-within their recorded assumptions; neither result excludes a whole language or
-cipher family.
-
-The [pairwise insertion-graph route](notes/INSERTION_GRAPH_LIMIT.md) is also
-closed on its old controls: existing coloring certificates cap its bound at
-13, so a more exhaustive graph search cannot reach the required inventories.
-
-## Working rules from here
-
-New research must propose a concrete generator accounting for the known patterns
-together, or test a property of an entire explicitly defined cipher family.
-No more parameter-slice exclusions or repeated solver tuning. A solver must
-recover at least **3/4 fresh planted keys exactly within a frozen budget** before
-an actual-data run is considered, with matched nulls and independently checked
-predictions also required. Passing is necessary, not proof of validity.
-
-Use separate worktrees for concurrent implementation and evaluator-held answers
-outside solver worktrees. Commit compact evidence and reproducible code, with
-hashes for large generated outputs. See [agent rules](AGENTS.md).
-
-To refresh the offline tree: `python scripts/build_research_map.py`, then
-`node tests/test_research_map.cjs`. Before committing results, run
-`python scripts/check_artifact_budget.py`.
+The [interactive research tree](research-map.html) has 219 entries across seven
+routes, with 64 exclusions limited to their stated assumptions. The
+[detailed report](REPORT.md) and [data guide](data/README.md) preserve evidence.
+Rebuild the tree with `python scripts/build_research_map.py`, then
+`node tests/test_research_map.cjs`. Run `python scripts/check_artifact_budget.py`
+on staged changes before committing. No new exclusion or calibration node is
+needed for this steering decision.

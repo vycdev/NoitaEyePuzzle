@@ -4,6 +4,35 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the constructive baseline remains unselected
+
+The user's requested deck-plus-counter experiment has already been implemented
+and tested. Its [registered prediction](notes/COUNTER_DECK_FRAMING.md) passed,
+but the [matched synthetic comparison](notes/COUNTER_DECK_NULL.md) also passed
+in 169 of 189 endpoint-conditioned no-counter batches. The approximately 1.12
+conditional likelihood ratio is weak and specific to that synthetic law. It
+does not identify an Eye mechanism. We retain the construction as a reference
+without changing its order, boundaries or stopping rule. Its full state includes
+a deck and a prefix trie; the 101-valued register does not establish minimality.
+
+An independent read-only review found no useful unexamined prediction from this
+fixed baseline. A next proposal must explain the individual-message closures
+alongside the trie closure, with explicit source/framing assumptions and a
+discriminating prediction. It can model a coincidence, but must disclose the
+selection process it does and does not cover. The p approximately 0.0002 result
+does not include the unknown historical choice of statistics; message and trie
+sums share data and cannot be counted as independent confirmations.
+
+The [clocked-deletion draft](notes/CLOCKED_DELETION_RECOVERY.md) is deferred
+before fresh full-size packets or a final source freeze. Its 158 tiny checks
+and 7,776 literal roundtrips do not establish recovery capability, and the
+model leaves mod-101 unexplained. Source review also identified missing
+multi-body controls, a post-answer consistency check incorrectly described as
+a withheld prediction, and unresolved output-law identifiability. The original
+sources and results are preserved with a [disposition](
+results/clocked_deletion_gate_v1/DISPOSITION.json); no actual-input run occurred.
+This records research steering, not a new cipher result or a pause of the goal.
+
 ## October 9: the aligned profile rejects one existing anthology hypothesis
 
 The [frozen source test](notes/ALIGNED_FINNISH_SOURCE.md) applies every aligned

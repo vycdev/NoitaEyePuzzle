@@ -1,0 +1,74 @@
+{
+  "schema": "clocked-deletion-disposition-v1",
+  "date": "2026-10-09",
+  "status": "DEFERRED_BEFORE_FRESH_FULL_SIZE_PACKETS",
+  "reason": "Latest constructive steering: no joint mod101 explanation or discriminating Eye prediction; do not pursue another calibration loop. The overall solve goal remains active.",
+  "completed": {
+    "exact_tiny_cases": 158,
+    "infeasible": 57,
+    "multiple": 95,
+    "unique": 6,
+    "known_key_roundtrips": 7776
+  },
+  "not_performed": [
+    "fresh full-size packet generation",
+    "final source freeze",
+    "full-size planted-key recovery",
+    "pre-answer held-out predictions",
+    "actual Eye input recovery"
+  ],
+  "source_review": {
+    "reviewers": [
+      "first_occurrence_order_gate",
+      "joint_finite_state_design"
+    ],
+    "read_only": true,
+    "findings": [
+      "Deletion-rank equations and full-order/rank-set blocking are sound for the stated family.",
+      "All current tiny cases use a single body; shared-key multi-body constraints lack explicit complete-oracle controls.",
+      "Current evaluator re-encodes withheld plaintext after answer access. This is consistency, not a pre-answer sealed prediction; original protocol wording is superseded by this disposition.",
+      "Absence of additional all-length output-law equivalences is unresolved. A chosen exact-key criterion is not a proof of family identifiability."
+    ],
+    "shared_header_clarification": "Common seed and identical ciphertext header imply identical edge/phase constraints and hence identical decoded rank prefixes under each candidate; extra header equations are redundant."
+  },
+  "reopen_only_if": "A separately justified constructive model or discriminating family prediction warrants it; before execution fix multi-body controls, sealed predictions and final source freeze. No new seeds, larger budgets or score tuning alone.",
+  "preservation": "Original draft scripts, protocol and controls retained. This is a deferral receipt, not an executable-run freeze or successful recovery. Raw and LF-normalized hashes make line-ending conversions explicit.",
+  "artifacts": [
+    {
+      "path": "scripts/clocked_deletion.py",
+      "bytes": 8015,
+      "sha256": "92b769a5e575476803dee01f650b5a6f9b2ca901409a077c15e4fcdbf67e2fa3",
+      "sha256_lf": "92b769a5e575476803dee01f650b5a6f9b2ca901409a077c15e4fcdbf67e2fa3"
+    },
+    {
+      "path": "scripts/clocked_deletion_gate.py",
+      "bytes": 11131,
+      "sha256": "1681c228044f5304ad6ff27c0cd8cf6a1698a4d6a5b0a40f509af9875477cda9",
+      "sha256_lf": "1681c228044f5304ad6ff27c0cd8cf6a1698a4d6a5b0a40f509af9875477cda9"
+    },
+    {
+      "path": "notes/CLOCKED_DELETION_RECOVERY.md",
+      "bytes": 6658,
+      "sha256": "69789e5e5156e95cd2ad38afa69e22a2b927ab80eed0ee103097bb74ff4685ea",
+      "sha256_lf": "69789e5e5156e95cd2ad38afa69e22a2b927ab80eed0ee103097bb74ff4685ea"
+    },
+    {
+      "path": "results/clocked_deletion_gate_v1/PROTOCOL.json",
+      "bytes": 3729,
+      "sha256": "d503d0af55b94c4a27d3e8a094219f6903e199e80649a0597ba96f508297d304",
+      "sha256_lf": "d503d0af55b94c4a27d3e8a094219f6903e199e80649a0597ba96f508297d304"
+    },
+    {
+      "path": "results/clocked_deletion_gate_v1/CONTROLS.json",
+      "bytes": 250,
+      "sha256": "e60615ec9306ac23618e9783f25505c68a4e8f70c9f34cb0e9273d9abe080433",
+      "sha256_lf": "e60615ec9306ac23618e9783f25505c68a4e8f70c9f34cb0e9273d9abe080433"
+    },
+    {
+      "path": "results/clocked_deletion_gate_v1/requirements.txt",
+      "bytes": 181,
+      "sha256": "fb0eeaeb8703ad55f37ff1e75fcf587362535bdf22b7e01a304aa7c5eeb41bea",
+      "sha256_lf": "fb0eeaeb8703ad55f37ff1e75fcf587362535bdf22b7e01a304aa7c5eeb41bea"
+    }
+  ]
+}
