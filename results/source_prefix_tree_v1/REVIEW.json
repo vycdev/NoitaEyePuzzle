@@ -1,0 +1,58 @@
+{
+  "status": "PASS_INDEPENDENT_COMPATIBILITY_WITNESS",
+  "reviewers": {
+    "before_freeze": "language_unit_family_design",
+    "after_screen": "fullbody_placement_audit"
+  },
+  "ownership": "Root sole writer; reviewers read named files and own no paths.",
+  "input_allowlist": [
+    "AGENTS.md", "notes/SOURCE_PREFIX_TREE.md", "scripts/source_prefix_tree.py",
+    "results/source_prefix_tree_v1/PROTOCOL.json",
+    "results/source_prefix_tree_v1/CONTROLS.json",
+    "results/source_prefix_tree_v1/RESULT.json",
+    "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "data/raw/gutenberg_45046_finnish.txt"
+  ],
+  "pre_input_review": "The literal-prefix witness DP is exact by induction. Children interact only through a shared source prefix and distinct next characters; their message-ID sets are disjoint. One witness per prefix is enough. Duplicate and internal-terminal messages may reuse offsets. Per-state next-input injectivity is required; whole-message reversibility alone is not enough. No source or Eye inputs were read in this review.",
+  "frozen_hashes_checked": {
+    "protocol": "e7f781ca334de8a2bfe7aad0210e9ca4c9cb1cf76a85d8ae784b3c6c44f532c6",
+    "script": "be3c1ed9ca7145f830b39d2ea768b3913c8fb2d48708a97d9834c05cce69539c",
+    "note": "43fa09a1544dd63c9e62991e04e59237ce30ea7e4a862a378ca83bfc945ac3f2",
+    "packet": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "source": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+    "controls": "59b44cf1046f14061fff90b3d74f99f20e2df3c88fc06c747369280012af3ce5",
+    "result": "b68d11c454bcb41ebf628eea593e08db14351430bc03b0814f43b94e08704187"
+  },
+  "visible_controls": {
+    "source_template_cases": 35784,
+    "compatible_cases": 26790,
+    "machine_word_pairs": 28800,
+    "status": "PASS",
+    "independent_review_scope": "Reviewed code and receipt; the Cartesian oracle is separate from the trie/matching algorithm. No second control rerun."
+  },
+  "independent_actual_check": {
+    "producer_imported": false,
+    "new_search_run": false,
+    "normalized_source_units": 414691,
+    "normalized_source_sha256": "85267fcc3aeae79748b954373ff8a39e5ea54a5d0f8fe180f421b16315c61268",
+    "source_window_hashes_replayed": 8,
+    "pairwise_lcp_equalities_replayed": 28,
+    "all_match": true,
+    "conclusion": "The explicit offsets are an independently verified positive witness. Full domain-count enumeration was not independently repeated; it is unnecessary for this existence conclusion."
+  },
+  "root_post_result_metadata": {
+    "normalized_gutenberg_end_marker_start": 400035,
+    "selected_windows_after_end_marker": ["east1", "west1", "east2", "west2"],
+    "scope": "Describes the selected witness only. Paratext was admitted in advance; no candidate was discarded, source boundary changed, or additional source search run. This witness is not proposed plaintext."
+  },
+  "decision": "Retain SOURCE_PREFIX_COMPATIBLE for this exact source/reset/unit family. Do not treat the arbitrary witness as source identification or plaintext, and do not reopen earlier fixed-insertion exclusions or failed recovery solvers. No new books or normalization variants follow from the pass.",
+  "historical_replay": {
+    "scope": "Run from repository root. Use a new ignored output directory; preserve official receipts. The unchanged frozen module still verifies its source hash and both input hashes. This is a replay, not fresh validation.",
+    "commands": [
+      "python -c \"from pathlib import Path; import shutil; p=Path('results/source_prefix_tree_v1/generated/replay_01'); p.mkdir(parents=True, exist_ok=False); shutil.copyfile('results/source_prefix_tree_v1/PROTOCOL.json', p/'PROTOCOL.json')\"",
+      "python -c \"import sys; from pathlib import Path; sys.path.insert(0,'scripts'); import source_prefix_tree as m; m.OUT=Path('results/source_prefix_tree_v1/generated/replay_01'); m.main()\" controls",
+      "python -c \"import sys; from pathlib import Path; sys.path.insert(0,'scripts'); import source_prefix_tree as m; m.OUT=Path('results/source_prefix_tree_v1/generated/replay_01'); m.main()\" screen"
+    ]
+  },
+  "limits": "Retrospective reused-data screen; no ninth holdout, likelihood estimate, cipher mechanism, key or natural-language recovery. Existing narrower exclusions keep their original assumptions."
+}

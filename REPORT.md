@@ -4,6 +4,32 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the full prefix tree leaves the Finnish archive compatible
+
+A [new exact source matcher](notes/SOURCE_PREFIX_TREE.md) checks all eight
+messages' shared-prefix lengths against arbitrary complete windows in the
+already archived Finnish anthology. For every deterministic synchronous
+encoder with a common full reset and statewise injective next-input outputs,
+plaintext and ciphertext LCP lengths agree exactly. State size, transitions
+and keys are otherwise unrestricted. This test uses no later-isomorph
+plaintext equalities and only the original letters-with-diacritics policy.
+
+The matcher passed 35,784 small comparisons with direct Cartesian enumeration
+(26,790 compatible cases) and 28,800 machine/word-pair invariant checks.
+The frozen archive screen returned **SOURCE_PREFIX_COMPATIBLE**. An independent
+implementation re-normalized the source, checked every selected window hash,
+and verified all 28 pairwise prefix lengths. The [result](results/source_prefix_tree_v1/RESULT.json)
+records eight offsets and hashes; the [review](results/source_prefix_tree_v1/REVIEW.json)
+distinguishes witness verification from the producer's domain census.
+
+The selected assignment is arbitrary: its E1/W1/E2/W2 windows lie after the
+Gutenberg END marker. Paratext was explicitly admitted before execution; it
+has not been removed to change the result. This illustrates why prefix
+compatibility supplies no source identity or decoded text. Earlier
+isomorph-conditioned and fixed-insertion archive exclusions remain valid
+under their own assumptions. No key search, new book, normalization variant,
+ninth-input test or cipher recovery follows from this pass.
+
 ## October 9: attribution correction after reading Lymm's formal source
 
 The [primary-source audit](notes/SOURCES.md#october-9-lymms-formal-source-already-covers-two-local-theory-points)

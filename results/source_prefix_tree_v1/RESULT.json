@@ -1,0 +1,292 @@
+{
+  "status": "SOURCE_PREFIX_COMPATIBLE",
+  "names": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4"
+  ],
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "cipher_lcp_matrix": [
+    [
+      98,
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      24,
+      102,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      24,
+      24,
+      117,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      101,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      136,
+      5,
+      9,
+      9
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      5,
+      123,
+      5,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      118,
+      20
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      20,
+      119
+    ]
+  ],
+  "source_units": 414691,
+  "source_normalized_sha256": "85267fcc3aeae79748b954373ff8a39e5ea54a5d0f8fe180f421b16315c61268",
+  "domain_insertions": 2723995,
+  "node_domains": [
+    {
+      "messages": [
+        0
+      ],
+      "depth": 98,
+      "requested_prefix": 25,
+      "domains": 410095
+    },
+    {
+      "messages": [
+        1
+      ],
+      "depth": 102,
+      "requested_prefix": 25,
+      "domains": 410091
+    },
+    {
+      "messages": [
+        2
+      ],
+      "depth": 117,
+      "requested_prefix": 25,
+      "domains": 410083
+    },
+    {
+      "messages": [
+        0,
+        1,
+        2
+      ],
+      "depth": 24,
+      "requested_prefix": 3,
+      "domains": 28,
+      "candidate_branch_prefixes": 409780,
+      "matched_branch_prefixes": 28
+    },
+    {
+      "messages": [
+        3
+      ],
+      "depth": 101,
+      "requested_prefix": 6,
+      "domains": 161017
+    },
+    {
+      "messages": [
+        4
+      ],
+      "depth": 136,
+      "requested_prefix": 10,
+      "domains": 354136
+    },
+    {
+      "messages": [
+        6
+      ],
+      "depth": 118,
+      "requested_prefix": 21,
+      "domains": 408402
+    },
+    {
+      "messages": [
+        7
+      ],
+      "depth": 119,
+      "requested_prefix": 21,
+      "domains": 408402
+    },
+    {
+      "messages": [
+        6,
+        7
+      ],
+      "depth": 20,
+      "requested_prefix": 10,
+      "domains": 552,
+      "candidate_branch_prefixes": 407728,
+      "matched_branch_prefixes": 569
+    },
+    {
+      "messages": [
+        4,
+        6,
+        7
+      ],
+      "depth": 9,
+      "requested_prefix": 6,
+      "domains": 114,
+      "candidate_branch_prefixes": 328348,
+      "matched_branch_prefixes": 120
+    },
+    {
+      "messages": [
+        5
+      ],
+      "depth": 123,
+      "requested_prefix": 6,
+      "domains": 161017
+    },
+    {
+      "messages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "depth": 5,
+      "requested_prefix": 3,
+      "domains": 57,
+      "candidate_branch_prefixes": 84585,
+      "matched_branch_prefixes": 59
+    },
+    {
+      "messages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "depth": 2,
+      "requested_prefix": 0,
+      "domains": 1,
+      "candidate_branch_prefixes": 67,
+      "matched_branch_prefixes": 6
+    }
+  ],
+  "witness": [
+    {
+      "name": "east1",
+      "offset": 414582,
+      "length": 98,
+      "sha256": "8f097cb3bb2d72dda1940a743ec80db1e7438745109abc45bd235b235c2a793a"
+    },
+    {
+      "name": "west1",
+      "offset": 407139,
+      "length": 102,
+      "sha256": "009a61f9f5a49dadda16cbb056fa33f9936abca917c3085ddbb2d946ff979d38"
+    },
+    {
+      "name": "east2",
+      "offset": 411958,
+      "length": 117,
+      "sha256": "ea67d4bf72f7fbe0270bfe46ac0e79e08223426ed4579d0907ef6080fed7365a"
+    },
+    {
+      "name": "west2",
+      "offset": 413202,
+      "length": 101,
+      "sha256": "ac94aa16029e0d2550bd304d7bc19edf157b69b9eebff2aa353b564a11e1b198"
+    },
+    {
+      "name": "east3",
+      "offset": 238997,
+      "length": 136,
+      "sha256": "afa567f05def9b5658f9695d194a23d3fe791f5287cedb10594cbd38d5670342"
+    },
+    {
+      "name": "west3",
+      "offset": 30517,
+      "length": 123,
+      "sha256": "4491c9f1d2f23e2d3f8457934332c2d55d15dcc1425bb884c1a8a7868b84997b"
+    },
+    {
+      "name": "east4",
+      "offset": 218313,
+      "length": 118,
+      "sha256": "e27e42e9f5ffe6efffa2905da2e135aaf98a1e7c18c05e826b78a01e803cfe63"
+    },
+    {
+      "name": "west4",
+      "offset": 217565,
+      "length": 119,
+      "sha256": "82130cb312f204de28c214244a103ff1cbfbadff750500aab5e31ce7a5f2be3b"
+    }
+  ],
+  "scope": "Only the frozen archive, letters-only units, arbitrary contiguous windows and common-reset deterministic prefix-separating encoders. No isomorph premise, cipher/key recovery, source identification or language exclusion.",
+  "protocol_sha256": "e7f781ca334de8a2bfe7aad0210e9ca4c9cb1cf76a85d8ae784b3c6c44f532c6"
+}

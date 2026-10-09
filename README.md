@@ -9,12 +9,17 @@ Lymm's July 31 formal source already covers the deck-representation conclusion
 and left-inverse caveat discussed in our local theory work. Our checked
 implementations remain useful, but those points are not new community findings.
 
-Recovery checkpoint: the [recursive packet solver](notes/RECURSIVE_PACKET_RECOVERY.md)
-recovered **0/4 fresh planted states** under its declared key equivalence.
-All four runs hit the frozen outer timeout without a candidate. This version
-is stopped; no matched-null or Eye recovery run followed. The earlier
-[exact wheel solver](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
-also stopped at 0/4. These timeouts exclude neither cipher family.
+The [source-prefix screen](notes/SOURCE_PREFIX_TREE.md) finds eight anthology
+windows matching all **28 shared-prefix lengths**, without assuming later
+isomorphs mean identical plaintext. Independent replay confirms the offsets.
+Four selected windows are Gutenberg paratext: this is structural compatibility,
+not a source identification or proposed plaintext. Earlier cipher-specific
+source exclusions retain their narrower scopes.
+
+The [recursive packet](notes/RECURSIVE_PACKET_RECOVERY.md) and
+[unknown-wheel](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
+solvers remain stopped at **0/4** planted recoveries. Their timeouts do not
+exclude either cipher family; no new Eye recovery ran.
 
 An [exact plaintext constraint](notes/DECK_PLAINTEXT_CHANGES.md) now rejects a
 published one-letter-difference proposal for E1/W1: fixed-insertion decks require

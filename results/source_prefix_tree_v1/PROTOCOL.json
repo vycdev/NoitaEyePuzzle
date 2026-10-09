@@ -1,0 +1,48 @@
+{
+  "status": "FROZEN_BEFORE_CONTROLS_AND_SOURCE_SCREEN",
+  "date": "2026-10-09",
+  "script": "scripts/source_prefix_tree.py",
+  "script_sha256": "be3c1ed9ca7145f830b39d2ea768b3913c8fb2d48708a97d9834c05cce69539c",
+  "note_sha256": "43fa09a1544dd63c9e62991e04e59237ce30ea7e4a862a378ca83bfc945ac3f2",
+  "packet_path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "source_path": "data/raw/gutenberg_45046_finnish.txt",
+  "source_sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+  "hash_provenance": "Prior deck_plaintext_change_v1/PROTOCOL.json and notes/WHOLE_FINNISH_SOURCE.md; neither input reopened in this turn before freeze.",
+  "body_lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119
+  ],
+  "normalization": "Uppercase whole UTF-8 text, retain A-Z and U+00C5/U+00C4/U+00D6. Exactly existing finnish_letters policy, no folding or spaces.",
+  "source_windows": "Every complete contiguous normalized window of each body length, including paratext and boundary crossings. Offsets may repeat if pairwise LCPs permit.",
+  "family": "Common full reset; deterministic one-output-per-input encoder; at each reachable state, next-output map is injective in legal input. Arbitrary state space, transition rule and key. Exact all-pairs LCP equality is necessary.",
+  "quantifiers": "All eight source offsets and every encoder/key in the family; source edition, normalization, units, marker separation and reset policy are assumptions.",
+  "prediction": "The first-eight ciphertext prefix tree must admit source windows with the same full pairwise LCP matrix. No later-isomorph plaintext equalities are assumed.",
+  "prior_information": "The first-eight corpus and all-nine public statistics have been extensively used. Prior source work used first-trio copied-prefix and conditional later-isomorph equalities under four normalizations. This test uses all eight prefixes and only one original policy. It is not a fresh holdout or an original-source probability.",
+  "control_seconds": 120,
+  "screen_seconds": 60,
+  "max_domain_insertions": 5000000,
+  "control_cases": {
+    "binary_sources_max_length": 5,
+    "ordered_pairs_max_record_length": 3,
+    "ordered_triples_max_record_length": 2,
+    "source_template_cases": 35784,
+    "machines": 64,
+    "resets_per_machine": 2,
+    "machine_word_pairs": 28800
+  },
+  "failure_rule": "Any failed/capped control forbids screen. Screen cap is UNKNOWN. Exact no-assignment rejects only this source/framing/family intersection. A witness is arbitrary structural compatibility, not plaintext/key recovery, source identity or evidence of language.",
+  "no_adaptation": "No extra books, policies, key searches, altered bounds or isomorph assumptions after results. Positive source candidates still need separately justified recovery, fresh capability, null and independent-prediction gates.",
+  "ownership": "Root sole writer. language_unit_family_design reviewed exact script/note before freeze and owns no paths. Later independent evaluator may read only script/note/protocol/receipts and the two exact source/packet paths.",
+  "dependencies": "Python >=3.10 standard library only.",
+  "commands": [
+    "python scripts/source_prefix_tree.py controls",
+    "python scripts/source_prefix_tree.py screen"
+  ]
+}
