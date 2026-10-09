@@ -1,0 +1,51 @@
+{
+  "status": "FROZEN_BEFORE_MONTE_CARLO_AFTER_OBSERVED_EYE_PREFIX_PASS",
+  "date": "2026-10-09",
+  "frozen_files": {
+    "scripts/counter_deck_null.py": "0a29f70e2e21c62d3c8828561d6928d178662a14469be71aa7b17a0278dbaadd",
+    "notes/COUNTER_DECK_NULL.md": "c5e87d54b2da8670c9aa43be0bc02f9ade60f78f44808ca6cdce41c91e3e4722",
+    "scripts/counter_deck_framing.py": "16e631838b90649d4074a623dd0cf0416da8bcf245919ea18da8b88137774dfc",
+    "scripts/counter_deck_prefix_prediction.py": "8c29caf235fca8b1693f597a956df3f3782128cb75da0b47ffe02a47f6c9cdb2",
+    "results/counter_deck_framing_v1/PROTOCOL.json": "254934c010ebc75bfa5df075642bd0ce371298677b4fe4b5673bd039a4a964aa"
+  },
+  "trials": 20000,
+  "base_seed": 8309301,
+  "control_seeds": [
+    8309251,
+    8309252,
+    8309253,
+    8309254,
+    8309255,
+    8309256,
+    8309257,
+    8309258,
+    8309259,
+    8309260,
+    8309261,
+    8309262,
+    8309263,
+    8309264,
+    8309265,
+    8309266
+  ],
+  "budget_seconds": 90,
+  "minimum_conditioned_cases": 100,
+  "model": "Original fixture law: key RNG seed=base_seed+index, source RNG seed=key_seed+1000000; uniformshuffled83-key;8-unitheader;27uniformtail;lengthuniform80..140;fixednine records, no early stopping.",
+  "conditioning": "Final trie residueR9=0 only. Estimate no earlier zero conditional on that event.",
+  "frozen_decision": "Alltrials and>=100endpointzero samples required, elseUNKNOWN_PRECISION. If95percentWilson reciprocal upperendpoint<2, WEAK_WITHIN_FROZEN_SYNTHETIC_LAW; else weakness not established by that threshold. No budget or seed extension.",
+  "prior_knowledge": "Actualfirsteight no-earlier-zero pass alreadyknown; finalallnine trieclosurealreadyknown. No freshvalidationclaim; this simulation evaluates that fixed test within one specifiedsyntheticlaw.",
+  "inputs": "Synthetic only; no Eye packet, ninth raw content, private fixture or answers.",
+  "independent_review": "Separate implementation must reproduce counts and all-trial row digest before comparing RESULT.",
+  "output_digest": "For each trial, compactJSON ofnine[cumulativeedgecount,residue] rows, separators comma/colon, followed byLF; UTF8 concatenation in trialindex order, SHA256.",
+  "interval": "Wilson95percent, z1.959963984540054; reciprocal interval reverses endpoints. Approximate MonteCarlo interval, not model uncertainty.",
+  "command": "python scripts/counter_deck_null.py --output results/counter_deck_null_v1/RESULT.json",
+  "dependencies": "Python standardlibrary; two frozen prior local modules for syntheticcontrols only.",
+  "owned_paths": {
+    "root": [
+      "scripts/counter_deck_null.py",
+      "notes/COUNTER_DECK_NULL.md",
+      "results/counter_deck_null_v1/"
+    ],
+    "reviewers": "Read-only exact allowlists, no shared implementation writes."
+  }
+}

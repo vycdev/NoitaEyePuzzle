@@ -4,6 +4,37 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the counter-deck prediction has weak distinguishing power
+
+The [frozen synthetic comparison](notes/COUNTER_DECK_NULL.md) generated20,000
+nine-record batches using the prototype's original key, header, source and
+length distributions, with its stopping rule removed. The passive counter
+continued through all nine records. Of189 batches whose final trie sum was
+zero,169 also had no earlier zero: **89.4%**, with an approximate95percent
+Wilson interval of84.2% to93.0% under this simulation law.
+
+For that conditional event alone, the first-return model's likelihood ratio
+is about **1.12**, with reciprocal interval1.075 to1.187. This is not an
+actual-Eye Bayes factor: the synthetic law does not establish the unknown
+language/key distribution or match all observed header and length features.
+Final closure was already used in model selection, so it is conditioned on,
+not counted again as new evidence. The observed first-eight pass was known
+before this simulation and is not a fresh validation result.
+
+An independent deque-based encoder and trie implementation reproduces all
+counts, intervals and the digest of every trial's nine edge-count/residue
+rows. Sixteen controls covering15,613 symbols match the frozen full-array
+encoder, and an explicit earlier-zero control verifies that generation does
+not stop early. See [result](results/counter_deck_null_v1/RESULT.json) and
+[review](results/counter_deck_null_v1/REVIEW.json), including a disclosed failed
+pre-result read attempt that returned no contents.
+
+Decision: retain this as a working reference encoder, not a preferred mechanism.
+Do not tune its order or stopping conditions after this weak result. The test
+neither recovers content nor refutes the original mod101 anomaly; a different
+candidate needs a distinct prediction connecting source/content to the observed
+numerical structure. No new Eye or ninth-message input was read.
+
 ## October 9: constructive counter-deck baseline and frozen prediction
 
 Following the user's redirection, the next work constructs a mechanism rather

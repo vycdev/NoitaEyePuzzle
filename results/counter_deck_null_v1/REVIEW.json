@@ -1,0 +1,62 @@
+{
+  "status": "PASS_INDEPENDENT_FULL_MONTE_CARLO_REPLAY",
+  "date": "2026-10-09",
+  "files": {
+    "scripts/counter_deck_null.py": "0a29f70e2e21c62d3c8828561d6928d178662a14469be71aa7b17a0278dbaadd",
+    "notes/COUNTER_DECK_NULL.md": "c5e87d54b2da8670c9aa43be0bc02f9ade60f78f44808ca6cdce41c91e3e4722",
+    "results/counter_deck_null_v1/PROTOCOL.json": "1b724bde74859acd889a1eaca9be50fb15dd0b8ac5428052d5b80d9435e2a0ba",
+    "results/counter_deck_null_v1/RESULT.json": "0b788f794c5b5d2df8032954725fe1279308cb6739564590e87d8f265ea51715"
+  },
+  "reviewer": "fullbody_placement_audit",
+  "method": "Separate collections.deque deck implementation plus independent nested trie; no import or execution of producer. Full20,000-trial replay before result contents were read; direct full-array control comparison.",
+  "controls": {
+    "batches": 16,
+    "records": 144,
+    "events": 15613,
+    "bytewise_encoder_match": true,
+    "no_adjacent_repeats": true,
+    "passive_collector_continues_after_zero": true
+  },
+  "independent_values": {
+    "trials_completed": 20000,
+    "endpoint_zero_cases": 189,
+    "no_earlier_zero_cases": 169,
+    "earlier_zero_cases": 20,
+    "conditional_pass_rate": 0.8941798941798942,
+    "wilson95_conditional_pass_interval": [
+      0.8422078873931416,
+      0.9304475411189486
+    ],
+    "conditional_event_likelihood_ratio": 1.1183431952662721,
+    "wilson95_reciprocal_interval": [
+      1.07475161769723,
+      1.1873553014271419
+    ],
+    "first_zero_position_histogram_among_endpoint_zero": [
+      3,
+      5,
+      0,
+      1,
+      1,
+      5,
+      2,
+      3,
+      169
+    ],
+    "all_trial_rows_sha256": "36ba59385b3b5aa8906eac04cbad7cb5d67819ae998e8f71cba93b8680720a2e"
+  },
+  "independent_elapsed_seconds_reported": 14.656,
+  "access_deviation": "Reviewer attempted to open RESULT while collecting its exact allowlist, contrary to the requested pre-result sequence. The file did not yet exist; the read failed with FileNotFoundError and returned no result contents. Reviewer disclosed the failed attempt, then completed the independent simulation without further result access. No Eye/private data was accessed. This is an ordering deviation without result exposure, not a claim of technical isolation.",
+  "statistical_design_review": {
+    "reviewer": "language_unit_family_design",
+    "scope": "Before simulation: conditional estimator and reciprocal event likelihood ratio are valid under the same specified synthetic law; interval is MonteCarlo uncertainty only. Actual-Eye comparison needs defensible language/key, body-length, header and framing assumptions."
+  },
+  "outcome": "The no-earlier-zero event is common under the no-counter model:89.4percent conditional on already-used final closure. The conditional event ratio1.118 and interval1.075..1.187 satisfy the frozen weak-discrimination rule.",
+  "limits": [
+    "This is not an actual-Eye Bayes factor, globaldiscovery p-value or corrected probability thatmod101isintentional.",
+    "Samecipher/key/header/source law is matched between models; actualEye lengths, fullheaderstructure andlanguage distribution are not fitted or matched.",
+    "The actualprefixpass wasknown before choosing thissimulation; no newholdout isclaimed.",
+    "No Eye input, ninthmessage orunknown-key recovery run."
+  ],
+  "decision": "Keep counter-deck framing as a reference construction only. Do not select it from the passed prefix test, increasebudget, tuneorder/boundaries, or addpost-hocchecksums. The frozenmodel supplies no further identified key/language-independent discriminant for individualmessagezeros."
+}

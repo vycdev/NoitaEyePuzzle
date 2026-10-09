@@ -4,13 +4,13 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a [working counter-deck baseline](notes/COUNTER_DECK_FRAMING.md)
-closes a batch at the first record boundary where its prefix-trie sum returns
-to zero. Four synthetic batches roundtrip with supplied keys, without check
-symbols. Its frozen prediction survives the first-eight check: no earlier
-record prefix closes. **That is weak agreement, not validation.** Flatness,
-the nine-record boundary and the three individual full-message closures remain
-unexplained. The note also assesses mod101's selection uncertainty.
+Latest: the [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
+Among189 synthetic no-counter batches with the same final closure,169 also
+pass its no-earlier-zero test (**89.4%**). Independent code agrees on all20,000
+trials. The prototype remains a reference construction, not a selected Eye
+mechanism; its three individual-message closures, frequency fit and plaintext
+remain unexplained. This comparison does not settle whether mod101 itself is
+intentional; [its discovery-selection limits remain explicit](notes/COUNTER_DECK_FRAMING.md).
 
 Open the [research decision tree](research-map.html) for hypotheses, evidence,
 exact scopes and stopped branches. The [detailed report](REPORT.md) retains the
