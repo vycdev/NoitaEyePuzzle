@@ -1,0 +1,32 @@
+{
+  "status": "PASS_SCOPED_PROOF_REVIEW_AND_COMPARE_ONLY_REPLAY",
+  "reviewer": "constrained_coding_design",
+  "owned_paths": [],
+  "root_role": "Sole implementation writer; records reviewer report here.",
+  "allowlisted_reads": [
+    "AGENTS.md",
+    "data/research-map.json (specified insertion nodes only)",
+    "notes/INSERTION_GRAPH_LIMIT.md",
+    "scripts/insertion_graph_poset.py",
+    "results/insertion_graph_poset_v1/PROTOCOL.json",
+    "results/insertion_graph_poset_v1/RESULT.json",
+    "results/fixed_insertion_rank_graph_v3/REPORT.json",
+    "results/fixed_insertion_rank_graph_v3/STARTED.json",
+    "results/fixed_insertion_rank_graph_v3/run_controls.py",
+    "results/fixed_insertion_exact_v2/solver.py",
+    "results/insertion_joint_gate_v1/RESULT.json",
+    "results/insertion_joint_gate_v1/attempt_02/REPORT.md"
+  ],
+  "review_findings": [
+    "The all-N argument correctly handles same-owner and distinct-owner rows, all Boolean side assignments and the universal pivot vertex.",
+    "The strict partial order and longest-chain depth coloring give matching exact clique/color certificates.",
+    "Historical source uses unrestricted signed subset sum; the centered-row invariant makes it equivalent to this affine equality criterion. No fixed-cardinality condition was silently added.",
+    "Existing historical colorings of at most 13 suffice to close better graph optimization on those controls. They do not exclude the cipher or establish a universal 13 bound."
+  ],
+  "replay_command": "python scripts/insertion_graph_poset.py",
+  "replay_mode": "Existing receipt compared, not overwritten. Source and protocol hashes checked by runner.",
+  "protocol_sha256": "4e6227337297f566baf5c8852d5e10b4071c5226f11d7797198d552dcd6b00d1",
+  "result_sha256": "428c59ba383308ecc65dfb2bf2ab26c1e4643d7455102f13d925c1d91b0ff189",
+  "reported_result_sha256": "428c59ba383308ecc65dfb2bf2ab26c1e4643d7455102f13d925c1d91b0ff189",
+  "limits": "Independent mathematical review plus shared-source replay; finite checks alone do not prove all-N correctness. No new independent implementation or historical graph replay. No cipher packet, answer file, new planted packet, recovery or source selection."
+}

@@ -4,7 +4,7 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: a new [exact wheel solver](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
+Recovery checkpoint: the [exact wheel solver](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
 recovered **0/4 fresh planted keys**. All four runs reached the frozen time limit
 without a candidate. Independent re-encoding verifies the synthetic inputs.
 This solver version is stopped; no Eye recovery or follow-on null test ran.
@@ -87,6 +87,10 @@ deferred: all full-size controls capped, and the latest proposed bound tied the
 existing bound on its one comparison. Historical exclusions remain valid only
 within their recorded assumptions; neither result excludes a whole language or
 cipher family.
+
+The [pairwise insertion-graph route](notes/INSERTION_GRAPH_LIMIT.md) is also
+closed on its old controls: existing coloring certificates cap its bound at
+13, so a more exhaustive graph search cannot reach the required inventories.
 
 ## Working rules from here
 

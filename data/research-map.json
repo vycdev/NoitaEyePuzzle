@@ -6630,14 +6630,14 @@
       "id": "fixed-insertion-rank-graph-calibration",
       "parent": "fixed-insertion-side-bits",
       "kind": "gate",
-      "status": "calibration",
-      "title": "Graph lower bounds do not yet reject null streams",
-      "description": "Calibrate a pairwise incompatibility graph on known-rank plants and iid null controls before applying it to Eye data.",
+      "status": "deferred",
+      "title": "Pairwise graph optimization cannot rescue the old controls",
+      "description": "The universal repeated-rank inequality graph is a comparability graph; old coloring certificates already cap its power.",
       "entryCondition": "A graph-based constraint is proposed to test whether an injective plaintext-rank key of a declared inventory size can explain repeated-output events.",
-      "rule": "Create one vertex per deduplicated repeated-rank coefficient row. Join two rows only when an exact signed subset-sum proves they cannot share a plaintext rank. A clique gives a lower bound on the required rank inventory; a greedy clique is not a maximum-clique proof or an exact inventory.",
-      "observed": "Across six generated plants with inventories 20, 20, 26, 26, 30 and 30, greedy clique lower bounds were 10, 9, 9, 9, 8 and 10. Six iid null controls gave 11, 11, 13, 11, 12 and 12. Although these sample score ranges separate, every null lower bound is at most 20, so none soundly rejects any intended inventory (20, 26 or 30). Each case used eight bodies and 914 events. A separate verifier checked all rows, edges and cliques. Later, proper coloring certificates for all twelve graphs used at most 13 colors, but all twelve bounded shared-sign joint checks hit the 5,000-node cap and returned UNKNOWN.",
-      "limits": "Generated controls only. Clique values are lower bounds from deterministic greedy search, not maximum cliques or exact rank inventories; coloring counts are valid upper bounds, not exact chromatic numbers. The sample does not show that the graph or capped joint search can distinguish true plants from null streams at the intended inventories.",
-      "next": "Keep the fixed-insertion mechanism open. Defer any actual-data graph screen until a stronger joint or complete-coloring bound is calibrated to reject iid null controls at inventories 20, 26 and 30 without rejecting planted controls.",
+      "rule": "Create one vertex per deduplicated repeated-rank coefficient row. Join two rows only when an exact signed subset-sum proves they cannot share a plaintext rank. A clique gives a lower bound on the required rank inventory; a greedy clique is not a maximum-clique proof or an exact inventory. October 9 proof: orient (u,S) above (v,T) exactly when v belongs to S and T is a subset of S; add the pivot below all nonpivot rows. Longest-chain depths give an optimal proper coloring and a matching maximum clique, for unrestricted side vectors/all depths.",
+      "observed": "Across six generated plants with inventories 20, 20, 26, 26, 30 and 30, greedy clique lower bounds were 10, 9, 9, 9, 8 and 10. Six iid null controls gave 11, 11, 13, 11, 12 and 12. Although these sample score ranges separate, every null lower bound is at most 20, so none soundly rejects any intended inventory (20, 26 or 30). Each case used eight bodies and 914 events. A separate verifier checked all rows, edges and cliques. Later, proper coloring certificates for all twelve graphs used at most 13 colors, but all twelve bounded shared-sign joint checks hit the 5,000-node cap and returned UNKNOWN. October 9: an all-N proof classifies this exact graph, confirmed by 112,794 pair-assignment checks and matching certificates on 8,228 tiny induced subsets. The twelve historical color counts are 10,9,9,9,8,10,11,11,13,11,13,12. Their at-most-13 ceiling already prevents rejection at inventories 20,26,30; no fresh calibration or Eye test was run.",
+      "limits": "The historical greedy cliques and DSATUR color counts remain their original lower/upper certificates, not retrospectively upgraded to exact values. The new theorem supplies a polynomial exact method, but it was not applied to recompute those twelve values because their upper bounds already settle the research decision. The result does not bound arbitrary packets by 13, solve shared-side feasibility, recover a full key, or exclude fixed insertion. Fixed-cardinality graphs can contain additional edges.",
+      "next": "Close better clique/color search on these old graphs. Do not generate another calibration for that proposal. A genuinely stronger constraint or new model must establish useful discrimination before actual-data use; stopped joint-side tuning remains stopped.",
       "evidence": [
         {
           "path": "results/fixed_insertion_rank_graph_v3/REPORT.json",
@@ -6678,9 +6678,21 @@
         {
           "path": "results/joint_constraints_checkpoint_v1/VERIFICATION.json",
           "label": "Root scalar replay of color certificates and generated rank selections"
+        },
+        {
+          "path": "notes/INSERTION_GRAPH_LIMIT.md",
+          "label": "All-depth comparability proof and duplicate-route correction"
+        },
+        {
+          "path": "results/insertion_graph_poset_v1/RESULT.json",
+          "label": "Frozen abstract pair and optimal-certificate checks"
+        },
+        {
+          "path": "results/insertion_graph_poset_v1/REVIEW.json",
+          "label": "Independent proof and compare-only replay review"
         }
       ],
-      "revisitWhen": "A calibrated joint or complete-coloring bound rejects iid null controls at the intended inventories without rejecting the planted controls."
+      "revisitWhen": "A substantively different constraint changes the model or joint feasibility problem; not a better optimizer for the same pairwise graph."
     },
     {
       "id": "fixed-insertion-joint-side-bound",
@@ -6693,7 +6705,7 @@
       "rule": "For each legal shared side vector, compute the distinct repeated-event ranks and minimize that count. This is a necessary inventory bound. Compare it with the exact chromatic number of the pairwise incompatibility graph; do not treat a greedy clique or a capped search as exact.",
       "observed": "Exact enumeration covered 64 generated tiny cases (N=5 and N=7); 10 had a strict gain over exact graph coloring. In each gaining case the graph chromatic number was 2 while the joint minimum distinct-rank count was 3. Independent checks covered all assignments and 4,750 literal event ranks. On the larger twelve-graph menu, every joint search returned UNKNOWN at the 5,000-node cap.",
       "limits": "Tiny generated controls only. The gain has not demonstrated useful discrimination at N=83 or on actual data. The larger capped searches supply no exclusions. The initial 25-node full-size cap is shorter than the 82-variable depth, so it did not provide a useful recovery trial; only the exact tiny comparison establishes additional power.",
-      "next": "Use joint bounds on actual data only after a larger frozen method rejects calibrated null controls and retains planted controls under complete or soundly bounded search.",
+      "next": "The stopped joint-side search remains stopped: new seeds, scoring or budget do not reopen it. Only a substantively new model or family discriminant with demonstrated power could justify a separately frozen test. Exact pairwise coloring is not that stronger constraint; its old graphs already admit at most 13 colors.",
       "evidence": [
         {
           "path": "results/insertion_joint_gate_v1/attempt_02/RESULT.json",

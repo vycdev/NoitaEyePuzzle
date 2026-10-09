@@ -4,6 +4,21 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: close a duplicated pairwise-graph route
+
+The fixed-insertion [pairwise incompatibility graph](notes/INSERTION_GRAPH_LIMIT.md)
+has an exact polynomial solution: its maximum clique and chromatic number
+equal a longest chain in a partial order. The old twelve-control calibration
+already had verified colorings with at most 13 colors, so better graph search
+cannot reject its intended inventories of 20, 26 or 30. A proposed new control
+batch was cancelled before generation. The tree now closes that suggestion.
+
+The proof covers every depth and initial order under the stated common-reset
+model, including immediate-repeat rows. Frozen algebra checks pass 112,794
+pair assignments and 8,228 induced-subset certificates. This is a method-level
+correction, not new decipherment or an exclusion of fixed-insertion ciphers.
+No Eye packet was opened, and stopped joint-side recovery remains stopped.
+
 ## October 9: a published chaining control does not transfer at Eye scale
 
 A [source audit](notes/SOURCES.md#october-9-scope-of-a-published-successful-chaining-solver)
