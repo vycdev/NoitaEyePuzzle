@@ -1,0 +1,25 @@
+{
+  "status": "PRE_INPUT_PROTOCOL",
+  "date": "2026-10-09",
+  "question": "Can the shuffled-pool family support an arbitrarily frequent plaintext character, even with more than 32 classes?",
+  "model": "One fixed plaintext character per fixed, disjoint ciphertext pool, shared across bodies. Every class occurrence consumes one member. Each bag uses each member exactly once before arbitrary reshuffling; arbitrary per-body starting phase and refill order. No nulls, opcodes, hidden emissions, early refill or changing membership.",
+  "quantifiers": "All pool counts, partitions, pool sizes, orders and body phases satisfying that model; unused homophones do not affect the observed-label bound.",
+  "necessary_property": "Every true class forms a clique in the pair-compatibility graph. With label occurrence counts as nonnegative weights, every plaintext character has at most the maximum clique mass M occurrences.",
+  "test": "Compute the exact maximum weighted clique over all 83 observed labels, using exhaustive maximal-clique enumeration. Nonnegative weights ensure some maximal clique attains the maximum. No heuristic incumbent may be called an upper bound.",
+  "budget": "60 seconds per complete graph enumeration. If the actual enumeration caps, report UNKNOWN and no upper bound; do not increase budget or tune after input access.",
+  "source_predicate_frozen_before_counts": "Optional ordinary-spacing family: each of eight nonempty decoded bodies is one or more nonempty words separated by exactly one encoded space, with no leading/trailing spaces. If total mean word length is at most 8 nonspace characters, 914 encoded characters require at least ceil((914-8*8)/9)=95 spaces. M<95 rejects precisely this spaced-source family. No assertion that Eyes include spaces, use this word-length bound or encode natural language.",
+  "continuous_source_constraint": "For any such spaced plaintext, mean word length must be at least (914-M)/(M+8), regardless of a named language. Every other character obeys the same M occurrence ceiling.",
+  "input": {
+    "path": "scratch/luna_first_eight_input_v1.json",
+    "hash_source": "Literal SHA256 field in scratch/luna_breadth_brief_v3.md",
+    "scope": "Reused first eight bodies, 914 events, markers omitted; ninth message not opened by this test. All-nine checksum facts and the 83-label range are prior knowledge. No holdout or new-discovery claim.",
+    "prior_graph_information": "Earlier audited pair screen: 83 vertices, 876 compatible pairs, lower bound of 33 pools. New quantity is the occurrence-weighted maximum over all cliques; no new pool-count slice.",
+    "access_sequence": "Visible synthetic controls and independent source review; freeze source/protocol/review hashes; exclusive STARTED; verify and read packet; enumerate once; independently check result."
+  },
+  "controls": "All 1024 simple five-vertex graphs, deterministic positive weights, independent all-subsets oracle; four visible known-key 83-label shuffled-pool plants. These validate a bound, not unknown-key recovery or technical blinding.",
+  "pre_freeze_implementation_correction": "An initial all-cliques enumerator timed out on a visible synthetic control before creating a control receipt or accessing Eye data. Replaced by pivoted maximal-clique enumeration; positive occurrence weights make this sufficient for the same exact objective. This is a pre-freeze implementation correction, not tuning on actual data or fresh recovery answers.",
+  "implementation_owner": "root only",
+  "reviewer_policy": "Read-only exact allowlists; no concurrent implementation writes.",
+  "decision": "Report the count ceiling and whether the single predeclared spacing predicate is contradicted. A loose bound or survival supplies no plaintext, decoder, language identification or cipher confirmation. Do not extend this into a source menu, tighter pool slices or a recovery run.",
+  "forbidden": "No private Finnish fixture, broad scratch/results/raw/truth search, ninth input or run_all.py."
+}

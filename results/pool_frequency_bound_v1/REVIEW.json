@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-09",
+  "status": "PASS_INDEPENDENT_BOUND_AUDIT",
+  "reviewer": "fullbody_placement_audit",
+  "recorded_by": "root from independent reviewer report",
+  "owned_write_paths": [],
+  "input_allowlist": [
+    "scratch/luna_first_eight_input_v1.json",
+    "scratch/luna_breadth_brief_v3.md",
+    "scripts/pool_frequency_bound.py",
+    "scripts/shuffled_pool_pair_bound.py",
+    "scripts/cyclic_pool_pair_bound.py",
+    "results/pool_frequency_bound_v1/PROTOCOL.json",
+    "results/pool_frequency_bound_v1/CONTROLS.json",
+    "results/pool_frequency_bound_v1/FROZEN.json",
+    "results/pool_frequency_bound_v1/STARTED.json",
+    "results/pool_frequency_bound_v1/RESULT.json"
+  ],
+  "input_sha256": "f53291ab7cb87338f99a9e7c7e53cb1f5b05b6c41fa726fe187287cc8c90d8aa",
+  "result_sha256": "1ef44380ef21d39a746c757663b697631c728920fd6d21b43d59a78841b2fe0c",
+  "provenance": "Input matches brief and freeze; STARTED binds exact FROZEN hash. Independent reviewer checked three scripts, protocol and controls against pins, but did not reopen SOURCE_REVIEW.json. Root separately verified every frozen source pin including that receipt.",
+  "pair_reconstruction": "Literal projections for every pair in each body; reject only when equal adjacent projected labels occur at both rank parities in at least one body.",
+  "graph_checks": {
+    "events": 914,
+    "bodies": 8,
+    "observed_labels": 83,
+    "pair_decisions_compared": 3403,
+    "compatible_edges": 876,
+    "incompatible_pairs": 2527,
+    "all_83_weights_and_adjacency_masks_match": true
+  },
+  "independent_maximum": {
+    "method": "Binary include/exclude branch-and-bound; greedy independent-set coloring upper bound. Different from producer's maximal-clique enumeration.",
+    "search_completed": true,
+    "nodes": 245,
+    "bound_prunes": 93,
+    "maximum_mass": 221,
+    "attaining_clique": [0, 3, 6, 7, 8, 9, 10, 12, 15, 23, 24, 27, 31, 33, 34, 35, 36, 39, 41, 46, 50, 52, 53, 55, 69, 70, 72, 73, 76, 82],
+    "witness_pairs_and_weight_sum_valid": true,
+    "producer_maximal_clique_count_and_digest_recomputed": false
+  },
+  "spacing": {
+    "required_spaces_for_mean_at_most8": 95,
+    "minimum_mean_fraction": [693, 229],
+    "registered_spaced_family_contradicted": false
+  },
+  "decision": "The necessary bound is too loose to discriminate the registered spaced-source family. No source, language, plaintext or key is selected. No additional pool refinements, source menu or recovery run follows.",
+  "limits": "Pair-compatible attaining clique need not be a legal full pool or partition. Reused first-eight data, not held-out validation; no ninth input accessed."
+}

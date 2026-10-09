@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-09",
+  "status": "PASS_PRE_INPUT_REVIEW",
+  "reviewer": "fullbody_placement_audit",
+  "recorded_by": "root from reviewer report",
+  "owned_write_paths": [],
+  "input_allowlist": ["AGENTS.md", "scripts/pool_frequency_bound.py", "scripts/shuffled_pool_pair_bound.py", "scripts/cyclic_pool_pair_bound.py", "results/pool_frequency_bound_v1/PROTOCOL.json", "results/pool_frequency_bound_v1/CONTROLS.json", "notes/HOMOPHONES.md"],
+  "checks": [
+    "Every true pool is pairwise compatible under arbitrary body phases and refill orders.",
+    "Nonnegative occurrence weights make maximal-clique enumeration sufficient for an exact maximum.",
+    "Pivoted P/X recursion is complete; timeout returns UNKNOWN and no upper bound.",
+    "Tiny controls compare both weighted maximum and maximal-clique count to all-subsets oracle; known-key plants validate the inequality without a recovery claim.",
+    "Freeze pins and exclusive STARTED precede packet opening; exact hash/names/lengths/range and 914 total are checked.",
+    "The cap applies to clique enumeration only, not preceding graph construction.",
+    "With eight nonempty ordinarily spaced bodies, words=spaces+8, letters=914-spaces; mean word length <=8 requires at least95 spaces.",
+    "The continuous lower bound (914-M)/(M+8) is valid under the same explicit spacing assumptions."
+  ],
+  "independent_theory_review": "language_unit_family_design also verified the maximum character mass implication and its distinction from the earlier pool-count bound; an exact optimum, not an incumbent, is required.",
+  "limitations": "No actual packet opened, count computed or independent synthetic optimizer rerun. No language identification, known plaintext or technical blinding claimed."
+}

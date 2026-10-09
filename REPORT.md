@@ -4,6 +4,21 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: shuffled-pool frequency bound does not select a source
+
+An [alphabet-size-independent character-count test](notes/HOMOPHONES.md#character-frequency-ceiling-october-9)
+uses the audited shuffled-pool compatibility graph. Every true plaintext class
+is a clique, so its occurrence count is bounded by the maximum weighted clique.
+Exact enumeration and an independent search agree on **221 of 914 events**.
+This is a necessary upper bound, not a feasible pool partition or plaintext.
+
+The predeclared ordinarily spaced source family with mean word length at most
+eight requires at least 95 spaces across the eight bodies. The bound does not
+contradict it; no language or source is selected. No dictionary, unknown-key
+recovery or ninth-input test ran. Keep the bound as a candidate check, without
+extending this weak result into further pool refinements. The previous solver
+stopping decisions remain in force. See the [independent review](results/pool_frequency_bound_v1/REVIEW.json).
+
 ## October 9: exact unknown-wheel recovery fails its fresh capability gate
 
 A new [exact formulation](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)

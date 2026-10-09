@@ -198,6 +198,66 @@ Both screens reuse the isolated first eight (914 events, 83 labels, markers
 omitted); neither decodes plaintext or examines the ninth. Other pool-selection
 rules, language identification, and changing memberships remain open.
 
+### Character-frequency ceiling, October 9
+
+A separate, frozen test asks whether this family can support ordinary character
+frequencies even when its inventory exceeds 32 classes. Every true pool must
+be a clique in the same pair-compatibility graph. Weight each label by its
+total occurrence count in the eight bodies. Each decoded character therefore
+occurs at most **M**, the maximum clique weight, for every pool count, membership,
+refill order and body phase under the stated model. This applies to spaces only
+if spaces are ordinary encoded characters. It assumes one character per class.
+
+The [exact enumeration](../scripts/pool_frequency_bound.py) finds **M=221 out of
+914 events (24.18%)**, across 165 maximal cliques. Positive weights make maximal
+cliques sufficient; a found clique alone would only provide a lower bound.
+The [result](../results/pool_frequency_bound_v1/RESULT.json) retains all 83 weights,
+the full compatibility graph and a 30-label attaining clique. Independent literal
+pair projections match all 3,403 pair decisions; a different include/exclude
+search with coloring bounds independently proves the same maximum. It does not
+verify the producer's maximal-clique count or ordered enumeration digest.
+
+This bound is **too loose to discriminate the registered spaced-source family**.
+With eight nonempty bodies, ordinary single spaces between words, and no leading
+or trailing spaces, `W=S+8` and `L=914-S`. Mean word length `L/W <= 8` requires
+at least 95 spaces. The ceiling of 221 does not contradict that requirement.
+It gives only the necessary lower mean `693/229`, approximately 3.026 nonspace
+characters per word. No named language or plaintext is selected or excluded.
+Pair compatibility is a relaxation: the attaining clique need not be a feasible
+complete pool, nor extend to a legal full partition.
+
+The [protocol](../results/pool_frequency_bound_v1/PROTOCOL.json),
+[freeze](../results/pool_frequency_bound_v1/FROZEN.json) and
+[review](../results/pool_frequency_bound_v1/REVIEW.json) record the exact scope.
+The source and spacing predicate were frozen before this count test; the first
+eight bodies and the earlier graph statistics were already used research data.
+No ninth input, language corpus or unknown-key recovery ran. Before freezing,
+1,024 complete five-vertex graph controls and four visible known-key pool plants
+passed. An initial all-cliques implementation capped on a synthetic control;
+the documented pre-freeze correction enumerates maximal cliques instead. The
+60-second cap applies to enumeration, not preceding graph construction.
+
+Decision: retain the character-count ceiling as a cheap necessary check, but
+do not extend this non-discriminating result into more pool refinements, a
+language menu or another recovery run. The broader shuffled-pool family stays
+open subject to the existing constraints.
+
+To recompute the maximum from the committed graph and weights without reading
+any Eye packet or overwriting receipts, run from the repository root:
+
+```powershell
+@'
+import json, sys
+from pathlib import Path
+sys.path.insert(0, 'scripts')
+from pool_frequency_bound import weighted_cliques
+r = json.loads(Path('results/pool_frequency_bound_v1/RESULT.json').read_text())
+got = weighted_cliques([int(x, 16) for x in r['adjacency']], r['weights'])
+assert all(got[k] == r[k] for k in got)
+print(got)
+'@ | python -
+```
+
 ## Avoiding recent symbols within a pool
 
 This separate selection model gives each plaintext class a fixed disjoint pool.

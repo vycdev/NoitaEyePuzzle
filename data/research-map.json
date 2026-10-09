@@ -4338,13 +4338,25 @@
       "description": "Each character owns a pool of symbols. Use every member once, then reshuffle the pool for the next round.",
       "entryCondition": "Follow when pool membership stays fixed and every ordinary emission consumes one member, with refills only after exhaustion.",
       "rule": "Disjoint fixed pools; each completed bag contains every member once. Bag order and initial partial bag may differ by body and by refill.",
-      "observed": "A necessary pair constraint requires at least 33 pools on the first eight bodies. This is broader than fixed cyclic order, whose separate bound is 78.",
-      "limits": "General random selection with replacement, early refills, skipped emissions, overlapping pools or changing membership are outside this model. A pool count of 33 or more has no verified key or text.",
-      "next": "Close only the small-pool variants below. A surviving generator must change a stated selection premise or justify a larger plaintext inventory and predict new evidence.",
+      "observed": "A necessary pair constraint requires at least 33 pools on the first eight bodies. An exact maximum weighted-clique calculation further bounds every character's count by 221 of 914 events, independently reproduced. That does not contradict the registered ordinarily spaced source family requiring at least 95 spaces (mean word length at most 8 across eight bodies). Fixed cyclic order has the separate stronger 78-pool bound.",
+      "limits": "General random selection with replacement, early refills, skipped emissions, overlapping pools or changing membership are outside this model. The frequency ceiling assumes one fixed character per class. Its attaining clique is only a pairwise relaxation, not a feasible complete pool or partition. No language, plaintext or key is identified; the reused first eight are not a holdout.",
+      "next": "Retain the 221-character ceiling as a cheap candidate check. Its weak spacing result does not justify further pool refinements, a source menu or a recovery run. A surviving generator still needs a specified source and independent prediction; the broader family remains open.",
       "evidence": [
         {
           "path": "notes/HOMOPHONES.md",
           "label": "Fixed cycles versus reshuffled pools"
+        },
+        {
+          "path": "results/pool_frequency_bound_v1/PROTOCOL.json",
+          "label": "Frozen character-frequency and ordinary-spacing test"
+        },
+        {
+          "path": "results/pool_frequency_bound_v1/RESULT.json",
+          "label": "Exact maximum character mass: 221/914, non-discriminating"
+        },
+        {
+          "path": "results/pool_frequency_bound_v1/REVIEW.json",
+          "label": "Independent graph, weights and maximum audit"
         }
       ],
       "related": [
