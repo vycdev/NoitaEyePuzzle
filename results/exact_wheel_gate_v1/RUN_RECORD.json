@@ -1,0 +1,79 @@
+{
+  "null_gate": "Not run because recovery gate failed; no actual-input call.",
+  "packet_access": "Worker inputs only; evaluator truth loaded after seal by separate evaluator command.",
+  "preparation": {
+    "freeze_sha256": "5089bc01d3df8e65ed8fa249eb802a98a0acafbfc041564dc7cd0bf700337e5f",
+    "inputs_sha256": {
+      "p0.json": "e9c69eb86fc74bdbb4cd5f02d77907d94351ec9c90ad08fc9dd941bc72cbc964",
+      "p1.json": "bac4a0b5c677146dd70bcee16ee193fb4ebb52716a74133d2d22aa4ea1ea8d46",
+      "p2.json": "84dcd1424390acfc522b282913111767f001ac1b9d47afeaca8c1169fdd8b7bc",
+      "p3.json": "06b1bcccbde4fc5d84a0835b37bba549b868a201b7c4f5815b6cac2cdaf8b709"
+    },
+    "isolation": "Separate minimal solver/evaluator folders; no OS permission barrier or technical blinding claim.",
+    "status": "PREPARED",
+    "truth_sha256": "e67ff76549d1a616ad6720312dc7c72f1a42f606d745943b73a9272312d086fb",
+    "worker_sha256": "355304f2c9e8ba6bd75af92b54996d8d43661422e65ff7e6006bb7cc28d6a229"
+  },
+  "seal": {
+    "outputs_sha256": {
+      "p0.result.json": "1c3dcb7b0a38dd81d003f2b988fec10a2bdf11371e5380fda04c3eab9b1da5c2",
+      "p1.result.json": "2d29ee994235839617fdfd4b750bd0ceaf58f3b6c8e36448f75ea20ef3796128",
+      "p2.result.json": "c35a9b9adb06f56f0480fa2fd0fa5112ea109cdab76ac904ac49dd534a96e41a",
+      "p3.result.json": "4c36acd0c19e2cf12fa68a3233fb76d109a54ec2d34fd1d99ca2d8f7168f4bae"
+    }
+  },
+  "worker_results": [
+    {
+      "branches": 936760,
+      "case": "p0",
+      "conflicts": 28226,
+      "distinct_edges": 745,
+      "events": 914,
+      "first_wall_seconds": 60.0796319,
+      "input_sha256": "e9c69eb86fc74bdbb4cd5f02d77907d94351ec9c90ad08fc9dd941bc72cbc964",
+      "key": null,
+      "status": "UNKNOWN",
+      "unique": false,
+      "uniqueness_status": "NOT_RUN"
+    },
+    {
+      "branches": 2031795,
+      "case": "p1",
+      "conflicts": 24142,
+      "distinct_edges": 764,
+      "events": 914,
+      "first_wall_seconds": 60.374430200000006,
+      "input_sha256": "bac4a0b5c677146dd70bcee16ee193fb4ebb52716a74133d2d22aa4ea1ea8d46",
+      "key": null,
+      "status": "UNKNOWN",
+      "unique": false,
+      "uniqueness_status": "NOT_RUN"
+    },
+    {
+      "branches": 1291720,
+      "case": "p2",
+      "conflicts": 27323,
+      "distinct_edges": 755,
+      "events": 914,
+      "first_wall_seconds": 60.0535421,
+      "input_sha256": "84dcd1424390acfc522b282913111767f001ac1b9d47afeaca8c1169fdd8b7bc",
+      "key": null,
+      "status": "UNKNOWN",
+      "unique": false,
+      "uniqueness_status": "NOT_RUN"
+    },
+    {
+      "branches": 987469,
+      "case": "p3",
+      "conflicts": 37415,
+      "distinct_edges": 760,
+      "events": 914,
+      "first_wall_seconds": 60.076968900000004,
+      "input_sha256": "06b1bcccbde4fc5d84a0835b37bba549b868a201b7c4f5815b6cac2cdaf8b709",
+      "key": null,
+      "status": "UNKNOWN",
+      "unique": false,
+      "uniqueness_status": "NOT_RUN"
+    }
+  ]
+}

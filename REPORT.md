@@ -4,6 +4,33 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: exact unknown-wheel recovery fails its fresh capability gate
+
+A new [exact formulation](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
+jointly fits all 83 wheel coordinates and any shared set of at most 27 nonzero
+steps. Unlike the earlier swap annealer, it asks for feasibility and then tests
+uniqueness by blocking the complete normalized key. Affine key equivalence,
+budgets, source law and the required 3/4 exact recoveries were frozen before
+four fresh synthetic packets were generated. Each supplies eight fitting
+streams totaling 914 events; numeric source steps are not natural-language text.
+
+The result is **0/4**. Every first solve hit its 60-second limit with UNKNOWN
+and no candidate, so uniqueness and withheld predictions were never reached.
+The [result](results/exact_wheel_gate_v1/RESULT.json) retains zero correct-output
+counters for missing predictions; these are not wrong guesses. An independent
+[post-seal audit](results/exact_wheel_gate_v1/EVALUATION_REVIEW.json) verifies the
+hashes and re-encodes all training and withheld events in each case. Every
+training packet observes all 83 labels and all 27 planted steps.
+
+Decision: stop this solver version without more seeds, budget or tuning on
+these plants. No actual Eye data or follow-on matched-null gate was used.
+The model remains open: timeouts do not exclude it or establish key ambiguity.
+The 233 tiny feasibility/uniqueness controls passed, but did not predict
+full-size recovery capability. The [recorded storage incident](results/exact_wheel_gate_v1/STORAGE_INCIDENT.json)
+discarded an inaccessible temporary packet set before any worker ran; no result
+depends on it. Solver/evaluator separation was procedural, not enforced by
+operating-system permissions. No decipherment claim follows from this gate.
+
 ## October 9: three key-independent content constraints for fixed insertion
 
 The [fixed-insertion equality extraction](notes/INSERTION_FORCED_EQUALITIES.md)

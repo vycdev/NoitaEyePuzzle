@@ -4,11 +4,11 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: the [fixed-insertion model](notes/INSERTION_FORCED_EQUALITIES.md) forces
-three additional plaintext matches: E1/W1 at body positions 45, 47 and 48
-(one-based, marker removed), for every depth and initial deck. Independent
-literal reconstruction agrees. These conditional equalities reveal no letters
-and are too sparse to justify restarting a recovery search.
+Latest: a new [exact wheel solver](notes/HIDDEN_WHEEL_GRAPH_BOUNDS.md#exact-unknown-step-recovery-gate-october-9)
+recovered **0/4 fresh planted keys**. All four runs reached the frozen time limit
+without a candidate. Independent re-encoding verifies the synthetic inputs.
+This solver version is stopped; no Eye recovery or follow-on null test ran.
+The timeouts exclude no wheel cipher or key.
 
 The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
 Among 189 synthetic no-counter batches with the same final closure, 169 also

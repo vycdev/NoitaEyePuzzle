@@ -3103,10 +3103,10 @@
       "kind": "gate",
       "status": "inconclusive",
       "description": "A synthetic capability test for learning both a hidden cyclic order and 27 unknown allowed nonzero steps. No actual Eye input was used.",
-      "rule": "Before an actual optimization run, a solver must recover known full-size planted keys or equivalent held-out predictions from eight fitting streams alone; it must not receive the planted key, step set or withheld stream.",
-      "observed": "On two fixed 914-event plants, the bounded annealer reduced training uncovered edges from 495 to 281 and from 483 to 311. Neither affine-equivalent key was recovered. Held-out step coverage was only 56/113 and 46/113, while the planted keys covered all fitting and held-out edges. An unchanged replay reconstructed the omitted fitted keys and independently reproduced these coverage and equivalence metrics.",
-      "limits": "This is a failed synthetic recovery calibration, not an Eye-data result or an exclusion of arbitrary step sets. Improving a fitting score is insufficient to recover a generating mechanism.",
-      "next": "Develop a materially stronger inference method and test it on frozen independent synthetic plants before an actual key search. Increasing an actual-data search budget would not repair this demonstrated capability gap.",
+      "rule": "Before an actual optimization run, recover at least 3/4 fresh full-size planted keys exactly within a frozen budget under the predeclared affine equivalence. Caps fail the gate and remain UNKNOWN for exclusion. Require separately checked plaintext recovery, independent predictions and matched nulls; withheld predictions alone cannot replace exact key recovery.",
+      "observed": "The old annealer recovered 0/2 affine-equivalent keys; uncovered edges fell 495 to 281 and 483 to 311, with withheld coverage 56/113 and 46/113. Its unchanged replay reproduced those metrics. A new exact joint-coordinate/support formulation passed 233 tiny oracle comparisons but recovered 0/4 fresh full-size keys: all four first solves hit the 60-second cap with UNKNOWN and no candidate. No uniqueness or prediction check was reached. After sealing, an independent audit verified hashes and re-encoded every training/withheld event in all four plants; all 83 labels and 27 steps were observed in each training packet.",
+      "limits": "Failed synthetic recovery gates, not Eye-data results or exclusions of arbitrary step sets. The exact solver returned no key or prediction; zero correct-output counters represent missing predictions. The uniform numeric-step plants impose no repeated-header or natural-language source law. Solver/evaluator separation was procedural, not OS-enforced. Timeouts establish neither infeasibility nor ambiguity.",
+      "next": "The exact solver version is stopped: no Eye run, matched-null follow-up, extra seeds, increased budget or tuning on this suite. Reopening requires substantively new structural inference and a fresh frozen capability gate, followed by independent predictions and matched nulls.",
       "evidence": [
         {
           "path": "results/unknown_step_wheel_recovery_v1/COMPLETION.json",
@@ -3119,6 +3119,22 @@
         {
           "path": "results/unknown_step_wheel_recovery_replay_v1/result.json",
           "label": "Retained fitted keys and independent metric recomputation"
+        },
+        {
+          "path": "results/exact_wheel_gate_v1/PROTOCOL.json",
+          "label": "Exact unknown-step formulation and frozen recovery gate"
+        },
+        {
+          "path": "results/exact_wheel_gate_v1/RESULT.json",
+          "label": "0/4: four UNKNOWN first solves, no candidate keys"
+        },
+        {
+          "path": "results/exact_wheel_gate_v1/EVALUATION_REVIEW.json",
+          "label": "Independent post-seal re-encoding and hash audit"
+        },
+        {
+          "path": "scripts/exact_wheel.py",
+          "label": "Frozen exact solver and tiny oracle controls"
         }
       ],
       "related": [
@@ -3132,7 +3148,7 @@
         }
       ],
       "entryCondition": "An unknown nonconsecutive wheel step set requires a solver-capability calibration before actual optimization.",
-      "revisitWhen": "A materially stronger solver recovers frozen independent synthetic plants from the fitting streams."
+      "revisitWhen": "Substantively new structural inference passes a fresh 3/4 exact-key gate, independent predictions and matched nulls; budget or seed changes do not reopen this version."
     },
     {
       "id": "hold-all-occupant-moment",

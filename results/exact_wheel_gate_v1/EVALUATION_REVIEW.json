@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-09",
+  "status": "PASS_POST_SEAL_AUDIT_OF_FAILED_GATE",
+  "reviewer": "fullbody_placement_audit",
+  "recorded_by": "root from the independent reviewer's report",
+  "scope": "Active persistent exchange only, after all four outputs were sealed. Read-only review; no optimizer rerun, tuning or Eye input access.",
+  "owned_write_paths": [],
+  "input_allowlist": [
+    "scripts/exact_wheel.py",
+    "scripts/exact_wheel_gate.py",
+    "results/exact_wheel_gate_v1/PROTOCOL.json",
+    "results/exact_wheel_gate_v1/FROZEN.json",
+    "results/exact_wheel_gate_v1/RESULT.json",
+    "results/exact_wheel_gate_v1/RUN_RECORD.json",
+    "results/exact_wheel_gate_v1/SOURCE_REVIEW.json",
+    "results/exact_wheel_gate_v1/STORAGE_INCIDENT.json",
+    "Active exchange PREPARED.json and SEALED.json",
+    "Active exchange solver/worker.py and p0 through p3 packet/result files",
+    "Active exchange evaluator/truth.json, after seal only"
+  ],
+  "active_exchange": "C:/Users/Vycto/AppData/Local/Temp/noita-exact-wheel-gate-20261009-v1",
+  "checks": {
+    "sources_and_protocol_match_freeze": true,
+    "copied_worker_matches_frozen_source": true,
+    "all_packet_hashes_match_preparation": true,
+    "all_output_hashes_match_seal": true,
+    "truth_hash_matches_preparation": true,
+    "training_packets_match_evaluator_record": true,
+    "normalized_keys_and_step_set_sizes_valid": true,
+    "independent_reencoding_cases_passed": 4,
+    "training_events_per_case": 914,
+    "training_transitions_per_case": 906,
+    "withheld_events_per_case": 114,
+    "withheld_transitions_per_case": 113,
+    "all_cases_observe_all_83_labels_and_27_steps": true
+  },
+  "outcome": {
+    "solver_statuses": ["UNKNOWN", "UNKNOWN", "UNKNOWN", "UNKNOWN"],
+    "uniqueness_statuses": ["NOT_RUN", "NOT_RUN", "NOT_RUN", "NOT_RUN"],
+    "returned_keys": 0,
+    "gate_passes": 0,
+    "cases": 4,
+    "zero_metric_interpretation": "No key or predictions returned. Zero correct-unit/output counts do not mean 906 or 113 wrong guesses."
+  },
+  "storage_incident": "Consistent with a discarded prelaunch exchange and no worker execution there, followed by the active persistent exchange; no claims derive from discarded packets.",
+  "isolation": "Separate minimal solver/evaluator folders and staged access; no OS permission barrier or claim of technical blinding.",
+  "decision": "Stop this solver version. No matched-null gate, actual Eye recovery, extra seeds, increased budget or tuning on these plants. UNKNOWN at the cap excludes no cipher family or key."
+}

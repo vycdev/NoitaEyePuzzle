@@ -1,0 +1,90 @@
+{
+  "schema": "exact-wheel-gate-v1",
+  "status": "PRE_INPUT_PROTOCOL",
+  "model": {
+    "m": 83,
+    "quantifiers": "All bijections from 83 labels to Z83, and all common subsets Q of the 82 nonzero residues with cardinality at most 27; independent record starting coordinates.",
+    "constraints": "One static coordinate map; every recorded within-body edge has difference in Q. No plaintext-correspondence equations.",
+    "gauge": "x[0]=0,x[1]=1; valid affine normalization over prime83 when Q is free.",
+    "key_equivalence": "x'=a*x+b, Q'=a*Q, a nonzero modulo83. No additional equivalence granted.",
+    "used_steps": "Report Q_used from selected coordinates; full Q recovery needs all planted steps observed. Boolean supersets in solver are not claimed recovered."
+  },
+  "difference_from_prior": "Exact joint feasibility plus second-coordinate blocking. Earlier recover.py was a swap annealer minimizing uncovered edge events. No restart, temperature or score tuning.",
+  "source_law": {
+    "cases": 4,
+    "labels": 83,
+    "steps": 27,
+    "training_lengths": [
+      115,
+      115,
+      114,
+      114,
+      114,
+      114,
+      114,
+      114
+    ],
+    "training_events": 914,
+    "training_transitions": 906,
+    "withheld_events": 114,
+    "withheld_transitions": 113,
+    "distribution": "Uniform independent initial key, 27 uniformly selected nonzero steps, uniform iid source steps and independent body start coordinates. Normalize key before generation. No planted case rejection or resampling.",
+    "seeds": "Four distinct 64-bit secrets generated only after source/settings freeze; evaluator retains them until all outputs are sealed, then publish for reproduction.",
+    "headers": "No repeated-header source law imposed; these are capability controls, not a matched Eye language model."
+  },
+  "solver": {
+    "package": "ortools==9.14.6206",
+    "workers": 1,
+    "random_seed": 20261009,
+    "first_feasible_seconds": 60,
+    "second_key_seconds": 30,
+    "worker_process_seconds": 120,
+    "case_order": [
+      "p0",
+      "p1",
+      "p2",
+      "p3"
+    ],
+    "restarts": 0,
+    "objective": null
+  },
+  "gate": {
+    "success": "At least3of4: exact normalized83-label key, second-key UNSAT certificate, exact906 numeric source steps, all113 withheld output predictions. Report each separately. A cap in either solve counts as failure; numerical steps are not natural-language text.",
+    "failure": "Stop this solver version. No extra seeds, longer budget, tuning on this suite or actual-input call.",
+    "solver_statuses": "UNKNOWN/cap does not exclude any cipher. Model-invalid/error is implementation failure, not evidence. FEASIBLE alone is not recovery. A second non-equivalent model is ambiguity.",
+    "actual_data": "No Eye input authorized by this protocol, even if recovery passes.",
+    "next_if_pass": "Independently review all recovered keys/predictions and run four fresh length/alphabet/no-repeat matched null batches under the frozen worker. Require all four nulls proved infeasible within unchanged budget before deciding any actual-input protocol. Null timeout remains UNKNOWN. These nulls do not model natural text."
+  },
+  "execution": {
+    "owner": "root sole implementation writer",
+    "reviewers": "Read-only exact named files; no concurrent implementation agent.",
+    "exchange": "Fresh temp directory outside repository: solver contains copied worker and only public packets; evaluator contains answers/withheld streams. No historical truth exported. No OS permission separation: do not claim technical blinding.",
+    "sequence": [
+      "Validate model against complete tiny permutation oracles",
+      "Independent source/protocol review",
+      "Freeze source, protocol, dependency versions and budgets",
+      "Create packets and separate evaluator truth",
+      "Run all four workers without reading answers",
+      "Seal all selected output hashes",
+      "Evaluate truth and publish compact results"
+    ],
+    "input_allowlist": [
+      "scripts/exact_wheel.py",
+      "scripts/exact_wheel_gate.py",
+      "results/exact_wheel_gate_v1/PROTOCOL.json",
+      "results/exact_wheel_gate_v1/FROZEN.json",
+      "Fresh solver packet files only"
+    ],
+    "forbidden": "No Eye corpus, historical truth artifacts, raw/scratch searches, private Finnish fixture or run_all.py."
+  },
+  "controls": {
+    "cases": 233,
+    "scope": "192 complete n3 loop-free graph/support-bound cases;40 fixed random n5 graph/bound cases;1self-loop negative. Complete normalized-coordinate oracle checks feasibility and uniqueness.",
+    "implementation_correction": "Before freeze/packet creation, first control invocation found that OR-Tools ModuloEquality requires a one-variable affine expression. Added an exact dividend variable; all233 cases then pass. No full-size packet was created or exposed."
+  },
+  "references": [
+    "https://developers.google.com/optimization/cp/cp_solver",
+    "https://developers.google.com/optimization/cp/cp_tasks",
+    "https://pypi.org/project/ortools/9.14.6206/"
+  ]
+}

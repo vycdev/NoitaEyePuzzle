@@ -127,3 +127,94 @@ match. Earlier peer replay attempts failed during preregistration, encoding,
 setup or schema handling before either optimizer call; their provenance
 records remain preserved. This output-retention repair did not tune the
 optimizer, change its inputs, or add an actual-data experiment.
+
+## Exact unknown-step recovery gate: October 9
+
+An exact CP-SAT formulation was tested once as a substantive change from the
+old swap annealer. It has no fitting objective or restarts. The model quantifies
+over **every bijection** `x: labels -> Z83` and **every nonzero step set Q with
+|Q| <= 27**, shared across bodies with independently chosen starting coordinates.
+It imposes no plaintext-correspondence equations. Since Q is wholly free and
+83 is prime, the declared affine equivalence `x'=a*x+b, Q'=a*Q` permits the
+gauge `x[0]=0, x[1]=1`. No further key equivalence is granted.
+
+All coordinates are distinct. Each within-body edge requires its modular
+difference to select a true shared support Boolean; zero support is forbidden
+and at most 27 Booleans are true. A candidate would be checked directly, then
+blocked as a complete coordinate vector. Only a second solve proving
+INFEASIBLE would establish coordinate uniqueness. Unused support Booleans are
+not claimed recovered. See the [worker](../scripts/exact_wheel.py),
+[runner/evaluator](../scripts/exact_wheel_gate.py) and
+[frozen protocol](../results/exact_wheel_gate_v1/PROTOCOL.json).
+
+Before packet creation, 233 tiny complete-permutation oracle comparisons
+passed: 192 graph/bound cases at modulus 3, 40 fixed graph/bound cases at
+modulus 5 and one self-loop negative. These compare feasibility and uniqueness;
+they are root's execution controls, not an independent rerun. An independent
+[source review](../results/exact_wheel_gate_v1/SOURCE_REVIEW.json) checked the
+formulation, affine gauge, seal checks and explicit evaluator success statuses.
+The [source/dependency freeze](../results/exact_wheel_gate_v1/FROZEN.json)
+preceded fresh packet generation. Corrections before freezing remain recorded
+in the protocol and source review.
+
+Each of four fresh plants uses a random normalized 83-label key, 27 random
+nonzero steps and iid uniform numeric source steps. Eight fitting bodies have
+lengths 115, 115, 114, 114, 114, 114, 114, 114: 914 events and 906 transitions.
+A separate 114-event stream was withheld. No repeated-header or natural-language
+source law was imposed; these are capability controls, not a matched model
+for Eye content. No plant was selected or rejected based on recovery or coverage.
+All four happened to observe every label and every planted step in training.
+
+The frozen budget was 60 seconds for the first solve, then 30 seconds for
+uniqueness if a candidate existed, with a 120-second outer process cap. The
+worker used OR-Tools 9.14.6206, one worker and random seed 20261009. Success
+required at least 3/4 exact normalized keys, proved coordinate uniqueness,
+all 906 numeric source steps and all 113 withheld output predictions.
+
+**Result: 0/4. All four first solves returned UNKNOWN at the time limit without
+a candidate.** No uniqueness solve or prediction comparison could proceed.
+Zero correct-unit/output fields in the [evaluation](../results/exact_wheel_gate_v1/RESULT.json)
+mean missing key/predictions, not incorrect guesses. The compact
+[run record](../results/exact_wheel_gate_v1/RUN_RECORD.json) preserves all four
+solver outputs and the preparation/seal hashes. After sealing, an independent
+[audit](../results/exact_wheel_gate_v1/EVALUATION_REVIEW.json) verified those
+hashes and physically re-encoded every training and withheld event from the
+recorded keys and numeric steps. It did not rerun the optimizer.
+
+The solver had only its copied worker and public packets in a separate folder;
+answers lived in a sibling evaluator folder outside the repository. There was
+no operating-system permission barrier, so this is procedural separation, not
+technical blinding. A [storage incident](../results/exact_wheel_gate_v1/STORAGE_INCIDENT.json)
+lost the first temporary exchange before any worker launched or answers were
+read. Its packet hashes are preserved; no claim uses that discarded exchange.
+Fresh packets in persistent host temporary storage were the only ones solved.
+
+**Decision: stop this version.** No additional seeds, longer budget or tuning
+on these plants; no Eye input recovery and no follow-on matched-null gate.
+Timeouts exclude no family or key and prove no ambiguity. Reopening requires
+substantively new structural inference and a fresh frozen capability gate,
+followed by independent predictions and matched nulls. This test supplies no
+Eye plaintext, language identification or mod-101 explanation.
+
+### Reproduction
+
+Recorded runtime: Windows CPython 3.12.10 with the
+[pinned requirements](../results/exact_wheel_gate_v1/requirements.txt). From the
+repository root, the following replays the published four seeds into a new,
+persistent directory outside the repository. The directory must not exist;
+the runner refuses to overwrite outputs. Replace the exchange path if needed.
+Wall-clock search outcomes can vary by hardware. A published-seed replay is
+not a fresh calibration and must not be used to tune this stopped version.
+
+```powershell
+python -m pip install --target results/exact_wheel_gate_v1/generated/_deps -r results/exact_wheel_gate_v1/requirements.txt
+$wheelExchange = 'C:\Users\Vycto\AppData\Local\Temp\noita-exact-wheel-gate-replay'
+python scripts/exact_wheel_gate.py prepare --base $wheelExchange --freeze results/exact_wheel_gate_v1/FROZEN.json --seeds 18051061279430851636 18372251993728584524 17087415397606763423 10433667814510990009
+python scripts/exact_wheel_gate.py run --base $wheelExchange --deps results/exact_wheel_gate_v1/generated/_deps
+python scripts/exact_wheel_gate.py seal --base $wheelExchange
+python scripts/exact_wheel_gate.py evaluate --base $wheelExchange --output results/exact_wheel_gate_v1/generated/replay-result.json
+```
+
+Packets, truth and worker bytes are pinned in the committed records and can be
+regenerated from these seeds. Dependency installations and replay outputs stay
+in ignored storage; no bulk plaintext or dependency archive is committed.
