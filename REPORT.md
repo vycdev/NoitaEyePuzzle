@@ -4,6 +4,24 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: bounded inspection of the May archive's source assets
+
+The downloaded May WAK was previously checked only at its index. A filename
+query and four exact bootstrap candidates were frozen before this pass. After
+verifying the archived hash and all 10,609 index entries, the content scope was
+limited to twelve named files totaling 24,098 bytes. They contain biome setup,
+potion selection and sprite definitions. No Eye-message authoring operation was
+identified in these files, and no specific Eye-facing dependency justified
+expanding the content scope. This is a completed source check, not a claim that
+the messages are absent from the May build.
+
+The [source note](notes/MECHANISM_SOURCES.md#may-archive-source-inspection-october-9)
+records the selection and limits. The [replay script](scripts/historical_wak_source.py)
+verifies the index and selected member hashes and records literal dependencies
+without saving asset bodies. It was written after inspection and is verification
+code, not a frozen prediction. No new download, executable launch, authentication
+access or ciphertext recovery occurred. The historical mechanism remains unknown.
+
 ## October 9: the counter-deck prediction has weak distinguishing power
 
 The [frozen synthetic comparison](notes/COUNTER_DECK_NULL.md) generated20,000

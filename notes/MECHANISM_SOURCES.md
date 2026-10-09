@@ -345,6 +345,44 @@ supplies no alternate ciphertext, and does not justify widening the missed
 patterns. No new download, WAK asset, plaintext test or ninth-message holdout
 was used; no community-first finding is claimed.
 
+## May archive source inspection, October 9
+
+The already downloaded May WAK was checked for selected source assets after
+the executable locator passes. Before reading asset bodies, the
+[index scope](../results/historical_wak_source_v1/INDEX_SCOPE.json) fixed a
+filename token query and four exact biome bootstrap candidates. The archive
+again matches SHA-256 `9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26`
+and has 10,609 entries. The [index receipt](../results/historical_wak_source_v1/INDEX_RESULT.json)
+contains the eleven token hits and one present bootstrap candidate. Its
+`member_content_reads: 0` describes that initial index phase only.
+
+The separately frozen [content scope](../results/historical_wak_source_v1/CONTENT_SCOPE.json)
+selects those twelve members, totaling 24,098 bytes. The three biome XML files
+and corresponding Lua scripts configure terrain, spawns and temple/shop scenes.
+The potion entity and script select and fill a potion. The three eye/treble-eye
+assets define sprites or a particle entity. The common biome script contains
+ordinary spawn helpers and a commented rune-spawn reference. None supplies an
+identified Eye-message generator, packed-message table or cipher operation.
+No extra referenced asset was opened; these dependencies supply no specific
+Eye-facing reason to expand the pass.
+
+The post-inspection [replay source](../scripts/historical_wak_source.py) uses
+Python 3.11 or later's standard library and reproduces the
+[selected metadata](../results/historical_wak_source_v1/CONTENT_RESULT.json):
+
+```powershell
+python scripts/historical_wak_source.py
+```
+
+This verifies hashes, sizes, index selection and literal path references;
+references in comments are included and do not imply runtime reachability.
+It does not automatically prove the semantic assessment. Source bodies remain
+in the ignored downloaded archive. An [independent review](../results/historical_wak_source_v1/REVIEW.json)
+agrees on every selected member hash and the scoped semantic findings.
+The May build's Eye status is still unknown:
+twelve inspected assets are not the complete archive or executable. No new
+download, game execution, key recovery or fresh ninth-message test occurred.
+
 ## Bounded discovery beyond the known repositories, 2026-10-02
 
 One batch of four targeted queries followed exactly three authored pages.

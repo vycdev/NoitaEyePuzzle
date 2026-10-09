@@ -4,9 +4,13 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: the [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
-Among189 synthetic no-counter batches with the same final closure,169 also
-pass its no-earlier-zero test (**89.4%**). Independent code agrees on all20,000
+Latest: a [bounded May archive inspection](notes/MECHANISM_SOURCES.md#may-archive-source-inspection-october-9)
+found biome, potion and sprite definitions in twelve selected assets, with no
+Eye-message authoring rule identified. This leaves the May build unresolved.
+
+The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
+Among 189 synthetic no-counter batches with the same final closure, 169 also
+pass its no-earlier-zero test (**89.4%**). Independent code agrees on all 20,000
 trials. The prototype remains a reference construction, not a selected Eye
 mechanism; its three individual-message closures, frequency fit and plaintext
 remain unexplained. This comparison does not settle whether mod101 itself is

@@ -1,0 +1,45 @@
+{
+  "status": "INDEX_ONLY_SCOPE_BEFORE_ARCHIVE_ACCESS",
+  "date": "2026-10-09",
+  "purpose": "Seek an authored Eye-facing operation or source reference for a concrete generator. This is a source audit, not an absence proof or a parameter sweep.",
+  "archive": "results/historical_payload_access_v1/generated/payload-9165522404945525395/data/data.wak",
+  "expected_sha256": "9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26",
+  "expected_bytes": 35934365,
+  "expected_entries": 10609,
+  "index_policy": "Verify whole-file identity, parse only header/index. No asset bodies decoded, searched or printed in this phase. Whole-file bytes may be streamed only for integrity hashing.",
+  "name_queries": {
+    "tokens": [
+      "eye",
+      "eyes",
+      "puzzle",
+      "cipher",
+      "encode",
+      "decode",
+      "secret",
+      "secrets"
+    ],
+    "extensions": [
+      ".lua",
+      ".txt",
+      ".xml",
+      ".csv",
+      ".frag",
+      ".vert"
+    ],
+    "world_bootstrap_exact": [
+      "data/scripts/biomes/biome_scripts.lua",
+      "data/scripts/biomes.lua",
+      "data/scripts/biome_scripts.lua",
+      "data/scripts/biomes/biome_map.lua"
+    ]
+  },
+  "next": "Select and freeze exact member paths, total byte budget and content search/inspection operations before reading member contents. Do not expand into recursive scratch/results/raw/truth searches.",
+  "limits": "Filename hits do not show the Eye mechanism; misses do not show it absent. Prior all-nine ciphertext/constants and checksum results are known; no fresh holdout. No game execution, executable launch, auth-store access or further downloads.",
+  "owned_paths": {
+    "root": [
+      "results/historical_wak_source_v1/",
+      "scripts/historical_wak_source.py"
+    ],
+    "reviewers": "Read-only named files and selected archive members only."
+  }
+}

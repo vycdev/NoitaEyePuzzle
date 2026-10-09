@@ -1,0 +1,91 @@
+{
+  "status": "INDEPENDENT_BOUNDED_SOURCE_REVIEW_PASSED",
+  "date": "2026-10-09",
+  "reviewer": "fullbody_placement_audit",
+  "ownership": {
+    "root": [
+      "scripts/historical_wak_source.py",
+      "results/historical_wak_source_v1/",
+      "README.md",
+      "REPORT.md",
+      "notes/MECHANISM_SOURCES.md",
+      "data/research-map.json",
+      "research-map.html"
+    ],
+    "reviewer": "Read-only; exact scoped archive and receipt paths. No implementation writes."
+  },
+  "chronology": [
+    "Index scope saved before archive index/hash access. An initial inline command failed at Python parse time; its spacing typo was corrected before any archive access.",
+    "Index receipt created before content scope. Twelve members selected before body inspection.",
+    "Root and independent reviewer inspected the same exact members. No additional dependencies opened.",
+    "Replay script written after root inspection. Reviewer independently checked archive/member identity before reading root replay and result. This is verification, not blinded validation."
+  ],
+  "checks": {
+    "archive_sha256": "9219b1453a011d1f4a60ee5c1dc091a59ddfe04cf0b0a89c59eda3e69e18ce26",
+    "archive_bytes": 35934365,
+    "entry_count": 10609,
+    "index_end": 565401,
+    "selected_members": 12,
+    "selected_bytes": 24098,
+    "member_offsets_sizes_hashes": "All agree with independent parser and inspection.",
+    "reference_metadata": "Lexical references checked; comments included. Does not establish runtime reachability.",
+    "source_review": "Parser checks header/count, index consumption, path form and byte bounds; verifies frozen query and selected byte budget; emits metadata only."
+  },
+  "semantic_findings": [
+    {
+      "members": [
+        "data/biome/secret_altar.xml",
+        "data/biome/secret_entrance.xml",
+        "data/biome/temple_altar_secret.xml",
+        "data/scripts/biomes/secret_altar.lua",
+        "data/scripts/biomes/secret_entrance.lua",
+        "data/scripts/biomes/temple_altar_secret.lua"
+      ],
+      "assessment": "Biome terrain/spawn/scene configuration and temple shop logic; no Eye-message authoring operation identified."
+    },
+    {
+      "members": [
+        "data/entities/items/pickup/potion_secret.xml",
+        "data/scripts/items/potion_secret.lua"
+      ],
+      "assessment": "Potion entity and position-seeded randomized material selection."
+    },
+    {
+      "members": [
+        "data/entities/particles/treble_eye.xml",
+        "data/particles/eye.xml",
+        "data/particles/treble_eye.xml"
+      ],
+      "assessment": "Sprite/particle entity and visual/audio asset definitions; no message generator."
+    },
+    {
+      "members": [
+        "data/scripts/biome_scripts.lua"
+      ],
+      "assessment": "Common spawn/event helpers, including commented rune-spawn reference; no Eye-message mechanism identified."
+    }
+  ],
+  "decision": "Complete this bounded source pass. No specific Eye-facing dependency warrants further body access. May Eye status remains UNKNOWN; no archive-wide absence conclusion.",
+  "replay": {
+    "command": "python scripts/historical_wak_source.py",
+    "dependencies": "Python >=3.11 standard library; original ignored archive must be present; no random seeds",
+    "scope": "Reproduces index and selected member metadata; semantic review is human/model inspection, not proved by the script."
+  },
+  "sha256": {
+    "scripts/historical_wak_source.py": "5c81542ed6b0ab4468cd952940889e3e905f141d48cf4e81c519a071c939473e",
+    "results/historical_wak_source_v1/INDEX_SCOPE.json": "80876174cc06f780cd2a0bba63cd384385fcb644b8538c372964f6a375835b2f",
+    "results/historical_wak_source_v1/INDEX_RESULT.json": "eb148cdf2e1e589c1dbbc4f695233a9ce2b5ac2083e1285c946fcc71654a5c1f",
+    "results/historical_wak_source_v1/CONTENT_SCOPE.json": "b1fa1b533484584d0cfe2fb4a86dfe9b2f7e123db199f92de6426bf591172245",
+    "results/historical_wak_source_v1/CONTENT_RESULT.json": "14a29db401b67c2956fc9bed5826fdebe9ecf5d3163ad205352332dcbba86d7b"
+  },
+  "publication_review": "The same independent reviewer checked README, REPORT, the dated source note, mechanism-provenance tree node and this receipt. No material issue; twelve-member scope and chronology retained.",
+  "verification": {
+    "metadata_replay": "PASS",
+    "research_map_build": {
+      "nodes": 218,
+      "routes": 7,
+      "scoped_exclusions": 64
+    },
+    "research_map_tests": "11 passed; 0 failed"
+  }
+}
