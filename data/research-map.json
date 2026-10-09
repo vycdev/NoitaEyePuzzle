@@ -1325,9 +1325,9 @@
       "kind": "test",
       "status": "compatible",
       "rule": "One common arbitrary base permutation fixes one hold; common reset and arbitrary nonheld code positions; bound each label by observed return-time residues, sum support lower bounds over cycle partitions.",
-      "observed": "Independent first-eight normalization and length-group checks require at least 25 code positions, excluding supports of 24 or fewer under the complete common-reset fixed-hold model. A 27-position model remains open. Earlier independently completed bounds were 20 and then 24; the historical all-nine four-heavy bound was 18.",
-      "limits": "The newest necessary relaxation uses distinct nondesignated labels within each group of equal-length cycles, but may reuse them between different lengths. It does not produce a base permutation, initial deck or plaintext. Only the isolated, extensively reused first eight bodies were used; markers and the ninth remain unexplained.",
-      "next": "Constrain filler identities across different lengths, or demonstrate complete-key recovery on full-size controls before a key search. Do not rerun the completed length-group bound unchanged.",
+      "observed": "Independent first-eight normalization and length-group checks require at least 25 code positions, excluding supports of 24 or fewer under the complete common-reset fixed-hold model. A 27-position model remains open. Earlier independently completed bounds were 20 and then 24; the historical all-nine four-heavy bound was 18. A concrete 83-card, 27-selector pair now proves that distinct bases can have identical ciphertext laws under iid uniform selectors for every length, while decoding different plaintext.",
+      "limits": "The newest necessary relaxation uses distinct nondesignated labels within each group of equal-length cycles, but may reuse them between different lengths. It does not produce a base permutation, initial deck or plaintext. Only the isolated, extensively reused first eight bodies were used; markers and the ninth remain unexplained. A legal global fit alone is not key identification: uniform-source distribution equivalence can survive arbitrary amounts of ciphertext. The pair is synthetic and does not establish ambiguity of the actual Eye plaintext.",
+      "next": "Do not launch legality-only arbitrary-base recovery. A new recovery proposal needs a specified source law or independent plaintext constraint that distinguishes keys, then the existing fresh-control recovery gate. Support 27 remains unresolved; do not resume price tuning or unchanged lower-bound runs.",
       "evidence": [
         {
           "path": "notes/GENERAL_ORBITS.md",
@@ -1336,6 +1336,10 @@
         {
           "path": "notes/HOLD_ASSIGNMENT_PAIR_BOUND.md",
           "label": "Stronger bound, model and independent checks"
+        },
+        {
+          "path": "notes/HOLD_SOURCE_AMBIGUITY.md",
+          "label": "Paired keys: identical uniform-source output laws, different plaintext"
         }
       ],
       "description": "Fixed hold with arbitrary base cycle partition",

@@ -1,0 +1,30 @@
+{
+  "status": "SOURCE_PINNED_BEFORE_ROOT_REPLAY_VISIBLE_CONTROLS",
+  "date": "2026-10-09",
+  "purpose": "Demonstrate nonidentifiability of a uniform-source fixed-hold key; close the proposed legality-only recovery route, not the cipher family.",
+  "family": "Any distinct-card deck, common reset deck/hold, forward fixed base B fixing the hold, iid uniform selection from a fixed nonempty set C excluding hold.",
+  "claim": "Output laws match for all lengths iff B1^-t(C1)=B2^-t(C2) for all t>=0; an explicit 83-card pair satisfies this without fixed plaintext relabeling equivalence.",
+  "falsifier": "A counterexample to the proof, a literal paired-output/frame-identity mismatch, unequal tiny output histograms, or uncoupled witness unexpectedly equal.",
+  "controls": {
+    "small": "n=6,h=5,C=0..3; B1=(0 1 2)(3 4), B2=(3 4); every selector word length0..6, identity deck.",
+    "large": "n=83,h=82,C=0..26; B1=(0 1 2)(3..81), B2=(3..81); reset deck[i]=(37*i+11)%83; nine lengths98,102,117,101,136,123,118,119,114; p_t=(t*t+17*t+31*j)%27.",
+    "boundary": "Identity deck: compare B1 and B2 on [0,0]; B1 [0,0] must equal B2 [0,2]."
+  },
+  "budget_seconds": 30,
+  "success_rule": "All prescribed checks complete within budget; timeout UNKNOWN, mismatch FAIL. No retries with larger budget or changed settings.",
+  "source_sha256": {
+    "scripts/hold_source_ambiguity.py": "4a4e974a392566745297562efbae32f8b695d34dee17b98e840caa34da724619",
+    "notes/HOLD_SOURCE_AMBIGUITY.md": "a17d74e6eb38a29d1942f891925567442d63d45cda5dfde848495a408e72ef2e"
+  },
+  "timing": "Visible fixtures and coupling were specified to independent reviewer before execution; reviewer returned counts/outputs before this root-source pin. No blinded validation or prediction claimed. Code has not yet been executed by root.",
+  "inputs": "No Eye packet, new raw message, hidden truth or private fixture access. Historical public audit/note inspection only for scope; no recovery run.",
+  "ownership": {
+    "root": [
+      "scripts/hold_source_ambiguity.py",
+      "notes/HOLD_SOURCE_AMBIGUITY.md",
+      "results/hold_source_ambiguity_v1/"
+    ],
+    "reviewers": "Read-only; initial AGENTS.md and notes/GENERAL_ORBITS.md allowlist; proof reviewer additionally the two new named source/note files."
+  },
+  "reproduction": "Python >=3.10 standard library; python scripts/hold_source_ambiguity.py; deterministic fixtures, no random seed or dependency."
+}

@@ -4,6 +4,31 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: a concrete ambiguity blocks legality-only deck recovery
+
+The proposed arbitrary-base search would fit one shuffle and codebook jointly
+to every event. Before implementing it, a [paired-key construction](notes/HOLD_SOURCE_AMBIGUITY.md)
+shows why such a legal fit alone cannot identify a key. Two distinct 83-card
+bases with the same 27 selector positions have exactly identical ciphertext
+distributions under iid uniform plaintext, for every length and any number of
+reset messages. They are not equivalent decoders: the same ciphertext can
+decode into different selector words, beyond any fixed symbol relabeling.
+
+The general criterion is equality of the moving support sets `B^-t(C)` at every
+time, with the same initial deck and hold. This follows from the invertible
+hold-only frame, not a finite sample. Independent literal implementations agree
+on all 5,461 small words and all 1,028 events in nine deterministic full-size
+fixtures. These are visible controls, not a blind key-recovery benchmark; the
+independent replay preceded the root source pin. The [receipt](results/hold_source_ambiguity_v1/REVIEW.json)
+records that chronology. No new Eye packet or actual-input recovery was used.
+
+Decision: do not launch the proposed legality-only recovery setup. A later
+proposal must specify a source law or independent plaintext constraint that
+distinguishes keys, then pass the existing fresh-control gate. The earlier
+27-selector compatibility result remains open. This argument does not revise
+the English/Finnish legal-seed solver's 0/4 score, explain mod-101, identify a
+language, or establish ambiguity for the actual Eye plaintext.
+
 ## October 9: constructive classification of a finite machine family
 
 A [completed classifier audit](notes/PERFECT_ISOMORPHISM_MACHINE.md) establishes

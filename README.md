@@ -4,10 +4,11 @@
 Eye decoder. A reversible synthetic construction was built and rejected as an
 Eye mechanism. No community-first discovery is established.
 
-Latest: an [exact machine-to-deck classifier](notes/PERFECT_ISOMORPHISM_MACHINE.md)
-now handles a stated family of finite state machines. An independent checker
-agrees on all 26,577 small cases. This is a conditional representation theorem,
-not an Eye key or decoder; universal perfect isomorphism is an unproved premise.
+Latest: a [paired-key construction](notes/HOLD_SOURCE_AMBIGUITY.md) shows why
+legality alone need not identify an arbitrary-base deck key from uniform plaintext.
+Two keys have identical ciphertext laws but decode different text. Independent
+literal checks agree. That recovery setup needs an independent source constraint;
+the deck family remains open, and the stopped solver's 0/4 result is unchanged.
 
 The [counter-deck prototype's prediction is weak](notes/COUNTER_DECK_NULL.md).
 Among 189 synthetic no-counter batches with the same final closure, 169 also

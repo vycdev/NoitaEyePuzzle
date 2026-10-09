@@ -1,0 +1,29 @@
+{
+  "status": "INDEPENDENT_LITERAL_REPLAY_AND_PROOF_REVIEW_PASSED",
+  "date": "2026-10-09",
+  "reviewers": {
+    "fullbody_placement_audit": "Separate literal forward-shuffle implementation; no producer/result read before reporting outputs, histogram counts and stream digest.",
+    "joint_finite_state_design": "Independent proof and source review; no execution or Eye data read."
+  },
+  "independent_small_word_count": 5461,
+  "independent_large_event_count": 1028,
+  "independent_large_stream_digest": "2fe8d1796a9af1d77cac8f92c6b219d8ab08af53d6cfce752f33cd457cc8f8af",
+  "digest_encoding": "SHA-256 of UTF-8 compact JSON {lengths: [...], outputs: [[...], ...]}, keys in that order, separators comma/colon, no newline.",
+  "independent_counts": "For lengths0..6, exactly 1,4,16,64,256,1024,4096 distinct streams with multiplicity1 under each six-card key; complete histograms equal.",
+  "proof_review": [
+    "Invertible ciphertext-to-frame map yields iff criterion from independent uniform marginal supports.",
+    "Time-indexed selector permutation couples all finite words; fixed-symbol relabeling does not identify the keys.",
+    "Expected key recovery ceiling1/2 holds only for an equiprobable pair, uniform iid source and ciphertext-only estimation.",
+    "Source law, known plaintext or boundary behavior can break ambiguity. No actual Eye-key ambiguity claim."
+  ],
+  "chronology": "Fixtures specified to independent reviewer first. Reviewer returned before root source/protocol pin. Root subsequently replayed pinned source once, matching all reported counts and digest. Visible verification only, not fresh/blind validation.",
+  "source_sha256": {
+    "scripts/hold_source_ambiguity.py": "4a4e974a392566745297562efbae32f8b695d34dee17b98e840caa34da724619",
+    "notes/HOLD_SOURCE_AMBIGUITY.md": "a17d74e6eb38a29d1942f891925567442d63d45cda5dfde848495a408e72ef2e"
+  },
+  "protocol_sha256": "d2e0a73cc50745666d51ef35e5cf19a6f4858fec85fa69e4b26d1e10815d988c",
+  "result_sha256": "bc337c38f597b745768309579129b32b2db18bc92a82929678bc2c5a1212098d",
+  "source_review_note": "Reviewer recommended exclusive-create/verify-only result writing. Frozen source already executed; it is preserved unchanged. Main reruns write RESULT.json deterministically after source-pin verification. No second execution or overwrite occurred in this audit.",
+  "scope": "No Eye packet, new raw message, hidden truth, unknown-key recovery or solver tuning. Historical public notes/audit summaries inspected to distinguish model scope. Root sole implementation writer; reviewers read-only.",
+  "publication_review": "fullbody_placement_audit inspected the exact source/note/receipts, README, report section and arbitrary-hold node after root replay. No material issue; source/reset limits, actual-input caveats and visible chronology confirmed."
+}
