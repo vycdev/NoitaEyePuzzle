@@ -129,6 +129,16 @@ and a known merge; it adds no ciphertext-only decoding rule here. This corrects
 attribution and avoids duplicating published theory; it is not deciphering
 progress. See the [review](results/lymm_formal_source_review_v1/REVIEW.json).
 
+A later [partial-GAK source audit](notes/SOURCES.md#october-9-partial-gak-feasibility-requires-a-separate-decoder-check)
+closed one failed-download gap. That solver supports unknown actions and
+independent trace starts, but its permutation and replay checks do not require
+distinct readout positions across actions. A literal three-card example gives
+the same repeat-free ciphertext for two distinct plaintexts under one known
+key. Thus even exact replay is insufficient for a decoder; an adaptation needs
+the correctly oriented readout-injectivity condition and the intended reset
+and action structure. This is a scope check of an intentionally broad
+feasibility tool, not a source bug claim, new cipher exclusion or Eye recovery.
+
 ## October 9: the recursive packet recovery gate stops at 0/4
 
 A new [exact recovery formulation](notes/RECURSIVE_PACKET_RECOVERY.md) couples

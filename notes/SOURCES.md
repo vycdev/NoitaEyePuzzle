@@ -210,3 +210,48 @@ establish absence or denied access. Preserve the archive as a provenance lead,
 without deriving a key from the brainstorm. The [receipt and reproduction
 instructions](../results/museum_design_source_v1/SOURCE_REVIEW.json) pin the
 locally held PDF and figure; neither is redistributed in Git.
+
+## October 9: partial GAK feasibility requires a separate decoder check
+
+The previously unavailable [partial-action solver](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/partially_known_arbitrary_state_gak.py)
+has now been read at the existing pinned revision. It accepts known action IDs
+and unknown schedule entries, sharing action permutations across independently
+chosen initial decks. It does not accept the aligned equality partitions
+directly. Encoding those relations would require constraints on unknown action
+IDs, with no inferred cross-time letter identities. The fixed-hold/common-base
+premise that justified the partitions would still need to be enforced separately.
+
+There is another necessary distinction when importing this tool. Its
+[completion helper](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/arbitrary_state_sparse_gak.py)
+returns pullback arrays Q, and its [replay helper](https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/arbitrary_gak_sat.py)
+uses `new_deck[j] = old_deck[Q[j]]`, emitting the new top card. With distinct
+cards and a known state, the next plaintext action is identifiable **if and
+only if all action readout positions Q_i[0] are distinct**. This applies to
+every deck and every action-permutation family, assuming all input strings
+are allowed. Distinct positions suffice because their cards differ. If two
+positions coincide, changing only the final action of any word between that
+pair leaves its entire ciphertext unchanged.
+
+The inspected solver and helpers enforce individual permutations and forward
+replay, but not this cross-action condition. For example, distinct pullbacks
+`Q0=[1,0,2]` and `Q1=[1,2,0]`, starting with deck `[0,1,2]`, send both
+`000000` and `000001` to `101010`. The collision even has no adjacent repeats.
+The [literal replay receipt](../results/partial_gak_source_review_v1/EXAMPLE_RESULT.json)
+checks those explicit inputs; no downloaded code or solver was executed.
+
+Permutation direction matters. The solver's internal functions map **old
+positions to new positions**, so they need distinct true preimages of zero.
+Completion inverts those maps into Q. Distinct forward images at zero, or
+distinct `Q_i.index(0)`, is the wrong check; this example passes that incorrect
+test. Free inverse-function values are also insufficient for unobserved actions
+unless tied to actual preimages and preserved during completion.
+
+This is an elementary decoder contract, not a claimed community discovery or
+a bug report. The original helper describes feasibility rather than unique
+key or plaintext recovery. A future adaptation must enforce the intended
+invertible action model and reset policy before the existing recovery gate.
+A broader replay witness alone does not identify an Eye mechanism. The
+[source review](../results/partial_gak_source_review_v1/SOURCE_REVIEW.json)
+records all three source hashes, independent direction review and the example
+specified before replay. Source copies stay in ignored `generated/`; no new
+Eye input, language scan or recovery run followed.

@@ -1,0 +1,117 @@
+{
+  "status": "STATIC_SOURCE_REVIEW_COMPLETE_BEFORE_VISIBLE_EXAMPLE_REPLAY",
+  "date": "2026-10-09",
+  "revision": "0ba8ca9ed4660d74f68abafa3e4743935222e885",
+  "sources": [
+    {
+      "path": "results/partial_gak_source_review_v1/generated/partially_known_arbitrary_state_gak.py",
+      "bytes": 7132,
+      "sha256": "0ea3ece63ff1c55ba7a61b46ba5635978974aa73e949b47225a6e953a817c947",
+      "git_blob_sha1": "c8ca4bda885b53e8610232879a031b9b9416df42",
+      "url": "https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/partially_known_arbitrary_state_gak.py"
+    },
+    {
+      "path": "results/partial_gak_source_review_v1/generated/arbitrary_gak_sat.py",
+      "bytes": 6896,
+      "sha256": "a9ad3bb27880b0fbac728366a886db2e0e518d0f8e142774f37590723a09273a",
+      "git_blob_sha1": "2e1c44fcf32f0afe147e237acd51646740dbb55e",
+      "url": "https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/arbitrary_gak_sat.py"
+    },
+    {
+      "path": "results/partial_gak_source_review_v1/generated/arbitrary_state_sparse_gak.py",
+      "bytes": 6922,
+      "sha256": "6c3a9f4e0eebb53d6ebbbb3f94f0d95bbc8298ec0ad0ea11da2b73a05c8980b2",
+      "git_blob_sha1": "4d4b4dba8f186b39c13592def271e868c697592c",
+      "url": "https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/src/eye_mystery/arbitrary_state_sparse_gak.py"
+    }
+  ],
+  "ownership": "Root writes this receipt, the literal example result, notes/SOURCES.md, REPORT.md, data/research-map.json and rebuilt research-map.html. Read-only reviewer coordinate_order_design owns no paths.",
+  "scope": "Read only these three pinned primary source files and named local family notes. No Eye data, natural-language archive, private/truth file, dependency installation or downloaded-code execution.",
+  "source_gap_closed": "The previously unavailable partially_known_arbitrary_state_gak.py was retrieved. Integer schedule entries pin common action IDs; None entries are independently chosen by the solver. It permits an independent initial deck for each trace.",
+  "within_column_adapter": "Equality partitions could constrain unknown action IDs using per-column injections, but are not native API inputs. No cross-time letter identities follow. Those partitions are justified by a fixed-hold/common-base premise; fitting a broader arbitrary-state GAK witness cannot validate that premise.",
+  "readout_contract": {
+    "quantifiers": "All finite decks of distinct cards, all finite input alphabets and all action permutations, with known current state and one emitted top card after each action. All action strings are allowed; no external plaintext syntax restrictions.",
+    "pullback": "Completed Q gives new_deck[j]=old_deck[Q[j]]. A selected action emits old_deck[Q[0]].",
+    "iff": "The known-state next-input map is injective if and only if the values Q_i[0] are pairwise distinct. Sufficiency follows from distinct cards. For necessity, two colliding Q_i[0] emit the same card from every state; changing only a word's final action between that pair produces identical ciphertext for every common prefix.",
+    "solver_direction": "Partial solver op_i maps old positions to new positions; its readout is op_i inverse(0). The completion helper returns the inverse array Q_i, so completed witness validation checks Q_i[0], not Q_i.index(0).",
+    "not_enforced": "Neither the partial solver, separate operation completion nor replay helper imposes cross-action distinctness of readout sources. They check each operation individually and exact forward replay.",
+    "safe_import_gate": "Check completed Q_i[0] for every claimed active alphabet action. A solver encoding must constrain genuine bounded readout preimages, preserve those points in completion and replay the completed key. Free inverse-function values at zero alone do not cover unused actions.",
+    "limits": "This is an elementary audit condition, not a new community theorem or a bug claim. The primary module explicitly describes feasibility rather than uniqueness/plaintext recovery. Injective readout is necessary for unrestricted online decoding but does not prove fitted key identity, common reset/base, language, or mod101 behavior."
+  },
+  "peer_review": {
+    "agent": "coordinate_order_design",
+    "verdict": "PASS_STATIC_SCOPE_AND_DIRECTION",
+    "correction": "An initial message proposed distinct forward op_i(0). Root supplied a counterexample; reviewer checked both helpers and confirmed the correct true-preimage/completed-Q_i[0] convention. No erroneous repair was implemented."
+  },
+  "visible_example_before_replay": {
+    "initial_deck": [
+      0,
+      1,
+      2
+    ],
+    "pullback_operations": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "plaintexts": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "expected_ciphertexts": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "expected_readout_sources": [
+      1,
+      1
+    ],
+    "expected_forward_images_at_zero": [
+      1,
+      2
+    ],
+    "rule": "Directly apply the two listed pullbacks. Require distinct valid permutations, distinct words, exact equal ciphertext, no adjacent repeats, duplicate readout sources, and distinct forward images at zero. This is a visible counterexample check, not a solver run or key-recovery control.",
+    "budget_seconds": 5
+  },
+  "regeneration": {
+    "source_command_template": "gh api repos/mvelzel/eye-vibe/contents/src/eye_mystery/{name}?ref=0ba8ca9ed4660d74f68abafa3e4743935222e885 --jq .content ; decode the returned base64 without changing line endings; check Git blob SHA1 and SHA256 above. Do not execute the retrieved code.",
+    "source_dependency": "Read-only GitHub API or connector; no repository clone or dependency crawl.",
+    "example_dependency": "Python standard library only; receipt contains complete literal inputs and expected result. No random seed."
+  },
+  "decision": "Do not launch an Eye adapter or reopen stopped recovery from this broad feasibility tool. A future recovery model must specify invertible actions, reset/base restrictions and its plaintext/source assumptions before the existing fresh exact-key gate."
+}
