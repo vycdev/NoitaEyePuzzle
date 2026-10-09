@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-09",
+  "status": "PROVENANCE_LEAD_ONLY_NO_EYE_RULE",
+  "purpose": "Look for a documented authoring operation that could select a concrete generator; no cipher experiment or recovery run.",
+  "source": {
+    "title": "Noita: A Long Journey of a Game Idea",
+    "authors": [
+      "Annakaisa Kultima",
+      "Riina Ojanen",
+      "Niklas Nylund"
+    ],
+    "doi": "10.26503/todigra.v7i1.2186",
+    "url": "https://acris.aalto.fi/ws/portalfiles/portal/165507727/06_-_Kultima_et_al_-_Noita.pdf",
+    "figure": 3,
+    "pdf_page_zero_based": 12,
+    "printed_page": 168
+  },
+  "local_research_only": [
+    {
+      "path": "generated/noita-design-paper.pdf",
+      "bytes": 4758518,
+      "sha256": "59b2745bf8c681434bdda8682bfe1a3e103da30a949e49735ef4634a88451ab1"
+    },
+    {
+      "path": "generated/figure3_Im29.jpg",
+      "bytes": 1094916,
+      "sha256": "3266aebc47313a5ef8ecfd9f8ff782559951410d585df11009653885341ee5f9"
+    }
+  ],
+  "reproduction": {
+    "cwd": "repository root",
+    "dependencies": [
+      "Python 3",
+      "pypdf==6.1.1"
+    ],
+    "seed": null,
+    "download_powershell": "Invoke-WebRequest -Uri 'https://acris.aalto.fi/ws/portalfiles/portal/165507727/06_-_Kultima_et_al_-_Noita.pdf' -OutFile 'results/museum_design_source_v1/generated/noita-design-paper.pdf'",
+    "install": "python -m pip install --target results/museum_design_source_v1/generated/_deps pypdf==6.1.1",
+    "extract_and_verify": "python scripts/extract_museum_figure.py",
+    "preparation": "Create results/museum_design_source_v1/generated before download. On a changed upstream PDF the extractor refuses comparison; do not silently replace the reviewed source."
+  },
+  "access": {
+    "owner": "root",
+    "reviewers": [
+      {
+        "agent": "fullbody_placement_audit",
+        "mode": "Read-only; independently inspected the exact PDF/JPEG and museum exhibition page."
+      },
+      {
+        "agent": "constrained_coding_design",
+        "mode": "Read-only primary public source/catalogue search; no local corpus input."
+      }
+    ],
+    "eye_corpus_reads": 0,
+    "private_fixture_reads": 0,
+    "external_messages_sent": 0,
+    "generated_files_ignored": true
+  },
+  "review": {
+    "figure": "Generic lore/encryption context only. No Eye cipher procedure, key, mapping or composition date identified.",
+    "scope": "No claim that the collection contains a decoder, that all archive holdings were inspected, or that access was refused.",
+    "decision": "Keep archive provenance available; do not derive a key, new checksum mechanism, binary signature or code search from this figure."
+  },
+  "public_links_checked": [
+    "https://www.vapriikki.fi/en/the-museum/the-finnish-museum-of-games/temporary-exhibitions/",
+    "https://www.vapriikki.fi/nayttelyt/noita-peli-idean-pitka-matka/",
+    "https://aakoosgamelab.com/2022/02/21/2021-a-very-noita-year/",
+    "https://aakoosgamelab.com/exhibitions/"
+  ],
+  "catalogue_search": {
+    "queries": [
+      "site:vapriikki.fi Noita developer notes development archive Eye messages",
+      "site:finna.fi Noita Nolla Games development notes",
+      "Finnish Museum of Games Noita development archive developer notes Nolla Games",
+      "Vapriikki Noita 2021 donation sketchbook developer HTML log",
+      "site:finna.fi \"Noita – A Long Journey of a Game Idea\"",
+      "site:pelimuseo.fi Noita näyttely kehittäjä muistiinpanot Eye viestit"
+    ],
+    "scope": "Six targeted indexed searches, not an exhaustive catalogue audit. No publicly accessible Eye-authoring record identified.",
+    "paper_record_only": "https://www.finna.fi/Record/aaltodoc.123456789_132041?lng=en-gb"
+  },
+  "tooling_limits": "Journal PDF screenshot returned an internal error; university PDF screenshots returned references without usable pixels. Downloaded university PDF and extracted its original JPEG with pypdf. No GUI used. Seven linked exhibition-gallery attachment pages returned cache misses; they were not visually inspected."
+}

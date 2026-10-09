@@ -109,6 +109,10 @@ without saving asset bodies. It was written after inspection and is verification
 code, not a frozen prediction. No new download, executable launch, authentication
 access or ciphertext recovery occurred. The historical mechanism remains unknown.
 
+A separate [museum-source review](notes/SOURCES.md#museum-design-archive-checked2026-10-09)
+records an archival lead and its limits. It supplies no new authoring rule and
+does not justify expanding the May binary search or selecting a cipher.
+
 ## October 9: the counter-deck prediction has weak distinguishing power
 
 The [frozen synthetic comparison](notes/COUNTER_DECK_NULL.md) generated20,000

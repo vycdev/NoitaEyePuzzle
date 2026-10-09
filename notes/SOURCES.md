@@ -122,3 +122,19 @@ Eye body has that length. No inspected caller selects a compatible Eye
 configuration. This is authored background rather than an Eye-facing
 instruction, generator attribution or decoder. The operation is not adapted
 to83 states or panel lengths and no new Eye parameter scan is performed.
+
+## Museum design archive, checked2026-10-09
+
+[Kultima, Ojanen and Nylund's primary study](https://acris.aalto.fi/ws/portalfiles/portal/165507727/06_-_Kultima_et_al_-_Noita.pdf)
+describes developer materials donated to the Finnish Museum of Games in May2021.
+Figure3 (PDF page13, printed168) reproduces a lore brainstorm mentioning
+encryption and leaderboards. Root and an independent reviewer inspected the
+image: it gives no cipher operation, Eye-specific mapping or composition date.
+The donation date does not date the note or the Eye cipher. The paper also
+describes incomplete coverage and withheld design histories for some secrets.
+
+A bounded public catalogue search found no Eye-authoring record; this does not
+establish absence or denied access. Preserve the archive as a provenance lead,
+without deriving a key from the brainstorm. The [receipt and reproduction
+instructions](../results/museum_design_source_v1/SOURCE_REVIEW.json) pin the
+locally held PDF and figure; neither is redistributed in Git.
