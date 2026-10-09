@@ -97,3 +97,61 @@ The original [design review](../results/repeat_suppression_design_v1/review.json
 and its synthetic controls are retained. Its general-book synthetic case
 checks target containment; the later independent sharpness control supplies
 the full explicit forward/inverse replay described above.
+
+## October 9: an unknown history length does not rescue small rank books
+
+The [generalized family](../results/history_exclusion_v1/DESIGN.md) removes the
+`k` most recent **distinct** prior outputs from the static order before selecting
+a rank. The order and rank book remain fixed within a body. Initial history is
+arbitrary; every marker-omitted body symbol is an emitted event, with no hidden
+interior emissions or resets. This extends the one-deletion model to every
+fixed memory length, rather than testing a menu of guessed orders or keys.
+
+If the emitted label has full-order position `p` and selected rank `d`, then
+`p=d+h` for some `0<=h<=k`. A rank book `A` can therefore emit at most
+`(k+1)|A|` distinct labels; a contiguous book of size `K` emits at most `K+k`.
+If a label returns after `g` distinct intervening labels, it is still excluded
+whenever `k>g`. Thus each record gives a key-independent upper bound on memory.
+Combining its inventory and return witness bounds the rank book without a
+search over either memory or order.
+
+The [first-eight certificate](../results/history_exclusion_v1/RESULT.json)
+contains a particularly short witness. East3 has **67 distinct output labels**
+and `13,60,13` at zero-based body indices **26,27,28**. Consequently its `k`
+is at most 1 and its rank book needs at least `ceil(67/2)=34` ranks. This
+holds even when **every body has an independent order, book and fixed memory
+length**. At most 33 ranks is impossible for this whole stationary-history
+family; a direct one-fixed-rank-per-character encoding with 26, 27 or 30
+characters cannot fit. This does not exclude a language using multiple ranks
+per character or another unitization.
+
+Under the stronger common-memory/common-order/common-book assumption, the
+pooled 83-label inventory retains the old lower bounds of **42 arbitrary ranks**
+or **82 contiguous ranks**, now without assuming the memory length in advance.
+If the memory is common but orders/books differ, West4's 68 labels give the
+34-rank bound too. Do not pool inventories when the underlying orders or books
+differ, or transfer a memory bound between bodies when memory lengths differ.
+
+The [literal controls](../results/history_exclusion_v1/CONTROLS.json) cover
+7,538 support cases, 51,366 transitions and 24,344 encode/decode roundtrips,
+including empty and partial initial histories. The proof and the
+[independent replay](../results/history_exclusion_v1/REVIEW.json) establish
+scope; finite controls alone are not the universal argument.
+
+Two implementation failures are preserved. A hand-written positive fixture
+reversed its most-recent-first history; the [one-line correction](
+../results/history_exclusion_v1/CONTROL_CORRECTION.json) preceded actual-input
+access. The first packet run then assumed dictionary rows where the stored
+format uses two-element lists. The [schema repair](
+../results/history_exclusion_v1/PACKET_REPAIR.json) preserves the failed source,
+the original freeze and the repaired freeze. All mathematical function ASTs,
+the input, model and budget stayed unchanged. The repaired source was frozen
+after that disclosed access, so this is not a fresh or blind validation claim.
+
+Reproduce with Python 3.10 or later:
+`python scripts/history_exclusion.py actual --input results/coordinate_order_eye_v1/REPRESENTATION.json --output <fresh-result-path>`.
+No key solver, plaintext scoring, ninth body or new checksum test ran. Changing
+order or rank book over time, adaptive memory, hidden resets/events, or larger
+rank alphabets remain outside this exclusion. Passing the necessary bounds
+would establish neither a compatible key nor an exact minimum. No community
+novelty, mod101 explanation, or decoded content is claimed.

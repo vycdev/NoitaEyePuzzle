@@ -1,0 +1,27 @@
+{
+  "schema": "history-exclusion-protocol-v1",
+  "date": "2026-10-09",
+  "status": "BEFORE_CONTROLS_AND_PACKET_ACCESS",
+  "family": "A static arbitrary order on83 labels; remove the k most recent distinct outputs, choose a rank from a fixed book, emit, update history. Unknown fixed k in0..82 common across bodies. Per-body initial distinct history of length at most k arbitrary. No unobserved interior events, hidden resets or reorderings. Every marker-omitted body symbol is an emitted event.",
+  "quantifiers": "Every order, rank book, common memory length, allowed prehistory and rank word. Main bound shares order/book; separate-order/book corollary retains common k. Separately varying body k is reported with local bounds only.",
+  "proof": "If h deleted labels precede an output with full position p, p=d+h and0<=h<=k. Thus D<=(k+1)|A|, or D<=K+k for a contiguous K-book. A return after g distinct interior labels requires k<=g. Use the minimum observed g; no parameter search or fitted plaintext.",
+  "falsifier": "A proposed common-k order/book cannot fit if its book size is below ceil(D/(g_min+1)); contiguous size must be at least D-g_min. A gap witness itself rejects every k>g_min. A surviving bound proves no key exists or is identifiable only if accompanied by a separate complete proof; no such solver runs here.",
+  "input": {
+    "path": "results/coordinate_order_eye_v1/REPRESENTATION.json",
+    "sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+    "scope": "Existing first-eight,914-event body_rows/name/intseq packet; no markers or E5 body."
+  },
+  "prior_information": "All-nine checksum facts are public and known; first-eight inventory83 and old one-deletion bound42 are already known. Published recurrence floors make small memory plausible. The new question is whether an unspecified fixed history length can evade the static-order one-deletion bound. This is retrospective deterministic analysis, not an unseen prediction, fresh holdout or community-novelty claim.",
+  "controls": {
+    "support": "N=2..5, every order, k=0..N-1, every nonempty valid book, every k-element deleted set and selected rank; literal support must equal A+{0..k}.",
+    "roundtrip": "N=2..4, every order/k, all distinct initial histories of lengths0..k, all4-rank words in0..N-k-1; inverse exact, return distinct-gap bound holds.",
+    "boundaries": "k0 adjacent repeat; k2 forbidden0,1,0; sharp k2 one-rank cycle0,1,2; no-repeat trace gives no finite gap witness.",
+    "budget_seconds": 60,
+    "failure": "Abort before actual input; do not extend controls or budget."
+  },
+  "actual_budget_seconds": 60,
+  "execution": "Freeze source, protocol, notes and passed controls before reading or hashing the packet. Produce all8 per-body distinct/gap certificates and the pooled/common-k bounds once. A read-only independent reviewer must reproduce the certificates using separate code.",
+  "source_review": "joint_finite_state_design independently reviewed the proof, initialization and pooling caveat before controls. The existing rank-deletion note and relevant ledger were checked. No claimed novelty; this generalizes the local k1 proof to unknown history length.",
+  "ownership": {"root": ["scripts/history_exclusion.py", "results/history_exclusion_v1/", "notes/RANK_DELETION_SUPPORT.md", "data/research-map.json", "research-map.html", "REPORT.md"], "reviewers": "Read-only exact named source/protocol/result and packet when separately authorized after freeze."},
+  "stop": "Publish the complete unknown-common-k certificate and its limitations. No new scoring, seeds, codebook solver, body-reset variants or checksum exclusion chain. No mod101 or plaintext inference."
+}

@@ -49,6 +49,10 @@
   "history": [
     {
       "date": "2026-10-09",
+      "summary": "Whole-family history-deletion certificate: East3 has67 labels and13,60,13 at indices26..28, forcing memory<=1 and at least34 ranks even with independent body orders/books/memory. Shared order/book/memory requires42 ranks. Independent recount matches all8 inventories and return witnesses. A positive-fixture MRU mistake and a later list/dictionary packet-format error were repaired and preserved; no blind validation or decoder claimed. Existing rank-deletion nodes updated, no new node or checksum exclusion."
+    },
+    {
+      "date": "2026-10-09",
       "summary": "New source evidence: the known83/101 wand action-type rule is present in the May20 2020 payload. A fixed two-member audit reads24,676 bytes and independently verifies hashes and code roles. The roll is not emitted as a cipher label, the26 clamp is conditional and the9 unshuffle test has bypass paths. This closes a chronology gap relative to the cited February2021 public copy, not the Eye mechanism gap. No new Eye input, decoder settings, recovery run, calibration node or novelty claim."
     },
     {
@@ -2650,12 +2654,12 @@
     {
       "id": "rank-deletion-small-book",
       "parent": "rank-deletion",
-      "title": "Delete the previous symbol: at most 41 fixed ranks",
+      "title": "Shared static book: at most41 ranks, unknown common memory",
       "kind": "test",
       "status": "excluded",
-      "rule": "Use one arbitrary fixed order of 83 labels. Delete the previous output from the selection list, emit the label at a rank from one fixed shared book, and update previous. Seeds may differ by body. Require at most 41 distinct ranks, or a contiguous interval of at most 81 ranks, under the three declared body/seed policies.",
-      "observed": "Every output position is d or d+1 for a rank d in the book, so k ranks cover at most 2k output labels, or k+1 for a contiguous interval. All three first-eight policies retain all 83 labels, independently recounted: any rank book needs at least 42 ranks, and a contiguous one needs all 82. A synthetic 42-rank stream reaches all 83 labels, showing the inventory bound is sharp.",
-      "limits": "This requires a shared fixed order and rank book. Larger or changing books, changing orders and other physical units remain outside the exclusion. The full-radix byte channel is not ruled out by this bound. No language, order, seed policy or plaintext is identified.",
+      "rule": "Use one arbitrary fixed order of 83 labels. Delete the previous output from the selection list, emit the label at a rank from one fixed shared book, and update previous. Seeds may differ by body. Require at most 41 distinct ranks, or a contiguous interval of at most 81 ranks, under the three declared body/seed policies. Extension: on the every-body-symbol-is-output framing, allow any unknown fixed common history length k and arbitrary starting histories, with no hidden interior resets/events.",
+      "observed": "Every output position is d or d+1 for a rank d in the book, so k ranks cover at most 2k output labels, or k+1 for a contiguous interval. All three first-eight policies retain all 83 labels, independently recounted: any rank book needs at least 42 ranks, and a contiguous one needs all 82. A synthetic 42-rank stream reaches all 83 labels, showing the inventory bound is sharp. The independent unknown-history certificate forces common k<=1 from actual returns and therefore retains42 arbitrary or82 contiguous ranks without prescribing k.",
+      "limits": "This requires a shared fixed order and rank book. Larger or changing books, changing orders and other physical units remain outside the exclusion. The full-radix byte channel is not ruled out by this bound. No language, order, seed policy or plaintext is identified. The original three framing policies concern k1; the new registered certificate uses every marker-omitted body symbol as output. Other hidden framing/reset operations are not covered.",
       "next": "Close this small-book variant under every static order. A full-radix representation needs a content or format prediction; inventory compatibility alone is automatic for repeat-free streams.",
       "description": "A key-independent inventory bound for a previous-symbol deletion transducer.",
       "evidence": [
@@ -2678,9 +2682,21 @@
         {
           "path": "notes/TRIANGULAR_DECODER.md",
           "label": "Earlier full-radix byte-channel test"
+        },
+        {
+          "path": "results/history_exclusion_v1/DESIGN.md",
+          "label": "Unknown-history proof, shared versus independent parameter scope"
+        },
+        {
+          "path": "results/history_exclusion_v1/RESULT.json",
+          "label": "Eight explicit return witnesses and inventory certificates"
+        },
+        {
+          "path": "results/history_exclusion_v1/REVIEW.json",
+          "label": "Independent recount and preserved source-repair verification"
         }
       ],
-      "entryCondition": "The previous output is deleted before selecting from one fixed shared rank book of at most 41 ranks.",
+      "entryCondition": "All bodies share one static order, one fixed book of at most41 ranks and one fixed history length; or the earlier declared k1 framing policies apply.",
       "revisitWhen": "A changed book-size/order premise or a content/format prediction makes a different test informative."
     },
     {
@@ -2714,14 +2730,14 @@
     {
       "id": "rank-deletion",
       "parent": "stateful",
-      "title": "Select a rank after deleting the previous symbol",
+      "title": "Select ranks after deleting recent distinct outputs",
       "kind": "method",
       "status": "open",
-      "rule": "Start with a static ordered alphabet, remove the previous output for each selection, emit the rank-selected label, then update previous. Distinguish shared order/book policies from body-specific static ones.",
-      "observed": "The output at rank d must occupy position d or d+1 in the full order. This gives inventory bounds under every hidden order; the child nodes state which small books fail. The full-radix representation remains possible.",
-      "limits": "Representation alone cannot identify content: any repeat-free sequence can be represented when all ranks are allowed. No actual alphabet key or plaintext is recovered.",
-      "next": "Use the support bounds to avoid small-book key searches. A remaining full-radix hypothesis needs an independently testable content or format rule.",
-      "description": "A simple stateful representation with key-independent support constraints.",
+      "rule": "Use a static order and fixed rank book; exclude the k most recent distinct outputs before selecting. The unknown memory length is fixed within each body. State whether order, book and k are shared. No hidden interior events or resets.",
+      "observed": "The k1 case gives p=d or d+1. In the general case p=d+h with0<=h<=k, so D<=(k+1)|A| or D<=K+k for an interval book. A return after g distinct interior labels forces k<=g. East3 has67 labels and13,60,13 at body indices26..28; hence its arbitrary book requires34 ranks even with body-specific order/book/k. Shared order/book/k retains the pooled42-rank bound. Independent first-eight recount and source-repair audit agree.",
+      "limits": "These are necessary bounds, not existing keys or exact minima. Full-radix k1 remains a representation of any repeat-free stream. Adaptive memory, changing order/book, hidden events/resets and multiple ranks per character are outside the small-book letterwise conclusion. Reused first-eight data and disclosed pre-result packet schema repair; no holdout, decoder, checksum or novelty claim.",
+      "next": "Use the completed recurrence-plus-inventory certificate to reject small static rank books without guessing memory or key. Do not extend this into a parameter or scoring search. A surviving representation still needs a concrete content/format prediction.",
+      "description": "A static-order history-exclusion family with recurrence and support constraints across every fixed memory length.",
       "evidence": [
         {
           "path": "notes/RANK_DELETION_SUPPORT.md",
@@ -2730,20 +2746,32 @@
         {
           "path": "notes/TRIANGULAR_DECODER.md",
           "label": "Earlier reversible byte-channel decoder"
+        },
+        {
+          "path": "results/history_exclusion_v1/DESIGN.md",
+          "label": "Unknown-history proof, shared versus independent parameter scope"
+        },
+        {
+          "path": "results/history_exclusion_v1/RESULT.json",
+          "label": "Eight explicit return witnesses and inventory certificates"
+        },
+        {
+          "path": "results/history_exclusion_v1/REVIEW.json",
+          "label": "Independent recount and preserved source-repair verification"
         }
       ],
-      "entryCondition": "The proposed selector removes the previous output from a static ordered alphabet before choosing a rank."
+      "entryCondition": "The proposed encoder excludes a fixed number of recent distinct output labels from a static ordered alphabet, then selects from a fixed rank book."
     },
     {
       "id": "rank-deletion-independent-small-books",
       "parent": "rank-deletion",
-      "title": "Body-specific static orders: at most 33 ranks",
+      "title": "Independent static orders and memory lengths: at most33 ranks",
       "kind": "test",
       "status": "excluded",
-      "rule": "Allow each body its own arbitrary static alphabet order, seed and fixed rank book, but require at most 33 arbitrary ranks per book, or a contiguous interval of at most 66. Use the same three declared body/seed policies.",
-      "observed": "West4 retains 68 distinct output labels in all three policies, independently recounted. Applying the same per-body ceilings 2k and k+1 requires at least 34 arbitrary ranks or 67 contiguous ranks even with independent static keys.",
-      "limits": "This is an analytic consequence of the verified per-body counts, derived after the inventory run. It does not exclude larger books or an order/book that changes within a body; no language or key is identified.",
-      "next": "Close this body-specific small-book variant. Distinguish any proposed moving-order mechanism explicitly before another key search.",
+      "rule": "Allow each body its own arbitrary static alphabet order, seed and fixed rank book, but require at most 33 arbitrary ranks per book, or a contiguous interval of at most 66. Use the same three declared body/seed policies. Broader unknown-history result: allow each body its own fixed k as well as its own order/book, count all marker-omitted body symbols as emitted and prohibit hidden interior events/resets. Books of at most33 arbitrary ranks remain excluded; the broader contiguous-book exclusion is at most65 ranks.",
+      "observed": "West4 retains 68 distinct output labels in all three policies, independently recounted. Applying the same per-body ceilings 2k and k+1 requires at least 34 arbitrary ranks or 67 contiguous ranks even with independent static keys. For arbitrary per-body fixed memory, East3 instead supplies67 distinct labels and13,60,13 at indices26..28. This forces its own k<=1 and at least34 arbitrary or66 contiguous ranks. This broader bound does not use common k or pooled inventories; the old67-contiguous bound remains conditional on k1.",
+      "limits": "This is an analytic consequence of the verified per-body counts, derived after the inventory run. It does not exclude larger books or an order/book that changes within a body; no language or key is identified. The unknown-memory result assumes k fixed within each body, no unobserved emissions and no interior history reset. The disclosed source repairs affect implementation receipts, not the deterministic theorem; no blind claim.",
+      "next": "Stop the small-book static-history family, including independent body keys and memory lengths. A different moving-order or adaptive-memory construction needs its own full specification and prediction; no parameter sweep follows.",
       "description": "Independent body keys cannot overcome the target-count bound within a single body.",
       "evidence": [
         {
@@ -2757,9 +2785,21 @@
         {
           "path": "results/rank_deletion_support_actual_independent_v1/COMPLETION.json",
           "label": "Independent per-body count audit"
+        },
+        {
+          "path": "results/history_exclusion_v1/DESIGN.md",
+          "label": "Unknown-history proof, shared versus independent parameter scope"
+        },
+        {
+          "path": "results/history_exclusion_v1/RESULT.json",
+          "label": "Eight explicit return witnesses and inventory certificates"
+        },
+        {
+          "path": "results/history_exclusion_v1/REVIEW.json",
+          "label": "Independent recount and preserved source-repair verification"
         }
       ],
-      "entryCondition": "Each body uses its own static order and rank book, with at most 33 ranks per book.",
+      "entryCondition": "Every body uses a static order and fixed rank book of at most33 ranks, with any body-specific fixed history length and no hidden interior events/resets.",
       "revisitWhen": "A moving-order mechanism is specified distinctly from the excluded body-specific static books."
     },
     {

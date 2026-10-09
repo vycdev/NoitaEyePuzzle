@@ -4,6 +4,29 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: recent-symbol suppression fails with small static rank books
+
+The [rank-deletion result](notes/RANK_DELETION_SUPPORT.md#october-9-an-unknown-history-length-does-not-rescue-small-rank-books)
+now covers every fixed recent-history length, not just deletion of the previous
+symbol. East3 has 67 distinct labels and the consecutive-return pattern
+`13,60,13` at body indices 26..28. The pattern permits memory at most one;
+the inventory then requires at least 34 ranks in any static ordered alphabet.
+Orders, books and fixed memory lengths may vary independently between bodies.
+The stronger shared-memory/order/book version still requires 42 ranks from
+the pooled 83-label inventory. These bounds exclude small static rank books,
+not arbitrary deck ciphers, languages, adaptive histories or full-radix encodings.
+
+Before the first-eight application, the proof was independently reviewed and
+7,538 support cases / 51,366 literal transitions plus 24,344 roundtrips passed.
+A reversed positive-fixture history was repaired before packet access; a
+subsequent list-versus-dictionary input error required a disclosed format repair.
+Both failed sources and freeze histories are retained, with unchanged model,
+mathematical code and budget for the packet repair. Independent code checks
+the [complete certificate](results/history_exclusion_v1/RESULT.json) and
+[repair history](results/history_exclusion_v1/REVIEW.json). This is deterministic
+analysis of reused first-eight data, not key recovery or a holdout. It does
+not explain mod101 or recover plaintext, and no further rank-book search follows.
+
 ## October 9: the 83/101 wand selector is present in the May payload
 
 A [two-member source audit](notes/MECHANISM_SOURCES.md#may-2020-wand-selector-the-83101-rule-predates-the-release)

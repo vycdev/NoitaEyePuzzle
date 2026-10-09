@@ -1,0 +1,33 @@
+{
+  "status": "PACKET_SCHEMA_REPAIR_AFTER_AUTHORIZED_PACKET_ACCESS",
+  "original_source_sha256": "896ac4810a0ede6b97e5874666de98968f4ae41243dec7099e28105c31baa0b2",
+  "repaired_source_sha256": "87665510292d5af838ddb5ae6fcb26cc2591879ab772a743e6fc9b192b2d76a8",
+  "preserved_source": "results/history_exclusion_v1/generated/pre_packet_repair_source.py",
+  "original_freeze": "results/history_exclusion_v1/FROZEN.json",
+  "failure": "TypeError: list indices must be integers or slices, not str at row[name]. No certificate was written.",
+  "diagnostic": "Authorized packet body_rows has eight two-element list rows; use row[0] for name and row[1] for integer sequence. No new input, framing, rule or budget chosen.",
+  "replacements": [
+    {
+      "before": "freeze = json.loads((RECORD / \"FROZEN.json\").read_text())",
+      "after": "freeze = json.loads((RECORD / \"FROZEN_v2.json\").read_text())"
+    },
+    {
+      "before": "bodies = [(row[\"name\"], row[\"intseq\"]) for row in rows]",
+      "after": "bodies = [(row[0], row[1]) for row in rows]"
+    },
+    {
+      "before": "hashlib.sha256((RECORD / \"FROZEN.json\").read_bytes()).hexdigest()",
+      "after": "hashlib.sha256((RECORD / \"FROZEN_v2.json\").read_bytes()).hexdigest()"
+    }
+  ],
+  "unchanged_function_asts": [
+    "minimum_gap",
+    "encode",
+    "decode",
+    "controls"
+  ],
+  "input_access_disclosure": "The exact first-eight packet was hashed and parsed by the failed run, then only top-level/row type metadata printed for schema diagnosis. This is not a pre-access repaired-source freeze or blind validation. Earlier researches already used these inputs.",
+  "reproduction": "Reverse all three replacements in the committed source to reconstruct original_source_sha256. Reverse the earlier CONTROL_CORRECTION one-line change afterward to reconstruct the first failed control source.",
+  "model_change": false,
+  "additional_controls_run": false
+}

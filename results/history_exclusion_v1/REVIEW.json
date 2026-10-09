@@ -1,0 +1,65 @@
+{
+  "schema": "history-exclusion-review-v1",
+  "status": "PASS_INDEPENDENT_CERTIFICATE_AND_SOURCE_RECONSTRUCTION",
+  "reviewer": "fullbody_placement_audit",
+  "proof_reviewer": "joint_finite_state_design",
+  "read_only": true,
+  "packet_sha256": "45128c58c7477f781d61b632fe66d7f71876fa3b5321947d2fb0ae03694b9dd3",
+  "result_sha256": "185de633c4abfadee9542bb2f1bbd7484a4550c34390d1bf891868624a65b6e7",
+  "freeze_sha256": "9fb374738445efc67705c3b75b19f0a9704a351b90e00125e9def8cf8ce6b410",
+  "independent_replay": {
+    "all8_inventory_and_gap_witnesses_match": true,
+    "pooled_labels": 83,
+    "common_memory_upper_bound": 1,
+    "shared_order_book_lower_bound": 42,
+    "shared_contiguous_book_lower_bound": 82,
+    "per_body_inventory_counts": [
+      56,
+      56,
+      61,
+      61,
+      67,
+      65,
+      61,
+      68
+    ],
+    "per_body_gap_bounds": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      3,
+      3
+    ]
+  },
+  "strongest_independent_body_witness": {
+    "body": "east3",
+    "distinct_labels": 67,
+    "positions": [
+      26,
+      27,
+      28
+    ],
+    "symbols": [
+      13,
+      60,
+      13
+    ],
+    "local_memory_upper_bound": 1,
+    "arbitrary_rank_book_lower_bound": 34,
+    "contiguous_rank_book_lower_bound": 66,
+    "scope": "This one body requires34 ranks even when all bodies have independently chosen static orders, books and fixed memories. No shared k is used for this conclusion."
+  },
+  "frozen_files_match": true,
+  "source_reconstructions": {
+    "pre_packet_source_sha256": "896ac4810a0ede6b97e5874666de98968f4ae41243dec7099e28105c31baa0b2",
+    "initial_failed_control_source_sha256": "a1652dd7cfc1468147a7a0d3b39355d6877156b7f14829b3fc33fb0fc6e4bcb6",
+    "all_documented_replacements_reconstruct": true,
+    "mathematical_functions_unchanged_during_packet_repair": true
+  },
+  "controls_scope": "Producer literal controls reported7538 support cases,51366 transitions and24344 roundtrips; independent review of the universal proof plus separate actual-data recount. Reviewer did not claim an independent rerun of every synthetic control.",
+  "limits": "Retrospective deterministic first-eight family analysis; original pre-access freeze followed by disclosed packet-format repair. No blind validation, key, exact minimum, plaintext, mod101 result or community-novelty claim. Hidden interior events/resets, adaptive memory and changing order/book are outside scope.",
+  "reproduce": "python scripts/history_exclusion.py actual --input results/coordinate_order_eye_v1/REPRESENTATION.json --output <fresh-result-path>"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "VISIBLE_CONTROL_FIXTURE_FAILURE_BEFORE_EYE_ACCESS",
+  "source_sha256": "a1652dd7cfc1468147a7a0d3b39355d6877156b7f14829b3fc33fb0fc6e4bcb6",
+  "source_bytes": 7722,
+  "preserved_source": "results/history_exclusion_v1/generated/failed_control_source.py",
+  "command": "python scripts/history_exclusion.py controls --output results/history_exclusion_v1/CONTROLS.json",
+  "failure": "AssertionError at sharp == [0,1,2,0,1,2]; initial=[1,2] is most-recent-first and produces0,2,1,0,2,1. The intended fixture requires initial=[2,1].",
+  "repair": "Replace exactly sharp = encode([0, 1, 2], 2, [1, 2], [0] * 6) with sharp = encode([0, 1, 2], 2, [2, 1], [0] * 6). No model, budget, search or input change.",
+  "reconstruction": "Replace the repaired line with the original line in the committed source and verify source_sha256. Only this one line changes.",
+  "actual_inputs_read": 0,
+  "full_gate_or_recovery": false
+}
