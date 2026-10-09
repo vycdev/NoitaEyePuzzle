@@ -1,6 +1,10 @@
-# Bounded FuryForged written-source audit
+# FuryForged video source audit
 
-The accessible written material inspected here does not select a new Eye operation, key or plaintext source. The narration and video images remain uninspected. This is a bounded source audit, not a cipher test or a claim that no solution exists.
+**Updated October 9:** the full available English automatic-caption transcript
+has now been read by root and an independent reviewer. No new Eye operation,
+key or plaintext source is specified. Audio and video images remain uninspected.
+The initial written-source audit below predates that access; its failures are
+preserved as historical records. The new capture is detailed at the end.
 
 ## Scope and capture
 
@@ -64,3 +68,53 @@ The local access receipts are
 metadata and response hashes, not a transcript. They are not committed corpus
 artifacts. Do not describe this as having watched or read the full video, and
 do not repeat these same endpoint attempts without a changed access method.
+
+## October 9: full caption track obtained and reviewed
+
+The pinned yt-dlp reader successfully retrieved the public original-English
+automatic caption track for the [supplied video](https://www.youtube.com/watch?v=RI9DDwTVcBI).
+Root read all 1,035 nonempty text events, covering 00:00 through 40:27.84 of the
+reported 40:29 runtime; an independent reviewer also inspected the transcript.
+The 6,931-word transcript contains apparent recognition errors. This is caption
+review, not watching the images or independently checking the audio.
+
+At [1:20](https://www.youtube.com/watch?v=RI9DDwTVcBI&t=80s), a clip presented as
+a developer interview says the Eyes contain a meaningful message. It does not
+specify a cipher, key, language or intended plaintext. The narrator's subsequent
+claims about encryption and storage are separate from that statement. The
+original interview date and speaker identity were not independently established
+from this caption track.
+
+At [8:35](https://www.youtube.com/watch?v=RI9DDwTVcBI&t=515s), the difficulty joke
+is followed by an explicit admission of uncertainty. It establishes neither
+intentional impossibility nor a mathematical hint. The earlier deck discussion
+reports a community hypothesis. Later hermetic and game-world connections are
+interpretations; none supplies a concrete Eye encoding or source-selection rule.
+
+Consequently this source closes the transcript-access gap without selecting a
+new cipher experiment or supporting another historical-text menu. The general
+logical cautions still apply: no adjacent ciphertext repeats does not rule out
+repeated plaintext letters in a stateful cipher, and isomorphic passages do not
+by themselves prove equal plaintext. No community-first claim follows.
+
+The [capture/review receipt](../results/video_audio_source_v1/REVIEW.json) records
+the access method and limits; the [manifest](../results/video_audio_source_v1/GENERATED_MANIFEST.json)
+pins the private local copies. No full transcript, caption track or media is
+redistributed in Git. No account cookies, GUI, audio download, transcription
+model run or new Eye-data test was used. Existing Whisper availability was
+checked as a fallback; it was unnecessary once caption retrieval succeeded.
+
+For another public capture, install the hash-pinned requirement and choose a
+new ignored output directory. YouTube may revise its captions or metadata;
+a future response is not guaranteed to reproduce these bytes.
+
+```powershell
+python -m pip --isolated install --disable-pip-version-check --no-deps --require-hashes --target results/video_audio_source_v1/generated/_deps -r results/video_audio_source_v1/requirements.txt
+python scripts/fetch_video_captions.py --out results/video_audio_source_v1/generated/replay
+```
+
+The helper was written after the successful interactive capture. Its extraction
+function reproduced the saved transcript byte-for-byte from the acquired JSON;
+the consolidated network entry point was not rerun merely to duplicate the
+capture. Original access used the same yt-dlp version, Node runtime and caption
+selection without saved configuration or credentials.

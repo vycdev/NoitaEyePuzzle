@@ -4,6 +4,18 @@
 first. The detailed sections below retain the investigation's historical findings
 and their original scopes; later dated corrections take precedence.
 
+## October 9: the supplied video's caption-access gap is resolved
+
+The [full available English automatic-caption track](notes/VIDEO_WRITTEN_SOURCES.md#october-9-full-caption-track-obtained-and-reviewed)
+has now been read by root and an independent reviewer, covering nearly the
+entire 40:29 video. A clip presented as a developer interview affirms a meaningful
+message, but supplies no operation, key or plaintext source. Its later difficulty
+joke is explicitly uncertain, not a claim of impossibility. Narrator theories
+remain separate from developer statements. Caption errors, unverified original
+speaker/date, and uninspected audio/images limit the source. No new cipher
+experiment follows. The transcript remains local and ignored; compact hashes,
+access instructions and the review are committed.
+
 ## October 9: shuffled-pool frequency bound does not select a source
 
 An [alphabet-size-independent character-count test](notes/HOMOPHONES.md#character-frequency-ceiling-october-9)

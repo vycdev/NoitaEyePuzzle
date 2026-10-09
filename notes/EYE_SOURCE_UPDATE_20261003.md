@@ -31,9 +31,9 @@ A separate bounded provenance check recovered neither a complete category
 map nor its actions, timing and reset convention: **NO_FIXED_RULE**.
 
 The user also supplied [FuryForged's video](https://www.youtube.com/watch?v=RI9DDwTVcBI).
-Only its available written description and comments were reviewed earlier.
-The full narration and images have not been consumed; failed caption access
-must not be presented as having watched the video.
+At this October 3 checkpoint, only its available written description and
+comments had been reviewed. Caption access subsequently succeeded on October 9,
+as recorded below. Reading captions does not establish that the images were viewed.
 
 Exact-commit source copies and acquisition receipts remain in local scratch.
 This note summarizes the source review; it does not publish those documents
@@ -55,7 +55,7 @@ predates the incident and already described that packet as reused.
 Separate read-only language/unit and grammar reviews found no new finite
 encoder or distinguishing family test in the allowed record. No new corpus
 menu, scoring run, or actual-input experiment followed. This source pass
-produced no deciphering result; the video narration remains uninspected.
+produced no deciphering result; the video narration was still uninspected then.
 
 ## October 9: primary mechanism review
 
@@ -68,3 +68,14 @@ The supplied video's public page now exposed an English automatic-caption
 track. Its caption request returned an empty body; the page's transcript
 endpoint returned HTTP400, failed precondition. No narration text or video
 images were inspected, and no audio or video was downloaded.
+
+### October 9: caption access subsequently resolved
+
+A different reader obtained the complete available English automatic-caption
+track. Root and an independent reviewer read it; neither audio nor images were
+inspected. A clip presented as a developer interview confirms a meaningful
+message, but its speaker/date were not independently authenticated. It supplies
+no cipher operation, key or source text. Its difficulty joke is accompanied
+by uncertainty and is not evidence of impossibility. The later lore proposals
+select no new encoding rule. See the [full access and scope correction](VIDEO_WRITTEN_SOURCES.md#october-9-full-caption-track-obtained-and-reviewed)
+and [pinned capture review](../results/video_audio_source_v1/REVIEW.json).

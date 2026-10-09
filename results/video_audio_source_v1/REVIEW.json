@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-09",
+  "status": "CAPTIONS_OBTAINED_AND_FULL_TEXT_REVIEWED_NO_NEW_CIPHER_RULE",
+  "pre_capture_scope": "ACCESS_SCOPE.json is the preserved pre-capture planning snapshot. Its not-yet-obtained field describes that earlier state and is superseded by this completed review.",
+  "video": {
+    "url": "https://www.youtube.com/watch?v=RI9DDwTVcBI",
+    "title": "The Unsolved Mysteries of Noita",
+    "uploader": "FuryForged",
+    "duration_seconds": 2429
+  },
+  "access": {
+    "yt_dlp": "2026.8.19",
+    "python": "3.12.10",
+    "node": "24.19.0",
+    "method": "yt_dlp.YoutubeDL API, no CLI config loading; cachedir=False, no cookies/login; en-orig automatic captions in json3; skip_download=True.",
+    "package_wheel_sha256": "1d57897e94c6665a0a6f9bc54b34e584284e32c034ffab3a7df25d8f7b24eedf",
+    "package_wheel_bytes": 3185533,
+    "global_install_changed": false,
+    "audio_or_video_downloaded": false,
+    "gui_used": false,
+    "fallback": "Existing Whisper and FFmpeg availability checked, including model filenames and CUDA availability; no model loaded or transcription run."
+  },
+  "coverage": {
+    "raw_caption_events": 2070,
+    "nonempty_text_events": 1035,
+    "words": 6931,
+    "first_start_seconds": 0.0,
+    "last_start_seconds": 2427.84,
+    "caption_sha256": "61bc39ccfe6329167f4f5071bfb304ef03f4999f7221e95e0645c22db34423f2",
+    "transcript_sha256": "b563709431a07cb89b9edf11be753a655222fa8fe4bffe8e185f45d82b526786"
+  },
+  "independent_reviewer": "fullbody_placement_audit",
+  "reviewer_owned_write_paths": [],
+  "reviewer_allowlist": ["results/video_audio_source_v1/generated/TRANSCRIPT.txt", "results/video_audio_source_v1/generated/RI9DDwTVcBI.en-orig.json3", "notes/VIDEO_WRITTEN_SOURCES.md", "notes/EYE_SOURCE_UPDATE_20261003.md"],
+  "findings": [
+    "1:20-1:40: clip presented as developer interview confirms a meaningful message, without specifying an encoding operation, key, language or source text. Narrator storage/encryption assertions afterward are separate.",
+    "8:35-8:56: difficulty joke followed by explicit uncertainty. Neither a cipher hint nor proof of impossibility.",
+    "Deck mechanism is presented as community interpretation. Later lore and game-world speculation does not supply a concrete Eye-facing operation.",
+    "Both root and independent reviewer inspected the full available text. Automatic-caption errors are apparent; audio, images, original interview date and speaker identity were not independently checked."
+  ],
+  "additional_bounded_search": "constrained_coding_design made exactly three exact-video/title searches; no author-provided transcript, written companion or source list surfaced. Third-party results were not used as narration evidence.",
+  "reproduction": {
+    "dependency_command": "python -m pip --isolated install --disable-pip-version-check --no-deps --require-hashes --target results/video_audio_source_v1/generated/_deps -r results/video_audio_source_v1/requirements.txt",
+    "capture_command": "python scripts/fetch_video_captions.py --out results/video_audio_source_v1/generated/replay",
+    "source_chronology": "Helper written after interactive acquisition; extraction function replayed acquired JSON and reproduced transcript bytes exactly. Consolidated network entry point not rerun. Future upstream captions/metadata may change."
+  },
+  "scope": "Source-access progress only. No Eye packet, plaintext/key recovery, cipher exclusion or new community discovery. Full captions/transcript and metadata remain in ignored storage with committed hashes; no media/text bulk redistribution."
+}

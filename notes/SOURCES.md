@@ -25,10 +25,12 @@ In particular, zero doubled ciphertext does not prove a unique state machine,
 and an absent symbol-to-letter table in a game decoder does not prove
 cryptanalysis impossible. No reproducible public decryption was located.
 
-Developer-confirmation claims about plaintext or solvability conflict among
-secondary sources. No primary record establishing either has been verified
-here. We do not infer either that meaningful
-plaintext is guaranteed or that the puzzle is a hoax. The reported disassembly
+At the initial October 1 checkpoint, developer-confirmation claims about
+plaintext or solvability conflicted among secondary sources. The later
+[video caption review](VIDEO_WRITTEN_SOURCES.md#october-9-full-caption-track-obtained-and-reviewed)
+finds a clip presented as a developer interview containing confirmation of a
+meaningful message, but no cipher instruction or solvability guarantee. The original interview and
+speaker identity were not independently authenticated. The reported disassembly
 concerns the rendering function; it does not constitute a full audit of all
 game mechanics or all versions.
 
@@ -107,7 +109,7 @@ discourages expecting disclosure. The same account
 [previously identified itself as Baba Is You's creator and linked hempuli.com](https://forums.somethingawful.com/showthread.php?goto=post&postid=533634155).
 This is longstanding creator self-identification, rather than independent
 platform authentication. The testimony supplies no generator, key or
-solvability guarantee, and is independent of the unreviewed video narration.
+solvability guarantee, and is independent of the then-unreviewed video narration.
 Root independently reads the ownership and follow-up posts on
 [thread page190](https://forums.somethingawful.com/showthread.php?noseen=0&pagenumber=190&perpage=40&threadid=3899511);
 the reviewer checks all three stable post IDs against public HTML.
