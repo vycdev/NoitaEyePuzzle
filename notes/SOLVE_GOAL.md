@@ -18,6 +18,15 @@ modulus search and a prior motivated by the game's Random(0,100) < 83 wand rule.
 Verdict: **SURVIVES**, **DOES NOT SURVIVE** or **UNDETERMINED**, with numbers,
 Monte Carlo uncertainty and the limits of reconstructing historical selection.
 
+**Interpretation note — October 9, 2026 (frozen verdict unchanged).**
+Mvelzel's [archived README](../data/raw/mvelzel_readme.md#L434-L470) records the
+mod-101 message/trie closures before the wand-rule search: 74 `Random(0,100)`
+comparisons were scanned, finding 83 in two duplicated procedural-wand sources.
+The fixed-101 row assumes a prior that did not exist when the lead was found;
+the no-prior rows are the relevant discovery comparison. The wand coincidence
+remains weak independent support, found through a separate search of its own.
+This is a dated interpretation, not a revised result: **UNDETERMINED** stays frozen.
+
 ## Step 2 — Were Eye Messages in the May 2020 build?
 
 Compare the complete May data.wak file index with the October 2020 or current

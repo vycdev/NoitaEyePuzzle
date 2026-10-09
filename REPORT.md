@@ -12,6 +12,16 @@ solution. No new research follows without user authorization.
 
 ### 1. Mod-101: strongly sensitive to selection and the prior
 
+**Interpretation note — October 9, 2026 (frozen verdict unchanged).**
+Mvelzel's [archived README](data/raw/mvelzel_readme.md#L434-L470) records the
+message/trie mod-101 closures first, including the 918-edge trie, and the wand
+rule afterwards: a search of 74 `Random(0,100)` comparisons found 83 in two
+duplicated procedural-wand sources. The fixed-101 row assumes a prior that did
+not exist when the lead was found. The no-prior rows are the relevant discovery
+comparison. The wand coincidence remains weak independent support from game
+code, found by a search of its own; it cannot retroactively supply that prior.
+This clarifies interpretation only: the frozen **UNDETERMINED** result is unchanged.
+
 The [frozen family](notes/SELECTION_PHASE.md) contains 19,254 integer feature
 expressions: sums, signed/absolute differences, alternating sums and XOR;
 independent marker/first-body-symbol inclusion; both directions; messages,

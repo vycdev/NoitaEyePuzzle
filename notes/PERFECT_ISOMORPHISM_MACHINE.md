@@ -3,10 +3,15 @@
 October 9, 2026. A constructive family theorem and known-machine classifier;
 **not an Eye mechanism, key recovery or plaintext result**.
 
-This completes an audit of the pre-existing, untracked
-`scripts/isomorphism_deck.py`. That file remains untouched and uncommitted.
-The tracked adaptation is [perfect_isomorphism_machine.py](../scripts/perfect_isomorphism_machine.py).
-No authorship or community-first claim is made for the earlier draft.
+This completed an audit of the pre-existing `scripts/isomorphism_deck.py`.
+**Wrap-up, October 9:** the original implementation is now retained in Git with
+a one-line completed/superseded status; its audited body is unchanged. Removing
+that first comment restores SHA-256
+`e490f4725cf01c1496b6261d152ef6774a35342238d00a72f2f35284e21d67eb`.
+The maintained adaptation is [perfect_isomorphism_machine.py](../scripts/perfect_isomorphism_machine.py).
+Its frozen source and protocol retain their audit-time descriptions of the
+original as untracked/untouched. No experiment was rerun and no authorship or
+community-first claim is made for the earlier implementation.
 
 **Source correction, October 9:** Lymm's July 31 formalization already contains
 a broader finite reversible-state representation result, without our

@@ -31,8 +31,8 @@ map. Our eight-element counterexample fails the stronger law: it refutes the
 cited wiki's broader wording, **not this formal theorem**. The caveat therefore
 was already present in the author's work before our October 8 review. Keep the
 explicit local example and frozen receipts, but do not present the missing-law
-observation as a newly discovered community gap or send the old issue draft
-without this source context. No external posting occurred.
+observation as a newly discovered community gap. The old issue draft is
+**superseded; do not send**. No external posting occurred.
 
 Finally, the [coalescence module](https://github.com/Lymm37/eye-messages/blob/184bea7e633e8cddd46ad56fa51bc9969d5c0da8/isomorphic-ciphers-lean/IsomorphicCipher/Beyond/Coalescence.lean)
 restricts two states merging under the **same plaintext action**: unequal

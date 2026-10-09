@@ -17,6 +17,10 @@ gives family sensitivity, uncertainty, exact limits, reproduction and reopening
 conditions. Both results received one independent review, including correction
 of duplicate modular events in the first statistical implementation.
 
+**October 9 interpretation:** mvelzel's archived discovery order puts the closures
+before the 74-comparison wand search, so the no-prior rows apply to discovery and
+the wand match is weak, separately searched support; the frozen verdict is unchanged.
+
 ## What is established
 
 - The game's storage decode reproduces ordinary greedy base-7 packing. All
