@@ -1,0 +1,70 @@
+{
+  "idea": "A34",
+  "tier": 1,
+  "status": "NOTHING",
+  "hypothesis": "Four directed eyes are quadrature complex waveform samples; centre is zero.",
+  "expected": "Unusual non-DC spectral concentration or stable lag correlation across messages.",
+  "duplicate_check": "No Fourier/spectral/acoustic/autocorrelation node in named research map; A34 untested in ledger.",
+  "mapping": "0,1,i,-1,-i; allD4 rotations/reflections have identical all-bin power and absolute lag metrics and are deduplicated.",
+  "framing": "First16 canonical labels removed per body; canonical digits or retained physical cells flattened row-major, no message joins.",
+  "menu": "Allnon-DC FFT bins, power-of-two zero padding, mean subtraction; maxabsolute normalized lag1..32; equal9-body averages; four frame/metric maxima calibrated by symmetric minimum-rank.",
+  "observed": {
+    "canonical_spectral_peak": 0.019580762500851587,
+    "physical_spectral_peak": 0.01524190410072774,
+    "canonical_lag_peak": 0.13777035197352536,
+    "physical_lag_peak": 0.12307459829470457
+  },
+  "individual_add_one_tails": {
+    "canonical_spectral_peak": 0.185,
+    "physical_spectral_peak": 0.415,
+    "canonical_lag_peak": 0.075,
+    "physical_lag_peak": 0.365
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100034,
+    "policy": "Common uniform83-label permutation preserves equality, shared headers, no adjacent label repeats and original lengths.",
+    "exceedances": 50,
+    "combined_add_one_tail": 0.255
+  },
+  "implementation_checks": "Known16-sample complex sinusoid FFT and D4 reflection invariance checks pass.",
+  "inputs": [
+    {
+      "path": "data\\derived\\messages.json",
+      "size_bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "scripts\\tier1_music.py",
+      "size_bytes": 5095,
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0"
+    },
+    {
+      "path": "scripts\\tier1_voxel.py",
+      "size_bytes": 5214,
+      "sha256": "99a73d47c13baf1cf6b21dbece869d546e32eea08928fcf176dd908e9ef481e9"
+    },
+    {
+      "path": "data\\research-map.json",
+      "size_bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes\\IDEAS.md",
+      "size_bytes": 22066,
+      "sha256": "e624bbed39cfd386be900c7496c400bf4f3f99c9bf277bc53127ff50a31041aa"
+    }
+  ],
+  "script_sha256": "eacb787f0222a05510ec954961744b287f07b46f5714e28126cfcac0f6b5bbaf",
+  "generated": {
+    "path": "results\\tier1_spectrum_20261010\\generated\\metric_rows.json",
+    "size_bytes": 36586,
+    "sha256": "af30edc75b4387680a2ee03153ab200f5057ecbd101a16224a0ec317b2044702"
+  },
+  "regeneration": "python scripts/tier1_spectrum.py --nulls 199 --seed 202610100034",
+  "limitations": [
+    "No independent source supplies an acoustic decoder or sample rate.",
+    "The sqrt(-1) developer remark is a joke accompanied by ignorance, not a constraint.",
+    "No audio playback, spectrogram-selected letters or acoustic-family exclusion."
+  ]
+}

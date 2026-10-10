@@ -1,0 +1,154 @@
+{
+  "messages": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "research_map": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "bytes": 567890,
+    "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+    "normalized_utf8_lf_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+  },
+  "ideas": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "bytes": 24203,
+    "sha256": "b458a1d767d8c1211994d202364b1cd420e3a85a3796d325c25e0492d6d5114b",
+    "normalized_utf8_lf_sha256": "b458a1d767d8c1211994d202364b1cd420e3a85a3796d325c25e0492d6d5114b"
+  },
+  "geometry_definitions": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "bytes": 29471,
+    "sha256": "14c1fb40d7d79fcbc77f2a087646eec50ce29a68b577886c80f45031073a793a",
+    "normalized_utf8_lf_sha256": "14c1fb40d7d79fcbc77f2a087646eec50ce29a68b577886c80f45031073a793a"
+  },
+  "scorer_definitions": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+    "bytes": 5936,
+    "sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf",
+    "normalized_utf8_lf_sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf"
+  },
+  "english_corpus": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+    "bytes": 870311,
+    "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+    "normalized_utf8_lf_sha256": "cfad76092c580adbd233d4ee31432f8fdef32c50ecf4ed30b6c4fdd74cbf6aa8"
+  },
+  "finnish_corpus": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+    "bytes": 658382,
+    "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+    "normalized_utf8_lf_sha256": "abdb584766f3bb64c1cc587d157ca84c31ef682a24b8adefe333ae0ec513dfbe"
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_space_filling.py",
+    "bytes": 20965,
+    "sha256": "2019c65afbf6a0cccf9d3b5bdc479acd055c729e10dc48d3697d1d9037a1604d",
+    "normalized_utf8_lf_sha256": "2019c65afbf6a0cccf9d3b5bdc479acd055c729e10dc48d3697d1d9037a1604d"
+  },
+  "menu": {
+    "space_traversals": [
+      "hilbert",
+      "morton"
+    ],
+    "baseline_traversal": "row_major",
+    "grid_transforms": [
+      {
+        "mirror_columns": false,
+        "clockwise_quarter_turns": 0
+      },
+      {
+        "mirror_columns": false,
+        "clockwise_quarter_turns": 1
+      },
+      {
+        "mirror_columns": false,
+        "clockwise_quarter_turns": 2
+      },
+      {
+        "mirror_columns": false,
+        "clockwise_quarter_turns": 3
+      },
+      {
+        "mirror_columns": true,
+        "clockwise_quarter_turns": 0
+      },
+      {
+        "mirror_columns": true,
+        "clockwise_quarter_turns": 1
+      },
+      {
+        "mirror_columns": true,
+        "clockwise_quarter_turns": 2
+      },
+      {
+        "mirror_columns": true,
+        "clockwise_quarter_turns": 3
+      }
+    ],
+    "ascii_offsets": [
+      0,
+      32
+    ],
+    "corpora": [
+      "english",
+      "finnish"
+    ],
+    "space_settings": 64,
+    "baseline_settings": 32,
+    "combined_score_settings": 96,
+    "padding": "mirror columns then rotate the original rectangle, including unknown ragged/header cells; embed transformed rectangle at top-left of smallest power-of-two square containing it",
+    "Hilbert": "H(1)=[(0,0)]. For side2N, concatenate H(N) transformed by (y,x), (x,y+N), (x+N,y+N), (2N-1-y,N-1-x), preserving previous order; coordinates x,y with y downward",
+    "Morton": "index=sum_k x_bit(k)*2^(2k)+y_bit(k)*2^(2k+1); visit increasing index",
+    "row_major": "increasing y then x on the same padded square, same transforms/masks/skips",
+    "mask": "exclude physical cells belonging to first16 canonical trigrams before transformation; ragged/header/padding cells unknown and skipped, never substituted zero",
+    "joins": "remaining cells concatenate into one stream per message; skipped holes can join spatially separated cells. This is explicit and identical for each null and baseline.",
+    "grouping": "phase0 nonoverlapping triples, first digit most significant base5:25a+5b+c; drop only incomplete final triple (all current body cell counts divisible by3, so none dropped)",
+    "mapping": "chr(value+offset), offset0 or32 only; uppercase solely for unchanged S07 corpus scorer. Values0..124 can create controls/non-ASCII with offset32; retained and assigned scorer floor.",
+    "score": "unchanged S07 model: NFC uppercase corpus with spaces and Latin/Finnish letters, nonallowed source characters become space, whitespace collapse, global joint bigram add1 logprobability; decoded unsupported bigrams receive same fixed floor. Pool within-message decoded bigram occurrences across all nine bodies, no intermessage edges.",
+    "extra_menus": "none: no arbitrary digit substitution, phases, ASCII offsets, fitted path, placement, independent message settings or optional binary-byte classifier",
+    "decision": "SIGNAL only if combined96-setting max-null p<=.01 and space-best exceeds row-major-best with gain tail p<=.01; otherwise NOTHING for this finite menu"
+  },
+  "primary_mathematical_references": [
+    {
+      "title": "Haverkort, Sixteen space-filling curves and traversals for d-dimensional cubes and simplices",
+      "url": "https://arxiv.org/abs/1711.04473v2",
+      "date": "2018-09-12",
+      "accessed": "2026-10-10",
+      "supports": "Recursive Hilbert traversals and discontinuous Z/Morton traversal; geometric variants require an explicit convention."
+    },
+    {
+      "title": "Hanan Samet, Foundations of Multidimensional and Metric Data Structures, chapter2 section2.1.1.2",
+      "url": "https://www.cs.umd.edu/~hjs/mkbook/chapter2.pdf",
+      "accessed": "2026-10-10",
+      "supports": "Morton index interleaves binary coordinate representations; Hilbert construction requires recursive rotations/reflections. Figure2.5 contrasts row/Morton/Hilbert orders."
+    }
+  ],
+  "seed": 2026101027,
+  "nulls": 199,
+  "null_permutations_concatenated_bytes_sha256": "9cc30e929650444d4fa62fceed4f1e26d0feace9eb071d964d92a192fe14d8e6",
+  "allowlist": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_space_filling.py"
+  ],
+  "owned_paths": [
+    "scripts/tier1_space_filling.py",
+    "results/tier1_space_filling_20261010/INPUTS.json",
+    "results/tier1_space_filling_20261010/RESULT.json"
+  ],
+  "null_rule": "one common uniform permutation of labels0..82 shared across all nine messages; reconstruct original physical trigrams, same masked plans and triple phase; maximize the same64/32/96 menus and subtract respective paired maxima",
+  "model_floors": {
+    "english": -13.599004926830247,
+    "finnish": -13.200621724822797
+  },
+  "dependency": "Python standard library only; helper definition imports do not execute their main screens",
+  "generated_manifest": [],
+  "regenerate": "python scripts/tier1_space_filling.py --run --nulls 199 --seed 2026101027"
+}

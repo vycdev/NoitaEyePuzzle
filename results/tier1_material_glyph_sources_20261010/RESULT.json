@@ -1,0 +1,183 @@
+{
+  "idea": "A09",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "hypothesis": "Material-triggered orb glyph messages supply a source-defined Eye instruction alphabet.",
+  "expected": "An authored rule maps the five orientations to material/message pairs and supplies a sequence prediction.",
+  "test": "Inspect only six exact October Lua members already identified in LORE_CLUES.md; extract active material/message calls.",
+  "numerical_line": "Six materials/six message assets/ten call locations; no authored five-orientation assignment;0 Eye transforms and0 null trials.",
+  "source_wak": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak",
+    "size_bytes": 34614072,
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f"
+  },
+  "exact_members": [
+    {
+      "path": "data/scripts/biomes/orbrooms/orbroom_02.lua",
+      "size_bytes": 1788,
+      "sha256": "e7bf67e4b1b536f5352c8e73dedf8ff885ea5ee47be666561f97d9caca046c44"
+    },
+    {
+      "path": "data/scripts/biomes/orbrooms/orbroom_05.lua",
+      "size_bytes": 1790,
+      "sha256": "7184fd4880490ae11c9e4fc3700ba75f62c3f0b1d0dd30d6ffa9b223cc85dca8"
+    },
+    {
+      "path": "data/scripts/biomes/orbrooms/orbroom_07.lua",
+      "size_bytes": 2159,
+      "sha256": "ec518a37673091b26184beb20674ba9108756e30c804c6f5a6775f822518cbdc"
+    },
+    {
+      "path": "data/scripts/biomes/orbrooms/orbroom_09.lua",
+      "size_bytes": 1835,
+      "sha256": "77b5d9aa477d6f20a383002ba57d731d06ccc9860739b40d53d6263b1ca956be"
+    },
+    {
+      "path": "data/scripts/biomes/orbrooms/orbroom_10.lua",
+      "size_bytes": 1798,
+      "sha256": "e2ca2f7e9caa51b726539248e30e614774ba92d9ffcf76c9179d519dba5dbe09"
+    },
+    {
+      "path": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "size_bytes": 2210,
+      "sha256": "7679d6630b2d3ac5bb6654344988db2cb44fadc04cca461eae99f1e714d73715"
+    }
+  ],
+  "material_message_pairs": [
+    [
+      "blood",
+      "data/particles/image_emitters/orbrooms/07_01.xml"
+    ],
+    [
+      "magic_liquid_random_polymorph",
+      "data/particles/image_emitters/orbrooms/09_02.xml"
+    ],
+    [
+      "oil",
+      "data/particles/image_emitters/orbrooms/10_01.xml"
+    ],
+    [
+      "radioactive_liquid",
+      "data/particles/image_emitters/orbrooms/10_02.xml"
+    ],
+    [
+      "sand",
+      "data/particles/image_emitters/orbrooms/07_03.xml"
+    ],
+    [
+      "slime",
+      "data/particles/image_emitters/orbrooms/05_02.xml"
+    ]
+  ],
+  "active_calls": [
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_02.lua",
+      "line": 38,
+      "x_expression": "x - 197",
+      "y_expression": "y - 11",
+      "material": "blood",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/07_01.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_02.lua",
+      "line": 39,
+      "x_expression": "x + 198",
+      "y_expression": "y - 11",
+      "material": "blood",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/07_01.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_05.lua",
+      "line": 38,
+      "x_expression": "x - 197",
+      "y_expression": "y - 11",
+      "material": "sand",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/07_03.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_05.lua",
+      "line": 39,
+      "x_expression": "x + 198",
+      "y_expression": "y - 11",
+      "material": "sand",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/07_03.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_07.lua",
+      "line": 44,
+      "x_expression": "x - 197",
+      "y_expression": "y - 11",
+      "material": "slime",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/05_02.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_07.lua",
+      "line": 45,
+      "x_expression": "x + 198",
+      "y_expression": "y - 11",
+      "material": "slime",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/05_02.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_09.lua",
+      "line": 38,
+      "x_expression": "x - 197",
+      "y_expression": "y - 11",
+      "material": "magic_liquid_random_polymorph",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/09_02.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_09.lua",
+      "line": 39,
+      "x_expression": "x + 198",
+      "y_expression": "y - 11",
+      "material": "magic_liquid_random_polymorph",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/09_02.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_10.lua",
+      "line": 38,
+      "x_expression": "x - 197",
+      "y_expression": "y - 11",
+      "material": "oil",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/10_01.xml"
+    },
+    {
+      "source": "data/scripts/biomes/orbrooms/orbroom_10.lua",
+      "line": 39,
+      "x_expression": "x + 198",
+      "y_expression": "y - 11",
+      "material": "radioactive_liquid",
+      "callback": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "message_asset": "data/particles/image_emitters/orbrooms/10_02.xml"
+    }
+  ],
+  "null_trials": 0,
+  "Eye_transformations": 0,
+  "reason_no_null": "No fixed source rule supplies a statistic. Arbitrarily selecting/ordering five of six materials would manufacture the hypothesis rather than test an instruction.",
+  "limits": "No glyph alphabet transcription or Eye interpretation follows from these links. Six symbols need not rule out an encoding; this is an access/rule gap, not a family exclusion.",
+  "next": "Revisit only if a concrete independently sourced glyph/material-to-Eye rule is supplied; other cheap screens continue.",
+  "inputs": [
+    {
+      "path": "scripts/tier1_game_codebooks.py",
+      "sha256": "79f965d1bbd7953fcdda2acac096962f2515b50588adda28ef70024e0527ec32"
+    },
+    {
+      "path": "notes/LORE_CLUES.md",
+      "sha256": "849b6d002e5f5209da79edbe9518385238dcd608a7da87079d4ca4e21a26bdc5"
+    }
+  ],
+  "script_sha256": "7056888429494f03546b4fca0a58cb63ec45f3886671ca86266bccb27e2f98a8",
+  "regeneration": "python scripts/tier1_material_glyph_sources.py",
+  "game_or_lua_executed": false,
+  "outside_named_members_searched": false
+}

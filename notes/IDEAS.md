@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 21 ideas screened (7 starters +14 follow-ups); 40 follow-ups ranked.
+Ideas tried today: 31 screened (30 null-tested +1 source preflight); 40 follow-ups ranked.
 SIGNAL today: A40 conditional p=.010 checked; selection unresolved, no further promotion.
 Unclear/access gaps: October translations/dynamic seeds; original full Q&A recording.
-Next: Braille, keypad navigation and quinary Gray screens; keep exploring other ideas.
+Next: run integers, literal keyboards and Finnish-sorted game codebooks.
 
 # Idea ledger
 
@@ -94,34 +94,34 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A06 | 4×3=12 | Turns rather than absolute directions carry Morse. | Relative turns with centre delimiters outperform absolute Morse. | 112 mappings ×two corpora, centre heading-memory/reset rules; full-menu null. | **NOTHING**: score−6.360680, 114/199 exceedances, p=.575. |
 | A07 | 4×3=12 | Centre gaps encode pulse durations. | Short/long gap classes yield coherent Morse timing. | 48 polarity/unit/timing/frame mappings ×two corpora; whole-menu null. | **NOTHING**: score−2.769784, 189/199 exceedances, p=.950; timing p=.475. |
 | A08 | 4×3=12 | Current translation-key order is an authored codebook. | Key initials outperform shuffled assignments in both language layers. | 36 source-defined recipes,52 nonconstant language cases; whole-menu null. | **NOTHING**: lift .109007, 26/199 exceedances, p=.135; combined A18 p=.270. |
-| A09 | 4×3=12 | Material-triggered orb glyphs define a small instruction alphabet. | Authored material/message pairs align with eye classes. | Fixed asset-derived pairs and glyph transcriptions, bounded mapping; exact sequence score versus shuffled pairs. | PLANNED; untested. |
+| A09 | 4×3=12 | Material-triggered orb glyphs define a small instruction alphabet. | Authored material/message pairs align with eye classes. | Six exact October orb Lua members; active material/message linkage preflight. | **UNCLEAR**:6 materials/6message assets/10call locations;0 Eye transforms/0nulls; no authored orientation rule. |
 | A10 | 4×3=12 | Directions describe pentatonic melodies beyond secret motifs. | Stable cadences/interval grammar recur across messages. | 120 source pitch maps ×two frames ×two fixed interval metrics; full480-case null. | **NOTHING**: score3.19184,50/199 exceedances,p=.255; smoothness p=.570, repeated intervals p=.335. |
 | A11 | 4×3=12 | Game-list numeric properties supply values rather than initials. | Prices/densities/times give structured decoded sequences. | 28 literal-property/index candidates,20 nonconstant maps ×two corpora; null. | **UNCLEAR** source alphabet; no signal: language p=.335, printability418/892=.468610,p=.700;0 adequate maps. |
-| A12 | 5×2=10 | Centre/noncentre cells form Braille. | Fixed2×3 blocks decode consistent letters. | Primary Braille table, both polarities/offsets/axes; language-score null across menu. | RUNNING; untested. |
-| A13 | 5×2=10 | Directions navigate a phone keypad; centre selects. | Fixed starts produce readable keypad tokens. | Numpad/T9 grids with declared boundary/selection rules, small start menu, matched null. | RUNNING; untested. |
+| A12 | 5×2=10 | Centre/noncentre cells form Braille. | Fixed2×3 blocks decode consistent letters. | 192 fixed geometry settings with primary English/Finnish Braille tables,384 language cases; full-menu null. | **NOTHING**: score-9.418940,44/199 exceedances,p=.225; letter density p=.105. |
+| A13 | 5×2=10 | Directions navigate a phone keypad; centre selects. | Fixed starts produce readable keypad tokens. | 216 fixed navigation settings x2selection rules x2corpora; whole-menu null. | **NOTHING**: combinedscore.368892,p=.525; T9 p=.525, strictmulti-tap p=.350. |
 | A14 | 5×2=10 | Lumikki points to an ordered fairy-tale naming theme. | Other independently selected names match specific word positions. | Public source-fixed name set and positional/hash test; count already-covered S01 hits without repeating its scan. | PLANNED; untested. |
-| A15 | 5×2=10 | CRC matches preferentially occupy message headers. | New hits cluster in the nine fixed first-word positions. | Exclude known lumikki; compare fixed positional hit count to packing null, correcting any position menu. | PLANNED; untested. |
-| A16 | 5×2=10 | CRC hits share one encoding/variant fingerprint. | Several new hits use the same author-like convention. | Hit annotation categories versus dictionary-coverage-matched maxima; no new word search. | PLANNED; untested. |
+| A15 | 5×2=10 | CRC matches preferentially occupy message headers. | New hits cluster in the nine fixed first-word positions. | Exclude known lumikki; compare fixed positional hit count to packing null, correcting any position menu. | DEFERRED after A40 review; no new independent positional prediction. |
+| A16 | 5×2=10 | CRC hits share one encoding/variant fingerprint. | Several new hits use the same author-like convention. | Hit annotation categories versus dictionary-coverage-matched maxima; no new word search. | DEFERRED after A40 review; no new independent fingerprint prediction. |
 | A17 | 5×2=10 | Authored tablet initial letters form a key. | Acrostics from the declared11 texts fit shared starts. | Text/line/word initials in orb-plan order; bounded exact-prefix/substring tests with text-order controls. | PLANNED; untested. |
 | A18 | 5×2=10 | Localization keys and displayed names encode different layers. | One naming layer gives a reproducible language advantage. | 48 paired current key/English-name contrast cases, whole-menu null. | **NOTHING**: contrast2.617794, 198/199 exceedances, p=.995. Finnish layer **UNCLEAR**. |
-| A19 | 5×2=10 | Quinary reflected Gray order is the intended numeric alphabet. | Gray-converted trigrams improve language structure beyond base-5. | Fixed reflected-Gray definitions and byte offsets versus label-shuffle menu; no arbitrary optimized substitution. | RUNNING; untested. |
-| A20 | 5×2=10 | Centre-delimited runs are small integer instructions. | Run integers form repeated valid instruction tuples. | Fixed unary/Golomb-style interpretations and explicit tuple tables, matched maximum null. | PLANNED; untested. |
+| A19 | 5×2=10 | Quinary reflected Gray order is the intended numeric alphabet. | Gray-converted trigrams improve language structure beyond base-5. | 16 deduplicated reflected-Gray/D4/ASCII books x2corpora; shared-label null. | **NOTHING**: gain+.017018 vsbase5;162/199 exceedances,p=.815. |
+| A20 | 5×2=10 | Centre-delimited runs are small integer instructions. | Run integers form repeated valid instruction tuples. | Fixed unary/Golomb-style interpretations and explicit tuple tables, matched maximum null. | RUNNING; untested. |
 | A39 | 5×2=10 | Orb-plan10479,16048 is an instruction-coordinate pair. | Two adjacent three-label fields reproduce the source-fixed pair. | Bases83/101/125, X/Y order/endian; only alphabet-valid patterns, all body six-grams; null. | **NOTHING**:0 hits,199/199 exceedances, p=1.000. |
 | A40 | 5×2=10 | Following the known lumikki hash convention yields more header matches. | Extra first-word BZIP2/UTF-8/byte-swapped hits exceed matched chance. | Four case forms, first low/high words; exclude lumikki;999 repacking nulls. Coan already seen in S01. | **SIGNAL (conditional/exploratory)**:1 extra header,2,202,321 fingerprint outputs;9/999 controls,p=.010. Tier2 review checks arithmetic, leaves selection unresolved; no further promotion. |
-| A21 | 3×3=9 | Four directions are DNA/RNA letters and centres frame codons. | An unusual consistent reading frame avoids stops and has structure. | Primary standard genetic table;24 base assignments/frames/reversals, null correction; no biological claim. | PLANNED; untested. |
-| A22 | 3×3=9 | Directions are paired brackets in a stack language. | Paths repeatedly balance with bounded depth. | Two bracket-pair assignments plus centre no-op; full-body completion/depth versus null, distinct from geometric closure. | PLANNED; untested. |
-| A23 | 3×3=9 | Eyes navigate a literal keyboard. | Centre-selected keys spell text across a fixed keyboard layout. | English/Finnish keyboard grids, fixed wrap/clamp rules and starts; menu language-score null. | PLANNED; untested. |
+| A21 | 3×3=9 | Four directions are DNA/RNA letters and centres frame codons. | An unusual consistent reading frame avoids stops and has structure. | 576 codon assignments/frames/centre policies;199 ordinary and199 centre-mask label controls, two-metric correction. | **NOTHING**: best0/286 stops,ORF88; corrected stops p=.270(mask)/.210(ordinary),ORF p=1both. |
+| A22 | 3×3=9 | Directions are paired brackets in a stack language. | Paths repeatedly balance with bounded depth. | 12 bracket assignments x2directions x2frames; two grammar metrics and whole-menu null. | **NOTHING**:0 completeframes; meanvalidprefix.173726;120/199 exceedances,p=.605. |
+| A23 | 3×3=9 | Eyes navigate a literal keyboard. | Centre-selected keys spell text across a fixed keyboard layout. | English/Finnish keyboard grids, fixed wrap/clamp rules and starts; menu language-score null. | RUNNING; untested. |
 | A24 | 3×3=9 | Binary eye classes are run-length-compressed letters. | Fixed run grouping recovers common text patterns. | Small documented RLE/byte menu versus null; no fixed Bacon validity test. | PLANNED; untested. |
 | A25 | 3×3=9 | Trigrams are coordinates of a3D path. | Neighboring labels make a geometrically structured walk. | Base-5 digit voxel coordinates and fixed axis choices; adjacency score versus label null, not point-cloud compactness. | **NOTHING**:47 near steps,energy8802,133 aligned step pairs;127/199 exceedances,p=.640. |
-| A26 | 3×3=9 | Finnish collation determines a game-key ordering. | Locale-collated keys improve on declaration order. | Source-defined Finnish/ASCII sorting only, direct initials and whole-menu null; keep order assumptions explicit. | PLANNED; untested. |
-| A27 | 4×2=8 | Physical grids use a space-filling reading order. | Hilbert/Morton traversal exposes consistent text/byte framing. | Small padding/order menu, same frame/null processing; compare beyond orthodox row reading. | PLANNED; untested. |
-| A28 | 4×2=8 | East/west messages are image overlays. | Aligned differences reveal a repeatable glyph or diagram. | Fixed shared-header alignment, XOR/difference rasters and quantitative edge score; whole-menu paired-label controls. | PLANNED; untested. |
+| A26 | 3×3=9 | Finnish collation determines a game-key ordering. | Locale-collated keys improve on declaration order. | Source-defined Finnish/ASCII sorting only, direct initials and whole-menu null; keep order assumptions explicit. | RUNNING; untested. |
+| A27 | 4×2=8 | Physical grids use a space-filling reading order. | Hilbert/Morton traversal exposes consistent text/byte framing. | 64 Hilbert/Morton settings plus32 row-major baselines; same masked cells/triples and whole-menu null. | **NOTHING**: fullmenu p=.985; traversal gain+.000091,p=.300. |
+| A28 | 4×2=8 | East/west messages are image overlays. | Aligned differences reveal a repeatable glyph or diagram. | Four fixed E/W pairs,seven difference/XOR rasters,two metrics;14-column shared-label null. | **NOTHING**:57/199 exceedances,p=.290; actual/null images inspected,visual **UNCLEAR**. |
 | A29 | 4×2=8 | Eye rows are musical staves. | Column-wise pitch sequences show authored motif structure. | Fixed row-to-note mappings and actual row geometry; motif/interval score versus structure-preserving null. | PLANNED; untested. |
 | A30 | 4×2=8 | A fixed mythology-name sequence is plaintext/codebook. | A source-defined ordering fits symbol patterns in several messages. | Exact game-localized mythological names only, order controls and pattern score; no arbitrary fitting of a Finnish dictionary. | PLANNED; untested. |
 | A31 | 4×2=8 | Five symbols are a quinary Huffman stream. | Source-trained prefix codes yield language beyond shuffled controls. | Fixed English/Finnish frequency trees, bounded traversal/termination rules; null-calibrated decoded text score. | PLANNED; untested. |
 | A32 | 3×2=6 | Messages are arithmetic-coded base-5 fractions. | Fixed source CDFs produce coherent text with a natural terminator. | Corpus-trained CDFs, fixed length/endian menu; language/termination score versus same-structure null. | PLANNED; untested. |
-| A33 | 3×2=6 | Binary classes use Fibonacci variable-length codes. | Terminators and decoded integers show unusual regularity. | Standard Fibonacci coding, class/direction/phase menu and null maxima; distinct from fixed5-bit Bacon. | PLANNED; untested. |
-| A34 | 3×2=6 | Complex direction samples encode an acoustic signal. | Spectral peaks/phase structure agree across messages. | Fixed complex mapping, spectral concentration/autocorrelation versus label null; pictures alone insufficient. | PLANNED; untested. |
+| A33 | 3×2=6 | Binary classes use Fibonacci variable-length codes. | Terminators and decoded integers show unusual regularity. | 480 fixed Fibonacci/class/frame/direction/ASCII mappings x2corpora; whole-menu null. | **NOTHING**: language-10.045648,p=.140; printable.993525,p=.845; winner7letters/484spaces/377invalid. |
+| A34 | 3×2=6 | Complex direction samples encode an acoustic signal. | Spectral peaks/phase structure agree across messages. | Mean-subtracted complex samples, allnon-DC FFT bins and lag1..32; four frame/metric maxima versus null. | **NOTHING**: canonicalpeak.019581/lag.137770;50/199 exceedances,p=.255. |
 | A35 | 3×2=6 | Related glyph sprites hide bits in padding/palettes. | Independently specified pixel channels contain a consistent payload. | Exact named sprite set, small channel/bit menu; image-preserving randomized-bit controls and byte validity. | PLANNED; untested. |
 | A36 | 3×2=6 | Authored nearby asset comments name a key. | A specific key hypothesis predicts an unseen property. | Bounded exact orb/glyph-related assets and identifiers; source-derived candidates only, then a null screen. | PLANNED; untested. |
 | A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | PLANNED; untested. |
@@ -182,3 +182,39 @@ decoder, author-intent claim or selection-adjusted discovery followed.
 [A25 voxels](../results/tier1_voxel_20261010/RESULT.json) tests near-step count,
 squared step energy and consecutive-step alignment. Axis permutations,
 rigid reflections and reversal do not change these metrics; they are deduplicated.
+
+[A12 Braille](../results/tier1_braille_20261010/RESULT.json) keeps deleted header
+and ragged cells unknown, breaking context at skipped blocks; blank cells reset
+context, invalid known cells incur penalties. Density alone supplies no signal.
+[A13 keypad](../results/tier1_keypad_20261010/RESULT.json) uses the primary ITU
+layout, fixed starts and boundary rules; ambiguous T9 letters are summed by a
+fixed corpus model, while strict multi-tap overflow is invalid. No key fitting.
+[A19 Gray](../results/tier1_gray_code_20261010/RESULT.json) verifies all125
+rank/unrank cases; the two nominal directions are an involution and deduplicated.
+[A22 brackets](../results/tier1_brackets_20261010/RESULT.json) begins each frame
+with an empty stack and ignores centres; no complete frame passes any tested map.
+[A34 complex spectrum](../results/tier1_spectrum_20261010/RESULT.json) tests
+concentration/correlation only, with no audio or sample-rate claim. Eight D4
+symmetries have invariant metrics and are deduplicated.
+
+[A21 codons](../results/tier1_codons_20261010/RESULT.json) uses the primary
+NCBI standard genetic code. Some settings have no stops, but such winners are
+ordinary under the whole-menu null. Centre-mask controls keep separators exactly
+fixed; the ordinary common-label control is reported too. No biological claim.
+[A28 overlays](../results/tier1_overlays_20261010/RESULT.json) uses fixed
+row/column alignment and common retained cells only. Root inspected both28-panel
+contact sheets: no consistent letters/shapes; the E1/W1 equality band occurs
+in both. A single component metric has9/199 exceedances, but the14-metric
+bank has57/199. No independent image grammar or visual confirmation.
+
+[A09 material/glyph preflight](../results/tier1_material_glyph_sources_20261010/RESULT.json)
+inspects six already named Lua assets, with six material/message pairs at ten
+call locations. No independent five-orientation mapping or sequence prediction
+is supplied. This is one source-only preflight, not a statistical negative or
+codebook exclusion; no artificial null was manufactured.
+[A27 space-filling order](../results/tier1_space_filling_20261010/RESULT.json)
+retains each masked body cell exactly once, with892 complete triples and no
+tails. Its negligible gain over the matched row-major baseline is ordinary.
+[A33 Fibonacci](../results/tier1_fibonacci_20261010/RESULT.json) consumes the
+standard11 terminator; incomplete tails remain UNKNOWN. The best language
+setting is degenerate, mostly spaces and invalid tokens, and supplies no text.

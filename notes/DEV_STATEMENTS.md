@@ -59,7 +59,31 @@ not the March 30 label found in a secondary index.
 - This register covers the sources checked today and the supplied video's
   statement chain; it is not an exhaustive catalogue of every developer comment.
 
-## Caption receipt
+## Source receipts and continuation
+
+### Bounded source continuation — October 10, 2026
+
+No additional primary statement specifically about the Eyes was verified in the
+second pass. Searches covered Teikari/Hempuli, Purho/gummikana,
+Harjola/NollaOlli and Tiihonen; accessible Hempuli forum history pages1–2,
+Nolla itch.io comments and indexed developer/social/Steam leads. Forum history
+page3 was inaccessible and wiki.gg returned403. This remains incomplete coverage.
+Clipless streamer-chat recollections do not establish solvability or a method.
+
+One earlier primary design-context post was located:
+[Hempuli post526493794](https://forums.somethingawful.com/showthread.php?goto=post&postid=526493794#post526493794),
+displayed September24,2022 at10:52, timezone UNKNOWN. In response to a
+**Cauldron** solvability question, he declines to discuss other developers'
+secrets, identifies Sun Quest as his project and describes avoiding spoilers
+for others' work. This adds no Eye solvability or individual-authorship claim.
+
+The public [thread page165](https://forums.somethingawful.com/showthread.php?noseen=0&pagenumber=165&perpage=40&threadid=3899511)
+verified the author/date/post element (`post526493794`, index6586). Direct
+permalink retrieval failed in the web cache. Read-only HTML receipt:167,722bytes,
+SHA-256 `9d53303423496ff155bb6a067efaf73a60f1a5194ea27d38da4412339f92e32b`.
+No HTML bulk, new quotation, media download, login or external posting was saved.
+
+### Existing caption retrieval
 
 Existing yt-dlp **2026.08.19**; Python `YoutubeDL` with caching disabled, no
 cookies and no media download. Retrieve metadata using

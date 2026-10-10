@@ -1,0 +1,80 @@
+{
+  "idea": "A22",
+  "tier": 1,
+  "status": "NOTHING",
+  "hypothesis": "Eyes are literal balanced nested instructions with two bracket types.",
+  "expected": "Complete balanced frames or long valid prefixes exceed matched controls.",
+  "duplicate_check": "No bracket/Dyck/stack-language/balanced-parentheses node in the named map; A22 untested in ledger.",
+  "menu": "12 bracket assignments (type-name swaps deduplicated) x2directions x2frames; two metric maxima pooled by symmetric minimum-rank calibration.",
+  "framing": "Canonical body digits or physical row fragments; header16 deleted, centre0 ignored, each frame begins/ends with empty stack.",
+  "observed": {
+    "complete_frame_fraction": 0.0,
+    "mean_valid_prefix_fraction": 0.17372621700874352
+  },
+  "selected_settings": {
+    "complete_frame_fraction": {
+      "frame": "physical_rows",
+      "reverse": false,
+      "direction_symbols_1234": "()[]",
+      "nonempty_frames": 86,
+      "complete_frames": 0
+    },
+    "mean_valid_prefix_fraction": {
+      "frame": "physical_rows",
+      "reverse": false,
+      "direction_symbols_1234": "([)]",
+      "nonempty_frames": 86,
+      "complete_frames": 0
+    }
+  },
+  "individual_add_one_menu_tails": {
+    "complete_frame_fraction": 1.0,
+    "mean_valid_prefix_fraction": 0.54
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100022,
+    "policy": "Common uniform permutation of all83labels; same transforms and entire48-setting menu.",
+    "exceedances": 120,
+    "combined_add_one_tail": 0.605
+  },
+  "inputs": [
+    {
+      "path": "data\\derived\\messages.json",
+      "size_bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "scripts\\tier1_music.py",
+      "size_bytes": 5095,
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0"
+    },
+    {
+      "path": "scripts\\tier1_voxel.py",
+      "size_bytes": 5214,
+      "sha256": "99a73d47c13baf1cf6b21dbece869d546e32eea08928fcf176dd908e9ef481e9"
+    },
+    {
+      "path": "data\\research-map.json",
+      "size_bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes\\IDEAS.md",
+      "size_bytes": 22066,
+      "sha256": "e624bbed39cfd386be900c7496c400bf4f3f99c9bf277bc53127ff50a31041aa"
+    }
+  ],
+  "script_sha256": "ba910e8002ae775e2cf9a2a3a1ff3a7f4d2f6f5454c5b22b81b0f5b8d0592b27",
+  "generated": {
+    "path": "results\\tier1_brackets_20261010\\generated\\metric_rows.json",
+    "size_bytes": 17458,
+    "sha256": "bf5c6c4a4b5aa2ca1dd3304aaa239d6a0ab968e74d9d0d422456e0ba0c9e033a"
+  },
+  "regeneration": "python scripts/tier1_brackets.py --nulls 199 --seed 202610100022",
+  "limitations": [
+    "Allnine exposed; no fresh validation.",
+    "Empty-frame/centre-only output is not counted as valid text.",
+    "Only literal Dyck grammar from an empty stack; other stack initialization, resets, opcodes or framing untested."
+  ]
+}

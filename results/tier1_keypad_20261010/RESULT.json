@@ -1,0 +1,83 @@
+{
+  "id": "A13",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "combined_menu_maximum": 0.3688917487884625,
+  "combined_max_null_p": 0.525,
+  "null_replicates": 199,
+  "combined_null_mean": 0.43498083804071597,
+  "combined_null_maximum": 2.505648148008454,
+  "navigation_settings": 216,
+  "selection_rules": 2,
+  "corpus_candidates": 2,
+  "retained_physical_cells": 2676,
+  "modes": {
+    "t9": {
+      "actual_maximum": -2.5529504133483316,
+      "raw_max_null_p": 0.525,
+      "null_mean": -2.5527266465733787,
+      "null_maximum": -2.3740383559099283,
+      "actual_standardized": -0.003122050729192822,
+      "symmetric_scale": {
+        "symmetric_mean_including_actual": -2.5527277654072535,
+        "symmetric_sd_including_actual": 0.07131464552968128
+      },
+      "winner": {
+        "layout": "numeric",
+        "start_key": 6,
+        "boundary": "stay",
+        "reading": "reverse",
+        "framing": "physical_rows",
+        "selection_rule": "t9",
+        "emitted_tokens": 653,
+        "valid_letter_tokens": 643,
+        "valid_fraction": 0.9846860643185299,
+        "off_grid_move_attempts": 733,
+        "corpus": "english",
+        "mean_log_likelihood": -2.5529504133483316,
+        "preview": [
+          "6666552",
+          "8666"
+        ],
+        "preview_type": "key digits only; no inferred plaintext"
+      }
+    },
+    "multitap": {
+      "actual_maximum": -4.709476718967682,
+      "raw_max_null_p": 0.35,
+      "null_mean": -4.747343688756544,
+      "null_maximum": -4.491312085725727,
+      "actual_standardized": 0.3688917487884625,
+      "symmetric_scale": {
+        "symmetric_mean_including_actual": -4.7471543539076,
+        "symmetric_sd_including_actual": 0.10213737516130734
+      },
+      "winner": {
+        "layout": "numeric",
+        "start_key": 3,
+        "boundary": "stay",
+        "reading": "forward",
+        "framing": "physical_rows",
+        "selection_rule": "multitap",
+        "emitted_tokens": 513,
+        "valid_letter_tokens": 501,
+        "valid_fraction": 0.9766081871345029,
+        "off_grid_move_attempts": 758,
+        "corpus": "english",
+        "mean_log_likelihood": -4.709476718967682,
+        "preview": [
+          "deac",
+          "ym"
+        ],
+        "preview_type": "fixed strict-multitap characters"
+      }
+    }
+  },
+  "elapsed_seconds": 144.74240136146545,
+  "limits": [
+    "No word dictionary,beam search,unknown9-symbol key,optimized plaintext,language-specific keypad or arbitrary start schedule.",
+    "Key1 punctuation and key0/extra telephone rows are outside the fixed3x3 screen.",
+    "All nine known inputs; finite exploratory menu,not a general keypad/family exclusion."
+  ]
+}

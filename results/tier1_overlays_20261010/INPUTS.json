@@ -1,0 +1,204 @@
+{
+  "messages": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "research_map": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "bytes": 567890,
+    "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+    "normalized_utf8_lf_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+  },
+  "ideas": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "bytes": 22066,
+    "sha256": "e624bbed39cfd386be900c7496c400bf4f3f99c9bf277bc53127ff50a31041aa",
+    "normalized_utf8_lf_sha256": "e624bbed39cfd386be900c7496c400bf4f3f99c9bf277bc53127ff50a31041aa"
+  },
+  "geometry_definitions": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "bytes": 29471,
+    "sha256": "14c1fb40d7d79fcbc77f2a087646eec50ce29a68b577886c80f45031073a793a",
+    "normalized_utf8_lf_sha256": "14c1fb40d7d79fcbc77f2a087646eec50ce29a68b577886c80f45031073a793a"
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_overlays.py",
+    "bytes": 20862,
+    "sha256": "ef227dd7bc352f424636d9479973ba0fead18a4d7f9230d12c4230fcea8f407f",
+    "normalized_utf8_lf_sha256": "ef227dd7bc352f424636d9479973ba0fead18a4d7f9230d12c4230fcea8f407f"
+  },
+  "allowlist": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_overlays.py"
+  ],
+  "owned_paths": [
+    "scripts/tier1_overlays.py",
+    "results/tier1_overlays_20261010/INPUTS.json",
+    "results/tier1_overlays_20261010/RESULT.json",
+    "results/tier1_overlays_20261010/generated/**"
+  ],
+  "seed": 2026101028,
+  "nulls": 199,
+  "null_permutations_concatenated_bytes_sha256": "0e71069c6d3a5dc6a6c3c842086d75ad7f91281577eea90bcefeaeea2353be5b",
+  "first_gallery_null_permutation": [
+    42,
+    82,
+    74,
+    26,
+    17,
+    46,
+    24,
+    81,
+    41,
+    73,
+    33,
+    45,
+    69,
+    77,
+    30,
+    2,
+    57,
+    14,
+    67,
+    6,
+    50,
+    65,
+    37,
+    44,
+    1,
+    9,
+    36,
+    40,
+    51,
+    56,
+    79,
+    49,
+    70,
+    43,
+    61,
+    66,
+    58,
+    52,
+    39,
+    5,
+    19,
+    38,
+    53,
+    23,
+    78,
+    76,
+    54,
+    29,
+    4,
+    55,
+    71,
+    25,
+    80,
+    15,
+    48,
+    27,
+    28,
+    72,
+    34,
+    20,
+    64,
+    68,
+    22,
+    16,
+    35,
+    10,
+    8,
+    63,
+    0,
+    47,
+    18,
+    11,
+    3,
+    12,
+    13,
+    75,
+    59,
+    31,
+    62,
+    32,
+    21,
+    7,
+    60
+  ],
+  "menu": {
+    "pairs": [
+      [
+        "east1",
+        "west1"
+      ],
+      [
+        "east2",
+        "west2"
+      ],
+      [
+        "east3",
+        "west3"
+      ],
+      [
+        "east4",
+        "west4"
+      ]
+    ],
+    "unpaired_message": "east5",
+    "rasters": [
+      "equal",
+      "unequal",
+      "onehot_xor_0",
+      "onehot_xor_1",
+      "onehot_xor_2",
+      "onehot_xor_3",
+      "onehot_xor_4"
+    ],
+    "metrics": [
+      "density_adjusted_agreement",
+      "largest_foreground_fraction"
+    ],
+    "score_columns": 14,
+    "alignment": "same physical row/column starts, common known coordinates only; no fitted shifts",
+    "header": "suppress cells of first16 canonical physical trigrams in each message before overlay",
+    "raster_definitions": {
+      "equal": "1 iff orientations agree;0 otherwise",
+      "unequal": "1 iff orientations differ;0 otherwise",
+      "onehot_xor_k": "1 iff exactly one partner orientation equals k, for k0..4"
+    },
+    "neighbor_graph": "common known coordinates, horizontal/vertical edges counted once; no wrapping or edge across a masked/ragged gap",
+    "density_adjusted_agreement": "agreeing edge fraction minus p^2+(1-p)^2, p=foreground cell fraction; fixed density correction, empirical null rather than iid claim",
+    "largest_foreground_fraction": "largest4-neighbor foreground component / foreground cell count; empty foreground gives0; isolated cells count as components",
+    "aggregation": "equal arithmetic mean across four pairs for each raster/metric",
+    "maximum": "existing geometry.assess: per-column actual+199null mean/populationSD standardization; maximum every row; empirical add-one tail includes ties with fixed1e-12 tolerance",
+    "redundancies": "agreement of equality and inequality identical; included finite14-column bank contains13 unique metric choices. GlobalD4 and pair swaps invariant, not new settings.",
+    "no_extra_menu": "no width/shift fitting, alternative pairing, per-message orientation fit or globalD4 duplicate",
+    "visual_control": "first generated null only, not selected for appearance or statistic"
+  },
+  "null_rule": "one common uniform permutation of labels0..82 across all nine messages; the same permutation applied to both partners preserves equality/shared-label runs; reconstruct original physical trigrams then identical masks, overlays and full bank",
+  "decision": "Tier1 SIGNAL only if full-bank empirical p<=.01; otherwise numericalNOTHING. Picture resemblance alone remains visualUNCLEAR, no header rediscovery SIGNAL.",
+  "generated_manifest": [
+    {
+      "path": "generated/contact_actual.png",
+      "bytes": 18896,
+      "sha256": "81fa3dd10d31af29308aab70f8bd77a342d7218a5b8ce177f887e98f22d5e52e"
+    },
+    {
+      "path": "generated/contact_null_001.png",
+      "bytes": 18829,
+      "sha256": "7c0913c3f027f3399ae1ed168ae375e5cc32f7e400352b182e1f342a6cbaecc2"
+    },
+    {
+      "path": "generated/gallery.html",
+      "bytes": 790,
+      "sha256": "53e350695ac1b0ad2abf211807abadfc46b77e4eb72b0a49543caf42be28fa0f"
+    }
+  ],
+  "dependency": "Python standard library only; PNG encoder from owned geometry helper",
+  "regenerate": "python scripts/tier1_overlays.py --run --nulls 199 --seed 2026101028"
+}

@@ -1,0 +1,190 @@
+{
+  "messages": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true,
+    "excluded_prefix_canonical_labels_per_message": 16
+  },
+  "corpora": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "model": {
+        "letters": 658485,
+        "normalized_sha256": "07e976d13bb5324cf5fb0875811c279553286e273dd429e93e3a54b703d80ad0"
+      }
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "model": {
+        "letters": 468256,
+        "normalized_sha256": "021d82e2ce5aa0ec7a841c5560d3a647c55f334e7a3e92785e95a9429008c786"
+      }
+    }
+  },
+  "prior_and_geometry_helper": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "sha256": "e624bbed39cfd386be900c7496c400bf4f3f99c9bf277bc53127ff50a31041aa"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_morse.py",
+      "sha256": "293a80a5f1a312d8cb008b697e3baf6e8de5d616faf95b2b1b1e011d6b2be085"
+    }
+  ],
+  "script_sha256": "f942b0fabde10a3583c2c181b70387c76019266c89fbf19a9246ae06e89c7046",
+  "protocol": {
+    "id": "A13",
+    "tier": 1,
+    "hypothesis": "Absolute directions navigate a fixed keypad; centre eyes select letters.",
+    "source": {
+      "title": "ITU-T Recommendation E.161(02/2001)",
+      "url": "https://www.itu.int/rec/T-REC-E.161-200102-I/en",
+      "pdf_url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-E.161-200102-I!!PDF-E&lang=e&type=items",
+      "approved": "2001-02-02",
+      "accessed": "2026-10-10",
+      "scope": "Letter allocation2.2; phone arrangement3.1.1; first/third row interchange exception for numeric terminals."
+    },
+    "key_letters": {
+      "1": "",
+      "2": "abc",
+      "3": "def",
+      "4": "ghi",
+      "5": "jkl",
+      "6": "mno",
+      "7": "pqrs",
+      "8": "tuv",
+      "9": "wxyz"
+    },
+    "layouts": {
+      "phone": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "numeric": [
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "directions": {
+      "1": [
+        -1,
+        0
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        1,
+        0
+      ],
+      "4": [
+        0,
+        -1
+      ]
+    },
+    "centre": 0,
+    "starts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "boundary_rules": [
+      "wrap toroidally",
+      "stay on off-grid attempt(clamp and drop equivalent for one-step cardinal moves)"
+    ],
+    "readings": [
+      "forward",
+      "reverse each frame"
+    ],
+    "framings": [
+      "canonical digit order,reset per message",
+      "physical row-major,reset per message",
+      "physical rows,reset per row"
+    ],
+    "navigation_settings": 216,
+    "selection_rules": 2,
+    "corpus_candidates": 2,
+    "t9": "Each centre emits its fixed key letter-class. Sum all consistent character strings by Markov dynamic programming; do not maximize over letters or choose a key. Key1 has no letters and receives fixed log(1e-6),resetting language context.",
+    "multitap": "A maximal consecutive centre run emits letter index runlength-1 of current key. Any arrow ends the run,including off-grid arrows; overflow/key1 emits invalid token(log1e-6) and resets language context. No cycling or timeout search.",
+    "language_model": "ASCII-folded a-z stream from exact named English/Finnish Kalevala corpora,add0.5 unigram and conditional-bigram smoothing. Context resets per navigation frame.",
+    "primary": "For each selection rule maximize mean per-emitted-token log-likelihood across fixed navigation/corpus menu. Standardize the two rule maxima symmetrically over actual+199 null samples; take their maximum. Rank actual full-menu maximum against the same null maxima.",
+    "standardization": "Mean/population SD computed using every sample identically,including actual; no fitted weights or Gaussian p-value. Empirical rank p only.",
+    "null": "A common uniform permutation0..82 across all nine messages. Reconstruct replacement values into original physical trigrams with leading zeros,remove cells/labels of first16canonical trigrams per message,then reapply the full menu.",
+    "preserved": "Label equality,canonical lengths,shared label structure,no adjacent canonical repeats,triangle geometry. Orientation counts and navigation traces may change.",
+    "null_replicates": 199,
+    "seed": 202610101013,
+    "p_rule": "(1+combined null maximum >= actual maximum)/(1+nulls),1e-12 conservative tie tolerance.",
+    "decision": "Tier1 SIGNAL only if combined full-menu p<=.01; NOTHING otherwise. Valid key sequences alone are not evidence.",
+    "limits": [
+      "No word dictionary,beam search,unknown9-symbol key,optimized plaintext,language-specific keypad or arbitrary start schedule.",
+      "Key1 punctuation and key0/extra telephone rows are outside the fixed3x3 screen.",
+      "All nine known inputs; finite exploratory menu,not a general keypad/family exclusion."
+    ],
+    "dependency": "Python3.12 standard library plus exact owned tier1_morse.py geometry helper definitions",
+    "regenerate": "python scripts/tier1_keypad.py --nulls 199"
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 21324,
+      "sha256": "10544508f1d071b17b2f53cf1c597166ab722a3e3a4358667cc925193d5db410"
+    },
+    {
+      "path": "generated/setting_scores.json",
+      "bytes": 324393,
+      "sha256": "67ce14cf230fcde1b3b10ed149adefc96796755b149c96b95da117697abb2512"
+    }
+  ],
+  "repository_script_sha256": "d4a3f13a87760ed4fd4e3a04bf0e997ab4b0fff80a09996e6def9507a0878cf4",
+  "integration_note": "Executed source hash preserved; repository checkout normalized to UTF8 LF without logic changes."
+}

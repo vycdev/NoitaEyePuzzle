@@ -6,13 +6,14 @@ with full rigor only for a signal against a matched null. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **21 ideas screened; 40 ranked follow-ups**. The expanded
+October 10 checkpoint: **31 ideas screened; 40 ranked follow-ups**. The expanded
 CRC dictionary gives 12 new hits versus 10.44 expected (matched-null p=.343).
 Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
 One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
 was already exposed in the broad scan. One [Tier2 review](results/tier2_crc_headers_20261010/DECISION.md)
 checks the match but finds no selection-adjusted evidence or new prediction.
-Cheap Braille, keypad and Gray-code screens continue.
+Run-integer, keyboard and Finnish-collation screens continue. Thirty ideas have
+null comparisons; one source preflight lacks an authored mapping.
 
 ## Historical October 9 decision
 

@@ -1,0 +1,816 @@
+{
+  "idea": "A21",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "A common fixed direction-to-base assignment and codon frame has unusually few stops or long stop-free stretches.",
+  "source": {
+    "title": "NCBI The Genetic Codes: 1. The Standard Code (transl_table=1)",
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi#SG1",
+    "page_last_update": "2024-09-23",
+    "accessed": "2026-10-10",
+    "scope": "Source-fixed stop assignments only; T and RNA U are equivalent renamings here. No protein spelling, corpus, dictionary or biological inference."
+  },
+  "standard_code_stop_codons": [
+    "TAA",
+    "TAG",
+    "TGA"
+  ],
+  "duplicate_check": {
+    "idea_ledger": [
+      "Next: codons, paired image overlays and Fibonacci-code screens; continue ranked ideas.",
+      "| A21 | 3\u00d73=9 | Four directions are DNA/RNA letters and centres frame codons. | An unusual consistent reading frame avoids stops and has structure. | Primary standard genetic table;24 base assignments/frames/reversals, null correction; no biological claim. | RUNNING; untested. |"
+    ],
+    "research_map": []
+  },
+  "input_metadata": {
+    "east1": {
+      "original_labels": 99,
+      "trimmed_labels": 83,
+      "retained_glyphs": 249,
+      "centre_glyphs": 59
+    },
+    "west1": {
+      "original_labels": 103,
+      "trimmed_labels": 87,
+      "retained_glyphs": 261,
+      "centre_glyphs": 60
+    },
+    "east2": {
+      "original_labels": 118,
+      "trimmed_labels": 102,
+      "retained_glyphs": 306,
+      "centre_glyphs": 84
+    },
+    "west2": {
+      "original_labels": 102,
+      "trimmed_labels": 86,
+      "retained_glyphs": 258,
+      "centre_glyphs": 62
+    },
+    "east3": {
+      "original_labels": 137,
+      "trimmed_labels": 121,
+      "retained_glyphs": 363,
+      "centre_glyphs": 97
+    },
+    "west3": {
+      "original_labels": 124,
+      "trimmed_labels": 108,
+      "retained_glyphs": 324,
+      "centre_glyphs": 74
+    },
+    "east4": {
+      "original_labels": 119,
+      "trimmed_labels": 103,
+      "retained_glyphs": 309,
+      "centre_glyphs": 75
+    },
+    "west4": {
+      "original_labels": 120,
+      "trimmed_labels": 104,
+      "retained_glyphs": 312,
+      "centre_glyphs": 75
+    },
+    "east5": {
+      "original_labels": 114,
+      "trimmed_labels": 98,
+      "retained_glyphs": 294,
+      "centre_glyphs": 67
+    }
+  },
+  "settings": {
+    "trim_first_labels_per_message": 16,
+    "all_nine_messages_reused": true,
+    "base_assignments": "24 permutations of A,C,G,T over up/right/down/left (digits1/2/3/4)",
+    "RNA_variant": "U instead of T is identical for these metrics; not a second independent candidate.",
+    "traversals": {
+      "canonical": "Retained canonical trigrams, their listed digit order and leading zero preserved.",
+      "physical_raster": "Retained glyph coordinates sorted by row, then column. Header glyphs removed by trigram membership before raster traversal."
+    },
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "common_codon_phases": [
+      0,
+      1,
+      2
+    ],
+    "centre_rules": {
+      "ignore": "Delete centre digits then read continuous codons in each body.",
+      "separator": "Centres split each body into nonzero segments; common phase resets at every segment."
+    },
+    "partial_frame_handling": "Discard fewer than three remaining bases; no partial segment earns a stop-free codon.",
+    "minimum_complete_codons_every_body": 20,
+    "nominal_menu_cases": 576,
+    "effective_distinct_stop_masks": 24,
+    "actual_eligibility": [
+      {
+        "traversal": "canonical",
+        "direction": "forward",
+        "centre_rule": "ignore",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 67,
+          "east2": 74,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 78,
+          "west4": 79,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "forward",
+        "centre_rule": "ignore",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 66,
+          "east2": 73,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "forward",
+        "centre_rule": "ignore",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 62,
+          "west1": 66,
+          "east2": 73,
+          "west2": 64,
+          "east3": 88,
+          "west3": 82,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "forward",
+        "centre_rule": "separator",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 46,
+          "west1": 46,
+          "east2": 48,
+          "west2": 48,
+          "east3": 59,
+          "west3": 58,
+          "east4": 55,
+          "west4": 59,
+          "east5": 56
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "forward",
+        "centre_rule": "separator",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 35,
+          "west1": 36,
+          "east2": 35,
+          "west2": 31,
+          "east3": 48,
+          "west3": 49,
+          "east4": 45,
+          "west4": 44,
+          "east5": 41
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "forward",
+        "centre_rule": "separator",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 30,
+          "west1": 31,
+          "east2": 27,
+          "west2": 25,
+          "east3": 34,
+          "west3": 36,
+          "east4": 32,
+          "west4": 31,
+          "east5": 29
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "reverse",
+        "centre_rule": "ignore",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 67,
+          "east2": 74,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 78,
+          "west4": 79,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "reverse",
+        "centre_rule": "ignore",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 66,
+          "east2": 73,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "reverse",
+        "centre_rule": "ignore",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 62,
+          "west1": 66,
+          "east2": 73,
+          "west2": 64,
+          "east3": 88,
+          "west3": 82,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "reverse",
+        "centre_rule": "separator",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 46,
+          "west1": 46,
+          "east2": 48,
+          "west2": 48,
+          "east3": 59,
+          "west3": 58,
+          "east4": 55,
+          "west4": 59,
+          "east5": 56
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "reverse",
+        "centre_rule": "separator",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 35,
+          "west1": 36,
+          "east2": 35,
+          "west2": 31,
+          "east3": 48,
+          "west3": 49,
+          "east4": 45,
+          "west4": 44,
+          "east5": 41
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "canonical",
+        "direction": "reverse",
+        "centre_rule": "separator",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 30,
+          "west1": 31,
+          "east2": 27,
+          "west2": 25,
+          "east3": 34,
+          "west3": 36,
+          "east4": 32,
+          "west4": 31,
+          "east5": 29
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "forward",
+        "centre_rule": "ignore",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 67,
+          "east2": 74,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 78,
+          "west4": 79,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "forward",
+        "centre_rule": "ignore",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 66,
+          "east2": 73,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "forward",
+        "centre_rule": "ignore",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 62,
+          "west1": 66,
+          "east2": 73,
+          "west2": 64,
+          "east3": 88,
+          "west3": 82,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "forward",
+        "centre_rule": "separator",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 47,
+          "west1": 48,
+          "east2": 54,
+          "west2": 49,
+          "east3": 66,
+          "west3": 62,
+          "east4": 57,
+          "west4": 58,
+          "east5": 55
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "forward",
+        "centre_rule": "separator",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 37,
+          "west1": 36,
+          "east2": 34,
+          "west2": 33,
+          "east3": 45,
+          "west3": 44,
+          "east4": 40,
+          "west4": 40,
+          "east5": 38
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "forward",
+        "centre_rule": "separator",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 31,
+          "west1": 32,
+          "east2": 25,
+          "west2": 26,
+          "east3": 38,
+          "west3": 37,
+          "east4": 33,
+          "west4": 36,
+          "east5": 28
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "reverse",
+        "centre_rule": "ignore",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 67,
+          "east2": 74,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 78,
+          "west4": 79,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "reverse",
+        "centre_rule": "ignore",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 63,
+          "west1": 66,
+          "east2": 73,
+          "west2": 65,
+          "east3": 88,
+          "west3": 83,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "reverse",
+        "centre_rule": "ignore",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 62,
+          "west1": 66,
+          "east2": 73,
+          "west2": 64,
+          "east3": 88,
+          "west3": 82,
+          "east4": 77,
+          "west4": 78,
+          "east5": 75
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "reverse",
+        "centre_rule": "separator",
+        "phase": 0,
+        "codons_per_body": {
+          "east1": 47,
+          "west1": 48,
+          "east2": 54,
+          "west2": 49,
+          "east3": 66,
+          "west3": 62,
+          "east4": 57,
+          "west4": 58,
+          "east5": 55
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "reverse",
+        "centre_rule": "separator",
+        "phase": 1,
+        "codons_per_body": {
+          "east1": 37,
+          "west1": 36,
+          "east2": 34,
+          "west2": 33,
+          "east3": 45,
+          "west3": 44,
+          "east4": 40,
+          "west4": 40,
+          "east5": 38
+        },
+        "eligible": true
+      },
+      {
+        "traversal": "physical_raster",
+        "direction": "reverse",
+        "centre_rule": "separator",
+        "phase": 2,
+        "codons_per_body": {
+          "east1": 31,
+          "west1": 32,
+          "east2": 25,
+          "west2": 26,
+          "east3": 38,
+          "west3": 37,
+          "east4": 33,
+          "west4": 36,
+          "east5": 28
+        },
+        "eligible": true
+      }
+    ],
+    "metric_1": "Minimum total stop fraction over complete codons of all nine bodies, over the entire eligible menu.",
+    "metric_2": "Maximum contiguous stop-free codon run in any body/segment, over the same entire eligible menu. Centres interrupt runs in separator mode; no initiating ATG is required, so this is not a biological ORF.",
+    "success_rule": "The same metric must have two-metric-corrected empirical p<=.01 under BOTH nulls. Mask-conditioned failure defeats a lead regardless of the ordinary baseline."
+  },
+  "observed": {
+    "min_stop_count": 0,
+    "min_stop_denominator": 286,
+    "min_stop_fraction": 0.0,
+    "max_stop_free_run": 88,
+    "eligible_menu_cases": 576,
+    "minimum_stop_details": {
+      "traversal": "physical_raster",
+      "direction": "forward",
+      "centre_rule": "separator",
+      "phase": 2,
+      "assignment": "CGAT",
+      "stop_direction_words": [
+        113,
+        117,
+        118
+      ],
+      "codons": 286,
+      "stops": 0,
+      "stop_fraction": 0.0,
+      "longest_stop_free_codons": 6,
+      "per_body": {
+        "east1": {
+          "codons": 31,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 6,
+          "nonempty_codon_segments": 14,
+          "discarded_phase_or_partial_bases": 97
+        },
+        "west1": {
+          "codons": 32,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 5,
+          "nonempty_codon_segments": 17,
+          "discarded_phase_or_partial_bases": 105
+        },
+        "east2": {
+          "codons": 25,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 4,
+          "nonempty_codon_segments": 15,
+          "discarded_phase_or_partial_bases": 147
+        },
+        "west2": {
+          "codons": 26,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 5,
+          "nonempty_codon_segments": 15,
+          "discarded_phase_or_partial_bases": 118
+        },
+        "east3": {
+          "codons": 38,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 4,
+          "nonempty_codon_segments": 16,
+          "discarded_phase_or_partial_bases": 152
+        },
+        "west3": {
+          "codons": 37,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 5,
+          "nonempty_codon_segments": 23,
+          "discarded_phase_or_partial_bases": 139
+        },
+        "east4": {
+          "codons": 33,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 4,
+          "nonempty_codon_segments": 20,
+          "discarded_phase_or_partial_bases": 135
+        },
+        "west4": {
+          "codons": 36,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 4,
+          "nonempty_codon_segments": 21,
+          "discarded_phase_or_partial_bases": 129
+        },
+        "east5": {
+          "codons": 28,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 3,
+          "nonempty_codon_segments": 17,
+          "discarded_phase_or_partial_bases": 143
+        }
+      }
+    },
+    "longest_run_details": {
+      "traversal": "canonical",
+      "direction": "forward",
+      "centre_rule": "ignore",
+      "phase": 0,
+      "assignment": "GCAT",
+      "stop_direction_words": [
+        108,
+        116,
+        118
+      ],
+      "codons": 672,
+      "stops": 21,
+      "stop_fraction": 0.03125,
+      "longest_stop_free_codons": 88,
+      "per_body": {
+        "east1": {
+          "codons": 63,
+          "stops": 5,
+          "stop_fraction": 0.07936507936507936,
+          "longest_stop_free_codons": 27,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 1
+        },
+        "west1": {
+          "codons": 67,
+          "stops": 2,
+          "stop_fraction": 0.029850746268656716,
+          "longest_stop_free_codons": 48,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 0
+        },
+        "east2": {
+          "codons": 74,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 74,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 0
+        },
+        "west2": {
+          "codons": 65,
+          "stops": 2,
+          "stop_fraction": 0.03076923076923077,
+          "longest_stop_free_codons": 47,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 1
+        },
+        "east3": {
+          "codons": 88,
+          "stops": 0,
+          "stop_fraction": 0.0,
+          "longest_stop_free_codons": 88,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 2
+        },
+        "west3": {
+          "codons": 83,
+          "stops": 2,
+          "stop_fraction": 0.024096385542168676,
+          "longest_stop_free_codons": 68,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 1
+        },
+        "east4": {
+          "codons": 78,
+          "stops": 3,
+          "stop_fraction": 0.038461538461538464,
+          "longest_stop_free_codons": 23,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 0
+        },
+        "west4": {
+          "codons": 79,
+          "stops": 4,
+          "stop_fraction": 0.05063291139240506,
+          "longest_stop_free_codons": 30,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 0
+        },
+        "east5": {
+          "codons": 75,
+          "stops": 3,
+          "stop_fraction": 0.04,
+          "longest_stop_free_codons": 52,
+          "nonempty_codon_segments": 1,
+          "discarded_phase_or_partial_bases": 2
+        }
+      }
+    }
+  },
+  "nulls": {
+    "mask_conditioned": {
+      "trials": 199,
+      "min_stop_exceedances": 26,
+      "max_run_exceedances": 196,
+      "min_stop_menu_p": 0.135,
+      "max_run_menu_p": 0.985,
+      "two_metric_corrected_min_stop_p": 0.27,
+      "two_metric_corrected_max_run_p": 1.0,
+      "min_stop_fraction_range": [
+        0.0,
+        0.01090909090909091
+      ],
+      "max_run_range": [
+        83,
+        88
+      ],
+      "eligible_menu_cases_range": [
+        576,
+        576
+      ]
+    },
+    "ordinary_common_label": {
+      "trials": 199,
+      "min_stop_exceedances": 20,
+      "max_run_exceedances": 174,
+      "min_stop_menu_p": 0.105,
+      "max_run_menu_p": 0.875,
+      "two_metric_corrected_min_stop_p": 0.21,
+      "two_metric_corrected_max_run_p": 1.0,
+      "min_stop_fraction_range": [
+        0.0,
+        0.0121580547112462
+      ],
+      "max_run_range": [
+        83,
+        99
+      ],
+      "eligible_menu_cases_range": [
+        432,
+        576
+      ]
+    }
+  },
+  "qualifying_metrics": [],
+  "null_definition": {
+    "common": "One label bijection used consistently in all nine bodies and every candidate per trial. All relabeled values remain in0..82; each trial recomputes the complete menu and eligibility.",
+    "mask_conditioned_primary": "Permute labels only within identical three-slot zero masks. Preserves every centre position, separator length, partial-frame loss, eligible count, equality pattern, frequency multiset and the original83-label constraint.",
+    "ordinary_baseline": "Uniform common permutation of all83 labels. Preserves equality patterns and original83-label constraint; allows centre-slot locations and candidate eligibility to vary.",
+    "zero_mask_strata_sizes": {
+      "000": 1,
+      "00x": 4,
+      "0x0": 4,
+      "0xx": 16,
+      "x00": 3,
+      "x0x": 12,
+      "xx0": 9,
+      "xxx": 34
+    },
+    "seeds": {
+      "mask_conditioned": 202610100021,
+      "ordinary_common_label": 202610110021
+    },
+    "tail": "Add-one (exceedances+1)/200, min-stop tails compared with exact integer cross-products; ties count as exceedances.",
+    "multiplicity": "Each tail uses its whole-menu optimum; multiply each of the two metric tails by2 (Bonferroni). Both nulls are conjunctive requirements, never chosen by smaller p."
+  },
+  "implementation_checks": {
+    "NCBI_table64_and_stop_set": "64/64; exactly TAA/TAG/TGA",
+    "literal_vs_integer_stop_masks": "24 assignments x64 direction triples agree",
+    "trigram_digits_and_glyph_coordinates": "All retained slots agree with derived physical glyph orientations; no duplicate retained coordinates.",
+    "mask_null_invariants": "Every draw preserves all83 zero masks and every framing's codon counts/discarded bases.",
+    "selected_metric_vs_per_body_detail": "Stop totals and longest runs agree.",
+    "scope": "Implementation checks only; Tier1, no independent review or genetic claim."
+  },
+  "numerical_line": "A21 NOTHING: 576/576 eligible cases; min stops 0/286=0.000000, longest 88 codons; corrected p(mask,ordinary) stops=(0.270,0.210), run=(1.000,1.000);199 each.",
+  "limitations": [
+    "All nine inputs and their known structure are reused. This is exploratory and does not identify plaintext, a biological sequence or author intent.",
+    "Fixed standard table1, two traversals, two centre rules, common phases0/1/2 and two directions only; no genetic-code variants, protein dictionary or fitted amino-acid alphabet.",
+    "A long stop-free segment is only a run statistic; biological start/end/translation requirements were not tested.",
+    "A raw label-domain bias or short/partial centre-separated frame cannot be promoted without the conditioned control and20 complete codons in every body.",
+    "Two local metrics and the current menu are corrected; the accumulated research program is not. Each null tail has1/200 resolution."
+  ],
+  "elapsed_seconds": 10.0
+}
