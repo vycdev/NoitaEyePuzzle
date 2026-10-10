@@ -1,0 +1,21 @@
+{
+  "schema": "exact-executed-source-restoration/v1",
+  "source": "scripts/tier1_deck_header_state_body.py",
+  "current_bytes": 27513,
+  "current_sha256": "db7bac07af4ef45d70d1d8682236e4653114c7d6fa677967133aa087eeb89f2f",
+  "restored_executed_bytes": 27338,
+  "restored_executed_sha256": "b51ceb7ea96e8cce803d7212d334509f8cb880c62ef5a8f5a746e66a00770b75",
+  "operation": "Read current script bytes. Assert current SHA256. Decode UTF-8 without newline conversion. For each replacement below, assert current_text occurs exactly once and replace it once by executed_text. Encode UTF-8 without newline conversion. Assert restored byte size and SHA256. Do not execute the restored source.",
+  "replacements": [
+    {
+      "current_text": "            'performed_before_this_run_Eye_plaintext_decoding': True,\n            'prior_schema_and_public_message_exposure_not_blinding': True}",
+      "executed_text": "            'all_performed_before_Eye_access': True}"
+    },
+    {
+      "current_text": "    # This run starts actual plaintext decoding only after state/scorer fixtures.\n    # Schema was checked during implementation; all nine messages were public.",
+      "executed_text": "    # First actual Eye access, after geometry-free state and scorer fixtures."
+    }
+  ],
+  "verification": "Exact restoration was performed in memory and the complete reconstructed source matched the original executed-source SHA256. No experiment rerun or existing script/count/receipt change.",
+  "scope": "Both changes affect fixture-order wording and a comment only; statistical and cipher algorithms are unchanged. The original source bytes were not separately retained, but this recipe reconstructs them exactly."
+}

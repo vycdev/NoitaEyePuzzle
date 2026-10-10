@@ -1,0 +1,578 @@
+{
+  "date": "2026-10-10",
+  "screen": "header-carried deck body plaintext inspection",
+  "status": "NOTHING: bounded header-carried suffix inspection",
+  "zero_new_cipher_or_family_key_trials": true,
+  "counts": {
+    "endpoint": {
+      "suffix_slots": 8391936,
+      "suffix_UNKNOWN": 0,
+      "original_full_UNKNOWN": 1098,
+      "language_floor_slots": 2482918,
+      "suffix_valid_messages": 84672,
+      "numeric_full_reencryptions": 84672,
+      "suffix_plaintext_reencryptions": 84672,
+      "reused_full_cases": 9408
+    },
+    "rank_mask": {
+      "suffix_slots": 16783872,
+      "suffix_UNKNOWN": 0,
+      "original_full_UNKNOWN": 2196,
+      "language_floor_slots": 4610513,
+      "suffix_valid_messages": 169344,
+      "numeric_full_reencryptions": 169344,
+      "suffix_plaintext_reencryptions": 169344,
+      "reused_full_cases": 18816
+    }
+  },
+  "model_summaries_unchanged": {
+    "FI": {
+      "training_prediction_slots": 521477,
+      "unique_bigrams": 394,
+      "unique_trigrams": 3683,
+      "floor": -13.164477976151671,
+      "normalized_training_sha256": "4df8db39cc88eef593c2cc008b91442f107be77352fd80ff2a7b64321c8aab8f",
+      "probability_table_sha256": "1ec053714c4b9abb1507a6b08969e8138abd237483d434b2a162873af74794f1"
+    },
+    "EN": {
+      "training_prediction_slots": 785948,
+      "unique_bigrams": 535,
+      "unique_trigrams": 4555,
+      "floor": -13.574684081197738,
+      "normalized_training_sha256": "8c645f22076902cca659b4474a41ef8b1a8b3c33a59666ee8aaf22e56ed06306",
+      "probability_table_sha256": "ad1b55105fcfe5093d997da4de92e968fffe5c511a8cd2af9380cab41cd98c86"
+    }
+  },
+  "top6_by_family_and_language": {
+    "endpoint": {
+      "FI": [
+        {
+          "original_case_id": 10182,
+          "key_id": "K0637",
+          "score": -6.906236496521044
+        },
+        {
+          "original_case_id": 15356,
+          "key_id": "K0960",
+          "score": -6.906417569389627
+        },
+        {
+          "original_case_id": 16974,
+          "key_id": "K1061",
+          "score": -6.927008186671566
+        },
+        {
+          "original_case_id": 18206,
+          "key_id": "K1138",
+          "score": -6.92844028362692
+        },
+        {
+          "original_case_id": 9292,
+          "key_id": "K0581",
+          "score": -6.965827000312972
+        },
+        {
+          "original_case_id": 16964,
+          "key_id": "K1061",
+          "score": -6.9663936851516315
+        }
+      ],
+      "EN": [
+        {
+          "original_case_id": 15356,
+          "key_id": "K0960",
+          "score": -7.097129812576009
+        },
+        {
+          "original_case_id": 16974,
+          "key_id": "K1061",
+          "score": -7.0998276370973255
+        },
+        {
+          "original_case_id": 18206,
+          "key_id": "K1138",
+          "score": -7.102361862519074
+        },
+        {
+          "original_case_id": 15814,
+          "key_id": "K0989",
+          "score": -7.123181923114566
+        },
+        {
+          "original_case_id": 9406,
+          "key_id": "K0588",
+          "score": -7.16655076949217
+        },
+        {
+          "original_case_id": 10182,
+          "key_id": "K0637",
+          "score": -7.1702862092489115
+        }
+      ]
+    },
+    "rank_mask": {
+      "FI": [
+        {
+          "original_case_id": 25316,
+          "key_id": "K0792",
+          "score": -6.601450190571164
+        },
+        {
+          "original_case_id": 621,
+          "key_id": "K0020",
+          "score": -6.615597064839019
+        },
+        {
+          "original_case_id": 33008,
+          "key_id": "K1032",
+          "score": -6.6253914133588525
+        },
+        {
+          "original_case_id": 12509,
+          "key_id": "K0391",
+          "score": -6.661626027676844
+        },
+        {
+          "original_case_id": 27645,
+          "key_id": "K0864",
+          "score": -6.668952748673083
+        },
+        {
+          "original_case_id": 3065,
+          "key_id": "K0096",
+          "score": -6.669987134755042
+        }
+      ],
+      "EN": [
+        {
+          "original_case_id": 25316,
+          "key_id": "K0792",
+          "score": -6.7922385883313945
+        },
+        {
+          "original_case_id": 3065,
+          "key_id": "K0096",
+          "score": -6.828385220863268
+        },
+        {
+          "original_case_id": 25328,
+          "key_id": "K0792",
+          "score": -6.868290145370324
+        },
+        {
+          "original_case_id": 493,
+          "key_id": "K0016",
+          "score": -6.873030673727596
+        },
+        {
+          "original_case_id": 15060,
+          "key_id": "K0471",
+          "score": -6.879003558543315
+        },
+        {
+          "original_case_id": 621,
+          "key_id": "K0020",
+          "score": -6.88453114057128
+        }
+      ]
+    }
+  },
+  "selected_sets": [
+    {
+      "family": "endpoint",
+      "original_case_id": 0,
+      "key_id": "K0001",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 16,
+      "key_id": "K0002",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 32,
+      "key_id": "K0003",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 48,
+      "key_id": "K0004",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 64,
+      "key_id": "K0005",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 80,
+      "key_id": "K0006",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 96,
+      "key_id": "K0007",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 112,
+      "key_id": "K0008",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 9292,
+      "key_id": "K0581",
+      "selected_for": [
+        "FI top6 rank5"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 9406,
+      "key_id": "K0588",
+      "selected_for": [
+        "EN top6 rank5"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 10182,
+      "key_id": "K0637",
+      "selected_for": [
+        "FI top6 rank1",
+        "EN top6 rank6"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 15356,
+      "key_id": "K0960",
+      "selected_for": [
+        "FI top6 rank2",
+        "EN top6 rank1"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 15814,
+      "key_id": "K0989",
+      "selected_for": [
+        "EN top6 rank4"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 16964,
+      "key_id": "K1061",
+      "selected_for": [
+        "FI top6 rank6"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 16974,
+      "key_id": "K1061",
+      "selected_for": [
+        "FI top6 rank3",
+        "EN top6 rank2"
+      ]
+    },
+    {
+      "family": "endpoint",
+      "original_case_id": 18206,
+      "key_id": "K1138",
+      "selected_for": [
+        "FI top6 rank4",
+        "EN top6 rank3"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 0,
+      "key_id": "K0001",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 32,
+      "key_id": "K0002",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 64,
+      "key_id": "K0003",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 96,
+      "key_id": "K0004",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 128,
+      "key_id": "K0005",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 160,
+      "key_id": "K0006",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 192,
+      "key_id": "K0007",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 224,
+      "key_id": "K0008",
+      "selected_for": [
+        "first8 fixed default"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 493,
+      "key_id": "K0016",
+      "selected_for": [
+        "EN top6 rank4"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 621,
+      "key_id": "K0020",
+      "selected_for": [
+        "FI top6 rank2",
+        "EN top6 rank6"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 3065,
+      "key_id": "K0096",
+      "selected_for": [
+        "FI top6 rank6",
+        "EN top6 rank2"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 12509,
+      "key_id": "K0391",
+      "selected_for": [
+        "FI top6 rank4"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 15060,
+      "key_id": "K0471",
+      "selected_for": [
+        "EN top6 rank5"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 25316,
+      "key_id": "K0792",
+      "selected_for": [
+        "FI top6 rank1",
+        "EN top6 rank1"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 25328,
+      "key_id": "K0792",
+      "selected_for": [
+        "EN top6 rank3"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 27645,
+      "key_id": "K0864",
+      "selected_for": [
+        "FI top6 rank5"
+      ]
+    },
+    {
+      "family": "rank_mask",
+      "original_case_id": 33008,
+      "key_id": "K1032",
+      "selected_for": [
+        "FI top6 rank3"
+      ]
+    }
+  ],
+  "selected_transcript_sets": 33,
+  "selected_suffix_messages": 297,
+  "pre_Eye_fixtures": {
+    "status": "PASS",
+    "carried_state_full_suffix_plain_and_numeric_reencryption_checks": 24,
+    "cold_reset_differing_fixture_cases": 24,
+    "wrong_absolute_clock_differing_fixture_cases": 16,
+    "UNKNOWN_header_updates_clock_and_suffix_lengths": true,
+    "literal_score_oracle_checks": 12,
+    "performed_before_this_run_Eye_plaintext_decoding": true,
+    "prior_schema_and_public_message_exposure_not_blinding": true
+  },
+  "original_execution_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_deck_header_state_body.py",
+    "bytes": 27338,
+    "sha256": "b51ceb7ea96e8cce803d7212d334509f8cb880c62ef5a8f5a746e66a00770b75"
+  },
+  "artifacts": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_deck_header_state_body_20261010\\generated\\endpoint_suffix_scores.jsonl.gz",
+      "bytes": 2117195,
+      "sha256": "f2c4380cafec76db8daa344b28ea50eecc817b003bea68613e2b093eb6fd4316",
+      "regenerate": "python scripts/tier1_deck_header_state_body.py --run --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\""
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_deck_header_state_body_20261010\\generated\\rank_mask_suffix_scores.jsonl.gz",
+      "bytes": 4441612,
+      "sha256": "0d79d13891d1c6c6e1abc0bfa65ccb07afc9d9a327684c48f6733b0f738ca6f6",
+      "regenerate": "python scripts/tier1_deck_header_state_body.py --run --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\""
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_deck_header_state_body_20261010\\generated\\TRANSCRIPTS.json",
+      "bytes": 177313,
+      "sha256": "3527c11ab8e8a5028f22c425e5eff304f30f3088006c62d4f987d6cc2b95e091",
+      "regenerate": "python scripts/tier1_deck_header_state_body.py --run --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\""
+    }
+  ],
+  "regenerate": "python scripts/tier1_deck_header_state_body.py --run --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\"",
+  "elapsed_seconds": 98.4210000000021,
+  "p_value": null,
+  "nulls": 0,
+  "limits": [
+    "All-valid suffixes are imposed by endpoint/no-adjacent-update structure, not evidence.",
+    "At most40 selected sets; whole bank is not manually read.",
+    "Fixed source scores are selection aids, not evidence of a solution.",
+    "Unselected keys remain UNCLEAR; only literal supplied keys/settings were computed.",
+    "Prior original trial receipts and counts remain unchanged."
+  ],
+  "manual_inspection": {
+    "assessment": "All selected complete nine-message suffix sets were read. No substantive coherent English/Finnish; scattered short words/letters amidst punctuation/digits and incoherent strings are not leads.",
+    "all_selected_suffixes_read_with_invalid_positions_retained": true,
+    "sets": 33,
+    "message_outputs": 297,
+    "key_ids_by_family": {
+      "endpoint": [
+        "K0001",
+        "K0002",
+        "K0003",
+        "K0004",
+        "K0005",
+        "K0006",
+        "K0007",
+        "K0008",
+        "K0581",
+        "K0588",
+        "K0637",
+        "K0960",
+        "K0989",
+        "K1061",
+        "K1138"
+      ],
+      "rank_mask": [
+        "K0001",
+        "K0002",
+        "K0003",
+        "K0004",
+        "K0005",
+        "K0006",
+        "K0007",
+        "K0008",
+        "K0016",
+        "K0020",
+        "K0096",
+        "K0391",
+        "K0471",
+        "K0792",
+        "K0864",
+        "K1032"
+      ]
+    },
+    "inspected_distinct_keys_by_family": {
+      "endpoint": 15,
+      "rank_mask": 16
+    },
+    "uninspected_distinct_keys_by_family": {
+      "endpoint": 1161,
+      "rank_mask": 1160
+    },
+    "transcript_sha256": "3527c11ab8e8a5028f22c425e5eff304f30f3088006c62d4f987d6cc2b95e091",
+    "original_execution_script_sha256": "b51ceb7ea96e8cce803d7212d334509f8cb880c62ef5a8f5a746e66a00770b75",
+    "manual_receipt_script": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_deck_header_state_body.py",
+      "bytes": 27513,
+      "sha256": "db7bac07af4ef45d70d1d8682236e4653114c7d6fa677967133aa087eeb89f2f"
+    },
+    "no_new_cases_or_score_changes": true,
+    "no_unread_key_exclusion": true
+  },
+  "numeric_line": "0 new trials; 28224 existing FULL cases rescored; 33 selected sets/297 suffix outputs read; endpoint 15/1176 and rank-mask 16/1176 literal keys inspected; no coherent text.",
+  "key_rows_status_counts": {
+    "endpoint": {
+      "NOTHING_bounded_inspection": 15,
+      "UNCLEAR_computed_unread": 1161
+    },
+    "rank_mask": {
+      "NOTHING_bounded_inspection": 16,
+      "UNCLEAR_computed_unread": 1160
+    }
+  },
+  "documentation_QA": {
+    "correction": "Fixture-order wording describes the run before candidate plaintext decoding. Message schema was read during implementation; all nine messages were previously public. No fresh-access or blinding claim.",
+    "original_execution_script_sha256": "b51ceb7ea96e8cce803d7212d334509f8cb880c62ef5a8f5a746e66a00770b75",
+    "statistics_and_generated_artifact_hashes_unchanged": true,
+    "no_experiment_rerun": true
+  }
+}

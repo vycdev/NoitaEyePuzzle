@@ -1,0 +1,315 @@
+{
+  "date": "2026-10-10",
+  "screen": "header-carried deck body plaintext inspection",
+  "owned_paths": [
+    "scripts/tier1_deck_header_state_body.py",
+    "results/tier1_deck_header_state_body_20261010/**"
+  ],
+  "read_allowlist": [
+    "root AGENTS.md, notes/SOLVE_GOAL.md, notes/IDEAS.md, data/research-map.json, data/derived/messages.json",
+    "root scripts/tier1_keyword_deck.py: only normalized_keyword and initial_deck AST definitions",
+    "root scripts/tier1_printable_keyword_deck.py and tier1_keyword_rank_deck.py named AST definitions",
+    "root exact original deck INPUTS/RESULT/KEY_TRIAL_ROWS and their manifest-named generated KEYS/case_counts/selected_transcripts",
+    "root unchanged original KEYS packet",
+    "root language-inspection script/INPUTS/RESULT and pinned Kalevala FI/EN/manifest"
+  ],
+  "method_declared_before_Eyes": {
+    "hypothesis": "The 16 leading labels advance a supplied keyword deck; only the decoded suffix is readable text.",
+    "cases": "Reuse only original FULL canonical forward cases: endpoint 1176x8=9408 and rank-mask 1176x16=18816. No body16-reset cases or new family/key pairs.",
+    "state": "Reset once at each original message, decode all labels with unchanged endpoint updates, then retain decoded plaintext[16:]. UNKNOWN header events also advance state. Rank-mask keyword phase and progressive clock retain absolute t; suffix starts t=16.",
+    "score": "Unchanged source-fixed FI/EN Kalevala conditional add-one character bigram/trigram score, equal weights 1/2, UNKNOWN/nonletter floor penalties and virtual space boundaries. Each fixed language uses equal mean over nine retained suffixes; no message-specific language choice.",
+    "selection": "Top6 FI and top6 EN per family, ties lower original case ID; union at most24 sets. Add first8 packet lore keys at numericmix/canonical/depth0/full (rank-mask progressive0), at most16 further sets. Exact family/case dedup, no backfill/tuning.",
+    "success": "Manual substantive coherent Finnish/English under one supplied shared rule and exact re-encryption. Printable validity, scores and isolated words cannot be SIGNAL.",
+    "scope": "New bounded plaintext inspection of already computed cases; not fresh trials, validation, key recovery, statistical inference or exclusion of unread keys."
+  },
+  "duplicate_preflight": {
+    "matches": {
+      "notes/IDEAS.md": [
+        {
+          "line": 5,
+          "text": "Next: inspect body text after consuming header state under existing supplied-key rules; latest three attempts found no plaintext; no fitted-key solver restart."
+        },
+        {
+          "line": 38,
+          "text": "| 2c | Keyword-masked insertion ranks, optionally advancing a clock by 1 per symbol. | 1 | A repeating keyword/progressive rank mask preserves the nonhold deck rule and decodes coherent text. | **NOTHING in bounded inspection**: 28 sets/20 keys inspected; 1,156 keys remain UNCLEAR. Common-action isomorphism requires matching key/clock phase. |"
+        },
+        {
+          "line": 90,
+          "text": "### Complete inventories and repeating rank masks"
+        },
+        {
+          "line": 105,
+          "text": "| Complete82 insertion deck | [1,176 rows](../results/tier1_printable_keyword_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_printable_keyword_deck_20261010/RESULT.json) | 18,816 cases; 15,780 all-nine-valid; 6,896/18,138,624 UNKNOWN events. Inspected 27 sets/243 outputs from 18 keys: NOTHING. Other 1,158 keys UNCLEAR. |"
+        },
+        {
+          "line": 107,
+          "text": "| Repeating/progressive keyword rank mask | [1,176 rows](../results/tier1_keyword_rank_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_rank_deck_20261010/RESULT.json) | 37,632 cases; 31,560 all-nine-valid; 13,792/36,277,248 UNKNOWN events. Inspected 28 sets/252 outputs from 20 keys: NOTHING. Other 1,156 keys UNCLEAR. |"
+        },
+        {
+          "line": 123,
+          "text": "the game's shuffle or its Eye authoring mechanism. The rank-mask deck always"
+        },
+        {
+          "line": 252,
+          "text": "### Header-state/body-only inspection — current batch"
+        },
+        {
+          "line": 264,
+          "text": "| Printable endpoint deck and keyword rank-mask deck: discard header text after performing its moves. | 1;1,176 existing words per variant | Header-conditioned deck state yields readable body text, including the unchanged full-stream rank-mask clock. | **RUNNING**: existing full-frame settings only; score decoded suffix[16:] with fixed FI/EN models. Top6 per language per family plus8 fixed starter cases per family, at most40 sets. The rank mask uses absolute clock t≥16, with no phase reset. Owned script/results: tier1_deck_header_state_body. |"
+        },
+        {
+          "line": 906,
+          "text": "batch skips this30-rank slice; complete82, changing rank masks, interior insertion"
+        }
+      ],
+      "data/research-map.json": []
+    },
+    "conclusion": "Existing body16 deck trials explicitly reset; this is only header-warmed suffix inspection of their original FULL cases, not a new decoder or family/key count."
+  },
+  "keyword_packet": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "guarded_definitions": {
+    "keyword": {
+      "file": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_deck.py",
+        "bytes": 22377,
+        "sha256": "dafb4551d1746e7c2e867855a4408b57c4ed77a0cefa32b7135ae8a40937953b"
+      },
+      "named_definition_sha256": {
+        "normalized_keyword": "4c685321360c988820c819bbad5be35eb3a24670f892c2b17ff0447641538092",
+        "initial_deck": "be62d5888e36f859eb39d762e31158189ca1ea75e38b77c2e0c2d6f307b3e1d7"
+      }
+    },
+    "endpoint": {
+      "file": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+        "bytes": 30387,
+        "sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c"
+      },
+      "named_definition_sha256": {
+        "plaintext_order": "de8dc1ea2418cc934cb4865804bdf2d9c5a1bf77693e024b627dae2e3d2d2c90",
+        "encrypt": "d0714c096c754d2dc21f1a2340fb8c05fac7f97734f945b450f3ce1494a23512",
+        "decrypt": "2d413bca64dcc97462f15263f947fffa18e9f68d85ac81a89cee02b014f8f524",
+        "settings": "1d2893107c55df5c4ec64a378c7ca77481f8b52068233270d73ad88bc22297b6",
+        "setting_name": "16345214a216cd2d9773f2798fd348186fac5cefa6373b2d060e112f466653bf"
+      }
+    },
+    "rank_mask": {
+      "file": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_rank_deck.py",
+        "bytes": 30231,
+        "sha256": "e841bd148799cd3983637f61a40eda6ac37fe16ee2deaebc5bb876e9e6d769d5"
+      },
+      "named_definition_sha256": {
+        "key_masks": "a57c2f95b7ccabf4f18148ac69ad5f28c913d57e5bad1b5d16de7f6f872d284d",
+        "distance_for": "af120a09f57ea9e32ef6e6ee16ac0e954d496ad186b88090bf6c78a4cb4667be",
+        "encrypt": "6017020a081d115866660ba6cb2bac8d9f3ff5e10c8cb5a9a90c91271f1c7864",
+        "decrypt": "3898fa21ac05fbd2fa7b233d10f909ef2dfe37bb291715bc34086e6399438bb5",
+        "settings": "79b5deae09f3c2bd1cbe19c24c26b070c57f899872db09172d29d589329446de",
+        "setting_name": "a2417555eb305f1ffcacca44fe50b478631708466dcafdc68101022843708459"
+      }
+    },
+    "language": {
+      "file": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_game_autokey_language_inspection.py",
+        "bytes": 30611,
+        "sha256": "a0d58118eac99354633c17edd9f4cc79e89dd37ec7978ffdcd7dcf846a038bef"
+      },
+      "named_definition_sha256": {
+        "corpus_body": "606660c08668adcae092886988c9311d243c1bfb7d6a373373ef86642d9a613b",
+        "train": "1ebe549625ee2854ad116c60705ca4ddef60feed50170b355ad3598f57b44dd7",
+        "score_codes": "9ac220e44947387ad1782f6f3c8096fc6a56bf298aa91b0b41f6556a5cd497eb",
+        "codes_from_text": "5ca64c17fba42bd55f3c7ad5bff88ea1ac93b6327d1cfd0ecfbacaa3b702fd65",
+        "literal_oracle": "0135caa93fa2d598c38ea707d1fcd0b6c579b2d8e21b91a8e675af9b7cb5c49c"
+      }
+    }
+  },
+  "prior_deck_inputs": {
+    "endpoint": {
+      "directory": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010",
+      "INPUTS": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\INPUTS.json",
+        "bytes": 12966,
+        "sha256": "03bf053a3bd3a0fc428ec9bd590e96c9d24ed6a02f9f46227172485e276920bb"
+      },
+      "RESULT": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\RESULT.json",
+        "bytes": 8251,
+        "sha256": "b6a6ae9d2728bce88c20d947f3e40786d5f35887e932084f92dd8cc030e9774c"
+      },
+      "KEY_TRIAL_ROWS": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\KEY_TRIAL_ROWS.md",
+        "bytes": 187757,
+        "sha256": "c0b2fc59c367a49cc3a0d6ee3d56c9960c0db79457f86e5634f56758117a3bdf"
+      },
+      "generated_integrated_pins": [
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\KEYS.json",
+          "bytes": 765762,
+          "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\case_counts.jsonl.gz",
+          "bytes": 1970377,
+          "sha256": "928c05801442f60d8d285bb8427432370cfa6c0f5a581e6746c2af7ed346163c"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\selected_transcripts.json",
+          "bytes": 231761,
+          "sha256": "d463bb5109eb6ff9c4d4379737703f85892dbac10cff0d45518589812ac54950"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\selected_transcripts.txt",
+          "bytes": 37326,
+          "sha256": "f31d148d86bbae77565b2911a3994587e02765a29e8be793e2f7071a7709d054"
+        }
+      ],
+      "original_counts": {
+        "total_framed_cases": 18816,
+        "events": 18138624,
+        "UNKNOWN_events": 6896
+      },
+      "prior_body16_resets": true
+    },
+    "rank_mask": {
+      "directory": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010",
+      "INPUTS": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\INPUTS.json",
+        "bytes": 16894,
+        "sha256": "d7bf8e3e49ddd9bb932aca0386dd26797d8c671ff8882d4a3da22a88f6cb1b8e"
+      },
+      "RESULT": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\RESULT.json",
+        "bytes": 10079,
+        "sha256": "a6d4b3ebff67a5fed1ab6216024245b1eb92486deda8c1adc07dbc79d34f6491"
+      },
+      "KEY_TRIAL_ROWS": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\KEY_TRIAL_ROWS.md",
+        "bytes": 169455,
+        "sha256": "3f4ba937ff7faaed75bd64b6c51859605333074913759b78fc296d28b4f31453"
+      },
+      "generated_integrated_pins": [
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\generated\\KEYS.json",
+          "bytes": 765762,
+          "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\generated\\case_counts.jsonl.gz",
+          "bytes": 4117489,
+          "sha256": "a715654869d6ed15f3862a9e202f049d5a74cec905750284c608dc012d2960c0"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\generated\\selected_transcripts.json",
+          "bytes": 243077,
+          "sha256": "fbb4d6ab4615ff33d95b8ac375444c4b7372f3e30fed6420683d5968b1fc5ad4"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\generated\\selected_transcripts.txt",
+          "bytes": 38756,
+          "sha256": "42bc6db53374bc57fe6493b6faee9d2dc15a6500494ede09cc298c17dd45b81f"
+        }
+      ],
+      "original_counts": {
+        "total_framed_cases": 37632,
+        "events": 36277248,
+        "UNKNOWN_events": 13792
+      },
+      "prior_body16_resets": true
+    }
+  },
+  "corpora": {
+    "FI": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    "EN": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    }
+  },
+  "root_context_pins": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 112301,
+      "sha256": "8244cc3e2b97c0ccc651f4e2f4e22a62f29566468bc0eb7f7ab114cb25a729f8"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_manifest.json",
+      "bytes": 879,
+      "sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee"
+    }
+  ],
+  "language_INPUTS": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_autokey_language_inspection_20261010\\INPUTS.json",
+    "bytes": 10953,
+    "sha256": "c41ace7ffcd7253a669100690ec0bf1826a896eb3c6f000bcf3095365e11dd7b"
+  },
+  "language_RESULT": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_autokey_language_inspection_20261010\\RESULT.json",
+    "bytes": 238162,
+    "sha256": "69bccc04c4f1d9af1e229913845d50e40fd428062bd8a38bcca3d175f8e274f7"
+  },
+  "model_summaries": {
+    "FI": {
+      "training_prediction_slots": 521477,
+      "unique_bigrams": 394,
+      "unique_trigrams": 3683,
+      "floor": -13.164477976151671,
+      "normalized_training_sha256": "4df8db39cc88eef593c2cc008b91442f107be77352fd80ff2a7b64321c8aab8f",
+      "probability_table_sha256": "1ec053714c4b9abb1507a6b08969e8138abd237483d434b2a162873af74794f1"
+    },
+    "EN": {
+      "training_prediction_slots": 785948,
+      "unique_bigrams": 535,
+      "unique_trigrams": 4555,
+      "floor": -13.574684081197738,
+      "normalized_training_sha256": "8c645f22076902cca659b4474a41ef8b1a8b3c33a59666ee8aaf22e56ed06306",
+      "probability_table_sha256": "ad1b55105fcfe5093d997da4de92e968fffe5c511a8cd2af9380cab41cd98c86"
+    }
+  },
+  "pre_Eye_fixtures": {
+    "status": "PASS",
+    "carried_state_full_suffix_plain_and_numeric_reencryption_checks": 24,
+    "cold_reset_differing_fixture_cases": 24,
+    "wrong_absolute_clock_differing_fixture_cases": 16,
+    "UNKNOWN_header_updates_clock_and_suffix_lengths": true,
+    "literal_score_oracle_checks": 12,
+    "performed_before_this_run_Eye_plaintext_decoding": true,
+    "prior_schema_and_public_message_exposure_not_blinding": true
+  },
+  "regenerate": "python scripts/tier1_deck_header_state_body.py --run --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\"",
+  "dependencies": "Python3 standard library only; exact pinned root inputs",
+  "random_seeds": [],
+  "Eye_receipt": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "documentation_QA": {
+    "correction": "Fixture-order wording describes the run before candidate plaintext decoding. Message schema was read during implementation; all nine messages were previously public. No fresh-access or blinding claim.",
+    "original_execution_script_sha256": "b51ceb7ea96e8cce803d7212d334509f8cb880c62ef5a8f5a746e66a00770b75",
+    "statistics_and_generated_artifact_hashes_unchanged": true,
+    "no_experiment_rerun": true
+  }
+}

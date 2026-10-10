@@ -1,0 +1,389 @@
+{
+  "screen": "keyword_two_coordinate_isotope_autokey",
+  "tier": 1,
+  "status": "NOTHING",
+  "literal_keys": 1176,
+  "independent_keywords_per_family_key_trial": 1,
+  "maximum_cases": 9408,
+  "capacity_skipped_cases": 4288,
+  "computed_cases": 5120,
+  "message_executions": 46080,
+  "full_slots": 5304320,
+  "header_slots_unscored": 737280,
+  "body_slots": 4567040,
+  "body_UNKNOWN": 2996940,
+  "all_valid_body_messages": 0,
+  "all_valid_nine_body_cases": 0,
+  "numerical_full_reencryptions_exact": 46080,
+  "top8_FI_case_ids": [
+    5134,
+    5135,
+    5758,
+    1514,
+    1539,
+    5359,
+    3822,
+    6743
+  ],
+  "top8_EN_case_ids": [
+    5134,
+    5135,
+    6743,
+    5758,
+    6742,
+    1514,
+    3822,
+    970
+  ],
+  "starter_default_case_ids": [
+    10,
+    26,
+    42,
+    58
+  ],
+  "starter_defaults_skipped_capacity": [
+    "K0001",
+    "K0003",
+    "K0005",
+    "K0007"
+  ],
+  "selected_case_ids": [
+    10,
+    26,
+    42,
+    58,
+    970,
+    1514,
+    1539,
+    3822,
+    5134,
+    5135,
+    5359,
+    5758,
+    6742,
+    6743
+  ],
+  "selected_body_sets": 14,
+  "selected_body_outputs": 126,
+  "best_FI_EN_scores_diagnostic_only": [
+    -9.59407418072255,
+    -9.742357732717974
+  ],
+  "pre_Eye_capacity": {
+    "maximum_cases": 9408,
+    "eligible_cases": 5120,
+    "skipped_cases": 4288,
+    "capacity_distribution_orientation_count": {
+      "2": 10,
+      "3": 4,
+      "4": 26,
+      "5": 4,
+      "6": 4,
+      "7": 2,
+      "8": 10,
+      "9": 4,
+      "10": 2,
+      "11": 6,
+      "12": 12,
+      "13": 4,
+      "16": 22,
+      "17": 22,
+      "18": 18,
+      "19": 32,
+      "20": 26,
+      "21": 40,
+      "22": 54,
+      "23": 82,
+      "24": 116,
+      "25": 126,
+      "26": 132,
+      "27": 192,
+      "28": 244,
+      "29": 192,
+      "30": 208,
+      "31": 230,
+      "32": 150,
+      "33": 110,
+      "34": 84,
+      "35": 50,
+      "36": 40,
+      "37": 26,
+      "38": 16,
+      "39": 14,
+      "40": 10,
+      "41": 8,
+      "42": 6,
+      "43": 2,
+      "44": 6,
+      "80": 6
+    },
+    "detailed_manifest": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_isotope_autokey_20261010\\generated\\PRE_EYE_CAPACITY.csv",
+      "bytes": 895537,
+      "sha256": "e8db6548f374e6026006fb5b4d40cbce98213cf852823f8335f6223797dcd0a3",
+      "normalized_utf8_lf_sha256": "ff0cf5f536ba9ace7e86129667f17fe56318241fbdd190b57854e5af6614c47f"
+    }
+  },
+  "implementation_fixtures": {
+    "orientation_permutation_checks": 2352,
+    "allowed_action_uniform_state_bijections_and_derangements": 65406,
+    "eligible_inventory_full83_BFS_checks": 2560,
+    "literal_known_key_roundtrips_reset_shared_prefix": 5120,
+    "all_residue_and_empty_numerical_controls": 10240,
+    "capacity_skipped_cases": 4288,
+    "performed_before_Eye_values": true,
+    "known_keys_not_unknown_solver_recovery": true,
+    "uniform_state_preservation": "Each fixed allowed q is a permutation of83labels;therefore an independent uniform previous-state distribution remainsuniform. Fixed reset/natural plaintext need not produce uniform empirical frequencies.",
+    "no_repeat_proof": "Equality output=previous is equivalent to q=inverse(sigma)[previous]-rho(previous),which is excluded fromQ for every previouslabel."
+  },
+  "model_summaries": [
+    {
+      "training_prediction_slots": 521477,
+      "unique_bigrams": 394,
+      "unique_trigrams": 3683,
+      "floor": -13.164477976151671,
+      "normalized_training_sha256": "4df8db39cc88eef593c2cc008b91442f107be77352fd80ff2a7b64321c8aab8f",
+      "probability_table_sha256": "1ec053714c4b9abb1507a6b08969e8138abd237483d434b2a162873af74794f1"
+    },
+    {
+      "training_prediction_slots": 785948,
+      "unique_bigrams": 535,
+      "unique_trigrams": 4555,
+      "floor": -13.574684081197738,
+      "normalized_training_sha256": "8c645f22076902cca659b4474a41ef8b1a8b3c33a59666ee8aaf22e56ed06306",
+      "probability_table_sha256": "ad1b55105fcfe5093d997da4de92e968fffe5c511a8cd2af9380cab41cd98c86"
+    }
+  ],
+  "limits": [
+    "This is an experimental cyclic-table isotope,not an authored Noita instruction.",
+    "Not a universal all-word/all-initial-state perfect-isomorphism model. Observed isomorphs do not establish shared plaintext orthatstrongpremise.",
+    "Only fixed actionbijections preserve uniformstate;this doesnotexplain actual flatfrequencies,mod101 orspecificheader design.",
+    "Public all9 previouslyexposed;no blindholdout. Known-key synthetic controls are implementationchecks.",
+    "Only selected bodysets inspected;other eligible outputs remainunread. No source/score/rule tuning,statisticalnull oroptimizer."
+  ],
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_isotope_autokey.py",
+    "bytes": 28740,
+    "sha256": "352b2538b63141995570b65de8ac0dfa9c699d311d72a38d4fde63f70411fa2f",
+    "normalized_utf8_lf_sha256": "352b2538b63141995570b65de8ac0dfa9c699d311d72a38d4fde63f70411fa2f"
+  },
+  "input_receipt_sha256": "f268d13bc732566fbcac904b60d6a7461928887f7a365d4816edfd3933716a67",
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_isotope_autokey_20261010\\generated\\PRE_EYE_CAPACITY.csv",
+      "bytes": 895537,
+      "sha256": "e8db6548f374e6026006fb5b4d40cbce98213cf852823f8335f6223797dcd0a3",
+      "normalized_utf8_lf_sha256": "ff0cf5f536ba9ace7e86129667f17fe56318241fbdd190b57854e5af6614c47f"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_isotope_autokey_20261010\\generated\\CASE_COUNTS.csv",
+      "bytes": 735999,
+      "sha256": "1afdb8064a7c32555e0180e4a8bb3d86d24fb98a56f9b7967aa09cbd9e248c97",
+      "normalized_utf8_lf_sha256": "34a347075b85b54970fe6d53031d822c91cc24ba799457387c56c12fbc783263"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_isotope_autokey_20261010\\generated\\SELECTED_BODY_TRANSCRIPTS.json",
+      "bytes": 39546,
+      "sha256": "b42269626d319c1cc83911a8b8e02743a82e3abe16ed06440062010e2d925848",
+      "normalized_utf8_lf_sha256": "cf1fa2a9e26ad05afc6af05f244a63067669e1b72f4e9922d75353f85987c0a2"
+    }
+  ],
+  "dependencies": "Python standard library",
+  "regenerate": "python scripts/tier1_keyword_isotope_autokey.py --run; inspect generated/SELECTED_BODY_TRANSCRIPTS.json; python scripts/tier1_keyword_isotope_autokey.py --finalize --assessment NOTHING",
+  "elapsed_seconds": 5.372976400001789,
+  "literal_key_rows": 1176,
+  "status_counts": {
+    "UNCLEAR": 1164,
+    "NOTHING": 12
+  },
+  "inspected_distinct_keys": 12,
+  "uninspected_distinct_keys": 1164,
+  "inspected_key_rows": [
+    {
+      "key_id": "K0002",
+      "literal": "Kolmisilmä",
+      "capacity": {
+        "0": 32,
+        "1": 32
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        10
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0004",
+      "literal": "Sampo",
+      "capacity": {
+        "0": 40,
+        "1": 40
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        26
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0006",
+      "literal": "Väinämöinen",
+      "capacity": {
+        "0": 32,
+        "1": 32
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        42
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0008",
+      "literal": "Louhi",
+      "capacity": {
+        "0": 44,
+        "1": 44
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        58
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0122",
+      "literal": "MATERIAL_ACID",
+      "capacity": {
+        "0": 30,
+        "1": 30
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        970
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0190",
+      "literal": "BLOOD_TO_ACID",
+      "capacity": {
+        "0": 33,
+        "1": 33
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        1514
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0193",
+      "literal": "STATIC_TO_SAND",
+      "capacity": {
+        "0": 32,
+        "1": 32
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        1539
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0478",
+      "literal": "magic_liquid_unstable_polymorph",
+      "capacity": {
+        "0": 31,
+        "1": 31
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        3822
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0642",
+      "literal": "sulphur_box2d",
+      "capacity": {
+        "0": 36,
+        "1": 36
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        5134,
+        5135
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0670",
+      "literal": "gem_box2d_orange",
+      "capacity": {
+        "0": 32,
+        "1": 32
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        5359
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0720",
+      "literal": "data/biome/boss_victoryroom.xml",
+      "capacity": {
+        "0": 31,
+        "1": 31
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        5758
+      ],
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0843",
+      "literal": "data/biome/greed_room.xml",
+      "capacity": {
+        "0": 31,
+        "1": 31
+      },
+      "computed_cases": 8,
+      "selected_inspected_case_ids": [
+        6742,
+        6743
+      ],
+      "status": "NOTHING"
+    }
+  ],
+  "manual_assessment": {
+    "all_selected_case_ids_read": [
+      10,
+      26,
+      42,
+      58,
+      970,
+      1514,
+      1539,
+      3822,
+      5134,
+      5135,
+      5359,
+      5758,
+      6742,
+      6743
+    ],
+    "body_outputs_read": 126,
+    "finding": "No substantive coherent English/Finnish; UNKNOWNs dominate and isolated words do not supply a decryption.",
+    "artifact": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_isotope_autokey_20261010\\generated\\SELECTED_BODY_TRANSCRIPTS.json",
+      "bytes": 39546,
+      "sha256": "b42269626d319c1cc83911a8b8e02743a82e3abe16ed06440062010e2d925848",
+      "normalized_utf8_lf_sha256": "cf1fa2a9e26ad05afc6af05f244a63067669e1b72f4e9922d75353f85987c0a2"
+    }
+  },
+  "key_rows_sha256": "9868b5c87ff843daec4a6105ebac518bcb90f0e701cc2be0e6ee9bbe3ab10cb2",
+  "numeric_line": "NOTHING:5120 eligible/9408 maximumcases;4288 pre-Eye skips;14 bodysets/126 outputs inspected;12 keys inspected;1164 readability unexamined;0 coherent passages."
+}

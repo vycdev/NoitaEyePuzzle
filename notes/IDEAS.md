@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 prior screens plus one endpoint compatibility check; 15,710 distinct literal variant/key pairs, including 2,352 precluded pairs; 50 repeats recorded separately.
-SIGNAL today: no readable plaintext; A40/A87 selected p=.010 remains exploratory, with no search-wide clue.
+Ideas tried today: 89 prior screens plus one endpoint compatibility check; 16,507 executed literal variant/key pairs, including 2,352 precluded pairs; 379 new capacity-only candidates and 50 repeats recorded separately.
+SIGNAL today: no readable plaintext; latest header-state/GAK inspections read 88 nine-body sets without a passage; A40/A87 selected p=.010 remains exploratory.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: inspect body text after consuming header state under existing supplied-key rules; latest three attempts found no plaintext; no fitted-key solver restart.
+Next: prioritize a supplied-key model with a different plaintext encoding; keep statistical structure screens secondary and stopped fitted-key solvers closed.
 
 # Idea ledger
 
@@ -39,7 +39,8 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | 3 | XGAK-style fixed-hold deck, with a keyword-derived shuffle for each read position. | 1; 82 derived nonhold tables | Position-dependent transitions preserve the deck constraints and a supplied word decodes coherent text. | **NOTHING**: 1,176 keys ×16 rules; 0 all-valid messages or nine-message candidates. The many derived tables remain an explicit model cost. |
 | 3b | Game-style removal sampling derives the XGAK deck and transition rows from one lore word. | 1;83 derived rows | A source-motivated expansion yields readable text under a fixed no-repeat state rule. | **NOTHING in bounded inspection**:8 supplied words ×32 rules;25 nine-message sets/225 outputs read;0 coherent passages. Other settings remain unread. |
 | 4 | Chaocipher-style progressive disks adapted to 83 symbols, with two keyword-mixed orders. | 2 | A published update rule plus two sourced words decodes coherent text. | **NOTHING**: 2,352 literal pairs ×16 rules; 0 all-valid message frames or nine-message candidates. |
-| 4b | Unequal83/82 Chaocipher disks skip the held output label, with keyword-mixed orders. | 1 diagonal word;2 off-diagonal words | Progressive disks prevent adjacent repeats and a supplied pair yields coherent text. | **NOTHING in bounded inspection**:3,526 pairs ×4 rules;25 diagonal pairs/225 outputs read. Other3,501 pairs, including all2,350 two-word pairs, remain UNCLEAR. |
+| 4b | Unequal83/82 Chaocipher disks skip the held output label, with keyword-mixed orders. | 1 diagonal word;2 off-diagonal words | Progressive disks prevent adjacent repeats and a supplied pair yields coherent text. | **NOTHING in bounded inspection**:3,526 pairs ×4 rules; original25 diagonal pairs plus24 carried-header sets inspected. Cumulatively38 pairs have some inspection, including9 two-word pairs; other3,488 pairs remain unread. |
+| 1d | Two-coordinate keyword GAK with a no-repeat offset palette. | 1 word;2 derived orders | Different current/previous coordinates decode readable text while permitted actions prevent repeats. | **NOTHING in bounded inspection**:797 keys executed in5,120 eligible cases;379 other keys lack sufficient palette capacity.14 body sets/126 outputs from12 keys read,0 coherent. Universal perfect isomorphism is unproved. |
 | historical | Ciphertext-autokey conjugated by a keyword-derived83-label alphabet; letters increment1..30. | 1 | Nonzero letter differences decode substantive English/Finnish and re-encrypt exactly. | **NOTHING**:1,176 literal keys x24 rules;0 all-valid messages. All-nine success was structurally precluded by known A-B-A passages; preserve receipt, no generic GAK exclusion. |
 
 Each tested literal family/word pair has its own row in the corresponding
@@ -239,7 +240,7 @@ were read; adding the30 individual outputs gives1,983, with repetitions retained
 None supplies substantive plaintext. Counting computed pairs is not counting
 exhaustively read settings or independent cryptographic keys.
 
-Next framing hypothesis, not yet tested: the header updates cipher state while
+October 10 framing hypothesis, now tested below: the header updates cipher state while
 only the body encodes readable text. Existing full-stream trials score the
 header too, whereas body16 trials reset the state after discarding it. Retaining
 the state reached after consuming16 symbols and scoring only the remaining
@@ -248,6 +249,85 @@ Keep the fixed language models and key/settings menu; count any reused trials
 as reinspection, not fresh family/key pairs. No claim that16 is an authored
 boundary or that the physical48-glyph header is necessarily a linear16-symbol
 prefix is implied.
+
+### Header-state/body-only inspection — completed batch
+
+The [autokey source preflight](AUTOKEY_HEADER_STATE_NOTE.md) shows that carrying
+a header rather than resetting can change only the first body character under
+the existing fixed-alphabet ciphertext-autokey recurrence. Every later decoded
+slot is identical. No new Eye run or trial count is needed for that observation;
+it is not an autokey exclusion. These inspections target stateful decks and
+disks, where the header changes the whole remaining state.
+
+| Existing family / hypothesis | Independent keywords | Expected observation | Tier1 test declared before body scoring |
+| --- | ---: | --- | --- |
+| Game-seeded XGAK: a nontext header initializes the running deck. | 1;8 existing lore words | The carried-state suffix reads coherently under an unchanged supplied-key rule. | **NOTHING in bounded inspection**:128 unchanged full rules/64 complete82 selection candidates;17 selected body sets/153 outputs read, all8 keys,0 coherent passages,0 new family/key pairs.1,152 full and1,152 carried-suffix numerical re-encryptions passed. [8 inspection rows](../results/tier1_xgak_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_xgak_header_state_body_20261010/RESULT.json). |
+| Printable endpoint deck and keyword rank-mask deck: discard header text after performing its moves. | 1;1,176 existing words per variant | Header-conditioned deck state yields readable body text, including the unchanged full-stream rank-mask clock. | **NOTHING in bounded inspection**:28,224 existing full cases rescored;33 selected body sets/297 outputs read,0 coherent. Endpoint15 keys/rank-mask16 keys inspected. Absolute mask clock t≥16 retained.254,016 full and254,016 suffix re-encryptions passed;0 new family/key pairs. [2,352 inspection rows](../results/tier1_deck_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_deck_header_state_body_20261010/RESULT.json). |
+| Unequal Chaocipher: header initializes both disks. | 1 or2;3,526 existing ordered pairs | The unchanged progressive disks produce coherent suffix text after consuming the header. | **NOTHING in bounded inspection**:7,052 existing full cases rescored;24 body sets/216 outputs read across15 one-word and9 two-word pairs,0 coherent. Full and carried-body re-encryption passed.13 previously unread pairs now inspected; cumulative38 inspected/3,488 unread,0 new family/key trials. [3,526 inspection rows](../results/tier1_chaocipher_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_chaocipher_header_state_body_20261010/RESULT.json). |
+
+All three are inspections of existing full-stream trials, not new cipher/key
+pairs or optimized recovery runs. Preserve case, punctuation and every UNKNOWN
+slot. A readable sustained passage and exact re-encryption are the only direct
+SIGNAL criterion; printable output or a higher model score is insufficient.
+The linear16-symbol trim remains a hypothesis, distinct from a geometrical
+48-glyph mask. No settings, keys, score weights or trimming boundaries may be
+changed after seeing the selected output. Compact input receipts record exact
+owned paths and allowlists in the agents' separate task worktrees.
+
+Together these three inspections read **74 nine-body sets/666 outputs** with
+no coherent passage. Unselected outputs remain linguistically unassessed.
+The deck receipt corrects its implementation-fixture wording: controls preceded
+candidate plaintext decoding, but the public message schema had already been
+read. Original execution pins and unchanged generated hashes are retained;
+an [exact restoration recipe](../results/tier1_deck_header_state_body_20261010/EXECUTED_SOURCE_RESTORE.json)
+reconstructs the executed source hash in memory without running it. There is
+no fresh-access or blinding claim.
+
+### Completed direct family — two-coordinate keyword GAK
+
+Duplicate preflight found no exact supplied-key version of this rule in the
+ledger/map. Earlier additive-conjugacy trials used the same rank coordinate
+for both current and previous ciphertext labels. Here one literal word derives
+two different coordinates, without fitting either permutation to the Eyes.
+
+| Hypothesis | Independent keys | Expected observation | Tier1 test declared before Eye access |
+| --- | ---: | --- | --- |
+| A keyword-derived cyclic-table isotope uses different current/previous label orders and a no-repeat offset palette. | 1 word;2 derived orders | A concrete supplied-key decoder yields sustained Finnish/English, with no adjacent repeats under every allowed plaintext action. | **NOTHING in bounded inspection**:original1,176 candidate words;797 executed keys/5,120 eligible cases,379 wholly capacity-skipped keys. Of9,408 possible settings,4,288 skipped before Eye values.14 selected body sets/126 outputs from12 keys read,0 coherent. [1,176 candidate rows](../results/tier1_keyword_isotope_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_isotope_autokey_20261010/RESULT.json). |
+
+Numeric-mixed order N and stable-columnar order K give two orientations:
+output sigma=N / previous coordinate rho=inverse(K), or vice versa. Forbidden
+offsets are F={inverse(sigma)[c]−rho(c) mod83: all83 labels c}; Q is its ascending
+complement. The first27 or30 eligible offsets encode fixed English27/Finnish30
+inventories in base or keyword-mixed order. Insufficient capacity was checked
+before reading Eye values. There is one carried-header suffix[16:] framing;
+fixed FI/EN top8 per language plus eligible first8 starter defaults selected
+inspection. No replacement was made for an ineligible starter default.
+
+Numerical re-encryption passed for all46,080 complete streams. Bodies contain
+2,996,940 UNKNOWN slots out of4,567,040;0 all-valid body messages or nine-body
+cases. Of the candidate rows,12 have inspected NOTHING outputs and1,164 remain
+UNCLEAR, including379 with no executed case. Insufficient capacity is a limit
+of this keyword construction, not a general-family exclusion. This adds797
+executed family/word pairs; the379 preflight-only candidates are counted separately.
+
+Encoding is `c = sigma[(rho(previous_label) + q_plain) mod83]`; decoding
+subtracts rho(previous_label) from inverse(sigma)[c], then always advances the
+previous label to c. A permitted offset is excluded from F for every prior
+label, so each plaintext transition is a bijection with no fixed label. Each
+fixed action preserves an independent uniform state distribution; this does
+not guarantee flat empirical output from a fixed reset and natural plaintext.
+All83-label reachability and known-key
+roundtrips are implementation preflights. These facts do not identify an Eye
+mechanism or make printable output SIGNAL.
+
+This family has **no universal perfect-isomorphism claim for every plaintext
+word and every initial state**. The existing community-proof scope requires
+that stronger premise before concluding a fully visible83-state action is
+cyclic. Observed ciphertext isomorphs alone do not establish the required
+plaintext equality. A readable candidate would still need to explain those
+observations at Tier2; this Tier1 trial does not claim a complete structural fit.
+No statistics, unknown-key optimization, source execution or extra seed/menu
+tuning is authorized for this screen.
 
 ## First batch: user starters
 
