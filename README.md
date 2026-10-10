@@ -9,19 +9,26 @@ No Eye plaintext, key or validated decoder has been recovered.
 October 10 checkpoint: **89 ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Signed autokey, fixed-insertion deck, XGAK and Chaocipher trials completed **5,880
-family/key pairs**, with no readable candidate. Another 1,176 positive-step
-autokey pairs were incompatible with the known A-B-A repeats; their failure
-adds no evidence against GAK. Each pair has a linked ledger row. These are finite key constructions,
+Autokey, insertion-deck, XGAK and Chaocipher variants completed **12,176
+distinct literal variant/key pairs**. Latest batches/inspections read 167
+nine-message sets without plaintext; uninspected outputs remain UNCLEAR.
+Of those pairs, 2,352 belong to precluded positive-step autokey
+or static30-rank endpoint-deck slices. Their failures add no evidence against
+general GAK/deck models. Each pair has a linked ledger row. These are finite key constructions,
 not exclusions of unknown alphabets or whole cipher families.
 
-The [nineteen-question triage](notes/UNCLEAR_TRIAGE.md) finds 3 local checks,
-5 missing-rule questions, 2 empty channels and 9 unsupported source claims;
+The [nineteen-question triage](notes/UNCLEAR_TRIAGE.md) now leaves 1 local locator,
+7 missing-rule questions, 2 empty channels and 9 unsupported source claims;
 none currently requires your login or download. Developer sources supply no
 verified preferred Eye cipher. The selected CRC and turtle p=.010 hits remain
 exploratory; the [CRC review](results/tier2_crc_headers_20261010/DECISION.md)
 finds no selection-adjusted evidence. Readable, reproducible plaintext needs
 no p-value. Exact prior screen results remain in the ledger.
+
+Kalevala openings contributed 208 new keys; 25 overlaps/50 repeated pairs are
+recorded separately. Source-fixed FI/EN inspection found no plaintext.
+[Local Lua](notes/GAME_MECHANISMS_LOCAL.md)
+resolves spell-deck and Sampo source gaps, without identifying an Eye encoder.
 
 ## Historical October 9 decision
 

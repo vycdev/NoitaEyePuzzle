@@ -1,0 +1,919 @@
+{
+  "tier": 1,
+  "family": "Kalevala opening-derived literal keys in existing signed-autokey/fixed-insertion deck families",
+  "phase": "All declared rules and known-key fixtures saved before Eye access.",
+  "prior_receipts": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 98229,
+      "sha256": "497bb304284d5a48e37553c902c8a4a44d1c894f04e8de0f9cc18eea2a94ef98"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    }
+  },
+  "source_manifest": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_manifest.json",
+    "bytes": 879,
+    "sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee"
+  },
+  "source_books": {
+    "finnish_pg7000": {
+      "source": {
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "url": "https://www.gutenberg.org/cache/epub/7000/pg7000.txt",
+        "catalogue": "https://www.gutenberg.org/ebooks/7000",
+        "language": "Finnish",
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+        "size_bytes": 658382,
+        "retrieved_utc": "2026-10-04T13:01:45.550416+00:00",
+        "author_selected_source_established": false
+      },
+      "receipt": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      "body_headings": 50,
+      "excluded_contents_entries": 0,
+      "start_envelope_line": 28,
+      "end_envelope_line": 23209
+    },
+    "english_pg5186": {
+      "source": {
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "url": "https://www.gutenberg.org/cache/epub/5186/pg5186.txt",
+        "catalogue": "https://www.gutenberg.org/ebooks/5186",
+        "language": "English",
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+        "size_bytes": 870311,
+        "retrieved_utc": "2026-10-04T13:01:46.748258+00:00",
+        "author_selected_source_established": false
+      },
+      "receipt": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      "body_headings": 50,
+      "excluded_contents_entries": 50,
+      "start_envelope_line": 29,
+      "end_envelope_line": 25615
+    }
+  },
+  "exact_read_allowlist": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_manifest.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_signed_keyword_autokey.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_autokey.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_deck.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_deck_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_deck_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\generated\\KEY_CASE_COUNTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\case_counts.jsonl.gz"
+  ],
+  "duplicate_check": "Prior stationary Kalevala plaintext-window exclusion is a different hypothesis. Earlier keyword packet contains game/tablet strings and eight names, not this complete runo-opening pool. No altered cipher settings or key fit.",
+  "parser_fixtures": {
+    "status": "PASS",
+    "TOC_vs_body": true,
+    "roman_identifiers": true,
+    "Finnish_verse_not_heading": true,
+    "NFC_normalization": true,
+    "explicit_word_token_rule": true
+  },
+  "packet": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_kalevala_opening_keys_20261010\\generated\\KEYS.json",
+    "bytes": 294340,
+    "sha256": "fe5fd552a2f4598adac0d55f72d9f4951c13c004460541d3d0f3b2ed6c96162d"
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_kalevala_opening_keys.py",
+    "bytes": 33959,
+    "sha256": "bb3b894e4190dc9554056fc235160a40d9756e549494be1e3b5f48b9b80a721a"
+  },
+  "dependencies": [
+    "Python3.12 standard library"
+  ],
+  "regeneration": "python scripts/tier1_kalevala_opening_keys.py --prepare --run --keys results/tier1_kalevala_opening_keys_20261010/generated/KEYS.json --reproduce-executed-menu --repair-completed-receipt",
+  "generated_manifest": {
+    "generated/KEYS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_kalevala_opening_keys_20261010\\generated\\KEYS.json",
+      "bytes": 294340,
+      "sha256": "fe5fd552a2f4598adac0d55f72d9f4951c13c004460541d3d0f3b2ed6c96162d"
+    }
+  },
+  "key_packet": {
+    "path": "results\\tier1_kalevala_opening_keys_20261010\\generated\\KEYS.json",
+    "bytes": 294340,
+    "sha256": "fe5fd552a2f4598adac0d55f72d9f4951c13c004460541d3d0f3b2ed6c96162d"
+  },
+  "helper_pins": {
+    "base": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "guarded_functions": [
+        "alphabet",
+        "invert",
+        "decrypt",
+        "encrypt"
+      ],
+      "guarded_constants": [],
+      "guarded_definition_utf8_sha256": "eac4bed75cab192d22f0aa3d0ef1a33c5ed742a279c51b2c47030b39736ad755",
+      "original_main_executed": false
+    },
+    "signed": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_signed_keyword_autokey.py",
+      "bytes": 26967,
+      "sha256": "3f7940cf79872a8a5154e442602fd394b4e1ee00ebd41b7b47a4c1944f692648",
+      "guarded_functions": [
+        "letter_order",
+        "show",
+        "longest",
+        "fixtures"
+      ],
+      "guarded_constants": [
+        "INVENTORY",
+        "PALETTE",
+        "ALLOWED",
+        "KINDS",
+        "ORDERS"
+      ],
+      "guarded_definition_utf8_sha256": "42d0ea609b99a3968539889d9e0489171ee97876024305c4ead7c630d27d6975",
+      "original_main_executed": false
+    },
+    "autokey_diagnostic": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_autokey.py",
+      "bytes": 25684,
+      "sha256": "a301a99f96d0ede101dcce4503f358af5cd76aff0aef2e2627cb116508f0d0c9",
+      "guarded_functions": [
+        "probe"
+      ],
+      "guarded_constants": [
+        "EN_WORDS",
+        "FI_WORDS",
+        "EN_BIGRAMS",
+        "FI_BIGRAMS",
+        "WORDS",
+        "BIGRAMS",
+        "TOKEN_RE"
+      ],
+      "guarded_definition_utf8_sha256": "8fcccd490e46fdf83a7fa149c722a07c49ba9146fa4b9a17a51efab57dc23d14",
+      "original_main_executed": false
+    },
+    "deck30": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_deck.py",
+      "bytes": 22377,
+      "sha256": "dafb4551d1746e7c2e867855a4408b57c4ed77a0cefa32b7135ae8a40937953b",
+      "guarded_functions": [
+        "normalized_keyword",
+        "initial_deck",
+        "plaintext_order",
+        "permitted_rank",
+        "encrypt",
+        "decrypt",
+        "settings",
+        "setting_name",
+        "fixtures",
+        "verify_messages"
+      ],
+      "guarded_constants": [
+        "ALPHABET",
+        "DISTANCES",
+        "DISTANCE_TO_POSITION"
+      ],
+      "guarded_definition_utf8_sha256": "15dda7087103593ab78616e2a9b27b883828a3b073d5aa8825f859a132598282",
+      "original_main_executed": false
+    },
+    "deck82": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+      "bytes": 30387,
+      "sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c",
+      "guarded_functions": [
+        "plaintext_order",
+        "encrypt",
+        "decrypt",
+        "probe",
+        "settings",
+        "setting_name",
+        "fixtures"
+      ],
+      "guarded_constants": [
+        "PUNCTUATION",
+        "INVENTORY",
+        "CANONICAL",
+        "PROBES",
+        "WORD_RE"
+      ],
+      "guarded_definition_utf8_sha256": "fabd981164a1584b327b28562f18d37c828d2c0c7ec5b16ae5f6d9a4e2adaccc",
+      "original_main_executed": false
+    }
+  },
+  "prior_helper_receipts": {
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\INPUTS.json",
+      "bytes": 10490,
+      "sha256": "c3f639e440143c649fe891183e8787fb9addb559e79c21329610099cf94b7496"
+    },
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\RESULT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\RESULT.json",
+      "bytes": 53408,
+      "sha256": "bcc4dfadaac3938dbd611244230f6827e4e935e201716453d286dc6c49db0d09"
+    },
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\INPUTS.json",
+      "bytes": 12028,
+      "sha256": "b2a205c8aa0e62b2423a37ee80fd47fb0883feab6308b8bdb26c2d544f193a91"
+    },
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\RESULT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\RESULT.json",
+      "bytes": 70364,
+      "sha256": "6a80c921bc28afb40f316c5d5d042fc5065fca8bf76557d81f99325b474b99c9"
+    },
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\INPUTS.json",
+      "bytes": 12269,
+      "sha256": "669be9a78c8dfb179ce0767d37717087c70e771f865d5fbb60ebf800599a9a89"
+    },
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\RESULT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\RESULT.json",
+      "bytes": 16477,
+      "sha256": "4b1655f7fd1a74483629180ecd5af9fffa7e8dbb644d4e301b41ce43d4ae9e14"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_deck_20261010\\INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_deck_20261010\\INPUTS.json",
+      "bytes": 10821,
+      "sha256": "f710892f7e5f28b8edaf79213492ec8b3fab3e95b4b0d61d354578f3dc909716"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_deck_20261010\\RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_deck_20261010\\RESULT.json",
+      "bytes": 9266,
+      "sha256": "4c27af2a20bc18b768e4bab81a8ea97103f24f94ea5d026fb14d78727cf37cee"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\INPUTS.json",
+      "bytes": 12966,
+      "sha256": "03bf053a3bd3a0fc428ec9bd590e96c9d24ed6a02f9f46227172485e276920bb"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\RESULT.json",
+      "bytes": 8251,
+      "sha256": "b6a6ae9d2728bce88c20d947f3e40786d5f35887e932084f92dd8cc030e9774c"
+    }
+  },
+  "deck82_documentation_only_correction": {
+    "requested_by": "root, after both bounded manual inspections; no experimental rerun",
+    "timestamp_utc": "2026-10-10T18:00:59.396452+00:00",
+    "kind": "Documentation-only per-key inspection coverage and row generator/finalizer correction",
+    "executed_source": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+      "bytes": 29119,
+      "sha256": "b7235c7ea5047e52d27c5eff07056434b4a073b7977dbd68b1afe7925e13b705",
+      "normalized_utf8_lf_sha256": "b7235c7ea5047e52d27c5eff07056434b4a073b7977dbd68b1afe7925e13b705"
+    },
+    "current_documentation_corrected_source": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+      "bytes": 30387,
+      "sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c",
+      "normalized_utf8_lf_sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c"
+    },
+    "preserved": "All experimental totals, rules, diagnostic probe, selected transcript content and generated manifests are unchanged.",
+    "source_scope": "Current script differs from executed source only in per-key status/coverage reporting. Original executed-source hashes stay in INPUTS files."
+  },
+  "known_key_fixtures": {
+    "signed30": {
+      "status": "PASS",
+      "settings": 192,
+      "known_plaintext_roundtrips": 576,
+      "opposite_step_ABA": true,
+      "full83_label_reach": true,
+      "nonzero_prevents_adjacent_repeats": true,
+      "shared_reset_prefixes": true,
+      "shifted_word_conjugate_translation_and_equality": true,
+      "reserved_zero_and_out_of_palette_UNKNOWN_slots": true,
+      "scope": "Known-key implementation fixtures; no unknown-key recovery gate, hidden answers or seed fitting."
+    },
+    "deck30": {
+      "planted_literal_keyword_roundtrips": 120,
+      "known_keys_only_not_unknown_solver_recovery": true,
+      "far_endpoint_distance82_reaches_all83_cards_roundtrips": 24,
+      "spread_rank_palette_30_distinct_nonhold_distances": [
+        1,
+        3,
+        6,
+        9,
+        12,
+        14,
+        17,
+        20,
+        23,
+        26,
+        28,
+        31,
+        34,
+        37,
+        40,
+        42,
+        45,
+        48,
+        51,
+        54,
+        56,
+        59,
+        62,
+        65,
+        68,
+        70,
+        73,
+        76,
+        79,
+        82
+      ],
+      "shared_prefix_and_per_message_reset": true,
+      "no_adjacent_ciphercard_repeats_when_hold_rank_excluded": true,
+      "keyword_constructions_bijections": true,
+      "invalid_in_place_still_updates_deck": true,
+      "both_endpoint_ranks_and_empty_cases": true,
+      "longest_runs_diagnostic_only": true,
+      "settings_per_independent_literal_key": 16,
+      "performed_before_Eye_values": true
+    },
+    "deck82": {
+      "inventory_distinct_count": 82,
+      "punctuation_distinct_count": 13,
+      "known_keyword_roundtrips": 120,
+      "shared_reset_prefix_cases": 24,
+      "all83_far_endpoint_cycles": 24,
+      "both_endpoint_reserved_repeat_empty_cases": true,
+      "diagnostic_case_boundaries_UNKNOWN_context_tests": true,
+      "decoder_rules": 8,
+      "frames_per_rule": 2,
+      "framed_cases_per_keyword": 16,
+      "before_Eye_access": true,
+      "known_key_sanity_not_unknown_key_recovery": true
+    },
+    "local_diagnostic_and_UNKNOWN_display": {
+      "status": "PASS",
+      "all_slots_retained": true,
+      "no_extra_cipher_rules": true
+    }
+  },
+  "protocol": {
+    "keys": 233,
+    "independent_keys_per_trial": 1,
+    "rank": 1,
+    "signed30": {
+      "cases_per_key": 48,
+      "palette": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "inventory": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ÅÄÖ",
+      "permutations": [
+        "numeric_mixed",
+        "stable_columnar"
+      ],
+      "orders": [
+        "alphabetic",
+        "keyword_mixed"
+      ],
+      "primers": [
+        "0",
+        "ord(first normalized char)%83",
+        "ord(last normalized char)%83"
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "model": "p=sign*(rank(c)-previous_ciphertext_rank) mod83. State always current ciphertext rank, including UNKNOWN."
+    },
+    "fixed_insertion83": {
+      "cases_per_key": 16,
+      "deck30_distances": [
+        1,
+        3,
+        6,
+        9,
+        12,
+        14,
+        17,
+        20,
+        23,
+        26,
+        28,
+        31,
+        34,
+        37,
+        40,
+        42,
+        45,
+        48,
+        51,
+        54,
+        56,
+        59,
+        62,
+        65,
+        68,
+        70,
+        73,
+        76,
+        79,
+        82
+      ],
+      "deck30_orders": [
+        "alphabetic",
+        "keywordmixed"
+      ],
+      "deck82_orders": [
+        "canonical Unicode",
+        "keywordmixed"
+      ],
+      "permutations": [
+        "numericmix",
+        "columnar"
+      ],
+      "insertion_depths": [
+        0,
+        82
+      ],
+      "invalid_update": "Pop observed card at its actual rank and insert at fixed depth even when rank/character is UNKNOWN."
+    },
+    "frames": [
+      "full",
+      "body16"
+    ],
+    "direction": "canonical forward only",
+    "reset": "Same literal-key derived state reset at each of nine messages.",
+    "signed_probe": "Unchanged printable-autokey literal probe: (12*matched-word letters+listed contiguous bigrams-2*UNKNOWN)/all original slots, pooled across nine. UNKNOWN displayed as U+FFFD instead of prior signed helper question mark; no slots removed.",
+    "deck_probe": "Unchanged printable-deck literal probe for both inventories: per message/language (8*whole-word hits+listed within-token bigrams)/all original slots; mean across nine and max of English/Finnish. Invalid slots stay in denominator.",
+    "inspection": "Top12 cases per family over its complete unchanged menu, deterministic case-id ties, plus the four independently source-defined opening1/final-runo keys under numericmix/alphabetic-or-canonical, primer0/sign+ or insertiondepth0, full-frame. Deck fixed cases cover printable82 only; deck30 skipped by independent necessary-condition preflight.",
+    "fixed_opening_ids": [
+      "KV0001",
+      "KV0099",
+      "KV0103",
+      "KV0230"
+    ],
+    "all_valid_printable82_is_automatic_not_signal": true,
+    "success": "Substantive coherent English/Finnish under one fixed key/rule across messages with exact plaintext re-encryption. Tiny words, longest runs and probes are diagnostic only.",
+    "no_null_or_pvalue": true,
+    "no_source_selected_after_Eye": true,
+    "no_unknown_key_solver_or_fitting": true
+  },
+  "pre_eye_declared_scope_correction": {
+    "requested_by": "root before Eye access",
+    "skipped": "All deck30 Eye trials",
+    "reason": "Fixed endpoint insertion requires 59 distinct repeated-card distances full and 56 body16, independent of initial deck or keyword, versus unchanged 30-distance palette. Parent geometry compatibility proof/helper witness; not reproduced or treated as new trials here.",
+    "scope": "Only fixed endpoint insertion0/82 and the inherited30-distance palette; no interior insertion or new masks/settings.",
+    "skipped_cases": 3728,
+    "actual_cases": 14912
+  },
+  "Eye_input": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "message_lengths": {
+    "east1": 99,
+    "west1": 103,
+    "east2": 118,
+    "west2": 102,
+    "east3": 137,
+    "west3": 124,
+    "east4": 119,
+    "west4": 120,
+    "east5": 114
+  },
+  "post_run_receipt_repairs": {
+    "reason": "The numerical run finished; receipt-only Path.relative_to failed on a relative --keys argument after all counts/transcripts were saved. Current source resolves keys paths. No Eye rerun or rule/probe/output alteration.",
+    "original_executed_source": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_kalevala_opening_keys_20261010\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 33959,
+      "sha256": "bb3b894e4190dc9554056fc235160a40d9756e549494be1e3b5f48b9b80a721a"
+    },
+    "current_source": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_kalevala_opening_keys.py",
+      "bytes": 44762,
+      "sha256": "1ba1355be8c910b65b09ee6490f008d7615de7e5ba9681073c0814719a58ab11"
+    },
+    "duplicate_correction": {
+      "known_after_completed_run": true,
+      "reason": "Parent supplied exact old packet/count artifact allowlist and duplicate correction after the numerical run completed. Repeated cases are retained honestly, not erased or counted as new.",
+      "source_keys": 233,
+      "overlap_keys": 25,
+      "new_keys": 208,
+      "new_family_key_pairs": 416,
+      "duplicate_family_key_pairs": 50,
+      "repeated_settings": 1600,
+      "new_settings": 13312,
+      "matched_prior_case_counts": {
+        "signed30_autokey": 1200,
+        "fixed_insertion83_deck": 400
+      },
+      "prior_input_pins": [
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+          "bytes": 765762,
+          "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_signed_keyword_autokey_20261010\\generated\\KEY_CASE_COUNTS.json",
+          "bytes": 5328956,
+          "sha256": "1e59ca8938d63501754061d9ca8cf3f79babe638111c6ee78c8f219833cbb8f5"
+        },
+        {
+          "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\case_counts.jsonl.gz",
+          "bytes": 1970377,
+          "sha256": "928c05801442f60d8d285bb8427432370cfa6c0f5a581e6746c2af7ed346163c"
+        }
+      ],
+      "keys": [
+        {
+          "source_key_id": "KV0008",
+          "prior_key_id": "K0006",
+          "normalized": "VÄINÄMÖINEN",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Bounded starter diagnostics inspected",
+          "prior_deck_full_transcript_cases_inspected": 2,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0044",
+          "prior_key_id": "K0007",
+          "normalized": "ILMARINEN",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Bounded starter diagnostics inspected",
+          "prior_deck_full_transcript_cases_inspected": 2,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0091",
+          "prior_key_id": "K0008",
+          "normalized": "LOUHI",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Bounded starter diagnostics inspected",
+          "prior_deck_full_transcript_cases_inspected": 2,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0104",
+          "prior_key_id": "K0900",
+          "normalized": "IN",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0106",
+          "prior_key_id": "K1054",
+          "normalized": "TIMES",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0107",
+          "prior_key_id": "K0866",
+          "normalized": "A",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0110",
+          "prior_key_id": "K1034",
+          "normalized": "THEN",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0111",
+          "prior_key_id": "K0953",
+          "normalized": "AROSE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0118",
+          "prior_key_id": "K1048",
+          "normalized": "WHEN",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0119",
+          "prior_key_id": "K0853",
+          "normalized": "THE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0125",
+          "prior_key_id": "K0887",
+          "normalized": "AND",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0142",
+          "prior_key_id": "K0869",
+          "normalized": "THIS",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0143",
+          "prior_key_id": "K0889",
+          "normalized": "TIME",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0144",
+          "prior_key_id": "K0852",
+          "normalized": "TO",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0146",
+          "prior_key_id": "K0854",
+          "normalized": "OF",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0152",
+          "prior_key_id": "K1140",
+          "normalized": "SPAKE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0154",
+          "prior_key_id": "K0920",
+          "normalized": "MUCH",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0164",
+          "prior_key_id": "K0921",
+          "normalized": "WE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0176",
+          "prior_key_id": "K0871",
+          "normalized": "MUST",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0177",
+          "prior_key_id": "K0859",
+          "normalized": "BE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0183",
+          "prior_key_id": "K1157",
+          "normalized": "AT",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0189",
+          "prior_key_id": "K1072",
+          "normalized": "I",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0190",
+          "prior_key_id": "K0872",
+          "normalized": "HAVE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0227",
+          "prior_key_id": "K0981",
+          "normalized": "HAS",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        },
+        {
+          "source_key_id": "KV0228",
+          "prior_key_id": "K0317",
+          "normalized": "FIRE",
+          "repeated_cases": {
+            "signed30_autokey": 48,
+            "printable82_deck": 16
+          },
+          "prior_signed_inspection": "Full readability coverage not established by the prior compact receipt; preserve UNCLEAR.",
+          "prior_deck_full_transcript_cases_inspected": 0,
+          "prior_deck_remaining_settings_readability": "UNCLEAR",
+          "new_cryptographic_trials": 0
+        }
+      ]
+    },
+    "regeneration_scope": "Exact historical executed233-key menu, including25 overlap keys now explicitly labeled as1600 repeated settings. No further actual run was performed after identifying overlap.",
+    "scope": "Only relative-path handling, duplicate cross-references, rows/inspection coverage and receipt regeneration changed after execution; ciphertext rules, probes and selected transcripts unchanged."
+  }
+}

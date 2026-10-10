@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 prior screens (77 null-tested +12 preflights); 5,880 compatible literal cipher/key pairs, plus 1,176 incompatible positive-step pairs.
-SIGNAL today: A40 and A87 selected p=.010; neither establishes a search-wide clue or decoder.
-Unclear/access gaps: October translations/dynamic seeds; original full Q&A recording.
-Next: game-seeded keyword alphabets; nineteen ambiguity questions triaged, no decoder.
+Ideas tried today: 89 prior screens plus one endpoint compatibility check; 12,176 distinct literal variant/key pairs, including 2,352 precluded pairs; 50 repeats recorded separately.
+SIGNAL today: no readable plaintext; A40/A87 selected p=.010 remains exploratory, with no search-wide clue.
+Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
+Next: source-grounded game-seeded GAK tables and message-specific lore primers; no fitted-key solver restart.
 
 # Idea ledger
 
@@ -22,7 +22,7 @@ Individual candidate rows live in linked compact trial tables; this page stays
 the index. Source-only limitations are triaged separately from cipher failures.
 
 [All nineteen ambiguity questions](UNCLEAR_TRIAGE.md) have been assessed:
-3 LOCAL, 5 NEEDS_RULE, 2 NO_PAYLOAD, 9 NO_SUPPORT, 0 evidenced USER_ACCESS blockers.
+1 LOCAL, 7 NEEDS_RULE, 2 NO_PAYLOAD, 9 NO_SUPPORT, 0 evidenced USER_ACCESS blockers.
 The original Q&A/known Discord context gaps are separate; no Steam download is
 currently justified. Missing source-to-Eye rules are not user permission gaps.
 
@@ -31,10 +31,14 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
-| historical | Ciphertext-autokey conjugated by a keyword-derived83-label alphabet; letters increment1..30. | 1 | Nonzero letter differences decode substantive English/Finnish and re-encrypt exactly. | **NOTHING**:1,176 literal keys x24 rules;0 all-valid messages. All-nine success was structurally precluded by known A-B-A passages; preserve receipt, no generic GAK exclusion. |
-| 2 | Fixed-insertion83-card deck with keyword-derived initial order and letter-rank order. | 1 | Permitted ranks give readable text under a shared reset key, with exact re-encryption. | **NOTHING**:1,176 keys x16 settings;0 all-valid messages/0 nine-message candidates,11,327,348 of18,138,624 events invalid; longest valid run12. |
+| 1b | Ciphertext-autokey using all 82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in bounded inspection**: 31 nine-message sets/23 keys inspected; 1,153 computed keys remain UNCLEAR. |
+| 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial 28 sets/19 keys plus 21 sets/17 additional keys under a source-fixed language probe; 1,140 keys remain uninspected. CRC seed rule and October sampler identity are unverified. |
+| 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
+| 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
+| 2c | Keyword-masked insertion ranks, optionally advancing a clock by 1 per symbol. | 1 | A repeating keyword/progressive rank mask preserves the nonhold deck rule and decodes coherent text. | **NOTHING in bounded inspection**: 28 sets/20 keys inspected; 1,156 keys remain UNCLEAR. Common-action isomorphism requires matching key/clock phase. |
 | 3 | XGAK-style fixed-hold deck, with a keyword-derived shuffle for each read position. | 1; 82 derived nonhold tables | Position-dependent transitions preserve the deck constraints and a supplied word decodes coherent text. | **NOTHING**: 1,176 keys ×16 rules; 0 all-valid messages or nine-message candidates. The many derived tables remain an explicit model cost. |
 | 4 | Chaocipher-style progressive disks adapted to 83 symbols, with two keyword-mixed orders. | 2 | A published update rule plus two sourced words decodes coherent text. | **NOTHING**: 2,352 literal pairs ×16 rules; 0 all-valid message frames or nine-message candidates. |
+| historical | Ciphertext-autokey conjugated by a keyword-derived83-label alphabet; letters increment1..30. | 1 | Nonzero letter differences decode substantive English/Finnish and re-encrypt exactly. | **NOTHING**:1,176 literal keys x24 rules;0 all-valid messages. All-nine success was structurally precluded by known A-B-A passages; preserve receipt, no generic GAK exclusion. |
 
 Each tested literal family/word pair has its own row in the corresponding
 linked trial table, including settings, validity counts and result. These are
@@ -57,11 +61,13 @@ independent statistical evidence or a count of unique cryptographic keys.
 | --- | --- | --- |
 | Positive-step autokey, historical incompatible slice | [1,176 rows](../results/tier1_keyword_autokey_20261010/KEY_TRIAL_ROWS.md), [correction](../results/tier1_keyword_autokey_20261010/INTERPRETATION.md) | 28,224 cases; 0 all-valid frames. Known A-B-A repeats preclude an all-nine solution before any keyword is tried. |
 | Signed autokey | [1,176 rows](../results/tier1_signed_keyword_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_signed_keyword_autokey_20261010/RESULT.json) | 56,448 cases; 34,784,456/54,415,872 UNKNOWN slots; 0 all-valid frames, longest valid run 13. |
-| Fixed-insertion deck | [1,176 rows](../results/tier1_keyword_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_deck_20261010/RESULT.json) | 18,816 cases; 11,327,348/18,138,624 UNKNOWN events; 0 all-valid frames, longest valid run 12. |
+| Fixed endpoint deck, historical precluded30-rank slice | [1,176 rows](../results/tier1_keyword_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_deck_20261010/RESULT.json), [correction](../results/tier1_keyword_deck_20261010/INTERPRETATION.md) | 18,816 cases; 0 all-valid frames. The later compatibility preflight forces59/56 distinct ranks full/body16, regardless of initial keyword or static30-rank palette. |
 | Position-dependent XGAK | [1,176 rows](../results/tier1_keyword_xgak_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_xgak_20261010/RESULT.json) | 18,816 cases; 11,506,956/18,138,624 UNKNOWN events; 0 all-valid frames, longest valid run 15. |
 | Two-key Chaocipher | [2,352 rows](../results/tier1_keyword_chaocipher_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_chaocipher_20261010/RESULT.json) | 37,632 cases; 63.900456% reserved IDs; 0 all-valid frames, longest valid run 15. |
 
-All five trials return **NOTHING under their declared constructions**. Unknown
+All five original trials return **NOTHING under their declared constructions**;
+the positive-step autokey and static30-rank endpoint deck were structurally
+precluded, so their keyword failures add no evidence against broader models. Unknown
 positions stay in place and update the state as specified; short fragments
 are diagnostic, not decoded messages. Synthetic roundtrips check the decoder,
 not recovery of unknown keys. No p-values, freezes, independent reviews or
@@ -78,6 +84,100 @@ of a plaintext or a universal guarantee that every adaptation explains all
 observed isomorphs. In particular, the Chaocipher extension has no universal
 no-repeat/isomorphism proof. Rank lists give supplied-key complexity before
 results; they are not posterior probabilities for the families.
+
+### Complete inventories and repeating rank masks
+
+The next four batches add **4,704 literal family/variant/key rows** and
+188,160 framed cases. These reuse the same 1,176-key packet; they are not 4,704
+new source words or independent cryptographic keys. Initial-hold/zero-step
+positions remain UNKNOWN and state still advances as declared.
+
+The complete inventory is SPACE, A..Z, a..z,0..9, ÅÄÖåäö and thirteen marks
+(`. , : ; ! ? ' - " ( ) / =`), sorted by Unicode codepoint or keyword-mixed.
+Assigning all 82 nonhold choices makes printable/valid output ordinary under
+the construction. It does not explain the language or supply SIGNAL.
+
+| Completed variant | Literal rows / receipt | Computed cases and bounded inspection |
+| --- | --- | --- |
+| Complete82 autokey | [1,176 rows](../results/tier1_printable_keyword_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_printable_keyword_autokey_20261010/RESULT.json) | 56,448 cases; 51,256 all-nine-valid; 8,544/54,415,872 UNKNOWN slots. Inspected 31 sets/279 message outputs from 23 keys: NOTHING. Other 1,153 keys UNCLEAR. |
+| Complete82 insertion deck | [1,176 rows](../results/tier1_printable_keyword_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_printable_keyword_deck_20261010/RESULT.json) | 18,816 cases; 15,780 all-nine-valid; 6,896/18,138,624 UNKNOWN events. Inspected 27 sets/243 outputs from 18 keys: NOTHING. Other 1,158 keys UNCLEAR. |
+| CRC/game-seeded autokey | [1,176 rows](../results/tier1_game_seeded_keyword_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_seeded_keyword_autokey_20261010/RESULT.json) | 75,264 cases across signed30/complete82; 34,288 complete82 all-nine-valid and 0 signed30 all-valid. Inspected 28 sets/252 outputs from 19 keys: NOTHING. Other 1,157 keys UNCLEAR. |
+| Repeating/progressive keyword rank mask | [1,176 rows](../results/tier1_keyword_rank_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_rank_deck_20261010/RESULT.json) | 37,632 cases; 31,560 all-nine-valid; 13,792/36,277,248 UNKNOWN events. Inspected 28 sets/252 outputs from 20 keys: NOTHING. Other 1,156 keys UNCLEAR. |
+
+These 114 inspected nine-message sets comprise 1,026 displayed message outputs,
+counting repetitions across variants. There is no substantive readable passage.
+NOTHING applies to selected transcripts, not every setting for an inspected
+word; unselected transcripts remain linguistically unassessed. Fixed tiny
+word/bigram probes selected candidates but did not prove exhaustive coverage.
+One new source-fixed FI/EN language reinspection of the existing game-seeded
+cases completed, with known-key plaintext sanity checks before Eye access.
+It is candidate inspection, not statistical structure screening or unknown-key
+solver tuning. No original receipt or experiment is overwritten.
+
+The game-seeded expansion uses two CRC variants, literal/uppercase spellings
+and a pinned sampler driving Fisher–Yates. CRC-to-seed mapping and October
+sampler identity are assumptions. [Actual October spell-deck Lua](GAME_MECHANISMS_LOCAL.md)
+uses frame-seeded removal sampling, so this trial does not claim to reproduce
+the game's shuffle or its Eye authoring mechanism. The rank-mask deck always
+selects a nonhold card; its common-action isomorphism check requires matching
+keyword/clock phases. Different alignments remain unexplained by that check.
+
+All scripts, numeric fixtures and exact re-encryption checks passed under their
+declared constructions. The printable-deck and game-seeded row coverage labels
+were corrected after inspection without experimental reruns; original executed
+source hashes and unchanged generated hashes are retained alongside the
+documentation corrections. Tier 1 has no freeze, independent review or map node.
+
+### Kalevala keys and stronger plaintext inspection
+
+Both cached Gutenberg editions contain 50 true body runos. English's 50 contents
+entries are excluded. All 100 first verse lines and their 371 word-token origins
+deduplicate to 233 normalized literal keys, retaining every chapter/byte origin.
+The [source manifest](../data/reference_texts/kalevala_manifest.json) pins both
+editions, downloaded October4; no new book was retrieved. This pool was applied
+as **keys**, not stationary plaintext windows. The historical source-window
+exclusion is therefore not a duplicate of this declared attempt.
+
+[Kalevala literal rows](../results/tier1_kalevala_opening_keys_20261010/KEY_TRIAL_ROWS.md)
+and the [receipt](../results/tier1_kalevala_opening_keys_20261010/RESULT.json)
+record signed30 autokey and printable82 endpoint-deck cases. The deck30 slice
+was skipped after the capacity preflight, without changing its parameters.
+The 233 source keys include 25 normalized keys already tried: this overlap was
+checked too late, after 1,600 settings had repeated. All repeated counts match
+their exact prior receipts; their 50 family/key rows are cross-referenced and
+excluded from new-trial totals. No result was erased or called fresh. The 208
+new keys give **416 new family/key pairs and 13,312 new settings**.
+
+Signed30: 11,184 settings, 0 all-valid frames, 6,912,988/10,781,376 UNKNOWN slots.
+Printable82: 3,728 settings, 3,274 all-nine-valid (expected), 918/3,593,792 UNKNOWN
+events. **NOTHING in 32 inspected nine-message sets/288 outputs**, covering 7 new
+signed keys and 10 new deck keys; unselected readability remains UNCLEAR.
+The complete run has 14,912 settings including the 1,600 repeats. Regeneration
+explicitly labels that historical replay and preserves the executed-source
+snapshot. This is no fresh/blind recovery or cipher-family exclusion.
+
+[Source-fixed language reinspection](../results/tier1_game_autokey_language_inspection_20261010/RESULT.json)
+keeps the exact original complete82 game-autokey settings. FI/EN conditional
+bigram/trigram models use the two pinned books, with one fixed language per
+nine-message case and explicit nonletter/UNKNOWN penalties. Known-source
+plaintext controls each rank 1/8 against seven literal-key decoys; these use
+training text and are sanity checks, not unseen-text power or key recovery.
+The top 12 per language select 21 sets (19 distinct text sets), 189 outputs and 17
+additional keys. Manual reading finds **NOTHING**; cumulative coverage is 36 of
+1,176 keys, leaving 1,140 uninspected. [Updated coverage rows](../results/tier1_game_autokey_language_inspection_20261010/KEY_TRIAL_ROWS.md)
+preserve that scope. Scores are selection aids, without a p-value or SIGNAL
+claim. No cipher settings or language-model weights were tuned.
+
+The four complete-inventory batches plus these two inspections total 167
+selected nine-message sets/1,503 displayed outputs, counting repeated texts
+across cases and variants. No substantive plaintext has been identified.
+
+Duplicate preflight: a proposed thirty-pool keyword cyclic homophone decoder
+was stopped before code or Eye access. [The existing fixed-cycle certificate](HOMOPHONES.md#plaintext-independent-cyclic-pool-lower-bound)
+already requires at least 78 disjoint pools when every class occurrence consumes
+exactly its next cyclic label, regardless of pool order/phase per body. That
+scope precludes the proposed 30-pool version, not general homophony. No new
+screen, null, trial row or research-map entry is counted for this duplicate.
 
 ## First batch: user starters
 
@@ -368,7 +468,7 @@ or note/rest rule, so no staff assignment or null test was manufactured.
 [A36 nearby asset clues](../results/tier1_asset_clues_20261010/RESULT.json)
 inspects only15 explicitly listed members. Comments name sprite states, a
 Sampo-color TODO and an orb location; none supplies a new Eye instruction.
-Known material links, draft quotation order and10479,16048 were not retested.
+Known material links, draft quotation order and 10479,16048 were not retested.
 This is bounded source coverage, not a claim that game data contains no key.
 [A41 grid pointers](../results/tier1_grid_pointers_20261010/RESULT.json)
 uses each retained cell as a fixed graph node. Centre glyphs are sinks, arrows
@@ -469,7 +569,7 @@ member was opened. Current names supply no authored Eye sequence/83 selection
 rule, and no Finnish column exists. No candidate concatenation or null invented.
 [A37 landmark preflight](../results/tier1_landmark_sources_20261010/RESULT.json)
 inspects exactly the biome registry and receipt-attested orb_plan.txt:144 biome
-registrations (143 unique files),eleven orb sections and10479,16048. None supplies
+registrations (143 unique files),eleven orb sections and 10479,16048. None supplies
 an Eye start/orientation/step scale. A39's missing INPUTS and corrected member
 path are disclosed; its numeric-pair screen was not rerun. No free anchor search.
 [A48 scan codes](../results/tier1_scan_codes_20261010/RESULT.json)
@@ -525,7 +625,7 @@ extends historical strict validity to penalized partial content,26 letters and
 physical rows. The [NSA archive](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/lectures-speeches/FOLDER_175/41758839079798.pdf)
 confirms five binary marks with historical merged letters; a full-table scan
 could not be inspected. The supplied U representative and modern26-letter table
-are experimental normalizations. The winner retains9 invalid codes and17 UNKNOWN
+are experimental normalizations. The winner retains9 invalid codes and 17 UNKNOWN
 groups. No offset fitting, complete decoder or broad Bacon exclusion follows.
 A58 was deferred before an Eye test: the [existing shared-key bound](../REPORT.md)
 covers straightF83 formulas with a consecutive letter alphabet. It is not a
@@ -562,7 +662,7 @@ uses the [RFC3629 grammar](https://www.rfc-editor.org/rfc/rfc3629), with one UNK
 for each invalid byte and for each unmatched bit segment. Its p=.040 does not
 meet the declared.01 SIGNAL rule; it also does not correct selection across
 the day's separate ideas. The selected329 slots retain227 UNKNOWNs,110 invalid
-UTF-8 bytes and100 unmatched bits. Ten valid multibyte scalars and higher
+UTF-8 bytes and 100 unmatched bits. Ten valid multibyte scalars and higher
 printable coverage are descriptive, not separate tests or decoded content.
 [A64 Elias integers](../results/tier1_elias_codes_20261010/RESULT.json)
 defines exact gamma/delta/omega conventions as experimental; the original
@@ -584,7 +684,7 @@ inspected actual/median-null maps; no surface was fitted or reconstructed.
 Fixed discrete circulation does not exclude quantized gradients, other world
 aspect ratios or generic flow/streamfunction encodings.
 
-The seven new screens remain Tier1: no freezes, independent reviews or map
+The seven new screens remain Tier 1: no freezes, independent reviews or map
 nodes. Three implementation agents owned only their named scripts/result
 directories in separate codebooks/geometry/hashes worktrees; INPUTS records
 the exact allowlists. Root copied those paths and verified manifests. Regenerate
@@ -639,7 +739,7 @@ A79 owns scripts/tier1_font_codebook.py and its named result directory in the co
 
 [A78 transpose list](../results/tier1_transpose_list_20261010/RESULT.json) returns p=.975. The selected-rank predecessor swap is distinct from MTF and rotate-to-selected/top-swap. Every unmodeled byte updates the list and remains a scored UNKNOWN; no decoded text. Primary list-update mathematics supports the convention, with no Noita author clue.
 
-[A79 font supplement](../results/tier1_font_codebook_20261010/RESULT.json) is not counted as a new screen: A38 already recorded the empty font directory. Its broader archive filename/extension audit also finds0 candidates/inventories/maps. Loose or compiled fonts outside this WAK are unexamined. No payload, Eye or null run followed; duplicate_capacity=true/new_Tier1_screens=0. This batch is complete; no validated decoder emerged.
+[A79 font supplement](../results/tier1_font_codebook_20261010/RESULT.json) is not counted as a new screen: A38 already recorded the empty font directory. Its broader archive filename/extension audit also finds0 candidates/inventories/maps. Loose or compiled fonts outside this WAK are unexamined. No payload, Eye or null run followed; duplicate_capacity=true/new_Tier 1_screens=0. This batch is complete; no validated decoder emerged.
 
 [A80 frequency list](../results/tier1_frequency_list_20261010/RESULT.json) returns p=.535. Counts follow selected-character identities, start at zero and preserve the current order of ties; no initial frequencies or warm-up were fitted. Every unmodeled byte still changes the list and remains UNKNOWN in the score. The winner retains386 UNKNOWNs and80.69% floor pairs. Synthetic update/oracle/roundtrip and scorer checks preceded Eye access; the finite literal menu supplies no text or whole-family exclusion.
 
@@ -663,7 +763,7 @@ A83 now owns scripts/tier1_panel_seams.py and results/tier1_panel_seams_20261010
 
 [A83 panel seams](../results/tier1_panel_seams_20261010/RESULT.json) returns p=.620. W/E covariance-28/961 uses62 contacts; E/W-13/1452 uses66. Horizontal seam counts4/4/6/6/0 and4/6/8/6/0 combine with42 vertical contacts only at pair1-to2; all later vertical and diagonal-corner seam counts are zero under actual heights/masks. Empty contacts are disclosed, not filled. Independent synthetic edge/covariance/geometry oracles precede values. No evidence supports these two experimental adjoining layouts; other layouts are untested.
 
-Next-batch ownership: A85 scripts/tier1_containers.py and results/tier1_containers_20261010/ in the codebook worktree; A86 scripts/tier1_polynomial_parity.py and its named result directory in the hash worktree; A87 scripts/tier1_relative_turtle.py and its named result directory in the geometry worktree. All are Tier1, with exact public messages, current ledger/map and named predecessor source/receipts allowlisted. No freeze, reviewer or map addition. A45 validates RFC1950 zlib only, leaving these containers outside its explicit scope. The prior turtle node requires unit forward/backward, turn-only quarter turns and no-op to close all bodies; turn-and-move pictures and shape-null statistics are a distinct observation. Polynomial parity uses literal GF83 numeric labels; arbitrary relabeling/encrypted parity is outside this screen.
+Next-batch ownership: A85 scripts/tier1_containers.py and results/tier1_containers_20261010/ in the codebook worktree; A86 scripts/tier1_polynomial_parity.py and its named result directory in the hash worktree; A87 scripts/tier1_relative_turtle.py and its named result directory in the geometry worktree. All are Tier 1, with exact public messages, current ledger/map and named predecessor source/receipts allowlisted. No freeze, reviewer or map addition. A45 validates RFC1950 zlib only, leaving these containers outside its explicit scope. The prior turtle node requires unit forward/backward, turn-only quarter turns and no-op to close all bodies; turn-and-move pictures and shape-null statistics are a distinct observation. Polynomial parity uses literal GF83 numeric labels; arbitrary relabeling/encrypted parity is outside this screen.
 
 [A85 containers](../results/tier1_containers_20261010/RESULT.json) retains the
 original48 byte cases: only76/432 message frames contain no UNKNOWN skipped/tail
@@ -690,13 +790,24 @@ Direct-trial model correction: a bijective keyword conjugacy preserves an
 A-B-A ciphertext equality. In the original autokey slice this requires two
 letter increments whose sum is0 modulo83; increments1..30 have sums2..60,
 so it is impossible for every keyword/primer. The known full starts are W2:21,
-E3:27 and W3:26,76,94 (zero-based); after body16 trim they are5,11 and10,60,78.
+E3:27 and W3:26,76,94 (zero-based); after body16 trim they are5,11 and 10,60,78.
 Thus its all-nine failure was predetermined, not new evidence against GAK.
 The unchanged receipt records the actual finite trials. A separate signed
 nonzero palette permits opposite steps and was tested with the same source
 keys; it introduces no fitted alphabet or scoring tweak.
 
-The deck preflight also caught an incompatible first draft: endpoint insertion
+The first deck preflight also caught an incompatible first draft: endpoint insertion
 with only consecutive ranks1..30 reaches at most31 cards. That slice was never
 Eye-tested or counted. The actual trial uses thirty uniformly spaced non-hold
 positions spanning the full83-card deck, an explicit unverified adaptation.
+
+A later [endpoint compatibility preflight](../results/tier1_endpoint_deck_preflight_20261010/RESULT.json)
+caught a second preclusion: even a full-span static30-rank codebook cannot fit
+the observed repeat ranks. After emission/endpoint insertion, a repeated card's
+distance is the number of distinct intervening cards, independent of the initial
+order. The nine full frames require 59 distinct distances (474 repeats); body16
+requires 56 (369 repeats). Sixteen synthetic and 1,686 literal-helper checks agree.
+This is a specialization of the existing affine theorem, not a new cipher lead.
+Old trial outputs stay intact with an interpretation correction. The Kalevala
+batch skips this30-rank slice; complete82, changing rank masks, interior insertion
+and XGAK are outside its scope. No null, independent review or map entry.

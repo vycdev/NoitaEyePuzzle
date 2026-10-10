@@ -1,0 +1,123 @@
+# Local game mechanisms — October 10, 2026
+
+Status: completed bounded source-location pass; no Eye decoding rule found.
+Two of the three LOCAL questions in [the triage](UNCLEAR_TRIAGE.md) now have
+their named source gap resolved. Their relation to the Eyes remains NEEDS_RULE.
+The LC/AP generator remains locally unlocated. No download or Steam login is
+needed for these conclusions.
+
+## Inputs and scope
+
+Read-only source inspection by the existing developer-source agent. Root
+records the receipt; no source code was executed, no game was launched, and
+no new Eye experiment, null test or research-map node was added. This pass used
+AGENTS.md, SOLVE_GOAL.md, IDEAS.md, UNCLEAR_TRIAGE.md, LORE_CLUES.md,
+the S04 INPUTS receipt, the guarded `wak_index` definition, and the exact
+October archive below. Payload access was limited to the three named gameplay
+members and the twenty alchemy-name members listed here. Linked/inherited
+files, localization and native binaries were not followed.
+The 23 unique archive members total 354,864 bytes.
+
+Archive: `results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak`.
+Observed 34,614,072 bytes and 12,144 validated index entries; recorded full SHA
+`4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f`
+was reused, not recomputed. The 654,784-byte header/index was hashed in this pass:
+`a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83`.
+The original S04 INPUTS receipt is 43,116 bytes, SHA
+`61b4707d41d93099284fcdc6333a8b4d81ade51f64c8204de2f661dc6f8676a0`.
+
+## Spell decks: source gap resolved, Eye rule still missing
+
+- `data/scripts/gun/gun.lua`: 14,799 bytes, SHA
+  `706b18e8fdf3c6ad2441560690168143babaee058a6ea9d54bfddd141dfc2fbf`.
+- `data/scripts/gun/gun_actions.lua`: 282,703 bytes, SHA
+  `0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c`.
+
+The clear operation resets deck, hand and discard. Adding a named action
+clones it and assigns its current deck index. A nonshuffling deck is sorted
+by that index. The shuffling branch seeds with the current frame number in
+both seed arguments, repeatedly draws `Random(1,i)`, removes the chosen card
+from the remaining deck and appends it to a new deck. This is removal sampling.
+
+Draws remove the front card. Insufficient mana and exhausted-use cards go to
+discard; playable cards enter the hand and run their action. Hand/discard
+transfers preserve their traversal order, subject to use/permanent-card and
+reload rules. Actions can recursively draw and mutate deck or discard.
+
+Native callers supply the gun configuration and inventory order. The Lua
+does not establish their values, the native RNG algorithm or a relation
+between frame/seed/card inputs and the Eye messages. The exact requested
+`gun_config.lua` member was absent; generated/config imports were not opened.
+No individual programmer is credited by this source inspection.
+
+The completed CRC/game-seeded autokey trial uses a **Fisher–Yates** key expansion,
+not this removal-sampling spell branch. Its guessed CRC-to-seed rule and
+October sampler identity stay unverified; this later source observation does
+not change the executed experiment or authenticate it as the game's cipher.
+
+## Sampo: path gap resolved, Eye rule still missing
+
+`data/entities/animals/boss_centipede/sampo_init.lua`: 824 bytes, SHA
+`66dda18274d21990cd08d040c3c46b57efbe818303695e09790fd1830c598eb2`.
+Lines 3–11 clamp the run's orb count to 0..13 and append the decimal result
+to the item-name and item-description localization prefixes. This establishes
+fourteen ordered keys. Final localized names were not reconstructed and no
+83-symbol book, cipher ordering or Eye progression follows from this selector.
+
+## LC/AP: bounded location check remains inconclusive
+
+The declared filename selector casefolds basenames containing `alchem`,
+`precursor` or `concoction`, restricted to Lua/XML/TXT. It found 25 members,
+59,992 bytes: all matched `alchem`; none matched the other two words. Before
+opening payloads, the bounded pass selected all five Lua members and the first
+fifteen XML members in archive order, capped at twenty files and 1 MiB.
+
+| Selected member | Bytes |
+| --- | ---: |
+| data/scripts/animals/enlightened_alchemist_init.lua | 3929 |
+| data/scripts/animals/failed_alchemist_b_death.lua | 411 |
+| data/scripts/biomes/alchemist_secret.lua | 1201 |
+| data/scripts/buildings/failed_alchemist_orb.lua | 464 |
+| data/scripts/buildings/failed_alchemist_orb_death.lua | 744 |
+| data/biome/alchemist_secret.xml | 4176 |
+| data/buildings_gfx/failed_alchemist_orb.xml | 347 |
+| data/enemies_gfx/alchemist.xml | 6638 |
+| data/enemies_gfx/enlightened_alchemist.xml | 2061 |
+| data/enemies_gfx/failed_alchemist.xml | 3721 |
+| data/enemies_gfx/failed_alchemist_b.xml | 1330 |
+| data/entities/animals/alchemist.xml | 3092 |
+| data/entities/animals/enlightened_alchemist.xml | 3370 |
+| data/entities/animals/failed_alchemist.xml | 3199 |
+| data/entities/animals/failed_alchemist_b.xml | 5354 |
+| data/entities/animals/boss_alchemist/boss_alchemist.xml | 5804 |
+| data/entities/animals/boss_alchemist/boss_alchemist_sprite.xml | 2076 |
+| data/entities/animals/boss_alchemist/enlightened_alchemist_boss.xml | 2086 |
+| data/entities/animals/crypt/enlightened_alchemist.xml | 3341 |
+| data/entities/animals/crypt/failed_alchemist.xml | 3194 |
+
+These twenty payloads total 56,538 bytes. Their raw concatenation in the
+listed archive order, without separators, has SHA
+`5bd6be2401709e07db1b4d43ada3f6a7dac258a5c046acbfe0c6b88994a6e0ea`.
+The Lua files concern enemies, deaths, an orb and biome spawning; XML members
+are biome, sprite, animal and related assets. No LC/AP generator or literal
+`precursor`/`concoction` was found in this selection. Six XML members failed
+strict parsing; unchanged text was inspected and errors were retained.
+
+| Strict XML parse failure | Error |
+| --- | --- |
+| data/entities/animals/alchemist.xml | invalid token, line 22 column 3 |
+| data/entities/animals/enlightened_alchemist.xml | duplicate attribute, line 22 column 3 |
+| data/entities/animals/failed_alchemist.xml | duplicate attribute, line 59 column 3 |
+| data/entities/animals/boss_alchemist/boss_alchemist.xml | duplicate attribute, line 22 column 3 |
+| data/entities/animals/crypt/enlightened_alchemist.xml | duplicate attribute, line 22 column 3 |
+| data/entities/animals/crypt/failed_alchemist.xml | duplicate attribute, line 59 column 3 |
+
+Uninspected candidates: `data/entities/buildings/failed_alchemist_orb.xml`
+and four `data/particles/enlightened_alchemist_halo_{dark,elec,fire,light}.xml`
+members. They were not replaced with output-selected candidates. Linked bases
+and native code remain outside scope. This establishes neither archive-wide
+absence nor native implementation of the recipe generator.
+
+The remaining LOCAL question is source location, followed by a separate
+Eye-to-recipe rule if a generator is found. No gameplay recording or another
+download is currently evidenced as necessary.

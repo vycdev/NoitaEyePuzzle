@@ -64,6 +64,22 @@ Neither this pass nor the archive basename preflight establishes a solved
 Cauldron. We have no justified preferred-cipher inference or individual Eye
 authorship to use as a key-selection constraint.
 
+### Local implementation continuation — October 10
+
+[Exact October source members](GAME_MECHANISMS_LOCAL.md) supply a concrete
+game-deck precedent: a frame-seeded shuffle removes randomly selected cards
+from a remaining list, then draws from the front and moves cards through hand
+and discard. The Sampo source clamps orb count to 0..13 and selects fourteen
+numbered localization keys. These are versioned implementation observations,
+not developer speech, an individually attributed cipher style or accounts of
+solved secrets. No source was executed. Native configuration/RNG behavior and
+any Eye-to-input relation remain unestablished.
+
+The same bounded pass found no LC/AP generator in twenty selected alchemy-name
+members; five matched candidates, linked bases and native code were outside
+scope. This does not establish absence or a native recipe algorithm. No new
+download, login, contact or external post was needed.
+
 ## Verified recorded statements
 
 Speaker: **Arvi Teikari / Hempuli**, whose alias is confirmed on the
