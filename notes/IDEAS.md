@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 49 screened (43 null-tested +6 source/capacity preflights); 47 follow-ups ranked.
+Ideas tried today: 53 screened (45 null-tested +8 source/capacity preflights); 51 follow-ups ranked.
 SIGNAL today: A40 conditional p=.010 checked; selection unresolved, no further promotion.
 Unclear/access gaps: October translations/dynamic seeds; original full Q&A recording.
-Next: Gaussian norm101 checksums; mythology/landmark source preflights.
+Next: scan codes, a directional memory tape and literal three-homophone groups.
 
 # Idea ledger
 
@@ -74,7 +74,7 @@ independent review, Tier 2 promotion or research-map entries for this batch.
 
 ## Ranked follow-up backlog
 
-Generated after the seven starter screens on October 10: 38 initially, now **47 additional ideas**;
+Generated after the seven starter screens on October 10: 38 initially, now **51 additional ideas**;
 planned ideas are not results. Cheapness C and plausibility P are subjective
 1..5 estimates (higher is better), with priority C×P. Each screen still has an
 approximately one-hour cap; ranking does not authorize repeating an exact test.
@@ -103,6 +103,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A43 | 4×3=12 | Directional runs encode Ogham's four five-letter groups. | Source-fixed run-length letters concatenate into language. | Basic20-letter Ogham groups,8 D4 assignments x2frames x2directions x2centre policies; whole-menu label null. | **NOTHING**:score-6.947117,130/199 exceedances,p=.655;1643/1650 valid short runs,validity p=.620. |
 | A12 | 5×2=10 | Centre/noncentre cells form Braille. | Fixed2×3 blocks decode consistent letters. | 192 fixed geometry settings with primary English/Finnish Braille tables,384 language cases; full-menu null. | **NOTHING**: score-9.418940,44/199 exceedances,p=.225; letter density p=.105. |
 | A13 | 5×2=10 | Directions navigate a phone keypad; centre selects. | Fixed starts produce readable keypad tokens. | 216 fixed navigation settings x2selection rules x2corpora; whole-menu null. | **NOTHING**: combinedscore.368892,p=.525; T9 p=.525, strictmulti-tap p=.350. |
+| A51 | 5×2=10 | 83 means three homophones for27 letters/space plus two extra codes. | Literal residue/block groups in alphabet order yield language. | Two fixed extra-code placements, residue/block grouping and space-first/last alphabets; invalid extras penalized, whole-menu label null. | RUNNING; untested. |
 | A14 | 5×2=10 | Lumikki points to other Finnish fairy-tale title fingerprints. | Source-fixed titles/whole title words give new exact matches. | Complete50-title PG45046 list, historical BZIP2/UTF8/byte-swap convention; exclude all S01 hits;999 packing controls. | **NOTHING**:469 eligible hash outputs,0 new all-corpus/header hits; corrected p=1/1. Only known lumikki recovered. |
 | A15 | 5×2=10 | CRC matches preferentially occupy message headers. | New hits cluster in the nine fixed first-word positions. | Exclude known lumikki; compare fixed positional hit count to packing null, correcting any position menu. | DEFERRED after A40 review; no new independent positional prediction. |
 | A16 | 5×2=10 | CRC hits share one encoding/variant fingerprint. | Several new hits use the same author-like convention. | Hit annotation categories versus dictionary-coverage-matched maxima; no new word search. | DEFERRED after A40 review; no new independent fingerprint prediction. |
@@ -123,15 +124,18 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A29 | 4×2=8 | Eye rows are musical staves. | Column-wise pitch sequences show authored motif structure. | Source/physical-geometry preflight, then fixed row-to-note mapping if justified; motif/interval null screen. | **UNCLEAR**:physical rows8x3/10x5/12x1 messages,0 source-defined pitch/rest mappings,0 transforms/0nulls. |
 | A42 | 4×2=8 | Alchemical themes point to atomic-number element symbols. | Fixed first83 element symbols/initials concatenate into language. | IUPAC order, two literal origins, symbol/first/last-letter readings and both stream directions; full-menu label null. | **NOTHING**:max log-lift-.572030,18/199 exceedances,p=.095; no readable text. |
 | A45 | 4×2=8 | The83 numeric labels carry binary data by radix packing. | Fixed packed bytes yield UTF8/language or a valid compressed stream. | Five radix83 labels to four bytes or whole-frame integer; fixed framing/endian/menu, explicit tails; common-label null. | **NOTHING**:language-12.859497,68/199 exceedances,primary-corrected p=.690;0 valid zlib frames,p=1.000. |
-| A30 | 4×2=8 | A fixed mythology-name sequence is plaintext/codebook. | A source-defined ordering fits symbol patterns in several messages. | Exact game-localized mythological names only, order controls and pattern score; no arbitrary fitting of a Finnish dictionary. | RUNNING source preflight; untested. |
-| A47 | 4×2=8 | Complex trigram numbers close modulo Gaussian primes10±i. | Norm101 checksums close across messages beyond shuffled assignments. | Four norm5 bases x8 D4 maps, fixed message framing and both Gaussian factors; deduplicate integer equivalents and whole-menu label null. | RUNNING; untested. |
+| A30 | 4×2=8 | A fixed mythology-name sequence is plaintext/codebook. | A source-defined ordering fits symbol patterns in several messages. | Exact game-localized mythological names only, order controls and pattern score; no arbitrary fitting of a Finnish dictionary. | **UNCLEAR** source preflight:16 McGuffin keys/7 lore-name rows/22 selected keys;0 Eye sequences/0 transforms/0 nulls. |
+| A47 | 4×2=8 | Complex trigram numbers close modulo Gaussian primes10±i. | Norm101 checksums close across messages beyond shuffled assignments. | Four norm5 bases x8 D4 maps, fixed message framing and both Gaussian factors; deduplicate integer equivalents and whole-menu label null. | **NOTHING**:192 nominal/24 effective tests,max2/9 closures;24/199 exceedances,p=.125. |
+| A48 | 4×2=8 | Labels are key codes from the original83-key PC keyboard. | Source-fixed scan-code letters yield language beyond random assignments. | Literal set1 key codes, origins0/1, full/body16 and both directions; nontext keys penalized, whole-menu label null. | RUNNING; untested. |
+| A49 | 4×2=8 | Matching east/west streams are complementary halves of text. | A literal numeric combination yields language across the four pairs. | Fixed sum/differences/absolute-difference/XOR, ASCII32/65 origins and both directions; unchanged language score and whole-menu label null. | **NOTHING**:40 cases/380 paired labels,max-11.232580;192/199 exceedances,p=.965. |
+| A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | RUNNING; untested. |
 | A31 | 4×2=8 | Five symbols are a quinary Huffman stream. | Source-trained prefix codes yield language beyond shuffled controls. | Fixed English/Finnish5-ary trees,120 branch permutations x2directions x2frames;960-case null. | **NOTHING**:score-6.428404,129/199 exceedances,p=.650;1681 valid leaves/0padding/2 UNKNOWN tails. |
 | A32 | 3×2=6 | Messages are arithmetic-coded base-5 fractions. | Fixed source CDFs produce coherent text with a natural terminator. | Corpus-trained CDFs, fixed length/endian menu; language/termination score versus same-structure null. | **NOTHING**:score-1.201264,59/199 exceedances,p=.300;1537 resolved characters/9 UNKNOWN endings/0 clean terminations. |
 | A33 | 3×2=6 | Binary classes use Fibonacci variable-length codes. | Terminators and decoded integers show unusual regularity. | 480 fixed Fibonacci/class/frame/direction/ASCII mappings x2corpora; whole-menu null. | **NOTHING**: language-10.045648,p=.140; printable.993525,p=.845; winner7letters/484spaces/377invalid. |
 | A34 | 3×2=6 | Complex direction samples encode an acoustic signal. | Spectral peaks/phase structure agree across messages. | Mean-subtracted complex samples, allnon-DC FFT bins and lag1..32; four frame/metric maxima versus null. | **NOTHING**: canonicalpeak.019581/lag.137770;50/199 exceedances,p=.255. |
 | A35 | 3×2=6 | Related glyph sprites hide bits in padding/palettes. | Independently specified pixel channels contain a consistent payload. | Eight exact RGBA sprites; metadata/palette/transparent RGB and low-bit capacity under specified controls. | **UNCLEAR** capacity preflight:695,210 pixels,0 mutable classes/pixels,0 metadata/palette/trailing bytes; exact null tie p=1,0 sampled trials. |
 | A36 | 3×2=6 | Authored nearby asset comments name a key. | A specific key hypothesis predicts an unseen property. | Fifteen exact orb/glyph/boss members, comments and literal identifiers only. | **UNCLEAR**:18 Lua comments/123 quoted literals/21 XML identifiers,0 viable new rules,0 transforms/0nulls. |
-| A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | RUNNING source preflight; untested. |
+| A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | **UNCLEAR** source preflight:144 biome registrations/11 orb sections/1 unexplained pair;0 source path rules/0 transforms/0 nulls. |
 | A38 | 2×2=4 | Finnish/English glyph alphabets form a homophonic codebook. | A fixed documented combination covers83 labels and yields language. | Source-defined rune table and combination rule; null score; avoid closed strict3×8 packing. | **UNCLEAR** source preflight:12144 index entries/23 named payloads/0 authored83 selectors;0 transforms/0 nulls. |
 
 Rank ties preserve diversity rather than choosing one mechanism. Low-ranked
@@ -340,3 +344,28 @@ orb XMLs and seven PNGs contain sprite/item metadata and image data, but no
 literal letter table or83-label combination selector. Community-deciphered
 glyph alphabets do not establish an authored Eye codebook. No strict3×8 retry,
 Eye transform or artificial null was run.
+[A47 Gaussian checksums](../results/tier1_gaussian_checksums_20261010/RESULT.json)
+uses divisibility by10±i: forA+iB the fixed field residue isA∓10B modulo101.
+Scalar-equivalent zero tests collapse192 nominal settings to24. This nonlinear
+trigram recoding is distinct from ordinary label sums; it is still a fixedF101
+checksum, not a new modulus or a developer complex-number instruction. The best
+setting closesE2/E3 only;24/199 controls also close two messages. No trie metric,
+additional moduli or selected tail correction was introduced.
+[A49 paired numbers](../results/tier1_paired_numeric_20261010/RESULT.json)
+keeps380 aligned label positions acrossE1/W1 throughE4/W4 after header16 trim.
+Equal positions stay in the test and in every null;34 unpaired tail labels are
+UNKNOWN metadata andE5 has no partner. Five literal operations with ASCII32/65
+origins give40 cases. The winning absolute difference+65 contains313 allowed
+characters and67 invalids; its language score is worse than192/199 null maxima.
+No arbitrary alignment, reused-pad inference or general pair-cipher exclusion.
+[A30 mythology inventory](../results/tier1_mythology_sources_20261010/RESULT.json)
+finds all16 requested current McGuffin translations and seven bounded lore-name
+rows (five distinct values),22 selected keys after overlap. The requested exact
+October `data/scripts/items/sampo.lua` member is absent; no similarly named
+member was opened. Current names supply no authored Eye sequence/83 selection
+rule, and no Finnish column exists. No candidate concatenation or null invented.
+[A37 landmark preflight](../results/tier1_landmark_sources_20261010/RESULT.json)
+inspects exactly the biome registry and receipt-attested orb_plan.txt:144 biome
+registrations (143 unique files),eleven orb sections and10479,16048. None supplies
+an Eye start/orientation/step scale. A39's missing INPUTS and corrected member
+path are disclosed; its numeric-pair screen was not rerun. No free anchor search.

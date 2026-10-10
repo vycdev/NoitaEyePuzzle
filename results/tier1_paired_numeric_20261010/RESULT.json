@@ -1,0 +1,91 @@
+{
+  "screen": "A49",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Four matching east/west streams are complementary numeric parts of text.",
+  "expected": "A fixed literal combination produces language across pairs beyond relabeling.",
+  "duplicate_check": "A28 raster overlays do not test numeric text; named ledger/map has no identical fixed paired ASCII menu.",
+  "framing": "Pair E1/W1 through E4/W4 by index after16 labels; shorter body fixes the overlap; retain equal slots. E5 has no W5.",
+  "menu": "5 operations x2 ASCII origins x2 stream directions x2 fixed corpus models=40 cases.",
+  "operations": [
+    "east_minus_west_mod83",
+    "west_minus_east_mod83",
+    "sum_mod83",
+    "absolute_difference",
+    "xor_literal"
+  ],
+  "observed": {
+    "score": -11.232580208248883,
+    "operation": "absolute_difference",
+    "ascii_offset": 65,
+    "reverse": false,
+    "corpus": "Finnish"
+  },
+  "coverage": [
+    {
+      "pair": "E1/W1",
+      "aligned_labels": 83,
+      "equal_labels": 29,
+      "east_unpaired_UNKNOWN": 0,
+      "west_unpaired_UNKNOWN": 4
+    },
+    {
+      "pair": "E2/W2",
+      "aligned_labels": 86,
+      "equal_labels": 0,
+      "east_unpaired_UNKNOWN": 16,
+      "west_unpaired_UNKNOWN": 0
+    },
+    {
+      "pair": "E3/W3",
+      "aligned_labels": 108,
+      "equal_labels": 1,
+      "east_unpaired_UNKNOWN": 13,
+      "west_unpaired_UNKNOWN": 0
+    },
+    {
+      "pair": "E4/W4",
+      "aligned_labels": 103,
+      "equal_labels": 7,
+      "east_unpaired_UNKNOWN": 0,
+      "west_unpaired_UNKNOWN": 1
+    }
+  ],
+  "aligned_labels": 380,
+  "bigram_edges": 376,
+  "valid_alphabet_tokens": 313,
+  "invalid_tokens": 67,
+  "previews": [
+    "AAAAAAAAAT\u0088KLAAAAPZLGAAAAAAAAAAAAA]FWV~AUHHPI_UDFBIFH\u0087GKNGGWRR]CCFD^RBAG^`]BAPJ`WAU",
+    "RQIRNRIFQPK\\\\BKZCXRWEEG]\\JGKG\u008bIVKOQOJ^DMOIDZENKV\u0087F]JXEF\u0083IWKGCBDVJ\u0083YFPUSCD{H[\u008cOTBXJBSRJ",
+    "X{`V\\E]KQX~_J\u0085HS\\JGK_I]\\\u0089JB{\u0083XOVXIK]TPO^DIGHPNGAMCUGLNQXIR]KS\u0081D~DZCD]FYQJTRQYWVM_B\u0090NREZD`MMCZ\u008eDQNQC_",
+    "AAAAARXKAW\\}\u008fBDMZOB\\I{[\\QFQ\u0081LSIELB\u0087YVILHISMXTKMAF]\u0081F\u0088ZWHRXBAXNGBDTYCO\\CKE}VYJZZMFTBGJYGVW{\u0088FDYFEN\u0082FX"
+  ],
+  "statistic": "Unchanged S07 mean smoothed corpus joint-bigram log probability, with invalid pairs receiving the same fixed corpus floor.",
+  "null": {
+    "trials": 199,
+    "seed": 202610100049,
+    "exceedances": 192,
+    "add_one_p": 0.965,
+    "minimum": -11.392987733288171,
+    "maximum": -10.438806012476613,
+    "mean": -10.927061407663729,
+    "policy": "One common random0..82 bijection for all nine original messages before the exact same complete40-case menu; pair equality/shared starts/lengths/adjacent inequality preserved."
+  },
+  "limits": [
+    "Pairing and operators are creative interpretations, not source-authored instructions.",
+    "Range0..82 after modular operations is imposed, not evidence of an encoder.",
+    "Unpaired tails are explicitly UNKNOWN metadata; no alignment/phase tuning or reconstruction.",
+    "No plaintext-difference, reused-pad or general pair-cipher exclusion follows.",
+    "Fixed bigram corpora are coarse heuristics; all nine inputs exposed; no holdout/review/freeze/key fit."
+  ],
+  "sanity_checks": "Literal directed-difference, high-XOR and reversed-edge fixtures passed.",
+  "elapsed_seconds": 0.8910000000032596,
+  "generated": {
+    "path": "results\\tier1_paired_numeric_20261010\\generated\\NULL.json",
+    "bytes": 4533,
+    "sha256": "0ebc5d816969f9893a886c5a0b61d2922881680a18fa193b0cf94060efb68086"
+  },
+  "regenerate": "python scripts/tier1_paired_numeric.py --nulls 199 --seed 202610100049"
+}

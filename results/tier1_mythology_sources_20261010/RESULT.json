@@ -1,0 +1,131 @@
+{
+  "screen": "A30",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "reason": "No inspected allowed source statement connects a specified mythology-name sequence to Eye indexing/83 labels; exact October sampo.lua member is missing.",
+  "current_csv_data_records_including_blank": 3706,
+  "requested_mcguffin_keys": 16,
+  "requested_keys_found": 16,
+  "missing_requested_keys": [],
+  "literal_inventory_records": 7,
+  "distinct_inventory_english_values": 5,
+  "selected_unique_keys": 22,
+  "selected_keys": [
+    "animal_thundermage",
+    "item_mcguffin_0",
+    "item_mcguffin_1",
+    "item_mcguffin_2",
+    "item_mcguffin_3",
+    "item_mcguffin_4",
+    "item_mcguffin_5",
+    "item_mcguffin_6",
+    "item_mcguffin_7",
+    "item_mcguffin_8",
+    "item_mcguffin_9",
+    "item_mcguffin_10",
+    "item_mcguffin_11",
+    "item_mcguffin_12",
+    "item_mcguffin_13",
+    "item_mcguffin_14",
+    "item_kantele",
+    "animal_thundermage_big",
+    "item_mcguffin_33",
+    "animal_thunderburst_thundermage",
+    "animal_thunderburst",
+    "item_leukaluu_kantele"
+  ],
+  "finnish_column_present": false,
+  "missing_english_selected_keys": [],
+  "english_mcguffin_names_in_declared_csv_order": [
+    "The Salt",
+    "Our Matter",
+    "Hermes bird",
+    "White Eagle",
+    "The Green Lion",
+    "Red Lion",
+    "Celestial Ruby",
+    "Magnesia",
+    "The Vessel of the Philosophers",
+    "Our Blessed Stone",
+    "Magnum Opus",
+    "Philosopher's Stone",
+    "Sampo",
+    "True Knowledge",
+    "Truest of Knowledge",
+    "Amulet of Yendor"
+  ],
+  "literal_inventory": [
+    {
+      "csv_record_number": 470,
+      "key": "animal_thundermage",
+      "english_column_literal": "Ukko",
+      "notes": "doesn't need to be translated"
+    },
+    {
+      "csv_record_number": 1880,
+      "key": "item_mcguffin_12",
+      "english_column_literal": "Sampo",
+      "notes": ""
+    },
+    {
+      "csv_record_number": 2710,
+      "key": "item_kantele",
+      "english_column_literal": "Kantele",
+      "notes": ""
+    },
+    {
+      "csv_record_number": 2946,
+      "key": "animal_thundermage_big",
+      "english_column_literal": "Suur-Ukko",
+      "notes": "Transliterate"
+    },
+    {
+      "csv_record_number": 3559,
+      "key": "animal_thunderburst_thundermage",
+      "english_column_literal": "Ukko",
+      "notes": "doesn't need to be translated (copied form animal_thundermage to fix empty death message)"
+    },
+    {
+      "csv_record_number": 3560,
+      "key": "animal_thunderburst",
+      "english_column_literal": "Ukko",
+      "notes": "doesn't need to be translated (copied form animal_thundermage empty death message)"
+    },
+    {
+      "csv_record_number": 3588,
+      "key": "item_leukaluu_kantele",
+      "english_column_literal": "Kantele hauen leukaluusta",
+      "notes": "Transliterate"
+    }
+  ],
+  "october_exact_member": {
+    "member": "data/scripts/items/sampo.lua",
+    "exists": false,
+    "outcome": "Exact requested member missing. No member/path search expanded; no other WAK member content opened."
+  },
+  "source_defined_eye_sequences": 0,
+  "eye_transforms": 0,
+  "null_replicates": 0,
+  "signal_claims": 0,
+  "source_order_findings": [
+    "McGuffin keys0..13 are consecutive selected entries in current CSV;14 and33 occur later. Their suffix order agrees with this relative CSV order but does not establish a cipher or runtime selector.",
+    "item_mcguffin_12 has the English-column literal Sampo;33 is Amulet of Yendor, explicitly noted as a reference to Nethack or Rogue.",
+    "Three current enemy keys have the same English-column literal Ukko; a fourth has Suur-Ukko. Copy/death-message notes are preserved; duplicates are not an authored mythology progression.",
+    "Kantele and Kantele hauen leukaluusta are literal current item display values. Finnish spelling in the English column is not a Finnish localization column."
+  ],
+  "local_checks": {
+    "exact_key_match_not_prefix": true,
+    "quoted_csv_fields": true,
+    "literal_term_boundaries": true,
+    "only_item_enemy_namespaces": true
+  },
+  "elapsed_seconds": 0.11655140000220854,
+  "limits": [
+    "Bounded named-source preflight only; absence of a rule in these inputs does not exclude mythology plaintext/codebooks or game-wide clues.",
+    "Current CSV names are not promoted to an October translation list. No Finnish column or alternate localized/edition source was retrieved.",
+    "Literal query terms are an inventory aid, not an invented Kalevala subset/order or fitted dictionary; no ranking/concatenation/index transform was selected.",
+    "Exact October requested member absent; other similarly named or referenced members were not opened.",
+    "No Eye input/scoring, generic acrostic retest, key recovery, game/Lua execution, downloads, nulls, freeze, reviewer or map/ledger edit."
+  ]
+}

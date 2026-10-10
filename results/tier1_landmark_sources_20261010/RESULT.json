@@ -1,0 +1,926 @@
+{
+  "screen": "A37",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "hypothesis": "A source-authored Eye orientation/start/step-scale rule anchors one shared turtle interpretation at named real game landmarks.",
+  "source_allowlist_sha256": "c61af10f18202da5c8be67ea8902b3bb83bcb925759c0af04272cc07ca657ff5",
+  "source_allowlist_written_UTC": "2026-10-10T13:05:57.847126+00:00",
+  "first_payload_read_in_this_pass_UTC": "2026-10-10T13:07:12.453833+00:00",
+  "coverage": {
+    "archive_index_entries": 12144,
+    "exact_payloads": 2,
+    "payload_bytes": 26188,
+    "biome_declarations": 144,
+    "biome_unique_filenames": 143,
+    "biome_XML_comments": 4,
+    "orb_plan_lines": 227,
+    "orb_plan_named_sections": 11,
+    "orb_plan_standalone_numeric_pairs": 1
+  },
+  "source_receipts": [
+    {
+      "path": "data/biome/_biomes_all.xml",
+      "bytes": 17304,
+      "sha256": "7e2496a1eee72010839415dc1a0f48070fea5a2941deab4b3e804965870741ee",
+      "normalized_utf8_lf_sha256": "1569a322960f285d1ac6e53a52079cf182a81d758b5887a28c699435f804177f"
+    },
+    {
+      "path": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "bytes": 8884,
+      "sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "normalized_utf8_lf_sha256": "9e3d741bbe350477e1939e6391599f79e218661a286a5073d6c2ebc78130df47"
+    }
+  ],
+  "biome_metadata": {
+    "root": "BiomesToLoad",
+    "root_attributes": {
+      "biome_image_map": "data/biome_impl/biome_map.png",
+      "biome_offset_y": "14"
+    },
+    "element_counts": {
+      "BiomesToLoad": 1,
+      "Biome": 144
+    },
+    "biome_declarations": [
+      {
+        "biome_filename": "data/biome/hills.xml",
+        "height_index": "0",
+        "color": "ff36d517"
+      },
+      {
+        "biome_filename": "data/biome/hills.xml",
+        "height_index": "0",
+        "color": "ff3d3e40"
+      },
+      {
+        "biome_filename": "data/biome/hills_flat.xml",
+        "height_index": "0",
+        "color": "ff2DC010"
+      },
+      {
+        "biome_filename": "data/biome/hills2.xml",
+        "height_index": "0",
+        "color": "ff33e311"
+      },
+      {
+        "biome_filename": "data/biome/empty.xml",
+        "height_index": "0",
+        "color": "ff48E311"
+      },
+      {
+        "biome_filename": "data/biome/bridge.xml",
+        "height_index": "0",
+        "color": "ffad8111"
+      },
+      {
+        "biome_filename": "data/biome/snowcave_tunnel.xml",
+        "height_index": "0",
+        "color": "ff7be311"
+      },
+      {
+        "biome_filename": "data/biome/vault_entrance.xml",
+        "height_index": "0",
+        "color": "ff008040"
+      },
+      {
+        "biome_filename": "data/biome/coalmine.xml",
+        "height_index": "1",
+        "color": "ffd57917"
+      },
+      {
+        "biome_filename": "data/biome/coalmine_alt.xml",
+        "height_index": "1",
+        "color": "ffD56517"
+      },
+      {
+        "biome_filename": "data/biome/excavationsite.xml",
+        "height_index": "1",
+        "color": "ff124445"
+      },
+      {
+        "biome_filename": "data/biome/excavationsite_cube_chamber.xml",
+        "height_index": "1",
+        "color": "ff24888a"
+      },
+      {
+        "biome_filename": "data/biome/snowcave.xml",
+        "height_index": "4",
+        "color": "ff1775d5"
+      },
+      {
+        "biome_filename": "data/biome/snowcave_secret_chamber.xml",
+        "height_index": "4",
+        "color": "ff18a0d6"
+      },
+      {
+        "biome_filename": "data/biome/fungicave.xml",
+        "height_index": "3",
+        "color": "ffe861f0"
+      },
+      {
+        "biome_filename": "data/biome/vault.xml",
+        "height_index": "5",
+        "color": "ff008000"
+      },
+      {
+        "biome_filename": "data/biome/vault_frozen.xml",
+        "height_index": "5",
+        "color": "ff0080a8"
+      },
+      {
+        "biome_filename": "data/biome/secret_entrance.xml",
+        "height_index": "5",
+        "color": "ffC00020"
+      },
+      {
+        "biome_filename": "data/biome/boss_victoryroom.xml",
+        "height_index": "5",
+        "color": "ff50eed7"
+      },
+      {
+        "biome_filename": "data/biome/boss_arena.xml",
+        "height_index": "5",
+        "color": "ff14EED7"
+      },
+      {
+        "biome_filename": "data/biome/boss_arena_top.xml",
+        "height_index": "5",
+        "color": "ff0da899"
+      },
+      {
+        "biome_filename": "data/biome/mountain_tree.xml",
+        "height_index": "5",
+        "color": "ff14E1D7"
+      },
+      {
+        "biome_filename": "data/biome/crypt.xml",
+        "height_index": "6",
+        "color": "ff786C42"
+      },
+      {
+        "biome_filename": "data/biome/wandcave.xml",
+        "height_index": "6",
+        "color": "ff006C42"
+      },
+      {
+        "biome_filename": "data/biome/snowcastle.xml",
+        "height_index": "7",
+        "color": "ff0046FF"
+      },
+      {
+        "biome_filename": "data/biome/snowcastle_cavern.xml",
+        "height_index": "7",
+        "color": "ff775ddb"
+      },
+      {
+        "biome_filename": "data/biome/snowcastle_hourglass_chamber.xml",
+        "height_index": "1",
+        "color": "ff18d6d6"
+      },
+      {
+        "biome_filename": "data/biome/lava_90percent.xml",
+        "height_index": "9",
+        "color": "ffFFA717"
+      },
+      {
+        "biome_filename": "data/biome/water.xml",
+        "height_index": "9",
+        "color": "ff0000ff"
+      },
+      {
+        "biome_filename": "data/biome/gold.xml",
+        "height_index": "9",
+        "color": "ffFFFF00"
+      },
+      {
+        "biome_filename": "data/biome/rainforest.xml",
+        "height_index": "8",
+        "color": "ff808000"
+      },
+      {
+        "biome_filename": "data/biome/rainforest_open.xml",
+        "height_index": "8",
+        "color": "ffA08400"
+      },
+      {
+        "biome_filename": "data/biome/solid_wall.xml",
+        "height_index": "10",
+        "color": "ff3d3d3d"
+      },
+      {
+        "biome_filename": "data/biome/solid_wall_damage.xml",
+        "height_index": "10",
+        "color": "ff684C4C"
+      },
+      {
+        "biome_filename": "data/biome/solid_wall_temple.xml",
+        "height_index": "10",
+        "color": "ffB8A928"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower.xml",
+        "height_index": "10",
+        "color": "ff3f3d3e"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_1.xml",
+        "height_index": "10",
+        "color": "ff3d3e37"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_2.xml",
+        "height_index": "10",
+        "color": "ff3d3e38"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_3.xml",
+        "height_index": "10",
+        "color": "ff3d3e39"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_4.xml",
+        "height_index": "10",
+        "color": "ff3d3e3a"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_5.xml",
+        "height_index": "10",
+        "color": "ff3d3e3b"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_6.xml",
+        "height_index": "10",
+        "color": "ff3d3e3c"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_7.xml",
+        "height_index": "10",
+        "color": "ff3d3e3d"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_8.xml",
+        "height_index": "10",
+        "color": "ff3d3e3e"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_9.xml",
+        "height_index": "10",
+        "color": "ff3d3e3f"
+      },
+      {
+        "biome_filename": "data/biome/tower/solid_wall_tower_10.xml",
+        "height_index": "13",
+        "color": "ff3d3e41"
+      },
+      {
+        "biome_filename": "data/biome/solid_wall_hidden_cavern.xml",
+        "height_index": "10",
+        "color": "ff42244d"
+      },
+      {
+        "biome_filename": "data/biome/the_end.xml",
+        "height_index": "14",
+        "color": "ff3C0F0A"
+      },
+      {
+        "biome_filename": "data/biome/the_sky.xml",
+        "height_index": "14",
+        "color": "ffD3E6F0"
+      },
+      {
+        "biome_filename": "data/biome/magic_gate.xml",
+        "height_index": "13",
+        "color": "ff9C6C42"
+      },
+      {
+        "biome_filename": "data/biome/secret_altar.xml",
+        "height_index": "13",
+        "color": "ffC02020"
+      },
+      {
+        "biome_filename": "data/biome/sandcave.xml",
+        "height_index": "12",
+        "color": "ffE1CD32"
+      },
+      {
+        "biome_filename": "data/biome/mountain_left.xml",
+        "height_index": "0",
+        "color": "ff008080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_left_2.xml",
+        "height_index": "0",
+        "color": "ff018080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_left_3.xml",
+        "height_index": "0",
+        "color": "ff028080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_left_entrance.xml",
+        "height_index": "0",
+        "color": "ff208080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_left_stub.xml",
+        "height_index": "0",
+        "color": "ff608080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_hall.xml",
+        "height_index": "0",
+        "color": "ff204060"
+      },
+      {
+        "biome_filename": "data/biome/mountain_hall_trailer.xml",
+        "height_index": "0",
+        "color": "ff224060"
+      },
+      {
+        "biome_filename": "data/biome/mountain_hall_2.xml",
+        "height_index": "0",
+        "color": "ff214060"
+      },
+      {
+        "biome_filename": "data/biome/mountain_hall_3.xml",
+        "height_index": "0",
+        "color": "ff224060"
+      },
+      {
+        "biome_filename": "data/biome/mountain_hall_4.xml",
+        "height_index": "0",
+        "color": "ff234060"
+      },
+      {
+        "biome_filename": "data/biome/mountain_right.xml",
+        "height_index": "0",
+        "color": "ff408080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_right_entrance.xml",
+        "height_index": "0",
+        "color": "ff418080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_right_entrance_2.xml",
+        "height_index": "0",
+        "color": "ff428080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_right_2.xml",
+        "height_index": "0",
+        "color": "ff438080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_right_stub.xml",
+        "height_index": "0",
+        "color": "ffE08080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_top.xml",
+        "height_index": "0",
+        "color": "ffC08080"
+      },
+      {
+        "biome_filename": "data/biome/mountain_floating_island.xml",
+        "height_index": "0",
+        "color": "ffC08082"
+      },
+      {
+        "biome_filename": "data/biome/mountain_center.xml",
+        "height_index": "0",
+        "color": "ffFF8080"
+      },
+      {
+        "biome_filename": "data/biome/null.xml",
+        "height_index": "0",
+        "color": "ffFF00FF"
+      },
+      {
+        "biome_filename": "data/biome/lavalake.xml",
+        "height_index": "10",
+        "color": "ff3d5a3d"
+      },
+      {
+        "biome_filename": "data/biome/lavalake_pit.xml",
+        "height_index": "10",
+        "color": "ff3d5a4f"
+      },
+      {
+        "biome_filename": "data/biome/shop_room.xml",
+        "height_index": "10",
+        "color": "ff3d5ab2"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_secret.xml",
+        "height_index": "0",
+        "color": "ff93cb5c"
+      },
+      {
+        "biome_filename": "data/biome/sandroom.xml",
+        "height_index": "10",
+        "color": "ff3d5a5b"
+      },
+      {
+        "biome_filename": "data/biome/lava.xml",
+        "height_index": "10",
+        "color": "ffFF6A02"
+      },
+      {
+        "biome_filename": "data/biome/end_wall.xml",
+        "height_index": "0",
+        "color": "ff6dcba2"
+      },
+      {
+        "biome_filename": "data/biome/temple_wall.xml",
+        "height_index": "0",
+        "color": "ff6dcb28"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar.xml",
+        "height_index": "0",
+        "color": "ff93cb4c"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_left.xml",
+        "height_index": "0",
+        "color": "ff93cb4d"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_right.xml",
+        "height_index": "0",
+        "color": "ff93cb4e"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_right_snowcave.xml",
+        "height_index": "0",
+        "color": "ff93cb4f"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_right_snowcastle.xml",
+        "height_index": "0",
+        "color": "ff93cb5a"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_empty.xml",
+        "height_index": "0",
+        "color": "ff99cb4c"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_left_empty.xml",
+        "height_index": "0",
+        "color": "ff99cb4d"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_right_empty.xml",
+        "height_index": "0",
+        "color": "ff99cb4e"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_right_snowcave_empty.xml",
+        "height_index": "0",
+        "color": "ff99cb4f"
+      },
+      {
+        "biome_filename": "data/biome/temple_altar_right_snowcastle_empty.xml",
+        "height_index": "0",
+        "color": "ff99cb5a"
+      },
+      {
+        "biome_filename": "data/biome/smokecave_left.xml",
+        "height_index": "10",
+        "color": "ff3d5a52"
+      },
+      {
+        "biome_filename": "data/biome/smokecave_middle.xml",
+        "height_index": "10",
+        "color": "ff3d5a51"
+      },
+      {
+        "biome_filename": "data/biome/smokecave_right.xml",
+        "height_index": "10",
+        "color": "ff3d5a50"
+      },
+      {
+        "biome_filename": "data/biome/roadblock.xml",
+        "height_index": "10",
+        "color": "fff0d517"
+      },
+      {
+        "biome_filename": "data/biome/temple_wall_ending.xml",
+        "height_index": "10",
+        "color": "ff5a9628"
+      },
+      {
+        "biome_filename": "data/biome/ending_placeholder.xml",
+        "height_index": "10",
+        "color": "ff5a9629"
+      },
+      {
+        "biome_filename": "data/biome/desert.xml",
+        "height_index": "11",
+        "color": "ffcc9944"
+      },
+      {
+        "biome_filename": "data/biome/mountain_lake.xml",
+        "height_index": "11",
+        "color": "fff7cf8d"
+      },
+      {
+        "biome_filename": "data/biome/laboratory.xml",
+        "height_index": "11",
+        "color": "fff6cfad"
+      },
+      {
+        "biome_filename": "data/biome/pyramid_left.xml",
+        "height_index": "11",
+        "color": "ff968f5f"
+      },
+      {
+        "biome_filename": "data/biome/pyramid_right.xml",
+        "height_index": "12",
+        "color": "ff968f96"
+      },
+      {
+        "biome_filename": "data/biome/pyramid_top.xml",
+        "height_index": "12",
+        "color": "ffc88f5f"
+      },
+      {
+        "biome_filename": "data/biome/pyramid_entrance.xml",
+        "height_index": "13",
+        "color": "ff967f5f"
+      },
+      {
+        "biome_filename": "data/biome/pyramid_hallway.xml",
+        "height_index": "13",
+        "color": "ff167f5f"
+      },
+      {
+        "biome_filename": "data/biome/pyramid.xml",
+        "height_index": "13",
+        "color": "ff967f11"
+      },
+      {
+        "biome_filename": "data/biome/winter.xml",
+        "height_index": "13",
+        "color": "ffD6D8E3"
+      },
+      {
+        "biome_filename": "data/biome/winter_caves.xml",
+        "height_index": "13",
+        "color": "ff77A5BD"
+      },
+      {
+        "biome_filename": "data/biome/lake.xml",
+        "height_index": "13",
+        "color": "ff1133F1"
+      },
+      {
+        "biome_filename": "data/biome/lake_blood.xml",
+        "height_index": "13",
+        "color": "ff1133F3"
+      },
+      {
+        "biome_filename": "data/biome/lake_statue.xml",
+        "height_index": "13",
+        "color": "ff11A3FC"
+      },
+      {
+        "biome_filename": "data/biome/forest.xml",
+        "height_index": "13",
+        "color": "ff006B1E"
+      },
+      {
+        "biome_filename": "data/biome/watercave.xml",
+        "height_index": "13",
+        "color": "ff3046c1"
+      },
+      {
+        "biome_filename": "data/biome/town_under.xml",
+        "height_index": "13",
+        "color": "ff6ba04b"
+      },
+      {
+        "biome_filename": "data/biome/liquidcave.xml",
+        "height_index": "13",
+        "color": "ff89a04b"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_00.xml",
+        "height_index": "13",
+        "color": "ffffd100"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_01.xml",
+        "height_index": "13",
+        "color": "ffffd101"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_02.xml",
+        "height_index": "13",
+        "color": "ffffd102"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_03.xml",
+        "height_index": "13",
+        "color": "ffffd103"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_04.xml",
+        "height_index": "13",
+        "color": "ffffd104"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_05.xml",
+        "height_index": "13",
+        "color": "ffffd105"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_06.xml",
+        "height_index": "13",
+        "color": "ffffd106"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_07.xml",
+        "height_index": "13",
+        "color": "ffffd107"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_08.xml",
+        "height_index": "13",
+        "color": "ffffd108"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_09.xml",
+        "height_index": "13",
+        "color": "ffffd109"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_10.xml",
+        "height_index": "13",
+        "color": "ffffd110"
+      },
+      {
+        "biome_filename": "data/biome/orbrooms/orbroom_11.xml",
+        "height_index": "13",
+        "color": "ffffd111"
+      },
+      {
+        "biome_filename": "data/biome/secret_lab.xml",
+        "height_index": "13",
+        "color": "ffbaa345"
+      },
+      {
+        "biome_filename": "data/biome/dragoncave.xml",
+        "height_index": "13",
+        "color": "ff364d24"
+      },
+      {
+        "biome_filename": "data/biome/robot_egg.xml",
+        "height_index": "13",
+        "color": "ff9e4302"
+      },
+      {
+        "biome_filename": "data/biome/boss_limbs_arena.xml",
+        "height_index": "13",
+        "color": "ff085b77"
+      },
+      {
+        "biome_filename": "data/biome/niilo_testroom.xml",
+        "height_index": "13",
+        "color": "ff39401a"
+      },
+      {
+        "biome_filename": "data/biome/niilo_testroom_b.xml",
+        "height_index": "13",
+        "color": "ff39401b"
+      },
+      {
+        "biome_filename": "data/biome/niilo_testroom_c.xml",
+        "height_index": "13",
+        "color": "ff39401c"
+      },
+      {
+        "biome_filename": "data/biome/niilo_testroom_d.xml",
+        "height_index": "13",
+        "color": "ff39401d"
+      },
+      {
+        "biome_filename": "data/biome/essenceroom.xml",
+        "height_index": "13",
+        "color": "ff157cb0"
+      },
+      {
+        "biome_filename": "data/biome/essenceroom_hell.xml",
+        "height_index": "13",
+        "color": "ff157cb5"
+      },
+      {
+        "biome_filename": "data/biome/essenceroom_alc.xml",
+        "height_index": "13",
+        "color": "ff157cb6"
+      },
+      {
+        "biome_filename": "data/biome/mystery_teleport.xml",
+        "height_index": "13",
+        "color": "ff157cb7"
+      },
+      {
+        "biome_filename": "data/biome/essenceroom_air.xml",
+        "height_index": "13",
+        "color": "ff157cb8"
+      },
+      {
+        "biome_filename": "data/biome/ocarina.xml",
+        "height_index": "13",
+        "color": "ff57cace"
+      },
+      {
+        "biome_filename": "data/biome/alchemist_secret.xml",
+        "height_index": "13",
+        "color": "ff57dace"
+      },
+      {
+        "biome_filename": "data/biome/clouds.xml",
+        "height_index": "0",
+        "color": "ff36d5c9"
+      },
+      {
+        "biome_filename": "data/biome/greed_room.xml",
+        "height_index": "0",
+        "color": "ff3f55d1"
+      },
+      {
+        "biome_filename": "data/biome/gourd_room.xml",
+        "height_index": "0",
+        "color": "ff2e99d1"
+      },
+      {
+        "biome_filename": "data/biome/song_room.xml",
+        "height_index": "0",
+        "color": "ff9d99d1"
+      }
+    ],
+    "geometric_fields": [
+      {
+        "element": "BiomesToLoad",
+        "attributes": {
+          "biome_offset_y": "14"
+        }
+      }
+    ],
+    "comments": [
+      " index is between 0 and 10 ",
+      " ground layer ",
+      "\r\n\t<Biome \r\n\t\tbiome_filename=\"data/biome/lava.xml\" \r\n\t\theight_index=\"9\"\r\n\t\tcolor=\"ffffe42c\" >\r\n\t</Biome>\r\n",
+      " empty temples, used for new_daily_run "
+    ],
+    "semantic_scope": "Biome registrations and game terrain/display settings, not an Eye movement/start/scale rule."
+  },
+  "orb_plan_metadata": {
+    "numeric_pairs": [
+      [
+        10479,
+        16048
+      ]
+    ],
+    "named_sections_in_source_order": [
+      {
+        "orb": 7,
+        "source_location_label": "lavalake"
+      },
+      {
+        "orb": 3,
+        "source_location_label": "lavalaken alla"
+      },
+      {
+        "orb": 0,
+        "source_location_label": "vuoren päällä"
+      },
+      {
+        "orb": 1,
+        "source_location_label": "Pyramidin päällä"
+      },
+      {
+        "orb": 4,
+        "source_location_label": "Pyramidin alla"
+      },
+      {
+        "orb": 10,
+        "source_location_label": "Aavikon alla"
+      },
+      {
+        "orb": 8,
+        "source_location_label": "Hell"
+      },
+      {
+        "orb": 9,
+        "source_location_label": "Lumen alla"
+      },
+      {
+        "orb": 6,
+        "source_location_label": "Vault"
+      },
+      {
+        "orb": 5,
+        "source_location_label": "Wand cave"
+      },
+      {
+        "orb": 2,
+        "source_location_label": "Snow vault"
+      }
+    ],
+    "keyword_lines": [
+      {
+        "line": 163,
+        "text": "whoever does not think so, is not a man, but a beast."
+      },
+      {
+        "line": 176,
+        "text": "All who devote their lives to the study of any art, or to any kind of occupation, have before their eyes, as the"
+      }
+    ],
+    "semantic_scope": "Authored orb-room plan associates quotation/spell/location choices; standalone10479,16048 has no stated units or interpretation. Not verified world coordinates and not an Eye path anchor.",
+    "full_text_retained": false
+  },
+  "gate": {
+    "source_authored_Eye_start_rules": 0,
+    "source_authored_Eye_orientation_rules": 0,
+    "source_authored_Eye_step_scale_rules": 0,
+    "complete_source_defined_transforms": 0,
+    "Eye_transforms": 0,
+    "null_replicates": 0,
+    "p": null
+  },
+  "duplicate_check": {
+    "ledger_lines": [
+      "| S03 | Eye directions draw meaningful turtle paths. | Reproducible shapes or path structure unusually strong against nulls. | Absolute steps, centre stay/pen-up, 16 metrics; common-label null. | **NOTHING**: 59/199 exceedances, p=.300. |",
+      "| S04 | October ordered game lists supply a codebook. | ID/key initials yield stronger language structure than random assignments. | 1,936 declaration windows/index maps × two corpus scores; common-label null. | **NOTHING**: best log-lift −.146152, 177/199 exceedances, p=.890. |",
+      "| S06 | Outputs are game instructions. | Unusually many exact coordinates/seeds/recipe/list matches. | 98 static reactions, 216 material offsets, 32 coordinate settings; menu-max null. | **NOTHING** for tested tuples: 1 hit; null mean1.201/max6, p=.900. Dynamic seeds/spell decks/LC-AP **UNCLEAR**. |",
+      "| A39 | 5×2=10 | Orb-plan10479,16048 is an instruction-coordinate pair. | Two adjacent three-label fields reproduce the source-fixed pair. | Bases83/101/125, X/Y order/endian; only alphabet-valid patterns, all body six-grams; null. | **NOTHING**:0 hits,199/199 exceedances, p=1.000. |",
+      "| A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | RUNNING source preflight; untested. |"
+    ],
+    "turtle_map_node": [
+      {
+        "id": "turtle-path",
+        "parent": "interpretation",
+        "title": "Five relative turtle commands, closed paths",
+        "kind": "test",
+        "status": "excluded",
+        "rule": "One bijection of five eye digits to unit forward/backward, quarter-turn left/right and no-op must close every body after reset.",
+        "observed": "None of all 120 command assignments closes every body.",
+        "limits": "Closure, unit movement, forward reading and body reset are extra assumptions. General drawings are not excluded.",
+        "next": "Require a specific alternative geometric prediction rather than visually selecting an appealing path.",
+        "evidence": [
+          {
+            "path": "notes/LUNA_BREADTH_CHECKPOINT.md",
+            "label": "LUNA BREADTH CHECKPOINT"
+          }
+        ],
+        "description": "Five relative turtle commands, closed paths",
+        "entryCondition": "Five eye digits are proposed as relative turtle commands that close each reset path.",
+        "revisitWhen": "A specific alternative geometric model predicts a whole-body result."
+      }
+    ],
+    "S04_scope": {
+      "mapping_candidates": 1936,
+      "status": "NOTHING"
+    },
+    "S06_scope": {
+      "numeric_coordinate_candidates": 32,
+      "tested_coordinate_records": 25,
+      "status": "NOTHING"
+    },
+    "A39_scope": {
+      "pair": [
+        10479,
+        16048
+      ],
+      "result": "NOTHING",
+      "limits": [
+        "The source pair is unexplained, not verified world coordinates.",
+        "Only adjacent unsigned three-label fields, not arbitrary instruction encoders.",
+        "Source .txt pair absent from S06 XML/Lua tuple extraction; new target source.",
+        "All-nine exposed; first16 labels excluded; no marker/header evidence."
+      ]
+    },
+    "rerun_previous_menu": false
+  },
+  "receipt_gap": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_orb_coordinates_20261010\\INPUTS.json",
+    "exists": false
+  },
+  "limitations": [
+    "Source preflight limited to two exact primary October members and named prior receipts; not a family/landmark/cipher exclusion.",
+    "Named biome/world locations and numerical game units do not independently select an Eye message start, glyph orientation interpretation or turtle step scale. No anchor/rotation/scale/landmark fit was manufactured.",
+    "10479,16048 is an unexplained authored numeric pair; its fixed direct field-reading test belongs to A39 and was not repeated or reinterpreted as coordinates here.",
+    "Prior S03 absolute drawings and historical relative-command closure remain their own results. No paths, landmark hit counts or endpoint/shape nulls were computed.",
+    "A39 INPUTS.json is absent; its RESULT embeds the exact source path/hash. This receipt gap authorized no other results access or fallback source search.",
+    "Derived messages.json is permitted but unopened for this source preflight; no private fixture, blind/held-out or fresh-message claim.",
+    "Whole WAK hash inherited from pinned prior receipt; index identity/size and two exact payload hashes verified without reading unallowlisted payloads. Referenced XML/Lua/quotations not followed.",
+    "Semantic absence is a bounded manual assessment of inspectable source metadata/text, not a general automatic detector for every possible cipher instruction."
+  ]
+}
