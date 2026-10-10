@@ -6,18 +6,19 @@ with full rigor only for a signal against a matched null. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **53 ideas screened; 51 ranked follow-ups**. The expanded
+October 10 checkpoint: **56 ideas screened; 54 ranked follow-ups**. The expanded
 CRC dictionary gives 12 new hits versus 10.44 expected (matched-null p=.343).
 Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
 One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
 was already exposed in the broad scan. One [Tier2 review](results/tier2_crc_headers_20261010/DECISION.md)
 checks the match but finds no selection-adjusted evidence or new prediction.
 Fairy-tale titles, run integers, keyboards and Finnish-sorted keys add no signal.
-Forty-five ideas have null comparisons; eight source/capacity preflights lack a
+Forty-eight ideas have null comparisons; eight source/capacity preflights lack a
 discriminating test. Arithmetic fractions, Ogham runs and binary radix83 packing
 give no signal. Rune and spell-subset assets supply no authored83 codebook in
 their inspected scope. Gaussian checksums (p=.125) and paired numeric readings
-(p=.965) also give no signal. Scan codes, memory tapes and triple homophones continue.
+(p=.965) also give no signal. Scan codes/memory tapes/triple homophones add none.
+Next screens address Finnish features, direct Polybius pairs and BWT validity.
 
 ## Historical October 9 decision
 

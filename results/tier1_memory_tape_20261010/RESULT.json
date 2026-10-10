@@ -1,0 +1,1064 @@
+{
+  "idea": "A50",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Four directions move/increment/decrement a memory tape; centre emits the current byte",
+  "duplicate_check": {
+    "ledger_rows": [
+      "| A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | RUNNING; untested. |"
+    ],
+    "map_matches": [],
+    "distinction": "Mutable persistent cell values distinguish this model from turtle shape or keypad navigation; no tree/book/opcode or unknown key fitted"
+  },
+  "primary_reference": {
+    "author": "Daniel B. Cristofani",
+    "title": "Yet another brainfuck reference",
+    "url": "https://www.brainfuck.org/brainfuck.html",
+    "accessed": "2026-10-10",
+    "source_rule": "Pointer movement, increment/decrement, zero-initialized integer cells and byte output for the five-command subset><+-.",
+    "creative_variants": "Bi-infinite integer-address tape, per-frame reset and optional initial32 are our explicit screen variants; not supplied by the reference and not claims of standard Brainfuck programs",
+    "execution": "Reference text browsed read-only; no downloadable program/interpreter or external source execution"
+  },
+  "interpreter": {
+    "commands": "centre0 emits.; four cardinal orientations mapped to><+- by8 D4 banks, opposite orientation pairs are opposite commands",
+    "initial_orientation_bank": [
+      ".",
+      "+",
+      ">",
+      "-",
+      "<"
+    ],
+    "D4_banks": [
+      {
+        "id": 0,
+        "reflect_imaginary_sign": false,
+        "quarter_turns": 0,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          "+",
+          ">",
+          "-",
+          "<"
+        ]
+      },
+      {
+        "id": 1,
+        "reflect_imaginary_sign": false,
+        "quarter_turns": 1,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          "<",
+          "+",
+          ">",
+          "-"
+        ]
+      },
+      {
+        "id": 2,
+        "reflect_imaginary_sign": false,
+        "quarter_turns": 2,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          "-",
+          "<",
+          "+",
+          ">"
+        ]
+      },
+      {
+        "id": 3,
+        "reflect_imaginary_sign": false,
+        "quarter_turns": 3,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          ">",
+          "-",
+          "<",
+          "+"
+        ]
+      },
+      {
+        "id": 4,
+        "reflect_imaginary_sign": true,
+        "quarter_turns": 0,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          "-",
+          ">",
+          "+",
+          "<"
+        ]
+      },
+      {
+        "id": 5,
+        "reflect_imaginary_sign": true,
+        "quarter_turns": 1,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          ">",
+          "+",
+          "<",
+          "-"
+        ]
+      },
+      {
+        "id": 6,
+        "reflect_imaginary_sign": true,
+        "quarter_turns": 2,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          "+",
+          "<",
+          "-",
+          ">"
+        ]
+      },
+      {
+        "id": 7,
+        "reflect_imaginary_sign": true,
+        "quarter_turns": 3,
+        "orientation0_1_2_3_4_commands": [
+          ".",
+          "<",
+          "-",
+          ">",
+          "+"
+        ]
+      }
+    ],
+    "tape": "Bi-infinite integer addresses, pointer starts0; every new cell initially0 or32; mutations persist while pointer moves within a frame",
+    "cells": "Literal byte cells modulo256 on every increment/decrement, no boundary rescue/key search",
+    "reset": "Fresh tape and pointer0 at every canonical-message or physical-row-fragment frame",
+    "output": "Every centre emits exactly one current byte, including controls/repeated values/singleton outputs; no dropped runs/tails",
+    "subset": "Straight-line five commands only; no loops, input, special commands, speculative expansion or fitted opcode interpretation"
+  },
+  "menu": {
+    "byte_cases": 64,
+    "language_cases": 128,
+    "formula": "8 D4 banks x2 framings x2 forward/reverse x2 initial0/32; two source-language scorer choices in whole language maximum",
+    "framing": "Unchanged guarded root tier1_music.streams: remove first16 canonical labels, reconstruct each relabeled label into its own original three base5 digits, then emit canonical stream or physical row fragments split by suppressed header cells",
+    "reverse": "Reverse commands independently within each declared frame; no arbitrary phase, window, bit or message joins",
+    "header_trim": 16,
+    "messages": "All nine reused known messages, not a heldout packet"
+  },
+  "language": {
+    "scorer": "Unchanged guarded root tier1_themes.model add-one source joint-bigram values/floor, and mean joint logscore",
+    "byte_interpretation": "Fixed ASCII byte letters uppercased and literal space supported; controls/high bytes/punctuation all retained as floor tokens. No Latin1/UTF8/charset menu",
+    "frames": "Virtual spaces at both ends of each nonempty output frame; floor rows/columns for unsupported tokens. Singleton invalid output therefore has two floor pairs; empty frames emit nothing, and all-empty candidate score is the corpus floor",
+    "source_variants": "Complete named English/Finnish Kalevala corpora; no training/tuning from Eye output",
+    "primary": "Single whole-menu language maximum; add-one upper tail<=.01 is SIGNAL",
+    "diagnostic": "PrintableASCII32..126 fraction separately calibrated over64-case whole menu but never triggers SIGNAL; initialization32/imposed byte validity is not evidence by itself"
+  },
+  "observed": {
+    "language": {
+      "score": -13.200621724822797,
+      "candidate": {
+        "id": 0,
+        "framing": "canonical_digits",
+        "reverse_each_frame": false,
+        "initial_cell_value": 0,
+        "assignment": {
+          "id": 0,
+          "reflect_imaginary_sign": false,
+          "quarter_turns": 0,
+          "orientation0_1_2_3_4_commands": [
+            ".",
+            "+",
+            ">",
+            "-",
+            "<"
+          ]
+        }
+      },
+      "corpus": "finnish",
+      "counts": {
+        "frames": 9,
+        "glyph_commands": 2676,
+        "emitted_bytes": 653,
+        "printable_ASCII_bytes": 0,
+        "supported_letters_space_bytes": 0,
+        "floor_control_high_punctuation_tokens": 653,
+        "empty_output_frames": 0,
+        "singleton_output_frames": 0,
+        "scored_pairs_with_frame_boundaries": 662
+      },
+      "per_message": {
+        "east1": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 249,
+              "emitted_bytes": 59,
+              "mutating_commands": 111,
+              "mutated_cell_count": 10,
+              "minimum_pointer": -8,
+              "maximum_pointer": 3,
+              "final_pointer": -1,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 59,
+              "first24_emitted_byte_values": [
+                1,
+                1,
+                0,
+                255,
+                254,
+                254,
+                1,
+                254,
+                0,
+                0,
+                1,
+                254,
+                0,
+                2,
+                254,
+                254,
+                254,
+                254,
+                1,
+                255,
+                0,
+                1,
+                1,
+                3
+              ]
+            }
+          ],
+          "emitted_bytes": 59,
+          "floor_tokens": 59
+        },
+        "west1": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 261,
+              "emitted_bytes": 60,
+              "mutating_commands": 105,
+              "mutated_cell_count": 24,
+              "minimum_pointer": -9,
+              "maximum_pointer": 20,
+              "final_pointer": 18,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 60,
+              "first24_emitted_byte_values": [
+                1,
+                1,
+                0,
+                255,
+                254,
+                254,
+                1,
+                254,
+                0,
+                0,
+                2,
+                0,
+                5,
+                254,
+                2,
+                255,
+                5,
+                5,
+                5,
+                6,
+                6,
+                7,
+                254,
+                8
+              ]
+            }
+          ],
+          "emitted_bytes": 60,
+          "floor_tokens": 60
+        },
+        "east2": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 306,
+              "emitted_bytes": 84,
+              "mutating_commands": 119,
+              "mutated_cell_count": 20,
+              "minimum_pointer": -1,
+              "maximum_pointer": 22,
+              "final_pointer": 21,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 84,
+              "first24_emitted_byte_values": [
+                1,
+                1,
+                0,
+                255,
+                254,
+                254,
+                1,
+                254,
+                0,
+                0,
+                0,
+                253,
+                1,
+                254,
+                254,
+                0,
+                1,
+                0,
+                0,
+                255,
+                3,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "emitted_bytes": 84,
+          "floor_tokens": 84
+        },
+        "west2": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 258,
+              "emitted_bytes": 62,
+              "mutating_commands": 100,
+              "mutated_cell_count": 30,
+              "minimum_pointer": -1,
+              "maximum_pointer": 42,
+              "final_pointer": 42,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 62,
+              "first24_emitted_byte_values": [
+                0,
+                3,
+                2,
+                0,
+                1,
+                0,
+                3,
+                3,
+                4,
+                3,
+                2,
+                2,
+                2,
+                2,
+                3,
+                0,
+                0,
+                1,
+                255,
+                1,
+                0,
+                0,
+                1,
+                1
+              ]
+            }
+          ],
+          "emitted_bytes": 62,
+          "floor_tokens": 62
+        },
+        "east3": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 363,
+              "emitted_bytes": 97,
+              "mutating_commands": 139,
+              "mutated_cell_count": 33,
+              "minimum_pointer": 0,
+              "maximum_pointer": 43,
+              "final_pointer": 39,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 97,
+              "first24_emitted_byte_values": [
+                0,
+                0,
+                0,
+                255,
+                255,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                2,
+                3,
+                3,
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "emitted_bytes": 97,
+          "floor_tokens": 97
+        },
+        "west3": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 324,
+              "emitted_bytes": 74,
+              "mutating_commands": 133,
+              "mutated_cell_count": 30,
+              "minimum_pointer": 0,
+              "maximum_pointer": 41,
+              "final_pointer": 37,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 74,
+              "first24_emitted_byte_values": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                255,
+                255,
+                254,
+                254,
+                0,
+                0,
+                0,
+                255,
+                255,
+                1,
+                255,
+                0,
+                2,
+                4,
+                0,
+                2,
+                2
+              ]
+            }
+          ],
+          "emitted_bytes": 74,
+          "floor_tokens": 74
+        },
+        "east4": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 309,
+              "emitted_bytes": 75,
+              "mutating_commands": 126,
+              "mutated_cell_count": 29,
+              "minimum_pointer": 0,
+              "maximum_pointer": 38,
+              "final_pointer": 36,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 75,
+              "first24_emitted_byte_values": [
+                254,
+                254,
+                1,
+                2,
+                2,
+                255,
+                255,
+                0,
+                255,
+                253,
+                254,
+                254,
+                254,
+                0,
+                0,
+                0,
+                255,
+                254,
+                254,
+                255,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "emitted_bytes": 75,
+          "floor_tokens": 75
+        },
+        "west4": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 312,
+              "emitted_bytes": 75,
+              "mutating_commands": 125,
+              "mutated_cell_count": 28,
+              "minimum_pointer": 0,
+              "maximum_pointer": 33,
+              "final_pointer": 30,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 75,
+              "first24_emitted_byte_values": [
+                254,
+                254,
+                1,
+                2,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                255,
+                254,
+                1,
+                2,
+                1,
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ],
+          "emitted_bytes": 75,
+          "floor_tokens": 75
+        },
+        "east5": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 294,
+              "emitted_bytes": 67,
+              "mutating_commands": 120,
+              "mutated_cell_count": 20,
+              "minimum_pointer": -1,
+              "maximum_pointer": 27,
+              "final_pointer": 25,
+              "printable_ASCII_bytes": 0,
+              "floor_control_high_punctuation_tokens": 67,
+              "first24_emitted_byte_values": [
+                254,
+                254,
+                1,
+                2,
+                4,
+                0,
+                255,
+                253,
+                0,
+                254,
+                6,
+                254,
+                0,
+                0,
+                1,
+                255,
+                0,
+                0,
+                0,
+                255,
+                0,
+                0,
+                255,
+                4
+              ]
+            }
+          ],
+          "emitted_bytes": 67,
+          "floor_tokens": 67
+        }
+      }
+    },
+    "printable_diagnostic": {
+      "score": 0.8483920367534457,
+      "candidate": {
+        "id": 9,
+        "framing": "canonical_digits",
+        "reverse_each_frame": false,
+        "initial_cell_value": 32,
+        "assignment": {
+          "id": 1,
+          "reflect_imaginary_sign": false,
+          "quarter_turns": 1,
+          "orientation0_1_2_3_4_commands": [
+            ".",
+            "<",
+            "+",
+            ">",
+            "-"
+          ]
+        }
+      },
+      "counts": {
+        "frames": 9,
+        "glyph_commands": 2676,
+        "emitted_bytes": 653,
+        "printable_ASCII_bytes": 554,
+        "supported_letters_space_bytes": 251,
+        "floor_control_high_punctuation_tokens": 402,
+        "empty_output_frames": 0,
+        "singleton_output_frames": 0,
+        "scored_pairs_with_frame_boundaries": 662
+      },
+      "per_message": {
+        "east1": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 249,
+              "emitted_bytes": 59,
+              "mutating_commands": 79,
+              "mutated_cell_count": 20,
+              "minimum_pointer": -26,
+              "maximum_pointer": 2,
+              "final_pointer": -23,
+              "printable_ASCII_bytes": 44,
+              "floor_control_high_punctuation_tokens": 28,
+              "first24_emitted_byte_values": [
+                32,
+                32,
+                32,
+                32,
+                32,
+                32,
+                32,
+                31,
+                30,
+                30,
+                32,
+                33,
+                35,
+                32,
+                33,
+                33,
+                33,
+                33,
+                34,
+                34,
+                33,
+                32,
+                32,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 59,
+          "floor_tokens": 28
+        },
+        "west1": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 261,
+              "emitted_bytes": 60,
+              "mutating_commands": 96,
+              "mutated_cell_count": 14,
+              "minimum_pointer": -16,
+              "maximum_pointer": 2,
+              "final_pointer": -13,
+              "printable_ASCII_bytes": 41,
+              "floor_control_high_punctuation_tokens": 38,
+              "first24_emitted_byte_values": [
+                32,
+                32,
+                32,
+                32,
+                32,
+                32,
+                32,
+                31,
+                30,
+                30,
+                32,
+                31,
+                32,
+                33,
+                32,
+                32,
+                30,
+                30,
+                30,
+                32,
+                32,
+                32,
+                33,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 60,
+          "floor_tokens": 38
+        },
+        "east2": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 306,
+              "emitted_bytes": 84,
+              "mutating_commands": 103,
+              "mutated_cell_count": 22,
+              "minimum_pointer": -25,
+              "maximum_pointer": 2,
+              "final_pointer": -25,
+              "printable_ASCII_bytes": 71,
+              "floor_control_high_punctuation_tokens": 38,
+              "first24_emitted_byte_values": [
+                32,
+                32,
+                32,
+                32,
+                32,
+                32,
+                32,
+                31,
+                30,
+                30,
+                33,
+                30,
+                31,
+                33,
+                33,
+                32,
+                32,
+                35,
+                35,
+                31,
+                32,
+                32,
+                32,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 84,
+          "floor_tokens": 38
+        },
+        "west2": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 258,
+              "emitted_bytes": 62,
+              "mutating_commands": 96,
+              "mutated_cell_count": 22,
+              "minimum_pointer": -31,
+              "maximum_pointer": 0,
+              "final_pointer": -26,
+              "printable_ASCII_bytes": 58,
+              "floor_control_high_punctuation_tokens": 40,
+              "first24_emitted_byte_values": [
+                33,
+                32,
+                32,
+                34,
+                32,
+                31,
+                32,
+                32,
+                32,
+                33,
+                32,
+                32,
+                31,
+                31,
+                31,
+                34,
+                32,
+                32,
+                33,
+                34,
+                35,
+                35,
+                34,
+                34
+              ]
+            }
+          ],
+          "emitted_bytes": 62,
+          "floor_tokens": 40
+        },
+        "east3": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 363,
+              "emitted_bytes": 97,
+              "mutating_commands": 127,
+              "mutated_cell_count": 25,
+              "minimum_pointer": -26,
+              "maximum_pointer": 1,
+              "final_pointer": -25,
+              "printable_ASCII_bytes": 87,
+              "floor_control_high_punctuation_tokens": 65,
+              "first24_emitted_byte_values": [
+                34,
+                34,
+                34,
+                32,
+                32,
+                32,
+                31,
+                32,
+                32,
+                33,
+                33,
+                34,
+                34,
+                35,
+                35,
+                35,
+                32,
+                32,
+                32,
+                32,
+                32,
+                33,
+                32,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 97,
+          "floor_tokens": 65
+        },
+        "west3": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 324,
+              "emitted_bytes": 74,
+              "mutating_commands": 117,
+              "mutated_cell_count": 32,
+              "minimum_pointer": -33,
+              "maximum_pointer": 1,
+              "final_pointer": -33,
+              "printable_ASCII_bytes": 59,
+              "floor_control_high_punctuation_tokens": 56,
+              "first24_emitted_byte_values": [
+                36,
+                32,
+                30,
+                31,
+                31,
+                33,
+                32,
+                31,
+                36,
+                37,
+                37,
+                39,
+                34,
+                34,
+                33,
+                33,
+                32,
+                30,
+                29,
+                32,
+                32,
+                32,
+                32,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 74,
+          "floor_tokens": 56
+        },
+        "east4": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 309,
+              "emitted_bytes": 75,
+              "mutating_commands": 108,
+              "mutated_cell_count": 8,
+              "minimum_pointer": -5,
+              "maximum_pointer": 3,
+              "final_pointer": 0,
+              "printable_ASCII_bytes": 71,
+              "floor_control_high_punctuation_tokens": 53,
+              "first24_emitted_byte_values": [
+                32,
+                32,
+                32,
+                33,
+                33,
+                33,
+                33,
+                33,
+                33,
+                33,
+                32,
+                32,
+                34,
+                34,
+                34,
+                33,
+                33,
+                32,
+                32,
+                33,
+                31,
+                31,
+                36,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 75,
+          "floor_tokens": 53
+        },
+        "west4": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 312,
+              "emitted_bytes": 75,
+              "mutating_commands": 112,
+              "mutated_cell_count": 25,
+              "minimum_pointer": -31,
+              "maximum_pointer": 3,
+              "final_pointer": -31,
+              "printable_ASCII_bytes": 69,
+              "floor_control_high_punctuation_tokens": 50,
+              "first24_emitted_byte_values": [
+                32,
+                32,
+                32,
+                33,
+                34,
+                34,
+                32,
+                32,
+                32,
+                32,
+                32,
+                33,
+                33,
+                33,
+                33,
+                34,
+                33,
+                34,
+                32,
+                34,
+                34,
+                34,
+                34,
+                34
+              ]
+            }
+          ],
+          "emitted_bytes": 75,
+          "floor_tokens": 50
+        },
+        "east5": {
+          "frames": [
+            {
+              "frame": 0,
+              "glyph_commands": 294,
+              "emitted_bytes": 67,
+              "mutating_commands": 107,
+              "mutated_cell_count": 33,
+              "minimum_pointer": -46,
+              "maximum_pointer": 3,
+              "final_pointer": -46,
+              "printable_ASCII_bytes": 54,
+              "floor_control_high_punctuation_tokens": 34,
+              "first24_emitted_byte_values": [
+                32,
+                32,
+                32,
+                33,
+                32,
+                30,
+                33,
+                32,
+                33,
+                32,
+                30,
+                31,
+                34,
+                33,
+                35,
+                31,
+                31,
+                32,
+                30,
+                31,
+                39,
+                34,
+                35,
+                32
+              ]
+            }
+          ],
+          "emitted_bytes": 67,
+          "floor_tokens": 34
+        }
+      }
+    }
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100050,
+    "rule": "One common uniform label0..82 bijection per trial. Every new label is reconstructed with its own fixed original canonical trigram digits before physical/canonical framing; no independent glyph shuffle",
+    "preserves": "Message lengths, original83-label support, equality/shared starts/adjacent inequality, header mask/physical geometry and all interpreter/scorer settings",
+    "menu": "Identical full64/128-case maxima per null; no independent-case assumption; conservative ties count as exceedances",
+    "metrics": {
+      "language": {
+        "observed": -13.200621724822797,
+        "exceedances": 199,
+        "p_add_one_menu": 1.0,
+        "null_min": -13.200621724822797,
+        "null_max": -13.200621724822795,
+        "null_mean": -13.200621724822795
+      },
+      "printable_diagnostic": {
+        "observed": 0.8483920367534457,
+        "exceedances": 161,
+        "p_add_one_menu": 0.81,
+        "null_min": 0.82398753894081,
+        "null_max": 0.9122023809523809,
+        "null_mean": 0.8632177842098416
+      }
+    },
+    "family_policy": "Language alone is primary. Printable fraction is a descriptive null-calibrated diagnostic and cannot promote; no choice between their p values"
+  },
+  "implementation_checks": {
+    "known_straight_line_program": "65increments then output gives literalASCII A",
+    "negative_pointer": "<+>++.<. gives bytes2,1 with minimum pointer-1",
+    "persistent_mutable_cells": "++>+++<.>. gives2,3, restoring prior cell values on pointer return",
+    "wrap_and_initialization": "Modulo256 overflow/underflow and all newly encountered space32 cells checked",
+    "frame_reset": "Each interpreter call starts a fresh tape/pointer; no cross-frame state",
+    "no_emission": "Commands without centre output yield empty bytes, not guessed text",
+    "subset_rejection": "Loop syntax rejected; no special-command expansion",
+    "invalid_output": "Controls/high bytes/punctuation stay floor tokens; even singleton invalid output has two floor boundary pairs",
+    "canonical_reconstruction": "Synthetic identity and common-label permutation produce the exact original-trigram digits before both framings/header masking",
+    "D4": "8/8 distinct banks; centre emits and both opposite pairs remain opposites",
+    "scope": "Local implementation fixtures, not independent prediction or Eye recovery validation"
+  },
+  "numerical_line": "A50 NOTHING:64 tape settings/128 language cases, best-13.200621725; 199/199 common-label menu null exceedances,p=1.000; printable0.848392, diagnosticp=0.810.",
+  "limitations": [
+    "Tier1 bounded mutable-tape screen, not a programming-language/cipher-family exclusion, plaintext/key recovery or solved message",
+    "No authored mapping from Noita directions to tape commands; the D4 assignment/menu, resets, unlimited negative addresses and initial32 are exploratory choices",
+    "All-nine known input reused; no independent predictions/heldout test or recovery gate. Local program fixtures check implementation only",
+    "ASCII interpretation excludes non-ASCII text, loops/input and other tape/arithmetic encodings; finite full-menu negative result does not close those families",
+    "Within-screen primary menu null has resolution1/200; broader accumulated idea search selection is not corrected"
+  ],
+  "elapsed_seconds": 20.873716499991133
+}
