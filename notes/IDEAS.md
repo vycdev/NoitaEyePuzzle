@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 60 screened (51 null-tested +9 source/capacity preflights); 57 follow-ups ranked.
+Ideas tried today: 63 screened (54 null-tested +9 source/capacity preflights); 61 follow-ups ranked.
 SIGNAL today: A40 conditional p=.010 checked; selection unresolved, no further promotion.
 Unclear/access gaps: October translations/dynamic seeds; original full Q&A recording.
-Next: move-to-front/BWT and Bacon screens; direct Harjola/Purho statement search.
+Next: fixed two-bit direction packing and Roman-numeral runs; duplicate overlap/key routes skipped.
 
 # Idea ledger
 
@@ -74,7 +74,7 @@ independent review, Tier 2 promotion or research-map entries for this batch.
 
 ## Ranked follow-up backlog
 
-Generated after the seven starter screens on October 10: 38 initially, now **57 additional ideas**;
+Generated after the seven starter screens on October 10: 38 initially, now **61 additional ideas**;
 planned ideas are not results. Cheapness C and plausibility P are subjective
 1..5 estimates (higher is better), with priority C×P. Each screen still has an
 approximately one-hour cap; ranking does not authorize repeating an exact test.
@@ -92,6 +92,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A03 | 5×3=15 | Eyes encode stateful ITA2 teleprinter traffic. | LETTERS/FIGURES shifts produce readable text. | 1,200 classifier/phase/direction/state/language settings; ITU table; whole-menu null. | **NOTHING**: best corrected score −.780374, 0/9 positive bodies; 143/199 exceedances, p=.720. |
 | A04 | 5×3=15 | Centres separate words rather than letters. | Run lengths resemble source-language words. | Four length-distribution settings: row/message framing × English/Finnish; common-label null. | **NOTHING**: −KL=−.616979, 557 tokens/mean3.632; 190/199 exceedances, p=.955. |
 | A44 | 5×3=15 | Isomorphic passages use affine substitutions on the literal83 labels. | Nonidentity equal-pattern windows have exact mod83 affine correspondence beyond two fitting points. | Fixed12/16/24-label repeat-bearing windows; infer numeric maps and compare the complete window menu to common-label nulls. | **NOTHING**:853 eligible window pairs/410 distinct maps,0 exact affine fits;199 controls also0,p=1.000. |
+| A59 | 4×3=12 | The official devlog's one-based five-bit alphabet also encodes the eyes. | The same1..26=A..Z convention yields language under glyph bipartitions. | Verified2019 BACKGROUND bit example; unchanged A57 group/frame/phase menu, code0/27..31 invalid, whole-menu label null. | **NOTHING**:600 readings x2corpora,max-10.714360;170/199 exceedances,p=.855;454 letters/35 zero UNKNOWN/41 invalid/16 partial UNKNOWN. |
 | A55 | 4×3=12 | The earlier May spell list contains an authored83-entry codebook missing in October. | An exact83 source-selected ordering gives language beyond relabeling. | Apply A46's unchanged complete type/positive spawn-level/intersection selectors to the pinned May gun_actions member; score only literal exact83 books. | **UNCLEAR** source preflight:246 spells/89 selectors/0 exact83 subsets;52 counts differ from October;0 transforms/0 nulls. |
 | A05 | 4×3=12 | The shipped orb design plan selects the book/text order. | Its declared quotations yield a consistent indexing rule. | Eleven authored orb blocks/order,48 fixed direct character/word maps ×two corpora; null. | **UNCLEAR** source rule; direct menu **NOTHING**: lift−.174420, p=.700 (199 controls). |
 | A06 | 4×3=12 | Turns rather than absolute directions carry Morse. | Relative turns with centre delimiters outperform absolute Morse. | 112 mappings ×two corpora, centre heading-memory/reset rules; full-menu null. | **NOTHING**: score−6.360680, 114/199 exceedances, p=.575. |
@@ -132,10 +133,12 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A52 | 4×2=8 | Direction glyphs encode Finnish vowel-feature classes. | Centre-separated runs avoid mixed front/back features beyond nulls. | Fixed surjective back/front/neutral class maps on four arrows; common-label and centre-mask controls; no character-key recovery. | **NOTHING**:72 cases,best217/304 nonmixed runs;ordinary p=.330,centre-mask p=.365,conservative p=.365. |
 | A53 | 4×2=8 | Glyph pairs use a direct Latin Polybius grid. | Fixed5x5 I/J-merged pair decoding yields language. | Source-fixed alphabet, D4/phase/frame choices with UNKNOWN tails; matched-label menu null; distinguish historical unpadded ADFGX exclusions. | **NOTHING**:128 readings x2corpora,max-9.340813;195/199 exceedances,p=.980;1336 pairs/4 UNKNOWN tails. |
 | A54 | 4×2=8 | A BWT sorting stage precedes the numeric display. | LF cycles reconstruct/re-encode every frame under literal numeric order unusually often. | Exact cyclic-BWT validity, full/body framing and directions; common-label menu null, periodic cycles handled explicitly. | **NOTHING**:4 settings,max0/9 valid messages;999/999 exceedances,p=1.000;periodic multicycles retained. |
-| A56 | 4×2=8 | Labels are move-to-front indices of a BWT last column. | Fixed numeric initial alphabets reconstruct valid cyclic BWT frames beyond nulls. | Decode literal move-to-front indices before exact A54 validity; ascending/descending alphabets, full/body and direction choices; common-label menu null. | RUNNING; untested. |
-| A57 | 4×2=8 | Five consecutive eye classes encode Bacon's binary alphabet. | Fixed five-bit groups form language beyond shuffled label assignments. | Complete nonconstant glyph bipartitions, both directions and phases, fixed24/26-letter tables; invalid codes/tails retained, whole-menu null. | RUNNING; untested. |
-| A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | **NOTHING**:128 language cases,all at floor;199/199 exceedances,p=1.000; printable diagnostic p=.810. |
+| A56 | 4×2=8 | Labels are move-to-front indices of a BWT last column. | Fixed numeric initial alphabets reconstruct valid cyclic BWT frames beyond nulls. | Decode literal move-to-front indices before exact A54 validity; ascending/descending alphabets, full/body and direction choices; common-label menu null. | **NOTHING**:8 settings,max0/9 valid messages;999/999 exceedances,p=1.000;fixed MTF context per frame. |
+| A60 | 4×2=8 | Each arrow carries two bits and centres delimit byte groups. | Fixed four-arrow bytes concatenate into language beyond nulls. | Literal four-direction base4 assignments, fixed frames/phases/directions; retain unmatched/invalid cells, common-label and centre-mask menu nulls. | PLANNED; untested. |
+| A57 | 4×2=8 | Five consecutive eye classes encode Bacon's binary alphabet. | Fixed five-bit groups form language beyond shuffled label assignments. | Complete nonconstant glyph bipartitions, both directions and phases, fixed24/26-letter tables; invalid codes/tails retained, whole-menu null. | **NOTHING**:1200 readings x2corpora,max-7.620519;146/199 exceedances,p=.735;519 letters/9 invalid/17 UNKNOWN. |
+| A58 | 4×2=8 | A documented Noita word is a literal repeating modular key. | Fixed-key Vigenere/Beaufort inverses yield consistent language across messages. | Bounded lore words, literal alphabet encodings and modular formulas; no fitted key or phases, whole-menu label null. | DEFERRED duplicate preflight:existing straightF83 shared-position-key result requires consecutive alphabet >=66 (>=65 with feedback);no new Eye transform/null. |
 | A31 | 4×2=8 | Five symbols are a quinary Huffman stream. | Source-trained prefix codes yield language beyond shuffled controls. | Fixed English/Finnish5-ary trees,120 branch permutations x2directions x2frames;960-case null. | **NOTHING**:score-6.428404,129/199 exceedances,p=.650;1681 valid leaves/0padding/2 UNKNOWN tails. |
+| A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | **NOTHING**:128 language cases,all at floor;199/199 exceedances,p=1.000; printable diagnostic p=.810. |
 | A32 | 3×2=6 | Messages are arithmetic-coded base-5 fractions. | Fixed source CDFs produce coherent text with a natural terminator. | Corpus-trained CDFs, fixed length/endian menu; language/termination score versus same-structure null. | **NOTHING**:score-1.201264,59/199 exceedances,p=.300;1537 resolved characters/9 UNKNOWN endings/0 clean terminations. |
 | A33 | 3×2=6 | Binary classes use Fibonacci variable-length codes. | Terminators and decoded integers show unusual regularity. | 480 fixed Fibonacci/class/frame/direction/ASCII mappings x2corpora; whole-menu null. | **NOTHING**: language-10.045648,p=.140; printable.993525,p=.845; winner7letters/484spaces/377invalid. |
 | A34 | 3×2=6 | Complex direction samples encode an acoustic signal. | Spectral peaks/phase structure agree across messages. | Mean-subtracted complex samples, allnon-DC FFT bins and lag1..32; four frame/metric maxima versus null. | **NOTHING**: canonicalpeak.019581/lag.137770;50/199 exceedances,p=.255. |
@@ -143,6 +146,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A36 | 3×2=6 | Authored nearby asset comments name a key. | A specific key hypothesis predicts an unseen property. | Fifteen exact orb/glyph/boss members, comments and literal identifiers only. | **UNCLEAR**:18 Lua comments/123 quoted literals/21 XML identifiers,0 viable new rules,0 transforms/0nulls. |
 | A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | **UNCLEAR** source preflight:144 biome registrations/11 orb sections/1 unexplained pair;0 source path rules/0 transforms/0 nulls. |
 | A38 | 2×2=4 | Finnish/English glyph alphabets form a homophonic codebook. | A fixed documented combination covers83 labels and yields language. | Source-defined rune table and combination rule; null score; avoid closed strict3×8 packing. | **UNCLEAR** source preflight:12144 index entries/23 named payloads/0 authored83 selectors;0 transforms/0 nulls. |
+| A61 | 4×1=4 | The I/eye pun points to Roman-numeral runs. | Source-fixed IVXL grammar yields A1Z26 letters beyond nulls. | Four arrow-to-IVXL assignments, centre delimiters and strict Roman validity; no arbitrary numbers/offsets, partials penalized, whole-menu null. | PLANNED; untested. |
 
 Rank ties preserve diversity rather than choosing one mechanism. Low-ranked
 entries may be dropped as UNCLEAR if their source does not supply a concrete
@@ -417,3 +421,34 @@ changes the source build, keeping A46's selector family unchanged. All246
 authored records have literal relevant metadata;52 of89 selector counts differ
 from October, but none contains83 records. No earlier message presence claim,
 codebook transform, null or tuned subset search follows from this preflight.
+[A56 MTF/BWT](../results/tier1_mtf_bwt_20261010/RESULT.json)
+decodes literal move-to-front ranks with ascending/descending83-symbol initial
+contexts before A54's exact BWT validity check. All72 actual message/settings
+fail; null maxima reach0/1/2 valid messages in500/482/17 trials. Context-reset
+fixtures, the paper's MTF example and2184 tiny pipeline checks passed. This
+does not fit an initial alphabet, use a sentinel or exclude compression generally.
+[A57 Bacon](../results/tier1_bacon_20261010/RESULT.json)
+extends historical strict validity to penalized partial content,26 letters and
+physical rows. The [NSA archive](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/lectures-speeches/FOLDER_175/41758839079798.pdf)
+confirms five binary marks with historical merged letters; a full-table scan
+could not be inspected. The supplied U representative and modern26-letter table
+are experimental normalizations. The winner retains9 invalid codes and17 UNKNOWN
+groups. No offset fitting, complete decoder or broad Bacon exclusion follows.
+A58 was deferred before an Eye test: the [existing shared-key bound](../REPORT.md)
+covers straightF83 formulas with a consecutive letter alphabet. It is not a
+blanket Vigenere/Beaufort exclusion, and sparse alphabets or mixed wheels remain
+outside that bound. No new script/null or completed-screen count is added.
+[A59 devlog binary](../results/tier1_devlog_binary_20261010/RESULT.json)
+tests the sourced one-based1..26 convention separately from A57's zero-based
+tables. The official2019 fixture decodes exactly to BACKGROUND; it supplies no
+zero/space rule or authenticated Eye hint. The winning546 slots retain35 zero
+UNKNOWNs,41 invalid codes and16 partial UNKNOWNs. Nothing was added after
+evaluation to interpret those cases. The source dates/collective attribution
+and broader search gaps are in [DEV_STATEMENTS.md](DEV_STATEMENTS.md).
+
+Next duplicate preflights: A60 is fixed four-arrow byte packing, distinct from
+A20's whole-run integer and A24's binary run-length parser. A61 uses strict
+Roman syntax, distinct from S07's scalar themed mappings. Recheck those receipts
+before implementation. A proposed direct overlapping-digraph test was dropped
+before an Eye run because the existing stationary-codeword overlap theorem
+already covers that route (research-map fixed-width overlap branch).

@@ -6,22 +6,25 @@ with full rigor only for a signal against a matched null. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **60 ideas screened; 57 ranked follow-ups**. The expanded
+October 10 checkpoint: **63 ideas screened; 61 ranked follow-ups**. The expanded
 CRC dictionary gives 12 new hits versus 10.44 expected (matched-null p=.343).
 Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
 One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
 was already exposed in the broad scan. One [Tier2 review](results/tier2_crc_headers_20261010/DECISION.md)
 checks the match but finds no selection-adjusted evidence or new prediction.
 Fairy-tale titles, run integers, keyboards and Finnish-sorted keys add no signal.
-Fifty-one ideas have null comparisons; nine source/capacity preflights lack a
+Fifty-four ideas have null comparisons; nine source/capacity preflights lack a
 discriminating test. Arithmetic fractions, Ogham runs and binary radix83 packing
 give no signal. Rune and spell-subset assets supply no authored83 codebook in
 their inspected scope. Gaussian checksums (p=.125) and paired numeric readings
 (p=.965) also give no signal. Scan codes/memory tapes/triple homophones add none.
 Finnish feature harmony (p=.365), direct Polybius pairs (p=.980) and literal BWT
 validity (0/9 messages,p=1) add no signal. The earlier May spell list also lacks
-an exact83 authored subset in the tested family. Next: move-to-front/BWT,
-Bacon's alphabet and direct developer statements.
+an exact83 authored subset in the tested family. Move-to-front/BWT and Bacon's
+alphabet also add none. An official2019 devlog uses one-based five-bit letters;
+that convention gives no Eye signal (p=.855). No new Eye-specific developer
+statement was verified in the Harjola/Purho pass. Next: fixed two-bit direction
+packing and Roman-numeral runs.
 
 ## Historical October 9 decision
 

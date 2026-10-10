@@ -115,6 +115,56 @@ printed179 that developers withheld some secret-design history. It establishes
 no named Eye author, encoding rule or solvability claim. The longer museum
 interview remains a concrete source gap; no login or external contact was made.
 
+### Harjola/Purho source continuation — October 10, 2026
+
+A bounded 9.5-minute pass found **zero new primary Eye-specific statements**.
+It checked the original 2019 AMA, author/alias and release/Q&A locators, Purho's
+Noita blog category and public Mastodon keyword coverage. The latter included
+189 non-boost Purho posts (2022-11-04 through 2026-09-23; account linked by his
+blog) and 72 posts from a Harjola-named account (2024-11-21 through 2026-07-03).
+The Harjola account's self-description alone does not verify its identity.
+Replies without game/puzzle keywords and surrounding conversations were not
+exhaustively read. Profile403s, one publisher403 and a timed-out request were
+stopped; no access workaround, contact or media download was attempted.
+
+One **general authored encoding example** was verified on the
+[official devlog](https://devlog.noitagame.com/post/188006360798/huge-thanks-to-all-of-you-for-your-support-and-the),
+dated **2019-09-28T18:43:53+00:00** in JSON-LD. The author metadata says
+`nollagames`, collectively. The [official homepage](https://noitagame.com/)
+directly links the devlog. The post ends with:
+
+`00010-00001-00011-01011-00111-10010-01111-10101-01110-00100`
+
+Literal binary integers are 2,1,3,11,7,18,15,21,14,4. Mapping 1..26 to A..Z gives
+**BACKGROUND**. No group represents zero, so this establishes no zero/space
+rule. The post thanks players and promises updates; it names neither the Eyes
+nor an individual cipher author. This is a sourced Noita design convention,
+not an Eye instruction or evidence of one shared mechanism for all secrets.
+Its one-based alphabet motivates the separately logged A59 Tier 1 screen.
+
+In the [original AMA](https://www.reddit.com/r/Games/comments/d7cqjz/), dated
+September 21, 2019, **Petri Purho / gummikana** (identified by the introduction)
+[explains](https://www.reddit.com/r/Games/comments/d7cqjz/comment/f0z9s5f/)
+that mod support was initially disabled because “we want to keep some of the
+secrets secret”. The comment's individual timestamp remains unverified. This
+is general secrecy context; it gives no Eye method, plaintext or solvability.
+
+[Into the Depths: Noita — Part5](https://thespelunkyshowlike.libsyn.com/into-the-depths-noita-part-5),
+published **May 29, 2020**, names Harjola and Purho as guests.
+[Apple metadata](https://podcasts.apple.com/us/podcast/into-the-depths-noita-part-5/id1435365252?i=1000476226442)
+reports 22:22 UTC publication. No public transcript was found; recording date and
+any Eye remarks remain UNKNOWN. This is a source locator, not testimony.
+
+Read-only source receipt: Python 3.12.10 standard-library urllib/HTMLParser/
+re/json/hashlib, anonymous GETs parsed in memory. No HTML bulk or media saved.
+Homepage 25,345 bytes, SHA256
+`4e1ee9cbad75b0a2acf7ca56461a56dd99aa138cdb22531f15e97b7a9a6274cf`;
+devlog post 216,197 bytes, SHA256
+`12aeb14447816b1eeba87785257d8b946cdfe3b2c00aeac0e9ed670da0b95030`.
+Visible post date agrees with September 28; its unzoned 21:43:53 HTML time is not
+used in place of explicit JSON-LD UTC. Individual Eye authorship and intended
+language, solvability and authoring method remain unverified.
+
 ### Existing caption retrieval method
 
 Existing yt-dlp **2026.08.19**; Python `YoutubeDL` with caching disabled, no

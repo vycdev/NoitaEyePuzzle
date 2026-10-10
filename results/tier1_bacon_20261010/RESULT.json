@@ -1,0 +1,5014 @@
+{
+  "tier": 1,
+  "idea": "A57",
+  "result": "NOTHING",
+  "best_score": -7.620518800436038,
+  "exceedances": 146,
+  "nulls": 199,
+  "p_add_one": 0.735,
+  "null_mean": -7.545499194354054,
+  "null_min": -7.807598402575091,
+  "null_max": -7.238848176103986,
+  "seed": 2026101057,
+  "tested_readings": 1200,
+  "corpus_models": 2,
+  "maximum_scored_columns": 2400,
+  "actual": {
+    "score": -7.620518800436038,
+    "setting": {
+      "one_mask": 16,
+      "one_orientations": [
+        4
+      ],
+      "zero_orientations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "framing": "canonical_digits",
+      "direction": "forward_each_frame",
+      "phase": 2,
+      "alphabet": "supplied_24_IJ_UV_merged",
+      "corpus": "Finnish Kalevala",
+      "bit_order": "MSB_first"
+    },
+    "diagnostic": {
+      "UNKNOWN_prefix_groups": 9,
+      "unmatched_prefix_cells": 18,
+      "complete_groups": 528,
+      "UNKNOWN_tail_groups": 8,
+      "unmatched_tail_cells": 18,
+      "input_cells": 2676,
+      "output_slots": 545,
+      "UNKNOWN_slots": 17,
+      "score_units": 536
+    },
+    "message_diagnostic": {
+      "east1": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 49,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 2,
+        "input_cells": 249,
+        "output_slots": 51,
+        "UNKNOWN_slots": 2
+      },
+      "west1": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 51,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 4,
+        "input_cells": 261,
+        "output_slots": 53,
+        "UNKNOWN_slots": 2
+      },
+      "east2": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 60,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 4,
+        "input_cells": 306,
+        "output_slots": 62,
+        "UNKNOWN_slots": 2
+      },
+      "west2": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 51,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 1,
+        "input_cells": 258,
+        "output_slots": 53,
+        "UNKNOWN_slots": 2
+      },
+      "east3": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 72,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 1,
+        "input_cells": 363,
+        "output_slots": 74,
+        "UNKNOWN_slots": 2
+      },
+      "west3": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 64,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 2,
+        "input_cells": 324,
+        "output_slots": 66,
+        "UNKNOWN_slots": 2
+      },
+      "east4": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 61,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 2,
+        "input_cells": 309,
+        "output_slots": 63,
+        "UNKNOWN_slots": 2
+      },
+      "west4": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 62,
+        "input_cells": 312,
+        "output_slots": 63,
+        "UNKNOWN_slots": 1
+      },
+      "east5": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 2,
+        "complete_groups": 58,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 2,
+        "input_cells": 294,
+        "output_slots": 60,
+        "UNKNOWN_slots": 2
+      }
+    },
+    "decoded": {
+      "totals": {
+        "UNKNOWN": 17,
+        "LETTER": 519,
+        "INVALID_UNUSED": 9
+      },
+      "per_message": {
+        "east1": {
+          "UNKNOWN": 2,
+          "LETTER": 46,
+          "INVALID_UNUSED": 3,
+          "slots": 51
+        },
+        "west1": {
+          "UNKNOWN": 2,
+          "LETTER": 50,
+          "INVALID_UNUSED": 1,
+          "slots": 53
+        },
+        "east2": {
+          "UNKNOWN": 2,
+          "LETTER": 58,
+          "INVALID_UNUSED": 2,
+          "slots": 62
+        },
+        "west2": {
+          "UNKNOWN": 2,
+          "LETTER": 51,
+          "slots": 53
+        },
+        "east3": {
+          "UNKNOWN": 2,
+          "LETTER": 71,
+          "INVALID_UNUSED": 1,
+          "slots": 74
+        },
+        "west3": {
+          "UNKNOWN": 2,
+          "LETTER": 63,
+          "INVALID_UNUSED": 1,
+          "slots": 66
+        },
+        "east4": {
+          "UNKNOWN": 2,
+          "LETTER": 61,
+          "slots": 63
+        },
+        "west4": {
+          "UNKNOWN": 1,
+          "LETTER": 61,
+          "INVALID_UNUSED": 1,
+          "slots": 63
+        },
+        "east5": {
+          "UNKNOWN": 2,
+          "LETTER": 58,
+          "slots": 60
+        }
+      },
+      "previews": [
+        {
+          "message": "east1",
+          "frame": 0,
+          "first80_slots": "?AAAR<24>AAAIRAACTIWBIEMIA<24>ARDAEAAERNC<25>IRABCBAAIAAAAR?",
+          "slots": 51
+        },
+        {
+          "message": "west1",
+          "frame": 0,
+          "first80_slots": "?AAAR<24>EAAIRAFCTIWBIEMECBARSAERAAIBAABABIAIAARAAREAAE?",
+          "slots": 53
+        },
+        {
+          "message": "east2",
+          "frame": 0,
+          "first80_slots": "?AAAR<24>EALAEIBRAAWAACMEA<24>AAUAAAATTARAAEABATAARIAAAALACAERRAARA?",
+          "slots": 62
+        },
+        {
+          "message": "west2",
+          "frame": 0,
+          "first80_slots": "?GAIEDERAAEIAAKEAAAARAEBAADARAAARBARAWAAAABAAAAAICAA?",
+          "slots": 53
+        },
+        {
+          "message": "east3",
+          "frame": 0,
+          "first80_slots": "?AAIW<25>AAABAAECRAAAAARAEAEAAIAAFAAAAIITAIEAAARIASEACAEBAABACIARAERBARCKEAB?",
+          "slots": 74
+        },
+        {
+          "message": "west3",
+          "frame": 0,
+          "first80_slots": "?AINAAARIARLNAAEEAFAIAAAACAFACACRAAAAAAAAAAWBARAIEAAEIACABRAIA<25>NC?",
+          "slots": 66
+        },
+        {
+          "message": "east4",
+          "frame": 0,
+          "first80_slots": "?AAICAAAKAAAERSARKIEABEAERCKABIAIEEAAAIAGAARAAAAARLAAAICAAAAAR?",
+          "slots": 63
+        },
+        {
+          "message": "west4",
+          "frame": 0,
+          "first80_slots": "?AAIEAIAAARAAR<24>ERAAAIBGABAAEACIWAAABAEBBEBAAAEERFWAACRECBIAAFEA",
+          "slots": 63
+        },
+        {
+          "message": "east5",
+          "frame": 0,
+          "first80_slots": "?AAIEKAAKACAEGSAASAECAAIACAFACARKAARIAAIEAICAFACIATAAAAYAAG?",
+          "slots": 60
+        }
+      ],
+      "complete_decoder": false
+    },
+    "floor_score_units": 35,
+    "distinct_valid_letters": 18,
+    "eligible_readings": 1200,
+    "scored_columns": 2400,
+    "per_alphabet_menu_maxima": {
+      "supplied_24_IJ_UV_merged": {
+        "score": -7.620518800436038,
+        "setting": {
+          "one_mask": 16,
+          "one_orientations": [
+            4
+          ],
+          "zero_orientations": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "phase": 2,
+          "alphabet": "supplied_24_IJ_UV_merged",
+          "corpus": "Finnish Kalevala",
+          "bit_order": "MSB_first"
+        }
+      },
+      "conventional_26": {
+        "score": -8.391727535837598,
+        "setting": {
+          "one_mask": 16,
+          "one_orientations": [
+            4
+          ],
+          "zero_orientations": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "phase": 2,
+          "alphabet": "conventional_26",
+          "corpus": "Finnish Kalevala",
+          "bit_order": "MSB_first"
+        }
+      }
+    },
+    "frame_counts": {
+      "canonical_digits": 9,
+      "physical_rows": 86
+    }
+  },
+  "null_menu_maxima": [
+    {
+      "score": -7.734320950277154,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.601011158162021,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.556545992944465,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.565938567130147,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.452174512706067,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.360646952115437,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.586654367579065,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.539948231186141,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.5787988172575895,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.542985246172419,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.563024291662492,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.6202473947239495,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.463274723485098,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.605611001598632,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.363227544178376,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.631471348326756,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.483566675606207,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.581360458639824,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.452992581791367,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.745478279292075,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.72277039613479,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.558480975991426,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.594077843806715,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.3934642909572545,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.645361194265925,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.495126457464865,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.697855183635145,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.36131346106094,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.723824048245825,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.5150681843079,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.574669734174387,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.583024569863844,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.614081543898584,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.490748074775082,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.458311174511362,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.574415210056987,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.507995939173605,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.4579923626880795,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.470738845729213,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.396075050380543,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.238848176103986,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.412853250725277,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.584563016916374,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.6275821400596735,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.575715697860164,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.36476585998742,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.562878907937058,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.594619328455053,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.581918807809042,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.573147128886969,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.494605074213662,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.575451180347626,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.532461746238819,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.518339405728898,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.66475577208213,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.4668379067338995,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.50871537060958,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.4586533048063925,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.423194878366063,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.759643896791835,
+      "setting": {
+        "one_mask": 8,
+        "one_orientations": [
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.683256586085012,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.414169522120501,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.63299454770861,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.541757356402629,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.440655738832894,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.69037615807262,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.801142506542972,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.363223805375328,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.723241165157817,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.2665371491667115,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.634930978820826,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.592516546068082,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.5764430027845435,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.463375888458447,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.476078907879978,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.607639596602296,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.510684414905843,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.771679579305798,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.565406732174529,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.69369772826324,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.677238995560248,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.4676765286392826,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.540321051699351,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.379613196916473,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.566300387862885,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.659778444539319,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.662534965753,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.663662486900758,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.676493182340955,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.612665174482296,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.404464751215805,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.528531264536779,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.363423113419212,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.77160793134309,
+      "setting": {
+        "one_mask": 8,
+        "one_orientations": [
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.723338609279392,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.5370150474040765,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.692505053674329,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.465413345921432,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.643832958980844,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.652347494754554,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.431789159348418,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.6164026627107955,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.495814332391741,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.579728081891659,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.644512785217989,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.807598402575091,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.56611668096184,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.718518202302636,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.597346772092196,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.517446897535501,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.602666541208935,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.44934371377899,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.560334926651523,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.614243875527167,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.466172044532358,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.523204096293624,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.582341615027458,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.639457757239503,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.283642574509705,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.537763337392534,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.506762997733382,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.492739404429081,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.277981005361983,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.553308221599648,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.347475191950976,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.736016179192969,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.697496533339702,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.6399615240201175,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.473217246893191,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.600041421170994,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.496526238835689,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.652937814253509,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.337036188505339,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.472761473610432,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.407363576454274,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.400137386735877,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.647381891958444,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.446178139230213,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.730154456782412,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.507451975017463,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.644587647851703,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.731399777276764,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.299603763879606,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.623526767653041,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.702131377440933,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.403304564795381,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.644951863897471,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.477664008702798,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.576760166057828,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.588292569623515,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.523131160119043,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.562447527623724,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.315021955888511,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.557178793402179,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.554575675329251,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.531511708379383,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.725744413260611,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.730761941351522,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.579045287111539,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.559580344378225,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.458646433645288,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.507388794325898,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.377340448754434,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.30605686806442,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.660816884434061,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.52582132255351,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.572282632058288,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.61302103574526,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.416055134838616,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.5254913974969355,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.594485608505708,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.494862044018451,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.346212607060025,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.552760489369695,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.719537462185124,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.636971695024298,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.373157665216062,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.460343490965732,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.7381824971607065,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.5043155558504635,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.348995605027335,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.6117599162313345,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.264731725112298,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.424420829838982,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.389234345999045,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.314185388758632,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.4674269252035135,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.550751172810596,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.465282167860272,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.614229376578989,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.629710725925573,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.706505210341513,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.538037447253345,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.500542353060738,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.753699436713355,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.3712784582091215,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.478327442203838,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.65247110311693,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    },
+    {
+      "score": -7.57760895607941,
+      "setting": {
+        "one_mask": 16,
+        "one_orientations": [
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "supplied_24_IJ_UV_merged",
+        "corpus": "Finnish Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 1200,
+      "scored_columns": 2400
+    }
+  ],
+  "coverage": {
+    "messages": 9,
+    "body16_cells": 2676,
+    "canonical_body_frames": 9,
+    "physical_body_fragments": 86
+  },
+  "menu": {
+    "one_masks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "classifier": "(mask >> orientation) &1; canonical orientations0center1up2right3down4left",
+    "classifier_complements": "All30 nonconstant classifiers; complements kept because letters change. No variable runs.",
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "phase_scope": "One shared phase per candidate across all frames/messages.",
+    "directions": [
+      "forward_each_frame",
+      "reverse_each_frame"
+    ],
+    "framings": [
+      "canonical_digits",
+      "physical_rows"
+    ],
+    "alphabets": {
+      "supplied_24_IJ_UV_merged": "ABCDEFGHIKLMNOPQRSTUWXYZ",
+      "conventional_26": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    },
+    "bit_order": "MSB_first",
+    "mapping_readings": 1200,
+    "corpus_models": 2,
+    "maximum_scored_columns": 2400,
+    "header_rule": "Remove first16 canonical trigrams via music.streams, before framing/reversal; no centre removal.",
+    "canonical": "Nine whole body streams of leading-zero trigram base5 digits; no cross-message pairing.",
+    "physical": "Each contiguous surviving physical-row fragment separate; removed header cells are gaps, never zero padding.",
+    "incomplete_rule": "Every nonempty phase-prefix segment and remaining incomplete tail block yields one UNKNOWN output slot; all unmatched cells counted. No prefix/tail deletion or resynchronization.",
+    "unused_codes": "All complete values24..31 in24 table or26..31 in26 table remain INVALID_UNUSED slots; never dropped.",
+    "eligibility": "At least2 complete five-bit groups in every original message, at least2 distinct valid letters globally, positive score denominator.",
+    "score": "Unchanged S07 joint add-one bigram log score, averaged over within-frame adjacent output slots; INVALID/UNKNOWN neighbors use corpus floor. Each nonempty singleton frame contributes one floor unit even if its single token is valid.",
+    "boundary": "No cross-frame/cross-message edges and no inserted spaces; candidate output never collapsed.",
+    "primary": "Whole tested menu maximum including both corpus choices; SIGNAL only if matched-null add-one p<=.01.",
+    "validity": "Valid-code density is descriptive only; not the old all-block range-membership screen and not a significance statistic.",
+    "post_evaluation_extensions": "None: no V-representative run, bit reversal, third alphabet, tuned classifier/scorer or fitted per-message phase."
+  },
+  "null_definition": {
+    "count": 199,
+    "seed": 2026101057,
+    "definition": "One uniform permutation of canonical labels0..82, same across all nine messages; expand relabeled values as three base5 digits and reconstruct original physical cells, then same H16 mask/framing/scoring menu.",
+    "preserves": [
+      "all message lengths and label equalities",
+      "shared header label equalities before identical suppression",
+      "no adjacent label repeats",
+      "ragged physical geometry and masked gaps"
+    ],
+    "does_not_preserve": "Original eye-direction marginal counts; the null tests the canonical assignment beyond generic label geometry."
+  },
+  "duplicate_scope": {
+    "named_nodes": [
+      "bacon-orientation",
+      "bacon-common-framing",
+      "bacon-independent-framings"
+    ],
+    "old_test": "30 classifiers, fixed historical24 table, canonical digits; strict complete-block code membership. Common direction/phase intersection fails; independent body phases allow one syntax-only survivor. Partial ends ignored.",
+    "new_observation": "Penalized language content over all-nine H16 canonical/physical frames and supplied24/26 tables, calibrated to common-label full-menu null.",
+    "not_repeated": "No invalid-code-range intersection or body-specific framing selection is used or claimed as new."
+  },
+  "source_table_path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_bacon_20261010\\SOURCE_TABLE.json",
+  "source_table_sha256": "ed1ad5c3dd450686ca9571fa2a2a0fd9b4195b562bad012df0341e5afea7ded6",
+  "input_receipt_sha256": "78c0dbab4ab1e8ed85b8a5078bc8c3f1bd640bda4fee50f743812dee8e527c7d",
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_bacon.py",
+    "bytes": 23441,
+    "sha256": "ef72aac3897852d1ec57fd45d2fb0342f2143a13144f30f6334c2c0ddce47f7e",
+    "normalized_utf8_lf_sha256": "ef72aac3897852d1ec57fd45d2fb0342f2143a13144f30f6334c2c0ddce47f7e"
+  },
+  "implementation_checks": {
+    "all32_MSB_values_and_complements_checked": true,
+    "prefix_tail_empty_singleton_cases_checked": 6,
+    "reverse_cells_checked": true,
+    "singletons_floor_and_no_frame_join_checked": true,
+    "30_nonconstant_classifiers_including_complements": true,
+    "both_literal_alphabet_lengths_and_I_U_Z_positions_checked": true
+  },
+  "limits": [
+    "All-nine reused, exposed data; no fresh holdout, recovery, independent review or exclusion.",
+    "The carrier-to-bit classifier is hypothetical, not an independently authored Noita rule.",
+    "U is the supplied fixed representative of U/V; exact scanned primary table was not freshly visually inspected.",
+    "Conventional26 alphabet is an experimental modern table without historical Bacon attribution.",
+    "Incomplete groups and unused codes are penalized; readable fragments or high validity alone cannot establish a solution.",
+    "Only exact named old map scope/A24 receipt and guarded definitions were read; no old Bacon result payloads or synthetic truth were opened."
+  ],
+  "dependencies": "Python standard library; exact guarded helper FunctionDefs only.",
+  "regenerate": "python scripts/tier1_bacon.py --nulls 199 --seed 2026101057",
+  "generated_manifest": [],
+  "elapsed_seconds": 118.40699999999197
+}

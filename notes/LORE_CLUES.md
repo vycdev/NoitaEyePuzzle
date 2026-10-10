@@ -45,3 +45,7 @@ kantele.lua `510ab2555a65ab6497bada27947f92440465472b0628999c3ffa71e4a4fdf6a3`.
   all secrets is not established.
 - The historical map already excludes strict 3×8 rune-coordinate packing
   into one trigram: 24 labels cannot cover the observed 83. Do not repeat it.
+- [Nolla's official2019 devlog post](https://devlog.noitagame.com/post/188006360798/huge-thanks-to-all-of-you-for-your-support-and-the)
+  uses five-bit integers1..26 to spell BACKGROUND. This is a concrete authored
+  encoding example, but the post does not mention the Eyes. Attribution/date,
+  source receipt and the missing zero rule are in [DEV_STATEMENTS.md](DEV_STATEMENTS.md).

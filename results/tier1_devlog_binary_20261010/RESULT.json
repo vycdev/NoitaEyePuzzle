@@ -1,0 +1,4980 @@
+{
+  "tier": 1,
+  "idea": "A59",
+  "result": "NOTHING",
+  "best_score": -10.714359541271273,
+  "exceedances": 170,
+  "nulls": 199,
+  "p_add_one": 0.855,
+  "seed": 2026101059,
+  "null_mean": -10.637819441989864,
+  "null_min": -10.80596800642906,
+  "null_max": -10.3974204981545,
+  "tested_readings": 600,
+  "corpus_models": 2,
+  "maximum_scored_columns": 1200,
+  "actual": {
+    "score": -10.714359541271273,
+    "setting": {
+      "one_mask": 10,
+      "one_orientations": [
+        1,
+        3
+      ],
+      "zero_orientations": [
+        0,
+        2,
+        4
+      ],
+      "framing": "canonical_digits",
+      "direction": "reverse_each_frame",
+      "phase": 1,
+      "alphabet": "official_devlog_one_based26",
+      "corpus": "English Kalevala",
+      "bit_order": "MSB_first"
+    },
+    "diagnostic": {
+      "UNKNOWN_prefix_groups": 9,
+      "unmatched_prefix_cells": 9,
+      "complete_groups": 530,
+      "UNKNOWN_tail_groups": 7,
+      "unmatched_tail_cells": 17,
+      "input_cells": 2676,
+      "output_slots": 546,
+      "UNKNOWN_slots": 16,
+      "score_units": 537
+    },
+    "message_diagnostic": {
+      "east1": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 49,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 3,
+        "input_cells": 249,
+        "output_slots": 51,
+        "UNKNOWN_slots": 2
+      },
+      "west1": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 52,
+        "input_cells": 261,
+        "output_slots": 53,
+        "UNKNOWN_slots": 1
+      },
+      "east2": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 61,
+        "input_cells": 306,
+        "output_slots": 62,
+        "UNKNOWN_slots": 1
+      },
+      "west2": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 51,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 2,
+        "input_cells": 258,
+        "output_slots": 53,
+        "UNKNOWN_slots": 2
+      },
+      "east3": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 72,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 2,
+        "input_cells": 363,
+        "output_slots": 74,
+        "UNKNOWN_slots": 2
+      },
+      "west3": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 64,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 3,
+        "input_cells": 324,
+        "output_slots": 66,
+        "UNKNOWN_slots": 2
+      },
+      "east4": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 61,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 3,
+        "input_cells": 309,
+        "output_slots": 63,
+        "UNKNOWN_slots": 2
+      },
+      "west4": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 62,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 1,
+        "input_cells": 312,
+        "output_slots": 64,
+        "UNKNOWN_slots": 2
+      },
+      "east5": {
+        "UNKNOWN_prefix_groups": 1,
+        "unmatched_prefix_cells": 1,
+        "complete_groups": 58,
+        "UNKNOWN_tail_groups": 1,
+        "unmatched_tail_cells": 3,
+        "input_cells": 294,
+        "output_slots": 60,
+        "UNKNOWN_slots": 2
+      }
+    },
+    "decoded": {
+      "totals": {
+        "UNKNOWN_PARTIAL": 16,
+        "LETTER": 454,
+        "INVALID_UNUSED": 41,
+        "UNKNOWN_UNATTESTED_ZERO": 35
+      },
+      "per_message": {
+        "east1": {
+          "UNKNOWN_PARTIAL": 2,
+          "LETTER": 39,
+          "INVALID_UNUSED": 6,
+          "UNKNOWN_UNATTESTED_ZERO": 4,
+          "slots": 51
+        },
+        "west1": {
+          "UNKNOWN_PARTIAL": 1,
+          "LETTER": 47,
+          "UNKNOWN_UNATTESTED_ZERO": 2,
+          "INVALID_UNUSED": 3,
+          "slots": 53
+        },
+        "east2": {
+          "UNKNOWN_PARTIAL": 1,
+          "INVALID_UNUSED": 3,
+          "LETTER": 52,
+          "UNKNOWN_UNATTESTED_ZERO": 6,
+          "slots": 62
+        },
+        "west2": {
+          "UNKNOWN_PARTIAL": 2,
+          "LETTER": 45,
+          "INVALID_UNUSED": 1,
+          "UNKNOWN_UNATTESTED_ZERO": 5,
+          "slots": 53
+        },
+        "east3": {
+          "UNKNOWN_PARTIAL": 2,
+          "LETTER": 58,
+          "UNKNOWN_UNATTESTED_ZERO": 6,
+          "INVALID_UNUSED": 8,
+          "slots": 74
+        },
+        "west3": {
+          "UNKNOWN_PARTIAL": 2,
+          "UNKNOWN_UNATTESTED_ZERO": 4,
+          "LETTER": 53,
+          "INVALID_UNUSED": 7,
+          "slots": 66
+        },
+        "east4": {
+          "UNKNOWN_PARTIAL": 2,
+          "LETTER": 55,
+          "INVALID_UNUSED": 4,
+          "UNKNOWN_UNATTESTED_ZERO": 2,
+          "slots": 63
+        },
+        "west4": {
+          "UNKNOWN_PARTIAL": 2,
+          "INVALID_UNUSED": 5,
+          "LETTER": 56,
+          "UNKNOWN_UNATTESTED_ZERO": 1,
+          "slots": 64
+        },
+        "east5": {
+          "UNKNOWN_PARTIAL": 2,
+          "LETTER": 49,
+          "UNKNOWN_UNATTESTED_ZERO": 5,
+          "INVALID_UNUSED": 4,
+          "slots": 60
+        }
+      },
+      "samples": [
+        {
+          "message": "east1",
+          "frame": 0,
+          "first80_slots": "?OBJWA<30><30>KS<0>A<31><28>BD<0>XI<0>EGLCSZKXB<28>BQRT<29>LQ<0>UHXJOCMXLDJV?",
+          "slots": 51
+        },
+        {
+          "message": "west1",
+          "frame": 0,
+          "first80_slots": "?SHMXLPT<0>HBLFRUITJJU<27>POYICPAI<28>BULTLUGKDH<0>BRBSP<28>FCABUW",
+          "slots": 53
+        },
+        {
+          "message": "east2",
+          "frame": 0,
+          "first80_slots": "?<29>BCLFA<0>OHADPVVXSCIZJ<0>P<30><0>CESPJ<0>CSPATBFSST<0>RDYVJ<27>IIM<0>CZTEJCABUW",
+          "slots": 62
+        },
+        {
+          "message": "west2",
+          "frame": 0,
+          "first80_slots": "?PRAAIGRV<30>IXYPLXGNJ<0>HXFSP<0>DLANRKRNSMXAMG<0>Y<0>VJRXDHAQ<0>?",
+          "slots": 53
+        },
+        {
+          "message": "east3",
+          "frame": 0,
+          "first80_slots": "?FDY<0>THUOL<0><31>LGIADFTVACMA<31>ZB<29><0>PBSCH<28>X<0>PHST<27>HB<27><0>PRFAHRSZHVPVE<30>TALBGPH<31>HBAI<0>?",
+          "slots": 74
+        },
+        {
+          "message": "west3",
+          "frame": 0,
+          "first80_slots": "?<0>L<0>AVEDGAAPB<0>NEERISEADHWAJTHDB<31>QNI<27><27>VAACKOME<28><27>PTQ<28>MLLZPA<30>WKHZ<0>JX?",
+          "slots": 66
+        },
+        {
+          "message": "east4",
+          "frame": 0,
+          "first80_slots": "?UH<29>SXPQPJZRXCIKOBXQEGYNDP<28><28><0>XDMTVFFCIEMQFDHPP<0>IAIDD<30>PFEWIKDUL?",
+          "slots": 63
+        },
+        {
+          "message": "west4",
+          "frame": 0,
+          "first80_slots": "?<27>BQ<28>EPCMPDDTRPEDCCDHZGRL<28>GNQJJ<30>PI<0>YAUFFPBOH<27>THTCXHSVQDKYACPBUS?",
+          "slots": 64
+        },
+        {
+          "message": "east5",
+          "frame": 0,
+          "first80_slots": "?XNC<0>CGDMAGZA<30>QQZNA<0>T<0>KLSBCDAMHZU<29>J<29>VZQKPHD<0>AAIH<0>IPFUWFT<28>UL?",
+          "slots": 60
+        }
+      ],
+      "complete_decoder": false
+    },
+    "floor_score_units": 153,
+    "distinct_valid_letters": 26,
+    "eligible_readings": 600,
+    "scored_columns": 1200,
+    "frame_counts": {
+      "canonical_digits": 9,
+      "physical_rows": 86
+    }
+  },
+  "null_menu_maxima": [
+    {
+      "score": -10.71311996234038,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.582258183248992,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.634524012585281,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.67352808709206,
+      "setting": {
+        "one_mask": 9,
+        "one_orientations": [
+          0,
+          3
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.654783693130232,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.666722173837643,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.690304704959237,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.708356984081892,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.685668927683334,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.747946088532622,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.543101353559758,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.641795686239837,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.627074897989015,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.749052185653385,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.69407587459459,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.643550780857408,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.523966539499487,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.685298844988687,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.625829881068125,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.60978334466362,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.763380747575042,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.689986825775557,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.55608448590903,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.64159441239285,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.678768203114126,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.674010170571254,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.532511344661646,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.585889446393397,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.710242705345685,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.677478190187928,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.741191205488693,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.638193481253783,
+      "setting": {
+        "one_mask": 9,
+        "one_orientations": [
+          0,
+          3
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.588796487876785,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.661008371822883,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.602415244395845,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.622999570367307,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.628565007263902,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.6921673386846,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.69386175023794,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.597761975688089,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.66344078295224,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.516925469040578,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.702094189501809,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.655762021376933,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.64443957815182,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.626360276629258,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.662904695413541,
+      "setting": {
+        "one_mask": 9,
+        "one_orientations": [
+          0,
+          3
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.66370460953741,
+      "setting": {
+        "one_mask": 9,
+        "one_orientations": [
+          0,
+          3
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.739964077961593,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.699364084075011,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.690503505463147,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.598845943628767,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.590249657750554,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.728795384154138,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.720124373739942,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.691003044835886,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.543688923720065,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.667175385258796,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.657894300208083,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.70262429027398,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.469032610849686,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.694459698059125,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.61911098564986,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.700222285169337,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.615534134392508,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.617230629232067,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.603974945096653,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.636301205525033,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.571220140506988,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.51935418089167,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.596645907777173,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.604134684361835,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.664145287202496,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.625129706575352,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.656091395077489,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.3974204981545,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.694602155985931,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.532624113749838,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.572350092294398,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.700746715847965,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.674931193168094,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.667276775859815,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.605918489683686,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.6278521491987,
+      "setting": {
+        "one_mask": 9,
+        "one_orientations": [
+          0,
+          3
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.649700204366514,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.645879076997327,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.464567935670324,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.4919834379135,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.589348938433172,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.673463828047655,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.730361319649202,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.425807555801837,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.484730062890842,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.668902185606237,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.607065990876833,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.733759327009965,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.5311203608501,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.701236365958945,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.635520588665884,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.626841877309083,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.705129289976915,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.676515212956376,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.68769628453744,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.59365367391791,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.474085841006424,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.510392121558509,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.582098951884063,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.697275710075177,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.534602039294736,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.58880116417423,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.40612156418016,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.566281533719332,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.629248295392307,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.559303318585238,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.74334213263408,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.71496946196629,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.763734771278815,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.649854502351726,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.636471744072278,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.64384173334809,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.625835752445548,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.628151240501857,
+      "setting": {
+        "one_mask": 9,
+        "one_orientations": [
+          0,
+          3
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.57040296316812,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.586570588956532,
+      "setting": {
+        "one_mask": 28,
+        "one_orientations": [
+          2,
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.700071439701148,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.698194351135779,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.608911122946946,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.599586254189642,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.620687207052358,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.712810546032053,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.565008047316784,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.691966867679778,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.722013393568096,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.639408151760058,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.680115032644077,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.638494684984202,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.64130196821267,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.514180333216231,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.73264219302731,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.726877555885977,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.739809623829764,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.613201371588817,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.80596800642906,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.772454049002574,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.574685519164591,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.513336980335076,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.685306779210784,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.64227862645469,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.615422368018782,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.73084598837854,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.523839691158898,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.630775853012807,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.621024594457015,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.666581656965846,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.636003370025318,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.734926809110927,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.632695271600147,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.670966943574038,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.691905807647773,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.67059043344263,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.801970004445119,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.730590535071576,
+      "setting": {
+        "one_mask": 10,
+        "one_orientations": [
+          1,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.700960869541099,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.443003958433811,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.52503934333048,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.646415916065331,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.583269533214406,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.599800515928406,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.590635236006195,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.667408736782042,
+      "setting": {
+        "one_mask": 18,
+        "one_orientations": [
+          1,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.589026561866584,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.605775167497793,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.627009629969596,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.622506645556793,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.730280038034321,
+      "setting": {
+        "one_mask": 20,
+        "one_orientations": [
+          2,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.55175458015551,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.750361292449764,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.690450503574448,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.688465284992239,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.62517530141777,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.742873991798579,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.602800375700209,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 3,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.649370100623393,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.587272600109214,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.626085223023917,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.717301822577964,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.711736305951918,
+      "setting": {
+        "one_mask": 6,
+        "one_orientations": [
+          1,
+          2
+        ],
+        "zero_orientations": [
+          0,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.603234706294176,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.577899762814761,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.581394914516,
+      "setting": {
+        "one_mask": 3,
+        "one_orientations": [
+          0,
+          1
+        ],
+        "zero_orientations": [
+          2,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.66387591020845,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.772466494624076,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.534352560567322,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.513670399231673,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 1,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.566226243793924,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.69385204244739,
+      "setting": {
+        "one_mask": 17,
+        "one_orientations": [
+          0,
+          4
+        ],
+        "zero_orientations": [
+          1,
+          2,
+          3
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 2,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.738511758176047,
+      "setting": {
+        "one_mask": 12,
+        "one_orientations": [
+          2,
+          3
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "forward_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.529422293702751,
+      "setting": {
+        "one_mask": 24,
+        "one_orientations": [
+          3,
+          4
+        ],
+        "zero_orientations": [
+          0,
+          1,
+          2
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 0,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    },
+    {
+      "score": -10.734440209101274,
+      "setting": {
+        "one_mask": 5,
+        "one_orientations": [
+          0,
+          2
+        ],
+        "zero_orientations": [
+          1,
+          3,
+          4
+        ],
+        "framing": "canonical_digits",
+        "direction": "reverse_each_frame",
+        "phase": 4,
+        "alphabet": "official_devlog_one_based26",
+        "corpus": "English Kalevala",
+        "bit_order": "MSB_first"
+      },
+      "eligible_readings": 600,
+      "scored_columns": 1200
+    }
+  ],
+  "coverage": {
+    "messages": 9,
+    "body16_cells": 2676,
+    "canonical_frames": 9,
+    "physical_fragments": 86
+  },
+  "menu": {
+    "one_masks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "classifier": "(mask>>orientation)&1, all30 nonconstant masks including complements",
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "directions": [
+      "forward_each_frame",
+      "reverse_each_frame"
+    ],
+    "framings": [
+      "canonical_digits",
+      "physical_rows"
+    ],
+    "mapping_readings": 600,
+    "corpora": 2,
+    "maximum_scored_columns": 1200,
+    "alphabet_rule": "Only complete integer1..26 ->chr(64+n). Code0 UNKNOWN_UNATTESTED_ZERO;27..31 INVALID_UNUSED. No space/offset alternatives.",
+    "bit_order": "MSB_first",
+    "header": "First16 canonical labels removed at their physical coordinates before framing.",
+    "boundaries": "Canonical body per message or contiguous physical row fragment; never join rows/gaps/messages.",
+    "incomplete": "Exact A57 group_tokens: one UNKNOWN per nonempty phase-prefix segment and incomplete final block; count all unmatched cells.",
+    "eligibility": "Exact A57 rule: >=2 complete five-bit groups per original message, >=2 distinct valid letters globally, positive score denominator.",
+    "score": "Unchanged S07 joint add-one corpus bigram model. Mean within-frame adjacent token score; unknown/invalid neighbors use floor. A singleton frame contributes one floor unit regardless of validity.",
+    "primary": "Maximum language score over the whole600-reading/two-corpus menu; add-one matched-null p<=.01 is SIGNAL.",
+    "no_extensions": "No alternate decoder offset/table, zero-as-space, bit reversal, fitted key/classifier, per-message phase or score tuning."
+  },
+  "null_definition": {
+    "count": 199,
+    "seed": 2026101059,
+    "definition": "Common uniform permutation of labels0..82, same in all nine messages; reconstruct three base5 digits at original trigram coordinates, identical H16 mask and full menu.",
+    "preserves": [
+      "message lengths",
+      "label equality and no adjacent label repeats",
+      "shared header equality before identical removal",
+      "ragged geometry and masked physical gaps"
+    ],
+    "does_not_preserve": "Original marginal eye-direction counts."
+  },
+  "duplicate_scope": {
+    "A57_result": "NOTHING",
+    "A57_p": 0.735,
+    "A57_decoder": "Zero-based24/26 tables; no one-based alphabet in the exact menu.",
+    "new_rule": "Literal one-based1..26 ordinal convention derived from the official devlog example, with the same group/frame/classifier/scorer menu."
+  },
+  "source_fixture_checks": {
+    "literal_source_roundtrip": true,
+    "source_fixture_through_unchanged_A57_grouping": true,
+    "source_codes": [
+      2,
+      1,
+      3,
+      11,
+      7,
+      18,
+      15,
+      21,
+      14,
+      4
+    ],
+    "source_plain": "BACKGROUND",
+    "zero_and_27_to31_no_letter": true,
+    "singleton_floor_rule": true,
+    "performed_before_actual_evaluation": true
+  },
+  "source_fixture_sha256": "448055acffe23d277cd0ac2d96be411ac8f40e03a62a6e3b26d34a7297314181",
+  "input_receipt_sha256": "5bb0825b54d0760e11294d6fbcf99df8522168c44c8e1cfecaa35032cad5f5fd",
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_devlog_binary.py",
+    "bytes": 21547,
+    "sha256": "906dca85306d7a6f7de3303264e34c7e4f1773e3abe196f705ca65119ca4f9f7",
+    "normalized_utf8_lf_sha256": "906dca85306d7a6f7de3303264e34c7e4f1773e3abe196f705ca65119ca4f9f7"
+  },
+  "limits": [
+    "Tier1 exploratory screen, all-nine exposed input; no fresh held-out recovery, independent review or cipher-family exclusion.",
+    "Official organizational post provides a source convention and general design context, not a stated Eye hint or individual-author attribution.",
+    "The source fixture has no zero value; zero is never mapped to a space.",
+    "This is a one-based ordinal binary alphabet, not Bacon historical24/26 table.",
+    "Invalid and incomplete groups remain in the scored denominator; no complete decoder is claimed.",
+    "Only the exact post was fetched as static public text in memory; no full HTML/media/source execution or broader audit."
+  ],
+  "generated_manifest": [],
+  "dependencies": "Python standard library, exact guarded A57 block/music stream/S07 model definitions.",
+  "source_prepare_command": "python scripts/tier1_devlog_binary.py --prepare",
+  "regenerate": "python scripts/tier1_devlog_binary.py --nulls 199 --seed 2026101059",
+  "elapsed_seconds": 98.125
+}
