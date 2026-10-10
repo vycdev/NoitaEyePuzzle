@@ -1,0 +1,344 @@
+{
+  "family": "Kalevala-first-whole-word-running-key/nonzero82-cyclic83",
+  "tier": 1,
+  "date": "2026-10-10",
+  "independent_keys": 2,
+  "independent_key_explanation": "One literal word plus a fixed book edition; not a rank1 key derivation.",
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/DEV_STATEMENTS.md",
+    "scripts/tier1_keyword_autokey.py",
+    "data/derived/messages.json",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/reference_texts/kalevala_manifest.json",
+    "data/reference_texts/kalevala_finnish_pg7000.txt",
+    "data/reference_texts/kalevala_english_pg5186.txt"
+  ],
+  "docs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 128705,
+      "sha256": "2d6d0a23d2d163163f1a73c8f3470879133443ac2ad88b5f7087a723cfada5f2"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/DEV_STATEMENTS.md",
+      "bytes": 21817,
+      "sha256": "7d0a1c8ef9f6a264cf6e9a0c7fdd6f254aa0b13838d545458a9345da94739e32"
+    }
+  ],
+  "guarded_helper": {
+    "path": "scripts/tier1_keyword_autokey.py",
+    "bytes": 21034,
+    "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+  },
+  "helper_functions": [
+    "alphabet",
+    "invert"
+  ],
+  "key_packet": {
+    "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "source_manifest": {
+    "path": "data/reference_texts/kalevala_manifest.json",
+    "bytes": 879,
+    "sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee"
+  },
+  "books": [
+    {
+      "edition": "FI7000",
+      "input": {
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      "source_url": "https://www.gutenberg.org/cache/epub/7000/pg7000.txt",
+      "author_selected_source_established": false,
+      "markers": {
+        "start_marker": "*** START OF THE PROJECT GUTENBERG EBOOK KALEVALA ***\r",
+        "end_marker": "*** END OF THE PROJECT GUTENBERG EBOOK KALEVALA ***\r",
+        "start_marker_count": 1,
+        "end_marker_count": 1,
+        "raw_body_character_range": [
+          906,
+          617237
+        ],
+        "raw_body_characters": 616331,
+        "raw_body_utf8_sha256": "ca33d8fac35ffc41317f55a4f293169efb2ac4e7cabb909b56f62e0d838a6bb1"
+      },
+      "normalization": {
+        "nfc_upper_characters": 616331,
+        "unsupported_characters": 46369,
+        "unsupported_by_codepoint": {
+          "U+000A": 23181,
+          "U+000D": 23180,
+          "U+005B": 2,
+          "U+005D": 2,
+          "U+0040": 1,
+          "U+002A": 3
+        },
+        "pre_collapse_characters": 616331,
+        "normalized_characters": 547043,
+        "collapsed_or_stripped_characters": 69288,
+        "normalized_utf8_bytes": 569292,
+        "normalized_sha256": "a97b382baa132dbbec72d2a29d88e68a7b4e9bf376d11327b72037a8cadbe37c"
+      }
+    },
+    {
+      "edition": "EN5186",
+      "input": {
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      "source_url": "https://www.gutenberg.org/cache/epub/5186/pg5186.txt",
+      "author_selected_source_established": false,
+      "markers": {
+        "start_marker": "*** START OF THE PROJECT GUTENBERG EBOOK KALEVALA : THE EPIC POEM OF FINLAND — COMPLETE ***\r",
+        "end_marker": "*** END OF THE PROJECT GUTENBERG EBOOK KALEVALA : THE EPIC POEM OF FINLAND — COMPLETE ***\r",
+        "start_marker_count": 1,
+        "end_marker_count": 1,
+        "raw_body_character_range": [
+          1037,
+          843351
+        ],
+        "raw_body_characters": 842314,
+        "raw_body_utf8_sha256": "6ea0425c7d50fc9303b9aa0ff1e2bdd213776773135ff67961416e573cdedbcc"
+      },
+      "normalization": {
+        "nfc_upper_characters": 842314,
+        "unsupported_characters": 55216,
+        "unsupported_by_codepoint": {
+          "U+000A": 25586,
+          "U+000D": 25585,
+          "U+005B": 2,
+          "U+005D": 2,
+          "U+2019": 1517,
+          "U+2014": 4,
+          "U+005F": 22,
+          "U+00B0": 2,
+          "U+201C": 1358,
+          "U+201D": 1019,
+          "U+00CF": 3,
+          "U+00C9": 18,
+          "U+00C6": 7,
+          "U+2018": 80,
+          "U+00C8": 4,
+          "U+00DC": 3,
+          "U+00C1": 2,
+          "U+00CB": 2
+        },
+        "pre_collapse_characters": 842314,
+        "normalized_characters": 812256,
+        "collapsed_or_stripped_characters": 30058,
+        "normalized_utf8_bytes": 812277,
+        "normalized_sha256": "9c9e9a6266a1657a558dbe640235a901fc81ee3300a55cf6f7c99934dc43211c"
+      }
+    }
+  ],
+  "inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+  "inventory_order": "increasing Unicode codepoint",
+  "inventory_sha256": "e234e0652f8f178bf32c1eec91a194013a7f1cb6dd3f593e617731e84026817d",
+  "rule": {
+    "label_alphabet": "alphabet(normalized_keyword,'numeric_mixed') only",
+    "source": "one Gutenberg START/END pair; retain internal title/preface",
+    "normalization": "NFC then uppercase; unsupported characters become SPACE; collapse whitespace and strip",
+    "anchor": "first Unicode (?<!\\w)keyword(?!\\w), including keyword; no spelling/offset/occurrence/edition alternatives or wrap",
+    "first_label": "c0 seed metadata, not plaintext; t=0 belongs c1",
+    "inverse": "q=(R(c)-R(previous)) mod83; q0 UNKNOWN; p=(q-1-k_t) mod82",
+    "forward": "c=sigma[(R(previous)+1+((p+k_t) mod82)) mod83]",
+    "source_clock": "reset same anchor each original message; decode c1..c15 header, render c16 onward; body starts source offset+15",
+    "unknown": "q0 explicit UNKNOWN; wire event leaves state unchanged; not repaired or deleted"
+  },
+  "menu": {
+    "words": 8,
+    "editions": 2,
+    "candidates": 16,
+    "label_orders": 1,
+    "frames": "full forward with carried body16",
+    "source_capacity": "missing whole-word anchor or suffix shorter than max message transitions => unexecuted UNCLEAR",
+    "inspection": "ALL executed full nine-message body sets; no scoring, null, p-value, optimization or selection"
+  },
+  "duplicate_evidence": [
+    {
+      "line": 5,
+      "text": "Next: small plaintext-feedback and Kalevala running-key trials, one label order each; retain header state, ambiguity and invalid positions. Keep statistical structure screens secondary."
+    },
+    {
+      "line": 337,
+      "text": "| 2: A lore word anchors a running key in a fixed Kalevala edition. | 1 word plus fixed book edition | The first whole-word occurrence starts a reproducible book mask that reveals coherent text. | **RUNNING**:8 original starters, the two already pinned FI/EN editions, one numeric-mixed label order. Missing words/short suffixes remain explicit unexecuted candidates; no offset search or alternate spelling. |"
+    },
+    {
+      "line": 350,
+      "text": "The running-key proposal uses the first whole-word occurrence in the"
+    },
+    {
+      "line": 586,
+      "text": "| A58 | 4×2=8 | A documented Noita word is a literal repeating modular key. | Fixed-key Vigenere/Beaufort inverses yield consistent language across messages. | Bounded lore words, literal alphabet encodings and modular formulas; no fitted key or phases, whole-menu label null. | DEFERRED duplicate preflight:existing straightF83 shared-position-key result requires consecutive alphabet >=66 (>=65 with feedback);no new Eye transform/null. |"
+    }
+  ],
+  "distinction": "A58 straight F83 key addition differs from nonzero 1+((p+k) mod82) accumulated mod83; stationary plaintext-window matching is not running-key decryption.",
+  "implementation_fixtures": {
+    "status": "PASS",
+    "before_eye_access": true,
+    "exhaustive_single_step_cases": 6806,
+    "independent_oracle": "Enumerate all82 plaintext values using sigma.index; exactly one candidate.",
+    "checks": [
+      "single ordered marker pair",
+      "retained internal title",
+      "NFC uppercase unsupported SPACE/collapse",
+      "Unicode whole-word first anchor including word",
+      "82 distinct inventory",
+      "known supplied-key roundtrip",
+      "no adjacent repeat",
+      "shared reset",
+      "carried header clock/body equality",
+      "full and suffix numeric reencryption",
+      "q0 UNKNOWN slot/wire preservation",
+      "empty/singleton",
+      "short suffix has no wrap"
+    ],
+    "known_plaintext": "HEADER STATE123KALEVALA ON KAUNIS. Noita! ÅÄÖ 123",
+    "known_seed": 3,
+    "known_full_cipher": [
+      3,
+      69,
+      39,
+      16,
+      72,
+      63,
+      46,
+      73,
+      66,
+      27,
+      11,
+      76,
+      61,
+      29,
+      2,
+      11,
+      6,
+      55,
+      49,
+      27,
+      28,
+      81,
+      30,
+      7,
+      46,
+      47,
+      33,
+      66,
+      18,
+      81,
+      63,
+      53,
+      31,
+      37,
+      70,
+      23,
+      1,
+      67,
+      3,
+      15,
+      20,
+      61,
+      17,
+      12,
+      50,
+      71,
+      30,
+      78,
+      41,
+      76
+    ],
+    "normalized_source_fixture": "TITLE NOITAAN NOITA/NOITA KÄÄRME",
+    "normalized_fixture_sha256": "2d7b5f6ca23a7061036a7b21253b29bb3a6f880348d5ad7a44572f615608308b"
+  },
+  "compatibility": {
+    "no_adjacent_repeats": "every ordinary step1..82 modulo83",
+    "isomorphism": "Requires identical source clock/phase and plaintext index book; varying word/edition is not automatic isomorphism.",
+    "limits": "No automatic explanation of all observed Eye isomorphs, flatness or mod101; source corpus not established as author selected."
+  },
+  "privacy": "No private fixture, other raw/results/scratch/truth, source/game execution, run_all.py or network. Public all-nine inputs already known; not blind.",
+  "script": {
+    "path": "scripts/tier1_kalevala_running_key.py",
+    "bytes": 27996,
+    "sha256": "cebc240206dd2e3e2cdff70368f7c8b923a91ccef8fcef52e23f426001a4aad5"
+  },
+  "actual_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "actual_label_convention": "values directly; identity support exactly0..82 asserted; no recoding",
+  "message_lengths": {
+    "east1": 99,
+    "west1": 103,
+    "east2": 118,
+    "west2": 102,
+    "east3": 137,
+    "west3": 124,
+    "east4": 119,
+    "west4": 120,
+    "east5": 114
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 1436,
+      "sha256": "add7ac58964a8a2f9af67d8c21766fcb0eb0670cae3060ce846d555d51cae928"
+    },
+    {
+      "path": "generated/SOURCE_ANCHORS.json",
+      "bytes": 10828,
+      "sha256": "29eceaa7fac14fab7f573361e5f375dfe10ce1087c5b7cd242df01c0dfd51342"
+    },
+    {
+      "path": "generated/KEY_PREFIXES.json",
+      "bytes": 28353,
+      "sha256": "668930815e80fce6b4cafbd4278253b2ecf333c8d8be11fce0a09982223d6ed4"
+    },
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 11743,
+      "sha256": "d221d901634775591a30f6643ae00eaa41c4edb32a60366fd49b17a9848297f2"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 364201,
+      "sha256": "35dadc6b0b15cb65717e904d8e38d1ca458c9bac87a0fded922337fc4b81c6d1"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 12124,
+      "sha256": "141c2f6322603eac1c8e3dce9a6f0835eb1cebf98357d366b9e8af8e7eac3b36"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 620,
+      "sha256": "2a88f7eae1db5543cfe767c5e81220bebdfdae46a05ac689fa38a4c2d83c83a2"
+    }
+  ],
+  "dependencies": "Python3 standard library only; guarded root helper alphabet/invert; no random seeds",
+  "regenerate": "python scripts/tier1_kalevala_running_key.py --root . --out results/tier1_kalevala_running_key_20261010 --readability-result NOTHING --expected-transcript-sha 141c2f6322603eac1c8e3dce9a6f0835eb1cebf98357d366b9e8af8e7eac3b36"
+}

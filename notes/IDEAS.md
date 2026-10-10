@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 prior screens, one endpoint compatibility check, five new direct interpretation trials and one syllable-source preflight; 16,539 executed literal variant/key pairs, including 2,352 precluded pairs; 379 capacity-only candidates and 50 repeats separate.
-SIGNAL today: no readable plaintext; latest trials read 607 syllable alternatives, 153 ASCII-rank bodies and 144 Solitaire bodies without a passage; 423,360 byte bodies failed strict UTF-8. A40/A87 selected p=.010 remains exploratory.
+Ideas tried today: 89 original screens plus subsequent compatibility/source checks and direct interpretations; 16,565 executed literal variant/key pairs, including 2,352 precluded pairs; 379 capacity-only candidates, 6 missing book anchors and 50 repeats separate.
+SIGNAL today: no readable plaintext; latest plaintext-feedback/running-key/unequal-wheel trials read all 234 executed bodies without a passage. A40/A87 selected p=.010 remains exploratory.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: source-motivated direct cipher/key pairs ranked by independent key count; retain ambiguity and invalid positions. Keep statistical structure screens secondary.
+Next: polygraphic block-cipher hypotheses with literal keyword keys; check exact prior scope first and keep statistical structure screens secondary.
 
 # Idea ledger
 
@@ -328,6 +328,76 @@ plaintext equality. A readable candidate would still need to explain those
 observations at Tier2; this Tier1 trial does not claim a complete structural fit.
 No statistics, unknown-key optimization, source execution or extra seed/menu
 tuning is authorized for this screen.
+
+### Plaintext feedback, book masks and unequal wheels
+
+| Rank / hypothesis | Independent keys | Expected observation | Tier1 test / status |
+| --- | ---: | --- | --- |
+| 1: A lore-word primer is followed by the decoded plaintext as the key. | 1 starter word | A fixed plaintext-autokey rule yields sustained English/Finnish with exact re-encryption. | **NOTHING**:8 original starters ×1 rule; all72 bodies read,0 coherent,7,136 retained slots/0 UNKNOWN;72 full and72 carried-body numeric roundtrips passed. Fixed Unicode-sorted complete82 inventory; no new menu. [8 rows](../results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_plaintext_feedback_autokey_20261010/RESULT.json). |
+| 2: A lore word anchors a running key in a fixed Kalevala edition. | 1 word plus fixed book edition | The first whole-word occurrence starts a reproducible book mask that reveals coherent text. | **NOTHING for10 executed pairs**:16 candidates, FI6/EN4 usable first-word anchors;6 missing-anchor rows remain UNCLEAR,0 short sources. All90 executed bodies/8,920 slots read,0 coherent,0 UNKNOWN;90 full and90 carried-body roundtrips passed. No offset/spelling/menu search. [16 candidate rows](../results/tier1_kalevala_running_key_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_kalevala_running_key_20261010/RESULT.json). |
+| 1: A reversed unequal-wheel device uses82 plaintext positions and83 ciphertext positions. | 1 starter word derives both orders | Clockwise plaintext-target movements reveal sustained text under one supplied keyword. | **NOTHING**:8 starters ×1 fixed rule; all72 bodies/7,136 slots read,0 coherent,0 UNKNOWN;72 seed-aware full and72 carried-body numeric roundtrips passed. Repeat plaintext makes a full82-step turn; no extra menu. [8 rows](../results/tier1_reversed_wheatstone_wheels_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_reversed_wheatstone_wheels_20261010/RESULT.json). |
+
+For both models let R be the inverse of the existing keyword-mixed83-label
+order, and a=(R(current)−R(previous)) mod83−1. Encoding adds1+a modulo83,
+so no adjacent repeat is possible. The fixed82-character inventory is the
+same complete printable set already recorded above, sorted by Unicode.
+The plaintext-feedback trial uses p=(a−k) mod82, with keyword ranks first,
+then p[t−L]. The first observed label c0 seeds the channel; t=0 belongs to c1.
+Header c1..c15 is decoded before displaying c16 onward, with no body reset.
+An unsupported hold propagates UNKNOWN through feedback, rather than guessing
+a character. This is a new supplied-key recurrence, not the previous
+ciphertext-autokey or adjacent-plaintext-difference solver.
+
+The running-key proposal uses the first whole-word occurrence in the
+normalized book body after Gutenberg framing; the word itself starts the
+mask. Source normalization is NFC/uppercase, unsupported characters become
+spaces and whitespace collapses. Book ranks use the same fixed82 inventory.
+The declared occurrence and source framing are hypotheses, not an author hint.
+The missing anchors are LUMIKKI and KOLMISILMÄ in both editions, and NOITA and
+VÄINÄMÖINEN in English. These are limits of the fixed source/anchor recipe,
+not inaccessible user-owned sources or a cipher-family exclusion. The source
+files were already cached; no download or login was used.
+The classical plaintext-fed primer concept is described in the indexed
+[Callimahos/Friedman 1958 primary text](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_257/41751589079090.pdf);
+its whole PDF exceeded the browser fetch limit, so no complete-text inspection
+or source-vector check is claimed. The repeat-free83 carrier is our adaptation.
+
+Duplicate preflights checked this ledger, the map and the two named historical
+difference/radix notes. Neither named mechanism had an exact prior trial.
+Translation isomorphism needs matching feedback context or book positions;
+neither model already explains every observed isomorph, empirical flatness or
+mod101. Printable capacity is automatic and supplies no SIGNAL. Each agent
+owns only its new script and receipt directory in its existing isolated
+worktree; root owns the ledger. No scorer, null, p-value, freeze, independent
+review or research-map entry is part of these direct trials.
+
+A [source-only Wheatstone preflight](WHEATSTONE_SOURCE_PREFLIGHT.md) corrected
+the proposed historical attribution: the museum's original has27 plaintext
+positions and26 ciphertext positions. An82-plaintext/83-ciphertext wheel
+would be our reversed-role adaptation. The original authored instructions
+were not available in this bounded check, so their repeat rule is unverified.
+There were0 Eye reads,0 experiments and0 new family/key pairs. A future wheel
+trial must state its inventory and initial pointers; no historical no-repeat
+guarantee is being imported from the source.
+
+The subsequent reversed-wheel trial explicitly chooses equal discrete pointer
+advances. Encoding distance is (target−previous_plain_pointer) mod82, replacing
+zero with82; add that distance to the cipher pointer mod83. Decoding adds the
+observed cipher-wheel distance1..82 to the plain pointer mod82. An unsupported
+zero distance makes the plain state UNKNOWN and stays UNKNOWN. The first
+observed cipher label supplies its pointer; the plain pointer starts at0.
+Header movements c1..c15 are performed before displaying c16 onward. This is
+different from the old adjacent-plaintext-difference solver over F83 and from
+the newly tested lag-L plaintext-autokey mask. Same plaintext after the first
+target gives the same subsequent action sequence under the same plaintext
+wheel, but no blanket explanation of the actual isomorphs is claimed.
+The plain wheel starts with unique normalized keyword characters, followed
+by the remaining units of the fixed Unicode-sorted82 inventory; the cipher
+wheel uses the original numeric-mixed keyword recipe. Together these three
+trials add26 executed variant/key pairs:8 feedback,10 book/word and8 wheels.
+Their234 bodies/23,192 retained slots were all read. The6 missing book anchors
+remain source-capacity-only rows. No whole-family exclusion or Tier2 promotion
+follows from these finite supplied-key failures.
 
 ### Different plaintext units — completed cheap direct attempts
 
