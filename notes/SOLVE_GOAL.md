@@ -1,4 +1,67 @@
-# Active goal: settle viability, then stop
+# Active goal: solve the Eye Messages through creative, broad search
+
+Effective October 10, 2026. The user replaces the stopped decision phase with
+continued searching for the solution. A successful outcome is a concrete,
+reproducible interpretation/decoder of all nine messages with independently
+verified content and declared mechanism/key/framing. Nothing is solved yet.
+
+## Tier 1 — cheap screens by default
+
+- Maintain notes/IDEAS.md: ID, one-line hypothesis, observation expected if true,
+  quick test and SIGNAL / NOTHING / UNCLEAR result, with a one-line numerical
+  summary. Check it and the historical research map before testing. New twists
+  are welcome; repeating an exact test is not.
+- Each screen takes at most about one hour and compares a quick script against
+  a simple label-shuffle or random-corpus null preserving relevant structure.
+  No protocol freeze, independent review or research-map entry for Tier 1.
+- Screen the seven user starters before executing generated follow-ups, then
+  maintain 30+ further ideas ranked by cheapness times plausibility.
+- Inspect pictures as suggestions, not decoded text. Record the search menu,
+  null count, score and limitations compactly. NOTHING applies to that screen;
+  UNCLEAR covers access gaps, caps or ambiguous visual resemblance.
+- Operational SIGNAL requires a meaningful effect against the screen's null
+  (normally empirical p <= 0.01 over the tested menu, with adequate controls),
+  not a rediscovery of published structure or an attractive selected picture.
+  This is a promotion heuristic, not a preregistered proof or a novelty claim.
+
+## Tier 2 — promote only after SIGNAL
+
+Tell the user immediately. Apply existing source/settings/budget freezes,
+independently checked predictions, one independent review and research-map
+recording. The fresh planted-key recovery gate remains at least 3/4 exact keys
+within budget before an actual recovery attempt; no equivalent-key claims
+without a declared equivalence rule. All-eight fitting is calibration and all
+nine messages are already exposed. Tier 1 is never called blinded validation.
+
+## Sources, lore and codebooks
+
+Collect developer statements with primary quote, URL, date and confidence in
+notes/DEV_STATEMENTS.md, particularly the sqrt(-1) difficulty remark. Follow
+Kolmisilmä, tablets, glyph alphabets, Finnish names and solved-secret design.
+Use October ordered spells, materials, perks, biomes and translation keys as
+possible codebooks, with explicit parsing/order assumptions. The recorded
+mod-101 discovery preceded the wand-code search; preserve that correction.
+
+## Safeguards and cadence
+
+Keep all AGENTS.md input/privacy/artifact safeguards: never access the private
+Finnish fixture, no broad scratch/results/raw/truth searches, exact allowlists,
+no run_all.py, no downloaded-source execution, no external posting. Concurrent
+implementation agents own separate worktrees; retain large outputs only in
+ignored generated/ with size/hash/regeneration manifests. Ask before any
+download requiring Steam login. Keep README short and commit/push compact
+checkpoints after the staged artifact-budget check. Tier 1 results stay out
+of the research map; run its build/test whenever Tier 2 changes its ledger.
+
+Put a five-line dated summary at the top of notes/IDEAS.md at the end of each
+research day: ideas tried, any SIGNAL, access/interpretation gaps and what's next.
+This is a continuing solve goal, not completion of a daily batch.
+
+---
+
+## Historical October 9 decision phase — superseded as an active goal
+
+# Completed October 9 scope: settle viability, then stop
 
 Effective October 9, 2026, by explicit user instruction. This replaces the
 open-ended goal of decoding all nine Eye Messages. The puzzle is still unsolved.

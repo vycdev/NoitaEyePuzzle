@@ -1,44 +1,51 @@
-# Active goal — October 9, 2026 replacement
+# Active goal — October 10, 2026 creative search
 
-**Decision phase complete; research stopped.** Both final verdicts are
-UNDETERMINED and neither positive follow-up trigger was met. REPORT.md and
-README.md record the final stopping decision. Do not resume historical next
-actions, solver work or source searches without a new user instruction.
-The phase specification below is retained as the authoritative completed scope.
+The user has reopened the search for a reproducible solution to all nine Eye
+Messages. This replaces the stopped October 9 decision phase. That phase's
+frozen results and discovery-order correction remain historical evidence,
+not a condition for continuing. The authoritative workflow is in
+[notes/SOLVE_GOAL.md](notes/SOLVE_GOAL.md).
 
-The user has replaced the open-ended goal of decoding all nine messages.
-Work only on the following finite decision phase, in order, on one thread at
-a time. The authoritative scope and stopping rules are in
-[`notes/SOLVE_GOAL.md`](notes/SOLVE_GOAL.md).
+## Two tiers
 
-1. Freeze a generous selection family before computation, then assess mod-101
-   against structure-preserving null corpora. Include sums, differences,
-   alternating sums and XOR; marker/first-symbol choices; messages, rows,
-   subsets and prefix tries; both reading directions; every modulus 2..257.
-   Compare smaller and larger families and report with/without a prior for 101
-   from the wand rule. Verdict: SURVIVES, DOES NOT SURVIVE or UNDETERMINED.
-2. Compare the complete May and later WAK indexes; identify later Eye entities,
-   sprites and placement/rendering scripts and check May presence and identity.
-   Search May executable code structurally for the decoder and glyph builder.
-   Verdict: ABSENT, PRESENT AND IDENTICAL, PRESENT AND DIFFERENT or UNDETERMINED.
-   Stop and ask the user if another download or Steam login is required.
-3. If mod-101 survives or May contains different message data, write ONE focused
-   plan with a falsifiable prediction, then stop for approval before executing it.
-   Otherwise write the final report, update README, commit, push and stop.
+**Tier 1: cheap screens, the default.** Keep notes/IDEAS.md with each idea's
+one-line hypothesis, expected observation, test, and SIGNAL / NOTHING / UNCLEAR
+result plus one numerical line. Check that ledger and the existing research map
+before testing; do not repeat an exact test. A new twist on a previously closed
+family is allowed. Aim for many ideas per day. Each screen gets at most about
+one hour and a quick script compared with a simple shuffled-label or
+structure-matched random-message null. Tier 1 needs no freeze, independent
+review or research-map entry. A screen is a lead, not an exclusion or a solution.
 
-No tangential audits, new source reviews, cipher families or solver work. No new
-threads. One independent review per result; add reviewers only if it finds a
-problem. No external posting; the Lymm issue draft remains unsent. All other
-rules below still apply. This phase's explicit scope supersedes the older
-requirement that every new task construct or exclude a cipher family.
+**Tier 2: full rigor, only after SIGNAL against a null.** Tell the user immediately,
+then apply the existing source/settings/budget freeze, independent prediction
+checks, one independent review, and a research-map entry. Failed/capped recovery
+runs remain failures for the planted-key gate and UNKNOWN for exclusion.
+
+Screen the seven user starters first: expanded CRC dictionaries; Gaussian-base
+complex readings; turtle walks; ordered October game codebooks; pixel pictures;
+game coordinates/seeds/spells/recipes; and eye/i/I, Horus fractions and Finnish
+wordplay. Then generate at least 30 additional ideas ranked by cheapness times
+plausibility. Hunt outside the ciphertext too: primary developer statements
+(exact quote/link/date in notes/DEV_STATEMENTS.md), lore, solved-secret design
+and ordered game lists. The wand coincidence is retrospective support and does
+not retroactively establish a prior for 101.
+
+At the end of each research day put a five-line dated summary at the very top
+of notes/IDEAS.md: ideas tried, SIGNAL, unresolved work and what comes next.
+No external posting. Ask the user before any download needing Steam login.
+Use isolated worktrees for concurrent implementation; record owned paths and
+exact input allowlists. All privacy, artifact and input safeguards below remain.
+Tier 1 explicitly supersedes the older family-only task and freeze/review rules;
+the full rigor and recovery rules apply to Tier 2.
 
 # Eye Messages research rules
 
-The puzzle remains unsolved. The finite goal above supersedes the previous
-open-ended solve objective. These rules retain the user's October 8 research
-safeguards, subject to the October 9 replacement scope above.
+The puzzle remains unsolved. The October 10 two-tier workflow supersedes the
+stopped phase and earlier task restrictions. The following rigor rules apply
+to Tier 2; privacy, preservation and artifact rules apply to both tiers.
 
-## Choose work that can change the conclusion
+## Choose work that can change the conclusion — Tier 2
 
 - New research tasks must either construct a concrete encoder accounting jointly
   for the 83-symbol range, no adjacent repeats, shared headers, approximately flat

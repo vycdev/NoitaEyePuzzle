@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-10",
+  "tier": 1,
+  "ownership": [
+    "scripts/tier1_geometry.py",
+    "results/tier1_geometry_20261010/RESULT.json",
+    "results/tier1_geometry_20261010/INPUTS.json",
+    "results/tier1_geometry_20261010/generated/**"
+  ],
+  "input_allowlist": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "bytes": 834847
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d",
+      "bytes": 564480
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "sha256": "af0c9ab22582a7811e6cd3f28a061966dbce7ad1428ca9e1b98a5e90b47c0812",
+      "bytes": 3563
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\notes\\LUNA_BREADTH_CHECKPOINT.md",
+      "sha256": "f0e3f902da01e754d625817128dd0e43b867ddfb53fb4faac016b230d8174426",
+      "bytes": 47745
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\AGENTS.md",
+      "sha256": "493a92bfaabfc07905fa147910ee0eab6400b11e15ad4d2bbac0dd1ea32678fa",
+      "bytes": 6834
+    }
+  ],
+  "duplicate_map_nodes_reviewed": [
+    "turtle-path",
+    "mechanism-provenance",
+    "wheel-reading-specification"
+  ],
+  "public_all_nine": true,
+  "reserved_input_access": false,
+  "blinding_claim": false,
+  "known_prior": "All nine messages and mod101/header statistics previously public; no fresh ninth-message test.",
+  "scope": "S02 Gaussian balanced-direction reinterpretation; S03 absolute direction steps; S05 raster structures. These are screens, not exclusions.",
+  "nulls": 199,
+  "seed": 20261010,
+  "prefix_trim": 16,
+  "width_menu": [
+    2,
+    137
+  ],
+  "null_policies": [
+    "One common uniform permutation of labels0..82, reconstruct exact physical trigrams/coordinates.",
+    "Independently shuffle only scored orientations within each physical row, retaining scored per-row counts/length and fixed excluded prefix."
+  ],
+  "selection_rule": "Same complete statistic menu in target and each null; center/scale each metric symmetrically across target+null, compare max z. No normal-approximation p values.",
+  "signal_rule": "Menu p<=0.01 under both label and row-shuffle nulls; Gaussian additionally needs positive base5 adjacency-smoothness gain and gain-bank p<=0.01 under the label null. Visual resemblance alone UNCLEAR.",
+  "turtle_definition": "Absolute unit steps up/right/down/left; centre stays. Pen-up variant starts a new stroke at every centre, resets within-stroke vertex history, and resumes drawing on next directional digit. Undirected edge repetitions measure global path reuse.",
+  "symmetries": "Eight direction rotations/reflections are represented by D4 transforms; all selected norms, axis concentration and path geometry metrics are invariant to these symmetries. Four bases and forward/reverse digit order are explicitly run.",
+  "instruction_note": "Worktree AGENTS.md is historical October9 state; explicit October10 user instruction reopens Tier1 and supersedes its stopped restrictions."
+}

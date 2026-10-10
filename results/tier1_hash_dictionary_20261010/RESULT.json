@@ -1,0 +1,556 @@
+{
+  "idea": "S01",
+  "status": "NOTHING",
+  "hypothesis": "Expanded English/Finnish/game/Kalevala string CRCs hit additional packed Eye halfwords beyond chance.",
+  "prior_art": "103834 modern Finnish words/eight CRCvariants already scanned; lumikki is historical, not new evidence.",
+  "source_coverage": {
+    "translation_columns": [
+      "key",
+      "en",
+      "ru",
+      "pt-br",
+      "es-es",
+      "de",
+      "fr-fr",
+      "it",
+      "pl",
+      "zh-cn",
+      "jp",
+      "ko"
+    ],
+    "translations_provenance": "Current local installation common.csv only; not the historicalfirstrelease WAK or an authenticated October build.",
+    "source_flags": {
+      "1": "dwyl English",
+      "2": "Kotus2006 Finnish",
+      "4": "KalevalaFinnish",
+      "8": "KalevalaEnglish",
+      "16": "WAK paths",
+      "32": "WAK text",
+      "64": "historical calibration",
+      "128": "current local translations"
+    },
+    "candidate_add_events_by_source": {
+      "1": 466547,
+      "2": 94110,
+      "4": 164468,
+      "8": 308005,
+      "16": 36278,
+      "32": 578654,
+      "64": 1,
+      "128": 203277
+    },
+    "distinct_strings_by_source": {
+      "1": 466547,
+      "2": 93696,
+      "4": 46664,
+      "8": 35508,
+      "16": 30691,
+      "32": 30207,
+      "64": 1,
+      "128": 70769
+    },
+    "distinct_strings_global": 739799,
+    "wak_members_total": 12144,
+    "wak_text_members": 4057,
+    "translation_csv_present": false
+  },
+  "calibration": {
+    "completed_utc": "2026-10-10T11:14:51.574959+00:00",
+    "distinct_output_values": 159046216,
+    "output_events": 164750520,
+    "distinct_byte_events_within_each_string": 6864605,
+    "candidate_palindromic_values": 1130,
+    "candidate_orbits_excluding_known": 79522542,
+    "uniform_orbit_universe_excluding_known": 2147450879,
+    "novel_target_count": 282,
+    "expected_hits_uniform_orbit": 10.442779885350756,
+    "uniform_random_target_histogram": {
+      "3": 5,
+      "4": 15,
+      "5": 32,
+      "6": 49,
+      "7": 83,
+      "8": 101,
+      "9": 112,
+      "10": 131,
+      "11": 117,
+      "12": 103,
+      "13": 75,
+      "14": 73,
+      "15": 41,
+      "16": 34,
+      "17": 12,
+      "18": 6,
+      "19": 5,
+      "20": 2,
+      "22": 2,
+      "23": 1
+    },
+    "bitmap_sha256": "91f13ac8480636466aefae80f0b0d2e50c5c7bc170f57a10044ea55dfab51ae2",
+    "null_completed_before_target_hit_inspection": true
+  },
+  "crc_catalogue": "https://reveng.sourceforge.io/crc-catalogue/17plus.htm",
+  "crc_parameters_and_check_vectors": [
+    {
+      "name": "CRC-32/ISO-HDLC",
+      "poly": "04c11db7",
+      "init": "ffffffff",
+      "refin_refout": true,
+      "xorout": "ffffffff",
+      "check_123456789": "cbf43926"
+    },
+    {
+      "name": "CRC-32/JAMCRC",
+      "poly": "04c11db7",
+      "init": "ffffffff",
+      "refin_refout": true,
+      "xorout": "00000000",
+      "check_123456789": "340bc6d9"
+    },
+    {
+      "name": "CRC-32/BZIP2",
+      "poly": "04c11db7",
+      "init": "ffffffff",
+      "refin_refout": false,
+      "xorout": "ffffffff",
+      "check_123456789": "fc891918"
+    },
+    {
+      "name": "CRC-32/MPEG-2",
+      "poly": "04c11db7",
+      "init": "ffffffff",
+      "refin_refout": false,
+      "xorout": "00000000",
+      "check_123456789": "0376e6e7"
+    },
+    {
+      "name": "CRC-32/CKSUM",
+      "poly": "04c11db7",
+      "init": "00000000",
+      "refin_refout": false,
+      "xorout": "ffffffff",
+      "check_123456789": "765e7680"
+    },
+    {
+      "name": "CRC-32/ISCSI",
+      "poly": "1edc6f41",
+      "init": "ffffffff",
+      "refin_refout": true,
+      "xorout": "ffffffff",
+      "check_123456789": "e3069283"
+    },
+    {
+      "name": "CRC-32/AIXM",
+      "poly": "814141ab",
+      "init": "00000000",
+      "refin_refout": false,
+      "xorout": "00000000",
+      "check_123456789": "3010bf7f"
+    },
+    {
+      "name": "CRC-32/AUTOSAR",
+      "poly": "f4acfb13",
+      "init": "ffffffff",
+      "refin_refout": true,
+      "xorout": "ffffffff",
+      "check_123456789": "1697d06a"
+    },
+    {
+      "name": "CRC-32/BASE91-D",
+      "poly": "a833982b",
+      "init": "ffffffff",
+      "refin_refout": true,
+      "xorout": "ffffffff",
+      "check_123456789": "87315576"
+    },
+    {
+      "name": "CRC-32/CD-ROM-EDC",
+      "poly": "8001801b",
+      "init": "00000000",
+      "refin_refout": true,
+      "xorout": "00000000",
+      "check_123456789": "6ec2edc4"
+    },
+    {
+      "name": "CRC-32/MEF",
+      "poly": "741b8cd7",
+      "init": "ffffffff",
+      "refin_refout": true,
+      "xorout": "00000000",
+      "check_123456789": "d2c22f51"
+    },
+    {
+      "name": "CRC-32/XFER",
+      "poly": "000000af",
+      "init": "00000000",
+      "refin_refout": false,
+      "xorout": "00000000",
+      "check_123456789": "bd0be338"
+    }
+  ],
+  "byte_forms": {
+    "case": [
+      "original",
+      "lower",
+      "upper",
+      "title"
+    ],
+    "encodings": [
+      "utf-8",
+      "latin-1",
+      "utf-16le",
+      "utf-16be"
+    ],
+    "unicode": "NFC; additionally stripped diacritics for Kalevala tokens",
+    "terminators": "none",
+    "byte_orders": [
+      "numeric",
+      "byte-swapped"
+    ]
+  },
+  "target_accounting": {
+    "pairs": 150,
+    "occurrences": 300,
+    "distinct_values": 284,
+    "distinct_nonzero": 283,
+    "zero_occurrences": 4,
+    "duplicates": {
+      "981e2346": 3,
+      "2e474a1f": 3,
+      "29848a73": 3,
+      "75a31019": 3,
+      "00000000": 4,
+      "2929e6c7": 4,
+      "84925ae2": 3
+    },
+    "excluded_historical_orbit": [
+      "7486f6ac",
+      "acf68674"
+    ],
+    "identity_pack_all_nine": true
+  },
+  "observed_new_distinct_targets": 12,
+  "new_target_hex": [
+    "29a2c904",
+    "3f7f2d6f",
+    "40004d4a",
+    "81bafa5d",
+    "95120e03",
+    "993f346f",
+    "a8f7fe37",
+    "ae3ea520",
+    "b2c91190",
+    "b2dbe0fe",
+    "b723d349",
+    "f9b30744"
+  ],
+  "annotated_candidate_hit_rows": 13,
+  "distinct_hit_inputbytes_crc_order_events": 13,
+  "hits": [
+    {
+      "string": "arthrosclerosis",
+      "case": "original",
+      "encoding": "utf-16le",
+      "input_bytes_hex": "610072007400680072006f00730063006c00650072006f00730069007300",
+      "variant": "CRC-32/CD-ROM-EDC",
+      "order": "numeric",
+      "raw_crc_hex": "29a2c904",
+      "target_hex": "29a2c904",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "east4",
+          "chunk": 10,
+          "half": "high"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "Cayce",
+      "case": "original",
+      "encoding": "utf-8",
+      "input_bytes_hex": "4361796365",
+      "variant": "CRC-32/BASE91-D",
+      "order": "numeric",
+      "raw_crc_hex": "f9b30744",
+      "target_hex": "f9b30744",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "west1",
+          "chunk": 5,
+          "half": "high"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "Carrick",
+      "case": "upper",
+      "encoding": "utf-8",
+      "input_bytes_hex": "4341525249434b",
+      "variant": "CRC-32/ISO-HDLC",
+      "order": "byte-swapped",
+      "raw_crc_hex": "4a4d0040",
+      "target_hex": "40004d4a",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "east4",
+          "chunk": 10,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "Coan",
+      "case": "upper",
+      "encoding": "utf-8",
+      "input_bytes_hex": "434f414e",
+      "variant": "CRC-32/BZIP2",
+      "order": "byte-swapped",
+      "raw_crc_hex": "6f2d7f3f",
+      "target_hex": "3f7f2d6f",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "east3",
+          "chunk": 0,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "nonmodernness",
+      "case": "original",
+      "encoding": "utf-16le",
+      "input_bytes_hex": "6e006f006e006d006f006400650072006e006e00650073007300",
+      "variant": "CRC-32/MEF",
+      "order": "numeric",
+      "raw_crc_hex": "a8f7fe37",
+      "target_hex": "a8f7fe37",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "west3",
+          "chunk": 12,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "quickwater",
+      "case": "original",
+      "encoding": "utf-8",
+      "input_bytes_hex": "717569636b7761746572",
+      "variant": "CRC-32/JAMCRC",
+      "order": "numeric",
+      "raw_crc_hex": "95120e03",
+      "target_hex": "95120e03",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "west4",
+          "chunk": 13,
+          "half": "high"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "titmall",
+      "case": "upper",
+      "encoding": "utf-16be",
+      "input_bytes_hex": "005400490054004d0041004c004c",
+      "variant": "CRC-32/AUTOSAR",
+      "order": "numeric",
+      "raw_crc_hex": "b723d349",
+      "target_hex": "b723d349",
+      "source_flags": 1,
+      "positions": [
+        {
+          "message": "east2",
+          "chunk": 5,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "-hermoinen",
+      "case": "title",
+      "encoding": "utf-16le",
+      "input_bytes_hex": "2d004800650072006d006f0069006e0065006e00",
+      "variant": "CRC-32/AIXM",
+      "order": "byte-swapped",
+      "raw_crc_hex": "6f343f99",
+      "target_hex": "993f346f",
+      "source_flags": 2,
+      "positions": [
+        {
+          "message": "west1",
+          "chunk": 7,
+          "half": "high"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "ilmestyä",
+      "case": "original",
+      "encoding": "latin-1",
+      "input_bytes_hex": "696c6d65737479e4",
+      "variant": "CRC-32/MEF",
+      "order": "byte-swapped",
+      "raw_crc_hex": "20a53eae",
+      "target_hex": "ae3ea520",
+      "source_flags": 2,
+      "positions": [
+        {
+          "message": "east3",
+          "chunk": 6,
+          "half": "high"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "On a bench of polished fir-wood,",
+      "case": "title",
+      "encoding": "utf-16be",
+      "input_bytes_hex": "004f006e00200041002000420065006e006300680020004f006600200050006f006c006900730068006500640020004600690072002d0057006f006f0064002c",
+      "variant": "CRC-32/MPEG-2",
+      "order": "byte-swapped",
+      "raw_crc_hex": "9011c9b2",
+      "target_hex": "b2c91190",
+      "source_flags": 8,
+      "positions": [
+        {
+          "message": "west4",
+          "chunk": 1,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "background_file",
+      "case": "title",
+      "encoding": "utf-8",
+      "input_bytes_hex": "4261636b67726f756e645f46696c65",
+      "variant": "CRC-32/ISO-HDLC",
+      "order": "byte-swapped",
+      "raw_crc_hex": "5dfaba81",
+      "target_hex": "81bafa5d",
+      "source_flags": 32,
+      "positions": [
+        {
+          "message": "east4",
+          "chunk": 9,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    },
+    {
+      "string": "lumikki",
+      "case": "original",
+      "encoding": "utf-8",
+      "input_bytes_hex": "6c756d696b6b69",
+      "variant": "CRC-32/BZIP2",
+      "order": "byte-swapped",
+      "raw_crc_hex": "7486f6ac",
+      "target_hex": "acf68674",
+      "source_flags": 64,
+      "positions": [
+        {
+          "message": "east1",
+          "chunk": 0,
+          "half": "high"
+        }
+      ],
+      "historical_calibration_orbit": true,
+      "zero_padding": false
+    },
+    {
+      "string": "острый",
+      "case": "original",
+      "encoding": "utf-8",
+      "input_bytes_hex": "d0bed181d182d180d18bd0b9",
+      "variant": "CRC-32/CD-ROM-EDC",
+      "order": "byte-swapped",
+      "raw_crc_hex": "fee0dbb2",
+      "target_hex": "b2dbe0fe",
+      "source_flags": 128,
+      "positions": [
+        {
+          "message": "east4",
+          "chunk": 6,
+          "half": "low"
+        }
+      ],
+      "historical_calibration_orbit": false,
+      "zero_padding": false
+    }
+  ],
+  "null": {
+    "trials": 999,
+    "seed": 10120261010,
+    "uniform_orbit_hypergeometric_tail": 0.35326994508656556,
+    "uniform_orbit_mc_add_one_tail": 0.355,
+    "storage_matched_shared83_label_permutation_add_one_tail": 0.343,
+    "storage_histogram": {
+      "2": 4,
+      "3": 3,
+      "4": 15,
+      "5": 40,
+      "6": 54,
+      "7": 78,
+      "8": 113,
+      "9": 101,
+      "10": 120,
+      "11": 129,
+      "12": 97,
+      "13": 81,
+      "14": 57,
+      "15": 42,
+      "16": 30,
+      "17": 13,
+      "18": 11,
+      "19": 7,
+      "20": 2,
+      "21": 2
+    },
+    "storage_mean": 10.348348348348349,
+    "statistic": "number of distinct nonzero matched halfword targets, globally exclude historical lumikki byte-swap orbit; whole variant/case/encoding/order union",
+    "promotion_rule": "At least1new target and both uniform exact tail and storage matched MCtail<=.01"
+  },
+  "numerical_line": "S01 NOTHING: 12new distinct targets; uniform expected=10.4428, tail=0.35327; storage MCtail=0.343 (999controls).",
+  "limitations": [
+    "Tier1 finite screen; not an exclusion or decoder.",
+    "No fresh message9 holdout; all nine were public and used.",
+    "Uniform orbit null is conditional candidate coverage, not original historical reverse-search significance.",
+    "Storage null fixes observed graph/rows/packing and varies one shared83-label assignment; not every possible authored storage null.",
+    "Kotus2024 direct download returnedHTTP403;2006 LGPL mirror used. Existing modern103834wordscan is prior evidence, not rerun.",
+    "Historicalfirstrelease WAK and current-install translationCSV are distinct chronologies; current translation file lacks Finnish column.",
+    "Strings over256characters omitted as whole strings; their words still eligible.",
+    "No morphology expansion, terminalNUL/newline suffixes, arbitrary phrases, cryptographic hashes or other checksum widths.",
+    "Matches inspect arithmetic coincidence only; no chosen source, developer intent, runtime hash or plaintext established."
+  ],
+  "elapsed_seconds": 647.2969999999914
+}

@@ -1,5 +1,10 @@
 # Noita Eye Messages: research report
 
+**October 10, 2026:** the user reopened creative solving under the two-tier
+[active goal](notes/SOLVE_GOAL.md). New exploratory results belong in
+[notes/IDEAS.md](notes/IDEAS.md). The October 9 report below remains the completed
+phase's historical conclusion; its frozen verdicts are unchanged.
+
 ## Final report — October 9, 2026
 
 **Unsolved; the finite decision phase is complete and research is stopped.**

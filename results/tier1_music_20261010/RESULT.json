@@ -1,0 +1,65 @@
+{
+  "tier": 1,
+  "idea": "A02",
+  "result": "NOTHING",
+  "actual": {
+    "score": 22,
+    "framing": "canonical_digits",
+    "reverse": true,
+    "note_to_orientation": {
+      "a": "4",
+      "d": "1",
+      "dis": "3",
+      "e": "0",
+      "g": "2"
+    },
+    "motif_hits": {
+      "portal": 6,
+      "bomb": 14,
+      "worm": 2
+    }
+  },
+  "nulls": 199,
+  "exceedances": 86,
+  "p_add_one": 0.435,
+  "null_mean": 21.517587939698494,
+  "null_max": 30,
+  "seed": 2026101018,
+  "menu": 480,
+  "songs": {
+    "portal": [
+      "a",
+      "dis",
+      "e",
+      "g"
+    ],
+    "bomb": [
+      "g",
+      "d",
+      "e",
+      "d"
+    ],
+    "worm": [
+      "d",
+      "e",
+      "a",
+      "e",
+      "dis"
+    ]
+  },
+  "elapsed_seconds": 0.9539999999979045,
+  "inputs": {
+    "messages_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "wak_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "asset": "data/scripts/magic/kantele.lua",
+    "asset_sha256": "510ab2555a65ab6497bada27947f92440465472b0628999c3ffa71e4a4fdf6a3"
+  },
+  "limits": [
+    "Short literal motifs and finite 480-setting menu only.",
+    "All-nine exposed inputs; first16 canonical labels removed.",
+    "Common label permutation preserves alphabet/equality/headers/lengths.",
+    "Alchemy uses other notes/alt_notes and is not tested.",
+    "A match alone does not specify a playable sequence or decode."
+  ],
+  "regenerate": "python scripts/tier1_music.py --nulls 199 --seed 2026101018"
+}

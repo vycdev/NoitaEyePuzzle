@@ -1,0 +1,76 @@
+# Developer statements about the Eyes
+
+Updated 2026-10-10. This is a source register, not a list of cipher instructions.
+Spoken quotations below were checked against public automatic captions and
+their surrounding context; audio was not independently checked. Recording,
+publication and inferred event dates are distinguished. Coverage is incomplete.
+
+## Verified recorded statements
+
+Speaker: **Arvi Teikari / Hempuli**, whose alias is confirmed on the
+[official Nolla site](https://nollagames.com/).
+
+| Statement | Exact short quotation | Primary recording and timestamp | Date and context |
+| --- | --- | --- | --- |
+| The Eyes contain a message. | “eye decorations do contain a message” | [Recorded Q&A excerpt, 5:44–6:09](https://www.youtube.com/watch?v=ItzQh6K3hP8&t=344s) | Clip published August 1, 2022. Arvi reports receiving confirmation and distinguishes the decorations from a bug. This does not specify plaintext, language or mechanism. |
+| Difficulty estimate. | “square root of minus one” | [Same excerpt, 6:24.16](https://www.youtube.com/watch?v=ItzQh6K3hP8&t=384s) | A joke in response to a difficulty question. Immediately followed at 6:26.72 by “I don't know at all”; the rest of the answer says he does not know the method or complexity. Community non-solution informs his estimate. |
+
+The excerpt's description identifies Roguelike Celebration. The
+[official 2021 schedule](https://www.roguelike.club/event2021.html) places Arvi's
+talk on **October 16, 2021, 13:00 PDT / 22:00 CEST**. That is the Q&A's inferred
+event date, based on the publisher's identification and schedule. The original
+complete Q&A was not located. The [official talk recording](https://www.youtube.com/watch?v=huMHQGr8PgM),
+published October 23, does not contain matching Eye keywords in its captions.
+The clip's exact publication metadata is 2022-08-01T13:39:39-07:00.
+
+This passage matches the clips in the supplied
+[FuryForged video](https://www.youtube.com/watch?v=RI9DDwTVcBI).
+**The sqrt(-1) remark supplies no established complex-number instruction.**
+Complex encodings remain a creative hypothesis, tested separately in S02.
+
+## Developer's own written posts
+
+| Statement | Source and displayed date | What it establishes |
+| --- | --- | --- |
+| Knowledge and authorship | [Hempuli's direct post](https://forums.somethingawful.com/showthread.php?goto=post&postid=537966622#post537966622), February 23, 2024, 19:54; site timezone unknown | “I literally do not know how the Eye messages work or what they say”. He identifies Sun Quest as his and Metal Egg as Antti's, with Cauldron/Eyes belonging to the other two programmers. This does not individually name the Eye author. |
+| Possible future disclosure | [Follow-up post](https://forums.somethingawful.com/showthread.php?goto=post&postid=537979767#post537979767), February 24, 2024, 12:43; site timezone unknown | “I wouldn't count on it”, responding to whether other developers would eventually reveal their secrets. No promised reveal or deadline. |
+
+## Attributed written Q&A and solved-secret design
+
+The [public written follow-up Q&A](https://docs.google.com/document/d/e/2PACX-1vTtEtWbrGG70sAl42Q89ypuqpbi6xBCYfXzvX2ZQ8ZZ-PZN-3wCAgJizJDY8CyDu5gaaXTkeVZgsMOd/pub)
+is explicitly dated **April 30, 2021**. An attributed Arvi answer describes the
+former diamond quest as “so obscure and random” and explains that added hints
+should make it more reasonable. It also describes deliberate surprise through
+the hidden open world. Original Discord messages were not retrieved, so this
+is an attributed written reproduction rather than a verified direct post.
+
+The separate [April Summit recording](https://www.youtube.com/watch?v=5T_DBlXL0YQ)
+was published May 24, 2021; it is not established as the source of the Eye clip.
+The written follow-up and official announcements place that event on April 30,
+not the March 30 label found in a secondary index.
+
+## Unverified claims and coverage limits
+
+- No verified primary source yet for claims that everything needed is already
+  present, that developers were surprised at continued failure, or that Petri
+  individually authored the Eyes. Do not treat these as established constraints.
+- The [known Discord attribution link](https://discord.com/channels/453998283174576133/626180507323072512/827647292805742683)
+  remained inaccessible. No login or external message was attempted.
+- This register covers the sources checked today and the supplied video's
+  statement chain; it is not an exhaustive catalogue of every developer comment.
+
+## Caption receipt
+
+Existing yt-dlp **2026.08.19**; Python `YoutubeDL` with caching disabled, no
+cookies and no media download. Retrieve metadata using
+`extract_info(url, download=False)`, select the English `en-orig` JSON3 caption
+track, and fetch its URL with the reader's `urlopen`. No new installation,
+media download or full transcript redistribution. Public ASR may change.
+
+| Recording | Caption bytes | Text events | Last event | SHA-256 of retrieved JSON3 |
+| --- | ---: | ---: | ---: | --- |
+| ItzQh6K3hP8 Q&A excerpt | 118,131 | 191 | 415.12 s | a16edb956ba901295a79c1b5226259439da32613d50bfcda7a382dc16a99caee |
+| huMHQGr8PgM official talk | 543,566 | 833 | 1824.64 s | d9d5553dc1c266e9279712578fd29620ea8a5cc7508f0b89cac374630127526d |
+
+No full captions were written during this source check. Primary text establishes
+the attribution/context above, not a validated cipher clue or a Tier 2 SIGNAL.

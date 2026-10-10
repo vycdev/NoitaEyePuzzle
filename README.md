@@ -1,18 +1,25 @@
 # Noita Eye Messages
 
-**Unsolved. Investigation stopped after the October 9, 2026 decision phase.**
-No Eye plaintext, key or validated decoder was recovered. The user's finite
-[replacement goal](notes/SOLVE_GOAL.md) supersedes the old open-ended solve goal.
+**Unsolved. Creative search reopened on October 10, 2026.**
+The [active goal](notes/SOLVE_GOAL.md) uses cheap exploratory screens by default,
+with full rigor only for a signal against a matched null. Follow the current
+results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
+No Eye plaintext, key or validated decoder has been recovered.
 
-## Final decision
+October 10 checkpoint: **11 screens, no SIGNAL; 38 ranked follow-ups**. The expanded
+CRC dictionary gives 12 new hits versus 10.44 expected (matched-null p=.343).
+Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
+Current work tests authored orb texts, translation layers and relative Morse.
+
+## Historical October 9 decision
 
 | Question | Verdict | Evidence |
 | --- | --- | --- |
 | Does mod-101 survive selection? | **UNDETERMINED overall** | Broad prime search: 38.49–39.10% of null corpora reach the target. If 101 is fixed beforehand: add-one p=0.0018–0.0020. The answer depends on an unestablished prior. |
 | Were messages present in May 2020? | **UNDETERMINED** | Complete archive comparison; five structural code motifs found in October, none in either May executable. Changed code remains possible; no May message data identified. |
 
-Neither result meets the declared trigger for a follow-up plan. **No further
-research is active.** The [final report](REPORT.md#final-report--october-9-2026)
+Neither result met that phase's declared trigger for a follow-up plan. The user
+subsequently authorized the new search. The [historical final report](REPORT.md#final-report--october-9-2026)
 gives family sensitivity, uncertainty, exact limits, reproduction and reopening
 conditions. Both results received one independent review, including correction
 of duplicate modular events in the first statistical implementation.
@@ -60,6 +67,6 @@ its synthetic comparison. None is being reopened.
   Rebuild with `python scripts/build_research_map.py`; check with
   `node tests/test_research_map.cjs`.
 
-New source evidence identifying the Eye generator or different historical
-message data could justify reopening, with explicit user authorization.
-The Lymm issue draft remains unsent. No external comments or issues were posted.
+Tier 1 results do not enter the historical research tree. Primary developer
+sources are recorded in [DEV_STATEMENTS.md](notes/DEV_STATEMENTS.md).
+The Lymm issue draft remains superseded and unsent. No external posting.

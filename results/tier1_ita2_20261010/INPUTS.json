@@ -1,0 +1,114 @@
+{
+  "id": "A03",
+  "date": "2026-10-10",
+  "tier": 1,
+  "hypothesis": "A binary eye classifier encodes stateful ITA2 language via LETTERS/FIGURES shifts.",
+  "expected": "One common setting yields corpus-supported language acrossmessages beyond the same complete random-label menu.",
+  "owned_paths": [
+    "scripts/tier1_ita2.py",
+    "results/tier1_ita2_20261010/**"
+  ],
+  "input_allowlist": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 564480,
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d",
+      "normalized_utf8_lf_sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 17522,
+      "sha256": "9e6f1c1fca4c8aab08c5a8a9150c6494c136e65e424f08623dab8f3944bba1bd",
+      "normalized_utf8_lf_sha256": "9e6f1c1fca4c8aab08c5a8a9150c6494c136e65e424f08623dab8f3944bba1bd"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "normalized_utf8_lf_sha256": "cfad76092c580adbd233d4ee31432f8fdef32c50ecf4ed30b6c4fdd74cbf6aa8"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "normalized_utf8_lf_sha256": "abdb584766f3bb64c1cc587d157ca84c31ef682a24b8adefe333ae0ec513dfbe"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\notes\\BACON_ORIENTATION_SCREEN.md",
+      "bytes": 5274,
+      "sha256": "61a92a60b2e85b5e0fe693b64e3af710efd332c88886366ed066d151fd531ceb",
+      "normalized_utf8_lf_sha256": "61a92a60b2e85b5e0fe693b64e3af710efd332c88886366ed066d151fd531ceb"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\bacon_orientation_actual_v1\\STARTED.json",
+      "bytes": 2382,
+      "sha256": "6f9174b483c34982e8869baf4f33fa3f4a03f1ae54d26510d5543017b51dfd3e",
+      "normalized_utf8_lf_sha256": "6f9174b483c34982e8869baf4f33fa3f4a03f1ae54d26510d5543017b51dfd3e"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\bacon_orientation_actual_v1\\COMPLETION.json",
+      "bytes": 848,
+      "sha256": "c8ccdb02883f118ff5c0b2f08f37d80166e4655b89ddd217fcedd9571bfa2976",
+      "normalized_utf8_lf_sha256": "c8ccdb02883f118ff5c0b2f08f37d80166e4655b89ddd217fcedd9571bfa2976"
+    }
+  ],
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_ita2.py",
+    "bytes": 14333,
+    "sha256": "4d2e1e964c7b79e7a1507a2ebc926c05584d20c9c74da5719a526c28b046606f",
+    "normalized_utf8_lf_sha256": "4d2e1e964c7b79e7a1507a2ebc926c05584d20c9c74da5719a526c28b046606f"
+  },
+  "primary_table": {
+    "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-S.1-199303-I!!PDF-E&lang=e&type=items",
+    "document": "ITU-T S.1 (03/1993)",
+    "approval_date": "1993-03-12",
+    "pdf_table_page_zero_based": 6,
+    "facts": "A=0/Z=1; serial code element1 first; persistent letter/figure shifts; F/G/H figure slots national/private unspecified."
+  },
+  "distinct_from_prior": "The named Bacon nodes only test fixed24-entry range membership and permit/deny framed syntax; this screen uses all32 ITA2 combinations, persistent LETTERS/FIGURES state and corpus language scores. No code24..31 validity screen repeated.",
+  "menu": {
+    "classifiers": 30,
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "initial_states": [
+      "LETTERS",
+      "FIGURES"
+    ],
+    "languages": [
+      "English",
+      "Finnish"
+    ],
+    "setting_language_pairs": 1200,
+    "shared_across_all_nine": true,
+    "serial_first_bit_weight": 1
+  },
+  "prefix_trim": 16,
+  "carrier": "Canonical label expansion to3 base5digits; leadingzero retained; last incomplete5bit word discarded.",
+  "score": "Average across9 bodies of (sum smoothedtrigram logprobability relative to fixeduniform48-character reference -2*nonprinting words -3*unknown national positions)/complete groups. Require eachbody>=60%printed,>=50%of printed alphabetic, normalizedlength>=20 or sentinel-1e6.",
+  "normalization": "NFKD ASCII uppercase, Finnish diacritics transliterated; fixed ITA2 printed repertoire; whitespace collapsed; Gutenberg marked header/footer trimmed.",
+  "null": "One common uniformly random83-label permutation, followed by same carrier/mapping/fullmenu; preserves equality/noadjacent-repeat/sharedheader/length.",
+  "seed": 20261013,
+  "nulls": 199,
+  "selection": "Fullmenu maximum across1200 setting/language pairs in target and eachnull.",
+  "signal_rule": "Menu empiricalp<=.01, targetscore>0, and>=6of9 bodies positive at the selectedsetting; otherwise NOTHING. Pretty fragments do not qualify.",
+  "public_all_nine": true,
+  "reserved_access": false,
+  "blind_claim": false,
+  "prior_all_nine": "All nine and mod101/header facts historically exposed; no fresh ninth-message claim.",
+  "limitations": "Finite syntax/language menu; no cryptographic family exclusion, key recovery, historical attribution or game link."
+}

@@ -1,0 +1,851 @@
+{
+  "messages": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true
+  },
+  "corpora": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "model": {
+        "letters": 658485,
+        "normalized_sha256": "07e976d13bb5324cf5fb0875811c279553286e273dd429e93e3a54b703d80ad0"
+      }
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "model": {
+        "letters": 468256,
+        "normalized_sha256": "021d82e2ce5aa0ec7a841c5560d3a647c55f334e7a3e92785e95a9429008c786"
+      }
+    }
+  },
+  "script_sha256": "293a80a5f1a312d8cb008b697e3baf6e8de5d616faf95b2b1b1e011d6b2be085",
+  "protocol": {
+    "id": "A01",
+    "tier": 1,
+    "hypothesis": "Absolute eye orientations encode Morse with centre separating letters.",
+    "expected": "The common setting produces valid Morse runs and English/Finnish decoded character structure beyond matched label relabelings.",
+    "settings": [
+      {
+        "dot_directions": [
+          1
+        ],
+        "dash_directions": [
+          2,
+          3,
+          4
+        ],
+        "dot_mask": 1,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1
+        ],
+        "dash_directions": [
+          2,
+          3,
+          4
+        ],
+        "dot_mask": 1,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1
+        ],
+        "dash_directions": [
+          2,
+          3,
+          4
+        ],
+        "dot_mask": 1,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1
+        ],
+        "dash_directions": [
+          2,
+          3,
+          4
+        ],
+        "dot_mask": 1,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2
+        ],
+        "dash_directions": [
+          1,
+          3,
+          4
+        ],
+        "dot_mask": 2,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2
+        ],
+        "dash_directions": [
+          1,
+          3,
+          4
+        ],
+        "dot_mask": 2,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2
+        ],
+        "dash_directions": [
+          1,
+          3,
+          4
+        ],
+        "dot_mask": 2,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2
+        ],
+        "dash_directions": [
+          1,
+          3,
+          4
+        ],
+        "dot_mask": 2,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          2
+        ],
+        "dash_directions": [
+          3,
+          4
+        ],
+        "dot_mask": 3,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          2
+        ],
+        "dash_directions": [
+          3,
+          4
+        ],
+        "dot_mask": 3,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          2
+        ],
+        "dash_directions": [
+          3,
+          4
+        ],
+        "dot_mask": 3,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          2
+        ],
+        "dash_directions": [
+          3,
+          4
+        ],
+        "dot_mask": 3,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          3
+        ],
+        "dash_directions": [
+          1,
+          2,
+          4
+        ],
+        "dot_mask": 4,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          3
+        ],
+        "dash_directions": [
+          1,
+          2,
+          4
+        ],
+        "dot_mask": 4,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          3
+        ],
+        "dash_directions": [
+          1,
+          2,
+          4
+        ],
+        "dot_mask": 4,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          3
+        ],
+        "dash_directions": [
+          1,
+          2,
+          4
+        ],
+        "dot_mask": 4,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          3
+        ],
+        "dash_directions": [
+          2,
+          4
+        ],
+        "dot_mask": 5,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          3
+        ],
+        "dash_directions": [
+          2,
+          4
+        ],
+        "dot_mask": 5,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          3
+        ],
+        "dash_directions": [
+          2,
+          4
+        ],
+        "dot_mask": 5,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          3
+        ],
+        "dash_directions": [
+          2,
+          4
+        ],
+        "dot_mask": 5,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2,
+          3
+        ],
+        "dash_directions": [
+          1,
+          4
+        ],
+        "dot_mask": 6,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2,
+          3
+        ],
+        "dash_directions": [
+          1,
+          4
+        ],
+        "dot_mask": 6,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2,
+          3
+        ],
+        "dash_directions": [
+          1,
+          4
+        ],
+        "dot_mask": 6,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2,
+          3
+        ],
+        "dash_directions": [
+          1,
+          4
+        ],
+        "dot_mask": 6,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          3
+        ],
+        "dash_directions": [
+          4
+        ],
+        "dot_mask": 7,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          3
+        ],
+        "dash_directions": [
+          4
+        ],
+        "dot_mask": 7,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          3
+        ],
+        "dash_directions": [
+          4
+        ],
+        "dot_mask": 7,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          3
+        ],
+        "dash_directions": [
+          4
+        ],
+        "dot_mask": 7,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          4
+        ],
+        "dash_directions": [
+          1,
+          2,
+          3
+        ],
+        "dot_mask": 8,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          4
+        ],
+        "dash_directions": [
+          1,
+          2,
+          3
+        ],
+        "dot_mask": 8,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          4
+        ],
+        "dash_directions": [
+          1,
+          2,
+          3
+        ],
+        "dot_mask": 8,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          4
+        ],
+        "dash_directions": [
+          1,
+          2,
+          3
+        ],
+        "dot_mask": 8,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          4
+        ],
+        "dash_directions": [
+          2,
+          3
+        ],
+        "dot_mask": 9,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          4
+        ],
+        "dash_directions": [
+          2,
+          3
+        ],
+        "dot_mask": 9,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          4
+        ],
+        "dash_directions": [
+          2,
+          3
+        ],
+        "dot_mask": 9,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          4
+        ],
+        "dash_directions": [
+          2,
+          3
+        ],
+        "dot_mask": 9,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2,
+          4
+        ],
+        "dash_directions": [
+          1,
+          3
+        ],
+        "dot_mask": 10,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2,
+          4
+        ],
+        "dash_directions": [
+          1,
+          3
+        ],
+        "dot_mask": 10,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2,
+          4
+        ],
+        "dash_directions": [
+          1,
+          3
+        ],
+        "dot_mask": 10,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2,
+          4
+        ],
+        "dash_directions": [
+          1,
+          3
+        ],
+        "dot_mask": 10,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          4
+        ],
+        "dash_directions": [
+          3
+        ],
+        "dot_mask": 11,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          4
+        ],
+        "dash_directions": [
+          3
+        ],
+        "dot_mask": 11,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          4
+        ],
+        "dash_directions": [
+          3
+        ],
+        "dot_mask": 11,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          2,
+          4
+        ],
+        "dash_directions": [
+          3
+        ],
+        "dot_mask": 11,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          3,
+          4
+        ],
+        "dash_directions": [
+          1,
+          2
+        ],
+        "dot_mask": 12,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          3,
+          4
+        ],
+        "dash_directions": [
+          1,
+          2
+        ],
+        "dot_mask": 12,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          3,
+          4
+        ],
+        "dash_directions": [
+          1,
+          2
+        ],
+        "dot_mask": 12,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          3,
+          4
+        ],
+        "dash_directions": [
+          1,
+          2
+        ],
+        "dot_mask": 12,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          3,
+          4
+        ],
+        "dash_directions": [
+          2
+        ],
+        "dot_mask": 13,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          3,
+          4
+        ],
+        "dash_directions": [
+          2
+        ],
+        "dot_mask": 13,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          1,
+          3,
+          4
+        ],
+        "dash_directions": [
+          2
+        ],
+        "dot_mask": 13,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          1,
+          3,
+          4
+        ],
+        "dash_directions": [
+          2
+        ],
+        "dot_mask": 13,
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2,
+          3,
+          4
+        ],
+        "dash_directions": [
+          1
+        ],
+        "dot_mask": 14,
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2,
+          3,
+          4
+        ],
+        "dash_directions": [
+          1
+        ],
+        "dot_mask": 14,
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "dot_directions": [
+          2,
+          3,
+          4
+        ],
+        "dash_directions": [
+          1
+        ],
+        "dot_mask": 14,
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "dot_directions": [
+          2,
+          3,
+          4
+        ],
+        "dash_directions": [
+          1
+        ],
+        "dot_mask": 14,
+        "reading": "reverse",
+        "framing": "message"
+      }
+    ],
+    "mapping_settings": 56,
+    "corpus_settings": 2,
+    "centre_rule": "Orientation 0 terminates a letter. Consecutive centre eyes create no token.",
+    "morse_alphabet": {
+      "a": ".-",
+      "b": "-...",
+      "c": "-.-.",
+      "d": "-..",
+      "e": ".",
+      "f": "..-.",
+      "g": "--.",
+      "h": "....",
+      "i": "..",
+      "j": ".---",
+      "k": "-.-",
+      "l": ".-..",
+      "m": "--",
+      "n": "-.",
+      "o": "---",
+      "p": ".--.",
+      "q": "--.-",
+      "r": ".-.",
+      "s": "...",
+      "t": "-",
+      "u": "..-",
+      "v": "...-",
+      "w": ".--",
+      "x": "-..-",
+      "y": "-.--",
+      "z": "--..",
+      "1": ".----",
+      "2": "..---",
+      "3": "...--",
+      "4": "....-",
+      "5": ".....",
+      "6": "-....",
+      "7": "--...",
+      "8": "---..",
+      "9": "----.",
+      "0": "-----"
+    },
+    "excluded_prefix_canonical_labels": 16,
+    "prefix_removal": "Remove the physical eye cells belonging to the first 16 canonical physical trigrams in each message, before any traversal. Remaining cells keep original row/column order.",
+    "framing": "Row framing resets at each remaining physical row. Message framing concatenates remaining physical rows left-to-right/top-to-bottom without added separators.",
+    "reading": "Reverse every framed sequence in reverse settings. All nonempty dot/dash runs, including framing-edge runs, are decoded; nothing else is dropped.",
+    "primary": "Maximum across 56 settings and 2 corpora of mean smoothed corpus log-likelihood per Morse token. Invalid codes and decimal digits receive fixed log(1e-6); they reset language context. Valid letters use unigram at starts and conditional bigram thereafter.",
+    "syntax_diagnostic": "Maximum valid-code fraction across all 56 settings, reported with its own whole-menu null p; primary winner syntax also reported.",
+    "language_model": "ASCII-folded a-z stream from exact named English/Finnish Kalevala files; unigram and conditional bigram add-0.5 smoothing. No word segmentation or language-model tuning.",
+    "null": "One common uniform permutation of canonical labels 0..82, shared across all nine messages and settings. Convert permuted values to three base-5 digits with leading zeros, reconstruct original triangle cells, remove the same prefix cells and reapply complete menu.",
+    "preserved_by_null": "Canonical label equality, shared labels/prefix structure, no adjacent canonical repeats, canonical length and physical triangle geometry. Individual orientation frequencies are not fixed.",
+    "null_replicates": 199,
+    "seed": 202610100801,
+    "p_rule": "(1 + null maxima >= actual maximum) / (1 + null replicates)",
+    "decision": "SIGNAL if primary whole-menu empirical p <= 0.01; NOTHING otherwise. Syntax p is diagnostic, not a separate promotion gate.",
+    "limits": [
+      "Finite Morse partition/framing menu, not a cipher-family exclusion.",
+      "All nine messages were previously exposed; no held-out or blind validation.",
+      "No punctuation, prosigns, extended Finnish Morse alphabet, word boundaries or phase search.",
+      "Common label null preserves symbol structure but changes physical digit statistics."
+    ],
+    "run_command": "python scripts/tier1_morse.py --run --nulls 199",
+    "dependency": "Python 3.12 standard library only",
+    "actual_execution": "Requires explicit --run; preparation/description does not read messages."
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 9537,
+      "sha256": "beefa782338499578e985d08bfa0f6870c8add628c92ec96f0a7c4f7bcdfeb3d"
+    },
+    {
+      "path": "generated/setting_scores.json",
+      "bytes": 43424,
+      "sha256": "41d80d7f5f2ec8b554ec3c6a3fed45a2a3518fbe03a9c09f6dd8b188dc208cfa"
+    }
+  ],
+  "prior_check": "No Morse-named entry found in exact data/research-map.json and root notes/IDEAS.md during preparation. Existing Bacon binary-framing tests were not repeated.",
+  "repository_script_sha256": "1d3f8612035388adb7df99de8fc35589ea63a40c4d5549a0a2c5fd03df71eb27",
+  "integration_note": "script_sha256 records the executed CRLF source; repository_script_sha256 records Git LF normalization. Source text and computation are unchanged."
+}
