@@ -1,0 +1,156 @@
+{
+  "archive": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak",
+    "bytes": 34614072,
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f"
+  },
+  "asset": {
+    "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+    "bytes": 8884,
+    "sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+    "index_entries": 12144
+  },
+  "messages": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true
+  },
+  "prior_sources": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 30557,
+      "sha256": "3ffed4f3ec4688d97c2d8130aa0db1371699fe9f043a2bde0a81bad2f4e70e60"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_orb_plan.py",
+      "bytes": 13589,
+      "sha256": "fa19eca58878ccbc3e51491596f7c1851f290eabca4fab89df472b46a4be42d9"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_orb_plan_20261010\\INPUTS.json",
+      "bytes": 6281,
+      "sha256": "7d0dc2f7fab76a398c32d67268c843acbecd781d0a57b308b8dea48d3a7baa9c"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_orb_plan_20261010\\RESULT.json",
+      "bytes": 3476,
+      "sha256": "3a6f945c8fff8ee54a4391125ba13f7893a055fa1fb9e9141b0390811fe76181"
+    }
+  ],
+  "null_correction": "After the initial run, corrected null trie to start after fixed per-message marker. Initial source/script/result/control receipts retained in manifested generated files; same candidate and statistic menu. Actual score remains0.",
+  "script_sha256": "00b3242e813f4dc975e8189def9ead70266e2a925a65e139215424040d706403",
+  "protocol": {
+    "id": "A17",
+    "tier": 1,
+    "hypothesis": "Initial strings from the authored October orb quotations form fixed plaintext acrostics whose repeat patterns occur in canonical Eye messages under an injective substitution.",
+    "expected": "A fixed source acrostic prefix has multiple repeated-letter equalities beyond the fixed headers, with stronger maximum consistency than structure-matched random messages.",
+    "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+    "source_status": "Pinned shipped draft plan; not verified final localized tablet text.",
+    "orb_order": [
+      7,
+      3,
+      0,
+      1,
+      4,
+      10,
+      8,
+      9,
+      6,
+      5,
+      2
+    ],
+    "extraction": "Exactly the11 labeled blocks in file order. Each ends at first separator of3+ hyphens. Exclude blank lines, /,[,* metadata, standalone n), Teksti? draft note and numeric coordinate pairs. Preserve remaining authored line boundaries. Orb7 primary and explicitly marked alternative are separate. Unassigned prelude/appendix omitted. Join lines only for word tokenization, exactly matching A05 quotation extraction.",
+    "source_variants": [
+      "primary",
+      "explicit_alternative_orb7"
+    ],
+    "acrostic_types": [
+      "text_initial: first ASCII-folded letter of each quotation",
+      "line_initial: first ASCII-folded letter of each preserved quotation line",
+      "word_initial: first letter of each apostrophe-preserving A05 ASCII word token"
+    ],
+    "scopes": [
+      "concatenate all11 blocks in declared file order",
+      "each individual labeled block; text-initial singleton candidates are too short"
+    ],
+    "source_menu": "2variants x3types x12scopes=72 raw strings. Keep source strings of length>=8 and deduplicate identical strings with all provenance aliases retained.",
+    "matching": "At every canonical Eye offset, compare only a source string prefix starting at source offset0. Require both plaintext equality=>ciphertext equality and inequality=>inequality. Stop at first conflicting equality or at either sequence end; no deletion, resynchronization, source-offset search, fitted words or emitted substitution key.",
+    "searched_lengths": "Every consistent source-prefix length through that first conflict/end. Minimum8 positions at canonical index>=16 and at least2 repeated-letter constraints at those randomized positions. No tuned length cap. Full fixed-acrostic matches also reported as a diagnostic.",
+    "information_score": "For qualifying prefix, sum over positions at canonical index>=16: log82 for a repeated source letter; log(82/(83-d)) for a newly seen letter when d distinct source letters have already appeared in this alignment. First aligned letter contributes0. d is counted before adding current letter. Header comparisons constrain consistency but earn no score. This is a fixed rank statistic, not an exact probability for the trie null.",
+    "primary": "Maximum information score over all actual source candidates, all nine canonical messages, all ciphertext offsets, and all consistent prefix lengths. No eligible match gives0. The same entire menu/statistic is evaluated in each null.",
+    "headers": "Canonical labels0..15 per message are fixed in the null. Matches contained in this fixed region are diagnostic only. Primary requires>=8 randomized body positions and>=2 repeated-letter constraints involving randomized positions.",
+    "shared_starts": "Ciphertext offsets0 and16 are included in the full-position menu and separately summarized diagnostically. Shared copies do not multiply the primary maximum.",
+    "null": "Keep each first canonical label as its fixed message marker, and build the prefix trie from labels at index1 onward. Keep every trie edge at depth<=15 fixed, preserving canonical indices0..15. At later nodes assign child edge labels uniformly without replacement from0..82 excluding the assigned parent label. Distinct siblings preserve every original pairwise shared-prefix length; shared trie edges keep copied prefixes identical. Reject only nulls missing any of the83 labels. This changes body equality patterns, unlike common global label relabeling.",
+    "null_preserved": [
+      "Every canonical message length",
+      "Exact first16 header labels/equality",
+      "Every pairwise post-marker longest common prefix length and all shared trie paths",
+      "No adjacent canonical repeat",
+      "83-symbol global support"
+    ],
+    "null_not_preserved": [
+      "Exact body symbol frequencies",
+      "Nonprefix within/cross-message repeat placements"
+    ],
+    "null_replicates": 199,
+    "seed": 2026101017,
+    "p_rule": "(1+null whole-menu maximum >= observed maximum)/(1+nulls), conservative1e-12 tie tolerance.",
+    "decision": "SIGNAL only if observed score>0 and whole-menu empirical p<=.01; NOTHING otherwise. Incomplete acrostic matches are leads only, never recovered plaintext.",
+    "prior_check": "Root IDEAS lists A17 as planned; no completed acrostic-pattern test in current exact map. A05 tested48 fixed direct character/word-initial lookup maps with language scoring, not source equality patterns. Earlier manuscript/Kalevala scans are not rerun.",
+    "dependency": "Python3.12 standard library and exact root tier1_orb_plan.py extraction definitions only; no main execution.",
+    "command": "python scripts/tier1_tablet_acrostics.py --run --nulls 199",
+    "historical_audit": "Optional pre_marker_fix files preserve the initial flawed-null run and exact old source. They are historical receipts, not required to regenerate the final screen.",
+    "limits": [
+      "Fixed source-prefix/menu screen, not an exclusion of acrostic or tablet ciphers.",
+      "Strict injective substitution assumption excludes homophonic and stateful encoders.",
+      "Draft line wraps are authored in this file but unverified as final tablet lineation.",
+      "Shared headers and all-nine data are already known; no blind or held-out claim.",
+      "Uniform trie null is a structural baseline, not a validated Eye encoder.",
+      "Pattern consistency does not recover a key or establish readable plaintext."
+    ]
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/acrostics.json",
+      "bytes": 28904,
+      "sha256": "328f1a95dd3beef4d269a8de96f7f87363ecb963ec1d21e217fb39839ad30159"
+    },
+    {
+      "path": "generated/candidate_scores.json",
+      "bytes": 3420,
+      "sha256": "745de841d1eab161b3b363b8ed811ef8c1bc5d790aec56022ea05e9f7aa3c6af"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 45297,
+      "sha256": "d5fd1c0a2437be69cab67b6311068c0c370364f03cc918f7e057d2c7ebf51aac"
+    },
+    {
+      "path": "generated/pre_marker_fix_receipt.json",
+      "bytes": 63932,
+      "sha256": "ddaecab4f2f88678e02da33983e0489d32d64112de37e2c409d83328ac7162ee"
+    },
+    {
+      "path": "generated/pre_marker_fix_script.py",
+      "bytes": 21766,
+      "sha256": "9503e19fe859578398af48c896643cf21104e226a5c621ed58016bf29aec2970"
+    }
+  ]
+}

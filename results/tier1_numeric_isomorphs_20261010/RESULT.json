@@ -1,0 +1,183 @@
+{
+  "idea": "A44",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Nonidentity equality-pattern passages have exact affine substitutions over the literal numerical labels F83",
+  "duplicate_check": {
+    "ledger_rows": [
+      "| A44 | 5×3=15 | Isomorphic passages use affine substitutions on the literal83 labels. | Nonidentity equal-pattern windows have exact mod83 affine correspondence beyond two fitting points. | Fixed12/16/24-label repeat-bearing windows; infer numeric maps and compare the complete window menu to common-label nulls. | RUNNING; untested. |"
+    ],
+    "exact_map_matches": [],
+    "historical_different_models": [
+      {
+        "id": "affine-shuffle",
+        "title": "Original-menu affine shuffles",
+        "rule": "Same fixed-rank rotate/pull model, B[p]=(m*p+b) mod83, common reset/key; interior rank zero retained; test the original 86 affine menu actions.",
+        "limits": "The other 251 menu actions, arbitrary affine offsets outside the menu, rank books, and cipher families remain open."
+      },
+      {
+        "id": "autonomous-recurrence",
+        "title": "Autonomous affine recurrence, orders 1–8",
+        "rule": "Current labels or base-five coordinates must be an affine function of at most eight preceding values with fixed coefficients per stream.",
+        "limits": "No plaintext input enters this model. Hidden state, nonlinear updates and input-driven ciphers are not excluded."
+      },
+      {
+        "id": "third-order-feedback",
+        "title": "Affine ciphertext feedback through three lags",
+        "rule": "Subtracting three fixed prior-ciphertext terms over F83 must leave at most 30 residual codes; the third-lag coefficient is nonzero.",
+        "limits": "This is a numerical-label model with a small codebook; nonlinear label maps, varying keys and larger supports remain open."
+      }
+    ],
+    "scope": "Historical shuffle, autonomous recurrence and feedback tests do not test literal F83 maps between isomorphic windows"
+  },
+  "definition": {
+    "field": "F83, literal canonical values0..82, zero retained",
+    "header_labels_trimmed": 16,
+    "window_lengths": [
+      12,
+      16,
+      24
+    ],
+    "directions": "Both forward and reverse canonical readings; every start within each of nine body streams, no crossing message boundaries",
+    "pattern": "First-occurrence integer equality signature; two windows share a signature iff a bijective symbol correspondence exists",
+    "eligibility": "At least5 distinct correspondences, length-distinct>=2 repeat constraints, and at least4 changed distinct pairs",
+    "identity_copies": "Identical ciphertext windows discarded; identity maps therefore excluded",
+    "repeat_constraints": "Repeated positions are necessary pattern checks, not independent affine equations",
+    "map_deduplication": "Exact pair-set maps deduplicated across all window occurrences, lengths and both directions; a map and its inverse count once",
+    "affine_fit": "First two distinct source/target pairs uniquely determine a!=0,b mod83; EVERY distinct correspondence, including all remaining pairs, is checked exactly",
+    "primary_statistic": "Lexicographic (largest distinct-correspondence count among exact eligible fits, total distinct eligible exact-fit maps); (0,0) when no exact fit",
+    "menu_correction": "One statistic on the union of every searched length, direction, start, message and eligible pair; same union in each null",
+    "signal_rule": "At least one exact eligible fit and add-one whole-menu upper tail<=.01 over199 nulls; no partial-fit metric, text score or tuned diagnostic"
+  },
+  "coverage": {
+    "body_lengths_after_header16": {
+      "east1": 83,
+      "west1": 87,
+      "east2": 102,
+      "west2": 86,
+      "east3": 121,
+      "west3": 108,
+      "east4": 103,
+      "west4": 104,
+      "east5": 98
+    },
+    "by_length": {
+      "12": {
+        "all_oriented_windows": 1586,
+        "discarded_insufficient_distinct_or_repeats": 1404,
+        "repeat_bearing_windows": 182,
+        "equality_pattern_groups": 86,
+        "groups_with_multiple_window_occurrences": 36,
+        "groups_with_nonidentical_sequences": 36,
+        "discarded_equal_ciphertext_window_pairs": 4,
+        "nonidentical_isomorph_window_pairs": 224,
+        "eligible_window_pair_occurrences": 222,
+        "discarded_fewer_than_four_changed_pairs": 2
+      },
+      "16": {
+        "all_oriented_windows": 1514,
+        "discarded_insufficient_distinct_or_repeats": 964,
+        "repeat_bearing_windows": 550,
+        "equality_pattern_groups": 347,
+        "groups_with_multiple_window_occurrences": 103,
+        "groups_with_nonidentical_sequences": 103,
+        "discarded_equal_ciphertext_window_pairs": 0,
+        "nonidentical_isomorph_window_pairs": 369,
+        "eligible_window_pair_occurrences": 367,
+        "discarded_fewer_than_four_changed_pairs": 2
+      },
+      "24": {
+        "all_oriented_windows": 1370,
+        "repeat_bearing_windows": 1200,
+        "discarded_insufficient_distinct_or_repeats": 170,
+        "equality_pattern_groups": 1027,
+        "groups_with_multiple_window_occurrences": 127,
+        "groups_with_nonidentical_sequences": 127,
+        "discarded_equal_ciphertext_window_pairs": 0,
+        "nonidentical_isomorph_window_pairs": 264,
+        "eligible_window_pair_occurrences": 264
+      }
+    },
+    "total": {
+      "all_oriented_windows": 4470,
+      "discarded_insufficient_distinct_or_repeats": 2538,
+      "repeat_bearing_windows": 1932,
+      "equality_pattern_groups": 1460,
+      "groups_with_multiple_window_occurrences": 266,
+      "groups_with_nonidentical_sequences": 266,
+      "discarded_equal_ciphertext_window_pairs": 4,
+      "nonidentical_isomorph_window_pairs": 857,
+      "eligible_window_pair_occurrences": 853,
+      "discarded_fewer_than_four_changed_pairs": 4
+    },
+    "distinct_correspondence_events": 410,
+    "event_distinct_counts": {
+      "8": 12,
+      "9": 31,
+      "10": 61,
+      "12": 38,
+      "13": 54,
+      "14": 87,
+      "17": 2,
+      "18": 2,
+      "19": 26,
+      "20": 3,
+      "21": 15,
+      "22": 79
+    },
+    "maximum_eligible_distinct_correspondences": 22,
+    "deduplication": "One event per exact correspondence map or inverse, regardless of length, direction, position or repeated occurrences"
+  },
+  "observed": {
+    "statistic": [
+      0,
+      0
+    ],
+    "maximum_exact_fit_distinct_correspondences": 0,
+    "exact_fit_distinct_events": 0,
+    "exact_fit_window_pair_occurrences": 0,
+    "exact_fit_examples": []
+  },
+  "null": {
+    "type": "199 common83-label permutations, one bijection shared by all nine messages per trial",
+    "seed": 202610100044,
+    "trials": 199,
+    "preserves": "Every equality pattern/isomorph occurrence, eligible pair, distinct/repeat/changed counts, event/inverse deduplication, window lengths/positions and header trimming",
+    "efficient_replay": "Candidate correspondence events computed once; each trial conjugates every pair by its common permutation. This is exactly equivalent to regrouping relabeled windows because all eligibility and map-equality relations are invariant",
+    "exceedances": 199,
+    "add_one_menu_p": 1.0,
+    "ties": "Ties count as exceedances",
+    "null_exact_fit_counts": {
+      "0": 199
+    },
+    "null_maximum_distinct_strengths": {
+      "0": 199
+    },
+    "minimum_statistic": [
+      0,
+      0
+    ],
+    "maximum_statistic": [
+      0,
+      0
+    ]
+  },
+  "implementation_checks": {
+    "affine_parameter_replay": "6806/6806 nonzero(a), b maps recovered exactly on five fixed labels; all inverses fit",
+    "negative_example": "one changed third-or-later equation rejects the affine fit",
+    "equality_patterns": "first-occurrence signatures agree exactly under injective label substitutions",
+    "map_deduplication": "correspondence maps and their inverse use one canonical event",
+    "nonlinear_relabel_example": "equality pattern retained; numerical affine example destroyed",
+    "scope": "Local implementation checks only, not a held-out Eye test or recovery validation"
+  },
+  "numerical_line": "A44 NOTHING: 410 distinct eligible maps from 853 window pairs; exact fits=0, max distinct=0; 199/199 common-label menu null exceedances, p=1.000; header16, lengths12/16/24.",
+  "limitations": [
+    "Tier1 finite window screen, not an exclusion of affine or other cipher families, unknown-key recovery, plaintext recovery or biological/source interpretation",
+    "Equal ciphertext patterns do not establish equal plaintext passages. Numerical affine support alone would require a concrete new encoder and Tier2 validation",
+    "All nine known messages are reused; no fresh held-out validation. Overlaps/repeated copies are dependent and neither window nor map counts are treated as independent trials",
+    "Only exact full correspondence fits in literal F83 are tested; no partial fits, relabeling search, alternative moduli, larger windows or flexible alignments",
+    "Within-screen menu null has resolution1/200; wider accumulated search-program selection is not corrected"
+  ],
+  "elapsed_seconds": 0.41419530000712257
+}
