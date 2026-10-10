@@ -1,0 +1,181 @@
+{
+  "family": "keyword-2x41-mixed-radix/nonzero83-channel",
+  "tier": 1,
+  "date": "2026-10-10",
+  "independent_keys": 1,
+  "script": {
+    "path": "scripts/tier1_keyword_mixed_radix.py",
+    "bytes": 26008,
+    "sha256": "a4670b194578c2e93e0193717844ce96358bb950cd75c548aff92d2f072ea027"
+  },
+  "docs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 131099,
+      "sha256": "4eef5b7ce1ccf2f9b49f885123c61714d203b36fd64de70159176abc96d684fa"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    }
+  ],
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_keyword_autokey.py",
+    "data/derived/messages.json",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json"
+  ],
+  "guarded_helper": {
+    "path": "scripts/tier1_keyword_autokey.py",
+    "bytes": 21034,
+    "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+  },
+  "guarded_functions": [
+    "alphabet",
+    "invert",
+    "normalize"
+  ],
+  "starter_packet": {
+    "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "known_whole_packet_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+    "whole_packet_rehashed": false,
+    "access": "bounded original prefix through eighth object; no later keys parsed/used",
+    "consumed_prefix_utf8_bytes": 4281,
+    "consumed_prefix_sha256": "eebbbb2932979272c00a03f6f2e4d809d46330f029d28fef2ab66e76174dd6f8",
+    "selected_rows_sha256": "8d2cf11bf8b1f3f3e76d2a9f8cf9128429b8d3af49ac2c18e29dd6869b2f74a6"
+  },
+  "canonical_inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+  "plain_order": "deduplicate normalized keyword characters in inventory; append remaining Unicode-sorted complete82",
+  "label_order": "alphabet(word,'numeric_mixed') only",
+  "block_length": "len(normalized keyword)",
+  "exact_rule": {
+    "phase": "t0=c1; first observed c0 seed metadata",
+    "channel_inverse": "d_t=(R(c[t+1])-R(c[t]))%83; q=d-1; d0 UNKNOWN",
+    "fractionation": "r=p//41, s=p%41; A=base2(r), B=base41(s); T=A*41**n+B; n big-endian base82 q digits",
+    "inverse": "T=base82(q); A,B=divmod(T,41**n); recover n binary and41-ary digits; p=41*r+s",
+    "final_block": "actual n; no padding/drop/extra offset",
+    "body": "decode FULL blocks then render p[15:]; crossing header/body block may depend on later body q",
+    "body_replay": "a=floor(15/b)*b; retain entire decoded p[a:] and preceding c[a], repack aligned blocks, replay then trim15-a outputs",
+    "unknown": "any d0 => entire n-position block UNKNOWN; raw wire digits retained for numerical replay only"
+  },
+  "preparation_correction": {
+    "failed_initial_attempt": "ValueError: Original pretty-printed root keys array absent",
+    "point": "source preparation after synthetic fixtures, before Eye decoding",
+    "reason": "existing public packet is compact, not pretty-printed",
+    "repair": "character-stream root keys parser stops after eighth object",
+    "input_scope": "no later keys parsed or used; no protected answer access; no scientific result"
+  },
+  "finite_menu": {
+    "literal_keys": 8,
+    "distinct_constructions": 8,
+    "settings_per_key": 1,
+    "direction": "canonical forward",
+    "framing": "full phase; render suffix16 only"
+  },
+  "duplicate_evidence": [],
+  "historical_distinction": "Map joint-fractionation/body-local fractionation permute three base5 orientation digits and <=30 codewords; strict paired-coordinate length test also differs. This is keyed2x41 bijection after a nonzero83 channel.",
+  "mathematical_compatibility": {
+    "total": "2**n*41**n=82**n; all digit blocks bijective",
+    "no_adjacent": "q+1 in1..82",
+    "isomorphism": "Same aligned plaintext block indices/P and phase imply same increments; common seed-rank shift gives fixed R-conjugate translation. Different keyword P/phase is not automatically isomorphic.",
+    "caveats": "Not historical Bifid, verified Noita source, universal Eye-isomorph explanation, empirical flatness proof or mod101 explanation."
+  },
+  "fixtures": {
+    "status": "PASS",
+    "before_eye_access": true,
+    "exhaustive_rectangular_blocks": 6806,
+    "independent_oracle": "Binary string int and explicit positional41 arithmetic; compare every82^1+82^2 block.",
+    "supplied_key_roundtrip_cases": 112,
+    "fixed_vector": {
+      "plain": [
+        1,
+        41
+      ],
+      "q": [
+        21,
+        0
+      ]
+    },
+    "checks": [
+      "total82^n rectangular bijection",
+      "empty/one/partial/multiple blocks",
+      "all8 supplied-word orders",
+      "both fixed synthetic seeds",
+      "literal supplied-key known plaintext",
+      "independent rank/identity channel vectors",
+      "no adjacent ordinary repeats",
+      "all83 labels reachable",
+      "fixed phase/P common-action conjugacy",
+      "cross-boundary whole-block-context body replay",
+      "non-divisor word lengths and short final block",
+      "whole invalid block retained UNKNOWN",
+      "q0 original numeric wire replay, not plaintext recovery"
+    ]
+  },
+  "dependencies": "Python3 standard library only; no random seeds/scorers",
+  "safeguards": "No private/raw/scratch/truth/other results, source/game execution, downloads or run_all.py; all-nine public facts known, not blind.",
+  "actual_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "actual_label_convention": "values directly; identity0..82 support asserted",
+  "message_lengths": {
+    "east1": 99,
+    "west1": 103,
+    "east2": 118,
+    "west2": 102,
+    "east3": 137,
+    "west3": 124,
+    "east4": 119,
+    "west4": 120,
+    "east5": 114
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 961,
+      "sha256": "71d49f2415092da094e97ca861c91aa79d1bf58381c4d42e2adac7bf75f1bc5d"
+    },
+    {
+      "path": "generated/STARTER_KEYS.json",
+      "bytes": 10983,
+      "sha256": "1e0796e7974d935c684224b7e100fa5c28b20a1800d60a484255d4ce21988ee7"
+    },
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 5191,
+      "sha256": "7162623f977e8ba8d1f38bf30162704857323c612cf5acdcd567b6221db96c82"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 308546,
+      "sha256": "a0e2021cca2b7b3465dc0e4b336cd0a8646910b8200491f8b4b295026922de47"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 20572,
+      "sha256": "88baab1689d69ef6217278e61b5f44053acab30682989da3deaf0a63da61d29b"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 575,
+      "sha256": "0e37c5d699cf50c359a70d1c762d4e76456089c9503a3093401dc135e4907993"
+    }
+  ],
+  "regenerate": "python scripts/tier1_keyword_mixed_radix.py --root . --out results/tier1_keyword_mixed_radix_20261010 --readability-result NOTHING --expected-transcript-sha 88baab1689d69ef6217278e61b5f44053acab30682989da3deaf0a63da61d29b"
+}

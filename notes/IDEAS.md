@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 original screens plus subsequent compatibility/source checks and direct interpretations; 16,565 executed literal variant/key pairs, including 2,352 precluded pairs; 379 capacity-only candidates, 6 missing book anchors and 50 repeats separate.
-SIGNAL today: no readable plaintext; latest plaintext-feedback/running-key/unequal-wheel trials read all 234 executed bodies without a passage. A40/A87 selected p=.010 remains exploratory.
+Ideas tried today: 89 original screens plus subsequent compatibility/source checks and direct interpretations; 16,589 executed literal variant/key pairs, including 2,352 precluded pairs; 379 capacity-only candidates, 6 missing book anchors and 50 repeats separate.
+SIGNAL today: no readable plaintext; latest coordinate-block, matrix-pair and rectangle-pair trials inspected all 216 full outputs without a passage. A40/A87 selected p=.010 remains exploratory.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: polygraphic block-cipher hypotheses with literal keyword keys; check exact prior scope first and keep statistical structure screens secondary.
+Next: source-provenanced game/tablet phrases as literal keys for compatible direct-decryption models; check exact prior scope first and keep statistical structure screens secondary.
 
 # Idea ledger
 
@@ -398,6 +398,62 @@ trials add26 executed variant/key pairs:8 feedback,10 book/word and8 wheels.
 Their234 bodies/23,192 retained slots were all read. The6 missing book anchors
 remain source-capacity-only rows. No whole-family exclusion or Tier2 promotion
 follows from these finite supplied-key failures.
+
+### Keyworded block encodings — completed direct attempts
+
+These three proposals use one independently supplied starter word per row.
+They are explicitly invented adaptations, not recovered developer mechanisms.
+Each uses the original eight starters, one fixed rule and eight distinct
+derived keys within its family. All 24 family/word pairs have linked rows.
+
+| Rank / hypothesis | Expected observation | Tier 1 test / result |
+| --- | --- | --- |
+| 1 key: a word supplies a rectangular coordinate-block encoding and its block length. | Undoing the fixed coordinate packing reveals sustained Finnish/English. | **NOTHING**: 8 pairs; all 72 full outputs and their bodies read; 8,216 full / 7,136 body slots; 0 UNKNOWN, 0 coherent passages; 72 full and 72 whole-block-context body roundtrips. [Rows](../results/tier1_keyword_mixed_radix_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_mixed_radix_20261010/RESULT.json). |
+| 1 key: a word supplies an invertible two-character matrix. | One shared matrix and keyword alphabet decode readable text. | **NOTHING**: 8 pairs; all 72 full outputs read; 8,216 full / 7,136 body slots; 0 UNKNOWN, 0 coherent passages; 72 full and 72 carried-pair body roundtrips. [Rows](../results/tier1_keyword_shear_blocks_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_shear_blocks_20261010/RESULT.json). |
+| 1 key: a word supplies a conditional rectangle rule for character pairs. | The nonlinear pair substitution reveals readable text under a fixed word. | **NOTHING**: 8 pairs; all 72 full outputs read; 8,216 full / 7,136 body slots; 0 UNKNOWN, 0 coherent passages; 72 full and 72 carried-pair body roundtrips. [Rows](../results/tier1_keyword_rectangle_pairs_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_rectangle_pairs_20261010/RESULT.json). |
+
+All three use the complete 82-character inventory, with unique normalized
+keyword characters first and remaining characters in Unicode order. R is the
+inverse of the keyword-mixed 83-label order. The first observed label c0 is
+declared seed metadata; the first decoded event is c1. Increments satisfy
+d=(R(current)-R(previous)) mod 83, q=d-1. Legal q=0 means distance 1; an
+unsupported d=0 remains UNKNOWN. Encoding adds 1+q modulo 83. Printable output
+and no adjacent repeats are therefore automatic, and do not supply SIGNAL.
+
+For coordinate blocks, b is the normalized word length. Split each plaintext
+index p into r=p//41 and s=p%41. In a block of actual width n, pack the r digits
+in base 2 as A and the s digits in base 41 as B; T=A*41^n+B emits n base-82
+digits. Inversion unpacks that same rank. The final short block uses its actual
+width, without padding. This is a rectangular mixed-radix proposal, not the
+historical square Bifid rule or the old base-5 orientation permutations.
+
+For matrix pairs, a and b are the alternating-position sums of normalized
+keyword character ordinals modulo 82. The matrix is
+[[1,a],[b,1+a*b]] modulo 82, with determinant 1. For rectangle pairs, place
+the keyword alphabet in two rows of 41: same-row pairs move right by one,
+otherwise same-column pairs move down by one, otherwise exchange columns.
+Identical pairs follow the same-row rule; no filler is inserted or removed.
+Both pair models retain an odd final singleton unchanged. These are our
+Hill-style and filler-free rectangular Playfair-style adaptations, with
+explicit keyword recipes rather than claims about their historical authors.
+
+Blocks/pairs start at c1 and include the 15 decoded header units. Body display
+starts at plaintext slot 15 (cipher output c16); alignment is never reset.
+Body re-encryption retains crossing-block header context. In particular, the
+coordinate decoder can depend on later body digits to finish a header block;
+its check is not an independent streaming decoder. Full header-plus-body
+inspection avoids discarding a possible phrase at that boundary.
+
+Matching aligned plaintext blocks give identical increments and a fixed
+R-conjugate output translation. This is conditional compatibility, not proof
+that these recipes explain every observed isomorph, shared plaintext header,
+flatness or mod-101 observation. Synthetic oracle, inverse and boundary checks
+passed before candidate decoding; they verify implementations, not recovery
+of unknown keys. Parser corrections and display-only changes retain their
+source provenance. No score, p-value, solver fitting, freeze, independent
+review or research-map entry was added. Together these trials add 24 executed
+pairs, 216 full outputs / 24,648 decoded slots and 21,408 body slots. Their
+failure does not exclude the broader cipher families.
 
 ### Different plaintext units — completed cheap direct attempts
 
