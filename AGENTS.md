@@ -1,5 +1,25 @@
 # Active goal — October 10, 2026 creative search
 
+**October 10 steering: prioritize direct decryption with small, lore-derived
+keys.** Keep the two tiers and idea ledger, but run fewer statistical structure
+screens. A p≈.01 hit among many exploratory tests does not by itself justify
+more work. Rank cipher/key pairs by independent key count; begin with
+ciphertext-autokey/GAK-style and keyed deck/progressive hand-cipher models
+compatible with the known structure. Use game names, Finnish lore, Kalevala,
+tablet text and keyword-mixed alphabets as literal keys/primers. Log each
+family/literal-key pair as a Tier 1 row, with linked compact trial tables when
+needed. Substantive readable Finnish/English under one reproducible rule is
+the direct-decryption success criterion; it needs no p-value. Preserve invalid
+positions and verify re-encryption; isolated words are not a solution.
+
+Deterministic keyword trials are explicitly authorized Tier 1 work without
+freezing, independent review or fitted-key recovery calibration. The existing
+planted-key gate still applies to campaigns fitting unknown keys. Promote
+credible readable output to Tier 2 immediately. Work through the nineteen
+remaining ambiguity questions and distinguish missing rules from evidence
+only the user can provide. Investigate primary accounts of Purho/Harjola's
+solved secrets and earlier puzzles without assuming individual authorship.
+
 The user has reopened the search for a reproducible solution to all nine Eye
 Messages. This replaces the stopped October 9 decision phase. That phase's
 frozen results and discovery-order correction remain historical evidence,
@@ -13,11 +33,15 @@ one-line hypothesis, expected observation, test, and SIGNAL / NOTHING / UNCLEAR
 result plus one numerical line. Check that ledger and the existing research map
 before testing; do not repeat an exact test. A new twist on a previously closed
 family is allowed. Aim for many ideas per day. Each screen gets at most about
-one hour and a quick script compared with a simple shuffled-label or
-structure-matched random-message null. Tier 1 needs no freeze, independent
+one hour. Statistical screens compare a quick script with a simple shuffled-label
+or structure-matched random-message null. Literal decryption trials use readable
+plaintext and exact re-encryption, without needing a null or p-value.
+Tier 1 needs no freeze, independent
 review or research-map entry. A screen is a lead, not an exclusion or a solution.
 
-**Tier 2: full rigor, only after SIGNAL against a null.** Tell the user immediately,
+**Tier 2: full rigor, only after credible SIGNAL.** Readable decryption can supply
+SIGNAL directly; statistical leads must account for their tested menu and prior
+selection. Tell the user immediately,
 then apply the existing source/settings/budget freeze, independent prediction
 checks, one independent review, and a research-map entry. Failed/capped recovery
 runs remain failures for the planted-key gate and UNKNOWN for exclusion.

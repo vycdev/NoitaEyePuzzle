@@ -1,31 +1,27 @@
 # Noita Eye Messages
 
 **Unsolved. Creative search reopened on October 10, 2026.**
-The [active goal](notes/SOLVE_GOAL.md) uses cheap exploratory screens by default,
-with full rigor only for a signal against a matched null. Follow the current
+The [active goal](notes/SOLVE_GOAL.md) uses cheap exploratory trials by default,
+with full rigor for a promising result. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **86 ideas screened; 84 ranked follow-ups**.
-Seventy-four screens have null comparisons; twelve are source/capacity preflights.
-The expanded CRC dictionary gives 12 new hits versus 10.44 expected (p=.343).
-Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
-One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
-was already exposed in the broad scan. The [Tier 2 review](results/tier2_crc_headers_20261010/DECISION.md)
-checks the match but finds no selection-adjusted evidence or new prediction.
+October 10 checkpoint: **89 ideas screened; 87 ranked follow-ups**.
+Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
+The current priority is literal decryption with small lore-derived keys.
+Signed autokey, fixed-insertion deck, XGAK and Chaocipher trials completed **5,880
+family/key pairs**, with no readable candidate. Another 1,176 positive-step
+autokey pairs were incompatible with the known A-B-A repeats; their failure
+adds no evidence against GAK. Each pair has a linked ledger row. These are finite key constructions,
+not exclusions of unknown alphabets or whole cipher families.
 
-The latest combinatorial, quinary-state and row-geometry screens find no signal.
-Direct RNG histories (.330), a compact board (.580), literal MTF (.080),
-transition concentration (.775), transpose lists (.975) and frequency lists
-(.535) also return NOTHING. Their exact scopes and receipts stay in the ledger;
-these fixed readings do not exclude broader stateful models.
-October enemy lists and native metadata supply no codebook or Eye-specific clue.
-A proposed small LZW table repeats an existing bound; the font filename audit
-supplements an already known archive gap. Neither is counted as a new screen.
-The rejection-RNG follow-up also returns NOTHING (.395) across the full state
-period; reflected east/west sheets (.600) and raw-row parity (.540) also return
-NOTHING, as do cross-panel seams (.620). These tests supplied no decoder.
-Next: a genuinely new source or encoding rule.
+The [nineteen-question triage](notes/UNCLEAR_TRIAGE.md) finds 3 local checks,
+5 missing-rule questions, 2 empty channels and 9 unsupported source claims;
+none currently requires your login or download. Developer sources supply no
+verified preferred Eye cipher. The selected CRC and turtle p=.010 hits remain
+exploratory; the [CRC review](results/tier2_crc_headers_20261010/DECISION.md)
+finds no selection-adjusted evidence. Readable, reproducible plaintext needs
+no p-value. Exact prior screen results remain in the ledger.
 
 ## Historical October 9 decision
 

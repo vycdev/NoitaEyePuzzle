@@ -1,0 +1,960 @@
+{
+  "tier": 1,
+  "idea": "A87",
+  "result": "SIGNAL",
+  "assessment": {
+    "menu_count": 256,
+    "null_count": 199,
+    "menu_p": 0.01,
+    "null_max_ge_count": 1,
+    "target_menu_max": 3.5788023758520193,
+    "best": {
+      "metric": "o1.c-1.full.r0.p0.edge_repeats",
+      "raw_value": 0.47304383320805166,
+      "null_mean": 0.3888060265539734,
+      "null_sd": 0.022710936679914768,
+      "standardized_score": 3.5788023758520193,
+      "single_metric_ge_count": 0
+    },
+    "null_max_quantiles": {
+      "0.5": 1.7291909635719986,
+      "0.95": 2.8252203576519967,
+      "0.99": 3.331278520602058
+    }
+  },
+  "readings": 64,
+  "metric_columns": 256,
+  "nulls": 199,
+  "seed": 202610100087,
+  "scored_full_glyphs": 3108,
+  "scored_body_glyphs": 2676,
+  "protocol": {
+    "turn": "(offset+chirality*(glyph-1)) mod4 for arrows1..4; up0,right+90,down180,left-90 before symmetry. Centre never turns/moves.",
+    "turn_maps": [
+      {
+        "offset": 0,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "heading": "Initial up; turn then exactly one unit movement on every arrow. Reset origin and heading for each original message.",
+    "frames": [
+      "full canonical trigram glyph sequence",
+      "canonical sequence after first16 trigram labels"
+    ],
+    "direction": "Forward/reverse sequence before relative interpretation; no per-message fitted direction.",
+    "centre_policies": [
+      "stay",
+      "leave position/heading, lift pen for next directional movement, resume after that move; repeated centres request one pending lift"
+    ],
+    "metrics_exact_S03": {
+      "endpoint_small": "-(x*x+y*y)/max(1,steps)",
+      "vertex_revisits": "Revisited arrival vertices/max(1,steps); centre with pen policy resets within-stroke seen set.",
+      "edge_repeats": "Repeated undirected movement edges/max(1,steps), global across all strokes, exactly as S03; invisible pen-lift movement edges still count.",
+      "bbox_small": "-(maxx-minx+1)*(maxy-miny+1)/max(1,steps), including origin and every movement point."
+    },
+    "metric_limits": "Metrics describe all turtle movement, not just visible ink. Pen lift changes seen-history/visual strokes; endpoint, global edge reuse and bbox retain all movements as S03.",
+    "aggregation": "Unweighted arithmetic mean of same path metric over nine original messages; no physical-row resets.",
+    "readings": 64,
+    "metric_columns": 256,
+    "menu_configs": [
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      }
+    ],
+    "primary": "Exact original S03 assess: centre/scale every column symmetrically over actual+199nulls, then each member maximum over full256-column menu; skip columns with pooledsd<1e-12.",
+    "ties": "Original S03 tolerance: nullmax>=actualmax-1e-12. Add-one empirical p, no Gaussian tails.",
+    "null": "199 uniform83-label bijections, same permutation shared across all nine messages, reconstruct physical cells/labels, then same complete menu.",
+    "empty_or_undefined": "S03 denominator max(1,steps) defines no-movement cases, including bbox=-1. No truly undefined geometric metric was added/removed. If every column is constant, UNCLEAR and no graphical winner selection.",
+    "decision": "SIGNAL if whole-menu p<=.01, otherwise NOTHING; figures alone never change classification."
+  },
+  "actual_metrics": {
+    "o0.c1.full.r0.p0.endpoint_small": -1.3214807329408775,
+    "o0.c1.full.r0.p0.vertex_revisits": 0.5141680951060904,
+    "o0.c1.full.r0.p0.edge_repeats": 0.41605672251063314,
+    "o0.c1.full.r0.p0.bbox_small": -1.6340704138204893,
+    "o0.c1.full.r0.p1.endpoint_small": -1.3214807329408775,
+    "o0.c1.full.r0.p1.vertex_revisits": 0.14462527014684454,
+    "o0.c1.full.r0.p1.edge_repeats": 0.41605672251063314,
+    "o0.c1.full.r0.p1.bbox_small": -1.6340704138204893,
+    "o0.c1.full.r1.p0.endpoint_small": -1.293248811935501,
+    "o0.c1.full.r1.p0.vertex_revisits": 0.5148522824282318,
+    "o0.c1.full.r1.p0.edge_repeats": 0.4168515399434047,
+    "o0.c1.full.r1.p0.bbox_small": -1.6252611049258163,
+    "o0.c1.full.r1.p1.endpoint_small": -1.293248811935501,
+    "o0.c1.full.r1.p1.vertex_revisits": 0.1329509893934916,
+    "o0.c1.full.r1.p1.edge_repeats": 0.4168515399434047,
+    "o0.c1.full.r1.p1.bbox_small": -1.6252611049258163,
+    "o0.c1.body16.r0.p0.endpoint_small": -1.6623300875409694,
+    "o0.c1.body16.r0.p0.vertex_revisits": 0.4894534394928246,
+    "o0.c1.body16.r0.p0.edge_repeats": 0.39820937035889953,
+    "o0.c1.body16.r0.p0.bbox_small": -1.7293762161081776,
+    "o0.c1.body16.r0.p1.endpoint_small": -1.6623300875409694,
+    "o0.c1.body16.r0.p1.vertex_revisits": 0.1423672632299065,
+    "o0.c1.body16.r0.p1.edge_repeats": 0.39820937035889953,
+    "o0.c1.body16.r0.p1.bbox_small": -1.7293762161081776,
+    "o0.c1.body16.r1.p0.endpoint_small": -1.593240808099094,
+    "o0.c1.body16.r1.p0.vertex_revisits": 0.4903716509373518,
+    "o0.c1.body16.r1.p0.edge_repeats": 0.3991275818034268,
+    "o0.c1.body16.r1.p0.bbox_small": -1.7276040642094435,
+    "o0.c1.body16.r1.p1.endpoint_small": -1.593240808099094,
+    "o0.c1.body16.r1.p1.vertex_revisits": 0.13385321050185614,
+    "o0.c1.body16.r1.p1.edge_repeats": 0.3991275818034268,
+    "o0.c1.body16.r1.p1.bbox_small": -1.7276040642094435,
+    "o0.c-1.full.r0.p0.endpoint_small": -1.3214807329408775,
+    "o0.c-1.full.r0.p0.vertex_revisits": 0.5141680951060904,
+    "o0.c-1.full.r0.p0.edge_repeats": 0.41605672251063314,
+    "o0.c-1.full.r0.p0.bbox_small": -1.6340704138204893,
+    "o0.c-1.full.r0.p1.endpoint_small": -1.3214807329408775,
+    "o0.c-1.full.r0.p1.vertex_revisits": 0.14462527014684454,
+    "o0.c-1.full.r0.p1.edge_repeats": 0.41605672251063314,
+    "o0.c-1.full.r0.p1.bbox_small": -1.6340704138204893,
+    "o0.c-1.full.r1.p0.endpoint_small": -1.293248811935501,
+    "o0.c-1.full.r1.p0.vertex_revisits": 0.5148522824282318,
+    "o0.c-1.full.r1.p0.edge_repeats": 0.4168515399434047,
+    "o0.c-1.full.r1.p0.bbox_small": -1.6252611049258163,
+    "o0.c-1.full.r1.p1.endpoint_small": -1.293248811935501,
+    "o0.c-1.full.r1.p1.vertex_revisits": 0.1329509893934916,
+    "o0.c-1.full.r1.p1.edge_repeats": 0.4168515399434047,
+    "o0.c-1.full.r1.p1.bbox_small": -1.6252611049258163,
+    "o0.c-1.body16.r0.p0.endpoint_small": -1.6623300875409694,
+    "o0.c-1.body16.r0.p0.vertex_revisits": 0.4894534394928246,
+    "o0.c-1.body16.r0.p0.edge_repeats": 0.39820937035889953,
+    "o0.c-1.body16.r0.p0.bbox_small": -1.7293762161081776,
+    "o0.c-1.body16.r0.p1.endpoint_small": -1.6623300875409694,
+    "o0.c-1.body16.r0.p1.vertex_revisits": 0.1423672632299065,
+    "o0.c-1.body16.r0.p1.edge_repeats": 0.39820937035889953,
+    "o0.c-1.body16.r0.p1.bbox_small": -1.7293762161081776,
+    "o0.c-1.body16.r1.p0.endpoint_small": -1.593240808099094,
+    "o0.c-1.body16.r1.p0.vertex_revisits": 0.4903716509373518,
+    "o0.c-1.body16.r1.p0.edge_repeats": 0.3991275818034268,
+    "o0.c-1.body16.r1.p0.bbox_small": -1.7276040642094435,
+    "o0.c-1.body16.r1.p1.endpoint_small": -1.593240808099094,
+    "o0.c-1.body16.r1.p1.vertex_revisits": 0.13385321050185614,
+    "o0.c-1.body16.r1.p1.edge_repeats": 0.3991275818034268,
+    "o0.c-1.body16.r1.p1.bbox_small": -1.7276040642094435,
+    "o1.c1.full.r0.p0.endpoint_small": -0.8364304647922285,
+    "o1.c1.full.r0.p0.vertex_revisits": 0.6350332946146674,
+    "o1.c1.full.r0.p0.edge_repeats": 0.5386726906385214,
+    "o1.c1.full.r0.p0.bbox_small": -1.0479502481625962,
+    "o1.c1.full.r0.p1.endpoint_small": -0.8364304647922285,
+    "o1.c1.full.r0.p1.vertex_revisits": 0.20512185660989543,
+    "o1.c1.full.r0.p1.edge_repeats": 0.5386726906385214,
+    "o1.c1.full.r0.p1.bbox_small": -1.0479502481625962,
+    "o1.c1.full.r1.p0.endpoint_small": -0.873917290637782,
+    "o1.c1.full.r1.p0.vertex_revisits": 0.6363837083122686,
+    "o1.c1.full.r1.p0.edge_repeats": 0.5409088798034881,
+    "o1.c1.full.r1.p0.bbox_small": -1.0479502481625962,
+    "o1.c1.full.r1.p1.endpoint_small": -0.873917290637782,
+    "o1.c1.full.r1.p1.vertex_revisits": 0.20591421477335065,
+    "o1.c1.full.r1.p1.edge_repeats": 0.5409088798034881,
+    "o1.c1.full.r1.p1.bbox_small": -1.0479502481625962,
+    "o1.c1.body16.r0.p0.endpoint_small": -0.9711653218543272,
+    "o1.c1.body16.r0.p0.vertex_revisits": 0.6175676929664067,
+    "o1.c1.body16.r0.p0.edge_repeats": 0.5252223805936125,
+    "o1.c1.body16.r0.p0.bbox_small": -1.1287053673817296,
+    "o1.c1.body16.r0.p1.endpoint_small": -0.9711653218543272,
+    "o1.c1.body16.r0.p1.vertex_revisits": 0.20406719936959575,
+    "o1.c1.body16.r0.p1.edge_repeats": 0.5252223805936125,
+    "o1.c1.body16.r0.p1.bbox_small": -1.1287053673817296,
+    "o1.c1.body16.r1.p0.endpoint_small": -1.037304449416233,
+    "o1.c1.body16.r1.p0.vertex_revisits": 0.6179331128133662,
+    "o1.c1.body16.r1.p0.edge_repeats": 0.5261149253458064,
+    "o1.c1.body16.r1.p0.bbox_small": -1.1287053673817296,
+    "o1.c1.body16.r1.p1.endpoint_small": -1.037304449416233,
+    "o1.c1.body16.r1.p1.vertex_revisits": 0.2046892761922197,
+    "o1.c1.body16.r1.p1.edge_repeats": 0.5261149253458064,
+    "o1.c1.body16.r1.p1.bbox_small": -1.1287053673817296,
+    "o1.c-1.full.r0.p0.endpoint_small": -0.5308549322668947,
+    "o1.c-1.full.r0.p0.vertex_revisits": 0.5920831650290047,
+    "o1.c-1.full.r0.p0.edge_repeats": 0.47304383320805166,
+    "o1.c-1.full.r0.p0.bbox_small": -0.9885961127284829,
+    "o1.c-1.full.r0.p1.endpoint_small": -0.5308549322668947,
+    "o1.c-1.full.r0.p1.vertex_revisits": 0.12377995778140599,
+    "o1.c-1.full.r0.p1.edge_repeats": 0.47304383320805166,
+    "o1.c-1.full.r0.p1.bbox_small": -0.9885961127284829,
+    "o1.c-1.full.r1.p0.endpoint_small": -0.5411756449075076,
+    "o1.c-1.full.r1.p0.vertex_revisits": 0.5911577884770653,
+    "o1.c-1.full.r1.p0.edge_repeats": 0.4716374561751118,
+    "o1.c-1.full.r1.p0.bbox_small": -0.9912597742385741,
+    "o1.c-1.full.r1.p1.endpoint_small": -0.5411756449075076,
+    "o1.c-1.full.r1.p1.vertex_revisits": 0.1290870862383428,
+    "o1.c-1.full.r1.p1.edge_repeats": 0.4716374561751118,
+    "o1.c-1.full.r1.p1.bbox_small": -0.9912597742385741,
+    "o1.c-1.body16.r0.p0.endpoint_small": -0.5678420083008366,
+    "o1.c-1.body16.r0.p0.vertex_revisits": 0.5753442518367414,
+    "o1.c-1.body16.r0.p0.edge_repeats": 0.45598980656108623,
+    "o1.c-1.body16.r0.p0.bbox_small": -1.0479121394785562,
+    "o1.c-1.body16.r0.p1.endpoint_small": -0.5678420083008366,
+    "o1.c-1.body16.r0.p1.vertex_revisits": 0.13146017578483069,
+    "o1.c-1.body16.r0.p1.edge_repeats": 0.45598980656108623,
+    "o1.c-1.body16.r0.p1.bbox_small": -1.0479121394785562,
+    "o1.c-1.body16.r1.p0.endpoint_small": -0.5446689288362897,
+    "o1.c-1.body16.r1.p0.vertex_revisits": 0.5748735025382686,
+    "o1.c-1.body16.r1.p0.edge_repeats": 0.4555190572626135,
+    "o1.c-1.body16.r1.p0.bbox_small": -1.04203842435374,
+    "o1.c-1.body16.r1.p1.endpoint_small": -0.5446689288362897,
+    "o1.c-1.body16.r1.p1.vertex_revisits": 0.13034800354290862,
+    "o1.c-1.body16.r1.p1.edge_repeats": 0.4555190572626135,
+    "o1.c-1.body16.r1.p1.bbox_small": -1.04203842435374,
+    "o2.c1.full.r0.p0.endpoint_small": -0.5524818896358492,
+    "o2.c1.full.r0.p0.vertex_revisits": 0.6728274749044281,
+    "o2.c1.full.r0.p0.edge_repeats": 0.5706987772740978,
+    "o2.c1.full.r0.p0.bbox_small": -0.8683765447734183,
+    "o2.c1.full.r0.p1.endpoint_small": -0.5524818896358492,
+    "o2.c1.full.r0.p1.vertex_revisits": 0.21372670929530532,
+    "o2.c1.full.r0.p1.edge_repeats": 0.5706987772740978,
+    "o2.c1.full.r0.p1.bbox_small": -0.8683765447734183,
+    "o2.c1.full.r1.p0.endpoint_small": -0.5530321125984385,
+    "o2.c1.full.r1.p0.vertex_revisits": 0.672835950683829,
+    "o2.c1.full.r1.p0.edge_repeats": 0.5714647701524792,
+    "o2.c1.full.r1.p0.bbox_small": -0.8632626442620281,
+    "o2.c1.full.r1.p1.endpoint_small": -0.5530321125984385,
+    "o2.c1.full.r1.p1.vertex_revisits": 0.20136784392213436,
+    "o2.c1.full.r1.p1.edge_repeats": 0.5714647701524792,
+    "o2.c1.full.r1.p1.bbox_small": -0.8632626442620281,
+    "o2.c1.body16.r0.p0.endpoint_small": -0.64182440376291,
+    "o2.c1.body16.r0.p0.vertex_revisits": 0.6661203464650823,
+    "o2.c1.body16.r0.p0.edge_repeats": 0.5699041417781235,
+    "o2.c1.body16.r0.p0.bbox_small": -0.9278521832157192,
+    "o2.c1.body16.r0.p1.endpoint_small": -0.64182440376291,
+    "o2.c1.body16.r0.p1.vertex_revisits": 0.21910452138771838,
+    "o2.c1.body16.r0.p1.edge_repeats": 0.5699041417781235,
+    "o2.c1.body16.r0.p1.bbox_small": -0.9278521832157192,
+    "o2.c1.body16.r1.p0.endpoint_small": -0.6466833162221319,
+    "o2.c1.body16.r1.p0.vertex_revisits": 0.6658248000620856,
+    "o2.c1.body16.r1.p0.edge_repeats": 0.5704707507635979,
+    "o2.c1.body16.r1.p0.bbox_small": -0.9217714756424742,
+    "o2.c1.body16.r1.p1.endpoint_small": -0.6466833162221319,
+    "o2.c1.body16.r1.p1.vertex_revisits": 0.21108081102281342,
+    "o2.c1.body16.r1.p1.edge_repeats": 0.5704707507635979,
+    "o2.c1.body16.r1.p1.bbox_small": -0.9217714756424742,
+    "o2.c-1.full.r0.p0.endpoint_small": -0.5524818896358492,
+    "o2.c-1.full.r0.p0.vertex_revisits": 0.6728274749044281,
+    "o2.c-1.full.r0.p0.edge_repeats": 0.5706987772740978,
+    "o2.c-1.full.r0.p0.bbox_small": -0.8683765447734183,
+    "o2.c-1.full.r0.p1.endpoint_small": -0.5524818896358492,
+    "o2.c-1.full.r0.p1.vertex_revisits": 0.21372670929530532,
+    "o2.c-1.full.r0.p1.edge_repeats": 0.5706987772740978,
+    "o2.c-1.full.r0.p1.bbox_small": -0.8683765447734183,
+    "o2.c-1.full.r1.p0.endpoint_small": -0.5530321125984385,
+    "o2.c-1.full.r1.p0.vertex_revisits": 0.672835950683829,
+    "o2.c-1.full.r1.p0.edge_repeats": 0.5714647701524792,
+    "o2.c-1.full.r1.p0.bbox_small": -0.8632626442620281,
+    "o2.c-1.full.r1.p1.endpoint_small": -0.5530321125984385,
+    "o2.c-1.full.r1.p1.vertex_revisits": 0.20136784392213436,
+    "o2.c-1.full.r1.p1.edge_repeats": 0.5714647701524792,
+    "o2.c-1.full.r1.p1.bbox_small": -0.8632626442620281,
+    "o2.c-1.body16.r0.p0.endpoint_small": -0.64182440376291,
+    "o2.c-1.body16.r0.p0.vertex_revisits": 0.6661203464650823,
+    "o2.c-1.body16.r0.p0.edge_repeats": 0.5699041417781235,
+    "o2.c-1.body16.r0.p0.bbox_small": -0.9278521832157192,
+    "o2.c-1.body16.r0.p1.endpoint_small": -0.64182440376291,
+    "o2.c-1.body16.r0.p1.vertex_revisits": 0.21910452138771838,
+    "o2.c-1.body16.r0.p1.edge_repeats": 0.5699041417781235,
+    "o2.c-1.body16.r0.p1.bbox_small": -0.9278521832157192,
+    "o2.c-1.body16.r1.p0.endpoint_small": -0.6466833162221319,
+    "o2.c-1.body16.r1.p0.vertex_revisits": 0.6658248000620856,
+    "o2.c-1.body16.r1.p0.edge_repeats": 0.5704707507635979,
+    "o2.c-1.body16.r1.p0.bbox_small": -0.9217714756424742,
+    "o2.c-1.body16.r1.p1.endpoint_small": -0.6466833162221319,
+    "o2.c-1.body16.r1.p1.vertex_revisits": 0.21108081102281342,
+    "o2.c-1.body16.r1.p1.edge_repeats": 0.5704707507635979,
+    "o2.c-1.body16.r1.p1.bbox_small": -0.9217714756424742,
+    "o3.c1.full.r0.p0.endpoint_small": -0.5308549322668947,
+    "o3.c1.full.r0.p0.vertex_revisits": 0.5920831650290047,
+    "o3.c1.full.r0.p0.edge_repeats": 0.47304383320805166,
+    "o3.c1.full.r0.p0.bbox_small": -0.9885961127284829,
+    "o3.c1.full.r0.p1.endpoint_small": -0.5308549322668947,
+    "o3.c1.full.r0.p1.vertex_revisits": 0.12377995778140599,
+    "o3.c1.full.r0.p1.edge_repeats": 0.47304383320805166,
+    "o3.c1.full.r0.p1.bbox_small": -0.9885961127284829,
+    "o3.c1.full.r1.p0.endpoint_small": -0.5411756449075076,
+    "o3.c1.full.r1.p0.vertex_revisits": 0.5911577884770653,
+    "o3.c1.full.r1.p0.edge_repeats": 0.4716374561751118,
+    "o3.c1.full.r1.p0.bbox_small": -0.9912597742385741,
+    "o3.c1.full.r1.p1.endpoint_small": -0.5411756449075076,
+    "o3.c1.full.r1.p1.vertex_revisits": 0.1290870862383428,
+    "o3.c1.full.r1.p1.edge_repeats": 0.4716374561751118,
+    "o3.c1.full.r1.p1.bbox_small": -0.9912597742385741,
+    "o3.c1.body16.r0.p0.endpoint_small": -0.5678420083008366,
+    "o3.c1.body16.r0.p0.vertex_revisits": 0.5753442518367414,
+    "o3.c1.body16.r0.p0.edge_repeats": 0.45598980656108623,
+    "o3.c1.body16.r0.p0.bbox_small": -1.0479121394785562,
+    "o3.c1.body16.r0.p1.endpoint_small": -0.5678420083008366,
+    "o3.c1.body16.r0.p1.vertex_revisits": 0.13146017578483069,
+    "o3.c1.body16.r0.p1.edge_repeats": 0.45598980656108623,
+    "o3.c1.body16.r0.p1.bbox_small": -1.0479121394785562,
+    "o3.c1.body16.r1.p0.endpoint_small": -0.5446689288362897,
+    "o3.c1.body16.r1.p0.vertex_revisits": 0.5748735025382686,
+    "o3.c1.body16.r1.p0.edge_repeats": 0.4555190572626135,
+    "o3.c1.body16.r1.p0.bbox_small": -1.04203842435374,
+    "o3.c1.body16.r1.p1.endpoint_small": -0.5446689288362897,
+    "o3.c1.body16.r1.p1.vertex_revisits": 0.13034800354290862,
+    "o3.c1.body16.r1.p1.edge_repeats": 0.4555190572626135,
+    "o3.c1.body16.r1.p1.bbox_small": -1.04203842435374,
+    "o3.c-1.full.r0.p0.endpoint_small": -0.8364304647922285,
+    "o3.c-1.full.r0.p0.vertex_revisits": 0.6350332946146674,
+    "o3.c-1.full.r0.p0.edge_repeats": 0.5386726906385214,
+    "o3.c-1.full.r0.p0.bbox_small": -1.0479502481625962,
+    "o3.c-1.full.r0.p1.endpoint_small": -0.8364304647922285,
+    "o3.c-1.full.r0.p1.vertex_revisits": 0.20512185660989543,
+    "o3.c-1.full.r0.p1.edge_repeats": 0.5386726906385214,
+    "o3.c-1.full.r0.p1.bbox_small": -1.0479502481625962,
+    "o3.c-1.full.r1.p0.endpoint_small": -0.873917290637782,
+    "o3.c-1.full.r1.p0.vertex_revisits": 0.6363837083122686,
+    "o3.c-1.full.r1.p0.edge_repeats": 0.5409088798034881,
+    "o3.c-1.full.r1.p0.bbox_small": -1.0479502481625962,
+    "o3.c-1.full.r1.p1.endpoint_small": -0.873917290637782,
+    "o3.c-1.full.r1.p1.vertex_revisits": 0.20591421477335065,
+    "o3.c-1.full.r1.p1.edge_repeats": 0.5409088798034881,
+    "o3.c-1.full.r1.p1.bbox_small": -1.0479502481625962,
+    "o3.c-1.body16.r0.p0.endpoint_small": -0.9711653218543272,
+    "o3.c-1.body16.r0.p0.vertex_revisits": 0.6175676929664067,
+    "o3.c-1.body16.r0.p0.edge_repeats": 0.5252223805936125,
+    "o3.c-1.body16.r0.p0.bbox_small": -1.1287053673817296,
+    "o3.c-1.body16.r0.p1.endpoint_small": -0.9711653218543272,
+    "o3.c-1.body16.r0.p1.vertex_revisits": 0.20406719936959575,
+    "o3.c-1.body16.r0.p1.edge_repeats": 0.5252223805936125,
+    "o3.c-1.body16.r0.p1.bbox_small": -1.1287053673817296,
+    "o3.c-1.body16.r1.p0.endpoint_small": -1.037304449416233,
+    "o3.c-1.body16.r1.p0.vertex_revisits": 0.6179331128133662,
+    "o3.c-1.body16.r1.p0.edge_repeats": 0.5261149253458064,
+    "o3.c-1.body16.r1.p0.bbox_small": -1.1287053673817296,
+    "o3.c-1.body16.r1.p1.endpoint_small": -1.037304449416233,
+    "o3.c-1.body16.r1.p1.vertex_revisits": 0.2046892761922197,
+    "o3.c-1.body16.r1.p1.edge_repeats": 0.5261149253458064,
+    "o3.c-1.body16.r1.p1.bbox_small": -1.1287053673817296
+  },
+  "gallery": {
+    "panel_order_row_major": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "literal_config": {
+      "offset": 0,
+      "chirality": 1,
+      "frame": "body16",
+      "reverse": false,
+      "pen_lift": false
+    },
+    "selected_config": {
+      "offset": 1,
+      "chirality": -1,
+      "frame": "full",
+      "reverse": false,
+      "pen_lift": false
+    },
+    "selected_metric": "o1.c-1.full.r0.p0.edge_repeats",
+    "null_choice": "First generated uniform common-label permutation, chosen before evaluation.",
+    "bounds": "Same per-panel bounds/unit scale jointly computed from actual+null drawings; visual presentation only."
+  },
+  "input_receipt_sha256": "f95df12999a10b462526b505de6382c95acfbeb4b816a5a8101e73b96f43bdfe",
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_relative_turtle.py",
+    "bytes": 22269,
+    "sha256": "2847900606886e1b51f8db529d1fa3406365befb47d0adfc7ee1c9edea2118ea",
+    "normalized_utf8_lf_sha256": "2847900606886e1b51f8db529d1fa3406365befb47d0adfc7ee1c9edea2118ea"
+  },
+  "guarded_helpers": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "definitions": {
+      "digits": "d9b4c4cf3c011d603a7c501812d20017fc487bb9fe43c984bf58b35f669021f6",
+      "reconstruct": "6861bd00b84c0f9e1fe05a6d05ddad8f327c01fd40ff19871cef6ed5ee35bdce",
+      "path_stats": "7bb681618a8c7ce695506529911c2aa5aa9809beb1dba20c2e445b5736385b38",
+      "assess": "e3a324d40dba7991d83fefc0d5b79490895970350926a2dbc7a57c87482b1997",
+      "Canvas": "7b9ccac113ca31d7053493347e7d43cc5405ae7bdd14fe50c00a0abf390a811c"
+    },
+    "scope": "Four pure FunctionDefs and stdlib Canvas ClassDef only; no module imports/main executed."
+  },
+  "implementation_fixtures": {
+    "known_straight_square_backturn_chirality_traces": true,
+    "reverse_before_interpretation": true,
+    "heading_resets_up_per_message": true,
+    "centre_pen_lift_next_move_only_no_position_or_heading_change": true,
+    "movement_counts_and_tail_lift": true,
+    "unchanged_S03_metrics_and_zero_denominator_fixtures": true,
+    "eight_arrow_bijections": 8,
+    "readings": 64,
+    "metrics": 4,
+    "common83_all9_null_invariant_cases": 20,
+    "symmetric_menu_standardization_and_constant_column_fixtures": true,
+    "performed_before_Eye_values": true
+  },
+  "limits": [
+    "Experimental command/picture hypothesis, no developer source instruction, decoder or universal closure/family exclusion.",
+    "All-nine historically exposed, no hidden holdout or independent prediction/review.",
+    "Full-frame scores include known shared headers, preserved under common-label null; body16 remains a separate fixed menu option.",
+    "Scale is one unit per movement; no fitted origin/scale/rotation, appealing-image metric, language classifier or posterior extension.",
+    "No row-shuffle control added; requested primary is the complete common83-label null menu.",
+    "Pen-lift pictures omit next movement edge; unchanged S03 geometry metrics still measure all movements."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated\\curves.json",
+      "bytes": 567665,
+      "sha256": "8939c87eee87841c5b05930617ad0cae5c68bb392af834d51ce5f3b243385fc3"
+    },
+    {
+      "path": "generated\\gallery.html",
+      "bytes": 121054,
+      "sha256": "4e459178e66a222bb9e4abd628a3a52c010731871b5643ef64628830c69f8194"
+    },
+    {
+      "path": "generated\\literal_eye.png",
+      "bytes": 10540,
+      "sha256": "895b100c5f64546d2118cf40c472e310c6407597cd9af56f14af94a956bb188a"
+    },
+    {
+      "path": "generated\\literal_null.png",
+      "bytes": 10394,
+      "sha256": "2dd9c3e14d0fffde73146b70923ee7f569bf92118d0ed3ebe2dc4b96a1d541a8"
+    },
+    {
+      "path": "generated\\menu_scores.json",
+      "bytes": 3165368,
+      "sha256": "ce60c3f94da72def773268e710da47d02af71c5f1aa43fe5459d1977698954c8"
+    },
+    {
+      "path": "generated\\selected_eye.png",
+      "bytes": 9709,
+      "sha256": "6e0bd6563ff26ef2e3841a3eb63cb9b41627d9c3aa68be5fc630af28a6365e2a"
+    },
+    {
+      "path": "generated\\selected_null.png",
+      "bytes": 10628,
+      "sha256": "f2e8003690202e760e7ddea8eb57665bd514481b4754b7c74ad253166822fe35"
+    }
+  ],
+  "generated_total_bytes": 3895358,
+  "dependencies": "Python standard library; exact S03 guarded definitions only.",
+  "regenerate": "python scripts/tier1_relative_turtle.py --nulls 199 --seed 202610100087 (fresh owned output directory)",
+  "elapsed_seconds": 46.375
+}

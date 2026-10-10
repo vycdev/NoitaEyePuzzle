@@ -1,0 +1,658 @@
+{
+  "tier": 1,
+  "idea": "A87",
+  "owned_paths": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_relative_turtle.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_relative_turtle_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_relative_turtle_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_relative_turtle_20261010\\generated"
+  ],
+  "exact_root_input_allowlist": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 7173,
+      "sha256": "15ecad69accf308fbaeaf2040be0fa232e27850b06383af15acb7e19466a7c4a",
+      "normalized_utf8_lf_sha256": "15ecad69accf308fbaeaf2040be0fa232e27850b06383af15acb7e19466a7c4a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 82822,
+      "sha256": "cbfbe2fbe83162bfb54cf2caa8b56453b7d01fc6303397e299c1153719a2d218",
+      "normalized_utf8_lf_sha256": "cbfbe2fbe83162bfb54cf2caa8b56453b7d01fc6303397e299c1153719a2d218"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "normalized_utf8_lf_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "data/derived/messages.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "results/tier1_geometry_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_geometry_20261010\\INPUTS.json",
+      "bytes": 3420,
+      "sha256": "b2a780e7d46212ee66ff24c7f4bc28360c0dffcebdcf040f832747bc9896edd6",
+      "normalized_utf8_lf_sha256": "0f12c521982cd1b162161b2016583eb98cb276e9582d605abc0635a0dda2c33d"
+    },
+    "results/tier1_geometry_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_geometry_20261010\\RESULT.json",
+      "bytes": 268650,
+      "sha256": "d1d129c387f24f9cde8fe317dc98213809b6c05e31b202b3c16f1ef10c51596f",
+      "normalized_utf8_lf_sha256": "8fd68b80460f9046832d8cbbabd65c617c296d263f51156c855e2404b2d12254"
+    }
+  },
+  "original_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "bytes": 29471,
+    "sha256": "14c1fb40d7d79fcbc77f2a087646eec50ce29a68b577886c80f45031073a793a",
+    "normalized_utf8_lf_sha256": "14c1fb40d7d79fcbc77f2a087646eec50ce29a68b577886c80f45031073a793a"
+  },
+  "original_source_attestation": "S03 INPUTS ownership scripts/tier1_geometry.py; original geometry-worktree absolute path is also named by its exact RESULT script receipt.",
+  "guarded_helpers": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_geometry.py",
+    "definitions": {
+      "digits": "d9b4c4cf3c011d603a7c501812d20017fc487bb9fe43c984bf58b35f669021f6",
+      "reconstruct": "6861bd00b84c0f9e1fe05a6d05ddad8f327c01fd40ff19871cef6ed5ee35bdce",
+      "path_stats": "7bb681618a8c7ce695506529911c2aa5aa9809beb1dba20c2e445b5736385b38",
+      "assess": "e3a324d40dba7991d83fefc0d5b79490895970350926a2dbc7a57c87482b1997",
+      "Canvas": "7b9ccac113ca31d7053493347e7d43cc5405ae7bdd14fe50c00a0abf390a811c"
+    },
+    "scope": "Four pure FunctionDefs and stdlib Canvas ClassDef only; no module imports/main executed."
+  },
+  "implementation_fixtures": {
+    "known_straight_square_backturn_chirality_traces": true,
+    "reverse_before_interpretation": true,
+    "heading_resets_up_per_message": true,
+    "centre_pen_lift_next_move_only_no_position_or_heading_change": true,
+    "movement_counts_and_tail_lift": true,
+    "unchanged_S03_metrics_and_zero_denominator_fixtures": true,
+    "eight_arrow_bijections": 8,
+    "readings": 64,
+    "metrics": 4,
+    "common83_all9_null_invariant_cases": 20,
+    "symmetric_menu_standardization_and_constant_column_fixtures": true,
+    "performed_before_Eye_values": true
+  },
+  "protocol": {
+    "turn": "(offset+chirality*(glyph-1)) mod4 for arrows1..4; up0,right+90,down180,left-90 before symmetry. Centre never turns/moves.",
+    "turn_maps": [
+      {
+        "offset": 0,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "up_right_down_left_quarter_turns": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "up_right_down_left_quarter_turns": [
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "heading": "Initial up; turn then exactly one unit movement on every arrow. Reset origin and heading for each original message.",
+    "frames": [
+      "full canonical trigram glyph sequence",
+      "canonical sequence after first16 trigram labels"
+    ],
+    "direction": "Forward/reverse sequence before relative interpretation; no per-message fitted direction.",
+    "centre_policies": [
+      "stay",
+      "leave position/heading, lift pen for next directional movement, resume after that move; repeated centres request one pending lift"
+    ],
+    "metrics_exact_S03": {
+      "endpoint_small": "-(x*x+y*y)/max(1,steps)",
+      "vertex_revisits": "Revisited arrival vertices/max(1,steps); centre with pen policy resets within-stroke seen set.",
+      "edge_repeats": "Repeated undirected movement edges/max(1,steps), global across all strokes, exactly as S03; invisible pen-lift movement edges still count.",
+      "bbox_small": "-(maxx-minx+1)*(maxy-miny+1)/max(1,steps), including origin and every movement point."
+    },
+    "metric_limits": "Metrics describe all turtle movement, not just visible ink. Pen lift changes seen-history/visual strokes; endpoint, global edge reuse and bbox retain all movements as S03.",
+    "aggregation": "Unweighted arithmetic mean of same path metric over nine original messages; no physical-row resets.",
+    "readings": 64,
+    "metric_columns": 256,
+    "menu_configs": [
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 0,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 1,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 2,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": 1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "full",
+        "reverse": true,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": false,
+        "pen_lift": true
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": false
+      },
+      {
+        "offset": 3,
+        "chirality": -1,
+        "frame": "body16",
+        "reverse": true,
+        "pen_lift": true
+      }
+    ],
+    "primary": "Exact original S03 assess: centre/scale every column symmetrically over actual+199nulls, then each member maximum over full256-column menu; skip columns with pooledsd<1e-12.",
+    "ties": "Original S03 tolerance: nullmax>=actualmax-1e-12. Add-one empirical p, no Gaussian tails.",
+    "null": "199 uniform83-label bijections, same permutation shared across all nine messages, reconstruct physical cells/labels, then same complete menu.",
+    "empty_or_undefined": "S03 denominator max(1,steps) defines no-movement cases, including bbox=-1. No truly undefined geometric metric was added/removed. If every column is constant, UNCLEAR and no graphical winner selection.",
+    "decision": "SIGNAL if whole-menu p<=.01, otherwise NOTHING; figures alone never change classification."
+  },
+  "seed": 202610100087,
+  "duplicate_scope": "Old turtle-path map node tests all120 separate forward/backward/quarter-turn-only/no-op command assignments for universal body closure. S03 tests absolute steps. A87 tests relative turn-and-move drawings against geometry nulls, not closure.",
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_relative_turtle.py",
+    "bytes": 22269,
+    "sha256": "2847900606886e1b51f8db529d1fa3406365befb47d0adfc7ee1c9edea2118ea",
+    "normalized_utf8_lf_sha256": "2847900606886e1b51f8db529d1fa3406365befb47d0adfc7ee1c9edea2118ea"
+  },
+  "dependencies": "Python standard library; exact S03 guarded definitions only.",
+  "limits": [
+    "Experimental command/picture hypothesis, no developer source instruction, decoder or universal closure/family exclusion.",
+    "All-nine historically exposed, no hidden holdout or independent prediction/review.",
+    "Full-frame scores include known shared headers, preserved under common-label null; body16 remains a separate fixed menu option.",
+    "Scale is one unit per movement; no fitted origin/scale/rotation, appealing-image metric, language classifier or posterior extension.",
+    "No row-shuffle control added; requested primary is the complete common83-label null menu.",
+    "Pen-lift pictures omit next movement edge; unchanged S03 geometry metrics still measure all movements."
+  ],
+  "regenerate": "python scripts/tier1_relative_turtle.py --nulls 199 --seed 202610100087 (fresh owned output directory)"
+}

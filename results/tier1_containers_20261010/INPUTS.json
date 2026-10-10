@@ -1,0 +1,323 @@
+{
+  "id": "A85",
+  "date": "2026-10-10",
+  "protocol": {
+    "id": "A85",
+    "tier": 1,
+    "byte_cases": 48,
+    "codecs": [
+      "gzip",
+      "bzip2",
+      "xz"
+    ],
+    "shared_setting_cases": 144,
+    "packing": "Unchanged A45 integer/digits/width/pack/menu guarded AST definitions. Full canonical/body16, forward/reverse, big/little;5-label4-byte phases0..4 or fixed-width whole-frame radix83 integer.",
+    "unknown_exclusion": "Any skipped prefix or incomplete-tail label disqualifies complete literal decoding and stays UNKNOWN; no deletion/padding/resynchronization.",
+    "magic": "Literal byte0 only: gzip1f8b08 with standard flags, BZip2 BZh1..BZh9, XZ fd377a585a00. No injected headers/raw deflate/scans/byte offsets.",
+    "success": "One complete standard member/stream, validated format and all defined checks, EOF, no unused/unconsumed/trailing bytes, output<=65536. Payload is retained only on true positive, bounded and never executed.",
+    "gzip": "zlib.decompressobj(wbits31); CRC32/ISIZE and standard gzip metadata validated by zlib.",
+    "bzip2": "BZ2Decompressor, checksum/EOF validated; no multiple-stream convenience API.",
+    "xz": "LZMADecompressor FORMAT_XZ, memory limit64MiB. Header CRC and reserved flags prechecked; unsupported integrity-check IDs UNKNOWN. CHECK_NONE has structural CRCs but no payload checksum; any positive records check ID. Other supported checks verified by liblzma.",
+    "caps": "Each decoder max_length65537 sentinel: >65536 UNKNOWN. Memory/dictionary/unsupported-check uncertainty UNKNOWN, never success.",
+    "fixtures": "Pre-Eye valid/corrupt checksum/truncated/trailing/concatenated/output-cap/UNKNOWN-label cases for all3, packing inverses/leadingzeros/both endians and every phase. XZ checkNone and memory-limit cases explicit.",
+    "primary": "Maximum number of valid message frames among nine under one shared A45 packing plus codec. Full144-setting maximum in every null.",
+    "null": "199 common label0..82 permutations across all9 messages before unchanged packing; preserves lengths, equality, shared headers and no adjacent repeats.",
+    "nulls": 199,
+    "null_seed": 202610100085,
+    "signal": "Nonzero valid frame count and full-menu add-one p<=.01; format output alone is a lead, not language/solution.",
+    "empty_success_menu": "Conservative count0; ties count as exceedances, p1. No language score or secondary metrics.",
+    "limits": [
+      "Only complete literal single gzip/BZip2/XZ members under this48-case packing menu.",
+      "Unknown tails/caps/unsupported formats are not codec-family exclusions.",
+      "No arbitrary offset, magic scan, added header, padding, concatenation or external dictionary.",
+      "CRC-32/BZIP2 naming in earlier hash work supplies no proof of container use.",
+      "All9 messages known, no blind or held-out claim."
+    ],
+    "dependencies": [
+      "Python3.12 standard library"
+    ],
+    "regenerate": "python scripts/tier1_containers.py --run"
+  },
+  "prior_receipts": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 7173,
+      "sha256": "15ecad69accf308fbaeaf2040be0fa232e27850b06383af15acb7e19466a7c4a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 82822,
+      "sha256": "cbfbe2fbe83162bfb54cf2caa8b56453b7d01fc6303397e299c1153719a2d218"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_radix_bytes.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_radix_bytes.py",
+      "bytes": 25885,
+      "sha256": "6fd7ef135e86a264c0fd21a75dd9bfbb81cc9b8e590bade79b3a90e43905cd06"
+    },
+    "results/tier1_radix_bytes_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_radix_bytes_20261010\\INPUTS.json",
+      "bytes": 3274,
+      "sha256": "7ee1b80cedef606d81f2431be8707fa2c51ec700e44dd8a5a3b1d2bcca664df8"
+    },
+    "results/tier1_radix_bytes_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_radix_bytes_20261010\\RESULT.json",
+      "bytes": 45156,
+      "sha256": "66445373f8f68eb02f44d800c3fa45f0811c28763e26bd55cd753e1586722542"
+    }
+  },
+  "source_references": [
+    {
+      "title": "Python3.12 zlib incremental decoder",
+      "url": "https://docs.python.org/3.12/library/zlib.html"
+    },
+    {
+      "title": "Python3.12 BZ2Decompressor",
+      "url": "https://docs.python.org/3.12/library/bz2.html"
+    },
+    {
+      "title": "Python3.12 LZMADecompressor",
+      "url": "https://docs.python.org/3.12/library/lzma.html"
+    },
+    {
+      "title": "RFC1952 gzip member format",
+      "url": "https://www.rfc-editor.org/rfc/rfc1952"
+    },
+    {
+      "title": "XZ file format1.2.1",
+      "url": "https://tukaani.org/xz/xz-file-format.txt"
+    }
+  ],
+  "guarded_AST_definitions": [
+    "integer",
+    "digits",
+    "width",
+    "pack",
+    "menu"
+  ],
+  "original_main_executed": false,
+  "duplicate_check": "A45 RFC1950 zlib only; gzip/BZip2/XZ single-member validation is a distinct codec predicate under its unchanged packing menu.",
+  "exact_read_allowlist": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_radix_bytes.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_radix_bytes_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_radix_bytes_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json"
+  ],
+  "Eye_input_read": true,
+  "fixtures": {
+    "result": "PASS",
+    "whole_frame_inverse_cases": 36,
+    "five_group_endian_vectors": 2,
+    "all_phase_accounting_cases": 5,
+    "containers": [
+      {
+        "codec": "gzip",
+        "checks": {
+          "valid": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 33,
+            "payload_sha256": "ce0bdfd5d21b6c16a4d98920bd1a0e4958302f47954ee794d3182336b1da4abe"
+          },
+          "corrupt_checksum": {
+            "status": "invalid_stream_or_checksum",
+            "success": false
+          },
+          "truncated": {
+            "status": "invalid_no_EOF",
+            "success": false,
+            "output_bytes": 33
+          },
+          "trailing": {
+            "status": "invalid_trailing_or_unconsumed",
+            "success": false,
+            "output_bytes": 33
+          },
+          "concatenated": {
+            "status": "invalid_trailing_or_unconsumed",
+            "success": false,
+            "output_bytes": 33
+          },
+          "output_cap": {
+            "status": "UNKNOWN_output_cap",
+            "success": false,
+            "output_bytes_at_least": 65537
+          },
+          "exact_cap_success": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 65536,
+            "payload_sha256": "d2d5af5c0316f5c2b119635386239edc87abce035f851c3f6ee127e6c3cbf435"
+          },
+          "empty_payload_success": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 0,
+            "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "UNKNOWN_prefix_tail_cases": 3
+        },
+        "result": "PASS"
+      },
+      {
+        "codec": "bzip2",
+        "checks": {
+          "valid": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 33,
+            "payload_sha256": "ce0bdfd5d21b6c16a4d98920bd1a0e4958302f47954ee794d3182336b1da4abe"
+          },
+          "corrupt_checksum": {
+            "status": "invalid_stream_or_checksum",
+            "success": false
+          },
+          "truncated": {
+            "status": "invalid_no_EOF",
+            "success": false,
+            "output_bytes": 33
+          },
+          "trailing": {
+            "status": "invalid_trailing_or_unconsumed",
+            "success": false,
+            "output_bytes": 33
+          },
+          "concatenated": {
+            "status": "invalid_trailing_or_unconsumed",
+            "success": false,
+            "output_bytes": 33
+          },
+          "output_cap": {
+            "status": "UNKNOWN_output_cap",
+            "success": false,
+            "output_bytes_at_least": 65537
+          },
+          "exact_cap_success": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 65536,
+            "payload_sha256": "d2d5af5c0316f5c2b119635386239edc87abce035f851c3f6ee127e6c3cbf435"
+          },
+          "empty_payload_success": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 0,
+            "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "UNKNOWN_prefix_tail_cases": 3
+        },
+        "result": "PASS"
+      },
+      {
+        "codec": "xz",
+        "checks": {
+          "valid": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 33,
+            "payload_sha256": "ce0bdfd5d21b6c16a4d98920bd1a0e4958302f47954ee794d3182336b1da4abe",
+            "check": 1,
+            "payload_integrity_check_present": true
+          },
+          "corrupt_checksum": {
+            "status": "invalid_stream_or_checksum",
+            "success": false
+          },
+          "truncated": {
+            "status": "invalid_no_EOF",
+            "success": false,
+            "output_bytes": 33
+          },
+          "trailing": {
+            "status": "invalid_trailing_or_unconsumed",
+            "success": false,
+            "output_bytes": 33
+          },
+          "concatenated": {
+            "status": "invalid_trailing_or_unconsumed",
+            "success": false,
+            "output_bytes": 33
+          },
+          "output_cap": {
+            "status": "UNKNOWN_output_cap",
+            "success": false,
+            "output_bytes_at_least": 65537
+          },
+          "exact_cap_success": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 65536,
+            "payload_sha256": "d2d5af5c0316f5c2b119635386239edc87abce035f851c3f6ee127e6c3cbf435",
+            "check": 1,
+            "payload_integrity_check_present": true
+          },
+          "empty_payload_success": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 0,
+            "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "check": 1,
+            "payload_integrity_check_present": true
+          },
+          "UNKNOWN_prefix_tail_cases": 3,
+          "check_none_structural_CRCs": {
+            "status": "valid_format_checks_EOF",
+            "success": true,
+            "output_bytes": 33,
+            "payload_sha256": "ce0bdfd5d21b6c16a4d98920bd1a0e4958302f47954ee794d3182336b1da4abe",
+            "check": 0,
+            "payload_integrity_check_present": false
+          },
+          "memory_limit": {
+            "status": "UNKNOWN_memory_dictionary_or_unsupported",
+            "success": false
+          }
+        },
+        "result": "PASS"
+      }
+    ],
+    "no_original_main_or_model_called": true,
+    "scope": "Implementation fixtures only; not hidden recovery or source decoder evidence."
+  },
+  "phase": "Actual and199 matched-null complete; no language scoring.",
+  "dependencies": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "zlib_runtime": "1.3.1",
+    "bz2": "stdlib",
+    "lzma": "stdlib"
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_containers.py",
+    "bytes": 17420,
+    "sha256": "ba311da228efe1fd001875114fd802f5eda222949e516324981045b58289450e"
+  },
+  "messages": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "generated_manifest": {
+    "generated/ACTUAL.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_containers_20261010\\generated\\ACTUAL.json",
+      "bytes": 333321,
+      "sha256": "7f41cad991667e19d5bc0883eb18e195a7f129dd4671a976493f624914bca358"
+    },
+    "generated/NULL.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_containers_20261010\\generated\\NULL.json",
+      "bytes": 446490,
+      "sha256": "3078cef1914d2b2f75a796e0fb2544ac3697c26a5679a2aecbcc082352a1833c"
+    }
+  },
+  "regeneration_command": "python scripts/tier1_containers.py --run",
+  "owned_paths": [
+    "scripts/tier1_containers.py",
+    "results/tier1_containers_20261010/**"
+  ]
+}

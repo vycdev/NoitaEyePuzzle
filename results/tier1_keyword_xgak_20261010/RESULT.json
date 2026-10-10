@@ -1,0 +1,238 @@
+{
+  "tier": 1,
+  "screen": "keyword_position_Q_xgak",
+  "result": "NOTHING",
+  "literal_keys": 1176,
+  "independent_keys_per_trial": 1,
+  "derived_nonhold_Qtables_per_expansion": 82,
+  "reserved_Q0": true,
+  "settings_per_key": 16,
+  "settings_total": 18816,
+  "message_setting_executions": 169344,
+  "all_valid_message_executions": 0,
+  "nine_message_candidates": 0,
+  "events": 18138624,
+  "invalid_events": 11506956,
+  "reserved_rank0_events": 3096,
+  "longest_valid_run": 15,
+  "key_rows_count": 1176,
+  "first8_user_starter_rows": [
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0001",
+      "literal_key": "lumikki",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 8,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0002",
+      "literal_key": "Kolmisilmä",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 7,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0003",
+      "literal_key": "Noita",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 8,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0004",
+      "literal_key": "Sampo",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 7,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0005",
+      "literal_key": "Kalevala",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 8,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0006",
+      "literal_key": "Väinämöinen",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 7,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0007",
+      "literal_key": "Ilmarinen",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 8,
+      "status": "NOTHING"
+    },
+    {
+      "family": "position-dependent keyword XGAK-style",
+      "key_id": "K0008",
+      "literal_key": "Louhi",
+      "independent_keys": 1,
+      "derived_nonhold_Qtables_per_setting": 82,
+      "reserved_Q0": true,
+      "settings": 16,
+      "all_valid_messages": 0,
+      "nine_message_candidates": 0,
+      "longest_valid_run": 7,
+      "status": "NOTHING"
+    }
+  ],
+  "status_counts": {
+    "NOTHING": 1176
+  },
+  "protocol": {
+    "family": "Position-dependent fixed-hold swap/Q deck, experimental XGAK-style keyword adaptation.",
+    "normalization_initial_decks_letter_orders": "Exactly previous keyword-deck guarded constructions; pinnedNFC uppercase/collapsed whitespace with punctuation/digits/ÅÄÖ retained; numericmix/columnar decks; alphabetic/keywordmixed30 orders.",
+    "alphabetic_letter_order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ÅÄÖ",
+    "nonhold_letter_positions": [
+      1,
+      3,
+      6,
+      9,
+      12,
+      14,
+      17,
+      20,
+      23,
+      26,
+      28,
+      31,
+      34,
+      37,
+      40,
+      42,
+      45,
+      48,
+      51,
+      54,
+      56,
+      59,
+      62,
+      65,
+      68,
+      70,
+      73,
+      76,
+      79,
+      82
+    ],
+    "hold": 0,
+    "literal_transition": "Observe/emit card currently at rankr; swap deck positions0/r; then newdeck=[swapped[0]]+[swapped[i] for i in sorted_nonhold_Qr]. Qr depends on observedrank, not cardlabel.",
+    "Q_unicode": "Sort i=1..82 by (ord(K[(i-1+r)%len(K)]),i).",
+    "Q_sha256": "Sort i=1..82 by (SHA256(K_utf8+NUL+ASCII_decimal(r)+NUL+ASCII_decimal(i)).digest(),i); no delimiter/offset/hash variants.",
+    "complexity": "One independently supplied keyword,82 derived nonhold transition tables per expansion,plus diagnostic reservedQ0. Tables are82-position permutations; no claim of one simple hand-cipher operation.",
+    "Q0": "Same fixed expansion at rank0; rank0 is never a valid letter. Reserved extension keeps initial/repeated-card invalid events in-place and still updates Q0.",
+    "invalid_events": "Every outside-letter rank gives one UNKNOWN and still runs that observedr-specific update; no plaintext guess, drop or filler deletion.",
+    "frames": [
+      "full canonical labels",
+      "body16 canonical labels with fresh shared reset, no header warm-up"
+    ],
+    "directions": "Forward only, initialdeck/letterorder/Qbanks shared across all nine,reset each originalmessage.",
+    "menu": "2initialdecks x2letterorders x2Qexpansions x2frames=16 settings/literalkeyword; hold0 only.",
+    "implementation_equivalence": "Precompute actionpositionmap [r]+[0 if i==r else i for i in Qr], exactly swap then Q; all83-rank synthetic literal replay checked beforeEyes.",
+    "decision": "Substantive readable English/Finnish under one identical rule across all nine plus exact reencryption supplies SIGNAL. No all-valid nine-message candidate=NOTHING; validity-only complete candidates=UNCLEAR pending direct language inspection.",
+    "no_scores_or_fitting": "No p-value/null, language corpus/dictionary/structure score, optimization, alternate mappings/hash algorithms/reversals/hold82.",
+    "bounded_diagnostics": "Per-message events/invalid-rank counts,reservedrank0count,first24 decodedslots andone longest validrun (up to80characters), all explicit UNKNOWN. No full invalid plaintext streams stored; validcomplete candidates retain fulltext for exact reencryption."
+  },
+  "implementation_fixtures": {
+    "known_keyword_exact_encrypt_decrypt_roundtrips": 80,
+    "literal_swap_then_Q_equals_precomputed_update_all83_ranks": 332,
+    "all83_cards_reached_under_fixed2000_letter_synthetic_words": 16,
+    "common_future_action_label_isomorphism_controls": 16,
+    "shared_reset_prefix_and_no_adjacent_ciphercard_invariants": true,
+    "Q_permutations_nonhold_and_full_updates_bijective": true,
+    "Q0_reserved_repeat_initial_and_empty_cases": true,
+    "known_keys_only_not_unknown_solver_recovery": true,
+    "performed_before_Eye_values": true
+  },
+  "keyword_packet": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "guarded_helpers": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_deck.py",
+    "functions": {
+      "normalized_keyword": "4c685321360c988820c819bbad5be35eb3a24670f892c2b17ff0447641538092",
+      "initial_deck": "be62d5888e36f859eb39d762e31158189ca1ea75e38b77c2e0c2d6f307b3e1d7",
+      "plaintext_order": "fb78df8700602b4935b2584c376d108f0ae0a1d098b1fa81a71158891f65fcf6"
+    },
+    "scope": "Three pure FunctionDefs only; no module main/imports or completed-results access."
+  },
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_xgak.py",
+    "bytes": 24886,
+    "sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c",
+    "normalized_utf8_lf_sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c"
+  },
+  "input_receipt_sha256": "6ba8aa4f32144d3da6b9e050075540f52c2d5e3e7e2995ec7094a1d2257b9b94",
+  "key_rows_sha256": "53afab220d7c3ec9d8b8a8ac0d1913ad4342e9a074b632ed084e215cae678eba",
+  "generated_manifest": [
+    {
+      "path": "generated\\case_counts.jsonl.gz",
+      "bytes": 8430128,
+      "sha256": "33ee5d640b807f60b9be4b605ec3b530657409a31d54c40a4e2bbfd0a9cdedee"
+    },
+    {
+      "path": "generated\\KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    }
+  ],
+  "generated_total_bytes": 9195890,
+  "limits": [
+    "Unicode-sort and especially hash expansion are invented deterministic keyword mechanisms,not authored Noita encryption instructions.",
+    "One supplied keyword expands into82 nonhold permutation tables plusQ0; modelcomplexity remains visible.",
+    "Known synthetic keys test implementation,not unknown-key recovery/calibration or independent prediction.",
+    "All-nine previously exposed,no hidden holdout,Tier2freeze/review,map or broad family exclusion.",
+    "Unknown positions stay in the state evolution; diagnostic chance runs/validity alone are not readable decryption."
+  ],
+  "dependencies": "Python standard library; three guarded prior keyword-deck functions only.",
+  "regenerate": "python scripts/tier1_keyword_xgak.py --keys \"C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\" --keys-sha256 40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835 (fresh owned output directory)",
+  "elapsed_seconds": 53.10899999999674
+}

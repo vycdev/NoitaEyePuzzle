@@ -1,0 +1,551 @@
+{
+  "screen": "A86",
+  "result": "NOTHING",
+  "numerical_line": "A86 NOTHING: 2 framings x3321 root pairs; pair[6, 10],frame=whole_unit_body16,1/34=0.029412; 199/199 null maxima >= actual, p=1.0.",
+  "hypothesis": "Original numerical physical-row-pair blocks have at least two shared nonzero polynomial roots over literal GF83 labels",
+  "duplicate_preflight": {
+    "matches": [
+      {
+        "path": "notes/IDEAS.md",
+        "line": 5,
+        "text": "Next: container validity, two-root parity and relative turtle commands; no validated decoder."
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 161,
+        "text": "| A86 | 4×2=8 | Each numerical physical-row pair has two-root polynomial parity overGF83. | A shared pair of nonzero roots closes many complete blocks beyond label controls. | Horner evaluation at1..82; full or whole-unit body16 framing; maximize fraction jointly zero at a common root pair, entire menu versus label null. | RUNNING; no fitted symbol key, primitive-root spacing, decoder or Noita-authored code claim. |"
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 585,
+        "text": "A84 duplicate clarification: notes/SELECTION_PHASE.md defines numerical triangle-row groups and explicitly excludes raw orientation digits as a second alphabet. A raw physical-row sum modulo5 is therefore distinct from that historical numerical-row checksum menu. This only clears the duplicate check; no A84 input/null run occurred."
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 599,
+        "text": "Next-batch ownership: A85 scripts/tier1_containers.py and results/tier1_containers_20261010/ in the codebook worktree; A86 scripts/tier1_polynomial_parity.py and its named result directory in the hash worktree; A87 scripts/tier1_relative_turtle.py and its named result directory in the geometry worktree. All are Tier1, with exact public messages, current ledger/map and named predecessor source/receipts allowlisted. No freeze, reviewer or map addition. A45 validates RFC1950 zlib only, leaving these containers outside its explicit scope. The prior turtle node requires unit forward/backward, turn-only quarter turns and no-op to close all bodies; turn-and-move pictures and shape-null statistics are a distinct observation. Polynomial parity uses literal GF83 numeric labels; arbitrary relabeling/encrypted parity is outside this screen."
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 14,
+        "text": "tests up-pointing and down-pointing triangles as separate numerical rows."
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 15,
+        "text": "Raw orientation digits are not a second alphabet in this experiment."
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 51,
+        "text": "(a) nine individual-message features; (b) all numerical rows pooled;"
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 62,
+        "text": "numerical row groups, pooled and within messages. It also adds all-message"
+      }
+    ],
+    "conclusion": "Historical numerical sums and alternating sums include roots1 and82 marginally; no exact full nonzero joint two-root parity menu found. A84 tests literal raw orientation sums modulo5 instead.",
+    "scope": "A new joint-root screen, no literature novelty or family exclusion claimed"
+  },
+  "method": {
+    "field": "GF83, literal coefficients0..82",
+    "polynomial": "P(z)=sum(c_i*z^i) mod83, canonical first label is constant coefficient; Horner from final coefficient to first",
+    "roots": "All z1..82; zero excluded",
+    "root_pairs": 3321,
+    "framings": [
+      "all_original_units",
+      "whole_unit_body16"
+    ],
+    "complete_primary_menu_count": 6642,
+    "units": "All original numerical trigrams within exact raw-row pair0+1,2+3,..., preserving their original canonical index order; complete physical pair cells covered exactly",
+    "capacity": "Only complete blocks with3..82 coefficients; excluded blocks retain UNKNOWN/ineligible status in geometry receipt",
+    "header": "Full-unit body16 excludes any whole block with any original canonical coefficient index0..15; no partial trim/padding/reordering/join",
+    "score": "Closing fraction pooled over eligible complete units simultaneously zero at both distinct roots. Maximize over both framings and all3321 root pairs",
+    "sparse_implementation": "Count each unit's unordered root-set pairs; unrecorded pairs have count0. This exactly covers all3321 pairs per frame, not a filtered search",
+    "reversal": "For n coefficients, reversed P(z)=z^(n-1)*P(z^-1); complete nonzero root-pair menu is invariant, so no direction menu",
+    "null": "199 common uniform label permutations0..82 across all nine messages; same unit/geometry/header/capacity and entire root-pair/frame menu; equality/shared starts/no adjacent repeats/length/range preserved",
+    "ties_p": "Exact Fraction >= comparison of whole-menu maxima, add-one p=(1+exceed)/(1+199)",
+    "geometry_gate": "At least one eligible unit in EVERY message and frame before values; otherwise UNCLEAR with0 nulls, no invented zero winner",
+    "no_extensions": "No extra field/modulus/root spacing/weights/directions/symbol assignments/parameter slices"
+  },
+  "fixtures": {
+    "stage": "before reading Eye packet",
+    "all82_field_inverse_checks": "passed",
+    "direct_power_vs_Horner_checks": 7055,
+    "reversal_polynomial_identity_checks": 6888,
+    "known_generator": {
+      "coefficients_low_degree_first": [
+        14,
+        74,
+        1
+      ],
+      "nonzero_roots": [
+        2,
+        7
+      ]
+    },
+    "planted_blocks": 91,
+    "planted_closing_fraction": 1.0,
+    "matched_common_label_fixture_controls": 19,
+    "fixture_control_max": 0.02197802197802198,
+    "fixture_exceedances": 0,
+    "fixture_seed": 202610100087,
+    "fixture_caution": "Synthetic known parity detected against a small matched-label control; not a blind key recovery or fresh Eye validation",
+    "whole_header_unit_omission": "canonical index15 touches second unit; both first/second omitted whole, passed",
+    "canonical_order_ragged_pairs_no_padding": "20/7/3 coefficients from row lengths30+30,12+9,3+6; passed",
+    "capacity_and_empty_geometry_UNKNOWN": "83-coefficient block ineligible, no fabricated zero winner; passed"
+  },
+  "coverage_before_values": [
+    {
+      "message": "east1",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        32,
+        31
+      ],
+      "original_units": 4,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        21
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 4,
+        "whole_unit_body16": 3
+      }
+    },
+    {
+      "message": "west1",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        38,
+        37
+      ],
+      "original_units": 4,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        25
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 4,
+        "whole_unit_body16": 3
+      }
+    },
+    {
+      "message": "east2",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        21,
+        21
+      ],
+      "original_units": 5,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        26,
+        14
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 5,
+        "whole_unit_body16": 4
+      }
+    },
+    {
+      "message": "west2",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        36,
+        36
+      ],
+      "original_units": 4,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        24
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 4,
+        "whole_unit_body16": 3
+      }
+    },
+    {
+      "message": "east3",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        11,
+        10
+      ],
+      "original_units": 6,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        7
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 6,
+        "whole_unit_body16": 5
+      }
+    },
+    {
+      "message": "west3",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        30,
+        30
+      ],
+      "original_units": 5,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        26,
+        20
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 5,
+        "whole_unit_body16": 4
+      }
+    },
+    {
+      "message": "east4",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        23,
+        22
+      ],
+      "original_units": 5,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        26,
+        15
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 5,
+        "whole_unit_body16": 4
+      }
+    },
+    {
+      "message": "west4",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        24,
+        24
+      ],
+      "original_units": 5,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        26,
+        16
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 5,
+        "whole_unit_body16": 4
+      }
+    },
+    {
+      "message": "east5",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        15,
+        15
+      ],
+      "original_units": 5,
+      "coefficient_lengths": [
+        26,
+        26,
+        26,
+        26,
+        10
+      ],
+      "header_touched_units": [
+        0
+      ],
+      "ineligible_units": [],
+      "frame_denominators": {
+        "all_original_units": 5,
+        "whole_unit_body16": 4
+      }
+    }
+  ],
+  "geometry_eligible": true,
+  "actual": {
+    "max_closing_fraction": 0.029411764705882353,
+    "winning_frame": "whole_unit_body16",
+    "winning_pair": [
+      6,
+      10
+    ],
+    "frames": [
+      {
+        "frame": "all_original_units",
+        "best_pair": [
+          6,
+          10
+        ],
+        "closed": 1,
+        "denominator": 43,
+        "closing_fraction": 0.023255813953488372,
+        "per_message": [
+          {
+            "message": "east1",
+            "closed": 1,
+            "denominator": 4
+          },
+          {
+            "message": "west1",
+            "closed": 0,
+            "denominator": 4
+          },
+          {
+            "message": "east2",
+            "closed": 0,
+            "denominator": 5
+          },
+          {
+            "message": "west2",
+            "closed": 0,
+            "denominator": 4
+          },
+          {
+            "message": "east3",
+            "closed": 0,
+            "denominator": 6
+          },
+          {
+            "message": "west3",
+            "closed": 0,
+            "denominator": 5
+          },
+          {
+            "message": "east4",
+            "closed": 0,
+            "denominator": 5
+          },
+          {
+            "message": "west4",
+            "closed": 0,
+            "denominator": 5
+          },
+          {
+            "message": "east5",
+            "closed": 0,
+            "denominator": 5
+          }
+        ],
+        "root_pairs_with_at_least_one_close": 16,
+        "searched_root_pairs": 3321,
+        "zero_polynomial_blocks": 0
+      },
+      {
+        "frame": "whole_unit_body16",
+        "best_pair": [
+          6,
+          10
+        ],
+        "closed": 1,
+        "denominator": 34,
+        "closing_fraction": 0.029411764705882353,
+        "per_message": [
+          {
+            "message": "east1",
+            "closed": 1,
+            "denominator": 3
+          },
+          {
+            "message": "west1",
+            "closed": 0,
+            "denominator": 3
+          },
+          {
+            "message": "east2",
+            "closed": 0,
+            "denominator": 4
+          },
+          {
+            "message": "west2",
+            "closed": 0,
+            "denominator": 3
+          },
+          {
+            "message": "east3",
+            "closed": 0,
+            "denominator": 5
+          },
+          {
+            "message": "west3",
+            "closed": 0,
+            "denominator": 4
+          },
+          {
+            "message": "east4",
+            "closed": 0,
+            "denominator": 4
+          },
+          {
+            "message": "west4",
+            "closed": 0,
+            "denominator": 4
+          },
+          {
+            "message": "east5",
+            "closed": 0,
+            "denominator": 4
+          }
+        ],
+        "root_pairs_with_at_least_one_close": 16,
+        "searched_root_pairs": 3321,
+        "zero_polynomial_blocks": 0
+      }
+    ]
+  },
+  "observed_exact": [
+    1,
+    34
+  ],
+  "nulls": 199,
+  "seed": 202610100086,
+  "exceedances": 199,
+  "p_add_one": 1.0,
+  "seconds": 1.4219999999913853,
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_polynomial_parity.py",
+    "bytes": 21234,
+    "sha256": "c0f1d0d6faf2ba2d5881bec55d861ad0f650835bdab645a1b85caee80c4bc6fe"
+  },
+  "inputs_receipt": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_polynomial_parity_20261010\\INPUTS.json",
+    "bytes": 3299,
+    "sha256": "2e5b95744b627b8cd928e6f71348488ac4e0497b9fb5d4a3ca73bf67ec34dde6"
+  },
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_polynomial_parity_20261010\\generated\\GEOMETRY.json",
+      "bytes": 40584,
+      "sha256": "0b4a6369ee76c0df089c8f9c51c5c10c6ae42ee632eaf1f552407e770885a5ed"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_polynomial_parity_20261010\\generated\\ACTUAL_ROOTS.json",
+      "bytes": 11266,
+      "sha256": "d288c63af24ebf479c945e20ba9d79ff2c5a5b768de2d809837a91adc09b01e2"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_polynomial_parity_20261010\\generated\\NULL_MENU.json",
+      "bytes": 2675889,
+      "sha256": "69a361071b4473fae25d0dff4c5ad57503016568ffade89d98c4f111bc6e92d8"
+    }
+  ],
+  "regenerate": "python scripts/tier1_polynomial_parity.py --root \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\" --nulls 199 --seed 202610100086",
+  "limitations": [
+    "All nine public messages already exposed; no fresh holdout, decoder or unknown-key recovery.",
+    "Two shared roots are compatible with an error-correcting parity layer but do not identify a Reed-Solomon code or author-defined message boundary.",
+    "This finite literal GF83 coefficient/block menu does not test all Reed-Solomon codes, unknown numeric relabelings, encrypted parity or other fields/weights/framing.",
+    "Known repeated/shared units and dependencies remain in controls; units are not asserted independent.",
+    "Synthetic planted polynomial parity is a method sanity check, not fresh Eye validation or a recovery gate.",
+    "No additional settings after answers, freeze, reviewer, map entry or Tier2 claim."
+  ]
+}

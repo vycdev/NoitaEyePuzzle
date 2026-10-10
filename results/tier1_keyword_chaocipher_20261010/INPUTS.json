@@ -1,0 +1,221 @@
+{
+  "schema": "Eye_keyword_chaocipher_inputs_v1",
+  "date": "2026-10-10",
+  "owned_paths": [
+    "scripts/tier1_keyword_chaocipher.py",
+    "results/tier1_keyword_chaocipher_20261010/INPUTS.json",
+    "results/tier1_keyword_chaocipher_20261010/RESULT.json",
+    "results/tier1_keyword_chaocipher_20261010/KEY_TRIAL_ROWS.md",
+    "results/tier1_keyword_chaocipher_20261010/generated/**"
+  ],
+  "root_read_allowlist": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json"
+  ],
+  "cross_worktree_read_allowlist": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json"
+  ],
+  "keyword_packet": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "keyword_packet_copy": "generated/KEYS.json",
+  "keyword_normalization": "NFC uppercase NFC; collapse whitespace to one SPACE. Preserve ???, punctuation, underscores and digits; no transliteration or keyword fitting.",
+  "packet_source_scope": "Eight independently supplied starters; all307 spell IDs/389 material names/144 literal biome_filename values in original declaration order; primary11 tablet quotation blocks and explicitly marked orb7 alternative plus their literal words. No localized display-name table/alternate editions or external dictionary.",
+  "packet_source_archive_provenance_only_not_read": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak",
+    "bytes": 34614072,
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "index_entries": 12144
+  },
+  "packet_source_members_provenance_only_not_read": {
+    "data/scripts/gun/gun_actions.lua": {
+      "bytes": 282703,
+      "sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+      "offset": 26230247
+    },
+    "data/materials.xml": {
+      "bytes": 320008,
+      "sha256": "7c5b00edcae72ee20d49411cc474ef2bc1b6bab0822f2d4e5a81d1a87fb454a7",
+      "offset": 683978
+    },
+    "data/biome/_biomes_all.xml": {
+      "bytes": 17304,
+      "sha256": "7e2496a1eee72010839415dc1a0f48070fea5a2941deab4b3e804965870741ee",
+      "offset": 1655167
+    },
+    "data/scripts/biomes/orbrooms/orb_plan.txt": {
+      "bytes": 8884,
+      "sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "offset": 26123634
+    }
+  },
+  "primary_source": {
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "date": "2010-07-02",
+    "updated": "2010-07-30",
+    "printed_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "access": "Official original disclosure read as public text on 2026-10-10; no source code executed.",
+    "verified": "Left/right permutation, zenith index 0, nadir index 13, worked 26-letter encryption and first updated disc states."
+  },
+  "duplicate_check": {
+    "named_files_checked_before_Eyes": [
+      "notes/IDEAS.md",
+      "notes/SOURCES.md",
+      "data/research-map.json"
+    ],
+    "matches": {
+      "notes/IDEAS.md": [
+        {
+          "line": 5,
+          "text": "Next: signed-alphabet autokey and Chaocipher trials; nineteen ambiguity questions triaged, no decoder."
+        },
+        {
+          "line": 36,
+          "text": "| 3 | Chaocipher-style progressive disks adapted to83 symbols, with two keyword-mixed orders. | 2 | A published update rule plus two sourced words decodes coherent text. | RUNNING: verify the original rule/control first; lumikki/Kolmisilmä anchor one disk and source words key the other; no unknown-key optimizer. |"
+        }
+      ],
+      "notes/SOURCES.md": [],
+      "data/research-map.json": []
+    },
+    "conclusion": "No previous exact keyword Chaocipher-83 trial identified. Running ledger row and next-task summary are this task.",
+    "distinction": "Keyword ciphertext-autokey, list/deck transforms and historical feedback/conjugacy models do not use this two-disc update."
+  },
+  "declared_method_before_Eyes": {
+    "family": "CHAO83",
+    "left_cipher_inventory": "Literal IDs 0..82",
+    "right_plaintext_inventory": {
+      "1_to_30_in_order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ÅÄÖ",
+      "reserved_UNKNOWN": [
+        0,
+        "31..82"
+      ]
+    },
+    "left_literal_keywords": [
+      "lumikki",
+      "Kolmisilmä"
+    ],
+    "right_literal_keywords": "All 1,176 keys in verified source-complete packet; no new sources.",
+    "disc_derivations": {
+      "numericmix": "Unique uppercase-NFC Unicode ord(character) modulo83 in first-occurrence order, then missing numeric IDs ascending.",
+      "stablecolumnar": "Sort IDs0..82 by repeated uppercase-NFC keyword character at index i modulo key length, with original index i as stable tie breaker."
+    },
+    "nadir_zero_based": [
+      41,
+      42
+    ],
+    "zenith_zero_based": 0,
+    "framing": "Canonical forward labels; full message or remove first16 numerical labels; reset both discs per message.",
+    "menu_settings_per_literal_pair": 16,
+    "literal_pairs": 2352,
+    "cases": 37632,
+    "all_same_rule_across_nine": true,
+    "invalid_policy": "One ID and output slot retained per label; UNKNOWN U+FFFD only for display. Reserved IDs still update both discs normally.",
+    "success": "Substantive readable English/Finnish under one fixed rule across messages, with exact re-encryption. Isolated chance words do not qualify.",
+    "no_statistical_screen": true,
+    "no_language_scorer_or_fit": true,
+    "diagnostics": "All-valid message/corpus counts, invalid counts and longest contiguous valid run. Longest-run selection is display-only, not a success test."
+  },
+  "implementation_checks": {
+    "passed_before_Eye_read": true,
+    "official_26_vector_encipher_and_decipher": true,
+    "official_first_updated_discs": true,
+    "83_extraction_shift_oracle_checks": 664,
+    "83_complete_inverse_roundtrips": 16,
+    "reset_empty_body_boundary_checks": 8,
+    "83_planted_keyword_text_reset_checks": 16,
+    "reserved_0_31_82_and_finnish_28_29_30_preserved": true,
+    "fixture_is_implementation_check_not_unknown_key_recovery_or_fresh_validation": true
+  },
+  "dependencies": "Python3 standard library only",
+  "seeds": [],
+  "regenerate": "python scripts/tier1_keyword_chaocipher.py --run --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json\"",
+  "source_receipts": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 88463,
+      "sha256": "d8948d15fd3cd15b413eb4b5ffc1137e08d06b8349af94fd584ede2c5208c879"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md",
+      "bytes": 19101,
+      "sha256": "a4c196feb8a206bc0a157b29d0dfa5b1438e8282602bf5819a6a1055210ef2f2"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    }
+  ],
+  "Eye_receipt": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "message_ids": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "full_lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ],
+    "body16_lengths": [
+      83,
+      87,
+      102,
+      86,
+      121,
+      108,
+      103,
+      104,
+      98
+    ]
+  },
+  "root_integrated_regeneration_packet": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "original_execution_packet_preserved": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  }
+}

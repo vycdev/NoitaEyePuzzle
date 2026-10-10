@@ -5,6 +5,65 @@ Spoken quotations below were checked against public automatic captions and
 their surrounding context; audio was not independently checked. Recording,
 publication and inferred event dates are distinguished. Coverage is incomplete.
 
+## October 10 steering: programmer construction examples
+
+Primary implementation examples give concrete vocabulary, but the checked
+sources do not establish a preferred Eye cipher or individually assign the
+Eyes/Cauldron to Purho or Harjola. These are recovered existing receipts,
+not newly discovered code or accounts of solved Noita secrets.
+
+| Source | Date / attribution | Observed construction and limit |
+| --- | --- | --- |
+| [Purho checksum](https://github.com/gummikana/poro/blob/f9bb870f01afc866dddc217f95c5b96a54e1cc86/source/utils/checksum/cchecksum.cpp), [header](https://github.com/gummikana/poro/blob/f9bb870f01afc866dddc217f95c5b96a54e1cc86/source/utils/checksum/cchecksum.h) | Petri Purho; [introducing commit](https://github.com/gummikana/poro/commit/f9bb870f01afc866dddc217f95c5b96a54e1cc86), 2011-10-11 16:43:38 UTC. | Mutable integer cells, squared-byte updates and a data-dependent cyclic pointer. Default nonempty output has 32 characters drawn from 94 ASCII values, rather than an 83-symbol reversible stream. No Eye interface or key selector. |
+| [MemoBinTester](https://github.com/gummikana/MemoBinTester/blob/f0b8570541acefd1038e33fee57b3a3ec5d8187f/source/main.cpp) | Purho's public implementation; recorded commit day 2015-06-06, clock/timezone unverified here. | Samples three cyclic red/black bits from a 52-card deck; searches offsets giving eight distinct values over eight positions. Concrete card/offset construction, not an Eye decoder. |
+| [CombinatorialsAbstractGame](https://github.com/gummikana/CombinatorialsAbstractGame/blob/f9efeee5380e44dc329dd3161fbb7ad1e2e160d6/run_me.py) | Purho's public implementation; recorded commit day 2015-01-18, clock/timezone unverified here. | Counts two-, three- and four-element subsets summing to a value in a small multiset. No authored 83-symbol or Eye connection. |
+| [The Swapper Official FAQ](https://steamcommunity.com/app/231160/discussions/0/846954921843520167/) | `facepalmg` developer badge: “Hello! This is Olli, the developer here.” Posted 2013-05-30 17:59; edited 2014-02-20 01:51, site timezone unverified. | Support and general gameplay, with no cipher construction or key. A Vigenère claim encountered in a player review is not developer testimony. |
+
+The local source trail is [AUTHOR_OPERATION_LEADS.md](AUTHOR_OPERATION_LEADS.md)
+and [MECHANISM_SOURCES.md](MECHANISM_SOURCES.md). No code was executed or
+re-audited for citation recovery. New targeted primary-source searches supplied
+zero verified construction rules; repeated public Steam search errors were
+stopped. No recording, private Discord, login or contact was used.
+
+A bounded October archive **filename** preflight selected basenames containing
+`cauldron`: zero among 12,144 validated index entries, so no payload was opened.
+Archive size 34,614,072 bytes and its full SHA remain the recorded S04 pin;
+the full hash was not recomputed. Header/index 654,784 bytes, computed SHA-256
+`a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83`.
+This neither establishes absence of the scene nor a validated Cauldron solution.
+Its construction under another asset name remains unlocated in this pass.
+
+The [nineteen-question triage](UNCLEAR_TRIAGE.md) finds no evidenced user-only
+blocker among those legacy screens. Separate useful source gaps are the full
+original 2021 Q&A and the already linked Discord attribution message; their
+unseen contents are unknown. Neither blocks the current literal-key trials.
+
+### Targeted solved-secret construction pass — October 10
+
+Six bounded search batches targeting official-site encoding terms and Noita
+alchemy, tablets, music and crystal-key precedents verified **zero additional
+first-party construction explanations** assigning a solved-secret encoder to
+Purho or Harjola. Existing checksum/card examples were not re-audited. This is
+incomplete source coverage, not evidence that no such explanation exists.
+
+The [official Swapper page](https://facepalmgames.com/the-swapper/) gives gameplay
+and collective credits, without a secret construction explanation. The public
+[Hidden Cipher Texts discussion](https://steamcommunity.com/app/231160/discussions/0/846954921890218744/),
+displayed June 1, 2013, has player observations on its accessible first page;
+page 2 was inaccessible. No developer cipher statement was verified there.
+
+The publisher's [Yle Kupla, season 2 episode 12](https://areena.yle.fi/1-50991482)
+identifies Petri Purho as guest, lists 35 minutes and displays publication
+November 2, 2021; recording date is unknown. No transcript or encoding rule
+was retrieved. A player's summary mentions a secret, but the recording was
+not listened to or downloaded, so that statement remains unverified. This is
+a public recording gap, not an evidenced Steam/login requirement or a blocker
+for the literal-key trials. No external contact, posting or media download.
+
+Neither this pass nor the archive basename preflight establishes a solved
+Cauldron. We have no justified preferred-cipher inference or individual Eye
+authorship to use as a key-selection constraint.
+
 ## Verified recorded statements
 
 Speaker: **Arvi Teikari / Hempuli**, whose alias is confirmed on the

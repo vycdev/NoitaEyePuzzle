@@ -1,16 +1,83 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 86 screened (74 null-tested +12 source/capacity preflights); 84 follow-ups ranked.
-SIGNAL today: A40 conditional p=.010 checked; selection unresolved, no further promotion.
+Ideas tried today: 89 prior screens (77 null-tested +12 preflights); 5,880 compatible literal cipher/key pairs, plus 1,176 incompatible positive-step pairs.
+SIGNAL today: A40 and A87 selected p=.010; neither establishes a search-wide clue or decoder.
 Unclear/access gaps: October translations/dynamic seeds; original full Q&A recording.
-Next: a genuinely new source or encoding rule; no validated decoder.
+Next: game-seeded keyword alphabets; nineteen ambiguity questions triaged, no decoder.
 
 # Idea ledger
 
-Tier 1 is exploratory: about one hour per screen, simple matched nulls, no
+Tier 1 is exploratory: about one hour per screen, matched nulls for statistics, no
 freezes, independent reviews or research-map entries. SIGNAL / NOTHING /
 UNCLEAR describes the named screen, not a full-family exclusion or a solution.
 All nine messages were already exposed. Publish only compact receipts; large
 plots, dictionaries and extracted game text stay in ignored generated/.
+
+**October 10 steering:** direct decryption now takes priority. A readable,
+reproducible passage under a fixed cipher/key is more useful than another
+geometric score. Rank literal family/key pairs by independently supplied keys;
+keep invalid output in place and verify re-encryption. These trials need no
+p-value, freeze or independent review. Small coincidental words do not count
+as readable plaintext. Fitted-key solver campaigns retain their recovery gate.
+Individual candidate rows live in linked compact trial tables; this page stays
+the index. Source-only limitations are triaged separately from cipher failures.
+
+[All nineteen ambiguity questions](UNCLEAR_TRIAGE.md) have been assessed:
+3 LOCAL, 5 NEEDS_RULE, 2 NO_PAYLOAD, 9 NO_SUPPORT, 0 evidenced USER_ACCESS blockers.
+The original Q&A/known Discord context gaps are separate; no Steam download is
+currently justified. Missing source-to-Eye rules are not user permission gaps.
+
+## Current priority: literal cipher/key pairs
+
+| Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
+| --- | --- | ---: | --- | --- |
+| 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
+| historical | Ciphertext-autokey conjugated by a keyword-derived83-label alphabet; letters increment1..30. | 1 | Nonzero letter differences decode substantive English/Finnish and re-encrypt exactly. | **NOTHING**:1,176 literal keys x24 rules;0 all-valid messages. All-nine success was structurally precluded by known A-B-A passages; preserve receipt, no generic GAK exclusion. |
+| 2 | Fixed-insertion83-card deck with keyword-derived initial order and letter-rank order. | 1 | Permitted ranks give readable text under a shared reset key, with exact re-encryption. | **NOTHING**:1,176 keys x16 settings;0 all-valid messages/0 nine-message candidates,11,327,348 of18,138,624 events invalid; longest valid run12. |
+| 3 | XGAK-style fixed-hold deck, with a keyword-derived shuffle for each read position. | 1; 82 derived nonhold tables | Position-dependent transitions preserve the deck constraints and a supplied word decodes coherent text. | **NOTHING**: 1,176 keys ×16 rules; 0 all-valid messages or nine-message candidates. The many derived tables remain an explicit model cost. |
+| 4 | Chaocipher-style progressive disks adapted to 83 symbols, with two keyword-mixed orders. | 2 | A published update rule plus two sourced words decodes coherent text. | **NOTHING**: 2,352 literal pairs ×16 rules; 0 all-valid message frames or nine-message candidates. |
+
+Each tested literal family/word pair has its own row in the corresponding
+linked trial table, including settings, validity counts and result. These are
+candidate-key applications, not restarts of failed key-recovery solvers. The
+autokey test uses a keyword conjugacy rather than the already tested literal
+numeric alphabet; the deck test observes emitted card identities rather than
+interpreting ciphertext labels as direct move-to-front ranks. The existing
+fixed-insertion family remains open. Compatibility here means a model can
+support the known features; a key still has to decode the actual messages.
+
+The unchanged packet contains **1,176 normalized literal keywords**: the eight
+named lore starters, October spell/material/biome identifiers, and words/full
+phrases from the authored orb/tablet draft. These are source-provenanced
+candidates, not an exhaustive Kalevala or language dictionary. A word supplies
+one independent key even when it derives several tables; different words can
+also produce the same derived alphabet. Trial counts are literal pairs, not
+independent statistical evidence or a count of unique cryptographic keys.
+
+| Completed trial | Literal Tier 1 rows | Numerical result |
+| --- | --- | --- |
+| Positive-step autokey, historical incompatible slice | [1,176 rows](../results/tier1_keyword_autokey_20261010/KEY_TRIAL_ROWS.md), [correction](../results/tier1_keyword_autokey_20261010/INTERPRETATION.md) | 28,224 cases; 0 all-valid frames. Known A-B-A repeats preclude an all-nine solution before any keyword is tried. |
+| Signed autokey | [1,176 rows](../results/tier1_signed_keyword_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_signed_keyword_autokey_20261010/RESULT.json) | 56,448 cases; 34,784,456/54,415,872 UNKNOWN slots; 0 all-valid frames, longest valid run 13. |
+| Fixed-insertion deck | [1,176 rows](../results/tier1_keyword_deck_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_deck_20261010/RESULT.json) | 18,816 cases; 11,327,348/18,138,624 UNKNOWN events; 0 all-valid frames, longest valid run 12. |
+| Position-dependent XGAK | [1,176 rows](../results/tier1_keyword_xgak_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_xgak_20261010/RESULT.json) | 18,816 cases; 11,506,956/18,138,624 UNKNOWN events; 0 all-valid frames, longest valid run 15. |
+| Two-key Chaocipher | [2,352 rows](../results/tier1_keyword_chaocipher_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_chaocipher_20261010/RESULT.json) | 37,632 cases; 63.900456% reserved IDs; 0 all-valid frames, longest valid run 15. |
+
+All five trials return **NOTHING under their declared constructions**. Unknown
+positions stay in place and update the state as specified; short fragments
+are diagnostic, not decoded messages. Synthetic roundtrips check the decoder,
+not recovery of unknown keys. No p-values, freezes, independent reviews or
+research-map entries were added. The first four use a 30-character uppercase
+Latin/Finnish inventory; other inventories and unknown alphabets remain open.
+Chaocipher uses the same readable inventory inside an experimental 83-item
+disk extension. Its published 26-letter rule/control comes from
+[Rubin's official disclosure](https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf),
+July 2, 2010, updated July 30; exact adaptations are in its input receipt.
+
+All tested keys reset identically for each message; full and body16 frames are
+separate explicit choices. This is a direct-decryption batch, not validation
+of a plaintext or a universal guarantee that every adaptation explains all
+observed isomorphs. In particular, the Chaocipher extension has no universal
+no-repeat/isomorphism proof. Rank lists give supplied-key complexity before
+results; they are not posterior probabilities for the families.
 
 ## First batch: user starters
 
@@ -74,7 +141,7 @@ independent review, Tier 2 promotion or research-map entries for this batch.
 
 ## Ranked follow-up backlog
 
-Generated after the seven starter screens on October 10: 38 initially, now **84 additional ideas**;
+Generated after the seven starter screens on October 10: 38 initially, now **87 additional ideas**;
 planned ideas are not results. Cheapness C and plausibility P are subjective
 1..5 estimates (higher is better), with priority C×P. Each screen still has an
 approximately one-hour cap; ranking does not authorize repeating an exact test.
@@ -158,6 +225,8 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A31 | 4×2=8 | Five symbols are a quinary Huffman stream. | Source-trained prefix codes yield language beyond shuffled controls. | Fixed English/Finnish5-ary trees,120 branch permutations x2directions x2frames;960-case null. | **NOTHING**:score-6.428404,129/199 exceedances,p=.650;1681 valid leaves/0padding/2 UNKNOWN tails. |
 | A69 | 4×2=8 | Glyphs encode changes in a five-position state rather than absolute quinary digits. | Integrated trigrams yield readable literal bytes beyond relabeling. | Centre increment0, all24 arrow increments, five initial states, fixed phase/frame/direction menu; retain invalid/partial slots, common-label menu null. | **NOTHING**:2880 byte cases x2models,max-12.212831;92/199 exceedances,p=.465;390 letters/7 spaces/503 UNKNOWN slots,819/986 pairs at corpus floor. |
 | A83 | 4×2=8 | The nine sheets adjoin as one directional field. | Newly adjacent seams have coherent vector covariance across panels. | Two literal W/E or E/W columns, pairs1..4 stacked, E5 in slot5;39-column boxes and exact masks/heights, two-layout menu versus label controls. | **NOTHING**:W/E62 andE/W66 contacts;max covariance-13/1452=-.00895317;123/199 exceedances,p=.620;all empty seams retained. |
+| A86 | 4×2=8 | Each numerical physical-row pair has two-root polynomial parity overGF83. | A shared pair of nonzero roots closes many complete blocks beyond label controls. | Horner evaluation at1..82; full or whole-unit body16 framing; maximize fraction jointly zero at a common root pair, entire menu versus label null. | **NOTHING**:2 framings x3321 root pairs;best(6,10) closes1/34 body blocks;199/199 exceedances,p=1.000. |
+| A87 | 4×2=8 | Relative turn-and-step eye commands trace structured drawings. | Paths show geometric structure beyond matched command streams. | Arrow glyphs turn relative heading and move one unit; fixed centre policies/frame/direction; S03 geometry metrics and full-menu common-label null. | **SIGNAL (screen only)**:256 columns,maxz3.5788;1/199,p=.010;edge reuse.47304 vsnullmean.38881. Unadjusted for earlier screens; further work deferred by current steering. |
 | A77 | 3×2=6 | A small capped LZW dictionary explains the83-label alphabet. | Strict dynamic-code availability and frozen-table timing allow a textual decoder. | Check existing always-growing/frozen-table certificates before any new literal27/30-character decoder or code/null run. | DEFERRED duplicate preflight:existingcapacity83 initial-inventory bound >=60/59 forward,79/78 reverse applies to the registered reset/h0..1 scope;0 new transforms/nulls. |
 | A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | **NOTHING**:128 language cases,all at floor;199/199 exceedances,p=1.000; printable diagnostic p=.810. |
 | A32 | 3×2=6 | Messages are arithmetic-coded base-5 fractions. | Fixed source CDFs produce coherent text with a natural terminator. | Corpus-trained CDFs, fixed length/endian menu; language/termination score versus same-structure null. | **NOTHING**:score-1.201264,59/199 exceedances,p=.300;1537 resolved characters/9 UNKNOWN endings/0 clean terminations. |
@@ -167,6 +236,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A36 | 3×2=6 | Authored nearby asset comments name a key. | A specific key hypothesis predicts an unseen property. | Fifteen exact orb/glyph/boss members, comments and literal identifiers only. | **UNCLEAR**:18 Lua comments/123 quoted literals/21 XML identifiers,0 viable new rules,0 transforms/0nulls. |
 | A81 | 3×2=6 | Rejection of disallowed or repeated game-RNG outputs explains the83-symbol stream. | A source-defined sampler yields longer exact prefixes than complete-menu matched controls. | Pinned A73 integer sampler, retry repeated labels and optionally reject101-bucket values83..100; every initial state, fixed frames/directions, capped prefix statistic and matched null. | **NOTHING**:3 filters x4readings x9messages,best mean4.777778;78/199 exceedances,p=.395;0/108 compatible32-prefixes;all2147483646 states covered. |
 | A84 | 5×1=5 | Physical row endings are quinary check digits. | Last glyph completes zero-sum parity above matched controls. | Literal digits0..4, row or row-pair units, no partial or header-touched units; two-unit menu versus reconstructed-label controls. | **NOTHING**:rows14/68=.205882,pairs8/34=.235294;107/199 joint exceedances,p=.540;all nine geometries eligible. |
+| A85 | 5×1=5 | A45's literal packed bytes are complete gzip, BZip2 or XZ containers. | Strict magic/EOF/checksum validation yields real payloads beyond controls. | Retain A45's48 byte cases and UNKNOWN exclusions; three standard containers at byte0, bounded output, full codec/packing-menu label null. | **NOTHING**:0 validframes;199/199 ties,p=1.000;228 eligible codec/frame checks fail magic,1068 retain UNKNOWN labels. |
 | A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | **UNCLEAR** source preflight:144 biome registrations/11 orb sections/1 unexplained pair;0 source path rules/0 transforms/0 nulls. |
 | A38 | 2×2=4 | Finnish/English glyph alphabets form a homophonic codebook. | A fixed documented combination covers83 labels and yields language. | Source-defined rune table and combination rule; null score; avoid closed strict3×8 packing. | **UNCLEAR** source preflight:12144 index entries/23 named payloads/0 authored83 selectors;0 transforms/0 nulls. |
 | A61 | 4×1=4 | The I/eye pun points to Roman-numeral runs. | Fixed IVXL grammar yields A1Z26 letters beyond nulls. | All24 arrow-to-IVXL assignments, centre delimiters and strict Roman validity; no arbitrary numbers/offsets, partials penalized, whole-menu null. | **NOTHING**:96 readings x2corpora,max-12.790289;ordinary p=.320,centre-mask p=.575;167 letters/530 UNKNOWN slots. |
@@ -592,3 +662,41 @@ A83 now owns scripts/tier1_panel_seams.py and results/tier1_panel_seams_20261010
 [A84 raw row parity](../results/tier1_row_parity_20261010/RESULT.json) returns p=.540:14/68 individual rows and8/34 original row pairs close modulo5. True body16 ownership omits entire touched units; both modes retain exactly2406 glyphs, with no padding or source-row regrouping. All nine have eligible geometry and fixed denominators. Synthetic parity/ownership/ragged/original-pair checks precede values. This tests literal raw-row parity only, not arbitrary checksum designs or the historical numerical-row mod101 lead.
 
 [A83 panel seams](../results/tier1_panel_seams_20261010/RESULT.json) returns p=.620. W/E covariance-28/961 uses62 contacts; E/W-13/1452 uses66. Horizontal seam counts4/4/6/6/0 and4/6/8/6/0 combine with42 vertical contacts only at pair1-to2; all later vertical and diagonal-corner seam counts are zero under actual heights/masks. Empty contacts are disclosed, not filled. Independent synthetic edge/covariance/geometry oracles precede values. No evidence supports these two experimental adjoining layouts; other layouts are untested.
+
+Next-batch ownership: A85 scripts/tier1_containers.py and results/tier1_containers_20261010/ in the codebook worktree; A86 scripts/tier1_polynomial_parity.py and its named result directory in the hash worktree; A87 scripts/tier1_relative_turtle.py and its named result directory in the geometry worktree. All are Tier1, with exact public messages, current ledger/map and named predecessor source/receipts allowlisted. No freeze, reviewer or map addition. A45 validates RFC1950 zlib only, leaving these containers outside its explicit scope. The prior turtle node requires unit forward/backward, turn-only quarter turns and no-op to close all bodies; turn-and-move pictures and shape-null statistics are a distinct observation. Polynomial parity uses literal GF83 numeric labels; arbitrary relabeling/encrypted parity is outside this screen.
+
+[A85 containers](../results/tier1_containers_20261010/RESULT.json) retains the
+original48 byte cases: only76/432 message frames contain no UNKNOWN skipped/tail
+labels. All228 eligible codec/frame checks fail magic; the other1068 cases
+remain UNKNOWN. CRC variant names supply no evidence of compression.
+[A86 two-root parity](../results/tier1_polynomial_parity_20261010/RESULT.json)
+uses complete original numerical row-pairs and drops entire header-touched
+units for body framing; best roots(6,10) close1/34 body units, with p=1.000.
+[A87 relative turtle](../results/tier1_relative_turtle_20261010/RESULT.json)
+turns then moves, unlike earlier absolute steps/turn-only closure tests.
+Up/right/down/left turn +90/0/-90/180, full forward, centre stay, gives edge reuse
+.4730438; whole256-column menu p=.010. Root inspected its selected actual and
+fixed-first-null contact sheets: no reproducible letters or shapes identified.
+The p-value corrects this menu only, not the many preceding exploratory ideas.
+SIGNAL was announced, but before any new Tier2 protocol/run/review/map entry the
+user changed the mix and explicitly warned about these expected chance hits.
+Further geometric work is deferred; no search-wide discovery is claimed.
+
+A bounded Purho/Harjola source continuation found zero new verified encoding
+rules. It supplies no cipher-style inference and is not counted as another
+failed Eye screen. Sources and genuine access gaps remain in DEV_STATEMENTS.md.
+
+Direct-trial model correction: a bijective keyword conjugacy preserves an
+A-B-A ciphertext equality. In the original autokey slice this requires two
+letter increments whose sum is0 modulo83; increments1..30 have sums2..60,
+so it is impossible for every keyword/primer. The known full starts are W2:21,
+E3:27 and W3:26,76,94 (zero-based); after body16 trim they are5,11 and10,60,78.
+Thus its all-nine failure was predetermined, not new evidence against GAK.
+The unchanged receipt records the actual finite trials. A separate signed
+nonzero palette permits opposite steps and was tested with the same source
+keys; it introduces no fitted alphabet or scoring tweak.
+
+The deck preflight also caught an incompatible first draft: endpoint insertion
+with only consecutive ranks1..30 reaches at most31 cards. That slice was never
+Eye-tested or counted. The actual trial uses thirty uniformly spaced non-hold
+positions spanning the full83-card deck, an explicit unverified adaptation.

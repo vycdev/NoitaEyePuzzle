@@ -5,24 +5,52 @@ continued searching for the solution. A successful outcome is a concrete,
 reproducible interpretation/decoder of all nine messages with independently
 verified content and declared mechanism/key/framing. Nothing is solved yet.
 
+## October 10 steering — direct keyword trials first
+
+Keep the ledger and two tiers; reduce statistical structure screens after the
+large exploratory batch. Per-screen p≈.01 hits are expected across many tests
+and supply no search-wide discovery claim. Prioritize literal decryption
+attempts using structurally compatible autokey/GAK-style, keyed deck and
+progressive/classic hand-cipher models adapted to 83 symbols. Pair these with
+Finnish/game names, Kalevala, emerald-tablet text and keyword-mixed alphabets;
+rank pairs by independently supplied key count. Record each family/literal-key
+pair as a Tier 1 row, including compact linked trial tables.
+
+Substantive readable English/Finnish under one fixed mechanism is the success
+criterion, without a p-value. Retain reserved/invalid positions, keep the same
+key/framing across messages and verify exact re-encryption. Deterministic
+keyword trials are explicitly authorized cheap screens; the ≥3/4 fresh-key
+gate remains for campaigns fitting unknown keys, rather than for applying
+literal candidate keys. Do not tune failed historical solvers.
+
+Work through all nineteen ambiguity questions (seventeen ledger rows, with
+S06 split into its three runtime questions). Mark what can be resolved locally,
+what lacks a concrete rule, and any evidenced recording/Discord/download gap
+requiring the user. Read primary accounts of Purho/Harjola's other solved
+secrets and earlier puzzles, recording sources and attribution limits in
+DEV_STATEMENTS.md. Keep the daily five-line ledger summary and all safeguards.
+
 ## Tier 1 — cheap screens by default
 
 - Maintain notes/IDEAS.md: ID, one-line hypothesis, observation expected if true,
   quick test and SIGNAL / NOTHING / UNCLEAR result, with a one-line numerical
   summary. Check it and the historical research map before testing. New twists
   are welcome; repeating an exact test is not.
-- Each screen takes at most about one hour and compares a quick script against
-  a simple label-shuffle or random-corpus null preserving relevant structure.
+- Each screen takes at most about one hour. Statistical screens compare a quick
+  script against a label-shuffle or random-corpus null preserving relevant
+  structure; literal decryption trials need no null/p-value.
   No protocol freeze, independent review or research-map entry for Tier 1.
 - Screen the seven user starters before executing generated follow-ups, then
   maintain 30+ further ideas ranked by cheapness times plausibility.
 - Inspect pictures as suggestions, not decoded text. Record the search menu,
   null count, score and limitations compactly. NOTHING applies to that screen;
   UNCLEAR covers access gaps, caps or ambiguous visual resemblance.
-- Operational SIGNAL requires a meaningful effect against the screen's null
-  (normally empirical p <= 0.01 over the tested menu, with adequate controls),
-  not a rediscovery of published structure or an attractive selected picture.
-  This is a promotion heuristic, not a preregistered proof or a novelty claim.
+- Direct-trial SIGNAL requires substantive readable plaintext under a fixed
+  rule with exact re-encryption. Statistical SIGNAL requires a meaningful effect
+  against the complete menu's null plus attention to the preceding selection;
+  a per-screen p <= 0.01 alone among many tests is insufficient. Rediscovered
+  structure and attractive pictures are not validated leads. This is a promotion
+  heuristic, not a preregistered proof or a novelty claim.
 
 ## Tier 2 — promote only after SIGNAL
 
