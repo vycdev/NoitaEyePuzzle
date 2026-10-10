@@ -1,0 +1,665 @@
+{
+  "screen": "A84",
+  "result": "NOTHING",
+  "numerical_line": "A84 NOTHING: physical_rows 14/68=0.205882; original_row_pairs 8/34=0.235294; max=0.23529411764705882; 107/199 null maxima >= actual, p=0.54.",
+  "hypothesis": "Literal raw physical-row or original-pair final glyph is a mod5 check digit",
+  "duplicate_preflight": {
+    "matches": [
+      {
+        "path": "notes/IDEAS.md",
+        "line": 5,
+        "text": "Next: cross-panel seams and raw physical-row parity; no validated decoder."
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 169,
+        "text": "| A84 | 5×1=5 | Physical row endings are quinary check digits. | Last glyph completes zero-sum parity above matched controls. | Literal digits0..4, row or row-pair units, no partial or header-touched units; two-unit menu versus reconstructed-label controls. | RUNNING; literal raw digits and original row/pair boundaries only; low plausibility because wrapping may be presentational. |"
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 580,
+        "text": "A82 owns scripts/tier1_mirrored_sheets.py and results/tier1_mirrored_sheets_20261010/ in the geometry worktree. Its relative physical reflection and simultaneous left/right gaze reflection differs from A28's aligned overlay metrics and A49's stream arithmetic. Native coordinates and true masks remain fixed; the midpoint comes from the first full39-cell row, not a search for the best alignment. Common label controls and common permutations within each three-digit centre-mask class preserve respective structural baselines. A83 cross-panel seams and A84 physical checksum units are separate queued observations, not tested results. No new map node or independent review."
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 582,
+        "text": "A84 duplicate clarification: notes/SELECTION_PHASE.md defines numerical triangle-row groups and explicitly excludes raw orientation digits as a second alphabet. A raw physical-row sum modulo5 is therefore distinct from that historical numerical-row checksum menu. This only clears the duplicate check; no A84 input/null run occurred."
+      },
+      {
+        "path": "notes/IDEAS.md",
+        "line": 586,
+        "text": "A84 owns scripts/tier1_row_parity.py and results/tier1_row_parity_20261010/ in the hash worktree. Raw digits0..4, original rows and nonoverlapping row pairs, true body16 ownership and whole-unit omission are fixed. The only statistic menu is the larger of the two closing fractions;199 common-label controls reconstruct identical geometry. No scanned modulus, offset, alphabet assignment, checksum-word inference or review."
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 11,
+        "text": "and triangle row-pair metadata. Read original values only after the source and"
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 14,
+        "text": "tests up-pointing and down-pointing triangles as separate numerical rows."
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 15,
+        "text": "Raw orientation digits are not a second alphabet in this experiment."
+      },
+      {
+        "path": "notes/SELECTION_PHASE.md",
+        "line": 51,
+        "text": "(a) nine individual-message features; (b) all numerical rows pooled;"
+      }
+    ],
+    "conclusion": "Historical SELECTION_PHASE tests numerical triangle-row features and explicitly excludes raw orientation digits as a second alphabet; A84 tests their literal physical-row sum modulo5."
+  },
+  "method": {
+    "modes": [
+      "physical_rows",
+      "original_row_pairs"
+    ],
+    "complete_primary_menu_count": 2,
+    "header": "First16 canonical trigram owners, exactly48 owned physical cells, not a linear48-glyph trim",
+    "whole_unit_omission": "Omit any entire row/unit touched by any removed header glyph; mask determined by occurrence indices and exact original coordinates",
+    "physical_rows": "Each retained original physical row, all existing cells including ragged final row; no padding/dropping final glyph or message join",
+    "original_row_pairs": "Original nonoverlapping pairs0+1,2+3,...; omit whole pair if either row touched; original unpaired terminal row omitted only in pair mode",
+    "digits": "Fixed canonical label base5 digits(v//25,v//5%5,v%5) at each trigram's exact original coordinate order; literal0..4 only",
+    "closure": "sum(all unit glyphs) mod5==0, exactly equivalent to last==-sum(previous) mod5",
+    "aggregation": "Pooled closing-unit fraction in each mode; per-message counts diagnostic only",
+    "primary": "Maximum of the two fractions, exact rational comparison",
+    "null": "199 common uniform label0..82 permutations applied to original trigram labels then reconstructed as raw digits everywhere. Same geometry/ownership/units, preserving labels' equality/shared headers/no adjacent repeats/range/lengths",
+    "null_denominator": "Every mode/message denominator fixed by geometry before values, with no geometry change in controls",
+    "eligibility": "Require at least one unit per message in each fixed mode and no empty original physical rows; otherwise UNCLEAR without null/scoring",
+    "ties_p": "Conservative exact >= comparisons, add-one p=(1+exceed)/(1+199)",
+    "no_extra_menu": "No offsets/moduli/digit permutations/first-symbol checks/directions/subsets/parameter slices"
+  },
+  "fixtures": {
+    "stage": "before reading Eye packet",
+    "exhaustive_parity_equivalence_cases": 780,
+    "all83_base5_roundtrips": "passed",
+    "true_header_ownership_vs_linear48": "different exact masks/touched-row sets, passed",
+    "original_pair_boundaries": "only original pair6+7 retained, passed",
+    "ragged_terminal_all_glyphs": "retained three-glyph row closes; dropping last would fail, passed",
+    "unpaired_terminal_pair_omission": "passed",
+    "no_padding_no_joins": "passed",
+    "fixed_denominators": [
+      3,
+      1
+    ],
+    "common83_reconstruction_noninvariance": "actual max1 vs permuted max0, fixed geometry"
+  },
+  "coverage_before_values": [
+    {
+      "message": "east1",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        32,
+        31
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 6,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            32,
+            31
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 3,
+          "unit_glyph_counts": [
+            78,
+            78,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "message": "west1",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        38,
+        37
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 6,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            38,
+            37
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 3,
+          "unit_glyph_counts": [
+            78,
+            78,
+            75
+          ]
+        }
+      }
+    },
+    {
+      "message": "east2",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        21,
+        21
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 8,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            21,
+            21
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 4,
+          "unit_glyph_counts": [
+            78,
+            78,
+            78,
+            42
+          ]
+        }
+      }
+    },
+    {
+      "message": "west2",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        36,
+        36
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 6,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            36,
+            36
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 3,
+          "unit_glyph_counts": [
+            78,
+            78,
+            72
+          ]
+        }
+      }
+    },
+    {
+      "message": "east3",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        11,
+        10
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 10,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            11,
+            10
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 5,
+          "unit_glyph_counts": [
+            78,
+            78,
+            78,
+            78,
+            21
+          ]
+        }
+      }
+    },
+    {
+      "message": "west3",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        30,
+        30
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 8,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            30,
+            30
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 4,
+          "unit_glyph_counts": [
+            78,
+            78,
+            78,
+            60
+          ]
+        }
+      }
+    },
+    {
+      "message": "east4",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        23,
+        22
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 8,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            23,
+            22
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 4,
+          "unit_glyph_counts": [
+            78,
+            78,
+            78,
+            45
+          ]
+        }
+      }
+    },
+    {
+      "message": "west4",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        24,
+        24
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 8,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            24,
+            24
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 4,
+          "unit_glyph_counts": [
+            78,
+            78,
+            78,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "message": "east5",
+      "row_lengths": [
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        15,
+        15
+      ],
+      "header_touched_rows": [
+        0,
+        1
+      ],
+      "unpaired_terminal_row": null,
+      "empty_rows": [],
+      "modes": {
+        "physical_rows": {
+          "denominator": 8,
+          "unit_glyph_counts": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            15,
+            15
+          ]
+        },
+        "original_row_pairs": {
+          "denominator": 4,
+          "unit_glyph_counts": [
+            78,
+            78,
+            78,
+            30
+          ]
+        }
+      }
+    }
+  ],
+  "geometry_eligible": true,
+  "actual": {
+    "max_closing_fraction": 0.23529411764705882,
+    "winning_mode": "original_row_pairs",
+    "modes": [
+      {
+        "mode": "physical_rows",
+        "closed": 14,
+        "denominator": 68,
+        "closing_fraction": 0.20588235294117646,
+        "glyph_count": 2406,
+        "per_message": [
+          {
+            "message": "east1",
+            "closed": 3,
+            "denominator": 6,
+            "glyph_count": 219
+          },
+          {
+            "message": "west1",
+            "closed": 2,
+            "denominator": 6,
+            "glyph_count": 231
+          },
+          {
+            "message": "east2",
+            "closed": 2,
+            "denominator": 8,
+            "glyph_count": 276
+          },
+          {
+            "message": "west2",
+            "closed": 1,
+            "denominator": 6,
+            "glyph_count": 228
+          },
+          {
+            "message": "east3",
+            "closed": 1,
+            "denominator": 10,
+            "glyph_count": 333
+          },
+          {
+            "message": "west3",
+            "closed": 1,
+            "denominator": 8,
+            "glyph_count": 294
+          },
+          {
+            "message": "east4",
+            "closed": 1,
+            "denominator": 8,
+            "glyph_count": 279
+          },
+          {
+            "message": "west4",
+            "closed": 2,
+            "denominator": 8,
+            "glyph_count": 282
+          },
+          {
+            "message": "east5",
+            "closed": 1,
+            "denominator": 8,
+            "glyph_count": 264
+          }
+        ]
+      },
+      {
+        "mode": "original_row_pairs",
+        "closed": 8,
+        "denominator": 34,
+        "closing_fraction": 0.23529411764705882,
+        "glyph_count": 2406,
+        "per_message": [
+          {
+            "message": "east1",
+            "closed": 2,
+            "denominator": 3,
+            "glyph_count": 219
+          },
+          {
+            "message": "west1",
+            "closed": 0,
+            "denominator": 3,
+            "glyph_count": 231
+          },
+          {
+            "message": "east2",
+            "closed": 0,
+            "denominator": 4,
+            "glyph_count": 276
+          },
+          {
+            "message": "west2",
+            "closed": 1,
+            "denominator": 3,
+            "glyph_count": 228
+          },
+          {
+            "message": "east3",
+            "closed": 0,
+            "denominator": 5,
+            "glyph_count": 333
+          },
+          {
+            "message": "west3",
+            "closed": 2,
+            "denominator": 4,
+            "glyph_count": 294
+          },
+          {
+            "message": "east4",
+            "closed": 0,
+            "denominator": 4,
+            "glyph_count": 279
+          },
+          {
+            "message": "west4",
+            "closed": 2,
+            "denominator": 4,
+            "glyph_count": 282
+          },
+          {
+            "message": "east5",
+            "closed": 1,
+            "denominator": 4,
+            "glyph_count": 264
+          }
+        ]
+      }
+    ]
+  },
+  "observed_exact": [
+    4,
+    17
+  ],
+  "nulls": 199,
+  "seed": 202610100084,
+  "exceedances": 107,
+  "p_add_one": 0.54,
+  "seconds": 0.48399999999674037,
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_row_parity.py",
+    "bytes": 17983,
+    "sha256": "4ebcdb83531a20544aea21876c532cac569cd0ffd149403afb8b46019c445e44"
+  },
+  "inputs_receipt": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_row_parity_20261010\\INPUTS.json",
+    "bytes": 3202,
+    "sha256": "e3298976838be0bdf4ec7567493d6dfc4c1fdffe7bd56548bcee57c077aa464a"
+  },
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_row_parity_20261010\\generated\\GEOMETRY.json",
+      "bytes": 400694,
+      "sha256": "913de7be60f200b260e816137a9d692fb244c6eae91a0cc510e14334c14a985e"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_row_parity_20261010\\generated\\ACTUAL_UNITS.json",
+      "bytes": 32534,
+      "sha256": "bfdb729b8722f8c3ed521f4399687cfb7c962d49e281097de247e8ee262b1a49"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_row_parity_20261010\\generated\\NULL_MENU.json",
+      "bytes": 845233,
+      "sha256": "e29f5fb4e7b0b007375224a2a8b16d69eb063997b7d8b9deb96b7b7d22d9d73f"
+    }
+  ],
+  "regenerate": "python scripts/tier1_row_parity.py --root \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\" --nulls 199 --seed 202610100084",
+  "limitations": [
+    "All nine public messages already exposed; this is neither fresh held-out validation nor a recovery run.",
+    "Physical boundaries may be presentational wrapping; no author-defined parity instruction is claimed.",
+    "This tests exactly the two literal raw-digit body16 units, not CRCs, arbitrary check digits, numerical label sums, other moduli/alphabets or a checksum family exclusion.",
+    "Shared/equal units and other dependencies are retained; units are not asserted independent, and significance uses the complete common-label menu null.",
+    "No freeze, independent review, map entry, key fitting or Tier2 claim."
+  ]
+}

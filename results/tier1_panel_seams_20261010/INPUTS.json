@@ -1,0 +1,880 @@
+{
+  "tier": 1,
+  "idea": "A83",
+  "owned_paths": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_panel_seams.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_panel_seams_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_panel_seams_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_panel_seams_20261010\\generated"
+  ],
+  "exact_input_allowlist": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 7173,
+      "sha256": "15ecad69accf308fbaeaf2040be0fa232e27850b06383af15acb7e19466a7c4a",
+      "normalized_utf8_lf_sha256": "15ecad69accf308fbaeaf2040be0fa232e27850b06383af15acb7e19466a7c4a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 80121,
+      "sha256": "12f906d7cb5f8c6e2e0bd5e4400c3a3e7d184a998aaf7aec4a392a390884988e",
+      "normalized_utf8_lf_sha256": "12f906d7cb5f8c6e2e0bd5e4400c3a3e7d184a998aaf7aec4a392a390884988e"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "normalized_utf8_lf_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "data/derived/messages.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "scripts/tier1_mirrored_sheets.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_mirrored_sheets.py",
+      "bytes": 23698,
+      "sha256": "21254532e01509afcb85d3cbd82013e345a796f58e171497386862cf3f4a84bf",
+      "normalized_utf8_lf_sha256": "21254532e01509afcb85d3cbd82013e345a796f58e171497386862cf3f4a84bf"
+    },
+    "results/tier1_mirrored_sheets_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_mirrored_sheets_20261010\\INPUTS.json",
+      "bytes": 15731,
+      "sha256": "1b0e2c290cebc1e5723b0773ec9da1843d5045102eb561bd9e484d749c3787c8",
+      "normalized_utf8_lf_sha256": "1b0e2c290cebc1e5723b0773ec9da1843d5045102eb561bd9e484d749c3787c8"
+    },
+    "results/tier1_mirrored_sheets_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_mirrored_sheets_20261010\\RESULT.json",
+      "bytes": 379126,
+      "sha256": "1b94b491e8190381d824d075da0170e2e9558508f21ba8e86dd83a4864140326",
+      "normalized_utf8_lf_sha256": "1b94b491e8190381d824d075da0170e2e9558508f21ba8e86dd83a4864140326"
+    }
+  },
+  "guarded_helpers": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_mirrored_sheets.py",
+    "functions": {
+      "digits": "0b8d9fdf90c0fb2a19daca2331be2d9054392d7d6c4a994b55185955a73e1301",
+      "reconstruct": "4d8a86a15b5e31358f8367cf5476586f59afcdcb88a8f5c451e00ffb8b0e1044",
+      "verify_values": "1d19236c511975495e2ae14ccecec9da0a8a567eec27cd798f0967ba34fa5dd3"
+    },
+    "scope": "Only three pure FunctionDefs; no module imports/main or source/game execution."
+  },
+  "duplicate_scope": "Exact root IDEAS/map and A82 receipts checked. A82 tests coordinate/gaze reflection within four pairs; A83 tests only new adjacency between panels in two literal layouts.",
+  "protocol": {
+    "layouts": [
+      {
+        "name": "W/E",
+        "columns_left_to_right": [
+          "west",
+          "east"
+        ]
+      },
+      {
+        "name": "E/W",
+        "columns_left_to_right": [
+          "east",
+          "west"
+        ]
+      }
+    ],
+    "body_header_trigrams_removed": 16,
+    "box_width_raw_cells": 39,
+    "x2_column_offsets": [
+      0,
+      78
+    ],
+    "panel_rows": "Pairs1..4 in original order, height=max(actualEheight,actualWheight); cumulative y offsets. Slot5 height=actualE5height; W5 absent.",
+    "coordinates": "x2=column_offset+2*c+(local_raw_row%2), y=cumulative_pair_height+local_raw_row; preserve native panel stagger. No staggering reset fitting.",
+    "masks": "First16 canonical trigram ownership coordinates removed on each actual panel. Ragged cells, masks, short-panel height padding and W5 never enter the known grid.",
+    "horizontal": "Exact known neighbors dy=0,dx2=+2 across columns, left->right.",
+    "vertical": "Exact known neighbors dy=+1,abs(dx2)=1 across successive pair rows, above->below; diagonal cross-column corner contacts count if both actual cells exist.",
+    "edge_rules": "Exclude every within-panel contact, no leap across gaps, no duplicate unordered edges. All nine declared seams including zero-contact ones are reported.",
+    "vectors_centre_up_right_down_left": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "primary": "For each layout pool its seam edges: mean(vu dot vv)-mean(vu) dot mean(vv). Select maximum across exactly two layouts. Centre contributes zero vector, stays in denominator.",
+    "exact_arithmetic": "Fraction((N*sumdot-sumux*sumvx-sumuy*sumvy),N*N); exact >= ties are exceedances.",
+    "empty": "Any empty layout makes the screen UNCLEAR with zero nulls; empty layouts never receive a zero score.",
+    "null": "199 uniform83-label bijections shared across all nine messages; reconstruct original trigrams at exact physical coordinates; same two-layout full-menu maximum.",
+    "decision": "p=(1+nullmaximum>=actualmaximum)/(1+199); SIGNAL iff p<=.01, otherwise NOTHING. Descriptive raw dots/per-seam covariances never change the decision.",
+    "post_evaluation_extensions": "None; no rotations,gaze swaps,offsets,extra arrangements or scorers."
+  },
+  "geometry_before_values": {
+    "W/E": {
+      "contacts": 62,
+      "seams": {
+        "H1": {
+          "kind": "horizontal",
+          "pair_rows": [
+            1
+          ],
+          "contacts": 4,
+          "message_pair_contacts": {
+            "west1->east1": 4
+          }
+        },
+        "H2": {
+          "kind": "horizontal",
+          "pair_rows": [
+            2
+          ],
+          "contacts": 4,
+          "message_pair_contacts": {
+            "west2->east2": 4
+          }
+        },
+        "H3": {
+          "kind": "horizontal",
+          "pair_rows": [
+            3
+          ],
+          "contacts": 6,
+          "message_pair_contacts": {
+            "west3->east3": 6
+          }
+        },
+        "H4": {
+          "kind": "horizontal",
+          "pair_rows": [
+            4
+          ],
+          "contacts": 6,
+          "message_pair_contacts": {
+            "west4->east4": 6
+          }
+        },
+        "H5": {
+          "kind": "horizontal",
+          "pair_rows": [
+            5
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "west5->east5": 0
+          }
+        },
+        "V1-2": {
+          "kind": "vertical",
+          "pair_rows": [
+            1,
+            2
+          ],
+          "contacts": 42,
+          "message_pair_contacts": {
+            "west1->west2": 27,
+            "west1->east2": 0,
+            "east1->west2": 0,
+            "east1->east2": 15
+          }
+        },
+        "V2-3": {
+          "kind": "vertical",
+          "pair_rows": [
+            2,
+            3
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "west2->west3": 0,
+            "west2->east3": 0,
+            "east2->west3": 0,
+            "east2->east3": 0
+          }
+        },
+        "V3-4": {
+          "kind": "vertical",
+          "pair_rows": [
+            3,
+            4
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "west3->west4": 0,
+            "west3->east4": 0,
+            "east3->west4": 0,
+            "east3->east4": 0
+          }
+        },
+        "V4-5": {
+          "kind": "vertical",
+          "pair_rows": [
+            4,
+            5
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "west4->west5": 0,
+            "west4->east5": 0,
+            "east4->west5": 0,
+            "east4->east5": 0
+          }
+        }
+      },
+      "message_incident_contacts": {
+        "west1": 31,
+        "east1": 19,
+        "west2": 31,
+        "east2": 19,
+        "west3": 6,
+        "east3": 6,
+        "west4": 6,
+        "east4": 6,
+        "west5": 0,
+        "east5": 0
+      },
+      "unique_unordered_edges": 62,
+      "edge_ownership_sha256": "57cfa30c1404edb739a8b47b880cfe5fc9106965fa7b2477ffcb01fed4059024",
+      "placements": {
+        "west1": {
+          "available": true,
+          "slot": 1,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            0
+          ],
+          "box_height": 8,
+          "actual_height": 8,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            38,
+            37
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 261
+        },
+        "east1": {
+          "available": true,
+          "slot": 1,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            0
+          ],
+          "box_height": 8,
+          "actual_height": 8,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            32,
+            31
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 249
+        },
+        "west2": {
+          "available": true,
+          "slot": 2,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            8
+          ],
+          "box_height": 10,
+          "actual_height": 8,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            36,
+            36
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 258
+        },
+        "east2": {
+          "available": true,
+          "slot": 2,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            8
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            21,
+            21
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 306
+        },
+        "west3": {
+          "available": true,
+          "slot": 3,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            18
+          ],
+          "box_height": 12,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            30,
+            30
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 324
+        },
+        "east3": {
+          "available": true,
+          "slot": 3,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            18
+          ],
+          "box_height": 12,
+          "actual_height": 12,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            11,
+            10
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 363
+        },
+        "west4": {
+          "available": true,
+          "slot": 4,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            30
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            24,
+            24
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 312
+        },
+        "east4": {
+          "available": true,
+          "slot": 4,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            30
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            23,
+            22
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 309
+        },
+        "west5": {
+          "available": false,
+          "slot": 5,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            40
+          ],
+          "box_height": 10,
+          "known_body_cells": 0
+        },
+        "east5": {
+          "available": true,
+          "slot": 5,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            40
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            15,
+            15
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 294
+        }
+      },
+      "known_body_cells": 2676
+    },
+    "E/W": {
+      "contacts": 66,
+      "seams": {
+        "H1": {
+          "kind": "horizontal",
+          "pair_rows": [
+            1
+          ],
+          "contacts": 4,
+          "message_pair_contacts": {
+            "east1->west1": 4
+          }
+        },
+        "H2": {
+          "kind": "horizontal",
+          "pair_rows": [
+            2
+          ],
+          "contacts": 6,
+          "message_pair_contacts": {
+            "east2->west2": 6
+          }
+        },
+        "H3": {
+          "kind": "horizontal",
+          "pair_rows": [
+            3
+          ],
+          "contacts": 8,
+          "message_pair_contacts": {
+            "east3->west3": 8
+          }
+        },
+        "H4": {
+          "kind": "horizontal",
+          "pair_rows": [
+            4
+          ],
+          "contacts": 6,
+          "message_pair_contacts": {
+            "east4->west4": 6
+          }
+        },
+        "H5": {
+          "kind": "horizontal",
+          "pair_rows": [
+            5
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "east5->west5": 0
+          }
+        },
+        "V1-2": {
+          "kind": "vertical",
+          "pair_rows": [
+            1,
+            2
+          ],
+          "contacts": 42,
+          "message_pair_contacts": {
+            "east1->east2": 15,
+            "east1->west2": 0,
+            "west1->east2": 0,
+            "west1->west2": 27
+          }
+        },
+        "V2-3": {
+          "kind": "vertical",
+          "pair_rows": [
+            2,
+            3
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "east2->east3": 0,
+            "east2->west3": 0,
+            "west2->east3": 0,
+            "west2->west3": 0
+          }
+        },
+        "V3-4": {
+          "kind": "vertical",
+          "pair_rows": [
+            3,
+            4
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "east3->east4": 0,
+            "east3->west4": 0,
+            "west3->east4": 0,
+            "west3->west4": 0
+          }
+        },
+        "V4-5": {
+          "kind": "vertical",
+          "pair_rows": [
+            4,
+            5
+          ],
+          "contacts": 0,
+          "message_pair_contacts": {
+            "east4->east5": 0,
+            "east4->west5": 0,
+            "west4->east5": 0,
+            "west4->west5": 0
+          }
+        }
+      },
+      "message_incident_contacts": {
+        "east1": 19,
+        "west1": 31,
+        "east2": 21,
+        "west2": 33,
+        "east3": 8,
+        "west3": 8,
+        "east4": 6,
+        "west4": 6,
+        "east5": 0,
+        "west5": 0
+      },
+      "unique_unordered_edges": 66,
+      "edge_ownership_sha256": "624679b2b08c7e1c8862d346df993920e2d304605ac6c8b9e98f444ff6af8ab2",
+      "placements": {
+        "east1": {
+          "available": true,
+          "slot": 1,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            0
+          ],
+          "box_height": 8,
+          "actual_height": 8,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            32,
+            31
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 249
+        },
+        "west1": {
+          "available": true,
+          "slot": 1,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            0
+          ],
+          "box_height": 8,
+          "actual_height": 8,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            38,
+            37
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 261
+        },
+        "east2": {
+          "available": true,
+          "slot": 2,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            8
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            21,
+            21
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 306
+        },
+        "west2": {
+          "available": true,
+          "slot": 2,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            8
+          ],
+          "box_height": 10,
+          "actual_height": 8,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            36,
+            36
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 258
+        },
+        "east3": {
+          "available": true,
+          "slot": 3,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            18
+          ],
+          "box_height": 12,
+          "actual_height": 12,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            11,
+            10
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 363
+        },
+        "west3": {
+          "available": true,
+          "slot": 3,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            18
+          ],
+          "box_height": 12,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            30,
+            30
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 324
+        },
+        "east4": {
+          "available": true,
+          "slot": 4,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            30
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            23,
+            22
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 309
+        },
+        "west4": {
+          "available": true,
+          "slot": 4,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            30
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            24,
+            24
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 312
+        },
+        "east5": {
+          "available": true,
+          "slot": 5,
+          "column": 0,
+          "origin_x2_y": [
+            0,
+            40
+          ],
+          "box_height": 10,
+          "actual_height": 10,
+          "physical_row_lengths": [
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            39,
+            15,
+            15
+          ],
+          "masked_header_cells": 48,
+          "known_body_cells": 294
+        },
+        "west5": {
+          "available": false,
+          "slot": 5,
+          "column": 1,
+          "origin_x2_y": [
+            78,
+            40
+          ],
+          "box_height": 10,
+          "known_body_cells": 0
+        }
+      },
+      "known_body_cells": 2676
+    }
+  },
+  "implementation_fixtures": {
+    "synthetic_two_layout_contacts": {
+      "W/E": 47,
+      "E/W": 46
+    },
+    "header_masked_contacts_each_layout": 4,
+    "independent_all_coordinate_pairs_seam_oracle": true,
+    "ragged_and_absent_W5_no_padding": true,
+    "seam_only_unique_edges_and_orientation": true,
+    "covariance_oracles": [
+      "+1",
+      "-1",
+      "constant_endpoint0",
+      "+2/9",
+      "emptyUNKNOWN"
+    ],
+    "common83_permutation_synthetic_all9_cases": 20,
+    "performed_before_Eye_values": true
+  },
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_panel_seams.py",
+    "bytes": 21805,
+    "sha256": "6b73bbda5303214b726239ebcaf09354631854867aaa4117416d06da749f8300",
+    "normalized_utf8_lf_sha256": "6b73bbda5303214b726239ebcaf09354631854867aaa4117416d06da749f8300"
+  },
+  "nulls": 199,
+  "seed": 202610100083,
+  "limits": [
+    "Adjacency is an experimental convention, not an authored Noita instruction or complete image grammar.",
+    "All-nine data already exposed; no hidden holdout, family exclusion, decoder, freeze or independent review.",
+    "Covariance centres endpoints separately after pooling; raw dot and seam subdivisions are descriptive only.",
+    "Only the two prescribed layouts were tested. Missing W5 and every mask/pad remain unknown.",
+    "A84 has separate ownership and was not accessed; no other follow-up screen run."
+  ],
+  "dependencies": "Python standard library; three guarded A82 FunctionDefs only.",
+  "regenerate": "python scripts/tier1_panel_seams.py --nulls 199 --seed 202610100083 (fresh owned output directory)"
+}

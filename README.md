@@ -6,8 +6,8 @@ with full rigor only for a signal against a matched null. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **82 ideas screened; 80 ranked follow-ups**.
-Seventy screens have null comparisons; twelve are source/capacity preflights.
+October 10 checkpoint: **86 ideas screened; 84 ranked follow-ups**.
+Seventy-four screens have null comparisons; twelve are source/capacity preflights.
 The expanded CRC dictionary gives 12 new hits versus 10.44 expected (p=.343).
 Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
 One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
@@ -22,7 +22,10 @@ these fixed readings do not exclude broader stateful models.
 October enemy lists and native metadata supply no codebook or Eye-specific clue.
 A proposed small LZW table repeats an existing bound; the font filename audit
 supplements an already known archive gap. Neither is counted as a new screen.
-Next: source-grounded ideas beyond literal list updates.
+The rejection-RNG follow-up also returns NOTHING (.395) across the full state
+period; reflected east/west sheets (.600) and raw-row parity (.540) also return
+NOTHING, as do cross-panel seams (.620). These tests supplied no decoder.
+Next: a genuinely new source or encoding rule.
 
 ## Historical October 9 decision
 

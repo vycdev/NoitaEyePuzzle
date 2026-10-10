@@ -1,0 +1,675 @@
+{
+  "id": "A81",
+  "status": "NOTHING",
+  "primary_prefix_sum": 43,
+  "primary_mean_prefix": 4.777777777777778,
+  "primary_max_null_p": 0.395,
+  "exceedances": 78,
+  "nulls": 199,
+  "null_seed": 202610100081,
+  "models": 3,
+  "readings": 4,
+  "prefix_cap": 32,
+  "menu_cases": 108,
+  "native_queries": 7200,
+  "coverage": {
+    "processed_raw_states": 2147483646,
+    "expected_raw_states": 2147483646,
+    "complete": true,
+    "seconds": 62.1653,
+    "trie_nodes": 157983,
+    "boundary_state": 1,
+    "models": [
+      {
+        "model": "retry_previous_83",
+        "represented_reset_states": 2147483646,
+        "printed_run_or_symbol_classes": 2121610378
+      },
+      {
+        "model": "reject_high_101",
+        "represented_reset_states": 2147483646,
+        "printed_run_or_symbol_classes": 1764763789
+      },
+      {
+        "model": "reject_high_and_previous_101",
+        "represented_reset_states": 2147483646,
+        "printed_run_or_symbol_classes": 1743502505
+      }
+    ]
+  },
+  "control_checks": {
+    "small": [
+      {
+        "prime": 17,
+        "multiplier": 3,
+        "order": 16,
+        "order_factors": [
+          2
+        ],
+        "result": "PASS",
+        "queries": 93,
+        "all_prefix_count_comparisons": 2061,
+        "cyclic_boundary": 1,
+        "reset_and_wrap_result": "PASS"
+      },
+      {
+        "prime": 31,
+        "multiplier": 3,
+        "order": 30,
+        "order_factors": [
+          2,
+          3,
+          5
+        ],
+        "result": "PASS",
+        "queries": 159,
+        "all_prefix_count_comparisons": 3411,
+        "cyclic_boundary": 1,
+        "reset_and_wrap_result": "PASS"
+      },
+      {
+        "prime": 101,
+        "multiplier": 7,
+        "order": 100,
+        "order_factors": [
+          2,
+          5
+        ],
+        "result": "PASS",
+        "queries": 401,
+        "all_prefix_count_comparisons": 9369,
+        "cyclic_boundary": 1,
+        "reset_and_wrap_result": "PASS"
+      }
+    ],
+    "real_period_order": {
+      "prime": 2147483647,
+      "multiplier": 16807,
+      "order": 2147483646,
+      "order_factors": [
+        2,
+        3,
+        7,
+        11,
+        31,
+        151,
+        331
+      ],
+      "result": "PASS"
+    },
+    "real_coverage": {
+      "processed_raw_states": 2147483646,
+      "expected_raw_states": 2147483646,
+      "complete": true,
+      "seconds": 55.2419,
+      "trie_nodes": 240,
+      "boundary_state": 1,
+      "models": [
+        {
+          "model": "retry_previous_83",
+          "represented_reset_states": 2147483646,
+          "printed_run_or_symbol_classes": 2121610378
+        },
+        {
+          "model": "reject_high_101",
+          "represented_reset_states": 2147483646,
+          "printed_run_or_symbol_classes": 1764763789
+        },
+        {
+          "model": "reject_high_and_previous_101",
+          "represented_reset_states": 2147483646,
+          "printed_run_or_symbol_classes": 1743502505
+        }
+      ]
+    },
+    "planted_raw_start_states": [
+      2027985443,
+      2012824101,
+      559334370,
+      1725268555
+    ],
+    "real_histories": 12,
+    "passed_histories": 12,
+    "real_final_survivors": [
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        1
+      ]
+    ],
+    "result": "PASS",
+    "blind_state_recovery_claim": false
+  },
+  "primary_winner": {
+    "model": "retry_previous_83",
+    "reading": "body16_forward",
+    "prefix_sum": 43,
+    "mean_prefix": 4.777777777777778,
+    "messages": [
+      {
+        "message": "east1",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316307,
+          3864,
+          50,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "west1",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316307,
+          3864,
+          50,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "east2",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316307,
+          3864,
+          50,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "west2",
+        "best_prefix": 4,
+        "survivors": [
+          2147483646,
+          25873297,
+          316303,
+          3847,
+          47,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "east3",
+        "best_prefix": 4,
+        "survivors": [
+          2147483646,
+          25873297,
+          316308,
+          3844,
+          48,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "west3",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316322,
+          3864,
+          46,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "east4",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316323,
+          3850,
+          53,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "west4",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316323,
+          3850,
+          53,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "east5",
+        "best_prefix": 5,
+        "survivors": [
+          2147483646,
+          25873297,
+          316323,
+          3850,
+          53,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "all_actual_means": [
+    {
+      "model": "retry_previous_83",
+      "reading": "full_forward",
+      "mean": 4.333333333333333
+    },
+    {
+      "model": "retry_previous_83",
+      "reading": "full_reverse",
+      "mean": 4.666666666666667
+    },
+    {
+      "model": "retry_previous_83",
+      "reading": "body16_forward",
+      "mean": 4.777777777777778
+    },
+    {
+      "model": "retry_previous_83",
+      "reading": "body16_reverse",
+      "mean": 4.666666666666667
+    },
+    {
+      "model": "reject_high_101",
+      "reading": "full_forward",
+      "mean": 4.333333333333333
+    },
+    {
+      "model": "reject_high_101",
+      "reading": "full_reverse",
+      "mean": 4.333333333333333
+    },
+    {
+      "model": "reject_high_101",
+      "reading": "body16_forward",
+      "mean": 4.666666666666667
+    },
+    {
+      "model": "reject_high_101",
+      "reading": "body16_reverse",
+      "mean": 4.333333333333333
+    },
+    {
+      "model": "reject_high_and_previous_101",
+      "reading": "full_forward",
+      "mean": 4.333333333333333
+    },
+    {
+      "model": "reject_high_and_previous_101",
+      "reading": "full_reverse",
+      "mean": 4.333333333333333
+    },
+    {
+      "model": "reject_high_and_previous_101",
+      "reading": "body16_forward",
+      "mean": 4.666666666666667
+    },
+    {
+      "model": "reject_high_and_previous_101",
+      "reading": "body16_reverse",
+      "mean": 4.333333333333333
+    }
+  ],
+  "full_prefix32_matches": 0,
+  "limits": [
+    "Current pinned community source is not verified as the October engine.",
+    "Only these3 literal filters/four readings are tested; no seed/world-coordinate/plaintext or general RNG-family claim.",
+    "Starting states independently maximized per message; no common seed/cross-message continuity imposed.",
+    "Synthetic histories are compatibility controls, not blind unique-state recovery; filtering can merge initial states.",
+    "All9 messages known; common-label null is a structural comparison, not evidence actual messages are random.",
+    "Only first32 printed labels after fixed framing/reversal; reaching32 would leave later outputs untested."
+  ],
+  "numeric_line": "A81 NOTHING:3 models x4 readings x9 messages/cap32; best mean=4.777778; p=0.395 (78/199); 0/108 compatible32-label prefixes; real controls12/12; 2147483646/2147483646 raw states.",
+  "date": "2026-10-10",
+  "tier": 1,
+  "source_commit": "5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+  "October_engine_identity_verified": false,
+  "regenerate": "python scripts/tier1_rng_rejection.py --run",
+  "generated_manifest": {
+    "generated/scorer.cpp": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\scorer.cpp",
+      "bytes": 4803,
+      "sha256": "ccbb80713d84201a314bb7f9c9c34136d5a82e8a709faeea33bcc321f1e2bb70"
+    },
+    "generated/scorer.exe": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\scorer.exe",
+      "bytes": 343040,
+      "sha256": "921d76c6a82a34f0fa7a42b8f0b077fe6d9ef9ef3d952d68ba9e0c855fe4f7bd"
+    },
+    "generated/fixture_17_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\fixture_17_input.txt",
+      "bytes": 1391,
+      "sha256": "e4c1ae25f088b2b5229266c8849fdd054024e8cad309151eb0df0ebdcadb401d"
+    },
+    "generated/fixture_17_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\fixture_17_output.txt",
+      "bytes": 8348,
+      "sha256": "465562bd880067d4fa11b8238878b6d892553957ccd0d7edbb830d88f6bd556c"
+    },
+    "generated/fixture_31_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\fixture_31_input.txt",
+      "bytes": 2292,
+      "sha256": "7fe8a9ee231b00297ef7a30658d04d646cceb6c495d98f7824cf133ab658354c"
+    },
+    "generated/fixture_31_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\fixture_31_output.txt",
+      "bytes": 14195,
+      "sha256": "3a76acdb5efc5919aa10985a9bc16c3113d1f178c83d879ede3893f65477433a"
+    },
+    "generated/fixture_101_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\fixture_101_input.txt",
+      "bytes": 6266,
+      "sha256": "cbce2ede8219c31011f606718f4e167c8a65acfe4ade664f32853eea2eda8cdf"
+    },
+    "generated/fixture_101_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\fixture_101_output.txt",
+      "bytes": 40140,
+      "sha256": "61d469e0ac026ec6c28de37c1f37f97a8c2712e9351dae54506e970821273738"
+    },
+    "generated/real_controls_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\real_controls_input.txt",
+      "bytes": 1177,
+      "sha256": "fe99e28afd54c4c95c26f04989255d5fa556cc1757b72003a3759d6e68549d40"
+    },
+    "generated/real_controls_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\real_controls_output.txt",
+      "bytes": 3941,
+      "sha256": "0aafd8edefdf04ab9a5bbfd19f780dce6790c20d4c9a26d9081855752643ccfc"
+    },
+    "generated/controls.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\controls.json",
+      "bytes": 2178,
+      "sha256": "4c755b59adee46680cce6c7d8ce2e4a683e91ad4ec3b7be26bd4cf8eb6f80ff9"
+    },
+    "generated/permutations.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\permutations.json",
+      "bytes": 165619,
+      "sha256": "8d648d518240a526fca0aafdb7ec621dab4d6432298de1c88ea7ccbda8aef5db"
+    },
+    "generated/actual_null_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\actual_null_input.txt",
+      "bytes": 685223,
+      "sha256": "c9fb9ec691c6448ba9b34d9a1e9984e0000b06c8d356709b790959dda5581cf9"
+    },
+    "generated/actual_null_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\actual_null_output.txt",
+      "bytes": 2329608,
+      "sha256": "72381718f116f9aa8f344be5781e705004d171681f2eb83ec1b98adcb6b682fd"
+    },
+    "generated/actual_readings.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\actual_readings.json",
+      "bytes": 62091,
+      "sha256": "c8359c2e47c5e98d1ef6606a0414a515f8bf2100b98352e8e11a9fd44f877663"
+    },
+    "generated/null_maxima.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_rng_rejection_20261010\\generated\\null_maxima.json",
+      "bytes": 1618,
+      "sha256": "63c5314335fce93b2254a77b221f9950d0ac0674ca0b558b4030b138ee7b8eff"
+    }
+  },
+  "seconds": 120.98500000000058
+}
