@@ -165,6 +165,60 @@ Visible post date agrees with September 28; its unzoned 21:43:53 HTML time is no
 used in place of explicit JSON-LD UTC. Individual Eye authorship and intended
 language, solvability and authoring method remain unverified.
 
+### Source context continuation — October 10, 2026
+
+The current official BACKGROUND post was inspected visually in a background
+browser tab. Its embedded video poster shows glyph-bearing stone panels in a
+game scene. This makes the scene background a plausible referent; the intended
+referent, a historical 2019 poster version and any connection to the Eyes remain
+unverified. The recording was not played or downloaded. The site's current
+header is a separate game screenshot. Static HTML inspection found two header
+image URLs and ordinary theme styles, with no explicit Eye instruction.
+Current response: 217,865 bytes, SHA256
+`103f375a50de62c13c6574b6f02946cec182f0a14c4038af3ba4533f44c2a3e0`;
+anonymous standard-library HTML parsing in memory, followed by browser
+screenshots. Dynamic HTML differs from the earlier response; no historical
+snapshot is claimed. This is source context, not a new statistical screen.
+
+A bounded seven-minute Tiihonen/source pass found **zero new primary statements
+about his Noita secrets, puzzles or Eyes**, and no primary PRNG implementation
+or ordered enemy/achievement list. Name/alias and official-site queries plus
+382 public Bluesky feed entries were checked (index bounds 2023-11-08 through
+2026-10-07). That profile remains self-described; keyword-free conversations
+were not exhaustively read. His official-linked X page exposed no readable
+posts. No login, media download, contact or external posting occurred.
+
+In Joel Couture's [original Road to the IGF interview](https://www.gamedeveloper.com/game-platforms/road-to-the-igf-nolla-games-i-noita-i-),
+dated **March 13, 2019**, **Petri Purho** lists “Sean Barrett's Herringbone Wang Tile
+Generator for procedural generation” among the tools used for Falling
+Everything. His generation discussion describes the control this provides.
+This verifies a world-generation tool; it supplies neither an Eye encoding
+rule nor Noita's PRNG algorithm. A65 separately checks the shipped Wang assets.
+
+The collective [Snowy Update release notes](https://nollagames.itch.io/noita/devlog/115620/noita-snowy-update-sale),
+dated **December 19, 2019**, include “MODDING: Lua - added ProceduralRandomf()” and
+“MODDING: Lua - added Randomf()”. Algorithms, constants and individual implementer
+are unstated. The displayed 15:37 UTC timestamp is for a downloadable file, not
+a verified post-publication time. The announcement links Antti Tiihonen's
+`@antti_tiihonen` alias; [his Hapatus site](https://www.hapatus.com/) links the
+same account. Own-site publication date and individual Eye authorship remain
+UNKNOWN.
+
+The [Lua documentation locator](https://github.com/NollaGames/noita-modding/wiki/Lua-scripting)
+contains TODO and the shipped path `tools_modding\lua_api_documentation.txt`;
+wiki edit February 28, 2020. Its
+[pinned repository copy](https://github.com/NollaGames/noita-modding/blob/7fa7d225d137412d2ab6dc968831776219c12c21/Lua-scripting.md)
+was committed 2020-03-20T18:33:44Z with author name Nolla Games. An independent
+official-site crosslink to that GitHub account was not verified. No shipped
+documentation file was read or downloaded during this pass.
+
+Read-only receipt: Python 3.12.10 anonymous HTTP/HTML/JSON parsing in memory.
+Snowy HTML 30,968 bytes, SHA256
+`9be1b730c41b93766d840809fccfa0c41ec87e11b1bf89bbbcb2f8142f8fc13f`;
+Hapatus HTML 11,379 bytes, SHA256
+`1dd5311a4fe308598494fc6bf45962087730617f39c9e4829df5c66f4a69c5d8`.
+These source findings receive no SIGNAL classification or Eye-author attribution.
+
 ### Existing caption retrieval method
 
 Existing yt-dlp **2026.08.19**; Python `YoutubeDL` with caching disabled, no

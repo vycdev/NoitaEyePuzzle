@@ -1,0 +1,152 @@
+{
+  "screen": "A60",
+  "date": "2026-10-10",
+  "tier": 1,
+  "owned_paths": [
+    "scripts/tier1_quaternary_bytes.py",
+    "results/tier1_quaternary_bytes_20261010/**"
+  ],
+  "fixed_menu": {
+    "digit_maps": "All24 bijections arrow1..4 to base4 digit0..3.",
+    "directions": [
+      "forward",
+      "reverse each complete frame before centre splitting"
+    ],
+    "framings": [
+      "canonical_digits",
+      "physical_rows"
+    ],
+    "trim_canonical_header_labels": 16,
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chunk": "After the fixed phase prefix, each successive four arrows is one big-endian literal base4 byte0..255. No numeric origins/offsets or little-endian menu.",
+    "closed_rule": "Only runs strictly between consecutive centres in one frame are decoded. Each phase prefix and remaining tail is one UNKNOWN group; nonempty open frame prefix/tail is partitioned into ceil(length/4) UNKNOWN groups. Every unmatched arrow cell is accounted.",
+    "centre_empty_rule": "Centres emit no byte/space. Empty closed runs emit nothing and remain counted. An entire frame with no emitted group earns one corpus-floor unit.",
+    "context": "Join all decoded/UNKNOWN groups across centres within one frame; reset at each canonical message or physical row/gap fragment. Do not bridge UNKNOWN groups. Singleton frames earn one corpus-floor unit.",
+    "language": "Exact unchanged S07 model/floor; each ordinary adjacent group pair is scored after chr(byte).upper(), with all out-of-model/UNKNOWN pairs floored. A multi-character uppercase result remains one invalid byte slot.",
+    "eligibility": "At least2 COMPLETE byte groups in every message (aggregated over its frames), and at least2 distinct decoded uppercase alphabetic S07 characters overall. UNKNOWN groups never satisfy complete-group eligibility.",
+    "primary": "Full-menu maximum mean S07 joint-bigram/floor units; denominator includes all adjacent group pairs plus fixed empty/singleton-frame floor units.",
+    "decoder_cases": 384,
+    "language_cases": 768,
+    "decision": "SIGNAL only both whole-menu199-null add-one p<=.01; report max(p_common,p_mask). No eligible actual reading => UNCLEAR.",
+    "experimental_assumption": "Every centre restarts a four-arrow byte phase; no authored byte-boundary instruction or plaintext alphabet is established."
+  },
+  "exact_prior_definition_receipts": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 51492,
+      "sha256": "6cc71624d128501fb2055ee57b8d1f5a36b2e88ffc1c031db9e505c29227fcc8"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_run_integers.py",
+      "bytes": 20757,
+      "sha256": "d41e99dd30d53eb13c385304fe520c4a173ee133b52d8fd3b9216aaf4957ef97"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_run_integers_20261010\\INPUTS.json",
+      "bytes": 2662,
+      "sha256": "a84b92366165af059fa9ae5e1c58b7adbabfe0d56de922858e3619662c373a0f"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_run_integers_20261010\\RESULT.json",
+      "bytes": 35848,
+      "sha256": "302ff1891158a7e035608bb945c0cd97ad5ce73de84a42e255b9629f355cd658"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "bytes": 5095,
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+      "bytes": 5936,
+      "sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_vowel_features.py",
+      "bytes": 16354,
+      "sha256": "8d63cc718cd468b9cd6ac1a83978c2cf527da780f85431397589dd8535f678bc"
+    }
+  ],
+  "duplicate_check": "Exact A20 attested files verified before payload reads. A20 used one integer per terminated run, endian/origin/offset menu, physical whole-raster joins; A60 fixed four-arrow chunks/per-run phase/no offsets and row-gap frames is distinct. A24 binary run lengths not repeated.",
+  "guarded_helpers": "Root A52 streams/mask/geometry definitions and S07 model imported; only music streams AST definition loaded; helper mains/import side effects not executed.",
+  "messages": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "bytes": 834847,
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_known": true,
+    "retained_cells": 2676,
+    "retained_label_support": 83,
+    "geometry_and_canonical_order": true
+  },
+  "corpora": {
+    "english": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "floor": -13.599004926830247
+    },
+    "finnish": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "floor": -13.200621724822797
+    }
+  },
+  "seeds": {
+    "common_labels": 202610106001,
+    "centre_mask_labels": 202610106002
+  },
+  "nulls_per_law": 199,
+  "null_rule": "Ordinary shared uniform0..82 bijections and separately shared uniform within-exact3-digit-zero-mask bijections. Reconstruct identical original cells/header16 mask; latter fixes every centre and run length. Entire384-decoder/768-corpus menu re-evaluated for every replicate.",
+  "script_sha256": "b2f80746afe0892c733a52172a1ab042c0516e9b2cd25d2fae15b559f0525c31",
+  "generated_manifest": [
+    {
+      "path": "generated/declared_menu.json",
+      "bytes": 3626,
+      "sha256": "395a9b4cfbf9d5808c8a140791d516af353d3be91c83f8de4fba6461db76bf87"
+    },
+    {
+      "path": "generated/case_scores.json",
+      "bytes": 220185,
+      "sha256": "a095ee12915bb95715fa1e8f158a8e54bcb2ec55e0ef75dedd33959878f771bd"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 10325,
+      "sha256": "deb8daf2129c0f758c7e2f7fa00da19bbdfb7afa509eea395d336896265a9949"
+    },
+    {
+      "path": "generated/frame_statistics.json",
+      "bytes": 69503,
+      "sha256": "51cb7cc6c8224cde933b17627799db76646efc274276c167c7d4e794db46eb18"
+    },
+    {
+      "path": "generated/winner_groups.json",
+      "bytes": 17411,
+      "sha256": "8d65f48fe985fe90c2d1ae9cd519e2faa5277911c8ae75e75491a4832b3435a0"
+    }
+  ],
+  "dependency": "Python3.12 stdlib plus exact allowed guarded S07/A52/music definitions.",
+  "regenerate": "python scripts/tier1_quaternary_bytes.py --run --nulls 199",
+  "script_sha256_original_execution": "06d92a14059c9e653af816d310b7879129c4382cd29e5c99e8dba9d161da5f5e",
+  "source_finalization_note": "CRLF normalized to LF for the Git source; original execution hash preserved. Only line terminators changed; no experiment or result recomputed."
+}

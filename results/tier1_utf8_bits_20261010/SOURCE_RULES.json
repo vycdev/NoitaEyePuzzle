@@ -1,0 +1,142 @@
+{
+  "primary_source": {
+    "url": "https://www.rfc-editor.org/rfc/rfc3629",
+    "title": "RFC3629: UTF-8, a transformation format of ISO10646",
+    "date": "November2003",
+    "sections_checked": [
+      3,
+      4
+    ],
+    "verification": "Primary RFC Editor text read before implementation/evaluation; no source code execution or full source payload saved.",
+    "hash_limit": "Following semantic hash identifies this selected experimental parser/range receipt, not downloaded RFC bytes."
+  },
+  "scalar_ranges": [
+    {
+      "lead": [
+        0,
+        127
+      ],
+      "width": 1
+    },
+    {
+      "lead": [
+        194,
+        223
+      ],
+      "width": 2,
+      "second": [
+        128,
+        191
+      ]
+    },
+    {
+      "lead": [
+        224,
+        224
+      ],
+      "width": 3,
+      "second": [
+        160,
+        191
+      ]
+    },
+    {
+      "lead": [
+        225,
+        236
+      ],
+      "width": 3,
+      "second": [
+        128,
+        191
+      ]
+    },
+    {
+      "lead": [
+        237,
+        237
+      ],
+      "width": 3,
+      "second": [
+        128,
+        159
+      ]
+    },
+    {
+      "lead": [
+        238,
+        239
+      ],
+      "width": 3,
+      "second": [
+        128,
+        191
+      ]
+    },
+    {
+      "lead": [
+        240,
+        240
+      ],
+      "width": 4,
+      "second": [
+        144,
+        191
+      ]
+    },
+    {
+      "lead": [
+        241,
+        243
+      ],
+      "width": 4,
+      "second": [
+        128,
+        191
+      ]
+    },
+    {
+      "lead": [
+        244,
+        244
+      ],
+      "width": 4,
+      "second": [
+        128,
+        143
+      ]
+    }
+  ],
+  "later_continuations": [
+    128,
+    191
+  ],
+  "invalid_byte_policy": "Any byte failing a complete allowed sequence is one UNKNOWN; advance one byte and reprocess following byte. Invalid/truncated bytes cannot be dropped or bridge language context.",
+  "valid_scalar_policy": "Single-scalar NFC then uppercase; accept exactly one modeled character in space+A-Z+ÅÄÖ. Cc controls, other/out-of-model scalars and multi-character uppercase are one UNKNOWN each. No cross-scalar composition or BOM stripping.",
+  "fixtures": {
+    "ASCII_and_Finnish_roundtrip_through_bits": true,
+    "invalid_overlong_surrogate_out_of_range_partial_cases": [
+      "80",
+      "c080",
+      "c1bf",
+      "eda080",
+      "f4908080",
+      "f5808080",
+      "e282",
+      "c3"
+    ],
+    "valid_boundary_multibyte_cases": [
+      "e0a080",
+      "ed9fbf",
+      "f0908080",
+      "f48fbfbf"
+    ],
+    "controls_digits_BOM_multichar_uppercase_combining_marks_retained_as_UNKNOWN": true,
+    "every_invalid_byte_one_unknown_no_context_bridge": true,
+    "all256_MSB_octet_values": true,
+    "all8_phases_x18_lengths_cell_accounting": true,
+    "reverse_and_empty_singleton_floor_checked": true,
+    "all30_classifier_complements_retained": true,
+    "performed_before_Eye_evaluation": true
+  }
+}

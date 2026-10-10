@@ -1,0 +1,694 @@
+{
+  "idea": "A62",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Raw Eye grids carry a smoothly varying local single-image stereogram disparity field.",
+  "duplicate_check": {
+    "S05": "tier1_geometry raster widths2..137/global vertical-local equality plus original-grid adjacent equality; no variable disparity paths.",
+    "A34": "tier1_spectrum mean-subtracted complex FFT and global flattened lag1..32; no local patches/continuity.",
+    "ledger": "A62 RUNNING attested before evaluation; root stereo/disparity/parallax/Magic Eye preflight found no earlier test.",
+    "new_twist": "Local path gain over each segment best CONSTANT disparity. Pure global periodicity/flat depth is not counted as new evidence."
+  },
+  "method_declared_to_parent_before_Eye": true,
+  "menu": {
+    "settings": [
+      {
+        "id": 0,
+        "trim": 0,
+        "horizontal_radius": 1,
+        "vertical_radius": 1
+      },
+      {
+        "id": 1,
+        "trim": 0,
+        "horizontal_radius": 2,
+        "vertical_radius": 1
+      },
+      {
+        "id": 2,
+        "trim": 16,
+        "horizontal_radius": 1,
+        "vertical_radius": 1
+      },
+      {
+        "id": 3,
+        "trim": 16,
+        "horizontal_radius": 2,
+        "vertical_radius": 1
+      }
+    ],
+    "count": 4,
+    "disparities": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "patch": "horizontal radius1/2, vertical radius1; compare categorical glyph equality at horizontal shifts4..16.",
+    "mask_rule": "Complete source/target patch required at EVERY disparity. Ragged/header holes break eligible path segments. No masks treated as digit0, row joins or zero padding.",
+    "path": "Per contiguous eligible row segment DP, adjacent disparity changes<=1. Utility=sum patch-match fractions -0.10*sum absolute disparity changes. Ascending-disparity tie breaks.",
+    "primary": "Gain over segment best constant disparity divided by eligible centres; aggregate segments per message, equal9-message mean; same symmetric menu ranks for all200 rows.",
+    "not_metrics": "Selected matching fraction/path roughness/recognized objects are descriptive only; no selected-message maximum or semantic shape test."
+  },
+  "observed": {
+    "setting_0": {
+      "setting": {
+        "id": 0,
+        "trim": 0,
+        "horizontal_radius": 1,
+        "vertical_radius": 1
+      },
+      "mean_gain": 0.058054075142249216,
+      "per_message": {
+        "east1": {
+          "score": 0.07027027027027027,
+          "eligible_centres": 111,
+          "segments": 6,
+          "gain_units": 702,
+          "constant_units": 2970,
+          "path_units": 3672,
+          "patch_area": 9,
+          "selected_matches": 387,
+          "selected_disparity_step_sum": 22,
+          "matched_fraction_diagnostic": 0.38738738738738737
+        },
+        "west1": {
+          "score": 0.04977416440831075,
+          "eligible_centres": 123,
+          "segments": 6,
+          "gain_units": 551,
+          "constant_units": 3240,
+          "path_units": 3791,
+          "patch_area": 9,
+          "selected_matches": 398,
+          "selected_disparity_step_sum": 21,
+          "matched_fraction_diagnostic": 0.35953026196928634
+        },
+        "east2": {
+          "score": 0.06380471380471381,
+          "eligible_centres": 132,
+          "segments": 8,
+          "gain_units": 758,
+          "constant_units": 3580,
+          "path_units": 4338,
+          "patch_area": 9,
+          "selected_matches": 459,
+          "selected_disparity_step_sum": 28,
+          "matched_fraction_diagnostic": 0.38636363636363635
+        },
+        "west2": {
+          "score": 0.07148148148148148,
+          "eligible_centres": 120,
+          "segments": 6,
+          "gain_units": 772,
+          "constant_units": 3350,
+          "path_units": 4122,
+          "patch_area": 9,
+          "selected_matches": 441,
+          "selected_disparity_step_sum": 32,
+          "matched_fraction_diagnostic": 0.4083333333333333
+        },
+        "east3": {
+          "score": 0.059788359788359786,
+          "eligible_centres": 168,
+          "segments": 8,
+          "gain_units": 904,
+          "constant_units": 4380,
+          "path_units": 5284,
+          "patch_area": 9,
+          "selected_matches": 559,
+          "selected_disparity_step_sum": 34,
+          "matched_fraction_diagnostic": 0.3697089947089947
+        },
+        "west3": {
+          "score": 0.05051851851851852,
+          "eligible_centres": 150,
+          "segments": 8,
+          "gain_units": 682,
+          "constant_units": 3870,
+          "path_units": 4552,
+          "patch_area": 9,
+          "selected_matches": 484,
+          "selected_disparity_step_sum": 32,
+          "matched_fraction_diagnostic": 0.3585185185185185
+        },
+        "east4": {
+          "score": 0.06938271604938272,
+          "eligible_centres": 135,
+          "segments": 8,
+          "gain_units": 843,
+          "constant_units": 3500,
+          "path_units": 4343,
+          "patch_area": 9,
+          "selected_matches": 464,
+          "selected_disparity_step_sum": 33,
+          "matched_fraction_diagnostic": 0.38189300411522636
+        },
+        "west4": {
+          "score": 0.04178743961352657,
+          "eligible_centres": 138,
+          "segments": 8,
+          "gain_units": 519,
+          "constant_units": 3690,
+          "path_units": 4209,
+          "patch_area": 9,
+          "selected_matches": 447,
+          "selected_disparity_step_sum": 29,
+          "matched_fraction_diagnostic": 0.35990338164251207
+        },
+        "east5": {
+          "score": 0.04567901234567901,
+          "eligible_centres": 126,
+          "segments": 6,
+          "gain_units": 518,
+          "constant_units": 3630,
+          "path_units": 4148,
+          "patch_area": 9,
+          "selected_matches": 440,
+          "selected_disparity_step_sum": 28,
+          "matched_fraction_diagnostic": 0.3880070546737213
+        }
+      }
+    },
+    "setting_1": {
+      "setting": {
+        "id": 1,
+        "trim": 0,
+        "horizontal_radius": 2,
+        "vertical_radius": 1
+      },
+      "mean_gain": 0.033672218713552714,
+      "per_message": {
+        "east1": {
+          "score": 0.0468013468013468,
+          "eligible_centres": 99,
+          "segments": 6,
+          "gain_units": 695,
+          "constant_units": 4430,
+          "path_units": 5125,
+          "patch_area": 15,
+          "selected_matches": 532,
+          "selected_disparity_step_sum": 13,
+          "matched_fraction_diagnostic": 0.35824915824915826
+        },
+        "west1": {
+          "score": 0.03843843843843844,
+          "eligible_centres": 111,
+          "segments": 6,
+          "gain_units": 640,
+          "constant_units": 4880,
+          "path_units": 5520,
+          "patch_area": 15,
+          "selected_matches": 567,
+          "selected_disparity_step_sum": 10,
+          "matched_fraction_diagnostic": 0.34054054054054056
+        },
+        "east2": {
+          "score": 0.039655172413793106,
+          "eligible_centres": 116,
+          "segments": 8,
+          "gain_units": 690,
+          "constant_units": 5260,
+          "path_units": 5950,
+          "patch_area": 15,
+          "selected_matches": 619,
+          "selected_disparity_step_sum": 16,
+          "matched_fraction_diagnostic": 0.35574712643678164
+        },
+        "west2": {
+          "score": 0.024074074074074074,
+          "eligible_centres": 108,
+          "segments": 6,
+          "gain_units": 390,
+          "constant_units": 5160,
+          "path_units": 5550,
+          "patch_area": 15,
+          "selected_matches": 579,
+          "selected_disparity_step_sum": 16,
+          "matched_fraction_diagnostic": 0.3574074074074074
+        },
+        "east3": {
+          "score": 0.04013157894736842,
+          "eligible_centres": 152,
+          "segments": 8,
+          "gain_units": 915,
+          "constant_units": 6760,
+          "path_units": 7675,
+          "patch_area": 15,
+          "selected_matches": 796,
+          "selected_disparity_step_sum": 19,
+          "matched_fraction_diagnostic": 0.34912280701754383
+        },
+        "west3": {
+          "score": 0.02661691542288557,
+          "eligible_centres": 134,
+          "segments": 8,
+          "gain_units": 535,
+          "constant_units": 5860,
+          "path_units": 6395,
+          "patch_area": 15,
+          "selected_matches": 662,
+          "selected_disparity_step_sum": 15,
+          "matched_fraction_diagnostic": 0.32935323383084575
+        },
+        "east4": {
+          "score": 0.043137254901960784,
+          "eligible_centres": 119,
+          "segments": 8,
+          "gain_units": 770,
+          "constant_units": 5270,
+          "path_units": 6040,
+          "patch_area": 15,
+          "selected_matches": 625,
+          "selected_disparity_step_sum": 14,
+          "matched_fraction_diagnostic": 0.35014005602240894
+        },
+        "west4": {
+          "score": 0.020218579234972677,
+          "eligible_centres": 122,
+          "segments": 8,
+          "gain_units": 370,
+          "constant_units": 5390,
+          "path_units": 5760,
+          "patch_area": 15,
+          "selected_matches": 600,
+          "selected_disparity_step_sum": 16,
+          "matched_fraction_diagnostic": 0.32786885245901637
+        },
+        "east5": {
+          "score": 0.023976608187134502,
+          "eligible_centres": 114,
+          "segments": 6,
+          "gain_units": 410,
+          "constant_units": 5450,
+          "path_units": 5860,
+          "patch_area": 15,
+          "selected_matches": 598,
+          "selected_disparity_step_sum": 8,
+          "matched_fraction_diagnostic": 0.3497076023391813
+        }
+      }
+    },
+    "setting_2": {
+      "setting": {
+        "id": 2,
+        "trim": 16,
+        "horizontal_radius": 1,
+        "vertical_radius": 1
+      },
+      "mean_gain": 0.06053850419170908,
+      "per_message": {
+        "east1": {
+          "score": 0.07922705314009662,
+          "eligible_centres": 69,
+          "segments": 4,
+          "gain_units": 492,
+          "constant_units": 1900,
+          "path_units": 2392,
+          "patch_area": 9,
+          "selected_matches": 250,
+          "selected_disparity_step_sum": 12,
+          "matched_fraction_diagnostic": 0.4025764895330113
+        },
+        "west1": {
+          "score": 0.04183813443072702,
+          "eligible_centres": 81,
+          "segments": 4,
+          "gain_units": 305,
+          "constant_units": 2210,
+          "path_units": 2515,
+          "patch_area": 9,
+          "selected_matches": 265,
+          "selected_disparity_step_sum": 15,
+          "matched_fraction_diagnostic": 0.3635116598079561
+        },
+        "east2": {
+          "score": 0.06395061728395061,
+          "eligible_centres": 90,
+          "segments": 6,
+          "gain_units": 518,
+          "constant_units": 2480,
+          "path_units": 2998,
+          "patch_area": 9,
+          "selected_matches": 316,
+          "selected_disparity_step_sum": 18,
+          "matched_fraction_diagnostic": 0.39012345679012345
+        },
+        "west2": {
+          "score": 0.08148148148148149,
+          "eligible_centres": 78,
+          "segments": 4,
+          "gain_units": 572,
+          "constant_units": 2140,
+          "path_units": 2712,
+          "patch_area": 9,
+          "selected_matches": 291,
+          "selected_disparity_step_sum": 22,
+          "matched_fraction_diagnostic": 0.41452991452991456
+        },
+        "east3": {
+          "score": 0.06340388007054673,
+          "eligible_centres": 126,
+          "segments": 6,
+          "gain_units": 719,
+          "constant_units": 3170,
+          "path_units": 3889,
+          "patch_area": 9,
+          "selected_matches": 415,
+          "selected_disparity_step_sum": 29,
+          "matched_fraction_diagnostic": 0.36596119929453264
+        },
+        "west3": {
+          "score": 0.05205761316872428,
+          "eligible_centres": 108,
+          "segments": 6,
+          "gain_units": 506,
+          "constant_units": 2850,
+          "path_units": 3356,
+          "patch_area": 9,
+          "selected_matches": 359,
+          "selected_disparity_step_sum": 26,
+          "matched_fraction_diagnostic": 0.36934156378600824
+        },
+        "east4": {
+          "score": 0.06320191158900837,
+          "eligible_centres": 93,
+          "segments": 6,
+          "gain_units": 529,
+          "constant_units": 2570,
+          "path_units": 3099,
+          "patch_area": 9,
+          "selected_matches": 327,
+          "selected_disparity_step_sum": 19,
+          "matched_fraction_diagnostic": 0.3906810035842294
+        },
+        "west4": {
+          "score": 0.04293981481481481,
+          "eligible_centres": 96,
+          "segments": 6,
+          "gain_units": 371,
+          "constant_units": 2680,
+          "path_units": 3051,
+          "patch_area": 9,
+          "selected_matches": 324,
+          "selected_disparity_step_sum": 21,
+          "matched_fraction_diagnostic": 0.375
+        },
+        "east5": {
+          "score": 0.056746031746031746,
+          "eligible_centres": 84,
+          "segments": 4,
+          "gain_units": 429,
+          "constant_units": 2450,
+          "path_units": 2879,
+          "patch_area": 9,
+          "selected_matches": 305,
+          "selected_disparity_step_sum": 19,
+          "matched_fraction_diagnostic": 0.40343915343915343
+        }
+      }
+    },
+    "setting_3": {
+      "setting": {
+        "id": 3,
+        "trim": 16,
+        "horizontal_radius": 2,
+        "vertical_radius": 1
+      },
+      "mean_gain": 0.03767966515968553,
+      "per_message": {
+        "east1": {
+          "score": 0.06721311475409836,
+          "eligible_centres": 61,
+          "segments": 4,
+          "gain_units": 615,
+          "constant_units": 2750,
+          "path_units": 3365,
+          "patch_area": 15,
+          "selected_matches": 350,
+          "selected_disparity_step_sum": 9,
+          "matched_fraction_diagnostic": 0.3825136612021858
+        },
+        "west1": {
+          "score": 0.03561643835616438,
+          "eligible_centres": 73,
+          "segments": 4,
+          "gain_units": 390,
+          "constant_units": 3300,
+          "path_units": 3690,
+          "patch_area": 15,
+          "selected_matches": 378,
+          "selected_disparity_step_sum": 6,
+          "matched_fraction_diagnostic": 0.3452054794520548
+        },
+        "east2": {
+          "score": 0.03675213675213675,
+          "eligible_centres": 78,
+          "segments": 6,
+          "gain_units": 430,
+          "constant_units": 3550,
+          "path_units": 3980,
+          "patch_area": 15,
+          "selected_matches": 416,
+          "selected_disparity_step_sum": 12,
+          "matched_fraction_diagnostic": 0.35555555555555557
+        },
+        "west2": {
+          "score": 0.030952380952380953,
+          "eligible_centres": 70,
+          "segments": 4,
+          "gain_units": 325,
+          "constant_units": 3260,
+          "path_units": 3585,
+          "patch_area": 15,
+          "selected_matches": 378,
+          "selected_disparity_step_sum": 13,
+          "matched_fraction_diagnostic": 0.36
+        },
+        "east3": {
+          "score": 0.04269005847953217,
+          "eligible_centres": 114,
+          "segments": 6,
+          "gain_units": 730,
+          "constant_units": 4880,
+          "path_units": 5610,
+          "patch_area": 15,
+          "selected_matches": 588,
+          "selected_disparity_step_sum": 18,
+          "matched_fraction_diagnostic": 0.34385964912280703
+        },
+        "west3": {
+          "score": 0.024305555555555556,
+          "eligible_centres": 96,
+          "segments": 6,
+          "gain_units": 350,
+          "constant_units": 4290,
+          "path_units": 4640,
+          "patch_area": 15,
+          "selected_matches": 482,
+          "selected_disparity_step_sum": 12,
+          "matched_fraction_diagnostic": 0.3347222222222222
+        },
+        "east4": {
+          "score": 0.044444444444444446,
+          "eligible_centres": 81,
+          "segments": 6,
+          "gain_units": 540,
+          "constant_units": 3840,
+          "path_units": 4380,
+          "patch_area": 15,
+          "selected_matches": 450,
+          "selected_disparity_step_sum": 8,
+          "matched_fraction_diagnostic": 0.37037037037037035
+        },
+        "west4": {
+          "score": 0.023809523809523808,
+          "eligible_centres": 84,
+          "segments": 6,
+          "gain_units": 300,
+          "constant_units": 3850,
+          "path_units": 4150,
+          "patch_area": 15,
+          "selected_matches": 430,
+          "selected_disparity_step_sum": 10,
+          "matched_fraction_diagnostic": 0.3412698412698413
+        },
+        "east5": {
+          "score": 0.03333333333333333,
+          "eligible_centres": 76,
+          "segments": 4,
+          "gain_units": 380,
+          "constant_units": 3700,
+          "path_units": 4080,
+          "patch_area": 15,
+          "selected_matches": 417,
+          "selected_disparity_step_sum": 6,
+          "matched_fraction_diagnostic": 0.36578947368421055
+        }
+      }
+    }
+  },
+  "winning_setting_by_rank": "setting_3",
+  "individual_tails": {
+    "setting_0": 0.65,
+    "setting_1": 0.69,
+    "setting_2": 0.355,
+    "setting_3": 0.215
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100062,
+    "policy": "One common uniform permutation0..82 of ORIGINAL trigram labels, then reconstruct each original physical coordinate; masks/headers/equality/no-adjacent label repeats/lengths retained.",
+    "whole_menu": "Upper-tail ranks computed symmetrically across observed+nulls per setting; compare each row minimum rank (equiv maximum tail strength) against observed. Conservative ties within1e-12.",
+    "exceedances": 66,
+    "p_add_one_menu": 0.335,
+    "signal_rule": "One primary menu p<=.01; no visual promotion alone.",
+    "null_means": {
+      "setting_0": 0.05968685200488592,
+      "setting_1": 0.035426813408379845,
+      "setting_2": 0.058675645381677854,
+      "setting_3": 0.034495786755775165
+    },
+    "null_ranges": {
+      "setting_0": [
+        0.04509768087431966,
+        0.0725368354581203
+      ],
+      "setting_1": [
+        0.02446711338880662,
+        0.0476901477908143
+      ],
+      "setting_2": [
+        0.045268953783136306,
+        0.07464144210590282
+      ],
+      "setting_3": [
+        0.02432859560925242,
+        0.048297064356670624
+      ]
+    }
+  },
+  "implementation_checks": {
+    "tiny_DP_bruteforce": {
+      "feasible_paths": 41,
+      "utility": 114,
+      "exact": true
+    },
+    "constant_disparity": "zero gain and constant path, exact",
+    "synthetic_gradual_stereogram_gains": {
+      "1": 0.5004390408645728,
+      "2": 0.460351966873706
+    },
+    "synthetic_independent_noise_gains": {
+      "1": 0.10052347180006754,
+      "2": 0.07453416149068323
+    },
+    "mask_gap": "All scored comparisons use real cells at every disparity; checked",
+    "glyph_renaming": "Global5-symbol renaming invariant, no glyph-assignment menu",
+    "common83_reconstruction": {
+      "synthetic_original_gain": 0.043209876543209874,
+      "synthetic_permuted_gain": 0.0691358024691358,
+      "invariant": false
+    },
+    "scope": "Deterministic implementation/positive-negative fixtures before Eye evaluation; no heldout Eye evidence"
+  },
+  "actual_identity_grid_check": "Canonical-coordinate reconstructed digits equal every original physical row, with full ownership and exactly48 removed header cells per message in body settings.",
+  "plots": {
+    "message_panel_order": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "settings": [
+      {
+        "id": 0,
+        "trim": 0,
+        "horizontal_radius": 1,
+        "vertical_radius": 1
+      },
+      {
+        "id": 1,
+        "trim": 0,
+        "horizontal_radius": 2,
+        "vertical_radius": 1
+      },
+      {
+        "id": 2,
+        "trim": 16,
+        "horizontal_radius": 1,
+        "vertical_radius": 1
+      },
+      {
+        "id": 3,
+        "trim": 16,
+        "horizontal_radius": 2,
+        "vertical_radius": 1
+      }
+    ],
+    "panel_layout": "Each message panel: reconstructed raw glyph grid above, selected depth below. Fixed colors4..16; gray=header-owned excluded cell, dark=real cell with no eligible depth, white=outside ragged row. Same scale/palette for all actual/null panels.",
+    "representatives": [
+      {
+        "name": "actual",
+        "row_index": 0,
+        "metrics": {
+          "setting_0": 0.058054075142249216,
+          "setting_1": 0.033672218713552714,
+          "setting_2": 0.06053850419170908,
+          "setting_3": 0.03767966515968553
+        },
+        "joint_minimum_rank": 43
+      },
+      {
+        "name": "null_median",
+        "row_index": 81,
+        "metrics": {
+          "setting_0": 0.05722003075391919,
+          "setting_1": 0.034023511158031754,
+          "setting_2": 0.05785297630707899,
+          "setting_3": 0.036355570796678276
+        },
+        "joint_minimum_rank": 65
+      },
+      {
+        "name": "null_90pct",
+        "row_index": 104,
+        "metrics": {
+          "setting_0": 0.06348214890713222,
+          "setting_1": 0.04067517830967879,
+          "setting_2": 0.06420161723552889,
+          "setting_3": 0.043158863915533786
+        },
+        "joint_minimum_rank": 10
+      }
+    ],
+    "plot_selection": "All4 settings for actual and two nulls selected by joint-menu strength quantiles, not image resemblance."
+  },
+  "numerical_line": "A62 NOTHING:4 local smooth disparity-gain settings; best rank43/200; joint null66/199, p=0.335; no padding or image-selected metric.",
+  "limitations": [
+    "Tier1 creative local stereogram screen only. No source establishes an author stereogram instruction or physical viewing distance.",
+    "Flat disparity/global lag structure is deliberately subtracted; this does not exclude flat stereograms, other shifts/scales/patches, hidden masks or codebooks.",
+    "Raw grid has only a few rows; complete-patch masks restrict coverage. Untested cells remain UNKNOWN in plots, not inferred depth.",
+    "Synthetic fixtures check local algorithm capacity only; no heldout Eye prediction or decipherment. All nine exposed grids reused.",
+    "199 controls give1/200 resolution. Whole4-setting menu is corrected; accumulated idea-search selection is not.",
+    "Parent visual inspection pending. Depth plots always optimize a path, including matched-null grids; perceived shape alone is not evidence."
+  ],
+  "elapsed_seconds": 58.15600000000268,
+  "receipt_finalization_note": "Visual QA corrected only fixture-sheet panel spacing/canvas height after statistics; primary menu, outputs, nulls and actual/null depth sheets unchanged. Fixtures rechecked; script/generated manifest updated. Exact regeneration contains the corrected rendering.",
+  "plot_render_check": "Actual and median-null setting3 sheets render full ragged masks, header ownership and fixed disparity legend; fixture sheet checked after spacing repair. Parent semantic inspection pending."
+}

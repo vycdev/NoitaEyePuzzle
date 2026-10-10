@@ -1,0 +1,244 @@
+{
+  "screen": "A64",
+  "input_scope": "Exact allowlisted derived packet, two named corpora, ledger/map, A33 receipts/script and AST-extracted guarded music/theming definitions only.",
+  "messages": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true
+  },
+  "corpora": {
+    "english": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "floor": -13.599004926830247
+    },
+    "finnish": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "floor": -13.200621724822797
+    }
+  },
+  "priors": {
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 53158,
+      "sha256": "d5f37641672d9972e3b6dc116f936559416c4cb0b696f9d504656b35c4f2d78a"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_fibonacci.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_fibonacci.py",
+      "bytes": 19960,
+      "sha256": "8235d3cc96b31508dba522f4653c89fac94747878e5cb253b648c3fdd5f87337"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_fibonacci_20261010\\INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_fibonacci_20261010\\INPUTS.json",
+      "bytes": 7933,
+      "sha256": "f55f4b231a85549a866f49297e0ee0feed6d412c8d13c7abb269340afcf58477"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_fibonacci_20261010\\RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_fibonacci_20261010\\RESULT.json",
+      "bytes": 3688,
+      "sha256": "6a408741f7f4281d445243da4edf1699152796f7ba9421c6fb51400ffc2ff456"
+    }
+  },
+  "prior_scope": {
+    "A33_result": "NOTHING",
+    "A33_menu": 480,
+    "A33_grammar": "Fibonacci consumed11 terminator; directASCII offsets/origins"
+  },
+  "helpers": {
+    "streams": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "bytes": 5095,
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0",
+      "definition": "streams",
+      "definition_sha256": "aac4d8d47ba0d20926952fe805d61b90010cbb66429251bbcba05f360f3b0e8a",
+      "use": "AST-extracted function only; module main/import side effects not executed."
+    },
+    "model": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+      "bytes": 5936,
+      "sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf",
+      "definition": "model",
+      "definition_sha256": "d05e427648f3c91920d84637bd10267acc8f8b7d5c91f56f91a6ad300e31adc7",
+      "use": "AST-extracted function only; module main/import side effects not executed."
+    }
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_elias_codes.py",
+    "bytes": 23310,
+    "sha256": "2d67c229be21098e94747eebee2a3d2d5362892df894fd2df1d1684a3a589c9b"
+  },
+  "protocol": {
+    "id": "A64",
+    "tier": 1,
+    "date": "2026-10-10",
+    "hypothesis": "A nonconstant fixed partition of five absolute glyph orientations gives a concatenation of positive-integer Elias codewords, directly interpreted as letters.",
+    "expected": "The exact letter output has more English/Finnish joint-bigram structure than the same complete menu on common83-label permutations.",
+    "grammar_authentication": "Explicit experimental implementations of these conventional grammars. Original Elias paper inaccessible in source preflight; no original table verification claim.",
+    "gamma": "For n>=1, L=bit_length(n): encode 0 repeated L-1 followed by binary(n). Decoder counts leading zeros z and consumes z+1 binary value bits including first1.",
+    "delta": "For n>=1, L=bit_length(n): encode gamma(L) followed by binary(n) without its leading1. Decode gamma length L, then consume L-1 payload bits.",
+    "omega": "Encode by starting suffix0, repeatedly prepending binary(n) and replacing n by bit_length(n)-1 while n>1. Decoder starts N=1; next0 is consumed terminator yielding N; next1 begins a component of N+1 bits, read its integer into N and repeat.",
+    "orientation_one_masks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "frames": [
+      "canonical_body",
+      "physical_rows"
+    ],
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "grammars": [
+      "gamma",
+      "delta",
+      "omega"
+    ],
+    "decoder_count": 360,
+    "corpora": 2,
+    "cases": 720,
+    "letter_rule": "Positive integers1..26 map to A..Z only. All other complete values are retained INVALID slots. No offsets, spaces, modulo, codebooks, phases or resynchronization.",
+    "frames_rule": "Remove the physical cells of canonical trigrams0..15. Canonical bodies concatenate remaining base5 digits; physical rows split at every removed-cell gap. Reverse each complete frame for reverse reading. Context resets at every frame; no bridging physical rows/gaps.",
+    "integer_bound": "Every required component length is checked against available frame bits before shift/allocation. Exact Python integers are bounded by bits actually present; no tuned cap.",
+    "incomplete_rule": "Incomplete code from its start to frame end is one retained UNKNOWN slot, and parsing stops. Every unfinished bit gets a corpus floor unit: its touching edge, or singleton-frame floor, supplies one; tail_bits-1 additional floor units are added. No incomplete bits discarded or resumed.",
+    "primary": "Maximum mean unchanged S07 joint-bigram log score over720 cases. Adjacent INVALID/UNKNOWN-touching pairs receive that corpus floor. Empty/singleton frames add one floor unit. Added unfinished-bit units use the same floor. Denominator counts these pairs and floor units.",
+    "eligibility": "At least2 output slots (complete or UNKNOWN) per original message, summed across its frames, and at least2 distinct valid letters globally. Ineligible cases get their corpus floor, retaining all diagnostic counts.",
+    "models": "Guarded root tier1_themes.model unchanged: NFC uppercase corpus; alphabet space,A..Z,ÅÄÖ; other characters become spaces; collapse corpus whitespace; add-one smoothed joint bigram. A64 output remains A..Z only.",
+    "null": "199 shared uniform bijections of labels0..82. Each replicate reconstructs all trigrams as three base5 glyph digits at original coordinates; same headers excluded, entire360-decoder x2-corpus menu rerun.",
+    "preserved": "Label equality/multiplicity, canonical no-adjacent-repeat structure, lengths, shared starts/headers and physical geometry. Glyph and bit marginals may change.",
+    "nulls": 199,
+    "seed": 2026101064,
+    "p_rule": "(1 + count(null whole-menu maximum >= observed maximum))/(1+nulls)",
+    "decision": "SIGNAL iff primary p<=0.01; otherwise NOTHING for this finite declared interpretation.",
+    "source_preflight": [
+      {
+        "title": "Peter Elias, Universal codeword sets and representations of the integers (1975)",
+        "url": "https://doi.org/10.1109/TIT.1975.1055349",
+        "access": "DOI tool inaccessible; IEEE document1055349 returned browser verification; staging PDF inaccessible."
+      },
+      {
+        "title": "Allison, Konagurthu and Schmidt, On Universal Codes for Integers (2019)",
+        "url": "https://arxiv.org/html/1906.05004v1",
+        "access": "Author paper read; explicitly presents a different omega bit convention, so its table is not used to authenticate the implemented omega."
+      }
+    ],
+    "prior_check": "Exact root IDEAS/map read before evaluation. A33 Fibonacci480 maps uses consumed11 terminators and directASCII origins/offsets; A24 uses fixed binary single-run/nibble readings. Neither parses these three grammars.",
+    "limits": [
+      "Finite literal glyph partition/frame/grammar/1..26 mapping, not an exclusion of universal-code cipher families.",
+      "All nine messages already known; no held-out or blinded validation.",
+      "Corpus joint bigrams are a crude language ranking; imposed grammar validity is not independent evidence.",
+      "Floor accounting mixes token edges and unfinished-bit units; this is a fixed ranking heuristic, not a bitstream likelihood.",
+      "Physical frame boundaries are experimental; incomplete frame-edge codes remain UNKNOWN.",
+      "Common-label null can change orientation marginals; no conditional marginal null is claimed.",
+      "No unary/Golomb family exclusion, key recovery, arbitrary alphabet, fitted phase or source recovery."
+    ],
+    "dependencies": "Python3.12 standard library only",
+    "regenerate": "python scripts/tier1_elias_codes.py --run --nulls 199"
+  },
+  "synthetic_checks": {
+    "result": "PASS",
+    "literal_tables": {
+      "gamma": {
+        "1": "1",
+        "2": "010",
+        "3": "011",
+        "4": "00100",
+        "26": "000011010",
+        "27": "000011011"
+      },
+      "delta": {
+        "1": "1",
+        "2": "0100",
+        "3": "0101",
+        "4": "01100",
+        "26": "001011010",
+        "27": "001011011"
+      },
+      "omega": {
+        "1": "0",
+        "2": "100",
+        "3": "110",
+        "4": "101000",
+        "26": "10100110100",
+        "27": "10100110110"
+      }
+    },
+    "concatenated_positive_roundtrips": 3000,
+    "partial_literal_checks": 79,
+    "unbounded_component_checks": 4,
+    "penalty_and_context_checks": "UNKNOWN every-bit, INVALID touching pair, singleton fixtures pass"
+  },
+  "generated_manifest": {
+    "generated/declared_menu.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\declared_menu.json",
+      "bytes": 59295,
+      "sha256": "964d55355ac26dca56238c9058fdac5d84ccd4a0558b67c7fa16a6ed6516cdfe"
+    },
+    "generated/case_scores.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\case_scores.json",
+      "bytes": 612200,
+      "sha256": "00bf1f25f7b42467fa8720c2a54f67df4bf9e59a5f72dafc3ae025218e28e3bc"
+    },
+    "generated/null_maxima.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\null_maxima.json",
+      "bytes": 4382,
+      "sha256": "1f81a2872a5b18ccab36e77f99eea60a534fa113f95ff3d22342414c00ccd024"
+    },
+    "generated/winner_trace.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\winner_trace.json",
+      "bytes": 193599,
+      "sha256": "7094fc7cbc35dd045d9d1c52ca814db29a877c9c5676261b2354f92e539dd2ea"
+    }
+  },
+  "generated_policy": "Ignored generated/*.json; exact manifest kept in this compact receipt. No archives/executables/source bulk.",
+  "regenerate": "python scripts/tier1_elias_codes.py --run --nulls 199",
+  "dependencies": "Python3.12 standard library only"
+}

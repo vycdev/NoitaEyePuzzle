@@ -49,3 +49,10 @@ kantele.lua `510ab2555a65ab6497bada27947f92440465472b0628999c3ffa71e4a4fdf6a3`.
   uses five-bit integers1..26 to spell BACKGROUND. This is a concrete authored
   encoding example, but the post does not mention the Eyes. Attribution/date,
   source receipt and the missing zero rule are in [DEV_STATEMENTS.md](DEV_STATEMENTS.md).
+- The same post's current embedded poster shows glyph-bearing stone panels;
+  this is a plausible referent for BACKGROUND, with intended/historical context
+  unverified. No Eye key or shared-secret mechanism follows from it.
+- Purho's [original March 13, 2019 interview](https://www.gamedeveloper.com/game-platforms/road-to-the-igf-nolla-games-i-noita-i-)
+  identifies Herringbone Wang Tiles as a world-generation tool. A65 checks only
+  source-defined October template sets and orders; generation tooling alone
+  is not an Eye instruction. Attribution/limits are in DEV_STATEMENTS.md.

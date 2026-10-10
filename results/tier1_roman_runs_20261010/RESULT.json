@@ -1,0 +1,6870 @@
+{
+  "tier": 1,
+  "idea": "A61",
+  "result": "NOTHING",
+  "best_score": -12.7902887096299,
+  "controls": {
+    "common_labels": {
+      "nulls": 199,
+      "seed": 202610106101,
+      "exceedances": 63,
+      "p_add_one": 0.32,
+      "mean": -12.81138674374174,
+      "min": -12.924351348580327,
+      "max": -12.647060827441043,
+      "all_ineligible_controls": 0
+    },
+    "centre_mask_labels": {
+      "nulls": 199,
+      "seed": 202610106102,
+      "exceedances": 114,
+      "p_add_one": 0.575,
+      "mean": -12.779371078628559,
+      "min": -12.87582575471385,
+      "max": -12.677308969242233,
+      "all_ineligible_controls": 0
+    }
+  },
+  "conservative_p_max": 0.575,
+  "tested_readings": 96,
+  "corpus_models": 2,
+  "maximum_scored_columns": 192,
+  "actual": {
+    "score": -12.7902887096299,
+    "setting": {
+      "framing": "physical_rows",
+      "direction": "forward_each_frame",
+      "arrow_to_Roman": {
+        "1": "I",
+        "2": "X",
+        "3": "L",
+        "4": "V"
+      },
+      "corpus": "Finnish Kalevala"
+    },
+    "diagnostic": {
+      "input_cells": 2676,
+      "centre_cells": 653,
+      "open_prefix_arrow_cells": 235,
+      "closed_tokens": 568,
+      "closed_arrow_cells": 1498,
+      "empty_closed_tokens": 140,
+      "output_slots": 697,
+      "open_or_frame_UNKNOWN_slots": 129,
+      "open_tail_arrow_cells": 275,
+      "both_open_arrow_cells": 15,
+      "singleton_frame_floor_units": 1,
+      "score_units": 612
+    },
+    "message_diagnostic": {
+      "east1": {
+        "input_cells": 249,
+        "centre_cells": 59,
+        "open_prefix_arrow_cells": 25,
+        "closed_tokens": 51,
+        "closed_arrow_cells": 120,
+        "empty_closed_tokens": 15,
+        "output_slots": 64,
+        "open_or_frame_UNKNOWN_slots": 13,
+        "open_tail_arrow_cells": 45
+      },
+      "west1": {
+        "input_cells": 261,
+        "centre_cells": 60,
+        "open_prefix_arrow_cells": 23,
+        "closed_tokens": 52,
+        "closed_arrow_cells": 155,
+        "empty_closed_tokens": 12,
+        "open_tail_arrow_cells": 23,
+        "output_slots": 66,
+        "open_or_frame_UNKNOWN_slots": 14
+      },
+      "east2": {
+        "input_cells": 306,
+        "centre_cells": 84,
+        "open_prefix_arrow_cells": 16,
+        "closed_tokens": 74,
+        "closed_arrow_cells": 155,
+        "empty_closed_tokens": 18,
+        "open_tail_arrow_cells": 51,
+        "output_slots": 89,
+        "open_or_frame_UNKNOWN_slots": 15
+      },
+      "west2": {
+        "input_cells": 258,
+        "centre_cells": 62,
+        "open_prefix_arrow_cells": 24,
+        "open_tail_arrow_cells": 26,
+        "output_slots": 67,
+        "open_or_frame_UNKNOWN_slots": 13,
+        "closed_tokens": 54,
+        "closed_arrow_cells": 146,
+        "empty_closed_tokens": 12
+      },
+      "east3": {
+        "input_cells": 363,
+        "centre_cells": 97,
+        "both_open_arrow_cells": 15,
+        "output_slots": 100,
+        "open_or_frame_UNKNOWN_slots": 14,
+        "closed_tokens": 86,
+        "closed_arrow_cells": 207,
+        "empty_closed_tokens": 29,
+        "open_tail_arrow_cells": 21,
+        "open_prefix_arrow_cells": 23
+      },
+      "west3": {
+        "input_cells": 324,
+        "centre_cells": 74,
+        "open_prefix_arrow_cells": 21,
+        "closed_tokens": 64,
+        "closed_arrow_cells": 208,
+        "empty_closed_tokens": 16,
+        "open_tail_arrow_cells": 21,
+        "output_slots": 77,
+        "open_or_frame_UNKNOWN_slots": 13
+      },
+      "east4": {
+        "input_cells": 309,
+        "centre_cells": 75,
+        "open_prefix_arrow_cells": 44,
+        "closed_tokens": 65,
+        "closed_arrow_cells": 170,
+        "empty_closed_tokens": 15,
+        "open_tail_arrow_cells": 20,
+        "output_slots": 82,
+        "open_or_frame_UNKNOWN_slots": 17
+      },
+      "west4": {
+        "input_cells": 312,
+        "centre_cells": 75,
+        "open_prefix_arrow_cells": 27,
+        "closed_tokens": 65,
+        "closed_arrow_cells": 175,
+        "empty_closed_tokens": 16,
+        "open_tail_arrow_cells": 35,
+        "output_slots": 79,
+        "open_or_frame_UNKNOWN_slots": 14
+      },
+      "east5": {
+        "input_cells": 294,
+        "centre_cells": 67,
+        "open_prefix_arrow_cells": 32,
+        "closed_tokens": 57,
+        "closed_arrow_cells": 162,
+        "empty_closed_tokens": 7,
+        "open_tail_arrow_cells": 33,
+        "output_slots": 73,
+        "open_or_frame_UNKNOWN_slots": 16
+      }
+    },
+    "decoded": {
+      "totals": {
+        "UNKNOWN_OPEN_PREFIX": 61,
+        "UNKNOWN_INVALID_ROMAN": 195,
+        "UNKNOWN_EMPTY_CLOSED": 140,
+        "LETTER": 167,
+        "UNKNOWN_OUTSIDE_A1Z26": 66,
+        "UNKNOWN_OPEN_TAIL": 67,
+        "UNKNOWN_BOTH_OPEN": 1
+      },
+      "per_message": {
+        "east1": {
+          "UNKNOWN_OPEN_PREFIX": 6,
+          "UNKNOWN_INVALID_ROMAN": 13,
+          "UNKNOWN_EMPTY_CLOSED": 15,
+          "LETTER": 20,
+          "slots": 64,
+          "UNKNOWN_OUTSIDE_A1Z26": 3,
+          "UNKNOWN_OPEN_TAIL": 7
+        },
+        "west1": {
+          "UNKNOWN_OPEN_PREFIX": 6,
+          "UNKNOWN_INVALID_ROMAN": 20,
+          "UNKNOWN_EMPTY_CLOSED": 12,
+          "LETTER": 16,
+          "UNKNOWN_OPEN_TAIL": 8,
+          "slots": 66,
+          "UNKNOWN_OUTSIDE_A1Z26": 4
+        },
+        "east2": {
+          "UNKNOWN_OPEN_PREFIX": 6,
+          "UNKNOWN_INVALID_ROMAN": 22,
+          "UNKNOWN_EMPTY_CLOSED": 18,
+          "LETTER": 24,
+          "UNKNOWN_OPEN_TAIL": 9,
+          "slots": 89,
+          "UNKNOWN_OUTSIDE_A1Z26": 10
+        },
+        "west2": {
+          "UNKNOWN_OPEN_PREFIX": 7,
+          "UNKNOWN_OPEN_TAIL": 6,
+          "slots": 67,
+          "UNKNOWN_EMPTY_CLOSED": 12,
+          "UNKNOWN_INVALID_ROMAN": 19,
+          "LETTER": 15,
+          "UNKNOWN_OUTSIDE_A1Z26": 8
+        },
+        "east3": {
+          "UNKNOWN_BOTH_OPEN": 1,
+          "slots": 100,
+          "UNKNOWN_EMPTY_CLOSED": 29,
+          "LETTER": 21,
+          "UNKNOWN_OPEN_TAIL": 9,
+          "UNKNOWN_OPEN_PREFIX": 4,
+          "UNKNOWN_INVALID_ROMAN": 28,
+          "UNKNOWN_OUTSIDE_A1Z26": 8
+        },
+        "west3": {
+          "UNKNOWN_OPEN_PREFIX": 8,
+          "UNKNOWN_INVALID_ROMAN": 29,
+          "UNKNOWN_EMPTY_CLOSED": 16,
+          "UNKNOWN_OUTSIDE_A1Z26": 9,
+          "UNKNOWN_OPEN_TAIL": 5,
+          "slots": 77,
+          "LETTER": 10
+        },
+        "east4": {
+          "UNKNOWN_OPEN_PREFIX": 9,
+          "UNKNOWN_INVALID_ROMAN": 23,
+          "UNKNOWN_EMPTY_CLOSED": 15,
+          "UNKNOWN_OPEN_TAIL": 8,
+          "slots": 82,
+          "LETTER": 16,
+          "UNKNOWN_OUTSIDE_A1Z26": 11
+        },
+        "west4": {
+          "UNKNOWN_OPEN_PREFIX": 7,
+          "LETTER": 20,
+          "UNKNOWN_EMPTY_CLOSED": 16,
+          "UNKNOWN_OPEN_TAIL": 7,
+          "slots": 79,
+          "UNKNOWN_INVALID_ROMAN": 22,
+          "UNKNOWN_OUTSIDE_A1Z26": 7
+        },
+        "east5": {
+          "UNKNOWN_OPEN_PREFIX": 8,
+          "UNKNOWN_INVALID_ROMAN": 19,
+          "UNKNOWN_OPEN_TAIL": 8,
+          "slots": 73,
+          "UNKNOWN_EMPTY_CLOSED": 7,
+          "LETTER": 25,
+          "UNKNOWN_OUTSIDE_A1Z26": 6
+        }
+      },
+      "valid_Roman_number_counts": {
+        "1": 40,
+        "2": 12,
+        "4": 4,
+        "5": 22,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 11,
+        "10": 38,
+        "11": 9,
+        "12": 1,
+        "14": 2,
+        "15": 10,
+        "16": 2,
+        "20": 7,
+        "21": 2,
+        "23": 1,
+        "25": 3,
+        "30": 4,
+        "40": 4,
+        "41": 4,
+        "50": 24,
+        "51": 5,
+        "52": 4,
+        "53": 1,
+        "55": 4,
+        "56": 1,
+        "57": 2,
+        "59": 1,
+        "60": 7,
+        "62": 1,
+        "65": 2,
+        "70": 1,
+        "71": 1
+      },
+      "previews": [
+        {
+          "message": "east1",
+          "frame": 0,
+          "first90_slots": "???EO??",
+          "slots": 7
+        },
+        {
+          "message": "east1",
+          "frame": 1,
+          "first90_slots": "?????",
+          "slots": 5
+        },
+        {
+          "message": "east1",
+          "frame": 2,
+          "first90_slots": "?U???J?AEE??T?",
+          "slots": 14
+        },
+        {
+          "message": "east1",
+          "frame": 3,
+          "first90_slots": "????",
+          "slots": 4
+        },
+        {
+          "message": "east1",
+          "frame": 4,
+          "first90_slots": "D???HA???E???",
+          "slots": 13
+        },
+        {
+          "message": "east1",
+          "frame": 5,
+          "first90_slots": "E?AA?EI??",
+          "slots": 9
+        },
+        {
+          "message": "east1",
+          "frame": 6,
+          "first90_slots": "??A??",
+          "slots": 5
+        },
+        {
+          "message": "east1",
+          "frame": 7,
+          "first90_slots": "???GJ??",
+          "slots": 7
+        },
+        {
+          "message": "west1",
+          "frame": 0,
+          "first90_slots": "???EO??",
+          "slots": 7
+        },
+        {
+          "message": "west1",
+          "frame": 1,
+          "first90_slots": "??????",
+          "slots": 6
+        },
+        {
+          "message": "west1",
+          "frame": 2,
+          "first90_slots": "JJA???AE?E??T?",
+          "slots": 14
+        },
+        {
+          "message": "west1",
+          "frame": 3,
+          "first90_slots": "???BJJ??",
+          "slots": 8
+        }
+      ],
+      "complete_decoder": false
+    },
+    "distinct_valid_letters": 18,
+    "floor_score_units": 559,
+    "eligible_readings": 96,
+    "scored_columns": 192,
+    "frame_counts": {
+      "canonical_digits": 9,
+      "physical_rows": 86
+    }
+  },
+  "null_menu_maxima": {
+    "common_labels": [
+      {
+        "score": -12.809845832630199,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.845103391783049,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.775036541508761,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.766514020970236,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.812250470124056,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.803150018932131,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.860353305763027,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.723631186161475,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.787333845583582,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.72282295984525,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.839530575393184,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.805713951241993,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.855735826112966,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.799956475925732,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.841798529506466,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.727931723495727,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.735616158222573,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.839322767396657,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.86133238718321,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.722046821141587,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.690932260337084,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78513916840331,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.795645145249537,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.840751196507462,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.804452574626653,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.713334170467846,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.821107015554409,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.67608340123424,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.827155246730745,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.803695815724387,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.880588761394634,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.70758103841442,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "L",
+            "3": "I",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.825700889705018,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.828822283333364,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.84162747868952,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.812256557987634,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.89650438221364,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.89249474708039,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.75677830760021,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.82895098971306,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.855725527603257,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "L",
+            "3": "X",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.782617731492344,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.744922686448358,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.84862866552921,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.907020317436992,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.758625566582449,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.774883444260382,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.863100392618565,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.863551638859704,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.829649939872356,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.812332268755059,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.83175726835374,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.818940761325772,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.647060827441043,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.87750789863035,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.863956426329022,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.906438293807225,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.802797381889576,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79638037985462,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.871171616107958,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.809786763450163,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.716385902701871,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.754196238876354,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.781599151840215,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.822795794709238,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.872656679346624,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.713074032193648,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.816176382432884,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.822266529119537,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.814971991978858,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78707577515448,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.777482036239915,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.777237039608828,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.791497677426818,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.696229157727188,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.767072986132465,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.728241294335108,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.748804865532046,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.821696852103923,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.704591920035584,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.85834942612979,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.857812470696233,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.700666183930945,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.822141331415168,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.871847584062634,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.860400279143056,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.812626341041852,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.82440006950439,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.822421646856569,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.7924282723043,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.860768722739904,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.803592810619438,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78988187278971,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.845247719154917,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.831626233772683,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.816138717601703,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.760083360354935,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.893000664844315,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.771930448211535,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.722349370748256,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.847561162140233,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.817632302395598,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.777537494896228,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.761968828969739,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.827795824525056,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.808411371869456,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79215897567542,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.832484868577865,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.807926617621302,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.823525893844376,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.826141914411144,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "L",
+            "2": "X",
+            "3": "I",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.800350873428266,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.90116848561208,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "L",
+            "3": "V",
+            "4": "I"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.844866958599443,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.893181336016537,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.811425719292751,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.87888471375143,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.832475436465282,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "L",
+            "4": "I"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.878558033876653,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.89363563796255,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.813705754307488,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.772784278636832,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.873351997645429,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.84985680292453,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "L",
+            "3": "I",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.829184800635245,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.87881986393634,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.903586660272184,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.780195899857569,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.765571738972808,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.836259754101809,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.75490118443954,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.799615486306745,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.778415390294192,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.853820865205828,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "L",
+            "3": "I",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.839625418559537,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.920318889044436,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.767616359286066,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.807086132052762,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.811435674075538,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.781606775932609,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.761732411074952,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.828212989567598,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.856339700125964,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.765726755122587,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.887422437113466,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.72635756741417,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.847791581664007,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.884388621028803,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.836795763846979,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.838881059866964,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.790000609142103,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.795526453032862,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.89082344288904,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.87589466817381,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.808029688002467,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.773526532857217,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.739994516938186,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.699158303812375,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.719399755582181,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.857030103982408,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.898880127277032,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.814252562843272,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.836170157176705,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.822437895551904,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.790431644615639,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78559735039532,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.780881162666438,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.847448191072479,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.924351348580327,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.82411442879761,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.867981384677483,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.86662343140404,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.790316770181668,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.715955459439627,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.850755439820613,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.866640475842555,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.901574904789937,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.826109535276048,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.869562949741455,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.693722070975372,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.74202178425262,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.838266958437046,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.80854489539404,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.728894230878534,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.797663028410827,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.8580734060812,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.814224462945953,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.84869281423439,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.720945201411283,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.762087143406767,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.821757711448194,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.778093543613616,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.832445378554908,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.76921238549335,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.816388406184375,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.857441103136301,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.915453285688224,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.834549610008283,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.825664376288351,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      }
+    ],
+    "centre_mask_labels": [
+      {
+        "score": -12.721502714628773,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.823305699122903,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.722704654293523,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.82444515489012,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.814444505193709,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.799321593115678,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.87582575471385,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.820022418844315,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.832683849246058,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.842319119435029,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.82480263921097,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.783057023221826,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.712817350968997,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.779743208886337,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.785385672704919,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.7372649351569,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.802026266801084,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.784415190601877,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.749839929940082,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78264259868395,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.75099023233151,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.791655543249119,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "L",
+            "3": "I",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.828495685086223,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.826928168141363,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.691395552636491,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.838677771021507,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.77908645735299,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.76392622270761,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.787567042595336,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78797319159353,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.811224749655457,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.811486603766992,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.77927606153305,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.718283553049964,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.777606809718254,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.790789295118186,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.835800408163006,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.7217891763971,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.677308969242233,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.702395165543983,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.680195924145549,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.75852545778272,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.844859372557478,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.708940328928033,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.805116712613078,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.76173997778836,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.759823923551185,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.76152405492028,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.778453770521622,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.765742617282111,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.792130095512757,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.750271809041747,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.773364254061612,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.8043197038703,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.741306904866919,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.833785680411415,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.764708208698126,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.821365697116676,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.791218991609087,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.829244178463766,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.774759563598955,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.774237754540275,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.797838041282699,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.819052156575086,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.762890131165408,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.76684526802133,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.767145432854864,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.800644817932662,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.83603714184581,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.74661089309664,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.805471308814946,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.74659933460586,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.805338435257134,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.754729768111677,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.87256932304633,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78175448604433,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.74241396737308,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.808760481647267,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.813032461167158,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78690407976825,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.842216672021891,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "L",
+            "2": "I",
+            "3": "V",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.762673435677165,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79618615410475,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.695428787951714,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.708154176108954,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "L",
+            "3": "I",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78244903931144,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.770343538165003,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "L",
+            "4": "I"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.800841803518813,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.717755052903325,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.769336571125443,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.814351295191962,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.764053418567565,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.801829446873047,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.803277496271056,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.830130877201494,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.828494767357995,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.823885609655044,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.743737477018184,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.719454658999226,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.799900368814574,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.75582821784678,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.795645446953868,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.786541306908065,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.80494234586838,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.82061276912134,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.819958041345402,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.807695768076753,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.796280182674147,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.800409126466903,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.74472851431354,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.81773262864474,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.795754829967532,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.708503054042911,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.742191273359511,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.768688668416688,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.785640783110663,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.796979831015964,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.789638521620748,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.759978432372936,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.784749294614372,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79224553825077,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.684824517614599,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.779192584612574,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.712604828127,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.796705324102742,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "L",
+            "3": "I",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.803024829395175,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.779148961875975,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.794022342291848,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78981608365229,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.720787578024312,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.713048398217486,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.776493971895027,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.765808228862168,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.780968750604869,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.796856710227738,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.832745891938085,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.772941440635224,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.685960061278415,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.778450277468032,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.7488709206984,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.774395955597527,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.800557826698789,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.841363368441531,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.825948462218147,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.747167999106967,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.749108338071938,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.688616696398814,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.71968602164252,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.693338713943627,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.796112727134268,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.753463384592528,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.800290446256017,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.831215585395725,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.807299833622883,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.727629665258565,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.827474602992275,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.806696912116038,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.838662400026385,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79073157664114,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.835647813561927,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.789269608264645,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.77138949174412,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.787504625324338,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.70652200616013,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.767186049162378,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.761891908377462,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.783574032515679,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.77036023867911,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79295822110075,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "L",
+            "3": "I",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.771740910765274,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.801671689056663,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.705049294764041,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.821715277489782,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.789624353070026,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.818814650474556,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.8005428504324,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.776909614858786,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.772023329765538,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "X",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.801470631542275,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.765570249950665,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.771958382509215,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.772942568109443,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.769864021065995,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.740284039090659,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.76965059820232,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "V",
+            "3": "L",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.838326786355461,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "L",
+            "2": "I",
+            "3": "V",
+            "4": "X"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.774010313525562,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.790556172161427,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.774931220210313,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.78227561645511,
+        "setting": {
+          "framing": "canonical_digits",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "X",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.79081981524969,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.693766415602466,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.766189533733009,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "V",
+            "2": "I",
+            "3": "X",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.718713872240327,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "L",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.740755950039233,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.787849667276312,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.814614200659939,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "reverse_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "I",
+            "3": "V",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.80028695639284,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "X",
+            "2": "V",
+            "3": "I",
+            "4": "L"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      },
+      {
+        "score": -12.842834782577697,
+        "setting": {
+          "framing": "physical_rows",
+          "direction": "forward_each_frame",
+          "arrow_to_Roman": {
+            "1": "I",
+            "2": "L",
+            "3": "X",
+            "4": "V"
+          },
+          "corpus": "Finnish Kalevala"
+        },
+        "eligible_readings": 96,
+        "scored_columns": 192
+      }
+    ]
+  },
+  "menu": {
+    "arrow_assignments": "All24 bijections of actual1up2right3down4left to I,V,X,L; centre0 is a delimiter.",
+    "framings": [
+      "canonical_digits",
+      "physical_rows"
+    ],
+    "directions": [
+      "forward_each_frame",
+      "reverse_each_frame"
+    ],
+    "mapping_readings": 96,
+    "corpus_models": 2,
+    "maximum_scored_columns": 192,
+    "header": "Suppress first16 canonical trigrams via music.streams before framing/reversal; exact physical gaps retained.",
+    "closed_run_rule": "Only between consecutive centre0 cells within one fixed frame; every empty/short/invalid closed run retained.",
+    "open_rule": "Nonempty initial prefix/final tail are UNKNOWN; a no-centre nonempty frame is one both-open UNKNOWN, not a closed number.",
+    "frame_edge_cases": "A boundary-only single-centre or empty source frame yields one UNKNOWN singleton. Empty prefix/tail adds no extra token. No frame joining.",
+    "raw_cell_accounting": "All arrow cells lie in exactly one closed/open token; all centre cells recorded separately. No deletion, padding, fitted boundaries or offsets.",
+    "numeral_rule": "Exact SOURCE_RULES chart1..89; integers1..26 only become A..Z. >26, empty and invalid closed strings UNKNOWN.",
+    "eligibility": "At least2 closed token slots per original message pooled across its frames, >=2 distinct valid letters globally, positive score denominator.",
+    "score": "Unchanged S07 joint add-one bigram log model; mean within-frame neighboring output tokens, UNKNOWN neighbors floor; singleton frame contributes one floor unit even for a valid token.",
+    "all_ineligible_control": "If a control has no eligible reading, its menu maximum is the best corpus floor. All-ineligible actual input is UNCLEAR.",
+    "primary": "Same entire96-reading/two-corpus maximum for actual and each control law; conservative p=max(p_common,p_exact_zero_mask). SIGNAL only both add-one p<=.01.",
+    "interpretation": "Language screen only; no validity-only significance gate, word-space inference, plaintext claim or game-authored mapping."
+  },
+  "coverage": {
+    "messages": 9,
+    "body16_cells": 2676,
+    "canonical_body_frames": 9,
+    "physical_body_fragments": 86
+  },
+  "null_laws": {
+    "common_labels": "Uniform permutation of0..82 shared across all nine messages; reconstruct3-digit base5 cells at original physical coordinates then identical H16 frames and full menu.",
+    "centre_mask_labels": "Partition0..82 by exact three-digit zero mask; independent uniform shuffle within every class, one common bijection for all messages. Every original centre position/run length is fixed; full menu recomputed.",
+    "shared_preservation": [
+      "all lengths and label equalities",
+      "shared header equality before identical suppression",
+      "no adjacent repeated labels",
+      "ragged geometry and header gaps"
+    ]
+  },
+  "centre_mask_partition_sizes": [
+    1,
+    4,
+    4,
+    16,
+    3,
+    12,
+    9,
+    34
+  ],
+  "duplicate_scope": {
+    "S07_named_receipt_attestation": "Root notes/IDEAS.md explicitly links results/tier1_themes_20261010/RESULT.json.",
+    "S07_result": "NOTHING",
+    "S07_p": 1.0,
+    "S07_codebooks": 724,
+    "new_rule": "S07 summed scalar Horus weights or applied literal label offsets. A61 instead requires ordered strict Roman syntax in centre-delimited closed runs."
+  },
+  "source_rules_semantic_sha256": "7122475d1eddd37cab33f7c475a7f06581f489fa77967aef51e849f62a806080",
+  "source_rules_receipt_sha256": "440f4e0a808422088f04ac43ca3f5c662efead6926abeb6cd7effaac7c1487da",
+  "input_receipt_sha256": "bc94e78f6b59d067764c1fdd9c326cd0e840a779c1aab261249a4f634f70997d",
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_roman_runs.py",
+    "bytes": 25071,
+    "sha256": "ed78a6c6259c76122053365f39feea509b085c25d1fcfaa74526977f30a84be9",
+    "normalized_utf8_lf_sha256": "ed78a6c6259c76122053365f39feea509b085c25d1fcfaa74526977f30a84be9"
+  },
+  "source_fixtures": {
+    "positive_Roman_fixtures": {
+      "I": 1,
+      "II": 2,
+      "III": 3,
+      "IV": 4,
+      "V": 5,
+      "IX": 9,
+      "X": 10,
+      "XIV": 14,
+      "XXVI": 26,
+      "XXVII": 27,
+      "XL": 40,
+      "XLIX": 49,
+      "L": 50,
+      "LXXXVIII": 88,
+      "LXXXIX": 89
+    },
+    "negative_Roman_fixtures": [
+      "",
+      "IIII",
+      "VIIII",
+      "IIX",
+      "VX",
+      "VV",
+      "IL",
+      "IC",
+      "XLXL",
+      "LXXXX",
+      "XC",
+      "IVI",
+      "M",
+      "0"
+    ],
+    "strict1_to89_chart_bijection": true,
+    "A1Z26_range_and_empty_checks": true,
+    "open_closed_zero_empty_frame_cases": 7,
+    "reverse_grammar_check": true,
+    "singleton_floor_no_frame_join_check": true,
+    "12_synthetic_centre_mask_bijections_checked_before_actual": true
+  },
+  "limits": [
+    "All-nine previously exposed input; no blind holdout, recovery, independent review or cipher-family exclusion.",
+    "Eye/I Roman pun, arrow assignment, centre boundaries and A1Z26 are experimental assumptions, not independently authored Noita hints.",
+    "Restricted strict canonical grammar is supplied as a fixed normalization; no primary historical table attribution is invented.",
+    "Valid short runs or accidental words do not promote the screen; both full-menu controls must pass.",
+    "No primary source/game execution, word fitting, alternate additive notation or space inference.",
+    "Only ledger/map and their attested exact S07 receipt were used for duplicate scope; vowel helper was used only for zero-mask null definitions."
+  ],
+  "generated_manifest": [],
+  "dependencies": "Python standard library, exact guarded music.streams/themes.model and vowel-feature zero-mask functions.",
+  "regenerate": "python scripts/tier1_roman_runs.py --nulls 199 --seed-common 202610106101 --seed-mask 202610106102",
+  "elapsed_seconds": 26.797000000005937
+}

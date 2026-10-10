@@ -1,0 +1,179 @@
+{
+  "id": "A64",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "numeric_line": "A64 NOTHING: 360 decoders x2 corpora=720 cases; score=-6.685574634; p=0.825 (164/199 exceed); 1706 complete codes, 21 INVALID, 5 UNKNOWN/11 unfinished bits.",
+  "primary_maximum": -6.685574634036564,
+  "primary_max_null_p": 0.825,
+  "exceedances": 164,
+  "nulls": 199,
+  "seed": 2026101064,
+  "decoders": 360,
+  "cases": 720,
+  "primary_winner": {
+    "one_mask": 15,
+    "framing": "canonical_body",
+    "reading": "forward",
+    "grammar": "delta",
+    "corpus": "finnish",
+    "score": -6.685574634036564,
+    "corpus_floor": -13.200621724822797,
+    "complete_codes": 1706,
+    "maximum_code_bits": 11,
+    "complete_code_bits": 2665,
+    "valid_letters": 1685,
+    "invalid_complete_slots": 21,
+    "unknown_tail_slots": 5,
+    "unknown_tail_bits": 11,
+    "extra_tail_floor_units": 6,
+    "floor_pairs": 47,
+    "valid_pairs": 1655,
+    "score_units": 1708,
+    "output_slots": 1711,
+    "slots_per_message": {
+      "east1": 148,
+      "west1": 159,
+      "east2": 194,
+      "west2": 174,
+      "east3": 240,
+      "west3": 203,
+      "east4": 205,
+      "west4": 203,
+      "east5": 185
+    },
+    "distinct_valid_letters": 7,
+    "eligible": true
+  },
+  "eligible_actual_cases": 656,
+  "null_summary": {
+    "minimum": -6.7740330758219445,
+    "maximum": -6.483771606973143,
+    "mean": -6.629560207140323
+  },
+  "source_access_gap": "Explicit experimental implementations of these conventional grammars. Original Elias paper inaccessible in source preflight; no original table verification claim.",
+  "framing_counts": {
+    "canonical_body": {
+      "frames": 9,
+      "bits": 2676
+    },
+    "physical_rows": {
+      "frames": 86,
+      "bits": 2676
+    }
+  },
+  "actual_complete_value_pattern": "Valid A..Z by construction is not evidence; language score is assessed against whole-menu matched controls.",
+  "samples": [
+    {
+      "message": "east1",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAAAAAG?AAAAAAAAAAFAAAAAAAAAAAAAAAAACAEAACAAAAACAAAAFA?AAA?AAAAAAA?AAAAAAAAAAAAAEAAAA?AACAAGAAAAAAAAAFAAAAAGA"
+    },
+    {
+      "message": "west1",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAAAAAG?AAAAAAAAAAFAAAAAAAAAAACAACAEAACAAAAACAAAAFA?GAGAGFAAAAAAAEAAAAAAAAAAAAAAGAAAGAAAAAAAAAAGAAAAACAAAAAAA"
+    },
+    {
+      "message": "east2",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAAAAAG?AAAAACAAAAAAAFAAAAAAA?AAAAACAAAAAAAAAAAAAAE?AA?AAAADAAAAAAAAAAAAAAAAAAAAEEAAAAAGAAAAAAAAAAAAGAAAAAAAG"
+    },
+    {
+      "message": "west2",
+      "frame": 0,
+      "text": "AAAA?AAAAGA?AAAAAAAAAAAAAAFAAAAAAAAAAAAAAEAGAAAAAAAAAAAAAAAAAAGAAAAAAAGAAGAAAAAAAAA?AAAAAAAAAAAAAAAAGAAAAGAGAAAAACAAAAAA"
+    },
+    {
+      "message": "east3",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAFADAAGAAAAAAAAAAAAAAAGAAAAAAAAGACAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAGAAAAAGAAAAAAAAAGAAAAAAAAAAACAAAAAAAAA"
+    },
+    {
+      "message": "west3",
+      "frame": 0,
+      "text": "AAAAAAAAG?AAAAAAAAGAGAAAAGACA?AAAAAGGAAAAACAAAAAGAAAAAAAAAAAAAAAAAAAAAAGAAAACAAAAAAAGAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "message": "east4",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAGAAGAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAEAAAFAAAAAGAEGAGAAAAAAAEAAAAAAAAEAAAAAAEAGAAAAACAAAAAAAAGAGGAAAAAAAAAAAAA"
+    },
+    {
+      "message": "west4",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAGAGAAAAGAAAAAAAAAAAAAAGAAAAAAAAAAG?AAAAAAAAAAAAAAAAAAAAGAAADAAAAAAAAAAGAAAAAAAAGAAAAAAEAACAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "message": "east5",
+      "frame": 0,
+      "text": "AAAAAAAAAAAAAGAFAAGAAAAAAAEAAAAAAAGAAAAG?AAAAAAAAAFAAAAAAAGAGAAAAAAAAGAAAAAAAGAAAACAAAAAAAGAAGAEAAAAAAAAAGAGAAAAAAAAAAGA"
+    }
+  ],
+  "synthetic_checks": {
+    "result": "PASS",
+    "literal_tables": {
+      "gamma": {
+        "1": "1",
+        "2": "010",
+        "3": "011",
+        "4": "00100",
+        "26": "000011010",
+        "27": "000011011"
+      },
+      "delta": {
+        "1": "1",
+        "2": "0100",
+        "3": "0101",
+        "4": "01100",
+        "26": "001011010",
+        "27": "001011011"
+      },
+      "omega": {
+        "1": "0",
+        "2": "100",
+        "3": "110",
+        "4": "101000",
+        "26": "10100110100",
+        "27": "10100110110"
+      }
+    },
+    "concatenated_positive_roundtrips": 3000,
+    "partial_literal_checks": 79,
+    "unbounded_component_checks": 4,
+    "penalty_and_context_checks": "UNKNOWN every-bit, INVALID touching pair, singleton fixtures pass"
+  },
+  "seconds": 114.03200000000652,
+  "limits": [
+    "Finite literal glyph partition/frame/grammar/1..26 mapping, not an exclusion of universal-code cipher families.",
+    "All nine messages already known; no held-out or blinded validation.",
+    "Corpus joint bigrams are a crude language ranking; imposed grammar validity is not independent evidence.",
+    "Floor accounting mixes token edges and unfinished-bit units; this is a fixed ranking heuristic, not a bitstream likelihood.",
+    "Physical frame boundaries are experimental; incomplete frame-edge codes remain UNKNOWN.",
+    "Common-label null can change orientation marginals; no conditional marginal null is claimed.",
+    "No unary/Golomb family exclusion, key recovery, arbitrary alphabet, fitted phase or source recovery."
+  ],
+  "regenerate": "python scripts/tier1_elias_codes.py --run --nulls 199",
+  "generated_manifest": {
+    "generated/declared_menu.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\declared_menu.json",
+      "bytes": 59295,
+      "sha256": "964d55355ac26dca56238c9058fdac5d84ccd4a0558b67c7fa16a6ed6516cdfe"
+    },
+    "generated/case_scores.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\case_scores.json",
+      "bytes": 612200,
+      "sha256": "00bf1f25f7b42467fa8720c2a54f67df4bf9e59a5f72dafc3ae025218e28e3bc"
+    },
+    "generated/null_maxima.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\null_maxima.json",
+      "bytes": 4382,
+      "sha256": "1f81a2872a5b18ccab36e77f99eea60a534fa113f95ff3d22342414c00ccd024"
+    },
+    "generated/winner_trace.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_elias_codes_20261010\\generated\\winner_trace.json",
+      "bytes": 193599,
+      "sha256": "7094fc7cbc35dd045d9d1c52ca814db29a877c9c5676261b2354f92e539dd2ea"
+    }
+  }
+}
