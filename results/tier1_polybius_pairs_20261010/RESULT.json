@@ -1,0 +1,2801 @@
+{
+  "tier": 1,
+  "idea": "A53",
+  "result": "NOTHING",
+  "best_score": -9.34081342826328,
+  "exceedances": 195,
+  "nulls": 199,
+  "p_add_one": 0.98,
+  "null_mean": -9.198764590049572,
+  "null_min": -9.492065772302682,
+  "null_max": -8.901601769312895,
+  "seed": 2026101053,
+  "candidate_count": 128,
+  "language_models": 2,
+  "full_tested_menu_columns": 256,
+  "coverage": {
+    "body_labels": 892,
+    "labels": 1036,
+    "physical_cells": 3108,
+    "messages": 9,
+    "body_cells": 2676
+  },
+  "actual": {
+    "score": -9.34081342826328,
+    "candidate_index": 5,
+    "language_index": 0,
+    "mapping": {
+      "index": 5,
+      "frame": "canonical_digits",
+      "read_direction": "forward_each_frame",
+      "pair_phase": 0,
+      "row_column_swapped": false,
+      "D4_rotation_quarter_turns": 2,
+      "D4_reflection": true,
+      "orientation_remap": [
+        0,
+        3,
+        2,
+        1,
+        4
+      ],
+      "pair_book_row_major": "ADCBEQTSRULONMPFIHGKVYXWZ"
+    },
+    "language": "English Kalevala",
+    "diagnostic": {
+      "complete_pairs": 1336,
+      "unknown_tail_segments": 4,
+      "incomplete_cells": 4,
+      "output_tokens": 1340,
+      "input_cells": 2676,
+      "score_units": 1331
+    },
+    "message_diagnostic": {
+      "east1": {
+        "complete_pairs": 124,
+        "unknown_tail_segments": 1,
+        "incomplete_cells": 1,
+        "output_tokens": 125,
+        "input_cells": 249
+      },
+      "west1": {
+        "complete_pairs": 130,
+        "unknown_tail_segments": 1,
+        "incomplete_cells": 1,
+        "output_tokens": 131,
+        "input_cells": 261
+      },
+      "east2": {
+        "complete_pairs": 153,
+        "output_tokens": 153,
+        "input_cells": 306
+      },
+      "west2": {
+        "complete_pairs": 129,
+        "output_tokens": 129,
+        "input_cells": 258
+      },
+      "east3": {
+        "complete_pairs": 181,
+        "unknown_tail_segments": 1,
+        "incomplete_cells": 1,
+        "output_tokens": 182,
+        "input_cells": 363
+      },
+      "west3": {
+        "complete_pairs": 162,
+        "output_tokens": 162,
+        "input_cells": 324
+      },
+      "east4": {
+        "complete_pairs": 154,
+        "unknown_tail_segments": 1,
+        "incomplete_cells": 1,
+        "output_tokens": 155,
+        "input_cells": 309
+      },
+      "west4": {
+        "complete_pairs": 156,
+        "output_tokens": 156,
+        "input_cells": 312
+      },
+      "east5": {
+        "complete_pairs": 147,
+        "output_tokens": 147,
+        "input_cells": 294
+      }
+    },
+    "unknown_neighbor_score_units": 4,
+    "unknown_fraction": 0.0029850746268656717,
+    "samples": [
+      {
+        "message": "east1",
+        "frame_ordinal": 0,
+        "text": "IQRBBBAOECIZARQIOFNGTEQKADFLSFQQPESVUOKUIHBYWCIXBYZPOTDAZAIGOXHTIZRSLETDTAQQAVPQOPXTAXZBXY",
+        "output_tokens": 125
+      },
+      {
+        "message": "west1",
+        "frame_ordinal": 0,
+        "text": "IQRBBBAOECIZATECTQLMTEQKADAQSEEAPESVUOKUIHBYWCIXBYZRYDOWCNYGFYBPNPATQPFWMLTTIANWTMIYBOOCFH",
+        "output_tokens": 131
+      },
+      {
+        "message": "east2",
+        "frame_ordinal": 0,
+        "text": "IQRBBBAOECIZASKFSCDYWMRQENPOOFUWBAFIOQKUOFIATCHPQYZNXMDTZTQMBQLUAZQRCCCLISOTXEPAYBAEMRCRON",
+        "output_tokens": 153
+      },
+      {
+        "message": "west2",
+        "frame_ordinal": 0,
+        "text": "TLZOCOULNEQNUXETYASQFOSQEAUDHNCGSDYKQXLLGSRMQDDGPQBIBCUMBTYANLGCDZNNPLMTCSINLMULHLNVQQWTOT",
+        "output_tokens": 129
+      },
+      {
+        "message": "east3",
+        "frame_ordinal": 0,
+        "text": "NACMASULPUCZOYIIAMNAMIQXSCARDPANUUITFQCIBAASTMLOEQRRCFUBAODPNDHCFBENSALTOFUPADOHTNHGQBEDLV",
+        "output_tokens": 182
+      },
+      {
+        "message": "west3",
+        "frame_ordinal": 0,
+        "text": "SNLTYBPVLBOSCQGBYGBWTRLENLUUTZTNDFSRAYGULHMMEETSRVITDNQTBRSGOOULQLMXVDFTUTGBIPUOGBAMTIQSCN",
+        "output_tokens": 162
+      },
+      {
+        "message": "east4",
+        "frame_ordinal": 0,
+        "text": "MFBSQQUMCRYMAQGQGDAYUNCMOGQBNEFWAUHEOAKNNPCYXLSVFAQCTXUCRMHKFYASIVPIXMHATYVFIDFXSAXTENLBGA",
+        "output_tokens": 155
+      },
+      {
+        "message": "west4",
+        "frame_ordinal": 0,
+        "text": "MFBSQQUNLERQASXOAIIOLOLKASIBICSVHPWTSVPFFAQCFRHINYMIQWEXAOOQPRAQSGLXSOSAPSWCVYDISQSMDDNBYG",
+        "output_tokens": 156
+      },
+      {
+        "message": "east5",
+        "frame_ordinal": 0,
+        "text": "MFBSQQUORESURVGQGDOYUNCMFYCCNEDDZUHEOCCNNXMVLOLXOIWMNBDOUTOQTQKQQRTYYDOQPSQTWALVUDSLDAWQDV",
+        "output_tokens": 147
+      }
+    ],
+    "menu_scores": [
+      {
+        "candidate": 0,
+        "language": 0,
+        "eligible": true,
+        "score": -9.363502801535953
+      },
+      {
+        "candidate": 0,
+        "language": 1,
+        "eligible": true,
+        "score": -10.3338566203953
+      },
+      {
+        "candidate": 1,
+        "language": 0,
+        "eligible": true,
+        "score": -10.07392141165092
+      },
+      {
+        "candidate": 1,
+        "language": 1,
+        "eligible": true,
+        "score": -10.85301707374098
+      },
+      {
+        "candidate": 2,
+        "language": 0,
+        "eligible": true,
+        "score": -9.34742089129677
+      },
+      {
+        "candidate": 2,
+        "language": 1,
+        "eligible": true,
+        "score": -9.908728571698896
+      },
+      {
+        "candidate": 3,
+        "language": 0,
+        "eligible": true,
+        "score": -9.473646265749267
+      },
+      {
+        "candidate": 3,
+        "language": 1,
+        "eligible": true,
+        "score": -10.241447360585582
+      },
+      {
+        "candidate": 4,
+        "language": 0,
+        "eligible": true,
+        "score": -9.802083337187222
+      },
+      {
+        "candidate": 4,
+        "language": 1,
+        "eligible": true,
+        "score": -10.424153019578252
+      },
+      {
+        "candidate": 5,
+        "language": 0,
+        "eligible": true,
+        "score": -9.34081342826328
+      },
+      {
+        "candidate": 5,
+        "language": 1,
+        "eligible": true,
+        "score": -9.969846444139105
+      },
+      {
+        "candidate": 6,
+        "language": 0,
+        "eligible": true,
+        "score": -10.083828665612716
+      },
+      {
+        "candidate": 6,
+        "language": 1,
+        "eligible": true,
+        "score": -10.698146814871414
+      },
+      {
+        "candidate": 7,
+        "language": 0,
+        "eligible": true,
+        "score": -9.88473828483911
+      },
+      {
+        "candidate": 7,
+        "language": 1,
+        "eligible": true,
+        "score": -10.383446421364473
+      },
+      {
+        "candidate": 8,
+        "language": 0,
+        "eligible": true,
+        "score": -9.605428843955735
+      },
+      {
+        "candidate": 8,
+        "language": 1,
+        "eligible": true,
+        "score": -10.492452694941873
+      },
+      {
+        "candidate": 9,
+        "language": 0,
+        "eligible": true,
+        "score": -10.05440731333829
+      },
+      {
+        "candidate": 9,
+        "language": 1,
+        "eligible": true,
+        "score": -10.738829107540589
+      },
+      {
+        "candidate": 10,
+        "language": 0,
+        "eligible": true,
+        "score": -9.427548309373856
+      },
+      {
+        "candidate": 10,
+        "language": 1,
+        "eligible": true,
+        "score": -10.051784382507275
+      },
+      {
+        "candidate": 11,
+        "language": 0,
+        "eligible": true,
+        "score": -9.774231573907944
+      },
+      {
+        "candidate": 11,
+        "language": 1,
+        "eligible": true,
+        "score": -10.449679532745483
+      },
+      {
+        "candidate": 12,
+        "language": 0,
+        "eligible": true,
+        "score": -9.666161601786529
+      },
+      {
+        "candidate": 12,
+        "language": 1,
+        "eligible": true,
+        "score": -10.292810633377613
+      },
+      {
+        "candidate": 13,
+        "language": 0,
+        "eligible": true,
+        "score": -9.38498066346299
+      },
+      {
+        "candidate": 13,
+        "language": 1,
+        "eligible": true,
+        "score": -10.048425087782775
+      },
+      {
+        "candidate": 14,
+        "language": 0,
+        "eligible": true,
+        "score": -10.007608834293322
+      },
+      {
+        "candidate": 14,
+        "language": 1,
+        "eligible": true,
+        "score": -10.571014256849946
+      },
+      {
+        "candidate": 15,
+        "language": 0,
+        "eligible": true,
+        "score": -9.586280128211657
+      },
+      {
+        "candidate": 15,
+        "language": 1,
+        "eligible": true,
+        "score": -10.130002310445107
+      },
+      {
+        "candidate": 16,
+        "language": 0,
+        "eligible": true,
+        "score": -9.900841773287858
+      },
+      {
+        "candidate": 16,
+        "language": 1,
+        "eligible": true,
+        "score": -10.65771213967103
+      },
+      {
+        "candidate": 17,
+        "language": 0,
+        "eligible": true,
+        "score": -10.410218827414871
+      },
+      {
+        "candidate": 17,
+        "language": 1,
+        "eligible": true,
+        "score": -11.021918723101829
+      },
+      {
+        "candidate": 18,
+        "language": 0,
+        "eligible": true,
+        "score": -9.58702325770621
+      },
+      {
+        "candidate": 18,
+        "language": 1,
+        "eligible": true,
+        "score": -10.249564836795495
+      },
+      {
+        "candidate": 19,
+        "language": 0,
+        "eligible": true,
+        "score": -9.908239131693648
+      },
+      {
+        "candidate": 19,
+        "language": 1,
+        "eligible": true,
+        "score": -10.767965332034338
+      },
+      {
+        "candidate": 20,
+        "language": 0,
+        "eligible": true,
+        "score": -9.924904258080527
+      },
+      {
+        "candidate": 20,
+        "language": 1,
+        "eligible": true,
+        "score": -10.643706969410601
+      },
+      {
+        "candidate": 21,
+        "language": 0,
+        "eligible": true,
+        "score": -9.584809575755703
+      },
+      {
+        "candidate": 21,
+        "language": 1,
+        "eligible": true,
+        "score": -10.341694554724747
+      },
+      {
+        "candidate": 22,
+        "language": 0,
+        "eligible": true,
+        "score": -10.164432363664353
+      },
+      {
+        "candidate": 22,
+        "language": 1,
+        "eligible": true,
+        "score": -10.725900260006563
+      },
+      {
+        "candidate": 23,
+        "language": 0,
+        "eligible": true,
+        "score": -9.757548544771959
+      },
+      {
+        "candidate": 23,
+        "language": 1,
+        "eligible": true,
+        "score": -10.321076076068067
+      },
+      {
+        "candidate": 24,
+        "language": 0,
+        "eligible": true,
+        "score": -9.833449747715688
+      },
+      {
+        "candidate": 24,
+        "language": 1,
+        "eligible": true,
+        "score": -10.700846027355984
+      },
+      {
+        "candidate": 25,
+        "language": 0,
+        "eligible": true,
+        "score": -10.267075872700088
+      },
+      {
+        "candidate": 25,
+        "language": 1,
+        "eligible": true,
+        "score": -11.037281086520048
+      },
+      {
+        "candidate": 26,
+        "language": 0,
+        "eligible": true,
+        "score": -9.438878822135834
+      },
+      {
+        "candidate": 26,
+        "language": 1,
+        "eligible": true,
+        "score": -10.068036743673503
+      },
+      {
+        "candidate": 27,
+        "language": 0,
+        "eligible": true,
+        "score": -9.626927207887665
+      },
+      {
+        "candidate": 27,
+        "language": 1,
+        "eligible": true,
+        "score": -10.439469702584551
+      },
+      {
+        "candidate": 28,
+        "language": 0,
+        "eligible": true,
+        "score": -10.077246843572096
+      },
+      {
+        "candidate": 28,
+        "language": 1,
+        "eligible": true,
+        "score": -10.735850916364345
+      },
+      {
+        "candidate": 29,
+        "language": 0,
+        "eligible": true,
+        "score": -9.62386406166998
+      },
+      {
+        "candidate": 29,
+        "language": 1,
+        "eligible": true,
+        "score": -10.331041068756216
+      },
+      {
+        "candidate": 30,
+        "language": 0,
+        "eligible": true,
+        "score": -10.331041209696812
+      },
+      {
+        "candidate": 30,
+        "language": 1,
+        "eligible": true,
+        "score": -11.002244832248335
+      },
+      {
+        "candidate": 31,
+        "language": 0,
+        "eligible": true,
+        "score": -10.017839326145884
+      },
+      {
+        "candidate": 31,
+        "language": 1,
+        "eligible": true,
+        "score": -10.533564848091563
+      },
+      {
+        "candidate": 32,
+        "language": 0,
+        "eligible": true,
+        "score": -9.574920021478
+      },
+      {
+        "candidate": 32,
+        "language": 1,
+        "eligible": true,
+        "score": -10.555102860897414
+      },
+      {
+        "candidate": 33,
+        "language": 0,
+        "eligible": true,
+        "score": -10.081586657097686
+      },
+      {
+        "candidate": 33,
+        "language": 1,
+        "eligible": true,
+        "score": -10.91448381609397
+      },
+      {
+        "candidate": 34,
+        "language": 0,
+        "eligible": true,
+        "score": -9.40566228899465
+      },
+      {
+        "candidate": 34,
+        "language": 1,
+        "eligible": true,
+        "score": -10.117009138587225
+      },
+      {
+        "candidate": 35,
+        "language": 0,
+        "eligible": true,
+        "score": -9.684215009696649
+      },
+      {
+        "candidate": 35,
+        "language": 1,
+        "eligible": true,
+        "score": -10.540989891371984
+      },
+      {
+        "candidate": 36,
+        "language": 0,
+        "eligible": true,
+        "score": -9.92528284907679
+      },
+      {
+        "candidate": 36,
+        "language": 1,
+        "eligible": true,
+        "score": -10.511543863844453
+      },
+      {
+        "candidate": 37,
+        "language": 0,
+        "eligible": true,
+        "score": -9.52398448442131
+      },
+      {
+        "candidate": 37,
+        "language": 1,
+        "eligible": true,
+        "score": -10.130762226204425
+      },
+      {
+        "candidate": 38,
+        "language": 0,
+        "eligible": true,
+        "score": -10.144474684432822
+      },
+      {
+        "candidate": 38,
+        "language": 1,
+        "eligible": true,
+        "score": -10.7920517016464
+      },
+      {
+        "candidate": 39,
+        "language": 0,
+        "eligible": true,
+        "score": -9.71471094231957
+      },
+      {
+        "candidate": 39,
+        "language": 1,
+        "eligible": true,
+        "score": -10.2342017063944
+      },
+      {
+        "candidate": 40,
+        "language": 0,
+        "eligible": true,
+        "score": -9.61106183432478
+      },
+      {
+        "candidate": 40,
+        "language": 1,
+        "eligible": true,
+        "score": -10.4204941372505
+      },
+      {
+        "candidate": 41,
+        "language": 0,
+        "eligible": true,
+        "score": -10.228875451976668
+      },
+      {
+        "candidate": 41,
+        "language": 1,
+        "eligible": true,
+        "score": -10.87509270462121
+      },
+      {
+        "candidate": 42,
+        "language": 0,
+        "eligible": true,
+        "score": -9.566006926933
+      },
+      {
+        "candidate": 42,
+        "language": 1,
+        "eligible": true,
+        "score": -10.170683121291827
+      },
+      {
+        "candidate": 43,
+        "language": 0,
+        "eligible": true,
+        "score": -9.82943066952348
+      },
+      {
+        "candidate": 43,
+        "language": 1,
+        "eligible": true,
+        "score": -10.561211264579219
+      },
+      {
+        "candidate": 44,
+        "language": 0,
+        "eligible": true,
+        "score": -9.979812766540215
+      },
+      {
+        "candidate": 44,
+        "language": 1,
+        "eligible": true,
+        "score": -10.617690403637685
+      },
+      {
+        "candidate": 45,
+        "language": 0,
+        "eligible": true,
+        "score": -9.462261738126609
+      },
+      {
+        "candidate": 45,
+        "language": 1,
+        "eligible": true,
+        "score": -10.228594535464314
+      },
+      {
+        "candidate": 46,
+        "language": 0,
+        "eligible": true,
+        "score": -10.108741512079524
+      },
+      {
+        "candidate": 46,
+        "language": 1,
+        "eligible": true,
+        "score": -10.756140284200045
+      },
+      {
+        "candidate": 47,
+        "language": 0,
+        "eligible": true,
+        "score": -9.879995269675604
+      },
+      {
+        "candidate": 47,
+        "language": 1,
+        "eligible": true,
+        "score": -10.440606703455465
+      },
+      {
+        "candidate": 48,
+        "language": 0,
+        "eligible": true,
+        "score": -9.732873207948268
+      },
+      {
+        "candidate": 48,
+        "language": 1,
+        "eligible": true,
+        "score": -10.662805289063172
+      },
+      {
+        "candidate": 49,
+        "language": 0,
+        "eligible": true,
+        "score": -10.235688116256496
+      },
+      {
+        "candidate": 49,
+        "language": 1,
+        "eligible": true,
+        "score": -10.924971237081381
+      },
+      {
+        "candidate": 50,
+        "language": 0,
+        "eligible": true,
+        "score": -9.416567650022351
+      },
+      {
+        "candidate": 50,
+        "language": 1,
+        "eligible": true,
+        "score": -9.956180842952133
+      },
+      {
+        "candidate": 51,
+        "language": 0,
+        "eligible": true,
+        "score": -9.54670375975732
+      },
+      {
+        "candidate": 51,
+        "language": 1,
+        "eligible": true,
+        "score": -10.332647566239663
+      },
+      {
+        "candidate": 52,
+        "language": 0,
+        "eligible": true,
+        "score": -9.857468599844994
+      },
+      {
+        "candidate": 52,
+        "language": 1,
+        "eligible": true,
+        "score": -10.488333644092508
+      },
+      {
+        "candidate": 53,
+        "language": 0,
+        "eligible": true,
+        "score": -9.503665719733732
+      },
+      {
+        "candidate": 53,
+        "language": 1,
+        "eligible": true,
+        "score": -10.229434334124313
+      },
+      {
+        "candidate": 54,
+        "language": 0,
+        "eligible": true,
+        "score": -10.196164298032532
+      },
+      {
+        "candidate": 54,
+        "language": 1,
+        "eligible": true,
+        "score": -10.767596673536524
+      },
+      {
+        "candidate": 55,
+        "language": 0,
+        "eligible": true,
+        "score": -9.86884836467575
+      },
+      {
+        "candidate": 55,
+        "language": 1,
+        "eligible": true,
+        "score": -10.364739084414603
+      },
+      {
+        "candidate": 56,
+        "language": 0,
+        "eligible": true,
+        "score": -9.651315331811544
+      },
+      {
+        "candidate": 56,
+        "language": 1,
+        "eligible": true,
+        "score": -10.632667746434482
+      },
+      {
+        "candidate": 57,
+        "language": 0,
+        "eligible": true,
+        "score": -10.190825286811922
+      },
+      {
+        "candidate": 57,
+        "language": 1,
+        "eligible": true,
+        "score": -10.874949210303573
+      },
+      {
+        "candidate": 58,
+        "language": 0,
+        "eligible": true,
+        "score": -9.505855094255867
+      },
+      {
+        "candidate": 58,
+        "language": 1,
+        "eligible": true,
+        "score": -10.038309413799075
+      },
+      {
+        "candidate": 59,
+        "language": 0,
+        "eligible": true,
+        "score": -9.686206303277746
+      },
+      {
+        "candidate": 59,
+        "language": 1,
+        "eligible": true,
+        "score": -10.49538087620162
+      },
+      {
+        "candidate": 60,
+        "language": 0,
+        "eligible": true,
+        "score": -9.773153236328044
+      },
+      {
+        "candidate": 60,
+        "language": 1,
+        "eligible": true,
+        "score": -10.333935887675873
+      },
+      {
+        "candidate": 61,
+        "language": 0,
+        "eligible": true,
+        "score": -9.442308985486873
+      },
+      {
+        "candidate": 61,
+        "language": 1,
+        "eligible": true,
+        "score": -10.10315241834462
+      },
+      {
+        "candidate": 62,
+        "language": 0,
+        "eligible": true,
+        "score": -10.09155862433222
+      },
+      {
+        "candidate": 62,
+        "language": 1,
+        "eligible": true,
+        "score": -10.697812931776111
+      },
+      {
+        "candidate": 63,
+        "language": 0,
+        "eligible": true,
+        "score": -9.718060363983973
+      },
+      {
+        "candidate": 63,
+        "language": 1,
+        "eligible": true,
+        "score": -10.246182448217686
+      },
+      {
+        "candidate": 64,
+        "language": 0,
+        "eligible": true,
+        "score": -9.867342763784892
+      },
+      {
+        "candidate": 64,
+        "language": 1,
+        "eligible": true,
+        "score": -10.51223167746107
+      },
+      {
+        "candidate": 65,
+        "language": 0,
+        "eligible": true,
+        "score": -10.41281249596264
+      },
+      {
+        "candidate": 65,
+        "language": 1,
+        "eligible": true,
+        "score": -10.917076411075524
+      },
+      {
+        "candidate": 66,
+        "language": 0,
+        "eligible": true,
+        "score": -9.712678241166062
+      },
+      {
+        "candidate": 66,
+        "language": 1,
+        "eligible": true,
+        "score": -10.213324331752737
+      },
+      {
+        "candidate": 67,
+        "language": 0,
+        "eligible": true,
+        "score": -9.888768579379223
+      },
+      {
+        "candidate": 67,
+        "language": 1,
+        "eligible": true,
+        "score": -10.54992036738035
+      },
+      {
+        "candidate": 68,
+        "language": 0,
+        "eligible": true,
+        "score": -10.140729849139223
+      },
+      {
+        "candidate": 68,
+        "language": 1,
+        "eligible": true,
+        "score": -10.587334702903725
+      },
+      {
+        "candidate": 69,
+        "language": 0,
+        "eligible": true,
+        "score": -9.612144304036809
+      },
+      {
+        "candidate": 69,
+        "language": 1,
+        "eligible": true,
+        "score": -10.134764681346795
+      },
+      {
+        "candidate": 70,
+        "language": 0,
+        "eligible": true,
+        "score": -10.353492425084017
+      },
+      {
+        "candidate": 70,
+        "language": 1,
+        "eligible": true,
+        "score": -10.81678069758257
+      },
+      {
+        "candidate": 71,
+        "language": 0,
+        "eligible": true,
+        "score": -10.15982833723252
+      },
+      {
+        "candidate": 71,
+        "language": 1,
+        "eligible": true,
+        "score": -10.590216550385842
+      },
+      {
+        "candidate": 72,
+        "language": 0,
+        "eligible": true,
+        "score": -10.07245732493601
+      },
+      {
+        "candidate": 72,
+        "language": 1,
+        "eligible": true,
+        "score": -10.759576586713559
+      },
+      {
+        "candidate": 73,
+        "language": 0,
+        "eligible": true,
+        "score": -10.236154941478006
+      },
+      {
+        "candidate": 73,
+        "language": 1,
+        "eligible": true,
+        "score": -10.74260380901902
+      },
+      {
+        "candidate": 74,
+        "language": 0,
+        "eligible": true,
+        "score": -9.621227969365084
+      },
+      {
+        "candidate": 74,
+        "language": 1,
+        "eligible": true,
+        "score": -10.158733070727296
+      },
+      {
+        "candidate": 75,
+        "language": 0,
+        "eligible": true,
+        "score": -9.91979925671144
+      },
+      {
+        "candidate": 75,
+        "language": 1,
+        "eligible": true,
+        "score": -10.653602006401512
+      },
+      {
+        "candidate": 76,
+        "language": 0,
+        "eligible": true,
+        "score": -9.9386875893268
+      },
+      {
+        "candidate": 76,
+        "language": 1,
+        "eligible": true,
+        "score": -10.435243479514716
+      },
+      {
+        "candidate": 77,
+        "language": 0,
+        "eligible": true,
+        "score": -9.663423208803431
+      },
+      {
+        "candidate": 77,
+        "language": 1,
+        "eligible": true,
+        "score": -10.253364121364314
+      },
+      {
+        "candidate": 78,
+        "language": 0,
+        "eligible": true,
+        "score": -10.224899331782995
+      },
+      {
+        "candidate": 78,
+        "language": 1,
+        "eligible": true,
+        "score": -10.828238470320242
+      },
+      {
+        "candidate": 79,
+        "language": 0,
+        "eligible": true,
+        "score": -10.037994233416029
+      },
+      {
+        "candidate": 79,
+        "language": 1,
+        "eligible": true,
+        "score": -10.41949955476675
+      },
+      {
+        "candidate": 80,
+        "language": 0,
+        "eligible": true,
+        "score": -10.193416007608434
+      },
+      {
+        "candidate": 80,
+        "language": 1,
+        "eligible": true,
+        "score": -11.087399944025838
+      },
+      {
+        "candidate": 81,
+        "language": 0,
+        "eligible": true,
+        "score": -10.370961620664477
+      },
+      {
+        "candidate": 81,
+        "language": 1,
+        "eligible": true,
+        "score": -11.04387160561144
+      },
+      {
+        "candidate": 82,
+        "language": 0,
+        "eligible": true,
+        "score": -9.566088150120681
+      },
+      {
+        "candidate": 82,
+        "language": 1,
+        "eligible": true,
+        "score": -10.221650452404708
+      },
+      {
+        "candidate": 83,
+        "language": 0,
+        "eligible": true,
+        "score": -10.08091813193564
+      },
+      {
+        "candidate": 83,
+        "language": 1,
+        "eligible": true,
+        "score": -10.682048499272426
+      },
+      {
+        "candidate": 84,
+        "language": 0,
+        "eligible": true,
+        "score": -10.009621410654965
+      },
+      {
+        "candidate": 84,
+        "language": 1,
+        "eligible": true,
+        "score": -10.587229564586012
+      },
+      {
+        "candidate": 85,
+        "language": 0,
+        "eligible": true,
+        "score": -9.860246094260612
+      },
+      {
+        "candidate": 85,
+        "language": 1,
+        "eligible": true,
+        "score": -10.557897301005996
+      },
+      {
+        "candidate": 86,
+        "language": 0,
+        "eligible": true,
+        "score": -10.56485900927477
+      },
+      {
+        "candidate": 86,
+        "language": 1,
+        "eligible": true,
+        "score": -11.095967445586389
+      },
+      {
+        "candidate": 87,
+        "language": 0,
+        "eligible": true,
+        "score": -10.169493383368017
+      },
+      {
+        "candidate": 87,
+        "language": 1,
+        "eligible": true,
+        "score": -10.66227977640053
+      },
+      {
+        "candidate": 88,
+        "language": 0,
+        "eligible": true,
+        "score": -10.048416292030057
+      },
+      {
+        "candidate": 88,
+        "language": 1,
+        "eligible": true,
+        "score": -10.897796884622002
+      },
+      {
+        "candidate": 89,
+        "language": 0,
+        "eligible": true,
+        "score": -10.736858949628468
+      },
+      {
+        "candidate": 89,
+        "language": 1,
+        "eligible": true,
+        "score": -11.41117790705686
+      },
+      {
+        "candidate": 90,
+        "language": 0,
+        "eligible": true,
+        "score": -9.774675008216771
+      },
+      {
+        "candidate": 90,
+        "language": 1,
+        "eligible": true,
+        "score": -10.368223844846138
+      },
+      {
+        "candidate": 91,
+        "language": 0,
+        "eligible": true,
+        "score": -10.068827822199877
+      },
+      {
+        "candidate": 91,
+        "language": 1,
+        "eligible": true,
+        "score": -10.672854207133048
+      },
+      {
+        "candidate": 92,
+        "language": 0,
+        "eligible": true,
+        "score": -10.40629958892629
+      },
+      {
+        "candidate": 92,
+        "language": 1,
+        "eligible": true,
+        "score": -10.917313978156255
+      },
+      {
+        "candidate": 93,
+        "language": 0,
+        "eligible": true,
+        "score": -9.590747744826908
+      },
+      {
+        "candidate": 93,
+        "language": 1,
+        "eligible": true,
+        "score": -10.385827086920022
+      },
+      {
+        "candidate": 94,
+        "language": 0,
+        "eligible": true,
+        "score": -10.531570609076406
+      },
+      {
+        "candidate": 94,
+        "language": 1,
+        "eligible": true,
+        "score": -11.071818617968345
+      },
+      {
+        "candidate": 95,
+        "language": 0,
+        "eligible": true,
+        "score": -10.36274291333467
+      },
+      {
+        "candidate": 95,
+        "language": 1,
+        "eligible": true,
+        "score": -10.811098570464644
+      },
+      {
+        "candidate": 96,
+        "language": 0,
+        "eligible": true,
+        "score": -10.000202314527963
+      },
+      {
+        "candidate": 96,
+        "language": 1,
+        "eligible": true,
+        "score": -10.805324120889761
+      },
+      {
+        "candidate": 97,
+        "language": 0,
+        "eligible": true,
+        "score": -10.610112804298174
+      },
+      {
+        "candidate": 97,
+        "language": 1,
+        "eligible": true,
+        "score": -11.345969286034048
+      },
+      {
+        "candidate": 98,
+        "language": 0,
+        "eligible": true,
+        "score": -9.844897457075032
+      },
+      {
+        "candidate": 98,
+        "language": 1,
+        "eligible": true,
+        "score": -10.41068378425399
+      },
+      {
+        "candidate": 99,
+        "language": 0,
+        "eligible": true,
+        "score": -10.041743980779616
+      },
+      {
+        "candidate": 99,
+        "language": 1,
+        "eligible": true,
+        "score": -10.610438361925137
+      },
+      {
+        "candidate": 100,
+        "language": 0,
+        "eligible": true,
+        "score": -10.343205724427984
+      },
+      {
+        "candidate": 100,
+        "language": 1,
+        "eligible": true,
+        "score": -10.904995384322095
+      },
+      {
+        "candidate": 101,
+        "language": 0,
+        "eligible": true,
+        "score": -9.643000500987071
+      },
+      {
+        "candidate": 101,
+        "language": 1,
+        "eligible": true,
+        "score": -10.35067944055667
+      },
+      {
+        "candidate": 102,
+        "language": 0,
+        "eligible": true,
+        "score": -10.469541725035656
+      },
+      {
+        "candidate": 102,
+        "language": 1,
+        "eligible": true,
+        "score": -11.015816368669142
+      },
+      {
+        "candidate": 103,
+        "language": 0,
+        "eligible": true,
+        "score": -10.271810774949527
+      },
+      {
+        "candidate": 103,
+        "language": 1,
+        "eligible": true,
+        "score": -10.676712617677744
+      },
+      {
+        "candidate": 104,
+        "language": 0,
+        "eligible": true,
+        "score": -10.100548995783402
+      },
+      {
+        "candidate": 104,
+        "language": 1,
+        "eligible": true,
+        "score": -10.928755571111633
+      },
+      {
+        "candidate": 105,
+        "language": 0,
+        "eligible": true,
+        "score": -10.323819878670145
+      },
+      {
+        "candidate": 105,
+        "language": 1,
+        "eligible": true,
+        "score": -10.986020167128032
+      },
+      {
+        "candidate": 106,
+        "language": 0,
+        "eligible": true,
+        "score": -9.570300106673326
+      },
+      {
+        "candidate": 106,
+        "language": 1,
+        "eligible": true,
+        "score": -10.212226946894178
+      },
+      {
+        "candidate": 107,
+        "language": 0,
+        "eligible": true,
+        "score": -10.086886371713167
+      },
+      {
+        "candidate": 107,
+        "language": 1,
+        "eligible": true,
+        "score": -10.737215384803411
+      },
+      {
+        "candidate": 108,
+        "language": 0,
+        "eligible": true,
+        "score": -9.927531825727515
+      },
+      {
+        "candidate": 108,
+        "language": 1,
+        "eligible": true,
+        "score": -10.457816511162365
+      },
+      {
+        "candidate": 109,
+        "language": 0,
+        "eligible": true,
+        "score": -9.756148662867263
+      },
+      {
+        "candidate": 109,
+        "language": 1,
+        "eligible": true,
+        "score": -10.481936167422946
+      },
+      {
+        "candidate": 110,
+        "language": 0,
+        "eligible": true,
+        "score": -10.423618482449879
+      },
+      {
+        "candidate": 110,
+        "language": 1,
+        "eligible": true,
+        "score": -11.040005271981284
+      },
+      {
+        "candidate": 111,
+        "language": 0,
+        "eligible": true,
+        "score": -10.070278338577864
+      },
+      {
+        "candidate": 111,
+        "language": 1,
+        "eligible": true,
+        "score": -10.597623277334954
+      },
+      {
+        "candidate": 112,
+        "language": 0,
+        "eligible": true,
+        "score": -10.042587750791542
+      },
+      {
+        "candidate": 112,
+        "language": 1,
+        "eligible": true,
+        "score": -10.749574045603957
+      },
+      {
+        "candidate": 113,
+        "language": 0,
+        "eligible": true,
+        "score": -10.250941106206815
+      },
+      {
+        "candidate": 113,
+        "language": 1,
+        "eligible": true,
+        "score": -10.860007696371964
+      },
+      {
+        "candidate": 114,
+        "language": 0,
+        "eligible": true,
+        "score": -9.647806346164339
+      },
+      {
+        "candidate": 114,
+        "language": 1,
+        "eligible": true,
+        "score": -10.173273828453981
+      },
+      {
+        "candidate": 115,
+        "language": 0,
+        "eligible": true,
+        "score": -9.962852083471482
+      },
+      {
+        "candidate": 115,
+        "language": 1,
+        "eligible": true,
+        "score": -10.688209075089604
+      },
+      {
+        "candidate": 116,
+        "language": 0,
+        "eligible": true,
+        "score": -9.893294596932966
+      },
+      {
+        "candidate": 116,
+        "language": 1,
+        "eligible": true,
+        "score": -10.469691425355663
+      },
+      {
+        "candidate": 117,
+        "language": 0,
+        "eligible": true,
+        "score": -9.74767323970064
+      },
+      {
+        "candidate": 117,
+        "language": 1,
+        "eligible": true,
+        "score": -10.331864170406657
+      },
+      {
+        "candidate": 118,
+        "language": 0,
+        "eligible": true,
+        "score": -10.290593526375677
+      },
+      {
+        "candidate": 118,
+        "language": 1,
+        "eligible": true,
+        "score": -10.868823104271808
+      },
+      {
+        "candidate": 119,
+        "language": 0,
+        "eligible": true,
+        "score": -9.99184983363357
+      },
+      {
+        "candidate": 119,
+        "language": 1,
+        "eligible": true,
+        "score": -10.427310476540912
+      },
+      {
+        "candidate": 120,
+        "language": 0,
+        "eligible": true,
+        "score": -9.953481750803459
+      },
+      {
+        "candidate": 120,
+        "language": 1,
+        "eligible": true,
+        "score": -10.63257416423954
+      },
+      {
+        "candidate": 121,
+        "language": 0,
+        "eligible": true,
+        "score": -10.496571861425862
+      },
+      {
+        "candidate": 121,
+        "language": 1,
+        "eligible": true,
+        "score": -11.04048015125856
+      },
+      {
+        "candidate": 122,
+        "language": 0,
+        "eligible": true,
+        "score": -9.810955286192605
+      },
+      {
+        "candidate": 122,
+        "language": 1,
+        "eligible": true,
+        "score": -10.339193750405773
+      },
+      {
+        "candidate": 123,
+        "language": 0,
+        "eligible": true,
+        "score": -9.916691364933838
+      },
+      {
+        "candidate": 123,
+        "language": 1,
+        "eligible": true,
+        "score": -10.618089652394351
+      },
+      {
+        "candidate": 124,
+        "language": 0,
+        "eligible": true,
+        "score": -10.165379517044489
+      },
+      {
+        "candidate": 124,
+        "language": 1,
+        "eligible": true,
+        "score": -10.640162408843503
+      },
+      {
+        "candidate": 125,
+        "language": 0,
+        "eligible": true,
+        "score": -9.646446051075392
+      },
+      {
+        "candidate": 125,
+        "language": 1,
+        "eligible": true,
+        "score": -10.207992647947016
+      },
+      {
+        "candidate": 126,
+        "language": 0,
+        "eligible": true,
+        "score": -10.386440487123156
+      },
+      {
+        "candidate": 126,
+        "language": 1,
+        "eligible": true,
+        "score": -10.855614005237316
+      },
+      {
+        "candidate": 127,
+        "language": 0,
+        "eligible": true,
+        "score": -10.150495780215465
+      },
+      {
+        "candidate": 127,
+        "language": 1,
+        "eligible": true,
+        "score": -10.571633061601313
+      }
+    ],
+    "frame_counts": {
+      "canonical_digits": 9,
+      "physical_rows": 86
+    }
+  },
+  "null_menu_maxima": [
+    {
+      "score": -9.333760799741853,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.149515399090541,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.239496498433981,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.30299814239198,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.187540794843061,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.15077103201656,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.258447539316185,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.152890059260848,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.100891991772476,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.21925454490933,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.233039689303569,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.1171443838903,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.2771110798342,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.259233467153987,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.127163496132233,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.285513284127655,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.335595679573112,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.27965215610366,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.33312816400364,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.200156160998594,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.273615284975294,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.296076982541356,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.169856584641188,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.132019863798197,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.232328135116395,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.297776718827473,
+      "candidate_index": 42,
+      "language_index": 0
+    },
+    {
+      "score": -9.0964893424995,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.205129450824371,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.222823016868652,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.343382591561856,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.316204271708008,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.317618008105423,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.080640294522613,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.23210381379796,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.258076160364933,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.25630264044517,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.19252290161135,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.145213739166117,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.151131786676919,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.24059018212929,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.169760156973993,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.163685019287671,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.214846402384216,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.166720594209885,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.093631878749921,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.292027166955423,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.090075123748244,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.20444553532279,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.111007519801287,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.141768551273529,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.163662036615206,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.141738651492078,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.184539732956287,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.211574494421757,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.214517175586963,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.17408337966384,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.075412574345972,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.333682797682213,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.228209244650408,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.231915211040603,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.215218890620998,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.141046688814475,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.164967489172247,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.147324341233256,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.180352347038514,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.172906981399633,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.1859115015344,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.155378422117668,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.214003333845435,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.143980381398427,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.237147448804539,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.211153458233543,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.18769149298733,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.264957628178252,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.265432070023577,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.216999669629496,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.172137361667442,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.315774588361467,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.13384386204313,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.133519243286065,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.3854531958865,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.107961713026551,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.154906683437916,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.18728985734772,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.172765733529292,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.226448948051381,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.253965867143604,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.164712478571909,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.110811887911188,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.16224510426794,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.261368786908589,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.214757156960806,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.216760223318547,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.16626672406025,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.135234928451215,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.088639678793061,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -8.901601769312895,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.229507174144155,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.256310938052058,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.118555410228263,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.179195528374466,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.157079333724555,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.177600571140959,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -8.979211634812147,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.20502974549839,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.131951954968129,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.334472891884465,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.163352606867672,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.122937837858375,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.282547842319262,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.1664968615051,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -8.976327637710526,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.083501989678659,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.346754133141419,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.103029001974214,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.218451782749781,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.13995437582286,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.267649711938965,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.11078260740502,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.238558911330822,
+      "candidate_index": 77,
+      "language_index": 0
+    },
+    {
+      "score": -9.15106856393663,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.15919777992022,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.144463511609722,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.268141228185415,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.149162089066099,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.240852766612496,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.283872664168968,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.206056622809417,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.175133638668749,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.145848908031198,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.18932610256449,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.065548441648415,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.285150395747987,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.294834552768142,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.24306510668465,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.181933562954262,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.217862529394406,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.216999177732692,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.201167812886107,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.046624742118764,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.189938447996157,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.242726674892143,
+      "candidate_index": 42,
+      "language_index": 0
+    },
+    {
+      "score": -9.242442163564004,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.16772776900307,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.20334404399077,
+      "candidate_index": 29,
+      "language_index": 0
+    },
+    {
+      "score": -9.189625732577516,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.264997702734703,
+      "candidate_index": 61,
+      "language_index": 0
+    },
+    {
+      "score": -9.188440685709818,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.015990654287599,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.206331400814895,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.071762572581529,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.222584795083945,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.286622091377817,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.244485084435256,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.247134597705346,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.16549462002524,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.220562004505325,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.229152479955236,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.235538163654198,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.041640149635858,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.14787502504835,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.14220201555294,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.043628609061729,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.231446711824374,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.205121811371864,
+      "candidate_index": 50,
+      "language_index": 0
+    },
+    {
+      "score": -9.260218496310975,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.27241714508702,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.239821155037925,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.199463845943576,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.193893554659624,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.26499369967662,
+      "candidate_index": 10,
+      "language_index": 0
+    },
+    {
+      "score": -9.208477572067101,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.16171561207541,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.135477686986345,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.158515366645565,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.093112690682938,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.175237879685358,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.29030657475752,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.261504894689725,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.174480646037093,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.315286937853694,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.492065772302682,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.241100839700104,
+      "candidate_index": 2,
+      "language_index": 0
+    },
+    {
+      "score": -9.207176856904915,
+      "candidate_index": 37,
+      "language_index": 0
+    },
+    {
+      "score": -9.254945781859057,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.27404050482208,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.162778194220182,
+      "candidate_index": 13,
+      "language_index": 0
+    },
+    {
+      "score": -9.290078298255477,
+      "candidate_index": 45,
+      "language_index": 0
+    },
+    {
+      "score": -9.272666393323584,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.08829849941092,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.152720458099774,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.275212567366221,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.202925956127167,
+      "candidate_index": 42,
+      "language_index": 0
+    },
+    {
+      "score": -9.154318887847854,
+      "candidate_index": 53,
+      "language_index": 0
+    },
+    {
+      "score": -9.19613233699464,
+      "candidate_index": 26,
+      "language_index": 0
+    },
+    {
+      "score": -9.165198603957586,
+      "candidate_index": 21,
+      "language_index": 0
+    },
+    {
+      "score": -9.33901717741518,
+      "candidate_index": 34,
+      "language_index": 0
+    },
+    {
+      "score": -9.201751915831673,
+      "candidate_index": 5,
+      "language_index": 0
+    },
+    {
+      "score": -9.294966611589226,
+      "candidate_index": 34,
+      "language_index": 0
+    }
+  ],
+  "square": {
+    "alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ",
+    "rows": [
+      "ABCDE",
+      "FGHIK",
+      "LMNOP",
+      "QRSTU",
+      "VWXYZ"
+    ],
+    "indices": "zero-based glyph coordinates 0..4",
+    "I_J_rule": "I represents the merged I/J cell; output I only.",
+    "provenance": "Literal alphabet fixed by task as an experimental conventional Latin adaptation; no claim Polybius authored Latin.",
+    "primary_Latin_table_verification": "Not performed; the explicitly allowed experimental-adaptation alternative is used."
+  },
+  "menu": {
+    "pair_readings": 128,
+    "language_models": 2,
+    "scored_menu_columns": 256,
+    "factorization": "8 centre-fixed compass D4 remaps x 2 row/column orders x 2 phases x 2 within-frame directions x 2 body16 framings",
+    "D4_definition": "d0 stays0; for d1..4, 1+(rotation+sign*(d-1)) mod4, rotation0..3 and sign+/-1.",
+    "physical_framing": "Root music.streams removes first16 canonical trigrams by their physical coordinates; each contiguous surviving row fragment is separate.",
+    "canonical_framing": "Each message body after first16 canonical trigrams is separate; three leading-zero base5 digits per label.",
+    "reverse": "Reverse cells within each fixed frame; do not merge frames or move the header mask.",
+    "phase": "One shared phase0/1 across all messages/frames. Phase1 consumes first cell as one UNKNOWN prefix token.",
+    "tails": "Each odd unmatched tail is one UNKNOWN token; incomplete cells never padded or silently dropped.",
+    "eligibility": "At least two complete pairs in every original message, at least two distinct output letters globally, and positive score denominator.",
+    "aliases": "Some D4/order/reverse readings may be algebraic aliases. All declared columns are kept identically in actual and null maxima."
+  },
+  "score": {
+    "definition": "Unchanged S07 joint add-one corpus bigram log probabilities. Mean over within-frame adjacent token pairs; any UNKNOWN endpoint uses the corpus floor.",
+    "singleton": "Every nonempty one-token frame contributes one floor-score unit even if its token is a valid letter. Empty frames contribute no unit.",
+    "boundaries": "No cross-frame or cross-message bigram; no inserted spaces, J fitting, dictionary, keyed alphabet or transposition.",
+    "primary_statistic": "Maximum mean joint-bigram score across the full reading and two-corpus menu.",
+    "SIGNAL_rule": "Add-one one-sided matched-null p <=0.01. A valid-letter density alone is never a signal."
+  },
+  "null_definition": {
+    "count": 199,
+    "seed": 2026101053,
+    "definition": "One uniform permutation of canonical labels0..82, same across all nine messages; reconstruct each relabeled value as three base5 cells at the original coordinates. Re-run the identical entire menu.",
+    "preserves": [
+      "message lengths and label equality",
+      "shared header equality before identical H16 removal",
+      "no adjacent label repeats",
+      "original ragged row coordinate geometry and removed-cell gaps"
+    ],
+    "does_not_preserve": "Original marginal eye-direction counts; relabel reconstruction deliberately tests structure beyond the ordinary canonical label assignment."
+  },
+  "duplicate_scope": {
+    "report": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_fractionation_rule_v1\\report.json",
+    "primary_link_in_named_receipt": "https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/publications/FOLDER_268/41784789082381.pdf",
+    "fresh_primary_pdf_read": false,
+    "scope": "Named report describes historical ADFGX digraph substitution followed by keyed columnar transposition and a proposed strict unpadded Eye variant. No historical key or transposition is used here.",
+    "nonduplicate": "The mapped strict-unpadded length exclusion does not settle an exploratory fixed square with penalized incomplete segments.",
+    "report_top_level_fields": [
+      "candidate_rule",
+      "coverage_comparison",
+      "limits",
+      "next_test",
+      "retrieval_date",
+      "source",
+      "status",
+      "synthetic_control"
+    ]
+  },
+  "implementation_checks": {
+    "static_grid_bijection": true,
+    "D4_centre_fixed_bijections": 8,
+    "known_grid_coordinates": {
+      "00": "A",
+      "04": "E",
+      "40": "V",
+      "44": "Z"
+    },
+    "empty_singleton_phase_prefix_tail_cases": 6,
+    "reverse_pair_order_checked": true,
+    "singleton_floor_and_no_frame_join_checked": true
+  },
+  "limits": [
+    "All-nine already exposed data; no blind holdout, recovery, review or cipher-family exclusion.",
+    "The literal Latin adaptation is an experimental square rather than a developer-specified Noita rule.",
+    "UNKNOWN partial readings are penalized but never called complete decoders.",
+    "Historical source context is inherited from one allowlisted receipt, not independently audited here.",
+    "No historical synthetic controls, encoder, source execution or other result payload was read."
+  ],
+  "generated_manifest": [],
+  "regenerate": "python scripts/tier1_polybius_pairs.py --nulls 199 --seed 2026101053",
+  "dependencies": "Python standard library only; exact named helper FunctionDefs.",
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_polybius_pairs.py",
+    "bytes": 21351,
+    "sha256": "b754862f08e84913b77891345528cb9208056583fa8b938dc8317dce7828f61d",
+    "normalized_utf8_lf_sha256": "b754862f08e84913b77891345528cb9208056583fa8b938dc8317dce7828f61d"
+  },
+  "input_receipt_sha256": "0a4d8dfc10a10bfb8401f6a1a4fac70a84ca01f1d3ce9c577f1d37fb4df3769b",
+  "elapsed_seconds": 6.594000000011874
+}

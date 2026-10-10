@@ -1,0 +1,129 @@
+{
+  "screen": "A52",
+  "date": "2026-10-10",
+  "tier": 1,
+  "owned_paths": [
+    "scripts/tier1_vowel_features.py",
+    "results/tier1_vowel_features_20261010/**"
+  ],
+  "fixed_menu": {
+    "arrow_values": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "feature_classes": [
+      "BACK",
+      "FRONT",
+      "NEUTRAL"
+    ],
+    "maps": "All36 surjective assignments of four arrow values to all three classes.",
+    "centre_value": 0,
+    "framings": [
+      "canonical_digits",
+      "physical_rows"
+    ],
+    "header_trim_canonical_labels": 16,
+    "cases": 72,
+    "run_rule": "Closed runs are strictly between consecutive centre cells in one frame; only runs with >=2 arrows are eligible. Nonempty initial prefix and final tail remain UNKNOWN; a frame without centre is one both-open UNKNOWN fragment.",
+    "primary": "Harmony fraction = 1 - mixed_BACK_FRONT_runs / eligible_closed_runs; larger is stronger.",
+    "minimum_eligible_runs_per_framing": 100,
+    "length_policy": "No length fitting/weights/cap. Retain exact eligible, mixed, short/ineligible and UNKNOWN length histograms.",
+    "direction_policy": "No reverse menu: presence of both feature classes in a closed run is invariant under reversing a frame; prefixes and tails swap as UNKNOWN.",
+    "decision": "SIGNAL only if same72-case maximum has add-one p<=.01 in both199 ordinary and199 centre-mask-preserving common-label controls, and an actual framing meets the minimum. Report max(p_common,p_mask); insufficient runs => UNCLEAR.",
+    "interpretation": "Feature segregation only. No assigned vowel letters, independently classified simple words, inferred boundaries, exception list or Finnish plaintext claim."
+  },
+  "exact_prior_and_definition_receipts": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 43439,
+      "sha256": "240ade28af648a66c07654eab94595b266ba7dd360b110bdc504deefb1a68b88"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\language_constraint_design_v1\\attempt_v3\\STARTED.json",
+      "bytes": 1796,
+      "sha256": "0f8ecae6b3de9e0db7426bd67fb24ef98226eec85efa4a9d53acae61ee1e5949"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "bytes": 5095,
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0"
+    }
+  ],
+  "duplicate_check": "Historical Finnish simple-word harmony gate says independently fixed word boundaries/token class/decoder required; actual input NOT OPENED. A52 proposes literal centre boundaries/features only, no recovered characters or simple-word claim.",
+  "historical_primary_rule_only": {
+    "hypothesis": "After a decoder and word boundaries are fixed independently, if the source is standard Finnish and each token is prospectively classified as a simple lexical word (not compound/loan/exception), every token has vowels from at most one of BACK={a,o,u} and FRONT={\\u00e4,\\u00f6,y}; e/i are neutral. This is a hard whole-message gate, not a language score.",
+    "falsifiable_rule": "Reject a complete decoded message if any independently classified simple-word token contains at least one BACK and one FRONT vowel. Require zero violations across all nine messages; do not infer or tune boundaries, token classes, or alphabet from this predicate.",
+    "actual_input": "NOT OPENED or tested.",
+    "scope": "Orthographic simple-word constraint only; compounds, loanwords, dialects, unknown segmentation and alternate encodings are outside the rule.",
+    "source_fact_as_recorded": "C. N. E. Eliot, A Finnish Grammar, vowel classes and examples at lines 405-425: https://www.gutenberg.org/files/59795/59795-h/59795-h.htm"
+  },
+  "stream_helper": "Exact root music streams FunctionDef loaded using AST; no module imports/main executed. Both original frame definitions/header16 mask unchanged.",
+  "messages": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_known": true,
+    "retained_cells": 2676,
+    "retained_label_support": 83,
+    "geometry_and_canonical_order": true
+  },
+  "null_laws": {
+    "common_labels": "One shared uniform0..82 label bijection, reconstruct original canonical/physical cells, rerun all72 cases.",
+    "centre_mask_labels": "Partition0..82 by exact3-digit zero mask, independently uniform permutation inside every class; one resulting common bijection for all messages/menu. This preserves every centre position and run lengths, equality/shared starts/no adjacent labels. Recompute same72-case maximum."
+  },
+  "seeds": {
+    "common_labels": 202610105201,
+    "centre_mask_labels": 202610105202
+  },
+  "nulls_per_law": 199,
+  "script_sha256": "8d63cc718cd468b9cd6ac1a83978c2cf527da780f85431397589dd8535f678bc",
+  "generated_manifest": [
+    {
+      "path": "generated/declared_menu.json",
+      "bytes": 6968,
+      "sha256": "2c90b44a865a23e205fc702349c360ba31502336cd212973be5c28b649cb65ee"
+    },
+    {
+      "path": "generated/case_scores.json",
+      "bytes": 39301,
+      "sha256": "92fb3859775fde8c1a5041dde02b2d48ef639087e87432887c92fea6e4185892"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 9711,
+      "sha256": "7f224b224ad6efae98ccb3aa04dd67dbb45e3f4a1f73faa412a4f2440bc5ca74"
+    },
+    {
+      "path": "generated/frame_statistics.json",
+      "bytes": 2608,
+      "sha256": "ef74445db97a93caa8f373e2b47939d1aa821162c6ffdc42686b5696aa6e7172"
+    },
+    {
+      "path": "generated/zero_mask_partition.json",
+      "bytes": 1899,
+      "sha256": "18ef129b43405f8df8ffd9feb3879b9b811a8341bf78a5be95bbb26ffeca2558"
+    }
+  ],
+  "dependency": "Python3.12 standard library only; exact guarded music streams definition, no corpus or language scorer.",
+  "regenerate": "python scripts/tier1_vowel_features.py --run --nulls 199",
+  "script_normalized_utf8_lf_sha256": "d4a3f6e02391da630311d8e46957ef32e7a1ed58e51f0725c31925bb82f8506f",
+  "source_line_endings_note": "script_sha256 identifies the executed CRLF file; Git normalizes this source to LF. The separately recorded LF hash identifies the committed source; only line endings differ."
+}

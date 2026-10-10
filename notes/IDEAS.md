@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 56 screened (48 null-tested +8 source/capacity preflights); 54 follow-ups ranked.
+Ideas tried today: 60 screened (51 null-tested +9 source/capacity preflights); 57 follow-ups ranked.
 SIGNAL today: A40 conditional p=.010 checked; selection unresolved, no further promotion.
 Unclear/access gaps: October translations/dynamic seeds; original full Q&A recording.
-Next: Finnish feature harmony, direct Polybius pairs and BWT reconstruction screens.
+Next: move-to-front/BWT and Bacon screens; direct Harjola/Purho statement search.
 
 # Idea ledger
 
@@ -74,7 +74,7 @@ independent review, Tier 2 promotion or research-map entries for this batch.
 
 ## Ranked follow-up backlog
 
-Generated after the seven starter screens on October 10: 38 initially, now **54 additional ideas**;
+Generated after the seven starter screens on October 10: 38 initially, now **57 additional ideas**;
 planned ideas are not results. Cheapness C and plausibility P are subjective
 1..5 estimates (higher is better), with priority C×P. Each screen still has an
 approximately one-hour cap; ranking does not authorize repeating an exact test.
@@ -92,6 +92,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A03 | 5×3=15 | Eyes encode stateful ITA2 teleprinter traffic. | LETTERS/FIGURES shifts produce readable text. | 1,200 classifier/phase/direction/state/language settings; ITU table; whole-menu null. | **NOTHING**: best corrected score −.780374, 0/9 positive bodies; 143/199 exceedances, p=.720. |
 | A04 | 5×3=15 | Centres separate words rather than letters. | Run lengths resemble source-language words. | Four length-distribution settings: row/message framing × English/Finnish; common-label null. | **NOTHING**: −KL=−.616979, 557 tokens/mean3.632; 190/199 exceedances, p=.955. |
 | A44 | 5×3=15 | Isomorphic passages use affine substitutions on the literal83 labels. | Nonidentity equal-pattern windows have exact mod83 affine correspondence beyond two fitting points. | Fixed12/16/24-label repeat-bearing windows; infer numeric maps and compare the complete window menu to common-label nulls. | **NOTHING**:853 eligible window pairs/410 distinct maps,0 exact affine fits;199 controls also0,p=1.000. |
+| A55 | 4×3=12 | The earlier May spell list contains an authored83-entry codebook missing in October. | An exact83 source-selected ordering gives language beyond relabeling. | Apply A46's unchanged complete type/positive spawn-level/intersection selectors to the pinned May gun_actions member; score only literal exact83 books. | **UNCLEAR** source preflight:246 spells/89 selectors/0 exact83 subsets;52 counts differ from October;0 transforms/0 nulls. |
 | A05 | 4×3=12 | The shipped orb design plan selects the book/text order. | Its declared quotations yield a consistent indexing rule. | Eleven authored orb blocks/order,48 fixed direct character/word maps ×two corpora; null. | **UNCLEAR** source rule; direct menu **NOTHING**: lift−.174420, p=.700 (199 controls). |
 | A06 | 4×3=12 | Turns rather than absolute directions carry Morse. | Relative turns with centre delimiters outperform absolute Morse. | 112 mappings ×two corpora, centre heading-memory/reset rules; full-menu null. | **NOTHING**: score−6.360680, 114/199 exceedances, p=.575. |
 | A07 | 4×3=12 | Centre gaps encode pulse durations. | Short/long gap classes yield coherent Morse timing. | 48 polarity/unit/timing/frame mappings ×two corpora; whole-menu null. | **NOTHING**: score−2.769784, 189/199 exceedances, p=.950; timing p=.475. |
@@ -128,9 +129,11 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A47 | 4×2=8 | Complex trigram numbers close modulo Gaussian primes10±i. | Norm101 checksums close across messages beyond shuffled assignments. | Four norm5 bases x8 D4 maps, fixed message framing and both Gaussian factors; deduplicate integer equivalents and whole-menu label null. | **NOTHING**:192 nominal/24 effective tests,max2/9 closures;24/199 exceedances,p=.125. |
 | A48 | 4×2=8 | Labels are key codes from the original83-key PC keyboard. | Source-fixed scan-code letters yield language beyond random assignments. | Literal set1 key codes, origins0/1, full/body16 and both directions; nontext keys penalized, whole-menu label null. | **NOTHING**:16 cases,max-12.859332;87/199 exceedances,p=.440;586/892 invalid/unknown slots. |
 | A49 | 4×2=8 | Matching east/west streams are complementary halves of text. | A literal numeric combination yields language across the four pairs. | Fixed sum/differences/absolute-difference/XOR, ASCII32/65 origins and both directions; unchanged language score and whole-menu label null. | **NOTHING**:40 cases/380 paired labels,max-11.232580;192/199 exceedances,p=.965. |
-| A52 | 4×2=8 | Direction glyphs encode Finnish vowel-feature classes. | Centre-separated runs avoid mixed front/back features beyond nulls. | Fixed surjective back/front/neutral class maps on four arrows; common-label and centre-mask controls; no character-key recovery. | PLANNED; untested. |
-| A53 | 4×2=8 | Glyph pairs use a direct Latin Polybius grid. | Fixed5x5 I/J-merged pair decoding yields language. | Source-fixed alphabet, D4/phase/frame choices with UNKNOWN tails; matched-label menu null; distinguish historical unpadded ADFGX exclusions. | PLANNED; untested. |
-| A54 | 4×2=8 | A BWT sorting stage precedes the numeric display. | LF cycles reconstruct/re-encode every frame under literal numeric order unusually often. | Exact cyclic-BWT validity, full/body framing and directions; common-label menu null, periodic cycles handled explicitly. | PLANNED; untested. |
+| A52 | 4×2=8 | Direction glyphs encode Finnish vowel-feature classes. | Centre-separated runs avoid mixed front/back features beyond nulls. | Fixed surjective back/front/neutral class maps on four arrows; common-label and centre-mask controls; no character-key recovery. | **NOTHING**:72 cases,best217/304 nonmixed runs;ordinary p=.330,centre-mask p=.365,conservative p=.365. |
+| A53 | 4×2=8 | Glyph pairs use a direct Latin Polybius grid. | Fixed5x5 I/J-merged pair decoding yields language. | Source-fixed alphabet, D4/phase/frame choices with UNKNOWN tails; matched-label menu null; distinguish historical unpadded ADFGX exclusions. | **NOTHING**:128 readings x2corpora,max-9.340813;195/199 exceedances,p=.980;1336 pairs/4 UNKNOWN tails. |
+| A54 | 4×2=8 | A BWT sorting stage precedes the numeric display. | LF cycles reconstruct/re-encode every frame under literal numeric order unusually often. | Exact cyclic-BWT validity, full/body framing and directions; common-label menu null, periodic cycles handled explicitly. | **NOTHING**:4 settings,max0/9 valid messages;999/999 exceedances,p=1.000;periodic multicycles retained. |
+| A56 | 4×2=8 | Labels are move-to-front indices of a BWT last column. | Fixed numeric initial alphabets reconstruct valid cyclic BWT frames beyond nulls. | Decode literal move-to-front indices before exact A54 validity; ascending/descending alphabets, full/body and direction choices; common-label menu null. | RUNNING; untested. |
+| A57 | 4×2=8 | Five consecutive eye classes encode Bacon's binary alphabet. | Fixed five-bit groups form language beyond shuffled label assignments. | Complete nonconstant glyph bipartitions, both directions and phases, fixed24/26-letter tables; invalid codes/tails retained, whole-menu null. | RUNNING; untested. |
 | A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | **NOTHING**:128 language cases,all at floor;199/199 exceedances,p=1.000; printable diagnostic p=.810. |
 | A31 | 4×2=8 | Five symbols are a quinary Huffman stream. | Source-trained prefix codes yield language beyond shuffled controls. | Fixed English/Finnish5-ary trees,120 branch permutations x2directions x2frames;960-case null. | **NOTHING**:score-6.428404,129/199 exceedances,p=.650;1681 valid leaves/0padding/2 UNKNOWN tails. |
 | A32 | 3×2=6 | Messages are arithmetic-coded base-5 fractions. | Fixed source CDFs produce coherent text with a natural terminator. | Corpus-trained CDFs, fixed length/endian menu; language/termination score versus same-structure null. | **NOTHING**:score-1.201264,59/199 exceedances,p=.300;1537 resolved characters/9 UNKNOWN endings/0 clean terminations. |
@@ -390,3 +393,27 @@ The two extra codes stay UNKNOWN; the winner retains21 such slots and38
 floor-penalized pairs. Equal pools impose nearly flat letter frequencies and
 do not explain ordinary text. Historical exact-corpus exclusions retain their
 scope; this screen supplies no broader homophonic exclusion.
+[A52 vowel features](../results/tier1_vowel_features_20261010/RESULT.json)
+tests36 surjective arrow-to-back/front/neutral maps and two fixed framings.
+Centre-mask controls hold each proposed boundary and run length fixed; ordinary
+and conditional nulls give p=.330/.365. Neutral-only runs qualify by definition.
+Open prefixes/tails remain UNKNOWN (58/525 cells in canonical/physical frames).
+This does not classify Finnish words or recover vowels; the historical
+simple-word-harmony gate remains deferred.
+[A53 direct Polybius](../results/tier1_polybius_pairs_20261010/RESULT.json)
+uses a supplied Latin I/J-merged square as an experimental adaptation, without
+an authored Noita table. All128 readings use the same two corpus models and
+null menu. Prefix/tail groups and singleton frames are floor-penalized.
+Partial readings do not reverse the historical strict unpadded ADFGX exclusion.
+[A54 BWT](../results/tier1_bwt_20261010/RESULT.json)
+requires exact full-frame inverse/re-encode under literal numeric order, rather
+than treating every multiple LF cycle as invalid. The exhaustive three-symbol
+oracle through length6 retains51 periodic source words. None of36 actual
+message/settings qualifies;999 null maxima also reach zero or more (277 reach
+one and12 reach two). Other alphabet orders, sentinels and coding stages remain
+outside this screen. No language or row-index fit was performed.
+[A55 May spell subsets](../results/tier1_may_spell_subsets_20261010/RESULT.json)
+changes the source build, keeping A46's selector family unchanged. All246
+authored records have literal relevant metadata;52 of89 selector counts differ
+from October, but none contains83 records. No earlier message presence claim,
+codebook transform, null or tuned subset search follows from this preflight.
