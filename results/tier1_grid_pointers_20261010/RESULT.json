@@ -1,0 +1,711 @@
+{
+  "idea": "A41",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Eye directions are pointers to neighboring cells, centre is a sink.",
+  "expected": "Unusually large centre basins, nontrivial cycles or long distinct paths.",
+  "duplicate_check": "Exact arrow-grid/pointer-maze/functional-graph terms absent from named IDEAS/map; turtle drawing and voxel walks do not link fixed cells.",
+  "observed": {
+    "centre_basin_fraction": {
+      "value": 0.6973094170403588,
+      "reflection": true,
+      "rotation_quarters": 0,
+      "vertical_tie": "left",
+      "direction_map": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "totals": {
+        "centre_basins": 1866,
+        "nontrivial_cycle_basins": 107,
+        "path_lengths": 7222,
+        "cells": 2676
+      },
+      "bodies": [
+        {
+          "name": "east1",
+          "cells": 249,
+          "centre_basins": 149,
+          "nontrivial_cycle_basins": 20,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 9,
+          "sum_distinct_path": 674
+        },
+        {
+          "name": "west1",
+          "cells": 261,
+          "centre_basins": 171,
+          "nontrivial_cycle_basins": 17,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "max_distinct_path": 9,
+          "sum_distinct_path": 675
+        },
+        {
+          "name": "east2",
+          "cells": 306,
+          "centre_basins": 215,
+          "nontrivial_cycle_basins": 12,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "max_distinct_path": 10,
+          "sum_distinct_path": 784
+        },
+        {
+          "name": "west2",
+          "cells": 258,
+          "centre_basins": 164,
+          "nontrivial_cycle_basins": 0,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "max_distinct_path": 8,
+          "sum_distinct_path": 635
+        },
+        {
+          "name": "east3",
+          "cells": 363,
+          "centre_basins": 276,
+          "nontrivial_cycle_basins": 6,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "max_distinct_path": 9,
+          "sum_distinct_path": 910
+        },
+        {
+          "name": "west3",
+          "cells": 324,
+          "centre_basins": 241,
+          "nontrivial_cycle_basins": 6,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "max_distinct_path": 18,
+          "sum_distinct_path": 1079
+        },
+        {
+          "name": "east4",
+          "cells": 309,
+          "centre_basins": 227,
+          "nontrivial_cycle_basins": 18,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            4
+          ],
+          "max_distinct_path": 14,
+          "sum_distinct_path": 868
+        },
+        {
+          "name": "west4",
+          "cells": 312,
+          "centre_basins": 236,
+          "nontrivial_cycle_basins": 3,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "max_distinct_path": 12,
+          "sum_distinct_path": 842
+        },
+        {
+          "name": "east5",
+          "cells": 294,
+          "centre_basins": 187,
+          "nontrivial_cycle_basins": 25,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 8,
+          "sum_distinct_path": 755
+        }
+      ]
+    },
+    "nontrivial_cycle_basin_fraction": {
+      "value": 0.09828101644245142,
+      "reflection": true,
+      "rotation_quarters": 2,
+      "vertical_tie": "left",
+      "direction_map": [
+        0,
+        3,
+        2,
+        1,
+        4
+      ],
+      "totals": {
+        "centre_basins": 1684,
+        "nontrivial_cycle_basins": 263,
+        "path_lengths": 6937,
+        "cells": 2676
+      },
+      "bodies": [
+        {
+          "name": "east1",
+          "cells": 249,
+          "centre_basins": 164,
+          "nontrivial_cycle_basins": 30,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            5
+          ],
+          "max_distinct_path": 8,
+          "sum_distinct_path": 641
+        },
+        {
+          "name": "west1",
+          "cells": 261,
+          "centre_basins": 159,
+          "nontrivial_cycle_basins": 24,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            5
+          ],
+          "max_distinct_path": 13,
+          "sum_distinct_path": 811
+        },
+        {
+          "name": "east2",
+          "cells": 306,
+          "centre_basins": 200,
+          "nontrivial_cycle_basins": 21,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 6,
+          "sum_distinct_path": 704
+        },
+        {
+          "name": "west2",
+          "cells": 258,
+          "centre_basins": 176,
+          "nontrivial_cycle_basins": 34,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 8,
+          "sum_distinct_path": 675
+        },
+        {
+          "name": "east3",
+          "cells": 363,
+          "centre_basins": 227,
+          "nontrivial_cycle_basins": 41,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 7,
+          "sum_distinct_path": 889
+        },
+        {
+          "name": "west3",
+          "cells": 324,
+          "centre_basins": 207,
+          "nontrivial_cycle_basins": 26,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 10,
+          "sum_distinct_path": 873
+        },
+        {
+          "name": "east4",
+          "cells": 309,
+          "centre_basins": 197,
+          "nontrivial_cycle_basins": 16,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            5
+          ],
+          "max_distinct_path": 9,
+          "sum_distinct_path": 839
+        },
+        {
+          "name": "west4",
+          "cells": 312,
+          "centre_basins": 163,
+          "nontrivial_cycle_basins": 50,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5
+          ],
+          "max_distinct_path": 11,
+          "sum_distinct_path": 813
+        },
+        {
+          "name": "east5",
+          "cells": 294,
+          "centre_basins": 191,
+          "nontrivial_cycle_basins": 21,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 7,
+          "sum_distinct_path": 692
+        }
+      ]
+    },
+    "mean_distinct_path_length": {
+      "value": 2.7858744394618835,
+      "reflection": false,
+      "rotation_quarters": 2,
+      "vertical_tie": "left",
+      "direction_map": [
+        0,
+        3,
+        4,
+        1,
+        2
+      ],
+      "totals": {
+        "centre_basins": 1863,
+        "nontrivial_cycle_basins": 149,
+        "path_lengths": 7455,
+        "cells": 2676
+      },
+      "bodies": [
+        {
+          "name": "east1",
+          "cells": 249,
+          "centre_basins": 148,
+          "nontrivial_cycle_basins": 10,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "max_distinct_path": 13,
+          "sum_distinct_path": 723
+        },
+        {
+          "name": "west1",
+          "cells": 261,
+          "centre_basins": 180,
+          "nontrivial_cycle_basins": 20,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "max_distinct_path": 11,
+          "sum_distinct_path": 807
+        },
+        {
+          "name": "east2",
+          "cells": 306,
+          "centre_basins": 228,
+          "nontrivial_cycle_basins": 10,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            5
+          ],
+          "max_distinct_path": 11,
+          "sum_distinct_path": 788
+        },
+        {
+          "name": "west2",
+          "cells": 258,
+          "centre_basins": 203,
+          "nontrivial_cycle_basins": 3,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "max_distinct_path": 11,
+          "sum_distinct_path": 737
+        },
+        {
+          "name": "east3",
+          "cells": 363,
+          "centre_basins": 217,
+          "nontrivial_cycle_basins": 24,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 16,
+          "sum_distinct_path": 1122
+        },
+        {
+          "name": "west3",
+          "cells": 324,
+          "centre_basins": 223,
+          "nontrivial_cycle_basins": 23,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 10,
+          "sum_distinct_path": 830
+        },
+        {
+          "name": "east4",
+          "cells": 309,
+          "centre_basins": 210,
+          "nontrivial_cycle_basins": 37,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "max_distinct_path": 11,
+          "sum_distinct_path": 835
+        },
+        {
+          "name": "west4",
+          "cells": 312,
+          "centre_basins": 230,
+          "nontrivial_cycle_basins": 13,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "max_distinct_path": 9,
+          "sum_distinct_path": 821
+        },
+        {
+          "name": "east5",
+          "cells": 294,
+          "centre_basins": 224,
+          "nontrivial_cycle_basins": 9,
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          "max_distinct_path": 12,
+          "sum_distinct_path": 792
+        }
+      ]
+    }
+  },
+  "retained_cells": 2676,
+  "menu": "8 D4 direction symmetries x2 vertical nearest-neighbour tie policies x3 fixed graph metrics.",
+  "framing": "Actual row/col/x2 coordinates; first16 canonical trigrams deleted per message. No wrap, free starts or jumps over header cells.",
+  "individual_tails": {
+    "centre_basin_fraction": 0.395,
+    "nontrivial_cycle_basin_fraction": 0.745,
+    "mean_distinct_path_length": 0.375
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100041,
+    "exceedances": 146,
+    "add_one_p": 0.735,
+    "policy": "One common uniform 0..82 label permutation; reconstruct all physical slots, preserving equality, no adjacent repeats, header trimming and geometry.",
+    "menu_rule": "Each metric maximized over16 settings; symmetric upper-tail ranks over observed+nulls, then calibrate the minimum rank across3 metrics."
+  },
+  "implementation_checks": "Three centre/exit/cycle fixtures passed; lengths include each start cell.",
+  "limits": [
+    "Vertical direction has a geometric nearest-neighbour tie because rows are staggered; both fixed policies enter the menu.",
+    "Centres are sinks, not self-loop cycles; leaving the full grid or entering a deleted header cell exits.",
+    "No authored instruction establishes pointer semantics, and this is not a path decoder or exclusion of spatial encodings.",
+    "All nine inputs were exposed; no held-out prediction or independent review."
+  ],
+  "elapsed_seconds": 5.01600000000326,
+  "generated": {
+    "path": "results\\tier1_grid_pointers_20261010\\generated\\NULL.json",
+    "bytes": 33850,
+    "sha256": "72e2616f49f9f8140e6c9f90f303a6eb5bd42ac8483a38a342148873e58b983d"
+  },
+  "regenerate": "python scripts/tier1_grid_pointers.py --nulls 199 --seed 202610100041"
+}

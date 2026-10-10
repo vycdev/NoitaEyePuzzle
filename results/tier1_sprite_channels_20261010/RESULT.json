@@ -1,0 +1,1216 @@
+{
+  "screen": "A35",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "UNCLEAR",
+  "hypothesis": "Exact related sprite PNGs hide payload in metadata, invisible RGB, low RGB bits or indistinguishable palette indices.",
+  "reason": "All specified control orbits are singletons and no metadata/trailing payload exists. Every extraction is identical to its null; no discriminating hidden-channel test is available.",
+  "files": [
+    {
+      "path": "data/entities/animals/boss_centipede/body.png",
+      "bytes": 47505,
+      "sha256": "6f30a045a31ef93c29b6db83bebdd75ce566a91606bf8274247a13197a2f630a",
+      "png": {
+        "width": 960,
+        "height": 576,
+        "pixels": 552960,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "1f4b0c8c6d142ec2523426f277a7573481f16203f23361b1fe26118ca83e46cf"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 8192,
+            "sha256": "bc639900b222f2bfa1dc3f5c0b7be768aee824cd9380b9d46fed31fe4ef7490c"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 8192,
+            "sha256": "a847e99c3577078d3f0c592be74de7abe4c1b7a1f23cf2a6ca3c519a7e770751"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 8192,
+            "sha256": "00f4663dc5bb6fc1ce6540deb05ef23562cf058b9b8f0af41f6a2bf8ba3ec81c"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 8192,
+            "sha256": "e2b3de2ebd4a1173be0da6d79ec7559be83355949c96683a535b5dbb87151b8e"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 8192,
+            "sha256": "0ccbafc327a65b42f73e1fa3d521ed6d6c80398fff56c29e3e9abf12287da1dc"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 6428,
+            "sha256": "c6f5976c47ccc64ae1cf8fb660bfc74050d535de8660ac77022e4756d9beb336"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 80,
+          "1": 141,
+          "2": 185,
+          "4": 170
+        },
+        "decoded_rgba_sha256": "e0e5d4a603ce0b96a7fbb417c8d696b493df43adabb11903481b33eff422ded9",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 15,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "pixels": 385960
+          },
+          {
+            "rgba": [
+              27,
+              35,
+              40,
+              255
+            ],
+            "pixels": 22347
+          },
+          {
+            "rgba": [
+              31,
+              41,
+              46,
+              255
+            ],
+            "pixels": 15775
+          },
+          {
+            "rgba": [
+              40,
+              54,
+              61,
+              255
+            ],
+            "pixels": 9158
+          },
+          {
+            "rgba": [
+              45,
+              60,
+              67,
+              255
+            ],
+            "pixels": 502
+          },
+          {
+            "rgba": [
+              49,
+              65,
+              73,
+              255
+            ],
+            "pixels": 8376
+          },
+          {
+            "rgba": [
+              54,
+              71,
+              79,
+              255
+            ],
+            "pixels": 840
+          },
+          {
+            "rgba": [
+              57,
+              76,
+              86,
+              255
+            ],
+            "pixels": 5278
+          },
+          {
+            "rgba": [
+              60,
+              134,
+              48,
+              255
+            ],
+            "pixels": 392
+          },
+          {
+            "rgba": [
+              62,
+              94,
+              110,
+              255
+            ],
+            "pixels": 39751
+          },
+          {
+            "rgba": [
+              63,
+              84,
+              95,
+              255
+            ],
+            "pixels": 31594
+          },
+          {
+            "rgba": [
+              68,
+              47,
+              60,
+              255
+            ],
+            "pixels": 17467
+          },
+          {
+            "rgba": [
+              89,
+              59,
+              78,
+              255
+            ],
+            "pixels": 9363
+          },
+          {
+            "rgba": [
+              131,
+              75,
+              111,
+              255
+            ],
+            "pixels": 3986
+          },
+          {
+            "rgba": [
+              155,
+              71,
+              125,
+              255
+            ],
+            "pixels": 2171
+          }
+        ],
+        "alpha_histogram": {
+          "0": 385960,
+          "255": 167000
+        },
+        "transparent_pixels": 385960,
+        "transparent_rgb_values": 1,
+        "transparent_rgb_histogram": [
+          {
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "pixels": 385960
+          }
+        ],
+        "nontransparent_high_rgb_alpha_classes": 14,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/buildings_gfx/runes.png",
+      "bytes": 542,
+      "sha256": "902e38138ddb842d28eb7557b10cd4bc38c4f06dce555a5a813e6231eaa6d19b",
+      "png": {
+        "width": 512,
+        "height": 24,
+        "pixels": 12288,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "7656bdcef7de028535b684ee1926c8c52c4399846039b4f690e1bec675805771"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 485,
+            "sha256": "88df8e22e0606e376719a4045afb5491268ddc16f33b1500b8983c96e8dbc017"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 12,
+          "2": 9,
+          "1": 2,
+          "4": 1
+        },
+        "decoded_rgba_sha256": "bfad6badb567b02a8b96edc3182179c0dc14810a9262cd04b619e3db58e3c1d0",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "pixels": 8808
+          },
+          {
+            "rgba": [
+              242,
+              246,
+              99,
+              121
+            ],
+            "pixels": 3480
+          }
+        ],
+        "alpha_histogram": {
+          "0": 8808,
+          "121": 3480
+        },
+        "transparent_pixels": 8808,
+        "transparent_rgb_values": 1,
+        "transparent_rgb_histogram": [
+          {
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "pixels": 8808
+          }
+        ],
+        "nontransparent_high_rgb_alpha_classes": 1,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_01.png",
+      "bytes": 5762,
+      "sha256": "cc9b11d7529f457e5ebeb688ccc5ecf1d7cfd8f1e0dc1afe20accd2dc57b8e2a",
+      "png": {
+        "width": 385,
+        "height": 98,
+        "pixels": 37730,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "b0701297dbf56dbeb3354b390783ab20431d41c083701fbc18dc3d89631fbd9f"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 5705,
+            "sha256": "1ce7713aafe7e037f770daa1576c4fd455db0380796ce53cfe20b5a8243d8d18"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 9,
+          "2": 67,
+          "4": 15,
+          "1": 7
+        },
+        "decoded_rgba_sha256": "45b7158e14b487e41942bfda36f4ee6d38a55f24ccf2b5125f248be33734d37c",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "pixels": 34432
+          },
+          {
+            "rgba": [
+              64,
+              0,
+              0,
+              255
+            ],
+            "pixels": 3298
+          }
+        ],
+        "alpha_histogram": {
+          "255": 37730
+        },
+        "transparent_pixels": 0,
+        "transparent_rgb_values": 0,
+        "transparent_rgb_histogram": [],
+        "nontransparent_high_rgb_alpha_classes": 2,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_03.png",
+      "bytes": 1532,
+      "sha256": "05fdb2e004be35ce5251fbb7a69d7175182a3749e7ac0b15628dbb371723758a",
+      "png": {
+        "width": 248,
+        "height": 42,
+        "pixels": 10416,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "03a77a3059f55170caa0e64bbc3b414309d6ad832c633de970a61e3b543b243d"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 1475,
+            "sha256": "96c6d1bb0c1526dd9b016056167a1322565038149a5c11535c1ae986d0299106"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 5,
+          "2": 33,
+          "1": 2,
+          "4": 2
+        },
+        "decoded_rgba_sha256": "c229015eca7e8b4d7d264f27681a1957201cc12d03bfc8566631bddd3f9900ff",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "pixels": 9645
+          },
+          {
+            "rgba": [
+              64,
+              0,
+              0,
+              255
+            ],
+            "pixels": 771
+          }
+        ],
+        "alpha_histogram": {
+          "255": 10416
+        },
+        "transparent_pixels": 0,
+        "transparent_rgb_values": 0,
+        "transparent_rgb_histogram": [],
+        "nontransparent_high_rgb_alpha_classes": 2,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/05_02.png",
+      "bytes": 3465,
+      "sha256": "070f2ccb27fe3e777a316a2df4f04db0384359f6a80d38fcc47da9a3ae932500",
+      "png": {
+        "width": 308,
+        "height": 70,
+        "pixels": 21560,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "04f002446cd8a45ab46e8050ec082089015d6c813c766b246f03cb7081132275"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 3408,
+            "sha256": "21816e7728aa4d89b90e4d48f3c2ede194ab7d34deeffd5f717ac4026edc39ef"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 10,
+          "2": 52,
+          "4": 4,
+          "1": 4
+        },
+        "decoded_rgba_sha256": "e7f93e52f98634e14fc53775c801f893f34531b841d5b436b73e32b049a600a2",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "pixels": 19581
+          },
+          {
+            "rgba": [
+              64,
+              0,
+              0,
+              255
+            ],
+            "pixels": 1979
+          }
+        ],
+        "alpha_histogram": {
+          "255": 21560
+        },
+        "transparent_pixels": 0,
+        "transparent_rgb_values": 0,
+        "transparent_rgb_histogram": [],
+        "nontransparent_high_rgb_alpha_classes": 2,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/09_02.png",
+      "bytes": 3408,
+      "sha256": "aaf28df2156d6605199144e37fddc6e2e3a1d8eda6c4365326e8107e8e48984d",
+      "png": {
+        "width": 386,
+        "height": 56,
+        "pixels": 21616,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "4351555cae8d0a0f444a75394bc4b35b3b81abe8aa53841b4b57b1c3b9b57254"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 3351,
+            "sha256": "8c5b885638241a84add231ee2cadab6a4ebcc7235b3f1c509b6648f631bf75a3"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 9,
+          "2": 43,
+          "1": 3,
+          "4": 1
+        },
+        "decoded_rgba_sha256": "2266914f0bfe6e08707b7d0842c8646c4766abe103b537dce87c7792d17462d8",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "pixels": 19818
+          },
+          {
+            "rgba": [
+              64,
+              0,
+              0,
+              255
+            ],
+            "pixels": 1798
+          }
+        ],
+        "alpha_histogram": {
+          "255": 21616
+        },
+        "transparent_pixels": 0,
+        "transparent_rgb_values": 0,
+        "transparent_rgb_histogram": [],
+        "nontransparent_high_rgb_alpha_classes": 2,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_01.png",
+      "bytes": 2769,
+      "sha256": "b2941d3a02a841051a1354496c5e2e45db90e7f15a0f96e62683f377566b9958",
+      "png": {
+        "width": 319,
+        "height": 56,
+        "pixels": 17864,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "7f9f44e314f0e9ec4e43bfe1c941ef360661e82794a6b07dd42f09f1652b7d02"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 2712,
+            "sha256": "61e6883e3ab1e51387660c68cb3af3989a3b684226b03160a994d132db7a0352"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 10,
+          "2": 38,
+          "4": 5,
+          "1": 3
+        },
+        "decoded_rgba_sha256": "1a325bfea0fb11c6745869fbc2014dd8526049a2359922a933dbafc98f38a484",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "pixels": 16472
+          },
+          {
+            "rgba": [
+              64,
+              0,
+              0,
+              255
+            ],
+            "pixels": 1392
+          }
+        ],
+        "alpha_histogram": {
+          "255": 17864
+        },
+        "transparent_pixels": 0,
+        "transparent_rgb_values": 0,
+        "transparent_rgb_histogram": [],
+        "nontransparent_high_rgb_alpha_classes": 2,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_02.png",
+      "bytes": 3077,
+      "sha256": "ff829e22cc9ed7198bc30327913b4767d194978a1f21039816acc29a0323d300",
+      "png": {
+        "width": 371,
+        "height": 56,
+        "pixels": 20776,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0,
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13,
+            "sha256": "2cac3a36f5e007d89640af737f4132b64eb0abdbf230c2c50f514a821d537279"
+          },
+          {
+            "type": "IDAT",
+            "bytes": 3020,
+            "sha256": "2b44063a7ca183a0c9f8ff7c5d7a7f0017c7ce87ca03fc5a2577a9cd0223133e"
+          },
+          {
+            "type": "IEND",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "ancillary_chunks": [],
+        "text_metadata": [],
+        "palette_entries": 0,
+        "filter_counts": {
+          "0": 6,
+          "2": 44,
+          "4": 3,
+          "1": 3
+        },
+        "decoded_rgba_sha256": "d874f0a69539815218687e32087e9e89dca177c5a2cf4bd497a169e111c0d419",
+        "all_chunk_crcs_valid": true,
+        "trailing_file_bytes": 0,
+        "trailing_file_sha256": null,
+        "zlib_unused_bytes": 0,
+        "zlib_unused_sha256": null
+      },
+      "capacity": {
+        "unique_rgba_colors": 2,
+        "rgba_color_histogram": [
+          {
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "pixels": 18923
+          },
+          {
+            "rgba": [
+              64,
+              0,
+              0,
+              255
+            ],
+            "pixels": 1853
+          }
+        ],
+        "alpha_histogram": {
+          "255": 20776
+        },
+        "transparent_pixels": 0,
+        "transparent_rgb_values": 0,
+        "transparent_rgb_histogram": [],
+        "nontransparent_high_rgb_alpha_classes": 2,
+        "variable_nontransparent_classes": 0,
+        "identical_rgba_palette_duplicate_classes": 0,
+        "used_variable_duplicate_palette_classes": 0,
+        "mutable_pixels": {
+          "transparent": 0,
+          "nontransparent": 0,
+          "palette_index": 0
+        },
+        "permutation_capacity_bits": {
+          "transparent": 0.0,
+          "nontransparent": 0.0,
+          "palette_index": 0
+        },
+        "lsb0_1_variation_within_controls": {
+          "R_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "R_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "G_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit0": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          },
+          "B_bit1": {
+            "transparent_class_varies": false,
+            "varying_nontransparent_classes": 0
+          }
+        },
+        "control_orbit_singleton": true
+      }
+    }
+  ],
+  "verified_xml_png_links": [
+    {
+      "path": "data/particles/image_emitters/orbrooms/05_02.xml",
+      "bytes": 202,
+      "sha256": "ec3674c7584a6a86590fb24227b19b6584da57f734add09096bbaa0d4eff4d02",
+      "normalized_utf8_lf_sha256": "4a62bc1753bfefaa7bf54297308c62b3f271de01c9d8b9c831ec1f264a3d65fe",
+      "literal_png_link": "data/particles/image_emitters/orbrooms/05_02.png"
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_01.xml",
+      "bytes": 202,
+      "sha256": "d432d3718e205bb5779a11a4c422abe381a27b161327339a6de5ab05d7ed8ff1",
+      "normalized_utf8_lf_sha256": "6d377291849b841326b280f82f385e0b0e06d0f14235e45926a717eabceddcda",
+      "literal_png_link": "data/particles/image_emitters/orbrooms/07_01.png"
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_03.xml",
+      "bytes": 202,
+      "sha256": "d1e5dd7553a1d4d6fa0cd81d9437a53c29a00848db876b09125a20db2869bbce",
+      "normalized_utf8_lf_sha256": "86523b619c311476dd4f961d9614936a44438d2806c4868e287867b1f417653b",
+      "literal_png_link": "data/particles/image_emitters/orbrooms/07_03.png"
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/09_02.xml",
+      "bytes": 202,
+      "sha256": "85aabebb32e66502829adf811a5c836b09f09ebd41eb74984c7acdd05ce1407f",
+      "normalized_utf8_lf_sha256": "d0ad2881db878dede47c9f8702dd4f5b7ffaaf61a12b5c8beda9b45fa36276ad",
+      "literal_png_link": "data/particles/image_emitters/orbrooms/09_02.png"
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_01.xml",
+      "bytes": 202,
+      "sha256": "a58dd78bdfbec4b4c032b7807597556af6d2ec98e46580fbffed3afd37adf6a8",
+      "normalized_utf8_lf_sha256": "cf6266db8316c68c3628e6ea05e6a537c51ef808617eab9d70fc6b6f9cc8bfa1",
+      "literal_png_link": "data/particles/image_emitters/orbrooms/10_01.png"
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_02.xml",
+      "bytes": 202,
+      "sha256": "3ff1f14196f1419a1054ce9bf2069033295ccc6a5c1ab4d5eeb6a1802f79c1d2",
+      "normalized_utf8_lf_sha256": "62f70dfb93092c7f4e687ca55730d564d21a2f63515333ae97745de47cc1e44a",
+      "literal_png_link": "data/particles/image_emitters/orbrooms/10_02.png"
+    }
+  ],
+  "numerical": {
+    "png_files": 8,
+    "rgba8_noninterlaced_files": 8,
+    "pixels": 695210,
+    "transparent_pixels": 394768,
+    "ancillary_chunks": 0,
+    "text_metadata_chunks": 0,
+    "palette_entries": 0,
+    "trailing_file_bytes": 0,
+    "zlib_unused_bytes": 0,
+    "nontransparent_high_rgb_alpha_classes": 27,
+    "variable_nontransparent_classes": 0,
+    "mutable_pixels": 0,
+    "permutation_capacity_bits": 0.0,
+    "exact_null_p_by_invariance": 1.0,
+    "null_replicates_executed": 0,
+    "nominal_null_replicates_if_scored": 199,
+    "eligible_nonconstant_extraction_cases": 0
+  },
+  "control_definition": {
+    "transparent": "Permute RGB tuples among alpha=0 pixels, preserving their RGB histogram and all rendered pixels.",
+    "nontransparent": "Permute RGB tuples only within (R>>2,G>>2,B>>2,exact alpha) classes. Alpha and high six RGB bits stay at every location.",
+    "palette_index": "Permute existing index assignments only within classes with identical full RGBA palette colors.",
+    "alpha": "Alpha stays exact at every location; it does not provide randomized hidden-channel capacity.",
+    "source_structure": "Transparent mask, exact alpha, high RGB and source glyph geometry remain fixed in every control."
+  },
+  "potential_bounded_menu": {
+    "files": [
+      "data/entities/animals/boss_centipede/body.png",
+      "data/buildings_gfx/runes.png",
+      "data/particles/image_emitters/orbrooms/07_01.png",
+      "data/particles/image_emitters/orbrooms/07_03.png",
+      "data/particles/image_emitters/orbrooms/05_02.png",
+      "data/particles/image_emitters/orbrooms/09_02.png",
+      "data/particles/image_emitters/orbrooms/10_01.png",
+      "data/particles/image_emitters/orbrooms/10_02.png"
+    ],
+    "planes": [
+      0,
+      1
+    ],
+    "channels": [
+      "R",
+      "G",
+      "B",
+      "A",
+      "palette index if indexed"
+    ],
+    "order": "row-major pixels, one channel/plane at a time",
+    "byte_alignments": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bit_endian": "MSB first within each byte",
+    "fixed_score": "Longest contiguous ASCII A-Z/a-z run; whitespace and punctuation cannot extend the run.",
+    "whole_menu_null": "Maximum fixed score over all eligible files/channel/plane/alignment choices, versus the same complete menu in each of 199 controls.",
+    "capacity_gate": "Do not run byte extraction if every permitted control class contains only one value. All streams then coincide for every possible null.",
+    "excluded": "No invented bitplanes, arbitrary region crops, fitted file concatenation, glyph transcription or filename-derived message assignment."
+  },
+  "invariance_argument": "For alpha=0 each RGB class has one value; for alpha>0 each highRGB/exact-alpha class has one RGB value; no palette exists. Every permitted permutation fixes every decoded sample. Consequently each file/channel/plane/phase score and its full-menu maximum have 199 equal null values, so (1+199)/(1+199)=1 for any fixed score. No random draws or decoded-byte selection are needed.",
+  "fixed_source_observations": [
+    "body.png has 15 RGBA colors; 385960 transparent pixels are exactly (0,0,0,0).",
+    "runes.png has two RGBA colors; 8808 transparent pixels are exactly (0,0,0,0). Its nonzero alpha is 121 and is preserved exactly.",
+    "All six orbroom PNGs are fully opaque two-color images. Their six independently named XML links select exactly the requested assets.",
+    "Every file contains only IHDR, one or more IDAT, and IEND; no generic Software tag or hidden text chunk is present."
+  ],
+  "limits": [
+    "Capacity zero applies to the specified pixel/control channels; it does not exclude all steganography or all sprites.",
+    "No higher bitplane, compression-byte/filter-choice, fitted crop, concatenated file, other PNG or rendered-glyph reading was tested.",
+    "This preflight does not assign a hidden payload or Eye mapping from names, material triggers or visible rune content.",
+    "Opaque RGB controls retain high six bits and exact alpha; such controls would permit only within-class low-bit variation, not arbitrary image shuffling.",
+    "No language/null search is performed because the permitted classes are constant; p=1 is an exact invariance result, not a Monte Carlo estimate."
+  ],
+  "elapsed_seconds": 0.6491720676422119
+}

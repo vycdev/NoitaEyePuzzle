@@ -1,0 +1,2024 @@
+{
+  "screen": "A26",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "primary_result_scope": "Fixed first-83 authored-key sorting and initials language screen only.",
+  "finnish_specific": {
+    "status": "NO DISTINCT TEST",
+    "all_four_lists_all_id_and_key_fields_ascii": true,
+    "finnish_ascii_distinct_complete_orders": 0,
+    "interpretation": "Modern Finnish sorting equals ASCII casefold on every source layer. A numerical outcome is not evidence for Finnish collation."
+  },
+  "menu": {
+    "lists": [
+      "spells",
+      "materials",
+      "biomes"
+    ],
+    "ineligible_list": "perks: 75 authored records, fewer than 83",
+    "sort_layers_and_initial_layers": [
+      [
+        "id",
+        "id"
+      ],
+      [
+        "key",
+        "key"
+      ]
+    ],
+    "collations": [
+      "ASCII casefold",
+      "Finnish casefold A..Z Å Ä Ö (modern separate W)"
+    ],
+    "collation_alias_rule": "Identical complete source orders are aliases and evaluated once.",
+    "selection": "Stable sort the complete authored list, retain duplicates, then take the first 83 records.",
+    "source_baseline": "Same list/layer, first 83 declaration records, same origin and corpus.",
+    "origin_indices": {
+      "0": "v",
+      "1": "(v-1) modulo 83 within the selected 83 records"
+    },
+    "origin_limitation": "Origin 1 maps symbol 0 to selected record 82. It is a cyclic 83-entry convention, not full-source modulo indexing.",
+    "header": "Remove the first 16 canonical trigram labels from each of the nine messages before scoring.",
+    "framing": "Canonical physical-trigram value order, no stream reversal or fitted windows.",
+    "scorer": "Unchanged S04 NFKD a-z initials and add-0.5 mean bigram log-lift; pooled within-message body edges.",
+    "corpus_menu": [
+      "english",
+      "finnish"
+    ],
+    "paired_gain": "Maximum of sorted score minus declaration score for the same list/layer/origin/corpus.",
+    "null": "199 independent uniform permutations of the 83 canonical labels; one permutation shared by all nine messages and both orderings.",
+    "primary": "Whole combined sorted/declaration score maximum, plus full paired-gain maximum.",
+    "signal_rule": "Sorted absolute p <= .01 AND combined full-menu p <= .01 AND positive maximum paired gain with gain p <= .01.",
+    "limits": "No sliding windows, unique-record list variants, suffix fitting, free substitutions, legacy W=V variant, new corpora or game execution."
+  },
+  "numeric": {
+    "sorted_max": {
+      "actual": 0.6308776658186984,
+      "null_ge": 118,
+      "p": 0.595,
+      "null_mean": 0.6514392254295036,
+      "null_min": 0.4841689272015167,
+      "null_max": 0.8662736704852957
+    },
+    "declaration_max": {
+      "actual": -0.4329442497759884,
+      "null_ge": 197,
+      "p": 0.99,
+      "null_mean": -0.37961627387224123,
+      "null_min": -0.45767403518277716,
+      "null_max": -0.299287649991491
+    },
+    "combined_max": {
+      "actual": 0.6308776658186984,
+      "null_ge": 118,
+      "p": 0.595,
+      "null_mean": 0.6514392254295036,
+      "null_min": 0.4841689272015167,
+      "null_max": 0.8662736704852957
+    },
+    "gain_max": {
+      "actual": 1.4381557839322765,
+      "null_ge": 111,
+      "p": 0.56,
+      "null_mean": 1.4519379806231545,
+      "null_min": 1.2214957974344949,
+      "null_max": 1.7469252977153937
+    }
+  },
+  "winners": {
+    "sorted": {
+      "list": "materials",
+      "layer": "id",
+      "origin": 1,
+      "collation_aliases": [
+        "ASCII casefold",
+        "modern Finnish casefold"
+      ],
+      "corpus": "finnish",
+      "sorted_score": 0.6308776658186984,
+      "declaration_score": -0.6690402800276755,
+      "paired_gain": 1.2999179458463739,
+      "first_two_body_initials_preview": [
+        "gabgabbcaggcfgbbgccfbbbfccccbcbcbcfcabacffcccfbbbabbfageagbfaccc",
+        "gabgabbcababcgbbgbbdbbbfccccbcbcbccbfgfcgbffabfbfacbfgfcbcbbbfba"
+      ]
+    },
+    "declaration": {
+      "list": "materials",
+      "layer": "id",
+      "origin": 1,
+      "collation_aliases": [
+        "ASCII casefold",
+        "modern Finnish casefold"
+      ],
+      "corpus": "english",
+      "sorted_score": -1.1294461206645594,
+      "declaration_score": -0.4329442497759884,
+      "paired_gain": -0.6965018708885711,
+      "first_two_body_initials_preview": [
+        "gabgabbcaggcfgbbgccfbbbfccccbcbcbcfcabacffcccfbbbabbfageagbfaccc",
+        "gabgabbcababcgbbgbbdbbbfccccbcbcbccbfgfcgbffabfbfacbfgfcbcbbbfba"
+      ]
+    },
+    "paired_gain": {
+      "list": "spells",
+      "layer": "id",
+      "origin": 0,
+      "collation_aliases": [
+        "ASCII casefold",
+        "modern Finnish casefold"
+      ],
+      "corpus": "finnish",
+      "sorted_score": 0.2708422934754643,
+      "declaration_score": -1.1673134904568123,
+      "paired_gain": 1.4381557839322765,
+      "first_two_body_initials_preview": [
+        "daadababaddbcdaaabccbaadbbbbabababdbababccbbbcabbabadadcadadacbb",
+        "daadababababcdaaabbcaaadbbbbabababbbcdcbdbdcabdacabbcdcbabaaacaa"
+      ]
+    }
+  },
+  "mapping_candidates": 12,
+  "corpus_candidates": 2,
+  "sorted_score_columns": 24,
+  "baseline_score_columns": 24,
+  "full_score_menu_columns": 48,
+  "paired_gain_columns": 24,
+  "distinct_sorted_initial_vectors": 6,
+  "distinct_declaration_initial_vectors": 8,
+  "distinct_combined_initial_vectors": 14,
+  "messages": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "body_lengths": [
+      83,
+      87,
+      102,
+      86,
+      121,
+      108,
+      103,
+      104,
+      98
+    ],
+    "body_symbols": 892,
+    "pooled_pair_occurrences": 883,
+    "distinct_label_pairs": 793,
+    "all_nine_previously_exposed": true
+  },
+  "source_audit": {
+    "spells": {
+      "count": 307,
+      "all_fields_ascii": {
+        "id": true,
+        "key": true
+      },
+      "duplicate_ids": 0,
+      "eligible": true,
+      "layers": {
+        "id": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "e1b87e615e20fef85bd3265ca536752929008302465becc7a92dff99821687f4",
+          "stable_ties": true,
+          "selected_sorted_source_ordinals": [
+            177,
+            250,
+            87,
+            295,
+            294,
+            293,
+            11,
+            192,
+            290,
+            289,
+            288,
+            286,
+            285,
+            287,
+            291,
+            283,
+            243,
+            244,
+            245,
+            246,
+            170,
+            31,
+            164,
+            154,
+            194,
+            61,
+            15,
+            16,
+            147,
+            181,
+            0,
+            77,
+            75,
+            160,
+            232,
+            234,
+            233,
+            28,
+            29,
+            24,
+            25,
+            71,
+            5,
+            7,
+            6,
+            256,
+            128,
+            129,
+            130,
+            131,
+            62,
+            53,
+            196,
+            152,
+            107,
+            106,
+            108,
+            139,
+            109,
+            166,
+            215,
+            214,
+            213,
+            216,
+            212,
+            169,
+            79,
+            247,
+            78,
+            167,
+            168,
+            67,
+            91,
+            92,
+            178,
+            98,
+            127,
+            51,
+            26,
+            27,
+            303,
+            300,
+            301
+          ],
+          "sorted_initials": "aaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccccccccdddddddddddddd",
+          "declaration_initials": "bllllbbbhhhasssbbtssssssbbddbbralrrrggggggmmppeplmldpclltthsmbcfmfsdpdgbfgsbpbccsss",
+          "selected_sorted_ascii_keys_sha256": "e347582b473248e8a5ff981591e28cdbbd33ba6a215fac6e0012c3d6c19d711f"
+        },
+        "key": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "08caedbbe3ecae5974a49c777bc6f53a22823c11ff31d2416ed09faace46c896",
+          "stable_ties": true,
+          "selected_sorted_source_ordinals": [
+            177,
+            250,
+            87,
+            295,
+            294,
+            293,
+            11,
+            192,
+            290,
+            289,
+            288,
+            286,
+            285,
+            287,
+            291,
+            283,
+            243,
+            244,
+            245,
+            246,
+            170,
+            31,
+            164,
+            154,
+            194,
+            61,
+            15,
+            16,
+            147,
+            181,
+            0,
+            77,
+            75,
+            160,
+            232,
+            234,
+            233,
+            28,
+            29,
+            24,
+            25,
+            71,
+            5,
+            7,
+            6,
+            256,
+            128,
+            129,
+            130,
+            131,
+            62,
+            53,
+            196,
+            152,
+            107,
+            106,
+            108,
+            139,
+            109,
+            166,
+            215,
+            214,
+            213,
+            216,
+            212,
+            169,
+            79,
+            247,
+            78,
+            167,
+            168,
+            67,
+            91,
+            92,
+            178,
+            98,
+            127,
+            51,
+            26,
+            27,
+            303,
+            300,
+            301
+          ],
+          "sorted_initials": "aaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccccccccdddddddddddddd",
+          "declaration_initials": "bllllbbbhhhasssbbtssssssbbddbbralrrrggggggmmppeplmldpclltthsmbcfmfsdpdgbfgsbpbccsss",
+          "selected_sorted_ascii_keys_sha256": "114422435e48afd0b12150ff3b0f1672b954ee675f120b097122616993aab00c"
+        }
+      }
+    },
+    "perks": {
+      "count": 75,
+      "all_fields_ascii": {
+        "id": true,
+        "key": true
+      },
+      "duplicate_ids": 0,
+      "eligible": false,
+      "layers": {
+        "id": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "535a2f98e11bb3197b0314bc5847a388ef7343a0a5c0cc39c29081221ff5c98d",
+          "stable_ties": true
+        },
+        "key": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "99a5ef1ee95f6a5f5af5c19757de9dd7cba03bf474e02ea350e14d4d57d16ede",
+          "stable_ties": true
+        }
+      }
+    },
+    "materials": {
+      "count": 389,
+      "all_fields_ascii": {
+        "id": true,
+        "key": true
+      },
+      "duplicate_ids": 1,
+      "eligible": true,
+      "layers": {
+        "id": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "f94bca455b554060b205a44e0dab83b0315a433b86498e21918ad3856563f435",
+          "stable_ties": true,
+          "selected_sorted_source_ordinals": [
+            295,
+            123,
+            124,
+            0,
+            143,
+            145,
+            337,
+            193,
+            371,
+            197,
+            338,
+            194,
+            171,
+            176,
+            128,
+            172,
+            173,
+            174,
+            387,
+            175,
+            358,
+            25,
+            212,
+            364,
+            20,
+            256,
+            201,
+            321,
+            263,
+            294,
+            309,
+            287,
+            206,
+            105,
+            117,
+            167,
+            118,
+            166,
+            168,
+            258,
+            41,
+            317,
+            322,
+            207,
+            103,
+            255,
+            200,
+            115,
+            205,
+            109,
+            365,
+            370,
+            369,
+            257,
+            225,
+            226,
+            30,
+            227,
+            1,
+            2,
+            17,
+            127,
+            277,
+            279,
+            280,
+            278,
+            218,
+            311,
+            312,
+            302,
+            303,
+            305,
+            304,
+            350,
+            355,
+            356,
+            353,
+            354,
+            382,
+            352,
+            101,
+            383,
+            203
+          ],
+          "sorted_initials": "aaaaaaaaaaaabbbbbbbbbbbbbbbbbbcccccccccccccccccccccccdeeeefffffffffffffffgggggggggg",
+          "declaration_initials": "affssssssssssssssfssbrssnbrrrwessrwrrrrrrcrrrsrlmttttttttttttttggggtttssssssssrsiri",
+          "selected_sorted_ascii_keys_sha256": "aef1a866a1faaa594c1f253dfbac1c9ef99c722d3e8cb8e4495833f6f4356290"
+        },
+        "key": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "9df4b3676a4d11d626bd12dc0aa0024d30a09885cf2db0ef444dab50a5ad0590",
+          "stable_ties": true,
+          "selected_sorted_source_ordinals": [
+            295,
+            123,
+            124,
+            0,
+            143,
+            145,
+            337,
+            338,
+            193,
+            371,
+            197,
+            194,
+            171,
+            176,
+            128,
+            172,
+            174,
+            387,
+            175,
+            358,
+            25,
+            32,
+            212,
+            364,
+            20,
+            256,
+            201,
+            321,
+            263,
+            294,
+            287,
+            206,
+            105,
+            117,
+            118,
+            167,
+            166,
+            168,
+            258,
+            41,
+            317,
+            322,
+            207,
+            103,
+            149,
+            255,
+            200,
+            115,
+            205,
+            109,
+            365,
+            370,
+            369,
+            257,
+            225,
+            226,
+            30,
+            227,
+            1,
+            2,
+            17,
+            127,
+            279,
+            278,
+            280,
+            277,
+            312,
+            218,
+            311,
+            302,
+            303,
+            305,
+            304,
+            350,
+            355,
+            356,
+            353,
+            354,
+            382,
+            383,
+            352,
+            101,
+            203
+          ],
+          "sorted_initials": "aaaaaaaaaaaabbbbbbbbbbbbbbbbbbcccccccccccccccccccccccdeeeefffffffffffffffgggggggggg",
+          "declaration_initials": "affssssssssssssssfssbrssnbrrrwesbrwrrrrrrcrrrsrlmttttttttttttttggggtttssssssssrsiri",
+          "selected_sorted_ascii_keys_sha256": "448c72fb7c6df1d36d5fcffc4f9bc07f45370a71bd3058b41e54748f8e609a46"
+        }
+      }
+    },
+    "biomes": {
+      "count": 144,
+      "all_fields_ascii": {
+        "id": true,
+        "key": true
+      },
+      "duplicate_ids": 1,
+      "eligible": true,
+      "layers": {
+        "id": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "56e2b953b26355a605a862618fd4d3f65df58c6116af68328ec45a0acb2191aa",
+          "stable_ties": true,
+          "selected_sorted_source_ordinals": [
+            139,
+            19,
+            20,
+            128,
+            18,
+            5,
+            140,
+            8,
+            9,
+            22,
+            95,
+            126,
+            4,
+            77,
+            94,
+            133,
+            137,
+            135,
+            134,
+            10,
+            11,
+            109,
+            14,
+            29,
+            142,
+            141,
+            0,
+            1,
+            3,
+            2,
+            97,
+            106,
+            107,
+            108,
+            76,
+            27,
+            71,
+            72,
+            112,
+            49,
+            69,
+            68,
+            57,
+            59,
+            60,
+            61,
+            58,
+            96,
+            52,
+            53,
+            54,
+            55,
+            56,
+            62,
+            65,
+            63,
+            64,
+            66,
+            67,
+            21,
+            136,
+            129,
+            130,
+            131,
+            132,
+            70,
+            138,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            103,
+            101,
+            102,
+            98
+          ],
+          "sorted_initials": "abbbbbccccddeeeeeeeeeffggghhhhlllllllllmmmmmmmmmmmmmmmmmmmmmmnnnnnooooooooooooopppp",
+          "declaration_initials": "hhhhebsvcceessfvvsbbbmcwssslwgrrsssssssssssssssttmssmmmmmmmmmmmmmmmmmmnllstslettttt",
+          "selected_sorted_ascii_keys_sha256": "55ccf6c5553831ae70b951130d218b60aaff0ec0a6fd07d520d4bd6876005b01"
+        },
+        "key": {
+          "ascii_equals_finnish_full_order": true,
+          "complete_order_sha256": "56e2b953b26355a605a862618fd4d3f65df58c6116af68328ec45a0acb2191aa",
+          "stable_ties": true,
+          "selected_sorted_source_ordinals": [
+            139,
+            19,
+            20,
+            128,
+            18,
+            5,
+            140,
+            8,
+            9,
+            22,
+            95,
+            126,
+            4,
+            77,
+            94,
+            133,
+            137,
+            135,
+            134,
+            10,
+            11,
+            109,
+            14,
+            29,
+            142,
+            141,
+            0,
+            1,
+            3,
+            2,
+            97,
+            106,
+            107,
+            108,
+            76,
+            27,
+            71,
+            72,
+            112,
+            49,
+            69,
+            68,
+            57,
+            59,
+            60,
+            61,
+            58,
+            96,
+            52,
+            53,
+            54,
+            55,
+            56,
+            62,
+            65,
+            63,
+            64,
+            66,
+            67,
+            21,
+            136,
+            129,
+            130,
+            131,
+            132,
+            70,
+            138,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            103,
+            101,
+            102,
+            98
+          ],
+          "sorted_initials": "abbbbbccccddeeeeeeeeeffggghhhhlllllllllmmmmmmmmmmmmmmmmmmmmmmnnnnnooooooooooooopppp",
+          "declaration_initials": "hhhhebsvcceessfvvsbbbmcwssslwgrrsssssssssssssssttmssmmmmmmmmmmmmmmmmmmnllstslettttt",
+          "selected_sorted_ascii_keys_sha256": "55ccf6c5553831ae70b951130d218b60aaff0ec0a6fd07d520d4bd6876005b01"
+        }
+      }
+    }
+  },
+  "corpus_models": {
+    "english": {
+      "letters": 658485,
+      "sha256_normalized": "07e976d13bb5324cf5fb0875811c279553286e273dd429e93e3a54b703d80ad0"
+    },
+    "finnish": {
+      "letters": 468256,
+      "sha256_normalized": "021d82e2ce5aa0ec7a841c5560d3a647c55f334e7a3e92785e95a9429008c786"
+    }
+  },
+  "nulls": {
+    "seed": 2026101026,
+    "replicates": 199,
+    "permutation_array_sha256": "e6b3805796fe55ae04c0e55f8fc9c8792a219e020204e2bea7f2b7797b2f9ef3",
+    "menu_maxima": [
+      {
+        "sorted_max": 0.6967076399088556,
+        "declaration_max": -0.3675907554680049,
+        "combined_max": 0.6967076399088556,
+        "gain_max": 1.4694936745351541
+      },
+      {
+        "sorted_max": 0.6338117862233079,
+        "declaration_max": -0.40183626903485387,
+        "combined_max": 0.6338117862233079,
+        "gain_max": 1.40491677664709
+      },
+      {
+        "sorted_max": 0.7608736245176859,
+        "declaration_max": -0.381289145398514,
+        "combined_max": 0.7608736245176859,
+        "gain_max": 1.5644082777471624
+      },
+      {
+        "sorted_max": 0.5599875368487893,
+        "declaration_max": -0.33965276048412274,
+        "combined_max": 0.5599875368487893,
+        "gain_max": 1.370167003111131
+      },
+      {
+        "sorted_max": 0.7147901272091622,
+        "declaration_max": -0.3691717709464884,
+        "combined_max": 0.7147901272091622,
+        "gain_max": 1.4651593366551634
+      },
+      {
+        "sorted_max": 0.6825760219963396,
+        "declaration_max": -0.4037060284853577,
+        "combined_max": 0.6825760219963396,
+        "gain_max": 1.3842834418959877
+      },
+      {
+        "sorted_max": 0.5862978752633918,
+        "declaration_max": -0.42978914397405593,
+        "combined_max": 0.5862978752633918,
+        "gain_max": 1.3748953374532236
+      },
+      {
+        "sorted_max": 0.6311002929248636,
+        "declaration_max": -0.4181719889505543,
+        "combined_max": 0.6311002929248636,
+        "gain_max": 1.4397887127437048
+      },
+      {
+        "sorted_max": 0.6608057431750514,
+        "declaration_max": -0.4117088060860271,
+        "combined_max": 0.6608057431750514,
+        "gain_max": 1.337716983512223
+      },
+      {
+        "sorted_max": 0.6218344618429598,
+        "declaration_max": -0.3950559131207243,
+        "combined_max": 0.6218344618429598,
+        "gain_max": 1.32964100054753
+      },
+      {
+        "sorted_max": 0.6359904224075349,
+        "declaration_max": -0.3776384676702176,
+        "combined_max": 0.6359904224075349,
+        "gain_max": 1.5231328286782417
+      },
+      {
+        "sorted_max": 0.6699549592418016,
+        "declaration_max": -0.3892856852423203,
+        "combined_max": 0.6699549592418016,
+        "gain_max": 1.3324116311657326
+      },
+      {
+        "sorted_max": 0.5799360990521044,
+        "declaration_max": -0.33330092424133506,
+        "combined_max": 0.5799360990521044,
+        "gain_max": 1.4595395723681686
+      },
+      {
+        "sorted_max": 0.7071889780212567,
+        "declaration_max": -0.4083665766745171,
+        "combined_max": 0.7071889780212567,
+        "gain_max": 1.3664104872999054
+      },
+      {
+        "sorted_max": 0.5670734086610443,
+        "declaration_max": -0.38363197784773334,
+        "combined_max": 0.5670734086610443,
+        "gain_max": 1.4845131360502417
+      },
+      {
+        "sorted_max": 0.5852289633357256,
+        "declaration_max": -0.3669284626157263,
+        "combined_max": 0.5852289633357256,
+        "gain_max": 1.3627540491343844
+      },
+      {
+        "sorted_max": 0.6418333075711244,
+        "declaration_max": -0.412014414122913,
+        "combined_max": 0.6418333075711244,
+        "gain_max": 1.3083063734137501
+      },
+      {
+        "sorted_max": 0.6693993749496452,
+        "declaration_max": -0.38113693128639264,
+        "combined_max": 0.6693993749496452,
+        "gain_max": 1.4074620845181154
+      },
+      {
+        "sorted_max": 0.8031826037628068,
+        "declaration_max": -0.3617163412014396,
+        "combined_max": 0.8031826037628068,
+        "gain_max": 1.507496821991786
+      },
+      {
+        "sorted_max": 0.521471434704374,
+        "declaration_max": -0.3239718641371503,
+        "combined_max": 0.521471434704374,
+        "gain_max": 1.3625088645480412
+      },
+      {
+        "sorted_max": 0.6323000655770356,
+        "declaration_max": -0.34846748339949457,
+        "combined_max": 0.6323000655770356,
+        "gain_max": 1.5691214508580356
+      },
+      {
+        "sorted_max": 0.5367667736226894,
+        "declaration_max": -0.3731671667718282,
+        "combined_max": 0.5367667736226894,
+        "gain_max": 1.5009677327969593
+      },
+      {
+        "sorted_max": 0.6398827445686531,
+        "declaration_max": -0.38194012838272806,
+        "combined_max": 0.6398827445686531,
+        "gain_max": 1.259059483855046
+      },
+      {
+        "sorted_max": 0.6970852689367087,
+        "declaration_max": -0.35840075923636455,
+        "combined_max": 0.6970852689367087,
+        "gain_max": 1.365061150937627
+      },
+      {
+        "sorted_max": 0.5332184678508048,
+        "declaration_max": -0.3813023108686087,
+        "combined_max": 0.5332184678508048,
+        "gain_max": 1.4422081943642064
+      },
+      {
+        "sorted_max": 0.5513544770796925,
+        "declaration_max": -0.3450437766516413,
+        "combined_max": 0.5513544770796925,
+        "gain_max": 1.4443242780895718
+      },
+      {
+        "sorted_max": 0.6283105012406593,
+        "declaration_max": -0.36800576138763336,
+        "combined_max": 0.6283105012406593,
+        "gain_max": 1.3563572178674563
+      },
+      {
+        "sorted_max": 0.7270709208473147,
+        "declaration_max": -0.3922238514540223,
+        "combined_max": 0.7270709208473147,
+        "gain_max": 1.4876710310051515
+      },
+      {
+        "sorted_max": 0.6893706237318208,
+        "declaration_max": -0.3891437960690727,
+        "combined_max": 0.6893706237318208,
+        "gain_max": 1.476608865579959
+      },
+      {
+        "sorted_max": 0.7300765398000664,
+        "declaration_max": -0.38470346907514463,
+        "combined_max": 0.7300765398000664,
+        "gain_max": 1.4367546406569813
+      },
+      {
+        "sorted_max": 0.6902980353914997,
+        "declaration_max": -0.3368872614006075,
+        "combined_max": 0.6902980353914997,
+        "gain_max": 1.5406098028177935
+      },
+      {
+        "sorted_max": 0.6639708251415551,
+        "declaration_max": -0.39143466068800953,
+        "combined_max": 0.6639708251415551,
+        "gain_max": 1.4369106097285818
+      },
+      {
+        "sorted_max": 0.7327100927070029,
+        "declaration_max": -0.3701006082998027,
+        "combined_max": 0.7327100927070029,
+        "gain_max": 1.4642223281513453
+      },
+      {
+        "sorted_max": 0.726959996268796,
+        "declaration_max": -0.4014687048792273,
+        "combined_max": 0.726959996268796,
+        "gain_max": 1.6409418349951201
+      },
+      {
+        "sorted_max": 0.6253678019376914,
+        "declaration_max": -0.41235175253586537,
+        "combined_max": 0.6253678019376914,
+        "gain_max": 1.4160704695882718
+      },
+      {
+        "sorted_max": 0.6382714911533149,
+        "declaration_max": -0.38158193995580897,
+        "combined_max": 0.6382714911533149,
+        "gain_max": 1.5088346818593066
+      },
+      {
+        "sorted_max": 0.5894418913027704,
+        "declaration_max": -0.4068063551693528,
+        "combined_max": 0.5894418913027704,
+        "gain_max": 1.2272963603764877
+      },
+      {
+        "sorted_max": 0.6612836072676815,
+        "declaration_max": -0.3969068910929273,
+        "combined_max": 0.6612836072676815,
+        "gain_max": 1.606584241795427
+      },
+      {
+        "sorted_max": 0.6960153016033449,
+        "declaration_max": -0.41298944712177005,
+        "combined_max": 0.6960153016033449,
+        "gain_max": 1.4538465342876874
+      },
+      {
+        "sorted_max": 0.7751969403266658,
+        "declaration_max": -0.40802172805754033,
+        "combined_max": 0.7751969403266658,
+        "gain_max": 1.5274313079646527
+      },
+      {
+        "sorted_max": 0.6360925106008316,
+        "declaration_max": -0.37538355889829356,
+        "combined_max": 0.6360925106008316,
+        "gain_max": 1.4617256037298751
+      },
+      {
+        "sorted_max": 0.7048789257790056,
+        "declaration_max": -0.39453466863603154,
+        "combined_max": 0.7048789257790056,
+        "gain_max": 1.6027475314294786
+      },
+      {
+        "sorted_max": 0.6283389654372442,
+        "declaration_max": -0.36091103055868734,
+        "combined_max": 0.6283389654372442,
+        "gain_max": 1.5195057310625906
+      },
+      {
+        "sorted_max": 0.6225881017886816,
+        "declaration_max": -0.40365139766607805,
+        "combined_max": 0.6225881017886816,
+        "gain_max": 1.443984412147882
+      },
+      {
+        "sorted_max": 0.6815119668850305,
+        "declaration_max": -0.4021691187637113,
+        "combined_max": 0.6815119668850305,
+        "gain_max": 1.5252974270547717
+      },
+      {
+        "sorted_max": 0.6757027194043227,
+        "declaration_max": -0.4038150297812384,
+        "combined_max": 0.6757027194043227,
+        "gain_max": 1.435004722580623
+      },
+      {
+        "sorted_max": 0.6991365694710641,
+        "declaration_max": -0.3959941366668954,
+        "combined_max": 0.6991365694710641,
+        "gain_max": 1.4034318632982052
+      },
+      {
+        "sorted_max": 0.6126918421567382,
+        "declaration_max": -0.41080114176579063,
+        "combined_max": 0.6126918421567382,
+        "gain_max": 1.5262192764998057
+      },
+      {
+        "sorted_max": 0.6614160287406478,
+        "declaration_max": -0.392569966780725,
+        "combined_max": 0.6614160287406478,
+        "gain_max": 1.43112577970805
+      },
+      {
+        "sorted_max": 0.6771069514021434,
+        "declaration_max": -0.3902681942298833,
+        "combined_max": 0.6771069514021434,
+        "gain_max": 1.5301546433204272
+      },
+      {
+        "sorted_max": 0.705492247734639,
+        "declaration_max": -0.3795617405236143,
+        "combined_max": 0.705492247734639,
+        "gain_max": 1.4776985163962704
+      },
+      {
+        "sorted_max": 0.7442677696118768,
+        "declaration_max": -0.4064727451325209,
+        "combined_max": 0.7442677696118768,
+        "gain_max": 1.461639677392398
+      },
+      {
+        "sorted_max": 0.7079342685254283,
+        "declaration_max": -0.35545280037932186,
+        "combined_max": 0.7079342685254283,
+        "gain_max": 1.536803302783725
+      },
+      {
+        "sorted_max": 0.7772579458238444,
+        "declaration_max": -0.42349975014504876,
+        "combined_max": 0.7772579458238444,
+        "gain_max": 1.4575228934070448
+      },
+      {
+        "sorted_max": 0.6357540383769692,
+        "declaration_max": -0.3730669015626448,
+        "combined_max": 0.6357540383769692,
+        "gain_max": 1.4262527460930368
+      },
+      {
+        "sorted_max": 0.6193116851346798,
+        "declaration_max": -0.39004706892776975,
+        "combined_max": 0.6193116851346798,
+        "gain_max": 1.4473374209487146
+      },
+      {
+        "sorted_max": 0.6205021204978347,
+        "declaration_max": -0.3731843704572651,
+        "combined_max": 0.6205021204978347,
+        "gain_max": 1.5283899638223102
+      },
+      {
+        "sorted_max": 0.6188112007604769,
+        "declaration_max": -0.36024515835979576,
+        "combined_max": 0.6188112007604769,
+        "gain_max": 1.387413416857581
+      },
+      {
+        "sorted_max": 0.6794962563595094,
+        "declaration_max": -0.31271987311474925,
+        "combined_max": 0.6794962563595094,
+        "gain_max": 1.4764339953825638
+      },
+      {
+        "sorted_max": 0.734098154880904,
+        "declaration_max": -0.37117224276329813,
+        "combined_max": 0.734098154880904,
+        "gain_max": 1.7469252977153937
+      },
+      {
+        "sorted_max": 0.6666325863199948,
+        "declaration_max": -0.38471923293849747,
+        "combined_max": 0.6666325863199948,
+        "gain_max": 1.5307530646937009
+      },
+      {
+        "sorted_max": 0.6298662492252904,
+        "declaration_max": -0.39301490470864286,
+        "combined_max": 0.6298662492252904,
+        "gain_max": 1.3419176423378156
+      },
+      {
+        "sorted_max": 0.6642951740249695,
+        "declaration_max": -0.3342545529751119,
+        "combined_max": 0.6642951740249695,
+        "gain_max": 1.5847186438773069
+      },
+      {
+        "sorted_max": 0.8662736704852957,
+        "declaration_max": -0.4132943486223257,
+        "combined_max": 0.8662736704852957,
+        "gain_max": 1.6389253040732865
+      },
+      {
+        "sorted_max": 0.5041156703777059,
+        "declaration_max": -0.3905054276613616,
+        "combined_max": 0.5041156703777059,
+        "gain_max": 1.416544808365863
+      },
+      {
+        "sorted_max": 0.698118411291539,
+        "declaration_max": -0.3341526012022067,
+        "combined_max": 0.698118411291539,
+        "gain_max": 1.4586773262249964
+      },
+      {
+        "sorted_max": 0.7248838890916736,
+        "declaration_max": -0.37416099559995697,
+        "combined_max": 0.7248838890916736,
+        "gain_max": 1.4843434915750833
+      },
+      {
+        "sorted_max": 0.5597900767087934,
+        "declaration_max": -0.3691244993154719,
+        "combined_max": 0.5597900767087934,
+        "gain_max": 1.4608436152726165
+      },
+      {
+        "sorted_max": 0.6260077237226267,
+        "declaration_max": -0.3636312561408856,
+        "combined_max": 0.6260077237226267,
+        "gain_max": 1.301142273783753
+      },
+      {
+        "sorted_max": 0.603329909605485,
+        "declaration_max": -0.4111056733742816,
+        "combined_max": 0.603329909605485,
+        "gain_max": 1.280498978752894
+      },
+      {
+        "sorted_max": 0.593940657667786,
+        "declaration_max": -0.40598738293193637,
+        "combined_max": 0.593940657667786,
+        "gain_max": 1.483921715766232
+      },
+      {
+        "sorted_max": 0.6587428581300675,
+        "declaration_max": -0.3536094301171662,
+        "combined_max": 0.6587428581300675,
+        "gain_max": 1.4734966833484076
+      },
+      {
+        "sorted_max": 0.807157257170714,
+        "declaration_max": -0.42103316355548553,
+        "combined_max": 0.807157257170714,
+        "gain_max": 1.501430758969687
+      },
+      {
+        "sorted_max": 0.6181189873212004,
+        "declaration_max": -0.37488645537851356,
+        "combined_max": 0.6181189873212004,
+        "gain_max": 1.4282528693152081
+      },
+      {
+        "sorted_max": 0.6810159458516368,
+        "declaration_max": -0.38628673271804204,
+        "combined_max": 0.6810159458516368,
+        "gain_max": 1.329402809975115
+      },
+      {
+        "sorted_max": 0.6344919441352002,
+        "declaration_max": -0.44206881457945574,
+        "combined_max": 0.6344919441352002,
+        "gain_max": 1.4342885920910955
+      },
+      {
+        "sorted_max": 0.743827763461566,
+        "declaration_max": -0.4051674519786175,
+        "combined_max": 0.743827763461566,
+        "gain_max": 1.6404715714844489
+      },
+      {
+        "sorted_max": 0.6568307457347375,
+        "declaration_max": -0.3866633897202013,
+        "combined_max": 0.6568307457347375,
+        "gain_max": 1.3085259036601737
+      },
+      {
+        "sorted_max": 0.5988696687684625,
+        "declaration_max": -0.3486877583006062,
+        "combined_max": 0.5988696687684625,
+        "gain_max": 1.4476875113735812
+      },
+      {
+        "sorted_max": 0.6853926120219453,
+        "declaration_max": -0.3950484162156595,
+        "combined_max": 0.6853926120219453,
+        "gain_max": 1.5602998514057589
+      },
+      {
+        "sorted_max": 0.6550284832031581,
+        "declaration_max": -0.3506302180288445,
+        "combined_max": 0.6550284832031581,
+        "gain_max": 1.5138605368506117
+      },
+      {
+        "sorted_max": 0.6843064035711576,
+        "declaration_max": -0.3828000876994945,
+        "combined_max": 0.6843064035711576,
+        "gain_max": 1.4520791301449938
+      },
+      {
+        "sorted_max": 0.5576931769635364,
+        "declaration_max": -0.3674304312386709,
+        "combined_max": 0.5576931769635364,
+        "gain_max": 1.3203740910334585
+      },
+      {
+        "sorted_max": 0.6939855245595715,
+        "declaration_max": -0.3702522868902008,
+        "combined_max": 0.6939855245595715,
+        "gain_max": 1.5536463114220707
+      },
+      {
+        "sorted_max": 0.5438002945552491,
+        "declaration_max": -0.4044160123138631,
+        "combined_max": 0.5438002945552491,
+        "gain_max": 1.4103444726703782
+      },
+      {
+        "sorted_max": 0.6039351580228004,
+        "declaration_max": -0.38825693680203527,
+        "combined_max": 0.6039351580228004,
+        "gain_max": 1.587633848696784
+      },
+      {
+        "sorted_max": 0.6898686015319361,
+        "declaration_max": -0.398674767494411,
+        "combined_max": 0.6898686015319361,
+        "gain_max": 1.4448413535966902
+      },
+      {
+        "sorted_max": 0.7018677569944529,
+        "declaration_max": -0.4034984221085998,
+        "combined_max": 0.7018677569944529,
+        "gain_max": 1.4274882009795737
+      },
+      {
+        "sorted_max": 0.6011861490777092,
+        "declaration_max": -0.3824117111316793,
+        "combined_max": 0.6011861490777092,
+        "gain_max": 1.3554341914699077
+      },
+      {
+        "sorted_max": 0.6920062300812121,
+        "declaration_max": -0.37617180921078,
+        "combined_max": 0.6920062300812121,
+        "gain_max": 1.5039876009946755
+      },
+      {
+        "sorted_max": 0.7257228060199766,
+        "declaration_max": -0.3779686766667912,
+        "combined_max": 0.7257228060199766,
+        "gain_max": 1.368914014334939
+      },
+      {
+        "sorted_max": 0.6131724601373634,
+        "declaration_max": -0.40243538309797544,
+        "combined_max": 0.6131724601373634,
+        "gain_max": 1.470681048667725
+      },
+      {
+        "sorted_max": 0.5858028175086858,
+        "declaration_max": -0.365539081206489,
+        "combined_max": 0.5858028175086858,
+        "gain_max": 1.5205560588007243
+      },
+      {
+        "sorted_max": 0.6293023658006633,
+        "declaration_max": -0.39160740465356236,
+        "combined_max": 0.6293023658006633,
+        "gain_max": 1.560034701709946
+      },
+      {
+        "sorted_max": 0.7168806922986839,
+        "declaration_max": -0.3392443391849914,
+        "combined_max": 0.7168806922986839,
+        "gain_max": 1.365622250522435
+      },
+      {
+        "sorted_max": 0.7120503067071632,
+        "declaration_max": -0.365010149418856,
+        "combined_max": 0.7120503067071632,
+        "gain_max": 1.327810195605067
+      },
+      {
+        "sorted_max": 0.6838824563073207,
+        "declaration_max": -0.3935105146384418,
+        "combined_max": 0.6838824563073207,
+        "gain_max": 1.3144367669544188
+      },
+      {
+        "sorted_max": 0.7169445479722718,
+        "declaration_max": -0.3847173236747905,
+        "combined_max": 0.7169445479722718,
+        "gain_max": 1.3948406337871004
+      },
+      {
+        "sorted_max": 0.6143914856859984,
+        "declaration_max": -0.37319626094165037,
+        "combined_max": 0.6143914856859984,
+        "gain_max": 1.5407907492742186
+      },
+      {
+        "sorted_max": 0.5870629948548787,
+        "declaration_max": -0.38830030174076047,
+        "combined_max": 0.5870629948548787,
+        "gain_max": 1.5146558188715522
+      },
+      {
+        "sorted_max": 0.6779143431894864,
+        "declaration_max": -0.37725394745150914,
+        "combined_max": 0.6779143431894864,
+        "gain_max": 1.46108442380373
+      },
+      {
+        "sorted_max": 0.5884767537593685,
+        "declaration_max": -0.39725851543944,
+        "combined_max": 0.5884767537593685,
+        "gain_max": 1.401166522520311
+      },
+      {
+        "sorted_max": 0.6818937367468975,
+        "declaration_max": -0.3560719230058963,
+        "combined_max": 0.6818937367468975,
+        "gain_max": 1.593271506124901
+      },
+      {
+        "sorted_max": 0.520400650686031,
+        "declaration_max": -0.3358107105164218,
+        "combined_max": 0.520400650686031,
+        "gain_max": 1.4689445099517178
+      },
+      {
+        "sorted_max": 0.6463236282978659,
+        "declaration_max": -0.4063822306321328,
+        "combined_max": 0.6463236282978659,
+        "gain_max": 1.3958130713839776
+      },
+      {
+        "sorted_max": 0.6358724609428211,
+        "declaration_max": -0.36398303971003515,
+        "combined_max": 0.6358724609428211,
+        "gain_max": 1.384335174637649
+      },
+      {
+        "sorted_max": 0.6414869961954328,
+        "declaration_max": -0.37582062959308865,
+        "combined_max": 0.6414869961954328,
+        "gain_max": 1.4706023230926075
+      },
+      {
+        "sorted_max": 0.6414916974022777,
+        "declaration_max": -0.38070998418408286,
+        "combined_max": 0.6414916974022777,
+        "gain_max": 1.3498409405615153
+      },
+      {
+        "sorted_max": 0.5934461641931893,
+        "declaration_max": -0.39605096836151565,
+        "combined_max": 0.5934461641931893,
+        "gain_max": 1.457098660196821
+      },
+      {
+        "sorted_max": 0.6094030399042737,
+        "declaration_max": -0.299287649991491,
+        "combined_max": 0.6094030399042737,
+        "gain_max": 1.3315099578707406
+      },
+      {
+        "sorted_max": 0.7461659438464904,
+        "declaration_max": -0.38495090108145547,
+        "combined_max": 0.7461659438464904,
+        "gain_max": 1.4246901113157975
+      },
+      {
+        "sorted_max": 0.6787396773653726,
+        "declaration_max": -0.38456094931685275,
+        "combined_max": 0.6787396773653726,
+        "gain_max": 1.33242697864995
+      },
+      {
+        "sorted_max": 0.6123905795807221,
+        "declaration_max": -0.36558702928639847,
+        "combined_max": 0.6123905795807221,
+        "gain_max": 1.5094010699484444
+      },
+      {
+        "sorted_max": 0.6351017344635947,
+        "declaration_max": -0.34585457006189774,
+        "combined_max": 0.6351017344635947,
+        "gain_max": 1.4375967365198803
+      },
+      {
+        "sorted_max": 0.7074959027305115,
+        "declaration_max": -0.39159005878653086,
+        "combined_max": 0.7074959027305115,
+        "gain_max": 1.4988709984668023
+      },
+      {
+        "sorted_max": 0.5964513961268283,
+        "declaration_max": -0.38810876047280174,
+        "combined_max": 0.5964513961268283,
+        "gain_max": 1.6828853625138231
+      },
+      {
+        "sorted_max": 0.5813893224506488,
+        "declaration_max": -0.395974897855625,
+        "combined_max": 0.5813893224506488,
+        "gain_max": 1.3321357196261665
+      },
+      {
+        "sorted_max": 0.6122759269384204,
+        "declaration_max": -0.3839834839492999,
+        "combined_max": 0.6122759269384204,
+        "gain_max": 1.4261881067543933
+      },
+      {
+        "sorted_max": 0.5911815374908267,
+        "declaration_max": -0.39380965124893824,
+        "combined_max": 0.5911815374908267,
+        "gain_max": 1.2214957974344949
+      },
+      {
+        "sorted_max": 0.6716413367072128,
+        "declaration_max": -0.3473049063020234,
+        "combined_max": 0.6716413367072128,
+        "gain_max": 1.6050145034191317
+      },
+      {
+        "sorted_max": 0.6040845055783179,
+        "declaration_max": -0.3498016097706594,
+        "combined_max": 0.6040845055783179,
+        "gain_max": 1.3076527180537532
+      },
+      {
+        "sorted_max": 0.7099251709485986,
+        "declaration_max": -0.4002752595109902,
+        "combined_max": 0.7099251709485986,
+        "gain_max": 1.3936846654936574
+      },
+      {
+        "sorted_max": 0.5831756332112625,
+        "declaration_max": -0.33400624081420116,
+        "combined_max": 0.5831756332112625,
+        "gain_max": 1.4584881013468394
+      },
+      {
+        "sorted_max": 0.6368403889693118,
+        "declaration_max": -0.4176232754724747,
+        "combined_max": 0.6368403889693118,
+        "gain_max": 1.4270291615490522
+      },
+      {
+        "sorted_max": 0.6621769901015665,
+        "declaration_max": -0.3778477629418723,
+        "combined_max": 0.6621769901015665,
+        "gain_max": 1.4535434460795553
+      },
+      {
+        "sorted_max": 0.5697939213545934,
+        "declaration_max": -0.3770277030822182,
+        "combined_max": 0.5697939213545934,
+        "gain_max": 1.3479817345973957
+      },
+      {
+        "sorted_max": 0.6994297840298039,
+        "declaration_max": -0.38784990884162623,
+        "combined_max": 0.6994297840298039,
+        "gain_max": 1.4669398079806393
+      },
+      {
+        "sorted_max": 0.678958043737614,
+        "declaration_max": -0.3506444160099991,
+        "combined_max": 0.678958043737614,
+        "gain_max": 1.561667041186413
+      },
+      {
+        "sorted_max": 0.6583261377129364,
+        "declaration_max": -0.45767403518277716,
+        "combined_max": 0.6583261377129364,
+        "gain_max": 1.5023711452494675
+      },
+      {
+        "sorted_max": 0.6135038191838172,
+        "declaration_max": -0.3543615333289905,
+        "combined_max": 0.6135038191838172,
+        "gain_max": 1.610031087627091
+      },
+      {
+        "sorted_max": 0.6290366695814944,
+        "declaration_max": -0.39395918773560384,
+        "combined_max": 0.6290366695814944,
+        "gain_max": 1.3240195302017517
+      },
+      {
+        "sorted_max": 0.7472064613070671,
+        "declaration_max": -0.4018759925057134,
+        "combined_max": 0.7472064613070671,
+        "gain_max": 1.377393256342983
+      },
+      {
+        "sorted_max": 0.7134119610100974,
+        "declaration_max": -0.3712801316817793,
+        "combined_max": 0.7134119610100974,
+        "gain_max": 1.350504251654065
+      },
+      {
+        "sorted_max": 0.4841689272015167,
+        "declaration_max": -0.3241666311729897,
+        "combined_max": 0.4841689272015167,
+        "gain_max": 1.3717076196806472
+      },
+      {
+        "sorted_max": 0.6615026613171899,
+        "declaration_max": -0.3960885379939868,
+        "combined_max": 0.6615026613171899,
+        "gain_max": 1.4399616525779755
+      },
+      {
+        "sorted_max": 0.5886321077919301,
+        "declaration_max": -0.4091689973534267,
+        "combined_max": 0.5886321077919301,
+        "gain_max": 1.3567615358059895
+      },
+      {
+        "sorted_max": 0.7099509574696532,
+        "declaration_max": -0.33875412338961963,
+        "combined_max": 0.7099509574696532,
+        "gain_max": 1.4602464443826892
+      },
+      {
+        "sorted_max": 0.6161730343355076,
+        "declaration_max": -0.37801365533845677,
+        "combined_max": 0.6161730343355076,
+        "gain_max": 1.5739139305083363
+      },
+      {
+        "sorted_max": 0.6800725122489002,
+        "declaration_max": -0.37963868023708336,
+        "combined_max": 0.6800725122489002,
+        "gain_max": 1.577570826632127
+      },
+      {
+        "sorted_max": 0.760812666326251,
+        "declaration_max": -0.4039090203242067,
+        "combined_max": 0.760812666326251,
+        "gain_max": 1.472961345509391
+      },
+      {
+        "sorted_max": 0.598897602427439,
+        "declaration_max": -0.3411546488032925,
+        "combined_max": 0.598897602427439,
+        "gain_max": 1.3854294000465037
+      },
+      {
+        "sorted_max": 0.5626386972047835,
+        "declaration_max": -0.40987394197368127,
+        "combined_max": 0.5626386972047835,
+        "gain_max": 1.3180316547416293
+      },
+      {
+        "sorted_max": 0.6642778776643644,
+        "declaration_max": -0.35369116900093833,
+        "combined_max": 0.6642778776643644,
+        "gain_max": 1.4935830688284537
+      },
+      {
+        "sorted_max": 0.717389162913394,
+        "declaration_max": -0.38261721236766394,
+        "combined_max": 0.717389162913394,
+        "gain_max": 1.6263559712658109
+      },
+      {
+        "sorted_max": 0.6698862841650328,
+        "declaration_max": -0.38474453720795543,
+        "combined_max": 0.6698862841650328,
+        "gain_max": 1.3097622491172567
+      },
+      {
+        "sorted_max": 0.5609723564697922,
+        "declaration_max": -0.3935660061045629,
+        "combined_max": 0.5609723564697922,
+        "gain_max": 1.4087922035136848
+      },
+      {
+        "sorted_max": 0.7260036896149072,
+        "declaration_max": -0.3988323709287983,
+        "combined_max": 0.7260036896149072,
+        "gain_max": 1.5356687510375864
+      },
+      {
+        "sorted_max": 0.6283253108481743,
+        "declaration_max": -0.39309162344745147,
+        "combined_max": 0.6283253108481743,
+        "gain_max": 1.4148018069018322
+      },
+      {
+        "sorted_max": 0.736081354952759,
+        "declaration_max": -0.41262331728243706,
+        "combined_max": 0.736081354952759,
+        "gain_max": 1.5726789441174835
+      },
+      {
+        "sorted_max": 0.72325067721219,
+        "declaration_max": -0.3873881199501568,
+        "combined_max": 0.72325067721219,
+        "gain_max": 1.4259699766908094
+      },
+      {
+        "sorted_max": 0.718338163872022,
+        "declaration_max": -0.34793571157238656,
+        "combined_max": 0.718338163872022,
+        "gain_max": 1.5427976954350724
+      },
+      {
+        "sorted_max": 0.5601654826163811,
+        "declaration_max": -0.3425899609635068,
+        "combined_max": 0.5601654826163811,
+        "gain_max": 1.4526418465920872
+      },
+      {
+        "sorted_max": 0.645764992569456,
+        "declaration_max": -0.4035364222686469,
+        "combined_max": 0.645764992569456,
+        "gain_max": 1.429138486310332
+      },
+      {
+        "sorted_max": 0.6828337500342826,
+        "declaration_max": -0.3836568958124532,
+        "combined_max": 0.6828337500342826,
+        "gain_max": 1.3656061448824968
+      },
+      {
+        "sorted_max": 0.7545977296741733,
+        "declaration_max": -0.39235576182742904,
+        "combined_max": 0.7545977296741733,
+        "gain_max": 1.4734655630972315
+      },
+      {
+        "sorted_max": 0.6291884248619873,
+        "declaration_max": -0.4320020835566091,
+        "combined_max": 0.6291884248619873,
+        "gain_max": 1.4020249595063463
+      },
+      {
+        "sorted_max": 0.8278815360498188,
+        "declaration_max": -0.39627846025763275,
+        "combined_max": 0.8278815360498188,
+        "gain_max": 1.4334618298598174
+      },
+      {
+        "sorted_max": 0.6076786367883805,
+        "declaration_max": -0.3972488557207149,
+        "combined_max": 0.6076786367883805,
+        "gain_max": 1.483862422003773
+      },
+      {
+        "sorted_max": 0.6334251305759706,
+        "declaration_max": -0.3943513084823174,
+        "combined_max": 0.6334251305759706,
+        "gain_max": 1.4857299192766142
+      },
+      {
+        "sorted_max": 0.5652592607231713,
+        "declaration_max": -0.3473520276475363,
+        "combined_max": 0.5652592607231713,
+        "gain_max": 1.4018633399850802
+      },
+      {
+        "sorted_max": 0.6025735001209869,
+        "declaration_max": -0.353921570322045,
+        "combined_max": 0.6025735001209869,
+        "gain_max": 1.4761405475691745
+      },
+      {
+        "sorted_max": 0.7886259614128981,
+        "declaration_max": -0.3980073233916967,
+        "combined_max": 0.7886259614128981,
+        "gain_max": 1.5204369896054137
+      },
+      {
+        "sorted_max": 0.5364783494628101,
+        "declaration_max": -0.33808797693206577,
+        "combined_max": 0.5364783494628101,
+        "gain_max": 1.4293005729453814
+      },
+      {
+        "sorted_max": 0.746089410532389,
+        "declaration_max": -0.379551605009571,
+        "combined_max": 0.746089410532389,
+        "gain_max": 1.4372299789310068
+      },
+      {
+        "sorted_max": 0.511163871921746,
+        "declaration_max": -0.3264341535197559,
+        "combined_max": 0.511163871921746,
+        "gain_max": 1.4807644360264485
+      },
+      {
+        "sorted_max": 0.6897885757866057,
+        "declaration_max": -0.34447751114438974,
+        "combined_max": 0.6897885757866057,
+        "gain_max": 1.3199889106090308
+      },
+      {
+        "sorted_max": 0.6363699279223439,
+        "declaration_max": -0.3282154272226489,
+        "combined_max": 0.6363699279223439,
+        "gain_max": 1.454361056981075
+      },
+      {
+        "sorted_max": 0.725814312909377,
+        "declaration_max": -0.32974772592134377,
+        "combined_max": 0.725814312909377,
+        "gain_max": 1.584372163929542
+      },
+      {
+        "sorted_max": 0.6200158800680236,
+        "declaration_max": -0.41754201629411714,
+        "combined_max": 0.6200158800680236,
+        "gain_max": 1.4062306102335385
+      },
+      {
+        "sorted_max": 0.6079799037347343,
+        "declaration_max": -0.38549242773612863,
+        "combined_max": 0.6079799037347343,
+        "gain_max": 1.4598451799099617
+      },
+      {
+        "sorted_max": 0.5644946863250668,
+        "declaration_max": -0.39639349322201056,
+        "combined_max": 0.5644946863250668,
+        "gain_max": 1.4154206141111478
+      },
+      {
+        "sorted_max": 0.6023965645074981,
+        "declaration_max": -0.3364569642473563,
+        "combined_max": 0.6023965645074981,
+        "gain_max": 1.3905235398305558
+      },
+      {
+        "sorted_max": 0.6045350161639355,
+        "declaration_max": -0.35092595353578715,
+        "combined_max": 0.6045350161639355,
+        "gain_max": 1.359063563885095
+      },
+      {
+        "sorted_max": 0.6569465170418617,
+        "declaration_max": -0.3536561018540901,
+        "combined_max": 0.6569465170418617,
+        "gain_max": 1.4516256132766554
+      },
+      {
+        "sorted_max": 0.6030351562135938,
+        "declaration_max": -0.3428472598399184,
+        "combined_max": 0.6030351562135938,
+        "gain_max": 1.4722369861827949
+      },
+      {
+        "sorted_max": 0.6945717364736158,
+        "declaration_max": -0.40553777027882415,
+        "combined_max": 0.6945717364736158,
+        "gain_max": 1.5467745333732752
+      },
+      {
+        "sorted_max": 0.6029509560554085,
+        "declaration_max": -0.32534630442348,
+        "combined_max": 0.6029509560554085,
+        "gain_max": 1.43018651961477
+      },
+      {
+        "sorted_max": 0.607997992752942,
+        "declaration_max": -0.3715826160442336,
+        "combined_max": 0.607997992752942,
+        "gain_max": 1.4566532564589791
+      },
+      {
+        "sorted_max": 0.6414157150178718,
+        "declaration_max": -0.3967954368251158,
+        "combined_max": 0.6414157150178718,
+        "gain_max": 1.3877495883561537
+      },
+      {
+        "sorted_max": 0.5991569066391287,
+        "declaration_max": -0.39131400050641335,
+        "combined_max": 0.5991569066391287,
+        "gain_max": 1.3157727814629219
+      },
+      {
+        "sorted_max": 0.5466081924545906,
+        "declaration_max": -0.3582245828057705,
+        "combined_max": 0.5466081924545906,
+        "gain_max": 1.351819979785529
+      },
+      {
+        "sorted_max": 0.7825797805504497,
+        "declaration_max": -0.40912162383859496,
+        "combined_max": 0.7825797805504497,
+        "gain_max": 1.5634336983594692
+      },
+      {
+        "sorted_max": 0.6799906530880665,
+        "declaration_max": -0.3512338081286676,
+        "combined_max": 0.6799906530880665,
+        "gain_max": 1.3446625950674824
+      },
+      {
+        "sorted_max": 0.5779129268523817,
+        "declaration_max": -0.39628464000702407,
+        "combined_max": 0.5779129268523817,
+        "gain_max": 1.3787242084055435
+      },
+      {
+        "sorted_max": 0.551496598864311,
+        "declaration_max": -0.379379404803023,
+        "combined_max": 0.551496598864311,
+        "gain_max": 1.6897003838562359
+      },
+      {
+        "sorted_max": 0.5745285396191078,
+        "declaration_max": -0.34844478593606143,
+        "combined_max": 0.5745285396191078,
+        "gain_max": 1.4783589857528463
+      },
+      {
+        "sorted_max": 0.5333967225976908,
+        "declaration_max": -0.3799388037477356,
+        "combined_max": 0.5333967225976908,
+        "gain_max": 1.3626752474026207
+      },
+      {
+        "sorted_max": 0.8157046512179407,
+        "declaration_max": -0.4019575125489867,
+        "combined_max": 0.8157046512179407,
+        "gain_max": 1.6430395745094786
+      },
+      {
+        "sorted_max": 0.6790701470203306,
+        "declaration_max": -0.37888476797511766,
+        "combined_max": 0.6790701470203306,
+        "gain_max": 1.4918350676091872
+      },
+      {
+        "sorted_max": 0.6410698527355424,
+        "declaration_max": -0.3791617294434601,
+        "combined_max": 0.6410698527355424,
+        "gain_max": 1.3972129662955044
+      },
+      {
+        "sorted_max": 0.5684934191239474,
+        "declaration_max": -0.40624612930492426,
+        "combined_max": 0.5684934191239474,
+        "gain_max": 1.5908832960298682
+      },
+      {
+        "sorted_max": 0.6769166729889216,
+        "declaration_max": -0.3911709755700835,
+        "combined_max": 0.6769166729889216,
+        "gain_max": 1.3729456218149654
+      },
+      {
+        "sorted_max": 0.6621771067197476,
+        "declaration_max": -0.3634419339305273,
+        "combined_max": 0.6621771067197476,
+        "gain_max": 1.512061482768733
+      },
+      {
+        "sorted_max": 0.7197895585584118,
+        "declaration_max": -0.3418449008504071,
+        "combined_max": 0.7197895585584118,
+        "gain_max": 1.7289153854059134
+      },
+      {
+        "sorted_max": 0.7611104218547117,
+        "declaration_max": -0.41168356536692774,
+        "combined_max": 0.7611104218547117,
+        "gain_max": 1.4512658224472892
+      },
+      {
+        "sorted_max": 0.5719485328895766,
+        "declaration_max": -0.33959094275668344,
+        "combined_max": 0.5719485328895766,
+        "gain_max": 1.5030548797837509
+      },
+      {
+        "sorted_max": 0.7342149293149316,
+        "declaration_max": -0.40890115835656055,
+        "combined_max": 0.7342149293149316,
+        "gain_max": 1.472402047505238
+      },
+      {
+        "sorted_max": 0.5623749001128354,
+        "declaration_max": -0.38882530637100127,
+        "combined_max": 0.5623749001128354,
+        "gain_max": 1.4632828689468729
+      },
+      {
+        "sorted_max": 0.6970601988547822,
+        "declaration_max": -0.40184876467459657,
+        "combined_max": 0.6970601988547822,
+        "gain_max": 1.468560352548277
+      }
+    ]
+  },
+  "controls": {
+    "all_83_selected_indices_covered_by_each_origin": true,
+    "no_cross_message_scoring_edges": true,
+    "header_trim_identical_in_nulls_and_baseline": true,
+    "same_permutation_for_all_messages_and_both_orders": true,
+    "ascii_and_finnish_agree_on_all_ascii_codepoints": true,
+    "finnish_alphabet_synthetic_check": true,
+    "stable_equal_key_ties": true,
+    "source_counts_and_hashes_match_exact_S04_receipt": true,
+    "corpus_weights_match_S04_normalized_models": true
+  },
+  "scope_and_limits": [
+    "S04 used declaration sliding windows and full-list modulo indices, with headers included; A26 sorts full source lists, selects only 83, and trims headers in actual and baseline.",
+    "Sorting clustered key initials may substantially change raw language scores; its own full-menu null is the relevant comparator.",
+    "Direct origin 1 is explicitly cyclic within the selected 83 entries; no full-source tail entry or 84-entry shifted window is added.",
+    "Repeated authored material/biome records are retained. Perks are unavailable for this first-83 interpretation.",
+    "Only id/name-key initials are decoded. No translated names, full words, ciphers or game semantics are inferred.",
+    "This is a Tier 1 lead screen, not a family exclusion, held-out validation or solution."
+  ],
+  "elapsed_seconds": 1.591299295425415
+}

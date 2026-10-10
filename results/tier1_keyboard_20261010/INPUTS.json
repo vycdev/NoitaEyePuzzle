@@ -1,0 +1,171 @@
+{
+  "messages": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true
+  },
+  "corpora": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "model": {
+        "letters": 658453,
+        "alphabet": "abcdefghijklmnopqrstuvwxyzåäö",
+        "normalized_sha256": "f2ba6f92ffb3b84ea5dd693763e6d554f1d22c9fdf5d058f093bde813db3333b",
+        "minimum_model_log_probability": -14.090817624913667
+      }
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "model": {
+        "letters": 468256,
+        "alphabet": "abcdefghijklmnopqrstuvwxyzåäö",
+        "normalized_sha256": "28caf31bd25f07e7ac5ad6a4733211a1f469659afd3b6308b4cd0c20a8c18938",
+        "minimum_model_log_probability": -13.749948579939996
+      }
+    }
+  },
+  "prior_sources": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 25215,
+      "sha256": "5298854e4386e83c3699559fae2da77892f4bbd94d5df437505ef33cbb24977f"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 564480,
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    }
+  ],
+  "helper_definitions": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_keypad.py",
+      "sha256": "f942b0fabde10a3583c2c181b70387c76019266c89fbf19a9246ae06e89c7046",
+      "use": "Read definitions only; standalone implementation, no import or main execution."
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0",
+      "use": "Read definitions only; standalone implementation, no import or main execution."
+    }
+  ],
+  "script_sha256": "ff9873b63f0e1018774786c7c6818822d560f947a7469e58b4013361b3baec4a",
+  "protocol": {
+    "id": "A23",
+    "tier": 1,
+    "hypothesis": "Absolute cardinal eye directions navigate a fixed QWERTY letter grid, and centre eyes press the current key.",
+    "expected": "One common layout/start/boundary/reading/frame setting produces exact selected-letter English or Finnish structure beyond whole-menu common-label controls.",
+    "sources": [
+      {
+        "title": "Microsoft US keyboard diagram",
+        "url": "https://learn.microsoft.com/en-us/globalization/keyboards/kbdus_7.html"
+      },
+      {
+        "title": "Microsoft Finnish keyboard diagram",
+        "url": "https://learn.microsoft.com/en-us/globalization/keyboards/kbdfi.html"
+      },
+      {
+        "title": "Unicode CLDR43 English keyboard charts",
+        "url": "https://unicode.org/cldr/charts/43/keyboards/layouts/en.html"
+      },
+      {
+        "title": "Unicode CLDR43 Finnish keyboard charts",
+        "url": "https://unicode.org/cldr/charts/43/keyboards/layouts/fi.html"
+      }
+    ],
+    "source_accessed": "2026-10-10",
+    "source_scope": "Official unshifted letter positions only; no source code executed or downloaded.",
+    "layouts": {
+      "english": [
+        "qwertyuiop",
+        "asdfghjkl",
+        "zxcvbnm"
+      ],
+      "finnish": [
+        "qwertyuiopå",
+        "asdfghjklöä",
+        "zxcvbnm"
+      ]
+    },
+    "directions": {
+      "1": [
+        -1,
+        0
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        1,
+        0
+      ],
+      "4": [
+        0,
+        -1
+      ]
+    },
+    "centre_select": 0,
+    "start_rule": "Every letter key is a fixed candidate. Within a candidate the same key starts every message and physical row fragment; no separately fitted message starts.",
+    "navigation_settings": 660,
+    "corpus_candidates": 2,
+    "letter_grid": "Only three letter rows; ragged lengths English10/9/7 and Finnish11/11/7. Columns are zero-based letter indices within rows, aligned at their left edge. This is an exploratory row-grid projection, not a claim about physical stagger distances.",
+    "wrap_rule": "Horizontal: column modulo current row length. Vertical: row modulo3, then column modulo destination row length. Update row/column together. No padding or nearest-key choice.",
+    "clamp_rule": "Clamp destination row into0..2, then clamp column into0..destination-row-length-1. A vertical move into a shorter row may shift to its endpoint.",
+    "navigation_limit": "Ragged wrap and clamp are lossy; opposite moves need not invert each other. Boundary attempts are recorded, not discarded or rescored.",
+    "selection_rule": "Each centre emits one exact lowercase key label, including Finnish å/ä/ö unchanged. No shift, punctuation, spaces, multitap, word segmentation or autocorrect.",
+    "excluded_prefix_canonical_labels": 16,
+    "header_rule": "Suppress the first16 canonical trigrams per message. Canonical body uses remaining trigrams digits in order. Physical message concatenates remaining physical cells row-major. Physical rows split at original row ends and suppressed-cell gaps; no gap bridging within that framing.",
+    "reading_rule": "Forward or reverse each entire declared frame before navigation. Both keyboard position and language context reset at frame boundaries.",
+    "no_press_rule": "A nonempty movement frame with no centre produces one UNKNOWN_NOPRESS token, fixed log(1e-9), and one denominator unit. It remains in output/score. A wholly empty selected output is ineligible, never assigned score0.",
+    "penalty_preflight": "Source-only English/Finnish corpus minimum log probability was checked before opening messages for this screen; fixed log(1e-9) is below both minima. No actual score influenced this choice.",
+    "constant_rule": "A candidate selecting fewer than2 distinct letters is assigned fixed log(1e-9). Valid keys or a constant selected letter alone cannot be evidence.",
+    "primary": "Maximum mean log likelihood over all660 navigation settings and2 corpus models. Denominator is selected characters plus UNKNOWN_NOPRESS frames. Starts use unigram; subsequent exact letters use conditional bigram. No-selection and constant candidates cannot win.",
+    "language_model": "Exact named corpora, Unicode NFC lowercase; retain a-z and åäö, delete other characters. Fixed29-letter unigram and conditional bigram with add0.5 smoothing. No key fitting or nearest-word DP.",
+    "null": "Uniform common permutation0..82 across all nine messages/settings. Convert each permuted label into three leading-zero base5 digits and reconstruct original physical coordinates; remove the same header cells and rerun the entire menu.",
+    "preserved": "Canonical label equality/multiplicity, shared label structure, lengths/no adjacent repeats and physical geometry; orientation marginals need not match.",
+    "null_replicates": 199,
+    "seed": 2026101023,
+    "p_rule": "(1 + null full-menu maxima >= actual full-menu maximum)/(1 + nulls), with conservative1e-12 tie tolerance.",
+    "decision": "SIGNAL if a nonempty/nonconstant actual winner has primary whole-menu p<=.01; NOTHING otherwise. UNCLEAR if the actual menu has no eligible output.",
+    "prior_check": "Current exact root IDEAS and worktree map list A23 as planned but no completed literal-keyboard screen. A13 used the fixed3x3 numeric/telephone keypad and T9 or multi-tap; QWERTY direct exact-key selection is a distinct twist.",
+    "dependency": "Python3.12 standard library only. Root music streams and owned keypad definitions were read; geometry is standalone with validation.",
+    "command": "python scripts/tier1_keyboard.py --run --nulls 199",
+    "limits": [
+      "Finite literal letter-row menu, not a keyboard cipher-family exclusion.",
+      "Letter-only row-index geometry omits physical stagger, punctuation, numeric and function keys.",
+      "Ragged boundary moves are intentionally lossy; no claim of reversible navigation.",
+      "No fitted layout, message-specific start, reading phase, free direction assignment, word solver, autocorrect or keyboard variants.",
+      "Mean likelihood and one-token no-press penalty are cheap ranking heuristics, not a full encoder likelihood.",
+      "All nine inputs are exposed; no blind or held-out test.",
+      "Common-label null changes orientation counts and selected-character counts."
+    ]
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/setting_scores.json",
+      "bytes": 521274,
+      "sha256": "c2b538013c304373c5156b7f9d220f2a690f6390b01aa7b281ef8569e9cc1891"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 4898,
+      "sha256": "1e211280af58170b1453c049b4d11f43b90e2396c848ed5066bc5c70b15340ca"
+    }
+  ]
+}

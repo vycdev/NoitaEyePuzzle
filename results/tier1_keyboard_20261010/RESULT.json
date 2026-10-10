@@ -1,0 +1,66 @@
+{
+  "id": "A23",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "NOTHING",
+  "primary_maximum": -3.782732565710522,
+  "primary_max_null_p": 0.05,
+  "primary_exceedances": 9,
+  "primary_winner": {
+    "layout": "english",
+    "start_key": "o",
+    "boundary": "clamp",
+    "reading": "reverse",
+    "framing": "physical_rows",
+    "selected_characters": 653,
+    "unknown_no_press_frames": 1,
+    "denominator": 654,
+    "distinct_selected_letters": 19,
+    "off_grid_move_attempts": 716,
+    "eligible": true,
+    "corpus": "finnish",
+    "mean_log_likelihood": -3.782732565710522,
+    "preview_frames": [
+      "ooooiim",
+      "illl",
+      "klmrewwweeeqe",
+      "hkk",
+      "oolkkiiiuukku",
+      "puiuuuunb",
+      "mlom",
+      "kmmyhh"
+    ]
+  },
+  "null_replicates": 199,
+  "null_maximum": -3.63979863785547,
+  "null_mean": -3.9144975425477826,
+  "navigation_settings": 660,
+  "corpus_candidates": 2,
+  "eligible_navigation_settings": 660,
+  "retained_cells": 2676,
+  "framing_counts": {
+    "canonical_body": 9,
+    "physical_message": 9,
+    "physical_rows": 86
+  },
+  "elapsed_seconds": 62.42200000000594,
+  "self_tests": {
+    "ragged_rows": true,
+    "lossy_vertical_boundary_fixtures": true,
+    "exact_finnish_keys": true,
+    "no_press_penalty": true,
+    "direction_and_centre": true,
+    "all_transitions_valid": true,
+    "empty_menu_ineligible": true,
+    "constant_output_ineligible": true
+  },
+  "limits": [
+    "Finite literal letter-row menu, not a keyboard cipher-family exclusion.",
+    "Letter-only row-index geometry omits physical stagger, punctuation, numeric and function keys.",
+    "Ragged boundary moves are intentionally lossy; no claim of reversible navigation.",
+    "No fitted layout, message-specific start, reading phase, free direction assignment, word solver, autocorrect or keyboard variants.",
+    "Mean likelihood and one-token no-press penalty are cheap ranking heuristics, not a full encoder likelihood.",
+    "All nine inputs are exposed; no blind or held-out test.",
+    "Common-label null changes orientation counts and selected-character counts."
+  ]
+}

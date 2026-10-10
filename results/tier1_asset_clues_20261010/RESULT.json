@@ -1,0 +1,235 @@
+{
+  "idea": "A36",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "date": "2026-10-10",
+  "hypothesis": "Nearby authored comments/literal identifiers specify an Eye key, order or decoding instruction.",
+  "source_preflight": "No viable source-defined rule in the exact permitted comments/literals; no actual-input statistic justified.",
+  "duplicate_check": {
+    "idea_ledger": [
+      "| A09 | 4\u00d73=12 | Material-triggered orb glyphs define a small instruction alphabet. | Authored material/message pairs align with eye classes. | Six exact October orb Lua members; active material/message linkage preflight. | **UNCLEAR**:6 materials/6message assets/10call locations;0 Eye transforms/0nulls; no authored orientation rule. |",
+      "| A36 | 3\u00d72=6 | Authored nearby asset comments name a key. | A specific key hypothesis predicts an unseen property. | Bounded exact orb/glyph-related assets and identifiers; source-derived candidates only, then a null screen. | RUNNING; untested. |",
+      "[A05 orb-plan](../results/tier1_orb_plan_20261010/RESULT.json) uses draft blocks",
+      "[A09 material/glyph preflight](../results/tier1_material_glyph_sources_20261010/RESULT.json)"
+    ],
+    "research_map": [],
+    "lore": [
+      "| Authored tablet selections | `data/scripts/biomes/orbrooms/orb_plan.txt` | Shipped design plan assigns quotations to orb locations/spells and names Hermetic Museum, Philalethes and a [Turba Philosophorum transcription](https://archive.org/stream/turbaphilosophor00gratiala/turbaphilosophor00gratiala_djvu.txt). Orb order 7,3,0,1,4,10,8,9,6,5,2; unexplained pair 10479,16048. A concrete text-order candidate, not an Eye selector. |",
+      "| Material-triggered glyph texts | `data/scripts/biomes/orbrooms/orbroom_02.lua`, `orbroom_05.lua`, `orbroom_07.lua`, `orbroom_09.lua`, `orbroom_10.lua`, `orbroom_shared.lua` | Literal material/message links include blood\u219207_01, sand\u219207_03, slime\u219205_02 and chaotic polymorph\u219209_02. Room 10 uses oil on the left and radioactive liquid on the right. This shows designed environmental instructions. |",
+      "| Sampo names | `data/entities/animals/boss_centipede/sampo_init.lua` | Internal Sampo name; 14 ordered display-key slots selected by clamped orb count. Neither localized names nor an 83-character codebook follow from this alone. |",
+      "orb_plan.txt `bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7`;"
+    ]
+  },
+  "new_scope_vs_A09": "Comments/literal identifiers in the existing six orb Lua files plus named design plan, six emitter XMLs and two boss assets. Does not repeat A09 active material links, known orb order, authored quotations or the documented coordinate pair.",
+  "exact_source_manifest": {
+    "archive_members_in_index": 12144,
+    "exact_payloads_inspected": [
+      {
+        "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+        "offset": 26123634,
+        "bytes": 8884,
+        "sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+        "lines": 227
+      },
+      {
+        "member": "data/scripts/biomes/orbrooms/orbroom_02.lua",
+        "offset": 26103974,
+        "bytes": 1788,
+        "sha256": "e7bf67e4b1b536f5352c8e73dedf8ff885ea5ee47be666561f97d9caca046c44",
+        "lines": 42
+      },
+      {
+        "member": "data/scripts/biomes/orbrooms/orbroom_05.lua",
+        "offset": 26108887,
+        "bytes": 1790,
+        "sha256": "7184fd4880490ae11c9e4fc3700ba75f62c3f0b1d0dd30d6ffa9b223cc85dca8",
+        "lines": 43
+      },
+      {
+        "member": "data/scripts/biomes/orbrooms/orbroom_07.lua",
+        "offset": 26112448,
+        "bytes": 2159,
+        "sha256": "ec518a37673091b26184beb20674ba9108756e30c804c6f5a6775f822518cbdc",
+        "lines": 51
+      },
+      {
+        "member": "data/scripts/biomes/orbrooms/orbroom_09.lua",
+        "offset": 26116427,
+        "bytes": 1835,
+        "sha256": "77b5d9aa477d6f20a383002ba57d731d06ccc9860739b40d53d6263b1ca956be",
+        "lines": 42
+      },
+      {
+        "member": "data/scripts/biomes/orbrooms/orbroom_10.lua",
+        "offset": 26118263,
+        "bytes": 1798,
+        "sha256": "e2ca2f7e9caa51b726539248e30e614774ba92d9ffcf76c9179d519dba5dbe09",
+        "lines": 42
+      },
+      {
+        "member": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+        "offset": 26121423,
+        "bytes": 2210,
+        "sha256": "7679d6630b2d3ac5bb6654344988db2cb44fadc04cca461eae99f1e714d73715",
+        "lines": 71
+      },
+      {
+        "member": "data/particles/image_emitters/orbrooms/07_01.xml",
+        "offset": 23567825,
+        "bytes": 202,
+        "sha256": "d432d3718e205bb5779a11a4c422abe381a27b161327339a6de5ab05d7ed8ff1",
+        "lines": 3
+      },
+      {
+        "member": "data/particles/image_emitters/orbrooms/07_03.xml",
+        "offset": 23572229,
+        "bytes": 202,
+        "sha256": "d1e5dd7553a1d4d6fa0cd81d9437a53c29a00848db876b09125a20db2869bbce",
+        "lines": 3
+      },
+      {
+        "member": "data/particles/image_emitters/orbrooms/05_02.xml",
+        "offset": 23561859,
+        "bytes": 202,
+        "sha256": "ec3674c7584a6a86590fb24227b19b6584da57f734add09096bbaa0d4eff4d02",
+        "lines": 3
+      },
+      {
+        "member": "data/particles/image_emitters/orbrooms/09_02.xml",
+        "offset": 23579808,
+        "bytes": 202,
+        "sha256": "85aabebb32e66502829adf811a5c836b09f09ebd41eb74984c7acdd05ce1407f",
+        "lines": 3
+      },
+      {
+        "member": "data/particles/image_emitters/orbrooms/10_01.xml",
+        "offset": 23582781,
+        "bytes": 202,
+        "sha256": "a58dd78bdfbec4b4c032b7807597556af6d2ec98e46580fbffed3afd37adf6a8",
+        "lines": 3
+      },
+      {
+        "member": "data/particles/image_emitters/orbrooms/10_02.xml",
+        "offset": 23586062,
+        "bytes": 202,
+        "sha256": "3ff1f14196f1419a1054ce9bf2069033295ccc6a5c1ab4d5eeb6a1802f79c1d2",
+        "lines": 3
+      },
+      {
+        "member": "data/entities/animals/boss_centipede/sampo_init.lua",
+        "offset": 17131182,
+        "bytes": 824,
+        "sha256": "66dda18274d21990cd08d040c3c46b57efbe818303695e09790fd1830c598eb2",
+        "lines": 24
+      },
+      {
+        "member": "data/entities/animals/boss_centipede/body.xml",
+        "offset": 16844333,
+        "bytes": 1169,
+        "sha256": "c861289d93120b939844dd498a51e2363da183228f5d226f74a236a8dca0aa52",
+        "lines": 70
+      }
+    ]
+  },
+  "counts": {
+    "members": 15,
+    "payload_bytes_inspected": 23669,
+    "Lua_members": 7,
+    "XML_members": 7,
+    "plan_members": 1,
+    "Lua_comment_occurrences": 18,
+    "Lua_substantive_comment_occurrences": 15,
+    "Lua_quoted_literal_occurrences": 123,
+    "Lua_distinct_quoted_literals": 53,
+    "XML_comment_occurrences": 0,
+    "XML_literal_identifier_attributes": 21
+  },
+  "findings": [
+    {
+      "member": "data/scripts/biomes/orbrooms/orbroom_07.lua",
+      "line": 8,
+      "quote": "-- the one after the lavalake",
+      "interpretation": "Location/design comment; no stated Eye traversal, label permutation or key order."
+    },
+    {
+      "member": "data/entities/animals/boss_centipede/sampo_init.lua",
+      "line": 1,
+      "quote": "-- todo - change the color of the sampo",
+      "interpretation": "Asset appearance TODO; no decoding parameter or Eye instruction."
+    },
+    {
+      "member": "data/scripts/biomes/orbrooms/orbroom_shared.lua",
+      "literal_identifiers": [
+        "emitter_x",
+        "emitter_y",
+        "emitter",
+        "successs!",
+        "NULL"
+      ],
+      "interpretation": "Runtime storage/logging labels. Material/emitter callbacks already documented in A09; no additional ordering rule."
+    },
+    {
+      "members": [
+        "data/particles/image_emitters/orbrooms/07_01.xml",
+        "data/particles/image_emitters/orbrooms/07_03.xml",
+        "data/particles/image_emitters/orbrooms/05_02.xml",
+        "data/particles/image_emitters/orbrooms/09_02.xml",
+        "data/particles/image_emitters/orbrooms/10_01.xml",
+        "data/particles/image_emitters/orbrooms/10_02.xml"
+      ],
+      "interpretation": "No XML comments; each emitter has only a base-file reference and a same-named image-animation reference. Referenced PNG/base assets are not followed in this bounded screen."
+    },
+    {
+      "member": "data/entities/animals/boss_centipede/body.xml",
+      "animation_names": [
+        "stand",
+        "open",
+        "close",
+        "opened",
+        "aggro"
+      ],
+      "next_animation_identifiers": [
+        "opened",
+        "stand"
+      ],
+      "interpretation": "Sprite animation names/transitions, with no authored assignment to Eye orientations. Their number is not evidence for a codebook."
+    },
+    {
+      "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "author_annotation_lines": [
+        27,
+        37,
+        106,
+        107,
+        116,
+        174
+      ],
+      "interpretation": "Draft/alternative/WIP lore notes and quotations. Existing sources/order already recorded; no explicit Eye readout/key rule or unexamined prediction."
+    }
+  ],
+  "source_defined_predictions": [],
+  "Eye_transformations": 0,
+  "null_trials": 0,
+  "p_value": null,
+  "reason_no_null": "No source-derived candidate statistic exists. Choosing mappings from animation names, runtime labels, alchemical quotations or material pairs would manufacture the rule, so no shuffled null is invented.",
+  "numerical_line": "A36 UNCLEAR:15 exact members (7 Lua/7 XML/1 plan), 18 Lua comments (15 substantive), 123 quoted literal occurrences/53 distinct, 21 XML identifier attributes;0 source-derived Eye rules,0 transforms,0 nulls.",
+  "implementation_checks": {
+    "archive_pin": "SHA256/size match historical October WAK",
+    "exact_member_allowlist": "15/15 located; only their payload bytes decoded",
+    "A09_six_Lua_pins": "6/6 byte sizes/hashes match A09 receipt",
+    "orb_plan_pin": "Matches named lore source hash",
+    "literal_evidence": "Quoted comment lines and sprite names verified exactly",
+    "Lua_lexer_scope": "No long-bracket forms in these exact Lua sources; quoted strings shield comment markers",
+    "scope": "Local static-source sanity checks; no Lua/game or Eye decoder execution."
+  },
+  "limitations": [
+    "UNCLEAR source preflight, not NOTHING from a statistical cipher screen or a family exclusion.",
+    "Only the15 exact text members are inspected. Referenced sprites/scripts/localization, binary content and other archive members remain outside this allowlist.",
+    "No new source clue is obtained by recounting already documented material links, orb ordering, quotations, the coordinate pair or boss eye/socket counts.",
+    "Manual interpretation of permitted comments/literals supplies no concrete encoding rule. Absence of a readable key comment does not imply absence of an in-game clue."
+  ],
+  "game_or_Lua_executed": false,
+  "Eye_input_packet_read": false,
+  "outside_named_member_payloads_inspected": false,
+  "elapsed_seconds": 0.07800000000861473
+}

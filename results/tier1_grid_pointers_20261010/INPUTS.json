@@ -1,0 +1,22 @@
+{
+  "idea": "A41",
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "script_sha256": "e6d0b6b0a7a43eb9d728c3fa002a23806b4170b0f3144f3a0f4ae7a24db4a134",
+  "owned_paths": [
+    "scripts/tier1_grid_pointers.py",
+    "results/tier1_grid_pointers_20261010/**"
+  ],
+  "dependencies": "Python3 standard library; tier1_voxel.upper_ranks definition only, guarded main not executed.",
+  "generated": {
+    "path": "results\\tier1_grid_pointers_20261010\\generated\\NULL.json",
+    "bytes": 33850,
+    "sha256": "72e2616f49f9f8140e6c9f90f303a6eb5bd42ac8483a38a342148873e58b983d"
+  },
+  "regenerate": "python scripts/tier1_grid_pointers.py --nulls 199 --seed 202610100041"
+}
