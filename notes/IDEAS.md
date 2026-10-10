@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 prior screens plus one endpoint compatibility check; 16,507 executed literal variant/key pairs, including 2,352 precluded pairs; 379 new capacity-only candidates and 50 repeats recorded separately.
-SIGNAL today: no readable plaintext; latest header-state/GAK inspections read 88 nine-body sets without a passage; A40/A87 selected p=.010 remains exploratory.
+Ideas tried today: 89 prior screens, one endpoint compatibility check, five new direct interpretation trials and one syllable-source preflight; 16,539 executed literal variant/key pairs, including 2,352 precluded pairs; 379 capacity-only candidates and 50 repeats separate.
+SIGNAL today: no readable plaintext; latest trials read 607 syllable alternatives, 153 ASCII-rank bodies and 144 Solitaire bodies without a passage; 423,360 byte bodies failed strict UTF-8. A40/A87 selected p=.010 remains exploratory.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: prioritize a supplied-key model with a different plaintext encoding; keep statistical structure screens secondary and stopped fitted-key solvers closed.
+Next: source-motivated direct cipher/key pairs ranked by independent key count; retain ambiguity and invalid positions. Keep statistical structure screens secondary.
 
 # Idea ledger
 
@@ -328,6 +328,72 @@ plaintext equality. A readable candidate would still need to explain those
 observations at Tier2; this Tier1 trial does not claim a complete structural fit.
 No statistics, unknown-key optimization, source execution or extra seed/menu
 tuning is authorized for this screen.
+
+### Different plaintext units — completed cheap direct attempts
+
+| Hypothesis | Independent keys | Expected observation | Declared Tier1 test / status |
+| --- | ---: | --- | --- |
+| Existing keyword decks carry radix82 byte strings, rather than one printable character per move. | 1 existing word | Inverting one supplied-key deck yields a complete coherent UTF-8 body under a fixed serialization, with byte/digit/ciphertext roundtrips. | **NOTHING**:1,176 keywords ×20 existing numeric rules ×2 byte orders;47,040 sets/423,360 bodies,0 strict UTF-8 messages or eligible text sets. Every byte→digit→body roundtrip passed.16 starter sets were audited as invalid-byte diagnostics without replacement decoding. [2,352 interpretation rows](../results/tier1_deck_radix_bytes_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_deck_radix_bytes_20261010/RESULT.json). |
+| Classic83 autokey uses actual uppercase ASCII/Finnish codepoints as increments. | 1 starter word | A source-defined rank book, permitting opposite increments and A-B-A, produces a sustained readable letter stream. | **NOTHING in bounded inspection**:only8 starter words;32 FI29 rules,17 sets/153 bodies read,0 coherent;18,354/28,544 body slots UNKNOWN.32 EN26 choices skipped because the old m1 contradiction still applies to body16 interiors. The same witness leaves24 FI29 possibilities and does not exclude it. [8 rows](../results/tier1_ascii_rank_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_ascii_rank_autokey_20261010/RESULT.json). |
+| The published H6 cipher's source-defined83 syllables are a useful plaintext unit hypothesis. | 1 starter word | A literal lore key decodes coherent Finnish with every collision-repair alternative retained. | **NOTHING**:8 words derive four phase-folded Unicode sums mod83; exact source arithmetic/reset, full forward decoding then suffix16. All176 message paths read,0 coherent,0 caps;176 full and176 suffix numerical roundtrips passed. [8 rows](../results/tier1_h6_literal_syllables_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_h6_literal_syllables_20261010/RESULT.json). The [source preflight](H6_SYLLABLE_PREFLIGHT.md) remains UNCLEAR as Noita evidence. |
+| Cyclic83 autokey uses83 community syllables, merging ranks0/1 into the same nonzero step. | 1 starter word | A supplied label order yields coherent syllable text; every genuine ambiguity remains visible. | **NOTHING**:8 starters ×2 existing label orders;144 body frames, all431 distinct body alternatives read and numerically re-encrypted,0 coherent,0 caps. Two first-header q0 events stay unsupported metadata. Ranks0/1 both increment1; the model is not uniquely decodable. No pruning or guessed boundaries. [8 rows](../results/tier1_syllable_cyclic_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_syllable_cyclic_autokey_20261010/RESULT.json). |
+| A passphrase-keyed Solitaire83 generator supplies the mask for a cyclic no-repeat channel. | 1 starter word | A classic card-cipher key yields sustained Finnish/English and exact body re-encryption. | **NOTHING**:8 starters ×2 label orders;16 rules/all144 bodies read,0 coherent,9,068/14,272 UNKNOWN slots,144 numeric body roundtrips passed. Three official54-card vectors passed before Eye access;0 generator caps. Two first-header q0 events stay unsupported metadata. [8 rows](../results/tier1_solitaire83_cyclic_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_solitaire83_cyclic_20261010/RESULT.json). |
+
+Duplicate check: the historical [radix82 test](TRIANGULAR_DECODER.md) deletes
+the previous observed label from a fixed numeric/complement order; A45 packs
+raw ciphertext labels. Neither tests these keyword-initialized moving decks
+as byte carriers. The historical [fixed-Q difference search](PLAINTEXT_DIFFERENCE_WHOLEWORD.md)
+uses current-minus-previous **plaintext** and an unknown shared output function;
+the new ASCII-rank trial applies supplied label permutations to a
+ciphertext-autokey recurrence. It does not reopen that capped solver. Source
+frequency-selected syllables remain a heuristic book, not an author hint or
+complete language inventory. Each implementation owns its new named script
+and receipt directory in the existing isolated task worktree; root owns this
+ledger. Tier1 has no null/p-value, freeze, review or map entry for these trials.
+
+The byte menu uses a whole radix82 integer, minimum nonempty byte width and
+big/little byte order only. Known digit count restores leading radix zeros;
+invalid UTF-8/control positions remain explicit. No block/reverse/compression
+menu was added. It reuses existing numerical cipher rules rather than adding
+new cipher/key trials. ASCII ranks use q=(ord(character)−32) mod83 with fixed
+uppercase English26/Finnish29 stripped-text books, two existing label orders
+and signs±1. The saved English contradiction uses seven required-edge sites
+entirely after index16 in the historical first eight messages; no new witness
+search or old solver run was needed. Other15 computed FI29 cases remain unread.
+
+H6 uses the exact fixed community frequency table, source reset0/phase0 and
+one key derivation: k[j]=sum(ord(ch) at keyword positions i mod4=j) mod83.
+Each word has message path counts2,2,1,1,2,4,4,2,4:22 individual paths, or1,024
+joint numerical collections. All176 individual paths were read; no joint
+branch assignment was selected. There is no guessed spacing or fitted key.
+The table has52.34% corpus coverage; documentation PG7000 conflicts with
+cache name fi_11940.txt. It is not a game asset or complete Finnish alphabet.
+
+The cyclic syllable trial uses the same fixed83-unit table and two existing
+label orders, with no unit reordering, sign or primer menu. All431 distinct
+body suffixes were read; header multiplicities do not duplicate inspections.
+The two unsupported initial-header holds are lumikki/numeric-mixed/W2 and
+Louhi/numeric-mixed/W2. Observed header state still determines those bodies;
+their successful body roundtrips do not establish a full-header plaintext.
+The five direct trials add32 new variant/word rows; byte serialization reuses
+2,352 existing family/word pairs and adds no new cipher/key trials. Their
+failure is scoped to the declared finite constructions and inspected outputs.
+
+The [primary Solitaire disclosure](https://www.schneier.com/academic/solitaire/)
+(version1.2, May26,1999) supplies joker moves, cuts, output rejection and
+passphrase keying. The83-card extension and cyclic no-repeat layer are our
+explicit hypothesis. Same-action isomorphism requires the same keystream
+phase; this does not already explain every observed Eye isomorph. A header
+slot unsupported by the language inventory stays metadata, so body numeric
+re-encryption is not claimed as a full plaintext decode.
+The fixed Solitaire adaptation uses81 ordinary cards and two jokers,
+method3 passphrase keying, identity or keyword-mixed label order, and one
+FI30 inventory. A1..Z26,Å27,Ä28,Ö29 key the deck; the body step is
+1+(plain_index+output_card_value) mod82, accumulated modulo83. The generator
+resets at each original message, consumes all16 header slots and continues
+without a body reset. It took at most3 rounds/output; no extra deck, primer,
+encoding or word menu was tested. The official-control receipt preserves
+the preflight correction from physical B-joker54 to shared joker count53.
 
 ## First batch: user starters
 

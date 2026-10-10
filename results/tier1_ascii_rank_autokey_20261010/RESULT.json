@@ -1,0 +1,424 @@
+{
+  "screen": "ASCII_Finnish_rank_ciphertext_autokey",
+  "tier": 1,
+  "status": "NOTHING",
+  "literal_keys": 8,
+  "independent_keys_per_family_word": 1,
+  "proposed_rules_per_key": 8,
+  "executed_rules_per_key": 4,
+  "computed_cases": 32,
+  "pre_decode_capacity": {
+    "proposed_cases": 64,
+    "skipped_inventory_indices": [
+      0
+    ],
+    "skipped_cases": 32,
+    "eligible_cases": 32
+  },
+  "historical_witness_receipt": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_ascii_rank_autokey_20261010\\WITNESS_APPLICABILITY.json",
+    "bytes": 11468,
+    "sha256": "62558915e1464a12ab860caf5df7e5c77952a26e60180e62e396cae8ac4763ed",
+    "normalized_utf8_lf_sha256": "d216aeef7b9bb9d19477ce0ccb7c591bb005fa090d40987b87ceda6e9681b201"
+  },
+  "message_executions": 288,
+  "full_slots_updated": 33152,
+  "header_slots_unscored": 4608,
+  "body_slots": 28544,
+  "body_UNKNOWN": 18354,
+  "all_valid_body_messages": 0,
+  "all_valid_nine_body_cases": 0,
+  "full_numeric_reencryptions_exact": 288,
+  "carried_body_numeric_reencryptions_exact": 288,
+  "top8_FI_case_ids": [
+    45,
+    14,
+    53,
+    37,
+    7,
+    13,
+    29,
+    21
+  ],
+  "top8_EN_case_ids": [
+    45,
+    14,
+    53,
+    37,
+    13,
+    29,
+    21,
+    15
+  ],
+  "starter_default_case_ids": [
+    4,
+    12,
+    20,
+    28,
+    36,
+    44,
+    52,
+    60
+  ],
+  "selected_case_ids": [
+    4,
+    7,
+    12,
+    13,
+    14,
+    15,
+    20,
+    21,
+    28,
+    29,
+    36,
+    37,
+    44,
+    45,
+    52,
+    53,
+    60
+  ],
+  "selected_body_sets": 17,
+  "selected_body_outputs": 153,
+  "best_FI_EN_scores_diagnostic_only": [
+    -9.855374663942639,
+    -10.059114895700212
+  ],
+  "implementation_fixtures": {
+    "literal_known_key_roundtrips_empty_reset_noadjacent": 256,
+    "carried_suffix16_roundtrips": 128,
+    "ABA_opposite_increment_controls": 64,
+    "all83_numeric_residue_controls": 64,
+    "shared_reset_prefix_controls": 32,
+    "inventory_codes_distinct_nonzero": true,
+    "FI_nonASCII_codes": {
+      "Å": 82,
+      "Ä": 81,
+      "Ö": 16
+    },
+    "known_ABA_traces": [
+      {
+        "alphabet": "numeric_mixed",
+        "sign": 1,
+        "plaintext": "AAR",
+        "codes": [
+          33,
+          33,
+          50
+        ],
+        "cipher_labels": [
+          29,
+          62,
+          29
+        ]
+      },
+      {
+        "alphabet": "numeric_mixed",
+        "sign": -1,
+        "plaintext": "AAR",
+        "codes": [
+          33,
+          33,
+          50
+        ],
+        "cipher_labels": [
+          46,
+          13,
+          46
+        ]
+      },
+      {
+        "alphabet": "stable_columnar",
+        "sign": 1,
+        "plaintext": "AAR",
+        "codes": [
+          33,
+          33,
+          50
+        ],
+        "cipher_labels": [
+          39,
+          51,
+          39
+        ]
+      },
+      {
+        "alphabet": "stable_columnar",
+        "sign": -1,
+        "plaintext": "AAR",
+        "codes": [
+          33,
+          33,
+          50
+        ],
+        "cipher_labels": [
+          21,
+          62,
+          21
+        ]
+      }
+    ],
+    "performed_before_Eye_values": true,
+    "known_keys_not_unknown_solver_recovery": true,
+    "no_repeat": "Every legal literal character has nonzero q;rank increment +/-q is nonzero,so next ciphercard differs from previous.",
+    "initial_rank_limit": "Full numeric fixture uses virtualprevious rank0;after first observedcard,previousrank is observed. Body usesrank(c15),so no body primer menu.",
+    "frequency_limit": "A fixedreset andnatural plaintext need not produce random/flat state;no frequency claim."
+  },
+  "model_summaries": [
+    {
+      "training_prediction_slots": 521477,
+      "unique_bigrams": 394,
+      "unique_trigrams": 3683,
+      "floor": -13.164477976151671,
+      "normalized_training_sha256": "4df8db39cc88eef593c2cc008b91442f107be77352fd80ff2a7b64321c8aab8f",
+      "probability_table_sha256": "1ec053714c4b9abb1507a6b08969e8138abd237483d434b2a162873af74794f1"
+    },
+    {
+      "training_prediction_slots": 785948,
+      "unique_bigrams": 535,
+      "unique_trigrams": 4555,
+      "floor": -13.574684081197738,
+      "normalized_training_sha256": "8c645f22076902cca659b4474a41ef8b1a8b3c33a59666ee8aaf22e56ed06306",
+      "probability_table_sha256": "ad1b55105fcfe5093d997da4de92e968fffe5c511a8cd2af9380cab41cd98c86"
+    }
+  ],
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_ascii_rank_autokey.py",
+    "bytes": 30920,
+    "sha256": "c3433757aeb9891a89a270fc62543b5094781d394a4008740c2777036f381704",
+    "normalized_utf8_lf_sha256": "c3433757aeb9891a89a270fc62543b5094781d394a4008740c2777036f381704"
+  },
+  "input_receipt_sha256": "d3861f1a43c0270bd4d04384962ca3cd79cdff1fbd57f731b22d44294128beff",
+  "duplicate_scope": {
+    "old_positive_slice": "Old1..30increment menu cannot realize A-B-A without oppositeincrements;EN26 here has33+50=83 andothers. Literalfirst8codepoint decoder wasnotfound inledger.",
+    "wholeword_note": "Historical UNKNOWN_LIMIT model c_i=f(q_i-q_(i-1)),q_i in{0,33..58},fit unknowncommonf/wordranks underseparatefirstseeds. Currentfixed supplied-keyciphertext-autokey incrementrule isdifferent;no solver restart orhistoricalexclusionupdate.",
+    "modular_shuffle_overlap": {
+      "id": "modular-shuffle",
+      "rule": "83-card deck; emit rank q, rotate emitted card to slot zero, then pull B[i]=m*i mod83; fixed ASCII-minus-32 rank book; common key and reset; all m=1..82.",
+      "observed": "Necessary edge/triangle/Hall layers reject 81 multipliers; full coordinate propagation rejects m=50, completing all 82 zero-offset cases under the stated premises.",
+      "limits": "Does not exclude arbitrary permutations, nonzero offsets, other rank books, reset rules, operation order, or non-deck ciphers.",
+      "qualification": "Its m1 additive necessary interior-edge proof directly applies to EN26 regardless initial state or carried header. The exact old witness is checked before literal trials and applicable inventories are skipped. FI29 adds residues16,81,82; only the same witness is checked, with no new proof search."
+    }
+  },
+  "limits": [
+    "Experimentalrank convention,not anauthored Noita clue.",
+    "Exactly8 literal words/up to64proposed rules;proof-precluded inventories skipped;unselected outputs remainunread.",
+    "FixedEN/FI language models include spaces;poor scores do notexclude strippedtext orotherlanguages.",
+    "All9messages previouslyexposed;no freshholdout/blinding/unknownkeyrecovery claim.",
+    "No p/null,key fitting,newkeyworddata,sourceexecution,source/score tuning orfamilyexclusion."
+  ],
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_ascii_rank_autokey_20261010\\generated\\CASE_COUNTS.json",
+      "bytes": 113091,
+      "sha256": "d425789698c6489d601d1b0c38f4cc774b44db512fa7f708a77127bf66bea737",
+      "normalized_utf8_lf_sha256": "49c8fd589a4f8e25aa8252a5f81b3da95e91d73a42cfb71d54d2c359288fbf8c"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_ascii_rank_autokey_20261010\\generated\\SELECTED_BODY_TRANSCRIPTS.json",
+      "bytes": 105071,
+      "sha256": "12d2b84b4d20cbd868afece7f6cd30d4603bf38b175745e0a99a224e210856f2",
+      "normalized_utf8_lf_sha256": "dc37c83b136f093dbaa6314c6b2115513910f75438f0e71fe91e7b7c493f82d0"
+    }
+  ],
+  "regenerate": "python scripts/tier1_ascii_rank_autokey.py --run; inspect generated/SELECTED_BODY_TRANSCRIPTS.json; python scripts/tier1_ascii_rank_autokey.py --finalize --assessment NOTHING",
+  "dependencies": "Pythonstandardlibrary",
+  "elapsed_seconds": 1.229842100001406,
+  "key_rows": [
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "lumikki",
+      "key_id": "K0001",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2300,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        4,
+        7
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Kolmisilmä",
+      "key_id": "K0002",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2265,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": []
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Noita",
+      "key_id": "K0003",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2309,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        20,
+        21
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        22,
+        23
+      ]
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Sampo",
+      "key_id": "K0004",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2288,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        28,
+        29
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        30,
+        31
+      ]
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Kalevala",
+      "key_id": "K0005",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2294,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        36,
+        37
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        38,
+        39
+      ]
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Väinämöinen",
+      "key_id": "K0006",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2281,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        44,
+        45
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        46,
+        47
+      ]
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Ilmarinen",
+      "key_id": "K0007",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2306,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        52,
+        53
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        54,
+        55
+      ]
+    },
+    {
+      "family": "one-key ASCII/Finnish-codepoint-rank ciphertext-autokey83",
+      "literal": "Louhi",
+      "key_id": "K0008",
+      "independent_keys": 1,
+      "proposed_rules": 8,
+      "rules": 4,
+      "precluded_EN26_rules": 4,
+      "body_UNKNOWN": 2311,
+      "all_valid_nine_body_cases": 0,
+      "inspected_case_ids": [
+        60
+      ],
+      "status": "NOTHING",
+      "unread_case_ids": [
+        61,
+        62,
+        63
+      ]
+    }
+  ],
+  "key_row_count": 8,
+  "inspected_distinct_keys": 8,
+  "uninspected_distinct_keys": 0,
+  "manual_assessment": {
+    "all_selected_case_ids_read": [
+      4,
+      7,
+      12,
+      13,
+      14,
+      15,
+      20,
+      21,
+      28,
+      29,
+      36,
+      37,
+      44,
+      45,
+      52,
+      53,
+      60
+    ],
+    "body_outputs_read": 153,
+    "finding": "No coherent substantive English/Finnish even as stripped uppercase text;isolatedfragments insufficient.",
+    "unselected_readability": "Unexamined,no negative inference from score alone.",
+    "transcript_artifact": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_ascii_rank_autokey_20261010\\generated\\SELECTED_BODY_TRANSCRIPTS.json",
+      "bytes": 105071,
+      "sha256": "12d2b84b4d20cbd868afece7f6cd30d4603bf38b175745e0a99a224e210856f2",
+      "normalized_utf8_lf_sha256": "dc37c83b136f093dbaa6314c6b2115513910f75438f0e71fe91e7b7c493f82d0"
+    }
+  },
+  "key_rows_sha256": "7d3a79dc0f5c5636ccb572dd9e9c580ca096863ab727967c85ec553debecacbd",
+  "numeric_line": "NOTHING: 8 literal keys × 4 FI rules = 32 cases; 32 EN precluded; 288 full/body reencryption checks; 17 sets/153 body outputs inspected; 8 keys; 0 coherent passages."
+}

@@ -9,12 +9,14 @@ No Eye plaintext, key or validated decoder has been recovered.
 October 10 checkpoint: **89 ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Autokey, insertion-deck, XGAK and Chaocipher variants computed **16,507
-distinct literal variant/key pairs**;379 additional GAK candidates were skipped
-for insufficient palette capacity. The latest header-state checks and one-word
-GAK attempt read88 nine-body sets without plaintext, including9 two-word
-Chaocipher pairs. Uninspected outputs remain UNCLEAR. Each supplied-key recipe
-is recorded in the ledger; no cipher-family exclusion follows from these failures.
+Autokey, insertion-deck, XGAK, Chaocipher and Solitaire variants computed
+**16,539 literal variant/key pairs**;379 additional GAK candidates were skipped
+for insufficient palette capacity. Latest inspections read607 syllable
+alternatives,153 ASCII-rank bodies and144 Solitaire bodies without plaintext;
+423,360 whole-radix byte bodies failed strict UTF-8. The syllable inventory is
+community-designed, with an unresolved source-corpus identity, rather than an
+authored game codebook. Uninspected outputs remain UNCLEAR. Each supplied-key
+recipe is recorded in the ledger; no whole-family exclusion follows.
 Of those pairs, 2,352 belong to precluded positive-step autokey
 or static30-rank endpoint-deck slices. Their failures add no evidence against
 general GAK/deck models. Each pair has a linked ledger row. These are finite key constructions,

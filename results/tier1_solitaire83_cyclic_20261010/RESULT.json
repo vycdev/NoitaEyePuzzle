@@ -1,0 +1,270 @@
+{
+  "screen": "Solitaire83_cyclic_literal_keywords",
+  "tier": 1,
+  "status": "NOTHING",
+  "candidate_keys": 8,
+  "executed_keys": 8,
+  "independent_keys_per_family_word": 1,
+  "rules_per_key": 2,
+  "computed_cases": 16,
+  "body_outputs": 144,
+  "full_slots_updated": 16576,
+  "header_slots_unscored": 2304,
+  "body_slots": 14272,
+  "body_UNKNOWN": 9068,
+  "all_valid_body_messages": 0,
+  "all_valid_nine_body_cases": 0,
+  "unsupported_first_header_q0_messages": 2,
+  "exact_numeric_body_reencryptions": 144,
+  "body_q0_count": 0,
+  "generator_cap_events": 0,
+  "maximum_rounds_per_output": 3,
+  "implementation_fixtures": {
+    "status": "PASS",
+    "official54": {
+      "unkeyed_first11_raw_with_rejection": [
+        4,
+        49,
+        10,
+        53,
+        24,
+        8,
+        51,
+        44,
+        6,
+        4,
+        33
+      ],
+      "FOO_first17_raw_with_rejections": [
+        8,
+        19,
+        7,
+        25,
+        20,
+        53,
+        9,
+        8,
+        22,
+        32,
+        43,
+        5,
+        26,
+        17,
+        53,
+        38,
+        48
+      ],
+      "CRYPTONOMICON_SOLITAIREX_ciphertext": "KIRAKSFJAN"
+    },
+    "counts": {
+      "joker_boundary_moves": 8,
+      "joker_count_cut_noop": 2,
+      "empty_stream": 8,
+      "83_full_numeric_and_carried_body_roundtrips": 16,
+      "83_literal_empty_known_key_roundtrips": 48,
+      "matching_phase_fixed_rank_translation": 16,
+      "unsupported_first_hold_explicit": 16,
+      "all82_numeric_nonhold_transition_bijections": 6723
+    },
+    "round_cap_known_rejection_control": "PASS",
+    "pre_Eye_fixture_correction": "The first preflight exposed physical B-joker54 instead of its official common count53 in a rejected raw slot. Normalize both output jokers to the common count before comparison; no keystream/menu/Eye output changed.",
+    "before_Eye_values": true,
+    "known_key_controls_not_recovery_benchmark": true
+  },
+  "duplicate_scope": {
+    "IDEAS_solitaire_count": 4,
+    "IDEAS_pontifex_count": 0,
+    "map_matching_nodes": [],
+    "observed": "No earlier exact Solitaire83 cyclic literal-key screen found before coding; this is a new bounded adaptation, not a family novelty claim."
+  },
+  "limits": [
+    "Experimental83-card and cyclic adaptations, not an authored Noita clue.",
+    "Fixed-key generator phase must match for fixed-substitution passage transport; actual isomorphs are not automatically explained.",
+    "No claim that allFI30 paths reach83 or produce flat output; all82 numeric controls have full nonhold reach.",
+    "Initial header q0 unsupported; no complete plaintext/header decode claim.",
+    "All9 public messages previously known; no fresh holdout/blinding or unknown-key recovery.",
+    "No corpus, language ranking, optimization, key fitting, p/null, downloaded-code execution, or family exclusion."
+  ],
+  "primary_source": "https://www.schneier.com/academic/solitaire/",
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\generated\\CASE_COUNTS.json",
+      "bytes": 97832,
+      "sha256": "04dbab99b8760f54239dbb9bcd91b7ce45d7fc33cc2fee313a949da9b9106270",
+      "normalized_utf8_lf_sha256": "f0b91b1742417f77a9a588d58ae59e0890882a7fb73546422a40875f62f30099"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\generated\\BODY_TRANSCRIPTS.json",
+      "bytes": 38145,
+      "sha256": "c4fe8bd975333e9a41ad9606e3360a23bf06c70b8dfaf399219d35668b7b35c7",
+      "normalized_utf8_lf_sha256": "15f1f15c05bd966c02575ae18c8143f64e8141d4fab56d9c67ef0aea58f97e2c"
+    }
+  ],
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_solitaire83_cyclic.py",
+    "bytes": 27001,
+    "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679",
+    "normalized_utf8_lf_sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679"
+  },
+  "input_receipt_sha256": "a96d248d8424d0259e8dfbeb9a54bfd6b720ad502e96b46756df3c3854fd27b9",
+  "regenerate": "python scripts/tier1_solitaire83_cyclic.py --run; manually read every body in results/tier1_solitaire83_cyclic_20261010/generated/BODY_TRANSCRIPTS.json; python scripts/tier1_solitaire83_cyclic.py --finalize --assessment NOTHING",
+  "dependencies": "Python standard library",
+  "elapsed_seconds": 0.24280170000565704,
+  "key_row_count": 8,
+  "key_rows": [
+    {
+      "key_id": "K0001",
+      "literal": "lumikki",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        0,
+        1
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1116,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 1,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0002",
+      "literal": "Kolmisilmä",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        2,
+        3
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1191,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 0,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0003",
+      "literal": "Noita",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        4,
+        5
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1125,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 0,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0004",
+      "literal": "Sampo",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        6,
+        7
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1085,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 0,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0005",
+      "literal": "Kalevala",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        8,
+        9
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1071,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 0,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0006",
+      "literal": "Väinämöinen",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        10,
+        11
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1146,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 0,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0007",
+      "literal": "Ilmarinen",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        12,
+        13
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1135,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 0,
+      "status": "NOTHING"
+    },
+    {
+      "key_id": "K0008",
+      "literal": "Louhi",
+      "independent_keys": 1,
+      "rules": 2,
+      "inspected_case_ids": [
+        14,
+        15
+      ],
+      "body_outputs_read": 18,
+      "body_UNKNOWN": 1199,
+      "all_valid_nine_body_cases": 0,
+      "unsupported_first_header_q0_messages": 1,
+      "status": "NOTHING"
+    }
+  ],
+  "inspected_distinct_keys": 8,
+  "uninspected_keys": 0,
+  "uninspected_cases": 0,
+  "manual_assessment": {
+    "all_case_ids_read": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "body_outputs_read": 144,
+    "coherent_passages": 0,
+    "finding": "No substantive coherent Finnish/English in any of the144 literal body outputs; isolated fragments insufficient.",
+    "artifact": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\generated\\BODY_TRANSCRIPTS.json",
+      "bytes": 38145,
+      "sha256": "c4fe8bd975333e9a41ad9606e3360a23bf06c70b8dfaf399219d35668b7b35c7",
+      "normalized_utf8_lf_sha256": "15f1f15c05bd966c02575ae18c8143f64e8141d4fab56d9c67ef0aea58f97e2c"
+    }
+  },
+  "key_rows_sha256": "94b1f52e74bc5c7a2588a11044545a2be0bb9d4179849fbf0f181f6b06fdb27f",
+  "numeric_line": "NOTHING: 8 words × 2 rules = 16 cases; all144 bodies read; 9068/14272 UNKNOWN slots; 144 body wire roundtrips; 2 unsupported initial-header q0; 0 coherent passages."
+}
