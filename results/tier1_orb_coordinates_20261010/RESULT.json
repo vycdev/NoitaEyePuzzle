@@ -1,0 +1,69 @@
+{
+  "tier": 1,
+  "idea": "A39",
+  "result": "NOTHING",
+  "pair": [
+    10479,
+    16048
+  ],
+  "actual_max": 0,
+  "exceedances": 199,
+  "nulls": 199,
+  "p_add_one": 1.0,
+  "null_mean": 0.0,
+  "nominal_menu": 12,
+  "in_alphabet_patterns": {
+    "base83/swapFalse/big": [
+      1,
+      43,
+      21,
+      2,
+      27,
+      29
+    ],
+    "base83/swapFalse/little": [
+      21,
+      43,
+      1,
+      29,
+      27,
+      2
+    ],
+    "base83/swapTrue/big": [
+      2,
+      27,
+      29,
+      1,
+      43,
+      21
+    ],
+    "base83/swapTrue/little": [
+      29,
+      27,
+      2,
+      21,
+      43,
+      1
+    ]
+  },
+  "hits": {
+    "base83/swapFalse/big": 0,
+    "base83/swapFalse/little": 0,
+    "base83/swapTrue/big": 0,
+    "base83/swapTrue/little": 0
+  },
+  "seed": 2026101039,
+  "inputs": {
+    "wak_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "asset": "data/scripts/biomes/orbrooms/orb_plan.txt",
+    "asset_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+    "message_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "limits": [
+    "The source pair is unexplained, not verified world coordinates.",
+    "Only adjacent unsigned three-label fields, not arbitrary instruction encoders.",
+    "Source .txt pair absent from S06 XML/Lua tuple extraction; new target source.",
+    "All-nine exposed; first16 labels excluded; no marker/header evidence."
+  ],
+  "regenerate": "python scripts/tier1_orb_coordinates.py"
+}

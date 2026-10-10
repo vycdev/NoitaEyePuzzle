@@ -6,10 +6,13 @@ with full rigor only for a signal against a matched null. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **11 screens, no SIGNAL; 38 ranked follow-ups**. The expanded
+October 10 checkpoint: **21 ideas screened; 40 ranked follow-ups**. The expanded
 CRC dictionary gives 12 new hits versus 10.44 expected (matched-null p=.343).
 Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
-Current work tests authored orb texts, translation layers and relative Morse.
+One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
+was already exposed in the broad scan. One [Tier2 review](results/tier2_crc_headers_20261010/DECISION.md)
+checks the match but finds no selection-adjusted evidence or new prediction.
+Cheap Braille, keypad and Gray-code screens continue.
 
 ## Historical October 9 decision
 
@@ -62,11 +65,11 @@ its synthetic comparison. None is being reopened.
   Python 3.12 and Clang 21.1.8; fixed seeds, 20,000 trials per label policy.
 - Archive/native test: [commands and pinned local dependencies](results/may_phase_v1/INTERPRETATION.md#reproduction).
   No game execution or automatic download.
-- [Interactive research tree](research-map.html): 219 historical entries,
+- [Interactive research tree](research-map.html): 220 entries, including the Tier2 CRC review,
   seven routes, 64 scoped exclusions. Its old next-action text is historical.
   Rebuild with `python scripts/build_research_map.py`; check with
   `node tests/test_research_map.cjs`.
 
-Tier 1 results do not enter the historical research tree. Primary developer
+Tier 1 results stay in the idea ledger; only Tier2 promotions enter the research tree. Primary developer
 sources are recorded in [DEV_STATEMENTS.md](notes/DEV_STATEMENTS.md).
 The Lymm issue draft remains superseded and unsent. No external posting.

@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-10",
+  "reviewer": "/root/crc_header_tier2_review",
+  "reviews": 1,
+  "frozen_scope": "notes/CRC_HEADER_TIER2.md",
+  "frozen_scope_sha256": "03e2a3c7d6a48b6f9c57ec56ce886bf7f709fefce8af2279637b06503adc88b4",
+  "result": "Arithmetic checked; exploratory association only; no further promotion",
+  "independent_checks": [
+    "Separately written bitwise CRC-32/BZIP2 reproduces check123456789=fc891918, lumikki=7486f6ac and COAN=6f2d7f3f; byte-swapped targets match.",
+    "Separately written coordinate reconstruction and greedy base7 packing match all nine PHP messages and all999 saved eligible-header counts.",
+    "Saved NULL.json matches its INPUTS hash and contains990 zero-hit controls and9 one-hit controls.",
+    "Case forms/dictionary outputs are pooled, distinct targets counted, known historical orbit excluded symmetrically."
+  ],
+  "implementation_defect_found": false,
+  "full_dictionary_union_rebuilt": false,
+  "conditional_exceedances": 9,
+  "null_trials": 999,
+  "conditional_add_one_tail": 0.01,
+  "underlying_tail_exact_95pct_binomial_interval": [0.0041275, 0.0170327],
+  "selection": "COAN was exposed in S01 before A40 selected header/case scope. Conditional p=.010 is not a selection-adjusted discovery p-value. The null does not condition on historical lumikki discovery or the whole hypothesis-selection process.",
+  "S01_context": "Broad matched p=.343 is relevant context but not a corrected p-value for A40.",
+  "prediction": "No concrete unexamined prediction was supplied that warrants further authoring-hash work under the frozen decision rule.",
+  "files_changed_by_reviewer": false,
+  "new_variants_sources_names_positions_seeds_or_recovery_runs": false,
+  "external_posting": false
+}

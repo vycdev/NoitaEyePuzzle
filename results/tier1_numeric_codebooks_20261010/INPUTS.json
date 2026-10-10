@@ -1,0 +1,157 @@
+{
+  "archive": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak",
+    "bytes": 34614072,
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f"
+  },
+  "source_assets": {
+    "data/scripts/gun/gun_actions.lua": {
+      "bytes": 282703,
+      "sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c"
+    },
+    "data/scripts/perks/perk_list.lua": {
+      "bytes": 66157,
+      "sha256": "65af59465445c16e04fc75df9d78d7018332d27e3c8c79afe99dc7ccd57c4417"
+    },
+    "data/materials.xml": {
+      "bytes": 320008,
+      "sha256": "7c5b00edcae72ee20d49411cc474ef2bc1b6bab0822f2d4e5a81d1a87fb454a7"
+    },
+    "data/biome/_biomes_all.xml": {
+      "bytes": 17304,
+      "sha256": "7e2496a1eee72010839415dc1a0f48070fea5a2941deab4b3e804965870741ee"
+    }
+  },
+  "messages": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true,
+    "excluded_prefix_labels_per_message": 16
+  },
+  "corpora": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "model": {
+        "characters": 799002,
+        "normalized_sha256": "bfc6e2475568398f13dfbf5b8a3ac23dc3556f5d38d30ca1ffdd583f6ba1b5f1"
+      }
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "model": {
+        "characters": 538841,
+        "normalized_sha256": "5ece36f2285d3f1498eb41c93320b63f4790f633c98cb2d8804bc4af6a9de75d"
+      }
+    }
+  },
+  "prior_scope_and_helper_sources": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "sha256": "56598d82ebca13f77a7f2e665312adeeb632bc97027db82269f624481c481090"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_codebooks_20261010\\RESULT.json",
+      "sha256": "0976b79701cb9a599b4ff5045d516502c3947a23c2afd9c3da92b4b98193ac14"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_codebooks_20261010\\INPUTS.json",
+      "sha256": "61b4707d41d93099284fcdc6333a8b4d81ade51f64c8204de2f661dc6f8676a0"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_game_codebooks.py",
+      "sha256": "79f965d1bbd7953fcdda2acac096962f2515b50588adda28ef70024e0527ec32"
+    }
+  ],
+  "script_sha256": "78b4ade16d5464e63b660603b472b9113a85e4a1ffb493682c255485074f5000",
+  "protocol": {
+    "id": "A11",
+    "tier": 1,
+    "hypothesis": "Literal numeric properties of October authored lists directly supply character bytes.",
+    "members": {
+      "spells": "data/scripts/gun/gun_actions.lua",
+      "perks": "data/scripts/perks/perk_list.lua",
+      "materials": "data/materials.xml",
+      "biomes": "data/biome/_biomes_all.xml"
+    },
+    "named_literal_fields": {
+      "spells": [
+        "price",
+        "mana",
+        "max_uses"
+      ],
+      "perks": [
+        "stackable_maximum",
+        "stackable_maximum_cap",
+        "stackable_maximum_extra"
+      ],
+      "materials": [
+        "density",
+        "temperature_of_fire",
+        "hp",
+        "gfx_glow",
+        "fire_hp",
+        "autoignition_temperature",
+        "durability"
+      ],
+      "biomes": [
+        "height_index"
+      ]
+    },
+    "index_origins": [
+      0,
+      1
+    ],
+    "index_rule": "Origin0 uses record index v; origin1 uses v-1 and leaves label0 undefined. No modulo, wrapping, source sorting or offset windows.",
+    "numeric_rule": "Exact scalar literal whole integers only. No rounding/scaling, alphabet shifts, low-byte extraction, inherited properties/defaults or Lua execution.",
+    "byte_rule": "Literal whole numbers0..255 are byte candidates; printable ASCII32..126 is diagnostic. Language interprets only ASCII letters(case folded) and literal space32; all other values/undefined entries receive log(1e-6) and reset context.",
+    "constant_rule": "Exclude arrays with fewer than2 distinct defined integer values from diagnostic maxima; constant output is not evidence.",
+    "source_adequacy_heuristic": "A plausible direct character alphabet needs at leastceil(.75*83)=63 printable declaration slots and8 distinct case-folded letters. This source-only heuristic is not a proof about other encodings.",
+    "score": "Whole-menu maximum mean smoothed unigram/conditional-bigram character log-likelihood across nonconstant arrays and English/Finnish Kalevala models. Separate whole-menu printable fraction diagnostic.",
+    "source_model": "NFKD case fold; retain a-z and collapse source whitespace to one space; add0.5 smoothing; no language model tuning.",
+    "message_scope": "All nine previously exposed canonical label sequences,first16 labels per message removed.",
+    "null": "One common uniform permutation0..82 shared across all messages and every property lookup; source field contents,scorer and full menu reapplied. Canonical equality/lengths/no-adjacent-repeat pattern preserved.",
+    "null_replicates": 199,
+    "seed": 202610101011,
+    "p_rule": "(1+null maximum >= actual)/(1+nulls)",
+    "decision": "No plausible source alphabet => overallUNCLEAR, even though diagnostic menu has measured scores. With a plausible winner, primary full-menu p<=.01 gives Tier1 SIGNAL; otherwise tested menu NOTHING.",
+    "prior_scope": "S04 tested1936 initial-character maps with windows/modulo and2corpora. Here only named numeric fields at declaration origins0/1,unscaled bytes; no S04 initial menu repeat.",
+    "dependency": "Python3.12 standard library plus exact existing root S04 static helper definitions",
+    "regenerate": "python scripts/tier1_numeric_codebooks.py --nulls 199"
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/property_arrays.json",
+      "bytes": 143430,
+      "sha256": "0d0d7962f5bd5f5ba391c4bc6da9a50f308e88a5aa9786633ecb72ef5e0948c8"
+    },
+    {
+      "path": "generated/setting_scores.json",
+      "bytes": 22841,
+      "sha256": "9fe79607fce443e7129fb2afd3b56d84ab6d62eb020719c9968bb4afb77eb054"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 9759,
+      "sha256": "03381f4a8f206e88b04988295370dca3ac5f09b96972fdebe35bf6b213b19522"
+    }
+  ],
+  "repository_script_sha256": "5db28559ff95b6a2fe1f1f5289bb6fe5068b2c1b84daf9fcf385a12bbd8cbe3c",
+  "integration_note": "Executed source hash is preserved above. Repository checkout is normalized to UTF-8 LF by Git; this hash covers that byte representation, without logic changes."
+}

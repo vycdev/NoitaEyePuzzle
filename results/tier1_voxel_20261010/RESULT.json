@@ -1,0 +1,53 @@
+{
+  "idea": "A25",
+  "tier": 1,
+  "status": "NOTHING",
+  "hypothesis": "Canonical trigram digits are coordinates of a smooth 3D path.",
+  "expected": "Unusually many near steps or aligned consecutive steps, or low total step energy.",
+  "duplicate_check": "No voxel/Manhattan/3D-path test found in the named research-map ledger; A25 was untested.",
+  "input": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "framing": "All nine exposed canonical streams, first16 labels removed per message, no joins across messages.",
+  "coordinates": "[v//25, (v//5)%5, v%5] without an optimized coordinate substitution.",
+  "menu": "Three fixed metrics. Axis permutations, rigid coordinate reflection and reversal give the same metrics and are deduplicated.",
+  "retained_labels": 892,
+  "edges": 883,
+  "consecutive_step_pairs": 874,
+  "observed": {
+    "near_neighbor_steps": 47,
+    "negative_squared_step_sum": -8802,
+    "positive_consecutive_step_dots": 133
+  },
+  "individual_add_one_tails": {
+    "near_neighbor_steps": 0.62,
+    "negative_squared_step_sum": 0.33,
+    "positive_consecutive_step_dots": 0.37
+  },
+  "null_means": {
+    "near_neighbor_steps": 49.50753768844221,
+    "negative_squared_step_sum": -8925.256281407035,
+    "positive_consecutive_step_dots": 129.90452261306532
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100025,
+    "policy": "One common uniform permutation of labels0..82 across all messages; equality/no-repeats/shared headers preserved.",
+    "whole_menu_rule": "Minimum upper-tail rank over three metrics, ranks formed symmetrically over observed and all null rows; calibrate that minimum against null minima.",
+    "exceedances": 127,
+    "add_one_tail": 0.64
+  },
+  "limitations": [
+    "No coordinate rule supplied by a developer or asset.",
+    "No point-cloud size/alphabet occupancy claim: the matched null preserves the known83-label restriction.",
+    "This screen does not exclude spatial encodings with other mappings, states or framing."
+  ],
+  "regeneration": "python scripts/tier1_voxel.py --nulls 199 --seed 202610100025",
+  "script_sha256": "99a73d47c13baf1cf6b21dbece869d546e32eea08928fcf176dd908e9ef481e9",
+  "generated": {
+    "path": "results\\tier1_voxel_20261010\\generated\\metric_rows.json",
+    "size_bytes": 20802,
+    "sha256": "2e0b166ccc414aa20aa6c19eaa965a4a9261bf7b134eeaf124e43b58fa5edfbc"
+  }
+}

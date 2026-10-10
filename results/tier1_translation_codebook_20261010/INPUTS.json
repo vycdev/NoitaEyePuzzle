@@ -1,0 +1,66 @@
+{
+  "owned_paths": [
+    "scripts/tier1_translation_codebook.py",
+    "results/tier1_translation_codebook_20261010/**"
+  ],
+  "exact_input_allowlist": [
+    {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv",
+      "size_bytes": 1538604,
+      "sha256": "65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "size_bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "size_bytes": 564480,
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "size_bytes": 18496,
+      "sha256": "d54ed814b300bc702c8920d1092051fa7962f3e1306bd7c1b8630594766c55a3"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_game_codebooks.py",
+      "size_bytes": 23441,
+      "sha256": "79f965d1bbd7953fcdda2acac096962f2515b50588adda28ef70024e0527ec32"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "size_bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "size_bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_translation_codebook.py",
+    "size_bytes": 16383,
+    "sha256": "7f3ec646fd9cdbe1b1f35bdd743950167c10f63ff7938e5a7c2289f737ce540e"
+  },
+  "generated": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_translation_codebook_20261010\\generated\\CODEBOOKS.json",
+      "size_bytes": 55494,
+      "sha256": "5f5d51dbb449fa7cb52e37e9fa8688b94574a857ebf23254bea5d123a24794f9"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_translation_codebook_20261010\\generated\\NULL.json",
+      "size_bytes": 9821,
+      "sha256": "34f0179e0969957e1c90a546a99483fb7330c796aa8f73c85c01f627466bca59"
+    }
+  ],
+  "regeneration": "python scripts/tier1_translation_codebook.py --translations \"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv\" --trials 199 --seed 202610100818",
+  "dependencies": "Python3.12 stdlib only; separately entitled local current translationCSV",
+  "implementation_checks": "All selected83entry initial vectors valid; aggregate weighted-edge score agrees with literal message sum.",
+  "game_or_third_party_code_executed": false,
+  "private_or_reserved_inputs_accessed": false,
+  "freeze_review_or_research_map_edits": false
+}

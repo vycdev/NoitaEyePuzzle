@@ -1,0 +1,141 @@
+{
+  "archive": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak",
+    "bytes": 34614072,
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "entry_count": 12144
+  },
+  "asset": {
+    "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+    "bytes": 8884,
+    "sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7"
+  },
+  "messages": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true,
+    "excluded_prefix_labels_per_message": 16
+  },
+  "corpora": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "model": {
+        "letters": 658485,
+        "normalized_sha256": "9bca7926a10e1bed3807973e3fda3669bc7d1496cf51c6bd8160dc13b391dae6"
+      }
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "model": {
+        "letters": 468256,
+        "normalized_sha256": "ce6e225d03ee1836e4a67154ba66659479555681fd114106c5d170b9ffe28286"
+      }
+    }
+  },
+  "prior_scope_sources": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "sha256": "d54ed814b300bc702c8920d1092051fa7962f3e1306bd7c1b8630594766c55a3"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\HOMOPHONIC_NEWTON_SCREEN.md",
+      "sha256": "e8c363fa4a476db865738d76d4f7d806ac752965390ffb9fdba9e35a36cc14da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\HOMOPHONIC_KALEVALA_SCREEN.md",
+      "sha256": "75d8fc859ac1d4e8fe98a022ff79f4a8a5a11fbc1272f46f24e8770fd5f45252"
+    }
+  ],
+  "script_sha256": "547634f407f5a8734646665f2d42a1d6c27a3f75eb5691a53dec3f383f7e8292",
+  "protocol": {
+    "id": "A05",
+    "tier": 1,
+    "source": "Exact October shipped orb_plan.txt; draft source only",
+    "source_rule_status": "UNCLEAR: plan defines orb labels/order and draft quotations, but no cipher or indexing instruction.",
+    "candidate_rule": "Canonical labels 0..82 index fixed characters or first letters of indexed words in the11 labeled quotation blocks. No learned substitution key.",
+    "file_orb_order": [
+      7,
+      3,
+      0,
+      1,
+      4,
+      10,
+      8,
+      9,
+      6,
+      5,
+      2
+    ],
+    "source_variants": [
+      "primary quotation in each labeled block",
+      "explicit marked alternative for orb7"
+    ],
+    "orders": [
+      "file order",
+      "increasing explicit orb ID"
+    ],
+    "units": [
+      "ASCII-folded letters only",
+      "initial of apostrophe-preserving ASCII word token"
+    ],
+    "lookup_schemes": {
+      "concatenated": "Concatenate11 block unit arrays; unit index v+offset.",
+      "block_cycle_11": "Block ordinal v mod11; unit index floor(v/11)+offset.",
+      "block_major_8": "Block ordinal floor(v/8); unit index v mod8+offset. Width8=ceil(83/11)."
+    },
+    "unit_offsets": [
+      0,
+      1
+    ],
+    "lookup_maps": 48,
+    "corpus_candidates": 2,
+    "extraction": "Only11 labeled blocks, each ending at first --- separator. Ignore metadata lines starting /,[,*; standalone n); Teksti? draft note; numeric coordinate pair. Unassigned prelude/appendix are omitted. Orb7 explicit alternative is separate. Original spelling retained.",
+    "final_localization_status": "Unavailable in pinned WAK; extracted quotation text must not be called final localized text.",
+    "message_scope": "All nine known canonical physical-trigram sequences, with first16 labels removed from every message to suppress known common headers.",
+    "score": "Maximum mean corpus bigram log-lift across48 fixed lookup maps and English/Finnish Kalevala models; add0.5 unigram/conditional bigram smoothing; no word-validity score or arbitrary windows.",
+    "null": "Common uniform permutation of0..82 shared across all nine messages and every lookup. Recompute whole-menu maximum with identical source/corpus/scorer. Canonical equality,lengths,no-adjacent-repeat structure preserved.",
+    "nulls": 199,
+    "seed": 202610100805,
+    "p_rule": "(1+null maximum >= actual)/(1+nulls)",
+    "decision": "SIGNAL for tested direct menu if whole-menu p<=.01; otherwise tested-menu NOTHING. Overall book-cipher applicability remains UNCLEAR because source contains no encoder instruction.",
+    "prior_scope": "Newton: three separate normalized manuscript subtexts tested as full plaintext windows under stationary repeated-label equality,192cases/262768comparisons. Kalevala:128cases/76695872full-windowcomparisons. This screen treats shipped draft text as fixed direct lookup codebook, and does not rerun those matchers.",
+    "dependency": "Python3.12 standard library only",
+    "regenerate": "python scripts/tier1_orb_plan.py --nulls 199"
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/source_blocks.json",
+      "bytes": 14586,
+      "sha256": "1bb59a84e04761373e5f6c3bd0b8818e903ee3f64bc2849b6ab56c77f96deed7"
+    },
+    {
+      "path": "generated/setting_scores.json",
+      "bytes": 19933,
+      "sha256": "9f58b4a9faeb6571e3c408721033382a4f258292466dd227ce056f4e5f08d047"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 4730,
+      "sha256": "534713b73fd0164e34813306bf9f49a79ab75a280b0c0358c18c2f7011751ddf"
+    }
+  ],
+  "repository_script_sha256": "fa19eca58878ccbc3e51491596f7c1851f290eabca4fab89df472b46a4be42d9",
+  "integration_note": "Executed source hash is preserved above. Repository checkout is normalized to UTF-8 LF by Git; this hash covers that byte representation, without logic changes."
+}

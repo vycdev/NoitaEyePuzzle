@@ -1,0 +1,1130 @@
+{
+  "date": "2026-10-10",
+  "tier": 1,
+  "ids": [
+    "A06",
+    "A07"
+  ],
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_relative_morse.py",
+    "bytes": 14772,
+    "sha256": "27327737b6b11b5826b7dfc8af8f3d1316700c63aa618d8efe66cd008b6946a4",
+    "normalized_utf8_lf_sha256": "27327737b6b11b5826b7dfc8af8f3d1316700c63aa618d8efe66cd008b6946a4"
+  },
+  "owned_paths": [
+    "scripts/tier1_relative_morse.py",
+    "results/tier1_relative_morse_20261010/**"
+  ],
+  "input_allowlist": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 564480,
+      "sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d",
+      "normalized_utf8_lf_sha256": "52f5f585403552a2aea58049177dab7fb4f2b05c0e26a97c6a0bc2397670ef5d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 18496,
+      "sha256": "d54ed814b300bc702c8920d1092051fa7962f3e1306bd7c1b8630594766c55a3",
+      "normalized_utf8_lf_sha256": "d54ed814b300bc702c8920d1092051fa7962f3e1306bd7c1b8630594766c55a3"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "normalized_utf8_lf_sha256": "cfad76092c580adbd233d4ee31432f8fdef32c50ecf4ed30b6c4fdd74cbf6aa8"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "normalized_utf8_lf_sha256": "abdb584766f3bb64c1cc587d157ca84c31ef682a24b8adefe333ae0ec513dfbe"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_morse.py",
+      "bytes": 12364,
+      "sha256": "1d3f8612035388adb7df99de8fc35589ea63a40c4d5549a0a2c5fd03df71eb27",
+      "normalized_utf8_lf_sha256": "1d3f8612035388adb7df99de8fc35589ea63a40c4d5549a0a2c5fd03df71eb27"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_morse_20261010\\MENU.json",
+      "bytes": 14839,
+      "sha256": "048c20c01f61809600aa034fa094f8b10bf4cd93ce88ddeb1ef5b82a970e695d",
+      "normalized_utf8_lf_sha256": "048c20c01f61809600aa034fa094f8b10bf4cd93ce88ddeb1ef5b82a970e695d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_morse_20261010\\INPUTS.json",
+      "bytes": 19198,
+      "sha256": "e513d56a7d96481dd02cbf2f23122ca88afdc0218e0379150fe7d6f9beb75eed",
+      "normalized_utf8_lf_sha256": "4f6b5c354a62946f94e444a51fa67d576b38a0b95d653ca18e1bb049dc1c82bc"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_morse_20261010\\RESULT.json",
+      "bytes": 1701,
+      "sha256": "c81ef727689c9dfad9e83cd344cf6a43be1c841cce09a4bab80d25e0e88313b8",
+      "normalized_utf8_lf_sha256": "c81ef727689c9dfad9e83cd344cf6a43be1c841cce09a4bab80d25e0e88313b8"
+    }
+  ],
+  "prior_scope": "A01 uses absolute directiondot/dash partitions, centreletter delimiters andfixedrows/message/forward/reverse frames. A06 uses previousheading differences; A07 runlengths change element/letter/word framing. No old turtle universalclosure test repeated.",
+  "hypotheses": {
+    "A06": "Modulo4 relative heading turns carry Morse with centres as letterseparators.",
+    "A07": "Centre/noncentre pulse andgap durations carry Morse timing."
+  },
+  "expected": {
+    "A06": "Relative turn decoding has language structure beyond matchednull and improves on the reported absolute A01 score.",
+    "A07": "A fixed nominal timing interpretation yields code/word/letter structure andlanguage beyond matchednull."
+  },
+  "menus": {
+    "A06": [
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 1,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 2,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 3,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 4,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 5,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 6,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 7,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 8,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 9,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 10,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 11,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 12,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 13,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "keep",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "keep",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "reset",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "turn_dot_mask": 14,
+        "centre_heading_rule": "reset",
+        "reading": "reverse",
+        "framing": "message"
+      }
+    ],
+    "A07": [
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "noncentre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 1,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 2,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "exact",
+        "reading": "reverse",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "forward",
+        "framing": "message"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "rows"
+      },
+      {
+        "pulse_class": "centre",
+        "unit": 3,
+        "quantization": "nearest",
+        "reading": "reverse",
+        "framing": "message"
+      }
+    ]
+  },
+  "mapping_counts": {
+    "A06": 112,
+    "A07": 48
+  },
+  "corpus_count": 2,
+  "nulls": 199,
+  "seed": 202610100806,
+  "prefix_exclusion": 16,
+  "prefix_policy": "Same exact physical cells from first16canonical trigrams removed before traversal, preserving remainingroworder.",
+  "A06_rule": "Firstnoncentre eye initializes heading but does not emit an element; every subsequent noncentre eye emits its modulo4 clockwise headingdifference through one fixed14-partition mask. Centre endsletter and either retains or resets heading. Singletoninitializingsegments emit?; none silently discarded.",
+  "A07_rule": "Collapse centre/noncentre classes to pulse/gap runs with2polarities. Unitclock1/2/3. Exact policy rejects entireframe for any nonnominal pulse1u/3u orinternalgap1u/3u/7u. Nearest policy fixedthresholds2u and5u; tieslonger. Leading/trailing gaps arepadding, recorded andignored. EOF flushesfinalcode; wordgaps resetlanguagecontext.",
+  "standard_source": {
+    "url": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf",
+    "standard": "ITU-R M.1677-1 (10/2009)",
+    "table_pdf_page": 3,
+    "timing_pdf_page": 4,
+    "facts": "Internationalletters/digits; pulse1/3 units, intraelement/letter/word gaps1/3/7units."
+  },
+  "score": "Unchanged A01 ASCII26letter unigram/conditionalbigram add0.5 loglikelihood pertoken; digits/invalidcodes get log(1e-6) andcontext reset. Wordgaps are contextboundaries, not scoredsymbols. No new corpusnormalization/scorer fitting.",
+  "null": "One shareduniform permutation0..82, reconstructed through originalphysicaltrigrams into rows, followed bysameprefixremoval andentiremenu.",
+  "decision": "SIGNAL if the screenprimary fullmenu empiricalp<=.01. Syntax/timing andreported A01 scoregain are diagnostics, not separatepositive gates.",
+  "all_nine_previously_exposed": true,
+  "blind_claim": false,
+  "reserved_access": false,
+  "limits": [
+    "Finite declaredturn/duration menu, not familyexclusion ordecodedcontent.",
+    "No worddictionary/extendedletters/punctuation/prosigns/arbitrary optimizedmaps/clockfitting.",
+    "Commonlabel null preserves canonicalstructure but changes raworientationfrequencies.",
+    "A01 reportedscore comparison is descriptive: newtokenization changes thenumber/framing oftokens.",
+    "Exacttiming rejects anentireframedsequence; nearesttiming is anexplicit exploratory jitterhypothesis."
+  ],
+  "regenerate": "python scripts/tier1_relative_morse.py --run --nulls 199",
+  "dependencies": "Python3.12 standardlibrary; A01 exact definitionfile listed asinput."
+}

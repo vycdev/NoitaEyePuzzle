@@ -1,0 +1,165 @@
+{
+  "idea": "A40",
+  "parent_ideas": [
+    "A15",
+    "A16"
+  ],
+  "tier": 1,
+  "status": "SIGNAL",
+  "prominent_selection_caveat": "COAN/East3-first-low was already observed in S01's expanded scan. This focused follow-up is exploratory, not held-out replication or a new match discovery. The historical lumikki convention predates S01, but four case forms/header follow-up were examined after seeing COAN.",
+  "hypothesis": "Following historical lumikki's UTF8/BZIP2/byte-swapped convention gives additional first-packed-word matches beyond shared-label/repacking controls.",
+  "menu": {
+    "CRC": "CRC-32/BZIP2",
+    "check_123456789": "fc891918",
+    "encoding": "UTF-8",
+    "storage_order": "byte-swapped numericCRC",
+    "case_forms": [
+      "original",
+      "lower",
+      "upper",
+      "title"
+    ],
+    "position_scope": "Only first packed low/high pair in each of nine messages",
+    "excluded_historical_orbit": [
+      "7486f6ac",
+      "acf68674"
+    ],
+    "case_forms_combined_in_one_candidate_union": true,
+    "all_body_or_alternate_fingerprint_tests": false
+  },
+  "source_coverage": {
+    "translation_columns": [
+      "key",
+      "en",
+      "ru",
+      "pt-br",
+      "es-es",
+      "de",
+      "fr-fr",
+      "it",
+      "pl",
+      "zh-cn",
+      "jp",
+      "ko"
+    ],
+    "translations_provenance": "Current local installation common.csv only; not the historicalfirstrelease WAK or an authenticated October build.",
+    "source_flags": {
+      "1": "dwyl English",
+      "2": "Kotus2006 Finnish",
+      "4": "KalevalaFinnish",
+      "8": "KalevalaEnglish",
+      "16": "WAK paths",
+      "32": "WAK text",
+      "64": "historical calibration",
+      "128": "current local translations"
+    },
+    "candidate_add_events_by_source": {
+      "1": 466547,
+      "2": 94110,
+      "4": 164468,
+      "8": 308005,
+      "16": 36278,
+      "32": 578654,
+      "64": 1,
+      "128": 203277
+    },
+    "distinct_strings_by_source": {
+      "1": 466547,
+      "2": 93696,
+      "4": 46664,
+      "8": 35508,
+      "16": 30691,
+      "32": 30207,
+      "64": 1,
+      "128": 70769
+    },
+    "distinct_strings_global": 739799,
+    "wak_members_total": 12144,
+    "wak_text_members": 4057,
+    "translation_csv_present": false,
+    "reconstructed_S01_string_order_sha256": "1868ea28f16c4a986138289630c7f989b0b9cb299992ceade4e1bdd809ec54d8",
+    "distinct_case_form_events_within_strings": 2239377,
+    "globally_distinct_fingerprint_outputs": 2202321,
+    "novel_nonzero_candidate_outputs": 2202320
+  },
+  "targets": {
+    "header_occurrences": 18,
+    "distinct_header_values": 18,
+    "eligible_distinct_header_values": 17,
+    "new_distinct_header_hits": 1,
+    "new_header_hit_hex": [
+      "3f7f2d6f"
+    ],
+    "annotated_hits": [
+      {
+        "string": "Coan",
+        "case": "upper",
+        "input_bytes_hex": "434f414e",
+        "source_flags": 1,
+        "raw_crc_hex": "6f2d7f3f",
+        "stored_hex": "3f7f2d6f",
+        "positions": [
+          {
+            "message": "east3",
+            "chunk": 0,
+            "half": "low"
+          }
+        ],
+        "historical_lumikki_orbit": false,
+        "already_seen_in_S01": true
+      },
+      {
+        "string": "lumikki",
+        "case": "original",
+        "input_bytes_hex": "6c756d696b6b69",
+        "source_flags": 64,
+        "raw_crc_hex": "7486f6ac",
+        "stored_hex": "acf68674",
+        "positions": [
+          {
+            "message": "east1",
+            "chunk": 0,
+            "half": "high"
+          }
+        ],
+        "historical_lumikki_orbit": true,
+        "already_seen_in_S01": true
+      }
+    ],
+    "identity_repacking_all_nine_matches_PHP": true
+  },
+  "null": {
+    "trials": 999,
+    "seed": 202610100040,
+    "rule": "One common uniform permutation of labels0..82 across all nine messages; reconstruct exact glyph coordinates/rows/delimiters and greedy base7 packing; score only unique first-low/high values.",
+    "exceedances": 9,
+    "add_one_tail": 0.01,
+    "histogram": {
+      "0": 990,
+      "1": 9
+    },
+    "mean": 0.009009009009009009,
+    "max": 1,
+    "unique_eligible_header_count_histogram": {
+      "12": 1,
+      "13": 4,
+      "14": 18,
+      "15": 24,
+      "16": 187,
+      "17": 113,
+      "18": 652
+    },
+    "uniform_target_expected_hits_diagnostic_only": 0.008717048919329222,
+    "promotion_rule": "At least1new distinct header hit and shared-label/repacking add-one tail<=.01, as exploratory lead only."
+  },
+  "numerical_line": "A40 SIGNAL: 1new header target; 2202321distinct fingerprint outputs; nullmean=0.009009, 9/999exceedances, p=0.010; COAN already seen inS01.",
+  "limitations": [
+    "Selection after S01's COAN annotation means this is not fresh validation and does not correct the entire historical idea-search process.",
+    "A lead under this focused null would require Tier2 protocol/prediction work before any decoder or author-intent claim.",
+    "Known lumikki orbit excluded by value everywhere. The real corpus has17eligible header targets after exclusion; controls usually have18. The known position itself is not deleted from controls.",
+    "Only fourcase UTF8 BZIP2 byte-swapped headers; no alternate variants, encodings, body positions or fairy-tale/language inference.",
+    "All nine Eye messages already exposed; no reserved raw-input access or blinded holdout.",
+    "S01 source chronology/license/coverage gaps remain; no new sources or downloads."
+  ],
+  "elapsed_seconds": 15.96799999999348
+}
