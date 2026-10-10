@@ -1,0 +1,835 @@
+{
+  "screen": "A46",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "reason": "No independently source-selected, fully determined subset contains exactly83 records.",
+  "authored_records": 307,
+  "literal_types": [
+    "ACTION_TYPE_PROJECTILE",
+    "ACTION_TYPE_STATIC_PROJECTILE",
+    "ACTION_TYPE_OTHER",
+    "ACTION_TYPE_MATERIAL",
+    "ACTION_TYPE_UTILITY",
+    "ACTION_TYPE_DRAW_MANY",
+    "ACTION_TYPE_MODIFIER",
+    "ACTION_TYPE_PASSIVE"
+  ],
+  "literal_levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    7
+  ],
+  "selector_count": 89,
+  "qualifying_subset_count": 0,
+  "eye_transforms": 0,
+  "null_replicates": 0,
+  "unknown_type_records": 0,
+  "unknown_spawn_pair_records": 0,
+  "selector_families": {
+    "type": {
+      "selectors": 8,
+      "known_count_distribution": {
+        "5": 1,
+        "11": 1,
+        "13": 1,
+        "22": 1,
+        "23": 1,
+        "34": 1,
+        "99": 1,
+        "100": 1
+      },
+      "unknown_membership_selectors": 0
+    },
+    "level": {
+      "selectors": 9,
+      "known_count_distribution": {
+        "6": 1,
+        "51": 1,
+        "67": 1,
+        "134": 1,
+        "139": 1,
+        "191": 1,
+        "196": 1,
+        "199": 1,
+        "217": 1
+      },
+      "unknown_membership_selectors": 0
+    },
+    "intersection": {
+      "selectors": 72,
+      "known_count_distribution": {
+        "0": 11,
+        "1": 4,
+        "2": 2,
+        "3": 4,
+        "4": 4,
+        "5": 7,
+        "6": 3,
+        "7": 1,
+        "8": 4,
+        "9": 1,
+        "10": 4,
+        "11": 1,
+        "12": 1,
+        "14": 2,
+        "15": 2,
+        "16": 1,
+        "18": 2,
+        "20": 1,
+        "21": 1,
+        "25": 1,
+        "27": 1,
+        "28": 1,
+        "30": 2,
+        "40": 1,
+        "47": 1,
+        "51": 1,
+        "55": 1,
+        "61": 1,
+        "68": 1,
+        "70": 1,
+        "75": 1,
+        "80": 1,
+        "81": 2
+      },
+      "unknown_membership_selectors": 0
+    }
+  },
+  "selector_counts": [
+    {
+      "selector": "type:ACTION_TYPE_PROJECTILE",
+      "family": "type",
+      "known_count": 100,
+      "possible_count": 100,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_STATIC_PROJECTILE",
+      "family": "type",
+      "known_count": 34,
+      "possible_count": 34,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_OTHER",
+      "family": "type",
+      "known_count": 23,
+      "possible_count": 23,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_MATERIAL",
+      "family": "type",
+      "known_count": 22,
+      "possible_count": 22,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_UTILITY",
+      "family": "type",
+      "known_count": 11,
+      "possible_count": 11,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_DRAW_MANY",
+      "family": "type",
+      "known_count": 13,
+      "possible_count": 13,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_MODIFIER",
+      "family": "type",
+      "known_count": 99,
+      "possible_count": 99,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "type:ACTION_TYPE_PASSIVE",
+      "family": "type",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:0",
+      "family": "level",
+      "known_count": 67,
+      "possible_count": 67,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:1",
+      "family": "level",
+      "known_count": 139,
+      "possible_count": 139,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:2",
+      "family": "level",
+      "known_count": 199,
+      "possible_count": 199,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:3",
+      "family": "level",
+      "known_count": 191,
+      "possible_count": 191,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:4",
+      "family": "level",
+      "known_count": 217,
+      "possible_count": 217,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:5",
+      "family": "level",
+      "known_count": 196,
+      "possible_count": 196,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:6",
+      "family": "level",
+      "known_count": 134,
+      "possible_count": 134,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:10",
+      "family": "level",
+      "known_count": 51,
+      "possible_count": 51,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "level:7",
+      "family": "level",
+      "known_count": 6,
+      "possible_count": 6,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:0",
+      "family": "intersection",
+      "known_count": 30,
+      "possible_count": 30,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:1",
+      "family": "intersection",
+      "known_count": 51,
+      "possible_count": 51,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:2",
+      "family": "intersection",
+      "known_count": 81,
+      "possible_count": 81,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:3",
+      "family": "intersection",
+      "known_count": 68,
+      "possible_count": 68,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:4",
+      "family": "intersection",
+      "known_count": 75,
+      "possible_count": 75,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:5",
+      "family": "intersection",
+      "known_count": 55,
+      "possible_count": 55,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:6",
+      "family": "intersection",
+      "known_count": 47,
+      "possible_count": 47,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:10",
+      "family": "intersection",
+      "known_count": 14,
+      "possible_count": 14,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PROJECTILE:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:0",
+      "family": "intersection",
+      "known_count": 15,
+      "possible_count": 15,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:1",
+      "family": "intersection",
+      "known_count": 20,
+      "possible_count": 20,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:2",
+      "family": "intersection",
+      "known_count": 25,
+      "possible_count": 25,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:3",
+      "family": "intersection",
+      "known_count": 18,
+      "possible_count": 18,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:4",
+      "family": "intersection",
+      "known_count": 27,
+      "possible_count": 27,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:5",
+      "family": "intersection",
+      "known_count": 28,
+      "possible_count": 28,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:6",
+      "family": "intersection",
+      "known_count": 21,
+      "possible_count": 21,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:10",
+      "family": "intersection",
+      "known_count": 4,
+      "possible_count": 4,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_STATIC_PROJECTILE:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:0",
+      "family": "intersection",
+      "known_count": 1,
+      "possible_count": 1,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:1",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:2",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:3",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:4",
+      "family": "intersection",
+      "known_count": 1,
+      "possible_count": 1,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:5",
+      "family": "intersection",
+      "known_count": 8,
+      "possible_count": 8,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:6",
+      "family": "intersection",
+      "known_count": 8,
+      "possible_count": 8,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:10",
+      "family": "intersection",
+      "known_count": 8,
+      "possible_count": 8,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_OTHER:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:0",
+      "family": "intersection",
+      "known_count": 6,
+      "possible_count": 6,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:1",
+      "family": "intersection",
+      "known_count": 8,
+      "possible_count": 8,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:2",
+      "family": "intersection",
+      "known_count": 10,
+      "possible_count": 10,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:3",
+      "family": "intersection",
+      "known_count": 10,
+      "possible_count": 10,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:4",
+      "family": "intersection",
+      "known_count": 15,
+      "possible_count": 15,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:5",
+      "family": "intersection",
+      "known_count": 18,
+      "possible_count": 18,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:6",
+      "family": "intersection",
+      "known_count": 14,
+      "possible_count": 14,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:10",
+      "family": "intersection",
+      "known_count": 2,
+      "possible_count": 2,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MATERIAL:7",
+      "family": "intersection",
+      "known_count": 6,
+      "possible_count": 6,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:0",
+      "family": "intersection",
+      "known_count": 4,
+      "possible_count": 4,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:1",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:2",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:3",
+      "family": "intersection",
+      "known_count": 1,
+      "possible_count": 1,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:4",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:5",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:6",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:10",
+      "family": "intersection",
+      "known_count": 6,
+      "possible_count": 6,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_UTILITY:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:0",
+      "family": "intersection",
+      "known_count": 4,
+      "possible_count": 4,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:1",
+      "family": "intersection",
+      "known_count": 10,
+      "possible_count": 10,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:2",
+      "family": "intersection",
+      "known_count": 12,
+      "possible_count": 12,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:3",
+      "family": "intersection",
+      "known_count": 11,
+      "possible_count": 11,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:4",
+      "family": "intersection",
+      "known_count": 10,
+      "possible_count": 10,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:5",
+      "family": "intersection",
+      "known_count": 9,
+      "possible_count": 9,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:6",
+      "family": "intersection",
+      "known_count": 7,
+      "possible_count": 7,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:10",
+      "family": "intersection",
+      "known_count": 1,
+      "possible_count": 1,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_DRAW_MANY:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:0",
+      "family": "intersection",
+      "known_count": 4,
+      "possible_count": 4,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:1",
+      "family": "intersection",
+      "known_count": 40,
+      "possible_count": 40,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:2",
+      "family": "intersection",
+      "known_count": 61,
+      "possible_count": 61,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:3",
+      "family": "intersection",
+      "known_count": 80,
+      "possible_count": 80,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:4",
+      "family": "intersection",
+      "known_count": 81,
+      "possible_count": 81,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:5",
+      "family": "intersection",
+      "known_count": 70,
+      "possible_count": 70,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:6",
+      "family": "intersection",
+      "known_count": 30,
+      "possible_count": 30,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:10",
+      "family": "intersection",
+      "known_count": 16,
+      "possible_count": 16,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_MODIFIER:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:0",
+      "family": "intersection",
+      "known_count": 3,
+      "possible_count": 3,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:1",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:2",
+      "family": "intersection",
+      "known_count": 5,
+      "possible_count": 5,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:3",
+      "family": "intersection",
+      "known_count": 3,
+      "possible_count": 3,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:4",
+      "family": "intersection",
+      "known_count": 3,
+      "possible_count": 3,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:5",
+      "family": "intersection",
+      "known_count": 3,
+      "possible_count": 3,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:6",
+      "family": "intersection",
+      "known_count": 2,
+      "possible_count": 2,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:10",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    },
+    {
+      "selector": "intersection:ACTION_TYPE_PASSIVE:7",
+      "family": "intersection",
+      "known_count": 0,
+      "possible_count": 0,
+      "unknown_count": 0,
+      "qualifies": false
+    }
+  ],
+  "language_result": null,
+  "local_checks": {
+    "literal_and_conditional_metadata": true,
+    "positive_not_nonzero_probability": true,
+    "function_body_and_nested_table_fields_ignored": true,
+    "csv_alignment_and_duplicate_fields_unknown": true,
+    "declaration_order_agrees_with_S04": true
+  },
+  "elapsed_seconds": 0.544734499999322,
+  "limits": [
+    "Static authored metadata selectors only; this is not runtime spawn availability or a proof excluding spell codebooks.",
+    "Single types, single positive-probability literal levels and their pairwise intersections only; no arbitrary subsets/unions/count tuning.",
+    "Conditional/nonliteral/duplicate/misaligned fields remain UNKNOWN, with no inferred defaults.",
+    "The retrospective wand type0 probability83% is not a subset size, plaintext result, or statistical signal.",
+    "No translations, action/Lua/game execution, downloads, cipher key recovery, blind test, freeze, independent review, or map update."
+  ]
+}

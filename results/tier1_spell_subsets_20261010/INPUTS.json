@@ -1,0 +1,99 @@
+{
+  "screen": "A46",
+  "date": "2026-10-10",
+  "tier": 1,
+  "owned_paths": [
+    "scripts/tier1_spell_subsets.py",
+    "results/tier1_spell_subsets_20261010/**"
+  ],
+  "selector_family_predeclared": {
+    "type": "Every single literal ACTION_TYPE_* identifier appearing as a top-level authored record type.",
+    "level": "Every single integer appearing in a literal spawn_level CSV; membership requires a strictly positive aligned literal spawn_probability at that level.",
+    "intersection": "The complete Cartesian product of those types and levels, with both memberships required.",
+    "order": "Original authored actions-table record declaration order only.",
+    "qualify": "Exactly 83 records and zero unresolved membership records. No count tuning, unions, reversal, sorting, threshold variants, truncation or padding.",
+    "unknown": "Missing, duplicated, conditional or nonliteral relevant fields remain UNKNOWN; no defaults or runtime evaluation.",
+    "mapping_if_qualified": "Literal ID and literal name-key initials, S04 normalization/scorer, origin 0 or 1 cyclic inside the exact 83-record subset: index=(label-origin)%83.",
+    "score_if_qualified": "Whole-menu maximum of S04 mean corpus bigram log-lift over both named corpora, with the same maximum in 199 common-label controls.",
+    "message_scope_if_qualified": "Same S04 complete canonical messages, including shared headers; all nine known, no held-out claim."
+  },
+  "archive": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak",
+    "sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "bytes": 34614072,
+    "index_entries": 12144
+  },
+  "only_source_member_opened": {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "bytes": 282703
+  },
+  "exact_prior_scope_receipts": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "sha256": "a50144c376753719a05dfa5f6503f74c3547403c8c5b375e68cedfc63fab7530",
+      "bytes": 34301
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "bytes": 567890
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_game_codebooks.py",
+      "sha256": "79f965d1bbd7953fcdda2acac096962f2515b50588adda28ef70024e0527ec32",
+      "bytes": 23441
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_codebooks_20261010\\INPUTS.json",
+      "sha256": "61b4707d41d93099284fcdc6333a8b4d81ade51f64c8204de2f661dc6f8676a0",
+      "bytes": 43116
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_codebooks_20261010\\RESULT.json",
+      "sha256": "0976b79701cb9a599b4ff5045d516502c3947a23c2afd9c3da92b4b98193ac14",
+      "bytes": 6780
+    }
+  ],
+  "duplicate_check": "Root ledger A46 is untested. Exact S04 script candidates are complete contiguous83 windows and full-list modulo; no type/spawn subset selection. Map exact keyword check found no authored subset screen. Existing historical deck/cipher tests are different transforms.",
+  "messages": {
+    "opened_for_screen": false,
+    "transforms": 0
+  },
+  "corpora": {},
+  "conditional_input_allowlist_if_qualified": [
+    "data/derived/messages.json",
+    "data/reference_texts/kalevala_english_pg5186.txt",
+    "data/reference_texts/kalevala_finnish_pg7000.txt"
+  ],
+  "script_sha256": "671155f43313e48e9331fd63405cbcdea2c17de4a53557baeec876865d3312bd",
+  "dependency": "Python 3.12 standard library only; guarded exact root S04 helper definitions imported, main never called.",
+  "seed_if_qualified": 2026101046,
+  "requested_nulls_if_qualified": 199,
+  "actual_nulls": 0,
+  "generated_manifest": [
+    {
+      "path": "generated/declared_menu.json",
+      "bytes": 1234,
+      "sha256": "250e55a1ae971be02b1bd353d20fcea577a42dde19244207aef16b74c0f55db3"
+    },
+    {
+      "path": "generated/authored_metadata.json",
+      "bytes": 208411,
+      "sha256": "246a82014324406dd2c8a3e19b05d3c8cb561e8cc798c0db9126513ff1e52517"
+    },
+    {
+      "path": "generated/selector_membership.json",
+      "bytes": 58623,
+      "sha256": "421229051cea86118d8f337317c1c2aaa7fe8da25acd5510e5a8e06087f34c90"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    }
+  ],
+  "regenerate": "python scripts/tier1_spell_subsets.py --run --nulls 199",
+  "decision": "No determined exact83 subset => UNCLEAR source preflight, zero Eye transforms/nulls. Otherwise SIGNAL only whole-menu p<=.01, NOTHING for that bounded menu otherwise. Subset count83 alone never SIGNAL.",
+  "null_rule_if_qualified": "Shared uniform permutation0..82 for all nine and all maps, each replicate; identical S04 corpora/scorer and whole-menu maximum."
+}

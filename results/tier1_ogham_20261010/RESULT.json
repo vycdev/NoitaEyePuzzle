@@ -1,0 +1,2114 @@
+{
+  "screen": "A43",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Four direction groups and same-direction closed run lengths1..5 produce a source-fixed twenty-letter Ogham-like transcription.",
+  "primary_sources": [
+    {
+      "institution": "Unicode Consortium",
+      "title": "Unicode18.0 Ogham chart",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/PDF/U1680.pdf",
+      "page": 2,
+      "accessed_UTC_date": "2026-10-10",
+      "verified": "Extracted official chart names U+1681..U+1694 supply the20 traditional letters in four consecutive five-letter groups. U+1695..U+169A forfeda excluded.",
+      "content_hash": null
+    },
+    {
+      "institution": "National Museum of Ireland",
+      "title": "Ogham Code",
+      "url": "https://www.museum.ie/getmedia/20be02ca-d1b9-4bf1-9d77-fe203c05eada/Ogham-Code_EDIT-(003).pdf",
+      "page": 3,
+      "accessed_UTC_date": "2026-10-10",
+      "verified": "Official educational table shows the requested basic groups, with V rather than F for Fearn. Its printed groups read R Z NG G M / Q C T D H / N S V L B / I E U O A; reversing each group gives the fixed count1..5 order.",
+      "content_hash": null
+    },
+    {
+      "institution": "University College Cork / Irish Tree Explorers Network",
+      "title": "The Tree Ogham Alphabet",
+      "url": "https://www.ucc.ie/en/media/research/iten/TheTreeOghamAlphabetInitialsRevisedJune2024.pdf",
+      "page": 1,
+      "accessed_UTC_date": "2026-10-10",
+      "verified": "The official academic table explicitly lists F/V for Fearn, H for Huath, Ng for nGetal, Z or SS for Straif, and C/K for Coll. This supports the declared F,H,NG,Z,C transcription while documenting alternatives.",
+      "content_hash": null
+    }
+  ],
+  "menu": {
+    "groups_count1_to5": [
+      [
+        "B",
+        "L",
+        "F",
+        "S",
+        "N"
+      ],
+      [
+        "H",
+        "D",
+        "T",
+        "C",
+        "Q"
+      ],
+      [
+        "M",
+        "G",
+        "NG",
+        "Z",
+        "R"
+      ],
+      [
+        "A",
+        "O",
+        "U",
+        "E",
+        "I"
+      ]
+    ],
+    "unicode_names_U1681_to1694": [
+      "BEITH",
+      "LUIS",
+      "FEARN",
+      "SAIL",
+      "NION",
+      "UATH",
+      "DAIR",
+      "TINNE",
+      "COLL",
+      "CEIRT",
+      "MUIN",
+      "GORT",
+      "NGEADAL",
+      "STRAIF",
+      "RUIS",
+      "AILM",
+      "ONN",
+      "UR",
+      "EADHADH",
+      "IODHADH"
+    ],
+    "transcription": "Literal fixed F,H,C,NG,Z. NG expands to two scored characters N,G; no V,K,SS variant is tested. Ancient phonetic values of Uath/Straif are not asserted.",
+    "D4": {
+      "base": {
+        "up": 0,
+        "right": 1,
+        "down": 2,
+        "left": 3
+      },
+      "formula": "group_index = (rotation + sign*(orientation_digit-1)) %4",
+      "rotations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "scope": "Eight symmetries of the declared cyclic compass order, not all24 group permutations. Compass assignment is experimental, not historical stem-line geometry."
+    },
+    "framings": [
+      "physical_rows",
+      "canonical_digits"
+    ],
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "centres": [
+      "boundary",
+      "word_space"
+    ],
+    "headers": "Suppress first16 canonical labels and their48 physical cells per message before framing.",
+    "physical": "Music.streams original row fragments, split at suppressed gaps. No cross-row/gap joining.",
+    "canonical": "One body per message in canonical trigram-digit order, including leading zeros.",
+    "direction": "Reverse each declared frame before run parsing when reverse is selected.",
+    "run_rule": "Maximal consecutive same-direction noncentre run. A different direction or centre closes it. Length1..5 selects the respective group letter; greater lengths emit INVALID, never chunks/modulo.",
+    "tail_rule": "A pending noncentre run at EOF emits one UNKNOWN slot, irrespective of its measured length. Centre is an explicit terminator; EOF is not.",
+    "centre_boundary": "Centre closes a pending run and emits no character; decoded letters remain adjacent across centres.",
+    "centre_word_space": "Each maximal centre run emits one literal space, including leading/trailing spaces. No additional output whitespace normalization.",
+    "mask_rule": "Unknown masked cells do not become centres; physical gaps reset frames and pending runs become UNKNOWN.",
+    "mapping_cases": 64,
+    "corpus_cases": 2,
+    "primary": "Whole-menu maximum mean themes.model joint-bigram log probability, pooled within-fragment edges after literal NG expansion, over both fixed corpora.",
+    "unknown_invalid": "Each contributes one None character slot. Every adjacent edge containing one retains corpus floor and denominator. No joining across an invalid run or frame boundary.",
+    "scorer": "Unchanged NFC-uppercase space+A-Z+ÅÄÖ add-one JOINT bigram model; corpus whitespace collapsed, candidate output whitespace left literal. Internal NG edges are scored identically in actual and controls.",
+    "eligibility": "At least two character slots per message and at least one scored edge pooled; same actual/null rule.",
+    "validity_diagnostic": "Maximum valid closed-letter-run fraction over full menu. Denominator includes INVALID and UNKNOWN runs, excludes centre spaces. Separately menu-calibrated; never a SIGNAL gate.",
+    "decision": "SIGNAL only if the sole primary language whole-menu p <=.01.",
+    "null": "199 uniform common permutations of labels0..82, shared across all nine messages; reconstruct physical digits, apply identical header suppression, rerun entire menu and both corpora."
+  },
+  "observed": {
+    "language_max": -6.947116960055093,
+    "valid_letter_count": 1643,
+    "valid_run_denominator": 1650,
+    "validity_fraction_max": 0.9957575757575757,
+    "eligible_mapping_cases": 64,
+    "eligible_language_cases": 128,
+    "language_winner": {
+      "rotation": 3,
+      "sign": 1,
+      "orientation_to_group": {
+        "up": 3,
+        "right": 0,
+        "down": 1,
+        "left": 2
+      },
+      "framing": "canonical_digits",
+      "direction": "forward",
+      "centre_policy": "word_space",
+      "corpus": "english"
+    },
+    "language_details": {
+      "event_counts": {
+        "LETTER": 1643,
+        "SPACE": 509,
+        "UNKNOWN": 7
+      },
+      "run_slots": 1650,
+      "within_fragment_pairs": 2150,
+      "character_slots": 2159,
+      "per_message": {
+        "east1": {
+          "LETTER": 153,
+          "character_slots": 199,
+          "NG_expansions": 0,
+          "SPACE": 45,
+          "UNKNOWN": 1
+        },
+        "west1": {
+          "LETTER": 165,
+          "character_slots": 216,
+          "NG_expansions": 0,
+          "SPACE": 50,
+          "UNKNOWN": 1
+        },
+        "east2": {
+          "LETTER": 185,
+          "character_slots": 251,
+          "NG_expansions": 0,
+          "SPACE": 65,
+          "UNKNOWN": 1
+        },
+        "west2": {
+          "LETTER": 150,
+          "character_slots": 200,
+          "NG_expansions": 0,
+          "SPACE": 49,
+          "UNKNOWN": 1
+        },
+        "east3": {
+          "LETTER": 226,
+          "character_slots": 296,
+          "NG_expansions": 0,
+          "SPACE": 69,
+          "UNKNOWN": 1
+        },
+        "west3": {
+          "LETTER": 195,
+          "character_slots": 255,
+          "NG_expansions": 0,
+          "SPACE": 60
+        },
+        "east4": {
+          "LETTER": 193,
+          "character_slots": 250,
+          "NG_expansions": 0,
+          "SPACE": 56,
+          "UNKNOWN": 1
+        },
+        "west4": {
+          "LETTER": 196,
+          "character_slots": 253,
+          "NG_expansions": 0,
+          "SPACE": 57
+        },
+        "east5": {
+          "LETTER": 180,
+          "character_slots": 239,
+          "NG_expansions": 0,
+          "SPACE": 58,
+          "UNKNOWN": 1
+        }
+      },
+      "previews": [
+        {
+          "message": "east1",
+          "fragment": 0,
+          "first100_character_slots": "HO AH H H H BA M BHAG AHA HABAH LDO MA HM AH B ABH A A BM MABM AMBAHMAMHAHB HMAMH BHAMB HMAGBMBU A G"
+        },
+        {
+          "message": "west1",
+          "fragment": 0,
+          "first100_character_slots": "HO AH H H H BA M BHAG O M BU B BHO MA HM A A AB M M BM MABM AMBAHMAMHAHB HMAMH BHAMB HMAGAHMA ABAMH "
+        },
+        {
+          "message": "east2",
+          "fragment": 0,
+          "first100_character_slots": "HO AH H H H BA M BHAG ABHMH AB B AMAMHBHAHA MFMBABAH AGH H H HABO HMAMBAH HA O BHLMA MAGLMLH UGU BH "
+        },
+        {
+          "message": "west2",
+          "fragment": 0,
+          "first100_character_slots": "OB GBA LOMB L MA LAGB MOMA ABA H BOBA M AM AHF BDAB AMAHMA ML B DABAHBHA A ADBMA DA H BAMBH HOMA F D"
+        },
+        {
+          "message": "east3",
+          "fragment": 0,
+          "first100_character_slots": "L LH ABAMB BMAM BGBAMAHAHA BHL BDO MBAB B AH ABM LAMAMHUH A BHA H ABOBHB BA MA AHAH BH AM H BA ABML "
+        },
+        {
+          "message": "west3",
+          "fragment": 0,
+          "first100_character_slots": "AS OMA HBG B HBOB BA D HMAD HMHUHB MF AMAMOGOL AH ABAH MADAMB HLHBH M MUBAHM HU ALA O HAHABDBABOMB A"
+        },
+        {
+          "message": "east4",
+          "fragment": 0,
+          "first100_character_slots": "BD HABA A AMBH BAHMABH A DA D A MOML LHBADA HL MH MH AMHB MBA HMNM BMAML ABM H A BOMBAM BAHBDBHMH MA"
+        },
+        {
+          "message": "west4",
+          "fragment": 0,
+          "first100_character_slots": "BD HABA A AMF MAHA ABMLA HAHABAB BAB HM ABHA DA BABM HLGHUBM BMH H A BH ADBHALMABDO MH GB BABO BMAH "
+        },
+        {
+          "message": "east5",
+          "fragment": 0,
+          "first100_character_slots": "BD HABA A AMBOH MABAMAHM DA D ABAMOML LD MA B F M A AGAMHB MBA B NMLHM B BAB MLAHAMHBHL H ABOMOBO U "
+        }
+      ],
+      "complete_all_nine_literal_decodings": false
+    },
+    "validity_winner": {
+      "rotation": 0,
+      "sign": 1,
+      "orientation_to_group": {
+        "up": 0,
+        "right": 1,
+        "down": 2,
+        "left": 3
+      },
+      "framing": "canonical_digits",
+      "direction": "forward",
+      "centre_policy": "boundary",
+      "corpus": null
+    },
+    "validity_details": {
+      "event_counts": {
+        "LETTER": 1643,
+        "UNKNOWN": 7
+      },
+      "run_slots": 1650,
+      "within_fragment_pairs": 1646,
+      "character_slots": 1655,
+      "per_message": {
+        "east1": {
+          "LETTER": 153,
+          "character_slots": 155,
+          "NG_expansions": 1,
+          "UNKNOWN": 1
+        },
+        "west1": {
+          "LETTER": 165,
+          "character_slots": 167,
+          "NG_expansions": 1,
+          "UNKNOWN": 1
+        },
+        "east2": {
+          "LETTER": 185,
+          "character_slots": 186,
+          "NG_expansions": 0,
+          "UNKNOWN": 1
+        },
+        "west2": {
+          "LETTER": 150,
+          "character_slots": 152,
+          "NG_expansions": 1,
+          "UNKNOWN": 1
+        },
+        "east3": {
+          "LETTER": 226,
+          "character_slots": 227,
+          "NG_expansions": 0,
+          "UNKNOWN": 1
+        },
+        "west3": {
+          "LETTER": 195,
+          "character_slots": 195,
+          "NG_expansions": 0
+        },
+        "east4": {
+          "LETTER": 193,
+          "character_slots": 196,
+          "NG_expansions": 2,
+          "UNKNOWN": 1
+        },
+        "west4": {
+          "LETTER": 196,
+          "character_slots": 196,
+          "NG_expansions": 0
+        },
+        "east5": {
+          "LETTER": 180,
+          "character_slots": 181,
+          "NG_expansions": 0,
+          "UNKNOWN": 1
+        }
+      },
+      "previews": [
+        {
+          "message": "east1",
+          "fragment": 0,
+          "first100_character_slots": "MLBMMMMHBAHMBOBMBMBHBMDGLABMABMHBHMBBHAABHABAHBMABAMBMHMABAMHMBAHMABOHAHFBOMBGHBAHMHLMBOBMBDALFBBAHA"
+        },
+        {
+          "message": "west1",
+          "fragment": 0,
+          "first100_character_slots": "MLBMMMMHBAHMBOLAHFHHMLABMABBBHAAHAABHABAHBMABAMBMHMABAMHMBAHMABOBMABBHBAMTABNGABMHATAFHAMAMHMHSMBDAM"
+        },
+        {
+          "message": "east2",
+          "fragment": 0,
+          "first100_character_slots": "MLBMMMMHBAHMBOBHMAMBHHBABAMHMBMBATAHBHBMBOMMMMBHLMABAHBMMBLHMDABABODADMFOFHMMBHBAOBBMHHDMLDFAHAHAABM"
+        },
+        {
+          "message": "west2",
+          "fragment": 0,
+          "first100_character_slots": "LHOHBDLAHDABDBOHALABBHBMHLHBABABMTHGBHBABMABADHGBHBMHMBBBGHABGBMHBAHMMLABTGHBOQAHHMLHBHMBTHMBAHMDDAB"
+        },
+        {
+          "message": "east3",
+          "fragment": 0,
+          "first100_character_slots": "DDMBHBAHHABAHOHBABMBMBHMDHGLAHBHHBMBHADBABAMFMBHMBMBHLHMHHBABBMBMHMBAMHBBHADBMHHMMADBHHLHBMBAHABHBMH"
+        },
+        {
+          "message": "west3",
+          "fragment": 0,
+          "first100_character_slots": "BCLABMHOHMHLHHBGMABGMAMFMHATBABALOLDBMBHBMABGBAHMDMHMAAFHBMAMFBDBLMBMBHGHBHLAHBHHMAHABMFALGGBHABAHBG"
+        },
+        {
+          "message": "east4",
+          "fragment": 0,
+          "first100_character_slots": "HGMBHBBBAHMHBMABHMBGBGBALADDMHBGBMDAMAMBAMHAHBMAQAHABADBHAMBHLAHBAHBMHGHMAMABBHMBAHAMBADGHLABAMMBBMA"
+        },
+        {
+          "message": "west4",
+          "fragment": 0,
+          "first100_character_slots": "HGMBHBBBATABMBBHADBMBMBHBHHBHMABHMBGBHBHAMDOMFHAHAMMBHMBGHMBDABHGLAMOHHBHLHABMBBHGHAHBDLHHABHAMHAABB"
+        },
+        {
+          "message": "east5",
+          "fragment": 0,
+          "first100_character_slots": "HGMBHBBBAHLMABHBABMAGBGBHBALADDGABHTABBOBAMHAHBHQADMAHHBHADBMBAMHMDMBHLALHLFMABBBMLABABBHLHABHBLAMHA"
+        }
+      ],
+      "complete_all_nine_literal_decodings": false
+    }
+  },
+  "primary": {
+    "metric": "sole primary whole-menu language maximum",
+    "actual": -6.947116960055093,
+    "null_ge": 130,
+    "null_replicates": 199,
+    "p": 0.655,
+    "null_mean": -6.920488940880934,
+    "null_min": -7.1170157172179405,
+    "null_max": -6.74682134199084
+  },
+  "validity_diagnostic": {
+    "actual": 0.9957575757575757,
+    "count": 1643,
+    "denominator": 1650,
+    "null_ge": 123,
+    "null_replicates": 199,
+    "p": 0.62,
+    "selection_rule": "Descriptive full-menu validity only, not a SIGNAL gate."
+  },
+  "framing_metadata": {
+    "physical_rows": {
+      "frames": 86,
+      "body_cells": 2676,
+      "frames_per_message": {
+        "east1": 8,
+        "west1": 8,
+        "east2": 10,
+        "west2": 8,
+        "east3": 12,
+        "west3": 10,
+        "east4": 10,
+        "west4": 10,
+        "east5": 10
+      }
+    },
+    "canonical_digits": {
+      "frames": 9,
+      "body_cells": 2676,
+      "frames_per_message": {
+        "east1": 1,
+        "west1": 1,
+        "east2": 1,
+        "west2": 1,
+        "east3": 1,
+        "west3": 1,
+        "east4": 1,
+        "west4": 1,
+        "east5": 1
+      }
+    }
+  },
+  "null": {
+    "seed": 2026101043,
+    "replicates": 199,
+    "permutation_array_sha256": "c825e178a819edcd3ffbdbb28186566434fea7487daab55a6537105bf7637f4a",
+    "maxima": [
+      {
+        "language_max": -6.850628315750929,
+        "valid_letter_count": 1615,
+        "valid_run_denominator": 1618,
+        "validity_fraction_max": 0.9981458590852905,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.905481463813653,
+        "valid_letter_count": 1630,
+        "valid_run_denominator": 1636,
+        "validity_fraction_max": 0.9963325183374083,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.782941647868353,
+        "valid_letter_count": 1645,
+        "valid_run_denominator": 1651,
+        "validity_fraction_max": 0.9963658388855239,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.029771089220304,
+        "valid_letter_count": 1680,
+        "valid_run_denominator": 1689,
+        "validity_fraction_max": 0.9946714031971581,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.873270988234827,
+        "valid_letter_count": 1634,
+        "valid_run_denominator": 1642,
+        "validity_fraction_max": 0.9951278928136419,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.864521719631425,
+        "valid_letter_count": 1653,
+        "valid_run_denominator": 1662,
+        "validity_fraction_max": 0.9945848375451264,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.918036427464954,
+        "valid_letter_count": 1629,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.9951130116065975,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.026927049454923,
+        "valid_letter_count": 1630,
+        "valid_run_denominator": 1636,
+        "validity_fraction_max": 0.9963325183374083,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.974649918412685,
+        "valid_letter_count": 1607,
+        "valid_run_denominator": 1616,
+        "validity_fraction_max": 0.994430693069307,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.97975169736051,
+        "valid_letter_count": 1609,
+        "valid_run_denominator": 1617,
+        "validity_fraction_max": 0.9950525664811379,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8275316978913825,
+        "valid_letter_count": 1619,
+        "valid_run_denominator": 1626,
+        "validity_fraction_max": 0.9956949569495694,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.872594787669921,
+        "valid_letter_count": 1629,
+        "valid_run_denominator": 1634,
+        "validity_fraction_max": 0.9969400244798041,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.959265579088055,
+        "valid_letter_count": 1633,
+        "valid_run_denominator": 1638,
+        "validity_fraction_max": 0.996947496947497,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.981013248488351,
+        "valid_letter_count": 1676,
+        "valid_run_denominator": 1681,
+        "validity_fraction_max": 0.9970255800118977,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.809591943386299,
+        "valid_letter_count": 1570,
+        "valid_run_denominator": 1574,
+        "validity_fraction_max": 0.9974587039390089,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8819669917408595,
+        "valid_letter_count": 1622,
+        "valid_run_denominator": 1624,
+        "validity_fraction_max": 0.9987684729064039,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.949806818144913,
+        "valid_letter_count": 1672,
+        "valid_run_denominator": 1680,
+        "validity_fraction_max": 0.9952380952380953,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.890126964844966,
+        "valid_letter_count": 1601,
+        "valid_run_denominator": 1603,
+        "validity_fraction_max": 0.9987523393636931,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.991841033782746,
+        "valid_letter_count": 1594,
+        "valid_run_denominator": 1599,
+        "validity_fraction_max": 0.9968730456535334,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.879315436434422,
+        "valid_letter_count": 1583,
+        "valid_run_denominator": 1588,
+        "validity_fraction_max": 0.9968513853904282,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.881311407205351,
+        "valid_letter_count": 1593,
+        "valid_run_denominator": 1597,
+        "validity_fraction_max": 0.9974953036944271,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.896989223842028,
+        "valid_letter_count": 1627,
+        "valid_run_denominator": 1634,
+        "validity_fraction_max": 0.9957160342717258,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.910793237949024,
+        "valid_letter_count": 1655,
+        "valid_run_denominator": 1662,
+        "validity_fraction_max": 0.9957882069795427,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.924422196494667,
+        "valid_letter_count": 1623,
+        "valid_run_denominator": 1630,
+        "validity_fraction_max": 0.9957055214723927,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.833667620378,
+        "valid_letter_count": 1617,
+        "valid_run_denominator": 1623,
+        "validity_fraction_max": 0.9963031423290203,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.911434841859189,
+        "valid_letter_count": 1610,
+        "valid_run_denominator": 1615,
+        "validity_fraction_max": 0.9969040247678018,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.910935766719517,
+        "valid_letter_count": 1658,
+        "valid_run_denominator": 1664,
+        "validity_fraction_max": 0.9963942307692307,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.888418434477242,
+        "valid_letter_count": 1622,
+        "valid_run_denominator": 1628,
+        "validity_fraction_max": 0.9963144963144963,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9230925932691045,
+        "valid_letter_count": 1629,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.9951130116065975,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.954476254473819,
+        "valid_letter_count": 1624,
+        "valid_run_denominator": 1631,
+        "validity_fraction_max": 0.9957081545064378,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.01814758226166,
+        "valid_letter_count": 1640,
+        "valid_run_denominator": 1645,
+        "validity_fraction_max": 0.9969604863221885,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.97572647808381,
+        "valid_letter_count": 1632,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.9969456322541234,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.849419126696261,
+        "valid_letter_count": 1625,
+        "valid_run_denominator": 1627,
+        "validity_fraction_max": 0.9987707437000615,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.0154097716245,
+        "valid_letter_count": 1631,
+        "valid_run_denominator": 1635,
+        "validity_fraction_max": 0.9975535168195718,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.844954476534013,
+        "valid_letter_count": 1612,
+        "valid_run_denominator": 1617,
+        "validity_fraction_max": 0.9969078540507111,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.87831865720606,
+        "valid_letter_count": 1625,
+        "valid_run_denominator": 1630,
+        "validity_fraction_max": 0.9969325153374233,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.016196441449404,
+        "valid_letter_count": 1656,
+        "valid_run_denominator": 1664,
+        "validity_fraction_max": 0.9951923076923077,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.868164065966337,
+        "valid_letter_count": 1601,
+        "valid_run_denominator": 1609,
+        "validity_fraction_max": 0.9950279676817899,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.809464199006119,
+        "valid_letter_count": 1594,
+        "valid_run_denominator": 1597,
+        "validity_fraction_max": 0.9981214777708203,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.941401073827099,
+        "valid_letter_count": 1616,
+        "valid_run_denominator": 1621,
+        "validity_fraction_max": 0.9969154842689698,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8987318556252095,
+        "valid_letter_count": 1631,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.996334758704948,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.809146674229737,
+        "valid_letter_count": 1648,
+        "valid_run_denominator": 1655,
+        "validity_fraction_max": 0.9957703927492447,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.946808736750436,
+        "valid_letter_count": 1659,
+        "valid_run_denominator": 1667,
+        "validity_fraction_max": 0.9952009598080384,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.976706968550661,
+        "valid_letter_count": 1639,
+        "valid_run_denominator": 1644,
+        "validity_fraction_max": 0.9969586374695864,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.975553768994719,
+        "valid_letter_count": 1635,
+        "valid_run_denominator": 1641,
+        "validity_fraction_max": 0.9963436928702011,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.870626928444638,
+        "valid_letter_count": 1646,
+        "valid_run_denominator": 1652,
+        "validity_fraction_max": 0.9963680387409201,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.084114801155597,
+        "valid_letter_count": 1687,
+        "valid_run_denominator": 1693,
+        "validity_fraction_max": 0.9964559952746603,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.916101351356727,
+        "valid_letter_count": 1605,
+        "valid_run_denominator": 1610,
+        "validity_fraction_max": 0.9968944099378882,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.916188409739653,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1650,
+        "validity_fraction_max": 0.9963636363636363,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.804287710126552,
+        "valid_letter_count": 1603,
+        "valid_run_denominator": 1610,
+        "validity_fraction_max": 0.9956521739130435,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.053550760309015,
+        "valid_letter_count": 1623,
+        "valid_run_denominator": 1630,
+        "validity_fraction_max": 0.9957055214723927,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.814908896979821,
+        "valid_letter_count": 1610,
+        "valid_run_denominator": 1612,
+        "validity_fraction_max": 0.9987593052109182,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.835031881641178,
+        "valid_letter_count": 1622,
+        "valid_run_denominator": 1629,
+        "validity_fraction_max": 0.9957028852056476,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8365775659564845,
+        "valid_letter_count": 1628,
+        "valid_run_denominator": 1635,
+        "validity_fraction_max": 0.9957186544342508,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.975682206494996,
+        "valid_letter_count": 1621,
+        "valid_run_denominator": 1628,
+        "validity_fraction_max": 0.9957002457002457,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.861119910553316,
+        "valid_letter_count": 1610,
+        "valid_run_denominator": 1617,
+        "validity_fraction_max": 0.9956709956709957,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8602859534632215,
+        "valid_letter_count": 1639,
+        "valid_run_denominator": 1645,
+        "validity_fraction_max": 0.9963525835866262,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.819048126097237,
+        "valid_letter_count": 1604,
+        "valid_run_denominator": 1609,
+        "validity_fraction_max": 0.9968924798011187,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.919915277185062,
+        "valid_letter_count": 1634,
+        "valid_run_denominator": 1639,
+        "validity_fraction_max": 0.9969493593654668,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.913772083446038,
+        "valid_letter_count": 1620,
+        "valid_run_denominator": 1623,
+        "validity_fraction_max": 0.9981515711645101,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.896591831045099,
+        "valid_letter_count": 1646,
+        "valid_run_denominator": 1651,
+        "validity_fraction_max": 0.9969715324046032,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.945644389316742,
+        "valid_letter_count": 1625,
+        "valid_run_denominator": 1632,
+        "validity_fraction_max": 0.9957107843137255,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8673811267583895,
+        "valid_letter_count": 1566,
+        "valid_run_denominator": 1569,
+        "validity_fraction_max": 0.9980879541108987,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.05935807034114,
+        "valid_letter_count": 1701,
+        "valid_run_denominator": 1707,
+        "validity_fraction_max": 0.9964850615114236,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9777509640017366,
+        "valid_letter_count": 1655,
+        "valid_run_denominator": 1658,
+        "validity_fraction_max": 0.9981905910735827,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.920984852254507,
+        "valid_letter_count": 1630,
+        "valid_run_denominator": 1634,
+        "validity_fraction_max": 0.9975520195838433,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.97884785302968,
+        "valid_letter_count": 1619,
+        "valid_run_denominator": 1627,
+        "validity_fraction_max": 0.9950829748002459,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.973922937780729,
+        "valid_letter_count": 1666,
+        "valid_run_denominator": 1671,
+        "validity_fraction_max": 0.9970077797725913,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.890755250025453,
+        "valid_letter_count": 1620,
+        "valid_run_denominator": 1624,
+        "validity_fraction_max": 0.9975369458128078,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.916519249760736,
+        "valid_letter_count": 1626,
+        "valid_run_denominator": 1632,
+        "validity_fraction_max": 0.9963235294117647,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.96433867499062,
+        "valid_letter_count": 1651,
+        "valid_run_denominator": 1656,
+        "validity_fraction_max": 0.9969806763285024,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.883243952806885,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1652,
+        "validity_fraction_max": 0.9951573849878934,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.946929874092921,
+        "valid_letter_count": 1631,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.996334758704948,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.956929373052059,
+        "valid_letter_count": 1632,
+        "valid_run_denominator": 1639,
+        "validity_fraction_max": 0.9957291031116534,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.943979773509895,
+        "valid_letter_count": 1616,
+        "valid_run_denominator": 1620,
+        "validity_fraction_max": 0.9975308641975309,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.1170157172179405,
+        "valid_letter_count": 1669,
+        "valid_run_denominator": 1676,
+        "validity_fraction_max": 0.9958233890214797,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.850909374984101,
+        "valid_letter_count": 1616,
+        "valid_run_denominator": 1621,
+        "validity_fraction_max": 0.9969154842689698,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.020965679224151,
+        "valid_letter_count": 1631,
+        "valid_run_denominator": 1636,
+        "validity_fraction_max": 0.9969437652811736,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.90804489888079,
+        "valid_letter_count": 1621,
+        "valid_run_denominator": 1629,
+        "validity_fraction_max": 0.9950890116635973,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.897555243469264,
+        "valid_letter_count": 1649,
+        "valid_run_denominator": 1657,
+        "validity_fraction_max": 0.9951719975859988,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.904128777389241,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1652,
+        "validity_fraction_max": 0.9951573849878934,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.854282036365139,
+        "valid_letter_count": 1609,
+        "valid_run_denominator": 1617,
+        "validity_fraction_max": 0.9950525664811379,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.882407045699771,
+        "valid_letter_count": 1598,
+        "valid_run_denominator": 1602,
+        "validity_fraction_max": 0.9975031210986267,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.909330100585024,
+        "valid_letter_count": 1604,
+        "valid_run_denominator": 1611,
+        "validity_fraction_max": 0.9956548727498448,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.802364737140858,
+        "valid_letter_count": 1658,
+        "valid_run_denominator": 1664,
+        "validity_fraction_max": 0.9963942307692307,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8509544372268305,
+        "valid_letter_count": 1600,
+        "valid_run_denominator": 1609,
+        "validity_fraction_max": 0.9944064636420137,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.929330504716078,
+        "valid_letter_count": 1661,
+        "valid_run_denominator": 1665,
+        "validity_fraction_max": 0.9975975975975976,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.845739594637201,
+        "valid_letter_count": 1621,
+        "valid_run_denominator": 1628,
+        "validity_fraction_max": 0.9957002457002457,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.980356342474629,
+        "valid_letter_count": 1599,
+        "valid_run_denominator": 1606,
+        "validity_fraction_max": 0.9956413449564134,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9354077582160185,
+        "valid_letter_count": 1612,
+        "valid_run_denominator": 1619,
+        "validity_fraction_max": 0.9956763434218654,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.970814707341023,
+        "valid_letter_count": 1632,
+        "valid_run_denominator": 1638,
+        "validity_fraction_max": 0.9963369963369964,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.93680429696872,
+        "valid_letter_count": 1646,
+        "valid_run_denominator": 1648,
+        "validity_fraction_max": 0.9987864077669902,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.924103530171338,
+        "valid_letter_count": 1607,
+        "valid_run_denominator": 1610,
+        "validity_fraction_max": 0.9981366459627329,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.941082497173482,
+        "valid_letter_count": 1594,
+        "valid_run_denominator": 1601,
+        "validity_fraction_max": 0.995627732667083,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9044557199032,
+        "valid_letter_count": 1660,
+        "valid_run_denominator": 1667,
+        "validity_fraction_max": 0.9958008398320336,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.852169602839301,
+        "valid_letter_count": 1622,
+        "valid_run_denominator": 1623,
+        "validity_fraction_max": 0.9993838570548367,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.913500803033868,
+        "valid_letter_count": 1655,
+        "valid_run_denominator": 1663,
+        "validity_fraction_max": 0.995189416716777,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8937900665532155,
+        "valid_letter_count": 1627,
+        "valid_run_denominator": 1632,
+        "validity_fraction_max": 0.9969362745098039,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.872759044013173,
+        "valid_letter_count": 1617,
+        "valid_run_denominator": 1623,
+        "validity_fraction_max": 0.9963031423290203,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.869952201498239,
+        "valid_letter_count": 1642,
+        "valid_run_denominator": 1648,
+        "validity_fraction_max": 0.9963592233009708,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.919620509662638,
+        "valid_letter_count": 1620,
+        "valid_run_denominator": 1627,
+        "validity_fraction_max": 0.9956976029502151,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.855270651964463,
+        "valid_letter_count": 1631,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.996334758704948,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.871770434349631,
+        "valid_letter_count": 1645,
+        "valid_run_denominator": 1653,
+        "validity_fraction_max": 0.9951603145795523,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.865042708698843,
+        "valid_letter_count": 1614,
+        "valid_run_denominator": 1623,
+        "validity_fraction_max": 0.9944547134935305,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.102389317664895,
+        "valid_letter_count": 1645,
+        "valid_run_denominator": 1652,
+        "validity_fraction_max": 0.9957627118644068,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8659843845522115,
+        "valid_letter_count": 1620,
+        "valid_run_denominator": 1627,
+        "validity_fraction_max": 0.9956976029502151,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.948490127137683,
+        "valid_letter_count": 1672,
+        "valid_run_denominator": 1677,
+        "validity_fraction_max": 0.9970184853905785,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.958606510160837,
+        "valid_letter_count": 1633,
+        "valid_run_denominator": 1642,
+        "validity_fraction_max": 0.9945188794153471,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.783502895316685,
+        "valid_letter_count": 1639,
+        "valid_run_denominator": 1647,
+        "validity_fraction_max": 0.9951426836672739,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.92101503854686,
+        "valid_letter_count": 1659,
+        "valid_run_denominator": 1667,
+        "validity_fraction_max": 0.9952009598080384,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.8433922131465765,
+        "valid_letter_count": 1617,
+        "valid_run_denominator": 1624,
+        "validity_fraction_max": 0.9956896551724138,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.003633742697267,
+        "valid_letter_count": 1639,
+        "valid_run_denominator": 1647,
+        "validity_fraction_max": 0.9951426836672739,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.979975704639772,
+        "valid_letter_count": 1581,
+        "valid_run_denominator": 1590,
+        "validity_fraction_max": 0.9943396226415094,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.995981572853319,
+        "valid_letter_count": 1655,
+        "valid_run_denominator": 1660,
+        "validity_fraction_max": 0.9969879518072289,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.905760078898085,
+        "valid_letter_count": 1602,
+        "valid_run_denominator": 1609,
+        "validity_fraction_max": 0.9956494717215661,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.812860298396621,
+        "valid_letter_count": 1600,
+        "valid_run_denominator": 1606,
+        "validity_fraction_max": 0.9962640099626401,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.96136312171402,
+        "valid_letter_count": 1647,
+        "valid_run_denominator": 1653,
+        "validity_fraction_max": 0.9963702359346642,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.854834375625382,
+        "valid_letter_count": 1638,
+        "valid_run_denominator": 1645,
+        "validity_fraction_max": 0.9957446808510638,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.857108496462346,
+        "valid_letter_count": 1627,
+        "valid_run_denominator": 1633,
+        "validity_fraction_max": 0.9963257807715861,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.865546011900285,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1653,
+        "validity_fraction_max": 0.9945553539019963,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9924204218874975,
+        "valid_letter_count": 1628,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.9945021380574222,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.003917743361193,
+        "valid_letter_count": 1670,
+        "valid_run_denominator": 1678,
+        "validity_fraction_max": 0.9952324195470799,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.991173339309857,
+        "valid_letter_count": 1655,
+        "valid_run_denominator": 1661,
+        "validity_fraction_max": 0.9963877182420229,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.805496908939113,
+        "valid_letter_count": 1607,
+        "valid_run_denominator": 1613,
+        "validity_fraction_max": 0.9962802231866088,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.0112313587671675,
+        "valid_letter_count": 1608,
+        "valid_run_denominator": 1615,
+        "validity_fraction_max": 0.9956656346749226,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9805289105237565,
+        "valid_letter_count": 1631,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.996334758704948,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.851736511411725,
+        "valid_letter_count": 1605,
+        "valid_run_denominator": 1611,
+        "validity_fraction_max": 0.9962756052141527,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.826203321091455,
+        "valid_letter_count": 1621,
+        "valid_run_denominator": 1629,
+        "validity_fraction_max": 0.9950890116635973,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.914680934887162,
+        "valid_letter_count": 1633,
+        "valid_run_denominator": 1639,
+        "validity_fraction_max": 0.99633923123856,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.028797260758458,
+        "valid_letter_count": 1659,
+        "valid_run_denominator": 1666,
+        "validity_fraction_max": 0.9957983193277311,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.930971097868084,
+        "valid_letter_count": 1657,
+        "valid_run_denominator": 1665,
+        "validity_fraction_max": 0.9951951951951952,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.74682134199084,
+        "valid_letter_count": 1588,
+        "valid_run_denominator": 1592,
+        "validity_fraction_max": 0.9974874371859297,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.886474769125936,
+        "valid_letter_count": 1635,
+        "valid_run_denominator": 1642,
+        "validity_fraction_max": 0.9957369062119367,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.836365579353053,
+        "valid_letter_count": 1585,
+        "valid_run_denominator": 1594,
+        "validity_fraction_max": 0.9943538268506901,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.849394354566069,
+        "valid_letter_count": 1648,
+        "valid_run_denominator": 1656,
+        "validity_fraction_max": 0.9951690821256038,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9685227020343845,
+        "valid_letter_count": 1629,
+        "valid_run_denominator": 1634,
+        "validity_fraction_max": 0.9969400244798041,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.940497122302011,
+        "valid_letter_count": 1635,
+        "valid_run_denominator": 1640,
+        "validity_fraction_max": 0.9969512195121951,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.941703461776899,
+        "valid_letter_count": 1640,
+        "valid_run_denominator": 1646,
+        "validity_fraction_max": 0.9963547995139733,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.914349834245112,
+        "valid_letter_count": 1601,
+        "valid_run_denominator": 1606,
+        "validity_fraction_max": 0.9968866749688667,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.854254979459582,
+        "valid_letter_count": 1647,
+        "valid_run_denominator": 1653,
+        "validity_fraction_max": 0.9963702359346642,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9637674643501315,
+        "valid_letter_count": 1645,
+        "valid_run_denominator": 1648,
+        "validity_fraction_max": 0.9981796116504854,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.898532814480371,
+        "valid_letter_count": 1618,
+        "valid_run_denominator": 1626,
+        "validity_fraction_max": 0.995079950799508,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.973105940346643,
+        "valid_letter_count": 1640,
+        "valid_run_denominator": 1644,
+        "validity_fraction_max": 0.9975669099756691,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.986373576947247,
+        "valid_letter_count": 1645,
+        "valid_run_denominator": 1653,
+        "validity_fraction_max": 0.9951603145795523,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.873681256659376,
+        "valid_letter_count": 1612,
+        "valid_run_denominator": 1615,
+        "validity_fraction_max": 0.9981424148606811,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.916105318384435,
+        "valid_letter_count": 1615,
+        "valid_run_denominator": 1620,
+        "validity_fraction_max": 0.9969135802469136,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.821128527223754,
+        "valid_letter_count": 1618,
+        "valid_run_denominator": 1624,
+        "validity_fraction_max": 0.9963054187192119,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.016113821296373,
+        "valid_letter_count": 1671,
+        "valid_run_denominator": 1680,
+        "validity_fraction_max": 0.9946428571428572,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.955636519208723,
+        "valid_letter_count": 1649,
+        "valid_run_denominator": 1655,
+        "validity_fraction_max": 0.9963746223564954,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.874920355752438,
+        "valid_letter_count": 1599,
+        "valid_run_denominator": 1601,
+        "validity_fraction_max": 0.9987507807620237,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.987683001693771,
+        "valid_letter_count": 1663,
+        "valid_run_denominator": 1671,
+        "validity_fraction_max": 0.995212447636146,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9368544169590045,
+        "valid_letter_count": 1648,
+        "valid_run_denominator": 1654,
+        "validity_fraction_max": 0.9963724304715841,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.054772945455865,
+        "valid_letter_count": 1658,
+        "valid_run_denominator": 1667,
+        "validity_fraction_max": 0.9946010797840432,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.020269721031147,
+        "valid_letter_count": 1661,
+        "valid_run_denominator": 1666,
+        "validity_fraction_max": 0.996998799519808,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.976445922886457,
+        "valid_letter_count": 1650,
+        "valid_run_denominator": 1655,
+        "validity_fraction_max": 0.9969788519637462,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.005500571973526,
+        "valid_letter_count": 1661,
+        "valid_run_denominator": 1669,
+        "validity_fraction_max": 0.9952067106051528,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.025284971234046,
+        "valid_letter_count": 1647,
+        "valid_run_denominator": 1651,
+        "validity_fraction_max": 0.9975772259236826,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.898085854782879,
+        "valid_letter_count": 1625,
+        "valid_run_denominator": 1630,
+        "validity_fraction_max": 0.9969325153374233,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.926434799884127,
+        "valid_letter_count": 1621,
+        "valid_run_denominator": 1629,
+        "validity_fraction_max": 0.9950890116635973,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.853405911272137,
+        "valid_letter_count": 1624,
+        "valid_run_denominator": 1630,
+        "validity_fraction_max": 0.996319018404908,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.90118823812821,
+        "valid_letter_count": 1637,
+        "valid_run_denominator": 1644,
+        "validity_fraction_max": 0.995742092457421,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.892278739333564,
+        "valid_letter_count": 1637,
+        "valid_run_denominator": 1644,
+        "validity_fraction_max": 0.995742092457421,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.977049528590751,
+        "valid_letter_count": 1658,
+        "valid_run_denominator": 1663,
+        "validity_fraction_max": 0.9969933854479855,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.831788297357512,
+        "valid_letter_count": 1628,
+        "valid_run_denominator": 1633,
+        "validity_fraction_max": 0.9969381506429884,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.996956194550415,
+        "valid_letter_count": 1628,
+        "valid_run_denominator": 1634,
+        "validity_fraction_max": 0.996328029375765,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.914989382416643,
+        "valid_letter_count": 1630,
+        "valid_run_denominator": 1635,
+        "validity_fraction_max": 0.9969418960244648,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9501842225912815,
+        "valid_letter_count": 1607,
+        "valid_run_denominator": 1609,
+        "validity_fraction_max": 0.9987569919204475,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.001148444415171,
+        "valid_letter_count": 1646,
+        "valid_run_denominator": 1655,
+        "validity_fraction_max": 0.9945619335347432,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.892144748331394,
+        "valid_letter_count": 1620,
+        "valid_run_denominator": 1622,
+        "validity_fraction_max": 0.998766954377312,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.024058351672596,
+        "valid_letter_count": 1681,
+        "valid_run_denominator": 1689,
+        "validity_fraction_max": 0.9952634695085849,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.866128735579629,
+        "valid_letter_count": 1654,
+        "valid_run_denominator": 1659,
+        "validity_fraction_max": 0.9969861362266426,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.916577718008074,
+        "valid_letter_count": 1598,
+        "valid_run_denominator": 1605,
+        "validity_fraction_max": 0.9956386292834891,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.921003565281166,
+        "valid_letter_count": 1606,
+        "valid_run_denominator": 1612,
+        "validity_fraction_max": 0.9962779156327544,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.97397158691118,
+        "valid_letter_count": 1642,
+        "valid_run_denominator": 1647,
+        "validity_fraction_max": 0.9969641772920461,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.858328864756804,
+        "valid_letter_count": 1604,
+        "valid_run_denominator": 1610,
+        "validity_fraction_max": 0.9962732919254659,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.966210847510435,
+        "valid_letter_count": 1649,
+        "valid_run_denominator": 1654,
+        "validity_fraction_max": 0.9969770253929867,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.885007943123403,
+        "valid_letter_count": 1646,
+        "valid_run_denominator": 1653,
+        "validity_fraction_max": 0.9957652752571083,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.882994454333402,
+        "valid_letter_count": 1618,
+        "valid_run_denominator": 1624,
+        "validity_fraction_max": 0.9963054187192119,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.944626233437241,
+        "valid_letter_count": 1635,
+        "valid_run_denominator": 1641,
+        "validity_fraction_max": 0.9963436928702011,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.949504614713443,
+        "valid_letter_count": 1641,
+        "valid_run_denominator": 1646,
+        "validity_fraction_max": 0.996962332928311,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.94543367741327,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1651,
+        "validity_fraction_max": 0.9957601453664445,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.88057976226159,
+        "valid_letter_count": 1596,
+        "valid_run_denominator": 1604,
+        "validity_fraction_max": 0.9950124688279302,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.887731308702892,
+        "valid_letter_count": 1618,
+        "valid_run_denominator": 1624,
+        "validity_fraction_max": 0.9963054187192119,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.980185505404045,
+        "valid_letter_count": 1645,
+        "valid_run_denominator": 1651,
+        "validity_fraction_max": 0.9963658388855239,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.901687194473022,
+        "valid_letter_count": 1591,
+        "valid_run_denominator": 1596,
+        "validity_fraction_max": 0.9968671679197995,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.821832343451441,
+        "valid_letter_count": 1628,
+        "valid_run_denominator": 1633,
+        "validity_fraction_max": 0.9969381506429884,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.983960825156381,
+        "valid_letter_count": 1622,
+        "valid_run_denominator": 1626,
+        "validity_fraction_max": 0.997539975399754,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.869587972783267,
+        "valid_letter_count": 1614,
+        "valid_run_denominator": 1622,
+        "validity_fraction_max": 0.9950678175092479,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.964982957087633,
+        "valid_letter_count": 1648,
+        "valid_run_denominator": 1652,
+        "validity_fraction_max": 0.9975786924939467,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.932963271904622,
+        "valid_letter_count": 1625,
+        "valid_run_denominator": 1629,
+        "validity_fraction_max": 0.9975445058317987,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.9387505848523485,
+        "valid_letter_count": 1580,
+        "valid_run_denominator": 1588,
+        "validity_fraction_max": 0.9949622166246851,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.941642464567428,
+        "valid_letter_count": 1627,
+        "valid_run_denominator": 1637,
+        "validity_fraction_max": 0.9938912645082468,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.899298229550724,
+        "valid_letter_count": 1621,
+        "valid_run_denominator": 1623,
+        "validity_fraction_max": 0.9987677141096735,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.949250500248656,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1649,
+        "validity_fraction_max": 0.9969678593086719,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -7.023869126963176,
+        "valid_letter_count": 1641,
+        "valid_run_denominator": 1651,
+        "validity_fraction_max": 0.9939430648092066,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.97371701313234,
+        "valid_letter_count": 1644,
+        "valid_run_denominator": 1649,
+        "validity_fraction_max": 0.9969678593086719,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.964407167023036,
+        "valid_letter_count": 1619,
+        "valid_run_denominator": 1626,
+        "validity_fraction_max": 0.9956949569495694,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.973094107918858,
+        "valid_letter_count": 1669,
+        "valid_run_denominator": 1677,
+        "validity_fraction_max": 0.9952295766249255,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      },
+      {
+        "language_max": -6.905049625901425,
+        "valid_letter_count": 1648,
+        "valid_run_denominator": 1654,
+        "validity_fraction_max": 0.9963724304715841,
+        "eligible_mapping_cases": 64,
+        "eligible_language_cases": 128
+      }
+    ],
+    "preserves": "All canonical label equality, shared starts, frequency multiset and no adjacent same labels; original physical coordinates/header masks. Same permutation for all messages.",
+    "varies": "Orientation marginals, directional run lengths, centres/spaces, invalid/tail events and NG expansions. All menus rescored.",
+    "ties": "Language >= actual minus1e-12; validity exact integer cross-products."
+  },
+  "definition_checks": {
+    "literal_count1_to5": true,
+    "overlong_closed_run_invalid": true,
+    "EOF_pending_run_unknown": true,
+    "direction_change_terminates": true,
+    "one_space_per_centre_run": true,
+    "NG_expands_two_characters": true,
+    "eight_distinct_D4_assignments": true,
+    "physical_cells_match_trigrams": true,
+    "guarded_helpers_only": true,
+    "both_framings_cover2676_body_cells": true
+  },
+  "corpus_models": {
+    "english": {
+      "alphabet_size": 30,
+      "floor": -13.599004926830247,
+      "joint_bigram_weights_sha256": "e04f6421b6f257ad7eb06f43d3f1d47ad4981b2f3b00562c922369d3f6c231e4"
+    },
+    "finnish": {
+      "alphabet_size": 30,
+      "floor": -13.200621724822797,
+      "joint_bigram_weights_sha256": "bf282486f99ebc4d2fd5d3d8b4406611fa35647303bf23999df146266151d0d7"
+    }
+  },
+  "duplicate_check": {
+    "ledger_lines_before_run": [
+      "Next: arithmetic fractions, Ogham and binary radix83 packing.",
+      "| A43 | 4×3=12 | Directional runs encode Ogham's four five-letter groups. | Source-fixed run-length letters concatenate into language. | Basic20-letter Ogham groups,8 D4 assignments x2frames x2directions x2centre policies; whole-menu label null. | RUNNING; untested. |"
+    ],
+    "relevant_map_nodes": [
+      {
+        "id": "historical-scripts",
+        "title": "Runes, old scripts and forgotten languages",
+        "rule": "A specified script inventory, transliteration and cipher rule must account for complete messages with independent provenance or predictive evidence.",
+        "observed": "Primary historical sources supply concrete encoding rules but no authenticated Eye key. The fixed-table Bacon orientation screen has a common-framing exclusion and one permissive syntax-only survivor; Polybius and Ogham analogies supplied no specified Eye rule in this pass. A separate runic row/rank source rule is now documented; its strict direct triple packing fails an alphabet-cardinality gate. Broader runic content remains open.",
+        "limits": "A script is not a language, and an old source may use a modern language. Short apparent words occur by chance."
+      }
+    ],
+    "new_rule": "Historical-scripts node mentioned an unspecified Ogham analogy. This screen states a literal directional group/run-count carrier. It does not reuse Bacon validity or generic binary alternating-run length bytes."
+  },
+  "limitations": [
+    "Finite64 mappings and two modern language corpora, not an Ogham/script/cipher family exclusion or ancient Irish language test.",
+    "Compass cyclic base and run termination/reset rules are explicit experimental assumptions; primary tables define letters, not an Eye key.",
+    "Museum transcribes Fearn as V; UCC explicitly gives F/V. Fixed F was requested before evaluation. Uath H and Straif Z are conventional display transcriptions with historic phonetic ambiguity; C/K and Z/SS alternatives were not fitted/tested.",
+    "The basic20 letters omit J,P,V,W,X,Y and ÅÄÖ as individual symbols; NG is literal two-character output. This restrictive inventory is held fixed in the controls.",
+    "EOF runs stay UNKNOWN and closed runs longer than5 stay INVALID, even if fragments look readable. No chunking, modulo, edited spaces, source editions or dictionary fitting.",
+    "Primary PDFs were verified through official extracted chart/table text. No claim of pixel-level PDF inspection; no downloaded copy/hash was retained. Unicode version URL is pinned18.0; museum/UCC URLs are unpinned.",
+    "Joint-bigram Kalevala model is a crude proxy, reused unchanged. Alphabetic output and valid short runs are automatic by construction, never independent evidence.",
+    "All nine previously known messages reused; no blind/held-out/message9 claim. Per-screen full-menu correction does not adjust the entire creative-search program.",
+    "Preparation read of the prior A24 implementation preceded its subsequent explicit code-template authorization. Exact original path/hash and pre-evaluation timing bound are in INPUTS implementation_exposure_outside_experimental_allowlist. No hidden/truth input was accessed and no blinding claim exists."
+  ],
+  "elapsed_seconds": 28.74443531036377
+}

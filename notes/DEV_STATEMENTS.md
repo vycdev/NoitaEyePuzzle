@@ -83,7 +83,39 @@ permalink retrieval failed in the web cache. Read-only HTML receipt:167,722bytes
 SHA-256 `9d53303423496ff155bb6a067efaf73a60f1a5194ea27d38da4412339f92e32b`.
 No HTML bulk, new quotation, media download, login or external posting was saved.
 
-### Existing caption retrieval
+### Finnish source continuation — October 10, 2026
+
+The bounded Finnish-language pass verified **zero additional Eye-specific
+developer statements**. Searches included Finnish Eye-word inflections,
+secrecy/cipher terms, developer names/aliases, own-site filters and museum
+sources. This is incomplete coverage, not proof that no such comments exist.
+
+The [official museum mini-documentary](https://www.youtube.com/watch?v=WFKgUGQiuM8)
+is14:10 long, published2021-11-09T00:02:28-08:00. Its description identifies
+Teikari, Harjola and Purho as interviewees; recording date is UNKNOWN. No public
+caption tracks were exposed, so its speech supplies no verified Eye claim here.
+Read-only watch-HTML receipt:1,213,893 bytes, SHA-256
+`ff4b38f958de9c1422c44c5382a0642ae03ea35715a14d810cb0a625ffcf4a53`;
+Python3.12.10 standard-library urllib/re/json/hashlib, player metadata parsed
+in memory. No media, captions or HTML bulk saved.
+
+A [Finnish event notice](https://www.v2.fi/uutiset/pelit/35068/Suomen-pelimuseossa-sunnuntaina-Noita-paiva--luvassa-mm-pelintekijoita-pelimusiiikkia-ja-pikapelausta/)
+dated November15,2021 at17:00 by Manu Pärssinen schedules a museum developer
+interview for November21,13–15, with all four developers and a museum Twitch
+stream. Matching this to the secondary index's longer2021 interview remains
+an inference; the original recording URL and actual participation are unverified.
+No Eye-specific statement appears in the notice.
+
+The [official exhibition page](https://www.vapriikki.fi/nayttelyt/noita-peli-idean-pitka-matka/)
+dates the exhibition September4–December12,2021 and describes discovering
+secrets as central to play. This is museum narration, not individually
+attributed developer speech. The [researchers' exhibition paper](https://acris.aalto.fi/ws/portalfiles/portal/165507727/06_-_Kultima_et_al_-_Noita.pdf)
+(title-page August22,2024; repository cover August23) reports on PDFpage23 /
+printed179 that developers withheld some secret-design history. It establishes
+no named Eye author, encoding rule or solvability claim. The longer museum
+interview remains a concrete source gap; no login or external contact was made.
+
+### Existing caption retrieval method
 
 Existing yt-dlp **2026.08.19**; Python `YoutubeDL` with caching disabled, no
 cookies and no media download. Retrieve metadata using

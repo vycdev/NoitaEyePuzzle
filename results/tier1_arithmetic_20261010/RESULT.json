@@ -1,0 +1,63 @@
+{
+  "id": "A32",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "NOTHING",
+  "primary_maximum": -1.201263993841043,
+  "whole_menu_max_null_p": 0.3,
+  "exceedances": 59,
+  "winner": {
+    "framing": "canonical_body",
+    "reading": "forward",
+    "corpus": "finnish",
+    "policy": "finite_resolved_prefix",
+    "mean_bigram_log_lift": -1.201263993841043,
+    "resolved_characters": 1537,
+    "bigram_transitions": 1528,
+    "unknown_units": 9,
+    "denominator": 1537,
+    "extra_tail_digits": 0,
+    "clean_termination_frames": 0,
+    "eos_resolved_frames": 0,
+    "frames": 9,
+    "distinct_alphabetic_letters": 22,
+    "eligible": true,
+    "preview_frames": [
+      "ntsmeaasu isyknäap v vuaätanotutlustniilsnls man läokouks easamiau urrmhprktuli sli telstsmhsepiv nn  ru  er li   askhrkoun lklinihv ioleiiotan<UNKNOWN:1units>",
+      "ntsmeaasu isykntnee t p ikvtsaio otkrntaileitmrlneäjioätplukn ai khuslseueie  yueaeeloekl mtuhtäoaleinstiiuttkminpa  kuaoie mkshn mloäaefosasssheanat<UNKNOWN:1units>",
+      "ntsmeaasu isyknvs pr oaeeilsäeut iaasystulaäne ua etksäenp ll islsteääj lpenaku evmä  iäke  ia iä oki s tkiiknjaiiakane ia alikkek ao i e amt sjoktn avneainhvahliy jl oi hmarianmn<UNKNOWN:1units>",
+      "eeuaävvteatynäei noaenatie sanlorv lanekkkiv an tj eellka  hinnu n un pntssapkurei ahohs i eolleoertäin lipttjnpn tlliaiiiäthnsnl apeteksuaku  ä tnklii<UNKNOWN:1units>",
+      "koölnteanprritpa vsth säunoähoa tauuve eukniiluniiilatl päaei eataoeksä e ekeevi sevmirau mnuoaäiläl ti äiäsusoiilnrie tä lni shp iäteie t a iess a sa nsnosknh oaertveiipumeaekas pohuntää lgnlvy äteoäpsenäus<UNKNOWN:1units>",
+      "etäit äot uas iklmut aiiyeenlr  al  iklkekatpoäenik itaka uutam illkis vs  lnv n tvnaarttnsu nenai etttsaän mljrnuseea svpcrsiitysaeutaä o lkoaknastpssitlmsualontmn  jejä  saso osnealmih o<UNKNOWN:1units>"
+    ]
+  },
+  "whole_menu_cases": 36,
+  "null_replicates": 199,
+  "null_mean": -1.2268480422271972,
+  "null_maximum": -1.1142338377956011,
+  "retained_digits": 2676,
+  "frame_counts": {
+    "canonical_body": 9,
+    "physical_message": 9,
+    "physical_rows": 86
+  },
+  "elapsed_seconds": 17.937999999994645,
+  "self_tests": {
+    "known_cmu_interval_bbc": true,
+    "literal_eos_roundtrips": 4,
+    "half_open_endpoints": true,
+    "leading_zero_precision": true,
+    "extra_tail_detected": true,
+    "unknown_not_dropped": true,
+    "source_eos_tail_penalty": true,
+    "capacity_unknown_units": true
+  },
+  "limits": [
+    "Finite static-CDF/order/frame/termination menu, not arithmetic-cipher family exclusion.",
+    "Entropy-derived length, source-line EOS and minimal-cylinder tail are declared exploratory conventions.",
+    "Unknown continuation/termination is penalized, not recovered plaintext.",
+    "No adaptive/context CDF, arbitrary symbol order, key fit, output-length search, punctuation model or point extrapolation.",
+    "All nine messages known; no blind or held-out validation.",
+    "A readable-looking alphabet and unigram distribution are imposed by the decoder and earn no evidence."
+  ]
+}

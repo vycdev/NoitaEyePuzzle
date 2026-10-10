@@ -1,0 +1,1976 @@
+{
+  "screen": "A38",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "hypothesis": "An independently authored glyph/letter table and combination selector specify a homophonic83-label Eye codebook.",
+  "source_allowlist_sha256": "2e8755a53dd6819d1e7dbe51411821ac1a87687045b9c8c261fa8dbb2f52b720",
+  "first_payload_read_UTC": "2026-10-10T12:57:44.999230+00:00",
+  "source_allowlist_written_UTC": "2026-10-10T12:57:05.387934+00:00",
+  "coverage": {
+    "archive_index_entries": 12144,
+    "data_fonts_members": 0,
+    "rune_filename_matches": 38,
+    "rune_XML_payloads": 10,
+    "known_orb_XML_payloads": 6,
+    "permitted_PNG_payloads": 7,
+    "total_payloads": 23,
+    "payload_bytes": 43553
+  },
+  "inspected_sources": [
+    {
+      "path": "data/buildings_gfx/runes.xml",
+      "bytes": 98,
+      "sha256": "3ca419e7664001751515d10d71ce41d7334d35373c5a876ebacd4ffddefd3860",
+      "normalized_utf8_lf_sha256": "fc8ccc8e0aab31d681ab9bb77385be96492c8e0a7ff7a4f06a8183a993dd7d74",
+      "index_location": {
+        "name": "data/buildings_gfx/runes.xml",
+        "offset": 14905835,
+        "bytes": 98
+      },
+      "metadata": {
+        "root": "Sprite",
+        "element_counts": {
+          "Sprite": 1
+        },
+        "attributes": [
+          {
+            "element": "Sprite",
+            "attributes": {
+              "filename": "data/buildings_gfx/runes.png",
+              "offset_x": "0",
+              "offset_y": "0"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/buildings/runes.xml",
+      "bytes": 164,
+      "sha256": "e73fc979f64fd18212f01be80a6047ac897c0889468c778210305a3a32822822",
+      "normalized_utf8_lf_sha256": "4de4928ecd50bf9c4601f571a32702a4728c08b4aa64811210680b44a4a4889f",
+      "index_location": {
+        "name": "data/entities/buildings/runes.xml",
+        "offset": 17586505,
+        "bytes": 164
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "SpriteComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "image_file": "data/buildings_gfx/runes.xml",
+              "offset_x": "0",
+              "offset_y": "0",
+              "emissive": "1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/items/pickup/runestones/runestone_disc.xml",
+      "bytes": 3309,
+      "sha256": "3354643df6f1a3ac1126ff5bb33e018939c4892a7392e1bbd9726020c8453917",
+      "normalized_utf8_lf_sha256": "10112fde9bbf1520f8558f62b69e7eaf0c7d2961e49cac77badb53b05655867c",
+      "index_location": {
+        "name": "data/entities/items/pickup/runestones/runestone_disc.xml",
+        "offset": 18038308,
+        "bytes": 3309
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "PhysicsBodyComponent": 1,
+          "PhysicsImageShapeComponent": 1,
+          "CameraBoundComponent": 1,
+          "LuaComponent": 3,
+          "VariableStorageComponent": 1,
+          "PhysicsThrowableComponent": 1,
+          "PhysicsBodyCollisionDamageComponent": 1,
+          "ItemComponent": 1,
+          "UIInfoComponent": 1,
+          "AbilityComponent": 1,
+          "gun_config": 1,
+          "SpriteComponent": 1,
+          "ParticleEmitterComponent": 1,
+          "AudioLoopComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Entity",
+            "attributes": {
+              "name": "unknown",
+              "tags": "teleportable_NOT,item_physics"
+            }
+          },
+          {
+            "element": "PhysicsBodyComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "uid": "1",
+              "allow_sleep": "1",
+              "angular_damping": "0",
+              "fixed_rotation": "0",
+              "is_bullet": "1",
+              "linear_damping": "0",
+              "auto_clean": "0",
+              "on_death_leave_physics_body": "0",
+              "hax_fix_going_through_ground": "1"
+            }
+          },
+          {
+            "element": "PhysicsImageShapeComponent",
+            "attributes": {
+              "body_id": "1",
+              "centered": "1",
+              "image_file": "data/items_gfx/runestones/runestone_disc.png",
+              "material": "rock_box2d_hard"
+            }
+          },
+          {
+            "element": "CameraBoundComponent",
+            "attributes": {
+              "max_count": "50",
+              "distance": "1000"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "script_kick": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          },
+          {
+            "element": "VariableStorageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "active",
+              "value_int": "0"
+            }
+          },
+          {
+            "element": "PhysicsThrowableComponent",
+            "attributes": {
+              "max_throw_speed": "180",
+              "throw_force_coeff": "1.5"
+            }
+          },
+          {
+            "element": "PhysicsBodyCollisionDamageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "speed_threshold": "140.0"
+            }
+          },
+          {
+            "element": "ItemComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "item_name": "$item_runestone_disc",
+              "max_child_items": "0",
+              "is_pickable": "1",
+              "is_equipable_forced": "1",
+              "ui_sprite": "data/ui_gfx/items/runestone_disc.png",
+              "ui_description": "$itemdesc_runestone",
+              "preferred_inventory": "QUICK"
+            }
+          },
+          {
+            "element": "UIInfoComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "$item_runestone_disc"
+            }
+          },
+          {
+            "element": "AbilityComponent",
+            "attributes": {
+              "ui_name": "$item_runestone_disc",
+              "throw_as_item": "1"
+            }
+          },
+          {
+            "element": "gun_config",
+            "attributes": {
+              "deck_capacity": "0"
+            }
+          },
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "_enabled": "0",
+              "offset_x": "4",
+              "offset_y": "8",
+              "image_file": "data/items_gfx/in_hand/runestone_disc.png"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "_tags": "activate,enabled_in_world",
+              "_enabled": "0",
+              "emitted_material_name": "spark_white",
+              "gravity.y": "0.0",
+              "lifetime_min": "8.01",
+              "lifetime_max": "8.1",
+              "count_min": "100",
+              "count_max": "100",
+              "render_on_grid": "0",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.min": "16",
+              "area_circle_radius.max": "16",
+              "cosmetic_force_create": "1",
+              "airflow_force": "0.251",
+              "airflow_time": "1.01",
+              "airflow_scale": "0.05",
+              "emission_interval_min_frames": "20",
+              "emission_interval_max_frames": "20",
+              "emit_cosmetic_particles": "1",
+              "velocity_always_away_from_center": "100",
+              "collide_with_grid": "0"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world,activate",
+              "script_source_file": "data/scripts/items/runestones/runestone_disc.lua",
+              "execute_every_n_frame": "5",
+              "_enabled": "0"
+            }
+          },
+          {
+            "element": "AudioLoopComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "file": "data/audio/Desktop/misc.bank",
+              "event_name": "misc/runestone_loop",
+              "calculate_material_lowpass": "0",
+              "auto_play_if_enabled": "1",
+              "play_on_component_enable": "1"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "script_item_picked_up": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/items/pickup/runestones/runestone_fireball.xml",
+      "bytes": 3297,
+      "sha256": "ddf1a8dbdd986ab7622f7dbedc2c448ebb298bb17acb51297684cf55cfceebdf",
+      "normalized_utf8_lf_sha256": "ff72125be28e184b821e0e74e4fe0e23d24dcd08f122fff605afae11238c32a9",
+      "index_location": {
+        "name": "data/entities/items/pickup/runestones/runestone_fireball.xml",
+        "offset": 18041618,
+        "bytes": 3297
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "PhysicsBodyComponent": 1,
+          "PhysicsImageShapeComponent": 1,
+          "CameraBoundComponent": 1,
+          "LuaComponent": 3,
+          "VariableStorageComponent": 1,
+          "PhysicsThrowableComponent": 1,
+          "PhysicsBodyCollisionDamageComponent": 1,
+          "ItemComponent": 1,
+          "UIInfoComponent": 1,
+          "AbilityComponent": 1,
+          "gun_config": 1,
+          "SpriteComponent": 1,
+          "ParticleEmitterComponent": 1,
+          "AudioLoopComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Entity",
+            "attributes": {
+              "name": "unknown",
+              "tags": "teleportable_NOT,item_physics"
+            }
+          },
+          {
+            "element": "PhysicsBodyComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "uid": "1",
+              "allow_sleep": "1",
+              "angular_damping": "0",
+              "fixed_rotation": "0",
+              "is_bullet": "1",
+              "linear_damping": "0",
+              "auto_clean": "0",
+              "on_death_leave_physics_body": "0",
+              "hax_fix_going_through_ground": "1"
+            }
+          },
+          {
+            "element": "PhysicsImageShapeComponent",
+            "attributes": {
+              "body_id": "1",
+              "centered": "1",
+              "image_file": "data/items_gfx/runestones/runestone_fireball.png",
+              "material": "rock_box2d_hard"
+            }
+          },
+          {
+            "element": "CameraBoundComponent",
+            "attributes": {
+              "max_count": "50",
+              "distance": "1000"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "script_kick": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          },
+          {
+            "element": "VariableStorageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "active",
+              "value_int": "0"
+            }
+          },
+          {
+            "element": "PhysicsThrowableComponent",
+            "attributes": {
+              "max_throw_speed": "180",
+              "throw_force_coeff": "1.5"
+            }
+          },
+          {
+            "element": "PhysicsBodyCollisionDamageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "speed_threshold": "140.0"
+            }
+          },
+          {
+            "element": "ItemComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "item_name": "$item_runestone_fireball",
+              "max_child_items": "0",
+              "is_pickable": "1",
+              "is_equipable_forced": "1",
+              "ui_sprite": "data/ui_gfx/items/runestone_fireball.png",
+              "ui_description": "$itemdesc_runestone",
+              "preferred_inventory": "QUICK"
+            }
+          },
+          {
+            "element": "UIInfoComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "$item_runestone_fireball"
+            }
+          },
+          {
+            "element": "AbilityComponent",
+            "attributes": {
+              "ui_name": "$item_runestone_fireball",
+              "throw_as_item": "1"
+            }
+          },
+          {
+            "element": "gun_config",
+            "attributes": {
+              "deck_capacity": "0"
+            }
+          },
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "_enabled": "0",
+              "offset_x": "4",
+              "offset_y": "8",
+              "image_file": "data/items_gfx/in_hand/runestone_fireball.png"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "emitted_material_name": "spark",
+              "gravity.y": "0.0",
+              "lifetime_min": "8.01",
+              "lifetime_max": "8.1",
+              "count_min": "100",
+              "count_max": "100",
+              "render_on_grid": "0",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.min": "16",
+              "area_circle_radius.max": "16",
+              "cosmetic_force_create": "1",
+              "airflow_force": "0.251",
+              "airflow_time": "1.01",
+              "airflow_scale": "0.05",
+              "emission_interval_min_frames": "20",
+              "emission_interval_max_frames": "20",
+              "emit_cosmetic_particles": "1",
+              "velocity_always_away_from_center": "100",
+              "collide_with_grid": "0"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "activate",
+              "script_source_file": "data/scripts/items/runestones/runestone_fireball.lua",
+              "execute_every_n_frame": "5",
+              "_enabled": "0"
+            }
+          },
+          {
+            "element": "AudioLoopComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "file": "data/audio/Desktop/misc.bank",
+              "event_name": "misc/runestone_loop",
+              "calculate_material_lowpass": "0",
+              "auto_play_if_enabled": "1",
+              "play_on_component_enable": "1"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "script_item_picked_up": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/items/pickup/runestones/runestone_laser.xml",
+      "bytes": 3282,
+      "sha256": "6aa4c81ee72fa1103f60a10f17ed2e589156f2f7bfed30704dcc24cc6e458e40",
+      "normalized_utf8_lf_sha256": "f48a438eeaf5b9f87c910c8d0ce6023d5839ce7ce075865dba4f2db0eb857928",
+      "index_location": {
+        "name": "data/entities/items/pickup/runestones/runestone_laser.xml",
+        "offset": 18044916,
+        "bytes": 3282
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "PhysicsBodyComponent": 1,
+          "PhysicsImageShapeComponent": 1,
+          "CameraBoundComponent": 1,
+          "LuaComponent": 3,
+          "VariableStorageComponent": 1,
+          "PhysicsThrowableComponent": 1,
+          "PhysicsBodyCollisionDamageComponent": 1,
+          "ItemComponent": 1,
+          "UIInfoComponent": 1,
+          "AbilityComponent": 1,
+          "gun_config": 1,
+          "SpriteComponent": 1,
+          "ParticleEmitterComponent": 1,
+          "AudioLoopComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Entity",
+            "attributes": {
+              "name": "unknown",
+              "tags": "teleportable_NOT,item_physics"
+            }
+          },
+          {
+            "element": "PhysicsBodyComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "uid": "1",
+              "allow_sleep": "1",
+              "angular_damping": "0",
+              "fixed_rotation": "0",
+              "is_bullet": "1",
+              "linear_damping": "0",
+              "auto_clean": "0",
+              "on_death_leave_physics_body": "0",
+              "hax_fix_going_through_ground": "1"
+            }
+          },
+          {
+            "element": "PhysicsImageShapeComponent",
+            "attributes": {
+              "body_id": "1",
+              "centered": "1",
+              "image_file": "data/items_gfx/runestones/runestone_laser.png",
+              "material": "rock_box2d_hard"
+            }
+          },
+          {
+            "element": "CameraBoundComponent",
+            "attributes": {
+              "max_count": "50",
+              "distance": "1000"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "script_kick": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          },
+          {
+            "element": "VariableStorageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "active",
+              "value_int": "0"
+            }
+          },
+          {
+            "element": "PhysicsThrowableComponent",
+            "attributes": {
+              "max_throw_speed": "180",
+              "throw_force_coeff": "1.5"
+            }
+          },
+          {
+            "element": "PhysicsBodyCollisionDamageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "speed_threshold": "140.0"
+            }
+          },
+          {
+            "element": "ItemComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "item_name": "$item_runestone_laser",
+              "max_child_items": "0",
+              "is_pickable": "1",
+              "is_equipable_forced": "1",
+              "ui_sprite": "data/ui_gfx/items/runestone_laser.png",
+              "ui_description": "$itemdesc_runestone",
+              "preferred_inventory": "QUICK"
+            }
+          },
+          {
+            "element": "UIInfoComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "$item_runestone_laser"
+            }
+          },
+          {
+            "element": "AbilityComponent",
+            "attributes": {
+              "ui_name": "$item_runestone_laser",
+              "throw_as_item": "1"
+            }
+          },
+          {
+            "element": "gun_config",
+            "attributes": {
+              "deck_capacity": "0"
+            }
+          },
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "_enabled": "0",
+              "offset_x": "4",
+              "offset_y": "8",
+              "image_file": "data/items_gfx/in_hand/runestone_laser.png"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "emitted_material_name": "spark_green",
+              "gravity.y": "0.0",
+              "lifetime_min": "8.01",
+              "lifetime_max": "8.1",
+              "count_min": "100",
+              "count_max": "100",
+              "render_on_grid": "0",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.min": "16",
+              "area_circle_radius.max": "16",
+              "cosmetic_force_create": "1",
+              "airflow_force": "0.251",
+              "airflow_time": "1.01",
+              "airflow_scale": "0.05",
+              "emission_interval_min_frames": "20",
+              "emission_interval_max_frames": "20",
+              "emit_cosmetic_particles": "1",
+              "velocity_always_away_from_center": "100",
+              "collide_with_grid": "0"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "activate",
+              "script_source_file": "data/scripts/items/runestones/runestone_laser.lua",
+              "execute_every_n_frame": "5",
+              "_enabled": "0"
+            }
+          },
+          {
+            "element": "AudioLoopComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "file": "data/audio/Desktop/misc.bank",
+              "event_name": "misc/runestone_loop",
+              "calculate_material_lowpass": "0",
+              "auto_play_if_enabled": "1",
+              "play_on_component_enable": "1"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "script_item_picked_up": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/items/pickup/runestones/runestone_lava.xml",
+      "bytes": 3276,
+      "sha256": "315827c7cb961afd41a7804cb9f56d718a3ee29fbe5aeb659ce544e8f96b9809",
+      "normalized_utf8_lf_sha256": "5087332cf2072f2b11fcd4c7ef825adfb8b796fb6aded8c15589ef63d2a07a1f",
+      "index_location": {
+        "name": "data/entities/items/pickup/runestones/runestone_lava.xml",
+        "offset": 18048199,
+        "bytes": 3276
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "PhysicsBodyComponent": 1,
+          "PhysicsImageShapeComponent": 1,
+          "CameraBoundComponent": 1,
+          "LuaComponent": 3,
+          "VariableStorageComponent": 1,
+          "PhysicsThrowableComponent": 1,
+          "PhysicsBodyCollisionDamageComponent": 1,
+          "ItemComponent": 1,
+          "UIInfoComponent": 1,
+          "AbilityComponent": 1,
+          "gun_config": 1,
+          "SpriteComponent": 1,
+          "ParticleEmitterComponent": 1,
+          "AudioLoopComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Entity",
+            "attributes": {
+              "name": "unknown",
+              "tags": "teleportable_NOT,item_physics"
+            }
+          },
+          {
+            "element": "PhysicsBodyComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "uid": "1",
+              "allow_sleep": "1",
+              "angular_damping": "0",
+              "fixed_rotation": "0",
+              "is_bullet": "1",
+              "linear_damping": "0",
+              "auto_clean": "0",
+              "on_death_leave_physics_body": "0",
+              "hax_fix_going_through_ground": "1"
+            }
+          },
+          {
+            "element": "PhysicsImageShapeComponent",
+            "attributes": {
+              "body_id": "1",
+              "centered": "1",
+              "image_file": "data/items_gfx/runestones/runestone_lava.png",
+              "material": "rock_box2d_hard"
+            }
+          },
+          {
+            "element": "CameraBoundComponent",
+            "attributes": {
+              "max_count": "50",
+              "distance": "1000"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "script_kick": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          },
+          {
+            "element": "VariableStorageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "active",
+              "value_int": "0"
+            }
+          },
+          {
+            "element": "PhysicsThrowableComponent",
+            "attributes": {
+              "max_throw_speed": "180",
+              "throw_force_coeff": "1.5"
+            }
+          },
+          {
+            "element": "PhysicsBodyCollisionDamageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "speed_threshold": "140.0"
+            }
+          },
+          {
+            "element": "ItemComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "item_name": "$item_runestone_lava",
+              "max_child_items": "0",
+              "is_pickable": "1",
+              "is_equipable_forced": "1",
+              "ui_sprite": "data/ui_gfx/items/runestone_lava.png",
+              "ui_description": "$itemdesc_runestone",
+              "preferred_inventory": "QUICK"
+            }
+          },
+          {
+            "element": "UIInfoComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "$item_runestone_lava"
+            }
+          },
+          {
+            "element": "AbilityComponent",
+            "attributes": {
+              "ui_name": "$item_runestone_lava",
+              "throw_as_item": "1"
+            }
+          },
+          {
+            "element": "gun_config",
+            "attributes": {
+              "deck_capacity": "0"
+            }
+          },
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "_enabled": "0",
+              "offset_x": "4",
+              "offset_y": "8",
+              "image_file": "data/items_gfx/in_hand/runestone_lava.png"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "emitted_material_name": "spark_red",
+              "gravity.y": "0.0",
+              "lifetime_min": "10.01",
+              "lifetime_max": "10.1",
+              "count_min": "200",
+              "count_max": "200",
+              "render_on_grid": "0",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.min": "16",
+              "area_circle_radius.max": "16",
+              "cosmetic_force_create": "1",
+              "airflow_force": "0.551",
+              "airflow_time": "1.01",
+              "airflow_scale": "0.05",
+              "emission_interval_min_frames": "35",
+              "emission_interval_max_frames": "35",
+              "emit_cosmetic_particles": "1",
+              "velocity_always_away_from_center": "120",
+              "collide_with_grid": "0"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "activate",
+              "script_source_file": "data/scripts/items/runestones/runestone_lava.lua",
+              "execute_every_n_frame": "40",
+              "_enabled": "0"
+            }
+          },
+          {
+            "element": "AudioLoopComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "file": "data/audio/Desktop/misc.bank",
+              "event_name": "misc/runestone_loop",
+              "calculate_material_lowpass": "0",
+              "auto_play_if_enabled": "1",
+              "play_on_component_enable": "1"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "script_item_picked_up": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/items/pickup/runestones/runestone_null.xml",
+      "bytes": 3284,
+      "sha256": "bedd97b51125c7d7d2d17533a425951441708eed36d0ad95d0859b70b8defc07",
+      "normalized_utf8_lf_sha256": "58e89237b979017c9c0cb16027b9afa34b4cafdf9465b70c3a2ed7323655a93d",
+      "index_location": {
+        "name": "data/entities/items/pickup/runestones/runestone_null.xml",
+        "offset": 18051476,
+        "bytes": 3284
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "PhysicsBodyComponent": 1,
+          "PhysicsImageShapeComponent": 1,
+          "CameraBoundComponent": 1,
+          "LuaComponent": 3,
+          "VariableStorageComponent": 1,
+          "PhysicsThrowableComponent": 1,
+          "PhysicsBodyCollisionDamageComponent": 1,
+          "ItemComponent": 1,
+          "UIInfoComponent": 1,
+          "AbilityComponent": 1,
+          "gun_config": 1,
+          "SpriteComponent": 1,
+          "ParticleEmitterComponent": 1,
+          "AudioLoopComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Entity",
+            "attributes": {
+              "name": "unknown",
+              "tags": "teleportable_NOT,item_physics"
+            }
+          },
+          {
+            "element": "PhysicsBodyComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "uid": "1",
+              "allow_sleep": "1",
+              "angular_damping": "0",
+              "fixed_rotation": "0",
+              "is_bullet": "1",
+              "linear_damping": "0",
+              "auto_clean": "0",
+              "on_death_leave_physics_body": "0",
+              "hax_fix_going_through_ground": "1"
+            }
+          },
+          {
+            "element": "PhysicsImageShapeComponent",
+            "attributes": {
+              "body_id": "1",
+              "centered": "1",
+              "image_file": "data/items_gfx/runestones/runestone_null.png",
+              "material": "rock_box2d_hard"
+            }
+          },
+          {
+            "element": "CameraBoundComponent",
+            "attributes": {
+              "max_count": "50",
+              "distance": "1000"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "script_kick": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          },
+          {
+            "element": "VariableStorageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "active",
+              "value_int": "0"
+            }
+          },
+          {
+            "element": "PhysicsThrowableComponent",
+            "attributes": {
+              "max_throw_speed": "180",
+              "throw_force_coeff": "1.5"
+            }
+          },
+          {
+            "element": "PhysicsBodyCollisionDamageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "speed_threshold": "140.0"
+            }
+          },
+          {
+            "element": "ItemComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "item_name": "$item_runestone_null",
+              "max_child_items": "0",
+              "is_pickable": "1",
+              "is_equipable_forced": "1",
+              "ui_sprite": "data/ui_gfx/items/runestone_null.png",
+              "ui_description": "$itemdesc_runestone",
+              "preferred_inventory": "QUICK"
+            }
+          },
+          {
+            "element": "UIInfoComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "$item_runestone_null"
+            }
+          },
+          {
+            "element": "AbilityComponent",
+            "attributes": {
+              "ui_name": "$item_runestone_null",
+              "throw_as_item": "1"
+            }
+          },
+          {
+            "element": "gun_config",
+            "attributes": {
+              "deck_capacity": "0"
+            }
+          },
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "_enabled": "0",
+              "offset_x": "4",
+              "offset_y": "8",
+              "image_file": "data/items_gfx/in_hand/runestone_null.png"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "emitted_material_name": "spark_purple_bright",
+              "gravity.y": "0.0",
+              "lifetime_min": "8.01",
+              "lifetime_max": "8.1",
+              "count_min": "100",
+              "count_max": "100",
+              "render_on_grid": "0",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.min": "16",
+              "area_circle_radius.max": "16",
+              "cosmetic_force_create": "1",
+              "airflow_force": "0.251",
+              "airflow_time": "1.01",
+              "airflow_scale": "0.05",
+              "emission_interval_min_frames": "30",
+              "emission_interval_max_frames": "30",
+              "emit_cosmetic_particles": "1",
+              "velocity_always_away_from_center": "100",
+              "collide_with_grid": "0"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "activate",
+              "script_source_file": "data/scripts/items/runestones/runestone_null.lua",
+              "execute_every_n_frame": "10",
+              "_enabled": "0"
+            }
+          },
+          {
+            "element": "AudioLoopComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "file": "data/audio/Desktop/misc.bank",
+              "event_name": "misc/runestone_loop",
+              "calculate_material_lowpass": "0",
+              "auto_play_if_enabled": "1",
+              "play_on_component_enable": "1"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "script_item_picked_up": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/items/pickup/runestones/runestone_slow.xml",
+      "bytes": 3277,
+      "sha256": "92c520f577189cda6491593cdfa605b04a916f2c3d784a93406a09ea1c1c34ee",
+      "normalized_utf8_lf_sha256": "8fdf54c76c625562fac6abd31cf1ab7bbafaf6193dcbb83536dcda61d0e4f8d5",
+      "index_location": {
+        "name": "data/entities/items/pickup/runestones/runestone_slow.xml",
+        "offset": 18054761,
+        "bytes": 3277
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "PhysicsBodyComponent": 1,
+          "PhysicsImageShapeComponent": 1,
+          "CameraBoundComponent": 1,
+          "LuaComponent": 3,
+          "VariableStorageComponent": 1,
+          "PhysicsThrowableComponent": 1,
+          "PhysicsBodyCollisionDamageComponent": 1,
+          "ItemComponent": 1,
+          "UIInfoComponent": 1,
+          "AbilityComponent": 1,
+          "gun_config": 1,
+          "SpriteComponent": 1,
+          "ParticleEmitterComponent": 1,
+          "AudioLoopComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Entity",
+            "attributes": {
+              "name": "unknown",
+              "tags": "teleportable_NOT,item_physics"
+            }
+          },
+          {
+            "element": "PhysicsBodyComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "uid": "1",
+              "allow_sleep": "1",
+              "angular_damping": "0",
+              "fixed_rotation": "0",
+              "is_bullet": "1",
+              "linear_damping": "0",
+              "auto_clean": "0",
+              "on_death_leave_physics_body": "0",
+              "hax_fix_going_through_ground": "1"
+            }
+          },
+          {
+            "element": "PhysicsImageShapeComponent",
+            "attributes": {
+              "body_id": "1",
+              "centered": "1",
+              "image_file": "data/items_gfx/runestones/runestone_slow.png",
+              "material": "rock_box2d_hard"
+            }
+          },
+          {
+            "element": "CameraBoundComponent",
+            "attributes": {
+              "max_count": "50",
+              "distance": "1000"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "script_kick": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          },
+          {
+            "element": "VariableStorageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "active",
+              "value_int": "0"
+            }
+          },
+          {
+            "element": "PhysicsThrowableComponent",
+            "attributes": {
+              "max_throw_speed": "180",
+              "throw_force_coeff": "1.5"
+            }
+          },
+          {
+            "element": "PhysicsBodyCollisionDamageComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "speed_threshold": "140.0"
+            }
+          },
+          {
+            "element": "ItemComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "item_name": "$item_runestone_slow",
+              "max_child_items": "0",
+              "is_pickable": "1",
+              "is_equipable_forced": "1",
+              "ui_sprite": "data/ui_gfx/items/runestone_slow.png",
+              "ui_description": "$itemdesc_runestone",
+              "preferred_inventory": "QUICK"
+            }
+          },
+          {
+            "element": "UIInfoComponent",
+            "attributes": {
+              "_tags": "enabled_in_world",
+              "name": "$item_runestone_slow"
+            }
+          },
+          {
+            "element": "AbilityComponent",
+            "attributes": {
+              "ui_name": "$item_runestone_slow",
+              "throw_as_item": "1"
+            }
+          },
+          {
+            "element": "gun_config",
+            "attributes": {
+              "deck_capacity": "0"
+            }
+          },
+          {
+            "element": "SpriteComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "_enabled": "0",
+              "offset_x": "4",
+              "offset_y": "8",
+              "image_file": "data/items_gfx/in_hand/runestone_slow.png"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "emitted_material_name": "plasma_fading",
+              "gravity.y": "0.0",
+              "lifetime_min": "9.01",
+              "lifetime_max": "9.1",
+              "count_min": "150",
+              "count_max": "150",
+              "render_on_grid": "0",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.min": "16",
+              "area_circle_radius.max": "16",
+              "cosmetic_force_create": "1",
+              "airflow_force": "0.451",
+              "airflow_time": "0.91",
+              "airflow_scale": "0.05",
+              "emission_interval_min_frames": "30",
+              "emission_interval_max_frames": "30",
+              "emit_cosmetic_particles": "1",
+              "velocity_always_away_from_center": "80",
+              "collide_with_grid": "0"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "activate",
+              "script_source_file": "data/scripts/items/runestones/runestone_slow.lua",
+              "execute_every_n_frame": "10",
+              "_enabled": "0"
+            }
+          },
+          {
+            "element": "AudioLoopComponent",
+            "attributes": {
+              "_tags": "activate",
+              "_enabled": "0",
+              "file": "data/audio/Desktop/misc.bank",
+              "event_name": "misc/runestone_loop",
+              "calculate_material_lowpass": "0",
+              "auto_play_if_enabled": "1",
+              "play_on_component_enable": "1"
+            }
+          },
+          {
+            "element": "LuaComponent",
+            "attributes": {
+              "_tags": "enabled_in_hand",
+              "script_item_picked_up": "data/scripts/items/runestones/runestone_activate.lua",
+              "execute_every_n_frame": "-1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/misc/runestone_lava.xml",
+      "bytes": 390,
+      "sha256": "44b104f1486382b3428b7a801eda594ba1b00e656697035407b3fc166baff3a9",
+      "normalized_utf8_lf_sha256": "bd79e1523453706a5b97ae968ed3aba6bf8c432a33b719f6d561e8d5bac51174",
+      "index_location": {
+        "name": "data/entities/misc/runestone_lava.xml",
+        "offset": 18321067,
+        "bytes": 390
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "MagicConvertMaterialComponent": 1,
+          "LifetimeComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "MagicConvertMaterialComponent",
+            "attributes": {
+              "kill_when_finished": "1",
+              "from_material": "",
+              "from_material_tag": "[liquid]",
+              "steps_per_frame": "8",
+              "to_material": "lava",
+              "clean_stains": "0",
+              "is_circle": "1",
+              "radius": "192",
+              "loop": "0"
+            }
+          },
+          {
+            "element": "LifetimeComponent",
+            "attributes": {
+              "lifetime": "25"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/entities/particles/runestone_null.xml",
+      "bytes": 1409,
+      "sha256": "480c567ce6905c8cd4465f397d360624e6cfad74bf7f087274ee642a93587f96",
+      "normalized_utf8_lf_sha256": "e3b9fdb2c49cf27fa362c550b9689b68303aad43f2d466bfe5c302dacd049a44",
+      "index_location": {
+        "name": "data/entities/particles/runestone_null.xml",
+        "offset": 18597762,
+        "bytes": 1409
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "ProjectileComponent": 1,
+          "config_explosion": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "ProjectileComponent",
+            "attributes": {
+              "_enabled": "1",
+              "speed_min": "0",
+              "speed_max": "0",
+              "die_on_low_velocity": "0",
+              "on_death_explode": "0",
+              "on_death_gfx_leave_sprite": "0",
+              "on_lifetime_out_explode": "0",
+              "on_collision_die": "0",
+              "damage": "0",
+              "lifetime": "2"
+            }
+          },
+          {
+            "element": "config_explosion",
+            "attributes": {
+              "never_cache": "1",
+              "damage": "0",
+              "camera_shake": "0",
+              "explosion_radius": "0",
+              "explosion_sprite": "",
+              "explosion_sprite_lifetime": "0",
+              "create_cell_material": "",
+              "create_cell_probability": "0",
+              "hole_destroy_liquid": "0",
+              "hole_enabled": "0",
+              "hole_image": "",
+              "particle_effect": "0",
+              "damage_mortals": "0",
+              "physics_explosion_power.max": "0",
+              "physics_throw_enabled": "0",
+              "shake_vegetation": "0",
+              "sparks_enabled": "0",
+              "stains_enabled": "0"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "emitted_material_name": "spark_purple_bright",
+              "gravity.y": "50.0",
+              "lifetime_min": "1.5",
+              "lifetime_max": "2.5",
+              "count_min": "25",
+              "count_max": "35",
+              "render_on_grid": "1",
+              "fade_based_on_lifetime": "1",
+              "area_circle_radius.max": "8",
+              "cosmetic_force_create": "0",
+              "airflow_force": "0.5",
+              "airflow_time": "1.9",
+              "airflow_scale": "0.15",
+              "emission_interval_min_frames": "1",
+              "emission_interval_max_frames": "1",
+              "emit_cosmetic_particles": "1",
+              "x_vel_min": "-40",
+              "x_vel_max": "40",
+              "y_vel_min": "-40",
+              "y_vel_max": "40",
+              "is_emitting": "1"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_01.xml",
+      "bytes": 202,
+      "sha256": "d432d3718e205bb5779a11a4c422abe381a27b161327339a6de5ab05d7ed8ff1",
+      "normalized_utf8_lf_sha256": "6d377291849b841326b280f82f385e0b0e06d0f14235e45926a717eabceddcda",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/07_01.xml",
+        "offset": 23567825,
+        "bytes": 202
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "Base": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Base",
+            "attributes": {
+              "file": "data/particles/image_emitters/orbrooms/orbroom_base.xml"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "image_animation_file": "data/particles/image_emitters/orbrooms/07_01.png"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_03.xml",
+      "bytes": 202,
+      "sha256": "d1e5dd7553a1d4d6fa0cd81d9437a53c29a00848db876b09125a20db2869bbce",
+      "normalized_utf8_lf_sha256": "86523b619c311476dd4f961d9614936a44438d2806c4868e287867b1f417653b",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/07_03.xml",
+        "offset": 23572229,
+        "bytes": 202
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "Base": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Base",
+            "attributes": {
+              "file": "data/particles/image_emitters/orbrooms/orbroom_base.xml"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "image_animation_file": "data/particles/image_emitters/orbrooms/07_03.png"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/05_02.xml",
+      "bytes": 202,
+      "sha256": "ec3674c7584a6a86590fb24227b19b6584da57f734add09096bbaa0d4eff4d02",
+      "normalized_utf8_lf_sha256": "4a62bc1753bfefaa7bf54297308c62b3f271de01c9d8b9c831ec1f264a3d65fe",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/05_02.xml",
+        "offset": 23561859,
+        "bytes": 202
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "Base": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Base",
+            "attributes": {
+              "file": "data/particles/image_emitters/orbrooms/orbroom_base.xml"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "image_animation_file": "data/particles/image_emitters/orbrooms/05_02.png"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/09_02.xml",
+      "bytes": 202,
+      "sha256": "85aabebb32e66502829adf811a5c836b09f09ebd41eb74984c7acdd05ce1407f",
+      "normalized_utf8_lf_sha256": "d0ad2881db878dede47c9f8702dd4f5b7ffaaf61a12b5c8beda9b45fa36276ad",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/09_02.xml",
+        "offset": 23579808,
+        "bytes": 202
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "Base": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Base",
+            "attributes": {
+              "file": "data/particles/image_emitters/orbrooms/orbroom_base.xml"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "image_animation_file": "data/particles/image_emitters/orbrooms/09_02.png"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_01.xml",
+      "bytes": 202,
+      "sha256": "a58dd78bdfbec4b4c032b7807597556af6d2ec98e46580fbffed3afd37adf6a8",
+      "normalized_utf8_lf_sha256": "cf6266db8316c68c3628e6ea05e6a537c51ef808617eab9d70fc6b6f9cc8bfa1",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/10_01.xml",
+        "offset": 23582781,
+        "bytes": 202
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "Base": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Base",
+            "attributes": {
+              "file": "data/particles/image_emitters/orbrooms/orbroom_base.xml"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "image_animation_file": "data/particles/image_emitters/orbrooms/10_01.png"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_02.xml",
+      "bytes": 202,
+      "sha256": "3ff1f14196f1419a1054ce9bf2069033295ccc6a5c1ab4d5eeb6a1802f79c1d2",
+      "normalized_utf8_lf_sha256": "62f70dfb93092c7f4e687ca55730d564d21a2f63515333ae97745de47cc1e44a",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/10_02.xml",
+        "offset": 23586062,
+        "bytes": 202
+      },
+      "metadata": {
+        "root": "Entity",
+        "element_counts": {
+          "Entity": 1,
+          "Base": 1,
+          "ParticleEmitterComponent": 1
+        },
+        "attributes": [
+          {
+            "element": "Base",
+            "attributes": {
+              "file": "data/particles/image_emitters/orbrooms/orbroom_base.xml"
+            }
+          },
+          {
+            "element": "ParticleEmitterComponent",
+            "attributes": {
+              "image_animation_file": "data/particles/image_emitters/orbrooms/10_02.png"
+            }
+          }
+        ],
+        "text_nodes": [],
+        "comments": [],
+        "interpretation_kind": "Inspectable source metadata; table/selector absence is a bounded manual semantic assessment, not a general parser proof.",
+        "literal_letter_table": null,
+        "combination_selector": null
+      }
+    },
+    {
+      "path": "data/buildings_gfx/runes.png",
+      "bytes": 542,
+      "sha256": "902e38138ddb842d28eb7557b10cd4bc38c4f06dce555a5a813e6231eaa6d19b",
+      "index_location": {
+        "name": "data/buildings_gfx/runes.png",
+        "offset": 14905292,
+        "bytes": 542
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 512,
+          "height": 24,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 485
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_01.png",
+      "bytes": 5762,
+      "sha256": "cc9b11d7529f457e5ebeb688ccc5ecf1d7cfd8f1e0dc1afe20accd2dc57b8e2a",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/07_01.png",
+        "offset": 23562062,
+        "bytes": 5762
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 385,
+          "height": 98,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 5705
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/07_03.png",
+      "bytes": 1532,
+      "sha256": "05fdb2e004be35ce5251fbb7a69d7175182a3749e7ac0b15628dbb371723758a",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/07_03.png",
+        "offset": 23570696,
+        "bytes": 1532
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 248,
+          "height": 42,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 1475
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/05_02.png",
+      "bytes": 3465,
+      "sha256": "070f2ccb27fe3e777a316a2df4f04db0384359f6a80d38fcc47da9a3ae932500",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/05_02.png",
+        "offset": 23558393,
+        "bytes": 3465
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 308,
+          "height": 70,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 3408
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/09_02.png",
+      "bytes": 3408,
+      "sha256": "aaf28df2156d6605199144e37fddc6e2e3a1d8eda6c4365326e8107e8e48984d",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/09_02.png",
+        "offset": 23576399,
+        "bytes": 3408
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 386,
+          "height": 56,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 3351
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_01.png",
+      "bytes": 2769,
+      "sha256": "b2941d3a02a841051a1354496c5e2e45db90e7f15a0f96e62683f377566b9958",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/10_01.png",
+        "offset": 23580011,
+        "bytes": 2769
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 319,
+          "height": 56,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 2712
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    },
+    {
+      "path": "data/particles/image_emitters/orbrooms/10_02.png",
+      "bytes": 3077,
+      "sha256": "ff829e22cc9ed7198bc30327913b4767d194978a1f21039816acc29a0323d300",
+      "index_location": {
+        "name": "data/particles/image_emitters/orbrooms/10_02.png",
+        "offset": 23582984,
+        "bytes": 3077
+      },
+      "metadata": {
+        "dimensions": {
+          "width": 371,
+          "height": 56,
+          "bit_depth": 8,
+          "colour_type": 6,
+          "compression": 0,
+          "filter_method": 0,
+          "interlace": 0
+        },
+        "chunks": [
+          {
+            "type": "IHDR",
+            "bytes": 13
+          },
+          {
+            "type": "IDAT",
+            "bytes": 3020
+          },
+          {
+            "type": "IEND",
+            "bytes": 0
+          }
+        ],
+        "text_chunks": [],
+        "literal_letter_table": null,
+        "limits": "No bitmap segmentation, nearest-font fitting, glyph order or letter identity inferred from pixels."
+      }
+    }
+  ],
+  "source_semantics": {
+    "glyph_alphabet_distinction": {
+      "url": "https://noita.wiki.gg/wiki/Runes",
+      "title": "Runes / Game Lore, community wiki",
+      "accessed_UTC_date": "2026-10-10",
+      "access": "Direct page fetch failed; exact-page search returned cached sections Creation Lore and Miscellaneous Glyphs. Root LORE_CLUES already links this source and labels its status.",
+      "classification": "Creation orb glyphs are community-deciphered Finnish; common altar/platform/tablet/book glyphs are a separate design deciphered as English.",
+      "status": "Community interpretation; not a developer statement, authored83-entry Eye table or combination selector.",
+      "limits": "No community glyph images, keys or translated text were used as an experimental codebook; no extra community/source audit."
+    },
+    "runes_display": "Sprite/display XML references rune bitmap; does not assign Latin letters or Eye labels.",
+    "runestone_XMLs": "Entity/component metadata and references for game items/effects. Referenced Lua/sprites not followed.",
+    "orb_XMLs": "Six image-emitter metadata members point to already named Finnish-creation glyph PNGs. Material linkage is prior A09, not retested.",
+    "PNGs": "Seven fixed bitmaps with IHDR/IDAT/IEND only; no textual alphabet metadata. No pixel order used as a codebook."
+  },
+  "gate": {
+    "literal_authored_glyph_letter_tables_found": 0,
+    "authored83_label_maps_found": 0,
+    "combination_selectors_found": 0,
+    "Eye_transforms": 0,
+    "null_replicates": 0,
+    "p": null,
+    "strict3x8_packing_retested": false
+  },
+  "limitations": [
+    "Bounded source preflight, not an alphabet/cipher exclusion or evidence that game data contain no key.",
+    "No font data/fonts/ payloads exist in this archive index. Native resources, external font files and other naming patterns remain outside this explicit scan.",
+    "An image alphabet or community decipherment is not an authored83-label combination selector. Extra homophones, state/segmentation and variants were not invented.",
+    "The common English/tablet and Finnish creation glyph distinction is sourced to the existing community lore reference, not developer testimony. No Latin order was assigned to observed glyph pixels.",
+    "Strict3-by8 triple packing is a prior closed gate and was not enumerated/retested; no Eye packet or corpora were opened for this source preflight.",
+    "Archive whole-file hash is inherited from prior pinned screens, not recomputed by reading unallowlisted payloads. This screen verifies exact index identity/size and hashes every allowed payload.",
+    "Metadata receipt is inspectable; semantic source absence remains limited to these23 named members. No references were recursively followed, no Lua/game source executed, no new broad community audit."
+  ]
+}

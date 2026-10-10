@@ -1,0 +1,270 @@
+{
+  "messages": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "all_nine_previously_exposed": true
+  },
+  "corpora": {
+    "english": {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "model": {
+        "characters": 804429,
+        "nonempty_source_lines": 24059,
+        "normalized_sha256": "d677d1351754effcba5b8a6ba7154d2715b84316aa8f896429214af6ffec47ee",
+        "entropy_bits": 4.0793142071557495,
+        "ordinary_weights": [
+          291953,
+          94073,
+          18165,
+          25917,
+          52415,
+          171559,
+          33921,
+          28817,
+          93617,
+          86519,
+          1595,
+          14049,
+          58439,
+          35755,
+          94551,
+          100241,
+          19333,
+          1037,
+          83291,
+          89777,
+          118097,
+          31361,
+          12145,
+          29861,
+          1119,
+          20679,
+          555,
+          1,
+          15,
+          31
+        ],
+        "eos_weights": [
+          243837,
+          94073,
+          18165,
+          25917,
+          52415,
+          171559,
+          33921,
+          28817,
+          93617,
+          86519,
+          1595,
+          14049,
+          58439,
+          35755,
+          94551,
+          100241,
+          19333,
+          1037,
+          83291,
+          89777,
+          118097,
+          31361,
+          12145,
+          29861,
+          1119,
+          20679,
+          555,
+          1,
+          15,
+          31,
+          48119
+        ]
+      }
+    },
+    "finnish": {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "model": {
+        "characters": 539802,
+        "nonempty_source_lines": 23188,
+        "normalized_sha256": "651e06b42abef0262714d4a1b24aec4d625e6e4545520c295e303b48dc4af1f1",
+        "entropy_bits": 4.028642498567369,
+        "ordinary_weights": [
+          143093,
+          108297,
+          571,
+          1233,
+          1171,
+          78851,
+          777,
+          1295,
+          28325,
+          104661,
+          11545,
+          54493,
+          62341,
+          27817,
+          87385,
+          52581,
+          23069,
+          23,
+          23607,
+          63683,
+          76985,
+          44993,
+          26939,
+          591,
+          61,
+          10739,
+          5,
+          1,
+          40719,
+          3783
+        ],
+        "eos_weights": [
+          96719,
+          108297,
+          571,
+          1233,
+          1171,
+          78851,
+          777,
+          1295,
+          28325,
+          104661,
+          11545,
+          54493,
+          62341,
+          27817,
+          87385,
+          52581,
+          23069,
+          23,
+          23607,
+          63683,
+          76985,
+          44993,
+          26939,
+          591,
+          61,
+          10739,
+          5,
+          1,
+          40719,
+          3783,
+          46377
+        ]
+      }
+    }
+  },
+  "prior_and_definitions": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "sha256": "2ee2245d8614b23a39fab4f15b94ca0c16f4472483e4a40326f62983d5195f93"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+      "sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf"
+    }
+  ],
+  "script_sha256": "b85e1cfe1861b5589e1eb109b017cdf8eda135906de0907eae21e22a8a510872",
+  "protocol": {
+    "id": "A32",
+    "tier": 1,
+    "hypothesis": "Fixed base5 eye streams are arithmetic-coded fractions using a static ordinary-order English/Finnish source CDF.",
+    "expected": "Fixed decoding gives excess bigram structure beyond its imposed unigrams, with determinate length/end handling, above the whole-menu reconstructed-label null.",
+    "definition_source": {
+      "title": "CMU15-853 arithmetic coding lecture",
+      "url": "https://www.cs.cmu.edu/~15853-f19/slides/compress2.pdf",
+      "accessed": "2026-10-10",
+      "use": "Half-open symbol intervals and supplied-length interpretation only; no source code downloaded/executed."
+    },
+    "alphabet": " abcdefghijklmnopqrstuvwxyzåäö",
+    "optional_end_symbol": "<EOS>",
+    "alphabet_order": "Space first; ordinary a-z then Finnish alphabet additions å,ä,ö; EOS last when used. Never optimize order.",
+    "models": "Two exact named Kalevala corpora. NFC lowercase; other characters become spaces, collapse whitespace. Static weights2*count+1 implement add0.5 smoothing. No adaptive/fitted CDF.",
+    "eos_model": "Normalize every source physical line separately; each nonempty normalized line gets one EOS. Static character counts are the sum of those lines, with EOS count=nonempty source lines. This corpus-derived delimiter model is exploratory, not a claimed game convention.",
+    "framings": [
+      "canonical_body",
+      "physical_message",
+      "physical_rows"
+    ],
+    "readings": [
+      "forward",
+      "reverse each complete frame"
+    ],
+    "corpus_models": 2,
+    "policies": [
+      "entropy_capacity_length",
+      "finite_resolved_prefix",
+      "source_line_eos"
+    ],
+    "whole_menu_cases": 36,
+    "header_rule": "Suppress the first16 canonical trigrams per message. Canonical body concatenates remaining trigram digits. Physical message joins remaining physical cells row-major; physical rows split at original row boundaries and suppressed-cell gaps.",
+    "fraction_rule": "For n fixed base5 digits, integerD includes all leading zeros and gives the entire half-open cylinder[D/5^n,(D+1)/5^n). Reverse digits before constructing the fraction in reverse settings.",
+    "precision": "Exact arbitrary-size integer numerators/denominator. Compare whole interval to integer CDF bins; no floating decoder, rounding, clipped point, midpoint choice, or zero-extension. Input precision is exactly n base5 digits.",
+    "endpoint_rule": "Lower endpoint inclusive, upper exclusive. Decode a symbol only if the entire current cylinder is contained in its half-open CDF bin; upper endpoint equality to bin upper edge is allowed. First straddled bin stops with UNKNOWN.",
+    "capacity_policy": "Before decoding, targetL=floor(n*log2(5)/H) from frame digit count and its no-EOS source entropyH. If the exact prefix resolves at leastL characters, use exactlyL and check the shortest input prefix contained in that fixed-length encoded interval. Surplus digits are UNKNOWN tail, charged ceil(extra_digits*log2(5)/H). Otherwise each missing character is UNKNOWN with log(1e-9). L=0 earns one UNKNOWN token. This fixed length hypothesis is not an authored length instruction.",
+    "prefix_policy": "Decode the entire mathematically unambiguous prefix until the cylinder spans bins. Add one UNKNOWN_TERMINATION token; never display extrapolated continuation.",
+    "eos_policy": "Use source-line EOS CDF; stop only on wholly resolved EOS or interval ambiguity. Ambiguous/missing EOS adds one UNKNOWN_TERMINATION token. If EOS resolves, find the shortest input digit prefix whose entire cylinder lies in the final encoded text+EOS interval. Extra digits are UNKNOWN tail; charge ceil(extra_digits*log2(5)/H) units. Only zero extra digits is clean termination.",
+    "primary": "Maximum mean conditional-bigram log-lift over all36 fixed cases. For each decoded character transition use log(P_corpus(next|previous)/P_decoder(next|not_EOS)); starts/unigrams/valid alphabet symbols/EOS occurrence itself earn no language points. UNKNOWN units receive log(1e-9), denominator is transition count plus UNKNOWN units. Require>=2 distinct alphabetic letters across the case; constant/blank output gets the fixed penalty.",
+    "language_model": "Conditional bigrams add0.5 smoothing in the same fixed30-character alphabet. Decoder baseline is its own normalized character CDF, conditional on notEOS in the EOS model. Every frame resets context.",
+    "termination_diagnostic": "Cleanly terminated frame fraction and resolved/UNKNOWN counts are reported; not a separate SIGNAL gate. EOS is a modeled symbol, so mere EOS occurrence is not evidence.",
+    "lengths_frozen_from_input": "Capacity lengths are derived only from packet frame lengths and source entropy before decoding, shared by actual and every null.",
+    "null": "One uniform permutation0..82 common to all nine messages/settings. Reconstruct all permuted leading-zero base5 trigrams at original physical coordinates, suppress identical header cells and rerun the entire fixed menu.",
+    "null_preserved": "Canonical symbol equality/multiplicity, lengths/shared headers/no adjacent repeats and physical geometry. Orientation marginals and arithmetic fractions may change.",
+    "null_replicates": 199,
+    "seed": 2026101032,
+    "p_rule": "(1+null full-menu maximum >= observed maximum)/(1+nulls), conservative1e-12 ties.",
+    "decision": "SIGNAL only if primary whole-menu empirical p<=.01; NOTHING otherwise. UNKNOWN fragments remain unresolved even if the score is low.",
+    "prior_check": "Current exact ledger/map has the planned A32 but no completed fixed arithmetic-CDF screen.",
+    "dependency": "Python3.12 standard library only; root music/themed helper definitions read, not executed/imported.",
+    "command": "python scripts/tier1_arithmetic.py --run --nulls 199",
+    "limits": [
+      "Finite static-CDF/order/frame/termination menu, not arithmetic-cipher family exclusion.",
+      "Entropy-derived length, source-line EOS and minimal-cylinder tail are declared exploratory conventions.",
+      "Unknown continuation/termination is penalized, not recovered plaintext.",
+      "No adaptive/context CDF, arbitrary symbol order, key fit, output-length search, punctuation model or point extrapolation.",
+      "All nine messages known; no blind or held-out validation.",
+      "A readable-looking alphabet and unigram distribution are imposed by the decoder and earn no evidence."
+    ]
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/setting_scores.json",
+      "bytes": 16801,
+      "sha256": "8481ff26023943d686eb72b8bfd8a63743d02d0b7e584b54177a5e6dfd971fbd"
+    },
+    {
+      "path": "generated/null_maxima.json",
+      "bytes": 4950,
+      "sha256": "1012ee2d8e5ba33968e1f23ba3f532e2ac96591e8bd10e372b75e6471045c9c9"
+    },
+    {
+      "path": "generated/source_models_and_lengths.json",
+      "bytes": 5140,
+      "sha256": "1c803f63b46b04144794355072838ed81f7906c648d28a0c5db78ac40433f5cd"
+    }
+  ]
+}
