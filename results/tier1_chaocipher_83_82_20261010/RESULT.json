@@ -1,0 +1,192 @@
+{
+  "status": "NOTHING",
+  "family": "CHAO83_82_OFFSET",
+  "tier": 1,
+  "keys": 1176,
+  "ordered_pairs": 3526,
+  "one_key_diagonal_pairs": 1176,
+  "two_key_offdiagonal_pairs": 2350,
+  "cases": 14104,
+  "totals": {
+    "cases": 14104,
+    "message_frames": 126936,
+    "slots": 13596256,
+    "UNKNOWN": 1949,
+    "all_valid_frames": 124987,
+    "all_nine_valid": 12525,
+    "wire_reencrypted_frames": 126936,
+    "ordinary_reencrypted_frames": 124987
+  },
+  "fixture_checks": {
+    "status": "PASS",
+    "published_26_control": {
+      "passed_before_Eye_read": true,
+      "official_26_vector_encipher_and_decipher": true,
+      "official_first_updated_discs": true,
+      "83_extraction_shift_oracle_checks": 664,
+      "83_complete_inverse_roundtrips": 16,
+      "reset_empty_body_boundary_checks": 8,
+      "83_planted_keyword_text_reset_checks": 16,
+      "reserved_0_31_82_and_finnish_28_29_30_preserved": true,
+      "fixture_is_implementation_check_not_unknown_key_recovery_or_fresh_validation": true
+    },
+    "adapted_known_key_roundtrips": 96,
+    "independent_shift_oracle_checks": 1328,
+    "shared_reset_and_no_adjacent_repeat": true,
+    "common_right_state_left_label_isomorph_cases": 16,
+    "isomorph_requires_same_initial_right_state": true,
+    "all82_read_positions_and_all83_left_card_reachability_cases": 16,
+    "explicit_reserved_wire_roundtrip": true,
+    "reserved_not_plaintext_character_proof": true,
+    "corpus_literal_oracle_checks": 12,
+    "invalid_language_floor_context_reset": true,
+    "before_Eye_access": true,
+    "known_key_implementation_tests_not_unknown_key_solver_gate": true
+  },
+  "selected_cases": 25,
+  "selected_message_transcripts": 225,
+  "top12_case_ids": {
+    "FI": [
+      4062,
+      1774,
+      2595,
+      642,
+      3707,
+      3383,
+      942,
+      2122,
+      1571,
+      4162,
+      3320,
+      3324
+    ],
+    "EN": [
+      4062,
+      1774,
+      4162,
+      3383,
+      4131,
+      3563,
+      1126,
+      2595,
+      642,
+      3707,
+      4538,
+      1134
+    ]
+  },
+  "selected_distinct_pairs": 25,
+  "manual_inspection": {
+    "status": "NOTHING",
+    "method": "Full original nine-message transcripts for every preselected case read with case, punctuation and UNKNOWN retained.",
+    "substantive_coherent_passages": 0,
+    "nine_message_plaintext_candidates": 0,
+    "selected_cases": 25,
+    "selected_messages": 225,
+    "inspected_pairs": 25,
+    "inspected_one_key_pairs": 25,
+    "inspected_two_key_pairs": 0,
+    "unselected_pairs": 3501,
+    "settings_exhaustively_read_for_any_pair": false,
+    "scope": "NOTHING covers bounded selected transcripts only. All remaining settings/readability remain UNCLEAR; no key or family exclusion.",
+    "selected_case_ids": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      642,
+      942,
+      1126,
+      1134,
+      1571,
+      1774,
+      2122,
+      2595,
+      3320,
+      3324,
+      3383,
+      3563,
+      3707,
+      4062,
+      4131,
+      4162,
+      4538
+    ],
+    "transcript_receipt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\SELECTED_TRANSCRIPTS.json",
+      "bytes": 143017,
+      "sha256": "3eac40b7880247ed95f82ff48e7d3e692c8aa23fdde30230cecd8a9dee0b6e8c"
+    }
+  },
+  "corpus_probe_scores_selection_only": true,
+  "printable_validity_expected_NOT_SIGNAL": true,
+  "nulls": 0,
+  "p_value": null,
+  "limitations": [
+    "Ordinary emitted card stays at left0 and next ordinary j>=1 prevents adjacent repeats. Shared reset gives shared starts. With SAME initial right state and plaintext, varying left labels gives a fixed label bijection because the left POSITION updates coincide; no arbitrary-right-state isomorph claim.",
+    "Experimental unequal-disk construction is not verified as a Noita mechanism.",
+    "Only the declared finite literal pairs/orders/frames were tested; unselected settings remain UNCLEAR.",
+    "Corpus controls are cached public training proxies, not developer-source identification or held-out validation.",
+    "Reserved wire events are numerically reversible but are not decoded plaintext characters."
+  ],
+  "regeneration": "python scripts/tier1_chaocipher_83_82.py --run --keys results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+  "dependencies": [
+    "Python3.12 standard library"
+  ],
+  "elapsed_seconds": 82.63846778869629,
+  "artifacts": {
+    "script": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_chaocipher_83_82.py",
+      "bytes": 26546,
+      "sha256": "0ef2641313b5cd03b0816012c3471289b28a83224ff128c5555e9c2a7ea6f82f"
+    },
+    "inputs": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\INPUTS.json",
+      "bytes": 20517,
+      "sha256": "ba827ca29469b7712202c7c2c84ad11de56ab6fb19b576fb29a81f9ac3c6f503"
+    },
+    "rows": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\KEY_TRIAL_ROWS.md",
+      "bytes": 540737,
+      "sha256": "007cd2034be19b2b60a475a4ce0bb227b57e7e864b3e242aabb648a839288f7e"
+    },
+    "generated": [
+      {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\KEY_PAIRS.json",
+        "bytes": 349461,
+        "sha256": "35b0078f86db5ccc09f1d5cb954f7d61126591f88492675399f5fda4cc96ff10"
+      },
+      {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\PRE_EYE_FIXTURES.json",
+        "bytes": 1101,
+        "sha256": "f2c925294c472ce555505df211580ad6a5324d4edec4e4a85387e8f894fdda74"
+      },
+      {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\CASE_COUNTS.jsonl.gz",
+        "bytes": 446361,
+        "sha256": "85768edf3cc1f11e30fd96451ba499689d4606ad857a7db16d7fa32cfa0592d2"
+      },
+      {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\SELECTED_TRANSCRIPTS.json",
+        "bytes": 143017,
+        "sha256": "3eac40b7880247ed95f82ff48e7d3e692c8aa23fdde30230cecd8a9dee0b6e8c"
+      },
+      {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\PAIR_COUNTS.json",
+        "bytes": 409084,
+        "sha256": "87bb2e62a760954d9b7348256653b9ac27e8b72fc65901a2bd93601615292c08"
+      },
+      {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_chaocipher_83_82_20261010\\generated\\INSPECTION.json",
+        "bytes": 1163,
+        "sha256": "a69c01c68a1caa726657f3535fd8786f763ac0e6cc86506930c5938bd39ee5d7"
+      }
+    ]
+  },
+  "substantive_readable_passages": 0,
+  "regeneration_with_inspection": "python scripts/tier1_chaocipher_83_82.py --run --keys results/tier1_keyword_autokey_20261010/generated/KEYS.json; read generated/SELECTED_TRANSCRIPTS.json, then --finalize-no-readable only after confirming no substantive passage."
+}

@@ -9,9 +9,11 @@ No Eye plaintext, key or validated decoder has been recovered.
 October 10 checkpoint: **89 ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Autokey, insertion-deck, XGAK and Chaocipher variants completed **12,176
-distinct literal variant/key pairs**. Latest batches/inspections read 167
-nine-message sets without plaintext; uninspected outputs remain UNCLEAR.
+Autokey, insertion-deck, XGAK and Chaocipher variants computed **15,710
+distinct literal variant/key pairs**. Recent batches/inspections read217
+nine-message sets plus30 individual outputs without plaintext; uninspected
+outputs remain UNCLEAR. The latest game-seeded XGAK and unequal83/82 Chaocipher
+attempts supplied no readable lead under their declared recipes.
 Of those pairs, 2,352 belong to precluded positive-step autokey
 or static30-rank endpoint-deck slices. Their failures add no evidence against
 general GAK/deck models. Each pair has a linked ledger row. These are finite key constructions,

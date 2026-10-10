@@ -1,8 +1,8 @@
 Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 prior screens plus one endpoint compatibility check; 12,176 distinct literal variant/key pairs, including 2,352 precluded pairs; 50 repeats recorded separately.
+Ideas tried today: 89 prior screens plus one endpoint compatibility check; 15,710 distinct literal variant/key pairs, including 2,352 precluded pairs; 50 repeats recorded separately.
 SIGNAL today: no readable plaintext; A40/A87 selected p=.010 remains exploratory, with no search-wide clue.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: source-grounded game-seeded GAK tables and message-specific lore primers; no fitted-key solver restart.
+Next: inspect body text after consuming header state under existing supplied-key rules; latest three attempts found no plaintext; no fitted-key solver restart.
 
 # Idea ledger
 
@@ -32,12 +32,14 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
 | 1b | Ciphertext-autokey using all 82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in bounded inspection**: 31 nine-message sets/23 keys inspected; 1,153 computed keys remain UNCLEAR. |
-| 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial 28 sets/19 keys plus 21 sets/17 additional keys under a source-fixed language probe; 1,140 keys remain uninspected. CRC seed rule and October sampler identity are unverified. |
+| 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial28 sets/19 keys plus21 sets/17 additional keys under a source-fixed language probe; a later message-specific pass reads30 additional outputs. Cumulative complete82 readout coverage318/338,688. CRC seed rule and October sampler identity are unverified. |
 | 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
 | 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
 | 2c | Keyword-masked insertion ranks, optionally advancing a clock by 1 per symbol. | 1 | A repeating keyword/progressive rank mask preserves the nonhold deck rule and decodes coherent text. | **NOTHING in bounded inspection**: 28 sets/20 keys inspected; 1,156 keys remain UNCLEAR. Common-action isomorphism requires matching key/clock phase. |
 | 3 | XGAK-style fixed-hold deck, with a keyword-derived shuffle for each read position. | 1; 82 derived nonhold tables | Position-dependent transitions preserve the deck constraints and a supplied word decodes coherent text. | **NOTHING**: 1,176 keys ×16 rules; 0 all-valid messages or nine-message candidates. The many derived tables remain an explicit model cost. |
+| 3b | Game-style removal sampling derives the XGAK deck and transition rows from one lore word. | 1;83 derived rows | A source-motivated expansion yields readable text under a fixed no-repeat state rule. | **NOTHING in bounded inspection**:8 supplied words ×32 rules;25 nine-message sets/225 outputs read;0 coherent passages. Other settings remain unread. |
 | 4 | Chaocipher-style progressive disks adapted to 83 symbols, with two keyword-mixed orders. | 2 | A published update rule plus two sourced words decodes coherent text. | **NOTHING**: 2,352 literal pairs ×16 rules; 0 all-valid message frames or nine-message candidates. |
+| 4b | Unequal83/82 Chaocipher disks skip the held output label, with keyword-mixed orders. | 1 diagonal word;2 off-diagonal words | Progressive disks prevent adjacent repeats and a supplied pair yields coherent text. | **NOTHING in bounded inspection**:3,526 pairs ×4 rules;25 diagonal pairs/225 outputs read. Other3,501 pairs, including all2,350 two-word pairs, remain UNCLEAR. |
 | historical | Ciphertext-autokey conjugated by a keyword-derived83-label alphabet; letters increment1..30. | 1 | Nonzero letter differences decode substantive English/Finnish and re-encrypt exactly. | **NOTHING**:1,176 literal keys x24 rules;0 all-valid messages. All-nine success was structurally precluded by known A-B-A passages; preserve receipt, no generic GAK exclusion. |
 
 Each tested literal family/word pair has its own row in the corresponding
@@ -178,6 +180,74 @@ already requires at least 78 disjoint pools when every class occurrence consumes
 exactly its next cyclic label, regardless of pool order/phase per body. That
 scope precludes the proposed 30-pool version, not general homophony. No new
 screen, null, trial row or research-map entry is counted for this duplicate.
+
+### Completed direct-decryption batch — declarations and bounded results
+
+These are Tier1 supplied-key applications or inspections. No statistical
+structure screen, unknown-key fitting, freeze, reviewer or map node is added.
+Implementation agents own separate worktrees; their exact input allowlists and
+source pins are recorded in each input receipt. Root owns integration and docs.
+
+| Hypothesis | Independent key cost | Expected observation | Exact test / current status |
+| --- | ---: | --- | --- |
+| Game-style removal sampling expands one lore word into an initial83-card deck and XGAK transition tables. | 1 word; 83 derived tables | A fixed supplied word and state update produce substantive Finnish/English while preserving the held-card no-repeat rule and common-action isomorphs. | **NOTHING in bounded inspection**:8 keys ×32 settings =256 cases;2,304 message executions,78,152/246,784 UNKNOWN slots (spread30 78,144;complete82 8);120 all-valid nine-message cases, all complete82. Read25 selected nine-message sets/225 outputs covering all8 keys;0 coherent passages. All2,304 numerical re-encryptions passed. [8 literal rows](../results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_seeded_xgak_20261010/RESULT.json). |
+| Message-specific lore keys reveal text hidden by averaging scores across nine messages. | 1 word per message; up to9 independent words for a full solution | At least one full message reads coherently under a fixed existing rule and supplied key. | **NOTHING in bounded inspection**: reuse existing complete82 game-autokey settings/scores; top2 for each of9 messages and2 fixed FI/EN models, original case-ID tie break. Union31 pairs;1 previously read pair skipped without backfill;30 new outputs read (29 distinct texts),0 coherent passages,30 exact numerical re-encryptions. This is inspection, with0 new family/key trials. [27 key/message rows](../results/tier1_game_autokey_message_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_autokey_message_keys_20261010/RESULT.json). |
+| Unequal progressive Chaocipher disks skip the held output card:83 cipher labels,82 printable text characters. | 1 word for diagonal pairs;2 for independently supplied left/right words | A fixed keyword pair gives readable text while an emitted label stays at left index0, preventing adjacent repeats. Common plaintext actions produce label isomorphs when the right disks start identically. | **NOTHING in bounded inspection**:3,526 distinct pairs ×4 rules =14,104 cases;126,936 message frames,1,949/13,596,256 UNKNOWN slots;124,987 ordinary all-valid frames and12,525 all-nine-valid cases (expected). All126,936 numerical wire re-encryptions passed. Read25 selected nine-message sets/225 outputs from25 diagonal pairs;0 coherent passages. Other3,501 pairs, including all2,350 off-diagonal pairs, remain UNCLEAR. [3,526 literal rows](../results/tier1_chaocipher_83_82_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_chaocipher_83_82_20261010/RESULT.json). |
+
+The game-XGAK sampler uses4 CRC/spelling seed recipes,2 inventories,2 letter
+orders and2 full/body16 frames. It advances before every draw including size1:
+83 initial draws plus83 transition rows ×82 draws =6,889 Park–Miller steps.
+Each Q_r starts with source index r and removal-shuffles the others. All64
+inventory/seed action-orbit checks access all83 positions;32 seed expansions,
+128 literal roundtrips,192 numerical/reset and192 common-action isomorphism
+controls passed before Eye access. These are known-key implementation checks,
+not a recovery benchmark. The spell Lua motivates removal sampling only;
+CRC-to-seed, transition-table expansion and October RNG identity remain guesses.
+Unselected settings remain unread; complete82 validity is expected.
+
+The message-specific pass reused saved scores without changing keys, primers,
+weights or cipher settings. Its30 newly read case/message pairs increase this
+game-autokey inventory's cumulative complete82 coverage from288 to318 of338,688;
+338,370 remain uninspected. This is not evidence for a shared nine-message key
+and contributes no new family/key pair count. It does not assemble nine keys
+or relax the requirement for coherent full messages.
+
+The unequal-disk construction is an experimental adaptation of the published
+Chaocipher update, not an attributed Noita design. Its isomorphism claim is
+limited to a common initial right disk. Preserving a reserved numerical event
+on re-encryption is not proof of a decoded character. Complete82 validity is
+ordinary under these constructions and supplies no SIGNAL by itself. Each
+literal pair has a compact result row, with selected-versus-unread scope.
+
+The declared Chaocipher menu contains1,176 diagonal pairs plus exact lumikki
+and Kolmisilmä left anchors against every right word; the two overlaps were
+deduplicated before execution. Plaintext rank r emits left index r+1. Left
+rotates to the emitted card and moves index1 to41; right rotates to r, rotates
+once more and moves index2 to41. Reserved j=0 stays UNKNOWN and updates left
+j0/right r0. Two left constructions and full/body16 frames give4 settings per
+pair. Fixed FI/EN top12 per language plus8 starter diagonal cases selected25
+sets; no selection expansion or language-score tuning occurred. Published26
+controls and the adapted roundtrips/reachability/no-repeat/isomorphism fixtures
+passed before Eye access. Those are implementation checks, not unknown-key
+recovery or proof of a Noita mechanism.
+
+This batch adds3,534 distinct variant/literal-key pairs (8 XGAK plus3,526
+Chaocipher),14,360 settings and **50 selected nine-message sets/450 outputs**,
+plus30 further single-message inspections of existing autokey trials. Across
+the completed recent inventory/key batches,217 sets/1,953 displayed outputs
+were read; adding the30 individual outputs gives1,983, with repetitions retained.
+None supplies substantive plaintext. Counting computed pairs is not counting
+exhaustively read settings or independent cryptographic keys.
+
+Next framing hypothesis, not yet tested: the header updates cipher state while
+only the body encodes readable text. Existing full-stream trials score the
+header too, whereas body16 trials reset the state after discarding it. Retaining
+the state reached after consuming16 symbols and scoring only the remaining
+body is a distinct bounded inspection of existing supplied-key constructions.
+Keep the fixed language models and key/settings menu; count any reused trials
+as reinspection, not fresh family/key pairs. No claim that16 is an authored
+boundary or that the physical48-glyph header is necessarily a linear16-symbol
+prefix is implied.
 
 ## First batch: user starters
 
