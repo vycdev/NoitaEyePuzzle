@@ -1,0 +1,399 @@
+{
+  "id": "A73",
+  "phase": "Actual and199 common-label null menu complete.",
+  "protocol": {
+    "id": "A73",
+    "tier": 1,
+    "source_commit": "5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+    "October_engine_identity_verified": false,
+    "hypothesis": "Canonical labels are consecutive literal Random(0,82) outputs of one stream within each message, without hidden draws/resampling/feedback.",
+    "state_universe": "Post-first-draw state s0 independently ranges1..2147483646 for each message. Every next state=(16807*s)%2147483647. This necessary-condition relaxation does not impose a shared world seed or cross-message continuity.",
+    "integer_draw": "output = -trunc(83*(state*(-4.656612875e-10))) in IEEEbinary64, preserving source multiplication association. Not floor(83*state/P) or a re-associated approximation.",
+    "interval_method": "Monotone binary-search exact inclusive state buckets; for first bucket[l1,h1] and second[l2,h2], enumerate wraps k with [ceil((l2+kP)/A),floor((h2+kP)/A)] intersect[l1,h1]. Every candidate first state is checked against each following literal bucket; no sampling, seed cap or fitted labels.",
+    "settings": [
+      "full_forward",
+      "full_reverse",
+      "body16_forward",
+      "body16_reverse"
+    ],
+    "prefix_cap": 32,
+    "prefix_rule": "Apply frame/reversal to each whole canonical message first, then take exactly its first32 labels. Track exact survivor counts at every prefix0..32. Longest compatible prefix is maximized universally over the initial state.",
+    "primary": "Maximum over4 common readings of the sum of9 per-message longest compatible prefix lengths, reported as a mean divided by9. Null compares integer sums, preserving exact ties.",
+    "null": "199 uniform common permutations of labels0..82 shared across all9 messages/readings. Preserves lengths, equality/shared headers and no adjacent repeats; no random-message claim.",
+    "nulls": 199,
+    "seed": 2026101073,
+    "signal": "Whole-menu add-one p<=.01; no actual world seed/coordinate or plaintext claim.",
+    "control_gate": "Before Eye read: small-prime interval-enumeration survivor counts equal exhaustive search at every prefix;4 fresh synthetic real-modulus32-draw histories uniquely recover initial post-draw states exactly. Ambiguous/capped/failed controls stop before Eye access.",
+    "native": "Independent generated C++20, LLVM21.1.8 -O3 -fno-fast-math -ffp-contract=off;4 native threads; full pair-compatible state enumeration. Downloaded Rust is neither imported nor executed.",
+    "time_budget": "45min screen cap; each native batch timeout1200s. Any timeout is UNKNOWN and stops.",
+    "excluded": [
+      "Feedback, reject-previous/resampling, hidden extra draws, changing bounds, reseeding/grid/position RNG, cell-simulation/MSVC RNG, 101buckets and fitted label renamings."
+    ],
+    "limits": [
+      "Current public community implementation is not verified identical to October engine behavior.",
+      "Finite4-reading direct literal output model, not an RNG-family novelty or general exclusion.",
+      "A positive short prefix is expected by construction from a large state universe; whole-menu controls are required.",
+      "Only first32 labels after fixed framing/reversal are tested; reaching32 leaves longer message compatibility unexamined.",
+      "All9 messages previously known; synthetic recovery is not blind key recovery.",
+      "Common-label null preserves copied structure but does not establish random actual ciphertext."
+    ],
+    "regenerate": "python scripts/tier1_engine_rng.py --run",
+    "dependencies": "Python3.12 stdlib; installed LLVM21.1.8 native C++ toolchain"
+  },
+  "sources": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\source\\README.md",
+      "bytes": 10930,
+      "sha256": "7bf3382b937036b09066ab9f739c2923b8f9601276e6b00806e37c9e635f0973",
+      "source_path": "crates/noita-rng/README.md",
+      "git_blob_sha": "bf4cb6af0d28e3a6aac6f1943df52441b679892c",
+      "commit": "5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+      "api_url": "https://api.github.com/repos/vitaminmoo/noita-tools/contents/crates/noita-rng/README.md?ref=5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+      "primary_url": "https://github.com/vitaminmoo/noita-tools/blob/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-rng/README.md",
+      "acquired_utc": "2026-10-10T15:27:25.123626+00:00"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\source\\rng.rs",
+      "bytes": 19619,
+      "sha256": "e2893000357634a069b09d9f03489193e6910ff2d0fbdf739072189dc3fe03c5",
+      "source_path": "crates/noita-rng/src/rng.rs",
+      "git_blob_sha": "c63365051a21e0c4c1e341466f198479c673fbd5",
+      "commit": "5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+      "api_url": "https://api.github.com/repos/vitaminmoo/noita-tools/contents/crates/noita-rng/src/rng.rs?ref=5fc3513393dea45efabf33e57b1a61d03e6a02b8",
+      "primary_url": "https://github.com/vitaminmoo/noita-tools/blob/5fc3513393dea45efabf33e57b1a61d03e6a02b8/crates/noita-rng/src/rng.rs",
+      "acquired_utc": "2026-10-10T15:27:25.475718+00:00"
+    }
+  ],
+  "source_acquisition_date": "2026-10-10",
+  "priors": {
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 66551,
+      "sha256": "3fc4d66892485d83369b6a765245e53ad6362a84c0d5be0ef82df34fddf4300e"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\REPORT.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\REPORT.md",
+      "bytes": 152390,
+      "sha256": "0eced492f3b8d7c33f30fb52f0e29335d21f2f566de42e43eaea36435267b004"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md",
+      "bytes": 19101,
+      "sha256": "a4c196feb8a206bc0a157b29d0dfa5b1438e8282602bf5819a6a1055210ef2f2"
+    }
+  },
+  "Eye_input_read": true,
+  "synthetic_checks": {
+    "result": "PASS",
+    "small_prime": [
+      {
+        "prime": 17,
+        "multiplier": 3,
+        "bins": 5,
+        "histories": 41,
+        "exhaustive_prefix_count_checks": 219,
+        "result": "PASS"
+      },
+      {
+        "prime": 31,
+        "multiplier": 3,
+        "bins": 7,
+        "histories": 79,
+        "exhaustive_prefix_count_checks": 417,
+        "result": "PASS"
+      },
+      {
+        "prime": 101,
+        "multiplier": 7,
+        "bins": 9,
+        "histories": 181,
+        "exhaustive_prefix_count_checks": 1143,
+        "result": "PASS"
+      }
+    ],
+    "real_modulus_fresh_histories": 4,
+    "exact_unique_initial_postdraw_recoveries": 4,
+    "history_length": 32,
+    "planted_postdraw_states": [
+      768048689,
+      2093153608,
+      596341339,
+      892828658
+    ],
+    "real_survivors": [
+      [
+        2147483646,
+        25873297,
+        310967,
+        3745,
+        44,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2147483646,
+        25873297,
+        312509,
+        3768,
+        43,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2147483646,
+        25873297,
+        310965,
+        3776,
+        51,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2147483646,
+        25873297,
+        310967,
+        3768,
+        46,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "capped_or_ambiguous": 0,
+    "blind_key_recovery_claim": false
+  },
+  "compiler": {
+    "version": "clang version 21.1.8\nTarget: x86_64-pc-windows-msvc\nThread model: posix\nInstalledDir: C:\\Program Files\\LLVM\\bin",
+    "compile_command": [
+      "C:\\Program Files\\LLVM\\bin\\clang++.exe",
+      "-O3",
+      "-std=c++20",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\scorer.cpp",
+      "-o",
+      "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\scorer.exe"
+    ],
+    "receipt": {
+      "path": "C:\\Program Files\\LLVM\\bin\\clang++.exe",
+      "bytes": 100453888,
+      "sha256": "812f6a0e80a5541108c0f4ae31121bcd5b692707041ac83a86e595f4729f5c8a"
+    }
+  },
+  "messages": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_engine_rng.py",
+    "bytes": 18491,
+    "sha256": "f283b52d867d2696e60c2be6927bb84d28ca3628c6f5263e435e7cdbc24b44a7"
+  },
+  "generated_manifest": {
+    "generated/scorer.cpp": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\scorer.cpp",
+      "bytes": 3251,
+      "sha256": "ce2a71046cab924bf652c14d0d6b1477fc21cbe216f1ed892203036c83ae7867"
+    },
+    "generated/scorer.exe": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\scorer.exe",
+      "bytes": 333824,
+      "sha256": "9d6192209b7af93b2c21585deba945c2cef34d1bf918621745fb98ff2245e829"
+    },
+    "generated/buckets.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\buckets.json",
+      "bytes": 9032,
+      "sha256": "96ca063f863fb553217b9477a293ae40c8976e1de6ba93ae72153c299ddfe4a9"
+    },
+    "generated/controls.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\controls.json",
+      "bytes": 2171,
+      "sha256": "6b5aac3b832a6601aa5632f8c374fa969c73b1d5201808526b1b0282c3fb0cf1"
+    },
+    "generated/permutations.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\permutations.json",
+      "bytes": 165617,
+      "sha256": "0671bd08bcb5b8ab7d95afd52fc7434ed61382235bcbb806763898ad228e78af"
+    },
+    "generated/actual_readings.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\actual_readings.json",
+      "bytes": 25757,
+      "sha256": "c773044767c36216abbf50a2d55ab4cd449bb0706d5695cd36e967026ff23d91"
+    },
+    "generated/null_maxima.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\null_maxima.json",
+      "bytes": 6114,
+      "sha256": "dbe1cedd4987bed482c8ab8e7070398266a76db2f602303e1f7e389c710b3703"
+    },
+    "generated/fixture_p17_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_p17_input.txt",
+      "bytes": 478,
+      "sha256": "0b4175fdaebd172d31e0b2358d4eab972a08a05fc4ffd5451868a1d1443d4eb6"
+    },
+    "generated/fixture_p17_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_p17_output.txt",
+      "bytes": 893,
+      "sha256": "be53d4579148d6164714f1a9e82f526c974424a4c9a144b716c62345f656c2bf"
+    },
+    "generated/fixture_p31_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_p31_input.txt",
+      "bytes": 886,
+      "sha256": "531cc6d48a00b2ab894c1b35105ffbe3c226d2122afbd2fecafd822b35b6f80e"
+    },
+    "generated/fixture_p31_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_p31_output.txt",
+      "bytes": 1722,
+      "sha256": "b38e2c827dd3e36994d29fbb395520ab0ce3c257c04b0c49bc8b7ff4bb2c4465"
+    },
+    "generated/fixture_p101_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_p101_input.txt",
+      "bytes": 2357,
+      "sha256": "f030622b4a48b9232b76fac3912aecc511c4a0a833f4bcccc0b935664abff8b5"
+    },
+    "generated/fixture_p101_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_p101_output.txt",
+      "bytes": 4826,
+      "sha256": "41780f7eaebc37360fd049d64ad78d864da0580057c0307a72d19c1cae23744f"
+    },
+    "generated/fixture_real_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_real_input.txt",
+      "bytes": 2147,
+      "sha256": "49a6ae6127856af93aa1815dcf10655b399bbffeea1433f51333575d1aca9869"
+    },
+    "generated/fixture_real_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\fixture_real_output.txt",
+      "bytes": 441,
+      "sha256": "6d6f2c3284dba65fa3aaae0a22b8890a5614aa5522a098c65b41cb4969f6f2fb"
+    },
+    "generated/actual_null_input.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\actual_null_input.txt",
+      "bytes": 686865,
+      "sha256": "bdec62130049f0ea62e4570687d98b5bb931eb8c953de975e5eb0242c9d71f8c"
+    },
+    "generated/actual_null_output.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\actual_null_output.txt",
+      "bytes": 747690,
+      "sha256": "0fb01d7fb549784899e607ae740e0b477110479a7bbbf93b65721b9d972b1d95"
+    },
+    "generated/source/README.md": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\source\\README.md",
+      "bytes": 10930,
+      "sha256": "7bf3382b937036b09066ab9f739c2923b8f9601276e6b00806e37c9e635f0973"
+    },
+    "generated/source/rng.rs": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_engine_rng_20261010\\generated\\source\\rng.rs",
+      "bytes": 19619,
+      "sha256": "e2893000357634a069b09d9f03489193e6910ff2d0fbdf739072189dc3fe03c5"
+    }
+  },
+  "generated_policy": "Ignored source text/native C++/exe and inputs/counts; all bytes/sizes hashed here. Downloaded Rust/source never imported or executed. No rootdocs/map edits or commit."
+}

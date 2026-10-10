@@ -6,22 +6,23 @@ with full rigor only for a signal against a matched null. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **70 ideas screened; 68 ranked follow-ups**.
-Sixty screens have null comparisons; ten are source/capacity preflights.
+October 10 checkpoint: **82 ideas screened; 80 ranked follow-ups**.
+Seventy screens have null comparisons; twelve are source/capacity preflights.
 The expanded CRC dictionary gives 12 new hits versus 10.44 expected (p=.343).
 Developer captions verify that sqrt(-1) was a joke followed by uncertainty.
 One focused CRC-header screen reaches conditional p=.010, but its `COAN` match
 was already exposed in the broad scan. The [Tier 2 review](results/tier2_crc_headers_20261010/DECISION.md)
 checks the match but finds no selection-adjusted evidence or new prediction.
 
-The latest byte, Roman-run, stereogram, Elias-code and circulation screens
-produce no signal (p=.350, .575, .335, .825 and .265 respectively).
-UTF-8 reaches p=.040, below the .01 SIGNAL gate, with 227 UNKNOWN slots.
-October's inspected Wang assets supply no authored 83-entry selector.
-Primary sources verify world-generation tools and a general binary devlog
-caption, without establishing a new Eye-specific developer constraint.
-Next: enemy/palette source codebooks and three-of-nine combinatorial packing.
-Exact scopes, menus, numbers and receipts remain in the idea ledger.
+The latest combinatorial, quinary-state and row-geometry screens find no signal.
+Direct RNG histories (.330), a compact board (.580), literal MTF (.080),
+transition concentration (.775), transpose lists (.975) and frequency lists
+(.535) also return NOTHING. Their exact scopes and receipts stay in the ledger;
+these fixed readings do not exclude broader stateful models.
+October enemy lists and native metadata supply no codebook or Eye-specific clue.
+A proposed small LZW table repeats an existing bound; the font filename audit
+supplements an already known archive gap. Neither is counted as a new screen.
+Next: source-grounded ideas beyond literal list updates.
 
 ## Historical October 9 decision
 

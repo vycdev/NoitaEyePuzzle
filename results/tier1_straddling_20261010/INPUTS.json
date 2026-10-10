@@ -1,0 +1,775 @@
+{
+  "tier": 1,
+  "idea": "A74",
+  "hypothesis": "A fixed quinary straddling board gives three frequent characters one digit, five two digits, and the remainder three digits.",
+  "owned_paths": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_straddling.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated"
+  ],
+  "exact_input_allowlist": {
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 66551,
+      "sha256": "3fc4d66892485d83369b6a765245e53ad6362a84c0d5be0ef82df34fddf4300e",
+      "normalized_utf8_lf_sha256": "3fc4d66892485d83369b6a765245e53ad6362a84c0d5be0ef82df34fddf4300e"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "normalized_utf8_lf_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "REPORT.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\REPORT.md",
+      "bytes": 152390,
+      "sha256": "0eced492f3b8d7c33f30fb52f0e29335d21f2f566de42e43eaea36435267b004",
+      "normalized_utf8_lf_sha256": "0eced492f3b8d7c33f30fb52f0e29335d21f2f566de42e43eaea36435267b004"
+    },
+    "notes/SOURCES.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md",
+      "bytes": 19101,
+      "sha256": "a4c196feb8a206bc0a157b29d0dfa5b1438e8282602bf5819a6a1055210ef2f2",
+      "normalized_utf8_lf_sha256": "a4c196feb8a206bc0a157b29d0dfa5b1438e8282602bf5819a6a1055210ef2f2"
+    },
+    "scripts/tier1_quinary_huffman.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_quinary_huffman.py",
+      "bytes": 22632,
+      "sha256": "b948839eb828867307e8d0e2506d003a59b8c3a715d0ec27a4ef7b3851a821d8",
+      "normalized_utf8_lf_sha256": "b948839eb828867307e8d0e2506d003a59b8c3a715d0ec27a4ef7b3851a821d8"
+    },
+    "results/tier1_quinary_huffman_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_quinary_huffman_20261010\\RESULT.json",
+      "bytes": 34737,
+      "sha256": "db29710080b29573bb3878fe69931724fddcfeb76d04f3d220adad0595e12946",
+      "normalized_utf8_lf_sha256": "4701e92e1ff5107cf4b7f39642cb58e3f18c2ad8d3dcbbcc74d45e03b34e2a4c"
+    },
+    "scripts/tier1_music.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "bytes": 5095,
+      "sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0",
+      "normalized_utf8_lf_sha256": "724f92940f2fde6613e4ff95a13c433099bf52cd6213a299343734638a3b97a0"
+    },
+    "scripts/tier1_themes.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+      "bytes": 5936,
+      "sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf",
+      "normalized_utf8_lf_sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf"
+    },
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "normalized_utf8_lf_sha256": "cfad76092c580adbd233d4ee31432f8fdef32c50ecf4ed30b6c4fdd74cbf6aa8"
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "normalized_utf8_lf_sha256": "abdb584766f3bb64c1cc587d157ca84c31ef682a24b8adefe333ae0ec513dfbe"
+    },
+    "data/derived/messages.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "normalized_utf8_lf_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "guarded_helpers": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_quinary_huffman.py",
+      "function": "model",
+      "normalized_function_source_sha256": "51553e1e78dcea9b0d3722c18435870ef455568f2f22b07542b72aaea87cbd85",
+      "scope": "Only this FunctionDef; no module imports/main or other experiment execution."
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_quinary_huffman.py",
+      "function": "huffman_tree",
+      "normalized_function_source_sha256": "032c6183439fa8f19ee8796a7042873675c440328494f51f67b8bb12d1493adf",
+      "scope": "Only this FunctionDef; no module imports/main or other experiment execution."
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_themes.py",
+      "function": "model",
+      "normalized_function_source_sha256": "a6dcca31998a0005aa7c343c3d383e2c84134453e179bb2d4ada7c9d3d467bac",
+      "scope": "Only this FunctionDef; no module imports/main or other experiment execution."
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_music.py",
+      "function": "streams",
+      "normalized_function_source_sha256": "ff9ddf889a44f3e2cd9d319b448b26bb7e89ce7cae1ae75e1c286ed8b51f39a2",
+      "scope": "Only this FunctionDef; no module imports/main or other experiment execution."
+    }
+  ],
+  "duplicate_scope": {
+    "A31_leaf_length_histograms": {
+      "English Kalevala": {
+        "1": 2,
+        "2": 13,
+        "3": 9,
+        "4": 4,
+        "5": 5
+      },
+      "Finnish Kalevala": {
+        "1": 2,
+        "2": 14,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 5
+      }
+    },
+    "proposed_leaf_length_histogram": {
+      "1": 3,
+      "2": 5,
+      "3": 25
+    },
+    "same_histogram_trees": [],
+    "new_rule": "Neither exact A31 corpus-trained Huffman tree has the proposed3/5/25 depth shape. A different alphabet guess alone was not used to establish distinction.",
+    "ledger_map_REPORT_SOURCES": "Exact named files searched before implementation; no matching straddling-board test found.",
+    "A31_payload_limit": "Only exact A31 script FunctionDefs/model/tree and its RESULT read; no A31 generated CODEBOOKS/NULL or other result payloads accessed."
+  },
+  "menu": {
+    "ALPHABET": " ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+    "real_slots": 30,
+    "unused_PAD_slots": 3,
+    "shape": "Root0,1,2 single leaves; root3 has five leaves30..34; root4 has five internal children each with five leaves400..444.",
+    "leaf_length_histogram": {
+      "1": 3,
+      "2": 5,
+      "3": 25
+    },
+    "slot_order": [
+      "0",
+      "1",
+      "2",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "400",
+      "401",
+      "402",
+      "403",
+      "404",
+      "410",
+      "411",
+      "412",
+      "413",
+      "414",
+      "420",
+      "421",
+      "422",
+      "423",
+      "424",
+      "430",
+      "431",
+      "432",
+      "433",
+      "434",
+      "440",
+      "441",
+      "442",
+      "443",
+      "444"
+    ],
+    "letter_orders": {
+      "literal_ALPHABET": " ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+      "English Kalevala_unigram_order": " ETONAHSIRLDMFUWGCYPBKVJXQZÖÄÅ",
+      "Finnish Kalevala_unigram_order": " AINETSLKOUÄHMVRPJYÖGCDFWBXQZÅ"
+    },
+    "frequency_rule": "Exact pinned corpus normalization/unigrams from guarded A31 model; descending count, ties ALPHABET order. Thirty real symbols assigned shortest slots first, then length2/3 lexicographic, then three unused PAD leaves.",
+    "literal_board": "One distinct board, not duplicated for source model; both fixed language scorers are evaluated.",
+    "branch_maps": "All120 permutations of0..4 eye digits onto branches0..4, same at every internal state and all messages.",
+    "frames": [
+      "full_message",
+      "full_physical_rows",
+      "body16_message",
+      "body16_physical_rows"
+    ],
+    "directions": [
+      "forward_each_frame",
+      "reverse_each_frame"
+    ],
+    "mapping_readings": 2880,
+    "corpus_models": 2,
+    "maximum_scored_columns": 5760,
+    "header": "Full keeps all trigrams; body16 suppresses exactly first16 canonical trigram coordinates before framing/reversal.",
+    "geometry": "Canonical message frame concatenates retained trigram digits in canonical order. Physical row frame uses each real row split at suppressed header holes, no joins across rows/gaps/messages; no zero padding. Empty original message yields one empty frame.",
+    "parse": "Start at root every frame; emit literal leaf then reset root. PAD emits invalid floor token. Any final nonroot state emits one UNKNOWN with all pending cell counts. Empty frame emits UNKNOWN. No skip, resynchronization or fitted phases.",
+    "boundaries": "Virtual literal space at start/end of every fixed frame, as A31; no virtual spaces in the actual plaintext/sample tokens. UNKNOWN/PAD rows/columns always corpus floor; invalid/unfinished singleton frames retain two floor units.",
+    "eligibility": "At least2 decoded modeled letters (excluding space/PAD/UNKNOWN) in every original message pooled across physical fragments; at least2 distinct valid letters globally; positive denominator.",
+    "primary": "Whole-menu maximum unchanged S07 add-one joint-bigram mean including fixed virtual boundaries; both English/Finnish scorers for every board. Parseability/valid density are diagnostic only.",
+    "all_ineligible": "Actual UNCLEAR; null gets best of the two corpus floor values.",
+    "decision": "199 common83-label reconstructions with the same entire menu, add-one p<=.01 SIGNAL; null score>=observed-1e-12 counts as an exceedance for conservative floating ties.",
+    "post_evaluation_extensions": "None; no additional boards/alphabet keys, fitted source weights, per-node/per-message maps, framing/scorer refinements or metric selection."
+  },
+  "board_codewords": {
+    "literal_ALPHABET": [
+      {
+        "symbol": " ",
+        "code": "0"
+      },
+      {
+        "symbol": "A",
+        "code": "1"
+      },
+      {
+        "symbol": "B",
+        "code": "2"
+      },
+      {
+        "symbol": "C",
+        "code": "30"
+      },
+      {
+        "symbol": "D",
+        "code": "31"
+      },
+      {
+        "symbol": "E",
+        "code": "32"
+      },
+      {
+        "symbol": "F",
+        "code": "33"
+      },
+      {
+        "symbol": "G",
+        "code": "34"
+      },
+      {
+        "symbol": "H",
+        "code": "400"
+      },
+      {
+        "symbol": "I",
+        "code": "401"
+      },
+      {
+        "symbol": "J",
+        "code": "402"
+      },
+      {
+        "symbol": "K",
+        "code": "403"
+      },
+      {
+        "symbol": "L",
+        "code": "404"
+      },
+      {
+        "symbol": "M",
+        "code": "410"
+      },
+      {
+        "symbol": "N",
+        "code": "411"
+      },
+      {
+        "symbol": "O",
+        "code": "412"
+      },
+      {
+        "symbol": "P",
+        "code": "413"
+      },
+      {
+        "symbol": "Q",
+        "code": "414"
+      },
+      {
+        "symbol": "R",
+        "code": "420"
+      },
+      {
+        "symbol": "S",
+        "code": "421"
+      },
+      {
+        "symbol": "T",
+        "code": "422"
+      },
+      {
+        "symbol": "U",
+        "code": "423"
+      },
+      {
+        "symbol": "V",
+        "code": "424"
+      },
+      {
+        "symbol": "W",
+        "code": "430"
+      },
+      {
+        "symbol": "X",
+        "code": "431"
+      },
+      {
+        "symbol": "Y",
+        "code": "432"
+      },
+      {
+        "symbol": "Z",
+        "code": "433"
+      },
+      {
+        "symbol": "Å",
+        "code": "434"
+      },
+      {
+        "symbol": "Ä",
+        "code": "440"
+      },
+      {
+        "symbol": "Ö",
+        "code": "441"
+      },
+      {
+        "symbol": "<PAD0>",
+        "code": "442"
+      },
+      {
+        "symbol": "<PAD1>",
+        "code": "443"
+      },
+      {
+        "symbol": "<PAD2>",
+        "code": "444"
+      }
+    ],
+    "English Kalevala_unigram_order": [
+      {
+        "symbol": " ",
+        "code": "0"
+      },
+      {
+        "symbol": "E",
+        "code": "1"
+      },
+      {
+        "symbol": "T",
+        "code": "2"
+      },
+      {
+        "symbol": "O",
+        "code": "30"
+      },
+      {
+        "symbol": "N",
+        "code": "31"
+      },
+      {
+        "symbol": "A",
+        "code": "32"
+      },
+      {
+        "symbol": "H",
+        "code": "33"
+      },
+      {
+        "symbol": "S",
+        "code": "34"
+      },
+      {
+        "symbol": "I",
+        "code": "400"
+      },
+      {
+        "symbol": "R",
+        "code": "401"
+      },
+      {
+        "symbol": "L",
+        "code": "402"
+      },
+      {
+        "symbol": "D",
+        "code": "403"
+      },
+      {
+        "symbol": "M",
+        "code": "404"
+      },
+      {
+        "symbol": "F",
+        "code": "410"
+      },
+      {
+        "symbol": "U",
+        "code": "411"
+      },
+      {
+        "symbol": "W",
+        "code": "412"
+      },
+      {
+        "symbol": "G",
+        "code": "413"
+      },
+      {
+        "symbol": "C",
+        "code": "414"
+      },
+      {
+        "symbol": "Y",
+        "code": "420"
+      },
+      {
+        "symbol": "P",
+        "code": "421"
+      },
+      {
+        "symbol": "B",
+        "code": "422"
+      },
+      {
+        "symbol": "K",
+        "code": "423"
+      },
+      {
+        "symbol": "V",
+        "code": "424"
+      },
+      {
+        "symbol": "J",
+        "code": "430"
+      },
+      {
+        "symbol": "X",
+        "code": "431"
+      },
+      {
+        "symbol": "Q",
+        "code": "432"
+      },
+      {
+        "symbol": "Z",
+        "code": "433"
+      },
+      {
+        "symbol": "Ö",
+        "code": "434"
+      },
+      {
+        "symbol": "Ä",
+        "code": "440"
+      },
+      {
+        "symbol": "Å",
+        "code": "441"
+      },
+      {
+        "symbol": "<PAD0>",
+        "code": "442"
+      },
+      {
+        "symbol": "<PAD1>",
+        "code": "443"
+      },
+      {
+        "symbol": "<PAD2>",
+        "code": "444"
+      }
+    ],
+    "Finnish Kalevala_unigram_order": [
+      {
+        "symbol": " ",
+        "code": "0"
+      },
+      {
+        "symbol": "A",
+        "code": "1"
+      },
+      {
+        "symbol": "I",
+        "code": "2"
+      },
+      {
+        "symbol": "N",
+        "code": "30"
+      },
+      {
+        "symbol": "E",
+        "code": "31"
+      },
+      {
+        "symbol": "T",
+        "code": "32"
+      },
+      {
+        "symbol": "S",
+        "code": "33"
+      },
+      {
+        "symbol": "L",
+        "code": "34"
+      },
+      {
+        "symbol": "K",
+        "code": "400"
+      },
+      {
+        "symbol": "O",
+        "code": "401"
+      },
+      {
+        "symbol": "U",
+        "code": "402"
+      },
+      {
+        "symbol": "Ä",
+        "code": "403"
+      },
+      {
+        "symbol": "H",
+        "code": "404"
+      },
+      {
+        "symbol": "M",
+        "code": "410"
+      },
+      {
+        "symbol": "V",
+        "code": "411"
+      },
+      {
+        "symbol": "R",
+        "code": "412"
+      },
+      {
+        "symbol": "P",
+        "code": "413"
+      },
+      {
+        "symbol": "J",
+        "code": "414"
+      },
+      {
+        "symbol": "Y",
+        "code": "420"
+      },
+      {
+        "symbol": "Ö",
+        "code": "421"
+      },
+      {
+        "symbol": "G",
+        "code": "422"
+      },
+      {
+        "symbol": "C",
+        "code": "423"
+      },
+      {
+        "symbol": "D",
+        "code": "424"
+      },
+      {
+        "symbol": "F",
+        "code": "430"
+      },
+      {
+        "symbol": "W",
+        "code": "431"
+      },
+      {
+        "symbol": "B",
+        "code": "432"
+      },
+      {
+        "symbol": "X",
+        "code": "433"
+      },
+      {
+        "symbol": "Q",
+        "code": "434"
+      },
+      {
+        "symbol": "Z",
+        "code": "440"
+      },
+      {
+        "symbol": "Å",
+        "code": "441"
+      },
+      {
+        "symbol": "<PAD0>",
+        "code": "442"
+      },
+      {
+        "symbol": "<PAD1>",
+        "code": "443"
+      },
+      {
+        "symbol": "<PAD2>",
+        "code": "444"
+      }
+    ]
+  },
+  "source_frequencies": {
+    "English Kalevala": {
+      " ": 145976,
+      "A": 47036,
+      "B": 9082,
+      "C": 12958,
+      "D": 26207,
+      "E": 85779,
+      "F": 16960,
+      "G": 14408,
+      "H": 46808,
+      "I": 43259,
+      "J": 797,
+      "K": 7024,
+      "L": 29219,
+      "M": 17877,
+      "N": 47275,
+      "O": 50120,
+      "P": 9666,
+      "Q": 518,
+      "R": 41645,
+      "S": 44888,
+      "T": 59048,
+      "U": 15680,
+      "V": 6072,
+      "W": 14930,
+      "X": 559,
+      "Y": 10339,
+      "Z": 277,
+      "Å": 0,
+      "Ä": 7,
+      "Ö": 15
+    },
+    "Finnish Kalevala": {
+      " ": 71546,
+      "A": 54148,
+      "B": 285,
+      "C": 616,
+      "D": 585,
+      "E": 39425,
+      "F": 388,
+      "G": 647,
+      "H": 14162,
+      "I": 52330,
+      "J": 5772,
+      "K": 27246,
+      "L": 31170,
+      "M": 13908,
+      "N": 43692,
+      "O": 26290,
+      "P": 11534,
+      "Q": 11,
+      "R": 11803,
+      "S": 31841,
+      "T": 38492,
+      "U": 22496,
+      "V": 13469,
+      "W": 295,
+      "X": 30,
+      "Y": 5369,
+      "Z": 2,
+      "Å": 0,
+      "Ä": 20359,
+      "Ö": 1891
+    }
+  },
+  "null": {
+    "count": 199,
+    "seed": 202610100074,
+    "definition": "Uniform common permutation of labels0..82, shared in all nine messages. Expand relabeled trigram digits at original coordinate ownership; same full/body16 masks, all4 fixed framings/directions,360 decoders and both language models.",
+    "preserves": [
+      "message/physical row lengths and coordinate geometry",
+      "all label equality/shared header equality",
+      "absence of adjacent label repeats",
+      "exact header masks/frame resets/unknown-cell rules"
+    ],
+    "does_not_preserve": "Original marginal eye orientations."
+  },
+  "implementation_fixtures": {
+    "33_unique_prefix_free_leaves_Kraft_exact_1_and_histogram": {
+      "1": 3,
+      "2": 5,
+      "3": 25
+    },
+    "all3_boards_x120_global_branch_map_ALPHABET_roundtrips": 360,
+    "all3_PAD_leaves_and_all_proper_code_prefix_tails_retained": true,
+    "empty_singleton_invalid_virtual_space_floor_and_context_break_fixtures": true,
+    "synthetic_full_body16_canonical_physical_music_equivalence_ragged_masks_and_null_invariants": true,
+    "native_vs_independent_Python_entire_menu_x2_synthetic_label_controls": "maximum difference<1e-10; eligibility identical",
+    "native_empty_ineligible_fixture": true,
+    "performed_before_actual_Eye_evaluation": true
+  },
+  "limits": [
+    "All-nine already exposed input; no blind holdout, recovery, independent prediction/review or cipher-family exclusion.",
+    "The3/5/25 shape and letter-slot conventions are supplied experimental choices, not historical or authored Noita source instructions.",
+    "Prefix-tree validity is mostly guaranteed by the board and is not a language lead; PAD/tail penalties remain in the primary score.",
+    "Fixed corpus source orders reuse the same English/Finnish corpora that score language; synthetic roundtrips check implementation, not generalization.",
+    "Full-header readings and physical frame boundaries are included in the corrected menu; common-label controls preserve copied headers.",
+    "The screen distinguishes tree shape and compares label controls; it does not rerun A31 or claim a paired performance improvement over its different menu.",
+    "No unused leaves reassigned after evaluation and no discarded tails, empty frames, PAD leaves or short frames."
+  ],
+  "source_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_straddling.py",
+    "bytes": 36097,
+    "sha256": "13a90d96bb67d968cf1ccf2e39857540f492a60e7d9ff71b101f7517e4f92c3a",
+    "normalized_utf8_lf_sha256": "13a90d96bb67d968cf1ccf2e39857540f492a60e7d9ff71b101f7517e4f92c3a"
+  },
+  "pre_Eye_generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\SCORER.cpp",
+      "bytes": 3032,
+      "sha256": "1dc53cc405fe312af38bdb9ea8e56d23efe6d5a78b6473e172bc393e4fe89c57",
+      "normalized_utf8_lf_sha256": "1dc53cc405fe312af38bdb9ea8e56d23efe6d5a78b6473e172bc393e4fe89c57"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\SCORER.exe",
+      "bytes": 339456,
+      "sha256": "e7d66da77816a41eb7c95cf5fd02785ad9f8e3dc52b5f80164f87d1a296f252b"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\COMPILER.txt",
+      "bytes": 112,
+      "sha256": "bacaabdd140c41994b82ec7b6488b21e78a81a875a29d90b80c1638db4164c56",
+      "normalized_utf8_lf_sha256": "bacaabdd140c41994b82ec7b6488b21e78a81a875a29d90b80c1638db4164c56"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\FIXTURE_INPUT.txt",
+      "bytes": 92785,
+      "sha256": "d0cab8fa50917a0792b521912e3d6121a40c6387c5b7ebaabd3fdb6582f51423",
+      "normalized_utf8_lf_sha256": "d0cab8fa50917a0792b521912e3d6121a40c6387c5b7ebaabd3fdb6582f51423"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\FIXTURE_OUTPUT.txt",
+      "bytes": 76,
+      "sha256": "148afc0ea897fe81ed5e1887cd55a8213c82541275a49a4dc9b1ec7351e8ad00",
+      "normalized_utf8_lf_sha256": "6726a691978921ea4178ddbf8175e2e806d1393eb7245ed7d39f231f31e1fa2b"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\SHORT_FIXTURE_INPUT.txt",
+      "bytes": 41267,
+      "sha256": "d99091640efab62f6989eb255603d92d7c8599e88289b34b4dff43abf92fe95b",
+      "normalized_utf8_lf_sha256": "d99091640efab62f6989eb255603d92d7c8599e88289b34b4dff43abf92fe95b"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\SHORT_FIXTURE_OUTPUT.txt",
+      "bytes": 37,
+      "sha256": "981fd99afa82f3d918649c09c1b631e129955c4949ec8714417f7ab1e0d8b5fb",
+      "normalized_utf8_lf_sha256": "8629e3feeaeb9d78ed76a286a2c4d451f04ce8dcfdf17d8f029980ed467b0695"
+    }
+  ],
+  "dependencies": "Python standard library plus installed clang++ LLVM; generated own C++ scorer only, no third-party code execution/download.",
+  "native_compile_argv": [
+    "C:\\Program Files\\LLVM\\bin\\clang++.EXE",
+    "-O3",
+    "-std=c++17",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\SCORER.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_straddling_20261010\\generated\\SCORER.exe"
+  ],
+  "compiler_version": "clang version 21.1.8\nTarget: x86_64-pc-windows-msvc\nThread model: posix\nInstalledDir: C:\\Program Files\\LLVM\\bin\n",
+  "regenerate": "python scripts/tier1_straddling.py --nulls 199 --seed 202610100074",
+  "regeneration_limit": "Use a fresh result destination/checkout with no existing owned compact receipts; script preserves prior receipts and never deletes artifacts."
+}

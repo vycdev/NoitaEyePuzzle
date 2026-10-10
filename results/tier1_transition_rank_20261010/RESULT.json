@@ -1,0 +1,219 @@
+{
+  "id": "A76",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "NOTHING",
+  "score": "Maximum Q over message-weighted/distinct-prefix-edge body transition counts",
+  "actual": 0.02328262647397583,
+  "actual_diagnostics": [
+    {
+      "q": 0.023113204744894134,
+      "energy": 6.850315807604042,
+      "effective_rank": 43.265311367992226,
+      "events": 883,
+      "ipf_iterations": 3,
+      "marginal_error": 4.44882495287402e-08,
+      "min_row_count": 2,
+      "max_row_count": 20,
+      "min_column_count": 2,
+      "max_column_count": 20
+    },
+    {
+      "q": 0.02328262647397583,
+      "energy": 6.535881132801908,
+      "effective_rank": 42.950480742271516,
+      "events": 859,
+      "ipf_iterations": 3,
+      "marginal_error": 3.491975419933624e-08,
+      "min_row_count": 2,
+      "max_row_count": 20,
+      "min_column_count": 2,
+      "max_column_count": 19
+    }
+  ],
+  "nulls": 199,
+  "exceedances": 154,
+  "p": 0.775,
+  "null_mean": 0.023473465537850284,
+  "null_min": 0.022820631023913115,
+  "null_max": 0.024042986535444007,
+  "seed": 202610100076,
+  "seconds": 12.0,
+  "messages": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4",
+    "east5"
+  ],
+  "input_labels": 1036,
+  "menu_count": 2,
+  "header_labels_fixed": 16,
+  "trie_nodes": 919,
+  "pairwise_post_marker_lcp": [
+    [
+      98,
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      24,
+      102,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      24,
+      24,
+      117,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      101,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      136,
+      5,
+      9,
+      9,
+      9
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      5,
+      123,
+      5,
+      5,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      118,
+      20,
+      20
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      20,
+      119,
+      20
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      20,
+      20,
+      113
+    ]
+  ],
+  "null_attempts": 199,
+  "synthetic": {
+    "status": "PASS",
+    "permutation_and_transpose_invariance": true,
+    "exact_header_mask_and_prefix_edge_dedup": true,
+    "analytic_zero_residual_and_zero_events": true,
+    "synthetic_group_memory_q": 0.05853448063707438,
+    "synthetic_group_memory_diagnostics": [
+      {
+        "q": 0.05853448063707438,
+        "energy": 11.522208512522067,
+        "effective_rank": 17.083947600051367,
+        "events": 2691,
+        "ipf_iterations": 4,
+        "marginal_error": 7.413802904920885e-10,
+        "min_row_count": 7,
+        "max_row_count": 79,
+        "min_column_count": 7,
+        "max_column_count": 79
+      },
+      {
+        "q": 0.05853448063707438,
+        "energy": 11.522208512522067,
+        "effective_rank": 17.083947600051367,
+        "events": 2691,
+        "ipf_iterations": 4,
+        "marginal_error": 7.413802904920885e-10,
+        "min_row_count": 7,
+        "max_row_count": 79,
+        "min_column_count": 7,
+        "max_column_count": 79
+      }
+    ],
+    "synthetic_null_count": 19,
+    "synthetic_null_max": 0.024396712780876052,
+    "synthetic_null_mean": 0.02400380562646914,
+    "synthetic_null_attempts": 19,
+    "scope": "Kernel power sanity check on larger constructed group-memory packet; no natural-language/key/decoder validation."
+  },
+  "limits": [
+    "All-nine inputs exposed; no fresh holdout or unknown-key recovery.",
+    "Key-invariant: common-label shuffling leaves Q unchanged; A17 random-prefix-trie null used instead.",
+    "Null preserves fixed16 headers, exact lengths/pairwise shared prefixes, no adjacent repeats and all83 labels.",
+    "Nonprefix repeat placements and exact body frequencies are not preserved.",
+    "Fitted row/column marginals do not establish exact count-conditional null inference.",
+    "Low-rank residual concentration is a hypothesis screen, not proof of language or a homophonic cipher.",
+    "Two count conventions/one fixed statistic; no grouping, letter mapping or plaintext optimized.",
+    "Synthetic power demonstrated only on larger strongly persistent group-memory packet."
+  ],
+  "generated_manifest": {
+    "NULL.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_transition_rank_20261010\\generated\\NULL.json",
+      "bytes": 148482,
+      "sha256": "cd3ba1be09e7e79d0f7ce1519d44daf467653ecb72436359881c7bbfe2007bd8"
+    },
+    "ACTUAL_COUNTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_transition_rank_20261010\\generated\\ACTUAL_COUNTS.json",
+      "bytes": 126058,
+      "sha256": "6a3598db436ea87334b9080b7022c623000d63cc7d956d9d966256a3ce43ac8f"
+    }
+  }
+}

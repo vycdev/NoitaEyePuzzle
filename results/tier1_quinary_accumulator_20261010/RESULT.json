@@ -1,0 +1,406 @@
+{
+  "idea": "A69",
+  "tier": 1,
+  "date": "2026-10-10",
+  "status": "NOTHING",
+  "hypothesis": "Raw glyphs are increments in Z5; postupdate states, grouped in three quinary digits, encode literal ASCII letters/space.",
+  "method_declared_before_Eye": true,
+  "duplicate_check": "Named ledger/map have no exact raw mod5 accumulator screen. Static two-character affineF5, cumulative cube orientations, affineF83 feedback, relative Morse, centre-base4 runs and literal radix83 are different models. A69 RUNNING before data evaluation.",
+  "menu": {
+    "increment_maps": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      [
+        0,
+        1,
+        4,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1,
+        4
+      ],
+      [
+        0,
+        3,
+        2,
+        4,
+        1
+      ],
+      [
+        0,
+        3,
+        4,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4,
+        2,
+        1
+      ],
+      [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        4,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        4,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        3,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "initial_states": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "modes": [
+      {
+        "id": 0,
+        "trim": 0,
+        "frame": "canonical"
+      },
+      {
+        "id": 1,
+        "trim": 0,
+        "frame": "physical_rows"
+      },
+      {
+        "id": 2,
+        "trim": 16,
+        "frame": "canonical"
+      },
+      {
+        "id": 3,
+        "trim": 16,
+        "frame": "physical_rows"
+      }
+    ],
+    "reverse_each_frame": [
+      false,
+      true
+    ],
+    "group_phases": [
+      0,
+      1,
+      2
+    ],
+    "byte_cases": 2880,
+    "language_models": 2,
+    "language_cases": 5760,
+    "integration": "Centre increment0; state=(state+increment[glyph])mod5 for every glyph. Emit POSTupdate state. Common selected initial resets per source-defined frame; phase-prefix states still advance accumulator.",
+    "grouping": "Standard big-endian3quinary digits 25a+5b+c, exact0..124. No offset, other modulus, endian choices or codebook.",
+    "masks": "Full/header16 original canonical ownership; physical original rows split at actual masked gaps, no joined fragments. Fully empty physical row is retained as oneUNKNOWN frame.",
+    "invalid": "Only ASCII A-Z/a-z casefolded to uppercase letters and ASCII space modeled. Every control/punctuation/nonmodeled value is UNKNOWN; each skipped prefix/tail trit contributes its ownUNKNOWN; empty frame contributes oneUNKNOWN.",
+    "score": "Unchanged guarded S07 NFCuppercase letters+space Kalevala joint-bigram tables/floors. Fixed virtual spaces around EVERY frame; all UNKNOWN-touching transitions get floor. Sum/mean over all frame pairs, no joins. Singleton/empty frame floor units retained.",
+    "eligibility": ">=2 modeled LETTERS per original message, summed across its frames, and>=2distinct global modeled letters. Same gate on complete menu in every trial; spaces do not satisfy it."
+  },
+  "frame_support": [
+    [
+      3108,
+      9,
+      0
+    ],
+    [
+      3108,
+      86,
+      0
+    ],
+    [
+      2676,
+      9,
+      0
+    ],
+    [
+      2676,
+      86,
+      0
+    ]
+  ],
+  "observed": {
+    "trial": 0,
+    "best_score": -12.212830736387238,
+    "case_index": 5755,
+    "eligible_language_cases": 5760
+  },
+  "winning_choice": {
+    "mode": {
+      "id": 3,
+      "trim": 16,
+      "frame": "physical_rows"
+    },
+    "mapping_index": 23,
+    "increments": [
+      0,
+      4,
+      3,
+      2,
+      1
+    ],
+    "initial": 4,
+    "reverse": true,
+    "phase": 0,
+    "language_index": 1
+  },
+  "winning_output_accounting": {
+    "scores": [
+      -12.380880473390262,
+      -12.212830736387238
+    ],
+    "pairs": 986,
+    "modeled_letters_by_message": [
+      37,
+      33,
+      46,
+      40,
+      54,
+      49,
+      37,
+      54,
+      40
+    ],
+    "distinct_global_letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "eligible": true,
+    "floor_pairs_by_language": [
+      793,
+      819
+    ],
+    "totals": {
+      "raw_glyphs": 2676,
+      "complete_triples": 888,
+      "prefix_UNKNOWN_trits": 0,
+      "tail_UNKNOWN_trits": 12,
+      "empty_frame_UNKNOWN_slots": 0,
+      "invalid_ASCII_group_slots": 491,
+      "output_slots": 900,
+      "modeled_letters": 390,
+      "spaces": 7,
+      "UNKNOWN_slots": 503
+    },
+    "selected_language_floor_pair_fraction": 0.8306288032454361,
+    "UNKNOWN_touching_pairs": 746
+  },
+  "null": {
+    "trials": 199,
+    "seed": 202610100069,
+    "policy": "Common uniform0..82 bijection of original labels across all9messages; newlabel gets its own canonical3quinary digits before physical coordinate reconstruction. Equality/noadjacent-label/shared-header/lengths/ownership retained.",
+    "whole_menu": "Same maximum eligible language score across all5760 cases per trial. Conservative>=ties within1e-12; no independent-setting assumption or alternative null selection.",
+    "exceedances": 92,
+    "p_add_one_menu": 0.465,
+    "signal_rule": "Potential Tier1 lead only if primaryp<=.01 and observed has eligible output; no printable-only signal.",
+    "null_min": -12.29985864327897,
+    "null_max": -12.077278515691207
+  },
+  "implementation_checks": {
+    "known_ASCII_inverse": "120/120 HELLO WORLD roundtrips across all24 increment maps and5 initial states",
+    "context_reset": "Two independently encoded frames reset at initial3; carried state changes second frame, checked",
+    "prefix_tail_accounting": "39/39 lengths0..12 xphases0..2 account every digit; skipped prefix still integrated",
+    "empty_singleton_penalty": "Each empty frame retains oneUNKNOWN slot; singleton incomplete group retains its oneUNKNOWN trit; both give2 floor transitions with virtual spaces",
+    "eligibility": "AAAA fails global2-distinct-letter gate; one-letter message fails per-message2-letter gate even when another message qualifies",
+    "ownership_fragmentation": "Synthetic complete coordinate ownership and48 header cells checked;8 fully removed physical rows remain empty penalized frames",
+    "scope": "Independent synthetic implementation fixtures before Eye evaluation, no planted key-recovery gate or heldout Eye prediction",
+    "native_vs_literal_Python": {
+      "synthetic_rows": 2,
+      "language_cases_per_row": 2880,
+      "exact_winner_indices_and_eligibility": true,
+      "score_tolerance": 1e-11,
+      "rows": [
+        {
+          "trial": 0,
+          "best_score": -9.025831648604955,
+          "case_index": 204,
+          "eligible_language_cases": 1706
+        },
+        {
+          "trial": 1,
+          "best_score": -9.025831648604955,
+          "case_index": 1644,
+          "eligible_language_cases": 1706
+        }
+      ]
+    }
+  },
+  "native_helper": {
+    "compiler": "C:\\Program Files\\LLVM\\bin\\clang++.EXE",
+    "version": "clang version 21.1.8",
+    "command": [
+      "C:\\Program Files\\LLVM\\bin\\clang++.EXE",
+      "-O3",
+      "-std=c++17",
+      "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_quinary_accumulator_20261010\\generated\\scorer.cpp",
+      "-o",
+      "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_quinary_accumulator_20261010\\generated\\scorer.exe"
+    ],
+    "flags": "-O3, no fast-math",
+    "source": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_quinary_accumulator_20261010\\generated\\scorer.cpp",
+      "bytes": 4106,
+      "sha256": "5fe7c63197066242c9a2ee60ab4b387c6970e1c35fe23af5da8211fdcdf83568"
+    },
+    "binary": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_quinary_accumulator_20261010\\generated\\scorer.exe",
+      "bytes": 302592,
+      "sha256": "2d418238fb30871bd279bb6afe61c2301cf1c0390862efbc7da02aff27bc92cb"
+    }
+  },
+  "numerical_line": "A69 NOTHING:2880 fixed byte cases x2 S07models=5760 language cases; best=-12.212830736387238;null92/199,p=0.465; no offsets/moduli/codebook fit.",
+  "limitations": [
+    "Finite differential-quinary/ASCII menu only, not all accumulator/stateful encodings or an exclusion/key/plaintext result.",
+    "No authored rule supplies Z5 increments, initial state or ASCII packing; this is a creative Tier1 hypothesis.",
+    "Corpora/bigram heuristic and virtual frame boundaries are declared scoring assumptions. UNKNOWN coverage and minimum-letter gate prevent purely imposed byte validity/empty output from qualifying.",
+    "All9 data already exposed/reused. Independent synthetic fixtures check implementation, not heldout Eye prediction or Tier2 recovery gates.",
+    "199 controls give1/200 resolution; entire5760-case menu corrected, accumulated idea-search selection uncorrected."
+  ],
+  "elapsed_seconds": 10.26600000000326,
+  "receipt_finalization_note": {
+    "original_statistical_execution_script": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_quinary_accumulator.py",
+      "bytes": 26641,
+      "sha256": "9581de9ee71ea145259b997f6946546905010346919823adaf267f6f18cde738"
+    },
+    "correction": "Coverage diagnostic counts ALL exactly floor-valued S07 transitions, including modeled zero-count corpus bigrams; UNKNOWN-touching pairs are now named separately. Primary scoring, winner, native menu and controls unchanged; updated from saved winner tokens only, no Eye/null rerun.",
+    "unchanged_score_caches": {
+      "NULL.json": {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_quinary_accumulator_20261010\\generated\\NULL.json",
+        "bytes": 67277,
+        "sha256": "6ce76b722d0607d4d070e3a6aaafe823b1c3f9fa397659d4c6b63ca222933b46"
+      },
+      "MENU_INPUT.bin": {
+        "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_quinary_accumulator_20261010\\generated\\MENU_INPUT.bin",
+        "bytes": 2636196,
+        "sha256": "b31cee71e69e4d279b094f4254732ba88425c2eaeeb80c516f7eb4d607143a1e"
+      }
+    },
+    "native_scorer_CPP_sha256": "5fe7c63197066242c9a2ee60ab4b387c6970e1c35fe23af5da8211fdcdf83568"
+  }
+}

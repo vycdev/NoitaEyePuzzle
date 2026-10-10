@@ -1,0 +1,160 @@
+{
+  "id": "A72",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "binaries": [
+    {
+      "binary": "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+      "bytes": 11377664,
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+      "machine": 332,
+      "image_base": 4194304,
+      "sections": 8,
+      "debug_entries": 1,
+      "debug_bytes": 28,
+      "codeview_records": 1,
+      "coff_records": 0,
+      "coff_symbols": 0,
+      "coff_source_files": 0,
+      "section_line_records": 0,
+      "raw_RSDS_hits": 1,
+      "raw_NB10_hits": 0,
+      "source_candidates": 60,
+      "relevant_source_candidates": 0,
+      "scan": {
+        "ascii_printable_runs": 82968,
+        "ascii_candidate_runs": 60,
+        "utf16le_printable_runs": 26,
+        "maximum_retained_characters": 512,
+        "skipped_oversize_runs": 2
+      },
+      "pdb_basenames": [
+        "falling_everything.pdb"
+      ]
+    },
+    {
+      "binary": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe",
+      "bytes": 18172416,
+      "sha256": "b3ae7b41d771c0d039458c1341e0f7f2e708a3a67891eda253e3abcbb3ffcbe2",
+      "machine": 332,
+      "image_base": 4194304,
+      "sections": 6,
+      "debug_entries": 2,
+      "debug_bytes": 56,
+      "codeview_records": 1,
+      "coff_records": 0,
+      "coff_symbols": 0,
+      "coff_source_files": 0,
+      "section_line_records": 0,
+      "raw_RSDS_hits": 1,
+      "raw_NB10_hits": 0,
+      "source_candidates": 72,
+      "relevant_source_candidates": 0,
+      "scan": {
+        "ascii_printable_runs": 52373,
+        "ascii_candidate_runs": 72,
+        "utf16le_printable_runs": 20,
+        "maximum_retained_characters": 512,
+        "skipped_oversize_runs": 0
+      },
+      "pdb_basenames": [
+        "falling_everything.pdb"
+      ]
+    },
+    {
+      "binary": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+      "bytes": 18643968,
+      "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9",
+      "machine": 332,
+      "image_base": 4194304,
+      "sections": 6,
+      "debug_entries": 2,
+      "debug_bytes": 56,
+      "codeview_records": 1,
+      "coff_records": 0,
+      "coff_symbols": 0,
+      "coff_source_files": 0,
+      "section_line_records": 0,
+      "raw_RSDS_hits": 1,
+      "raw_NB10_hits": 0,
+      "source_candidates": 154,
+      "relevant_source_candidates": 1,
+      "scan": {
+        "ascii_printable_runs": 59488,
+        "ascii_candidate_runs": 154,
+        "utf16le_printable_runs": 20,
+        "maximum_retained_characters": 512,
+        "skipped_oversize_runs": 0
+      },
+      "pdb_basenames": [
+        "falling_everything.pdb"
+      ]
+    }
+  ],
+  "binary_count": 3,
+  "total_debug_entries": 5,
+  "total_codeview_records": 3,
+  "total_coff_symbols": 0,
+  "source_candidates": 286,
+  "qualified_eye_clues": 0,
+  "qualified_clue_details": [],
+  "known_eye_asm_instructions": 348,
+  "eye_transforms": 0,
+  "nulls": 0,
+  "reason": "No native metadata/source-identifier association to the frozen October Eye ranges.",
+  "source_specific_candidates": [
+    {
+      "binary": "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe",
+      "encoding": "ascii",
+      "kind": "source_filename",
+      "basename_or_identifier": "MessageListener.h",
+      "full_string_sha256": "01696f03a45808d4cd52e0ae58d6752dd6d23d1a981744a99857eb50916cdc83",
+      "full_string_bytes": 85,
+      "string_offset": 16615256,
+      "identifier_offset": 16615324,
+      "string_va": 20814680,
+      "identifier_va": 20814748,
+      "relevant_basename": true
+    }
+  ],
+  "synthetic_checks": {
+    "result": "PASS",
+    "minimal_PE32_bytes": 2048,
+    "codeview_records": 1,
+    "coff_symbols": 1,
+    "validations": "RVA/file mapping, CodeView basename/privacy hash, COFF symbol VA, absent-table fixture."
+  },
+  "seconds": 1.9689999999973224,
+  "limits": [
+    "Bounded native/source metadata only; absent shipped symbols does not imply absent private developer PDBs/source.",
+    "UTF16 scan covers printable ASCII subset only; long strings>512 are skipped and counted.",
+    "May routine addresses are unexamined; no new disassembly or game execution.",
+    "Build-account/PDB filename alone cannot identify Eye authorship.",
+    "Exact source-string operand reference still needs contextual interpretation; no author or plaintext conclusion."
+  ],
+  "generated_manifest": {
+    "generated/native_metadata.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\native_metadata.json",
+      "bytes": 9379,
+      "sha256": "5814b349a12927d8bd673aee8d63ecd1cf6049a287fa44458eb701de90cceaef"
+    },
+    "generated/source_candidates.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\source_candidates.json",
+      "bytes": 142019,
+      "sha256": "7519f4ab592e9b0bef0dd01b329b53ed30e958f4d8596031e73ab3e647556c27"
+    },
+    "generated/eye_operand_xrefs.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\eye_operand_xrefs.json",
+      "bytes": 72568,
+      "sha256": "e68acf405dacc0e0497eae7eee49413771bbd4b79cdd370a7d634f405b6fb702"
+    },
+    "generated/qualified_eye_clues.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\qualified_eye_clues.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  },
+  "regenerate": "python scripts/tier1_native_metadata.py --run",
+  "numeric_line": "A72 UNCLEAR:3 pinned binaries; debug5/CodeView3/COFFsymbols0; 286 source identifiers; 0 qualified Eye clues;0 transforms/0nulls."
+}

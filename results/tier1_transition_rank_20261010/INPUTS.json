@@ -1,0 +1,82 @@
+{
+  "id": "A76",
+  "tier": 1,
+  "previous": {
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 67705,
+      "sha256": "8a36d5056eb3ab0ca3e89f68d52b8a7c8cbb99a1f08fddc418474ebfd2f8b5c9"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "REPORT.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\REPORT.md",
+      "bytes": 152390,
+      "sha256": "0eced492f3b8d7c33f30fb52f0e29335d21f2f566de42e43eaea36435267b004"
+    },
+    "notes/SOURCES.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md",
+      "bytes": 19101,
+      "sha256": "a4c196feb8a206bc0a157b29d0dfa5b1438e8282602bf5819a6a1055210ef2f2"
+    },
+    "notes/HOMOPHONIC_LANGUAGE_SEARCH.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\HOMOPHONIC_LANGUAGE_SEARCH.md",
+      "bytes": 10513,
+      "sha256": "982305037ffe0a5ae10f994ecf33479469ec3108068b6f7b7b53a5ce0bcf107a"
+    },
+    "notes/HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md",
+      "bytes": 11607,
+      "sha256": "4d219e09539b9467fe7c81142c2831087f9116ab54641bfcb6714591df142d8b"
+    },
+    "scripts/tier1_tablet_acrostics.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_tablet_acrostics.py",
+      "bytes": 22879,
+      "sha256": "00b3242e813f4dc975e8189def9ead70266e2a925a65e139215424040d706403"
+    }
+  },
+  "messages": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "script": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_transition_rank.py",
+    "bytes": 12603,
+    "sha256": "3a804e94e0e15331f7905aa0008dd97a82ca5e9369aa947b1e8bac986385375f"
+  },
+  "synthetic": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_transition_rank_20261010\\SYNTHETIC.json",
+    "bytes": 1215,
+    "sha256": "abedd6deff88ab25888d8ab37c87c5ef65f161a8e39d0af8e15d1a6bfd85491c"
+  },
+  "generated_manifest": {
+    "NULL.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_transition_rank_20261010\\generated\\NULL.json",
+      "bytes": 148482,
+      "sha256": "cd3ba1be09e7e79d0f7ce1519d44daf467653ecb72436359881c7bbfe2007bd8"
+    },
+    "ACTUAL_COUNTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_transition_rank_20261010\\generated\\ACTUAL_COUNTS.json",
+      "bytes": 126058,
+      "sha256": "6a3598db436ea87334b9080b7022c623000d63cc7d956d9d966256a3ce43ac8f"
+    }
+  },
+  "dependencies": "Python3.12 standard library",
+  "protocol": "Body transitions at canonical indices>=16; IPF off-diagonal independence, Laplace1 only in residual denominators; Q=trace((BB^T)^2)/trace(BB^T)^2, two count conventions, conservative1e-12 ties.",
+  "regeneration": "python scripts/tier1_transition_rank.py --nulls 199 --seed 202610100076",
+  "null_source": "Guarded definitions of A17 corrected post-marker random_messages; no source extraction/main/asset access.",
+  "input_allowlist": [
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "REPORT.md",
+    "notes/SOURCES.md",
+    "notes/HOMOPHONIC_LANGUAGE_SEARCH.md",
+    "notes/HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md",
+    "scripts/tier1_tablet_acrostics.py",
+    "data/derived/messages.json"
+  ]
+}

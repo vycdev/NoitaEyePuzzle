@@ -1,0 +1,235 @@
+{
+  "id": "A68",
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "UNCLEAR",
+  "archive_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+  "archive_bytes": 34614072,
+  "index_entries": 12144,
+  "source_members": 131,
+  "selected_payload_bytes": 619396,
+  "authored_lists": 300,
+  "by_source_kind": {
+    "genome_header": {
+      "lists": 1,
+      "slot_counts": {
+        "33": 1
+      },
+      "maximum_slots": 33
+    },
+    "genome_rows": {
+      "lists": 1,
+      "slot_counts": {
+        "33": 1
+      },
+      "maximum_slots": 33
+    },
+    "literal_spawn_palette": {
+      "lists": 117,
+      "slot_counts": {
+        "1": 44,
+        "2": 31,
+        "3": 6,
+        "4": 2,
+        "5": 4,
+        "6": 2,
+        "7": 1,
+        "8": 4,
+        "10": 2,
+        "11": 2,
+        "12": 1,
+        "14": 7,
+        "15": 3,
+        "16": 3,
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "26": 1,
+        "29": 1
+      },
+      "maximum_slots": 29
+    },
+    "named_lua_table": {
+      "lists": 181,
+      "slot_counts": {
+        "1": 12,
+        "2": 51,
+        "3": 27,
+        "4": 25,
+        "5": 20,
+        "6": 7,
+        "7": 6,
+        "8": 5,
+        "9": 4,
+        "10": 5,
+        "11": 6,
+        "12": 2,
+        "13": 3,
+        "14": 2,
+        "16": 3,
+        "17": 1,
+        "22": 1,
+        "87": 1
+      },
+      "maximum_slots": 87
+    }
+  },
+  "exact83_lists": 0,
+  "qualified83_lists": 0,
+  "unresolved_lists": 31,
+  "parse_errors": [],
+  "maximum_source_slots": 87,
+  "eye": {
+    "status": "UNCLEAR",
+    "eye_transforms": 0,
+    "nulls": 0
+  },
+  "reason": "No qualifying independently authored83-entry registry/palette in declared exact source preflight.",
+  "largest_lists": [
+    {
+      "member": "data/scripts/biomes/tower.lua",
+      "source_kind": "named_lua_table",
+      "name": "enemy_list",
+      "slot_count": 87,
+      "unresolved_slots": 0
+    },
+    {
+      "member": "data/genome_relations.csv",
+      "source_kind": "genome_header",
+      "name": "HERD columns",
+      "slot_count": 33,
+      "unresolved_slots": 0
+    },
+    {
+      "member": "data/genome_relations.csv",
+      "source_kind": "genome_rows",
+      "name": "HERD rows",
+      "slot_count": 33,
+      "unresolved_slots": 0
+    },
+    {
+      "member": "data/scripts/biomes/snowcastle.lua",
+      "source_kind": "literal_spawn_palette",
+      "name": "RegisterSpawnFunction sequence",
+      "slot_count": 29,
+      "unresolved_slots": 0
+    },
+    {
+      "member": "data/scripts/biomes/vault.lua",
+      "source_kind": "literal_spawn_palette",
+      "name": "RegisterSpawnFunction sequence",
+      "slot_count": 26,
+      "unresolved_slots": 0
+    },
+    {
+      "member": "data/scripts/biomes/excavationsite.lua",
+      "source_kind": "literal_spawn_palette",
+      "name": "RegisterSpawnFunction sequence",
+      "slot_count": 23,
+      "unresolved_slots": 0
+    },
+    {
+      "member": "data/scripts/biomes/crypt.lua",
+      "source_kind": "named_lua_table",
+      "name": "g_big_enemies",
+      "slot_count": 22,
+      "unresolved_slots": 1
+    },
+    {
+      "member": "data/scripts/biomes/crypt.lua",
+      "source_kind": "literal_spawn_palette",
+      "name": "RegisterSpawnFunction sequence",
+      "slot_count": 22,
+      "unresolved_slots": 0
+    }
+  ],
+  "authored_index_usage": {
+    "tower_enemy_list_slots": 87,
+    "tower_distinct_literal_names": 87,
+    "tower_duplicate_names": {},
+    "distinct_registry_rule": "No independently authored set/dedup construction or lookup in tower enemy_list declaration/uses; no deduplicated mapping invented.",
+    "tower_selector": "Random(1,#enemy_list); target=enemy_list[rnd]",
+    "literal83_enemy_selector": false,
+    "other_literal83": "liquidcave.lua item chance threshold rnd>=83, unrelated to enemy indexing"
+  },
+  "key_member_hashes": [
+    {
+      "path": "data/scripts/biomes/tower.lua",
+      "offset": 25986620,
+      "bytes": 20373,
+      "sha256": "0baa9c413186585ffc99c320755806c53ea570354c68418ae04f66c67c4959b9"
+    },
+    {
+      "path": "data/genome_relations.csv",
+      "offset": 659950,
+      "bytes": 3695,
+      "sha256": "fc489e866cabc6b3a167a87d8a879d7636781722dcfc4015f8196cc7bab672a8"
+    },
+    {
+      "path": "data/scripts/biome_scripts.lua",
+      "offset": 25445676,
+      "bytes": 6650,
+      "sha256": "a01116e9064c4951b91fce7f5a3a579210688c19b107320206630109e6b9a0ab"
+    }
+  ],
+  "genome_orders": [
+    {
+      "name": "HERD columns",
+      "count": 33,
+      "row_column_equal": true
+    },
+    {
+      "name": "HERD rows",
+      "count": 33,
+      "row_column_equal": true
+    }
+  ],
+  "no_eye_input_access": true,
+  "synthetic_checks": {
+    "result": "PASS",
+    "fixtures": "Literal/blank/group/dynamic spawn records; duplicate/nonliteral palette registrations."
+  },
+  "seconds": 0.34300000000803266,
+  "limits": [
+    "Source preflight does not exclude enemy/game codebook cipher families.",
+    "WAK index order locates members only and is never interpreted as an authored enemy ordering.",
+    "Spawn palettes are runtime registrations with imports/conditional code; static literal per-file declarations need not be effective runtime order.",
+    "Group-valued spawn records and dynamic values remain unresolved; no invented flattening or selector.",
+    "Genome entries are factions/herds, not a claim of one species per entry.",
+    "All nine Eye messages are already known; any conditional scoring would be exploratory, not blinded."
+  ],
+  "regenerate": "python scripts/tier1_enemy_codebook.py --run",
+  "generated_manifest": {
+    "generated/index_metadata.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_enemy_codebook_20261010\\generated\\index_metadata.json",
+      "bytes": 1312743,
+      "sha256": "b7e5b5bba1e268882051aa55445ebdc32b547df2d054efb54c6744f8a2d9fed5"
+    },
+    "generated/payload_allowlist.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_enemy_codebook_20261010\\generated\\payload_allowlist.json",
+      "bytes": 13946,
+      "sha256": "026930655cb7fa5a655780f22df1a5c2a9181d8b3af19afa1916c03804c216bd"
+    },
+    "generated/source_lists.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_enemy_codebook_20261010\\generated\\source_lists.json",
+      "bytes": 309570,
+      "sha256": "b39a98a926a2869af25244c3a14888484ea740491a8a7eaa499a6b3422a1c1c8"
+    },
+    "generated/member_receipts.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_enemy_codebook_20261010\\generated\\member_receipts.json",
+      "bytes": 24688,
+      "sha256": "0e6a8a1b32edd9714b4c5f2bca6979de09080aac5bb1234beb9b31746429fb48"
+    },
+    "generated/selector_audit.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_enemy_codebook_20261010\\generated\\selector_audit.json",
+      "bytes": 677,
+      "sha256": "6e2b58da4bd41c03208b565bee8c4c53847a4736ed631b5943c93aa5941e4947"
+    },
+    "generated/initial_payload_allowlist.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_enemy_codebook_20261010\\generated\\initial_payload_allowlist.json",
+      "bytes": 14501,
+      "sha256": "cb196579506d0c208ded9c35d79b43ebfe4b55599d7a4c820c9360ba260a459d"
+    }
+  },
+  "numeric_line": "A68 UNCLEAR: 12144 indexed members; 131 source members/619396B; 300 authored lists; 0 exact83/0 qualified; 0 Eye transforms/0 nulls."
+}

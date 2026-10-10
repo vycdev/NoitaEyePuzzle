@@ -1,0 +1,160 @@
+{
+  "id": "A72",
+  "protocol": {
+    "id": "A72",
+    "tier": 1,
+    "hypothesis": "Compiled native debug/source identifiers may reveal a specific Eye authoring file or tool.",
+    "binary_allowlist": [
+      "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe",
+      "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe",
+      "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe"
+    ],
+    "asm_allowlist": [
+      "results/historical_first_release_v1/generated/retail_initializer.asm",
+      "results/historical_renderer_v1/generated/october_glyph_init.asm",
+      "results/historical_renderer_v1/generated/october_string_parse.asm"
+    ],
+    "metadata": "PE32/PE32+ COFF header/symbol records, FILE auxiliary filenames, section line capacity, debug directory/CodeView records; source/build paths save basename and full-metadata hash only.",
+    "string_scope": "Entire three pinned binaries; ASCII printable runs>=4 and ASCII-subset UTF16LE runs>=4; retain only runs<=512 characters. Source extensions c/cpp/cc/cxx/h/hh/hpp/pdb/obj or explicit Eye-message/cipher/puzzle/glyph/decoder/renderer identifiers. No ordinary bareeye term.",
+    "association": "Only October known Eye VA intervals from FROZEN, inclusive endpoints: a COFF symbol within interval with source context or Eye-specific identifier, or an exact candidate string/identifier VA as an operand on an archived ASM instruction inside an interval. Numeric/data-pointer xrefs are clues, not author proof.",
+    "May_association": "May metadata is source-candidate context only. Known October VAs are not transferred to May; no May routine recovery/disassembly.",
+    "decision": "UNCLEAR native metadata preflight; zero Eye transforms/nulls. Promptly report a qualified actionable source clue; metadata alone is not a cipher SIGNAL or solution.",
+    "prior": "Exact root IDEAS/map/REPORT/notesSOURCES checked; differs from decoder/glyph structural presence and A36 WAK comments.",
+    "source": {
+      "title": "Microsoft PE Format",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/debug/pe-format",
+      "accessed": "2026-10-10",
+      "use": "Official field layout only; no source/code download or execution."
+    },
+    "safeguards": "No executable/game execution, PDB retrieval, broad filesystem scan, personal fullpath dump, private fixture, source audit beyond three binaries, freeze/review/map entry/commit.",
+    "limits": [
+      "Bounded native/source metadata only; absent shipped symbols does not imply absent private developer PDBs/source.",
+      "UTF16 scan covers printable ASCII subset only; long strings>512 are skipped and counted.",
+      "May routine addresses are unexamined; no new disassembly or game execution.",
+      "Build-account/PDB filename alone cannot identify Eye authorship.",
+      "Exact source-string operand reference still needs contextual interpretation; no author or plaintext conclusion."
+    ],
+    "regenerate": "python scripts/tier1_native_metadata.py --run",
+    "dependencies": "Python3.12 standard library only"
+  },
+  "frozen": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\may_phase_v1\\FROZEN.json",
+    "bytes": 3076,
+    "sha256": "44ff3ec51013fec7e192aa10a826c08fa37e75a4cdd24ee1770c604ef314f2a8"
+  },
+  "priors": {
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 63929,
+      "sha256": "73d4d748eabb00ed4f8d045fe2db64ae69b9cbd7da51014a8f95f6f5fe1c099c"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\REPORT.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\REPORT.md",
+      "bytes": 152390,
+      "sha256": "0eced492f3b8d7c33f30fb52f0e29335d21f2f566de42e43eaea36435267b004"
+    },
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOURCES.md",
+      "bytes": 19101,
+      "sha256": "a4c196feb8a206bc0a157b29d0dfa5b1438e8282602bf5819a6a1055210ef2f2"
+    }
+  },
+  "binary_allowlist": {
+    "results/historical_first_release_v1/generated/payload-2326595580679356504/noita.exe": {
+      "bytes": 11377664,
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita.exe": {
+      "bytes": 18172416,
+      "sha256": "b3ae7b41d771c0d039458c1341e0f7f2e708a3a67891eda253e3abcbb3ffcbe2"
+    },
+    "results/historical_payload_access_v1/generated/payload-9165522404945525395/noita_dev.exe": {
+      "bytes": 18643968,
+      "sha256": "981d99582b630fd52928d76042abb24c3419eead0e5e8c9b596fa1d3aa3181d9"
+    }
+  },
+  "asm_allowlist": {
+    "results/historical_first_release_v1/generated/retail_initializer.asm": {
+      "bytes": 73839,
+      "sha256": "f97aacb12e8c283ec5d7c1496b3567cfc7cb41641291df09b134841804acfe27"
+    },
+    "results/historical_renderer_v1/generated/october_glyph_init.asm": {
+      "bytes": 11404,
+      "sha256": "b968ecba6bd1458367be38baa951ecf99e83e3bc59274fb5f14bebd18cfe1c9f"
+    },
+    "results/historical_renderer_v1/generated/october_string_parse.asm": {
+      "bytes": 9463,
+      "sha256": "db95316ec9d87cd0af1c02d963044de922db09baf386f7b45d8d739d6668c22e"
+    }
+  },
+  "known_october_eye_ranges": {
+    "digit_decoder": [
+      "decoder",
+      5934067,
+      5934132
+    ],
+    "glyph_builder": [
+      "glyph",
+      5928768,
+      5929387
+    ],
+    "newline_branch": [
+      "parser",
+      5929612,
+      5929654
+    ],
+    "pixel_loop": [
+      "glyph",
+      5929264,
+      5929313
+    ],
+    "row_parser": [
+      "parser",
+      5929392,
+      5929760
+    ]
+  },
+  "synthetic_checks": {
+    "result": "PASS",
+    "minimal_PE32_bytes": 2048,
+    "codeview_records": 1,
+    "coff_symbols": 1,
+    "validations": "RVA/file mapping, CodeView basename/privacy hash, COFF symbol VA, absent-table fixture."
+  },
+  "actual_binaries_read": 3,
+  "eye_transforms": 0,
+  "nulls": 0,
+  "script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_native_metadata.py",
+    "bytes": 17010,
+    "sha256": "8699bc4b8cc534d44277386ad44bfaff38f21c0f4243e1934012b37f26062209"
+  },
+  "generated_manifest": {
+    "generated/native_metadata.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\native_metadata.json",
+      "bytes": 9379,
+      "sha256": "5814b349a12927d8bd673aee8d63ecd1cf6049a287fa44458eb701de90cceaef"
+    },
+    "generated/source_candidates.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\source_candidates.json",
+      "bytes": 142019,
+      "sha256": "7519f4ab592e9b0bef0dd01b329b53ed30e958f4d8596031e73ab3e647556c27"
+    },
+    "generated/eye_operand_xrefs.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\eye_operand_xrefs.json",
+      "bytes": 72568,
+      "sha256": "e68acf405dacc0e0497eae7eee49413771bbd4b79cdd370a7d634f405b6fb702"
+    },
+    "generated/qualified_eye_clues.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_native_metadata_20261010\\generated\\qualified_eye_clues.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  },
+  "generated_policy": "Ignored JSON only: basenames/unpersonal symbols, offsets/ranges and full-metadata hashes. No executables, PDBs or full personal path dumps."
+}
