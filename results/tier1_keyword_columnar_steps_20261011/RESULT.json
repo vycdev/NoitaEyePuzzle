@@ -1,0 +1,134 @@
+{
+  "schema": "keyword_columnar_steps_result_v1",
+  "status": "NOTHING_IN_DECLARED_LITERAL_RULE_AND_INSPECTION",
+  "rule": "One keyword supplies sigma=numeric_mixed83, P30=keyword-mixed Finnish30, and Q=first30 residues sorted by (ord(K[(q-1)%len(K)]),q). One positive cyclic rule only; no sign, primer, frame, or order menu. c0 is observed seed metadata, c1 starts plaintext event0; 15 header events are decoded and body is plaintext[15:] (ciphertext[16:]).",
+  "source_summary": {
+    "candidate_literal_keys": 1176,
+    "eligible_keys": 772,
+    "preflight_only_skipped_keys": 404,
+    "no_opposite_pair_keys": 297,
+    "width_le39_keys": 196,
+    "both_skip_predicates_keys": 89,
+    "unique_action_tables_all_candidates": 1176,
+    "derived_action_alias_keys": 0,
+    "eligible_original_starters": [
+      "K0001",
+      "K0002",
+      "K0006",
+      "K0008"
+    ]
+  },
+  "executed_new_family_literal_key_pairs": 772,
+  "executed_fixed_rules": 772,
+  "executed_message_frames": 6948,
+  "total_decoded_slots": 792844,
+  "total_body_slots": 688624,
+  "UNKNOWN_full": 502160,
+  "UNKNOWN_header": 65481,
+  "UNKNOWN_body": 436679,
+  "all_valid_full_frames": 0,
+  "all_valid_body_frames": 0,
+  "all_nine_full_candidates": 0,
+  "all_nine_body_candidates": 0,
+  "numeric_residual_replays": 6948,
+  "valid_full_plaintext_reencryptions": 0,
+  "valid_body_plaintext_reencryptions": 0,
+  "selected_full_outputs": 36,
+  "selected_body_outputs": 36,
+  "selected_distinct_keys": 4,
+  "edge_applicability": {
+    "status": "PASS",
+    "frozen_positions_checked": 156,
+    "frozen_targets": 78,
+    "historical_first_eight_events": 914,
+    "mapping": "historical marker-omitted b[j] = canonical full c[j+1]",
+    "no_new_edges_paths_or_width_experiment": true
+  },
+  "synthetic_checks": {
+    "status": "PASS",
+    "permutation_palette_inverse_checks": 8,
+    "nonzero_no_adjacent_full83_reach_checks": 240,
+    "known_key_literal_roundtrip_reset_circle_checks": 96,
+    "header_carry_literal_reencrypt_prefix_anyseed_isomorph_checks": 24,
+    "UNKNOWN_and_zero_unconditional_state_advance_checks": 24,
+    "small_circle_modular_oracle_checks": 824,
+    "scope": "Known supplied-key sanity controls, not unknown-key recovery or blind validation."
+  },
+  "elapsed_seconds_before_manual": 1.766,
+  "limits": [
+    "Invented keyword expansion; not an authored Noita rule",
+    "One static shared R and Q",
+    "c0 observed seed is unsupported plaintext metadata",
+    "No flat-output or mod101 explanation",
+    "Identical plaintext gives translated label isomorphs for any input seed; observed isomorphs alone do not prove equal plaintext",
+    "Full30-action protocol, including15 decoded headers. Existing width<=39 bound allows arbitrary per-body starts. It does NOT exclude body-only protocols permitting nontext header opcodes: the saved body16-internal subset contains62 paths and certifies only width>=32.",
+    "Precluded candidates add no experimental evidence",
+    "UNKNOWN headers are retained, not silently reinterpreted as opcodes",
+    "Invalid streams have only numeric wire replay, not plaintext validation"
+  ],
+  "regeneration": [
+    "python scripts/tier1_keyword_columnar_steps.py run --repo-root . --out <new-output-directory>",
+    "python scripts/tier1_keyword_columnar_steps.py finalize --out <new-output-directory> --manual <pinned-manual-inspection.json>"
+  ],
+  "generated_manifest": {
+    "generated/KEY_PREFLIGHT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\KEY_PREFLIGHT.json",
+      "bytes": 1999082,
+      "sha256": "f8ed46235ac83cf7c0c4b6f5e8cddd90d4d8c40ea10faec9e0213a32f992908b",
+      "utf8_LF_sha256": "f8ed46235ac83cf7c0c4b6f5e8cddd90d4d8c40ea10faec9e0213a32f992908b"
+    },
+    "generated/CASE_COUNTS.jsonl.gz": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\CASE_COUNTS.jsonl.gz",
+      "bytes": 73486,
+      "sha256": "f5fdb7028f7988d13d54f4acb260f63c90cbf263fa784eec69d160a9066565a1"
+    },
+    "generated/SELECTED_TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\SELECTED_TRANSCRIPTS.json",
+      "bytes": 31060,
+      "sha256": "a6bfb653a8d28817e257752d0327e6070ec14951a9512507f69a4d01b9848767",
+      "utf8_LF_sha256": "a6bfb653a8d28817e257752d0327e6070ec14951a9512507f69a4d01b9848767"
+    },
+    "generated/SELECTED_TRANSCRIPTS.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\SELECTED_TRANSCRIPTS.txt",
+      "bytes": 13013,
+      "sha256": "f88b3536b0a35a9e978685541be6bf8b5cd3f9ee37579ca8b1784bbf966fde29",
+      "utf8_LF_sha256": "f88b3536b0a35a9e978685541be6bf8b5cd3f9ee37579ca8b1784bbf966fde29"
+    },
+    "generated/EXECUTED_SCRIPT.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\EXECUTED_SCRIPT.py",
+      "bytes": 29428,
+      "sha256": "c8bca012911fd27af052aa8874ff7524e1c6e3228857919b44dac51bf3d8adde",
+      "utf8_LF_sha256": "c8bca012911fd27af052aa8874ff7524e1c6e3228857919b44dac51bf3d8adde"
+    },
+    "generated/GUARDED_HELPERS.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\GUARDED_HELPERS.py",
+      "bytes": 519,
+      "sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f",
+      "utf8_LF_sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f"
+    },
+    "generated/MANUAL_INSPECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 12991,
+      "sha256": "ec7b48b5c033014f5b25dba5a79ce0c3c7ea5bf46740084080d6273bee153b22",
+      "utf8_LF_sha256": "ec7b48b5c033014f5b25dba5a79ce0c3c7ea5bf46740084080d6273bee153b22"
+    }
+  },
+  "coherent_passages": 0,
+  "manually_read_full_outputs": 36,
+  "manually_read_header_outputs": 36,
+  "manually_read_body_outputs": 36,
+  "manually_inspected_distinct_keys": 4,
+  "executed_keys_without_full_language_inspection": 768,
+  "manual_inspection": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_keyword_columnar_steps_20261011\\generated\\MANUAL_INSPECTION.json",
+    "bytes": 12991,
+    "sha256": "ec7b48b5c033014f5b25dba5a79ce0c3c7ea5bf46740084080d6273bee153b22",
+    "utf8_LF_sha256": "ec7b48b5c033014f5b25dba5a79ce0c3c7ea5bf46740084080d6273bee153b22"
+  },
+  "manual_summary": "0 coherent English/Finnish passages. All36 outputs consist of fragmented letters separated by many explicit UNKNOWN slots; shared fragments and isolated short strings do not supply meaningful plaintext. This is bounded manual inspection of four eligible starter keys; other executed keys have invalid full/body frames and their language readability was not inspected.",
+  "row_status_counts": {
+    "NOTHING_inspected": 4,
+    "NOTHING_all_frames_invalid_readability_unexamined": 768,
+    "UNCLEAR_preflight_only": 404
+  }
+}

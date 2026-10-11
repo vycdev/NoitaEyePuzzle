@@ -6,26 +6,24 @@ with full rigor for a promising result. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-October 10 checkpoint: **89 ideas screened; 87 ranked follow-ups**.
+Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Autokey, insertion-deck, XGAK, Chaocipher and Solitaire variants computed
-**16,637 literal variant/key pairs**; 379 additional GAK candidates were skipped
-for insufficient palette capacity. Latest coverage applies twelve whole tablet
-draft quotations to four unchanged models: all432 full plaintexts read,0 coherent
-passages. Another108 previously computed deck plaintexts were reconstructed and
-read with the same result; these add zero trials. Most long feedback primers
-never reach their feedback stage. Earlier plaintext-feedback, running-key and unequal-wheel trials read
-234 bodies without plaintext; 6 of 16 book/word candidates lacked their fixed
-source anchor. Earlier syllable, ASCII-rank,
-Solitaire and byte interpretations also found no plaintext. The syllable
-inventory is community-designed, with unresolved source-corpus identity.
-Uninspected outputs remain UNCLEAR. Each supplied-key recipe is recorded in
-the ledger; no whole-family exclusion follows.
-Of those pairs, 2,352 belong to precluded positive-step autokey
-or static30-rank endpoint-deck slices. Their failures add no evidence against
-general GAK/deck models. Each pair has a linked ledger row. These are finite key constructions,
-not exclusions of unknown alphabets or whole cipher families.
+Supplied-key trials now total **17,791 literal variant/key pairs**.
+The latest shared-shuffle deck and nonconsecutive-step GAK tested374/772 words:
+zero fully valid plaintexts or body suffixes;36 starter outputs read per model,
+0 coherent passages. Their802/404 preflight-only keys had zero executions.
+An LC4-style grid
+reproduced the author's37-step example, then read all72 Eye outputs from eight
+lore keys with no plaintext. Whole tablet draft quotations added48 pairs;
+all432 outputs read,0 coherent. Another108 old deck outputs were reconstructed
+and read without adding trials. Long feedback primers mostly never reach feedback.
+
+The ledger keeps379 earlier capacity-only GAK candidates, missing book anchors
+and repeated trials separate. Of the executed pairs,2,352 historical positive-step
+autokey/static30-rank deck pairs were already precluded; their failures add no
+evidence against broader models. Each literal pair has a linked row. Unread
+invalid outputs remain linguistically UNCLEAR; no whole-family exclusion follows.
 
 The [nineteen-question triage](notes/UNCLEAR_TRIAGE.md) now leaves 1 local locator,
 7 missing-rule questions, 2 empty channels and 9 unsupported source claims;

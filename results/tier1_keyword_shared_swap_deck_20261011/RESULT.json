@@ -1,0 +1,341 @@
+{
+  "date": "2026-10-11",
+  "status": "NOTHING in inspected outputs; other invalid transcripts UNCLEAR",
+  "reason": "No substantive coherent English/Finnish in all selected valid candidates and eligible starter diagnostics",
+  "family": "Finnish30 shared-B fixed-hold keyword swap deck",
+  "literal_keys": 1176,
+  "distinct_constructions": 1176,
+  "eligible_literal_keys": 374,
+  "eligible_distinct_constructions": 374,
+  "capacity_only_literal_keys": 802,
+  "all_derived_aliases": 0,
+  "eligible_aliases": 0,
+  "new_actual_family_key_pairs": 374,
+  "actual_representative_message_frames": 3366,
+  "settings_per_key": 1,
+  "full_plaintext_slots": 387464,
+  "body_plaintext_slots": 333608,
+  "UNKNOWN_full_slots": 246246,
+  "UNKNOWN_body_slots": 211553,
+  "all_valid_full_frames": 0,
+  "all_valid_body_frames": 0,
+  "all_nine_full_valid_keys": 0,
+  "all_nine_body_valid_keys": 0,
+  "exact_full_wire_replays_including_UNKNOWN": 3366,
+  "exact_body_wire_replays_including_UNKNOWN": 3366,
+  "exact_ordinary_full_plaintext_reencryptions": 0,
+  "exact_ordinary_body_plaintext_reencryptions_given_header_wire_state": 0,
+  "all_valid_candidate_frames": 0,
+  "selected_frames": 36,
+  "all_valid_candidates_selected": 0,
+  "all_valid_candidates_unread_due_cap": 0,
+  "selected_body_valid_with_invalid_header_frames": 0,
+  "mandatory_starter_ids": [
+    "K0001",
+    "K0002",
+    "K0004",
+    "K0006"
+  ],
+  "mandatory_starter_frames": 36,
+  "inspection": {
+    "complete_for_selected": true,
+    "method": "Manual reading of EVERY selected FULL/header16/BODY, retaining UNKNOWN; no scores or word selection",
+    "transcript": {
+      "path": "generated/SELECTED_TRANSCRIPTS.txt",
+      "bytes": 53979,
+      "sha256": "056bf95a481596536ec14987697c07ad4b1380b50f8d16e71a08915b1438f08d"
+    },
+    "full_frames_read": 36,
+    "headers_read": 36,
+    "body_suffixes_read": 36,
+    "unique_representative_keys_read": 4,
+    "coherent_substantive_passages": 0,
+    "per_representative": [
+      {
+        "id": "K0001",
+        "full_read": 9,
+        "body_read": 9,
+        "messages": [
+          "east1",
+          "west1",
+          "east2",
+          "west2",
+          "east3",
+          "west3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "verdict": "NOTHING"
+      },
+      {
+        "id": "K0002",
+        "full_read": 9,
+        "body_read": 9,
+        "messages": [
+          "east1",
+          "west1",
+          "east2",
+          "west2",
+          "east3",
+          "west3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "verdict": "NOTHING"
+      },
+      {
+        "id": "K0004",
+        "full_read": 9,
+        "body_read": 9,
+        "messages": [
+          "east1",
+          "west1",
+          "east2",
+          "west2",
+          "east3",
+          "west3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "verdict": "NOTHING"
+      },
+      {
+        "id": "K0006",
+        "full_read": 9,
+        "body_read": 9,
+        "messages": [
+          "east1",
+          "west1",
+          "east2",
+          "west2",
+          "east3",
+          "west3",
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "verdict": "NOTHING"
+      }
+    ]
+  },
+  "fixture_gate": {
+    "passed_before_Eye_access": true,
+    "tiny_literal_permutation_roundtrips": 18104,
+    "small_n": [
+      3,
+      4,
+      5
+    ],
+    "all_B_fixing_zero_and_nonempty_supports_checked": true,
+    "independent_BFS_capacity_cases": 408,
+    "BFS_states_checked": 17370,
+    "full83_known_supplied_key_FI_EN_cases": 2352,
+    "full83_empty_invalid_rank_cases": 2352,
+    "full_and_carried_body_roundtrip": true,
+    "c0_decoded_first_card": true,
+    "UNKNOWN_actual_rank_update": true,
+    "NoRepeat_and_shared_reset_prefix_checked": true,
+    "conditional_label_isomorphism_checked": true,
+    "independent_relocation_oracle_matches": true
+  },
+  "starter_capacity": [
+    {
+      "id": "K0001",
+      "eligible": true,
+      "B_cycle_lengths": [
+        28,
+        54
+      ],
+      "unreachable_positions": 0,
+      "status": "UNCLEAR - inspection pending"
+    },
+    {
+      "id": "K0002",
+      "eligible": true,
+      "B_cycle_lengths": [
+        3,
+        9,
+        11,
+        59
+      ],
+      "unreachable_positions": 0,
+      "status": "UNCLEAR - inspection pending"
+    },
+    {
+      "id": "K0003",
+      "eligible": false,
+      "B_cycle_lengths": [
+        1,
+        1,
+        3,
+        3,
+        29,
+        45
+      ],
+      "unreachable_positions": 2,
+      "status": "UNCLEAR - precluded capacity-only; no Eye execution"
+    },
+    {
+      "id": "K0004",
+      "eligible": true,
+      "B_cycle_lengths": [
+        2,
+        4,
+        22,
+        22,
+        32
+      ],
+      "unreachable_positions": 0,
+      "status": "UNCLEAR - inspection pending"
+    },
+    {
+      "id": "K0005",
+      "eligible": false,
+      "B_cycle_lengths": [
+        1,
+        5,
+        76
+      ],
+      "unreachable_positions": 1,
+      "status": "UNCLEAR - precluded capacity-only; no Eye execution"
+    },
+    {
+      "id": "K0006",
+      "eligible": true,
+      "B_cycle_lengths": [
+        2,
+        80
+      ],
+      "unreachable_positions": 0,
+      "status": "UNCLEAR - inspection pending"
+    },
+    {
+      "id": "K0007",
+      "eligible": false,
+      "B_cycle_lengths": [
+        1,
+        1,
+        2,
+        3,
+        9,
+        17,
+        49
+      ],
+      "unreachable_positions": 3,
+      "status": "UNCLEAR - precluded capacity-only; no Eye execution"
+    },
+    {
+      "id": "K0008",
+      "eligible": false,
+      "B_cycle_lengths": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        6,
+        6,
+        63
+      ],
+      "unreachable_positions": 10,
+      "status": "UNCLEAR - precluded capacity-only; no Eye execution"
+    }
+  ],
+  "key_row_coverage": "all1176 literal keys; capacity-only and exact aliases separated from new actual pairs",
+  "limits": [
+    "Only this literal word/rule/support/framing; no general fixed-hold exclusion.",
+    "Capacity skips use all83 observed labels plus common full reset and ordinary header ranks1..30; nontext-header opcodes change that premise.",
+    "UNKNOWN wire replay verifies state mechanics, not decoded-character proof. Body-only text proof is conditional on actual header wire actions.",
+    "Unselected invalid outputs are linguistically unassessed and remain UNCLEAR.",
+    "No score/null/p-value/fitting/alternate recipe/source or game execution; no Noita-authored cipher provenance; all9 public."
+  ],
+  "original_execution_source": {
+    "path": "scripts/tier1_keyword_shared_swap_deck.py",
+    "bytes": 28590,
+    "sha256": "ea16ee5830caab5902b4ea04bfe468827c347003b14759a3f82506a414c42f55"
+  },
+  "input_pins": {
+    "key_packet": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "guarded_helper": {
+      "source": {
+        "path": "scripts/tier1_keyword_autokey.py",
+        "bytes": 21034,
+        "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+      },
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "loaded_pure_definitions": [
+        "normalize",
+        "alphabet",
+        "invert"
+      ],
+      "AST_sha256": {
+        "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+        "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+        "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+      },
+      "whole_module_CLI_context_input_readers_executed": false
+    },
+    "Eye": {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "dependencies": "Python3 standard library",
+  "seeds": null,
+  "regenerate": "python scripts/tier1_keyword_shared_swap_deck.py --root . --keys results/tier1_keyword_autokey_20261010/generated/KEYS.json --out results/tier1_keyword_shared_swap_deck_20261011 --prepare-only\npython scripts/tier1_keyword_shared_swap_deck.py --root . --keys results/tier1_keyword_autokey_20261010/generated/KEYS.json --out results/tier1_keyword_shared_swap_deck_20261011 --run",
+  "generated_manifest": [
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 634,
+      "sha256": "636303148e38497e1d5f929601e8ddb8f3a135ef5ea8f30d1198371cedf30fda"
+    },
+    {
+      "path": "generated/SOURCE_PREFLIGHT.json",
+      "bytes": 3621884,
+      "sha256": "5b134cfdd2072500c799b0c69552f041669f9025a5c4959873e7e3014f0150c5"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 28590,
+      "sha256": "ea16ee5830caab5902b4ea04bfe468827c347003b14759a3f82506a414c42f55"
+    },
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 2329710,
+      "sha256": "004511efb779a128c8051ecbec464aabd7325e4f87cb017fcb8a4f598b0b6221"
+    },
+    {
+      "path": "generated/KEY_COUNTS.json",
+      "bytes": 1257988,
+      "sha256": "b49d13599acb0e9aee9071ded45cff31dd9e8b7c93bcdd11d41043aeed170d02"
+    },
+    {
+      "path": "generated/SELECTED_TRANSCRIPTS.json",
+      "bytes": 201571,
+      "sha256": "bd1bc6d7afdb0900c4cadc95678627216df6d89e0896b30addc24ec1193db5cc"
+    },
+    {
+      "path": "generated/SELECTED_TRANSCRIPTS.txt",
+      "bytes": 53979,
+      "sha256": "056bf95a481596536ec14987697c07ad4b1380b50f8d16e71a08915b1438f08d"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 1737,
+      "sha256": "597a88c8a49415b2590a80ec0257272bc26e1f2c94a84fb71a35d184e060e056"
+    }
+  ],
+  "numerical_line": "374 new pairs; 802 capacity-only; 0 eligible aliases; 3366 frames; full/body all-valid 0/0; selected 36 frames; 36 full + 36 bodies read; 0 coherent passages",
+  "literal_keys_with_all9_read": 4,
+  "representative_keys_with_all9_read": 4,
+  "literal_keys_without_any_read": 370,
+  "historical_inspection_reproduction": "python scripts/tier1_keyword_shared_swap_deck.py --root . --out results/tier1_keyword_shared_swap_deck_20261011 --finalize-inspection --expected-transcript-sha 056bf95a481596536ec14987697c07ad4b1380b50f8d16e71a08915b1438f08d --readability-result NOTHING"
+}

@@ -1,0 +1,411 @@
+{
+  "date": "2026-10-11",
+  "status": "EXECUTED; human inspection pending",
+  "owned_paths": [
+    "scripts/tier1_keyword_shared_swap_deck.py",
+    "results/tier1_keyword_shared_swap_deck_20261011/"
+  ],
+  "exact_input_allowlist": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/SOLVE_GOAL.md",
+    "scripts/tier1_keyword_autokey.py guarded normalize/alphabet/invert only",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/derived/messages.json ONLY after controls"
+  ],
+  "context_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 145085,
+      "sha256": "42b7edb664e9193b7741c88be7baa1e4609f80ab5b147c858b8c1370febea598"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    }
+  ],
+  "key_packet": {
+    "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "guarded_helper": {
+    "source": {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+    "loaded_pure_definitions": [
+      "normalize",
+      "alphabet",
+      "invert"
+    ],
+    "AST_sha256": {
+      "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+      "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+      "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+    },
+    "whole_module_CLI_context_input_readers_executed": false
+  },
+  "original_execution_source": {
+    "path": "scripts/tier1_keyword_shared_swap_deck.py",
+    "bytes": 28590,
+    "sha256": "ea16ee5830caab5902b4ea04bfe468827c347003b14759a3f82506a414c42f55"
+  },
+  "preparation_failure": {
+    "kind": "Windows command-length limit OS206",
+    "process_started": false,
+    "Eye_access": false,
+    "scientific_result": false,
+    "repair": "split owned script write into bounded portions"
+  },
+  "method": {
+    "family": "fixed-hold swap then ONE shared keyword-columnar gather",
+    "independent_keys": 1,
+    "normalization": "original normalize: NFC upper NFC then whitespace collapse; no spelling changes",
+    "D": "alphabet(K,numeric_mixed): dedup ord(c)%83 followed remaining0..82",
+    "P30_inventory": "ABCDEFGHIJKLMNOPQRSTUVWXYZ \u00c5\u00c4\u00d6",
+    "P30_order": "dedup keyword characters in inventory then remaining inventory",
+    "plaintext_ranks": "physical1..30; character=P30[rank-1]",
+    "Q": "sort1..82 by(ord(K[(i-1)%len(K)]),i); same Q after every action",
+    "B_gather": "B=[0]+Q; emit D[p], swap0/p, new[i]=swapped[B[i]]",
+    "invalid": "rank0 or31..82 is UNKNOWN; update using ACTUAL rank and same swap+B; no guesses/deletion",
+    "framing": "ONE full canonical forward stream; c0 decoded first card at identical reset; no seed conditioning",
+    "header_body": "first16 cards decoded/updated under same ordinary support; BODY=decoded[16:] carried; no reset/opcodes",
+    "capacity_rule": "skip before Eye if any nonhold B cycle disjoint from1..30",
+    "capacity_proof": "untouched cycles cannot exchange with hold; repeated selection traverses each touched cycle plus initial hold",
+    "capacity_scope": "ordinary ranks1..30 apply to WHOLE message including header with one common initial deck; nontext header opcodes/extra ranks alter this scope",
+    "known_fact": "all nine published full messages jointly use all83 labels; reused metadata, not new input finding",
+    "alias_rule": "exact(D,P30,Q) tuples reuse first representative; preserve each literal row",
+    "inspection": "ALL all-valid FULL frames and all-valid carried BODY suffixes retaining invalid headers; also all four eligible starter sets retaining UNKNOWN",
+    "resource_bound": "first216 all-valid frame union in packet/message order if huge, plus all eligible starter frames; unread remain UNCLEAR",
+    "success": "substantive coherent English/Finnish plus exact reencryption; validity and tiny words insufficient",
+    "invariants": "emitted card becomes hold0; B fixes0 so next ordinary output differs. Same reset/action prefix gives same headers; card-label isomorph requires aligned identical actions",
+    "limits": "experimental keyword recipe; no Noita-authorship or automatic actual Eye-isomorph/flatness/mod101 explanation"
+  },
+  "duplicate_check": {
+    "ledger_and_exact_map_checked": true,
+    "exact_literal_recipe_previously_tested": false,
+    "XGAK_difference": "previous Qp depends on selected rank/independent row; here ONE Q",
+    "endpoint_difference": "swap instead of remove/insert",
+    "historical_scope": "atmost24 common-body-reset support bound does not close30; other gates retain their precise framing/reset premises"
+  },
+  "preflight_counts": {
+    "literal_keys": 1176,
+    "distinct_constructions": 1176,
+    "eligible_literal_keys": 374,
+    "eligible_distinct_constructions": 374,
+    "capacity_only_literal_keys": 802,
+    "all_derived_aliases": 0,
+    "eligible_aliases": 0
+  },
+  "starter_preflight": [
+    {
+      "id": "K0001",
+      "literal_preview": "lumikki",
+      "normalized_length": 7,
+      "normalized_sha256": "da43c41afb809805b65513fcb2714b19b361a1bab1293ffbe16cd8a046c66141",
+      "representative": "K0001",
+      "derived_alias": false,
+      "derived_tuple_sha256": "161b463503c3e9794649c2ee7690a621c7aa658c44004dcb0ec3645333b6e828",
+      "eligible": true,
+      "capacity_reason": "every B cycle intersects1..30",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        28,
+        54
+      ],
+      "unreachable_cycles": [],
+      "unreachable_positions": 0,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0002",
+      "literal_preview": "Kolmisilm\u00e4",
+      "normalized_length": 10,
+      "normalized_sha256": "5747755cb57199458d02ce54831e69dbc3cde8bd82df38d114a49474ac7c0b68",
+      "representative": "K0002",
+      "derived_alias": false,
+      "derived_tuple_sha256": "99831966bf099a93ccf8a537c3edc85cafbe015091c7c9ce0b92fea6bcd69a58",
+      "eligible": true,
+      "capacity_reason": "every B cycle intersects1..30",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        3,
+        9,
+        11,
+        59
+      ],
+      "unreachable_cycles": [],
+      "unreachable_positions": 0,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0003",
+      "literal_preview": "Noita",
+      "normalized_length": 5,
+      "normalized_sha256": "42d064268f51c5f7e34c6ec43c0788d2e338f52bf7fa403bcd9bb96d628c2037",
+      "representative": "K0003",
+      "derived_alias": false,
+      "derived_tuple_sha256": "1534c0b6aa635bd82f7eaf2a8e69e90c63b9e7d6887e4c2d0351cd3618da3765",
+      "eligible": false,
+      "capacity_reason": "unselected B cycle cannot emit its initial labels",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        1,
+        1,
+        3,
+        3,
+        29,
+        45
+      ],
+      "unreachable_cycles": [
+        [
+          41
+        ],
+        [
+          62
+        ]
+      ],
+      "unreachable_positions": 2,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0004",
+      "literal_preview": "Sampo",
+      "normalized_length": 5,
+      "normalized_sha256": "022135eec1654097a9dda4354721be8a0c3b9c508bd4e8d7f926f96a2c476f5a",
+      "representative": "K0004",
+      "derived_alias": false,
+      "derived_tuple_sha256": "bdbf55cc05b943fbe866c7a984fc8a28bb170eaddda55d5081cd9c0f8deec899",
+      "eligible": true,
+      "capacity_reason": "every B cycle intersects1..30",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        2,
+        4,
+        22,
+        22,
+        32
+      ],
+      "unreachable_cycles": [],
+      "unreachable_positions": 0,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0005",
+      "literal_preview": "Kalevala",
+      "normalized_length": 8,
+      "normalized_sha256": "05d13f223ae6b8115310e43f7a008fe0b8ff53631bbef989bd2f07b672990dbe",
+      "representative": "K0005",
+      "derived_alias": false,
+      "derived_tuple_sha256": "5da49a45cbc747b0a0f5fbca15954d82657d7b524016a6e575787de87c515395",
+      "eligible": false,
+      "capacity_reason": "unselected B cycle cannot emit its initial labels",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        1,
+        5,
+        76
+      ],
+      "unreachable_cycles": [
+        [
+          36
+        ]
+      ],
+      "unreachable_positions": 1,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0006",
+      "literal_preview": "V\u00e4in\u00e4m\u00f6inen",
+      "normalized_length": 11,
+      "normalized_sha256": "0321095690b3f815d1ff97af66f97c0135fa69b2df295d06567009d6d81c2c1f",
+      "representative": "K0006",
+      "derived_alias": false,
+      "derived_tuple_sha256": "fdedeac0c288281769a9420ab4bb402a95083935a672b79aa10b336dcb32b07d",
+      "eligible": true,
+      "capacity_reason": "every B cycle intersects1..30",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        2,
+        80
+      ],
+      "unreachable_cycles": [],
+      "unreachable_positions": 0,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0007",
+      "literal_preview": "Ilmarinen",
+      "normalized_length": 9,
+      "normalized_sha256": "067676181e2bb0f71477d8629d94a2d7a6787584409208212b70f42b2c8789aa",
+      "representative": "K0007",
+      "derived_alias": false,
+      "derived_tuple_sha256": "24043245a04ef57ce77a7e395c38d4cd67568be17bb0f8ba0bbe2968d9b343b5",
+      "eligible": false,
+      "capacity_reason": "unselected B cycle cannot emit its initial labels",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        1,
+        1,
+        2,
+        3,
+        9,
+        17,
+        49
+      ],
+      "unreachable_cycles": [
+        [
+          45,
+          65
+        ],
+        [
+          70
+        ]
+      ],
+      "unreachable_positions": 3,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    },
+    {
+      "id": "K0008",
+      "literal_preview": "Louhi",
+      "normalized_length": 5,
+      "normalized_sha256": "b580c95413ca98d4ec464097efb92f6f890f1d4fb70da969f2018fd39242ef4f",
+      "representative": "K0008",
+      "derived_alias": false,
+      "derived_tuple_sha256": "4ef99e8a393d0d77f06d41725f6c4ffbbeb691239426b67a3664c81ba3972044",
+      "eligible": false,
+      "capacity_reason": "unselected B cycle cannot emit its initial labels",
+      "B_identity": false,
+      "B_cycle_lengths": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        6,
+        6,
+        63
+      ],
+      "unreachable_cycles": [
+        [
+          41
+        ],
+        [
+          42,
+          46,
+          66,
+          82,
+          78,
+          58
+        ],
+        [
+          48,
+          76
+        ],
+        [
+          62
+        ]
+      ],
+      "unreachable_positions": 10,
+      "known_all83_fact_used": true,
+      "origins_count": 1
+    }
+  ],
+  "fixtures": {
+    "passed_before_Eye_access": true,
+    "tiny_literal_permutation_roundtrips": 18104,
+    "small_n": [
+      3,
+      4,
+      5
+    ],
+    "all_B_fixing_zero_and_nonempty_supports_checked": true,
+    "independent_BFS_capacity_cases": 408,
+    "BFS_states_checked": 17370,
+    "full83_known_supplied_key_FI_EN_cases": 2352,
+    "full83_empty_invalid_rank_cases": 2352,
+    "full_and_carried_body_roundtrip": true,
+    "c0_decoded_first_card": true,
+    "UNKNOWN_actual_rank_update": true,
+    "NoRepeat_and_shared_reset_prefix_checked": true,
+    "conditional_label_isomorphism_checked": true,
+    "independent_relocation_oracle_matches": true
+  },
+  "preflight_generated_pins": [
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 634,
+      "sha256": "636303148e38497e1d5f929601e8ddb8f3a135ef5ea8f30d1198371cedf30fda"
+    },
+    {
+      "path": "generated/SOURCE_PREFLIGHT.json",
+      "bytes": 3621884,
+      "sha256": "5b134cfdd2072500c799b0c69552f041669f9025a5c4959873e7e3014f0150c5"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 28590,
+      "sha256": "ea16ee5830caab5902b4ea04bfe468827c347003b14759a3f82506a414c42f55"
+    }
+  ],
+  "dependencies": "Python3 standard library",
+  "seeds": null,
+  "public_all_nine_not_blind": true,
+  "regenerate": "python scripts/tier1_keyword_shared_swap_deck.py --root . --keys results/tier1_keyword_autokey_20261010/generated/KEYS.json --out results/tier1_keyword_shared_swap_deck_20261011 --prepare-only\npython scripts/tier1_keyword_shared_swap_deck.py --root . --keys results/tier1_keyword_autokey_20261010/generated/KEYS.json --out results/tier1_keyword_shared_swap_deck_20261011 --run",
+  "Eye_receipt": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "context_pins_at_Eye_access": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 145085,
+      "sha256": "42b7edb664e9193b7741c88be7baa1e4609f80ab5b147c858b8c1370febea598"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    }
+  ],
+  "Eye_support": {
+    "literal": true,
+    "min": 0,
+    "max": 82,
+    "distinct": 83,
+    "recoding": false
+  }
+}

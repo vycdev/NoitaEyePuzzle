@@ -1,8 +1,8 @@
 Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 48 additional literal family/tablet-quotation pairs and 108 reconstructed old deck outputs; cumulative 16,637 executed pairs, including 2,352 precluded pairs. Capacity-only candidates, missing anchors and repeats stay separate.
-SIGNAL today: none; all 432 new full plaintexts plus 108 reconstructed deck plaintexts read, 0 coherent Finnish/English passages. No new statistical screen.
+Ideas recorded today: 1,202 additional literal pairs and 108 reconstructed old deck outputs; cumulative 17,791 executed pairs, including 2,352 historical precluded pairs. New shared-deck/GAK preflight skips802/404 stay separate from executions.
+SIGNAL today: none; 576 new full plaintexts plus 108 reconstructed deck plaintexts read, 0 coherent Finnish/English passages. No new statistical screen; unselected invalid outputs remain unassessed.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: one new keyword-derived progressive/deck construction after an exact duplicate and structural preflight; retain the direct-readable-text criterion.
+Next: check exact final in-game tablet localization as a key source distinct from the authored drafts, then apply only new literal keys to fixed direct-decryption rules.
 
 # Idea ledger
 
@@ -507,6 +507,96 @@ review or research-map node. Original execution pins and ignored bulk manifests
 remain in the receipts; compact import notes record byte/newline forms. The
 three-block wrapper's later source change accepts exact CRLF/LF forms only;
 its original executed snapshot and all outputs are retained without a rerun.
+
+### October 11 direct constructions
+
+Three exact-rule duplicate preflights precede these attempts. Each recipe uses
+one independent supplied keyword; neither fits an unknown key. Their trial
+receipts record individual literal-key rows and exact inspected coverage.
+
+| Rank / hypothesis | Expected observation | Declared Tier 1 test / current status |
+| --- | --- | --- |
+| 1: a keyworded LC4-style mutable2×41 grid supplies the inner digits of the nonhold83 channel. | Row/column shifts reveal sustained Finnish/English under one supplied word. | **NOTHING**:8 pairs/8 distinct keys, all72 full header+body strings read,0 coherent passages;8,216 full/7,136 body slots,0 UNKNOWN,72 full and72 carried-state body reencryption passes. [8 rows](../results/tier1_keyword_lc4_rectangle_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_lc4_rectangle_20261011/RESULT.json). |
+| 1: a keyword supplies one83-card reset, a30-rank Finnish letter palette and one shared fixed-hold permutation. | A shared swap/shuffle rule yields coherent text and explains no repeats without tuning. | **NOTHING in36 inspected full outputs**:374 executed words/3,366 frames;802 capacity-only skips,0 aliases. Zero all-valid full or carried-body plaintexts;370 other invalid key sets linguistically UNCLEAR. [1,176 rows](../results/tier1_keyword_shared_swap_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_shared_swap_deck_20261011/RESULT.json). |
+| 1: a keyword supplies a conjugate cyclic GAK alphabet and thirty nonconsecutive letter steps. | The supplied step codebook reveals sustained text while retaining exact isomorphs for common plaintext. | **NOTHING in36 inspected full outputs**:772 executed pairs/6,948 frames;404 preflight-only skips, all1,176 derived tables distinct. Zero all-valid full or body frames;768 other invalid key sets linguistically unassessed. [1,176 rows](../results/tier1_keyword_columnar_steps_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_columnar_steps_20261011/RESULT.json). |
+
+The [LC4 author's paper](https://eprint.iacr.org/2017/339.pdf), dated April12,
+2017, supplies its mutable-grid update. A bounded primary-source check corrected
+the proposed shift: use the fixed identity of the **tile under the marker**,
+not the marker's physical coordinates. Indexed author-paper excerpts provide
+the original36-symbol nonce/message trace; direct PDF access returned403.
+The2×41 dimensions,82-character inventory, keyword expansion and nonhold83
+carrier are our adaptations, with no verified Noita attribution. Matching
+plaintext windows yield a label translation only with matching inner entry
+states. No authentication protocol or actual Eye-isomorph explanation follows.
+The implementation reproduces all37 published nonce/message events and six
+nonce grid/marker states before Eye input; independent tiny/rectangular oracles
+and supplied-key header-carried controls pass. Canonical tile identities stay
+fixed while rows/columns move; displacement uses the marker tile's identity,
+and marker advance uses the selected ciphertext tile's identity. Decode c1
+onward with c0 as metadata, retain15 header characters and body context. This
+is72 fully inspected outputs, not an exclusion of other LC4 adaptations.
+
+The shared-swap deck has one common position permutation, unlike XGAK's
+position-dependent rows or the endpoint deck's remove/insert update. The
+exact recipe is D=`numeric_mixed83(K)`; P is the deduplicated normalized
+keyword characters in `ABCDEFGHIJKLMNOPQRSTUVWXYZ ÅÄÖ`, followed by the
+remaining characters in that order. Q sorts positions1..82 by
+`(ord(K[(i-1)%len(K)]),i)`. After swapping selected positionp with0, gather
+`[swapped[0]] + [swapped[i] for i in Q]`; ranks1..30 read as P[p−1].
+All other ranks remain UNKNOWN but perform that same update. The
+existing at-most24-action exclusion does not preclude its30-rank palette.
+Every emitted card becomes held at0, which the common permutation fixes, so
+allowed later actions cannot repeat the previous label. Identical actions
+from two decks preserve their fixed card-label substitution; this does not
+infer plaintext equality from observed isomorphs. Complete plaintext support
+and common reset apply to the header too for the reachability preflight;
+allowing separate nontext header opcodes would change that assumption.
+The run reads all36 eligible starter outputs from Lumikki, Kolmisilmä, Sampo
+and Väinämöinen, including16 decoded headers and body suffixes, with0 coherent
+passages. Full/body slots387,464/333,608 retain246,246/211,553 UNKNOWN slots.
+All3,366 full and3,366 carried-body **rank-tape wire replays** pass. Ordinary
+complete plaintext reencryption has0 eligible outputs: wire replay preserves
+the observed out-of-alphabet ranks and is not a plaintext proof. The other370
+invalid key sets are not read; no complete valid output was excluded by an
+inspection cap. Capacity preflight supplies802 rows and zero Eye executions.
+
+For the new GAK rule, sigma is `numeric_mixed83(K)`, R its inverse, and P is
+the same keyword-mixed Finnish30 order. Sort q=1..82 by
+`(ord(K[(q-1)%len(K)]),q)`; its first30 residues pair with P in order. Emit
+`sigma[(R(previous)+q_plain)%83]`. Decode by rank subtraction; every hold or
+unassigned residue stays UNKNOWN while advancing the previous ciphertext.
+This differs from the old consecutive1..30, signed±15 and two-coordinate
+isotope palettes. Nonzero steps prevent adjacent repeats and permit all83
+states. Equal plaintext from different seeds gives a fixed R-conjugate
+translation; that does not infer plaintext equality from observed isomorphs.
+
+The preflight reuses the published A-B-A fact and the existing scaled
+cyclic-width≤39 certificate, with no new width experiment. Its historical
+first-eight marker-omitted transitions remain internal transitions of the new
+full stream; the guard checks the156 stored positions before candidate
+decoding. The old bound allows per-body entry states and constant interval
+offsets. **The skip predicate applies to the complete30-action protocol,
+including the header.** If UNKNOWN header steps become separate nontext
+opcodes, the old full-protocol width skip does not supply a body-only exclusion.
+Four starter words are eligible in this preflight; four are skipped, not
+executed negative trials. Across the1,176 words,297 lack opposite steps and196
+have scaled width≤39, with89 overlapping; the union404 is preflight-only.
+All156 historical positions match the exact marker-offset correspondence;
+the certificate and its original verdict are unchanged. The772 executed words
+produce792,844 full/688,624 body slots with502,160/436,679 UNKNOWN. All36 full,
+15-character header and body outputs from Lumikki, Kolmisilmä, Väinämöinen and
+Louhi are read,0 coherent. The6,948 numeric residual replays are mechanical
+checks; no complete valid plaintext exists for ordinary full/body reencryption.
+The768 other invalid key sets remain linguistically unassessed. No scorer,
+null, p-value, fitted-key optimization or new settings follow these failures.
+
+A further proposal was stopped **before implementation or Eye access**: a
+complete stationary depth-one homophone partition with thirty nonempty Finnish
+classes contradicts the existing [at-most24-used-class bound](HOMOPHONES.md#complete-partition-eligibility-and-a-24-class-bound),
+because all83 ciphertext labels occur. This uses the depth-one certificate,
+not the fixed-cycle or without-replacement bounds. It supplies zero new trials
+or evidence against smaller/unused alphabets or different selection rules.
 
 ### Different plaintext units — completed cheap direct attempts
 
