@@ -1,4 +1,33 @@
-# Active goal — October 10, 2026 creative search
+# Active goal — October 11, 2026 alphabet-first crib search
+
+**Latest steering: fix the plaintext alphabet before more cipher/key trials.**
+Keep searching for a reproducible solution to all nine messages under the two
+tiers. Enumerate natural letter/digit/punctuation, Finnish/US keyboard, ASCII
+and code-page inventories. Record exact characters, size, provenance and
+ordering rule. Retain only exactly83 distinct symbols with a non-arbitrary
+membership/order rule; do not truncate or pad a set to fit. The user reports
+the loose game fonts (11/35/96/240/242/255) and English translations (93) are
+already ruled out; preserve those as supplied findings, without repeating them.
+Use surviving fixed alphabets in subsequent attempts, rather than selecting
+a different plaintext inventory for each cipher.
+
+Prioritize known-plaintext attacks on plausible Finnish/English opening cribs,
+including titles, greetings and sourced lore phrases. Derive the key under a
+declared family, check the shared-opening groups, then actually read the rest.
+Record a consistent crib-derived key as a crib hit, separately from readable
+decryption beyond the supplied crib; identical ciphertext openings alone do
+not give independent key confirmation. Substantive reproducible plaintext is
+still the solve criterion. Deterministic crib derivations are authorized Tier1
+work with meaningful implementation controls; do not reopen stopped fitted-key
+solvers. Tier2 and fitted unknown-key recovery gates remain as below.
+
+For every attempt record all assumptions: cipher,83-symbol adaptation,fixed
+alphabet identifier/order,key derivation,actual key and framing. Negative
+results close only that exact combination. Keep the daily five-line IDEAS
+summary. Pending older82-symbol/literal-key expansions are paused by this
+strategy change; their completed results remain historical.
+
+## October 10 direction — retained with the latest steering above
 
 **October 10 steering: prioritize direct decryption with small, lore-derived
 keys.** Keep the two tiers and idea ledger, but run fewer statistical structure

@@ -1,0 +1,226 @@
+{
+  "date": "2026-10-11",
+  "status": "PREPARED before inventory enumeration",
+  "source": {
+    "path": "scripts/enumerate_plaintext_alphabets.py",
+    "bytes": 36799,
+    "sha256": "bb5c3ad2908904ebd1ba33c74a2da4c39c67715bc526755473f76c8393c4948b",
+    "canonical_LF_sha256": "bb5c3ad2908904ebd1ba33c74a2da4c39c67715bc526755473f76c8393c4948b"
+  },
+  "local_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 237963,
+      "sha256": "b819c6b806bdebeda4eff574ff895611f9a1f6f6d23df3e3c2fa68dadf522e65",
+      "canonical_LF_sha256": "b819c6b806bdebeda4eff574ff895611f9a1f6f6d23df3e3c2fa68dadf522e65"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/keyboard_mapping_source_20261011/KEYBOARD_LAYERS.json",
+      "bytes": 2897,
+      "sha256": "ca4c2c3636f982272ba083c6c11b39362356bf31377bb38ba95bad405228adc4",
+      "canonical_LF_sha256": "ca4c2c3636f982272ba083c6c11b39362356bf31377bb38ba95bad405228adc4"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "unicode_data_version": "15.0.0",
+    "string_character_definitions": {
+      "path": "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\string.py",
+      "bytes": 12095,
+      "sha256": "c5f415046d856b81bf227a605a410e7a9f250f477a8ba2418689159e2ef4d70b",
+      "canonical_LF_sha256": "24aeae1f0526250f442022022bf98df9a823b1cb330543ee79e70e44907462e9"
+    },
+    "string_constants": {
+      "ascii_lowercase": "abcdefghijklmnopqrstuvwxyz",
+      "ascii_uppercase": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "ascii_letters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "digits": "0123456789",
+      "punctuation": "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~",
+      "whitespace": " \t\n\r\u000b\f",
+      "printable": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~ \t\n\r\u000b\f"
+    }
+  },
+  "official_mapping_source_allowlist": {
+    "CP1252": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1252.TXT",
+    "CP850": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP850.TXT",
+    "CP437": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP437.TXT",
+    "ISO8859_1": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT",
+    "ISO8859_15": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-15.TXT"
+  },
+  "primary_definition_urls": [
+    "https://docs.python.org/3.12/library/string.html#string-constants",
+    "https://www.unicode.org/reports/tr44/#General_Category_Values",
+    "https://kielitoimistonohjepankki.fi/ohje/aakkoset/",
+    "https://kielitoimistonohjepankki.fi/ohje/aakkostus-merkit/",
+    "https://www.unicode.org/reports/tr17/",
+    "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts"
+  ],
+  "membership_menu": {
+    "ASCII": "all7bit,C0,graphical33..126,printable32..126,whole Cc/Cf-free7bit",
+    "Python": "named string constants raw/control-free; all31 nonempty complete component unions",
+    "letter_category": "9 whole ASCII/basic29FI/extended31FI case sets x2digits x2SPACE x33 whole punctuation options",
+    "Finnish_type_punctuation": "Same9 case groups x2digits x2SPACE xwhole13 source types realized as14ASCII symbols",
+    "codepage": "7 named codepage/alias definitions x6 whole byte blocks x3 whole filters",
+    "keyboard": "all nonempty layer unions x direct/dead-spacing/whole-listed-compositions; base+Shift wholecase/digits/SPACE xeverypresent punctuation-category union plus full C-locale group",
+    "order": "codepoint plus source/component/encoded-byte/row-layer first occurrence, no arbitrary permutations"
+  },
+  "selection": "Exactly83 unique Cc/Cf-free symbols; source-defined order; no truncation/padding/window selection.",
+  "keyboard_caveat": "Microsoft parent keyboard index describes current Windows 11 Enterprise 26H2 (26300.9457); these are not authenticated 2020 layouts.",
+  "supplied_already_excluded_not_rerun": {
+    "fonts": [
+      11,
+      35,
+      96,
+      240,
+      242,
+      255
+    ],
+    "translation_characters": 93
+  },
+  "access_counts": {
+    "ciphertext": 0,
+    "cipher_runs": 0,
+    "font_or_translation_payloads": 0,
+    "private_fixture": 0
+  },
+  "fixtures": {
+    "status": "PASS",
+    "assertions": "whole-group coverage, no duplicated symbols, exact control exclusion, independent orders, no83 resizing",
+    "ASCII_punctuation_groups": {
+      "Pc": {
+        "size": 1,
+        "characters": "_",
+        "escaped": "\"_\""
+      },
+      "Pd": {
+        "size": 1,
+        "characters": "-",
+        "escaped": "\"-\""
+      },
+      "Pe": {
+        "size": 3,
+        "characters": ")]}",
+        "escaped": "\")]}\""
+      },
+      "Pi": {
+        "size": 0,
+        "characters": "",
+        "escaped": "\"\""
+      },
+      "Pf": {
+        "size": 0,
+        "characters": "",
+        "escaped": "\"\""
+      },
+      "Po": {
+        "size": 15,
+        "characters": "!\"#%&'*,./:;?@\\",
+        "escaped": "\"!\\\"#%&'*,./:;?@\\\\\""
+      },
+      "Ps": {
+        "size": 3,
+        "characters": "([{",
+        "escaped": "\"([{\""
+      }
+    },
+    "ASCII_category_union_menu_count": 33
+  },
+  "regeneration": {
+    "acquire": "python scripts/enumerate_plaintext_alphabets.py --root . --out <FRESH_OUTPUT> --stage acquire",
+    "enumerate": "python scripts/enumerate_plaintext_alphabets.py --root . --out <FRESH_OUTPUT> --stage enumerate --note <NEW_NOTE.md>",
+    "offline": "Copy only manifest-pinned mapping_*.txt to FRESH_OUTPUT/generated before enumerate; exact keyboard receipt must be restored at its pinned path."
+  },
+  "official_mapping_acquisition_receipts": [
+    {
+      "name": "CP1252",
+      "codec": "cp1252",
+      "url": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1252.TXT",
+      "acquired_date": "2026-10-11",
+      "mode": "existing exact source cache",
+      "path": "generated/mapping_CP1252.txt",
+      "bytes": 9355,
+      "sha256": "f607ae328b4dff5e9bfef725f5fff0ae23f38797f8a5b95998a0d2735c0e8fad",
+      "canonical_LF_sha256": "f607ae328b4dff5e9bfef725f5fff0ae23f38797f8a5b95998a0d2735c0e8fad"
+    },
+    {
+      "name": "CP850",
+      "codec": "cp850",
+      "url": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP850.TXT",
+      "acquired_date": "2026-10-11",
+      "mode": "existing exact source cache",
+      "path": "generated/mapping_CP850.txt",
+      "bytes": 9640,
+      "sha256": "ffdcc3c1c72f1aef600a63547100ef3dc452a09ad84923d382085519751c7479",
+      "canonical_LF_sha256": "ffdcc3c1c72f1aef600a63547100ef3dc452a09ad84923d382085519751c7479"
+    },
+    {
+      "name": "CP437",
+      "codec": "cp437",
+      "url": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP437.TXT",
+      "acquired_date": "2026-10-11",
+      "mode": "existing exact source cache",
+      "path": "generated/mapping_CP437.txt",
+      "bytes": 9794,
+      "sha256": "6bad4dabcdf5940227c7d81fab130dcb18a77850b5d79de28b5dc4e047b0aaac",
+      "canonical_LF_sha256": "6bad4dabcdf5940227c7d81fab130dcb18a77850b5d79de28b5dc4e047b0aaac"
+    },
+    {
+      "name": "ISO8859_1",
+      "codec": "iso8859_1",
+      "url": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT",
+      "acquired_date": "2026-10-11",
+      "mode": "official mapping text fetched; never executable",
+      "path": "generated/mapping_ISO8859_1.txt",
+      "bytes": 9995,
+      "sha256": "2a06a462bf74ae65a77b700f235ac05156ac20f4aaefe39f09cc20d50628bb5e",
+      "canonical_LF_sha256": "2a06a462bf74ae65a77b700f235ac05156ac20f4aaefe39f09cc20d50628bb5e"
+    },
+    {
+      "name": "ISO8859_15",
+      "codec": "iso8859_15",
+      "url": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-15.TXT",
+      "acquired_date": "2026-10-11",
+      "mode": "official mapping text fetched; never executable",
+      "path": "generated/mapping_ISO8859_15.txt",
+      "bytes": 10039,
+      "sha256": "bc72d7bd5be1d15bdad8e684f9ae9f573c361bb73812c3084ed1b7622a05e58f",
+      "canonical_LF_sha256": "bc72d7bd5be1d15bdad8e684f9ae9f573c361bb73812c3084ed1b7622a05e58f"
+    }
+  ],
+  "post_enumeration_source_portability_note": {
+    "path": "SOURCE_PORTABILITY_NOTE.json",
+    "bytes": 1287,
+    "sha256": "870b5dcbb605709f23f594c94fb1efa7fab8d5bd3205f2e61fc23abbe17782b9",
+    "canonical_LF_sha256": "870b5dcbb605709f23f594c94fb1efa7fab8d5bd3205f2e61fc23abbe17782b9"
+  },
+  "current_regeneration_source": {
+    "path": "scripts/enumerate_plaintext_alphabets.py",
+    "bytes": 38417,
+    "sha256": "1c345971f5db2e2c80f7babf3231b2c81635e75f37ab0d29b4ce6a7dbd9adae8",
+    "canonical_LF_sha256": "1c345971f5db2e2c80f7babf3231b2c81635e75f37ab0d29b4ce6a7dbd9adae8"
+  },
+  "additional_primary_definition_receipt": {
+    "path": "results/alphabet_rule_sources_20261011/SOURCES.json",
+    "bytes": 1851,
+    "sha256": "677feea657b360eb65d361cde6eef76fcb1ca571f2723830e040b104130629c1",
+    "canonical_LF_sha256": "677feea657b360eb65d361cde6eef76fcb1ca571f2723830e040b104130629c1"
+  }
+}

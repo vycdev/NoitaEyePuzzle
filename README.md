@@ -6,40 +6,39 @@ with full rigor for a promising result. Follow the current
 results, limitations and ranked backlog in the [idea ledger](notes/IDEAS.md).
 No Eye plaintext, key or validated decoder has been recovered.
 
-Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
-Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
-The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,963 executed variant/key pairs**.
-The latest batch tested eight lore words each with Mirdek-style two-pile
-feedback and a Gromark-style running key:16 new literal pairs,144 full/header/
-body outputs read,0 coherent Finnish or English. Ordinary full/body
-re-encryption and both published26-letter control examples pass. Our82-symbol
-alphabets and83-symbol carriers remain invented adaptations, with no Noita
-selection claim. These results reject the literal recipes only; printability
-and roundtrips are expected. Earlier packet-deck A-B-A returns to SPACE were
-deliberately built in, rather than new evidence.
-Dictionary reading is complete for **1,162/1,162 constructions under one fixed
-cyclic-autokey setting**:10,458 outputs read,0 coherent text. The latest634
-constructions add5,706 readings and zero new cipher/key pairs. Other47 menu
-variants retain bounded inspection. No new statistical screen. Another trial
-needs a distinct, fully specified transition/key derivation; adding words to
-failed recipes alone is not the next step.
-All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
-are also inspected. The ledger distinguishes new pairs, replay readings,
-capacity skips and aliases; these failures do not exclude wider cipher families.
+**October 11 priority: fix the plaintext alphabet, then derive keys from cribs.**
+The [alphabet inventory](notes/PLAINTEXT_ALPHABETS.md) enumerated3,038 membership
+rules and retained13 exact83 sets in29 fixed orders. Complete ASCII/Python,
+code-page and keyboard inventories supply0 matches. One candidate combines
+Finnish letters in both cases, digits, SPACE and the full Finnish institute
+punctuation-type list, realized as14 ASCII characters. Other survivors are
+systematic category unions with explicit limitations. These are candidates,
+not evidence of the author's alphabet; all families use the same
+[fixed registry](results/plaintext_alphabets_20261011/ALPHABETS.json).
 
-October book entities reference28 localization keys, but their archive contains
-no localization table. Existing **current English** fields supply25 new keys
-under one declared newline-escape conversion, after3 exact duplicates are removed.
-They supplied32 LC4/deck and74 further fixed-rule constructions; all954 outputs
-read,0 coherent passages.
-Their wording and runtime escape handling are unverified for October.
+The [crib preflight](notes/CRIB_ATTACK_PLAN.md) confirms shared runs of24/20
+labels after c0 in E1/W1/E2 and E4/W4/E5; body-only overlaps are9/5. Eight
+generated Finnish/English openings feed analytical Vigenere83 and
+plaintext-autokey83 attacks with periods/lags1..10. Framing explicitly treats
+c0 as metadata and c1 as plaintext phase0. Each attempt records its cipher,
+adaptation, alphabet, derivation, actual key and framing using the
+[assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
+is a compatibility hit; readable uncribbed text supplies decryption evidence.
+Both screens are complete: **3,560 eligible combinations,0 consistent crib
+keys**;5,720 other combinations were ineligible. Four exact recovery controls
+passed per family. No candidate qualified for full-message decryption.
+[Every attempt](results/tier1_crib_known_plaintext_20261011/KEY_TRIAL_ROWS.md)
+links to complete assumptions, actual primers and contradiction positions.
+These negatives apply only to the recorded combinations; the puzzle remains
+unsolved and the broader search remains active.
 
-The ledger keeps379 earlier capacity-only GAK candidates, missing book anchors
-and repeated trials separate. Of the executed pairs,2,352 historical positive-step
-autokey/static30-rank deck pairs were already precluded; their failures add no
-evidence against broader models. Each literal pair has a linked row. Unread
-invalid outputs remain linguistically UNCLEAR; no whole-family exclusion follows.
+Historical supplied-key trials total **18,963 executed variant/key pairs**,
+including2,352 previously precluded pairs. No coherent FI/EN was found.
+The latest Mirdek/Gromark batch adds16 pairs and144 read outputs; published
+control vectors and ordinary reencryption pass. Those invented82/83 recipes
+remain historical. Pending82-symbol and key-only expansions are paused.
+The ledger separates execution, replay reading, aliases, capacity skips and
+unread invalid outputs; failures close only their recorded assumptions.
 
 The [nineteen-question triage](notes/UNCLEAR_TRIAGE.md) now leaves 1 local locator,
 7 missing-rule questions, 2 empty channels and 9 unsupported source claims;
@@ -49,15 +48,10 @@ exploratory; the [CRC review](results/tier2_crc_headers_20261010/DECISION.md)
 finds no selection-adjusted evidence. Readable, reproducible plaintext needs
 no p-value. Exact prior screen results remain in the ledger.
 
-Kalevala openings contributed 208 new keys; 25 overlaps/50 repeated pairs are
-recorded separately. Source-fixed FI/EN inspection found no plaintext.
 [Local Lua](notes/GAME_MECHANISMS_LOCAL.md)
 resolves spell-deck and Sampo source gaps, without identifying an Eye encoder.
-The25 alchemy-name assets and69 linked text members are covered. Ordinary
-potion selection was identified; LC/AP ingredient generation remains unlocated.
-One separately inspected key-music member tracks four completed machines using
-flags and a stored count; it supplies no Eye encoder or individual attribution.
-The recovered Swapper page2 supplies no verified developer cipher rule.
+LC/AP ingredient generation remains unlocated. No verified developer cipher
+preference or individual Eye authorship has been recovered.
 
 ## Historical October 9 decision
 

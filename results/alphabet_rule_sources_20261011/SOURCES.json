@@ -1,0 +1,20 @@
+{
+  "status": "Primary source definitions for alphabet enumeration; no cipher trial",
+  "date": "2026-10-11",
+  "finnish_letters": {
+    "url": "https://kielitoimistonohjepankki.fi/ohje/aakkoset/",
+    "basic": "abcdefghijklmnopqrstuvwxyz\u00e5\u00e4\u00f6",
+    "extended": "abcdefghijklmnopqrs\u0161tuvwxyz\u017e\u00e5\u00e4\u00f6",
+    "interpretation": "The displayed alphabet puts sh/s-with-caron and zh/z-with-caron parenthetically after s and z; prose includes them in the national alphabet. Basic29 and extended31 are separate declared repertoires, neither claimed exhaustive for foreign names."
+  },
+  "punctuation_types": {
+    "url": "https://kielitoimistonohjepankki.fi/ohje/aakkostus-merkit/",
+    "types": ["comma", "full stop", "colon", "semicolon", "parentheses", "quotation mark", "apostrophe", "exclamation mark", "question mark", "hyphen", "slash", "underscore", "backslash"],
+    "ASCII_realizations": [",", ".", ":", ";", "(", ")", "\"", "'", "!", "?", "-", "/", "_", "\\"],
+    "interpretation": "Whole13-type list described as ignored punctuation under SFS4600; parentheses supply both characters, quote/apostrophe use single ASCII forms. ASCII realization is our explicit implementation choice. The page treats dashes and symbols separately; none are added to this type-list rule.",
+    "date_caveat": "Current guideline references2022 collation and a2023-05-26 update; not authenticated as a2020 authoring source."
+  },
+  "general_category": "https://www.unicode.org/reports/tr44/#General_Category_Values",
+  "Python_character_constants": "https://docs.python.org/3/library/string.html#string-constants",
+  "limits": "Independent character-group definitions, not evidence Noita used the resulting alphabet. Exact83 cardinality is eligibility, not SIGNAL. No fonts, translation corpus, Eye data or private fixture accessed."
+}

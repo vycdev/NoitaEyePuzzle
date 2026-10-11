@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "counts": {
+    "attempt_rows": 9280,
+    "capacity_attempts": 5720,
+    "eligible_attempts": 3560,
+    "message_key_derivations": 10680,
+    "contradictory_attempts": 3560,
+    "all9_decryption_sets": 0,
+    "message_decryptions": 0,
+    "decoded_plaintext_slots": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_context_body_reencryptions": 0,
+    "metadata_slots_excluded": 0,
+    "read_all9_sets": 0,
+    "full_header15_body_message_outputs_read": 0,
+    "coherent_passages": 0,
+    "unread_complete_keys": 0,
+    "new_historical_supplied_word_pairs": 0
+  },
+  "family_counts": {
+    "vigenere": {
+      "attempt_rows": 4640,
+      "capacity_attempts": 2860,
+      "eligible_attempts": 1780,
+      "message_key_derivations": 5340,
+      "contradictory_attempts": 1780
+    },
+    "plaintext_autokey": {
+      "attempt_rows": 4640,
+      "capacity_attempts": 2860,
+      "eligible_attempts": 1780,
+      "message_key_derivations": 5340,
+      "contradictory_attempts": 1780
+    }
+  },
+  "inspection": {
+    "read_candidate_ids": [],
+    "coherent_candidate_ids": [],
+    "assessment": "No consistent complete crib key; zero all-nine decryptions or output reads. No candidate text exists to inspect."
+  },
+  "frame": {
+    "cipher_coordinates": "identity: literal numerical labels 0..82",
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "first_plaintext_cipher_index": 1,
+    "first_plaintext_phase": 0,
+    "header_cipher_indices": "1..15",
+    "header_plaintext_slots": "0..14",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 15,
+    "reset": "same complete key at c1 per original message; c0 ignored",
+    "carry": "Vigenere clock15; plaintext-autokey complete preceding plaintext history",
+    "padding": "none",
+    "dropped_text_symbols": 0,
+    "case_spaces_punctuation": "exact fixed83 registry; no replacements",
+    "trailing_rule": "each event has one retained plaintext character"
+  },
+  "equations": {
+    "vigenere": "y[t]=(p[t]+key[t mod L]) mod83; y[t]=c[t+1]",
+    "plaintext_autokey": "y[t]=(p[t]+(primer[t] if t<L else p[t-L])) mod83; y[t]=c[t+1]"
+  },
+  "registry_ids": [
+    "P83-001",
+    "P83-002",
+    "P83-003",
+    "P83-004",
+    "P83-005",
+    "P83-006",
+    "P83-007",
+    "P83-008",
+    "P83-009",
+    "P83-010",
+    "P83-011",
+    "P83-012",
+    "P83-013",
+    "P83-014",
+    "P83-015",
+    "P83-016",
+    "P83-017",
+    "P83-018",
+    "P83-019",
+    "P83-020",
+    "P83-021",
+    "P83-022",
+    "P83-023",
+    "P83-024",
+    "P83-025",
+    "P83-026",
+    "P83-027",
+    "P83-028",
+    "P83-029"
+  ],
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_known_plaintext.py",
+    "bytes": 32571,
+    "raw_sha256": "8f733495702b99df5e488afb5cfe5c0e079908c05c9027ca4013931b59cadef5",
+    "BOM_preserving_LF_bytes": 32571,
+    "BOM_preserving_LF_sha256": "8f733495702b99df5e488afb5cfe5c0e079908c05c9027ca4013931b59cadef5"
+  },
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "BOM_preserving_LF_bytes": 834847,
+    "BOM_preserving_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "controls": {
+    "status": "PASS",
+    "fresh_known_key_fixtures_per_family": 4,
+    "claim": "Exact identifiable numeric-key/complete-plaintext recovery fixtures; no blind solver gate."
+  },
+  "aliases": "Vigenere minimal DIVISOR period of complete key = same infinite keystream; autokey exact lag+primer. Dedup family,exact ordered alphabet,complete key,frame.",
+  "free_eligible_key_entries": 0,
+  "attempt_table": "KEY_TRIAL_ROWS.md",
+  "complete_assumption_rows": "generated/ATTEMPTS.jsonl.gz",
+  "scope": "Only prescribed29 independently ordered83 alphabets x8 generated cribs x2 shared groups x L1..10 x2 numerical families. No ordinary family exclusion.",
+  "limits": [
+    "CRIB HIT is imposed-crib compatibility; identical openings repeat constraints, not independent confirmation.",
+    "All9 public messages exposed; no heldout/freshmessage9 claim.",
+    "No no-repeat guarantee, authored Noita attribution, flatness/mod101 claim or unknown coordinate fit.",
+    "Availability and pins of the optional named registry note/receipt at prepare are recorded in INPUTS; both were available and pinned, and the exact imported ALPHABETS pin fixes inventory.",
+    "No scorer, null, p-value, solver, reviewer, freeze, historical CLI/import or additional family.",
+    "Capacity rows: no crib-derived key or decryption. Contradiction rows: complete assumed primer retained, no full-message decryption."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 32571,
+      "raw_sha256": "8f733495702b99df5e488afb5cfe5c0e079908c05c9027ca4013931b59cadef5",
+      "BOM_preserving_LF_bytes": 32571,
+      "BOM_preserving_LF_sha256": "8f733495702b99df5e488afb5cfe5c0e079908c05c9027ca4013931b59cadef5"
+    },
+    {
+      "path": "generated/ALPHABETS.json",
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "BOM_preserving_LF_bytes": 78202,
+      "BOM_preserving_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 5046,
+      "raw_sha256": "dcbdbe24cb014b0fb412e7fb002592f1dd27e2b1121eb5308e3a1d7478d6e755",
+      "BOM_preserving_LF_bytes": 5046,
+      "BOM_preserving_LF_sha256": "dcbdbe24cb014b0fb412e7fb002592f1dd27e2b1121eb5308e3a1d7478d6e755"
+    },
+    {
+      "path": "generated/CAPACITY_PREFLIGHT.json",
+      "bytes": 112927,
+      "raw_sha256": "0d21c96808b5d6f8ce043a57799d8ffb2a5c44e633ff33422fbfb62f6bd54883",
+      "BOM_preserving_LF_bytes": 112927,
+      "BOM_preserving_LF_sha256": "0d21c96808b5d6f8ce043a57799d8ffb2a5c44e633ff33422fbfb62f6bd54883"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 486758,
+      "raw_sha256": "7b0dea3bcf2da7c8afdc35e0c3e9ac690021ba708fbbf264cb84f0a0178a276e",
+      "BOM_preserving_LF_bytes": 486754,
+      "BOM_preserving_LF_sha256": "2af2581da5f8186bc7d0dcfe28d329258b2d55e9e6a2153c2bbc72986f7c6d1d"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 3,
+      "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "BOM_preserving_LF_bytes": 3,
+      "BOM_preserving_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 195,
+      "raw_sha256": "2b4f33c6d57e20b52a89dbf7827e4f558d3d3c02886587efc946504a5a40dde6",
+      "BOM_preserving_LF_bytes": 195,
+      "BOM_preserving_LF_sha256": "2b4f33c6d57e20b52a89dbf7827e4f558d3d3c02886587efc946504a5a40dde6"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 1278,
+      "raw_sha256": "527d9a0fa1b83e1b87272a5f6df224fe68e77ac8058850bb282011b65f25d5a0",
+      "BOM_preserving_LF_bytes": 1278,
+      "BOM_preserving_LF_sha256": "527d9a0fa1b83e1b87272a5f6df224fe68e77ac8058850bb282011b65f25d5a0"
+    }
+  ],
+  "source_changes_after_Eye": "none; source must match preparation snapshot at every stage",
+  "regeneration": [
+    "python scripts/tier1_crib_known_plaintext.py --root <ROOT> --out <FRESH_OUT> --stage prepare",
+    "python scripts/tier1_crib_known_plaintext.py --root <ROOT> --out <FRESH_OUT> --stage run",
+    "python scripts/tier1_crib_known_plaintext.py --root <ROOT> --out <FRESH_OUT> --stage read",
+    "python scripts/tier1_crib_known_plaintext.py --root <ROOT> --out <FRESH_OUT> --stage finalize"
+  ],
+  "dependencies": "Python3 standard library only; no external source or corpus",
+  "documentation_correction": {
+    "original_RESULT_sha256": "63bcabf7078fd41588a4d02efa3c69d0d8072a76d655c0f882df4a2741adb849",
+    "scope": "Receipt wording only: optional registry note/receipt were both available and pinned at prepare.",
+    "original_sentence": "Missing optional named registry note/receipt at prepare is recorded in INPUTS; exact imported ALPHABETS pin fixes inventory.",
+    "corrected_sentence": "Availability and pins of the optional named registry note/receipt at prepare are recorded in INPUTS; both were available and pinned, and the exact imported ALPHABETS pin fixes inventory.",
+    "source_and_numerical_outputs": "unchanged; no rerun or new tests"
+  }
+}

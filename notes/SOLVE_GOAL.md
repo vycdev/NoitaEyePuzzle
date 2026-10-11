@@ -1,5 +1,32 @@
 # Active goal: solve the Eye Messages through creative, broad search
 
+## October 11 steering — alphabet first, then cribs
+
+Fix plaintext-alphabet uncertainty before more cipher trials. Enumerate
+natural Finnish letter/digit/punctuation sets (including ÅÄÖ), Finnish/US
+keyboard printable sets, and standard ASCII/code-page ranges. Record exact
+membership,size,ordering and provenance. Only exactly83 symbols with a
+non-arbitrary rule survive; no padding,truncation or outcome-selected subset.
+The user already ruled out loose game fonts (11/35/96/240/242/255) and current
+English translation text (93 distinct characters); record supplied provenance
+and do not repeat those checks. Subsequent attempts use the surviving fixed
+alphabets, rather than a new inventory per cipher.
+
+Use plausible FI/EN opening phrases as cribs in families admitting a concrete
+known-plaintext attack. Verify actual shared-prefix groups/lengths, derive a
+key from a crib, apply the same key to its full group and inspect uncribbed
+text. A consistent key is a CRIB HIT, with no p-value; report separately whether
+it yields readable text outside the crib. Shared ciphertext is reused evidence
+and cannot alone make an imposed crib independently verified plaintext.
+Deterministic crib/key derivation is authorized Tier1; meaningful known-key
+controls precede real decoding. This does not reopen stopped fitted solvers.
+
+Every attempt logs cipher,83-symbol adaptation,alphabet identifier/order,key
+rule,actual key and framing. Failures close precisely that tuple. Keep the
+direct-decryption ledger and daily five lines. Pause pending82-symbol and
+word-only expansions; retain their receipts. All privacy/input/artifact and
+two-tier safeguards continue. No new login/download or external posting.
+
 Effective October 10, 2026. The user replaces the stopped decision phase with
 continued searching for the solution. A successful outcome is a concrete,
 reproducible interpretation/decoder of all nine messages with independently

@@ -1,0 +1,58 @@
+{
+  "status": "DECLARED BEFORE INVENTORY COUNTS; no ciphertext, key, asset or private inputs",
+  "date": "2026-10-11",
+  "owned": [
+    "scripts/enumerate_plaintext_alphabets.py",
+    "results/plaintext_alphabets_20261011/**",
+    "notes/PLAINTEXT_ALPHABETS.md"
+  ],
+  "exact_local_inputs": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/keyboard_mapping_source_20261011/KEYBOARD_LAYERS.json",
+    "public Python string/encoding character definitions only"
+  ],
+  "exact_primary_mapping_acquisition_allowlist": {
+    "CP1252": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1252.TXT",
+    "CP850": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP850.TXT",
+    "CP437": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP437.TXT",
+    "ISO8859_1": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT",
+    "ISO8859_15": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-15.TXT"
+  },
+  "menu": {
+    "ascii": "Whole C0, all7bit, graphical33..126, printable32..126, whole control-free7bit. No83 windows.",
+    "python": "All31 nonempty unions in fixed component order ascii_uppercase,ascii_lowercase,digits,full punctuation,control-free whitespace; full named constants retained separately.",
+    "letters_categories": "ASCII/Finnish upper/lower/both x complete digits yes/no x SPACE yes/no x all32 unions of ASCII nonempty Pc,Pd,Pe,Po,Ps plus full C-locale punctuation. Finnish extra letters are exactly supplied AAO bothcases, not a language-wide dictionary.",
+    "codepage": "ASCII/Latin1/CP1252/CP850/CP437/ISO8859-1/15; whole byte blocks all0..255,ASCII0..127,ASCII printable32..126,high-half128..255,C1 128..159,highgraphic160..255; raw,Unicode Cc/Cf-free,Python isprintable whole filters. Undefined bytes are retained as capacity counts, never replacement characters.",
+    "keyboards": "All nonempty source modifier-layer unions; direct,dead-spacing,and direct+spacing+whole-listed-compositions separate. Source row/layer first-occurrence and codepoint orders. Base+Shift whole lettercase groups x all Nd digits optional x SPACE optional x every union of present punctuation categories plus complete C-locale punctuation intersection. No individual key selections.",
+    "orders": "Codepoint and original source/component/encoded-byte order only, exact ordered aliases deduplicated. No arbitrary order permutations."
+  },
+  "supplied_excluded_not_rerun": {
+    "font_sizes": [
+      11,
+      35,
+      96,
+      240,
+      242,
+      255
+    ],
+    "translation_distinct_characters": 93
+  },
+  "success": "Inventory exactly83 unique control-free characters with independent declared membership/order; this is a candidate, not cipher SIGNAL or author attribution.",
+  "privacy": {
+    "eye_inputs": 0,
+    "cipher_trials": 0,
+    "private_fixture": 0,
+    "font_translation_payloads": 0
+  },
+  "pre_count_primary_source_extension": {
+    "date": "2026-10-11",
+    "status": "BEFORE enumeration; 0 ciphertext accesses",
+    "punctuation_url": "https://kielitoimistonohjepankki.fi/ohje/aakkostus-merkit/",
+    "alphabet_url": "https://kielitoimistonohjepankki.fi/ohje/aakkoset/",
+    "rule": "Full13 punctuation TYPES in source order, ASCII realization14chars; parentheses pair, ASCII quote/apostrophe; same9case xdigits xSPACE complete menu. Add basic29 and extended31FI case inventories; no omitted source type.",
+    "caveat": "Modern2022/2023 collation guidance; ASCII realization and alphabet combination are experimental, not a prescribed cipher alphabet."
+  }
+}

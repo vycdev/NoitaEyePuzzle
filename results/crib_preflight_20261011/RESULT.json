@@ -1,0 +1,647 @@
+{
+  "schema": "crib_attack_preflight_v1",
+  "date": "2026-10-11",
+  "status": "CONDITIONAL_PLAN_NO_DECRYPTION",
+  "scope": "Alphabet-first known-plaintext preflight only; no fixed83 selection or82 adaptation",
+  "owned_paths": [
+    "notes/CRIB_ATTACK_PLAN.md",
+    "results/crib_preflight_20261011/RESULT.json"
+  ],
+  "allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "data/derived/messages.json",
+    "scripts/tier1_keyword_autokey.py",
+    "scripts/tier1_keyword_columnar_steps.py",
+    "scripts/tier1_keyword_xgak.py",
+    "scripts/tier1_chaocipher_83_82.py"
+  ],
+  "input_pins_at_receipt": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_bytes": 10655,
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_bytes": 19642,
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 237963,
+      "sha256": "b819c6b806bdebeda4eff574ff895611f9a1f6f6d23df3e3c2fa68dadf522e65",
+      "canonical_LF_bytes": 237963,
+      "canonical_LF_sha256": "b819c6b806bdebeda4eff574ff895611f9a1f6f6d23df3e3c2fa68dadf522e65"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_bytes": 567890,
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "canonical_LF_bytes": 834847,
+      "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_bytes": 21034,
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "scripts/tier1_keyword_columnar_steps.py",
+      "bytes": 29428,
+      "sha256": "c8bca012911fd27af052aa8874ff7524e1c6e3228857919b44dac51bf3d8adde",
+      "canonical_LF_bytes": 29428,
+      "canonical_LF_sha256": "c8bca012911fd27af052aa8874ff7524e1c6e3228857919b44dac51bf3d8adde"
+    },
+    {
+      "path": "scripts/tier1_keyword_xgak.py",
+      "bytes": 24886,
+      "sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c",
+      "canonical_LF_bytes": 24886,
+      "canonical_LF_sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c"
+    },
+    {
+      "path": "scripts/tier1_chaocipher_83_82.py",
+      "bytes": 26546,
+      "sha256": "0ef2641313b5cd03b0816012c3471289b28a83224ff128c5555e9c2a7ea6f82f",
+      "canonical_LF_bytes": 26546,
+      "canonical_LF_sha256": "0ef2641313b5cd03b0816012c3471289b28a83224ff128c5555e9c2a7ea6f82f"
+    }
+  ],
+  "source_access": "Four exact named historical sources existed; read/AST parsed only, no imports/compile/execution or transitive payloads",
+  "counts": {
+    "public_messages_previously_exposed": 9,
+    "groups": 2,
+    "all_pairwise_prefix_comparisons": 36,
+    "generated_guess_cribs": 8,
+    "analytical_attack_proposals": 3,
+    "actual_decryptions": 0,
+    "actual_crib_key_derivations": 0,
+    "new_cipher_key_pairs": 0,
+    "solver_runs": 0,
+    "nulls": 0,
+    "reviews": 0,
+    "new_source_fetches": 0
+  },
+  "message_lengths": {
+    "east1": 99,
+    "west1": 103,
+    "east2": 118,
+    "west2": 102,
+    "east3": 137,
+    "west3": 124,
+    "east4": 119,
+    "west4": 120,
+    "east5": 114
+  },
+  "first_c0": {
+    "east1": 50,
+    "west1": 80,
+    "east2": 36,
+    "west2": 76,
+    "east3": 63,
+    "west3": 34,
+    "east4": 27,
+    "west4": 77,
+    "east5": 33
+  },
+  "groups": [
+    {
+      "messages": [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      "LCP_by_offset": {
+        "0": 0,
+        "1": 24,
+        "2": 23,
+        "16": 9
+      },
+      "common_c1_labels": [
+        66,
+        5,
+        48,
+        62,
+        13,
+        75,
+        29,
+        24,
+        61,
+        42,
+        70,
+        66,
+        62,
+        32,
+        14,
+        81,
+        8,
+        15,
+        78,
+        2,
+        29,
+        13,
+        49,
+        1
+      ],
+      "pairwise": [
+        {
+          "pair": [
+            "east1",
+            "west1"
+          ],
+          "LCP_by_offset": {
+            "0": 0,
+            "1": 24,
+            "2": 23,
+            "16": 9
+          }
+        },
+        {
+          "pair": [
+            "east1",
+            "east2"
+          ],
+          "LCP_by_offset": {
+            "0": 0,
+            "1": 24,
+            "2": 23,
+            "16": 9
+          }
+        },
+        {
+          "pair": [
+            "west1",
+            "east2"
+          ],
+          "LCP_by_offset": {
+            "0": 0,
+            "1": 24,
+            "2": 23,
+            "16": 9
+          }
+        }
+      ]
+    },
+    {
+      "messages": [
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "LCP_by_offset": {
+        "0": 0,
+        "1": 20,
+        "2": 19,
+        "16": 5
+      },
+      "common_c1_labels": [
+        66,
+        5,
+        49,
+        75,
+        54,
+        2,
+        60,
+        29,
+        40,
+        2,
+        55,
+        9,
+        15,
+        59,
+        18,
+        68,
+        3,
+        36,
+        5,
+        47
+      ],
+      "pairwise": [
+        {
+          "pair": [
+            "east4",
+            "west4"
+          ],
+          "LCP_by_offset": {
+            "0": 0,
+            "1": 20,
+            "2": 19,
+            "16": 5
+          }
+        },
+        {
+          "pair": [
+            "east4",
+            "east5"
+          ],
+          "LCP_by_offset": {
+            "0": 0,
+            "1": 20,
+            "2": 19,
+            "16": 5
+          }
+        },
+        {
+          "pair": [
+            "west4",
+            "east5"
+          ],
+          "LCP_by_offset": {
+            "0": 0,
+            "1": 20,
+            "2": 19,
+            "16": 5
+          }
+        }
+      ]
+    }
+  ],
+  "all_pairwise_c1_prefixes": [
+    {
+      "pair": [
+        "east1",
+        "west1"
+      ],
+      "length": 24
+    },
+    {
+      "pair": [
+        "east1",
+        "east2"
+      ],
+      "length": 24
+    },
+    {
+      "pair": [
+        "east1",
+        "west2"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east1",
+        "east3"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east1",
+        "west3"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east1",
+        "east4"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east1",
+        "west4"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east1",
+        "east5"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west1",
+        "east2"
+      ],
+      "length": 24
+    },
+    {
+      "pair": [
+        "west1",
+        "west2"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west1",
+        "east3"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west1",
+        "west3"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west1",
+        "east4"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west1",
+        "west4"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west1",
+        "east5"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east2",
+        "west2"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east2",
+        "east3"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east2",
+        "west3"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east2",
+        "east4"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east2",
+        "west4"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "east2",
+        "east5"
+      ],
+      "length": 2
+    },
+    {
+      "pair": [
+        "west2",
+        "east3"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "west2",
+        "west3"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "west2",
+        "east4"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "west2",
+        "west4"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "west2",
+        "east5"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "east3",
+        "west3"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "east3",
+        "east4"
+      ],
+      "length": 9
+    },
+    {
+      "pair": [
+        "east3",
+        "west4"
+      ],
+      "length": 9
+    },
+    {
+      "pair": [
+        "east3",
+        "east5"
+      ],
+      "length": 9
+    },
+    {
+      "pair": [
+        "west3",
+        "east4"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "west3",
+        "west4"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "west3",
+        "east5"
+      ],
+      "length": 5
+    },
+    {
+      "pair": [
+        "east4",
+        "west4"
+      ],
+      "length": 20
+    },
+    {
+      "pair": [
+        "east4",
+        "east5"
+      ],
+      "length": 20
+    },
+    {
+      "pair": [
+        "west4",
+        "east5"
+      ],
+      "length": 20
+    }
+  ],
+  "all9_c1_common_prefix": [
+    66,
+    5
+  ],
+  "framing": {
+    "from_c0": "Literal requested group LCP0; their initial labels differ",
+    "c0_ignored_metadata": "Only a prospective ordinary-substitution assumption; c1 phase0/header15 text/body clock15",
+    "c0_previous_autokey": "First event c1 depends on c0; shared transitions c2..c24/c2..c20 have lengths23/19 under fixed R/palette/phase",
+    "c0_decoded_deck_or_chaocipher": "Different initial actions can create different states; later same ciphertext does not force same plaintext",
+    "body_only": "Shared c16 runs9/5, not approximately20; no bridging header gaps"
+  },
+  "attack_ranking": [
+    {
+      "rank": 1,
+      "family": "Ordinary fixed-coordinate Vigenere F83",
+      "unknowns": "Complete periodic residue key L<=10",
+      "derivation": "h_t=(c_(t+1)-P.index(crib_t))mod83; require full-crib periodL; fundamental-period aliases dedup",
+      "framing": "c0 ignored metadata,c1 text/phase0,header15 carried",
+      "eligible_after": "Root fixed83 P/order, explicit canonical ciphertext coordinates/framing",
+      "limit": "Same ciphertext yields same imposed-crib key tautologically; no intrinsic no-repeat explanation"
+    },
+    {
+      "rank": 2,
+      "family": "Plaintext-autokey F83 fixed canonical cipher coordinates",
+      "unknowns": "Primer L<=10",
+      "derivation": "FirstL residuals supply primer; every remaining crib slot must obey c_(t+1)-p_t=p_(t-L)mod83",
+      "limit": "Not old82 literal-key feedback or stopped arbitrary-table solver; no intrinsic no-repeat explanation"
+    },
+    {
+      "rank": 3,
+      "family": "Affine Hill digraphs F83",
+      "unknowns": "2x2 invertible M plus2-residue b",
+      "derivation": "Earliest three affine-independent crib pairs solve3x3 system coordinate-wise; detM nonzero; check all remaining pairs",
+      "limit": "Pair phase/final singleton protocol need root decision before any run; no fitted alphabet/key search"
+    }
+  ],
+  "parameter_obstacles": {
+    "free_cipher_coordinate": "Fixing P83 alone does not identify arbitrary R83;20 labels leave at least63 initial label coordinates unseen by that crib",
+    "XGAK": "83 free action tables of82 entries (6806) plus initial deck are not recovered from20 symbols; no analytical SHA-key inverse proposed",
+    "Chaocipher": "Unknown initial left/right books and position trajectory remain underdetermined; do not invent83/83 update from old83/82 wrapper"
+  },
+  "normalization": "NFC,uppercase,NFC,collapse Unicode whitespace to U+0020,strip outer whitespace; preserve diacritics/punctuation",
+  "cribs": [
+    {
+      "id": "G01",
+      "type": "FI greeting",
+      "normalized": "TERVETULOA MATKAAJA",
+      "length": 19,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G02",
+      "type": "FI greeting",
+      "normalized": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4",
+      "length": 20,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G03",
+      "type": "FI title/lore",
+      "normalized": "NOIDAN SALAINEN VIESTI",
+      "length": 22,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G04",
+      "type": "FI title/lore",
+      "normalized": "KOLMISILM\u00c4N SALAISUUS",
+      "length": 21,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G05",
+      "type": "EN greeting",
+      "normalized": "WELCOME TO THE WORLD",
+      "length": 20,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G06",
+      "type": "EN greeting",
+      "normalized": "GREETINGS, TRAVELLER",
+      "length": 20,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G07",
+      "type": "EN opening",
+      "normalized": "A MESSAGE FOR YOU",
+      "length": 17,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    },
+    {
+      "id": "G08",
+      "type": "EN title/lore",
+      "normalized": "THE SONG OF KALEVALA",
+      "length": 20,
+      "provenance": "GENERATED GUESS; no source-authored phrase/answer claim",
+      "fixed83_membership": "PENDING_ROOT_INVENTORY; no replacement/drop/pad/truncate"
+    }
+  ],
+  "promotion": "CRIB HIT compatibility separately from coherent uncribbed text plus ordinary reencryption; identical opening is not independent key confirmation",
+  "privacy": "No key/answer truth/private/raw/scratch/output/solver/source payload reads outside exact allowlist; no root edits/Git",
+  "plan_pin": {
+    "path": "notes/CRIB_ATTACK_PLAN.md",
+    "bytes": 10325,
+    "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+    "canonical_LF_bytes": 10325,
+    "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+  },
+  "reproduce_prefix_calculation": "Load allowed messages dict; for offsets0,1,2,16 count consecutive equal zipped values until first mismatch; group LCP is minimum pairwise. Compare all36 message pairs at offset1. This is public integer comparison, not decoding."
+}

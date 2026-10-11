@@ -1,10 +1,92 @@
-Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,374 additional executed literal pairs; cumulative 18,963, including 2,352 historical precluded pairs. Mirdek and Gromark add16 pairs/144 fully read outputs; zero-execution preclusions stay separate.
-SIGNAL today: none; 21,222 full outputs, 144 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
+Date: 2026-10-11 - continuing alphabet-first direct decryption; running day summary.
+Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and two crib screens with3,560 eligible checks; crib checks add0 supplied-word pairs.
+SIGNAL today: none; crib hits0, crib decryptions/reads0. Historical21,222 full outputs,144 metadata-framed bodies,216 halted-prefix diagnostics and108 reconstructed old decks read,0 coherent FI/EN; includes18,144 replay readings. No new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
-Next: preflight uninspected two-word progressive-cipher pairs from the original lore starters under one existing rule; no extra key runs. LC/AP generation remains unlocated; no user download is needed.
+Next: use the fixed83 registry for a distinct, fully identified known-plaintext attack; Vigenere/plaintext-autokey periods/lags1..10 fail all eligible eight-crib combinations under the recorded framing. Pending82-symbol/key-only expansions paused; no user download is needed.
 
 # Idea ledger
+
+October11 strategy change, recorded before new computation: fix plaintext
+alphabets before additional key trials. Enumerate natural Finnish/US keyboard,
+letter/digit/punctuation and ASCII/code-page sets; retain only exactly83 symbols
+with an independent membership and ordering rule. The user's loose-font counts
+11/35/96/240/242/255 and English translation93 are supplied exclusions, not
+new agent tests. Do not pad/truncate a set to83. Then use plausible FI/EN opening
+cribs to derive keys in explicitly specified known-plaintext attacks, check
+shared-opening groups and read uncribbed text. Record every assumption tuple:
+cipher,83 adaptation,alphabet ID/order,key rule,actual key,framing. A consistent
+crib key is a CRIB HIT separately from meaningful uncribbed decryption; all-nine
+data are exposed and equal openings alone are not independent confirmation.
+No new statistical structure screen, fitted solver or Tier1 review/map node.
+
+The prior two-word unequal-Chaocipher preflight ended with0 output reads/runs:
+P1177..P1183 andP2352 lack assigned inspection credit, but exact derived-state
+aliases remain uncertified by its compact receipts. That follow-up is PAUSED
+under alphabet-first steering; no extra execution or reading credit. Root
+owns current instructions/ledger, implementation agents keep isolated task
+worktrees and exact allowlists.
+
+| Hypothesis / assumption | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| A complete natural character rule supplies83 plaintext symbols, with a fixed independent order. | Exactly83 unique printable symbols without truncation,padding or selecting characters from output. | UNCLEAR for developer use; inventory COMPLETE:3,038 membership declarations/6,076 orders yield13 memberships/29 distinct ordered alphabets. Complete ASCII/Python/codepage/keyboard inventories yield0 exact83. One whole Finnish institute punctuation-list recipe and systematic category unions survive; cardinality is not cipher SIGNAL. [Exact sets and rules](PLAINTEXT_ALPHABETS.md), [fixed registry](../results/plaintext_alphabets_20261011/ALPHABETS.json). Codebooks' isolated task used0 Eye/font/translation/private accesses and0 cipher trials. |
+| Shared opening cribs permit analytical key derivation with few unknowns. | A consistent derived key and readable uncribbed text under one fixed83 alphabet/rule. | UNCLEAR,preflight COMPLETE;0 decryptions. Literal common prefixes from c0 are0; from c1 the two triples share24/20 labels, body c16 only9/5. [Attack and eight generated cribs](CRIB_ATTACK_PLAN.md), [pinned comparison](../results/crib_preflight_20261011/RESULT.json). Geometry used only named canonical data and four historical scripts for rule inspection; no old module execution,fitted solver,candidate/answer reads or new source search. |
+
+Root owns [complete-assumption record format](DECRYPTION_ASSUMPTIONS.md).
+The [keyboard source receipt](../results/keyboard_mapping_source_20261011/KEYBOARD_LAYERS.json)
+transcribes complete Microsoft browser modifier layers, not game data: US95
+direct unique symbols; Finnish104 direct or109 including dead spacing forms.
+Those whole inventories fail83. Category-defined subsets are enumerated under
+independent whole-group rules, not claimed to be developer-selected alphabets.
+Current26H2 diagrams do not authenticate a2020 developer keyboard. Snapshot
+diffs were excluded from the transcription; modifier toggles changed only the
+browser diagram. The private fixture, font/translation payloads and Eye packet
+were not accessed by this source recording.
+
+Primary whole-list addition before its enumeration: the Finnish Language
+Institute's [punctuation guideline](https://kielitoimistonohjepankki.fi/ohje/aakkostus-merkit/)
+names13 punctuation types. Their declared ASCII realizations supply14 symbols
+(both parentheses), independent of ciphertext. Combine that whole list with
+basic29-letter or extended31-letter Finnish repertoires, cases,digits andSPACE
+under the same complete menu. This is a possible natural inventory rule,
+not a Noita source or an instruction to select individual characters tofit.
+The [letter guideline](https://kielitoimistonohjepankki.fi/ohje/aakkoset/)
+includes Š/Ž as well as ÅÄÖ; preserve the29/31 distinction. Sources and explicit
+ASCII realization/modern guideline limits are in the
+[source receipt](../results/alphabet_rule_sources_20261011/SOURCES.json).
+
+The completed crib screens use the imported fixed83 registry. Geometry
+owns scripts/tier1_crib_known_plaintext.py and
+results/tier1_crib_known_plaintext_20261011/ in its isolated worktree. Exact
+allowlist: current instructions/ledger/assumption format, named crib plan and
+preflight receipt, later imported alphabet registry/receipt and canonical Eye
+packet after controls. All29 registry IDs are fixed across both families. Rules:
+identity cipher coordinates0..82,c0 ignored metadata,c1 plaintext phase0,
+header15 carried into body c16, reset each message, no padding/dropped symbols.
+Vigenere periods1..10 and plaintext-autokey lags1..10 derive complete primers
+from the exact8 generated cribs; whole-crib consistency is required across each
+eligible24/20-label group. Preserve unsupported/too-long cribs and fundamental
+period aliases with0 decode credit. For each hit, deduplicate complete
+cipher/alphabet/key/frame before all-nine decoding and read uncribbed text.
+Record actual residue keys and all assumptions, with attempts distinct from
+decryption/read counts and from historical supplied-word totals. Known-key
+controls and4 exact identifiable recovery fixtures per family precede Eye.
+No fitted solver, alphabet permutation, extra phase/sign, scorer/null/p-value,
+freeze/reviewer/map entry. Each bounded screen finished within about1hour.
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 result / numbers |
+| --- | --- | --- |
+| Vigenere83, identity cipher coordinates, each of the29 fixed alphabet orders; generated cribsG01..G08 at c1 in groupsA/B; period1..10; key is firstL residuals; c0 metadata/header15/body carry, reset per message. | Whole-crib periodic residuals identify one complete key, then coherent uncribbed text under that unchanged key. | NOTHING:1,780 eligible checks,1,780 contradictions;2,860 unsupported/too-long rows. CRIB HIT0, consistent keys0, full decryptions/reads0. Four exact numerical-key/plaintext recovery controls PASS. [Every tuple](../results/tier1_crib_known_plaintext_20261011/KEY_TRIAL_ROWS.md). |
+| Plaintext-autokey83 with the same29 alphabets, cribs, groups, coordinates and framing; lag1..10; firstL residuals are primer, later key symbols are plaintext lagL. | Whole-crib feedback constraints identify a complete primer, then coherent uncribbed text under that unchanged lag/primer. | NOTHING:1,780 eligible checks,1,780 contradictions;2,860 unsupported/too-long rows. CRIB HIT0, consistent keys0, full decryptions/reads0. Four exact numerical-key/plaintext recovery controls PASS. [Receipt and full-assumption manifest](../results/tier1_crib_known_plaintext_20261011/RESULT.json). |
+
+The9,280 nominal tuple rows contain3,560 actual crib checks and5,720 capacity
+skips. All10,680 message-specific assumed primer arrays and every contradiction
+position are preserved with exact83 alphabets, equations, framing, crib source
+and normalization in manifest-pinned generated/ATTEMPTS.jsonl.gz. Complete
+assumed primers do not count as consistent candidate keys. No candidate text
+was generated or read. Identical openings repeat the same constraints; no
+independent confirmation/holdout claim. Negative results close only eligible
+recorded combinations; capacity skips do not test a cipher. Full regeneration
+is in [SCOPE_REGEN.md](../results/tier1_crib_known_plaintext_20261011/SCOPE_REGEN.md).
 
 October11 second published-cipher attempt, recorded before computation:
 
