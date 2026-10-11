@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING",
+  "new_literal_pairs": 1,
+  "new_variant_settings": 1,
+  "outputs": 9,
+  "full_slots": 1027,
+  "body_slots": 892,
+  "INVALID_slots": 0,
+  "STATE_UNKNOWN_slots": 0,
+  "ordinary_full_checks": 9,
+  "ordinary_body_checks": 9,
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "manually_read_full_header_body_outputs": 9,
+  "literal_key": "LUMIKKI",
+  "coherent_passages": 0,
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye_access": true,
+    "published_classic_checks": 4,
+    "supplied_key_full_roundtrips": 332,
+    "carried_body_roundtrips": 166,
+    "outer_translations": 332,
+    "ABA": {
+      "plaintext": "0L",
+      "wire": [
+        0,
+        1,
+        0
+      ]
+    },
+    "first_tile_feedback_vector": {
+      "plaintext": "LL",
+      "wire": [
+        0,
+        73,
+        12
+      ],
+      "first_tile_after_first_character": "w",
+      "second_shift_mod82": 36
+    },
+    "halt_controls": 2,
+    "invalid_input_controls": 4,
+    "unknown_key_recovery_claim": false
+  },
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 11886,
+      "sha256": "42e4d76b70e21912a92981c3ae1551571cae5a207447e910016bca1de8d7d580"
+    },
+    "generated/ADAPTED_FUNCTIONS.py": {
+      "path": "generated/ADAPTED_FUNCTIONS.py",
+      "bytes": 2715,
+      "sha256": "3f306c48778a48c5f537593cb7ba4a586ad41e3197d7ec8b47dac4db6d213453"
+    },
+    "generated/FIXTURES.json": {
+      "path": "generated/FIXTURES.json",
+      "bytes": 549,
+      "sha256": "d740b76cf8f644c2524edf13a11ee3c8440083e8878a154eed6e9138f45e9385"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 15266,
+      "sha256": "32d5bc69dc56a69dd3bc94b6dae4fa3d77e245b03e662689a3efad1865fb750f"
+    },
+    "generated/RUN.json": {
+      "path": "generated/RUN.json",
+      "bytes": 391,
+      "sha256": "3d445e0369c29c8a035b7cfc15fb5d0ebb7a26bd4533a1da4bc03d62c84b1aa6"
+    },
+    "generated/INSPECTION.json": {
+      "path": "generated/INSPECTION.json",
+      "bytes": 165,
+      "sha256": "6c54bfc2a8432cd32101ecaa75126effe8ade42803734e67ae659a342aa6cd01"
+    }
+  },
+  "regeneration": [
+    "python -X utf8 scripts/tier1_hutton2_gap.py --root . --out <fresh> --stage prepare",
+    "Same arguments --stage run;then --stage read;actually inspect all9 outputs.",
+    "Same arguments --stage finalize --verdict <honest inspected verdict>"
+  ],
+  "limits": [
+    "Invented82/83 adaptation and single-word roles;no Noita authoring claim.",
+    "Common inner state/phase/plaintext gives outer translation;actual plaintext equality unassumed.",
+    "Printability/reencryption expected,not SIGNAL. No mod101/flatness/holdout/fitting/family exclusion."
+  ]
+}

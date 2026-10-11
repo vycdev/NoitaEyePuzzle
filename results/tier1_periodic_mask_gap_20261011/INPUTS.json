@@ -1,0 +1,426 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "owned_paths": [
+    "scripts/tier1_periodic_mask_gap.py",
+    "results/tier1_periodic_mask_gap_20261011/**"
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_plaintext_feedback_autokey.py",
+    "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json",
+    "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json",
+    "results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/derived/messages.json after fixtures only"
+  ],
+  "input_manifest": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 209869,
+      "sha256": "cd163bbfadef3adfdc07fdc844ff1a9d5dd1e9852df0fc23cc35d196607dd1ad",
+      "canonical_LF_sha256": "cd163bbfadef3adfdc07fdc844ff1a9d5dd1e9852df0fc23cc35d196607dd1ad"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_plaintext_feedback_autokey.py": {
+      "path": "scripts/tier1_plaintext_feedback_autokey.py",
+      "bytes": 22051,
+      "sha256": "db31bab4a539599c7b09e41881b977ff2425b76aa37bfd1592eac3d5780b6606",
+      "canonical_LF_sha256": "db31bab4a539599c7b09e41881b977ff2425b76aa37bfd1592eac3d5780b6606"
+    },
+    "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json": {
+      "path": "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json",
+      "bytes": 13890,
+      "sha256": "d325e54672481210572a048db2da9583d33307ae2786f071d18cfc64660fa116",
+      "canonical_LF_sha256": "d325e54672481210572a048db2da9583d33307ae2786f071d18cfc64660fa116"
+    },
+    "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json": {
+      "path": "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json",
+      "bytes": 65940,
+      "sha256": "63dfa6ddb276bb2e1c0d57e766ffd758e0254266a2a970c22346548db87d9929",
+      "canonical_LF_sha256": "63dfa6ddb276bb2e1c0d57e766ffd758e0254266a2a970c22346548db87d9929"
+    },
+    "results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md",
+      "bytes": 1070,
+      "sha256": "a8c318b4a1a8b7a8fd4976b581bf22956adcbf4780eb19a79bccf7c41efe1738",
+      "canonical_LF_sha256": "a8c318b4a1a8b7a8fd4976b581bf22956adcbf4780eb19a79bccf7c41efe1738"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    }
+  },
+  "guarded_pure_helper_functions": [
+    "normalize",
+    "alphabet",
+    "invert"
+  ],
+  "guarded_AST_sha256": {
+    "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+    "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+    "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+  },
+  "keyword_subset": [
+    {
+      "id": "K0001",
+      "literal": "lumikki",
+      "normalized": "LUMIKKI",
+      "normalization_sha256": "da43c41afb809805b65513fcb2714b19b361a1bab1293ffbe16cd8a046c66141",
+      "Unicode_ordinals": [
+        76,
+        85,
+        77,
+        73,
+        75,
+        75,
+        73
+      ],
+      "ordinal_mod83": [
+        76,
+        2,
+        77,
+        73,
+        75,
+        75,
+        73
+      ],
+      "literal_aliases": [
+        "lumikki"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 0
+        }
+      ]
+    },
+    {
+      "id": "K0002",
+      "literal": "Kolmisilmä",
+      "normalized": "KOLMISILMÄ",
+      "normalization_sha256": "5747755cb57199458d02ce54831e69dbc3cde8bd82df38d114a49474ac7c0b68",
+      "Unicode_ordinals": [
+        75,
+        79,
+        76,
+        77,
+        73,
+        83,
+        73,
+        76,
+        77,
+        196
+      ],
+      "ordinal_mod83": [
+        75,
+        79,
+        76,
+        77,
+        73,
+        0,
+        73,
+        76,
+        77,
+        30
+      ],
+      "literal_aliases": [
+        "Kolmisilmä"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 1
+        }
+      ]
+    },
+    {
+      "id": "K0003",
+      "literal": "Noita",
+      "normalized": "NOITA",
+      "normalization_sha256": "42d064268f51c5f7e34c6ec43c0788d2e338f52bf7fa403bcd9bb96d628c2037",
+      "Unicode_ordinals": [
+        78,
+        79,
+        73,
+        84,
+        65
+      ],
+      "ordinal_mod83": [
+        78,
+        79,
+        73,
+        1,
+        65
+      ],
+      "literal_aliases": [
+        "Noita"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 2
+        }
+      ]
+    },
+    {
+      "id": "K0004",
+      "literal": "Sampo",
+      "normalized": "SAMPO",
+      "normalization_sha256": "022135eec1654097a9dda4354721be8a0c3b9c508bd4e8d7f926f96a2c476f5a",
+      "Unicode_ordinals": [
+        83,
+        65,
+        77,
+        80,
+        79
+      ],
+      "ordinal_mod83": [
+        0,
+        65,
+        77,
+        80,
+        79
+      ],
+      "literal_aliases": [
+        "Sampo"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 3
+        }
+      ]
+    },
+    {
+      "id": "K0005",
+      "literal": "Kalevala",
+      "normalized": "KALEVALA",
+      "normalization_sha256": "05d13f223ae6b8115310e43f7a008fe0b8ff53631bbef989bd2f07b672990dbe",
+      "Unicode_ordinals": [
+        75,
+        65,
+        76,
+        69,
+        86,
+        65,
+        76,
+        65
+      ],
+      "ordinal_mod83": [
+        75,
+        65,
+        76,
+        69,
+        3,
+        65,
+        76,
+        65
+      ],
+      "literal_aliases": [
+        "Kalevala"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 4
+        }
+      ]
+    },
+    {
+      "id": "K0006",
+      "literal": "Väinämöinen",
+      "normalized": "VÄINÄMÖINEN",
+      "normalization_sha256": "0321095690b3f815d1ff97af66f97c0135fa69b2df295d06567009d6d81c2c1f",
+      "Unicode_ordinals": [
+        86,
+        196,
+        73,
+        78,
+        196,
+        77,
+        214,
+        73,
+        78,
+        69,
+        78
+      ],
+      "ordinal_mod83": [
+        3,
+        30,
+        73,
+        78,
+        30,
+        77,
+        48,
+        73,
+        78,
+        69,
+        78
+      ],
+      "literal_aliases": [
+        "Väinämöinen"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 5
+        }
+      ]
+    },
+    {
+      "id": "K0007",
+      "literal": "Ilmarinen",
+      "normalized": "ILMARINEN",
+      "normalization_sha256": "067676181e2bb0f71477d8629d94a2d7a6787584409208212b70f42b2c8789aa",
+      "Unicode_ordinals": [
+        73,
+        76,
+        77,
+        65,
+        82,
+        73,
+        78,
+        69,
+        78
+      ],
+      "ordinal_mod83": [
+        73,
+        76,
+        77,
+        65,
+        82,
+        73,
+        78,
+        69,
+        78
+      ],
+      "literal_aliases": [
+        "Ilmarinen"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 6
+        }
+      ]
+    },
+    {
+      "id": "K0008",
+      "literal": "Louhi",
+      "normalized": "LOUHI",
+      "normalization_sha256": "b580c95413ca98d4ec464097efb92f6f890f1d4fb70da969f2018fd39242ef4f",
+      "Unicode_ordinals": [
+        76,
+        79,
+        85,
+        72,
+        73
+      ],
+      "ordinal_mod83": [
+        76,
+        79,
+        2,
+        72,
+        73
+      ],
+      "literal_aliases": [
+        "Louhi"
+      ],
+      "origins": [
+        {
+          "kind": "explicit_user_starter",
+          "ordinal": 7
+        }
+      ]
+    }
+  ],
+  "method": {
+    "independent_supplied_keywords": 1,
+    "rules_per_word": 1,
+    "label_order": "D=alphabet(normalized K,'numeric_mixed'), R=inverse(D)",
+    "plaintext_inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+    "inventory_order": "Fixed Unicode ascending82, unchanged prior inventory.",
+    "mask": "k[t]=P.index(K[t mod len(K)]), repeats forever; no plaintext feedback.",
+    "decode": "d=(R(c[t+1])-R(c[t])) mod83. d0 UNKNOWN; otherwise p=(d-1-k[t]) mod82.",
+    "encode": "distance=1+((p+k[t]) mod82); next= D[(R(previous)+distance) mod83].",
+    "framing": "Canonical full forward, shared reset/event phase0. c0 observed metadata, not decoded text. c1 event0.",
+    "header": "15 decoded slots c1..c15 retained; body c16/event15 carries mask phase and observed c15.",
+    "unknown": "Zero gap remains one explicit UNKNOWN; observed previous and periodic clock update, so next event resynchronizes.",
+    "inspection": "All72 FULL(header15+body), header15 and body strings, exact case/spacing/punctuation.",
+    "ordinary_validation": "Parse rendered characters into P82 and reencrypt; UNKNOWN never counts as ordinary validation.",
+    "isomorphism_limit": "Same plaintext actions at equal key phase give R-conjugated translations for any IV. Different phases not automatically equivalent.",
+    "limits": "Invented83 carrier, not Noita-authored; no flatness/mod101 claim. No universal interpretation of actual isomorphs. Complete82 validity expected, not SIGNAL.",
+    "success": "Sustained coherent FI/EN under one fixed word/rule plus ordinary full/carried-body reencryption.",
+    "statistics": null,
+    "nulls": 0,
+    "all_nine_already_exposed": true
+  },
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye": true,
+    "nonrepeat_transition_checks": 558092,
+    "all82_periodic_masks_action_bijections": 82,
+    "known_FI_EN_inventory_empty_full_checks": 64,
+    "known_carried_boundary_checks": 32,
+    "all83_IV_translation_checks": 664,
+    "ABA_controls": 664,
+    "all83_label_reach_per_word": 8,
+    "reserved_gap_resynchronization": true,
+    "known_key_not_recovery": true
+  },
+  "duplicate_preflight": {
+    "exact_prior_execution_found": false,
+    "ledger_scope": "Exact current periodic-mask row queued0 executions; prior8-word plaintext-feedback uses primer then p[t-L].",
+    "map_scope": "Periodic substitution/rotor nodes are label-at-phase maps, not gap feedback; interval-width39 does not cover full82 actions.",
+    "source_difference": "Only mask schedule changes from lagged feedback to keyword repetition; sortedP82 and numeric_mixed83 unchanged.",
+    "novelty_claim": false,
+    "earlier_read_output_truncation": "Initial authorized source/receipt print was truncated; exact required inventory/recurrence and row summary subsequently read in targeted output."
+  },
+  "execution_source": {
+    "path": "scripts/tier1_periodic_mask_gap.py",
+    "bytes": 19837,
+    "sha256": "e2ed56ac9be6cfed2cecb7c3b456704397dead1de67cc58d579396531b8ec617",
+    "canonical_LF_sha256": "e2ed56ac9be6cfed2cecb7c3b456704397dead1de67cc58d579396531b8ec617"
+  },
+  "source_locked_before_Eye": true,
+  "dependencies": "Python3 standard library only",
+  "random_seeds": [],
+  "regeneration": "See REGEN.md; prepare fixtures before run; read and mark every key before finalize.",
+  "all_nine_previously_public_not_blind": true,
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "Prepared;0 Eye executions",
+  "family": "HUTTON2_COMPLETE82_CANONICAL_GAP83",
+  "literal_key": "LUMIKKI",
+  "independent_keys": 1,
+  "settings": 1,
+  "hypothesis": "LUMIKKI with current-first-tile feedback decrypts sustained coherent FI/EN.",
+  "expected": "Coherent text and exact ordinary full/body re-encryption under the same rule across all9 messages.",
+  "method": "Hutton1 pinned pure functions, with 1+index_P(A[0]) added to both shift expressions before substitution/swap; one LUMIKKI word derives initial mixed alphabet and periodic shifts.",
+  "shift": "(S[t mod7]+1+index_P(A[0])) mod82;pre-swap",
+  "inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c4\u00c5\u00d6\u00e4\u00e5\u00f6",
+  "shifts": [
+    36,
+    45,
+    37,
+    33,
+    35,
+    35,
+    33
+  ],
+  "framing": "c0 metadata;header c1..c15;body c16 carried;reset once per message",
+  "execution_source": {
+    "path": "scripts/tier1_hutton2_gap.py",
+    "bytes": 11886,
+    "sha256": "42e4d76b70e21912a92981c3ae1551571cae5a207447e910016bca1de8d7d580"
+  },
+  "base_source": {
+    "path": "scripts/tier1_hutton_gap.py",
+    "bytes": 12428,
+    "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+  },
+  "selected_function_names": [
+    "initial",
+    "clone",
+    "encode_from",
+    "encode",
+    "decode",
+    "classic"
+  ],
+  "adapted_shift_source_lines": [
+    40,
+    75
+  ],
+  "adapted_AST_sha256": "3f306c48778a48c5f537593cb7ba4a586ad41e3197d7ec8b47dac4db6d213453",
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye_access": true,
+    "published_classic_checks": 4,
+    "supplied_key_full_roundtrips": 332,
+    "carried_body_roundtrips": 166,
+    "outer_translations": 332,
+    "ABA": {
+      "plaintext": "0L",
+      "wire": [
+        0,
+        1,
+        0
+      ]
+    },
+    "first_tile_feedback_vector": {
+      "plaintext": "LL",
+      "wire": [
+        0,
+        73,
+        12
+      ],
+      "first_tile_after_first_character": "w",
+      "second_shift_mod82": 36
+    },
+    "halt_controls": 2,
+    "invalid_input_controls": 4,
+    "unknown_key_recovery_claim": false
+  },
+  "expected_Eye_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "sources": [
+    "https://raw.githubusercontent.com/GirkovArpa/hutton/master/hutton.js"
+  ],
+  "source_read_date": "2026-10-11;read as text,not executed",
+  "allowlist": [
+    "scripts/tier1_hutton_gap.py",
+    "scripts/tier1_hutton2_gap.py",
+    "data/derived/messages.json",
+    "this output directory"
+  ],
+  "limits": [
+    "Invented82/83 adaptation and single-word roles;no Noita authoring claim.",
+    "Common inner state/phase/plaintext gives outer translation;actual plaintext equality unassumed.",
+    "Printability/reencryption expected,not SIGNAL. No mod101/flatness/holdout/fitting/family exclusion."
+  ]
+}

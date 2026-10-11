@@ -1,0 +1,1712 @@
+{
+  "date": "2026-10-11",
+  "scope": "Static linked-source inspection; only literal references used to select payloads. No game source executed.",
+  "manual_review": "Complete potion.lua, potion_aggressive.lua, potion_effect.lua, director_helpers.lua, biome_scripts.lua, boss init/death/create/counter Lua and laser/darkflame Lua text inspected; utility random-choice routines/function inventory/material identifiers inspected. All new XML component/material fields statically parsed where valid; raw path references retained for strict errors. This is not a claim that every source line is a complete audit of engine semantics.",
+  "LC_AP_ingredient_generator_identified": false,
+  "potion_initializer": {
+    "member": "data/scripts/items/potion.lua",
+    "sha256": "0da9fb90ce806932bfe6f8ea6888b92f48d29df7e2acca39aaca4e2c4c13cf50",
+    "bytes": 2862,
+    "origin": "data/entities/items/pickup/potion.xml:46 script_source_file",
+    "line_ranges": {
+      "standard_inventory": [
+        6,
+        52
+      ],
+      "magic_inventory": [
+        54,
+        104
+      ],
+      "init_and_contents_selection": [
+        106,
+        124
+      ],
+      "storage_override": [
+        126,
+        136
+      ],
+      "date_override": [
+        139,
+        143
+      ],
+      "fill": [
+        145,
+        145
+      ]
+    },
+    "standard_count": 11,
+    "magic_count": 12,
+    "standard_materials": [
+      "lava",
+      "water",
+      "blood",
+      "alcohol",
+      "oil",
+      "slime",
+      "acid",
+      "radioactive_liquid",
+      "gunpowder_unstable",
+      "liquid_fire",
+      "blood_cold"
+    ],
+    "magic_materials": [
+      "magic_liquid_unstable_teleportation",
+      "magic_liquid_polymorph",
+      "magic_liquid_random_polymorph",
+      "magic_liquid_berserk",
+      "magic_liquid_charm",
+      "magic_liquid_invisibility",
+      "material_confusion",
+      "magic_liquid_movement_faster",
+      "magic_liquid_faster_levitation",
+      "magic_liquid_worm_attractor",
+      "magic_liquid_protection_all",
+      "magic_liquid_mana_regeneration"
+    ],
+    "literal_logic": [
+      "SetRandomSeed(x,y). Random(0,100)<=75 enters magic branch.",
+      "Within magic branch, Random(0,100000)<=50 selects magic_liquid_hp_regeneration; otherwise Random(200,100000)<=250 selects purifying_powder; otherwise choose one materials_magic entry.",
+      "Outside magic branch, choose one materials_standard entry. random_from_array calls Random(1,#array) and returns that entry.",
+      "A VariableStorageComponent named potion_material replaces the choice. On May1 or April30, Random(0,100)<=20 replaces it with sima.",
+      "AddMaterialInventoryMaterial(entity_id,potion_material,1000) fills that selected material.",
+      "No ingredient-triple selection, reaction generation, or separate recipe-generator import is defined here."
+    ],
+    "sole_literal_import": "data/scripts/lib/utilities.lua, already read at depth1",
+    "partial_override_reference": {
+      "lines": [
+        3,
+        4
+      ],
+      "comment": "NOTE(Petri): There is a mods/nightmare potion.lua which overwrites this one.",
+      "status": "incomplete member/filesystem path; no invented locator or additional payload access."
+    }
+  },
+  "other_source_observations": [
+    {
+      "member": "data/scripts/items/potion_aggressive.lua",
+      "rule": "Position/frame seed; select one of14 literal material entries via random_from_array; fill1000 units.",
+      "ingredient_generator": false
+    },
+    {
+      "member": "data/scripts/buildings/chest_dark.lua",
+      "rule": "Nearby alchemist_key status2 opens chest and grants unlock/spell actions; not ingredient generation.",
+      "ingredient_generator": false
+    },
+    {
+      "member": "data/entities/base_enemy_basic.xml -> data/entities/base_humanoid.xml",
+      "rule": "Enemy/character, damage/material-response, ragdoll and inherited components; no LC/AP generator was identified.",
+      "ingredient_generator_identified": false
+    }
+  ],
+  "literal_term_hits_precursor_concoction_lively": [],
+  "new_source_extensions": {
+    ".lua": 17,
+    ".xml": 48,
+    ".txt": 4
+  },
+  "strict_XML_errors_retained": [
+    {
+      "member": "data/entities/buildings/chest_dark.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 56, column 2",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/items/pickup/potion_aggressive.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 68, column 4",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/items/pickup/physics_die.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 62, column 1",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/items/pickup/potion.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 71, column 4",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/items/pickup/chest_random_super.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 81, column 2",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    }
+  ],
+  "XML_component_material_inspection": [
+    {
+      "member": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "Base",
+        "Entity",
+        "LightComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "ProjectileComponent",
+        "VariableStorageComponent",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple_bright"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple_bright"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple_bright"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_elec_wand.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "AudioLoopComponent",
+        "Base",
+        "Entity",
+        "LightComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "ProjectileComponent",
+        "VariableStorageComponent",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_blue"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_blue"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_blue"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_light_wand.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "Base",
+        "Entity",
+        "LightComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "ProjectileComponent",
+        "VariableStorageComponent",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_white"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_blue"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_white"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_blue"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_white"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_blue"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_fire_wand.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "Base",
+        "Entity",
+        "LightComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "ProjectileComponent",
+        "VariableStorageComponent",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/chest_dark.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 56, column 2",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/projectiles/darkflame.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "Base",
+        "Entity",
+        "LightComponent",
+        "LuaComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "VariableStorageComponent",
+        "VelocityComponent",
+        "config_explosion"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "config_explosion",
+          "field": "create_cell_material",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "member": "data/entities/base_enemy_basic.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AnimalAIComponent",
+        "Base",
+        "CameraBoundComponent",
+        "CharacterDataComponent",
+        "CharacterPlatformingComponent",
+        "DamageModelComponent",
+        "Entity",
+        "GenomeDataComponent",
+        "HitboxComponent",
+        "PathFindingComponent",
+        "PathFindingGridMarkerComponent",
+        "SpriteComponent",
+        "damage_multipliers"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "AnimalAIComponent",
+          "field": "food_material",
+          "value": "meat"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": "meat"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/potion_aggressive.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 68, column 4",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/particles/explosion_016_plasma_pink.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "AudioLoopComponent",
+        "Base",
+        "Entity",
+        "LightComponent",
+        "LuaComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "VariableStorageComponent",
+        "VelocityComponent",
+        "config_explosion"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "config_explosion",
+          "field": "create_cell_material",
+          "value": "plasma_fading"
+        },
+        {
+          "tag": "config_explosion",
+          "field": "spark_material",
+          "value": "plasma_fading_pink"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/base_projectile.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioComponent",
+        "Entity",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "AudioComponent",
+          "field": "audio_physics_material",
+          "value": "projectile"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/heart.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "HitboxComponent",
+        "ItemComponent",
+        "LightComponent",
+        "LuaComponent",
+        "SimplePhysicsComponent",
+        "SpriteComponent",
+        "UIInfoComponent",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/items/pickup/broken_wand.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "Entity",
+        "ItemComponent",
+        "LightComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VariableStorageComponent",
+        "VelocityComponent",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "item_box2d"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_electric"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/thunderstone.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "Base",
+        "ElectricitySourceComponent",
+        "Entity",
+        "GameEffectComponent",
+        "ItemComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VelocityComponent",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "gem_box2d"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/brimstone.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "AudioComponent",
+        "AudioLoopComponent",
+        "Entity",
+        "GameEffectComponent",
+        "ItemComponent",
+        "LightComponent",
+        "MagicConvertMaterialComponent",
+        "ParticleEmitterComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VelocityComponent",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "sulphur_box2d"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "from_material",
+          "value": "water"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "to_material",
+          "value": "steam"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "reaction_audio_amount",
+          "value": "0.005"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "from_material",
+          "value": "water_swamp"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "to_material",
+          "value": "steam"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "reaction_audio_amount",
+          "value": "0.005"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "from_material",
+          "value": "radioactive_liquid"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "to_material",
+          "value": "radioactive_gas"
+        },
+        {
+          "tag": "MagicConvertMaterialComponent",
+          "field": "reaction_audio_amount",
+          "value": "0.005"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "smoke"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "smoke"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "fire"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_monster.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "AudioComponent",
+        "DamageModelComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "ItemComponent",
+        "PhysicsBodyCollisionDamageComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VelocityComponent",
+        "config_explosion",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "bone_box2d"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": ""
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "lava"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        },
+        {
+          "tag": "config_explosion",
+          "field": "spark_material",
+          "value": "bone"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_slime.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "AudioComponent",
+        "DamageModelComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "ItemComponent",
+        "PhysicsBodyCollisionDamageComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VelocityComponent",
+        "config_explosion",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "bone_box2d"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": ""
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "lava"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        },
+        {
+          "tag": "config_explosion",
+          "field": "spark_material",
+          "value": "bone"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_fire.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "AudioComponent",
+        "DamageModelComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "ItemComponent",
+        "PhysicsBodyCollisionDamageComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VelocityComponent",
+        "config_explosion",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "bone_box2d"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": ""
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "lava"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        },
+        {
+          "tag": "config_explosion",
+          "field": "spark_material",
+          "value": "bone"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_purple.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "AudioComponent",
+        "DamageModelComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "ItemComponent",
+        "PhysicsBodyCollisionDamageComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "UIInfoComponent",
+        "VelocityComponent",
+        "config_explosion",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "bone_box2d"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": ""
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "lava"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        },
+        {
+          "tag": "config_explosion",
+          "field": "spark_material",
+          "value": "bone"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/physics_die.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 62, column 1",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/items/pickup/potion.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 71, column 4",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/items/pickup/chest_random.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "ItemComponent",
+        "LightComponent",
+        "LuaComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PositionSeedComponent",
+        "UIInfoComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "wood_prop"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/chest_random_super.xml",
+      "strict_xml": "ERROR_RETAINED",
+      "error": "duplicate attribute: line 81, column 2",
+      "link_extraction": "unchanged raw text only, no XML repair"
+    },
+    {
+      "member": "data/entities/animals/chest_mimic.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AnimalAIComponent",
+        "Base",
+        "CameraBoundComponent",
+        "CharacterDataComponent",
+        "CharacterPlatformingComponent",
+        "DamageModelComponent",
+        "Entity",
+        "GenomeDataComponent",
+        "HitboxComponent",
+        "PathFindingComponent",
+        "PathFindingGridMarkerComponent",
+        "SpriteComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "AnimalAIComponent",
+          "field": "food_material",
+          "value": "meat"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": "wood_prop"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/chest_leggy.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "CollisionTriggerComponent",
+        "Entity",
+        "ItemComponent",
+        "LightComponent",
+        "LuaComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PositionSeedComponent",
+        "UIInfoComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "wood_prop"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/_debug/debug_marker.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "SpriteComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/buildings/teleport_boss_arena.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Base",
+        "Entity",
+        "TeleportComponent",
+        "UIInfoComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/buildings/teleport_liquid_powered.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioLoopComponent",
+        "Entity",
+        "HitboxComponent",
+        "LightComponent",
+        "LuaComponent",
+        "MaterialAreaCheckerComponent",
+        "ParticleEmitterComponent",
+        "SpriteComponent",
+        "TeleportComponent",
+        "UIInfoComponent"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple"
+        },
+        {
+          "tag": "AudioLoopComponent",
+          "field": "calculate_material_lowpass",
+          "value": "0"
+        },
+        {
+          "tag": "AudioLoopComponent",
+          "field": "calculate_material_lowpass",
+          "value": "0"
+        },
+        {
+          "tag": "MaterialAreaCheckerComponent",
+          "field": "material",
+          "value": "magic_liquid_teleportation"
+        },
+        {
+          "tag": "MaterialAreaCheckerComponent",
+          "field": "material2",
+          "value": "magic_liquid_unstable_teleportation"
+        },
+        {
+          "tag": "MaterialAreaCheckerComponent",
+          "field": "material",
+          "value": "magic_liquid_teleportation"
+        },
+        {
+          "tag": "MaterialAreaCheckerComponent",
+          "field": "material2",
+          "value": "magic_liquid_unstable_teleportation"
+        },
+        {
+          "tag": "LuaComponent",
+          "field": "script_material_area_checker_failed",
+          "value": "data/scripts/buildings/teleport_liquid_check.lua"
+        },
+        {
+          "tag": "LuaComponent",
+          "field": "script_material_area_checker_success",
+          "value": "data/scripts/buildings/teleport_liquid_check.lua"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/runes.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "SpriteComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/items/pickup/heart_fullhp.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "HitboxComponent",
+        "ItemComponent",
+        "LightComponent",
+        "LuaComponent",
+        "SimplePhysicsComponent",
+        "SpriteComponent",
+        "UIInfoComponent",
+        "VelocityComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/buildings/wand_trap_circle_acid.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "VariableStorageComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/props/physics_trap_circle_acid.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Base",
+        "DamageModelComponent",
+        "ElectricityReceiverComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "LuaComponent",
+        "PhysicsImageShapeComponent",
+        "VariableStorageComponent",
+        "config_explosion",
+        "damage_multipliers"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "steel"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": "acid"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "fire,lava,acid"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.0002,0.0001,0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/wand_trap_electricity.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "VariableStorageComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/props/physics_trap_electricity.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Base",
+        "DamageModelComponent",
+        "ElectricityReceiverComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "PhysicsImageShapeComponent",
+        "SpriteParticleEmitterComponent",
+        "VariableStorageComponent",
+        "config_explosion",
+        "damage_multipliers"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "steel"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_electric"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": "spark_electric"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "fire,lava,acid"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.0002,0.0001,0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/wand_trap_ignite.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "VariableStorageComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/props/physics_trap_ignite.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Base",
+        "DamageModelComponent",
+        "ElectricityReceiverComponent",
+        "Entity",
+        "ExplodeOnDamageComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "PhysicsImageShapeComponent",
+        "SpriteParticleEmitterComponent",
+        "VariableStorageComponent",
+        "config_explosion",
+        "damage_multipliers"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "steel"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "fire"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "alcohol_gas"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": "alcohol_gas"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "fire,lava,acid"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.0002,0.0001,0.001"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "member": "data/entities/props/physics_torch_stand.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Base",
+        "DamageModelComponent",
+        "Entity",
+        "InheritTransformComponent",
+        "LightComponent",
+        "ParticleEmitterComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "SpriteAnimatorComponent",
+        "TorchComponent",
+        "Transform"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "metal_nohit"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "blood_material",
+          "value": "fire"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_create_messages",
+          "value": "0"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": "wood_prop"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/moon_altar.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "LuaComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/misc/loose_chunks.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "Entity",
+        "LifetimeComponent",
+        "LooseGroundComponent"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/particles/darkflame.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/projectiles_gfx/darkflame.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/base_humanoid.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AnimalAIComponent",
+        "AudioComponent",
+        "CameraBoundComponent",
+        "CharacterCollisionComponent",
+        "CharacterDataComponent",
+        "CharacterPlatformingComponent",
+        "ControlsComponent",
+        "DamageModelComponent",
+        "Entity",
+        "GameStatsComponent",
+        "GenomeDataComponent",
+        "HitboxComponent",
+        "HotspotComponent",
+        "ItemChestComponent",
+        "JumpTrajectory",
+        "LuaComponent",
+        "PathFindingComponent",
+        "PathFindingGridMarkerComponent",
+        "SpriteAnimatorComponent",
+        "SpriteComponent",
+        "SpriteStainsComponent",
+        "StatusEffectDataComponent",
+        "VelocityComponent",
+        "_Transform",
+        "jump_trajectories"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "AnimalAIComponent",
+          "field": "food_material",
+          "value": "meat"
+        },
+        {
+          "tag": "AnimalAIComponent",
+          "field": "food_particle_effect_material",
+          "value": "blood_fading"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_damage",
+          "value": "1"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_that_damage",
+          "value": "acid,lava,poison,blood_cold,blood_cold_vapour,radioactive_gas,radioactive_gas_static,rock_static_radioactive,rock_static_poison,ice_radioactive_static,ice_radioactive_glass,ice_acid_static,ice_acid_glass,rock_static_cursed"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "materials_how_much_damage",
+          "value": "0.004,0.004,0.001,0.0008,0.0007,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.005"
+        },
+        {
+          "tag": "DamageModelComponent",
+          "field": "ragdoll_material",
+          "value": "meat"
+        }
+      ]
+    },
+    {
+      "member": "data/enemies_gfx/zombie.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "Event",
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "1"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "1"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "1"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "1"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "1"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "1"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        },
+        {
+          "tag": "Event",
+          "field": "check_physics_material",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "member": "data/particles/ray.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/projectiles_gfx/orb_dark.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/particles/spark_electric.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Sprite",
+      "component_tags": [
+        "RectAnimation",
+        "Sprite"
+      ],
+      "material_or_reaction_fields": []
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/key.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AbilityComponent",
+        "Entity",
+        "ItemComponent",
+        "LuaComponent",
+        "PhysicsBodyComponent",
+        "PhysicsImageShapeComponent",
+        "PhysicsThrowableComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "UIInfoComponent",
+        "VariableStorageComponent",
+        "VelocityComponent",
+        "gun_config"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "PhysicsImageShapeComponent",
+          "field": "material",
+          "value": "item_box2d_glass"
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/projectile_counter.xml",
+      "strict_xml": "PASS",
+      "root_tag": "Entity",
+      "component_tags": [
+        "AudioLoopComponent",
+        "Base",
+        "Entity",
+        "InheritTransformComponent",
+        "LuaComponent",
+        "ParticleEmitterComponent",
+        "ProjectileComponent",
+        "SpriteComponent",
+        "SpriteParticleEmitterComponent",
+        "Transform",
+        "config_explosion"
+      ],
+      "material_or_reaction_fields": [
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple_bright"
+        },
+        {
+          "tag": "ParticleEmitterComponent",
+          "field": "emitted_material_name",
+          "value": "spark_purple_bright"
+        }
+      ]
+    }
+  ],
+  "unexamined_literal_frontier": {
+    "count": 53,
+    "bytes": 122664,
+    "names": [
+      "data/scripts/gun/gun.lua",
+      "data/entities/projectiles/enlightened_laser_darkbeam.xml",
+      "data/entities/projectiles/enlightened_laser_elecbeam.xml",
+      "data/entities/projectiles/enlightened_laser_lightbeam.xml",
+      "data/entities/projectiles/enlightened_laser_fireball.xml",
+      "data/scripts/items/heart.lua",
+      "data/items_gfx/heart_extrahp.xml",
+      "data/scripts/items/broken_wand_spells.lua",
+      "data/scripts/items/broken_wand_throw.lua",
+      "data/entities/particles/water_electrocution.xml",
+      "data/entities/projectiles/egg_monster.xml",
+      "data/entities/projectiles/egg_slime.xml",
+      "data/entities/projectiles/egg_fire.xml",
+      "data/entities/projectiles/egg_purple.xml",
+      "data/props_gfx/die_pips.xml",
+      "data/scripts/items/die_roll.lua",
+      "data/scripts/items/die_status.lua",
+      "data/scripts/items/chest_random.lua",
+      "data/scripts/items/chest_random_super.lua",
+      "data/enemies_gfx/chest_mimic.xml",
+      "data/scripts/items/chest_leggy.lua",
+      "data/buildings_gfx/teleport_center.xml",
+      "data/scripts/buildings/teleport_liquid_check.lua",
+      "data/buildings_gfx/runes.xml",
+      "data/scripts/items/heart_fullhp.lua",
+      "data/items_gfx/heart.xml",
+      "data/entities/projectiles/deck/circle_acid.xml",
+      "data/entities/base_item_physics.xml",
+      "data/scripts/props/physics_trap.lua",
+      "data/particles/explosion_032.xml",
+      "data/entities/misc/electricity.xml",
+      "data/scripts/props/physics_trap_electricity_pulse.lua",
+      "data/particles/explosion_016_electric.xml",
+      "data/entities/projectiles/thunderball.xml",
+      "data/entities/misc/fire_5_frames.xml",
+      "data/scripts/props/physics_trap_ignite.lua",
+      "data/entities/projectiles/deck/mist_alcohol.xml",
+      "data/entities/base_torch_particle.xml",
+      "data/scripts/magic/moon_altar.lua",
+      "data/scripts/magic/moon_altar_extra.lua",
+      "data/entities/particles/particle_explosion/main_swirly_red.xml",
+      "data/entities/projectiles/circle_blood.xml",
+      "data/entities/projectiles/darkflame_stationary.xml",
+      "data/scripts/items/drop_money.lua",
+      "data/ragdolls/player/filenames.txt",
+      "data/enemies_gfx/player.xml",
+      "data/scripts/game_helpers.lua",
+      "data/entities/particles/image_emitters/potion_effect.xml",
+      "data/entities/animals/boss_alchemist/key_music.lua",
+      "data/entities/animals/boss_alchemist/projectile_counter.lua",
+      "data/entities/projectiles/deck/base_field.xml",
+      "data/particles/blast_out.xml",
+      "data/entities/animals/boss_alchemist/projectile_counter_away.lua"
+    ],
+    "origins_artifact": "generated/DEPENDENCY_STATE.json.cap.pending_exact_targets",
+    "disposition": "Original whole-third-frontier80-member resource boundary was reached. Parent then authorized potion-related priority; only the exact potion.lua link was read. Its sole import is already covered; remaining unrelated branches left unexamined."
+  },
+  "unresolved_dynamic_paths": [
+    {
+      "origin_member": "data/scripts/director_helpers.lua",
+      "line": 105,
+      "context": "local path = \"data/entities/items/\" .. chest .. \".xml\"",
+      "status": "nonliteral target not resolved"
+    },
+    {
+      "origin_member": "data/scripts/biome_scripts.lua",
+      "line": 110,
+      "context": "local entity_id = EntityLoad( \"data/entities/items/pickup/runestones/runestone_\" .. opt .. \".xml\", x, y-10 )",
+      "status": "nonliteral target not resolved"
+    }
+  ],
+  "source_attribution": "Pinned October2020 shipped WAK text; no independent author attribution. NOTE(Petri) is a comment about an override, not a verified attribution of LC/AP ingredient generation.",
+  "coverage_limits": [
+    "No May/current archive payloads read; their exact local paths were not needed by this followed October potion dependency.",
+    "No complete-path nightmare override, unlinked material/reaction files, generated engine data, or native code inspected.",
+    "A missing generator in this source graph does not prove absent/native implementation, nor any Eye/seed rule."
+  ],
+  "Eye_input_reads": 0,
+  "cipher_trials": 0
+}

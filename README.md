@@ -9,18 +9,18 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,927 executed variant/key pairs**.
-The latest Hutton1 moving-alphabet extension tested the other seven named
-lore keys; all63 full/header/body outputs read, no coherent Finnish or English.
-LUMIKKI was an exact prior overlap and was skipped. All63 full/body ordinary
-re-encryptions pass; printability is expected under the complete82 alphabet.
-These results reject the literal pairs only.
+Supplied-key trials now total **18,936 executed variant/key pairs**.
+The latest attempts tested LUMIKKI with Hutton2-style first-tile feedback,
+then eight lore words with a periodic mask in the nonzero83 gap carrier.
+All81 full/header/body outputs were read; none contains coherent Finnish or
+English. Ordinary full/body re-encryption passes for all81. These results
+reject the literal pairs only; complete82 printability is expected.
 Dictionary reading is complete for **1,162/1,162 constructions under one fixed
 cyclic-autokey setting**:10,458 outputs read,0 coherent text. The latest634
 constructions add5,706 readings and zero new cipher/key pairs. Other47 menu
-variants retain bounded inspection. No new statistical screen. Next: one
-LUMIKKI Hutton2-style current-first-tile-feedback rule from the published
-version2 mechanism; queued keys/rules have zero executions and are not counted.
+variants retain bounded inspection. No new statistical screen. Another trial
+needs a distinct, fully specified transition/key derivation; adding words to
+failed recipes alone is not the next step.
 All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
 are also inspected. The ledger distinguishes new pairs, replay readings,
 capacity skips and aliases; these failures do not exclude wider cipher families.
@@ -50,8 +50,9 @@ Kalevala openings contributed 208 new keys; 25 overlaps/50 repeated pairs are
 recorded separately. Source-fixed FI/EN inspection found no plaintext.
 [Local Lua](notes/GAME_MECHANISMS_LOCAL.md)
 resolves spell-deck and Sampo source gaps, without identifying an Eye encoder.
-The25 alchemy-name assets are now covered, but the recipe generator remains
-unlocated. The recovered Swapper page2 supplies no verified developer cipher rule.
+The25 alchemy-name assets and69 linked text members are covered. Ordinary
+potion selection was identified; LC/AP ingredient generation remains unlocated.
+The recovered Swapper page2 supplies no verified developer cipher rule.
 
 ## Historical October 9 decision
 

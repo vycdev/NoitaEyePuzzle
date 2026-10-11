@@ -1,0 +1,1713 @@
+{
+  "date": "2026-10-11",
+  "purpose": "Existing LOCAL LC/AP generator locator; source-only dependency continuation, not Eye/cipher screen.",
+  "owned_paths": [
+    "scripts/tier1_alchemy_linked_locator.py",
+    "results/tier1_alchemy_linked_locator_20261011/**"
+  ],
+  "initial_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "notes/UNCLEAR_TRIAGE.md",
+    "notes/GAME_MECHANISMS_LOCAL.md",
+    "notes/DEV_STATEMENTS.md"
+  ],
+  "document_pins": {
+    "AGENTS.md": {
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 206228,
+      "sha256": "4d5186847fe9bd3aa5491c364e74216dd2012ecdedef23e5fbac1c865abec156"
+    },
+    "notes/UNCLEAR_TRIAGE.md": {
+      "bytes": 15705,
+      "sha256": "f6b37ba4a17d9db57e02078fc9e2ea28d7367949783b63fd114e11f7ed0586dd"
+    },
+    "notes/GAME_MECHANISMS_LOCAL.md": {
+      "bytes": 10363,
+      "sha256": "e69bb6dbd4b83a4492a6836795ec698f741b767d434e68b7490e16eac7eb467e"
+    },
+    "notes/DEV_STATEMENTS.md": {
+      "bytes": 22837,
+      "sha256": "3d0e121272ce022cbff439ae938dc0486e44cc15b16e3aef4492e493d3f83ee0"
+    }
+  },
+  "metadata_allowlist_recorded_before_read": [
+    {
+      "path": "results/tier1_game_codebooks_20261010/INPUTS.json",
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:15, original S04 INPUTS receipt"
+    },
+    {
+      "path": "results/source_remaining_alchemy_20261011/RESULT.json",
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:127, exact source-only receipt link"
+    },
+    {
+      "path": "scripts/local_alchemy_locator_completion.py",
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:128, portable locator link; static reader definitions only"
+    },
+    {
+      "path": "scripts/tier1_final_tablet_keys.py",
+      "origin": "scripts/local_alchemy_locator_completion.py HELPER constant and guarded_helpers: exact own pure sha/index/payload definitions only",
+      "access": "Static AST read only; no module/CLI execution"
+    }
+  ],
+  "archive_allowlist": [
+    {
+      "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:21",
+      "bytes": 34614072,
+      "inherited_full_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+      "inherited_header_index_bytes": 654784,
+      "inherited_header_index_sha256": "a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83",
+      "full_archive_rehash": false
+    }
+  ],
+  "new_payload_allowlist": [
+    {
+      "member": "data/scripts/lib/utilities.lua",
+      "offset": 27414716,
+      "bytes": 21345,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/animals/enlightened_alchemist_init.lua",
+          "line": 1,
+          "literal_target": "data/scripts/lib/utilities.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/lib/utilities.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/scripts/animals/failed_alchemist_b_death.lua",
+          "line": 1,
+          "literal_target": "data/scripts/lib/utilities.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/lib/utilities.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/scripts/biomes/alchemist_secret.lua",
+          "line": 4,
+          "literal_target": "data/scripts/lib/utilities.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/lib/utilities.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/scripts/buildings/failed_alchemist_orb.lua",
+          "line": 1,
+          "literal_target": "data/scripts/lib/utilities.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/lib/utilities.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/scripts/buildings/failed_alchemist_orb_death.lua",
+          "line": 1,
+          "literal_target": "data/scripts/lib/utilities.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/lib/utilities.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+      "offset": 18858542,
+      "bytes": 3833,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/animals/enlightened_alchemist_init.lua",
+          "line": 18,
+          "literal_target": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+          "origin_depth": 0,
+          "context": "ComponentSetValue2( v, \"attack_ranged_entity_file\", \"data/entities/projectiles/enlightened_laser_dark_wand.xml\" )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/enlightened_alchemist.xml",
+          "line": 16,
+          "literal_target": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+          "origin_depth": 0,
+          "context": "attack_ranged_entity_file=\"data/entities/projectiles/enlightened_laser_dark_wand.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/crypt/enlightened_alchemist.xml",
+          "line": 16,
+          "literal_target": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+          "origin_depth": 0,
+          "context": "attack_ranged_entity_file=\"data/entities/projectiles/enlightened_laser_dark_wand.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_elec_wand.xml",
+      "offset": 18864122,
+      "bytes": 3962,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/animals/enlightened_alchemist_init.lua",
+          "line": 45,
+          "literal_target": "data/entities/projectiles/enlightened_laser_elec_wand.xml",
+          "origin_depth": 0,
+          "context": "ComponentSetValue2( v, \"attack_ranged_entity_file\", \"data/entities/projectiles/enlightened_laser_elec_wand.xml\" )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_light_wand.xml",
+      "offset": 18881437,
+      "bytes": 6155,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/animals/enlightened_alchemist_init.lua",
+          "line": 72,
+          "literal_target": "data/entities/projectiles/enlightened_laser_light_wand.xml",
+          "origin_depth": 0,
+          "context": "ComponentSetValue2( v, \"attack_ranged_entity_file\", \"data/entities/projectiles/enlightened_laser_light_wand.xml\" )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/enlightened_laser_fire_wand.xml",
+      "offset": 18874945,
+      "bytes": 3790,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/animals/enlightened_alchemist_init.lua",
+          "line": 99,
+          "literal_target": "data/entities/projectiles/enlightened_laser_fire_wand.xml",
+          "origin_depth": 0,
+          "context": "ComponentSetValue2( v, \"attack_ranged_entity_file\", \"data/entities/projectiles/enlightened_laser_fire_wand.xml\" )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/director_helpers.lua",
+      "offset": 25452519,
+      "bytes": 10248,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biomes/alchemist_secret.lua",
+          "line": 2,
+          "literal_target": "data/scripts/director_helpers.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/director_helpers.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/biome_scripts.lua",
+      "offset": 25445676,
+      "bytes": 6650,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biomes/alchemist_secret.lua",
+          "line": 3,
+          "literal_target": "data/scripts/biome_scripts.lua",
+          "origin_depth": 0,
+          "context": "dofile_once(\"data/scripts/biome_scripts.lua\")",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/chest_dark.xml",
+      "offset": 17531104,
+      "bytes": 1589,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biomes/alchemist_secret.lua",
+          "line": 34,
+          "literal_target": "data/entities/buildings/chest_dark.xml",
+          "origin_depth": 0,
+          "context": "EntityLoad( \"data/entities/buildings/chest_dark.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/projectiles/darkflame.xml",
+      "offset": 18843332,
+      "bytes": 2447,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/buildings/failed_alchemist_orb_death.lua",
+          "line": 15,
+          "literal_target": "data/entities/projectiles/darkflame.xml",
+          "origin_depth": 0,
+          "context": "shoot_projectile( entity_id, \"data/entities/projectiles/darkflame.xml\", pos_x, pos_y, vel_x, vel_y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/base_enemy_basic.xml",
+      "offset": 16260180,
+      "bytes": 2359,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/alchemist.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/enlightened_alchemist.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/failed_alchemist.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/failed_alchemist_b.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/boss_alchemist.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/crypt/enlightened_alchemist.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/crypt/failed_alchemist.xml",
+          "line": 3,
+          "literal_target": "data/entities/base_enemy_basic.xml",
+          "origin_depth": 0,
+          "context": "<Base file=\"data/entities/base_enemy_basic.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/potion_aggressive.xml",
+      "offset": 18001940,
+      "bytes": 5116,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/alchemist.xml",
+          "line": 17,
+          "literal_target": "data/entities/items/pickup/potion_aggressive.xml",
+          "origin_depth": 0,
+          "context": "attack_ranged_entity_file=\"data/entities/items/pickup/potion_aggressive.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/ragdolls/alchemist/filenames.txt",
+      "offset": 25145748,
+      "bytes": 297,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/alchemist.xml",
+          "line": 29,
+          "literal_target": "data/ragdolls/alchemist/filenames.txt",
+          "origin_depth": 0,
+          "context": "ragdoll_filenames_file=\"data/ragdolls/alchemist/filenames.txt\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/ragdolls/enlightened_alchemist/filenames.txt",
+      "offset": 25203279,
+      "bytes": 426,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/enlightened_alchemist.xml",
+          "line": 29,
+          "literal_target": "data/ragdolls/enlightened_alchemist/filenames.txt",
+          "origin_depth": 0,
+          "context": "ragdoll_filenames_file=\"data/ragdolls/enlightened_alchemist/filenames.txt\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/crypt/enlightened_alchemist.xml",
+          "line": 29,
+          "literal_target": "data/ragdolls/enlightened_alchemist/filenames.txt",
+          "origin_depth": 0,
+          "context": "ragdoll_filenames_file=\"data/ragdolls/enlightened_alchemist/filenames.txt\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/particles/explosion_016_plasma_pink.xml",
+      "offset": 22715755,
+      "bytes": 413,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/failed_alchemist.xml",
+          "line": 23,
+          "literal_target": "data/particles/explosion_016_plasma_pink.xml",
+          "origin_depth": 0,
+          "context": "explosion_sprite=\"data/particles/explosion_016_plasma_pink.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/crypt/failed_alchemist.xml",
+          "line": 23,
+          "literal_target": "data/particles/explosion_016_plasma_pink.xml",
+          "origin_depth": 0,
+          "context": "explosion_sprite=\"data/particles/explosion_016_plasma_pink.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/ragdolls/failed_alchemist/filenames.txt",
+      "offset": 25205554,
+      "bytes": 506,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/failed_alchemist.xml",
+          "line": 54,
+          "literal_target": "data/ragdolls/failed_alchemist/filenames.txt",
+          "origin_depth": 0,
+          "context": "ragdoll_filenames_file=\"data/ragdolls/failed_alchemist/filenames.txt\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/crypt/failed_alchemist.xml",
+          "line": 54,
+          "literal_target": "data/ragdolls/failed_alchemist/filenames.txt",
+          "origin_depth": 0,
+          "context": "ragdoll_filenames_file=\"data/ragdolls/failed_alchemist/filenames.txt\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+      "offset": 16788879,
+      "bytes": 3818,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/boss_alchemist.xml",
+          "line": 16,
+          "literal_target": "data/entities/animals/boss_alchemist/wand_orb.xml",
+          "origin_depth": 0,
+          "context": "attack_ranged_entity_file=\"data/entities/animals/boss_alchemist/wand_orb.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/death.lua",
+      "offset": 16763269,
+      "bytes": 977,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/boss_alchemist.xml",
+          "line": 112,
+          "literal_target": "data/entities/animals/boss_alchemist/death.lua",
+          "origin_depth": 0,
+          "context": "script_death=\"data/entities/animals/boss_alchemist/death.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/projectile_counter_create.lua",
+      "offset": 16787948,
+      "bytes": 568,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/boss_alchemist.xml",
+          "line": 165,
+          "literal_target": "data/entities/animals/boss_alchemist/projectile_counter_create.lua",
+          "origin_depth": 0,
+          "context": "script_source_file=\"data/entities/animals/boss_alchemist/projectile_counter_create.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/projectile_counter_create_damage.lua",
+      "offset": 16788517,
+      "bytes": 361,
+      "depth": 1,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/boss_alchemist.xml",
+          "line": 171,
+          "literal_target": "data/entities/animals/boss_alchemist/projectile_counter_create_damage.lua",
+          "origin_depth": 0,
+          "context": "script_damage_received=\"data/entities/animals/boss_alchemist/projectile_counter_create_damage.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/base_projectile.xml",
+      "offset": 16285669,
+      "bytes": 312,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+          "line": 2,
+          "literal_target": "data/entities/base_projectile.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_projectile.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_elec_wand.xml",
+          "line": 2,
+          "literal_target": "data/entities/base_projectile.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_projectile.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_light_wand.xml",
+          "line": 2,
+          "literal_target": "data/entities/base_projectile.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_projectile.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_fire_wand.xml",
+          "line": 2,
+          "literal_target": "data/entities/base_projectile.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_projectile.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/projectiles/darkflame.xml",
+          "line": 5,
+          "literal_target": "data/entities/base_projectile.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_projectile.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+          "line": 6,
+          "literal_target": "data/entities/base_projectile.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_projectile.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/projectiles/enlightened_laser_dark.lua",
+      "offset": 27622978,
+      "bytes": 917,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_dark_wand.xml",
+          "line": 37,
+          "literal_target": "data/scripts/projectiles/enlightened_laser_dark.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/projectiles/enlightened_laser_dark.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/projectiles/enlightened_laser_elec.lua",
+      "offset": 27623896,
+      "bytes": 910,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_elec_wand.xml",
+          "line": 37,
+          "literal_target": "data/scripts/projectiles/enlightened_laser_elec.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/projectiles/enlightened_laser_elec.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/projectiles/enlightened_laser_light.lua",
+      "offset": 27625730,
+      "bytes": 924,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_light_wand.xml",
+          "line": 37,
+          "literal_target": "data/scripts/projectiles/enlightened_laser_light.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/projectiles/enlightened_laser_light.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/projectiles/enlightened_laser_fire.lua",
+      "offset": 27624807,
+      "bytes": 922,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/enlightened_laser_fire_wand.xml",
+          "line": 37,
+          "literal_target": "data/scripts/projectiles/enlightened_laser_fire.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/projectiles/enlightened_laser_fire.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/heart.xml",
+      "offset": 17977897,
+      "bytes": 1116,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/director_helpers.lua",
+          "line": 127,
+          "literal_target": "data/entities/items/pickup/heart.xml",
+          "origin_depth": 1,
+          "context": "local entity = EntityLoad( \"data/entities/items/pickup/heart.xml\", x, y)",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 137,
+          "literal_target": "data/entities/items/pickup/heart.xml",
+          "origin_depth": 1,
+          "context": "local entity = EntityLoad( \"data/entities/items/pickup/heart.xml\", x, y)",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/broken_wand.xml",
+      "offset": 17907302,
+      "bytes": 5039,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 92,
+          "literal_target": "data/entities/items/pickup/broken_wand.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/broken_wand.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/thunderstone.xml",
+      "offset": 18026530,
+      "bytes": 4119,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 94,
+          "literal_target": "data/entities/items/pickup/thunderstone.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/thunderstone.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/brimstone.xml",
+      "offset": 17898457,
+      "bytes": 8844,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 96,
+          "literal_target": "data/entities/items/pickup/brimstone.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/brimstone.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_monster.xml",
+      "offset": 17926373,
+      "bytes": 4385,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 98,
+          "literal_target": "data/entities/items/pickup/egg_monster.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/egg_monster.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_slime.xml",
+      "offset": 17939587,
+      "bytes": 4425,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 100,
+          "literal_target": "data/entities/items/pickup/egg_slime.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/egg_slime.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_fire.xml",
+      "offset": 17918557,
+      "bytes": 4414,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 102,
+          "literal_target": "data/entities/items/pickup/egg_fire.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/egg_fire.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/egg_purple.xml",
+      "offset": 17930759,
+      "bytes": 4433,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 104,
+          "literal_target": "data/entities/items/pickup/egg_purple.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/egg_purple.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/physics_die.xml",
+      "offset": 17992741,
+      "bytes": 3540,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 118,
+          "literal_target": "data/entities/items/pickup/physics_die.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/physics_die.xml\", x, y-12 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/potion.xml",
+      "offset": 17996282,
+      "bytes": 5657,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 120,
+          "literal_target": "data/entities/items/pickup/potion.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/potion.xml\", x, y-2 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/chest_random.xml",
+      "offset": 17915221,
+      "bytes": 1328,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 146,
+          "literal_target": "data/entities/items/pickup/chest_random.xml",
+          "origin_depth": 1,
+          "context": "local entity = EntityLoad( \"data/entities/items/pickup/chest_random.xml\", x, y)",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/chest_random_super.xml",
+      "offset": 17916550,
+      "bytes": 2006,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 148,
+          "literal_target": "data/entities/items/pickup/chest_random_super.xml",
+          "origin_depth": 1,
+          "context": "local entity = EntityLoad( \"data/entities/items/pickup/chest_random_super.xml\", x, y)",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/chest_mimic.xml",
+      "offset": 16367564,
+      "bytes": 2017,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 153,
+          "literal_target": "data/entities/animals/chest_mimic.xml",
+          "origin_depth": 1,
+          "context": "local entity = EntityLoad( \"data/entities/animals/chest_mimic.xml\", x, y)",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/chest_leggy.xml",
+      "offset": 17913713,
+      "bytes": 1507,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 155,
+          "literal_target": "data/entities/items/pickup/chest_leggy.xml",
+          "origin_depth": 1,
+          "context": "local entity = EntityLoad( \"data/entities/items/pickup/chest_leggy.xml\", x, y)",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/_debug/debug_marker.xml",
+      "offset": 20186222,
+      "bytes": 195,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 170,
+          "literal_target": "data/entities/_debug/debug_marker.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/_debug/debug_marker.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/teleport_boss_arena.xml",
+      "offset": 17600498,
+      "bytes": 305,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 175,
+          "literal_target": "data/entities/buildings/teleport_boss_arena.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/buildings/teleport_boss_arena.xml\", x, y - 4 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 182,
+          "literal_target": "data/entities/buildings/teleport_boss_arena.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/buildings/teleport_boss_arena.xml\", x, y - 4 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/teleport_liquid_powered.xml",
+      "offset": 17630437,
+      "bytes": 3831,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 177,
+          "literal_target": "data/entities/buildings/teleport_liquid_powered.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/buildings/teleport_liquid_powered.xml\", x, y - 4 )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/runes.xml",
+      "offset": 17586505,
+      "bytes": 164,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 187,
+          "literal_target": "data/entities/buildings/runes.xml",
+          "origin_depth": 1,
+          "context": "--EntityLoad( \"data/entities/buildings/runes.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": true
+        }
+      ]
+    },
+    {
+      "member": "data/entities/items/pickup/heart_fullhp.xml",
+      "offset": 17981279,
+      "bytes": 1132,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 191,
+          "literal_target": "data/entities/items/pickup/heart_fullhp.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/heart_fullhp.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/death.lua",
+          "line": 15,
+          "literal_target": "data/entities/items/pickup/heart_fullhp.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/items/pickup/heart_fullhp.xml\",  x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/wand_trap_circle_acid.xml",
+      "offset": 17662669,
+      "bytes": 162,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 196,
+          "literal_target": "data/entities/buildings/wand_trap_circle_acid.xml",
+          "origin_depth": 1,
+          "context": "-- EntityLoad( \"data/entities/buildings/wand_trap_circle_acid.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": true
+        }
+      ]
+    },
+    {
+      "member": "data/entities/props/physics_trap_circle_acid.xml",
+      "offset": 19927203,
+      "bytes": 2984,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 197,
+          "literal_target": "data/entities/props/physics_trap_circle_acid.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/props/physics_trap_circle_acid.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/wand_trap_electricity.xml",
+      "offset": 17662832,
+      "bytes": 150,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 202,
+          "literal_target": "data/entities/buildings/wand_trap_electricity.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/buildings/wand_trap_electricity.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/props/physics_trap_electricity.xml",
+      "offset": 19930188,
+      "bytes": 4652,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 207,
+          "literal_target": "data/entities/props/physics_trap_electricity.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/props/physics_trap_electricity.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/wand_trap_ignite.xml",
+      "offset": 17662983,
+      "bytes": 152,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 211,
+          "literal_target": "data/entities/buildings/wand_trap_ignite.xml",
+          "origin_depth": 1,
+          "context": "-- EntityLoad( \"data/entities/buildings/wand_trap_ignite.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": true
+        }
+      ]
+    },
+    {
+      "member": "data/entities/props/physics_trap_ignite.xml",
+      "offset": 19939247,
+      "bytes": 5416,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 212,
+          "literal_target": "data/entities/props/physics_trap_ignite.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/props/physics_trap_ignite.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/props/physics_torch_stand.xml",
+      "offset": 19920894,
+      "bytes": 2054,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 216,
+          "literal_target": "data/entities/props/physics_torch_stand.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/props/physics_torch_stand.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/buildings/moon_altar.xml",
+      "offset": 17564900,
+      "bytes": 378,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 220,
+          "literal_target": "data/entities/buildings/moon_altar.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/buildings/moon_altar.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/misc/loose_chunks.xml",
+      "offset": 18296857,
+      "bytes": 342,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/scripts/biome_scripts.lua",
+          "line": 224,
+          "literal_target": "data/entities/misc/loose_chunks.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/misc/loose_chunks.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/buildings/chest_dark.lua",
+      "offset": 26133580,
+      "bytes": 2112,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/buildings/chest_dark.xml",
+          "line": 38,
+          "literal_target": "data/scripts/buildings/chest_dark.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/buildings/chest_dark.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/particles/darkflame.xml",
+      "offset": 22680245,
+      "bytes": 325,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/darkflame.xml",
+          "line": 37,
+          "literal_target": "data/particles/darkflame.xml",
+          "origin_depth": 1,
+          "context": "explosion_sprite=\"data/particles/darkflame.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/projectiles_gfx/darkflame.xml",
+      "offset": 24433574,
+      "bytes": 639,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/darkflame.xml",
+          "line": 68,
+          "literal_target": "data/projectiles_gfx/darkflame.xml",
+          "origin_depth": 1,
+          "context": "image_file=\"data/projectiles_gfx/darkflame.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/projectiles/darkflame.lua",
+      "offset": 27614812,
+      "bytes": 416,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/projectiles/darkflame.xml",
+          "line": 81,
+          "literal_target": "data/scripts/projectiles/darkflame.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/projectiles/darkflame.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/base_humanoid.xml",
+      "offset": 16274378,
+      "bytes": 6219,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/base_enemy_basic.xml",
+          "line": 2,
+          "literal_target": "data/entities/base_humanoid.xml",
+          "origin_depth": 1,
+          "context": "<Base file=\"data/entities/base_humanoid.xml\" >",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/ragdolls/zombie/filenames.txt",
+      "offset": 25418397,
+      "bytes": 430,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/base_enemy_basic.xml",
+          "line": 24,
+          "literal_target": "data/ragdolls/zombie/filenames.txt",
+          "origin_depth": 1,
+          "context": "ragdoll_filenames_file=\"data/ragdolls/zombie/filenames.txt\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/enemies_gfx/zombie.xml",
+      "offset": 16216568,
+      "bytes": 7239,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/base_enemy_basic.xml",
+          "line": 36,
+          "literal_target": "data/enemies_gfx/zombie.xml",
+          "origin_depth": 1,
+          "context": "image_file=\"data/enemies_gfx/zombie.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/items/potion_aggressive.lua",
+      "offset": 27393394,
+      "bytes": 1079,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/items/pickup/potion_aggressive.xml",
+          "line": 45,
+          "literal_target": "data/scripts/items/potion_aggressive.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/scripts/items/potion_aggressive.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/items/potion_effect.lua",
+      "offset": 27394474,
+      "bytes": 733,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/items/pickup/potion_aggressive.xml",
+          "line": 50,
+          "literal_target": "data/scripts/items/potion_effect.lua",
+          "origin_depth": 1,
+          "context": "script_item_picked_up=\"data/scripts/items/potion_effect.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/particles/ray.xml",
+      "offset": 22907369,
+      "bytes": 321,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/items/pickup/potion_aggressive.xml",
+          "line": 164,
+          "literal_target": "data/particles/ray.xml",
+          "origin_depth": 1,
+          "context": "sprite_file=\"data/particles/ray.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/projectiles_gfx/orb_dark.xml",
+      "offset": 24500884,
+      "bytes": 384,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+          "line": 68,
+          "literal_target": "data/projectiles_gfx/orb_dark.xml",
+          "origin_depth": 1,
+          "context": "image_file=\"data/projectiles_gfx/orb_dark.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/particles/spark_electric.xml",
+      "offset": 22990527,
+      "bytes": 330,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+          "line": 89,
+          "literal_target": "data/particles/spark_electric.xml",
+          "origin_depth": 1,
+          "context": "sprite_file=\"data/particles/spark_electric.xml\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/init.lua",
+      "offset": 16772799,
+      "bytes": 967,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+          "line": 116,
+          "literal_target": "data/entities/animals/boss_alchemist/init.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/entities/animals/boss_alchemist/init.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/create_wand.lua",
+      "offset": 16762311,
+      "bytes": 957,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/wand_orb.xml",
+          "line": 123,
+          "literal_target": "data/entities/animals/boss_alchemist/create_wand.lua",
+          "origin_depth": 1,
+          "context": "script_source_file=\"data/entities/animals/boss_alchemist/create_wand.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/key.xml",
+      "offset": 16773767,
+      "bytes": 2104,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/death.lua",
+          "line": 18,
+          "literal_target": "data/entities/animals/boss_alchemist/key.xml",
+          "origin_depth": 1,
+          "context": "EntityLoad( \"data/entities/animals/boss_alchemist/key.xml\",  x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/projectile_counter.xml",
+      "offset": 16785295,
+      "bytes": 2326,
+      "depth": 2,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/projectile_counter_create.lua",
+          "line": 6,
+          "literal_target": "data/entities/animals/boss_alchemist/projectile_counter.xml",
+          "origin_depth": 1,
+          "context": "local eid = EntityLoad( \"data/entities/animals/boss_alchemist/projectile_counter.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        },
+        {
+          "origin_member": "data/entities/animals/boss_alchemist/projectile_counter_create_damage.lua",
+          "line": 8,
+          "literal_target": "data/entities/animals/boss_alchemist/projectile_counter.xml",
+          "origin_depth": 1,
+          "context": "local eid = EntityLoad( \"data/entities/animals/boss_alchemist/projectile_counter.xml\", x, y )",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    },
+    {
+      "member": "data/scripts/items/potion.lua",
+      "offset": 27390531,
+      "bytes": 2862,
+      "depth": 3,
+      "origin_links": [
+        {
+          "origin_member": "data/entities/items/pickup/potion.xml",
+          "line": 46,
+          "literal_target": "data/scripts/items/potion.lua",
+          "origin_depth": 2,
+          "context": "script_source_file=\"data/scripts/items/potion.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ]
+    }
+  ],
+  "Eye_input_reads": 0,
+  "cipher_trials": 0,
+  "execution": "Static metadata/text only; no game/source/native execution; no new source retrieval.",
+  "archive": {
+    "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+    "bytes": 34614072,
+    "entry_count": 12144,
+    "header_index_bytes": 654784,
+    "header_index_sha256": "a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83",
+    "inherited_full_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "full_hash_recomputed": false,
+    "full_hash_attribution": "results/tier1_game_codebooks_20261010/INPUTS.json and notes/GAME_MECHANISMS_LOCAL.md; stat/header/index verified, individual selected payloads separately pinned"
+  },
+  "method": "Literal data/*.lua/xml/txt dependencies only from25 already inspected roots; root text reopened ONLY to extract links, not to repeat alchemy audit. PNG links recorded but payload not read.",
+  "resource_caps": {
+    "new_members": 80,
+    "new_bytes": 1048576,
+    "linked_depth": 3
+  },
+  "previously_inspected_roots_recorded_before_reference_extraction": [
+    {
+      "member": "data/scripts/animals/enlightened_alchemist_init.lua",
+      "offset": 25488386,
+      "bytes": 3929,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/scripts/animals/failed_alchemist_b_death.lua",
+      "offset": 25492907,
+      "bytes": 411,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/scripts/biomes/alchemist_secret.lua",
+      "offset": 25528416,
+      "bytes": 1201,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/scripts/buildings/failed_alchemist_orb.lua",
+      "offset": 26149373,
+      "bytes": 464,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/scripts/buildings/failed_alchemist_orb_death.lua",
+      "offset": 26149838,
+      "bytes": 744,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/biome/alchemist_secret.xml",
+      "offset": 1003987,
+      "bytes": 4176,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/buildings_gfx/failed_alchemist_orb.xml",
+      "offset": 14890598,
+      "bytes": 347,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/enemies_gfx/alchemist.xml",
+      "offset": 14970455,
+      "bytes": 6638,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/enemies_gfx/enlightened_alchemist.xml",
+      "offset": 15226155,
+      "bytes": 2061,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/enemies_gfx/failed_alchemist.xml",
+      "offset": 15242726,
+      "bytes": 3721,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/enemies_gfx/failed_alchemist_b.xml",
+      "offset": 15247438,
+      "bytes": 1330,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/alchemist.xml",
+      "offset": 16319659,
+      "bytes": 3092,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/enlightened_alchemist.xml",
+      "offset": 16395803,
+      "bytes": 3370,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/failed_alchemist.xml",
+      "offset": 16399174,
+      "bytes": 3199,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/failed_alchemist_b.xml",
+      "offset": 16402374,
+      "bytes": 5354,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/boss_alchemist.xml",
+      "offset": 16752938,
+      "bytes": 5804,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/boss_alchemist_sprite.xml",
+      "offset": 16758743,
+      "bytes": 2076,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/boss_alchemist/enlightened_alchemist_boss.xml",
+      "offset": 16768840,
+      "bytes": 2086,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/crypt/enlightened_alchemist.xml",
+      "offset": 17343469,
+      "bytes": 3341,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/animals/crypt/failed_alchemist.xml",
+      "offset": 17346811,
+      "bytes": 3194,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/entities/buildings/failed_alchemist_orb.xml",
+      "offset": 17542608,
+      "bytes": 2065,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_dark.xml",
+      "offset": 22701450,
+      "bytes": 347,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_elec.xml",
+      "offset": 22702130,
+      "bytes": 347,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_fire.xml",
+      "offset": 22702859,
+      "bytes": 347,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_light.xml",
+      "offset": 22703640,
+      "bytes": 348,
+      "origin": "notes/GAME_MECHANISMS_LOCAL.md:75..96 and115..116; prior25-member scope"
+    }
+  ],
+  "fixture_checks": {
+    "literal_XML_Lua_and_image_classification": "PASS",
+    "dynamic_paths_not_invented": "PASS"
+  },
+  "execution_source": {
+    "bytes": 14744,
+    "sha256": "7d3f15eb90f91c4aa933238ed1c1394b14267afda92efbc64f27b0ba1a972260",
+    "canonical_LF_sha256": "7d3f15eb90f91c4aa933238ed1c1394b14267afda92efbc64f27b0ba1a972260"
+  },
+  "source_change_before_selected_frontier_access": {
+    "initial_source": {
+      "bytes": 13662,
+      "sha256": "7151cc9ffea7c7cf227edb6b3e57962a8ae310917b1551fb4b0ef630c7252b97",
+      "canonical_LF_sha256": "7151cc9ffea7c7cf227edb6b3e57962a8ae310917b1551fb4b0ef630c7252b97"
+    },
+    "initial_snapshot": "generated/EXECUTED_SOURCE_INITIAL.py",
+    "initial_execution_scope": "prepare plus19-member and49-member complete literal frontier reads;68 newmembers/180173B",
+    "current_source": {
+      "bytes": 14787,
+      "sha256": "e710269137a3e60f43e182ccb047990a33d0433c01c85c2daafa7d328f9fb424",
+      "canonical_LF_sha256": "e710269137a3e60f43e182ccb047990a33d0433c01c85c2daafa7d328f9fb424"
+    },
+    "change": "Add exact previously recorded --member selection to prioritize potion-content/LCAP dependencies. Preserve unexamined unrelated frontier. No Eye data or cipher computation; local80/1MiB/depth3 resource boundary unchanged.",
+    "authorization": "Parent explicitly authorized direct potion.lua and relevant literal potion/LCAP dependencies, no user permission needed."
+  },
+  "selected_frontier_decisions": [
+    {
+      "member": "data/scripts/items/potion.lua",
+      "origin_links": [
+        {
+          "origin_member": "data/entities/items/pickup/potion.xml",
+          "line": 46,
+          "literal_target": "data/scripts/items/potion.lua",
+          "origin_depth": 2,
+          "context": "script_source_file=\"data/scripts/items/potion.lua\"",
+          "text_member": true,
+          "comment_or_inactive_possible": false
+        }
+      ],
+      "reason": "Root authorized prioritizing exact potion-content/LC/AP literal links; unrelated recorded branches remain unexamined.",
+      "recorded_before_payload_access": true
+    }
+  ],
+  "post_payload_portability_correction": {
+    "executed_selected_payload_source": {
+      "bytes": 14787,
+      "sha256": "e710269137a3e60f43e182ccb047990a33d0433c01c85c2daafa7d328f9fb424",
+      "canonical_LF_sha256": "e710269137a3e60f43e182ccb047990a33d0433c01c85c2daafa7d328f9fb424"
+    },
+    "snapshot": "generated/EXECUTED_SOURCE_SELECTED.py",
+    "current_source": {
+      "bytes": 14744,
+      "sha256": "7d3f15eb90f91c4aa933238ed1c1394b14267afda92efbc64f27b0ba1a972260",
+      "canonical_LF_sha256": "7d3f15eb90f91c4aa933238ed1c1394b14267afda92efbc64f27b0ba1a972260"
+    },
+    "change": "Finalizer manifests optional historical snapshots only when present and gives exact5 portable commands. No payload rereads, numerical changes or expanded scope. Fresh preparation does not require an old ignored execution snapshot.",
+    "execution_scope": "The14787-byte selected source read potion.lua; current corrected source only finalizes receipt."
+  },
+  "metadata_input_pins_at_access": {
+    "results/tier1_game_codebooks_20261010/INPUTS.json": {
+      "bytes": 43116,
+      "sha256": "61b4707d41d93099284fcdc6333a8b4d81ade51f64c8204de2f661dc6f8676a0"
+    },
+    "results/source_remaining_alchemy_20261011/RESULT.json": {
+      "bytes": 6978,
+      "sha256": "e7261e670ec1941186003bce6b133aa155087a0dd82cbfc3bc5cb922599e365e"
+    },
+    "scripts/local_alchemy_locator_completion.py": {
+      "bytes": 7279,
+      "sha256": "3dc39e28ddb83100ff7edf522bf0fdf0743d4a9e5ca3ef3391a47175f56cddee",
+      "scope": "static archive-reader/provenance reference only"
+    },
+    "scripts/tier1_final_tablet_keys.py": {
+      "bytes": 27425,
+      "sha256": "ec1c5b9ddef62f6eeec0deaba9866c7792a0d6cf7e8b640173d90d9adae87801",
+      "canonical_LF_sha256": "bd37ba31ea79d9f14f2068940c14d9e55c703c1398895f1e773ab111913b1886",
+      "scope": "static AST sha/index/payload definitions only; no module execution"
+    }
+  }
+}

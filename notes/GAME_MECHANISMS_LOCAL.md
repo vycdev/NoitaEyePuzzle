@@ -145,6 +145,40 @@ does not prove archive-wide absence or native implementation; linked bases,
 other filenames and native code remain outside this source check. No necessary
 recording, login or additional download has been evidenced.
 
+### October 11 literal dependency continuation
+
+The [linked source receipt](../results/tier1_alchemy_linked_locator_20261011/RESULT.json),
+[semantic findings](../results/tier1_alchemy_linked_locator_20261011/FINDINGS.md)
+and [portable locator](../scripts/tier1_alchemy_linked_locator.py) extend the
+bounded scope by69 text members/183,035 bytes, additional to the25 alchemy-name
+members. Each exact target and originating source line was recorded before
+access. Previously covered roots were reopened only for dependency extraction;
+their content audit was not repeated. No game/Lua/native code was executed.
+
+The direct chain reaches potion_aggressive.lua and potion.xml:46 -> potion.lua.
+The aggressive initializer chooses among14 material entries. The ordinary
+initializer chooses ready-made contents from11 standard/12 magic entries,
+with rare regeneration-liquid/purifying-powder identifiers, storage/date
+overrides and a1000-unit fill. This selects finished materials, not the
+ingredients or recipes that produce them. Its sole exact import, utilities.lua,
+was already followed. Neither this observation nor its NOTE(Petri) override
+comment establishes LC/AP authorship, native RNG identity or an Eye relation.
+
+The initial80-member boundary stopped the next whole frontier before access.
+The authorized direct potion dependency brought coverage from68 to69;53
+unrelated third-layer text targets/122,664 bytes remain unexamined. Two dynamic
+paths, the incomplete nightmare-override path, image links, unlinked files,
+native code and May/current payloads remain outside scope. Five new strict XML
+errors were retained alongside the six historical errors; no repairs were made.
+
+**UNCLEAR:** the LC/AP ingredient generator remains unlocated, with no absence
+or native-implementation claim. This continuation adds0 Eye inputs/0 cipher
+trials.73 ignored artifacts have size/SHA manifests; the receipt preserves both
+payload-execution source revisions and the later finalization-only portability
+correction. That correction reread no payload. The five portable regeneration
+commands reproduce source extraction; semantic read credit requires inspection.
+No recording, login, new download or external post was needed.
+
 ## Tablet key sources — October 11 continuation
 
 The [source-only receipt](../results/tier1_final_tablet_keys_20261011/RESULT.json)

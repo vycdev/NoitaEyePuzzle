@@ -93,6 +93,13 @@ members; five matched candidates, linked bases and native code were outside
 scope. This does not establish absence or a native recipe algorithm. No new
 download, login, contact or external post was needed.
 
+October11 bounded source update: [69 linked October text members](GAME_MECHANISMS_LOCAL.md#october-11-literal-dependency-continuation)
+include ordinary potion initialization, which selects finished materials rather
+than LC/AP ingredient recipes. The ingredient generator remains unlocated.
+The NOTE(Petri) override comment does not establish its author or a preferred
+Eye cipher. Earlier source limits above remain historical; no individual
+authorship or solved-secret encoding style follows from this continuation.
+
 ## Verified recorded statements
 
 Speaker: **Arvi Teikari / Hempuli**, whose alias is confirmed on the

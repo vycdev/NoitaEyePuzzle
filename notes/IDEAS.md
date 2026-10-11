@@ -1,8 +1,8 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,338 additional executed literal pairs; cumulative 18,927, including 2,352 historical precluded pairs. Latest seven Hutton1 lore keys executed once each; prior LUMIKKI overlap skipped; aliases/capacity/replays stay separate.
-SIGNAL today: none; 20,970 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
-Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage now1162/1162, with0 unread; other47 menu variants remain separately bounded.
-Next: one LUMIKKI Hutton2-style first-tile-feedback rule, derived from the published version2 mechanism; queued,0 executions. No keyword expansion under the failed Hutton1 rule is queued.
+Ideas recorded today: 2,347 additional executed literal pairs; cumulative 18,936, including 2,352 historical precluded pairs. Latest: one LUMIKKI/Hutton2 pair and eight periodic-mask lore pairs; aliases/capacity/replays stay separate.
+SIGNAL today: none; 21,051 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
+Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
+Next: identify a distinct, fully specified transition/key derivation before another trial; do not expand failed word lists alone. The linked potion check is complete within69 members; LC/AP generation remains unlocated. No user download is needed.
 
 # Idea ledger
 
@@ -20,7 +20,7 @@ parameter menu; at most one hour. It had zero executions when recorded.
 Completed: seven new pairs,63 outputs actually read,0 coherent FI/EN; details
 in the named receipt below. The executed rule source remains unchanged.
 
-Next distinct proposal, not executed: LUMIKKI with the published Hutton2-style
+Prior queued proposal, now executed below: LUMIKKI with the published Hutton2-style
 current-first-tile feedback. The pinned source's classic(version=2) control
 adds1+base-index(A[0]) to the periodic shift; actual Eye trials so far omit
 that term. Proposed complete82 shift is
@@ -32,6 +32,39 @@ precede any Eye access. This changes the transition rule; no additional key
 menu is proposed. No Noita source connection, flatness or mod101 explanation
 is claimed. Read-only planning used named instructions/ledger/map/dev notes
 and the two local Hutton scripts;0 payload reads/tests/edits/executions.
+
+October11 root execution scope, before computation: own
+scripts/tier1_hutton2_gap.py and results/tier1_hutton2_gap_20261011/.
+Reuse the six pure pinned Hutton1 functions, adding only the declared first-tile
+term at the encoder/decoder shift sites. Exact inputs: that source and its
+INPUTS/RESULT/SOURCE_NOTE, named instructions/ledger/map, the published
+implementation read as text, and canonical messages.json only after synthetic
+fixtures. One literal LUMIKKI key, one setting, at most about an hour;
+no corpus/scorer/null/fitting/menu/reviewer/map entry. Published version2
+was rechecked as text; no downloaded code execution. This note preceded Eye
+execution. Completed:1 pair/9 outputs read,0 coherent; details below.
+
+October11 cheap direct screen, recorded before computation and now completed: repeat the
+original eight lore-word primers periodically in the existing complete82/
+nonzero83 gap carrier. This is the literal periodic Vigenere-style recurrence,
+not the prior lag-L decoded-plaintext feedback rule and not straight F83
+substitution from A58. Let D be the pinned numeric_mixed83 word alphabet,
+R its inverse, P the fixed Unicode-sorted82 inventory, k[t]=P.index(K[t modL]).
+Decode `q=(R(c[t+1])-R(c[t])) mod83-1`, `p=(q-k[t]) mod82`; encode distance
+`1+(p+k[t]) mod82`. c0 metadata/header15/carried body. One word derives D
+and its mask; no seed/offset/phase/clock menu. Nonzero distances prevent repeats;
+opposite distances permit ABA. Equal plaintext at the same key phase produces
+R-conjugate translations, with no claim that every observed isomorph meets
+that condition. Expected: sustained coherent FI/EN and ordinary reencryption.
+The83 carrier is an invented adaptation authorized by the user's classic-cipher
+request; no Noita source connection or mod101/flatness claim. Geometry owns
+scripts/tier1_periodic_mask_gap.py and results/tier1_periodic_mask_gap_20261011/
+in its existing isolated worktree; root owns docs/import/Git. Exact instructions/
+ledger/map, named prior plaintext-feedback source/INPUTS/RESULT/rows, pure
+keyword helper, original eight key-packet entries and canonical messages after
+known-key controls only. At most about1hour; no scorer/null/fitting/reviewer/map.
+The exact duplicate check preceded implementation. Completed:8 new pairs,
+72 outputs read,0 coherent FI/EN; the linked receipt below records the result.
 
 Tier 1 is exploratory: about one hour per screen, matched nulls for statistics, no
 freezes, independent reviews or research-map entries. SIGNAL / NOTHING /
@@ -52,6 +85,14 @@ the index. Source-only limitations are triaged separately from cipher failures.
 1 LOCAL, 7 NEEDS_RULE, 2 NO_PAYLOAD, 9 NO_SUPPORT, 0 evidenced USER_ACCESS blockers.
 The original Q&A/known Discord context gaps are separate; no Steam download is
 currently justified. Missing source-to-Eye rules are not user permission gaps.
+
+The [linked alchemy locator](../results/tier1_alchemy_linked_locator_20261011/FINDINGS.md)
+followed69 additional-to-prior25 October text members,183,035 bytes. The direct
+potion.lua initializer selects ready-made contents from11 standard/12 magic
+entries; it does not generate LC/AP ingredient recipes. The remaining53
+unrelated third-layer targets and nonliteral/native paths were not inspected.
+**UNCLEAR** remains source location, not absence or a new cipher test:
+0 Eye inputs/0 cipher pairs. See [the bounded source record](GAME_MECHANISMS_LOCAL.md).
 
 ## Current priority: literal cipher/key pairs
 
@@ -1033,6 +1074,51 @@ preserved, and0 new runs/readings/pairs are credited. The
 records both hashes. The hashes agent owned only
 scripts/tier1_letter_crc_xgak.py and its result folder in its separate task
 worktree. Root owns docs/import/Git. No new source search or Tier2 work.
+
+### Periodic lore-word mask in the nonzero83 carrier
+
+| Hypothesis / independent keys | Expected observation | Tier1 test / result |
+| --- | --- | --- |
+| A repeating lore-word mask decodes the complete82 gap alphabet;1 word derives mask and label order. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:8 distinct new pairs/72 FULL/header15/carried-BODY outputs read,0 coherent;8,216 full/7,136 body slots,0 UNKNOWN;72 ordinary full+72 body checks. |
+
+[Eight literal rows](../results/tier1_periodic_mask_gap_20261011/KEY_TRIAL_ROWS.md),
+[result/pins](../results/tier1_periodic_mask_gap_20261011/RESULT.json) and
+[exact regeneration/scope](../results/tier1_periodic_mask_gap_20261011/REGEN.md)
+retain one fixed rule per original starter. Unlike the earlier lag-L plaintext
+feedback, k[t]=P.index(K[t modL]) repeats the supplied word forever. Canonical
+numeric_mixed83 label order, Unicode-sorted82 inventory and metadata/header15/
+carried-body framing remain fixed. No offset, seed, phase or clock menu.
+
+Pre-Eye known-key controls passed558,092 nonrepeat transitions,82 action
+bijections,64 full/empty cases,32 carried boundaries,664 outer translations
+and664 ABA cases. These are implementation checks, not key recovery. The
+executed source stayed unchanged after Eye access. All-nine inputs were already
+exposed. Complete82 printability and roundtrips are expected, not SIGNAL;
+equal-plaintext translation requires matching key phase. This invented classic
+adaptation has no established Noita authorship, flatness or mod101 explanation.
+NOTHING applies only to these eight words and this rule, not the wider family.
+Geometry owned its named script/result paths in the isolated task worktree;
+root integrated exact pins and kept the six generated artifacts ignored.
+No scorer/null/fitted key/reviewer/map entry was added.
+
+### Hutton2-style first-tile feedback - LUMIKKI
+
+| Hypothesis / independent keys | Expected observation | Tier1 test / result |
+| --- | --- | --- |
+| LUMIKKI plus the published version2 first-tile feedback gives readable text;1 word. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:1 new pair/9 FULL/header15/carried-BODY outputs read,0 coherent;1,027 full/892 body slots,0 INVALID/STATE_UNKNOWN;9 ordinary full+9 body checks. |
+
+[Literal row](../results/tier1_hutton2_gap_20261011/KEY_TRIAL_ROWS.md),
+[result/pins/regen](../results/tier1_hutton2_gap_20261011/RESULT.json) and
+[source/scope](../results/tier1_hutton2_gap_20261011/SOURCE_NOTE.md) retain this
+single rule. The wrapper modifies only the two shift expressions in pinned
+pure Hutton1 functions, before substitution/swap. Controls passed4 published
+classic vectors,332 known full/empty roundtrips,166 carried bodies,332 outer
+translations,0L->0,1,0 and LL->0,73,12 first-tile timing witnesses, halt/bad
+input checks. An incorrect source-line guard was corrected before fixtures
+or Eye access; executed source/AST remained unchanged after preparation.
+Printability/reencryption are expected, not SIGNAL; no other keys or settings
+were tried, and the wider family is not excluded. No statistical score/null,
+fitted key, review or map entry. Root scope/allowlist preceded computation.
 
 ### Hutton-style moving alphabet - one LUMIKKI pair
 
