@@ -1,8 +1,8 @@
 Date: 2026-10-11 - continuing alphabet-first direct decryption; running day summary.
-Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and five crib screens with13,888 eligible checks; separate escape grammar738 parses. Crib checks add0 supplied-word pairs.
-SIGNAL today: none; crib hits0, crib decryptions/reads0. Historical21,222 full outputs,144 metadata-framed bodies,216 halted-prefix diagnostics and108 reconstructed old decks read,0 coherent FI/EN; includes18,144 replay readings. No new statistical screen.
+Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and six crib screens with14,016 eligible checks; separate escape grammar738 parses. Crib checks add0 supplied-word pairs.
+SIGNAL today: none; complete crib keys/decryptions/reads0;4 partial coordinate compatibilities each leave66 missing entries;36 partial displays read with0 coherent uncribbed passages. Historical21,222 full outputs,144 metadata-framed bodies,216 halted-prefix diagnostics and108 reconstructed old decks read,0 coherent FI/EN; includes18,144 replay readings. No new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
-Next: examine analytical crib constraints allowing arbitrary ciphertext coordinates, preserving unidentified entries rather than inventing a full key. Five fixed83 crib screens yield0 whole-crib matches; the exact escape grammar fails every scale across all nine. Pending82-symbol/key-only expansions paused; no user download is needed.
+Next: use38 prepared sourced tablet opening windows with fixed83 alphabets in complete-key crib attacks; preserve original/uppercase case and current-vs-October limits. Partial-map suffix diagnostics gave0 readable evidence. Pending82-symbol/key-only expansions paused; no user download is needed.
 
 # Idea ledger
 
@@ -49,6 +49,125 @@ integration checks verified bytes, source snapshots and schemas without
 rerunning experiments or adding Tier1 reviewers/map entries. Across the five
 completed crib screens:48,720 nominal rows =13,888 eligible checks +34,832
 ineligible rows;0 crib-compatible candidate keys or full plaintext reads.
+
+October11 arbitrary-coordinate crib screen, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| A conjugated additive ciphertext-autokey wheel uses p[t]=R(c[t+2])-R(c[t+1])+B mod83, arbitrary bijective R on labels0..82 and common B. Same29 fixed alphabets/eight generated cribs; c0 metadata,c1 initial observed state,c2 first character,header c2..c15/body c16 carries state,reset at each observed c1. Gauge R(c1)=0. | A nonzero-length repeated-label loop determines B; all remaining repeats must agree, and different visited labels require different coordinates. A contradiction rejects that phrase for every permutation R under the declared rule. | UNCLEAR:128 eligible checks give124 contradictions and4 partial compatibilities;336 capacity skips,384 message constraint records. All four impose G07 on groupB, identify17 coordinates and leave66!/66 missing entries;0 complete keys/full decryptions/reads. Four exact full83 control recoveries PASS. [Imported receipt](../results/tier1_crib_coordinate_cycles_20261011/RESULT.json), [all tuples](../results/tier1_crib_coordinate_cycles_20261011/KEY_TRIAL_ROWS.md). No guessed completion or fitted solver. |
+
+Exact allowlist: current AGENTS/SOLVE_GOAL/IDEAS/research-map, named assumption
+format/crib plan/preflight, fixed registry/alphabet note and canonical messages
+after controls. Root owns docs/import/Git. Small-key preflight is abstract
+algebra and exact ledger/map overlap inspection, with0 actual-input/key runs.
+For a loop of L transitions, sum(p)-L*B=0 mod83; choose the earliest repeated
+label with L nonzero mod83, derive B and propagate R by cumulative(p-B).
+Record every partial entry, free-entry count and contradiction; a consistent
+injective map on k labels extends to (83-k)! permutations. A fully identified
+decoder exists only at k=83. No full decryption/reading credit for an incomplete
+map; optional exact known-coordinate suffix diagnostics retain every UNKNOWN
+position and count separately. The shared transition capacities are23/19,
+not24/20; no trimming/padding unsupported or too-long cribs. Plaintext value B
+would cause a repeated ciphertext label, so no universal no-repeat claim.
+This is a deterministic known-plaintext feasibility test over all permutations,
+not a restart of the stopped language-fitted unknown-wheel solver. No source
+search, free coordinate filling, scorer/null/p-value, Tier1 freeze/reviewer/map
+entry or historical supplied-word credit. At most about1hour.
+
+Read-only algebra preflight COMPLETE: partial-map equality/injectivity conditions
+are necessary and sufficient for an extension. Choose the earliest closing
+trace index and then earliest start for the identifying loop. Existing map
+`hidden-additive-wheel` contains this family; `wheel-piecewise` has different
+action-alignment collision certificates; `difference-wholeword` is a different
+equation. This screen's new feature is explicit crib-assigned constraints and
+fixed83 framing, not a new cipher family. Failed fitted campaigns under
+`hidden-wheel-unknown-q-recovery` stay stopped. The preflight used0 actual keys,
+crib calculations, decryptions, edits or source searches.
+
+Implementation preflight deviation, disclosed before Eye: geometry also read
+the previously authorized alphabet inventory's
+`results/plaintext_alphabets_20261011/RESULT.json`, outside this narrower task
+allowlist, only for metadata (119,056 bytes; SHA256
+`cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813`).
+It contains public inventory results, not candidate/truth/private input; no
+blinding or private-access claim is affected. Preserve the access in INPUTS and
+do not reread it for this task. The source and controls are prepared afterwards.
+
+The four partial compatibilities are P83-012/B38, P83-014/B38, P83-025/B31
+and P83-026/B61, all for groupB G07 `A MESSAGE FOR YOU`. Each k=17 partial map
+leaves66! full permutations. P83-012/014 share numeric R/B but have different
+whole alphabets; this is one imposed phrase, not four independent readings.
+The original receipt preserves0 partial diagnostics. Optional follow-through,
+recorded before suffix computation: hashes owns
+scripts/tier1_coordinate_partial_diagnostics.py and
+results/tier1_coordinate_partial_diagnostics_20261011/ in its isolated worktree.
+Use only exact imported RESULT/PARTIAL_COMPATIBILITIES/registry/instructions
+and canonical messages after arithmetic/UNKNOWN/header controls. Evaluate the
+same formula only when both observed-label coordinates are known, for all nine
+messages and all four maps. Missing-coordinate slots remain explicit UNKNOWN;
+no coordinate is inferred, filled or chosen. Read all36 partial displays,
+distinguish imposed prefix from uncribbed known slots, and count no full key,
+full decryption, ordinary full reencryption or supplied-word pair. Original
+source/receipts remain unchanged; addon source/outputs get separate pins.
+This is the already-declared optional diagnostic, not another recovery solver.
+
+Optional diagnostic COMPLETE, reading NOTHING/full-key status UNCLEAR:
+root actually read all36 HEADER14/carried-body displays.4,072 slots contain444
+known and3,628 UNKNOWN. The240 unconsumed known slots split into84 directed
+crib-edge replays and156 new-edge occurrences, on the same31 distinct edges
+across the four maps. No sustained uncribbed FI/EN; no SIGNAL, complete key,
+full plaintext read or supplied-word credit. These are31 data edges with four
+interpretations, not124 independent predictions. P[B] is H/H/H/Å; under this
+equation a nonrepeating ciphertext cannot encode that character, a conditional
+model consequence rather than a recovered plaintext fact. The agent initially
+misstated the last two symbols verbally; source/data were already correct and
+the final note records the clarification. [Addon receipt/manifest](../results/tier1_coordinate_partial_diagnostics_20261011/RESULT.json),
+[reading scope and commands](../results/tier1_coordinate_partial_diagnostics_20261011/FINAL_NOTE.json).
+The original coordinate-screen source/result remain unchanged. Aggregate six
+crib screens:49,184 nominal rows =14,016 eligible +35,168 ineligible;
+14,012 contradictions and4 partial compatibilities,0 complete crib keys.
+
+Sourced-opening preparation, before any new cipher computation: retain all28
+current English tablet fields from the exact existing cache, without selecting
+fields by their compatibility with any cipher. For each field create original
+case and NFC-uppercase variants, then take its first min(19,length) characters.
+The19 bound is the maximum common transition capacity of the shorter opening
+group across the declared c1/c2 frames. This is an explicit known-plaintext
+prefix window, not a claim that a long field fits wholly inside that opening.
+No whitespace/punctuation removal, padding or literal-backslash escape decoding;
+retain unsupported symbols. Preserve duplicate prefix aliases and exact source
+field/case provenance. A window fit would need uncribbed text, including any
+source continuation, before decryption evidence.
+
+Codebooks owns scripts/tier1_prepare_sourced_opening_cribs.py,
+results/sourced_opening_cribs_20261011/ and notes/SOURCED_OPENING_CRIBS.md in its
+isolated worktree; root owns the main ledger/import/Git. Exact additional input
+allowlist is results/tier1_final_tablet_keys_20261011/{INPUTS.json,RESULT.json,
+generated/CURRENT_EN_FIELDS.json,generated/XML_REFERENCES.json,
+generated/ESCAPE_AUDIT.json}, plus the named source/crib/alphabet notes and
+registry. Root read the three cached files and their28 source openings before
+declaring this universal window rule, with0 new ciphertext/key calculations.
+Cache pins: fields7ad3a4c81d6cc7934702479dcf70cf3ee6ae11e6601befd4aaa881a70293fe80,
+XML496d78b105d83f3235847eb32213479efa470160c03c5931d518a2feb7f19755,
+escapeauditf0d576a333eca4d43c3ceabf02353c600befc218ac50193941b442a41644e8dd.
+These are current-install English strings tied to October book XML references;
+October wording remains unauthenticated, no Finnish column exists, and no Eye
+plaintext/source connection is asserted. Source preparation gets0 cipher tests,
+Eye accesses, supplied-word pairs or SIGNAL credit. No new source fetch/download,
+old-module execution, arbitrary offset or generated phrase in this packet.
+
+Source preparation COMPLETE/READY:56 origins yield38 distinct prefixes and18
+aliases;52 origins use19 characters,2 use17 and2 use13. All38 fit at least one
+fixed alphabet;528 eligible distinct prefix/alphabet pairs (744 origin pairs),
+0 cipher tests/key derivations/Eye accesses. Twelve alphabets support all38,
+P83-025/026 support36 and the fifteen space-free alphabets support0. This is
+source eligibility, not decryption evidence. [Source note](SOURCED_OPENING_CRIBS.md),
+[pinned packet](../results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json),
+[complete provenance/commands](../results/sourced_opening_cribs_20261011/RESULT.json).
+Root imports verified pins/source snapshots; no experiment rerun, reviewer or
+Tier1 map entry. Next actual trials must predeclare their cipher/framing and
+derive complete keys from these unchanged prefix strings; source preparation
+does not authorize filling the partial wheel's66 unknown coordinates.
 
 October11 strategy change, recorded before new computation: fix plaintext
 alphabets before additional key trials. Enumerate natural Finnish/US keyboard,

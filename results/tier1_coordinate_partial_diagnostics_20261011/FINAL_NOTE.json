@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "finished_and_stopped": true,
+  "source_worktree": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle",
+  "raw_equals_canonical_LF": true,
+  "source_pin": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_coordinate_partial_diagnostics.py",
+    "bytes": 20723,
+    "raw_sha256": "753b56905eb01f914f20bcf8bed6a374b6290a8667be8c4bf78bd05c7fde7c12",
+    "BOM_preserving_LF_bytes": 20723,
+    "BOM_preserving_LF_sha256": "753b56905eb01f914f20bcf8bed6a374b6290a8667be8c4bf78bd05c7fde7c12"
+  },
+  "manifest_field": "RESULT.json.generated_manifest",
+  "compact_files": [
+    "INPUTS.json",
+    "RESULT.json",
+    "PARTIAL_ROWS.md",
+    "FINAL_NOTE.json"
+  ],
+  "diagnostic_assessment": "NOTHING readable in all36 actually-read partial displays; no SIGNAL.",
+  "complete_key_status": "UNCLEAR: each existing partial map leaves66 R entries unidentified; no full-key decryption, ordinary full/body reencryption or family exclusion.",
+  "root_confirmed_map_ids": [
+    "P0001",
+    "P0002",
+    "P0003",
+    "P0004"
+  ],
+  "root_actual_partial_display_reads": 36,
+  "local_agent_actual_partial_display_reads": 36,
+  "coherent_uncribbed_passages": 0,
+  "new_cipher_hypotheses": 0,
+  "new_key_derivations": 0,
+  "new_word_pairs": 0,
+  "coverage": {
+    "full": {
+      "slots": 4072,
+      "known": 444,
+      "UNKNOWN": 3628,
+      "consumed_crib_known": 204,
+      "unconsumed_known": 240,
+      "reused_crib_directed_edge_known": 288,
+      "unconsumed_replayed_crib_edge_known": 84,
+      "unconsumed_new_directed_edge_known": 156
+    },
+    "header": {
+      "slots": 504,
+      "known": 260,
+      "UNKNOWN": 244,
+      "consumed_crib_known": 168,
+      "unconsumed_known": 92,
+      "reused_crib_directed_edge_known": 244,
+      "unconsumed_replayed_crib_edge_known": 76,
+      "unconsumed_new_directed_edge_known": 16
+    },
+    "body": {
+      "slots": 3568,
+      "known": 184,
+      "UNKNOWN": 3384,
+      "consumed_crib_known": 36,
+      "unconsumed_known": 148,
+      "reused_crib_directed_edge_known": 44,
+      "unconsumed_replayed_crib_edge_known": 8,
+      "unconsumed_new_directed_edge_known": 140
+    }
+  },
+  "new_directed_edges": {
+    "distinct_edges_across_all_maps": 31,
+    "per_map_new_edge_occurrences": 39,
+    "all_map_new_edge_occurrences": 156,
+    "limitation": "The same31 directed-edge observations are interpreted under four maps;124 map-edge combinations are not124 independent edges. No shared-opening/replayed crib edge is new confirmation."
+  },
+  "verbal_correction": {
+    "incorrect_agent_message_B_symbols": [
+      "H",
+      "H",
+      "B",
+      "9"
+    ],
+    "correct_saved_registry_and_receipt_B_symbols": [
+      "H",
+      "H",
+      "H",
+      "Å"
+    ],
+    "correction_scope": "Verbal handoff only. Source, input data and saved computed B_symbol fields were already correct and unchanged."
+  },
+  "reading_evidence": "Root explicitly confirmed all36 HEADER14|CARRIED BODY displays read with UNKNOWN holes and full=header+body; assessment no sustained uncribbed FI/EN. Root-reading metadata finalized only after that confirmation.",
+  "original_result_sha256": "3ae94be6652790e7a4892b3dc3b2001e8b6432943e54f972e56d5ede2df826e9",
+  "original_partial_sha256": "732903bc583c689b7680a2ec9e7ecb182aebce13e74e1c3eb76d5c1c1c6df4d3",
+  "original_receipts_untouched": true,
+  "source_changes_after_Eye": "none; pre-Eye snapshot byte-equal",
+  "regeneration_commands": [
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage run",
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage show",
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage finalize"
+  ],
+  "fresh_output_requirement": "prepare requires a new output directory; commands assume portable root-integrated paths. No prior old CLI or cipher source is executed.",
+  "reading_regeneration": "show emits all36 unchanged displays but never marks them. Human reading cannot be regenerated automatically. Each --stage confirm --map-id P0001/P0002/P0003/P0004 --root-confirmation <explicit confirmation> is allowed only after actual root reading; recorded root assessment is manual receipt metadata.",
+  "dependencies": "Python3 standard library only; no downloads, sources or native code."
+}

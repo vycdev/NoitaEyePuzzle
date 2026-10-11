@@ -1,0 +1,183 @@
+{
+  "schema": "sourced_opening_preparation_inputs_v1",
+  "date": "2026-10-11",
+  "assumptions_before_preparation": {
+    "source": "All 28 exact cached current English tablet title/description fields.",
+    "selection": "Complete cache row order; original NFC then NFC-uppercase for every row.",
+    "case_variants": [
+      "NFC_original_case",
+      "NFC_uppercase"
+    ],
+    "original_case": "unicodedata.normalize(NFC, literal)",
+    "uppercase": "unicodedata.normalize(NFC, NFC_literal.upper())",
+    "slice": "variant[:19], Unicode code points; first min(19, variant length)",
+    "window_index_zero_based": 0,
+    "N": 19,
+    "capacity_basis": "19 supplied from the shorter common transition capacity across declared c1/c2 frames; no Eye inputs read here.",
+    "forbidden_repairs": [
+      "strip",
+      "whitespace collapse",
+      "punctuation removal",
+      "padding",
+      "unsupported replacement",
+      "backslash escape interpretation",
+      "word-boundary selection",
+      "field compatibility selection"
+    ],
+    "deduplication": "Exact prefix string equality, first source occurrence is execution representative; all origins retained.",
+    "alphabet_assumption": "The exact pinned 29 ordered inventories each contain 83 unique characters; no changed inventory/order.",
+    "eligibility_only": "Every character must be in the fixed inventory. Ineligible prefixes remain recorded without modification.",
+    "cipher_family_key_framing": "UNASSIGNED: source packet preparation only; no key, cipher or actual framing execution.",
+    "provenance_limit": "Current English CSV literals with October XML-reference provenance, not authenticated October2020 wording.",
+    "Finnish_source": "No Finnish column in this selected current source.",
+    "readability_or_solution_claim": false
+  },
+  "input_allowlist_and_pins": {
+    "results/tier1_final_tablet_keys_20261011/generated/CURRENT_EN_FIELDS.json": {
+      "bytes": 40192,
+      "sha256": "7ad3a4c81d6cc7934702479dcf70cf3ee6ae11e6601befd4aaa881a70293fe80",
+      "canonical_LF_sha256": "b8bb42cf437a4b6ed088a0d01700140f69429d92fe4c56aa2a470929979e9450",
+      "path": "results/tier1_final_tablet_keys_20261011/generated/CURRENT_EN_FIELDS.json"
+    },
+    "results/tier1_final_tablet_keys_20261011/generated/XML_REFERENCES.json": {
+      "bytes": 22831,
+      "sha256": "496d78b105d83f3235847eb32213479efa470160c03c5931d518a2feb7f19755",
+      "canonical_LF_sha256": "5c5443709dba54f662fb339ca0ab4f79de6dd8c679a3b92f366fffbdbbc48fda",
+      "path": "results/tier1_final_tablet_keys_20261011/generated/XML_REFERENCES.json"
+    },
+    "results/tier1_final_tablet_keys_20261011/generated/ESCAPE_AUDIT.json": {
+      "bytes": 3708,
+      "sha256": "f0d576a333eca4d43c3ceabf02353c600befc218ac50193941b442a41644e8dd",
+      "canonical_LF_sha256": "8d62cfc1e01210ab0806e4f4dcf2126b1663b5d4f997fea0d529994baaba0eeb",
+      "path": "results/tier1_final_tablet_keys_20261011/generated/ESCAPE_AUDIT.json"
+    },
+    "results/plaintext_alphabets_20261011/ALPHABETS.json": {
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json"
+    },
+    "results/tier1_final_tablet_keys_20261011/INPUTS.json": {
+      "bytes": 25701,
+      "sha256": "0a82373d1de9112694774e275c7e70d64c176ac7bcd2e55780c525991ffb7708",
+      "canonical_LF_sha256": "0ee43b9d1d00b07b4449680e0a007985e0aaface4b02f29c99a752be48ae6aec",
+      "path": "results/tier1_final_tablet_keys_20261011/INPUTS.json"
+    },
+    "results/tier1_final_tablet_keys_20261011/RESULT.json": {
+      "bytes": 71113,
+      "sha256": "d79f310d23e30c7dfaf69281aa2ccd7747bd31d0d000da661b62fe4b7f2c400d",
+      "canonical_LF_sha256": "e927cf5ae5bda7ce5f6c11bf106b7c4107605145cabe3d56bbb5ba7698485bda",
+      "path": "results/tier1_final_tablet_keys_20261011/RESULT.json"
+    },
+    "AGENTS.md": {
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "path": "AGENTS.md"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "path": "notes/SOLVE_GOAL.md"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 255132,
+      "sha256": "121b63a9d8b228885f4ed13fdf2b4f69f93c27eb56f9334ec4b8a8094e678f78",
+      "canonical_LF_sha256": "121b63a9d8b228885f4ed13fdf2b4f69f93c27eb56f9334ec4b8a8094e678f78",
+      "path": "notes/IDEAS.md"
+    },
+    "notes/DEV_STATEMENTS.md": {
+      "bytes": 24118,
+      "sha256": "0cac8caab4567984415cfbf8b1db99a18098a45d39003a06edbe6650e3dee6f3",
+      "canonical_LF_sha256": "0cac8caab4567984415cfbf8b1db99a18098a45d39003a06edbe6650e3dee6f3",
+      "path": "notes/DEV_STATEMENTS.md"
+    },
+    "notes/GAME_MECHANISMS_LOCAL.md": {
+      "bytes": 12582,
+      "sha256": "19776285d4f97e62766c6300298e6c7e4204edeb2b6e610e26a91af2db4e0ef2",
+      "canonical_LF_sha256": "19776285d4f97e62766c6300298e6c7e4204edeb2b6e610e26a91af2db4e0ef2",
+      "path": "notes/GAME_MECHANISMS_LOCAL.md"
+    },
+    "notes/CRIB_ATTACK_PLAN.md": {
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "path": "notes/CRIB_ATTACK_PLAN.md"
+    },
+    "notes/PLAINTEXT_ALPHABETS.md": {
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "canonical_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "path": "notes/PLAINTEXT_ALPHABETS.md"
+    },
+    "notes/DECRYPTION_ASSUMPTIONS.md": {
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "path": "data/research-map.json"
+    }
+  },
+  "current_CSV_attributed_from_cache": {
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv",
+    "build": "current local install; not authenticated October wording",
+    "previous_attestation": {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv",
+      "size_bytes": 1538604,
+      "sha256": "65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06",
+      "mtime_utc": "2025-06-14T13:16:07.137144+00:00",
+      "provenance": "Current local-install CSV only; no authenticated build version or October localization provenance."
+    },
+    "bytes": 1538604,
+    "sha256": "65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06",
+    "current_bytes_reverified": true
+  },
+  "current_CSV_or_WAK_opened": false,
+  "owned_paths": [
+    "scripts/tier1_prepare_sourced_opening_cribs.py",
+    "results/sourced_opening_cribs_20261011/",
+    "notes/SOURCED_OPENING_CRIBS.md"
+  ],
+  "executed_source": {
+    "bytes": 22851,
+    "sha256": "983d725614553e84a3b69c973eeeee032ebb1ae3ab2e30104bf5079de0d9c150",
+    "canonical_LF_sha256": "983d725614553e84a3b69c973eeeee032ebb1ae3ab2e30104bf5079de0d9c150",
+    "path": "scripts/tier1_prepare_sourced_opening_cribs.py"
+  },
+  "controls": {
+    "status": "PASS",
+    "fixture_groups": 10,
+    "checks": [
+      "NFC before slicing",
+      "NFC uppercase after upper",
+      "literal backslash preserved; upper N expected",
+      "leading/trailing/repeated SPACE and punctuation preserved",
+      "19-codepoint limit without padding",
+      "empty input",
+      "short title unchanged",
+      "uppercase expansion length",
+      "unsupported position retained",
+      "SPACE membership"
+    ],
+    "Eye_input_access": 0,
+    "cipher_operations": 0
+  },
+  "dependencies": {
+    "Python": "3.12.10",
+    "standard_library_only": true,
+    "unicodedata_version": "15.0.0"
+  },
+  "regeneration": [
+    "python scripts/tier1_prepare_sourced_opening_cribs.py --root . --out results/sourced_opening_cribs_FRESH_REGEN --note notes/SOURCED_OPENING_CRIBS_FRESH_REGEN.md"
+  ],
+  "seeds": [],
+  "Eye_input_access": 0,
+  "duplicate_disposition": "Existing fields served older literal key recipes. This preparation retains every field as fixed opening text and adds no cipher trials.",
+  "guard": "Only named cache/receipt/context/registry JSON or Markdown; no Eye/private/raw/scratch/truth/native/game/network reads."
+}

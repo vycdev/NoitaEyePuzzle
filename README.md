@@ -34,8 +34,16 @@ nine complete messages; that closes only its exact code/coordinates/framing.
 The [ledger](notes/IDEAS.md) links every assumption tuple, derived key,
 contradiction and regeneration receipt. Unknown ciphertext coordinates remain
 a separate identifiability problem; no missing key entries are guessed.
-These negatives apply only to the recorded combinations; the puzzle remains
-unsolved and the broader search remains active.
+An [arbitrary-coordinate crib screen](results/tier1_crib_coordinate_cycles_20261011/RESULT.json)
+adds128 eligible checks:124 contradictions and four partial compatibilities
+for the same imposed phrase. Each assigns17 labels and leaves66! coordinate
+permutations; none supplies a complete decoder. All36 partial suffix displays
+were read, with0 coherent uncribbed passages. The next input is a
+[38-prefix tablet packet](notes/SOURCED_OPENING_CRIBS.md), preserving original
+and uppercase case. Its current English wording is unauthenticated for October;
+it provides no Finnish text or decryption evidence. These negatives
+apply only to the recorded combinations; the puzzle and broader search remain
+active.
 
 Historical supplied-key trials total **18,963 executed variant/key pairs**,
 including2,352 previously precluded pairs. No coherent FI/EN was found.

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "prepared_utc": "2026-10-11T15:47:35.982578+00:00",
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "raw_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "BOM_preserving_LF_bytes": 10655,
+      "BOM_preserving_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "raw_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "BOM_preserving_LF_bytes": 19642,
+      "BOM_preserving_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 251658,
+      "raw_sha256": "176bb69645123cdbd39595a66d00ea60af03511f6bae823b5727e7843bbbf2dd",
+      "BOM_preserving_LF_bytes": 251658,
+      "BOM_preserving_LF_sha256": "176bb69645123cdbd39595a66d00ea60af03511f6bae823b5727e7843bbbf2dd"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "raw_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "BOM_preserving_LF_bytes": 567890,
+      "BOM_preserving_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "raw_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "BOM_preserving_LF_bytes": 3025,
+      "BOM_preserving_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "raw_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "BOM_preserving_LF_bytes": 10325,
+      "BOM_preserving_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "results/crib_preflight_20261011/RESULT.json",
+      "bytes": 15612,
+      "raw_sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde",
+      "BOM_preserving_LF_bytes": 15612,
+      "BOM_preserving_LF_sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "BOM_preserving_LF_bytes": 78202,
+      "BOM_preserving_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "raw_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "BOM_preserving_LF_bytes": 23643,
+      "BOM_preserving_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    }
+  ],
+  "owned_paths": [
+    "scripts/tier1_crib_coordinate_cycles.py",
+    "results/tier1_crib_coordinate_cycles_20261011/"
+  ],
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_coordinate_cycles.py",
+    "bytes": 32393,
+    "raw_sha256": "ea5ec7724cd4800883d262faddc638cf5825e831ef9d01e5e90aac6ab63d999f",
+    "BOM_preserving_LF_bytes": 32393,
+    "BOM_preserving_LF_sha256": "ea5ec7724cd4800883d262faddc638cf5825e831ef9d01e5e90aac6ab63d999f"
+  },
+  "source_snapshot": "generated/EXECUTED_SOURCE.py",
+  "equation": "p[t]=R(c[t+2])-R(c[t+1])+B mod83; arbitrary bijection R:labels0..82->F83; common B0..82",
+  "recovery": "Earliest closing trace index then earliest start with same label and nonzero loop length mod83 gives B=sum(loop p)*inverse(length) mod83; R(v_i)=prefixsum(p)[i]-i*B with R(v_0)=0",
+  "frame": {
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "metadata_rule": "ignore c0; it does not set a coordinate or clock",
+    "initial_observed_cipher_index": 1,
+    "initial_label": 66,
+    "gauge": "R(66)=0",
+    "first_plaintext_cipher_index": 2,
+    "first_plaintext_phase": 0,
+    "header_cipher_indices": "2..15",
+    "header_plaintext_slots": "0..13",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 14,
+    "body_entry_state": "actual previous c15; same R,B, no reset",
+    "message_reset": "observed c1, all9 c1=66; same R,B per original message",
+    "padding": "none",
+    "dropped_text_slots": 0,
+    "trailing_rule": "one text character per edge",
+    "spaces_case_punctuation": "unchanged fixed registry; unsupported crib characters never removed"
+  },
+  "normalization": "NFC,Unicode uppercase,NFC,collapse Unicode whitespace to U+0020,strip; preserve accents/punctuation",
+  "registry_ids": [
+    "P83-001",
+    "P83-002",
+    "P83-003",
+    "P83-004",
+    "P83-005",
+    "P83-006",
+    "P83-007",
+    "P83-008",
+    "P83-009",
+    "P83-010",
+    "P83-011",
+    "P83-012",
+    "P83-013",
+    "P83-014",
+    "P83-015",
+    "P83-016",
+    "P83-017",
+    "P83-018",
+    "P83-019",
+    "P83-020",
+    "P83-021",
+    "P83-022",
+    "P83-023",
+    "P83-024",
+    "P83-025",
+    "P83-026",
+    "P83-027",
+    "P83-028",
+    "P83-029"
+  ],
+  "registry_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+  "controls_before_Eye": "PASS",
+  "fresh_identifiable_controls": 4,
+  "pre_Eye_capacity": {
+    "nominal_attempts": 464,
+    "eligible_attempts": 128,
+    "capacity_skips": 336
+  },
+  "future_Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "algebra_greenlight": "Root accepted final abstract preflight before source: same-label equality and distinct-label inequality are necessary+sufficient; partial injective maps extend without constructing missing entries. Earliest closing/earliest start tie-break accepted.",
+  "duplicate_preflight": "Existing hidden-additive-wheel is the same cipher family. This exact fixed29-alphabet/eight generated-crib constraint screen and c2 framing is new, not family novelty. wheel-piecewise assumes different equal-action alignments; difference-wholeword has a different formula. Failed hidden-wheel-unknown-q-recovery fitted campaigns stay closed; no historical evidence/module execution.",
+  "optional_diagnostics": "Not run: only crib feasibility/partial coordinates. No all9 known-coordinate suffix diagnostic or arbitrary completion added.",
+  "access_deviation_disclosure": {
+    "path": "results/plaintext_alphabets_20261011/RESULT.json",
+    "bytes": 119056,
+    "raw_sha256": "cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813",
+    "timing": "metadata-only hash during source preflight before2026-10-11 15:43:19 UTC; before source finalization, controls or actual Eye work",
+    "context": "Exact inventory receipt was authorized in preceding crib tasks, but omitted from this task's narrowed allowlist.",
+    "disclosure": "Reported to root before source preparation; root acknowledged disclosure and instructed recording without reread.",
+    "limits": "No candidate,private,answer or truth input accessed; no blinding claim. Receipt is not reread by this implementation."
+  },
+  "privacy": "All9 exposed; no private fixture,broad source scan,historical imports/CLI,optimizer,scorer,null,reviewer,freeze or source fetch."
+}

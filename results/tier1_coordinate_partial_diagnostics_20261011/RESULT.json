@@ -1,0 +1,1609 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "status": "UNCLEAR",
+  "reading_status": "ALL36_ROOT_CONFIRMED",
+  "addon_to_original_result": "results/tier1_crib_coordinate_cycles_20261011/RESULT.json",
+  "original_result_unchanged_sha256": "3ae94be6652790e7a4892b3dc3b2001e8b6432943e54f972e56d5ede2df826e9",
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_coordinate_partial_diagnostics.py",
+    "bytes": 20723,
+    "raw_sha256": "753b56905eb01f914f20bcf8bed6a374b6290a8667be8c4bf78bd05c7fde7c12",
+    "BOM_preserving_LF_bytes": 20723,
+    "BOM_preserving_LF_sha256": "753b56905eb01f914f20bcf8bed6a374b6290a8667be8c4bf78bd05c7fde7c12"
+  },
+  "source_changes_after_Eye": "none; exact pre-Eye source snapshot",
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "partial_input_pin": "732903bc583c689b7680a2ec9e7ecb182aebce13e74e1c3eb76d5c1c1c6df4d3",
+  "counts": {
+    "existing_partial_maps": 4,
+    "new_cipher_hypotheses": 0,
+    "new_key_derivations": 0,
+    "new_word_pairs": 0,
+    "complete_R_keys": 0,
+    "full_key_decryptions": 0,
+    "partial_displays_computed": 36,
+    "root_actual_partial_display_reads": 36,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_body_reencryptions": 0,
+    "local_known_edge_arithmetic_checks": 444
+  },
+  "coverage": {
+    "full": {
+      "slots": 4072,
+      "known": 444,
+      "UNKNOWN": 3628,
+      "consumed_crib_known": 204,
+      "unconsumed_known": 240,
+      "reused_crib_directed_edge_known": 288,
+      "unconsumed_replayed_crib_edge_known": 84,
+      "unconsumed_new_directed_edge_known": 156
+    },
+    "header": {
+      "slots": 504,
+      "known": 260,
+      "UNKNOWN": 244,
+      "consumed_crib_known": 168,
+      "unconsumed_known": 92,
+      "reused_crib_directed_edge_known": 244,
+      "unconsumed_replayed_crib_edge_known": 76,
+      "unconsumed_new_directed_edge_known": 16
+    },
+    "body": {
+      "slots": 3568,
+      "known": 184,
+      "UNKNOWN": 3384,
+      "consumed_crib_known": 36,
+      "unconsumed_known": 148,
+      "reused_crib_directed_edge_known": 44,
+      "unconsumed_replayed_crib_edge_known": 8,
+      "unconsumed_new_directed_edge_known": 140
+    }
+  },
+  "per_map": [
+    {
+      "map_id": "P0001",
+      "alphabet_id": "P83-012",
+      "B": 38,
+      "B_symbol": "H",
+      "B_symbol_codepoint": "U+0048",
+      "known_R_entries": 17,
+      "missing_R_entries": 66,
+      "coverage": {
+        "full": {
+          "slots": 1018,
+          "known": 111,
+          "UNKNOWN": 907,
+          "consumed_crib_known": 51,
+          "unconsumed_known": 60,
+          "reused_crib_directed_edge_known": 72,
+          "unconsumed_replayed_crib_edge_known": 21,
+          "unconsumed_new_directed_edge_known": 39
+        },
+        "header": {
+          "slots": 126,
+          "known": 65,
+          "UNKNOWN": 61,
+          "consumed_crib_known": 42,
+          "unconsumed_known": 23,
+          "reused_crib_directed_edge_known": 61,
+          "unconsumed_replayed_crib_edge_known": 19,
+          "unconsumed_new_directed_edge_known": 4
+        },
+        "body": {
+          "slots": 892,
+          "known": 46,
+          "UNKNOWN": 846,
+          "consumed_crib_known": 9,
+          "unconsumed_known": 37,
+          "reused_crib_directed_edge_known": 11,
+          "unconsumed_replayed_crib_edge_known": 2,
+          "unconsumed_new_directed_edge_known": 35
+        }
+      },
+      "per_message": [
+        {
+          "message": "east1",
+          "observed_label_count": 99,
+          "full": {
+            "slots": 97,
+            "known": 3,
+            "UNKNOWN": 94,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 83,
+            "known": 1,
+            "UNKNOWN": 82,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "west1",
+          "observed_label_count": 103,
+          "full": {
+            "slots": 101,
+            "known": 3,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 87,
+            "known": 1,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "east2",
+          "observed_label_count": 118,
+          "full": {
+            "slots": 116,
+            "known": 7,
+            "UNKNOWN": 109,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 102,
+            "known": 5,
+            "UNKNOWN": 97,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "west2",
+          "observed_label_count": 102,
+          "full": {
+            "slots": 100,
+            "known": 7,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 86,
+            "known": 3,
+            "UNKNOWN": 83,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east3",
+          "observed_label_count": 137,
+          "full": {
+            "slots": 135,
+            "known": 14,
+            "UNKNOWN": 121,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 14,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 9,
+            "UNKNOWN": 5,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 121,
+            "known": 5,
+            "UNKNOWN": 116,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 14
+        },
+        {
+          "message": "west3",
+          "observed_label_count": 124,
+          "full": {
+            "slots": 122,
+            "known": 7,
+            "UNKNOWN": 115,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 108,
+            "known": 3,
+            "UNKNOWN": 105,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east4",
+          "observed_label_count": 119,
+          "full": {
+            "slots": 117,
+            "known": 24,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 103,
+            "known": 10,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 24
+        },
+        {
+          "message": "west4",
+          "observed_label_count": 120,
+          "full": {
+            "slots": 118,
+            "known": 20,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 104,
+            "known": 6,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 20
+        },
+        {
+          "message": "east5",
+          "observed_label_count": 114,
+          "full": {
+            "slots": 112,
+            "known": 26,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 19,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 98,
+            "known": 12,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 5,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 26
+        }
+      ],
+      "distinct_consumed_crib_directed_edges": 17,
+      "distinct_unconsumed_known_directed_edges": 39,
+      "distinct_unconsumed_new_directed_edges": 31,
+      "distinct_unconsumed_replayed_crib_directed_edges": 8
+    },
+    {
+      "map_id": "P0002",
+      "alphabet_id": "P83-014",
+      "B": 38,
+      "B_symbol": "H",
+      "B_symbol_codepoint": "U+0048",
+      "known_R_entries": 17,
+      "missing_R_entries": 66,
+      "coverage": {
+        "full": {
+          "slots": 1018,
+          "known": 111,
+          "UNKNOWN": 907,
+          "consumed_crib_known": 51,
+          "unconsumed_known": 60,
+          "reused_crib_directed_edge_known": 72,
+          "unconsumed_replayed_crib_edge_known": 21,
+          "unconsumed_new_directed_edge_known": 39
+        },
+        "header": {
+          "slots": 126,
+          "known": 65,
+          "UNKNOWN": 61,
+          "consumed_crib_known": 42,
+          "unconsumed_known": 23,
+          "reused_crib_directed_edge_known": 61,
+          "unconsumed_replayed_crib_edge_known": 19,
+          "unconsumed_new_directed_edge_known": 4
+        },
+        "body": {
+          "slots": 892,
+          "known": 46,
+          "UNKNOWN": 846,
+          "consumed_crib_known": 9,
+          "unconsumed_known": 37,
+          "reused_crib_directed_edge_known": 11,
+          "unconsumed_replayed_crib_edge_known": 2,
+          "unconsumed_new_directed_edge_known": 35
+        }
+      },
+      "per_message": [
+        {
+          "message": "east1",
+          "observed_label_count": 99,
+          "full": {
+            "slots": 97,
+            "known": 3,
+            "UNKNOWN": 94,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 83,
+            "known": 1,
+            "UNKNOWN": 82,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "west1",
+          "observed_label_count": 103,
+          "full": {
+            "slots": 101,
+            "known": 3,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 87,
+            "known": 1,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "east2",
+          "observed_label_count": 118,
+          "full": {
+            "slots": 116,
+            "known": 7,
+            "UNKNOWN": 109,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 102,
+            "known": 5,
+            "UNKNOWN": 97,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "west2",
+          "observed_label_count": 102,
+          "full": {
+            "slots": 100,
+            "known": 7,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 86,
+            "known": 3,
+            "UNKNOWN": 83,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east3",
+          "observed_label_count": 137,
+          "full": {
+            "slots": 135,
+            "known": 14,
+            "UNKNOWN": 121,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 14,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 9,
+            "UNKNOWN": 5,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 121,
+            "known": 5,
+            "UNKNOWN": 116,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 14
+        },
+        {
+          "message": "west3",
+          "observed_label_count": 124,
+          "full": {
+            "slots": 122,
+            "known": 7,
+            "UNKNOWN": 115,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 108,
+            "known": 3,
+            "UNKNOWN": 105,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east4",
+          "observed_label_count": 119,
+          "full": {
+            "slots": 117,
+            "known": 24,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 103,
+            "known": 10,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 24
+        },
+        {
+          "message": "west4",
+          "observed_label_count": 120,
+          "full": {
+            "slots": 118,
+            "known": 20,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 104,
+            "known": 6,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 20
+        },
+        {
+          "message": "east5",
+          "observed_label_count": 114,
+          "full": {
+            "slots": 112,
+            "known": 26,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 19,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 98,
+            "known": 12,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 5,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 26
+        }
+      ],
+      "distinct_consumed_crib_directed_edges": 17,
+      "distinct_unconsumed_known_directed_edges": 39,
+      "distinct_unconsumed_new_directed_edges": 31,
+      "distinct_unconsumed_replayed_crib_directed_edges": 8
+    },
+    {
+      "map_id": "P0003",
+      "alphabet_id": "P83-025",
+      "B": 31,
+      "B_symbol": "H",
+      "B_symbol_codepoint": "U+0048",
+      "known_R_entries": 17,
+      "missing_R_entries": 66,
+      "coverage": {
+        "full": {
+          "slots": 1018,
+          "known": 111,
+          "UNKNOWN": 907,
+          "consumed_crib_known": 51,
+          "unconsumed_known": 60,
+          "reused_crib_directed_edge_known": 72,
+          "unconsumed_replayed_crib_edge_known": 21,
+          "unconsumed_new_directed_edge_known": 39
+        },
+        "header": {
+          "slots": 126,
+          "known": 65,
+          "UNKNOWN": 61,
+          "consumed_crib_known": 42,
+          "unconsumed_known": 23,
+          "reused_crib_directed_edge_known": 61,
+          "unconsumed_replayed_crib_edge_known": 19,
+          "unconsumed_new_directed_edge_known": 4
+        },
+        "body": {
+          "slots": 892,
+          "known": 46,
+          "UNKNOWN": 846,
+          "consumed_crib_known": 9,
+          "unconsumed_known": 37,
+          "reused_crib_directed_edge_known": 11,
+          "unconsumed_replayed_crib_edge_known": 2,
+          "unconsumed_new_directed_edge_known": 35
+        }
+      },
+      "per_message": [
+        {
+          "message": "east1",
+          "observed_label_count": 99,
+          "full": {
+            "slots": 97,
+            "known": 3,
+            "UNKNOWN": 94,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 83,
+            "known": 1,
+            "UNKNOWN": 82,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "west1",
+          "observed_label_count": 103,
+          "full": {
+            "slots": 101,
+            "known": 3,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 87,
+            "known": 1,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "east2",
+          "observed_label_count": 118,
+          "full": {
+            "slots": 116,
+            "known": 7,
+            "UNKNOWN": 109,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 102,
+            "known": 5,
+            "UNKNOWN": 97,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "west2",
+          "observed_label_count": 102,
+          "full": {
+            "slots": 100,
+            "known": 7,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 86,
+            "known": 3,
+            "UNKNOWN": 83,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east3",
+          "observed_label_count": 137,
+          "full": {
+            "slots": 135,
+            "known": 14,
+            "UNKNOWN": 121,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 14,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 9,
+            "UNKNOWN": 5,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 121,
+            "known": 5,
+            "UNKNOWN": 116,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 14
+        },
+        {
+          "message": "west3",
+          "observed_label_count": 124,
+          "full": {
+            "slots": 122,
+            "known": 7,
+            "UNKNOWN": 115,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 108,
+            "known": 3,
+            "UNKNOWN": 105,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east4",
+          "observed_label_count": 119,
+          "full": {
+            "slots": 117,
+            "known": 24,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 103,
+            "known": 10,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 24
+        },
+        {
+          "message": "west4",
+          "observed_label_count": 120,
+          "full": {
+            "slots": 118,
+            "known": 20,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 104,
+            "known": 6,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 20
+        },
+        {
+          "message": "east5",
+          "observed_label_count": 114,
+          "full": {
+            "slots": 112,
+            "known": 26,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 19,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 98,
+            "known": 12,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 5,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 26
+        }
+      ],
+      "distinct_consumed_crib_directed_edges": 17,
+      "distinct_unconsumed_known_directed_edges": 39,
+      "distinct_unconsumed_new_directed_edges": 31,
+      "distinct_unconsumed_replayed_crib_directed_edges": 8
+    },
+    {
+      "map_id": "P0004",
+      "alphabet_id": "P83-026",
+      "B": 61,
+      "B_symbol": "Å",
+      "B_symbol_codepoint": "U+00C5",
+      "known_R_entries": 17,
+      "missing_R_entries": 66,
+      "coverage": {
+        "full": {
+          "slots": 1018,
+          "known": 111,
+          "UNKNOWN": 907,
+          "consumed_crib_known": 51,
+          "unconsumed_known": 60,
+          "reused_crib_directed_edge_known": 72,
+          "unconsumed_replayed_crib_edge_known": 21,
+          "unconsumed_new_directed_edge_known": 39
+        },
+        "header": {
+          "slots": 126,
+          "known": 65,
+          "UNKNOWN": 61,
+          "consumed_crib_known": 42,
+          "unconsumed_known": 23,
+          "reused_crib_directed_edge_known": 61,
+          "unconsumed_replayed_crib_edge_known": 19,
+          "unconsumed_new_directed_edge_known": 4
+        },
+        "body": {
+          "slots": 892,
+          "known": 46,
+          "UNKNOWN": 846,
+          "consumed_crib_known": 9,
+          "unconsumed_known": 37,
+          "reused_crib_directed_edge_known": 11,
+          "unconsumed_replayed_crib_edge_known": 2,
+          "unconsumed_new_directed_edge_known": 35
+        }
+      },
+      "per_message": [
+        {
+          "message": "east1",
+          "observed_label_count": 99,
+          "full": {
+            "slots": 97,
+            "known": 3,
+            "UNKNOWN": 94,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 83,
+            "known": 1,
+            "UNKNOWN": 82,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "west1",
+          "observed_label_count": 103,
+          "full": {
+            "slots": 101,
+            "known": 3,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 2
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 87,
+            "known": 1,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 1,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "local_known_edge_arithmetic_checks": 3
+        },
+        {
+          "message": "east2",
+          "observed_label_count": 118,
+          "full": {
+            "slots": 116,
+            "known": 7,
+            "UNKNOWN": 109,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 2,
+            "UNKNOWN": 12,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 2,
+            "reused_crib_directed_edge_known": 1,
+            "unconsumed_replayed_crib_edge_known": 1,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 102,
+            "known": 5,
+            "UNKNOWN": 97,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "west2",
+          "observed_label_count": 102,
+          "full": {
+            "slots": 100,
+            "known": 7,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 86,
+            "known": 3,
+            "UNKNOWN": 83,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east3",
+          "observed_label_count": 137,
+          "full": {
+            "slots": 135,
+            "known": 14,
+            "UNKNOWN": 121,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 14,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 6
+          },
+          "header": {
+            "slots": 14,
+            "known": 9,
+            "UNKNOWN": 5,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 8,
+            "unconsumed_replayed_crib_edge_known": 8,
+            "unconsumed_new_directed_edge_known": 1
+          },
+          "body": {
+            "slots": 121,
+            "known": 5,
+            "UNKNOWN": 116,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 5,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 5
+          },
+          "local_known_edge_arithmetic_checks": 14
+        },
+        {
+          "message": "west3",
+          "observed_label_count": 124,
+          "full": {
+            "slots": 122,
+            "known": 7,
+            "UNKNOWN": 115,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 4,
+            "UNKNOWN": 10,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 4,
+            "reused_crib_directed_edge_known": 4,
+            "unconsumed_replayed_crib_edge_known": 4,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 108,
+            "known": 3,
+            "UNKNOWN": 105,
+            "consumed_crib_known": 0,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 0,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 7
+        },
+        {
+          "message": "east4",
+          "observed_label_count": 119,
+          "full": {
+            "slots": 117,
+            "known": 24,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 103,
+            "known": 10,
+            "UNKNOWN": 93,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 7,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 24
+        },
+        {
+          "message": "west4",
+          "observed_label_count": 120,
+          "full": {
+            "slots": 118,
+            "known": 20,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 17,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 104,
+            "known": 6,
+            "UNKNOWN": 98,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 3,
+            "reused_crib_directed_edge_known": 3,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 3
+          },
+          "local_known_edge_arithmetic_checks": 20
+        },
+        {
+          "message": "east5",
+          "observed_label_count": 114,
+          "full": {
+            "slots": 112,
+            "known": 26,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 17,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 19,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "header": {
+            "slots": 14,
+            "known": 14,
+            "UNKNOWN": 0,
+            "consumed_crib_known": 14,
+            "unconsumed_known": 0,
+            "reused_crib_directed_edge_known": 14,
+            "unconsumed_replayed_crib_edge_known": 0,
+            "unconsumed_new_directed_edge_known": 0
+          },
+          "body": {
+            "slots": 98,
+            "known": 12,
+            "UNKNOWN": 86,
+            "consumed_crib_known": 3,
+            "unconsumed_known": 9,
+            "reused_crib_directed_edge_known": 5,
+            "unconsumed_replayed_crib_edge_known": 2,
+            "unconsumed_new_directed_edge_known": 7
+          },
+          "local_known_edge_arithmetic_checks": 26
+        }
+      ],
+      "distinct_consumed_crib_directed_edges": 17,
+      "distinct_unconsumed_known_directed_edges": 39,
+      "distinct_unconsumed_new_directed_edges": 31,
+      "distinct_unconsumed_replayed_crib_directed_edges": 8
+    }
+  ],
+  "equation": "p=(R(c[j])-R(c[j-1])+B)%83 for j>=2, iff both coordinates known",
+  "frame": {
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "initial_observed_cipher_index": 1,
+    "initial_observed_cipher_rule": "c1 is coordinate state, not plaintext",
+    "first_plaintext_cipher_index": 2,
+    "header_cipher_indices": "2..15",
+    "header_plaintext_slots": 14,
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 14,
+    "body_entry_state": "actual observed c15; no reset at c16",
+    "reset": "per original message at observed c1, same partial R/B",
+    "trailing_rule": "retain one slot per observed edge c[j-1]->c[j] for j>=2",
+    "padding": "none",
+    "unknown_rule": "null if either endpoint coordinate missing; subsequent known-known edges decode normally"
+  },
+  "limits": [
+    "This is only an add-on partial-coordinate diagnostic; original source/results remain unchanged.",
+    "Four existing maps each leave66 coordinates unidentified; no completion is chosen.",
+    "Zero new cipher hypotheses, key derivations, word pairs or full-key decryptions.",
+    "Known symbols at consumed groupB c2..c18 are imposed G07, not independently recovered text.",
+    "Every other known position is unconsumed, but directed edges reused from east4 G07 replay imposed symbols; neither position alone nor repeated edge supplies independent prediction.",
+    "UNKNOWN holes remain literal null/codepoint null, displayed as U+25A1 outside P.",
+    "No ordinary full or body reencryption claim: local numerical known-edge arithmetic checks are not complete-key reencryption.",
+    "p=B would require equal adjacent labels for injective R, so P[B] cannot occur on the observed nonrepeating edges.",
+    "All nine messages already exposed; no blind validation or independent confirmation from shared ciphertext.",
+    "No claims for flatness,mod101,actual isomorph explanation,Noita authorship or family exclusion.",
+    "No source fetch, old modules, coordinate search, scorer,null,p-value,reviewer,freeze or map node."
+  ],
+  "controls": {
+    "status": "PASS",
+    "independent_modular_oracle_pairs": 20667,
+    "missing_current_previous": "PASS",
+    "directed_crib_edge_replay_annotation": "PASS",
+    "known_after_UNKNOWN": "PASS",
+    "header14_body_carry": "PASS",
+    "c0_ignored": "PASS",
+    "reset": "PASS",
+    "empty_short_frames": "PASS",
+    "negative_wrap": "PASS",
+    "full_positions_null_codepoints": "PASS",
+    "nonrepeat_forbids_B_but_repeat_allows_B": "PASS",
+    "scope": "Implementation checks only, no complete-key recovery or ordinary actual reencryption."
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 20723,
+      "raw_sha256": "753b56905eb01f914f20bcf8bed6a374b6290a8667be8c4bf78bd05c7fde7c12",
+      "BOM_preserving_LF_bytes": 20723,
+      "BOM_preserving_LF_sha256": "753b56905eb01f914f20bcf8bed6a374b6290a8667be8c4bf78bd05c7fde7c12"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 521,
+      "raw_sha256": "2d4f66a880d8e6d7cd688a597a6429af8699180a238a2bf419d263bd04b08225",
+      "BOM_preserving_LF_bytes": 521,
+      "BOM_preserving_LF_sha256": "2d4f66a880d8e6d7cd688a597a6429af8699180a238a2bf419d263bd04b08225"
+    },
+    {
+      "path": "generated/DISPLAYS.json",
+      "bytes": 476008,
+      "raw_sha256": "bb78484e8a1870e8a39a7ebcc7eaaa5bcde4d87f30ad4b861afbbf454608faff",
+      "BOM_preserving_LF_bytes": 476008,
+      "BOM_preserving_LF_sha256": "bb78484e8a1870e8a39a7ebcc7eaaa5bcde4d87f30ad4b861afbbf454608faff"
+    },
+    {
+      "path": "generated/COVERAGE.json",
+      "bytes": 52577,
+      "raw_sha256": "82156913dee031a05d4c851b93054a402e1b4931adf3529064b54ddd76c23069",
+      "BOM_preserving_LF_bytes": 52577,
+      "BOM_preserving_LF_sha256": "82156913dee031a05d4c851b93054a402e1b4931adf3529064b54ddd76c23069"
+    },
+    {
+      "path": "generated/READING.json",
+      "bytes": 3022,
+      "raw_sha256": "ef6f117e6da2ed139bc618ffd7089facc331583641ec50edc80eff42f655d5b2",
+      "BOM_preserving_LF_bytes": 3022,
+      "BOM_preserving_LF_sha256": "ef6f117e6da2ed139bc618ffd7089facc331583641ec50edc80eff42f655d5b2"
+    }
+  ],
+  "dependencies": "Python3 standard library only",
+  "regeneration": [
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage run",
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage show",
+    "python -X utf8 scripts/tier1_coordinate_partial_diagnostics.py --root . --out results/tier1_coordinate_partial_diagnostics_20261011 --stage finalize"
+  ],
+  "reading_rule": "show never marks reading; confirm only after explicit root confirmation, recorded verbatim; root-read status is not regenerated automatically."
+}

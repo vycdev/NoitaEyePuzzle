@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "status": "UNCLEAR",
+  "counts": {
+    "nominal_attempts": 464,
+    "capacity_skips": 336,
+    "eligible_attempts": 128,
+    "message_constraint_checks": 384,
+    "unidentified_B_attempts": 0,
+    "contradictory_attempts": 124,
+    "partial_compatible_attempts": 4,
+    "unique_partial_compatible_maps": 4,
+    "partial_aliases": 0,
+    "complete_coordinate_keys": 0,
+    "all9_full_decryption_sets": 0,
+    "full_message_decryptions": 0,
+    "full_text_reads": 0,
+    "known_coordinate_diagnostic_sets": 0,
+    "known_coordinate_diagnostic_reads": 0,
+    "historical_supplied_word_pair_credit": 0,
+    "coherent_full_plaintext_passages": 0
+  },
+  "equation": "p[t]=R(c[t+2])-R(c[t+1])+B mod83; arbitrary bijection R:labels0..82->F83; common B0..82",
+  "recovery": "Earliest closing trace index then earliest start with same label and nonzero loop length mod83 gives B=sum(loop p)*inverse(length) mod83; R(v_i)=prefixsum(p)[i]-i*B with R(v_0)=0",
+  "frame": {
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "metadata_rule": "ignore c0; it does not set a coordinate or clock",
+    "initial_observed_cipher_index": 1,
+    "initial_label": 66,
+    "gauge": "R(66)=0",
+    "first_plaintext_cipher_index": 2,
+    "first_plaintext_phase": 0,
+    "header_cipher_indices": "2..15",
+    "header_plaintext_slots": "0..13",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 14,
+    "body_entry_state": "actual previous c15; same R,B, no reset",
+    "message_reset": "observed c1, all9 c1=66; same R,B per original message",
+    "padding": "none",
+    "dropped_text_slots": 0,
+    "trailing_rule": "one text character per edge",
+    "spaces_case_punctuation": "unchanged fixed registry; unsupported crib characters never removed"
+  },
+  "registry_ids": [
+    "P83-001",
+    "P83-002",
+    "P83-003",
+    "P83-004",
+    "P83-005",
+    "P83-006",
+    "P83-007",
+    "P83-008",
+    "P83-009",
+    "P83-010",
+    "P83-011",
+    "P83-012",
+    "P83-013",
+    "P83-014",
+    "P83-015",
+    "P83-016",
+    "P83-017",
+    "P83-018",
+    "P83-019",
+    "P83-020",
+    "P83-021",
+    "P83-022",
+    "P83-023",
+    "P83-024",
+    "P83-025",
+    "P83-026",
+    "P83-027",
+    "P83-028",
+    "P83-029"
+  ],
+  "registry_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_coordinate_cycles.py",
+    "bytes": 32393,
+    "raw_sha256": "ea5ec7724cd4800883d262faddc638cf5825e831ef9d01e5e90aac6ab63d999f",
+    "BOM_preserving_LF_bytes": 32393,
+    "BOM_preserving_LF_sha256": "ea5ec7724cd4800883d262faddc638cf5825e831ef9d01e5e90aac6ab63d999f"
+  },
+  "source_changes_after_Eye": "none; source matches pre-Eye snapshot",
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "BOM_preserving_LF_bytes": 834847,
+    "BOM_preserving_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "controls": {
+    "status": "PASS",
+    "four_exact_R_B_plaintext_recoveries": 4,
+    "limitations": "Known synthetic numerical keys with short loop/all83 labels; no blindness or fitted recovery gate."
+  },
+  "scope": "Whole eight generated cribs under all29 fixed83 alphabets and exact23/19 transition openings; analytical constraints over every bijection R, not a family exclusion.",
+  "complete_assumption_rows": "generated/ATTEMPTS.jsonl.gz",
+  "compact_rows": "KEY_TRIAL_ROWS.md",
+  "partial_maps": "generated/PARTIAL_COMPATIBILITIES.json",
+  "limits": [
+    "PARTIAL COORDINATE COMPATIBILITY is not a complete key, full decryption or recovered plaintext.",
+    "No return with invertible length leaves B unidentified; no arbitrary B/R guess or completion.",
+    "Same-label equality and different-label injectivity are both required; exact witnesses are preserved.",
+    "(83-k)! counts only injective consistent partial-map extensions. Rejected tuples have0 compatible completions.",
+    "All9 exposed; same shared openings repeat constraints tautologically, not independent confirmation.",
+    "Same family as map hidden-additive-wheel; this is a new crib/framing/fixed-alphabet feasibility screen, not cipher novelty or reopening fitted campaigns.",
+    "p=B permits repeated ciphertext; no universal no-repeat, flatness/mod101, actual-isomorph or Noita-authorship claim.",
+    "No partial suffix diagnostics/full plaintext reads, arbitrary completion, statistical score/null/p-value/reviewer/freeze/map/oldmodule/source fetch."
+  ],
+  "access_deviation_disclosure": {
+    "path": "results/plaintext_alphabets_20261011/RESULT.json",
+    "bytes": 119056,
+    "raw_sha256": "cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813",
+    "timing": "metadata-only hash during source preflight before2026-10-11 15:43:19 UTC; before source finalization, controls or actual Eye work",
+    "context": "Exact inventory receipt was authorized in preceding crib tasks, but omitted from this task's narrowed allowlist.",
+    "disclosure": "Reported to root before source preparation; root acknowledged disclosure and instructed recording without reread.",
+    "limits": "No candidate,private,answer or truth input accessed; no blinding claim. Receipt is not reread by this implementation."
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 32393,
+      "raw_sha256": "ea5ec7724cd4800883d262faddc638cf5825e831ef9d01e5e90aac6ab63d999f",
+      "BOM_preserving_LF_bytes": 32393,
+      "BOM_preserving_LF_sha256": "ea5ec7724cd4800883d262faddc638cf5825e831ef9d01e5e90aac6ab63d999f"
+    },
+    {
+      "path": "generated/ALPHABETS.json",
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "BOM_preserving_LF_bytes": 78202,
+      "BOM_preserving_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 14321,
+      "raw_sha256": "f60f9caba132d84d20dfc5e959e5d8e1e24664e3ee50fe7930bc8095c0fec5db",
+      "BOM_preserving_LF_bytes": 14321,
+      "BOM_preserving_LF_sha256": "f60f9caba132d84d20dfc5e959e5d8e1e24664e3ee50fe7930bc8095c0fec5db"
+    },
+    {
+      "path": "generated/CAPACITY_PREFLIGHT.json",
+      "bytes": 121471,
+      "raw_sha256": "0460b6e02b73a4aa3e295b669c74ee4714f86d97ecdb0befc4ff7ce20ec2d234",
+      "BOM_preserving_LF_bytes": 121471,
+      "BOM_preserving_LF_sha256": "0460b6e02b73a4aa3e295b669c74ee4714f86d97ecdb0befc4ff7ce20ec2d234"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 74681,
+      "raw_sha256": "21c99a17f8ee213a44cb6897db794445e72e081d2435e39628d1c90ad78e3780"
+    },
+    {
+      "path": "generated/PARTIAL_COMPATIBILITIES.json",
+      "bytes": 4860,
+      "raw_sha256": "732903bc583c689b7680a2ec9e7ecb182aebce13e74e1c3eb76d5c1c1c6df4d3",
+      "BOM_preserving_LF_bytes": 4860,
+      "BOM_preserving_LF_sha256": "732903bc583c689b7680a2ec9e7ecb182aebce13e74e1c3eb76d5c1c1c6df4d3"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 974,
+      "raw_sha256": "3dc59a584dd5d63d390b6d1964bd7f08989d5a30e1da438dc72244cbcd05a87c",
+      "BOM_preserving_LF_bytes": 974,
+      "BOM_preserving_LF_sha256": "3dc59a584dd5d63d390b6d1964bd7f08989d5a30e1da438dc72244cbcd05a87c"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_crib_coordinate_cycles.py --root <ROOT> --out <FRESH_OUT> --stage prepare",
+    "python scripts/tier1_crib_coordinate_cycles.py --root <ROOT> --out <FRESH_OUT> --stage run",
+    "python scripts/tier1_crib_coordinate_cycles.py --root <ROOT> --out <FRESH_OUT> --stage finalize"
+  ],
+  "dependencies": "Python3 standard library only"
+}
