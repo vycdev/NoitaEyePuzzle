@@ -1,0 +1,169 @@
+{
+  "schema": "affine_feedback_digraph83_inputs_v1",
+  "status": "CONTROLS_PASS_BEFORE_EYE",
+  "prepared_utc": "2026-10-11T19:19:10.338245+00:00",
+  "rule": {
+    "equation": "y[j]=M*p[j]+N*y[j-1]+b over F83, column-vector pairs; 10 residues",
+    "key_conditions": "det(M)!=0 and det(T)!=0; T=[M[:,0],M[:,1]+N[:,1]]",
+    "regressors": "[p[2j],p[2j+1],actual_previous_cipher_pair0,actual_previous_cipher_pair1,1]",
+    "identification": "augmented inconsistency first; consistent rank<5 UNIDENTIFIED; earliest lexicographic five independent complete rows; no guessed completion",
+    "verification": "every available full equation across all three members; then inverse actual complete pair for each odd final known prefix coordinate",
+    "reset": "same key and previous ciphertext pair(0,0) per original message",
+    "framing": "c0_metadata_c1_pair_phase0_virtual_previous_pair_zero_header15_body_c16_carry",
+    "header": "15 plaintext symbols p0..p14 from c1..c15; body p15 starts at c16, the second coordinate of a pair",
+    "odd_tail": "U=M*X+N*prev+b; V=M*(z,U1)+N*U+b; emit(V0,V1,U0)",
+    "odd_inverse": "solve T*(z,U1)=V-N[:,0]*U0-b; recover X=M^-1*(U-N*prev-b)",
+    "lengths": "empty empty; singleton unsupported; even>=2 ordinary; odd>=3 fixed terminal triple",
+    "partial": "known half uses actual complete ordinary ciphertext pair, no plaintext filler; prefix-tail overlap remains UNKNOWN",
+    "body_reencryption": "retain p14, seed with actual pair c13,c14; encrypt p14 onward, check c15 then c16 onward; whole terminal triple retained",
+    "source_menu": "30 fixed alphabet orders;38SOC+8GEN in each group;288KOC group-specific; unchanged text, no repair or trimming",
+    "prior_overlap": "N=0 is exact old SOC affine-digraph subfamily; old negative scope does not preclude unrestricted N or GEN/KOC",
+    "success": "substantive coherent uncribbed FI/EN with ordinary full and carried-body text reencryption; fits/printability are not SIGNAL",
+    "limits": "all9 previously exposed; no universal no-repeat/isomorph/flatness/mod101, developer attribution, null, p-value or fitted solver; zero historical word-pair credit"
+  },
+  "source": {
+    "path": "scripts/tier1_crib_affine_feedback_digraph.py",
+    "bytes": 34933,
+    "sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304",
+    "canonical_LF_sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304"
+  },
+  "input_metadata": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "canonical_LF_sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "snapshot": "generated/INPUT_00_AGENTS.md"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "canonical_LF_sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "snapshot": "generated/INPUT_01_SOLVE_GOAL.md"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 332654,
+      "sha256": "aa0305decc6182ae75a94b6425ccfab8c2c679a4f4e938755acb39050f60b1b2",
+      "canonical_LF_sha256": "aa0305decc6182ae75a94b6425ccfab8c2c679a4f4e938755acb39050f60b1b2",
+      "snapshot": "generated/INPUT_02_IDEAS.md"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "snapshot": "generated/INPUT_03_research-map.json"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "snapshot": "generated/INPUT_04_CRIB_ATTACK_PLAN.md"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "canonical_LF_sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "snapshot": "generated/INPUT_05_PLAINTEXT_ALPHABETS.md"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "snapshot": "generated/INPUT_06_ALPHABETS.json"
+    },
+    {
+      "path": "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "canonical_LF_sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "snapshot": "generated/INPUT_07_ALPHABETS.json"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "snapshot": "generated/INPUT_08_COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "canonical_LF_sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "snapshot": "generated/INPUT_09_COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "scripts/tier1_sourced_crib_affine_digraph.py",
+      "bytes": 31133,
+      "sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8",
+      "canonical_LF_sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8",
+      "snapshot": "generated/INPUT_10_tier1_sourced_crib_affine_digraph.py"
+    },
+    {
+      "path": "results/tier1_sourced_crib_affine_digraph_20261011/INPUTS.json",
+      "bytes": 9197,
+      "sha256": "617cbf9907901aa43ac1f5f22d61266904bea52f7629377d7d96f72c4348b105",
+      "canonical_LF_sha256": "617cbf9907901aa43ac1f5f22d61266904bea52f7629377d7d96f72c4348b105",
+      "snapshot": "generated/INPUT_11_INPUTS.json"
+    },
+    {
+      "path": "results/tier1_sourced_crib_affine_digraph_20261011/RESULT.json",
+      "bytes": 11262,
+      "sha256": "c59bf17089a41ff5ec59fcc008533c26cd72eb2c610a280db0abfbb2bc9f005f",
+      "canonical_LF_sha256": "c59bf17089a41ff5ec59fcc008533c26cd72eb2c610a280db0abfbb2bc9f005f",
+      "snapshot": "generated/INPUT_12_RESULT.json"
+    }
+  ],
+  "conditional_eye_input": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "schema_eye": "ordered dict.messages keys east1,west1,east2,west2,east3,west3,east4,west4,east5; record.values ints0..82",
+  "prior_receipt_scope": {
+    "path": "results/tier1_sourced_crib_affine_digraph_20261011/RESULT.json",
+    "source": "scripts/tier1_sourced_crib_affine_digraph.py",
+    "N_zero_only": true,
+    "old_alphabets": 29,
+    "old_SOC_cribs": 38,
+    "old_eligible_contradictions": 1056,
+    "GEN_KOC_not_covered": true,
+    "full_N_family_not_precluded": true
+  },
+  "nominal_tuples": 11400,
+  "alphabet_count": 30,
+  "source_counts": {
+    "SOC": 38,
+    "GEN": 8,
+    "KOC": 288
+  },
+  "controls": {
+    "full_texts_recovered": 12,
+    "ordinary_full_reencryptions": 12,
+    "ordinary_carried_body_reencryptions": 12,
+    "exact_complete_keys_recovered": 4,
+    "tiny_length2_or3_oracle_roundtrips": 664,
+    "empty_and_singleton_boundaries": 4,
+    "independent_field_inverse_checks": 82,
+    "rank_gap_inconsistent_singularM_singularT_fixtures": 5,
+    "zero_feedback_exact_tail_subfamily_fixture": 1
+  },
+  "settings_after_eye_changes_permitted": false,
+  "no_old_source_executed": true,
+  "all9_previously_exposed": true,
+  "preparation_notes": [
+    {
+      "change": "internal derived key represented as list rather than tuple to match literal control key objects",
+      "timing": "during implementation before first preparation/control execution and before canonical input access",
+      "failed_preparation_runs": 0,
+      "candidate_decodings_before_change": 0,
+      "executed_pre_change_source": false,
+      "cipher_equations_or_settings_changed": false
+    }
+  ]
+}

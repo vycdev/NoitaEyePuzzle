@@ -1,8 +1,8 @@
 Date: 2026-10-11 - alphabet-first direct decryption; running day summary.
-Tried:14 exact83 memberships/30 fixed orders;29 completed crib screens/710,372 new eligible checks;13,840 earlier preclusions counted0 times. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs prepared/tested.
+Tried:14 exact83 memberships/30 fixed orders;33 completed crib screens/972,379 new eligible checks;15,339 prior-result reuses with0 new evidence credit. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs and16 new casing guesses used.
 SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,700 conditional bodies and522 endpoint-deck partial strings read;0 unread.
 Unclear:630 periodic-affine tuples lack phase coefficients;four coordinate fits each leave66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage remains1 local/7 missing rules/2 empty/9 unsupported;no login/download needed.
-Next:crib-derive a short linear-feedback running mask with the fixed word books/global30-alphabet catalog. Gromark83,Quagmire,fixed-Q wheel and Base83 body readings are NOTHING;pending82-symbol/key-only expansions remain paused.
+Next:use186 prepared Finnish Grimm prose cribs and test body-start cribs with the fixed catalog. Short LFSR,progressive Quagmire,feedback digraph and canonical83 prefix-carrier screens are NOTHING;pending82-symbol/key-only expansions remain paused.
 
 # Idea ledger
 
@@ -162,19 +162,23 @@ Both endpoint readouts together contain59,566 slots:27,202 determined and
 32,364 UNKNOWN. Reading them does not fill missing entries or exclude the
 entire insertion-deck family,other framing or another plaintext language.
 
-Current alphabet-first crib totals:1,826,304 declared nominal rows =710,372 newly
-executed eligible checks,13,840 exact prior preclusions and1,102,092 ineligible
-rows.709,630 contradictions,630 unidentified periodic
+Current alphabet-first crib totals:2,508,504 declared nominal rows =972,379 newly
+executed eligible checks,15,339 exact prior reuses and1,520,786 ineligible
+rows.971,637 contradictions,630 unidentified periodic
 tuples,4 incomplete coordinate fits and108 complete compatible model keys. All972
 complete-key outputs/110,916 characters were read,with0 coherent uncribbed FI/EN.
-The38-source-only portion is405,536 nominal/172,304 newly executed/11,056 prior
-preclusions/222,176 unsupported:171,736 contradictions,560 unidentified and8
-complete fits. Generated-opening portion117,856 nominal/35,628 newly executed/
-2,784 preclusions/79,444 ineligible includes35,454 contradictions,70 unidentified,
-4 partial coordinate fits and100 complete fits. The Kalevala portion is1,302,912
-nominal/502,440 eligible contradictions/800,472 unsupported. The first29 screens are
-completed on the original29 orders; subsequent queued tasks/preparation add0
-trials until completed. P83-030's separate source-only membership and body
+The38-source-only portion is540,056 nominal/228,774 newly executed/11,378 prior
+reuses/299,904 ineligible:228,206 contradictions,560 unidentified and8
+complete fits. Generated-uppercase portion146,176 nominal/45,267 newly executed/
+2,835 reuses/98,074 ineligible includes45,093 contradictions,70 unidentified,
+4 partial coordinate fits and100 complete fits. The Kalevala portion is1,812,672
+nominal/694,786 eligible contradictions/1,118 prior reuses/1,116,768 ineligible.
+The16 new literal casing guesses contribute9,600 nominal/3,552 new contradictions/
+8 global-grammar reuses/6,040 ineligible. The first29 screens used the original29
+orders; four later screens declare all30. The42 prefix-carrier K0 reuses exclude
+common all-nine grammar,with local crib consistency unassessed,not42 extra local
+contradictions. Other queued tasks/preparation add0 trials until completed.
+P83-030's separate source-only membership and body
 continuation do not add a crib/key screen to these totals.
 Body/partial reading addons add0 historical supplied-word pairs.
 
@@ -544,11 +548,11 @@ artifacts; own-source AST/snapshot checks pass. Neither generated a plaintext
 candidate,so neither earns reading credit. There is0 new supplied-word credit,
 fitting,source fetch,Tier2 result or cipher-family exclusion.
 
-Next Tier1 key-identification idea,preflight only:
+October11 short linear-feedback mask attack,recorded before computation:
 
 | Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
 | --- | --- | --- |
-| Fixed-book additive LFSR-style mask over F83: C=stableunique(word+P),same8 exact lore words and the global fixed P83 catalog. c[t]=index_P(C[(index_P(p[t])+h[t])mod83]); h[t]=sum(a[j]*h[t-j],j1..d)mod83,d1..5,a[d]!=0. Exact SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common complete key/reset. | A crib uniquely determines the minimal reversible recurrence and its firstd seed residues; the forecast mask decrypts coherent uncribbed FI/EN. | UNCLEAR,not implemented;0 computations. This generalizes a running mask's taps,not the plaintext alphabet,book or framing. |
+| Fixed-book additive LFSR-style mask over F83: C=stableunique(word+P),same8 exact lore words and the global fixed P83 catalog. c[t]=index_P(C[(index_P(p[t])+h[t])mod83]); h[t]=sum(a[j]*h[t-j],j1..d)mod83,d1..5,a[d]!=0. Exact SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common complete key/reset. | A crib uniquely determines the minimal reversible recurrence and its firstd seed residues; the forecast mask decrypts coherent uncribbed FI/EN. | NOTHING:172,468 new whole-crib degree checks all contradict;1,192 exact periodic-state aliases reuse prior negatives.456,000 nominal/282,340 ineligible;0 gaps,hits,decryptions or reading credit. [Result](../results/tier1_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). This generalizes a running mask's taps,not the plaintext alphabet,book or framing. |
 
 Known residuals h=index_C(P[c])-index_P(crib) supply exact linear equations.
 For each degree in ascending order,an earliest independent d-row basis derives
@@ -577,7 +581,298 @@ d1[2]/seed[7],d2[3,82]/[0,5],d3[0,7,1]/[0,0,11],and
 d5[2,0,5,82,3]/[0,0,0,0,17]. Independent encoder/inverse and rank/zero,
 corruption,short-period/Gromark alias,metadata reset and carry checks must pass
 before any actual run. Complete hits alone receive all-nine text reading and
-ordinary replay; compatibility is not SIGNAL. No implementation agent assigned.
+ordinary replay; compatibility is not SIGNAL.
+
+Small-key owns only scripts/tier1_crib_lfsr_mask83.py and
+results/tier1_crib_lfsr_mask83_20261011/ in the isolated geometry worktree.
+Root owns this ledger and import/Git. Exact inputs are current instructions,
+this ledger/map,the named alphabet/crib notes,the original fixed registry plus
+the P83-030 ALPHABETS supplement,SOC/KOC COMPACT_PREFIXES,the eight unchanged
+GEN guesses,and canonical data/derived/messages.json only after the controls.
+The exact Quagmire83 and Gromark83 own sources/INPUTS/RESULT receipts may be
+read for alias scope,not executed or imported. No other source,private fixture,
+broad search,truth packet,old experiment,scorer,null,optimizer,fitted book,
+Tier1 review/freeze/map entry or new word/crib/alphabet. All nine are exposed.
+Source,inputs and generated artifacts retain raw hashes and portable commands.
+
+Parallel preflights are read-only and use the same named instructions,ledger,
+map,alphabet/crib packets and exact historical sources referenced there.
+Progressive Quagmire h[t+L]-h[t]=q has annihilator (E-1)(E^L-1),degree L+1;
+L1..4 are covered by this mask screen,not new attempts. Degree-six L5 requires
+an explicit complete-model check before any distinct attempt. A second
+preflight considers feedback digraphs y=M*p+N*previous_y+b,with full10-residue
+key derivation and a reversible terminal-singleton rule. Neither preflight
+performs Eye/key calculations or earns an experimental result.
+
+The LFSR run is complete with source unchanged after canonical access. Four
+fresh exact degree/tap/seed/fulltext controls,1,660 all-rank contextual checks
+and52 boundary checks pass. All173,660 eligible degree rows actually perform
+basis derivation:111,727 distinct proposed tap/seed identities and61,933
+repeated-identity calculations. These are proposed hypotheses,not compatible
+keys; deduplicated metadata does not mean computation was skipped. The later
+ACCOUNTING receipt clarifies the unchanged computed result. Full-rank systems
+leave0 identification gaps. New contradictions are SOC37,421/GEN6,421/KOC128,626;
+prior aliases are259/39/894. All3,128,380 common equation positions reconcile as
+3,104,349 unaliased checks +1,445 alias-basis checks +22,586 skipped prior-alias
+checks. The9,313,047 member checks reuse shared evidence. No plaintext packet
+contains candidates. Root imported the own source/ten compact receipts and24
+raw-manifest-verified ignored artifacts; snapshot/AST/accounting checks pass
+without rerunning the experiment. No after-answer tuning or family exclusion.
+Root appended a fresh-workspace command clarification to FRESH_REGEN.md: this
+source fixes its output path relative to its own scripts directory,so the
+unchanged script must be copied to a fresh workspace before preparation. The
+original note remains preserved; source,controls and numerical results are
+unchanged. No regeneration was run to make this documentation correction.
+
+October11 progressive fixed-book mask,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Progressive Quagmire83 with fixed C=stableunique(word+P),same8 words/global30 orders; c[t]=index_P(C[(p[t]+K[t mod5]+floor(t/5)*q)mod83]),q!=0. Same exact SOC/GEN/KOC windows,c0metadata,c1event0,header15/bodycarry,common reset. | First six known residuals identify all six key residues; every later crib equation agrees and uncribbed text reads coherently. | NOTHING:34,467 new retained degree-six tuples all contradict;265 exact q0 prior aliases,56,468 ineligible/91,200 nominal.0 pending aliases,crib hits,outputs or reading credit. [Receipt](../results/tier1_crib_progressive_quagmire83_20261011/RESULT.json),[tuples](../results/tier1_crib_progressive_quagmire83_20261011/KEY_TRIAL_ROWS.md). |
+
+Derive K from residuals0..4 and q from r5-r0. Test all remaining equations;
+there are at least seven additional constraints in a13-symbol window. q=0 is
+the already tested periodic mask. With beta=q/5 over F83,constant detrended
+values K[j]-beta*j give a degree-two LFSR alias. Retain only nonconstant values.
+Periods1..4 are not attempted: their recurrence has degree L+1<=5. For the
+retained period5 case,the nonconstant periodic component has minimal degree4
+because83 has multiplicative order4 modulo5; adding a nonzero linear trend
+gives minimal homogeneous degree6. This distinguishes the complete mask
+model,not just a finite prefix,from the parallel degree<=5 screen. It does not
+establish a general no-repeat property or developer preference.
+
+Hashes owns only scripts/tier1_crib_progressive_quagmire83.py and
+results/tier1_crib_progressive_quagmire83_20261011/ in its isolated worktree.
+Use the exact same LFSR input allowlist and privacy rules above. Four fresh
+exact six-residue/fulltext controls use K[0,4,9,16,25]/q7,
+K[82,0,1,0,82]/q82,K[3,3,3,3,4]/q1,and K[11,27,0,45,8]/q41.
+Independent encoder/inverse,alias,corruption,reset/carry and415-period wrap
+checks precede Eye access. No unperformed alias/preclusion receives new
+execution credit; record actual arithmetic separately. Preserve complete
+keys,all source/frame assumptions and actual full-output reading coverage.
+No new source,alphabet,word,crib,scorer,null,fitted solver,review,map or freeze.
+
+Progressive run completed unchanged after canonical access. Four exact
+six-residue/fulltext controls and wrap/carry/alias checks pass. All34,732
+eligible first-six derivations are performed;265 q0 aliases skip11,403 redundant
+remaining equations. The34,467 new child checks evaluate1,553,037 remaining
+equations. New contradictions are SOC7,485/GEN1,280/KOC25,702;prior aliases
+51/12/202. No constant-detrended alias remains pending. Root imported the
+source/five compact receipts and seven raw-pinned ignored artifacts; own-source
+snapshot/AST checks pass without rerunning the actual experiment. No complete
+candidate exists and no string receives reading credit.
+
+October11 affine ciphertext-feedback digraph,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Direct83 pair feedback y[j]=M*p[j]+N*y[j-1]+b over F83; fixed30 P orders,canonical ciphertext labels,exact SOC/GEN/KOC windows. c0metadata,c1pairphase0,virtual previous pair(0,0),header15/bodycarry,common reset. Require det(M)!=0 and det(T)!=0,T=[M[:,0],M[:,1]+N[:,1]]. | Five independent crib-pair rows identify all ten residues; every remaining full/partial known coordinate agrees,and uncribbed text is coherent. | NOTHING:all4,814 new eligible systems have augmented contradictions;6,586 ineligible/11,400 nominal.0 gaps,complete keys,decodes or reading credit. [Receipt](../results/tier1_crib_affine_feedback_digraph_20261011/RESULT.json),[tuples](../results/tier1_crib_affine_feedback_digraph_20261011/KEY_TRIAL_ROWS.md). |
+
+Regressors are [p0,p1,previous_y0,previous_y1,1]. Augmented inconsistency is
+a contradiction; consistent rank below5 stays UNIDENTIFIED. An odd known
+prefix position is checked by inverting its actual complete ciphertext pair,
+without supplying the unknown plaintext mate. Shared prefixes duplicate
+constraints. Header15 cuts a pair; carried-body reencryption retains p14 and
+its preceding ciphertext pair,not a fabricated reset.
+
+For an odd total length,encode final full pair X and singleton z by
+U=M*X+N*previous_y+b,V=M*(z,U1)+N*U+b,and emit V0,V1,U0.
+Then T*(z,U1)=V-N[:,0]*U0-b identifies the missing tail components; invert M
+to recover X. The second determinant is a global adaptation requirement,
+not a fix chosen after seeing a terminal character. Length1 is unsupported.
+No padding,dropping,extra tail key or special guessed plaintext is permitted.
+
+N=0 is the old static affine-digraph subfamily; only matching source/frame
+tuples with a completed parent result are eligible for logical reuse. The
+static trigraph and scalar adjacent-feedback tests do not cover nonzero
+two-component feedback. This model does not establish a universal no-repeat
+law or authorship. Four fresh exact M/N/b/fulltext controls use P83-015;
+an independent oracle constructs a ten-symbol identification prefix from
+predeclared cipher pairs0,e1,e2,0,e2,then appends the declared FI/EN suffixes.
+Odd/even,tiny length,singular M/T,rank/inconsistency,corruption,reset and
+header-straddling replay checks precede any actual input.
+
+Codebooks owns only scripts/tier1_crib_affine_feedback_digraph.py and
+results/tier1_crib_affine_feedback_digraph_20261011/ in its isolated worktree.
+The same named instruction/ledger/map/alphabet/crib allowlist applies; old
+affine-digraph source/INPUTS/RESULT are read-only for exact overlap. No word
+book is added. Root owns documentation/import/Git. Actual complete keys and
+all-nine readouts/replays are retained if there are hits. No new source,
+alphabet,crib,scorer,null,fitted optimizer,freeze,review or map entry.
+
+Feedback digraph run completed with source unchanged after canonical access.
+Four exact M/N/b controls,twelve full/contextual-body roundtrips and664
+independent short-message checks pass. A list/tuple representation correction
+occurred during implementation before the first control preparation; no
+failed preparation or after-Eye source change occurred. All eligible systems
+have rank5 and every149,682 full pair equation was checked. Their contradictions
+make the4,020 available partial-known-coordinate tests unnecessary. New
+contradictions are SOC1,056/GEN178/KOC3,580;no matching N0 reuse is needed.
+Root imported own source/six compact receipts and22 verified ignored artifacts;
+snapshot/AST checks pass with0 experimental reruns. This closes those exact
+crib/alphabet/frame equations,not every pair-feedback cipher.
+
+October11 generated casing supplement,recorded before preparation:
+
+Prepare sixteen separate literal guesses from the eight existing uppercase
+GEN greetings/titles: exact sentence-case and lowercase spellings,with NFC
+accents,spaces and punctuation preserved. The sentence-case Kalevala title
+retains its proper-name capital. These are GENERATED GUESS hypotheses,not
+Noita quotes,casefolded ciphertext or a decoder-side transformation. Keep the
+historical eight uppercase literals and every earlier receipt unchanged.
+No phrase is shortened to fit G24/G20; unsupported alphabet members remain
+ineligible. Check exact SOC/KOC/old-GEN text aliases before retaining a guess.
+
+Root owns scripts/prepare_sentence_case_cribs.py and
+results/sentence_case_opening_cribs_20261011/. Its complete read allowlist is
+notes/CRIB_ATTACK_PLAN.md,the original and P83-030 ALPHABETS registries,and the
+SOC/KOC COMPACT_PREFIXES packets. No canonical input,cipher,key computation,
+source fetch,old script execution or private/truth/scratch access. These
+guesses are for future declared attempts; no running agent's source/input
+menu changes. Source-only preparation earns0 decryption/idea-hit credit.
+
+Preparation completed with16 exact new literals/32 group hypotheses and0
+prior text aliases. Over30 fixed orders:960 nominal support rows =356 eligible
++120 overlength +484 unsupported under exclusive capacity-first accounting.
+P83-030 supports none because SPACE remains present. Source/input raw pins
+and exact portable preparation command are in the [receipt](../results/sentence_case_opening_cribs_20261011/RESULT.json);
+the [packet](../results/sentence_case_opening_cribs_20261011/GUESSES.json) retains
+every literal,case origin,character and unsupported disposition. No ciphertext
+or cipher was opened/executed. No case convention has been verified as the
+author's choice and the current three screens retain their unchanged inputs.
+
+October11 canonical83 prefix-carrier attack,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Full83 plaintext via a canonical ordered prefix code over82 commands: P indices0..80 emit[p],81 emits[81,0],82 emits[81,1]. Wire q=(command+K[t modL])mod82,L1..10; c[t]=(previous_c+1+q)mod83. Fixed30 P orders; exact SOC/GEN/KOC plus the sixteen newly declared literal casing guesses. c0metadata,virtual previous_c0,c1command event0,header15 command events/bodycarry,common reset. | Crib command expansion identifies the complete periodic key; every later crib command agrees,strict complete decoding yields coherent uncribbed FI/EN,and ordinary replay preserves all wire events. | NOTHING:50,258 new whole-crib checks all contradict;42 K0 common-grammar reuses,73,300 ineligible/123,600 nominal.0 hits,outputs or reading credit. [Result](../results/tier1_crib_prefix_carrier83_20261011/RESULT.json),[tuples](../results/tier1_crib_prefix_carrier83_20261011/KEY_TRIAL_ROWS.md). |
+
+This is a periodic-mask extension of the earlier prefix wheel,not a new code
+invention. It supports all83 fixed plaintext symbols instead of guessing an
+82-character inventory. Every emitted increment is1..82 over F83,so wire
+labels cannot repeat adjacently. Equal plaintext passages imply equal command
+sequences; equal key phase and parser state then give translated label
+passages. That conditional relation is not a recovered Eye interpretation or
+a mod101 explanation. Key arithmetic is the ring Z82,not field division.
+
+Encode each whole literal crib before checking its24/20 wire-event capacity;
+an escaped character uses two events. Do not trim or erase unsupported text.
+Derive firstL command residuals,check every remaining/member equation,and
+deduplicate complete keys by primitive divisor period,not a fitted finite
+prefix. Only command81 is an escape; its follower must be0 or1. A dangling
+final escape or other follower is invalid,never a missing character to fill.
+Record every plaintext character's wire span. The raw sixteen-label header
+need not encode fifteen characters: a codeword may straddle its boundary,
+requiring carried pending-escape,previous-label and key-phase replay state.
+
+K=0 is exactly precluded by the old a=1 prefix-wheel grammar failure. Its
+new first event c1=66 from virtual0 gives singleton command65,leaving the
+same parser/numeric state at c2 as the old screen. A valid added character
+cannot repair that suffix obstruction. Constant nonzero K is not old b's
+plaintext-index rotation; retain it. The older eight literal-word P82 gap
+masks also used different full code,coordinates and observed-c0 framing;
+an escape-free crib alone does not prove decoder equivalence.
+
+Small-key reuses its now-idle isolated geometry worktree and owns only
+scripts/tier1_crib_prefix_carrier83.py and results/tier1_crib_prefix_carrier83_20261011/.
+Root owns this ledger/import/Git. Exact input allowlist is the current named
+instructions/ledger/map/alphabet/crib packets,the new GUESSES/RESULT casing
+packet,and old prefix-wheel/periodic-gap RESULT receipts. Canonical message
+values are opened only after four fresh exact periodic-key/fulltext controls.
+Keys are[81],[0,81,9],[4,17,0,81,8,3,29],and[0,2,81,7,19,3,45,11,80,6],
+with P015/P016/P025/P011 respectively. Every control exercises both escaped
+alphabet characters; the P015 escape deliberately spans events14/15. All83
+character,invalid/dangling escape,ordinary0/1,zero increment,wrap,reset and
+ordinary full/contextual-body checks precede actual input. No other new
+crib/alphabet/frame/source,old script execution,scorer,null,fitted solver,
+review,freeze,map entry,private/truth/scratch or download. Earlier runs remain
+immutable. Complete hits receive actual all-nine reading with invalid grammar
+visible; printability,crib compatibility and wire replay are not plaintext.
+
+Prefix run completed with source unchanged after canonical access. Four exact
+key/fulltext controls,332 all-character checks,320 invalid-suffix checks,332
+translation checks and28 ending/boundary checks pass. A pre-canonical CLI
+change added explicit fresh --out output and clarified K0's global grammar
+scope; the initial preparation/source are preserved alongside the final
+preparation,and controls passed again before any actual input. No mathematical
+rule or candidate menu changed. New contradictions are SOC10,508/GEN1,760/
+KOC34,438/CASE3,552. The42 global K0 reuses (12/0/22/8) leave local crib
+consistency unassessed and skip822 local equations. All773,888 unprecluded
+post-key equations and2,321,664 duplicate member equations were evaluated.
+The31,640 distinct primitive proposed keys are not compatible keys; all actual
+cribs contradict. Root imported own source/nine compact receipts and27 pinned
+ignored artifacts;snapshot/AST/empty output checks pass without rerunning the
+experiment. No invalid candidate is concealed and no reading credit is earned.
+
+October11 Finnish Grimm prose-crib preparation,recorded before source access:
+
+Prepare first prose paragraphs for the same fifty stories already fixed by
+A14's title list in cached PG45046. That earlier screen tested title hashes,
+not these known-plaintext openings. Use each whole first paragraph after the
+actual body heading,never the table of contents. Unwrap physical line breaks
+with one SPACE only; preserve other punctuation,accents and internal spacing.
+Group windows are first min(24,length) and first min(20,length),retaining the
+literal NFC source and a separately labeled uppercase-NFC guess. Keep exact
+byte/line origins,case/source aliases and fixed30 alphabet support. Ambiguous
+heading/paragraph alignment remains UNRESOLVED,not a guessed extraction.
+Compare exact group/text against existing SOC/KOC/GEN/casing packets before
+retaining a new hypothesis. No cipher or canonical input is opened here.
+
+The [primary Gutenberg page](https://www.gutenberg.org/ebooks/45046),read
+2026-10-11,lists both Lumikki and Yksisilmä,Kaksisilmä ja Kolmisilmä in the
+collection; that cooccurrence is not evidence of Noita use or a new community
+discovery. The cached book is the1876 Finnish translation,publicly released
+by Gutenberg in2014,current text updated2024. Historical mvelzel work already
+found no first-family source fingerprint or successful Cessation-style walk
+in its Snow White text. Those scopes do not test the current complete-key crib
+models,but they remain relevant negative evidence. No new hash search follows.
+
+Hashes owns only scripts/prepare_grimm_opening_cribs.py and
+results/grimm_opening_cribs_20261011/ in its idle isolated worktree. Exact
+allowlist: current named instruction/ledger/map/alphabet/crib packets,new
+casing packet,A14 INPUTS/RESULT,its old own source read-only if needed,and
+the pinned generated/pg45046.txt and FETCH.json named by that input receipt.
+The539,923-byte book has SHA256
+b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2.
+No fetch,old-source execution,cipher,key,null,scorer,review,freeze,map entry,
+private/truth/scratch or broad search. Root owns this ledger/import/Git.
+This is source-only preparation with0 direct-decryption trial credit.
+
+Preparation completed:all50 first prose paragraphs resolve,0 ambiguous.
+The200 story/case/group instances deduplicate to186 exact group/text cribs,
+with14 internal aliases and0 exact SOC/KOC/GEN/casing aliases. The fixed30
+orders give1,924 eligible crib/alphabet pairs of5,580;P83-030 supports0.
+No Eye input,key,cipher,scorer or null was accessed. These are additional
+source hypotheses,not186 decryption attempts or evidence of author use.
+The numbered body headings retain two presentation differences from the
+contents:story32 capitalizes Ja;story40's three-part heading uses subsectionI
+before its first prose paragraph. Both are recorded,not silently repaired.
+[Prepared cribs](../results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json)
+and [source receipt](../results/grimm_opening_cribs_20261011/RESULT.json) preserve
+exact origins,aliases,support and the fresh regeneration command. Full source
+paragraphs and bulk support remain ignored/generated with raw hashes.
+Root integrated the20,556-byte own source,four compact receipts and six
+manifest-pinned ignored artifacts. Source SHA256
+cc3304b7db7d0212d117a2c793721b80b5251c6651b80eaf68e1d89907637d91
+matches the executed snapshot; AST,raw pins and generated ignore checks pass.
+No source extraction or experiment was rerun during integration.
+Staging initially normalized the new Windows casing JSON to LF,changing its
+pinned raw bytes. Exact-file .gitattributes exceptions preserve the two
+original CRLF receipts; no source,input,computed result or pin was revised.
+
+Next body-framing preflight,not implemented:
+
+The next LFSR crib task will keep all sixteen header labels opaque and reset
+its body mask at c16,derive a complete key from one exact body crib in one
+anchor message,and apply that key unchanged to all nine bodies. Do not impose
+a20-character crib on all three messages whose body-only common runs are9/5.
+Agreement on those shared runs is reused ciphertext,not confirmation. A
+carried-mask version with a rewound unrestricted seed is the same body family,
+so it adds0 separate attacks. Earlier c1-start negatives do not preclude new
+c16-start constraints. Ordinary body reencryption and verbatim-header record
+replay are distinct; no header plaintext would be recovered. The proposed
+four exact controls and input/alias scopes remain a read-only preflight with0
+actual key/cipher computations; no implementation agent is assigned yet.
 
 October11 published Base83 alphabet continuation,recorded before computation:
 

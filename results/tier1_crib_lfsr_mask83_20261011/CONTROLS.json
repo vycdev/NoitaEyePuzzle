@@ -1,0 +1,1157 @@
+{
+  "status": "PASS_BEFORE_CANONICAL",
+  "four_exact_identified_keys_fulltexts": 4,
+  "controls": [
+    {
+      "id": "FRESH-01",
+      "alphabet_id": "P83-015",
+      "word": "NOITA",
+      "P": " !\"'(),-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZ\\_abcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+      "C": "NOITA !\"'(),-./0123456789:;?BCDEFGHJKLMPQRSUVWXYZ\\_abcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+      "degree": 1,
+      "taps": [
+        2
+      ],
+      "seed": [
+        7
+      ],
+      "exact_fulltext": "WELCOME TO THE WORLD. EVERY POSITION MATTERS.",
+      "values": [
+        52,
+        40,
+        62,
+        81,
+        66,
+        5,
+        60,
+        66,
+        3,
+        52,
+        26,
+        14,
+        67,
+        13,
+        65,
+        4,
+        48,
+        62,
+        78,
+        27,
+        13,
+        15,
+        67,
+        40,
+        16,
+        24,
+        18,
+        32,
+        20,
+        6,
+        72,
+        5,
+        36,
+        26,
+        32,
+        28,
+        75,
+        14,
+        74,
+        61,
+        80,
+        15,
+        21,
+        8,
+        32
+      ],
+      "identified": {
+        "degree": 1,
+        "seed": [
+          7
+        ],
+        "rank": 1,
+        "basis": [
+          {
+            "t": 1,
+            "cipher_index": 2,
+            "row": [
+              7
+            ],
+            "rhs": 14,
+            "pivot_column": 0,
+            "normalized_row": [
+              1
+            ],
+            "normalized_rhs": 2
+          }
+        ],
+        "basis_search_equations_examined": 1,
+        "early_augmented_contradictions": [],
+        "taps": [
+          2
+        ],
+        "available_equations": 19,
+        "available_nonbasis_equations": 18,
+        "remaining_equations_evaluated": 18,
+        "whole_equations_evaluated": 19,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [],
+        "first_witness": null,
+        "whole_state_period_at_most10": null,
+        "class": "COMPLETE_REVERSIBLE"
+      },
+      "smaller_degree_classes": [],
+      "corruption": {
+        "degree": 1,
+        "seed": [
+          7
+        ],
+        "rank": 1,
+        "basis": [
+          {
+            "t": 1,
+            "cipher_index": 2,
+            "row": [
+              7
+            ],
+            "rhs": 14,
+            "pivot_column": 0,
+            "normalized_row": [
+              1
+            ],
+            "normalized_rhs": 2
+          }
+        ],
+        "basis_search_equations_examined": 1,
+        "early_augmented_contradictions": [],
+        "taps": [
+          2
+        ],
+        "available_equations": 19,
+        "available_nonbasis_equations": 18,
+        "remaining_equations_evaluated": 18,
+        "whole_equations_evaluated": 19,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [
+          {
+            "t": 19,
+            "cipher_index": 20,
+            "observed": 6,
+            "local_expected": 5,
+            "seed_expected": 5
+          }
+        ],
+        "first_witness": {
+          "t": 19,
+          "cipher_index": 20,
+          "observed": 6,
+          "local_expected": 5,
+          "seed_expected": 5
+        },
+        "whole_state_period_at_most10": null,
+        "class": "CONTRADICTION"
+      },
+      "exact_key_and_fulltext": true,
+      "ordinary_header_body_carried_reencoding": true
+    },
+    {
+      "id": "FRESH-02",
+      "alphabet_id": "P83-016",
+      "word": "VÄINÄMÖINEN",
+      "P": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖåäö0123456789 ,.:;()\"'!?-/_\\",
+      "C": "VÄINMÖEabcdefghijklmnopqrstuvwxyzABCDFGHJKLOPQRSTUWXYZÅåäö0123456789 ,.:;()\"'!?-/_\\",
+      "degree": 2,
+      "taps": [
+        3,
+        82
+      ],
+      "seed": [
+        0,
+        5
+      ],
+      "exact_fulltext": "HYVÄÄ PÄIVÄÄ, ETSIJÄ. TÄMÄ TEKSTI JATKUU RAJAN YLI.",
+      "values": [
+        26,
+        55,
+        62,
+        3,
+        75,
+        4,
+        7,
+        22,
+        72,
+        12,
+        7,
+        44,
+        0,
+        52,
+        48,
+        29,
+        80,
+        68,
+        11,
+        49,
+        81,
+        13,
+        56,
+        49,
+        14,
+        38,
+        14,
+        29,
+        48,
+        15,
+        65,
+        33,
+        78,
+        35,
+        73,
+        34,
+        11,
+        62,
+        68,
+        39,
+        47,
+        45,
+        19,
+        23,
+        4,
+        82,
+        43,
+        17,
+        64,
+        58,
+        25
+      ],
+      "identified": {
+        "degree": 2,
+        "seed": [
+          0,
+          5
+        ],
+        "rank": 2,
+        "basis": [
+          {
+            "t": 2,
+            "cipher_index": 3,
+            "row": [
+              5,
+              0
+            ],
+            "rhs": 15,
+            "pivot_column": 0,
+            "normalized_row": [
+              1,
+              0
+            ],
+            "normalized_rhs": 3
+          },
+          {
+            "t": 3,
+            "cipher_index": 4,
+            "row": [
+              15,
+              5
+            ],
+            "rhs": 40,
+            "pivot_column": 1,
+            "normalized_row": [
+              0,
+              1
+            ],
+            "normalized_rhs": 82
+          }
+        ],
+        "basis_search_equations_examined": 2,
+        "early_augmented_contradictions": [],
+        "taps": [
+          3,
+          82
+        ],
+        "available_equations": 18,
+        "available_nonbasis_equations": 16,
+        "remaining_equations_evaluated": 16,
+        "whole_equations_evaluated": 18,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [],
+        "first_witness": null,
+        "whole_state_period_at_most10": null,
+        "class": "COMPLETE_REVERSIBLE"
+      },
+      "smaller_degree_classes": [
+        "CONTRADICTION"
+      ],
+      "corruption": {
+        "degree": 2,
+        "seed": [
+          0,
+          5
+        ],
+        "rank": 2,
+        "basis": [
+          {
+            "t": 2,
+            "cipher_index": 3,
+            "row": [
+              5,
+              0
+            ],
+            "rhs": 15,
+            "pivot_column": 0,
+            "normalized_row": [
+              1,
+              0
+            ],
+            "normalized_rhs": 3
+          },
+          {
+            "t": 3,
+            "cipher_index": 4,
+            "row": [
+              15,
+              5
+            ],
+            "rhs": 40,
+            "pivot_column": 1,
+            "normalized_row": [
+              0,
+              1
+            ],
+            "normalized_rhs": 82
+          }
+        ],
+        "basis_search_equations_examined": 2,
+        "early_augmented_contradictions": [],
+        "taps": [
+          3,
+          82
+        ],
+        "available_equations": 18,
+        "available_nonbasis_equations": 16,
+        "remaining_equations_evaluated": 16,
+        "whole_equations_evaluated": 18,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [
+          {
+            "t": 19,
+            "cipher_index": 20,
+            "observed": 82,
+            "local_expected": 81,
+            "seed_expected": 81
+          }
+        ],
+        "first_witness": {
+          "t": 19,
+          "cipher_index": 20,
+          "observed": 82,
+          "local_expected": 81,
+          "seed_expected": 81
+        },
+        "whole_state_period_at_most10": null,
+        "class": "CONTRADICTION"
+      },
+      "exact_key_and_fulltext": true,
+      "ordinary_header_body_carried_reencoding": true
+    },
+    {
+      "id": "FRESH-03",
+      "alphabet_id": "P83-025",
+      "word": "KALEVALA",
+      "P": " !\"#%&'*,./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "C": "KALEV !\"#%&'*,./0123456789:;?BCDFGHIJMNOPQRSTUWXYZabcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "degree": 3,
+      "taps": [
+        0,
+        7,
+        1
+      ],
+      "seed": [
+        0,
+        0,
+        11
+      ],
+      "exact_fulltext": "WELCOME TO THE WORLD. KEEP 0123456789 IN ORDER.",
+      "values": [
+        46,
+        23,
+        46,
+        21,
+        29,
+        47,
+        69,
+        71,
+        4,
+        78,
+        82,
+        39,
+        64,
+        1,
+        62,
+        3,
+        32,
+        28,
+        59,
+        2,
+        56,
+        50,
+        6,
+        5,
+        34,
+        56,
+        32,
+        14,
+        20,
+        16,
+        26,
+        24,
+        53,
+        13,
+        9,
+        63,
+        76,
+        55,
+        53,
+        63,
+        33,
+        75,
+        70,
+        73,
+        14,
+        60,
+        75
+      ],
+      "identified": {
+        "degree": 3,
+        "seed": [
+          0,
+          0,
+          11
+        ],
+        "rank": 3,
+        "basis": [
+          {
+            "t": 3,
+            "cipher_index": 4,
+            "row": [
+              11,
+              0,
+              0
+            ],
+            "rhs": 0,
+            "pivot_column": 0,
+            "normalized_row": [
+              1,
+              0,
+              0
+            ],
+            "normalized_rhs": 0
+          },
+          {
+            "t": 4,
+            "cipher_index": 5,
+            "row": [
+              0,
+              11,
+              0
+            ],
+            "rhs": 77,
+            "pivot_column": 1,
+            "normalized_row": [
+              0,
+              1,
+              0
+            ],
+            "normalized_rhs": 7
+          },
+          {
+            "t": 5,
+            "cipher_index": 6,
+            "row": [
+              77,
+              0,
+              11
+            ],
+            "rhs": 11,
+            "pivot_column": 2,
+            "normalized_row": [
+              0,
+              0,
+              1
+            ],
+            "normalized_rhs": 1
+          }
+        ],
+        "basis_search_equations_examined": 3,
+        "early_augmented_contradictions": [],
+        "taps": [
+          0,
+          7,
+          1
+        ],
+        "available_equations": 17,
+        "available_nonbasis_equations": 14,
+        "remaining_equations_evaluated": 14,
+        "whole_equations_evaluated": 17,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [],
+        "first_witness": null,
+        "whole_state_period_at_most10": null,
+        "class": "COMPLETE_REVERSIBLE"
+      },
+      "smaller_degree_classes": [
+        "CONTRADICTION",
+        "CONTRADICTION"
+      ],
+      "corruption": {
+        "degree": 3,
+        "seed": [
+          0,
+          0,
+          11
+        ],
+        "rank": 3,
+        "basis": [
+          {
+            "t": 3,
+            "cipher_index": 4,
+            "row": [
+              11,
+              0,
+              0
+            ],
+            "rhs": 0,
+            "pivot_column": 0,
+            "normalized_row": [
+              1,
+              0,
+              0
+            ],
+            "normalized_rhs": 0
+          },
+          {
+            "t": 4,
+            "cipher_index": 5,
+            "row": [
+              0,
+              11,
+              0
+            ],
+            "rhs": 77,
+            "pivot_column": 1,
+            "normalized_row": [
+              0,
+              1,
+              0
+            ],
+            "normalized_rhs": 7
+          },
+          {
+            "t": 5,
+            "cipher_index": 6,
+            "row": [
+              77,
+              0,
+              11
+            ],
+            "rhs": 11,
+            "pivot_column": 2,
+            "normalized_row": [
+              0,
+              0,
+              1
+            ],
+            "normalized_rhs": 1
+          }
+        ],
+        "basis_search_equations_examined": 3,
+        "early_augmented_contradictions": [],
+        "taps": [
+          0,
+          7,
+          1
+        ],
+        "available_equations": 17,
+        "available_nonbasis_equations": 14,
+        "remaining_equations_evaluated": 14,
+        "whole_equations_evaluated": 17,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [
+          {
+            "t": 19,
+            "cipher_index": 20,
+            "observed": 64,
+            "local_expected": 63,
+            "seed_expected": 63
+          }
+        ],
+        "first_witness": {
+          "t": 19,
+          "cipher_index": 20,
+          "observed": 64,
+          "local_expected": 63,
+          "seed_expected": 63
+        },
+        "whole_state_period_at_most10": null,
+        "class": "CONTRADICTION"
+      },
+      "exact_key_and_fulltext": true,
+      "ordinary_header_body_carried_reencoding": true
+    },
+    {
+      "id": "FRESH-04",
+      "alphabet_id": "P83-011",
+      "word": "LOUHI",
+      "P": " !\"#%&')*,-./:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\]_abcdefghijklmnopqrstuvwxyz}ÄÅÖäåöŠšŽž",
+      "C": "LOUHI !\"#%&')*,-./:;?@ABCDEFGJKMNPQRSTVWXYZ\\]_abcdefghijklmnopqrstuvwxyz}ÄÅÖäåöŠšŽž",
+      "degree": 5,
+      "taps": [
+        2,
+        0,
+        5,
+        82,
+        3
+      ],
+      "seed": [
+        0,
+        0,
+        0,
+        0,
+        17
+      ],
+      "exact_fulltext": "HYVÄÄ PÄIVÄÄ, ETSIJÄ. HELLO, ETSIJÄ! END.",
+      "values": [
+        19,
+        41,
+        38,
+        73,
+        2,
+        33,
+        12,
+        45,
+        39,
+        3,
+        73,
+        43,
+        32,
+        36,
+        16,
+        15,
+        74,
+        55,
+        33,
+        51,
+        27,
+        82,
+        77,
+        14,
+        12,
+        80,
+        69,
+        20,
+        48,
+        56,
+        55,
+        79,
+        39,
+        4,
+        8,
+        47,
+        42,
+        27,
+        38,
+        15,
+        69
+      ],
+      "identified": {
+        "degree": 5,
+        "seed": [
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        "rank": 5,
+        "basis": [
+          {
+            "t": 5,
+            "cipher_index": 6,
+            "row": [
+              17,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rhs": 34,
+            "pivot_column": 0,
+            "normalized_row": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "normalized_rhs": 2
+          },
+          {
+            "t": 6,
+            "cipher_index": 7,
+            "row": [
+              34,
+              17,
+              0,
+              0,
+              0
+            ],
+            "rhs": 68,
+            "pivot_column": 1,
+            "normalized_row": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "normalized_rhs": 0
+          },
+          {
+            "t": 7,
+            "cipher_index": 8,
+            "row": [
+              68,
+              34,
+              17,
+              0,
+              0
+            ],
+            "rhs": 55,
+            "pivot_column": 2,
+            "normalized_row": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "normalized_rhs": 5
+          },
+          {
+            "t": 8,
+            "cipher_index": 9,
+            "row": [
+              55,
+              68,
+              34,
+              17,
+              0
+            ],
+            "rhs": 14,
+            "pivot_column": 3,
+            "normalized_row": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "normalized_rhs": 82
+          },
+          {
+            "t": 9,
+            "cipher_index": 10,
+            "row": [
+              14,
+              55,
+              68,
+              34,
+              17
+            ],
+            "rhs": 53,
+            "pivot_column": 4,
+            "normalized_row": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "normalized_rhs": 3
+          }
+        ],
+        "basis_search_equations_examined": 5,
+        "early_augmented_contradictions": [],
+        "taps": [
+          2,
+          0,
+          5,
+          82,
+          3
+        ],
+        "available_equations": 15,
+        "available_nonbasis_equations": 10,
+        "remaining_equations_evaluated": 10,
+        "whole_equations_evaluated": 15,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [],
+        "first_witness": null,
+        "whole_state_period_at_most10": null,
+        "class": "COMPLETE_REVERSIBLE"
+      },
+      "smaller_degree_classes": [
+        "CONTRADICTION",
+        "CONTRADICTION",
+        "CONTRADICTION",
+        "CONTRADICTION"
+      ],
+      "corruption": {
+        "degree": 5,
+        "seed": [
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        "rank": 5,
+        "basis": [
+          {
+            "t": 5,
+            "cipher_index": 6,
+            "row": [
+              17,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rhs": 34,
+            "pivot_column": 0,
+            "normalized_row": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "normalized_rhs": 2
+          },
+          {
+            "t": 6,
+            "cipher_index": 7,
+            "row": [
+              34,
+              17,
+              0,
+              0,
+              0
+            ],
+            "rhs": 68,
+            "pivot_column": 1,
+            "normalized_row": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "normalized_rhs": 0
+          },
+          {
+            "t": 7,
+            "cipher_index": 8,
+            "row": [
+              68,
+              34,
+              17,
+              0,
+              0
+            ],
+            "rhs": 55,
+            "pivot_column": 2,
+            "normalized_row": [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "normalized_rhs": 5
+          },
+          {
+            "t": 8,
+            "cipher_index": 9,
+            "row": [
+              55,
+              68,
+              34,
+              17,
+              0
+            ],
+            "rhs": 14,
+            "pivot_column": 3,
+            "normalized_row": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "normalized_rhs": 82
+          },
+          {
+            "t": 9,
+            "cipher_index": 10,
+            "row": [
+              14,
+              55,
+              68,
+              34,
+              17
+            ],
+            "rhs": 53,
+            "pivot_column": 4,
+            "normalized_row": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "normalized_rhs": 3
+          }
+        ],
+        "basis_search_equations_examined": 5,
+        "early_augmented_contradictions": [],
+        "taps": [
+          2,
+          0,
+          5,
+          82,
+          3
+        ],
+        "available_equations": 15,
+        "available_nonbasis_equations": 10,
+        "remaining_equations_evaluated": 10,
+        "whole_equations_evaluated": 15,
+        "new_whole_crib_hypothesis_credit": 1,
+        "prior_alias_period": null,
+        "all_contradictions": [
+          {
+            "t": 19,
+            "cipher_index": 20,
+            "observed": 62,
+            "local_expected": 61,
+            "seed_expected": 61
+          }
+        ],
+        "first_witness": {
+          "t": 19,
+          "cipher_index": 20,
+          "observed": 62,
+          "local_expected": 61,
+          "seed_expected": 61
+        },
+        "whole_state_period_at_most10": null,
+        "class": "CONTRADICTION"
+      },
+      "exact_key_and_fulltext": true,
+      "ordinary_header_body_carried_reencoding": true
+    }
+  ],
+  "independent_full_matrix_oracle": true,
+  "independent_deque_encoder_and_inverse": true,
+  "all83_rank_roundtrips": 1660,
+  "boundary_roundtrips": 52,
+  "backward_state_inverse_checks": 173,
+  "rank_gap": {
+    "degree": 5,
+    "seed": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rank": 0,
+    "basis": [],
+    "basis_search_equations_examined": 0,
+    "early_augmented_contradictions": [],
+    "taps": null,
+    "available_equations": 0,
+    "available_nonbasis_equations": 0,
+    "remaining_equations_evaluated": 0,
+    "whole_equations_evaluated": 0,
+    "new_whole_crib_hypothesis_credit": 1,
+    "prior_alias_period": null,
+    "all_contradictions": [],
+    "first_witness": null,
+    "class": "UNIDENTIFIED_RANK"
+  },
+  "all_zero_rank_gap": {
+    "degree": 3,
+    "seed": [
+      0,
+      0,
+      0
+    ],
+    "rank": 0,
+    "basis": [],
+    "basis_search_equations_examined": 17,
+    "early_augmented_contradictions": [],
+    "taps": null,
+    "available_equations": 17,
+    "available_nonbasis_equations": 17,
+    "remaining_equations_evaluated": 0,
+    "whole_equations_evaluated": 17,
+    "new_whole_crib_hypothesis_credit": 1,
+    "prior_alias_period": null,
+    "all_contradictions": [],
+    "first_witness": null,
+    "class": "UNIDENTIFIED_RANK"
+  },
+  "last_tap_zero": {
+    "degree": 1,
+    "seed": [
+      7
+    ],
+    "rank": 1,
+    "basis": [
+      {
+        "t": 1,
+        "cipher_index": 2,
+        "row": [
+          7
+        ],
+        "rhs": 0,
+        "pivot_column": 0,
+        "normalized_row": [
+          1
+        ],
+        "normalized_rhs": 0
+      }
+    ],
+    "basis_search_equations_examined": 1,
+    "early_augmented_contradictions": [],
+    "taps": [
+      0
+    ],
+    "available_equations": 19,
+    "available_nonbasis_equations": 18,
+    "remaining_equations_evaluated": 18,
+    "whole_equations_evaluated": 19,
+    "new_whole_crib_hypothesis_credit": 1,
+    "prior_alias_period": null,
+    "all_contradictions": [],
+    "first_witness": null,
+    "class": "OUTSIDE_LAST_TAP_ZERO"
+  },
+  "no_nonbasis": {
+    "degree": 1,
+    "seed": [
+      7
+    ],
+    "rank": 1,
+    "basis": [
+      {
+        "t": 1,
+        "cipher_index": 2,
+        "row": [
+          7
+        ],
+        "rhs": 14,
+        "pivot_column": 0,
+        "normalized_row": [
+          1
+        ],
+        "normalized_rhs": 2
+      }
+    ],
+    "basis_search_equations_examined": 1,
+    "early_augmented_contradictions": [],
+    "taps": [
+      2
+    ],
+    "available_equations": 1,
+    "available_nonbasis_equations": 0,
+    "remaining_equations_evaluated": 0,
+    "whole_equations_evaluated": 1,
+    "new_whole_crib_hypothesis_credit": 1,
+    "prior_alias_period": null,
+    "all_contradictions": [],
+    "first_witness": null,
+    "whole_state_period_at_most10": null,
+    "class": "UNIDENTIFIED_NO_NONBASIS"
+  },
+  "exact_state_period_prior_alias": {
+    "degree": 2,
+    "seed": [
+      7,
+      11
+    ],
+    "rank": 2,
+    "basis": [
+      {
+        "t": 2,
+        "cipher_index": 3,
+        "row": [
+          11,
+          7
+        ],
+        "rhs": 7,
+        "pivot_column": 0,
+        "normalized_row": [
+          1,
+          61
+        ],
+        "normalized_rhs": 61
+      },
+      {
+        "t": 3,
+        "cipher_index": 4,
+        "row": [
+          7,
+          11
+        ],
+        "rhs": 11,
+        "pivot_column": 1,
+        "normalized_row": [
+          0,
+          1
+        ],
+        "normalized_rhs": 1
+      }
+    ],
+    "basis_search_equations_examined": 2,
+    "early_augmented_contradictions": [],
+    "taps": [
+      0,
+      1
+    ],
+    "available_equations": 18,
+    "available_nonbasis_equations": 16,
+    "remaining_equations_evaluated": 0,
+    "whole_equations_evaluated": 0,
+    "new_whole_crib_hypothesis_credit": 0,
+    "prior_alias_period": 2,
+    "all_contradictions": [],
+    "first_witness": null,
+    "whole_state_period_at_most10": 2,
+    "class": "PRIOR_QUAGMIRE_CONTRADICTION",
+    "prior_candidate_periodic_key": [
+      7,
+      11
+    ],
+    "remaining_equations_skipped_after_complete_alias": 16,
+    "prior_reuse_scope": "Same P/book/word/current exact crib/group/frame; whole-state return proves infinite periodic mask; prior periodL tuple contradicts all compatible masks. Basis work actually performed,0 NEW hypothesis credit."
+  },
+  "finite_prefix_period_is_not_alias": true,
+  "same_book_Gromark_recurrence_control": true,
+  "actual_inputs": false,
+  "seeds": "Exactly recorded explicit taps/seed/fulltexts; no PRNG or tuning"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "READY; no ciphertext access or cipher result",
+  "date": "2026-10-11",
+  "counts": {
+    "nominal": 960,
+    "eligible": 356,
+    "overlength": 120,
+    "unsupported": 484
+  },
+  "new_literal_guesses": 16,
+  "group_hypotheses": 32,
+  "exact_prior_text_aliases": 0,
+  "cipher_trials": 0,
+  "key_derivations": 0,
+  "decoded_outputs": 0,
+  "unsupported_not_repaired": true,
+  "overlong_not_trimmed": true,
+  "provenance": "GENERATED GUESS; neither source evidence nor recovered plaintext",
+  "limits": "Prepare for future attempts only. Case changes are not a blanket fixed-book cipher alias; check each actual model separately.",
+  "input_pins": {
+    "notes/CRIB_ATTACK_PLAN.md": {
+      "bytes": 10325,
+      "raw_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    "results/plaintext_alphabets_20261011/ALPHABETS.json": {
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json": {
+      "bytes": 3352,
+      "raw_sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+    },
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json": {
+      "bytes": 266225,
+      "raw_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json": {
+      "bytes": 255952,
+      "raw_sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    }
+  },
+  "script": {
+    "path": "scripts/prepare_sentence_case_cribs.py",
+    "bytes": 7309,
+    "raw_sha256": "45ee97e705e51d43e0cfc6e0e777e77097b172ca90a4677f8daf9c449c26da49"
+  },
+  "regeneration": "python -X utf8 scripts/prepare_sentence_case_cribs.py --root . --out results/FRESH_SENTENCE_CASE_CRIBS",
+  "dependencies": "Python3.11+ standard library; no PRNG or network"
+}

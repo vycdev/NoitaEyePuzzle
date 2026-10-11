@@ -1,0 +1,169 @@
+{
+  "source": {
+    "path": "scripts/tier1_crib_prefix_carrier83.py",
+    "bytes": 26355,
+    "sha256": "6ec426dc866693ab87aea4f80bf405408e9c484c99861a19a51841caf498d95f"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "snapshot": "generated/inputs/AGENTS.md",
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "snapshot": "generated/inputs/notes/SOLVE_GOAL.md",
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "snapshot": "generated/inputs/notes/IDEAS.md",
+      "bytes": 338327,
+      "sha256": "0521c562889c7140e7768f0897f9c028adeee6f404196178ce5708e8bcfd5e47"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "snapshot": "generated/inputs/notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "snapshot": "generated/inputs/notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "data/research-map.json",
+      "snapshot": "generated/inputs/data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "snapshot": "generated/inputs/results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+      "snapshot": "generated/inputs/results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "snapshot": "generated/inputs/results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "snapshot": "generated/inputs/results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+      "snapshot": "generated/inputs/results/sentence_case_opening_cribs_20261011/GUESSES.json",
+      "bytes": 171810,
+      "sha256": "1258e6a528797aba9629163e95d14141d1c76363d71c966170efd85151804d10"
+    },
+    {
+      "path": "results/sentence_case_opening_cribs_20261011/RESULT.json",
+      "snapshot": "generated/inputs/results/sentence_case_opening_cribs_20261011/RESULT.json",
+      "bytes": 1974,
+      "sha256": "1dee68b5379882d25145123b9c89d1f5b6fd967bd45f36e84b7732b4e856002d"
+    },
+    {
+      "path": "results/tier1_crib_escape_wheel_20261011/RESULT.json",
+      "snapshot": "generated/inputs/results/tier1_crib_escape_wheel_20261011/RESULT.json",
+      "bytes": 9513,
+      "sha256": "02f53258500a325b71a9353c0346b51479c365a5a1d7aaf0ff3fea883c58f63a"
+    },
+    {
+      "path": "results/tier1_periodic_mask_gap_20261011/RESULT.json",
+      "snapshot": "generated/inputs/results/tier1_periodic_mask_gap_20261011/RESULT.json",
+      "bytes": 8929,
+      "sha256": "9cc559e8cf725734e7542e3b31a0d7fdd7c19e5f3553e508b128018efdb6b205"
+    }
+  ],
+  "controls": {
+    "bytes": 36605,
+    "sha256": "2832d1148252145c46dc4e3662555a5618e1c26abb883990fb5c9118a6e8aea8"
+  },
+  "rule": {
+    "prefix": "P indices0..80->[p];81->[81,0];82->[81,1]. Ordinary0/1 outside an escape stay ordinary. Command81 escape follower must0/1. No alternative code.",
+    "mask": "K in Z82,periodL1..10 on COMMAND clock. q=(u+K[t modL])%82.",
+    "wire": "y[t]=(previous_y+1+q)%83,virtual previous0,c0 ignored,c1 first commandt0.",
+    "inverse": "delta=(y-prev)%83 must1..82 even first; q=delta-1;u=(q-K)%82. Strict escape parse; invalid suffix/zero gap/dangling escape HALT visibly; no repaired or missing character counted.",
+    "key": "Known crib expands completely to commands; firstL residues(q-u)%82 identify every K entry. Whole remaining/member equations checked; holes UNIDENTIFIED,never guessed.",
+    "capacity": "Exact plaintext membership first; unsupported remains ineligible. Then full expanded nwire must<=24/20. No trim,case transform,separator/diacritic repair.",
+    "framing": "c0_metadata_virtual_previous0_c1_command_event0_header15_commands_body_phase15_carried_common_reset",
+    "body": "c1..c15=15 command events,not necessarily15 chars. Body startsc16/wire phase15. Carry pending escape,previous raw label and key phase. A bridge char starting event14 and ending15 belongs to body; replay it by dropping ONLY its already emitted81 prefix when parser is pending.",
+    "ending": "Full plaintext character spans retained. Terminal escaped char uses2 events; trailing81 invalid. No padding/drop/body parser reset.",
+    "aliases": "Only exact full-rule/P/primitive DIVISOR period K/frame key aliases; finite repeating prefixes do not imply infinite equality. Different cribs always get separate full checks.",
+    "K0_prior": "ONLY all-zero infinite command mask reused. Given newc1=66 fromvirtual0,first command65 is singleton,parser no pending. Atc2 numeric/parser state equals olda1 prefix wheel; its complete grammar failure cannot be fixed by adding that valid first char. This precludes a common full9 valid decoder,not local crib agreement; when reused local crib consistency is NOT_EVALUATED. Nonzero constants differ from old plaintext-index b rotation.",
+    "prior_P82_scope": "Old8 literalP82 keyword-gap uses different grammar,alphabet,label-coordinate R,observedc0 and framing. No blanket alias from an escape-free crib.",
+    "guarantees": "Every wire increment1..82 so no adjacent wire labels,including virtualprev. Equal command sequence/key phase/parser state implies translated wires conditional on starting label; not actual Eye equality ormod101/authorship evidence.",
+    "success": "Complete crib hit is compatibility only. Decode all9 under unchanged complete key; grammar errors visible. Actually read all valid full outputs even if another message invalid. Only coherent uncribbed FI/EN and ordinary replay can supply SIGNAL.",
+    "limits": "Fixed30 catalog,SOC38,GEN8,KOC288 and16 case guesses only; all9 exposed,no blindness. No scorer,null,pvalue,optimizer,fitted solver,old script import/execution,network,new alphabet/frame/word,review/freeze/map/private/run_all.",
+    "counts": "412 group-specific hypotheses*30 alphabets*10 periods=123600 nominal. Unique whole-crib checks,key identities,key derivations and zero-key prior reuse separate; three shared-prefix member checks duplicate constraints."
+  },
+  "nominal": 123600,
+  "groups": {
+    "G24": {
+      "capacity": 24,
+      "members": [
+        "E1",
+        "W1",
+        "E2"
+      ]
+    },
+    "G20": {
+      "capacity": 20,
+      "members": [
+        "E4",
+        "W4",
+        "E5"
+      ]
+    }
+  },
+  "canonical_expected": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "schema": "messages[name]['values']",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ]
+  },
+  "preparation_incidents": [],
+  "prior_pre_eye_preparation": {
+    "original_preparation_source_bytes": 25438,
+    "original_preparation_source_sha256": "79a85343d9c0ea6324aab34fb553c26d55cb70ca4d07284b8a8c1297961e6023",
+    "controls": "PASS",
+    "canonical_access": false,
+    "reason": "Before any canonical access, root requested --out for fresh packages plus explicit K0 global-versus-local scope. No equation/menu/crib/alphabet/frame change; source revised before final pin and controls rerun."
+  }
+}

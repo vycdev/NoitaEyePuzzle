@@ -27,12 +27,12 @@ feed analytical key derivation under explicit framing. Each attempt records its 
 adaptation, alphabet, derivation, actual key and framing using the
 [assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
 is a compatibility hit; readable uncribbed text supplies decryption evidence.
-Twenty-nine crib screens give710,372 newly executed eligible checks:709,630 contradictions,
+Thirty-three crib screens give972,379 newly executed eligible checks:971,637 contradictions,
 630 unidentified periodic keys,four incomplete coordinate fits and108 complete
 crib-compatible keys. They cover fixed-coordinate autokey, affine,
 Hutton-style, Chaocipher and endpoint-deck combinations; every family passed
 four exact implementation controls. All972 complete-key outputs were read;
-none gave coherent uncribbed Finnish/English. The source-only portion has171,736
+none gave coherent uncribbed Finnish/English. The source-only portion has228,206
 newly executed contradictions,560 unidentified tuples and8 complete fits; eight
 generated Finnish/English openings remain guesses. Current sourced English
 tablet wording is unauthenticated for October and supplies no Finnish text.
@@ -55,12 +55,20 @@ no readable decryption evidence. Trigraph's four fits likewise only reproduce
 the supplied title; two-tap feedback rejects every eligible crib. The broader
 search remains active:288 sourced Finnish/English Kalevala opening hypotheses
 give143,200 additional contradictions in shift,autokey and Hutton attacks.
-Reciprocal Beaufort adds83,336 contradictions;13,840 previous superset checks
+Reciprocal Beaufort adds83,336 contradictions;15,339 previous-result reuses
 receive0 new execution credit. Gromark83 adds34,732 whole-crib contradictions
 from crib-derived primers and eight keyword-derived columnar books. Quagmire
 adds347,320 contradictions and the fixed keyword-coordinate wheel adds10,264.
 These close their exact crib/book/frame combinations,not the whole families.
-Next:crib-derived short linear-feedback masks using the fixed word books.
+Short linear-feedback masks add172,468 contradictions,progressive Quagmire
+34,467,pair feedback4,814,and canonical83 prefix-carrier50,258. The last model
+supports all83 characters with variable-length commands and prevents adjacent
+wire repeats; it includes16 new sentence/lowercase guesses. Its42 prior K0
+grammar reuses leave local crib consistency unassessed. No new complete key
+or plaintext was found. The cached Finnish Grimm collection supplies186 prepared
+prose-opening cribs,with1,924 fixed-alphabet supports and0 decryption trials yet.
+Next:body-start cribs,
+testing the assumption that all fifteen header events encode opening text.
 
 Historical supplied-key trials total **18,963 executed variant/key pairs**,
 including2,352 previously precluded pairs. No coherent FI/EN was found.

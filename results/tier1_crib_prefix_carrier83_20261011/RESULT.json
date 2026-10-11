@@ -1,0 +1,108 @@
+{
+  "status": "NOTHING",
+  "actual_runs": 1,
+  "source": {
+    "path": "scripts/tier1_crib_prefix_carrier83.py",
+    "bytes": 26355,
+    "sha256": "6ec426dc866693ab87aea4f80bf405408e9c484c99861a19a51841caf498d95f"
+  },
+  "source_changes_after_canonical": "none",
+  "canonical": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "schema": "messages[name]['values']",
+    "schema_incidents": []
+  },
+  "counts": {
+    "nominal": 123600,
+    "UNSUPPORTED_CHARACTERS": 71240,
+    "new_whole_crib_hypothesis_checks": 50258,
+    "available_post_key_equations": 773888,
+    "evaluated_post_key_equations": 773888,
+    "evaluated_member_equations": 2321664,
+    "CONTRADICTION": 50258,
+    "ENCODED_CAPACITY_SKIP": 2060,
+    "PRIOR_GLOBAL_K0_GRAMMAR_PRECLUSION": 42
+  },
+  "unique_derived_primitive_keys": 31640,
+  "unique_complete_crib_hit_keys": 0,
+  "valid_full_outputs": 0,
+  "invalid_grammar_outputs": 0,
+  "ordinary_full_context_body_reencoding_checks": 0,
+  "reading": {
+    "status": "NO_OUTPUTS_TO_READ",
+    "read_key_ids": [],
+    "actually_read_valid_full_outputs": 0,
+    "actually_read_invalid_prefixes": 0,
+    "unread_keys": 0,
+    "coherent_outputs": 0,
+    "confirmations": []
+  },
+  "rule": {
+    "prefix": "P indices0..80->[p];81->[81,0];82->[81,1]. Ordinary0/1 outside an escape stay ordinary. Command81 escape follower must0/1. No alternative code.",
+    "mask": "K in Z82,periodL1..10 on COMMAND clock. q=(u+K[t modL])%82.",
+    "wire": "y[t]=(previous_y+1+q)%83,virtual previous0,c0 ignored,c1 first commandt0.",
+    "inverse": "delta=(y-prev)%83 must1..82 even first; q=delta-1;u=(q-K)%82. Strict escape parse; invalid suffix/zero gap/dangling escape HALT visibly; no repaired or missing character counted.",
+    "key": "Known crib expands completely to commands; firstL residues(q-u)%82 identify every K entry. Whole remaining/member equations checked; holes UNIDENTIFIED,never guessed.",
+    "capacity": "Exact plaintext membership first; unsupported remains ineligible. Then full expanded nwire must<=24/20. No trim,case transform,separator/diacritic repair.",
+    "framing": "c0_metadata_virtual_previous0_c1_command_event0_header15_commands_body_phase15_carried_common_reset",
+    "body": "c1..c15=15 command events,not necessarily15 chars. Body startsc16/wire phase15. Carry pending escape,previous raw label and key phase. A bridge char starting event14 and ending15 belongs to body; replay it by dropping ONLY its already emitted81 prefix when parser is pending.",
+    "ending": "Full plaintext character spans retained. Terminal escaped char uses2 events; trailing81 invalid. No padding/drop/body parser reset.",
+    "aliases": "Only exact full-rule/P/primitive DIVISOR period K/frame key aliases; finite repeating prefixes do not imply infinite equality. Different cribs always get separate full checks.",
+    "K0_prior": "ONLY all-zero infinite command mask reused. Given newc1=66 fromvirtual0,first command65 is singleton,parser no pending. Atc2 numeric/parser state equals olda1 prefix wheel; its complete grammar failure cannot be fixed by adding that valid first char. This precludes a common full9 valid decoder,not local crib agreement; when reused local crib consistency is NOT_EVALUATED. Nonzero constants differ from old plaintext-index b rotation.",
+    "prior_P82_scope": "Old8 literalP82 keyword-gap uses different grammar,alphabet,label-coordinate R,observedc0 and framing. No blanket alias from an escape-free crib.",
+    "guarantees": "Every wire increment1..82 so no adjacent wire labels,including virtualprev. Equal command sequence/key phase/parser state implies translated wires conditional on starting label; not actual Eye equality ormod101/authorship evidence.",
+    "success": "Complete crib hit is compatibility only. Decode all9 under unchanged complete key; grammar errors visible. Actually read all valid full outputs even if another message invalid. Only coherent uncribbed FI/EN and ordinary replay can supply SIGNAL.",
+    "limits": "Fixed30 catalog,SOC38,GEN8,KOC288 and16 case guesses only; all9 exposed,no blindness. No scorer,null,pvalue,optimizer,fitted solver,old script import/execution,network,new alphabet/frame/word,review/freeze/map/private/run_all.",
+    "counts": "412 group-specific hypotheses*30 alphabets*10 periods=123600 nominal. Unique whole-crib checks,key identities,key derivations and zero-key prior reuse separate; three shared-prefix member checks duplicate constraints."
+  },
+  "new_supplied_words": 0,
+  "all_nine_exposed": true,
+  "controls": "PASS_BEFORE_CANONICAL",
+  "by_family": {
+    "SOC": {
+      "nominal": 22800,
+      "UNSUPPORTED_CHARACTERS": 12240,
+      "new_whole_crib_hypothesis_checks": 10508,
+      "available_post_key_equations": 137716,
+      "evaluated_post_key_equations": 137716,
+      "evaluated_member_equations": 413148,
+      "CONTRADICTION": 10508,
+      "PRIOR_GLOBAL_K0_GRAMMAR_PRECLUSION": 12,
+      "ENCODED_CAPACITY_SKIP": 40
+    },
+    "GEN": {
+      "nominal": 4800,
+      "UNSUPPORTED_CHARACTERS": 2800,
+      "new_whole_crib_hypothesis_checks": 1760,
+      "available_post_key_equations": 24860,
+      "evaluated_post_key_equations": 24860,
+      "evaluated_member_equations": 74580,
+      "CONTRADICTION": 1760,
+      "ENCODED_CAPACITY_SKIP": 240
+    },
+    "KOC": {
+      "nominal": 86400,
+      "UNSUPPORTED_CHARACTERS": 50600,
+      "new_whole_crib_hypothesis_checks": 34438,
+      "available_post_key_equations": 561360,
+      "evaluated_post_key_equations": 561360,
+      "evaluated_member_equations": 1684080,
+      "CONTRADICTION": 34438,
+      "ENCODED_CAPACITY_SKIP": 1340,
+      "PRIOR_GLOBAL_K0_GRAMMAR_PRECLUSION": 22
+    },
+    "CASE": {
+      "nominal": 9600,
+      "UNSUPPORTED_CHARACTERS": 5600,
+      "new_whole_crib_hypothesis_checks": 3552,
+      "available_post_key_equations": 49952,
+      "evaluated_post_key_equations": 49952,
+      "evaluated_member_equations": 149856,
+      "CONTRADICTION": 3552,
+      "ENCODED_CAPACITY_SKIP": 440,
+      "PRIOR_GLOBAL_K0_GRAMMAR_PRECLUSION": 8
+    }
+  }
+}

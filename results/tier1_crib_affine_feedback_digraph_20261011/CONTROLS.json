@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "four_predeclared_keys": [
+    [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        7,
+        11
+      ]
+    ],
+    [
+      [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        19,
+        23
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        31,
+        45
+      ]
+    ]
+  ],
+  "alphabet": "P83-015",
+  "target_prefix": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "suffixes": [
+    "THIS IS A KNOWN MESSAGE. ",
+    "TÄMÄ ON TUNNETTU VIESTI. ",
+    "HYVÄÄ PÄIVÄÄ, ETSIJÄ! ",
+    "WELCOME TO THE WORLD. "
+  ],
+  "base_lengths": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "counts": {
+    "full_texts_recovered": 12,
+    "ordinary_full_reencryptions": 12,
+    "ordinary_carried_body_reencryptions": 12,
+    "exact_complete_keys_recovered": 4,
+    "tiny_length2_or3_oracle_roundtrips": 664,
+    "empty_and_singleton_boundaries": 4,
+    "independent_field_inverse_checks": 82,
+    "rank_gap_inconsistent_singularM_singularT_fixtures": 5,
+    "zero_feedback_exact_tail_subfamily_fixture": 1
+  },
+  "rank_guarantee": "regressors are invertibly related to(current target y,previous y,1); target 0,e1,e2,0,e2 gives rank5",
+  "controls_are_not_actual_cribs": true,
+  "partial_known_coordinate": "all4 exact recovered keys checked on13-symbol known prefix",
+  "body_boundary": "p14 retained, previous actual pair c13,c14; first context output c15 separately checked",
+  "no_published_vector_claim": true
+}

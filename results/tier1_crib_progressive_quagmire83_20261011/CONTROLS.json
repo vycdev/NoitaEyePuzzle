@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "four_fresh_exact_complete_keys": 4,
+  "four_fresh_exact_fulltexts": 4,
+  "fresh": [
+    {
+      "alphabet": "P83-015",
+      "word": "NOITA",
+      "K": [
+        0,
+        4,
+        9,
+        16,
+        25
+      ],
+      "q": 7,
+      "plaintext": "WELCOME TO THE WORLD. FIVE STEPS CHANGE THE MASK.",
+      "exact_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_body_reencryption": true,
+      "corrupt_phase10_rejected": true,
+      "415_wrap_and_degree6_recurrence": true
+    },
+    {
+      "alphabet": "P83-016",
+      "word": "V\u00c4IN\u00c4M\u00d6INEN",
+      "K": [
+        82,
+        0,
+        1,
+        0,
+        82
+      ],
+      "q": 82,
+      "plaintext": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4. SALAISUUS JATKUU T\u00c4ST\u00c4.",
+      "exact_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_body_reencryption": true,
+      "corrupt_phase10_rejected": true,
+      "415_wrap_and_degree6_recurrence": true
+    },
+    {
+      "alphabet": "P83-025",
+      "word": "KALEVALA",
+      "K": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "q": 1,
+      "plaintext": "WELCOME TO THE WORLD. Count 9876543210; keep going!",
+      "exact_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_body_reencryption": true,
+      "corrupt_phase10_rejected": true,
+      "415_wrap_and_degree6_recurrence": true
+    },
+    {
+      "alphabet": "P83-011",
+      "word": "LOUHI",
+      "K": [
+        11,
+        27,
+        0,
+        45,
+        8
+      ],
+      "q": 41,
+      "plaintext": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4. HELLO, TRAVELLER! KEEP READING.",
+      "exact_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_body_reencryption": true,
+      "corrupt_phase10_rejected": true,
+      "415_wrap_and_degree6_recurrence": true
+    }
+  ],
+  "independent_oracles": "incremented five-entry row mask; character-index encoder/inverse",
+  "boundary_checks": 52,
+  "q0_exact_periodic_alias": {
+    "class": "Q0_PERIODIC_ALIAS",
+    "residuals": [
+      0,
+      4,
+      9,
+      16,
+      25,
+      0
+    ],
+    "K": [
+      0,
+      4,
+      9,
+      16,
+      25
+    ],
+    "q": 0,
+    "beta": 0,
+    "detrended_b": [
+      0,
+      4,
+      9,
+      16,
+      25
+    ],
+    "minimal_homogeneous_degree": null,
+    "missing_identifying_slots": []
+  },
+  "constant_b_exact_degree2_alias": {
+    "class": "CONSTANT_B_LFSR2_ALIAS",
+    "residuals": [
+      11,
+      18,
+      25,
+      32,
+      39,
+      46
+    ],
+    "K": [
+      11,
+      18,
+      25,
+      32,
+      39
+    ],
+    "q": 35,
+    "beta": 7,
+    "detrended_b": [
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "minimal_homogeneous_degree": 2,
+    "missing_identifying_slots": []
+  },
+  "short_identification_no_guess": true,
+  "order83_mod5": 4,
+  "before_Eye": true,
+  "limits": "Known supplied-key implementation controls,not blind/unknown-wheel recovery or Tier2 proof."
+}

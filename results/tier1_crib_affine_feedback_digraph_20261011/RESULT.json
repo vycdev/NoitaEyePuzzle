@@ -1,0 +1,356 @@
+{
+  "schema": "affine_ciphertext_feedback_digraph83_result_v1",
+  "date": "2026-10-11T19:21:10.239772+00:00",
+  "status": "NOTHING",
+  "is_SIGNAL": false,
+  "rule": {
+    "equation": "y[j]=M*p[j]+N*y[j-1]+b over F83, column-vector pairs; 10 residues",
+    "key_conditions": "det(M)!=0 and det(T)!=0; T=[M[:,0],M[:,1]+N[:,1]]",
+    "regressors": "[p[2j],p[2j+1],actual_previous_cipher_pair0,actual_previous_cipher_pair1,1]",
+    "identification": "augmented inconsistency first; consistent rank<5 UNIDENTIFIED; earliest lexicographic five independent complete rows; no guessed completion",
+    "verification": "every available full equation across all three members; then inverse actual complete pair for each odd final known prefix coordinate",
+    "reset": "same key and previous ciphertext pair(0,0) per original message",
+    "framing": "c0_metadata_c1_pair_phase0_virtual_previous_pair_zero_header15_body_c16_carry",
+    "header": "15 plaintext symbols p0..p14 from c1..c15; body p15 starts at c16, the second coordinate of a pair",
+    "odd_tail": "U=M*X+N*prev+b; V=M*(z,U1)+N*U+b; emit(V0,V1,U0)",
+    "odd_inverse": "solve T*(z,U1)=V-N[:,0]*U0-b; recover X=M^-1*(U-N*prev-b)",
+    "lengths": "empty empty; singleton unsupported; even>=2 ordinary; odd>=3 fixed terminal triple",
+    "partial": "known half uses actual complete ordinary ciphertext pair, no plaintext filler; prefix-tail overlap remains UNKNOWN",
+    "body_reencryption": "retain p14, seed with actual pair c13,c14; encrypt p14 onward, check c15 then c16 onward; whole terminal triple retained",
+    "source_menu": "30 fixed alphabet orders;38SOC+8GEN in each group;288KOC group-specific; unchanged text, no repair or trimming",
+    "prior_overlap": "N=0 is exact old SOC affine-digraph subfamily; old negative scope does not preclude unrestricted N or GEN/KOC",
+    "success": "substantive coherent uncribbed FI/EN with ordinary full and carried-body text reencryption; fits/printability are not SIGNAL",
+    "limits": "all9 previously exposed; no universal no-repeat/isomorph/flatness/mod101, developer attribution, null, p-value or fitted solver; zero historical word-pair credit"
+  },
+  "counts": {
+    "nominal_tuples": 11400,
+    "capacity_skips": 6586,
+    "unsupported_tuples": 6564,
+    "overlength_tuples": 60,
+    "CAPACITY_SKIP": 6586,
+    "eligible_tuples": 4814,
+    "new_full_feedback_system_checks": 4814,
+    "full_pair_equations_available": 149682,
+    "full_pair_equations_evaluated": 149682,
+    "partial_known_coordinates_available": 4020,
+    "AUGMENTED_CONTRADICTION": 4814
+  },
+  "by_source": {
+    "SOC": {
+      "nominal_tuples": 2280,
+      "capacity_skips": 1224,
+      "CAPACITY_SKIP": 1224,
+      "eligible_tuples": 1056,
+      "new_full_feedback_system_checks": 1056,
+      "AUGMENTED_CONTRADICTION": 1056
+    },
+    "GEN": {
+      "nominal_tuples": 480,
+      "capacity_skips": 302,
+      "CAPACITY_SKIP": 302,
+      "eligible_tuples": 178,
+      "new_full_feedback_system_checks": 178,
+      "AUGMENTED_CONTRADICTION": 178
+    },
+    "KOC": {
+      "nominal_tuples": 8640,
+      "capacity_skips": 5060,
+      "CAPACITY_SKIP": 5060,
+      "eligible_tuples": 3580,
+      "new_full_feedback_system_checks": 3580,
+      "AUGMENTED_CONTRADICTION": 3580
+    }
+  },
+  "by_alphabet": {
+    "P83-001": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-002": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-003": {
+      "AUGMENTED_CONTRADICTION": 315,
+      "CAPACITY_SKIP": 65
+    },
+    "P83-004": {
+      "AUGMENTED_CONTRADICTION": 315,
+      "CAPACITY_SKIP": 65
+    },
+    "P83-005": {
+      "AUGMENTED_CONTRADICTION": 315,
+      "CAPACITY_SKIP": 65
+    },
+    "P83-006": {
+      "AUGMENTED_CONTRADICTION": 315,
+      "CAPACITY_SKIP": 65
+    },
+    "P83-007": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-008": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-009": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-010": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-011": {
+      "AUGMENTED_CONTRADICTION": 370,
+      "CAPACITY_SKIP": 10
+    },
+    "P83-012": {
+      "AUGMENTED_CONTRADICTION": 370,
+      "CAPACITY_SKIP": 10
+    },
+    "P83-013": {
+      "AUGMENTED_CONTRADICTION": 370,
+      "CAPACITY_SKIP": 10
+    },
+    "P83-014": {
+      "AUGMENTED_CONTRADICTION": 370,
+      "CAPACITY_SKIP": 10
+    },
+    "P83-015": {
+      "AUGMENTED_CONTRADICTION": 370,
+      "CAPACITY_SKIP": 10
+    },
+    "P83-016": {
+      "AUGMENTED_CONTRADICTION": 370,
+      "CAPACITY_SKIP": 10
+    },
+    "P83-017": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-018": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-019": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-020": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-021": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-022": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-023": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-024": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-025": {
+      "CAPACITY_SKIP": 28,
+      "AUGMENTED_CONTRADICTION": 352
+    },
+    "P83-026": {
+      "CAPACITY_SKIP": 28,
+      "AUGMENTED_CONTRADICTION": 352
+    },
+    "P83-027": {
+      "CAPACITY_SKIP": 380
+    },
+    "P83-028": {
+      "AUGMENTED_CONTRADICTION": 315,
+      "CAPACITY_SKIP": 65
+    },
+    "P83-029": {
+      "AUGMENTED_CONTRADICTION": 315,
+      "CAPACITY_SKIP": 65
+    },
+    "P83-030": {
+      "CAPACITY_SKIP": 380
+    }
+  },
+  "deduplicated_complete_keys": 0,
+  "complete_key_alias_origins": 0,
+  "full_message_decodings": 0,
+  "full_decoded_characters": 0,
+  "ordinary_from_text_full_reencryptions": 0,
+  "ordinary_from_text_carried_body_reencryptions": 0,
+  "numerical_wire_replays": 0,
+  "UNKNOWN_slots": 0,
+  "eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "source_after_run": {
+    "path": "scripts/tier1_crib_affine_feedback_digraph.py",
+    "bytes": 34933,
+    "sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304",
+    "canonical_LF_sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304"
+  },
+  "source_immutable": true,
+  "controls": {
+    "full_texts_recovered": 12,
+    "ordinary_full_reencryptions": 12,
+    "ordinary_carried_body_reencryptions": 12,
+    "exact_complete_keys_recovered": 4,
+    "tiny_length2_or3_oracle_roundtrips": 664,
+    "empty_and_singleton_boundaries": 4,
+    "independent_field_inverse_checks": 82,
+    "rank_gap_inconsistent_singularM_singularT_fixtures": 5,
+    "zero_feedback_exact_tail_subfamily_fixture": 1
+  },
+  "reading": {
+    "read_candidate_ids": [],
+    "full_outputs_actually_read": 0,
+    "header_outputs_actually_read": 0,
+    "body_outputs_actually_read": 0,
+    "coherent_candidates": []
+  },
+  "unread_complete_keys": 0,
+  "unidentified_or_overlap_tuples": 0,
+  "prior_scope": "N=0 old29/SOC38 only; no GEN/KOC or unrestrictedN exclusion inferred",
+  "new_pairs_vs_old_scope": "new full feedback systems; zero previous CLI runs; any N0 metadata reuse separately counted",
+  "reading_limit": "unidentified systems and unread candidates remain UNCLEAR; no family exclusion",
+  "historical_supplied_word_pair_credit": 0,
+  "metadata_inputs_outside_allowlist": [],
+  "source_pin": {
+    "path": "scripts/tier1_crib_affine_feedback_digraph.py",
+    "bytes": 34933,
+    "sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304",
+    "canonical_LF_sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304"
+  },
+  "executed_snapshot": "generated/EXECUTED_SOURCE.py",
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 34933,
+      "sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304",
+      "canonical_LF_sha256": "effd0551d53597aaf7342fcdd94431cb24c62360b45233b4abb558147276e304"
+    },
+    {
+      "path": "generated/CONTROL_FIXTURES.json.gz",
+      "bytes": 1049,
+      "sha256": "35145e476390652c23312b9e71947d5fd1f8bcf91c918c67e8b159c0d94a9338"
+    },
+    {
+      "path": "generated/ACTUAL_ACCESS.json",
+      "bytes": 704,
+      "sha256": "6129dd30dd4d9757f50e5c277ca1a7ba937ed28bd053d7f3f5d484b2a575d330",
+      "canonical_LF_sha256": "6129dd30dd4d9757f50e5c277ca1a7ba937ed28bd053d7f3f5d484b2a575d330"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 1704010,
+      "sha256": "0f09deb400b3ea83b482a9d39330507adf90884bf43dc9e1e79b7084218daa66"
+    },
+    {
+      "path": "generated/CANDIDATES.json.gz",
+      "bytes": 23,
+      "sha256": "abc129be8d26e8d4afe9ce45f9d5a73c8ed9aa62810ca24ee789fe4581dc4a80"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json.gz",
+      "bytes": 23,
+      "sha256": "abc129be8d26e8d4afe9ce45f9d5a73c8ed9aa62810ca24ee789fe4581dc4a80"
+    },
+    {
+      "path": "generated/ROW_INDEX.json.gz",
+      "bytes": 66928,
+      "sha256": "b696966b657ea47f2d520981cfcb958cc8fcde0b58b4fec0b3b857731c6261d8"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 167,
+      "sha256": "5a983f934b7659f90cc6b811c196a6d13223b23a36873210d8beef7330fde5bd",
+      "canonical_LF_sha256": "5a983f934b7659f90cc6b811c196a6d13223b23a36873210d8beef7330fde5bd"
+    },
+    {
+      "path": "generated/RUN_COUNTS.json",
+      "bytes": 4036,
+      "sha256": "9ea900257a0e3ab7c09403ff54ed048734fa4889bc696112be16ab381d4c404f",
+      "canonical_LF_sha256": "9ea900257a0e3ab7c09403ff54ed048734fa4889bc696112be16ab381d4c404f"
+    },
+    {
+      "path": "generated/INPUT_00_AGENTS.md",
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "canonical_LF_sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641"
+    },
+    {
+      "path": "generated/INPUT_01_SOLVE_GOAL.md",
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "canonical_LF_sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4"
+    },
+    {
+      "path": "generated/INPUT_02_IDEAS.md",
+      "bytes": 332654,
+      "sha256": "aa0305decc6182ae75a94b6425ccfab8c2c679a4f4e938755acb39050f60b1b2",
+      "canonical_LF_sha256": "aa0305decc6182ae75a94b6425ccfab8c2c679a4f4e938755acb39050f60b1b2"
+    },
+    {
+      "path": "generated/INPUT_03_research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "generated/INPUT_04_CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "generated/INPUT_05_PLAINTEXT_ALPHABETS.md",
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "canonical_LF_sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a"
+    },
+    {
+      "path": "generated/INPUT_06_ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/INPUT_07_ALPHABETS.json",
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "canonical_LF_sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+    },
+    {
+      "path": "generated/INPUT_08_COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "generated/INPUT_09_COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "canonical_LF_sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "generated/INPUT_10_tier1_sourced_crib_affine_digraph.py",
+      "bytes": 31133,
+      "sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8",
+      "canonical_LF_sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8"
+    },
+    {
+      "path": "generated/INPUT_11_INPUTS.json",
+      "bytes": 9197,
+      "sha256": "617cbf9907901aa43ac1f5f22d61266904bea52f7629377d7d96f72c4348b105",
+      "canonical_LF_sha256": "617cbf9907901aa43ac1f5f22d61266904bea52f7629377d7d96f72c4348b105"
+    },
+    {
+      "path": "generated/INPUT_12_RESULT.json",
+      "bytes": 11262,
+      "sha256": "c59bf17089a41ff5ec59fcc008533c26cd72eb2c610a280db0abfbb2bc9f005f",
+      "canonical_LF_sha256": "c59bf17089a41ff5ec59fcc008533c26cd72eb2c610a280db0abfbb2bc9f005f"
+    }
+  ],
+  "regeneration": "see SCOPE_REGEN.md; Python standard library only, fresh out; seed none",
+  "source_changes_after_actual_access": false,
+  "all9_already_exposed": true,
+  "editing_stopped_on_handoff": true
+}

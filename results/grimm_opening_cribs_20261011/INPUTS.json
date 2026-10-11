@@ -1,0 +1,127 @@
+{
+  "schema": "grimm_source_only_inputs_v1",
+  "read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "notes/CRIB_ATTACK_PLAN.md",
+    "notes/PLAINTEXT_ALPHABETS.md",
+    "data/research-map.json",
+    "results/tier1_fairy_titles_20261010/generated/pg45046.txt",
+    "results/tier1_fairy_titles_20261010/generated/FETCH.json",
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+    "results/sentence_case_opening_cribs_20261011/RESULT.json",
+    "results/tier1_fairy_titles_20261010/INPUTS.json",
+    "results/tier1_fairy_titles_20261010/RESULT.json"
+  ],
+  "owned_paths": [
+    "scripts/prepare_grimm_opening_cribs.py",
+    "results/grimm_opening_cribs_20261011/**"
+  ],
+  "input_pins": {
+    "AGENTS.md": {
+      "bytes": 10955,
+      "raw_SHA256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 19943,
+      "raw_SHA256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 343054,
+      "raw_SHA256": "01a874bd84f44d081966ef5d5903f9e22625a21d314903ceaa780c689d8ddfae"
+    },
+    "notes/CRIB_ATTACK_PLAN.md": {
+      "bytes": 10325,
+      "raw_SHA256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    "notes/PLAINTEXT_ALPHABETS.md": {
+      "bytes": 25397,
+      "raw_SHA256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "raw_SHA256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "results/tier1_fairy_titles_20261010/generated/pg45046.txt": {
+      "bytes": 539923,
+      "raw_SHA256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    "results/tier1_fairy_titles_20261010/generated/FETCH.json": {
+      "bytes": 6145,
+      "raw_SHA256": "a57434300c65e8427608671e9f4f2d9f061b60b51adba153192deb32d1a6caab"
+    },
+    "results/plaintext_alphabets_20261011/ALPHABETS.json": {
+      "bytes": 78202,
+      "raw_SHA256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json": {
+      "bytes": 3352,
+      "raw_SHA256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+    },
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json": {
+      "bytes": 266225,
+      "raw_SHA256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json": {
+      "bytes": 255952,
+      "raw_SHA256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    "results/sentence_case_opening_cribs_20261011/GUESSES.json": {
+      "bytes": 171810,
+      "raw_SHA256": "1258e6a528797aba9629163e95d14141d1c76363d71c966170efd85151804d10"
+    },
+    "results/sentence_case_opening_cribs_20261011/RESULT.json": {
+      "bytes": 1974,
+      "raw_SHA256": "1dee68b5379882d25145123b9c89d1f5b6fd967bd45f36e84b7732b4e856002d"
+    },
+    "results/tier1_fairy_titles_20261010/INPUTS.json": {
+      "bytes": 5257,
+      "raw_SHA256": "1e6426452cc26ce4c0aa09015aaecd4e734bbacc1eeaa8b2efad935321c38d24"
+    },
+    "results/tier1_fairy_titles_20261010/RESULT.json": {
+      "bytes": 15891,
+      "raw_SHA256": "6068ae2b46b6aa9a406d8ea9a89927dadbe2daa14a54f511310f244cf9b9d52f"
+    }
+  },
+  "script_preparation_pin": {
+    "bytes": 20556,
+    "raw_SHA256": "cc3304b7db7d0212d117a2c793721b80b5251c6651b80eaf68e1d89907637d91",
+    "canonical_LF_bytes": 20556,
+    "canonical_LF_SHA256": "cc3304b7db7d0212d117a2c793721b80b5251c6651b80eaf68e1d89907637d91"
+  },
+  "canonical_LF_compatibility": "Raw and canonical-LF source pins recorded; no source or game code execution.",
+  "dependencies": "Python3 standard library only; no PRNG/network/download/old module execution.",
+  "regeneration": "python -X utf8 scripts/prepare_grimm_opening_cribs.py --root . --out results/FRESH_GRIMM_OPENING_CRIBS_20261011",
+  "fresh_output_required": true,
+  "generated_manifest": {
+    "pg45046.txt": {
+      "bytes": 539923,
+      "raw_SHA256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    "FETCH.json": {
+      "bytes": 6145,
+      "raw_SHA256": "a57434300c65e8427608671e9f4f2d9f061b60b51adba153192deb32d1a6caab"
+    },
+    "EXECUTED_SOURCE.py": {
+      "bytes": 20556,
+      "raw_SHA256": "cc3304b7db7d0212d117a2c793721b80b5251c6651b80eaf68e1d89907637d91"
+    },
+    "PARAGRAPHS.json": {
+      "bytes": 346211,
+      "raw_SHA256": "bdaea70084842b46fe13b21ed5e8b432f024eeaaa31c453c1b7f9f53188a3c5d"
+    },
+    "SOURCE_INSTANCES.json": {
+      "bytes": 98145,
+      "raw_SHA256": "bafd82af7bdc42c1393c851877c5fc6916b513d9a937e78ba897d07d1d4f5453"
+    },
+    "ORDERED_SUPPORT.json": {
+      "bytes": 2157348,
+      "raw_SHA256": "33ecf207f1c57b4acee807ef42e131c4132864888cd439fc82c6ede0e9ea8630"
+    }
+  }
+}

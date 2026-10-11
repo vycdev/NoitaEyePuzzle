@@ -1,0 +1,595 @@
+{
+  "schema": "progressive_quagmire83_result_v1",
+  "status": "NOTHING",
+  "fixed_rule": "C=stableunique(word+P); c[t+1]=index_P(C[(p[t]+K[t mod5]+floor(t/5)*q) mod83]); q!=0",
+  "frame": {
+    "id": "F1",
+    "direction": "canonical forward",
+    "c0": "metadata ignored",
+    "first_text": "c1 at phase0",
+    "header": "c1..c15,15 decoded slots",
+    "body": "c16 at absolute phase15; mask clock carries, no reset",
+    "reset": "same complete C/K/q independently per original message",
+    "ending": "one char per event,no pad/drop/reset"
+  },
+  "limits": [
+    "Exact L5 progressive fixed-book adaptation,not cipher-family exclusion or Noita-authorship claim.",
+    "All30 global fixed alphabets/eight unchanged words/exact SOC,GEN,KOC windows retained; unsupported text never repaired.",
+    "First6 residuals identify K,q; a finite repeating prefix is not an infinite-key alias.",
+    "q0 is an exact old L5 periodic-Quagmire alias and adds0 new degree6 trials.",
+    "q!=0 with constant detrended b_j is degree2/LFSR<=5 ALIAS_PENDING; no queued negative imported.",
+    "Nonconstant detrended b_j has degree6: (E-1)^2*Phi5,83 has order4 modulo5; this is an algebraic model distinction,not empirical evidence.",
+    "L1..4 not tested because (E-1)(E^L-1) has degree<=5; only L5 here.",
+    "Identical shared openings duplicate constraints,not independent confirmation.",
+    "No universal no-repeat/isomorph/flatness/mod101 guarantee,blindness,key fitting,null,score or p-value.",
+    "Only sustained coherent uncribbed FI/EN with ordinary from-text replay can supply SIGNAL."
+  ],
+  "counts": {
+    "nominal_attempts": 91200,
+    "CAPACITY_SKIP": 56468,
+    "raw_identified_tuples": 34732,
+    "member_key_derivations": 104196,
+    "identifying_slots_evaluated": 625176,
+    "whole_crib_slots_available": 2189616,
+    "post_checks_available": 1564440,
+    "new_degree6_child_tuples": 34467,
+    "post_checks_evaluated": 1553037,
+    "CONTRADICTION": 34467,
+    "PRIOR_PRECLUDED_Q0": 265,
+    "post_checks_skipped_exact_alias": 11403,
+    "unique_complete_semantic_keys": 0,
+    "all9_decodings": 0,
+    "ordinary_full_from_text_checks": 0,
+    "ordinary_carried_body_from_text_checks": 0,
+    "numeric_wire_replays": 0,
+    "decoded_full_slots": 0,
+    "decoded_body_slots": 0,
+    "historical_supplied_word_credit": 0
+  },
+  "by_source": {
+    "SOC": {
+      "nominal_attempts": 18240,
+      "CAPACITY_SKIP": 10704,
+      "raw_identified_tuples": 7536,
+      "member_key_derivations": 22608,
+      "identifying_slots_evaluated": 135648,
+      "whole_crib_slots_available": 419952,
+      "post_checks_available": 284304,
+      "new_degree6_child_tuples": 7485,
+      "post_checks_evaluated": 282423,
+      "CONTRADICTION": 7485,
+      "PRIOR_PRECLUDED_Q0": 51,
+      "post_checks_skipped_exact_alias": 1881
+    },
+    "GEN": {
+      "nominal_attempts": 3840,
+      "CAPACITY_SKIP": 2548,
+      "raw_identified_tuples": 1292,
+      "member_key_derivations": 3876,
+      "identifying_slots_evaluated": 23256,
+      "whole_crib_slots_available": 75912,
+      "post_checks_available": 52656,
+      "new_degree6_child_tuples": 1280,
+      "post_checks_evaluated": 52146,
+      "CONTRADICTION": 1280,
+      "PRIOR_PRECLUDED_Q0": 12,
+      "post_checks_skipped_exact_alias": 510
+    },
+    "KOC": {
+      "nominal_attempts": 69120,
+      "CAPACITY_SKIP": 43216,
+      "raw_identified_tuples": 25904,
+      "member_key_derivations": 77712,
+      "identifying_slots_evaluated": 466272,
+      "whole_crib_slots_available": 1693752,
+      "post_checks_available": 1227480,
+      "new_degree6_child_tuples": 25702,
+      "post_checks_evaluated": 1218468,
+      "CONTRADICTION": 25702,
+      "PRIOR_PRECLUDED_Q0": 202,
+      "post_checks_skipped_exact_alias": 9012
+    }
+  },
+  "by_word": {
+    "LUMIKKI": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 6586,
+      "raw_identified_tuples": 4814,
+      "member_key_derivations": 14442,
+      "identifying_slots_evaluated": 86652,
+      "whole_crib_slots_available": 303384,
+      "post_checks_available": 216732,
+      "new_degree6_child_tuples": 4774,
+      "post_checks_evaluated": 215055,
+      "CONTRADICTION": 4774,
+      "PRIOR_PRECLUDED_Q0": 40,
+      "post_checks_skipped_exact_alias": 1677
+    },
+    "KOLMISILM\u00c4": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 8476,
+      "raw_identified_tuples": 2924,
+      "member_key_derivations": 8772,
+      "identifying_slots_evaluated": 52632,
+      "whole_crib_slots_available": 184656,
+      "post_checks_available": 132024,
+      "new_degree6_child_tuples": 2906,
+      "post_checks_evaluated": 131238,
+      "CONTRADICTION": 2906,
+      "PRIOR_PRECLUDED_Q0": 18,
+      "post_checks_skipped_exact_alias": 786
+    },
+    "NOITA": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 6586,
+      "raw_identified_tuples": 4814,
+      "member_key_derivations": 14442,
+      "identifying_slots_evaluated": 86652,
+      "whole_crib_slots_available": 303384,
+      "post_checks_available": 216732,
+      "new_degree6_child_tuples": 4778,
+      "post_checks_evaluated": 215154,
+      "CONTRADICTION": 4778,
+      "PRIOR_PRECLUDED_Q0": 36,
+      "post_checks_skipped_exact_alias": 1578
+    },
+    "SAMPO": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 6586,
+      "raw_identified_tuples": 4814,
+      "member_key_derivations": 14442,
+      "identifying_slots_evaluated": 86652,
+      "whole_crib_slots_available": 303384,
+      "post_checks_available": 216732,
+      "new_degree6_child_tuples": 4778,
+      "post_checks_evaluated": 215154,
+      "CONTRADICTION": 4778,
+      "PRIOR_PRECLUDED_Q0": 36,
+      "post_checks_skipped_exact_alias": 1578
+    },
+    "KALEVALA": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 6586,
+      "raw_identified_tuples": 4814,
+      "member_key_derivations": 14442,
+      "identifying_slots_evaluated": 86652,
+      "whole_crib_slots_available": 303384,
+      "post_checks_available": 216732,
+      "new_degree6_child_tuples": 4774,
+      "post_checks_evaluated": 215055,
+      "CONTRADICTION": 4774,
+      "PRIOR_PRECLUDED_Q0": 40,
+      "post_checks_skipped_exact_alias": 1677
+    },
+    "V\u00c4IN\u00c4M\u00d6INEN": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 8476,
+      "raw_identified_tuples": 2924,
+      "member_key_derivations": 8772,
+      "identifying_slots_evaluated": 52632,
+      "whole_crib_slots_available": 184656,
+      "post_checks_available": 132024,
+      "new_degree6_child_tuples": 2908,
+      "post_checks_evaluated": 131337,
+      "CONTRADICTION": 2908,
+      "PRIOR_PRECLUDED_Q0": 16,
+      "post_checks_skipped_exact_alias": 687
+    },
+    "ILMARINEN": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 6586,
+      "raw_identified_tuples": 4814,
+      "member_key_derivations": 14442,
+      "identifying_slots_evaluated": 86652,
+      "whole_crib_slots_available": 303384,
+      "post_checks_available": 216732,
+      "new_degree6_child_tuples": 4776,
+      "post_checks_evaluated": 215025,
+      "CONTRADICTION": 4776,
+      "PRIOR_PRECLUDED_Q0": 38,
+      "post_checks_skipped_exact_alias": 1707
+    },
+    "LOUHI": {
+      "nominal_attempts": 11400,
+      "CAPACITY_SKIP": 6586,
+      "raw_identified_tuples": 4814,
+      "member_key_derivations": 14442,
+      "identifying_slots_evaluated": 86652,
+      "whole_crib_slots_available": 303384,
+      "post_checks_available": 216732,
+      "new_degree6_child_tuples": 4773,
+      "post_checks_evaluated": 215019,
+      "CONTRADICTION": 4773,
+      "PRIOR_PRECLUDED_Q0": 41,
+      "post_checks_skipped_exact_alias": 1713
+    }
+  },
+  "by_alphabet": {
+    "P83-001": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-002": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-003": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 1890,
+      "member_key_derivations": 5670,
+      "identifying_slots_evaluated": 34020,
+      "whole_crib_slots_available": 118728,
+      "post_checks_available": 84708,
+      "new_degree6_child_tuples": 1882,
+      "post_checks_evaluated": 84372,
+      "CONTRADICTION": 1882,
+      "CAPACITY_SKIP": 1150,
+      "PRIOR_PRECLUDED_Q0": 8,
+      "post_checks_skipped_exact_alias": 336
+    },
+    "P83-004": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 1890,
+      "member_key_derivations": 5670,
+      "identifying_slots_evaluated": 34020,
+      "whole_crib_slots_available": 118728,
+      "post_checks_available": 84708,
+      "new_degree6_child_tuples": 1884,
+      "post_checks_evaluated": 84456,
+      "CONTRADICTION": 1884,
+      "CAPACITY_SKIP": 1150,
+      "PRIOR_PRECLUDED_Q0": 6,
+      "post_checks_skipped_exact_alias": 252
+    },
+    "P83-005": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 1890,
+      "member_key_derivations": 5670,
+      "identifying_slots_evaluated": 34020,
+      "whole_crib_slots_available": 118728,
+      "post_checks_available": 84708,
+      "new_degree6_child_tuples": 1882,
+      "post_checks_evaluated": 84372,
+      "CONTRADICTION": 1882,
+      "CAPACITY_SKIP": 1150,
+      "PRIOR_PRECLUDED_Q0": 8,
+      "post_checks_skipped_exact_alias": 336
+    },
+    "P83-006": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 1890,
+      "member_key_derivations": 5670,
+      "identifying_slots_evaluated": 34020,
+      "whole_crib_slots_available": 118728,
+      "post_checks_available": 84708,
+      "new_degree6_child_tuples": 1884,
+      "post_checks_evaluated": 84456,
+      "CONTRADICTION": 1884,
+      "CAPACITY_SKIP": 1150,
+      "PRIOR_PRECLUDED_Q0": 6,
+      "post_checks_skipped_exact_alias": 252
+    },
+    "P83-007": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-008": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-009": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-010": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-011": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 2960,
+      "member_key_derivations": 8880,
+      "identifying_slots_evaluated": 53280,
+      "whole_crib_slots_available": 186984,
+      "post_checks_available": 133704,
+      "new_degree6_child_tuples": 2946,
+      "post_checks_evaluated": 133092,
+      "CONTRADICTION": 2946,
+      "CAPACITY_SKIP": 80,
+      "PRIOR_PRECLUDED_Q0": 14,
+      "post_checks_skipped_exact_alias": 612
+    },
+    "P83-012": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 2960,
+      "member_key_derivations": 8880,
+      "identifying_slots_evaluated": 53280,
+      "whole_crib_slots_available": 186984,
+      "post_checks_available": 133704,
+      "new_degree6_child_tuples": 2955,
+      "post_checks_evaluated": 133494,
+      "CONTRADICTION": 2955,
+      "PRIOR_PRECLUDED_Q0": 5,
+      "post_checks_skipped_exact_alias": 210,
+      "CAPACITY_SKIP": 80
+    },
+    "P83-013": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 2960,
+      "member_key_derivations": 8880,
+      "identifying_slots_evaluated": 53280,
+      "whole_crib_slots_available": 186984,
+      "post_checks_available": 133704,
+      "new_degree6_child_tuples": 2946,
+      "post_checks_evaluated": 133092,
+      "CONTRADICTION": 2946,
+      "CAPACITY_SKIP": 80,
+      "PRIOR_PRECLUDED_Q0": 14,
+      "post_checks_skipped_exact_alias": 612
+    },
+    "P83-014": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 2960,
+      "member_key_derivations": 8880,
+      "identifying_slots_evaluated": 53280,
+      "whole_crib_slots_available": 186984,
+      "post_checks_available": 133704,
+      "new_degree6_child_tuples": 2955,
+      "post_checks_evaluated": 133494,
+      "CONTRADICTION": 2955,
+      "PRIOR_PRECLUDED_Q0": 5,
+      "post_checks_skipped_exact_alias": 210,
+      "CAPACITY_SKIP": 80
+    },
+    "P83-015": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 2960,
+      "member_key_derivations": 8880,
+      "identifying_slots_evaluated": 53280,
+      "whole_crib_slots_available": 186984,
+      "post_checks_available": 133704,
+      "new_degree6_child_tuples": 2913,
+      "post_checks_evaluated": 131733,
+      "CONTRADICTION": 2913,
+      "PRIOR_PRECLUDED_Q0": 47,
+      "post_checks_skipped_exact_alias": 1971,
+      "CAPACITY_SKIP": 80
+    },
+    "P83-016": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 2960,
+      "member_key_derivations": 8880,
+      "identifying_slots_evaluated": 53280,
+      "whole_crib_slots_available": 186984,
+      "post_checks_available": 133704,
+      "new_degree6_child_tuples": 2892,
+      "post_checks_evaluated": 130848,
+      "CONTRADICTION": 2892,
+      "CAPACITY_SKIP": 80,
+      "PRIOR_PRECLUDED_Q0": 68,
+      "post_checks_skipped_exact_alias": 2856
+    },
+    "P83-017": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-018": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-019": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-020": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-021": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-022": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-023": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-024": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-025": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 224,
+      "raw_identified_tuples": 2816,
+      "member_key_derivations": 8448,
+      "identifying_slots_evaluated": 50688,
+      "whole_crib_slots_available": 177672,
+      "post_checks_available": 126984,
+      "new_degree6_child_tuples": 2795,
+      "post_checks_evaluated": 126123,
+      "CONTRADICTION": 2795,
+      "PRIOR_PRECLUDED_Q0": 21,
+      "post_checks_skipped_exact_alias": 861
+    },
+    "P83-026": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 224,
+      "raw_identified_tuples": 2816,
+      "member_key_derivations": 8448,
+      "identifying_slots_evaluated": 50688,
+      "whole_crib_slots_available": 177672,
+      "post_checks_available": 126984,
+      "new_degree6_child_tuples": 2787,
+      "post_checks_evaluated": 125631,
+      "CONTRADICTION": 2787,
+      "PRIOR_PRECLUDED_Q0": 29,
+      "post_checks_skipped_exact_alias": 1353
+    },
+    "P83-027": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    },
+    "P83-028": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 1890,
+      "member_key_derivations": 5670,
+      "identifying_slots_evaluated": 34020,
+      "whole_crib_slots_available": 118728,
+      "post_checks_available": 84708,
+      "new_degree6_child_tuples": 1873,
+      "post_checks_evaluated": 83937,
+      "CONTRADICTION": 1873,
+      "PRIOR_PRECLUDED_Q0": 17,
+      "post_checks_skipped_exact_alias": 771,
+      "CAPACITY_SKIP": 1150
+    },
+    "P83-029": {
+      "nominal_attempts": 3040,
+      "raw_identified_tuples": 1890,
+      "member_key_derivations": 5670,
+      "identifying_slots_evaluated": 34020,
+      "whole_crib_slots_available": 118728,
+      "post_checks_available": 84708,
+      "new_degree6_child_tuples": 1873,
+      "post_checks_evaluated": 83937,
+      "CONTRADICTION": 1873,
+      "PRIOR_PRECLUDED_Q0": 17,
+      "post_checks_skipped_exact_alias": 771,
+      "CAPACITY_SKIP": 1150
+    },
+    "P83-030": {
+      "nominal_attempts": 3040,
+      "CAPACITY_SKIP": 3040
+    }
+  },
+  "actual_work": "Nominal menu is capacity metadata,not executions. All eligible first6 keys identified; exact prior q0 and pending degree2 aliases do not count as new degree6 child hypotheses.",
+  "prior": {
+    "quagmire": {
+      "result": "results/tier1_crib_quagmire83_20261011/RESULT.json",
+      "pin": {
+        "bytes": 17002,
+        "raw_SHA256": "ae31ddf3f82935f430efdabd64f65dfe0a9d9504e0d4b219ba0293b6c7bd2542"
+      },
+      "same_fixed_Ps": 29,
+      "same_words": [
+        "LUMIKKI",
+        "KOLMISILM\u00c4",
+        "NOITA",
+        "SAMPO",
+        "KALEVALA",
+        "V\u00c4IN\u00c4M\u00d6INEN",
+        "ILMARINEN",
+        "LOUHI"
+      ],
+      "same_sources": [
+        "SOC",
+        "GEN",
+        "KOC"
+      ],
+      "same_frame": {
+        "id": "F1",
+        "direction": "canonical forward",
+        "c0": "metadata ignored",
+        "first_text": "c1 at phase0",
+        "header": "c1..c15,15 decoded slots",
+        "body": "c16 at absolute phase15; mask clock carries, no reset",
+        "reset": "same complete C/K/q independently per original message",
+        "ending": "one char per event,no pad/drop/reset"
+      },
+      "L5_eligible": 34732,
+      "all_periods_actual_contradictions": 347320,
+      "exact_q0_negative": "same C/P/L5/mask/framing; prior checked all whole cribs, no new child equation execution"
+    },
+    "gromark": {
+      "result": "results/tier1_crib_gromark83_20261011/RESULT.json",
+      "pin": {
+        "bytes": 6234,
+        "raw_SHA256": "fb234f8b090d6f6d8283489ace6a5141e60465f4732a156103c7369fe6b57448"
+      },
+      "not_same_rule": "columnar C and h[t]=h[t-5]+h[t-4]; no imported Gromark preclusion for this mask"
+    },
+    "LFSR": "queued lower-degree child; constant detrended b aliases remain ALIAS_PENDING, not negative"
+  },
+  "controls": {
+    "status": "PASS",
+    "four_exact_keys": 4,
+    "four_exact_fulltexts": 4,
+    "receipt": {
+      "bytes": 3008,
+      "raw_SHA256": "d7243ba0cf95624e7b4472bb9940c9cce3518975774328ad0196d9381f11002d"
+    }
+  },
+  "inspection": {
+    "status": "NO_COMPLETE_CHILD_CANDIDATES",
+    "candidate_ids_read": [],
+    "full_outputs_read": 0,
+    "headers_read": 0,
+    "bodies_read": 0,
+    "coherent_uncribbed_passages": 0,
+    "assessment": null
+  },
+  "assessment": "No complete child candidate existed;0 plaintext reading credit.",
+  "pending_alias_policy": "Any constant detrended-b aliases are only ALIAS_PENDING until lower-degree task disposition; not child negatives.",
+  "source_prepared": {
+    "bytes": 30150,
+    "raw_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8",
+    "canonical_LF_bytes": 30150,
+    "canonical_LF_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8"
+  },
+  "source_executed": {
+    "bytes": 30150,
+    "raw_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8",
+    "canonical_LF_bytes": 30150,
+    "canonical_LF_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8"
+  },
+  "source_final": {
+    "bytes": 30150,
+    "raw_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8",
+    "canonical_LF_bytes": 30150,
+    "canonical_LF_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8"
+  },
+  "generated_manifest": {
+    "DECLARED_MENU.json": {
+      "bytes": 801064,
+      "raw_SHA256": "0b3cb9eba29a39bae2896fdb135b0d696dde2d8f6eb6f9b3f112a882f70e6fa7"
+    },
+    "EXECUTED_SOURCE.py": {
+      "bytes": 30150,
+      "raw_SHA256": "bf5359b7b4bce088518d03c21ddfb3f617118eb6faafa79c7394c5b4ab7c6fc8"
+    },
+    "ATTEMPTS.jsonl.gz": {
+      "bytes": 6397204,
+      "raw_SHA256": "81e1d1edab24cbbb66123a8d02a73c8e308653712135bf4402aa001b9c4fb98b"
+    },
+    "RUN_SUMMARY.json": {
+      "bytes": 244918,
+      "raw_SHA256": "366412600136ef8316b1f5a6cc1265337d2c53713b4395a2158774a17d001163"
+    },
+    "ALIAS_HANDOFF.json": {
+      "bytes": 53,
+      "raw_SHA256": "a76f7ffda3b14f7df4a85a44aaeac4377e3bc3c65b559dc48db0a189c31fe096"
+    },
+    "TRANSCRIPTS.json": {
+      "bytes": 394,
+      "raw_SHA256": "c9756136e1e66d64527f65f685e90f4b392ad73ca8a0c243df2863b1661b80c8"
+    },
+    "INSPECTION.json": {
+      "bytes": 200,
+      "raw_SHA256": "42bf1a5b7de8d60606029139f53dbcf55dc6da3deea3a59e24304536cbd7e049"
+    }
+  },
+  "regeneration": {
+    "dependencies": "Python3 stdlib only; exact root-relative allowlisted files and source pins",
+    "fresh_prepare": "python scripts/tier1_crib_progressive_quagmire83.py --root . --out results/tier1_crib_progressive_quagmire83_20261011 --stage prepare",
+    "run_once": "python scripts/tier1_crib_progressive_quagmire83.py --root . --out results/tier1_crib_progressive_quagmire83_20261011 --stage run",
+    "show_all_candidates": "python scripts/tier1_crib_progressive_quagmire83.py --root . --out results/tier1_crib_progressive_quagmire83_20261011 --stage show",
+    "mark_only_after_actual_reading": "python scripts/tier1_crib_progressive_quagmire83.py --root . --out results/tier1_crib_progressive_quagmire83_20261011 --stage mark --assessment \"NO sustained uncribbed FI/EN\"",
+    "finalize": "python scripts/tier1_crib_progressive_quagmire83.py --root . --out results/tier1_crib_progressive_quagmire83_20261011 --stage finalize",
+    "fresh_output_requirement": "Choose a fresh --out for regeneration; never overwrite historical receipts."
+  },
+  "original_receipts_preserved": true
+}
