@@ -1,8 +1,8 @@
 Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 2,200 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,789 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
-SIGNAL today: none; 1,800 new full outputs, 72 new metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
+Ideas recorded today: 2,216 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,805 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
+SIGNAL today: none; 1,944 new full outputs, 72 new metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: check the exact old rules before a previous-plaintext-rank rotation of the nonhold deck; use one fixed rule/eight starter keys, and keep the394 unread Kalevala constructions UNCLEAR.
+Next: inspect the394 unread Kalevala constructions in small named batches under their unchanged rules; the lag-rank and complete82 Solitaire starter tests are completed. No new geometry screen is queued.
 
 # Idea ledger
 
@@ -738,14 +738,60 @@ artifacts; bulk data stays ignored. No game/downloaded-source execution, new dow
 external post or historical solver restart occurred. This is a checkpoint
 under the continuing solve goal, not a completion decision.
 
-Next proposed rule, **not yet tested**: emit D[r], swap0/r, then rotate only
+Historical queued proposal, **now completed below**: emit D[r], swap0/r, then rotate only
 the nonhold tail left by the previous plaintext rank modulo82; initialize
 that rank to0 and update it to r. One supplied word derives D/P82; reset
 once per original message and carry header16. First compare exact old
 plaintext-feedback/deck rules, then test all8 starters if this is distinct.
-Expected success is readable text with ordinary re-encryption, not a
-structural score. Matching-action substitution here would also require
-matching prior-rank memory. This proposal adds0 executed pairs/results.
+Its expected success is readable text with ordinary re-encryption, not a
+structural score. Matching-action substitution here also requires
+matching prior-rank memory. The proposal itself added0 pairs; its execution
+is counted only in the following completion.
+
+### Lag-rank memory and complete82 Solitaire — October 11 completion
+
+Both screens use one independently supplied starter word per pair: lumikki,
+Kolmisilmä, Noita, Sampo, Kalevala, Väinämöinen, Ilmarinen and Louhi.
+They change a mechanism or plaintext lookup, rather than searching for another
+statistical reading. Each runs one literal rule per word and reads ALL outputs.
+Exact prior rules and ledger/map entries were checked before implementation.
+
+| Hypothesis / expected observation | Exact cheap test | Tier1 result and one numerical line |
+| --- | --- | --- |
+| The previous plaintext rank determines the next held-deck tail rotation and yields readable text. | Derive D/P82 from each of8 starters. Emit D[r], swap0/r, rotate ONLY D[1:] left by OLD previous rank mod82, then set previous=r; initialize previous=0. Decode c0 and carry header16. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies.70 ordinary full+72 body re-encryptions;72 full+72 body wire replays.0 aliases. [8 rows](../results/tier1_lag_rank_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lag_rank_hold_deck_20261011/RESULT.json). |
+| The previous Solitaire83 attempt used too small a plaintext inventory; the unchanged generator with complete82 lookup yields readable text. | Keep its81 ordinary cards/two jokers, method3 keyword keying, numeric_mixed label order, cyclic nonhold channel, reset/sign/phase. Replace only FI30 lookup with keyword-mixed P82. Decode c0 against virtual previous rank0; every header event consumes generator output; body16 carries state. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,2 unsupported initial-header q0 slots/0 UNKNOWN bodies.70 ordinary full+72 body re-encryptions;0 generator caps,maximum3 rounds/output.0 aliases/capacity skips. [8 rows](../results/tier1_solitaire_complete82_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_solitaire_complete82_20261011/RESULT.json). |
+
+The lag-rank rule carries additional memory; its substitution property is
+conditional on matching prior ranks as well as actions. It differs from the
+old primer feedback, endpoint-insertion rank masks and fixed shared-B update.
+No adjacent ordinary emissions can repeat because the held card stays at0.
+Tiny inverse oracle, known-key FI/EN full/carried-body, reach, memory and
+no-repeat controls passed before Eye access. These properties do not establish
+that every observed Eye isomorph is explained.
+
+Solitaire retains the previous script's actual c0 convention: an observed
+decoded event against a virtual prior rank, with q0 explicitly unsupported.
+It is not silently removed as an IV. Its three official54-card vectors and
+new complete82 known-key/state-boundary controls passed first. The83-card
+generator and outer channel remain invented adaptations; matching-phase
+translation isomorphs do not automatically explain all observed isomorphs.
+
+Together these screens add16 executed pairs and144 fully read outputs,
+0 coherent passages. Ordinary re-encryption is possible for140 full outputs
+and all144 bodies; numeric replay does not turn the4 invalid header slots into
+plaintext. No score, null, freeze, independent review or map entry was added.
+The codebooks and geometry agents owned only their named script/result paths
+in separate task worktrees. Root verified exact imported script/execution
+snapshots and18 manifest-listed generated artifacts; large outputs stay ignored.
+These failures apply to the literal recipes, not whole cipher families.
+
+Source-only continuation: all five previously capped alchemy XMLs were read,
+3,454 bytes with0 strict parse failures and0 literal recipe hits. One orb entity
+and four halo sprite definitions supply no LC/AP generator; the local location
+question remains open. This adds0 Eye inputs/cipher pairs. The public Swapper
+page2 access gap was resolved, but its three comments are player material,
+not verified developer cipher testimony. See [local source scope](GAME_MECHANISMS_LOCAL.md)
+and [developer sources](DEV_STATEMENTS.md). No external post or new download.
 
 ### Different plaintext units — completed cheap direct attempts
 

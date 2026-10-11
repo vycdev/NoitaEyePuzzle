@@ -122,6 +122,29 @@ The remaining LOCAL question is source location, followed by a separate
 Eye-to-recipe rule if a generator is found. No gameplay recording or another
 download is currently evidenced as necessary.
 
+### October 11 completion of the five capped XML assets
+
+The [source-only receipt](../results/source_remaining_alchemy_20261011/RESULT.json)
+and [portable locator](../scripts/local_alchemy_locator_completion.py) record
+the exact five names above before payload access. Their3,454 bytes were read
+without following any links. All five parse strictly; no `precursor`,
+`concoction` or `lively` literal occurs. The orb entity defines its sprite,
+hitbox, damage, particles, audio and the two already-known orb Lua links.
+The other four XMLs are single-frame42×38 halo sprite definitions.
+
+The filename-selected25 alchemy assets are therefore fully covered:
+59,992 bytes total, with the six earlier strict XML errors retained. This
+continuation did not rerun or repair the earlier20-file pass. It read0 Eye
+inputs, executed0 cipher trials and ran no game/downloaded source.
+All five extracted payloads and the executed script are ignored with committed
+size/SHA manifests. The inherited full archive SHA was not recomputed; the
+complete header/index pin and selected raw bytes were checked.
+
+The LC/AP generator remains locally unlocated. Completing these five names
+does not prove archive-wide absence or native implementation; linked bases,
+other filenames and native code remain outside this source check. No necessary
+recording, login or additional download has been evidenced.
+
 ## Tablet key sources — October 11 continuation
 
 The [source-only receipt](../results/tier1_final_tablet_keys_20261011/RESULT.json)

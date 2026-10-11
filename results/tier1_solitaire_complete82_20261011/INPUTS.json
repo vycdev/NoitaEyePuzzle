@@ -1,0 +1,416 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "phase": "Completed one inventory lookup adaptation and ALL-output inspection",
+  "Eye_input_accessed": true,
+  "method": {
+    "hypothesis": "The exact earlier Solitaire83 cyclic mask rule carries complete82 printable text rather than only FI30",
+    "independent_keys_per_word": 1,
+    "settings_per_word": 1,
+    "generator": "Unchanged81 ordinary1..81+two jokers82/83; both joker counts82; old joker moves/triplecut/bottom-countcut/output; rejected jokers;1000-round cap",
+    "passphrase": "Unchanged method3 ordered1..83; standard round without output then extra bottom-preserving count cut A1..Z26,\u00c527,\u00c428,\u00d629 per normalized starter letter; no final joker placement",
+    "sigma": "ONLY existing numeric_mixed83 label order from same normalized word",
+    "plaintext_inventory": "Only change: dedup ALL normalized keyword characters, append remaining Unicode-sorted existing complete82 printable inventory; no strip/substitute",
+    "encode": "R(c_t)=(R(c_prev)+1+(p_t+keystream_card)%82)mod83, p0..81",
+    "decode": "q=(R(c)-R(previous))mod83; p=(q-1-k)%82 when q!=0, otherwise UNKNOWN; observed previous always advances",
+    "c0": "c0 IS decoded event against old virtual previous rank0; not observed seed. First q0 remains explicit unsupported header metadata",
+    "header_phase": "Reset same keyed generator per original message; generate one accepted output for EVERY full slot including c0 and all16 header events. Body=full[16:], predecessor R(c15), keystream[16:], no body reset",
+    "inspection": "ALL executed full strings including headers and bodies, no score/ranking/null/p-value",
+    "success": "Substantive coherent FI/EN plus exact ordinary valid full/carried-body plaintext reencryption; validity/isolated words insufficient; any unsupported header still needs explanation",
+    "limits": "Invented83-card/cyclic/P82 adaptations, not historical Solitaire plaintext or authored Noita cipher. Translation-isomorphism only when keystream phase matches; actual isomorphs not automatically explained. No flatness/mod101/random-reset claim, family exclusion, heldout test or solver."
+  },
+  "source_counts": {
+    "literal_candidate_keys": 8,
+    "source_capacity_only_skips": 0,
+    "derived_aliases": 0,
+    "new_models_if_run": 8
+  },
+  "controls": {
+    "status": "PASS",
+    "official54": {
+      "unkeyed_first11_raw_with_rejection": [
+        4,
+        49,
+        10,
+        53,
+        24,
+        8,
+        51,
+        44,
+        6,
+        4,
+        33
+      ],
+      "FOO_first17_raw_with_rejections": [
+        8,
+        19,
+        7,
+        25,
+        20,
+        53,
+        9,
+        8,
+        22,
+        32,
+        43,
+        5,
+        26,
+        17,
+        53,
+        38,
+        48
+      ],
+      "CRYPTONOMICON_SOLITAIREX_ciphertext": "KIRAKSFJAN"
+    },
+    "old_unchanged_generator_controls": {
+      "status": "PASS",
+      "official54": {
+        "unkeyed_first11_raw_with_rejection": [
+          4,
+          49,
+          10,
+          53,
+          24,
+          8,
+          51,
+          44,
+          6,
+          4,
+          33
+        ],
+        "FOO_first17_raw_with_rejections": [
+          8,
+          19,
+          7,
+          25,
+          20,
+          53,
+          9,
+          8,
+          22,
+          32,
+          43,
+          5,
+          26,
+          17,
+          53,
+          38,
+          48
+        ],
+        "CRYPTONOMICON_SOLITAIREX_ciphertext": "KIRAKSFJAN"
+      },
+      "counts": {
+        "joker_boundary_moves": 8,
+        "joker_count_cut_noop": 2,
+        "empty_stream": 8,
+        "83_full_numeric_and_carried_body_roundtrips": 16,
+        "83_literal_empty_known_key_roundtrips": 48,
+        "matching_phase_fixed_rank_translation": 16,
+        "unsupported_first_hold_explicit": 16,
+        "all82_numeric_nonhold_transition_bijections": 6723
+      },
+      "round_cap_known_rejection_control": "PASS",
+      "pre_Eye_fixture_correction": "The first preflight exposed physical B-joker54 instead of its official common count53 in a rejected raw slot. Normalize both output jokers to the common count before comparison; no keystream/menu/Eye output changed.",
+      "before_Eye_values": true,
+      "known_key_controls_not_recovery_benchmark": true
+    },
+    "P82_counts": {
+      "known_FI_EN_inventory_literal_full_carried_body_roundtrips": 24,
+      "same_phase_translation_isomorph_checks": 24,
+      "explicit_first_q0_unconditional_state_and_boundary_checks": 8,
+      "empty_and_shared_generator_reset_checks": 8
+    },
+    "before_Eye_access": true,
+    "synthetics_not_fresh_solver_recoveries": true
+  },
+  "guarded_sources": {
+    "alphabet": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+        "bytes": 21034,
+        "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+        "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+      },
+      "names": [
+        "normalize",
+        "alphabet",
+        "invert"
+      ],
+      "AST_sha256": {
+        "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+        "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+        "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+      },
+      "whole_module_CLI_executed": false,
+      "transitive_reads": false
+    },
+    "Solitaire": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_solitaire83_cyclic.py",
+        "bytes": 27001,
+        "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679",
+        "canonical_LF_sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679"
+      },
+      "names": [
+        "GeneratorCap",
+        "Solitaire",
+        "stream",
+        "encode_numeric",
+        "decode_numeric",
+        "synthetic"
+      ],
+      "AST_sha256": {
+        "GeneratorCap": "47a8331d02a378d8b4891a803780743855e173b08dc795e9c3695982cb2a5c29",
+        "Solitaire": "ae2d76536694fd23b910fb335f623c3871d1ecb9c81163b4cb96f1b5c49bc137",
+        "stream": "00131edeafacc2f4676fe3e78ac2e64176bf7163a059229df5906e9301fa0226",
+        "encode_numeric": "d2da03d4e8539dfb4806246c8423518e105533b3a622b8b7b6e2aca98ef9c36b",
+        "decode_numeric": "7d3d2833e36d3d9ba7f6033d7ff23381df0c30f2b7e0bf98b62100041a0dab1a",
+        "synthetic": "048e2ec8c815344644a5c439ab415710d6b425ad5106ec65a081c447647765ff"
+      },
+      "whole_module_CLI_executed": false,
+      "transitive_reads": false
+    },
+    "inventory_receipt": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_lc4_rectangle.py",
+        "bytes": 30318,
+        "sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352",
+        "canonical_LF_sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352"
+      },
+      "BASE_AST_sha256": "adfeb567ea26f5ea96089f80f451af8fd02c63790215cfda6e9ee3feae87d4d6",
+      "BASE_definition": "BASE = ''.join(sorted(' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\u00c5\u00c4\u00d6\u00e5\u00e4\u00f6.,:;!?\\'-\"()/='))",
+      "exact_inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c4\u00c5\u00d6\u00e4\u00e5\u00f6",
+      "inventory_sha256": "e234e0652f8f178bf32c1eec91a194013a7f1cb6dd3f593e617731e84026817d",
+      "module_or_LC4_code_executed": false
+    },
+    "old_recipe": {
+      "hypothesis": "A loreword keys a generalized hand-cipher generator; a cyclic rank increment prevents repeats.",
+      "expected": "One fixed key and label rule yields sustained Finnish/English bodies with exact carried-body numerical reencryption.",
+      "generator": "Start ordered1..83; A joker82 moves1,B joker83 moves2;triple cut;bottom count cut counting both jokers82;look up card after top count;reject82/83. No output modifies deck. Max1000 rounds per emitted output, cap gives UNCLEAR.",
+      "passphrase": "Method3: one standard round excluding output, then extra bottom-preserving count cut per normalized character,A1..Z26,\u00c527,\u00c428,\u00d629. No optional final joker placement.",
+      "reset": "One identical keyed generator reset for each original message. Consume one accepted output for every full-stream symbol including all16 header slots and UNKNOWN plaintext values; state carries into suffix16.",
+      "label_orders": "Identity ranks or pinned numeric_mixed of the SAME normalized keyword.",
+      "inventory": "ABCDEFGHIJKLMNOPQRSTUVWXYZ \u00c5\u00c4\u00d6",
+      "plaintext_index": "FI30 indices0..29; allother decoded numericvalues30..81 remain explicit UNKNOWN.",
+      "encode": "R(c_t)=(R(c_prev)+1+(p_t+raw_keystream_card)%82)mod83.",
+      "decode": "q=(R(current)-R(previous))mod83;p=(q-1-keystream)mod82 if q!=0. Always advance previous to current. q0 unsupported.",
+      "first_header": "Virtualpreviousrank0 used only for diagnostics. If first q0, retain UNKNOWN and record unsupported first header. No full plaintext/header explanation claimed. Body predecessor is observedR(c15).",
+      "menu": "8 original literal words \u00d72 label orders =16 rules; canonicalfullforward state, exactsuffix16 readout only. All144 bodies inspected, no ranking/scorer/p/null.",
+      "success": "Substantive coherent Finnish/English under a shared fixed rule plus body wire roundtrip; any lead still needs a header protocol explanation and parent Tier2 scope."
+    },
+    "source_and_vectors": {
+      "url": "https://www.schneier.com/academic/solitaire/",
+      "title": "The Solitaire Encryption Algorithm",
+      "author": "Bruce Schneier",
+      "version": "1.2",
+      "date": "1999-05-26",
+      "verified_via": "Read only the named primary page; no links, downloaded code, or source execution.",
+      "official54_vectors": {
+        "unkeyed_first11_raw_with_rejection": [
+          4,
+          49,
+          10,
+          53,
+          24,
+          8,
+          51,
+          44,
+          6,
+          4,
+          33
+        ],
+        "FOO_first17_raw_with_rejections": [
+          8,
+          19,
+          7,
+          25,
+          20,
+          53,
+          9,
+          8,
+          22,
+          32,
+          43,
+          5,
+          26,
+          17,
+          53,
+          38,
+          48
+        ],
+        "CRYPTONOMICON_SOLITAIREX_ciphertext": "KIRAKSFJAN"
+      },
+      "adaptation": "83 numbered cards: ordinary1..81, jokers82/83, both joker counts82. Original method3 passphrase rounds, with Finnish \u00c5/\u00c4/\u00d6 key cuts27/28/29. The cyclic83 wire layer is independently experimental.",
+      "snapshot_limit": "No full HTML/text saved. The pinned transcription is the numerical fixtures, not a dynamic source-HTML hash.",
+      "normalized_fixture_transcription_sha256": "87a39b1dc88b03c01a70f753e82c1dba75db88f2ff29fbb72b9742e59130d07b"
+    }
+  },
+  "source_pins": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 164099,
+      "sha256": "81bffac3bfb36f506d5f138db113b804bd062f2fa9ce3411960cabd60fab296b",
+      "canonical_LF_sha256": "81bffac3bfb36f506d5f138db113b804bd062f2fa9ce3411960cabd60fab296b"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_solitaire83_cyclic.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_solitaire83_cyclic.py",
+      "bytes": 27001,
+      "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679",
+      "canonical_LF_sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679"
+    },
+    "results/tier1_solitaire83_cyclic_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\INPUTS.json",
+      "bytes": 10746,
+      "sha256": "a96d248d8424d0259e8dfbeb9a54bfd6b720ad502e96b46756df3c3854fd27b9",
+      "canonical_LF_sha256": "d013231891ad8bf0a5f6911f6072b505298ac05951e76e696789bf7557f218b2"
+    },
+    "results/tier1_solitaire83_cyclic_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\RESULT.json",
+      "bytes": 8758,
+      "sha256": "73ba3edce55641b0cb0bf9371b26660488ada997cbc2575f2d6a3a953f8fc6d3",
+      "canonical_LF_sha256": "8719c383cc390d8d1f663426b10081094f1fa6f5a26316c9733a45bb6c294994"
+    },
+    "results/tier1_solitaire83_cyclic_20261010/SOURCE_AND_FIXTURES.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\SOURCE_AND_FIXTURES.json",
+      "bytes": 1250,
+      "sha256": "261f00d916cf78bcbaef5a657c0c5dd4a7a46af5c1eee5de56743b4a854a28fd",
+      "canonical_LF_sha256": "0c7e1b124222400997a3739ec01a68dfb117dd4dc386a59171b57b15193045a3"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_shared_swap_complete82_20261011/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\INPUTS.json",
+      "bytes": 20146,
+      "sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd",
+      "canonical_LF_sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd"
+    }
+  },
+  "exact_read_allowlist": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_solitaire83_cyclic.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_solitaire83_cyclic_20261010\\SOURCE_AND_FIXTURES.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json ONLY after persisted controls"
+  ],
+  "owned_paths": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_solitaire_complete82.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011"
+  ],
+  "executed_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_solitaire_complete82.py",
+    "bytes": 20453,
+    "sha256": "34075fa977a5c491cfcced87d7de255a093b62fa06c2d6da50f674a01d126ea5",
+    "canonical_LF_sha256": "34075fa977a5c491cfcced87d7de255a093b62fa06c2d6da50f674a01d126ea5"
+  },
+  "duplicate_check": "Root IDEAS/map plus exact old code/receipt contain only FI30 with identity/numeric_mixed label orders. No complete82 lookup Solitaire trial found. Only new inventory lookup and the predeclared numeric_mixed subset, no changed keying/generator/header convention.",
+  "regeneration": [
+    "python scripts/tier1_solitaire_complete82.py prepare --root . --out <new-output-directory>",
+    "python scripts/tier1_solitaire_complete82.py run --root . --out <new-output-directory>",
+    "python scripts/tier1_solitaire_complete82.py finalize --out <new-output-directory> --manual <pinned-manual-inspection.json>"
+  ],
+  "dependencies": "Python3.12 standard library",
+  "random_seeds": null,
+  "generated_manifest": {
+    "generated/MODEL_PREFLIGHT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\MODEL_PREFLIGHT.json",
+      "bytes": 30357,
+      "sha256": "a1b60682401e2b23a883438db6cdff189e1be96c22a26d0968d3f8ce4adff830",
+      "canonical_LF_sha256": "a1b60682401e2b23a883438db6cdff189e1be96c22a26d0968d3f8ce4adff830"
+    },
+    "generated/FIXTURES.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\FIXTURES.json",
+      "bytes": 2156,
+      "sha256": "d59b561f8c42cbbe483c0698ffcff72574712865eae0884e4ada5c968e101617",
+      "canonical_LF_sha256": "d59b561f8c42cbbe483c0698ffcff72574712865eae0884e4ada5c968e101617"
+    },
+    "generated/EXECUTED_SCRIPT.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\EXECUTED_SCRIPT.py",
+      "bytes": 20453,
+      "sha256": "34075fa977a5c491cfcced87d7de255a093b62fa06c2d6da50f674a01d126ea5",
+      "canonical_LF_sha256": "34075fa977a5c491cfcced87d7de255a093b62fa06c2d6da50f674a01d126ea5"
+    },
+    "generated/GUARDED_ALPHABET.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\GUARDED_ALPHABET.py",
+      "bytes": 519,
+      "sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f",
+      "canonical_LF_sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f"
+    },
+    "generated/GUARDED_SOLITAIRE.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\GUARDED_SOLITAIRE.py",
+      "bytes": 8685,
+      "sha256": "91438a2c5d330aa2efdf755dce1771dfbf19449bf7ea0da62dc88986ba40db8a",
+      "canonical_LF_sha256": "91438a2c5d330aa2efdf755dce1771dfbf19449bf7ea0da62dc88986ba40db8a"
+    },
+    "generated/CASE_COUNTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\CASE_COUNTS.json",
+      "bytes": 7727,
+      "sha256": "cfdab808697774b1b53dc47c43b85f1fb47449077bf90b1bdfcd6b7faec5f97e",
+      "canonical_LF_sha256": "cfdab808697774b1b53dc47c43b85f1fb47449077bf90b1bdfcd6b7faec5f97e"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 100068,
+      "sha256": "68f54ffa717c3796f85b466f9da606a7808300cd0d8f77d75a3f3e99e522db8a",
+      "canonical_LF_sha256": "68f54ffa717c3796f85b466f9da606a7808300cd0d8f77d75a3f3e99e522db8a"
+    },
+    "generated/TRANSCRIPTS.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\TRANSCRIPTS.txt",
+      "bytes": 21200,
+      "sha256": "bd08ada1e477ced6562bd35571a283db0b71da125de6ae0565e12810593a35fd",
+      "canonical_LF_sha256": "bd08ada1e477ced6562bd35571a283db0b71da125de6ae0565e12810593a35fd"
+    },
+    "generated/MANUAL_INSPECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_solitaire_complete82_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 22564,
+      "sha256": "54cf1e9f94571dca3b3709c297d945583b89cf57c1e9a85bde5d55c2026ea4fb",
+      "canonical_LF_sha256": "54cf1e9f94571dca3b3709c297d945583b89cf57c1e9a85bde5d55c2026ea4fb"
+    }
+  },
+  "Eye": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "final_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_solitaire_complete82.py",
+    "bytes": 20453,
+    "sha256": "34075fa977a5c491cfcced87d7de255a093b62fa06c2d6da50f674a01d126ea5",
+    "canonical_LF_sha256": "34075fa977a5c491cfcced87d7de255a093b62fa06c2d6da50f674a01d126ea5"
+  }
+}

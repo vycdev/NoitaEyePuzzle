@@ -1,0 +1,106 @@
+{
+  "status": "COMPLETED SOURCE LOCATOR; LC/AP generator remains unlocated",
+  "date": "2026-10-11",
+  "scope": "exact five previously uninspected alchemy-name XMLs; no linked assets",
+  "allowlisted_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 164099,
+      "sha256": "81bffac3bfb36f506d5f138db113b804bd062f2fa9ce3411960cabd60fab296b"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/GAME_MECHANISMS_LOCAL.md",
+      "bytes": 8985,
+      "sha256": "908b73a7b8e9860925a84ad1241a2e2a3755fca0a740cf482411d4e433fb8911"
+    },
+    {
+      "path": "notes/UNCLEAR_TRIAGE.md",
+      "bytes": 15666,
+      "sha256": "9f5abdbcc16be4c1335ab2376a8314175c8a272a518dc53f7213e064ec7e2f2d"
+    },
+    {
+      "path": "results/tier1_game_codebooks_20261010/INPUTS.json",
+      "bytes": 43116,
+      "sha256": "61b4707d41d93099284fcdc6333a8b4d81ade51f64c8204de2f661dc6f8676a0"
+    },
+    {
+      "path": "scripts/tier1_final_tablet_keys.py",
+      "bytes": 27425,
+      "sha256": "ec1c5b9ddef62f6eeec0deaba9866c7792a0d6cf7e8b640173d90d9adae87801"
+    }
+  ],
+  "archive": {
+    "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+    "bytes": 34614072,
+    "entry_count": 12144,
+    "header_index_bytes": 654784,
+    "header_index_sha256": "a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83",
+    "full_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "full_hash_recomputed": false,
+    "full_hash_attribution": "results/tier1_game_codebooks_20261010/INPUTS.json; stat, header and complete index matched its attested archive, selected bytes are separately pinned"
+  },
+  "payload_allowlist_recorded_before_access": [
+    {
+      "member": "data/entities/buildings/failed_alchemist_orb.xml",
+      "offset": 17542608,
+      "bytes": 2065
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_dark.xml",
+      "offset": 22701450,
+      "bytes": 347
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_elec.xml",
+      "offset": 22702130,
+      "bytes": 347
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_fire.xml",
+      "offset": 22702859,
+      "bytes": 347
+    },
+    {
+      "member": "data/particles/enlightened_alchemist_halo_light.xml",
+      "offset": 22703640,
+      "bytes": 348
+    }
+  ],
+  "owned_paths": [
+    "scripts/local_alchemy_locator_completion.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\source_remaining_alchemy_20261011"
+  ],
+  "source_pin": {
+    "bytes": 7279,
+    "sha256": "3dc39e28ddb83100ff7edf522bf0fdf0743d4a9e5ca3ef3391a47175f56cddee"
+  },
+  "fixture_checks": {
+    "strict_xml_and_link_detection": "PASS",
+    "malformed_xml_preserved": "PASS"
+  },
+  "safeguards": {
+    "Eye_inputs": 0,
+    "cipher_trials": 0,
+    "downloaded_source_execution": false,
+    "linked_paths_followed": false,
+    "network": false
+  },
+  "regenerate": "python scripts/local_alchemy_locator_completion.py --repo . --out <new-output-directory>",
+  "dependencies": "Python standard library, exact cached October archive and pinned own archive helper",
+  "seeds": null
+}

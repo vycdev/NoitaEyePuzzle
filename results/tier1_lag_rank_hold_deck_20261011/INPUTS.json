@@ -1,0 +1,264 @@
+{
+  "date": "2026-10-11",
+  "phase": "final_ALL_manual_reading_complete",
+  "Eye_input_accessed": true,
+  "tier": 1,
+  "owned_paths": [
+    "scripts/tier1_lag_rank_hold_deck.py",
+    "results/tier1_lag_rank_hold_deck_20261011/"
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json",
+    "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json",
+    "results/tier1_keyword_rank_deck_20261010/INPUTS.json",
+    "results/tier1_keyword_rank_deck_20261010/RESULT.json",
+    "results/tier1_shared_swap_complete82_20261011/INPUTS.json",
+    "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/derived/messages.json",
+    "own new script/result files only"
+  ],
+  "method": {
+    "family": "keyword-lag-rank-held-deck",
+    "source": "Invented direct-key adaptation; no Noita authorship or historical encoder claim.",
+    "keys": "Exactly first8 unchanged original normalized starter words; one independent literal word each.",
+    "D": "Existing alphabet(K,numeric_mixed): dedup ord(c)%83, then remaining0..82.",
+    "P82": "Dedup normalized keyword characters, then remaining complete82 Unicode-sorted inventory.",
+    "ranks": "Ordinary plaintext character P82[r-1] has physical rank r=1..82.",
+    "reset": "Reset D and prev_rank=0 once per original message; forward only.",
+    "step": "Read/emit D[r]; swap0/r; rotate ONLY D[1:] left by OLD prev_rank modulo82; finally prev_rank=r.",
+    "reserved": "Observed rank0 renders [UNKNOWN]; swap0/0, rotate tail by OLD prev_rank, then set prev_rank=0. No skipping or guesses.",
+    "framing": "c0 is decoded card, not metadata/IV. All16 header events update D and previous-rank memory. Body=full[16:], no reset.",
+    "isomorphism": "Left-label substitution commutes with identical rank actions given matching prior-rank memory; plaintext interpretation also needs matching P82. Different memory contexts are not covered.",
+    "no_adjacent_repeat": "Emitted card remains at hold0; tail rotation fixes0; ordinary ranks1..82 exclude the last output.",
+    "reach": "All82 nonhold cards are selectable now; old hold card moves into tail after any ordinary action and is selectable next.",
+    "success": "Substantive coherent Finnish/English under one fixed supplied-word rule, exact ordinary plaintext reencryption. Printable validity and tiny words are not SIGNAL.",
+    "inspection": "ALL8x9 FULL/header16/carried-body outputs, every UNKNOWN retained; no score selection.",
+    "limits": "One finite direct-key recipe; no family-wide exclusion, no flatness/mod101 or allEye-isomorphism claim. All9 public and exposed.",
+    "settings_per_word": 1,
+    "nulls": 0,
+    "p_value": null,
+    "fitting": false
+  },
+  "source_pins": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 164099,
+      "sha256": "81bffac3bfb36f506d5f138db113b804bd062f2fa9ce3411960cabd60fab296b"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_plaintext_feedback_autokey_20261010\\INPUTS.json",
+      "bytes": 13890,
+      "sha256": "d325e54672481210572a048db2da9583d33307ae2786f071d18cfc64660fa116"
+    },
+    "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_plaintext_feedback_autokey_20261010\\RESULT.json",
+      "bytes": 65940,
+      "sha256": "63dfa6ddb276bb2e1c0d57e766ffd758e0254266a2a970c22346548db87d9929"
+    },
+    "results/tier1_keyword_rank_deck_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\INPUTS.json",
+      "bytes": 16894,
+      "sha256": "d7bf8e3e49ddd9bb932aca0386dd26797d8c671ff8882d4a3da22a88f6cb1b8e"
+    },
+    "results/tier1_keyword_rank_deck_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_rank_deck_20261010\\RESULT.json",
+      "bytes": 10079,
+      "sha256": "a6d4b3ebff67a5fed1ab6216024245b1eb92486deda8c1adc07dbc79d34f6491"
+    },
+    "results/tier1_shared_swap_complete82_20261011/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\INPUTS.json",
+      "bytes": 20146,
+      "sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd"
+    },
+    "results/tier1_shared_swap_complete82_20261011/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\RESULT.json",
+      "bytes": 39096,
+      "sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808"
+    }
+  },
+  "guarded_helper": {
+    "source": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "definitions": [
+      "normalize",
+      "alphabet",
+      "invert"
+    ],
+    "AST_sha256": {
+      "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+      "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+      "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+    },
+    "whole_module_executed": false,
+    "transitive_reads_or_imports": false
+  },
+  "keyword_packet": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "key_subset": "First8 entries ONLY; no later key used. Whole public packet pinned as supplied.",
+  "inventory": {
+    "literal": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+    "bytes": 88,
+    "sha256": "e234e0652f8f178bf32c1eec91a194013a7f1cb6dd3f593e617731e84026817d",
+    "source": "exact_inventory field of allowed shared-B INPUTS; no transitive source read"
+  },
+  "counts_before_Eye": {
+    "literal_rows": 8,
+    "distinct_D_P_rule_prev_tuples": 8,
+    "aliases": 0,
+    "candidate_message_frames": 72,
+    "Eye_transforms": 0
+  },
+  "aliases": [],
+  "controls": {
+    "passed": true,
+    "counts": {
+      "tiny_oracle_sequences": 8940,
+      "tiny_inverse_steps": 23860,
+      "known_text_full_roundtrips": 16,
+      "known_text_carried_body_roundtrips": 16,
+      "conditional_label_isomorphs": 8,
+      "full83_noadj_pairs": 53792,
+      "all83_reach_checks": 8,
+      "reserved_memory_checks": 8
+    },
+    "not_unknown_key_recovery": true
+  },
+  "duplicate_disposition": {
+    "exact_prior_test_found": false,
+    "reason": "Feedback changes modular key by prior plaintext; rank-mask deck removes/inserts at endpoints; shared-B gathers one fixed keyword permutation. Proposed update swaps then rotates tail by OLD decoded-rank memory, which these rules lack.",
+    "details": "generated/DUPLICATE_PREFLIGHT.json"
+  },
+  "original_execution_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_lag_rank_hold_deck_20261011\\generated\\EXECUTED_SCRIPT.py",
+    "bytes": 26004,
+    "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+  },
+  "current_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_lag_rank_hold_deck.py",
+    "bytes": 26004,
+    "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+  },
+  "regeneration": {
+    "prepare": "python scripts/tier1_lag_rank_hold_deck.py --repo . --out results/tier1_lag_rank_hold_deck_20261011 --stage prepare",
+    "run": "python scripts/tier1_lag_rank_hold_deck.py --repo . --out results/tier1_lag_rank_hold_deck_20261011 --stage run",
+    "inspection": "Manually read every FULL/header/body entry in generated/TRANSCRIPTS.txt; record all72 identities and coherent-passage disposition in generated/INSPECTION.json.",
+    "finalize": "python scripts/tier1_lag_rank_hold_deck.py --repo . --out results/tier1_lag_rank_hold_deck_20261011 --stage finalize"
+  },
+  "dependencies": [
+    "Python3.12 standard library only"
+  ],
+  "RNG_seeds": [],
+  "privacy": "No private fixture/raw/truth/scratch or broad filesystem search. No downloaded/game/Lua/source execution. Only selected pure AST helper definitions compiled.",
+  "all_nine_already_public_not_blinded": true,
+  "Eye": {
+    "source": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "numeric_support": "Identity integers0..82, all83 present; no recoding",
+    "message_ids": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ],
+    "no_adjacent_repeats": true,
+    "all_nine_exposed": true
+  },
+  "final_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_lag_rank_hold_deck.py",
+    "bytes": 26004,
+    "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 64509,
+      "sha256": "82451756d17f8c1d26906ef2a1ae6cc59a4827f7b6b456b8016ca4e56fb28689"
+    },
+    {
+      "path": "generated/DUPLICATE_PREFLIGHT.json",
+      "bytes": 21565,
+      "sha256": "564e5ee3e88a46630236ede35f073084b83dde2f7daee1657db7ebd206444885"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 26004,
+      "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 48180,
+      "sha256": "47e1257dd8a6d8a3f54730d91a8c6736fb846810814f0208fde9ec74a44a47db"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 3485,
+      "sha256": "a8ddcfc1206d01ce78cd7c903c9af98844f83b05fd2e6b9d830f19a7c261f2ae"
+    },
+    {
+      "path": "generated/KEY_COUNTS.json",
+      "bytes": 4741,
+      "sha256": "a7a9bdc550bf03439e456fddbb6a6c385f91913760838a5f0ef673ae387764e3"
+    },
+    {
+      "path": "generated/MODELS.json",
+      "bytes": 10757,
+      "sha256": "73aeb436e170f1b4ec89a7a393c78dc8aad30267c15737e6527f7c6d1a2813e3"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 453100,
+      "sha256": "8b6983c2e2d33cb42f2086ee4b2cb159ef57ae89ebc41b58a93a6a5597eb1e24"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 23634,
+      "sha256": "eef6d47775563c17167d92b6077cb0dd6ba44db742d94d965554d7dd21ee89d1"
+    }
+  ]
+}

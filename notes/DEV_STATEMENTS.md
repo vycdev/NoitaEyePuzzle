@@ -1,6 +1,6 @@
 # Developer statements about the Eyes
 
-Updated 2026-10-10. This is a source register, not a list of cipher instructions.
+Updated 2026-10-11. This is a source register, not a list of cipher instructions.
 Spoken quotations below were checked against public automatic captions and
 their surrounding context; audio was not independently checked. Recording,
 publication and inferred event dates are distinguished. Coverage is incomplete.
@@ -51,6 +51,19 @@ and collective credits, without a secret construction explanation. The public
 [Hidden Cipher Texts discussion](https://steamcommunity.com/app/231160/discussions/0/846954921890218744/),
 displayed June 1, 2013, has player observations on its accessible first page;
 page 2 was inaccessible. No developer cipher statement was verified there.
+
+**October 11 access update:** the public [page2](https://steamcommunity.com/app/231160/discussions/0/846954921890218744/?ctp=2)
+now renders in an ordinary logged-out browser. Comments16–18 are player
+pattern observations, a screenshot offer and an explicitly speculative
+Python-like character construction. None displays a developer badge or
+identifies its speaker as Purho/Harjola. The [speculative comment](https://steamcommunity.com/app/231160/discussions/0/846954921890218744/?ctp=2#c1470841715956325949)
+does not authenticate a cipher, key or preferred developer style.
+Page1 was also read, comments1–15. Displayed times differed between initial
+and client-rendered views; their timezone/date normalization was not verified.
+This resolves the page2 access gap while preserving the earlier inaccessible
+receipt. It adds no verified developer cipher quotation. The bounded source
+agent used one failed web-reader fetch and two successful public browser
+navigations; no login, media download, contact or posting.
 
 The publisher's [Yle Kupla, season 2 episode 12](https://areena.yle.fi/1-50991482)
 identifies Petri Purho as guest, lists 35 minutes and displays publication

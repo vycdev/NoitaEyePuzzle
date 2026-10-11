@@ -1,0 +1,466 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING",
+  "method": {
+    "family": "keyword-lag-rank-held-deck",
+    "source": "Invented direct-key adaptation; no Noita authorship or historical encoder claim.",
+    "keys": "Exactly first8 unchanged original normalized starter words; one independent literal word each.",
+    "D": "Existing alphabet(K,numeric_mixed): dedup ord(c)%83, then remaining0..82.",
+    "P82": "Dedup normalized keyword characters, then remaining complete82 Unicode-sorted inventory.",
+    "ranks": "Ordinary plaintext character P82[r-1] has physical rank r=1..82.",
+    "reset": "Reset D and prev_rank=0 once per original message; forward only.",
+    "step": "Read/emit D[r]; swap0/r; rotate ONLY D[1:] left by OLD prev_rank modulo82; finally prev_rank=r.",
+    "reserved": "Observed rank0 renders [UNKNOWN]; swap0/0, rotate tail by OLD prev_rank, then set prev_rank=0. No skipping or guesses.",
+    "framing": "c0 is decoded card, not metadata/IV. All16 header events update D and previous-rank memory. Body=full[16:], no reset.",
+    "isomorphism": "Left-label substitution commutes with identical rank actions given matching prior-rank memory; plaintext interpretation also needs matching P82. Different memory contexts are not covered.",
+    "no_adjacent_repeat": "Emitted card remains at hold0; tail rotation fixes0; ordinary ranks1..82 exclude the last output.",
+    "reach": "All82 nonhold cards are selectable now; old hold card moves into tail after any ordinary action and is selectable next.",
+    "success": "Substantive coherent Finnish/English under one fixed supplied-word rule, exact ordinary plaintext reencryption. Printable validity and tiny words are not SIGNAL.",
+    "inspection": "ALL8x9 FULL/header16/carried-body outputs, every UNKNOWN retained; no score selection.",
+    "limits": "One finite direct-key recipe; no family-wide exclusion, no flatness/mod101 or allEye-isomorphism claim. All9 public and exposed.",
+    "settings_per_word": 1,
+    "nulls": 0,
+    "p_value": null,
+    "fitting": false
+  },
+  "literal_rows": 8,
+  "distinct_tuples": 8,
+  "derived_aliases": 0,
+  "totals": {
+    "new_actual_literal_family_key_pairs": 8,
+    "distinct_models_executed": 8,
+    "message_frames": 72,
+    "full_slots": 8288,
+    "header_slots": 1152,
+    "body_slots": 7136,
+    "UNKNOWN_full": 2,
+    "UNKNOWN_header": 2,
+    "UNKNOWN_body": 0,
+    "all_valid_full_frames_NOT_SIGNAL": 70,
+    "all_valid_body_frames_NOT_SIGNAL": 72,
+    "wire_full_replays": 72,
+    "wire_carried_body_replays": 72,
+    "ordinary_full_reencryptions": 70,
+    "ordinary_carried_body_reencryptions": 72,
+    "carried_body_decode_matches": 72,
+    "inspected_full_header_body_outputs": 72,
+    "coherent_passages": 0
+  },
+  "rows": [
+    {
+      "key_id": "K0001",
+      "literal": "lumikki",
+      "normalized": "LUMIKKI",
+      "tuple_sha256": "14efdc137876f13bfd69269eedcea07e19246d3ba257f5120acdc8274b289beb",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 1,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 8,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0002",
+      "literal": "Kolmisilmä",
+      "normalized": "KOLMISILMÄ",
+      "tuple_sha256": "93c12d705881db6a09f35b088330bd6f438dbc33c4736245e452dd0f316457c3",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 0,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 9,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0003",
+      "literal": "Noita",
+      "normalized": "NOITA",
+      "tuple_sha256": "1e48677f49b2112a5f32ea586cb161e77c85868a6de177e7aa00a82730e7c102",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 0,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 9,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0004",
+      "literal": "Sampo",
+      "normalized": "SAMPO",
+      "tuple_sha256": "c79c8bb9c9df6b3b42f1a00d7ad3bbb0d321401dab2558dec675fbecfc6b7756",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 0,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 9,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0005",
+      "literal": "Kalevala",
+      "normalized": "KALEVALA",
+      "tuple_sha256": "45138b33d9758ee1fce649e7a694eb8ac4a8f9a420d95702df22c9440253bc31",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 0,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 9,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0006",
+      "literal": "Väinämöinen",
+      "normalized": "VÄINÄMÖINEN",
+      "tuple_sha256": "b07bad468ce6bfb6148fe5f6d91168bb8f2df8d858cb412eb6b055617c916332",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 0,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 9,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0007",
+      "literal": "Ilmarinen",
+      "normalized": "ILMARINEN",
+      "tuple_sha256": "510e4cfc8aba117b0b78fe937df6468dc37a7a90ed0bfb7f9078ceebdf4d1d18",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 0,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 9,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    },
+    {
+      "key_id": "K0008",
+      "literal": "Louhi",
+      "normalized": "LOUHI",
+      "tuple_sha256": "308654c53c181b1cac04a1fd3f3b0043474f0e16d0bc283924de638c674b845c",
+      "independent_keys": 1,
+      "alias_of": null,
+      "actual_frames": 9,
+      "full_slots": 1036,
+      "body_slots": 892,
+      "UNKNOWN_full": 1,
+      "UNKNOWN_body": 0,
+      "all_valid_full": 8,
+      "all_valid_body": 9,
+      "inspection_status": "ALL9_FULL_HEADER_BODY_READ",
+      "coherent_passages": 0,
+      "execution_status": "EXECUTED_ONE_FIXED_RULE",
+      "status": "NOTHING_FOR_THIS_LITERAL_RULE"
+    }
+  ],
+  "controls": {
+    "passed": true,
+    "counts": {
+      "tiny_oracle_sequences": 8940,
+      "tiny_inverse_steps": 23860,
+      "known_text_full_roundtrips": 16,
+      "known_text_carried_body_roundtrips": 16,
+      "conditional_label_isomorphs": 8,
+      "full83_noadj_pairs": 53792,
+      "all83_reach_checks": 8,
+      "reserved_memory_checks": 8
+    },
+    "not_unknown_key_recovery": true
+  },
+  "original_execution_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\results\\tier1_lag_rank_hold_deck_20261011\\generated\\EXECUTED_SCRIPT.py",
+    "bytes": 26004,
+    "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+  },
+  "Eye": {
+    "source": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "numeric_support": "Identity integers0..82, all83 present; no recoding",
+    "message_ids": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ],
+    "no_adjacent_repeats": true,
+    "all_nine_exposed": true
+  },
+  "regeneration": {
+    "prepare": "python scripts/tier1_lag_rank_hold_deck.py --repo . --out results/tier1_lag_rank_hold_deck_20261011 --stage prepare",
+    "run": "python scripts/tier1_lag_rank_hold_deck.py --repo . --out results/tier1_lag_rank_hold_deck_20261011 --stage run",
+    "inspection": "Manually read every FULL/header/body entry in generated/TRANSCRIPTS.txt; record all72 identities and coherent-passage disposition in generated/INSPECTION.json.",
+    "finalize": "python scripts/tier1_lag_rank_hold_deck.py --repo . --out results/tier1_lag_rank_hold_deck_20261011 --stage finalize"
+  },
+  "elapsed_decoder_seconds": 0.14941230000113137,
+  "nulls": 0,
+  "p_value": null,
+  "limitations": "One finite direct-key recipe; no family-wide exclusion, no flatness/mod101 or allEye-isomorphism claim. All9 public and exposed.",
+  "inspection": {
+    "date": "2026-10-11",
+    "reader": "Codex /root/tier1_codebooks",
+    "selection": "ALL executed cases; no scoring, filtering or backfill",
+    "all_full_header_body_read": true,
+    "UNKNOWNs_retained": true,
+    "full_outputs": 72,
+    "case_ids": [
+      "K0001/east1",
+      "K0001/west1",
+      "K0001/east2",
+      "K0001/west2",
+      "K0001/east3",
+      "K0001/west3",
+      "K0001/east4",
+      "K0001/west4",
+      "K0001/east5",
+      "K0002/east1",
+      "K0002/west1",
+      "K0002/east2",
+      "K0002/west2",
+      "K0002/east3",
+      "K0002/west3",
+      "K0002/east4",
+      "K0002/west4",
+      "K0002/east5",
+      "K0003/east1",
+      "K0003/west1",
+      "K0003/east2",
+      "K0003/west2",
+      "K0003/east3",
+      "K0003/west3",
+      "K0003/east4",
+      "K0003/west4",
+      "K0003/east5",
+      "K0004/east1",
+      "K0004/west1",
+      "K0004/east2",
+      "K0004/west2",
+      "K0004/east3",
+      "K0004/west3",
+      "K0004/east4",
+      "K0004/west4",
+      "K0004/east5",
+      "K0005/east1",
+      "K0005/west1",
+      "K0005/east2",
+      "K0005/west2",
+      "K0005/east3",
+      "K0005/west3",
+      "K0005/east4",
+      "K0005/west4",
+      "K0005/east5",
+      "K0006/east1",
+      "K0006/west1",
+      "K0006/east2",
+      "K0006/west2",
+      "K0006/east3",
+      "K0006/west3",
+      "K0006/east4",
+      "K0006/west4",
+      "K0006/east5",
+      "K0007/east1",
+      "K0007/west1",
+      "K0007/east2",
+      "K0007/west2",
+      "K0007/east3",
+      "K0007/west3",
+      "K0007/east4",
+      "K0007/west4",
+      "K0007/east5",
+      "K0008/east1",
+      "K0008/west1",
+      "K0008/east2",
+      "K0008/west2",
+      "K0008/east3",
+      "K0008/west3",
+      "K0008/east4",
+      "K0008/west4",
+      "K0008/east5"
+    ],
+    "coherent_passages": 0,
+    "disposition": "NOTHING for each supplied-key/rule pair. Mixed case/digits/punctuation and occasional isolated word fragments do not form substantive coherent English/Finnish. No readable header or body passage found.",
+    "per_key": [
+      {
+        "key_id": "K0001",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0002",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0003",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0004",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0005",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0006",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0007",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      },
+      {
+        "key_id": "K0008",
+        "full_header_body_outputs_read": 9,
+        "coherent_passages": 0
+      }
+    ],
+    "UNKNOWN_events": [
+      {
+        "case_id": "K0001/west2",
+        "positions": [
+          0
+        ]
+      },
+      {
+        "case_id": "K0008/west2",
+        "positions": [
+          0
+        ]
+      }
+    ],
+    "read_batches": [
+      "K0001..K0004:36 FULL+HEADER+BODY strings",
+      "K0005..K0008:36 FULL+HEADER+BODY strings"
+    ],
+    "coverage": "Every executed output read completely; no unselected candidates. All9 already exposed; not blinded.",
+    "limits": "Only literal eight-word recipe. Printable validity is expected; no general cipher-family exclusion or Noita mechanism/authorship claim."
+  },
+  "inspected_full_outputs": 72,
+  "coherent_passages": 0,
+  "generated_manifest": [
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 64509,
+      "sha256": "82451756d17f8c1d26906ef2a1ae6cc59a4827f7b6b456b8016ca4e56fb28689"
+    },
+    {
+      "path": "generated/DUPLICATE_PREFLIGHT.json",
+      "bytes": 21565,
+      "sha256": "564e5ee3e88a46630236ede35f073084b83dde2f7daee1657db7ebd206444885"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 26004,
+      "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 48180,
+      "sha256": "47e1257dd8a6d8a3f54730d91a8c6736fb846810814f0208fde9ec74a44a47db"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 3485,
+      "sha256": "a8ddcfc1206d01ce78cd7c903c9af98844f83b05fd2e6b9d830f19a7c261f2ae"
+    },
+    {
+      "path": "generated/KEY_COUNTS.json",
+      "bytes": 4741,
+      "sha256": "a7a9bdc550bf03439e456fddbb6a6c385f91913760838a5f0ef673ae387764e3"
+    },
+    {
+      "path": "generated/MODELS.json",
+      "bytes": 10757,
+      "sha256": "73aeb436e170f1b4ec89a7a393c78dc8aad30267c15737e6527f7c6d1a2813e3"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 453100,
+      "sha256": "8b6983c2e2d33cb42f2086ee4b2cb159ef57ae89ebc41b58a93a6a5597eb1e24"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 23634,
+      "sha256": "eef6d47775563c17167d92b6077cb0dd6ba44db742d94d965554d7dd21ee89d1"
+    }
+  ],
+  "final_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_lag_rank_hold_deck.py",
+    "bytes": 26004,
+    "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb"
+  },
+  "numeric_line": "NOTHING: 8 literal rows / 8 distinct tuples / 0 aliases; 72 full/header/body outputs read; 2 UNKNOWN full / 0 UNKNOWN body; 0 coherent; wire 72 full + 72 body; ordinary 70 full + 72 body."
+}

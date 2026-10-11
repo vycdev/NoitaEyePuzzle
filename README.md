@@ -9,9 +9,9 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,789 executed variant/key pairs**.
-The latest continuation added459 pairs: Kalevala keys, three held-deck rules
-and an LC4 metadata-header hypothesis.513 full outputs and72 body-only outputs
+Supplied-key trials now total **18,805 executed variant/key pairs**.
+The latest continuation added16 pairs: a deck with previous-rank memory and
+complete82 lookup for the unchanged Solitaire83 generator. All144 full outputs
 were read,0 coherent Finnish/English passages.394 new Kalevala constructions
 remain unread. Full results, capacity skips and alias distinctions are in the
 ledger; these failures do not exclude the wider cipher families.
@@ -40,6 +40,8 @@ Kalevala openings contributed 208 new keys; 25 overlaps/50 repeated pairs are
 recorded separately. Source-fixed FI/EN inspection found no plaintext.
 [Local Lua](notes/GAME_MECHANISMS_LOCAL.md)
 resolves spell-deck and Sampo source gaps, without identifying an Eye encoder.
+The25 alchemy-name assets are now covered, but the recipe generator remains
+unlocated. The recovered Swapper page2 supplies no verified developer cipher rule.
 
 ## Historical October 9 decision
 
