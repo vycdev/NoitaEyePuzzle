@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "fresh_complete_key_recoveries": 4,
+  "fresh_fulltext_recoveries": 4,
+  "controls_precede_Eye_access": true,
+  "fresh": [
+    {
+      "id": "FRESH-01",
+      "P_id": "P83-015",
+      "plaintext": "Welcome, traveller. This is a fresh complete feedback key control.",
+      "key": {
+        "a": 7,
+        "b": 9,
+        "d": 13,
+        "e": 4,
+        "q": 15
+      },
+      "crib_events": 30,
+      "recovered_exact_complete_key": {
+        "a": 7,
+        "b": 9,
+        "d": 13,
+        "e": 4,
+        "q": 15
+      },
+      "basis_phases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "basis_determinant": 24,
+      "full_text_exact": true,
+      "full_from_text_reencryption": true,
+      "body_from_text_carried_reencryption": true,
+      "corrupt_phase24_rejected": true,
+      "corruption_failure": {
+        "phase": 24,
+        "observed": 28,
+        "predicted": 27
+      }
+    },
+    {
+      "id": "FRESH-02",
+      "P_id": "P83-015",
+      "plaintext": "TERVETULOA MATKAAJA. TAMA KOETEKSTI ON ENNALTA KIRJOITETTU.",
+      "key": {
+        "a": 82,
+        "b": 1,
+        "d": 0,
+        "e": 81,
+        "q": 0
+      },
+      "crib_events": 30,
+      "recovered_exact_complete_key": {
+        "a": 82,
+        "b": 1,
+        "d": 0,
+        "e": 81,
+        "q": 0
+      },
+      "basis_phases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "basis_determinant": 74,
+      "full_text_exact": true,
+      "full_from_text_reencryption": true,
+      "body_from_text_carried_reencryption": true,
+      "corrupt_phase24_rejected": true,
+      "corruption_failure": {
+        "phase": 24,
+        "observed": 11,
+        "predicted": 10
+      }
+    },
+    {
+      "id": "FRESH-03",
+      "P_id": "P83-015",
+      "plaintext": "Hyv\u00e4\u00e4 p\u00e4iv\u00e4\u00e4, etsij\u00e4! T\u00e4m\u00e4 kontrolli s\u00e4ilytt\u00e4\u00e4 otsikon.",
+      "key": {
+        "a": 3,
+        "b": 61,
+        "d": 42,
+        "e": 0,
+        "q": 82
+      },
+      "crib_events": 30,
+      "recovered_exact_complete_key": {
+        "a": 3,
+        "b": 61,
+        "d": 42,
+        "e": 0,
+        "q": 82
+      },
+      "basis_phases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "basis_determinant": 72,
+      "full_text_exact": true,
+      "full_from_text_reencryption": true,
+      "body_from_text_carried_reencryption": true,
+      "corrupt_phase24_rejected": true,
+      "corruption_failure": {
+        "phase": 24,
+        "observed": 46,
+        "predicted": 45
+      }
+    },
+    {
+      "id": "FRESH-04",
+      "P_id": "P83-015",
+      "plaintext": "A MESSAGE FOR YOU: the header and body carry both feedback states.",
+      "key": {
+        "a": 23,
+        "b": 0,
+        "d": 11,
+        "e": 7,
+        "q": 0
+      },
+      "crib_events": 30,
+      "recovered_exact_complete_key": {
+        "a": 23,
+        "b": 0,
+        "d": 11,
+        "e": 7,
+        "q": 0
+      },
+      "basis_phases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "basis_determinant": 42,
+      "full_text_exact": true,
+      "full_from_text_reencryption": true,
+      "body_from_text_carried_reencryption": true,
+      "corrupt_phase24_rejected": true,
+      "corruption_failure": {
+        "phase": 24,
+        "observed": 30,
+        "predicted": 29
+      }
+    }
+  ],
+  "inverse_checks": 82,
+  "independent_oracles": "closed convolution encoder; closed plaintext-recursion inverse; permutation determinant",
+  "lexicographically_earliest_basis_verified": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "rank_deficient_consistent": {
+    "events_available": 3,
+    "coefficient_equations_available": 2,
+    "coefficient_equations_evaluated": 2,
+    "rank": 1,
+    "augmented_rank": 1,
+    "basis_phases": [
+      1
+    ],
+    "basis_rows": [
+      [
+        0,
+        0,
+        7,
+        1
+      ]
+    ],
+    "basis_rhs": [
+      7
+    ],
+    "inconsistency_certificate": null,
+    "basis_derived_coefficients": null,
+    "initial_event_evaluated": false,
+    "complete_key": null,
+    "first_failure": null,
+    "status": "UNIDENTIFIED"
+  },
+  "rank_deficient_inconsistent": {
+    "events_available": 3,
+    "coefficient_equations_available": 2,
+    "coefficient_equations_evaluated": 2,
+    "rank": 1,
+    "augmented_rank": 2,
+    "basis_phases": [
+      1
+    ],
+    "basis_rows": [
+      [
+        0,
+        0,
+        7,
+        1
+      ]
+    ],
+    "basis_rhs": [
+      7
+    ],
+    "inconsistency_certificate": {
+      "reduced_coefficients": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reduced_rhs": 1,
+      "weights": [
+        82,
+        1
+      ]
+    },
+    "basis_derived_coefficients": null,
+    "initial_event_evaluated": false,
+    "complete_key": null,
+    "first_failure": null,
+    "status": "CONTRADICTION_RANK_DEFICIENT"
+  },
+  "fullrank_a0_rejection": {
+    "events_available": 31,
+    "coefficient_equations_available": 30,
+    "coefficient_equations_evaluated": 30,
+    "rank": 4,
+    "augmented_rank": 4,
+    "basis_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "basis_rows": [
+      [
+        10,
+        7,
+        43,
+        1
+      ],
+      [
+        19,
+        10,
+        13,
+        1
+      ],
+      [
+        40,
+        19,
+        43,
+        1
+      ],
+      [
+        79,
+        40,
+        51,
+        1
+      ]
+    ],
+    "basis_rhs": [
+      13,
+      43,
+      51,
+      65
+    ],
+    "inconsistency_certificate": null,
+    "basis_derived_coefficients": {
+      "a": 0,
+      "b": 17,
+      "d": 9,
+      "e": 5
+    },
+    "initial_event_evaluated": true,
+    "complete_key": null,
+    "first_failure": null,
+    "q_from_initial_event": 12,
+    "q_irrelevant": false,
+    "whole_crib_events_evaluated": 31,
+    "whole_crib_events_matching": 31,
+    "status": "A_ZERO_NONINVERTIBLE"
+  },
+  "b0_q_alias_canonical_zero": true,
+  "b0_initial_equation_valid_and_invalid_oracle": true,
+  "empty_short_header_and_end_cases": 44,
+  "repeat_label_counterexample": [
+    0,
+    0,
+    0
+  ],
+  "unknown_parameters": "rank<4 consistent systems not guessed",
+  "note": "Known supplied-key synthetic checks are implementation controls, not blind recovery or Tier2 validation."
+}

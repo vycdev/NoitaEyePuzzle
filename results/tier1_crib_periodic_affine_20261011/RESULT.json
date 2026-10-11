@@ -1,0 +1,431 @@
+{
+  "schema": "periodic_affine_crib_result_v1",
+  "date": "2026-10-11",
+  "status": "COMPUTED_UNREAD",
+  "is_SIGNAL": false,
+  "counts": {
+    "nominal": 26680,
+    "unsupported_characters": 14120,
+    "shared_window_too_long": 220,
+    "eligible": 12340,
+    "contradictory_tuples": 11606,
+    "unidentified_noncontradictory": 630,
+    "crib_hits": 104,
+    "complete_coefficient_sets": 10006,
+    "complete_invertible_keys": 9634,
+    "unidentified_coefficient_phases": 4288,
+    "post_identification_checks_available": 97392,
+    "post_identification_checks_evaluated": 97392,
+    "same_plain_prechecks_evaluated": 26278,
+    "unidentified_equal_checks_available": 2156,
+    "unidentified_equal_checks_evaluated": 2156,
+    "zero_multiplier_phases": 572,
+    "fewer_than_2L_characters": 1364,
+    "deduplicated_consistent_keys": 104,
+    "full_message_decodings": 936,
+    "decoded_characters": 106808,
+    "ordinary_fromtext_full_reencryptions": 936,
+    "ordinary_fromtext_header_reencryptions": 936,
+    "ordinary_fromtext_body_reencryptions": 936,
+    "full_readings": 0,
+    "header_readings": 0,
+    "body_readings": 0,
+    "unread_full_outputs": 936,
+    "new_supplied_word_pairs": 0
+  },
+  "by_provenance": {
+    "SOURCE": {
+      "nominal": 22040,
+      "unsupported_characters": 11480,
+      "shared_window_too_long": 0,
+      "eligible": 10560,
+      "contradictory_tuples": 9996,
+      "unidentified_noncontradictory": 560,
+      "crib_hits": 4,
+      "complete_coefficient_sets": 8448,
+      "complete_invertible_keys": 8140,
+      "unidentified_coefficient_phases": 3980,
+      "post_identification_checks_available": 82008,
+      "post_identification_checks_evaluated": 82008,
+      "same_plain_prechecks_evaluated": 21572,
+      "unidentified_equal_checks_available": 1972,
+      "unidentified_equal_checks_evaluated": 1972,
+      "zero_multiplier_phases": 472,
+      "fewer_than_2L_characters": 1280
+    },
+    "GENERATED_GUESS": {
+      "nominal": 4640,
+      "unsupported_characters": 2640,
+      "shared_window_too_long": 220,
+      "eligible": 1780,
+      "contradictory_tuples": 1610,
+      "unidentified_noncontradictory": 70,
+      "crib_hits": 100,
+      "complete_coefficient_sets": 1558,
+      "complete_invertible_keys": 1494,
+      "unidentified_coefficient_phases": 308,
+      "post_identification_checks_available": 15384,
+      "post_identification_checks_evaluated": 15384,
+      "same_plain_prechecks_evaluated": 4706,
+      "unidentified_equal_checks_available": 184,
+      "unidentified_equal_checks_evaluated": 184,
+      "zero_multiplier_phases": 100,
+      "fewer_than_2L_characters": 84
+    }
+  },
+  "canonical_messages_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "executed_source": {
+    "path": "scripts/tier1_crib_periodic_affine.py",
+    "bytes": 43179,
+    "sha256": "e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61",
+    "canonical_LF_sha256": "e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61"
+  },
+  "source_exactly_matches_executed_snapshot": true,
+  "post_prepare_source_changes": false,
+  "aliases_predeclared": true,
+  "post_original_prepare_source_changes": true,
+  "input_exposure_before_successful_run_source_pin": true,
+  "schema_correction": {
+    "stage": "first actual run attempt stopped in canonical schema guard",
+    "canonical_file_accessed": true,
+    "canonical_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "crib_key_computations": 0,
+    "computed_rows": 0,
+    "failure": "messages[name] is a record; original guard expected direct numeric list",
+    "actual_schema": "dict.messages dict; each entry record['values'] is listint0..82",
+    "actual_value_lengths_match_predeclared": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ],
+    "original_source": {
+      "path": "scripts/tier1_crib_periodic_affine.py",
+      "bytes": 40183,
+      "sha256": "8100ab9b4341a1f99245b3a7c3e1da1ac5dc4aa4474aa68086731813ccb20c28",
+      "canonical_LF_sha256": "8100ab9b4341a1f99245b3a7c3e1da1ac5dc4aa4474aa68086731813ccb20c28"
+    },
+    "authorized_correction": "extract record['values']; schema/receipt correction only",
+    "equation_menu_crib_alphabet_phase_alias_length_changes": 0,
+    "all9_previously_exposed": true,
+    "blindness_claim": false,
+    "input_exposure_before_successful_run_source_pin": true
+  },
+  "original_preEye_source": {
+    "path": "scripts/tier1_crib_periodic_affine.py",
+    "bytes": 40183,
+    "sha256": "8100ab9b4341a1f99245b3a7c3e1da1ac5dc4aa4474aa68086731813ccb20c28",
+    "canonical_LF_sha256": "8100ab9b4341a1f99245b3a7c3e1da1ac5dc4aa4474aa68086731813ccb20c28"
+  },
+  "group_checks": [
+    {
+      "id": "G24",
+      "messages": [
+        "E1",
+        "W1",
+        "E2"
+      ],
+      "capacity": 24,
+      "pairwise_checks": [
+        {
+          "pair": [
+            "E1",
+            "W1"
+          ],
+          "from_c1": 24
+        },
+        {
+          "pair": [
+            "E1",
+            "E2"
+          ],
+          "from_c1": 24
+        }
+      ],
+      "independent_plaintext_confirmation": false
+    },
+    {
+      "id": "G20",
+      "messages": [
+        "E4",
+        "W4",
+        "E5"
+      ],
+      "capacity": 20,
+      "pairwise_checks": [
+        {
+          "pair": [
+            "E4",
+            "W4"
+          ],
+          "from_c1": 20
+        },
+        {
+          "pair": [
+            "E4",
+            "E5"
+          ],
+          "from_c1": 20
+        }
+      ],
+      "independent_plaintext_confirmation": false
+    }
+  ],
+  "assumptions": {
+    "cipher": "our exact periodic affine transform over F83",
+    "equations": {
+      "encode": "c_t=(a_j*vP(p_t)+b_j) mod83;j=t modL",
+      "decode": "p_t=P[((c_t-b_j)*inverse83(a_j)) mod83]",
+      "identify": "earliest two distinct p values per phase: a=(c_u-c_t)/(p_u-p_t);b=c_t-a*p_t mod83"
+    },
+    "key": "all2L coefficients, a_j in1..82 and b_j in0..82; L in1..10",
+    "supplied_keyword_keys": 0,
+    "free_cipher_coordinate_entries": 0,
+    "cipher_coordinates": "unchanged canonical integer label0..82, no fitted relabeling",
+    "plaintext_alphabet": "all29 unchanged fixed registry orders; full characters/codepoints/provenance retained",
+    "cribs": "38 unchanged sourced prefixes plus8 exact existing generated FI/EN guesses; no repair/trimming",
+    "framing": {
+      "id": "c0_metadata_c1_event0_header15_body_clock15_phase0_common_key_reset",
+      "direction": "forward",
+      "c0": "ignored preserved metadata",
+      "event0": "c1",
+      "header": "15 plaintext events c1..c15",
+      "body": "c16 onward, event15; same coefficients and clock carried",
+      "reset": "common key and phase0 independently at c1 of every message",
+      "ending": "ordinary single-character affine inverse for every position including singleton/empty",
+      "padding": "none",
+      "spaces_case": "exact fixed P and literal crib characters"
+    },
+    "groups": [
+      {
+        "id": "G24",
+        "messages": [
+          "E1",
+          "W1",
+          "E2"
+        ],
+        "capacity": 24
+      },
+      {
+        "id": "G20",
+        "messages": [
+          "E4",
+          "W4",
+          "E5"
+        ],
+        "capacity": 20
+      }
+    ],
+    "identification": "unseen/single-valued phases stay holes; no enumeration/filling/decoder for partial key",
+    "classification": "any phase contradiction=>NOTHING even with holes; else holes=>UNIDENTIFIED; else CRIB_HIT",
+    "checks": "all known phase events; repeated-p/different-c contradiction and nonzeroa; all known postbasis affine pairs evaluated",
+    "constraint_counts": "postbasis affine checks and repeated-p prechecks overlap, not independent tests; availability and evaluation recorded separately",
+    "deduplication": "exact infinite(a,b) coefficient streams by primitive divisor repetition, plus fixedP/model/frame; no shortestfiniteprefix dedup",
+    "shared_prefix_limit": "identical labels with same imposed crib/reset repeat constraints, not independent plaintext evidence",
+    "structure_limits": "allows adjacent repeats; no universal observed-isomorph,flatness or mod101 guarantee",
+    "scope_overlap": "extends prior a_j=1 Vigenere restriction; not historical affine feedback/coordinate/Hill/deck model or family novelty claim",
+    "promotion": "crib compatibility alone not SIGNAL; substantive coherent uncribbed FI/EN plus ordinary reencryption required",
+    "prior_access": "all9 messages previously exposed; no blinding or heldout claim",
+    "prohibited": "no fittedsolver/scorer/null/pvalue/newcrib/alphabet/frame/sourcefetch/oldcodeimport/Tier1review/map",
+    "limit": "one bounded Tier1 run; screen negatives apply only to exact tuples"
+  },
+  "all_fixed_inputs_retained": {
+    "alphabets": 29,
+    "sourced_cribs": 38,
+    "generated_existing_cribs": 8,
+    "source_instances": 56,
+    "G03_G04_trimmed": false
+  },
+  "reading": "pending root-delegated actual reading",
+  "limits": [
+    "Any contradiction rejects only that exact P/crib/period/frame tuple, even with other coefficient holes.",
+    "Unidentified coefficients are not excluded, filled or treated as a decoder.",
+    "Complete crib compatibility is not readable uncribbed plaintext or independent shared-prefix evidence.",
+    "All known extra checks evaluated; repeated-p prechecks overlap affine checks.",
+    "No universal no-repeat/isomorph/mod101 or cipher authorship/novelty claim."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/ASSUMPTIONS.json",
+      "bytes": 3038,
+      "sha256": "be9fde824aca5caecf20b98b2ff61a05d17ce97846518fd868c61e1ec31685e3",
+      "canonical_LF_sha256": "be9fde824aca5caecf20b98b2ff61a05d17ce97846518fd868c61e1ec31685e3"
+    },
+    {
+      "path": "generated/CANONICAL_MESSAGES.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "generated/COMPLETE_CONSISTENT_KEYS.json",
+      "bytes": 142433,
+      "sha256": "ae517492ef7725fe11650a0acea47580512d681543ffdeaa5866e5a828b2858f",
+      "canonical_LF_sha256": "ae517492ef7725fe11650a0acea47580512d681543ffdeaa5866e5a828b2858f"
+    },
+    {
+      "path": "generated/EXACT_CRIBS.json",
+      "bytes": 236354,
+      "sha256": "0c3b49da29bdf8572b97c51c3c19196432ee104ab32d9e8171570aaabe2f40e5",
+      "canonical_LF_sha256": "0c3b49da29bdf8572b97c51c3c19196432ee104ab32d9e8171570aaabe2f40e5"
+    },
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 43179,
+      "sha256": "e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61",
+      "canonical_LF_sha256": "e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61"
+    },
+    {
+      "path": "generated/FIXED_ALPHABETS.json",
+      "bytes": 70618,
+      "sha256": "fe97e7137ab282e1626fb1ab40780bcea7a3c40c3fcb5f532523ec9f0ce0effd",
+      "canonical_LF_sha256": "fe97e7137ab282e1626fb1ab40780bcea7a3c40c3fcb5f532523ec9f0ce0effd"
+    },
+    {
+      "path": "generated/FULL_DECODINGS.json",
+      "bytes": 584161,
+      "sha256": "2f5722aa62fb3d8352e436805abc78643355beb6f1d08d7b5bfb663b2de31962",
+      "canonical_LF_sha256": "2f5722aa62fb3d8352e436805abc78643355beb6f1d08d7b5bfb663b2de31962"
+    },
+    {
+      "path": "generated/INPUT_00_AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "generated/INPUT_01_SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "generated/INPUT_02_IDEAS.md",
+      "bytes": 289074,
+      "sha256": "85e7973d8bafa1096628f6851720566db5eee71c0e2c3e616e39a8884a62cfdf",
+      "canonical_LF_sha256": "85e7973d8bafa1096628f6851720566db5eee71c0e2c3e616e39a8884a62cfdf"
+    },
+    {
+      "path": "generated/INPUT_03_research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "generated/INPUT_04_CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "generated/INPUT_05_DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "generated/INPUT_06_PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "canonical_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "generated/INPUT_07_SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "canonical_LF_sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "generated/INPUT_08_ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/INPUT_09_COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "generated/INPUT_10_SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d",
+      "canonical_LF_sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    },
+    {
+      "path": "generated/INPUT_11_INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1",
+      "canonical_LF_sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "generated/INPUT_12_RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7",
+      "canonical_LF_sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    },
+    {
+      "path": "generated/KEY_TRIAL_ROWS.json",
+      "bytes": 42934880,
+      "sha256": "a0b6937eaad0ddd03bfb6ccd47b236e3788cc2a9783dbc2e88817e46c875c20c",
+      "canonical_LF_sha256": "a0b6937eaad0ddd03bfb6ccd47b236e3788cc2a9783dbc2e88817e46c875c20c"
+    },
+    {
+      "path": "generated/KNOWN_WINDOWS.json",
+      "bytes": 378258,
+      "sha256": "a35212942ca71cd37ec39cd0b6acbcc6ae5ec05932133727a4d3bb2cb3eb8349",
+      "canonical_LF_sha256": "a35212942ca71cd37ec39cd0b6acbcc6ae5ec05932133727a4d3bb2cb3eb8349"
+    },
+    {
+      "path": "generated/PRE_SCHEMA_CONTROLS.json",
+      "bytes": 15316,
+      "sha256": "06be8036621ae91e5c5fd924a33ecd086cb348e1cd60e7ae5429c4ebac505768",
+      "canonical_LF_sha256": "06be8036621ae91e5c5fd924a33ecd086cb348e1cd60e7ae5429c4ebac505768"
+    },
+    {
+      "path": "generated/PRE_SCHEMA_EXECUTED_SOURCE.py",
+      "bytes": 40183,
+      "sha256": "8100ab9b4341a1f99245b3a7c3e1da1ac5dc4aa4474aa68086731813ccb20c28",
+      "canonical_LF_sha256": "8100ab9b4341a1f99245b3a7c3e1da1ac5dc4aa4474aa68086731813ccb20c28"
+    },
+    {
+      "path": "generated/PRE_SCHEMA_INPUTS.json",
+      "bytes": 10597,
+      "sha256": "491fe6666484cbfa174b1927bc79eff9b97864f55e97381004bc5c4ac82d5e6e",
+      "canonical_LF_sha256": "491fe6666484cbfa174b1927bc79eff9b97864f55e97381004bc5c4ac82d5e6e"
+    },
+    {
+      "path": "generated/PRE_SCHEMA_RESULT.json",
+      "bytes": 4947,
+      "sha256": "3fe3bc49b3b9f234fa34b25f4d00152725dd157e9ce3e6030b5ecc2fa89470c0",
+      "canonical_LF_sha256": "3fe3bc49b3b9f234fa34b25f4d00152725dd157e9ce3e6030b5ecc2fa89470c0"
+    },
+    {
+      "path": "generated/READ_PACKET.json",
+      "bytes": 773293,
+      "sha256": "342f385213526a78c85d1386a9a5f17a86a607076b18ca654d3a9d517315f207",
+      "canonical_LF_sha256": "342f385213526a78c85d1386a9a5f17a86a607076b18ca654d3a9d517315f207"
+    },
+    {
+      "path": "generated/SCHEMA_ACCESS_INCIDENT.json",
+      "bytes": 1106,
+      "sha256": "8a0ab2971d7932db1bdcde35bba73406d67e5d47b094fc2dd5890fe9921f1279",
+      "canonical_LF_sha256": "8a0ab2971d7932db1bdcde35bba73406d67e5d47b094fc2dd5890fe9921f1279"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_crib_periodic_affine.py --root . --input-root . --out results/periodic_affine_FRESH_REGEN --stage prepare",
+    "python scripts/tier1_crib_periodic_affine.py --root . --input-root . --out results/periodic_affine_FRESH_REGEN --stage run"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schema": "reciprocal83_crib_screen_v1",
+  "status": "CONTROLS_PASS_BEFORE_EYE_ACCESS",
+  "date": "2026-10-11T18:17:54.721377+00:00",
+  "rule": {
+    "reciprocal_periodic": "c[t]=(k[t mod L]-p[t]) mod83; first L sums c+p derive complete key",
+    "reciprocal_plaintext_autokey": "c[t]=(primer[t]-p[t]) mod83 for t<L, thereafter (p[t-L]-p[t]) mod83; first L sums derive complete primer",
+    "framing": "c0metadata,c1event0,header15/bodyc16 clock15 and plaintext feedback carry; common key/reset per original message",
+    "key_menu": "L1..10 only; canonical labels0..82; periodic primitive DIVISOR reduction only; PA retains full primer+lag even if repeating",
+    "source_menu": "29 fixed P83 x38SOC+8GEN each in G24/G20, plus288 KOC in their declared group only; no case/space/punctuation repair or trimming",
+    "alias": "c=p-k unrestricted periodic is Vigenere key negation alias,0 trials; c=k-p aliases old Vigenere only under a whole same-membership cyclic reflection ordinal relation",
+    "success": "coherent substantive uncribbed FI/EN with ordinary from-text full/context-body reencryption; imposed crib and valid alphabet output are not SIGNAL",
+    "limits": "All9 exposed; no universal no-repeat/isomorph/mod101/Noita authoring/novelty claim;0 historical supplied-word credit; no scorer,null,p-value,fitted solver or new source."
+  },
+  "source": {
+    "path": "scripts/tier1_crib_beaufort.py",
+    "bytes": 32837,
+    "sha256": "e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7",
+    "canonical_LF_sha256": "e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7"
+  },
+  "executed_snapshot": {
+    "path": "generated/EXECUTED_SOURCE.py",
+    "bytes": 32837,
+    "sha256": "e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7"
+  },
+  "metadata_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 305354,
+      "sha256": "48eac98f1b7832922fb1b16bb4f3ad17e52e39fa7ca3509af12eae77523c636f"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "notes/SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/SOURCE_INSTANCES.json",
+      "bytes": 340370,
+      "sha256": "9cb3b6c9d8b4da6489376d8b69c755cdac01c72879ffc0fd12db6fb085036942"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/INPUTS.json",
+      "bytes": 9258,
+      "sha256": "755031667e92e589f6ff89cbe0d5ad5b7417f3327db1b850329de192181dc04d"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/RESULT.json",
+      "bytes": 9062,
+      "sha256": "5d2e0ff524e1121882ee5833f2f75b51ff9ce9af53f9ab43d726dad9649cece6"
+    },
+    {
+      "path": "scripts/tier1_sourced_crib_periodic.py",
+      "bytes": 33927,
+      "sha256": "1ad2e7842eccb0cbbc95ffb57b0d4cb292f1b7dcc9c99067744a410330328a22"
+    },
+    {
+      "path": "scripts/tier1_crib_periodic_affine.py",
+      "bytes": 43179,
+      "sha256": "e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61"
+    },
+    {
+      "path": "results/tier1_sourced_crib_periodic_20261011/RESULT.json",
+      "bytes": 8550,
+      "sha256": "415ba3ecd8357a22436b7928ecc8632b42b789d323160053df882854ac469bd2"
+    },
+    {
+      "path": "results/tier1_crib_known_plaintext_20261011/RESULT.json",
+      "bytes": 8546,
+      "sha256": "4990401bd2823bb832659b597c01f4a66dcce5ceb4e33888cdc8a5cbfb1003fc"
+    },
+    {
+      "path": "results/tier1_crib_periodic_affine_20261011/RESULT.json",
+      "bytes": 17459,
+      "sha256": "589fb84e853f89d3bc72d5d5809fb518839be8960c799438f3a848cbd5fc8cdb"
+    },
+    {
+      "path": "results/tier1_crib_periodic_affine_20261011/KEY_TRIAL_ROWS.md",
+      "bytes": 281362,
+      "sha256": "195e55a8a039429610754acbe20e3d2b3358259c9205ca5a9ccd1834d58ee4aa"
+    },
+    {
+      "path": "results/tier1_crib_periodic_affine_20261011/generated/COMPLETE_CONSISTENT_KEYS.json",
+      "bytes": 142433,
+      "sha256": "ae517492ef7725fe11650a0acea47580512d681543ffdeaa5866e5a828b2858f"
+    },
+    {
+      "path": "results/tier1_crib_periodic_affine_20261011/READ_COVERAGE.json",
+      "bytes": 6296,
+      "sha256": "4ab770f979887d156349f238cd23291865cd7703bdf945190f5ebacf94cb2bb1"
+    },
+    {
+      "path": "results/tier1_crib_affine_feedback_20261011/RESULT.json",
+      "bytes": 6927,
+      "sha256": "ad58e8b4bc7f176d3dcbb3551635180c00a79d13f045ea2aa6d5e2be5e53814a"
+    },
+    {
+      "path": "results/tier1_crib_affine_feedback_20261011/KEY_TRIAL_ROWS.md",
+      "bytes": 155591,
+      "sha256": "16aaf26ec520da92d84051062d64b7ab2a9b65fa4c834c17d6858884d557e32a"
+    }
+  ],
+  "conditional_eye_input": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "guard": "run only after controls/source pinned"
+  },
+  "control_pin": {
+    "path": "CONTROLS.json",
+    "bytes": 10163,
+    "sha256": "6b67d093b12bbc483db421d7a36415e173855750a01b282a2d97ea4491756d6e"
+  },
+  "synthetic_seed": 2026101141,
+  "alias_preclusion_audit": {
+    "cyclic_reflection_pairs": [],
+    "p_minus_k_negation_alias_trials": 0,
+    "periodic_a82_general_affine_subfamily": true,
+    "reciprocal_PA_L1_two_tap_subfamily": true,
+    "old_all_a82_complete_keys": 0,
+    "prior_negatives_not_counted_as_new_trials": true,
+    "shorter_prefix_preclusions": "Whole same-P/group/frame exact SOC/GEN prior tuples imported as above; no negative transfers to merely similar/different KOC text."
+  },
+  "preinput_counts": {
+    "nominal": 220400,
+    "CAPACITY_SKIP": 124120,
+    "PRIOR_PRECLUDED": 12944,
+    "READY_ACTUAL": 83336
+  },
+  "preinput_by_source": {
+    "SOC": {
+      "nominal": 44080,
+      "CAPACITY_SKIP": 22960,
+      "PRIOR_PRECLUDED": 11056,
+      "READY_ACTUAL": 10064
+    },
+    "GEN": {
+      "nominal": 9280,
+      "CAPACITY_SKIP": 5720,
+      "PRIOR_PRECLUDED": 1888,
+      "READY_ACTUAL": 1672
+    },
+    "KOC": {
+      "nominal": 167040,
+      "CAPACITY_SKIP": 95440,
+      "READY_ACTUAL": 71600
+    }
+  },
+  "scope": "No old imports/execution; exact compact prior receipts only. All9 previously exposed. Own scripts/tier1_crib_beaufort.py and results/tier1_crib_beaufort_20261011/** only.",
+  "dependencies": "Python standard library; exact named local cached JSON/Markdown packets, no book payload or external source."
+}

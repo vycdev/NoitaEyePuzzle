@@ -1,0 +1,120 @@
+{
+  "schema": "affine_trigraph83_crib_v1",
+  "status": "PREPARED_CONTROLS_PASS_BEFORE_EYE_ACCESS",
+  "date": "2026-10-11T17:56:26.754525+00:00",
+  "rule": {
+    "equation": "column vectors y=M*x+b modulo83; invertible3x3 M plus three b residues",
+    "key_derivation": "complete crib triples only; augmented inconsistency first; consistent rank<4 UNIDENTIFIED; lexicographically earliest four affine-independent complete triples; singular M rejected",
+    "framing": "literal c0 metadata; c1 event0/triple phase0; 15 decoded header characters, body starts c16 phase0; same key/reset per original message",
+    "final_tail": "for n=3k+r,r=1/2,k>=1: C=F(lastfull X), D=F(z+C[r:]); emit preceding triples+D+C[:r]; inverse V=Finv(D),z=V[:r],C=emittedtail+V[r:],X=Finv(C)",
+    "shorts": "empty is empty; lengths1/2 unsupported; no padding,echo,drop or repair",
+    "partial_crib": "invert full observed triple separately for every group message and compare known coordinates; consumed positions beyond shared run are actual suffix constraints, not assumed equality",
+    "normalization": "SOC unchanged packet strings; GEN exact table NFC-uppercase-NFC-whitespace rule already applied; no new normalization/trimming",
+    "success": "substantive coherent uncribbed English/Finnish plus ordinary from-text full and body reencryption; fit/printability/roundtrip alone not SIGNAL",
+    "scope": "one deterministic known-plaintext adaptation; all nine already exposed; no no-repeat/isomorph/mod101 or Noita-authoring claim; 0 historical supplied-word-pair credit",
+    "menu": "29 ordered P83 inventories x (38 SOC plus8 GEN) x2 groups; no key completion, alphabet fit, offset/frame menu, scorer, null or p-value"
+  },
+  "seed": 2026101139,
+  "source": {
+    "path": "scripts/tier1_crib_affine_trigraph.py",
+    "bytes": 37468,
+    "sha256": "545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f",
+    "canonical_LF_sha256": "545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f"
+  },
+  "executed_snapshot": {
+    "path": "generated/EXECUTED_SOURCE.py",
+    "bytes": 37468,
+    "sha256": "545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f"
+  },
+  "input_allowlist_metadata": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 295233,
+      "sha256": "ac0093dc8fc125fab2f251439160fc91bfe3acd1e3375aab6542d9a74485c1e6"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "notes/SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    }
+  ],
+  "conditional_eye_input": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "access_rule": "run stage only after own controls and source snapshot pin pass"
+  },
+  "control_pin": {
+    "path": "CONTROLS.json",
+    "bytes": 16141,
+    "sha256": "1477a9e052e5235a28b5d42495920b5b4d159edecc22131da7ad5f2b7b2d15f8"
+  },
+  "prepared_capacity_counts": {
+    "nominal": 2668,
+    "unsupported": 1412,
+    "overlength": 58,
+    "union_ineligible": 1434,
+    "eligible": 1234
+  },
+  "all_nine_prior_information": "public support0..82, lengths and shared group starts already known; no blind or fresh held-out claim",
+  "duplicates": "Prior affine2x2 digraph and keyword82 shear-pair use different blocksize/rule; no prior source imported/executed, no broad family novelty claim.",
+  "dependencies": "Python standard library only; local cached exact metadata packets; no external code, corpus or source payload",
+  "owned_paths": [
+    "scripts/tier1_crib_affine_trigraph.py",
+    "results/tier1_crib_affine_trigraph_20261011/**"
+  ]
+}

@@ -23,11 +23,13 @@ feed analytical key derivation under explicit framing. Each attempt records its 
 adaptation, alphabet, derivation, actual key and framing using the
 [assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
 is a compatibility hit; readable uncribbed text supplies decryption evidence.
-Seventeen crib screens give76,712 eligible checks:76,708 contradictions and
-four incomplete coordinate fits. They cover fixed-coordinate autokey, affine,
+Twenty-six crib screens give318,056 newly executed eligible checks:317,314 contradictions,
+630 unidentified periodic keys,four incomplete coordinate fits and108 complete
+crib-compatible keys. They cover fixed-coordinate autokey, affine,
 Hutton-style, Chaocipher and endpoint-deck combinations; every family passed
-four exact implementation controls. No complete key survived to full-message
-decryption. The source-only portion has59,136 eligible contradictions; eight
+four exact implementation controls. All972 complete-key outputs were read;
+none gave coherent uncribbed Finnish/English. The source-only portion has81,304
+newly executed contradictions,560 unidentified tuples and8 complete fits; eight
 generated Finnish/English openings remain guesses. Current sourced English
 tablet wording is unauthenticated for October and supplies no Finnish text.
 The [ledger](notes/IDEAS.md) links every tuple,actual key,contradiction and
@@ -44,7 +46,14 @@ and [back](results/tier1_sourced_crib_move_back_20261011/READ_COVERAGE.json)
 reading receipts preserve those gaps. These are partial readings,not full
 decryptions or whole-family exclusions. The prefix-coded wheel fails its
 necessary grammar at all82 multipliers under its exact code/coordinates/frame.
-The broader search remains active; periodic affine crib derivation is queued.
+Periodic affine's104 crib fits have0 or1 check beyond identification and supply
+no readable decryption evidence. Trigraph's four fits likewise only reproduce
+the supplied title; two-tap feedback rejects every eligible crib. The broader
+search remains active:288 sourced Finnish/English Kalevala opening hypotheses
+give143,200 additional contradictions in shift,autokey and Hutton attacks.
+Reciprocal Beaufort adds83,336 contradictions;12,944 previous superset checks
+receive0 new execution credit. The next queued attack derives a Gromark-style
+running primer from cribs while retaining the fixed plaintext alphabets.
 
 Historical supplied-key trials total **18,963 executed variant/key pairs**,
 including2,352 previously precluded pairs. No coherent FI/EN was found.

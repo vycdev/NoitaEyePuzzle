@@ -1,0 +1,192 @@
+{
+  "schema": "reciprocal83_crib_result_v1",
+  "status": "NOTHING",
+  "rule": {
+    "reciprocal_periodic": "c[t]=(k[t mod L]-p[t]) mod83; first L sums c+p derive complete key",
+    "reciprocal_plaintext_autokey": "c[t]=(primer[t]-p[t]) mod83 for t<L, thereafter (p[t-L]-p[t]) mod83; first L sums derive complete primer",
+    "framing": "c0metadata,c1event0,header15/bodyc16 clock15 and plaintext feedback carry; common key/reset per original message",
+    "key_menu": "L1..10 only; canonical labels0..82; periodic primitive DIVISOR reduction only; PA retains full primer+lag even if repeating",
+    "source_menu": "29 fixed P83 x38SOC+8GEN each in G24/G20, plus288 KOC in their declared group only; no case/space/punctuation repair or trimming",
+    "alias": "c=p-k unrestricted periodic is Vigenere key negation alias,0 trials; c=k-p aliases old Vigenere only under a whole same-membership cyclic reflection ordinal relation",
+    "success": "coherent substantive uncribbed FI/EN with ordinary from-text full/context-body reencryption; imposed crib and valid alphabet output are not SIGNAL",
+    "limits": "All9 exposed; no universal no-repeat/isomorph/mod101/Noita authoring/novelty claim;0 historical supplied-word credit; no scorer,null,p-value,fitted solver or new source."
+  },
+  "counts": {
+    "nominal_attempts": 220400,
+    "CAPACITY_SKIP": 124120,
+    "PRIOR_PRECLUDED": 12944,
+    "actual_executed_tuples": 83336,
+    "message_key_derivations": 250008,
+    "post_identification_checks_available": 3938184,
+    "post_identification_checks_evaluated": 3938184,
+    "identification_slots_evaluated": 1399158,
+    "available_whole_crib_scalar_coordinates": 5337342,
+    "shorter_than_two_periods": 1994,
+    "CONTRADICTION": 83336,
+    "unique_complete_keys": 0,
+    "all9_full_message_decodings": 0,
+    "decoded_full_slots": 0,
+    "ordinary_full_checks": 0,
+    "ordinary_header_checks": 0,
+    "ordinary_context_body_checks": 0,
+    "numerical_wire_replays": 0,
+    "historical_supplied_word_credit": 0
+  },
+  "family_counts": {
+    "reciprocal_periodic": {
+      "nominal_attempts": 110200,
+      "CAPACITY_SKIP": 62060,
+      "PRIOR_PRECLUDED": 11710,
+      "actual_executed_tuples": 36430,
+      "message_key_derivations": 109290,
+      "post_identification_checks_available": 1764252,
+      "post_identification_checks_evaluated": 1764252,
+      "identification_slots_evaluated": 608550,
+      "available_whole_crib_scalar_coordinates": 2372802,
+      "shorter_than_two_periods": 630,
+      "CONTRADICTION": 36430
+    },
+    "reciprocal_plaintext_autokey": {
+      "nominal_attempts": 110200,
+      "CAPACITY_SKIP": 62060,
+      "PRIOR_PRECLUDED": 1234,
+      "actual_executed_tuples": 46906,
+      "message_key_derivations": 140718,
+      "post_identification_checks_available": 2173932,
+      "post_identification_checks_evaluated": 2173932,
+      "identification_slots_evaluated": 790608,
+      "available_whole_crib_scalar_coordinates": 2964540,
+      "shorter_than_two_periods": 1364,
+      "CONTRADICTION": 46906
+    }
+  },
+  "source_counts": {
+    "SOC": {
+      "nominal_attempts": 44080,
+      "CAPACITY_SKIP": 22960,
+      "PRIOR_PRECLUDED": 11056,
+      "actual_executed_tuples": 10064,
+      "message_key_derivations": 30192,
+      "post_identification_checks_available": 370992,
+      "post_identification_checks_evaluated": 370992,
+      "identification_slots_evaluated": 186864,
+      "available_whole_crib_scalar_coordinates": 557856,
+      "shorter_than_two_periods": 1840,
+      "CONTRADICTION": 10064
+    },
+    "GEN": {
+      "nominal_attempts": 9280,
+      "CAPACITY_SKIP": 5720,
+      "PRIOR_PRECLUDED": 1888,
+      "actual_executed_tuples": 1672,
+      "message_key_derivations": 5016,
+      "post_identification_checks_available": 66912,
+      "post_identification_checks_evaluated": 66912,
+      "identification_slots_evaluated": 30894,
+      "available_whole_crib_scalar_coordinates": 97806,
+      "shorter_than_two_periods": 154,
+      "CONTRADICTION": 1672
+    },
+    "KOC": {
+      "nominal_attempts": 167040,
+      "CAPACITY_SKIP": 95440,
+      "actual_executed_tuples": 71600,
+      "message_key_derivations": 214800,
+      "post_identification_checks_available": 3500280,
+      "post_identification_checks_evaluated": 3500280,
+      "identification_slots_evaluated": 1181400,
+      "available_whole_crib_scalar_coordinates": 4681680,
+      "shorter_than_two_periods": 0,
+      "CONTRADICTION": 71600
+    }
+  },
+  "inspection": {
+    "read_ids": [],
+    "read_outputs": 0,
+    "unread_ids": [],
+    "status": "NO CANDIDATE TEXT",
+    "coherent_passages": 0
+  },
+  "source": {
+    "path": "scripts/tier1_crib_beaufort.py",
+    "bytes": 32837,
+    "sha256": "e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7",
+    "canonical_LF_sha256": "e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7"
+  },
+  "source_snapshot_unchanged": true,
+  "post_Eye_source_changes": 0,
+  "controls": "PASS,4 fresh exact complete key/fulltexts each of2 models",
+  "alias_preclusion_audit": {
+    "cyclic_reflection_pairs": [],
+    "p_minus_k_negation_alias_trials": 0,
+    "periodic_a82_general_affine_subfamily": true,
+    "reciprocal_PA_L1_two_tap_subfamily": true,
+    "old_all_a82_complete_keys": 0,
+    "prior_negatives_not_counted_as_new_trials": true,
+    "shorter_prefix_preclusions": "Whole same-P/group/frame exact SOC/GEN prior tuples imported as above; no negative transfers to merely similar/different KOC text."
+  },
+  "prior_precluded_counts_are_not_new_executions": true,
+  "prior_complete_read_aliases_are_not_new_reading_credit": true,
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "limits": [
+    "All9 exposed; no universal no-repeat/isomorph/mod101/Noita authoring/novelty claim;0 historical supplied-word credit; no scorer,null,p-value,fitted solver or new source.",
+    "Only exact declared ordered P/source/group/model/L/key/framing tested.",
+    "Shared group openings duplicate supplied constraints; CRIB HIT is compatibility, not independent plaintext evidence.",
+    "Sourced current-English literals not authenticated October2020 wording; Kalevala editions/first-runoline selection not developer evidence.",
+    "Periodic only true divisor reduction; full primer/lag retained for PA. Unidentified holes are never filled.",
+    "Computed-unread candidates remain UNCLEAR; numerical replay separate from ordinary from-text context checks."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 5433595,
+      "sha256": "a6a62fbe22a174435c22748c03e3311f587a3bd5fa7b0fe279d9914851c23a7c"
+    },
+    {
+      "path": "generated/CANDIDATES.json",
+      "bytes": 61,
+      "sha256": "8679229f7bb355f2dc519755dd30bf7f600a47cc51ff269cbb244156e1dc22e8"
+    },
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 32837,
+      "sha256": "e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7"
+    },
+    {
+      "path": "generated/INPUT_ACCESS.json",
+      "bytes": 677,
+      "sha256": "15161825d37eb1cd948bbeb07c578b6a5998fa88c2ec454b52aadc61578406f9"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 121,
+      "sha256": "320857edf92ac051a4227cc08abed8f4742a15d2ff0b80affd9a886bcc461480"
+    },
+    {
+      "path": "generated/PRIOR_PRECLUSIONS.json",
+      "bytes": 444354,
+      "sha256": "9358d6803f1f16409e30edb8676cc94f0d10b779bcbd0fc29bf21d8b58de9e8d"
+    },
+    {
+      "path": "generated/RUN_COUNTS.json",
+      "bytes": 3342,
+      "sha256": "ccf290b08b88a38b12edd5e6cafb637fa9700ca518d4e304a7ae3ef7836bf554"
+    },
+    {
+      "path": "generated/SOURCE_MENU.json",
+      "bytes": 347924,
+      "sha256": "e7817c7df4db0405c6004aa6f4f57ce751074f2e1127f84bfea02c441e269f87"
+    },
+    {
+      "path": "generated/WINDOWS.json",
+      "bytes": 20210611,
+      "sha256": "0770a71f0d99fd0771365a882c476a52aa3fdd7b227d7b59b5f9342873ef5d18"
+    }
+  ],
+  "FRESH_REGEN": "SCOPE_REGEN.md",
+  "dependencies": "Python standard library only, synthetic seed2026101141; no external code/source or null"
+}

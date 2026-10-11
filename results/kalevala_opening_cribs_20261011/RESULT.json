@@ -1,0 +1,202 @@
+{
+  "schema": "kalevala_opening_crib_result_v1",
+  "status": "READY_SOURCE_PACKET_NOT_SIGNAL",
+  "is_SIGNAL": false,
+  "counts": {
+    "validated_openings": 100,
+    "validated_heading_origins": 100,
+    "validated_verse_origins": 100,
+    "opening_edition_finnish_pg7000": 50,
+    "source_group_instances": 400,
+    "G24_source_instances": 200,
+    "G24_full_line_instances": 84,
+    "ORIGINAL_NFC_QUOTE_source_group_instances": 200,
+    "G20_source_instances": 200,
+    "G20_shortened_instances": 194,
+    "NFC_UPPERCASE_NFC_HYPOTHESIS_source_group_instances": 200,
+    "G20_full_line_instances": 6,
+    "G24_shortened_instances": 116,
+    "opening_edition_english_pg5186": 50,
+    "case_source_instances": 200,
+    "distinct_group_text_hypotheses": 288,
+    "exact_group_text_alias_instances": 112,
+    "prior_exact_duplicate_hypotheses": 0,
+    "ordered_alphabets": 29,
+    "memberships": 13,
+    "alphabet_hypothesis_checks": 8352,
+    "eligible_alphabet_hypothesis_pairs": 3580,
+    "Eye_inputs": 0,
+    "cipher_trials": 0,
+    "key_derivations": 0,
+    "plaintext_decodings": 0,
+    "new_supplied_word_pairs": 0,
+    "SIGNAL": 0,
+    "G24_distinct_hypotheses": 146,
+    "G20_distinct_hypotheses": 142
+  },
+  "controls": "PASS",
+  "origin_checks": "100/100 byte/line/heading/verse/title",
+  "executed_source": {
+    "path": "scripts/prepare_kalevala_cribs.py",
+    "bytes": 18085,
+    "sha256": "4f83bc451274ab60a6c667eca0dc8811a61a98407c53fe4304af13033e5b8663",
+    "canonical_LF_sha256": "4f83bc451274ab60a6c667eca0dc8811a61a98407c53fe4304af13033e5b8663"
+  },
+  "regeneration": "python scripts/prepare_kalevala_cribs.py --root . --input-root . --out results/kalevala_opening_cribs_FRESH_REGEN",
+  "compact_pins": [
+    {
+      "path": "COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "canonical_LF_sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "SOURCE_INSTANCES.json",
+      "bytes": 340370,
+      "sha256": "9cb3b6c9d8b4da6489376d8b69c755cdac01c72879ffc0fd12db6fb085036942",
+      "canonical_LF_sha256": "9cb3b6c9d8b4da6489376d8b69c755cdac01c72879ffc0fd12db6fb085036942"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1424,
+      "sha256": "d100109bf6c13a769498cca0117941a2e659106e97f1ff307125a46f077fc0d6",
+      "canonical_LF_sha256": "d100109bf6c13a769498cca0117941a2e659106e97f1ff307125a46f077fc0d6"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 9258,
+      "sha256": "755031667e92e589f6ff89cbe0d5ad5b7417f3327db1b850329de192181dc04d",
+      "canonical_LF_sha256": "755031667e92e589f6ff89cbe0d5ad5b7417f3327db1b850329de192181dc04d"
+    }
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/ALPHABET_DIAGNOSTICS.json",
+      "bytes": 1895243,
+      "sha256": "914d07b1d41eefcb7f64dafa877126ba181ca6afed90d5cda5ffda994583d14c",
+      "canonical_LF_sha256": "914d07b1d41eefcb7f64dafa877126ba181ca6afed90d5cda5ffda994583d14c"
+    },
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 18085,
+      "sha256": "4f83bc451274ab60a6c667eca0dc8811a61a98407c53fe4304af13033e5b8663",
+      "canonical_LF_sha256": "4f83bc451274ab60a6c667eca0dc8811a61a98407c53fe4304af13033e5b8663"
+    },
+    {
+      "path": "generated/INPUT_00_AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "generated/INPUT_01_SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "generated/INPUT_02_IDEAS.md",
+      "bytes": 295233,
+      "sha256": "ac0093dc8fc125fab2f251439160fc91bfe3acd1e3375aab6542d9a74485c1e6",
+      "canonical_LF_sha256": "ac0093dc8fc125fab2f251439160fc91bfe3acd1e3375aab6542d9a74485c1e6"
+    },
+    {
+      "path": "generated/INPUT_03_research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "generated/INPUT_04_CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "generated/INPUT_05_DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "generated/INPUT_06_PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "canonical_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "generated/INPUT_07_SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "canonical_LF_sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "generated/INPUT_08_ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/INPUT_09_COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "generated/INPUT_10_SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d",
+      "canonical_LF_sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    },
+    {
+      "path": "generated/INPUT_11_INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1",
+      "canonical_LF_sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "generated/INPUT_12_RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7",
+      "canonical_LF_sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    },
+    {
+      "path": "generated/INPUT_13_kalevala_manifest.json",
+      "bytes": 879,
+      "sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee",
+      "canonical_LF_sha256": "6b76f4f0c4193b28683bb2e35b9de187d2a81c87df04589acc4fbfaa1b51f9ee"
+    },
+    {
+      "path": "generated/INPUT_14_KEYS.json",
+      "bytes": 294340,
+      "sha256": "fe5fd552a2f4598adac0d55f72d9f4951c13c004460541d3d0f3b2ed6c96162d",
+      "canonical_LF_sha256": "fe5fd552a2f4598adac0d55f72d9f4951c13c004460541d3d0f3b2ed6c96162d"
+    },
+    {
+      "path": "generated/INPUT_15_kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "canonical_LF_sha256": "abdb584766f3bb64c1cc587d157ca84c31ef682a24b8adefe333ae0ec513dfbe"
+    },
+    {
+      "path": "generated/INPUT_16_kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "canonical_LF_sha256": "cfad76092c580adbd233d4ee31432f8fdef32c50ecf4ed30b6c4fdd74cbf6aa8"
+    }
+  ],
+  "limits": {
+    "selection": "all100 unchanged prior openings,50 Finnish+50 English,runos1..50",
+    "original": "remove only outer ASCII SPACE/TAB layout, then NFC; retain interior spaces/punctuation",
+    "uppercase": "separate NFC(original.upper()) hypothesis; case transform before prefix",
+    "prefix": "first min(full spelling length,24) codepoints for G24/A;20 for G20/B",
+    "dedup": "exact(group,text), retaining every source and capitalization alias",
+    "prior_duplicate_check": "exact group/text versus38SOC+8existingGEN, no cipher calculation",
+    "source_choice": "neither edition/opening authenticated as developer choice; authorship unknown",
+    "contents": "reuse pinned original100-opening selection; English50 contents entries previously excluded",
+    "support": "29fixed orders unchanged; no space/punctuation repair or alphabet tuning",
+    "diagnostics": "compact unsupported characters per13 memberships; exact per29order position/rank diagnostics in generated",
+    "execution": "source-only; zeroEye/cipher/key/decryption/scorer/null/review/freeze/map/newfetch"
+  },
+  "editing": "complete; source-only handoff; no later cipher execution authorized here"
+}

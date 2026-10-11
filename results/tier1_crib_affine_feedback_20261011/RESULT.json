@@ -1,0 +1,137 @@
+{
+  "schema": "tier1-direct83-two-tap-affine-feedback-result-v1",
+  "status": "NOTHING",
+  "numerical_line": "2668 nominal / 1234 eligible / 0 distinct complete compatible keys / 0 decoded messages",
+  "execution": {
+    "run_at": "2026-10-11T18:00:48.400354+00:00",
+    "source_pin": {
+      "bytes": 33157,
+      "raw_SHA256": "bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13",
+      "canonical_LF_bytes": 33157,
+      "canonical_LF_SHA256": "bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13"
+    },
+    "Eye_pin": {
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "schema_guard": "ordered messages DICT; each record values list, canonical literal labels",
+    "source_rule_unchanged_after_preflight": true,
+    "counts": {
+      "nominal_attempts": 2668,
+      "ineligible_attempts": 1434,
+      "INELIGIBLE": 1434,
+      "eligible_attempts": 1234,
+      "CONTRADICTION_FULL_RANK": 1234
+    },
+    "status_by_crib_kind": {
+      "SOC": {
+        "INELIGIBLE": 1148,
+        "CONTRADICTION_FULL_RANK": 1056
+      },
+      "GEN": {
+        "INELIGIBLE": 286,
+        "CONTRADICTION_FULL_RANK": 178
+      }
+    },
+    "member_derivations": 3702,
+    "groups_have_identical_prefix_constraints": true,
+    "coefficient_equations_available": 65598,
+    "coefficient_equations_evaluated": 65598,
+    "crib_events_available": 69300,
+    "whole_crib_events_evaluated_for_fullrank": 69300,
+    "initial_event_equations_evaluated": 3702,
+    "distinct_basis_derived_complete_tuples_before_consistency_filter": 1158,
+    "complete_compatible_attempts": 0,
+    "actual_distinct_complete_keys": 0,
+    "all9_decodes": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_carried_body_reencryptions": 0,
+    "decoded_full_slots": 0,
+    "decoded_body_slots": 0,
+    "wire_replay_not_counted_as_ordinary": true,
+    "historical_supplied_wordpair_credit": 0,
+    "all_29_alphabets_and_46_unchanged_cribs_used": true,
+    "candidate_aliases": {}
+  },
+  "source_pin": {
+    "bytes": 33157,
+    "raw_SHA256": "bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13",
+    "canonical_LF_bytes": 33157,
+    "canonical_LF_SHA256": "bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13"
+  },
+  "source_worktree": "C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle",
+  "pre_Eye_controls": {
+    "bytes": 6212,
+    "SHA256": "6e97b25c8d42d746b2f4e986dcf76af628b7c4274d9341a0570b80806b33052d"
+  },
+  "pre_Eye_INPUTS_pin": {
+    "bytes": 7270,
+    "SHA256": "f2566baeb07ff5415eb148ca791ed3d0c7a841ff0de75514c7dffd5f82efcb84"
+  },
+  "reading_status": "NO COMPLETE CANDIDATE TO READ",
+  "ordinary_from_text_checks_distinct_from_wire_replay": true,
+  "limits": [
+    "Equation and fixed 29 ordered P83 inventories only; not a family exclusion.",
+    "GEN cribs are guesses; SOC are unchanged sourced prefix windows, not verified October wording.",
+    "Identical openings repeat constraints; group messages are not independent validation.",
+    "No universal explanation of no adjacent repeats, flatness, actual isomorphs or mod101.",
+    "All nine original messages historically exposed; no blinding or fresh-message claim.",
+    "No scorer/null/p-value/unknown-label fit; ordinary reencryption is consistency, not readability."
+  ],
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "bytes": 33157,
+      "SHA256": "bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13"
+    },
+    "generated/DECLARED_MENU.json": {
+      "bytes": 92301,
+      "SHA256": "a32b09a9869cc8d6f2fb9b0a2d6b40a20f3a18b0dc79512b2de1536a1db4e9a9"
+    },
+    "generated/ATTEMPTS.jsonl.gz": {
+      "bytes": 205391,
+      "SHA256": "ba1464b106764a1f487f61f7657414a7872d72e5a8827288a1c900937b28c834"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "bytes": 540,
+      "SHA256": "57b0104218951ff7d14f0e0c6dd63075296fc1705606a3a8e48ef39674fdae84"
+    },
+    "generated/INSPECTION.json": {
+      "bytes": 299,
+      "SHA256": "577dd70001b0e57101c23e0d68116f8f118e0bd80f52970f380f95aa62630460"
+    },
+    "generated/RUN_SUMMARY.json": {
+      "bytes": 1724,
+      "SHA256": "05aa37f3bf59ce564a4d9bb016bf7c8985eeeea5aeeecf614cac83426d51fccd"
+    }
+  },
+  "regeneration": {
+    "FRESH_REGEN": [
+      "Choose a fresh output directory; preserve this receipt.",
+      "python \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/scripts/tier1_crib_affine_feedback.py\" --root \"C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle\" --out \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/results/tier1_crib_affine_feedback_20261011\" --stage prepare",
+      "python \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/scripts/tier1_crib_affine_feedback.py\" --root \"C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle\" --out \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/results/tier1_crib_affine_feedback_20261011\" --stage run",
+      "python \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/scripts/tier1_crib_affine_feedback.py\" --root \"C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle\" --out \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/results/tier1_crib_affine_feedback_20261011\" --stage show",
+      "python \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/scripts/tier1_crib_affine_feedback.py\" --root \"C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle\" --out \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/results/tier1_crib_affine_feedback_20261011\" --stage mark --candidate ALL --judgment NOTHING (only after reading every candidate)",
+      "python \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/scripts/tier1_crib_affine_feedback.py\" --root \"C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle\" --out \"C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle/results/tier1_crib_affine_feedback_20261011\" --stage finalize"
+    ],
+    "dependencies": [
+      "Python 3 stdlib only"
+    ],
+    "random_seeds": null,
+    "portable": "Use the root-integrated script and unchanged exact root input paths. Source accepts raw or canonical LF identity at run."
+  },
+  "actual_read_scope": {
+    "candidate_keys": 0,
+    "full_messages": 0,
+    "header15_messages": 0,
+    "body_messages": 0
+  },
+  "unread_candidate_keys": 0,
+  "finalized_at": "2026-10-11T18:01:27.052886+00:00",
+  "conclusion": "No complete compatible key survives the fixed eligible crib/equation tuples.",
+  "portable_FRESH_REGEN": {
+    "path": "FRESH_REGEN.json",
+    "bytes": 1174,
+    "SHA256": "bb1d7e85be7312bbc8122b376d115414dcfc4e8082e389cc8450b50316d481a5"
+  },
+  "receipt_metadata_note": "A separate portable fresh-directory command receipt was added after execution. The original source, declared menu, controls and computed artifacts are unchanged."
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "portable-fresh-regeneration-v1",
+  "working_directory": "repository root",
+  "dependencies": [
+    "Python 3 stdlib only"
+  ],
+  "existing_result_directory": "Preserve; never overwrite original receipts.",
+  "commands": [
+    "python scripts/tier1_crib_affine_feedback.py --root . --out results/tier1_crib_affine_feedback_20261011_fresh --stage prepare",
+    "python scripts/tier1_crib_affine_feedback.py --root . --out results/tier1_crib_affine_feedback_20261011_fresh --stage run",
+    "python scripts/tier1_crib_affine_feedback.py --root . --out results/tier1_crib_affine_feedback_20261011_fresh --stage show",
+    "python scripts/tier1_crib_affine_feedback.py --root . --out results/tier1_crib_affine_feedback_20261011_fresh --stage finalize"
+  ],
+  "reading_policy": "If a regenerated packet has candidates, actually read every marked FULL/header15/body before mark; do not grant reading credit to empty packets.",
+  "source_raw_and_canonical_LF_SHA256": "bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13",
+  "metadata_addendum": "Portable commands added after original run; no algorithm/source/artifact or numerical change; no rerun."
+}

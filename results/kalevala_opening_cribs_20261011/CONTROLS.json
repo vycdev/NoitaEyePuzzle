@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "fixtures": [
+    {
+      "raw": " \t ",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 24,
+      "expected": ""
+    },
+    {
+      "raw": "\t  Aa  bb, ! \t",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 24,
+      "expected": "Aa  bb, !"
+    },
+    {
+      "raw": "\t  Aa  bb, ! \t",
+      "case": "NFC_UPPERCASE_NFC_HYPOTHESIS",
+      "capacity": 24,
+      "expected": "AA  BB, !"
+    },
+    {
+      "raw": " Ää, ",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 2,
+      "expected": "Ää"
+    },
+    {
+      "raw": " ßab ",
+      "case": "NFC_UPPERCASE_NFC_HYPOTHESIS",
+      "capacity": 2,
+      "expected": "SS"
+    },
+    {
+      "raw": " x ",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 24,
+      "expected": " x "
+    },
+    {
+      "raw": "xxxxxxxxxxxxxxxxxxxxxxxxx",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 24,
+      "expected": "xxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "raw": "xxxxxxxxxxxxxxxxxxxxx",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 20,
+      "expected": "xxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "raw": "xxxxxxxxxxxxxxxxxxxx",
+      "case": "ORIGINAL_NFC_QUOTE",
+      "capacity": 20,
+      "expected": "xxxxxxxxxxxxxxxxxxxx"
+    }
+  ],
+  "case_before_prefix": true,
+  "empty_supported_by_helper_but_no_actual_empty_opening": true,
+  "interior_space_punctuation_preserved": true,
+  "cipher_controls": 0
+}

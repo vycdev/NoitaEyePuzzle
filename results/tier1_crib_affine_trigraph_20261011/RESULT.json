@@ -1,0 +1,156 @@
+{
+  "schema": "affine_trigraph83_crib_v1",
+  "status": "NOTHING_READ_CANDIDATES",
+  "rule": {
+    "equation": "column vectors y=M*x+b modulo83; invertible3x3 M plus three b residues",
+    "key_derivation": "complete crib triples only; augmented inconsistency first; consistent rank<4 UNIDENTIFIED; lexicographically earliest four affine-independent complete triples; singular M rejected",
+    "framing": "literal c0 metadata; c1 event0/triple phase0; 15 decoded header characters, body starts c16 phase0; same key/reset per original message",
+    "final_tail": "for n=3k+r,r=1/2,k>=1: C=F(lastfull X), D=F(z+C[r:]); emit preceding triples+D+C[:r]; inverse V=Finv(D),z=V[:r],C=emittedtail+V[r:],X=Finv(C)",
+    "shorts": "empty is empty; lengths1/2 unsupported; no padding,echo,drop or repair",
+    "partial_crib": "invert full observed triple separately for every group message and compare known coordinates; consumed positions beyond shared run are actual suffix constraints, not assumed equality",
+    "normalization": "SOC unchanged packet strings; GEN exact table NFC-uppercase-NFC-whitespace rule already applied; no new normalization/trimming",
+    "success": "substantive coherent uncribbed English/Finnish plus ordinary from-text full and body reencryption; fit/printability/roundtrip alone not SIGNAL",
+    "scope": "one deterministic known-plaintext adaptation; all nine already exposed; no no-repeat/isomorph/mod101 or Noita-authoring claim; 0 historical supplied-word-pair credit",
+    "menu": "29 ordered P83 inventories x (38 SOC plus8 GEN) x2 groups; no key completion, alphabet fit, offset/frame menu, scorer, null or p-value"
+  },
+  "counts": {
+    "nominal_attempts": 2668,
+    "unsupported_attempts": 1412,
+    "overlength_attempts": 58,
+    "capacity_ineligible_union": 1434,
+    "eligible_attempts": 1234,
+    "CONTRADICTION_AUGMENTED": 1178,
+    "rank_rows_checked": 7230,
+    "rank_target_coordinates_checked": 21690,
+    "post_identification_complete_triples_checked": 256,
+    "post_identification_partial_coordinates_checked": 64,
+    "available_known_scalar_coordinates_all_messages": 69300,
+    "available_distinct_identification_rows": 7230,
+    "partial_triple_message_records": 3678,
+    "partial_cipher_coordinates_beyond_shared_range": 1608,
+    "CONTRADICTION_PARTIAL": 52,
+    "fully_derived_matrix_offsets": 56,
+    "COMPLETE_CRIB_HIT": 4,
+    "deduplicated_complete_candidates": 4,
+    "all_nine_candidate_transcripts": 36,
+    "candidate_plaintext_characters": 4108,
+    "ordinary_full_reencryption_checks": 36,
+    "ordinary_body_reencryption_checks": 36,
+    "numerical_wire_checks": 36
+  },
+  "rank_counts": {
+    "4": 1234
+  },
+  "status_by_crib_kind": {
+    "SOC": {
+      "CAPACITY_INELIGIBLE": 1148,
+      "CONTRADICTION_AUGMENTED": 1000,
+      "CONTRADICTION_PARTIAL": 52,
+      "COMPLETE_CRIB_HIT": 4
+    },
+    "GEN": {
+      "CAPACITY_INELIGIBLE": 286,
+      "CONTRADICTION_AUGMENTED": 178
+    }
+  },
+  "source": {
+    "path": "scripts/tier1_crib_affine_trigraph.py",
+    "bytes": 37468,
+    "sha256": "545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f",
+    "canonical_LF_sha256": "545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f"
+  },
+  "control_status": "PASS",
+  "four_fresh_fully_identified_keys": 4,
+  "eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "reading": {
+    "status": "ALL_CANDIDATES_READ",
+    "read_candidate_ids": [
+      "TRIKEY0001",
+      "TRIKEY0002",
+      "TRIKEY0003",
+      "TRIKEY0004"
+    ],
+    "read_output_count": 36,
+    "claims": "No unread candidate credited as NOTHING; marker stage only after actual full/header/body inspection.",
+    "claim": "Actual full/header15/body reading, all slots preserved; tiny chance fragments are not SIGNAL.",
+    "verdict": "NOTHING",
+    "coherent_uncribbed_passages": 0,
+    "all_full_header15_body_outputs_actually_read": 36,
+    "reading_batches": [
+      {
+        "candidate_ids": [
+          "TRIKEY0001",
+          "TRIKEY0002"
+        ],
+        "outputs": 18
+      },
+      {
+        "candidate_ids": [
+          "TRIKEY0003",
+          "TRIKEY0004"
+        ],
+        "outputs": 18
+      }
+    ],
+    "console_encoding_note": "First display used default Windows console and was reread from unchanged cache with PYTHONIOENCODING=utf-8 before reading credit; no ciphertext run or source correction.",
+    "findings": "Only fitted Map of Gnosis title; no sustained coherent uncribbed English/Finnish. All slots/case/punctuation preserved."
+  },
+  "unread_candidate_ids": [],
+  "complete_candidate_ids": [
+    "TRIKEY0001",
+    "TRIKEY0002",
+    "TRIKEY0003",
+    "TRIKEY0004"
+  ],
+  "interpretation": "Only this affine3x3 plus offset, fixed alphabets/cribs, c0-metadata/c1-phase0 and exact final-tail adaptation is tested. Consistent deficient systems remain unidentified. Contradictions are exact known-plaintext compatibility failures, not language scoring or a family-wide exclusion.",
+  "limits": [
+    "All nine known/exposed; shared openings are duplicate constraints, not independent evidence.",
+    "Source current-English wording not authenticated October2020 text; generated guesses not sourced quotations.",
+    "No universal no-adjacent-repeat, output-flatness, mod101, actual isomorph or Noita-authorship explanation.",
+    "No offsets, guessed deficient completion, new words/alphabet/key menus, scorer/null/pvalue or historical word-pair credit."
+  ],
+  "source_unchanged_after_eye_access": true,
+  "source_edits_after_candidate_run": 0,
+  "generated_manifest": [
+    {
+      "path": "generated/ATTEMPTS.json.gz",
+      "bytes": 251813,
+      "sha256": "1b56f6c056c1f5dec4868dad2667fb8f162dd66e0b0bba4d69095544aea076de"
+    },
+    {
+      "path": "generated/CANDIDATES.json",
+      "bytes": 163741,
+      "sha256": "437602e604320364175b0201d95e98fb8b9f232932c10b9dddefcbba3b020230"
+    },
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 37468,
+      "sha256": "545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f"
+    },
+    {
+      "path": "generated/INPUT_ACCESS.json",
+      "bytes": 1333,
+      "sha256": "0116cdcdbc12551a4303f0cae4b305c78404941dc31e723dc5dcb792404356bc"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 1089,
+      "sha256": "0e8db732dd6d767bbef3e8437fadbe8f860915ef2ae75bcf3fe105962b737f64"
+    },
+    {
+      "path": "generated/RUN_COUNTS.json",
+      "bytes": 1924,
+      "sha256": "91b77fb1339f13b6f28583ed4dba18663c0dcc4a5831cbe63e508ba7e7254aec"
+    },
+    {
+      "path": "generated/SOURCE_MENU.json",
+      "bytes": 96779,
+      "sha256": "c11f421406f4325a9702fb03549224de7db0fe65721f8777cf3efbec1f8a52ac"
+    }
+  ],
+  "regeneration": "SCOPE_REGEN.md"
+}

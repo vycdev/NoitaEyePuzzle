@@ -1,8 +1,8 @@
 Date: 2026-10-11 - alphabet-first direct decryption; running day summary.
-Tried:13 exact83 memberships/29 fixed orders;17 completed crib screens/76,712 eligible checks. Also2,374 historical literal-pair additions,290 primer-independent body interpretations and58 endpoint-deck partial readings.
-SIGNAL:none;0 surviving complete crib keys or coherent uncribbed FI/EN. All2,610 conditional bodies and522 endpoint-deck partial strings read;0 unread. Four coordinate fits remain incomplete.
-Unclear:each coordinate fit leaves66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage:1 local locator,7 missing rules,2 empty channels,9 unsupported claims;no current login/download needed.
-Next:derive periodic affine keys from cribs,with unidentified phase entries marked explicitly. Keep the same fixed alphabets;pending82-symbol/key-only expansions remain paused.
+Tried:13 exact83 memberships/29 fixed orders;26 completed crib screens/318,056 new eligible checks;12,944 earlier superset preclusions counted0 times. Also2,374 historical literal-pair additions,290 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs prepared/tested.
+SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,610 conditional bodies and522 endpoint-deck partial strings read;0 unread.
+Unclear:630 periodic-affine tuples lack phase coefficients;four coordinate fits each leave66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage remains1 local/7 missing rules/2 empty/9 unsupported;no login/download needed.
+Next:derive a Gromark-style running primer from cribs,with the8 existing lore words supplying cipher books over fixed P83. Keep explicit identification gaps;pending82-symbol/key-only expansions remain paused.
 
 # Idea ledger
 
@@ -162,19 +162,25 @@ Both endpoint readouts together contain59,566 slots:27,202 determined and
 32,364 UNKNOWN. Reading them does not fill missing entries or exclude the
 entire insertion-deck family,other framing or another plaintext language.
 
-Current alphabet-first crib totals:181,888 nominal rows =76,712 eligible checks
-and105,176 ineligible rows.76,708 contradictions and4 incomplete coordinate
-fits;0 surviving complete keys or full-message decryptions. The38-source-only
-portion is123,424 nominal/59,136 eligible contradictions/64,288 unsupported;
-generated-opening portion58,464 nominal/17,576 eligible/40,888 ineligible.
-The first17 screens are completed; the queued idea below has0 computation and
-adds0 trials. Body/partial reading addons add0 historical supplied-word pairs.
+Current alphabet-first crib totals:768,384 declared nominal rows =318,056 newly
+executed eligible checks,12,944 exact prior preclusions and437,384 ineligible
+rows.317,314 contradictions,630 unidentified periodic
+tuples,4 incomplete coordinate fits and108 complete compatible model keys. All972
+complete-key outputs/110,916 characters were read,with0 coherent uncribbed FI/EN.
+The38-source-only portion is193,952 nominal/81,872 newly executed/11,056 prior
+preclusions/101,024 unsupported:81,304 contradictions,560 unidentified and8
+complete fits. Generated-opening portion73,312 nominal/21,384 newly executed/
+1,888 preclusions/50,040 ineligible includes21,210 contradictions,70 unidentified,
+4 partial coordinate fits and100 complete fits. The Kalevala portion is501,120
+nominal/214,800 eligible contradictions/286,320 unsupported. The first26 screens are
+completed; subsequent queued tasks/preparation add0 trials until completed.
+Body/partial reading addons add0 historical supplied-word pairs.
 
-Queued Tier1 complete-key idea,recorded before computation:
+Periodic-affine Tier1 complete-key idea,recorded before computation:
 
 | Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
 | --- | --- | --- |
-| Periodic affine83: c[t]=a_j*index_P(p[t])+b_j mod83,j=t modL,a_j nonzero,L1..10. All29 fixed P83,38 unchanged SOC and8 existing GEN cribs; identity ciphertext labels,c0metadata,c1event0,header15/bodycarry,phase0 reset. Earliest two distinct known plaintext values in each phase identify a_j,b_j; every remaining pair is checked. | Every phase is identified,whole crib agrees and the complete key gives coherent uncribbed FI/EN under ordinary reencryption. | UNCLEAR,untested:0 computations. Planned owned paths scripts/tier1_crib_periodic_affine.py and results/tier1_crib_periodic_affine_20261011/ in the idle geometry worktree. Single-valued/unseen phases remain UNIDENTIFIED,no guessed coefficients or full-decryption credit. |
+| Periodic affine83: c[t]=a_j*index_P(p[t])+b_j mod83,j=t modL,a_j nonzero,L1..10. All29 fixed P83,38 unchanged SOC and8 existing GEN cribs; identity ciphertext labels,c0metadata,c1event0,header15/bodycarry,phase0 reset. Earliest two distinct known plaintext values in each phase identify a_j,b_j; every remaining pair is checked. | Every phase is identified,whole crib agrees and the complete key gives coherent uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:12,340 eligible=11,606 contradictions+630 UNIDENTIFIED+104 CRIB_HIT;14,120 unsupported/220 overlength/26,680 nominal. All936 complete-key outputs/106,808 characters read,0 coherent/unread. [Computed receipt](../results/tier1_crib_periodic_affine_20261011/RESULT.json), [later reading coverage](../results/tier1_crib_periodic_affine_20261011/READ_COVERAGE.json), [all tuples](../results/tier1_crib_periodic_affine_20261011/KEY_TRIAL_ROWS.md). No unidentified-phase completion. |
 
 This extends the previously tested a_j=1 Vigenere restriction; it does not
 retest that exact restriction alone or claim a new cipher family. Derive
@@ -188,6 +194,271 @@ rows,all coefficients and identification gaps; no source repair,alphabet/key
 fitting,scorer/null,Tier1 review/freeze/map or new supplied-word credit. Same
 exact allowlist and one-hour cap as the periodic Hutton screen. This ordinary
 83-symbol family gives no universal no-repeat/actual-isomorph/mod101 guarantee.
+
+Four fresh exact complete keys/fulltexts at primitive periods1,3,7,10 passed,
+with1,743 phase/rank and58 boundary checks. The first actual attempt stopped
+at the canonical record wrapper before key computations. The authorized fix
+extracts record['values']; both source revisions and a schema-access incident
+remain in the generated manifest. It changed no equation,crib,alphabet,period,
+phase or data selection. Actual-input exposure preceded the successful source
+pin; this is not a blind experiment. Corrected source43,179 bytes/SHA256
+e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61
+matches its executed snapshot,with0 changes after corrected preparation.
+Root verified all28 generated pins and ignored paths without rerunning tests.
+
+All100 generated-guess hits are period10 with0 post-basis checks; the4 sourced
+hits are period6 with1 each. Those are interpolation compatibility,not SIGNAL.
+The97,392 available post-identification checks were evaluated;26,278 repeated-
+plaintext prechecks overlap them and are not independent. Four readers covered
+KEY0001..0104 in disjoint26-key cohorts,all9 full strings each:106,808 characters,
+14,040 header and92,768 body. Unread,coherent uncribbed FI/EN,reprints,duplicate
+displays,encoding damage and truncation are all0. Generation also records936
+ordinary from-text checks each for full/header/contextual body; readers did
+not rerun them. Computed receipt and its original unread flags stay unchanged;
+the separate READ_COVERAGE records subsequent reading.630 unidentified tuples
+remain UNCLEAR and were never decoded or counted as104 complete fits.
+
+October11 affine-trigraph crib attack, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Affine trigraph83: F(x)=M*x+b over F83, with an invertible3x3 matrix and3-vector. All29 fixed P83 orders,38 unchanged SOC prefixes and8 existing GEN guesses; canonical ciphertext labels,c0metadata,c1block-phase0,header15/body c16 carries phase0,reset common key per message. Earliest four affinely independent complete known plaintext triples derive all12 residues. | The complete key agrees with every remaining complete or partial crib position and decrypts uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:1,234 eligible=1,178 augmented contradictions+52 partial-coordinate contradictions+4 CRIB_HIT;1,434 capacity/window skips/2,668 nominal. All36 full outputs/4,108 characters read,0 coherent/unread. [Receipt/manifest](../results/tier1_crib_affine_trigraph_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_trigraph_20261011/KEY_TRIAL_ROWS.md). No singular/unidentified systems. |
+
+Column-vector convention fixes the equation above. Inconsistent augmented
+systems are contradictions even if rank<4; a uniquely derived singular matrix
+fails this invertible adaptation. Identification consumes only complete crib
+triples,then every known coordinate in a final partial crib triple is checked
+by inverting the corresponding full ciphertext triple in each group message.
+These messages are long enough that this opening does not touch their final
+tail. Identical shared constraints are compatibility,not independent evidence.
+
+Final-tail rule is explicit ciphertext stealing: for a last full plaintext
+triple X and a following r=1 or2 character tail z, C=F(X),D=F(z concatenated
+with C[r:]); emit D followed by C[:r]. Inversion recovers z from F^-1(D)[:r],
+reconstructs C from the emitted tail and F^-1(D)[r:],then inverts C. Earlier
+triples are ordinary F; multiples of3 need no stealing. Empty input is empty;
+length1/2 is unsupported,never padded,dropped or echoed. No actual corpus tail
+is unsupported. Four fresh complete-key/fulltext controls plus independently
+checked modular matrix inversion,basis/rank/contradiction,all tail residues,
+empty/short inputs,header/body carry and deliberate corruption checks precede
+Eye access. The prior keyword-derived82 shear-pair and general83 affine
+digraph tests do not cover this blocksize. This is an adaptation,not a novelty
+claim or universal no-repeat/isomorph/mod101 explanation. Same exact input
+allowlist and one-hour cap as periodic affine; no new phrase,alphabet,frame,
+scorer,null,p-value,Tier1 freeze/review/map or historical word-pair credit.
+Preserve every tuple,key,basis,identification gap,contradiction and reading
+coverage with compact receipts and ignored generated manifests.
+
+Four distinct fresh M/b controls passed with12 complete plaintext recoveries,
+252 tail roundtrips,82 scalar inverses and100 independent matrix inverses.
+Source37,468 bytes/SHA256545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f
+matches its executed snapshot,unchanged after preparation/actual access; root
+verified7 generated raw pins and ignored paths. Four candidates are
+P83-012/014 with SOC036-B and P83-028/029 with SOC035-B:the imposed Map of Gnosis
+title only. Two numerical M/b pairs correspond to four fixed-alphabet assumptions;
+do not count them as four distinct numerical matrices. All36 full/header/body
+strings were read in two complete UTF-8 batches. An initial default-console
+display was reprinted correctly before reading credit; source/cached text stayed
+intact.36 ordinary full,36 carried-body and36 wire checks passed; no coherent
+uncribbed passage. The1,608 consumed partial-triple ciphertext coordinates beyond
+the shared prefix were explicitly checked per message,not presumed equal.
+
+October11 two-tap affine-feedback crib attack, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Direct83 linear feedback: c[t]=a*p[t]+b*p[t-1]+d*c[t-1]+e mod83,a!=0. p is the fixed P83 index; c the unchanged label. c0metadata,c1event0,virtual previous ciphertext0,unknown previous plaintext q,header15/bodycarry,common complete key/reset. All29 P83/38 exact SOC plus8 existing GEN cribs. Four independent rows [p[t],p[t-1],c[t-1],1],t>=1 derive a,b,d,e; t0 derives q if b!=0. | The complete coefficients/primer fit every remaining crib event and yield coherent uncribbed FI/EN with ordinary reencryption. | NOTHING:all1,234 eligible full-rank systems contradict (SOC1,056/GEN178);1,434 capacity/window skips/2,668 nominal.0 compatible keys,decodes,readings or ordinary reencryption credit. [Receipt/manifest](../results/tier1_crib_affine_feedback_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_feedback_20261011/KEY_TRIAL_ROWS.md). No rank-deficient completion. |
+
+For b=0,the t0 equation c[0]=a*p[0]+e must hold; q is then irrelevant,
+canonicalized to0 and never counted as83 different keys. For b!=0,
+q=(c[0]-a*p[0]-e)/b. The common reset is checked across all three group
+messages; the identical opening duplicates constraints rather than independently
+confirming them. Augmented-rank inconsistency is a contradiction before full
+identification; a uniquely derived a=0 fails the invertible adaptation. Every
+tail character is an ordinary event,with no padding,dropping or block ending.
+Four fresh complete-key/fulltext controls plus independent inversion/oracle,
+b=0/irrelevant-primer,a=0,rank/inconsistency/short-input,corruption and header
+carry checks precede Eye. This extends the fixed-coordinate affine and lag1
+plaintext/ciphertext-autokey restrictions by identifying both feedback terms
+jointly. It does not repeat the historical F101 difference model,or claim a
+new family/universal no-repeat/isomorph/mod101 law. Same exact input allowlist
+and one-hour cap; no new crib,alphabet,framing,scorer,null,fitted solver,
+Tier1 freeze/reviewer/map or historical supplied-word credit. Deduplicate
+complete keys,then read all-nine full/header/body candidate outputs; unread
+outputs and identification gaps remain explicit. Compact receipts/manifests
+retain all coefficients,actual q,bases,tuple assumptions and exact source.
+
+Four fresh exact complete keys/plaintexts and independent convolution,inverse,
+determinant,rank,inconsistency,b=0/a=0,alias,corruption and carried-header/end
+controls passed before Eye access. Source33,157 bytes/SHA256
+bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13
+matches its executed snapshot,unchanged after preparation/actual computation.
+All3,702 member derivations,65,598 coefficient equations and69,300 crib events
+were assessed;1,158 distinct earliest-basis proposed tuples are not consistent
+keys or decryptions. Root verified6 generated raw pins and ignored paths.
+Portable-command metadata was appended afterward without changing the source,
+computed artifacts or results. Empty candidate packets supply0 reading credit.
+
+October11 source-only Kalevala crib packet, recorded before preparation:
+
+The exact cached Gutenberg Finnish pg7000 and English pg5186 editions and
+the100 previously selected runo first-verse lines will supply additional
+plaintext hypotheses. The old233 normalized-word/line pool was used as keys,
+not these fixed83 known-plaintext attacks. Keep each original literal line
+after removing only outer layout indentation,and its separately labeled
+NFC-uppercase-NFC spelling; never remove internal spaces or punctuation.
+GroupA takes the first min(line length,24) characters and groupB the first
+min(line length,20),using the entire verified shared run. Deduplicate exact
+group/text hypotheses,retaining all edition/runo/byte origins and spelling
+aliases; compare against prior SOC/GEN tuples before any later cipher test.
+
+This preparation adds0 cipher trials and no SIGNAL. Owned paths are
+scripts/prepare_kalevala_cribs.py and results/kalevala_opening_cribs_20261011/
+in the now-idle geometry worktree. Exact additional allowlist is
+data/reference_texts/kalevala_manifest.json,the two named cached book files,
+and results/tier1_kalevala_opening_keys_20261010/generated/KEYS.json at its
+recorded source-only pin. Validate all100 existing byte/line origins against
+the book bytes and expose unsupported characters per fixed P83,without
+repair. Preserve current original-source and capitalization provenance;
+neither edition nor opening is authenticated as the author's choice. No
+book download,extra source/answer access,Eye read,old code execution,language
+scoring,Tier1 review/freeze/map or key/decryption credit. Compact packet and
+portable fresh preparation command retain source hashes and exact extraction.
+
+Kalevala preparation completed:all100 heading/verse/title origins validated
+against the two pinned books,50 runos each.200 original/uppercase instances
+produce400 group instances and288 exact group/text hypotheses,retaining112
+aliases. G24 has146 hypotheses,G20 has142;0 exact prior SOC/GEN duplicates.
+All8,352 alphabet/hypothesis support checks retain3,580 eligible pairs,without
+repair. Nine extraction/unicode/case/prefix edge controls passed. Script18,085
+bytes/SHA2564f83bc451274ab60a6c667eca0dc8811a61a98407c53fe4304af13033e5b8663
+matches its executed snapshot; root verified19 generated manifest entries.
+[Packet](../results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json),
+[origins/limits/regen receipt](../results/kalevala_opening_cribs_20261011/RESULT.json).
+This remains0 cipher trials,key derivations or decryption/SIGNAL credit.
+
+October11 Kalevala fixed83 crib batch,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Periodic shift83: c[t]=p[t]+k[t modL],L1..10. All29 fixed P83 and288 exact group-specific Kalevala hypotheses; c0metadata,c1event0,header15/bodycarry,commonkey/reset. | Crib residuals derive every key entry,repeat for the whole window,and uncribbed text is coherent. | NOTHING:35,800 eligible complete keys all contradict;47,720 unsupported/83,520 nominal.0 crib hits/decryptions. |
+| Plaintext-autokey83: c[t]=p[t]+k[t] for t<L,then p[t]+p[t-L],L1..10. Same fixed alphabet/source/frame. | The derived complete primer satisfies every feedback constraint and reveals coherent uncribbed text. | NOTHING:35,800 eligible complete primers all contradict;47,720 unsupported/83,520 nominal.0 crib hits/decryptions. |
+| Fixed-book Hutton-style83,initial book P83: version1 s=1+k[t modL],version2 s=2+k[t modL]+index_P(book[0]); emit book[(index_book(p)+s)mod83] as its P index,then swap plaintext/output positions. L1..10,same packet/frame/reset. | The known p/C swap trajectory derives every periodic key entry; residual recurrence and readable uncribbed text validate the complete key. | NOTHING in both versions:35,800 eligible complete keys all contradict per version;47,720 unsupported/83,520 nominal each.0 crib hits/decryptions. |
+
+These retain the earlier four equations and change only the independently
+sourced crib packet/its declared group windows. Implementation owns
+scripts/tier1_kalevala_crib_periodic.py and results/tier1_kalevala_crib_periodic_20261011/
+in the idle geometry worktree. Before computation compare exact tuples and
+any prior shorter known prefix that logically precludes the longer hypothesis;
+such receipts are preclusions,not newly executed tests. Do not expand or repair
+phrases. Keys missing any phase stay UNIDENTIFIED. Deduplicate Vigenere/Hutton
+infinite key streams by primitive divisor period only. Plaintext-autokey retains
+its lag L and complete primer; a repeating primer cannot shorten its feedback
+lag. Retain original case/uppercase
+aliases and source edition provenance. Four fresh exact complete-key/fulltext
+controls per family plus independent inverse,swap/feedback,phase/headercarry,
+rank/short/empty/ending,alias and corruption checks precede Eye. Fixed-source
+math may be read from the two exact earlier periodic/Hutton scripts,without
+importing or executing old code. Same privacy/input rules and about-one-hour
+cap per family. No source fetch,alphabet/frame/fitted-solver/scorer/null/p-value,
+Tier1 freeze/reviewer/map or supplied-word-pair credit. Preserve every tuple,
+actual key/primer,first contradiction and available/evaluated counts in ignored
+generated rows with compact summaries/manifests. Complete hits require all-nine
+full/header/body ordinary reencryption and actual reading before SIGNAL.
+
+Kalevala batch source39,035 bytes/SHA256
+ed562aa953d23130a6b1eb7be35ef0b1324d9bb6387b4d8d5bd6bea2bcb9e801
+matches its pre-Eye executed snapshot,with0 source/schema/menu changes or
+reruns. Four fresh exact keys/fulltexts per model passed,16/16 total,with2,656
+all83 rank checks and232 boundary checks. All2,333,520 remaining constraints
+were assessed; every source window has at least two full periods for L<=10.
+Exact duplicates,prior shorter-prefix preclusions,overlength,unidentified keys,
+crib hits,full decryptions,readings and new supplied-word pairs are all0.
+The143,200 key generations are group/hypothesis keys,not three-message
+counts. Root verified33 generated raw pins,including the binary gzip rows,
+and ignored paths;116 compact alphabet/model summaries reconcile. Detailed
+alltuple rows remain generated with an exact manifest/fresh command.
+[Receipt/manifest](../results/tier1_kalevala_crib_periodic_20261011/RESULT.json),
+[all tuple references](../results/tier1_kalevala_crib_periodic_20261011/KEY_TRIAL_ROWS.md).
+
+October11 reciprocal Beaufort fixed83 crib batch,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Reciprocal periodic83: c[t]=k[t modL]-p[t] mod83,L1..10. All29 fixed P83,38 exact SOC,8 unchanged GEN and288 group-specific Kalevala hypotheses. Canonical labels,c0metadata,c1event0,header15/bodycarry,commonkey/reset. | FirstL sums c+p derive every key entry;whole-window recurrence and coherent uncribbed text validate it. | NOTHING:all36,430 new eligible tuples contradict;11,710 prior logical preclusions receive0 execution credit.0 crib hits/decryptions/reads. |
+| Reciprocal plaintext-autokey83: c[t]=primer[t]-p[t] for t<L,then p[t-L]-p[t],L1..10. Same fixed alphabet/source/frame/reset. | A complete primer fits every reciprocal feedback constraint and yields coherent uncribbed text. | NOTHING:all46,906 new eligible tuples contradict;1,234 prior lag1 preclusions receive0 execution credit.0 crib hits/decryptions/reads. |
+
+Implementation owns scripts/tier1_crib_beaufort.py and
+results/tier1_crib_beaufort_20261011/ in the idle codebooks worktree. These
+explicit83 equations revisit classical reciprocal rules; they are not new
+family claims or universal no-repeat/isomorph/mod101 explanations. The variant
+c=p-k with an unrestricted periodic key is already a Vigenere key-negation
+alias and adds0 trials. c=k-p is a reflection dual only after changing the
+ordered plaintext alphabet; keep the fixed registry and check exact model
+aliases before claiming new attempts. No invented reverse alphabet. Compare
+exact source/group/text tuples and shorter-prefix logical preclusions; keep
+SOURCE,GEN and Kalevala counts/aliases distinct. Four fresh exact complete
+keys/fulltexts per model and independent reciprocal inverse/feedback,
+phase/carry/empty/short/end/alias/corruption controls precede Eye. Ordinary
+reencryption and actual all-nine full/header/body reading are required for
+complete hits; unknown phases are never filled. Periodic keys deduplicate by
+primitive divisor period; autokey retains full primer and lag. Same exact
+privacy/input rules and about-one-hour cap; no new phrase,alphabet,frame,
+source fetch,scorer,null,p-value,fitted solver,Tier1 freeze/reviewer/map or
+supplied-word-pair credit. Detailed tuples/keys/witnesses may be ignored
+generated rows with compact summaries,raw manifests and fresh commands.
+
+Reciprocal precomputation overlap correction:the periodic rule is the a_j=82
+subfamily of the completed general periodic-affine attack. Its compact exact
+tuple statuses and complete-key metadata are allowed for prior preclusions:
+a contradictory parent tuple,or a uniquely identified multiplier different
+from82,precludes that same SOC/GEN/alpha/group/period without a new test. Parent
+UNIDENTIFIED tuples remain open unless a specific known coefficient excludes
+82. Reciprocal plaintext-autokey lag1 is the completed two-tap restriction
+a=82,b=1,d=0,e=0,q=primer,so its same SOC/GEN tuples are also precluded. These
+supersets did not test the new Kalevala cribs. Keep every preclusion's exact
+source/assumption reference and count0 new executions; do not recompute or
+credit them. The correction changes overlap accounting,not either equation.
+
+Reciprocal batch source32,837 bytes/SHA256
+e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7
+matches its pre-Eye executed snapshot,unchanged through actual computation.
+Four fresh exact keys/fulltexts per model passed,with88 boundary roundtrips,
+13,778 rank-inverse pairs and8 independent carried-queue checks. Complete
+cyclic-reflection aliases among registry orders:0. Of220,400 nominal rows,
+124,120 are capacity skips and12,944 are exact previous preclusions. All83,336
+genuinely new tuples contradict:SOURCE10,064,GEN1,672,Kalevala71,600.250,008
+member-specific key derivations repeat common constraints; they are not250,008
+independent trials. All3,938,184 available remaining scalar checks were assessed;
+identical shared-prefix checks are duplicated,not independent evidence.0
+unidentified tuples,compatible keys,decryptions,readings or new supplied-word
+pairs. [Receipt/manifest](../results/tier1_crib_beaufort_20261011/RESULT.json)
+retains precise per-tuple preclusions and all assumptions.
+
+Next Tier1 complete-key idea,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Direct83 Gromark-style recurrence: one of the8 existing literal starter words supplies a columnar cipher alphabet C83 over fixed P83. Known plaintext derives the first5 mask residues; k[t]=(k[t-5]+k[t-4]) mod83 thereafter. Emit the P index of C83[(index_P(p)+k[t])mod83]. All29 fixed P83/current SOC,GEN,Kalevala cribs;c0metadata,c1event0,header15/bodycarry,reset common complete word/primer. | The derived5-residue primer predicts every remaining crib position and produces coherent uncribbed FI/EN. | UNCLEAR,untested:0 computations. A prospective crib-derived83 adaptation,not the completed82/gap83 literal-primer test. |
+
+Exact words are LUMIKKI,KOLMISILMÄ,NOITA,SAMPO,KALEVALA,VÄINÄMÖINEN,ILMARINEN,
+LOUHI,unchanged NFC-uppercase spellings from the earlier eight literal rows.
+Unsupported word or crib characters stay unsupported. W is stableunique(word),
+T=W+unused P; lay T row-major in width len(W),then read columns in increasing
+index_P(W character),top-to-bottom,skipping nonexistent last-row cells. This
+fixes C83 without a fitted permutation. For each known p/c pair,
+k[t]=index_C83(P[c[t]])-index_P(p[t]) mod83. First5 identify the complete
+primer; all remaining residuals must satisfy the recurrence. The field modulus,
+fixed83 membership/order,crib-derived primer,direct carrier and declared column
+sort differ from the old decimal-mask82/nonzero-gap recipe. These changes are
+explicit adaptations,not a published original83 rule or authorship evidence.
+No alternate decimal mask,gap carrier,sign,phase or spelling menu. Entire
+infinite masks with the same complete C83/primer/frame are aliases; sharing
+only a finite opening is insufficient. No universal no-repeat/isomorph/mod101
+claim. A future implementation must check exact prior combinations,pass the
+named original26 baseline and four fresh83 complete-primer/fulltext controls,
+then preserve all assumptions/keys/witnesses and actual reading as above.
+No execution or new supplied-word credit has occurred for this queued idea.
 
 October11 two direct-read extensions, recorded before computation:
 
