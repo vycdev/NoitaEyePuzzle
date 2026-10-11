@@ -1,8 +1,8 @@
 Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 2,216 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,805 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
-SIGNAL today: none; 1,944 new full outputs, 72 new metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
+Ideas recorded today: 2,224 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,813 executed pairs, including 2,352 historical precluded pairs. Capacity-only, alias and replay rows remain separate from new executions.
+SIGNAL today: none; 9,702 full outputs, 72 metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. This includes7,686 readings of previously executed pairs; no new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: inspect the394 unread Kalevala constructions in small named batches under their unchanged rules; the lag-rank and complete82 Solitaire starter tests are completed. No new geometry screen is queued.
+Next: apply one unchanged complete82 game-style XGAK recipe to the25 prepared current-English tablet keys, after exact prior-tuple checks; no geometry or fitted solver is queued. The394 Kalevala and460 dictionary readouts are now inspected.
 
 # Idea ledger
 
@@ -792,6 +792,80 @@ question remains open. This adds0 Eye inputs/cipher pairs. The public Swapper
 page2 access gap was resolved, but its three comments are player material,
 not verified developer cipher testimony. See [local source scope](GAME_MECHANISMS_LOCAL.md)
 and [developer sources](DEV_STATEMENTS.md). No external post or new download.
+
+### Finnish letter-index deck initialization — October 11
+
+| Hypothesis / expected observation | Exact cheap test | Tier1 result and one numerical line |
+| --- | --- | --- |
+| A letter-index keyword prefix supplies the held deck, rather than Unicode residues, and yields readable text. | Same eight starters and previous-rank tail-rotation rule. Initial D deduplicates A=0..Z=25,Å=26,Ä=27,Ö=28 keyword indices, then unused labels0..82. Keep original P82, previous=0, decoded c0 and carried header16. Read ALL outputs. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,0 UNKNOWN.72 ordinary full+72 body re-encryptions and72 wire checks;0 aliases/capacity skips. [8 rows](../results/tier1_finnish_rank_lag_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_finnish_rank_lag_deck_20261011/RESULT.json). |
+
+This is one declared alternative initial-key expansion, with one independent
+word per row. It adds no shuffle, clock, primer, statistical score or fitted
+alphabet. The unchanged pure update comes from the pinned prior script;
+the new tuples differ from all eight earlier Unicode-residue tuples. Known
+FI/EN full/carried-body and no-repeat checks passed before Eye access.
+It neither establishes a developer convention nor excludes other keys or
+letter expansions. As before, isomorphs require matching prior-rank memory.
+
+Two source-guard starts stopped before key/Eye access: the first confused the
+raw execution hash with its canonical-LF hash; the second wrongly required
+uniform line endings although the original execution bytes were mixed.
+The final guard accepts the exact prior raw hash or committed canonical-LF
+bytes, using the existing import receipt. No cipher settings or outputs were
+changed after Eye access. Executed source and all72 manual reading records
+remain ignored with hashes; root owns this script/result folder.
+
+### Complete reading of existing LC4 and shared-deck keys — October 11
+
+These are semantic completions of already executed literal trials, adding
+**zero new keys, cipher settings or family/key pairs**. Original receipts
+stored only selected plaintexts; unselected cases had counts but no saved
+text. Each pass reproduced every cached selected output exactly before
+reconstructing only its unread cases from the pinned pure decoder and
+unchanged source keys. No old experiment CLI, score, null or fitted-key solver
+ran. Original receipts and selection decisions remain historical snapshots.
+
+| Hypothesis / expected observation | Exact completion test | Tier1 result and one numerical line |
+| --- | --- | --- |
+| An unselected original dictionary word gives readable LC4 plaintext. | Original487 distinct new models,27 already read; reconstruct remaining460 in source/key-ID order, same c0 metadata/grid/key/header carry. Read every full/header15/body output. | **NOTHING**:460 existing models/4,140 additional outputs read,0 coherent,0 unread;472,420 full/410,320 body slots,0 UNKNOWN.4,140 full+4,140 body ordinary checks. All243 cached outputs match. Cumulative487/487 models read. [460 rows](../results/tier1_lc4_dictionary_read_completion_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_dictionary_read_completion_20261011/RESULT.json). |
+| An unselected Kalevala opening word or line gives readable LC4 plaintext. | Original201 new models,17 already read; reconstruct remaining184 in original order, unchanged rule and c0/header split. Read every full/header15/body output. | **NOTHING**:184 existing models/1,656 additional outputs read,0 coherent,0 unread;188,968 full/164,128 body slots,0 UNKNOWN.1,656 full+1,656 body ordinary checks. All153 cached outputs match. Cumulative201/201 new models read. [233 coverage rows](../results/tier1_lc4_kalevala_read_completion_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_kalevala_read_completion_20261011/RESULT.json). |
+| An unselected Kalevala key gives readable complete82 shared-B deck plaintext. | Original226 new models,16 already read; reconstruct remaining210 in original order, unchanged decoded c0/header16/state carry. Read all full/header/body output, retaining invalid headers. | **NOTHING**:210 existing models/1,890 additional outputs read,0 coherent,0 unread;217,560 full/187,320 body slots,40 UNKNOWN initial headers/0 body UNKNOWN.1,850 ordinary full+1,890 body checks. All144 cached outputs match. Cumulative226/226 new models read. [210 completion rows](../results/tier1_shared_swap_kalevala_read_completion_20261011/COMPLETION_ROWS.md), [receipt](../results/tier1_shared_swap_kalevala_read_completion_20261011/RESULT.json). |
+
+The three passes add7,686 inspected outputs across854 existing pairs. They
+close the semantic UNCLEAR statuses of the394 newly executed Kalevala models
+and460 original dictionary models. The specified LC4 cohorts contain696
+models: eight starters,487 dictionary additions and201 Kalevala additions.
+All have been read; no coherent text was found under this rule/key construction.
+This is still a finite literal-key outcome, not an exclusion of LC4 or deck
+ciphers, other inventories, missing keys or further encryption layers.
+
+The [alias reconciliation](../results/tier1_lc4_kalevala_read_completion_20261011/ALIAS_COVERAGE_NOTE.json)
+matches all25 skipped old Kalevala literals to inspected representatives:
+four were read earlier, and the21 formerly unread representatives occur in
+the460-model dictionary completion. This note runs no cipher and adds no
+readout or pair count. Three within-pool aliases and four unsupported
+curly-apostrophe keys remain their original preflight categories; the old
+dictionary's679 capacity rows and2 aliases were not executed again.
+
+The LC4 c0 event is metadata:16 observed header labels correspond to15 decoded
+header units. The shared deck decodes c0 and all16 units. Both conventions
+were kept exactly; no reset or omitted character improved the readings.
+Root verified exact imported execution sources and39 manifest-listed ignored
+artifacts from separate hashes/codebooks/geometry task worktrees. Root owns
+this ledger, the new8-pair Finnish-initialization test and alias reconciliation.
+No independent review, freeze, map entry, new source fetch or external post.
+
+Next queued pair class, **not yet executed**: the25 prepared current-English
+tablet fields with the existing game-style removal-sampled XGAK. One field is
+one supplied key. Use only BZIP2 on the unchanged normalized UTF-8 field,
+the prior seed1+(CRC mod2147483646), unchanged continuous Park–Miller removal
+sampling and83 position-dependent rows, complete82 keyword-mixed text book,
+full forward reset per message and carried header16. Compare exact prior
+tuples before executing all new pairs; inspect every output, not a score-based
+subset. Readable text and ordinary re-encryption are the prediction. This
+changes source keys only and adds0 executed pairs now. October RNG identity,
+CRC-to-seed linkage, transition expansion and current-versus-October wording
+remain unverified; the source-prepared newline conversion stays explicit.
 
 ### Different plaintext units — completed cheap direct attempts
 

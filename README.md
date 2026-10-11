@@ -9,11 +9,12 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,805 executed variant/key pairs**.
-The latest continuation added16 pairs: a deck with previous-rank memory and
-complete82 lookup for the unchanged Solitaire83 generator. All144 full outputs
-were read,0 coherent Finnish/English passages.394 new Kalevala constructions
-remain unread. Full results, capacity skips and alias distinctions are in the
+Supplied-key trials now total **18,813 executed variant/key pairs**.
+The latest continuation added8 Finnish-letter deck initializations and read
+all72 outputs,0 coherent passages. Three unchanged-rule replay passes also
+read7,686 previously uninspected outputs,0 coherent Finnish/English passages.
+All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
+are now inspected. Full results, capacity skips and alias distinctions are in the
 ledger; these failures do not exclude the wider cipher families.
 
 October book entities reference28 localization keys, but their archive contains

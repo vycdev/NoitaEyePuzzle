@@ -1,0 +1,239 @@
+# LC4 Kalevala reading completion
+
+Original17 keys/153 full outputs read. Additional184 keys/1656 outputs read;0 remaining. ZERO new family/key pairs or settings;184 existing pairs replayed. Each row links the original trial; aliases retain prior scope.
+
+| key / original row | original execution | completion |
+|---|---|---|
+| KV0001 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0002 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0003 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0004 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0005 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0006 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0007 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0008 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0009 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0010 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0011 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0012 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0013 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0014 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0015 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0016 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0017 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0018 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0019 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0020 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0021 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0022 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0023 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0024 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0025 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0026 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0027 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0028 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0029 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0030 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0031 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0032 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0033 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0034 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | WITHIN_NEW_ALIAS_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0035 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0036 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0037 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0038 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0039 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0040 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0041 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0042 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0043 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0044 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0045 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0046 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0047 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0048 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0049 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0050 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0051 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0052 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0053 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0054 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0055 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0056 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0057 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0058 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0059 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0060 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0061 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0062 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0063 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0064 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0065 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0066 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0067 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0068 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0069 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0070 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0071 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0072 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0073 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0074 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0075 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0076 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0077 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0078 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0079 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0080 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0081 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0082 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0083 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0084 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0085 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0086 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0087 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0088 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0089 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0090 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0091 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0092 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0093 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0094 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | WITHIN_NEW_ALIAS_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0095 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0096 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0097 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0098 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0099 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0100 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0101 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0102 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0103 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0104 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0105 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0106 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0107 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0108 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0109 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0110 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0111 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0112 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0113 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0114 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0115 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0116 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0117 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0118 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0119 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0120 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0121 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0122 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0123 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0124 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0125 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0126 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0127 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0128 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0129 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0130 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0131 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | UNCLEAR_UNSUPPORTED_NO_TRIAL | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0132 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | UNCLEAR_UNSUPPORTED_NO_TRIAL | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0133 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0134 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0135 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0136 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0137 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0138 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0139 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0140 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0141 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0142 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0143 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0144 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0145 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0146 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0147 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0148 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0149 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0150 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0151 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0152 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0153 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0154 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0155 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0156 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | UNCLEAR_UNSUPPORTED_NO_TRIAL | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0157 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | UNCLEAR_UNSUPPORTED_NO_TRIAL | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0158 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0159 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0160 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0161 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0162 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0163 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0164 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0165 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0166 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0167 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0168 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0169 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0170 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0171 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0172 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0173 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0174 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0175 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0176 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0177 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0178 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0179 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0180 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0181 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0182 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0183 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0184 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0185 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0186 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0187 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0188 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0189 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0190 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0191 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0192 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0193 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0194 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0195 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0196 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | WITHIN_NEW_ALIAS_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0197 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0198 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0199 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0200 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0201 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0202 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0203 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0204 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0205 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0206 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0207 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0208 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0209 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0210 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0211 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0212 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0213 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0214 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0215 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0216 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0217 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0218 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0219 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0220 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0221 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0222 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0223 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0224 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0225 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0226 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0227 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0228 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | LITERAL_OLD_SKIP | NOT REPLAYED: original alias/unsupported scope retained |
+| KV0229 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0230 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | PRIOR ONLY:17-key inspection already recorded |
+| KV0231 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0232 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |
+| KV0233 / [original](../tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md) | NEW_DISTINCT_COMPUTE | NOTHING: all9 additional FULL/header15/body outputs read |

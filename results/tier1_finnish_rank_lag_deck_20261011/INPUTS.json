@@ -1,0 +1,163 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "DECLARED DIRECT KEY SCREEN",
+  "hypothesis": "A traditional letter-index keyword prefix, instead of codepoint residues, supplies the initial lagged held deck.",
+  "expected": "Substantive coherent Finnish/English under one supplied word, with ordinary plaintext reencryption.",
+  "method": {
+    "initial_D": "Dedup normalized key letters as indices0..28 in ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ, then unused numeric labels0..82.",
+    "P82": "Unchanged keyword-mixed Unicode-sorted complete82 inventory.",
+    "update": "emit-D-r__swap-0-r__rotate-tail-left-OLD-prev-rank__prev-rank-r",
+    "initial_previous_rank": 0,
+    "framing": "c0 decoded; all16 headers update state; body16 carries state.",
+    "unsupported": "Rank0 remains UNKNOWN, executes original numerical update, never skipped.",
+    "change": "ONLY initial D keyword expansion; no new shuffle/clock/primer/reading/alphabet menu.",
+    "key_cost": 1,
+    "rules_per_word": 1,
+    "nulls": 0,
+    "p_value": null,
+    "limit": "Invented adaptation; conditional isomorph requires matching prior-rank memory. No authored Noita, mod101, flatness or all-isomorph claim."
+  },
+  "allowlisted_inputs": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 168381,
+      "sha256": "7075cffa0f07b6a82bc183c7586fa09fc34b13c21332520c2b2e903716454bb8",
+      "canonical_LF_sha256": "7075cffa0f07b6a82bc183c7586fa09fc34b13c21332520c2b2e903716454bb8"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_lag_rank_hold_deck.py",
+      "bytes": 26004,
+      "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb",
+      "canonical_LF_sha256": "a64fc3b73decae3e06b432861e17fa92a84e7d8e2d295a27d0e62f114dec4d81"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_lag_rank_hold_deck_20261011\\RESULT.json",
+      "bytes": 15982,
+      "sha256": "b5b3a4d99da36e17bdba3ac4ee4964578025c5a120cc88cbce40b4fd4dd4c79b",
+      "canonical_LF_sha256": "f116334d330d144e93d8a0d8264bc0c414135543cfed6eb844bc4603d048697e"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_lag_rank_hold_deck_20261011\\IMPORT_NOTE.md",
+      "bytes": 1687,
+      "sha256": "8de8782a0d15cec616a4e23795c121d78b13b3ac69473b808d61aea2a8ed0281",
+      "canonical_LF_sha256": "a503fe75758e76ef939544fa034446a9b69b0ca1d69824aafc621a9a8c9c89eb"
+    }
+  ],
+  "Eye_after_controls_only": "data/derived/messages.json",
+  "guards": {
+    "source": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_lag_rank_hold_deck.py",
+      "bytes": 26004,
+      "sha256": "0f84edf66fa714e10cfb072f34169508b2fdd59266dcc16b5e4e51042baf74cb",
+      "canonical_LF_sha256": "a64fc3b73decae3e06b432861e17fa92a84e7d8e2d295a27d0e62f114dec4d81"
+    },
+    "selected_pure_definitions": [
+      "clone",
+      "decode",
+      "encode_ranks",
+      "encode_text",
+      "render",
+      "state",
+      "step"
+    ],
+    "AST_SHA256": {
+      "state": "f00db5c39005c3743a6632ffafd87db0388768416991c23c0370ad676ca742f2",
+      "clone": "9e8f81ef7b6e4be624d48e3b83b1953d9e05326b62768e5eee22fbb15457bb8f",
+      "step": "b80dc352931a92572bfcd862a9b4692e156776c7902b608ca97185fee79ed1b9",
+      "encode_ranks": "5cb52893163d2e784e4c408c18ab0117fbf74adab5afd70a5b78030f71cd6555",
+      "encode_text": "07d481ebb0c3194bce2e663649ea8e6393e3332928877c954b02449de7d2f818",
+      "decode": "c8401afb9f2692ec9e25d708fe410eb3bc948d832a9ec1f3543023f12c1633b3",
+      "render": "0b31a8a31d6d18af244b2f21aff55d8ee7b989dd8f0e0643ee15d48785c42786"
+    }
+  },
+  "controls": [
+    {
+      "key_id": "K0001",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0002",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0003",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0004",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0005",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0006",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0007",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    },
+    {
+      "key_id": "K0008",
+      "known_full_roundtrip": "PASS",
+      "known_carried_body_roundtrip": "PASS",
+      "no_repeat": "PASS"
+    }
+  ],
+  "prior_fingerprints_checked": 8,
+  "derived_aliases": 0,
+  "new_pairs": 8,
+  "source_pin": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_finnish_rank_lag_deck.py",
+    "bytes": 9795,
+    "sha256": "f9997f3a063e833081ad2f670599612c1d7ce8eeec36d09b6db6d41374c6713e",
+    "canonical_LF_sha256": "f9997f3a063e833081ad2f670599612c1d7ce8eeec36d09b6db6d41374c6713e"
+  },
+  "regenerate": "python scripts/tier1_finnish_rank_lag_deck.py --repo . --out <new-directory>",
+  "dependencies": "Python standard library, pinned own pure lag-deck source and original public key/message packets",
+  "seeds": null,
+  "no_fitting": true,
+  "all_nine_previously_exposed": true,
+  "pre_Eye_correction": "Two source guard attempts stopped before key/Eye access: first compared raw execution hash to normalized LF bytes; second required uniform line endings although the original execution source contains mixed endings. Guard now accepts only the exact original raw hash or its committed canonical-LF bytes, with both pinned from the prior import receipt. No model/key/menu changed."
+}
