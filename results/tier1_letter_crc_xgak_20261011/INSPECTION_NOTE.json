@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-11",
+  "status": "NOTHING within eight supplied-key rules inspected",
+  "source_worktree": "C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle",
+  "nonempty_supported_prefix_messages": 11,
+  "empty_supported_prefix_messages": 61,
+  "supported_prefix_character_slots": 46,
+  "longest_supported_prefix": 7,
+  "prefix_check_qualification": "The72 valid-prefix/terminal-deck checks include61 empty plaintext prefixes (metadata swap only) and11 nonempty prefixes. These are NOT72 successfully parsed full messages or body checks.",
+  "ordinary_all_valid_full_messages": 0,
+  "ordinary_all_valid_body_messages": 0,
+  "body_check_capacity": "All72 halt at an unsupported header rank>30; carried-body state is unavailable. Body ordinary checks are None/not claimed.",
+  "retained_positions": {
+    "c0_metadata_not_plaintext": 72,
+    "full_plaintext_slots": 8216,
+    "header15_slots": 1080,
+    "body_slots": 7136,
+    "valid_prefix_slots": 46,
+    "invalid_rank_slots": 72,
+    "state_unknown_slots": 8098
+  },
+  "read_coverage": "All72 FULL = HEADER15|BODY strings and metadata, first-invalid details and prefix diagnostics actually reached context in two36-output chunks. No isolated fragment treated as a passage.",
+  "execution_source": {
+    "path": "scripts/tier1_letter_crc_xgak.py",
+    "bytes": 20041,
+    "sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df",
+    "canonical_LF_sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df"
+  },
+  "post_Eye_source_changes": false,
+  "manifest_field": "RESULT.json.generated_manifest",
+  "portable_regeneration_commands": [
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage run",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage read --start 0 --stop 4",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage mark --start 0 --stop 4",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage read --start 4 --stop 8",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage mark --start 4 --stop 8",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage finalize"
+  ],
+  "regeneration_caution": "Use a fresh output directory; mark only after actually reading each displayed batch. These metadata counts can be recomputed from generated/TRANSCRIPTS.json without rerunning encryption.",
+  "no_new_claim": "This note clarifies read/check capacity, without altering original numeric trial receipts, menu, source or controls."
+}

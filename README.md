@@ -9,12 +9,16 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,887 executed variant/key pairs**.
-The latest continuation read1,296 additional outputs for144 previously
-computed dictionary constructions under one fixed cyclic-autokey setting:
-0 coherent passages and0 new pairs. That setting now covers144/1,162 distinct
-constructions, leaving1,018 unread. The preceding four tablet trials tested74
-new pairs/all666 outputs,0 coherent; no new statistical screen was added.
+Supplied-key trials now total **18,903 executed variant/key pairs**.
+The latest two direct attempts tested16 one-key pairs/all144 diagnostics,
+0 coherent passages. The repeated-letter moving alphabet had0 ordinary
+full/body reencryptions; later-copy selections stay explicit. Independently
+letter-seeded CRC/GAK shuffles halted all72 runs in the header (longest
+supported prefix7), leaving0 full/body candidates.
+The earlier dictionary reading covered144/1,162 constructions under one
+fixed cyclic-autokey setting, leaving1,018 unread. No new statistical screen.
+Next queued: one plaintext-driven multiplicative autokey rule and eight
+starter keys;0 executions yet. These counts do not include queued work.
 All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
 are also inspected. The ledger distinguishes new pairs, replay readings,
 capacity skips and aliases; these failures do not exclude wider cipher families.

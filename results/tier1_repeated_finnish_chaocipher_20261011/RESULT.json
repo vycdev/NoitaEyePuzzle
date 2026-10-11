@@ -1,0 +1,135 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING - all72 outputs inspected;0 coherent",
+  "family": "CHAO83_REPEATED_FI30_RIGHT",
+  "new_literal_family_key_pairs": 8,
+  "independent_keywords_per_rule": 1,
+  "rules_per_key": 1,
+  "message_outputs": 72,
+  "derived_aliases": 0,
+  "capacity_skips": 0,
+  "source_recipe": {
+    "family": "CHAO83_REPEATED_FI30_RIGHT",
+    "independent_keywords": 1,
+    "left": "numeric_mixed83(normalized starter keyword)",
+    "right": "Deduplicate normalized keyword characters in FI30, append unused FI30 in base order; repeat this30-character book and truncate to82: two full copies plus first22.",
+    "FI30": " ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ",
+    "midpoint": 41,
+    "ordinary": "First occurrence right.index(p)=r, j=r+1; emit left[j]. Reuse exact pinned unequal83/82 update.",
+    "update": "Left rotate j to0 then move index1 to41. Right rotate r+1 to0 then move index2 to41.",
+    "reserved": "Observed left j0 gives UNKNOWN, r0, and the old literal reserved-state update. It is not plaintext.",
+    "noncanonical": "For j>0 actual r=j-1; candidate right[r]. Later-copy event if r != right.index(candidate). Retain actual r/update; never repair with another copy.",
+    "framing": "ONE canonical full forward reset per original message; c0 is decoded. All16 header events update both books; BODY=FULL[16:] with carried state.",
+    "output": "Candidate characters plus same-length invalid-marked display; reserved and noncanonical positions remain explicit.",
+    "validation": "Explicit rank-trace replay is wire validation only. Ordinary character-only encryption independently uses .index first occurrence; full and carried-body checked separately.",
+    "success": "Sustained coherent Finnish/English under one fixed supplied-key rule with ordinary character-only reencryption. Isolated fragments/validity not SIGNAL.",
+    "limits": "Experimental repeated-book adaptation, not standard Chaocipher or an authored Noita rule. Changing books are not stationary homophone pools. Conditional left-label isomorphism requires same initial right book and same plaintext actions.",
+    "nulls": 0,
+    "p_value": null,
+    "scorers": 0,
+    "key_fitting": false
+  },
+  "Eye_receipt": {
+    "path": "C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle/data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "full_slots": 8288,
+  "body_slots": 7136,
+  "reserved_slots": 2,
+  "noncanonical_slots": 5426,
+  "body_reserved_slots": 0,
+  "body_noncanonical_slots": 4673,
+  "rank_trace_wire_full_checks": 72,
+  "rank_trace_wire_carried_body_checks": 72,
+  "ordinary_valid_full_reencryptions": 0,
+  "ordinary_valid_carried_body_reencryptions": 0,
+  "candidate_full_character_reencrypt_matches": 0,
+  "candidate_body_character_reencrypt_matches": 0,
+  "manually_read_keys": 8,
+  "manually_read_full_outputs": 72,
+  "manually_read_header16_outputs": 72,
+  "manually_read_carried_body_outputs": 72,
+  "coherent_passages": 0,
+  "unknown_display": "�",
+  "invalid_marked_display_same_length": true,
+  "uninspected_key_ids": [],
+  "execution_source": {
+    "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/scripts/tier1_repeated_finnish_chaocipher.py",
+    "bytes": 23196,
+    "sha256": "3f7c38e754879e6b5b44b0a9e74f2c5c4c0c697ed21f2de42e42b7d1d457b8aa",
+    "canonical_LF_sha256": "3f7c38e754879e6b5b44b0a9e74f2c5c4c0c697ed21f2de42e42b7d1d457b8aa"
+  },
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye_access": true,
+    "counts": {
+      "all_position_update_oracles": 664,
+      "known_literal_full_body_roundtrips": 40,
+      "shared_prefix_reset": 8,
+      "common_right_state_label_isomorphs": 8,
+      "later_copy_negative": 8,
+      "reserved_header_valid_carried_body": 8,
+      "noncanonical_header_valid_carried_body": 8,
+      "body_later_copy_negative": 8
+    },
+    "first_copy_encoder": true,
+    "no_adjacent_repeat_proof": "An ordinary emitted left[j] rotates to held left0 and stays there because the update moves index1 only. Next ordinary j=r+1>=1 cannot emit it.",
+    "isomorph_scope": "Same initial right book and same plaintext action sequence; fixed bijection of initial left labels commutes with every position update. No arbitrary right-state guarantee.",
+    "controls_are_known_supplied_key_implementation_fixtures": true,
+    "no_hidden_key_recovery_or_blinding_claim": true
+  },
+  "regeneration": [
+    "python -X utf8 scripts/tier1_repeated_finnish_chaocipher.py --root <root-repository> --out <geometry-worktree>/results/tier1_repeated_finnish_chaocipher_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_repeated_finnish_chaocipher.py --root <root-repository> --out <geometry-worktree>/results/tier1_repeated_finnish_chaocipher_20261011 --stage run",
+    "python -X utf8 scripts/tier1_repeated_finnish_chaocipher.py --root <root-repository> --out <geometry-worktree>/results/tier1_repeated_finnish_chaocipher_20261011 --stage read --start <key-index> --stop <exclusive-key-index>; read ranges [0,2),[2,4),[4,6),[6,8).",
+    "Only after reading each range: python -X utf8 scripts/tier1_repeated_finnish_chaocipher.py --root <root-repository> --out <geometry-worktree>/results/tier1_repeated_finnish_chaocipher_20261011 --stage mark --start <key-index> --stop <exclusive-key-index>",
+    "python -X utf8 scripts/tier1_repeated_finnish_chaocipher.py --root <root-repository> --out <geometry-worktree>/results/tier1_repeated_finnish_chaocipher_20261011 --stage finalize"
+  ],
+  "generated_manifest": {
+    "generated/SOURCE_PREFLIGHT.json": {
+      "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/results/tier1_repeated_finnish_chaocipher_20261011/generated/SOURCE_PREFLIGHT.json",
+      "bytes": 21548,
+      "sha256": "ff3c73c54b4b659f85f00eaa7dc6b01e034b600bcd72bc7ff2bdfdd958e26ae5",
+      "canonical_LF_sha256": "ff3c73c54b4b659f85f00eaa7dc6b01e034b600bcd72bc7ff2bdfdd958e26ae5"
+    },
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/results/tier1_repeated_finnish_chaocipher_20261011/generated/EXECUTED_SOURCE.py",
+      "bytes": 23196,
+      "sha256": "3f7c38e754879e6b5b44b0a9e74f2c5c4c0c697ed21f2de42e42b7d1d457b8aa",
+      "canonical_LF_sha256": "3f7c38e754879e6b5b44b0a9e74f2c5c4c0c697ed21f2de42e42b7d1d457b8aa"
+    },
+    "generated/HELPER_AST_SNAPSHOT.py": {
+      "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/results/tier1_repeated_finnish_chaocipher_20261011/generated/HELPER_AST_SNAPSHOT.py",
+      "bytes": 1140,
+      "sha256": "8242474883d7f292028b0a872959a6b47f3ede5fcd66cd577dac24a7a2205812",
+      "canonical_LF_sha256": "8242474883d7f292028b0a872959a6b47f3ede5fcd66cd577dac24a7a2205812"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/results/tier1_repeated_finnish_chaocipher_20261011/generated/TRANSCRIPTS.json",
+      "bytes": 2142932,
+      "sha256": "7573899c53d204d91003e33602afba9b16b7bd9001e943ee1195ee468679a887",
+      "canonical_LF_sha256": "7573899c53d204d91003e33602afba9b16b7bd9001e943ee1195ee468679a887"
+    },
+    "generated/COUNTS.json": {
+      "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/results/tier1_repeated_finnish_chaocipher_20261011/generated/COUNTS.json",
+      "bytes": 175074,
+      "sha256": "2b02c914dd22351d0b3c55f9cca524a32d5e7cbff7fb1af9286a6f77a06fed27",
+      "canonical_LF_sha256": "2b02c914dd22351d0b3c55f9cca524a32d5e7cbff7fb1af9286a6f77a06fed27"
+    },
+    "generated/INSPECTION.json": {
+      "path": "C:/Users/Vycto/.codex/worktrees/tier1-geometry-oct10/NoitaEyePuzzle/results/tier1_repeated_finnish_chaocipher_20261011/generated/INSPECTION.json",
+      "bytes": 300,
+      "sha256": "044ef294cb38d4864611b219dd772fd5e3489236fb1bfbb10c00873e05d0a312",
+      "canonical_LF_sha256": "044ef294cb38d4864611b219dd772fd5e3489236fb1bfbb10c00873e05d0a312"
+    }
+  },
+  "limitations": [
+    "This single supplied-key repeated moving-book convention only; not an exclusion of progressive/homophonic families.",
+    "All9 public messages exposed; no blind/fresh holdout claim.",
+    "Rank-trace replay of later copies/reserved events is not character-only plaintext validation.",
+    "No stationary-pool exclusion applies to this moving character assignment. No authenticated Noita rule or universal arbitrary-right-state isomorph claim."
+  ]
+}

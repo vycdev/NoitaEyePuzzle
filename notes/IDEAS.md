@@ -1,8 +1,8 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,298 additional executed literal pairs; cumulative 18,887, including 2,352 historical precluded pairs. The latest144 fixed-setting dictionary reconstructions add0 new pairs; aliases/capacity/replays remain separate.
-SIGNAL today: none; 11,664 full outputs,72 metadata-framed bodies and108 reconstructed old deck outputs read,0 coherent FI/EN. Includes8,982 readings of previously executed pairs; no new statistical screen.
+Ideas recorded today: 2,314 additional executed literal pairs; cumulative 18,903, including 2,352 historical precluded pairs. Latest16 one-key pairs span two distinct rules; aliases/capacity/replays remain separate.
+SIGNAL today: none; 11,736 full outputs,72 metadata-framed bodies,72 newly halted-prefix diagnostics and108 reconstructed old deck outputs read,0 coherent FI/EN. Includes8,982 readings of previously executed pairs; no new statistical screen.
 Unclear/access gaps:1 local source locator,7 missing rules,2 empty channels,9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage144/1162, with1018 unread.
-Next: eight lore starters with an unchanged unequal Chaocipher position update but a repeated Finnish-letter right book; one fixed rule, ordinary reencryption/canonical-copy checks. Queued only,0 executed pairs.
+Next: eight starter keys under a plaintext-driven multiplicative F83 autokey; one fixed signed30 rule, c0 metadata, halt on unsupported increments. Queued,0 executions;1,018 cyclic dictionary constructions remain unread.
 
 # Idea ledger
 
@@ -946,11 +946,11 @@ changed-source fixtures pass with the intended acceptance/rejection. This
 is not a revised research result or another Eye run. New regeneration starts
 in fresh output directories and still requires the pinned ignored inputs.
 
-### Next direct idea: a repeated-letter moving right book (queued)
+### Repeated-letter moving right book - completed direct attempt
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current result |
 | --- | --- | --- |
-| A changing Chaocipher-style right book contains repeated Finnish letters, rather than82 distinct printable characters;1 starter word. | A supplied word yields sustained Finnish/English uppercase/space text and exact ordinary reencryption, with no illegal later-copy selections. The existing position update retains no-repeat output and conditional left-label isomorphs. | **UNCLEAR - queued, not run**:first8 lore starters only,0 executed pairs. One numeric-mixed83 left order and keyword-mixed Finnish29+space book repeated/truncated to82; old midpoint41 update, full reset/c0 decoded/header16 carried. Encoder selects the first occurrence. Decoder must retain actual rank and flag noncanonical duplicate-copy events; a rank-trace wire replay is not ordinary text reencryption. |
+| A changing Chaocipher-style right book contains repeated Finnish letters, rather than82 distinct printable characters;1 starter word. | A supplied word yields sustained Finnish/English uppercase/space text and exact ordinary reencryption, with no illegal later-copy selections. The existing position update retains no-repeat output and conditional left-label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all72 full/header16/carried-body candidate and invalid-marked diagnostics read,0 coherent passages.5,426 noncanonical later-copy events and2 reserved initial-header slots among8,288 full slots; body4,673/7,136 noncanonical events,0 reserved.72 full+72 body rank-trace wire checks passed, but0 ordinary full and0 ordinary body reencryptions. One numeric-mixed83 left book, repeated/truncated FI30 right book, midpoint41 update, full reset/c0 decoded/header16 carried; first-copy encoding only. [8 literal rows](../results/tier1_repeated_finnish_chaocipher_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_repeated_finnish_chaocipher_20261011/RESULT.json). |
 
 The right base is space plus A..Z,Å,Ä,Ö; the same
 normalized word supplies its unique in-base prefix, then the remaining base
@@ -959,7 +959,12 @@ functions from scripts/tier1_chaocipher_83_82.py (SHA0ef2641313b5cd03b0816012c34
 The old unique-character decoder's index-based wire assertion cannot be reused
 for a duplicated book. Preserve noncanonical positions explicitly rather than
 silently selecting another copy or repairing the plaintext. Known FI/EN,
-reserved-copy and carried-body controls must precede Eye access.
+reserved-copy and carried-body controls preceded Eye access:664 independent
+position-update checks,40 FI/EN/space full/body roundtrips and8 each
+prefix/reset/isomorph and later-copy/reserved/header/body negative controls.
+Execution source and all6 ignored artifacts are pinned in the
+[import note](../results/tier1_repeated_finnish_chaocipher_20261011/IMPORT_NOTE.md);
+no post-Eye source edits.
 
 The ledger/map preflight finds stationary homophone pools and unique-right
 Chaocipher, but no exact repeated moving-right-book trial. This is a changing
@@ -967,6 +972,66 @@ label-to-character map, so the stationary depth-one pool exclusions do not
 apply. It is an invented one-key hypothesis, with no Noita authorship claim.
 The1,018 unread cyclic constructions remain recorded rather than becoming a
 new parameter or score menu. No Tier2 work is authorized by these null readings.
+
+### Independent letter-seeded GAK shuffles - completed direct attempt
+
+| Hypothesis / independent keys | Expected observation | Cheap test / current result |
+| --- | --- | --- |
+| One literal lore word hashes into an initial83-card deck and a separate shuffle for each Finnish character;1 supplied word. | A fixed word yields coherent FI/EN and ordinary re-encryption. Holding the emitted card prevents adjacent repeats; identical plaintext actions preserve conditional label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all72 metadata/header15/body/prefix diagnostics read,0 coherent. All72 halted at a header rank>30;0 full/body candidates.46 supported characters in11 nonempty prefixes,61 empty prefixes, longest7;72 invalid slots and8,098 STATE_UNKNOWN among8,216 retained plaintext slots. Prefix/terminal checks include61 empty cases;0 body checks. [8 literal rows](../results/tier1_letter_crc_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_letter_crc_xgak_20261011/RESULT.json), [capacity clarification](../results/tier1_letter_crc_xgak_20261011/INSPECTION_NOTE.json). |
+
+This is a new literal key recipe, distinct from the old continuous83-row
+sampler expansion and fixed shared-B deck. Seed=1+CRC mod2147483646,
+PM advance16807*state mod2147483647 before every draw, including size1;
+draw=-int(float(size)*(float(state)*-4.656612875e-10)). For physical
+r1..30 assigned by keyword-mixed space+A..Z+ÅÄÖ,
+Q_r starts with r followed by independently sampled other82 positions.
+Each ciphertext label identifies its current deck rank; rank0 or>30 is
+unsupported and leaves the remainder STATE_UNKNOWN. Reading and reencrypting
+a valid prefix does not validate a whole message or a body after a bad header.
+
+This per-letter seed derivation is invented; no authenticated Noita rule,
+October seed convention or authorship claim follows. Tier1 has no fitted keys,
+scoring menu, null or p-value. Primary helper bytes and known supplied-key
+controls were recorded before Eye access:80 known FI/EN/space/empty
+roundtrips,8 carried-body checks, separate PM removal/transition controls and
+24 rank0/31/82 halt negatives. Eight distinct tuples match8 prior initial
+decks but0 prior character-transition tables. The execution snapshot and
+all7 ignored artifacts are unchanged and pinned in the
+[import note](../results/tier1_letter_crc_xgak_20261011/IMPORT_NOTE.md).
+No post-Eye edits or trial rerun. The hashes agent owned only
+scripts/tier1_letter_crc_xgak.py and its result folder in its separate task
+worktree. Root owns docs/import/Git. No new source search or Tier2 work.
+
+### Next direct idea - multiplicative plaintext autokey (queued)
+
+| Hypothesis / independent keys | Expected observation | Cheap test / current result |
+| --- | --- | --- |
+| Plaintext changes a hidden nonzero multiplier as well as the current label rank;1 starter word. | The same supplied keyword gives coherent FI/EN under one invertible rule, with ordinary full/carried-body re-encryption. Nonzero steps prevent adjacent repeats; common actions preserve a conditional affine label isomorph. | **UNCLEAR - queued only;0 executions**:first8 established lore starters, one numeric-mixed83 label order D and keyword-mixed Finnish29+space P. Letter steps +1..+15,-15..-1; multiplier updates a*=2^z mod83. Metadata c0 supplies initial rank; c1 onward consumes header15 and carries into body at c16. Unsupported increments halt without a repaired transition. |
+
+The read-only planning pass proposed one distinct rule, not three filler
+variants; no source fetch, Eye values, tests or files were produced by that
+agent. Root selected this one-key hypothesis for the next cheap attempt.
+For normalized uppercase NFC keyword K, D is the existing numeric_mixed83
+order and R its inverse. P deduplicates K then appends unused characters in
+base order A..Z,space,Å,Ä,Ö. The30 characters receive
+z=[1..15,-15..-1] in that order. Initial a=1+(sum(ord(ch) for ch in K) mod82),
+r=R(c0). Encode z by r'=(r+a*z) mod83, emit D[r'], then
+r=r', a=(a*pow(2,z,83)) mod83. Decode v=(R(c)-r)*pow(a,-1,83) mod83;
+only the30 declared signed residues are ordinary plaintext. Negative
+exponents use modular inverses. One forward/reset rule per original message;
+c0 is metadata, header=c1..c15, body starts c16 with carried state.
+
+This differs from the ledger's stationary current/previous label coordinates,
+additive lag-L plaintext masks and fixed letter-specific shuffle rows.
+It does not reopen their exclusions or solver work. The construction is
+invented, with no authored Noita, flatness or mod101 claim. Known supplied-key
+FI/EN, space, halt and carried-body controls must precede Eye access.
+Nonzero a*z prohibits repeats. Actions +3,+10 allow A-B-A because
+3*a+10*8*a=83*a. For the same action sequence and plaintext book,
+a multiplier ratio lambda gives r2=lambda*r1+beta, hence a fixed
+D-conjugate output substitution; observed Eye plaintext equality is not
+assumed. Verify these properties as implementation controls, not a new
+research-map proof or independent review.
 
 ### Different plaintext units — completed cheap direct attempts
 

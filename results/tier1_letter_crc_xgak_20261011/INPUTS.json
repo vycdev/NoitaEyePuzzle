@@ -1,0 +1,229 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "pre-Eye controls passed",
+  "family": "independently letter-CRC seeded FI30 XGAK",
+  "rule": {
+    "keys": "Only first8 literal NFC UTF8 starter words; one independent supplied word/row, one setting",
+    "P": "Canonical SPACE+A..Z+\u00c5\u00c4\u00d6 with deduplicated normalized uppercase keyword prefix",
+    "D": "1+CRC-BZIP2(literal K UTF8)%2147483646; PM removal shuffle ascending0..82",
+    "Q": "For character p at r1..30: reset seed=1+CRC-BZIP2(K_UTF8+NUL+p_UTF8)%2147483646; Qr=(r,)+removal_shuffle(ascending other indices)",
+    "draw": "Advance16807*state mod2147483647 before every draw; -int(float(size)*(float(state)*-4.656612875e-10)); size1 included",
+    "metadata": "c0 not plaintext; swap observed c0 into initial deck index0",
+    "decode": "c1 onward: rank r1..30 displays P[r-1], newD[j]=oldD[Qr[j]], emitted card held at0",
+    "invalid": "First rank0/>30 halts update; that slot INVALID_RANK/U+FFFD, every remaining slot STATE_UNKNOWN/U+FFFD; no artificial invalid rows",
+    "frame": "Canonical forward/reset per message;15 decoded header slots c1..c15, carried BODY begins c16; no reset",
+    "success": "Sustained coherent FI/EN plus exact ordinary re-encryption; no scorer/null/pvalue/menu",
+    "limits": "Invented per-letter CRC expansion and metadata rule; unverified October sampler identity. No universal observed-isomorphism/flatness/mod101 assertion"
+  },
+  "owned_paths": [
+    "scripts/tier1_letter_crc_xgak.py",
+    "results/tier1_letter_crc_xgak_20261011/**"
+  ],
+  "root_exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_game_seeded_keyword_autokey.py",
+    "scripts/tier1_game_seeded_xgak.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "results/tier1_game_seeded_xgak_20261010/INPUTS.json",
+    "results/tier1_game_seeded_xgak_20261010/RESULT.json",
+    "results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md",
+    "data/derived/messages.json"
+  ],
+  "input_manifest": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 188566,
+      "sha256": "973f9e9a4d0f231fff6f6365d297da2e4f28980b4724303ee5f67a410cd9406c",
+      "canonical_LF_sha256": "973f9e9a4d0f231fff6f6365d297da2e4f28980b4724303ee5f67a410cd9406c"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_game_seeded_keyword_autokey.py": {
+      "path": "scripts/tier1_game_seeded_keyword_autokey.py",
+      "bytes": 35397,
+      "sha256": "f84d1ff366bce42dc64da037b9286beace2717159c4f25cfc0bd7b02349f24e4",
+      "canonical_LF_sha256": "f84d1ff366bce42dc64da037b9286beace2717159c4f25cfc0bd7b02349f24e4"
+    },
+    "scripts/tier1_game_seeded_xgak.py": {
+      "path": "scripts/tier1_game_seeded_xgak.py",
+      "bytes": 30740,
+      "sha256": "9e0b18b590c768a91fd4d5059ca145e8ba4f76d83d949e82792ace85d7244b33",
+      "canonical_LF_sha256": "9e0b18b590c768a91fd4d5059ca145e8ba4f76d83d949e82792ace85d7244b33"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "results/tier1_game_seeded_xgak_20261010/INPUTS.json": {
+      "path": "results/tier1_game_seeded_xgak_20261010/INPUTS.json",
+      "bytes": 42393,
+      "sha256": "dadc36c21844c30d3c171ac059fa128732b8cef8da4d4d8b0498a46fdfded226",
+      "canonical_LF_sha256": "db00808d02617824b4d9d498b84dcb69e019cfe808aded4d3bb22d393fcded1d"
+    },
+    "results/tier1_game_seeded_xgak_20261010/RESULT.json": {
+      "path": "results/tier1_game_seeded_xgak_20261010/RESULT.json",
+      "bytes": 14290,
+      "sha256": "ef732f15e97fdca913f561ac3dba8d876f411d41e0be7de4c9156dae2df24767",
+      "canonical_LF_sha256": "d540c71408413950dbe3cdcef5df5688d4ab0871f33b35e1bb06d088bb369fec"
+    },
+    "results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md",
+      "bytes": 1152,
+      "sha256": "a4e3c861fbbae061bf78b1cd00455d690804d5f110d50cfcf11fc87b7af88519",
+      "canonical_LF_sha256": "6d38f323cc6177d0f801b0c12dce02e284cdc2862c23fd3b6ba33e7370b9de6f"
+    }
+  },
+  "source_AST_pins": {
+    "scripts/tier1_game_seeded_keyword_autokey.py": "3d9eab837abd90e688fa14c196d1610fe3aa67892b74b0cf8c0fbc4987a9f2c2",
+    "scripts/tier1_game_seeded_xgak.py": "0075d215d225cbfc776bd2cc1680b171c9118601d31b513a811a3844c6f46e0f"
+  },
+  "execution_source": {
+    "path": "scripts/tier1_letter_crc_xgak.py",
+    "bytes": 20041,
+    "sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df",
+    "canonical_LF_sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df"
+  },
+  "controls": {
+    "CRC_BZIP2_vectors": true,
+    "independent_PM_removal_oracle_size1": true,
+    "known_key_empty_space_FI_EN_roundtrips": 80,
+    "carried_header15_body_controls": 8,
+    "independent_transition_oracle": true,
+    "no_adjacent_repeat_controls": 80,
+    "shared_prefix_controls": 8,
+    "conditional_label_conjugacy_controls": 8,
+    "invalid_rank0_31_82_halt_controls": 24,
+    "failed_header_no_body_check": true,
+    "before_Eye_values": true,
+    "not_blind_recovery": true
+  },
+  "old_comparison": {
+    "old_deck_row_recipes": 32,
+    "old_framed_cases": 256,
+    "same_initial_D": [
+      {
+        "new_key": "K0001",
+        "old_key": "K0001",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0002",
+        "old_key": "K0002",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0003",
+        "old_key": "K0003",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0004",
+        "old_key": "K0004",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0005",
+        "old_key": "K0005",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0006",
+        "old_key": "K0006",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0007",
+        "old_key": "K0007",
+        "old_recipe": 2
+      },
+      {
+        "new_key": "K0008",
+        "old_key": "K0008",
+        "old_recipe": 2
+      }
+    ],
+    "same_all_Q1_to_Q30": [],
+    "same_D_FI30_character_actions": [],
+    "exact_whole_rule_byte_equivalent": 0,
+    "scope": "Old continuous83-row rules have different character positions/inventory and decoded c0. Initial D coincidence alone is not duplicate."
+  },
+  "literal_rows": [
+    {
+      "id": "K0001",
+      "literal": "lumikki",
+      "normalized": "LUMIKKI"
+    },
+    {
+      "id": "K0002",
+      "literal": "Kolmisilm\u00e4",
+      "normalized": "KOLMISILM\u00c4"
+    },
+    {
+      "id": "K0003",
+      "literal": "Noita",
+      "normalized": "NOITA"
+    },
+    {
+      "id": "K0004",
+      "literal": "Sampo",
+      "normalized": "SAMPO"
+    },
+    {
+      "id": "K0005",
+      "literal": "Kalevala",
+      "normalized": "KALEVALA"
+    },
+    {
+      "id": "K0006",
+      "literal": "V\u00e4in\u00e4m\u00f6inen",
+      "normalized": "V\u00c4IN\u00c4M\u00d6INEN"
+    },
+    {
+      "id": "K0007",
+      "literal": "Ilmarinen",
+      "normalized": "ILMARINEN"
+    },
+    {
+      "id": "K0008",
+      "literal": "Louhi",
+      "normalized": "LOUHI"
+    }
+  ],
+  "distinct_D_P_Q": 8,
+  "derived_aliases": [],
+  "duplicate_check": "Exact root IDEAS/map preflight: prior continuously sampled rows differ; no exact per-character K+NUL+p reset rule found.",
+  "regenerate": [
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage run",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --out results/tier1_letter_crc_xgak_20261011 --stage read --start 0 --stop 4",
+    "After reading use --stage mark --start 0 --stop 4; repeat --start 4 --stop 8 and --stage finalize. Manual reading is not automated."
+  ],
+  "dependencies": "Python stdlib; only pinned guarded crc_bzip2/draw/removal_shuffle/encrypt_positions AST defs",
+  "limits": [
+    "All nine public already exposed; no blindness.",
+    "Per-letter CRC linkage, metadata swap and October sampler identity unverified; no authored Eye claim.",
+    "Eight keys/one setting only; no family exclusion, score/corpus/null/p-value or fitting."
+  ]
+}

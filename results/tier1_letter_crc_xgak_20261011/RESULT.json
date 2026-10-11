@@ -1,0 +1,305 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "family": "independently letter-CRC seeded FI30 XGAK",
+  "status": "NOTHING - all72 retained FULL/prefix diagnostics read",
+  "literal_keys": 8,
+  "settings_per_key": 1,
+  "new_pairs": 8,
+  "message_executions": 72,
+  "distinct_D_P_Q": 8,
+  "ordinary_all_valid_full": 0,
+  "ordinary_all_valid_body": 0,
+  "ordinary_supported_prefix_terminal_checks": 72,
+  "ordinary_carried_body_prefix_checks": 0,
+  "invalid_events": 72,
+  "invalid_rank0": 0,
+  "invalid_rank_above30": 72,
+  "header_failures": 72,
+  "body_failures": 0,
+  "retained_full_plaintext_slots": 8216,
+  "retained_header15_slots": 1080,
+  "retained_body_slots": 7136,
+  "c0_metadata_values": 72,
+  "supported_prefix_slots": 46,
+  "INVALID_RANK_slots": 72,
+  "STATE_UNKNOWN_slots": 8098,
+  "longest_supported_prefix": 7,
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "execution_source": {
+    "path": "scripts/tier1_letter_crc_xgak.py",
+    "bytes": 20041,
+    "sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df",
+    "canonical_LF_sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df"
+  },
+  "rule": {
+    "keys": "Only first8 literal NFC UTF8 starter words; one independent supplied word/row, one setting",
+    "P": "Canonical SPACE+A..Z+\u00c5\u00c4\u00d6 with deduplicated normalized uppercase keyword prefix",
+    "D": "1+CRC-BZIP2(literal K UTF8)%2147483646; PM removal shuffle ascending0..82",
+    "Q": "For character p at r1..30: reset seed=1+CRC-BZIP2(K_UTF8+NUL+p_UTF8)%2147483646; Qr=(r,)+removal_shuffle(ascending other indices)",
+    "draw": "Advance16807*state mod2147483647 before every draw; -int(float(size)*(float(state)*-4.656612875e-10)); size1 included",
+    "metadata": "c0 not plaintext; swap observed c0 into initial deck index0",
+    "decode": "c1 onward: rank r1..30 displays P[r-1], newD[j]=oldD[Qr[j]], emitted card held at0",
+    "invalid": "First rank0/>30 halts update; that slot INVALID_RANK/U+FFFD, every remaining slot STATE_UNKNOWN/U+FFFD; no artificial invalid rows",
+    "frame": "Canonical forward/reset per message;15 decoded header slots c1..c15, carried BODY begins c16; no reset",
+    "success": "Sustained coherent FI/EN plus exact ordinary re-encryption; no scorer/null/pvalue/menu",
+    "limits": "Invented per-letter CRC expansion and metadata rule; unverified October sampler identity. No universal observed-isomorphism/flatness/mod101 assertion"
+  },
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 20041,
+      "sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df",
+      "canonical_LF_sha256": "ab812ca34a68ba61db0abf67f5d066085105096ff3939405fe77d19c81d351df"
+    },
+    "generated/GUARDED_DEFS.py": {
+      "path": "generated/GUARDED_DEFS.py",
+      "bytes": 943,
+      "sha256": "d75f6050f06673e649da17f0c4cdad4b68a49046a278549b4fff7624e4903e5f",
+      "canonical_LF_sha256": "d75f6050f06673e649da17f0c4cdad4b68a49046a278549b4fff7624e4903e5f"
+    },
+    "generated/KEY_TABLES.json": {
+      "path": "generated/KEY_TABLES.json",
+      "bytes": 279106,
+      "sha256": "f3501498a07a488a6772e94c033fd0106340fec5793b37d58d4bfcbabcd1eadb",
+      "canonical_LF_sha256": "f3501498a07a488a6772e94c033fd0106340fec5793b37d58d4bfcbabcd1eadb"
+    },
+    "generated/CONTROLS.json": {
+      "path": "generated/CONTROLS.json",
+      "bytes": 461,
+      "sha256": "46bb9463cda576b072adf313c99eef226fd9e6cdd6b5dee24df856bd760e10ed",
+      "canonical_LF_sha256": "46bb9463cda576b072adf313c99eef226fd9e6cdd6b5dee24df856bd760e10ed"
+    },
+    "generated/OLD_COMPARISON.json": {
+      "path": "generated/OLD_COMPARISON.json",
+      "bytes": 1038,
+      "sha256": "67de515dd4957475d3fccc293a1c5c207fe310087cb2e9fbd7911aeea43444a0",
+      "canonical_LF_sha256": "67de515dd4957475d3fccc293a1c5c207fe310087cb2e9fbd7911aeea43444a0"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 455369,
+      "sha256": "b2642c7240b95d47f4c9671a57a3f13a7820cd02e309aa99d0c5df5f59cdffd1",
+      "canonical_LF_sha256": "b2642c7240b95d47f4c9671a57a3f13a7820cd02e309aa99d0c5df5f59cdffd1"
+    },
+    "generated/INSPECTION.json": {
+      "path": "generated/INSPECTION.json",
+      "bytes": 568,
+      "sha256": "042230514facb8792a13855d8a2f4a765af9af48c8f378b48fa14f04d12eeab4",
+      "canonical_LF_sha256": "042230514facb8792a13855d8a2f4a765af9af48c8f378b48fa14f04d12eeab4"
+    }
+  },
+  "regenerate": [
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --root . --out results/tier1_letter_crc_xgak_20261011 --stage run",
+    "python -X utf8 scripts/tier1_letter_crc_xgak.py --out results/tier1_letter_crc_xgak_20261011 --stage read --start 0 --stop 4",
+    "After reading use --stage mark --start 0 --stop 4; repeat --start 4 --stop 8 and --stage finalize. Manual reading is not automated."
+  ],
+  "limits": [
+    "All nine public already exposed; no blindness.",
+    "Per-letter CRC linkage, metadata swap and October sampler identity unverified; no authored Eye claim.",
+    "Eight keys/one setting only; no family exclusion, score/corpus/null/p-value or fitting."
+  ],
+  "read_keys": 8,
+  "read_full_metadata_header15_body_outputs": 72,
+  "coherent_passages": 0,
+  "key_rows": [
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0001",
+      "literal": "lumikki",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 0,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0002",
+      "literal": "Kolmisilm\u00e4",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 0,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0003",
+      "literal": "Noita",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 2,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0004",
+      "literal": "Sampo",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 0,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0005",
+      "literal": "Kalevala",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 0,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0006",
+      "literal": "V\u00e4in\u00e4m\u00f6inen",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 0,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0007",
+      "literal": "Ilmarinen",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        3,
+        3,
+        3,
+        6,
+        8,
+        6,
+        8,
+        8,
+        8
+      ],
+      "supported_prefix_slots": 44,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    },
+    {
+      "family": "independently letter-CRC seeded FI30 XGAK",
+      "key_id": "K0008",
+      "literal": "Louhi",
+      "independent_keywords": 1,
+      "settings": 1,
+      "status": "NOTHING within inspected literal rule",
+      "full_diagnostics_read": 9,
+      "first_bad_observed_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supported_prefix_slots": 0,
+      "all_valid_full": 0,
+      "supported_prefix_terminal_deck_checks": 9,
+      "all_valid_body": 0
+    }
+  ]
+}
