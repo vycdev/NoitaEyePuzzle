@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING - fixed eligible whole cribs incompatible",
+  "nominal_attempts": 464,
+  "eligible_attempts": 178,
+  "ineligible_attempts": 286,
+  "ineligible_reason_counts": {
+    "unsupported_word": 0,
+    "unsupported_crib": 264,
+    "crib_exceeds_fixed_shared_capacity": 58
+  },
+  "whole_group_crib_attempts": 178,
+  "message_crib_decodes": 534,
+  "whole_group_crib_hits": 0,
+  "distinct_complete_candidate_keys": 0,
+  "deduplicated_crib_hit_aliases": 0,
+  "all9_candidate_runs": 0,
+  "full_candidate_message_decodes": 0,
+  "ordinary_full_checks": 0,
+  "ordinary_carried_body_checks": 0,
+  "decoded_full_slots": 0,
+  "decoded_header_slots": 0,
+  "decoded_body_slots": 0,
+  "historical_supplied_word_credit": 0,
+  "literal_keywords": 1,
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "execution_source": {
+    "path": "scripts/tier1_crib_chaocipher_rotation.py",
+    "bytes": 24699,
+    "sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323",
+    "canonical_LF_sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323"
+  },
+  "fixed_rule": "L[i]=P.index(A[i]);Rrho[i]=A[(i+rho)%83];A=stableunique(LUMIKKI+exact orderedP);encrypt right index j to left[j],decrypt left index j to right[j];left rotate j then move index1 to final41;right rotate j+1 then move index2 to final41",
+  "framing": "c0 ignored metadata;c1 first plaintext phase0;reset books per message;header15 carried;body starts c16;full forward;no reserved index/padding/dropping",
+  "primary_source": {
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "publication": "2010-07-02",
+    "displayed_update": "2010-07-30",
+    "printed_pages": "3-6",
+    "text_verified": true,
+    "screenshot_calls": "printed pages4 and6 requested; no usable pixels returned, so no visual-verification claim",
+    "remote_code_executed": false
+  },
+  "limitations": [
+    "Keyword-book recipe and midpoint41 adaptation are invented assumptions, not Noita-authored or historical83 rules.",
+    "Every crib is GENERATED GUESS, not a source quote, answer, or independent plaintext confirmation.",
+    "First crib character imposes rho; remaining whole crib is the actual compatibility check.",
+    "Identical ciphertext openings reuse identical constraints; three matching openings are not independent confirmation.",
+    "All83 positions ordinary; cipher permits repeated adjacent labels and explains neither flatness nor mod101.",
+    "Conditional deterministic prefix compatibility does not establish an explanation for actual Eye isomorphs.",
+    "All nine messages previously exposed; no blinding, null, p-value, scorer, fitted solver, or family exclusion.",
+    "Zero historical supplied-word credit; this is a new fixed83 crib-derived rotation combination only."
+  ],
+  "regeneration": [
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage run",
+    "If candidates exist: read every saved full/header/body with --stage read, then --stage mark only after actual reading; --stage finalize."
+  ],
+  "candidate_keys_actually_read": 0,
+  "full_outputs_actually_read": 0,
+  "header15_outputs_actually_read": 0,
+  "carried_body_outputs_actually_read": 0,
+  "coherent_passages": 0,
+  "unread_candidate_ids": [],
+  "empty_candidate_note": "Zero whole-crib hits means zeroall9decodes/reads; capacity skips remain UNCLEAR, no invented read credit.",
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 24699,
+      "sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323",
+      "canonical_LF_sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323"
+    },
+    "generated/CONTROLS.json": {
+      "path": "generated/CONTROLS.json",
+      "bytes": 1739,
+      "sha256": "9a7c91fa8ba10319a66812d4a61119f7d89f61549c31e8c4222347799ce97814",
+      "canonical_LF_sha256": "9a7c91fa8ba10319a66812d4a61119f7d89f61549c31e8c4222347799ce97814"
+    },
+    "generated/DECLARED_ATTEMPTS.json": {
+      "path": "generated/DECLARED_ATTEMPTS.json",
+      "bytes": 445141,
+      "sha256": "08cfa7a19880089bdb44a0af283fc6b1b057df5551f53c909df0bd811e4c1725",
+      "canonical_LF_sha256": "08cfa7a19880089bdb44a0af283fc6b1b057df5551f53c909df0bd811e4c1725"
+    },
+    "generated/ATTEMPTS.json": {
+      "path": "generated/ATTEMPTS.json",
+      "bytes": 834501,
+      "sha256": "6461f175840fa123381f444cf0210a3c3dff34eadee3509fb01af086d1370b1e",
+      "canonical_LF_sha256": "6461f175840fa123381f444cf0210a3c3dff34eadee3509fb01af086d1370b1e"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "canonical_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "generated/INSPECTION.json": {
+      "path": "generated/INSPECTION.json",
+      "bytes": 66,
+      "sha256": "0098e44b30531d633c9c6cfaa74ccaf00fe4e20712c7a8cdbe508a60bdde196b",
+      "canonical_LF_sha256": "0098e44b30531d633c9c6cfaa74ccaf00fe4e20712c7a8cdbe508a60bdde196b"
+    }
+  }
+}

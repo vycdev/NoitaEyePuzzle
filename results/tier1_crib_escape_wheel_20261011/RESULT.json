@@ -1,0 +1,206 @@
+{
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "screen": "One fixed prefix-coded affine wheel known-plaintext test",
+  "counts": {
+    "nominal_b_rows": 38512,
+    "summary_combinations": 464,
+    "dispositions": {
+      "UNSUPPORTED": 21912,
+      "CONTRADICTION": 9972,
+      "ENCODED_TOO_LONG": 6628
+    },
+    "eligible_group_crib_key_checks": 9972,
+    "three_message_check_instances": 29916,
+    "complete_crib_hits": 0,
+    "deduplicated_complete_keys": 0,
+    "candidate_full_message_decodes": 0,
+    "candidate_message_reads": 0,
+    "supplied_word_pairs": 0,
+    "scale_grammar_checks": 82,
+    "scale_message_grammar_parses": 738,
+    "all9_valid_scales": 0,
+    "scale_valid_message_frame_total": 203,
+    "grammar_scope": "Exact prefix code, all82 scales, arbitrary b0..82 and fixed83 alphabet order; c2 start/completely closed streams only",
+    "all_scales_have_fullmessage_obstruction": true,
+    "ordinary_valid_full_reencryptions": 0,
+    "ordinary_valid_context_body_reencryptions": 0,
+    "candidate_raw_encoding_events": 0,
+    "candidate_decoded_characters": 0,
+    "candidate_UNKNOWN_units": 0,
+    "candidate_unparsed_raw_events": 0,
+    "ciphertext_accesses": 1,
+    "nulls": 0,
+    "scorers": 0,
+    "unknown_key_solver_runs": 0,
+    "source_fetches": 0
+  },
+  "source": {
+    "path": "scripts/tier1_crib_escape_wheel.py",
+    "bytes": 37926,
+    "sha256": "4315269374b94d92aef100b2abf46d58550f7aae94faddacb73662b526d7e086",
+    "canonical_LF_sha256": "4315269374b94d92aef100b2abf46d58550f7aae94faddacb73662b526d7e086"
+  },
+  "controls": "PASS four exact identifiable key/full-text recoveries plus all83/escape/invalid/header-carry oracles",
+  "assumptions": {
+    "cipher": "Invented prefix-coded affine wheel; not a published or Noita encoder",
+    "modulus": 83,
+    "coordinates": "identity canonical labels0..82; no permutation",
+    "plaintext": "Exact fixed registry index p0..82; unsupported crib characters never replaced",
+    "code": "q=(p+b)%83; q0..80 -> [q+1], q81 -> [82,1], q82 -> [82,2]",
+    "wire": "c_next=(c_prev+inv(a)*abstract_step)%83; nonzero a1..82",
+    "derived_key": "For each b0..82, a=first_encoded_crib_step*inv(first_observed_gap)%83; verify every encoded step in all3 group messages",
+    "independent_unknown_key_entries": 0,
+    "unidentified_permutations": 0,
+    "frame": "c0_metadata_c1_initial_wheel_first_text_c2_header_completion_lt16_body_ge16_full_forward",
+    "metadata": [
+      "c0 ignored; no plaintext",
+      "c1 observed initial wheel state; no plaintext"
+    ],
+    "plaintext_start": "First code event is raw c2; no virtual prior plaintext/state",
+    "header": "Raw events c2..c15:14; character belongs to raw index where its code completes",
+    "body": "Raw c16 onwards; carries previous label and pending escape from c15; variable character count",
+    "reset": "Same(a,b,alphabet) but each original message starts at its own observed c1; parser starts not pending",
+    "invalid": "After82 only1/2 legal; invalid0/escape target or trailing82 is explicit UNKNOWN/HALT; later raw events remain counted/unparsed, never repaired/restarted",
+    "crib_normalization": "NFC,uppercase,NFC,collapse Unicode whitespace to U+0020,strip outer whitespace; preserve diacritics/punctuation",
+    "crib_source": "8 exact GENERATED GUESS entries;0 historical supplied-word credit",
+    "groups": [
+      {
+        "id": "A",
+        "messages": [
+          "east1",
+          "west1",
+          "east2"
+        ],
+        "shared_encoded_event_capacity": 23
+      },
+      {
+        "id": "B",
+        "messages": [
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "shared_encoded_event_capacity": 19
+      }
+    ],
+    "success": "Substantive coherent uncribbed FI/EN under one reproducible fully identified key, with ordinary valid-text reencryption; CRIB HIT alone is compatibility",
+    "guarantees": [
+      "All83 plaintext values encodable",
+      "every emitted step nonzero so noadjacent label repeat"
+    ],
+    "isomorph_limit": "Equal abstract steps under same a give translations conditional on starting state; no universal actual Eye isomorph/flatness/mod101 explanation",
+    "grammar_necessary_check": "All82 nonzero a xall9 full c2-start streams; independent of b/P, pending state carried through raw c16; only raw grammar verdicts, not plaintext reads",
+    "no_menu": [
+      "No reversed reading",
+      "No offsets/body resets",
+      "No altered code",
+      "No fitted labels/scorer/null/pvalue/solver"
+    ]
+  },
+  "grammar_necessary_conclusion": "All82 nonzero a values fail complete grammar in at least one original message; exact full-stream grammar/framing incompatible for every b/alphabet.",
+  "candidate_keys": [],
+  "actual_reading": {
+    "status": "NO_CANDIDATES",
+    "read_candidates": [],
+    "read_message_outputs": 0
+  },
+  "unread_candidate_ids": [],
+  "reading_claim": "Zero reading if no complete crib hit; parser-only passes are not plaintext decodes. Unread candidates remain UNCLEAR.",
+  "limits": [
+    "Only29 fixed alphabets/eight generated guesses/two opening groups/exact b0..82 derivation under identity label coordinates.",
+    "No claims for other escape codes, resets, raw offsets, alphabets, nonlinear key families or plaintext.",
+    "Whole-group matches consume reused equal opening constraints; they are not independent corroboration.",
+    "SIGNAL requires sustained coherent uncribbed text and ordinary reencryption; a crib fit or printable output does not solve messages."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 37926,
+      "sha256": "4315269374b94d92aef100b2abf46d58550f7aae94faddacb73662b526d7e086",
+      "canonical_LF_sha256": "4315269374b94d92aef100b2abf46d58550f7aae94faddacb73662b526d7e086"
+    },
+    {
+      "path": "generated/CONTROL_RECEIPT.json",
+      "bytes": 2264,
+      "sha256": "e1ec8164b44cf5b2a48a3a247fb3836736d0534823b53365529eb7b981667899",
+      "canonical_LF_sha256": "e1ec8164b44cf5b2a48a3a247fb3836736d0534823b53365529eb7b981667899"
+    },
+    {
+      "path": "generated/FIXED_ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/FIXED_CRIBS.json",
+      "bytes": 2242,
+      "sha256": "949ea353c3d018e2933706d26ad5a02d7058dec29097fd0edb9aa090e2050a9a",
+      "canonical_LF_sha256": "949ea353c3d018e2933706d26ad5a02d7058dec29097fd0edb9aa090e2050a9a"
+    },
+    {
+      "path": "generated/ASSUMPTIONS.json",
+      "bytes": 2736,
+      "sha256": "a1e4f348cf27fad28a9360c67c4d712d25370cf71fff8d76370812c41ce89494",
+      "canonical_LF_sha256": "a1e4f348cf27fad28a9360c67c4d712d25370cf71fff8d76370812c41ce89494"
+    },
+    {
+      "path": "generated/MESSAGE_ACCESS_RECEIPT.json",
+      "bytes": 664,
+      "sha256": "138e784a50e1337090f0830b4636845b8d5fa9dcba0fc9e067eaabe405ce817e",
+      "canonical_LF_sha256": "138e784a50e1337090f0830b4636845b8d5fa9dcba0fc9e067eaabe405ce817e"
+    },
+    {
+      "path": "generated/PARSER_VALIDITY.json",
+      "bytes": 263803,
+      "sha256": "65bce8621ab4260610ff21fb06dc2dc1edc376119bf9ccf98dff168ea569ad0c",
+      "canonical_LF_sha256": "65bce8621ab4260610ff21fb06dc2dc1edc376119bf9ccf98dff168ea569ad0c"
+    },
+    {
+      "path": "generated/ATTEMPTS.json.gz",
+      "bytes": 1106094,
+      "sha256": "fd84a2fc8db2c78bb59f3ac9b4b8285d4c6ef10783707d5b0b8c6af1293d85f5",
+      "canonical_LF_sha256": "97ed43d22aad7355c5d2c54e4f5898ac901a9b750da3e5ce1f02f64442cd58e9"
+    },
+    {
+      "path": "generated/ATTEMPT_SUMMARY.json",
+      "bytes": 91330,
+      "sha256": "a1551e9f6417a3116fae8ed54d5c7af7af1a7df59152c58ec84040e6083e6fda",
+      "canonical_LF_sha256": "a1551e9f6417a3116fae8ed54d5c7af7af1a7df59152c58ec84040e6083e6fda"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json.gz",
+      "bytes": 23,
+      "sha256": "abc129be8d26e8d4afe9ce45f9d5a73c8ed9aa62810ca24ee789fe4581dc4a80",
+      "canonical_LF_sha256": "abc129be8d26e8d4afe9ce45f9d5a73c8ed9aa62810ca24ee789fe4581dc4a80"
+    },
+    {
+      "path": "generated/CANDIDATE_KEYS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "canonical_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "generated_total_bytes": 1585287,
+  "compact_rows": {
+    "path": "KEY_TRIAL_ROWS.md",
+    "bytes": 19162,
+    "sha256": "82c48595fa13c4fab541c77a7976192f1b90622a58bb5b29955f602f381ce37b",
+    "canonical_LF_sha256": "82c48595fa13c4fab541c77a7976192f1b90622a58bb5b29955f602f381ce37b"
+  },
+  "scope_regeneration": {
+    "path": "SCOPE_REGEN.md",
+    "bytes": 1826,
+    "sha256": "b8f982b475e6a215f623ec9f88af346855fd192267db4f3ea8c80bf991bffef9",
+    "canonical_LF_sha256": "b8f982b475e6a215f623ec9f88af346855fd192267db4f3ea8c80bf991bffef9"
+  },
+  "regeneration": [
+    "python scripts/tier1_crib_escape_wheel.py --root . --out <FRESH_OUTPUT> --stage prepare",
+    "python scripts/tier1_crib_escape_wheel.py --root . --out <FRESH_OUTPUT> --stage run",
+    "If candidate keys exist: --stage read --candidate EKEYnnnn; after actual human reading --stage mark --candidate EKEYnnnn --verdict NOTHING or SIGNAL",
+    "python scripts/tier1_crib_escape_wheel.py --root . --out <FRESH_OUTPUT> --stage finalize"
+  ],
+  "root_edits": 0,
+  "commits": 0,
+  "freeze_review_map": 0
+}

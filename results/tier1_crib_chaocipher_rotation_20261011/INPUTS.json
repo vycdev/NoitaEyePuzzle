@@ -1,0 +1,193 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "purpose": "Fixed83 literal LUMIKKI keyword-book Chaocipher crib-derived rotation screen.",
+  "owned_paths": [
+    "scripts/tier1_crib_chaocipher_rotation.py",
+    "results/tier1_crib_chaocipher_rotation_20261011/"
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/DECRYPTION_ASSUMPTIONS.md",
+    "notes/CRIB_ATTACK_PLAN.md",
+    "results/crib_preflight_20261011/RESULT.json",
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "results/chaocipher_rotation_source_20261011/CONTROL.json",
+    "data/derived/messages.json AFTER controls"
+  ],
+  "input_manifest": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 247001,
+      "sha256": "4109ce66a88101b4985d94244bf4a66ec0c1afec1c30e02938576ec492e302ed",
+      "canonical_LF_sha256": "4109ce66a88101b4985d94244bf4a66ec0c1afec1c30e02938576ec492e302ed"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/DECRYPTION_ASSUMPTIONS.md": {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    "notes/CRIB_ATTACK_PLAN.md": {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    "results/crib_preflight_20261011/RESULT.json": {
+      "path": "results/crib_preflight_20261011/RESULT.json",
+      "bytes": 15612,
+      "sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde",
+      "canonical_LF_sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde"
+    },
+    "results/plaintext_alphabets_20261011/ALPHABETS.json": {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    "results/chaocipher_rotation_source_20261011/CONTROL.json": {
+      "path": "results/chaocipher_rotation_source_20261011/CONTROL.json",
+      "bytes": 1472,
+      "sha256": "e506f2adf43877242f786feccbf23a594c4f49e924411b4617c5d61a112ee3b3",
+      "canonical_LF_sha256": "e506f2adf43877242f786feccbf23a594c4f49e924411b4617c5d61a112ee3b3"
+    }
+  },
+  "execution_source": {
+    "path": "scripts/tier1_crib_chaocipher_rotation.py",
+    "bytes": 24699,
+    "sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323",
+    "canonical_LF_sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323"
+  },
+  "primary_source": {
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "publication": "2010-07-02",
+    "displayed_update": "2010-07-30",
+    "printed_pages": "3-6",
+    "text_verified": true,
+    "screenshot_calls": "printed pages4 and6 requested; no usable pixels returned, so no visual-verification claim",
+    "remote_code_executed": false
+  },
+  "source_rule": "Equal current index selects ciphertext/plaintext. Rotate left book to used index; move index1 to index13. Rotate right book to used index and one extra; move index2 to index13. Same updates in either direction.",
+  "word": "LUMIKKI",
+  "word_normalization": "NFC uppercase; literal LUMIKKI unchanged",
+  "rule": "L[i]=P.index(A[i]);Rrho[i]=A[(i+rho)%83];A=stableunique(LUMIKKI+exact orderedP);encrypt right index j to left[j],decrypt left index j to right[j];left rotate j then move index1 to final41;right rotate j+1 then move index2 to final41",
+  "rotation_equation": "rho=(A.index(crib[0])-L.index(c1))mod83",
+  "midpoint": 41,
+  "framing": "c0 ignored metadata;c1 first plaintext phase0;reset books per message;header15 carried;body starts c16;full forward;no reserved index/padding/dropping",
+  "reserved_positions": [],
+  "success": "Whole unchanged crib in all3 group messages is CRIB HIT only. SIGNAL requires sustained coherent uncribbed FI/EN plus ordinary full/carried-body reencryption.",
+  "attempt_menu": {
+    "fixed_alphabet_orders": 29,
+    "fixed_cribs": 8,
+    "fixed_groups": 2,
+    "nominal_attempts": 464,
+    "eligible_attempts": 178,
+    "group_capacities": [
+      24,
+      20
+    ],
+    "literal_keywords": 1
+  },
+  "key_equivalence": "Complete word/P83/initialleft/initialright/rho/frame identity across cribs beforeall9run.",
+  "duplicate_scope": "Ledger/map checked before actual. Historical83/82 reserved-index and30-readable equal83 trials differ; no novelty or historical supplied-word credit.",
+  "controls": {
+    "status": "PASS before canonical Eye access",
+    "published26_vector": true,
+    "published_W_and_A_first_updates": true,
+    "independent_update_oracle_checks": 109,
+    "fresh_exact_rho_plaintext_recoveries": [
+      {
+        "alphabet": "P83-015",
+        "rho": 7,
+        "recovered_rho": 7,
+        "plaintext": "TERVETULOA MATKAAJA. TAMA ON OMA KOETEKSTI.",
+        "slots": 43,
+        "exact_plaintext": true,
+        "ordinary_full_and_carried_body": true
+      },
+      {
+        "alphabet": "P83-015",
+        "rho": 22,
+        "recovered_rho": 22,
+        "plaintext": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4. T\u00c4M\u00c4 ON KOETEKSTI.",
+        "slots": 40,
+        "exact_plaintext": true,
+        "ordinary_full_and_carried_body": true
+      },
+      {
+        "alphabet": "P83-015",
+        "rho": 48,
+        "recovered_rho": 48,
+        "plaintext": "WELCOME TO THE WORLD. This is a supplied key test.",
+        "slots": 50,
+        "exact_plaintext": true,
+        "ordinary_full_and_carried_body": true
+      },
+      {
+        "alphabet": "P83-015",
+        "rho": 81,
+        "recovered_rho": 81,
+        "plaintext": "A MESSAGE FOR YOU: 0123456789; \u00c5\u00c4\u00d6 \u00e5\u00e4\u00f6!",
+        "slots": 39,
+        "exact_plaintext": true,
+        "ordinary_full_and_carried_body": true
+      }
+    ],
+    "recoveries": 4,
+    "all83_ordinary_initial_indices": 83,
+    "sequential_all83_roundtrip": true,
+    "metadata0_82_ignored": true,
+    "per_message_reset": true,
+    "empty_frame": true,
+    "header15_carried_body_controls": 4,
+    "adjacent_repeat_counterexample": {
+      "alphabet": "P83-015",
+      "rho": 22,
+      "plaintext": "78",
+      "ciphertext": [
+        34,
+        34
+      ],
+      "conclusion": "Adjacent repeats are possible; model does not guarantee no-repeat output."
+    }
+  },
+  "limitations": [
+    "Keyword-book recipe and midpoint41 adaptation are invented assumptions, not Noita-authored or historical83 rules.",
+    "Every crib is GENERATED GUESS, not a source quote, answer, or independent plaintext confirmation.",
+    "First crib character imposes rho; remaining whole crib is the actual compatibility check.",
+    "Identical ciphertext openings reuse identical constraints; three matching openings are not independent confirmation.",
+    "All83 positions ordinary; cipher permits repeated adjacent labels and explains neither flatness nor mod101.",
+    "Conditional deterministic prefix compatibility does not establish an explanation for actual Eye isomorphs.",
+    "All nine messages previously exposed; no blinding, null, p-value, scorer, fitted solver, or family exclusion.",
+    "Zero historical supplied-word credit; this is a new fixed83 crib-derived rotation combination only."
+  ],
+  "regeneration": [
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage run",
+    "If candidates exist: read every saved full/header/body with --stage read, then --stage mark only after actual reading; --stage finalize."
+  ]
+}

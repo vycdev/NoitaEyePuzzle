@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "prepared_utc": "2026-10-11T15:20:56.737505+00:00",
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "raw_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "BOM_preserving_LF_bytes": 10655,
+      "BOM_preserving_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "raw_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "BOM_preserving_LF_bytes": 19642,
+      "BOM_preserving_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 245358,
+      "raw_sha256": "de296f6efd059a7293105a65c6d71f7e21f4ad4c67b5084f476252a282512f55",
+      "BOM_preserving_LF_bytes": 245358,
+      "BOM_preserving_LF_sha256": "de296f6efd059a7293105a65c6d71f7e21f4ad4c67b5084f476252a282512f55"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "raw_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "BOM_preserving_LF_bytes": 567890,
+      "BOM_preserving_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "raw_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "BOM_preserving_LF_bytes": 3025,
+      "BOM_preserving_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "raw_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "BOM_preserving_LF_bytes": 10325,
+      "BOM_preserving_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "results/crib_preflight_20261011/RESULT.json",
+      "bytes": 15612,
+      "raw_sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde",
+      "BOM_preserving_LF_bytes": 15612,
+      "BOM_preserving_LF_sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "BOM_preserving_LF_bytes": 78202,
+      "BOM_preserving_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/RESULT.json",
+      "bytes": 119056,
+      "raw_sha256": "cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813",
+      "BOM_preserving_LF_bytes": 119056,
+      "BOM_preserving_LF_sha256": "cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "raw_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "BOM_preserving_LF_bytes": 23643,
+      "BOM_preserving_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    }
+  ],
+  "owned_paths": [
+    "scripts/tier1_crib_affine_autokey.py",
+    "results/tier1_crib_affine_autokey_20261011/"
+  ],
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_affine_autokey.py",
+    "bytes": 30636,
+    "raw_sha256": "3160a695559e339fc218c29a6b2134d23d3f6d9710bbab8e1bae29ed77b270c8",
+    "BOM_preserving_LF_bytes": 30636,
+    "BOM_preserving_LF_sha256": "3160a695559e339fc218c29a6b2134d23d3f6d9710bbab8e1bae29ed77b270c8"
+  },
+  "source_snapshot": "generated/EXECUTED_SOURCE.py",
+  "equation": "p[t]=A*(y[t]-y[t-1])+B mod83, A=1..82, y[-1]=V, y[t]=c[t+1]",
+  "inverse": "y[t]=previous_y+inverse(A)*(p[t]-B) mod83, previous_y=V initially",
+  "recovery": "Earliest lexicographic pair1<=t<u with distinct untransformed F83 gap residues; A=(p[t]-p[u])*inverse(g[t]-g[u]) mod83; reject A0; B=p[t]-A*g[t]; V=y[0]-inverse(A)*(p[0]-B)",
+  "frame": {
+    "cipher_coordinates": "identity numerical0..82",
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "metadata_rule": "ignore c0; it does not supply V",
+    "first_plaintext_cipher_index": 1,
+    "first_plaintext_phase": 0,
+    "header_cipher_indices": "1..15",
+    "header_plaintext_slots": "0..14",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 15,
+    "body_entry_cipher_state": "actual y14=c15; same A,B, no reset",
+    "message_reset": "same complete A,B,V at c1 for each original message",
+    "padding": "none",
+    "dropped_slots": 0,
+    "trailing_rule": "one character per event",
+    "space_case_punctuation": "unchanged fixed registry; exact characters retained"
+  },
+  "normalization": "NFC,Unicode uppercase,NFC,collapse Unicode whitespace to U+0020,strip; preserve accents/punctuation",
+  "registry_ids": [
+    "P83-001",
+    "P83-002",
+    "P83-003",
+    "P83-004",
+    "P83-005",
+    "P83-006",
+    "P83-007",
+    "P83-008",
+    "P83-009",
+    "P83-010",
+    "P83-011",
+    "P83-012",
+    "P83-013",
+    "P83-014",
+    "P83-015",
+    "P83-016",
+    "P83-017",
+    "P83-018",
+    "P83-019",
+    "P83-020",
+    "P83-021",
+    "P83-022",
+    "P83-023",
+    "P83-024",
+    "P83-025",
+    "P83-026",
+    "P83-027",
+    "P83-028",
+    "P83-029"
+  ],
+  "registry_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+  "controls_before_Eye": "PASS",
+  "fresh_identifiable_controls": 4,
+  "pre_Eye_capacity": {
+    "nominal_attempts": 464,
+    "eligible_attempts": 178,
+    "capacity_skips": 286
+  },
+  "future_Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "duplicate_preflight": "Current ledger/map inspected. This fixed identity-coordinate affine gap identification with complete A,B,V under all29 registry orders/eight exact cribs was not previously executed. Earlier ordinary Vigenere/plaintext-autokey and unknown-coordinate families differ; no novelty/family exclusion claim.",
+  "key_equivalence": "Exact ordered alphabet plus exact(A,B,V) plus fixed frame; no finite-prefix aliases or fitted coordinate conjugacy.",
+  "gap_convention": "Raw canonical-coordinate signed differences are retained; distinct means distinct F83 residues, necessary for a defined inverse. No label remap or scale menu.",
+  "privacy": "All9 exposed; no private fixture, other generated sources, historical imports/CLI, solver, scorer, null, reviewer, freeze or source fetch."
+}

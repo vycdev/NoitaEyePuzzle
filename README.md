@@ -24,11 +24,16 @@ c0 as metadata and c1 as plaintext phase0. Each attempt records its cipher,
 adaptation, alphabet, derivation, actual key and framing using the
 [assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
 is a compatibility hit; readable uncribbed text supplies decryption evidence.
-Both screens are complete: **3,560 eligible combinations,0 consistent crib
-keys**;5,720 other combinations were ineligible. Four exact recovery controls
-passed per family. No candidate qualified for full-message decryption.
-[Every attempt](results/tier1_crib_known_plaintext_20261011/KEY_TRIAL_ROWS.md)
-links to complete assumptions, actual primers and contradiction positions.
+Five screens are complete: Vigenere, plaintext-autokey, affine
+ciphertext-autokey, a prefix-coded wheel and a LUMIKKI-derived Chaocipher
+rotation. **13,888 eligible combinations,0 consistent crib keys**;34,832 other
+rows were ineligible. Four exact recovery controls passed per family. No
+candidate qualified for full-message decryption. The prefix-coded wheel also
+fails a necessary grammar check at every one of its82 multipliers across the
+nine complete messages; that closes only its exact code/coordinates/framing.
+The [ledger](notes/IDEAS.md) links every assumption tuple, derived key,
+contradiction and regeneration receipt. Unknown ciphertext coordinates remain
+a separate identifiability problem; no missing key entries are guessed.
 These negatives apply only to the recorded combinations; the puzzle remains
 unsolved and the broader search remains active.
 

@@ -1,10 +1,54 @@
 Date: 2026-10-11 - continuing alphabet-first direct decryption; running day summary.
-Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and two crib screens with3,560 eligible checks; crib checks add0 supplied-word pairs.
+Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and five crib screens with13,888 eligible checks; separate escape grammar738 parses. Crib checks add0 supplied-word pairs.
 SIGNAL today: none; crib hits0, crib decryptions/reads0. Historical21,222 full outputs,144 metadata-framed bodies,216 halted-prefix diagnostics and108 reconstructed old decks read,0 coherent FI/EN; includes18,144 replay readings. No new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
-Next: use the fixed83 registry for a distinct, fully identified known-plaintext attack; Vigenere/plaintext-autokey periods/lags1..10 fail all eligible eight-crib combinations under the recorded framing. Pending82-symbol/key-only expansions paused; no user download is needed.
+Next: examine analytical crib constraints allowing arbitrary ciphertext coordinates, preserving unidentified entries rather than inventing a full key. Five fixed83 crib screens yield0 whole-crib matches; the exact escape grammar fails every scale across all nine. Pending82-symbol/key-only expansions paused; no user download is needed.
 
 # Idea ledger
+
+October11 next known-plaintext batch, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| An affine ciphertext-autokey wheel uses p[t]=A*(y[t]-y[t-1])+B mod83, A nonzero, with one virtual initial label V. Same29 fixed alphabets/eight generated cribs; c0 ignored,c1 first plaintext,header15/body carry,reset(A,B,V) per message. | Two distinct later crib gaps identify A,B; first crib character identifies V. Whole-crib consistency yields a complete decoder and readable uncribbed text. | NOTHING:178 eligible tuples all contradict at c4;286 capacity skips,534 complete message-specific(A,B,V) records,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads. Four exact controls PASS. [Imported receipt](../results/tier1_crib_affine_autokey_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_autokey_20261011/KEY_TRIAL_ROWS.md). No universal no-repeat guarantee: plaintext value B would repeat a label. |
+| A prefix-coded cyclic wheel represents all83 plaintext values with82 nonzero steps: q=(p+b) mod83, q0..80 -> [q+1], q81 -> [82,1], q82 -> [82,2]; observed gap=step/a mod83, a nonzero. Same29 alphabets/eight cribs; c0 metadata,c1 initial wheel label,plaintext startsc2; header/raw-index15/body16 carries wheel and parser. | For each b0..82, the first encoded crib step identifies a. Whole encoded-crib consistency yields an invertible decoder, guarantees no adjacent repeats and retains all83 characters. | NOTHING:9,972 eligible checks all contradict;21,912 unsupported and6,628 encoded-too-long rows. Separate82 scales x9 complete parses give203 valid individual frames but0 scales valid across all nine; each scale has a failure witness, independent of b/alphabet. Four exact controls PASS;0 crib hits/full decryptions/reads. [Imported scope/result](../results/tier1_crib_escape_wheel_20261011/RESULT.json), [all tuples](../results/tier1_crib_escape_wheel_20261011/KEY_TRIAL_ROWS.md). This is an invented83-to82-step code, not a Noita source claim. |
+| Equal83 Chaocipher uses one fixed LUMIKKI-derived book A=unique(word+P83); left numeric labels are P83 indices of A and right A has unknown initial rotation rho. All29 alphabets/eight cribs, c0 metadata/c1 text/header15 carried. | First crib/cipher symbol derives rho=(index_A(crib0)-index_L(c1)) mod83; the remaining crib tests the complete two-book state and then uncribbed text. | NOTHING:178 eligible whole-group checks/534 message-crib decodes,178 derived key instances/86 distinct complete initial keys before filtering;0 whole-crib matches,all-nine candidates or plaintext reads.286 unsupported/too-long rows remain UNCLEAR. Primary26 vector and four exact rotation controls PASS. [Imported receipt](../results/tier1_crib_chaocipher_rotation_20261011/RESULT.json), [all tuples](../results/tier1_crib_chaocipher_rotation_20261011/KEY_TRIAL_ROWS.md). No universal no-repeat/flatness/mod101 claim. |
+
+These screens use only current instructions/ledger/map, the exact fixed registry,
+named crib plan/preflight/assumption format and canonical messages.json after
+controls. Root owns docs/import/Git. Preserve full per-attempt assumptions,
+derived keys, contradictions, capacity skips and source/output pins; generated
+bulk stays ignored with a compact manifest. No new word-list search, source
+execution, statistical test, freeze, reviewer or map node. A crib hit is
+compatibility; sustained uncribbed FI/EN and ordinary reencryption supply
+SIGNAL. At most about1hour each. Existing82-symbol campaigns remain paused.
+
+The third screen uses the same fixed registry/cribs and a single unchanged
+keyword, plus root's exact
+[primary26 control receipt](../results/chaocipher_rotation_source_20261011/CONTROL.json).
+The [Rubin disclosure](https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf)
+supplies the published26 algorithm/vector and first updated books. Text was
+checked; PDF screenshot requests supplied no usable pixels. Midpoint41,
+keyword-mixed83 books and crib-derived rotation are our explicit assumptions,
+not Noita instructions. This differs from the paused83/82 reserved-index
+recipe and older30-readable equal83 recipe; no historical trial is rerun.
+The read-only preflight supplied0 input/key executions or edits. No arbitrary
+book recovery: the keyword is fixed, only rho is analytically identified.
+
+The escape-wheel screen also checked a necessary full-message parse for all82
+nonzero multipliers. Parsing depends only on a and the raw gaps, not on the
+83-character alphabet order or cyclic offset b. A concrete invalid-escape or
+trailing-escape witness for each a closes this exact prefix-code/framing
+family across every b and fixed alphabet, without interpreting plaintext or
+using a statistical score. Parser checks are separate from crib attempts
+and full text reads; this is part of the same screen, not a new menu/grammar.
+All82 scales fail at least one complete message under the exact framing; this
+does not rule out another escape code, coordinate permutation, reset or offset.
+Root imported pinned compact receipts/scripts and ignored generated manifests;
+integration checks verified bytes, source snapshots and schemas without
+rerunning experiments or adding Tier1 reviewers/map entries. Across the five
+completed crib screens:48,720 nominal rows =13,888 eligible checks +34,832
+ineligible rows;0 crib-compatible candidate keys or full plaintext reads.
 
 October11 strategy change, recorded before new computation: fix plaintext
 alphabets before additional key trials. Enumerate natural Finnish/US keyboard,

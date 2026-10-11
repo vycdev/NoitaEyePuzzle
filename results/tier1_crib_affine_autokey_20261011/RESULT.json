@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "counts": {
+    "nominal_attempts": 464,
+    "capacity_skips": 286,
+    "eligible_attempts": 178,
+    "message_recoveries": 534,
+    "rank_deficient_attempts": 0,
+    "A0_rejections": 0,
+    "contradictory_attempts": 178,
+    "group_crib_hits": 0,
+    "unique_complete_keys": 0,
+    "hit_aliases": 0,
+    "all9_decryption_sets": 0,
+    "message_decryptions": 0,
+    "decoded_text_slots": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_context_body_reencryptions": 0,
+    "all9_sets_actually_read": 0,
+    "full_header15_body_outputs_read": 0,
+    "unread_complete_keys": 0,
+    "coherent_passages": 0,
+    "historical_supplied_word_pair_credit": 0
+  },
+  "equation": "p[t]=A*(y[t]-y[t-1])+B mod83, A=1..82, y[-1]=V, y[t]=c[t+1]",
+  "inverse": "y[t]=previous_y+inverse(A)*(p[t]-B) mod83, previous_y=V initially",
+  "recovery": "Earliest lexicographic pair1<=t<u with distinct untransformed F83 gap residues; A=(p[t]-p[u])*inverse(g[t]-g[u]) mod83; reject A0; B=p[t]-A*g[t]; V=y[0]-inverse(A)*(p[0]-B)",
+  "frame": {
+    "cipher_coordinates": "identity numerical0..82",
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "metadata_rule": "ignore c0; it does not supply V",
+    "first_plaintext_cipher_index": 1,
+    "first_plaintext_phase": 0,
+    "header_cipher_indices": "1..15",
+    "header_plaintext_slots": "0..14",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 15,
+    "body_entry_cipher_state": "actual y14=c15; same A,B, no reset",
+    "message_reset": "same complete A,B,V at c1 for each original message",
+    "padding": "none",
+    "dropped_slots": 0,
+    "trailing_rule": "one character per event",
+    "space_case_punctuation": "unchanged fixed registry; exact characters retained"
+  },
+  "registry_ids": [
+    "P83-001",
+    "P83-002",
+    "P83-003",
+    "P83-004",
+    "P83-005",
+    "P83-006",
+    "P83-007",
+    "P83-008",
+    "P83-009",
+    "P83-010",
+    "P83-011",
+    "P83-012",
+    "P83-013",
+    "P83-014",
+    "P83-015",
+    "P83-016",
+    "P83-017",
+    "P83-018",
+    "P83-019",
+    "P83-020",
+    "P83-021",
+    "P83-022",
+    "P83-023",
+    "P83-024",
+    "P83-025",
+    "P83-026",
+    "P83-027",
+    "P83-028",
+    "P83-029"
+  ],
+  "registry_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_affine_autokey.py",
+    "bytes": 30636,
+    "raw_sha256": "3160a695559e339fc218c29a6b2134d23d3f6d9710bbab8e1bae29ed77b270c8",
+    "BOM_preserving_LF_bytes": 30636,
+    "BOM_preserving_LF_sha256": "3160a695559e339fc218c29a6b2134d23d3f6d9710bbab8e1bae29ed77b270c8"
+  },
+  "source_changes_after_Eye": "none; source matches pre-Eye executed snapshot",
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "BOM_preserving_LF_bytes": 834847,
+    "BOM_preserving_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "inspection": {
+    "read_candidate_ids": [],
+    "coherent_candidate_ids": [],
+    "assessment": "No consistent complete key; no output exists to read."
+  },
+  "controls": {
+    "status": "PASS",
+    "fresh_exact_identifiable_key_plaintext_recoveries": 4,
+    "limitations": "Known numerical synthetic implementation controls; no blind/fitted solver gate."
+  },
+  "equivalence": "Exact ordered alphabet plus exact(A,B,V) plus fixed frame; no finite-prefix aliases or fitted coordinate conjugacy.",
+  "complete_assumption_rows": "generated/ATTEMPTS.jsonl.gz",
+  "compact_rows": "KEY_TRIAL_ROWS.md",
+  "scope": "Only identity-coordinate affine ciphertext-autokey under all29 fixed83 orders/eight exact generated cribs/two whole24/20 shared openings. Negative is not a family exclusion.",
+  "limits": [
+    "p=B causes ciphertext repetition; no universal no-repeat, flatness, mod101 or authored Noita claim.",
+    "All9 exposed; no new heldout or message9 validation.",
+    "Same shared ciphertext gives same derived key tautologically; CRIB HIT is compatibility only.",
+    "Rank deficiency retains unresolved A,B,V and zero decryption; no guessed key. A0 is explicitly rejected.",
+    "Capacity skips have no key derivation/decryption; contradictory complete keys are retained but never used to decode full messages.",
+    "No free label coordinates, optimizer, historical CLI/import, source fetch, scorer/null/p-value/freeze/reviewer/map node or supplied-word credit."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 30636,
+      "raw_sha256": "3160a695559e339fc218c29a6b2134d23d3f6d9710bbab8e1bae29ed77b270c8",
+      "BOM_preserving_LF_bytes": 30636,
+      "BOM_preserving_LF_sha256": "3160a695559e339fc218c29a6b2134d23d3f6d9710bbab8e1bae29ed77b270c8"
+    },
+    {
+      "path": "generated/ALPHABETS.json",
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "BOM_preserving_LF_bytes": 78202,
+      "BOM_preserving_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 2745,
+      "raw_sha256": "0d11f257ee6dfa57273cd74a4b9f93d9fc806919b032c70980c9d1149a312ba7",
+      "BOM_preserving_LF_bytes": 2745,
+      "BOM_preserving_LF_sha256": "0d11f257ee6dfa57273cd74a4b9f93d9fc806919b032c70980c9d1149a312ba7"
+    },
+    {
+      "path": "generated/CAPACITY_PREFLIGHT.json",
+      "bytes": 112927,
+      "raw_sha256": "0d21c96808b5d6f8ce043a57799d8ffb2a5c44e633ff33422fbfb62f6bd54883",
+      "BOM_preserving_LF_bytes": 112927,
+      "BOM_preserving_LF_sha256": "0d21c96808b5d6f8ce043a57799d8ffb2a5c44e633ff33422fbfb62f6bd54883"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 49942,
+      "raw_sha256": "ffe71298c1ed4a153f5932ca626951cb4de3aabfcb894a353945ca4d11416819",
+      "BOM_preserving_LF_bytes": 49940,
+      "BOM_preserving_LF_sha256": "d0428763aa0f9014aa513a3b15b16f0f3c379682ad8644a0abcf97c407cecf37"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 3,
+      "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "BOM_preserving_LF_bytes": 3,
+      "BOM_preserving_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 136,
+      "raw_sha256": "d073ce2a885e79771af69122111c2e1d0cae264fa7bcd1cbf2d4fbfa98d2953b",
+      "BOM_preserving_LF_bytes": 136,
+      "BOM_preserving_LF_sha256": "d073ce2a885e79771af69122111c2e1d0cae264fa7bcd1cbf2d4fbfa98d2953b"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 920,
+      "raw_sha256": "ec428c13b485c2647de666e30dbb6e849ccd43212dd76eaa723092d5b141b1c9",
+      "BOM_preserving_LF_bytes": 920,
+      "BOM_preserving_LF_sha256": "ec428c13b485c2647de666e30dbb6e849ccd43212dd76eaa723092d5b141b1c9"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_crib_affine_autokey.py --root <ROOT> --out <FRESH_OUT> --stage prepare",
+    "python scripts/tier1_crib_affine_autokey.py --root <ROOT> --out <FRESH_OUT> --stage run",
+    "python scripts/tier1_crib_affine_autokey.py --root <ROOT> --out <FRESH_OUT> --stage read",
+    "python scripts/tier1_crib_affine_autokey.py --root <ROOT> --out <FRESH_OUT> --stage finalize"
+  ],
+  "dependencies": "Python3 standard library only"
+}

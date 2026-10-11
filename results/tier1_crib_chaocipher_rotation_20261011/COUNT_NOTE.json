@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-11",
+  "status": "NOTHING only for178eligible fixed whole-crib combinations;286capacity/unsupported rows UNCLEAR",
+  "source_worktree": "C:/Users/Vycto/.codex/worktrees/tier1-hashes-oct10/NoitaEyePuzzle",
+  "count_accounting": {
+    "nominal_attempt_rows": 464,
+    "word_supported_alphabet_orders": 29,
+    "eligible_alphabet_orders": 14,
+    "eligible_alphabet_crib_group_attempts": 178,
+    "ineligible_attempts": 286,
+    "unsupported_crib_flags": 264,
+    "capacity_flags": 58,
+    "overlap_flags": 36,
+    "derived_complete_key_instances": 178,
+    "distinct_complete_derived_keys_before_whole_crib_filter": 86,
+    "duplicate_instances_before_whole_crib_filter": 92,
+    "group_message_crib_decodes": 534,
+    "whole_group_crib_hits": 0,
+    "distinct_full_candidate_keys": 0,
+    "all9candidate_runs": 0,
+    "full_candidate_decodes": 0,
+    "full_header15_body_outputs_actually_read": 0,
+    "coherent_uncribbed_passages": 0,
+    "historical_supplied_word_credit": 0
+  },
+  "derived_key_identity": "word + exact orderedP83 + completeinitialleft + completeinitialright + rho + frame; count from existing ATTEMPTS without new decoding/settings",
+  "duplicate_limit": "The178group/crib attempts use86distinct complete initial keys. Repeatedfirstsymbols/identicalgroups can impose duplicate keys; no independent-evidence credit. Dedup successfulcandidatekeys beforeall9run;none survived.",
+  "reading_limit": "Zero whole-crib hits means nofullcandidate transcripts. Stage read displayed END ALL CANDIDATES0 FULL OUTPUTS0. No unseen/full-output read credit is claimed.",
+  "ordinary_check_limit": "Four known-key controls passed exact ordinaryfull/carriedbody checks. Actualcandidate ordinarychecks0because nowholecribmatches; do not conflate syntheticchecks with actualdecryption.",
+  "source": {
+    "path": "scripts/tier1_crib_chaocipher_rotation.py",
+    "bytes": 24699,
+    "sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323",
+    "canonical_LF_sha256": "43fef3d629ddb738a05541ce1439942a58b06df179afa14e99ba5ce25d4c9323"
+  },
+  "source_changed_after_Eye": false,
+  "published_source": {
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "publication": "2010-07-02",
+    "displayed_update": "2010-07-30",
+    "printed_pages": "3-6",
+    "text_verified": true,
+    "screenshot_calls": "printed pages4 and6 requested; no usable pixels returned, so no visual-verification claim",
+    "remote_code_executed": false
+  },
+  "qa": {
+    "all464immutable_declared_fields_preserved": true,
+    "all6generatedraw_LF_hashes_sizes_verified": true,
+    "complete83permutations_and_rotation_equation_checked": true,
+    "executed_snapshot_byte_equal_source": true,
+    "no_crypto_rerun": true
+  },
+  "mutable_context_changed_since_execution": [],
+  "generated_manifest_field": "RESULT.json.generated_manifest",
+  "exact_fresh_output_regeneration_commands": [
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage run",
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage read",
+    "python -X utf8 scripts/tier1_crib_chaocipher_rotation.py --root . --out results/tier1_crib_chaocipher_rotation_20261011 --stage finalize"
+  ],
+  "regeneration_limit": "Currentresult has zerocandidates, so nomarkcommand needed. With anycandidate in a futuredifferenttask, mark onlyafter actualhuman/contextreading; thisreceipt doesnotauthorize a changedtask.",
+  "count_reproduction": "Load generated/ATTEMPTS.json; select eligible; serialize word,P83,initial_left,initial_right,rho,frame withsort_keys/ensure_ascii;178instances and86distinctserializations. This isreceiptaccounting, notnewciphertrials.",
+  "assumptions": [
+    "Keyword-book recipe and midpoint41 adaptation are invented assumptions, not Noita-authored or historical83 rules.",
+    "Every crib is GENERATED GUESS, not a source quote, answer, or independent plaintext confirmation.",
+    "First crib character imposes rho; remaining whole crib is the actual compatibility check.",
+    "Identical ciphertext openings reuse identical constraints; three matching openings are not independent confirmation.",
+    "All83 positions ordinary; cipher permits repeated adjacent labels and explains neither flatness nor mod101.",
+    "Conditional deterministic prefix compatibility does not establish an explanation for actual Eye isomorphs.",
+    "All nine messages previously exposed; no blinding, null, p-value, scorer, fitted solver, or family exclusion.",
+    "Zero historical supplied-word credit; this is a new fixed83 crib-derived rotation combination only."
+  ],
+  "finished_and_stopped": true
+}

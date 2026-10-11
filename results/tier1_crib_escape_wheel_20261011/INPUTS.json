@@ -1,0 +1,263 @@
+{
+  "date": "2026-10-11",
+  "status": "PREPARED; controls pass before messages.json access",
+  "owned_paths": [
+    "scripts/tier1_crib_escape_wheel.py",
+    "results/tier1_crib_escape_wheel_20261011/**"
+  ],
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 247001,
+      "sha256": "4109ce66a88101b4985d94244bf4a66ec0c1afec1c30e02938576ec492e302ed",
+      "canonical_LF_sha256": "4109ce66a88101b4985d94244bf4a66ec0c1afec1c30e02938576ec492e302ed"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "canonical_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/RESULT.json",
+      "bytes": 119056,
+      "sha256": "cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813",
+      "canonical_LF_sha256": "cf6f00c356c98c56da3b341b133c5f17fefacd3cb419a144a95c1eba11270813"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/crib_preflight_20261011/RESULT.json",
+      "bytes": 15612,
+      "sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde",
+      "canonical_LF_sha256": "c235612b50f5d6ef7012dac54442db15144ebea938d528641b88dc9071eabcde"
+    }
+  ],
+  "source": {
+    "path": "scripts/tier1_crib_escape_wheel.py",
+    "bytes": 37926,
+    "sha256": "4315269374b94d92aef100b2abf46d58550f7aae94faddacb73662b526d7e086",
+    "canonical_LF_sha256": "4315269374b94d92aef100b2abf46d58550f7aae94faddacb73662b526d7e086"
+  },
+  "assumptions": {
+    "cipher": "Invented prefix-coded affine wheel; not a published or Noita encoder",
+    "modulus": 83,
+    "coordinates": "identity canonical labels0..82; no permutation",
+    "plaintext": "Exact fixed registry index p0..82; unsupported crib characters never replaced",
+    "code": "q=(p+b)%83; q0..80 -> [q+1], q81 -> [82,1], q82 -> [82,2]",
+    "wire": "c_next=(c_prev+inv(a)*abstract_step)%83; nonzero a1..82",
+    "derived_key": "For each b0..82, a=first_encoded_crib_step*inv(first_observed_gap)%83; verify every encoded step in all3 group messages",
+    "independent_unknown_key_entries": 0,
+    "unidentified_permutations": 0,
+    "frame": "c0_metadata_c1_initial_wheel_first_text_c2_header_completion_lt16_body_ge16_full_forward",
+    "metadata": [
+      "c0 ignored; no plaintext",
+      "c1 observed initial wheel state; no plaintext"
+    ],
+    "plaintext_start": "First code event is raw c2; no virtual prior plaintext/state",
+    "header": "Raw events c2..c15:14; character belongs to raw index where its code completes",
+    "body": "Raw c16 onwards; carries previous label and pending escape from c15; variable character count",
+    "reset": "Same(a,b,alphabet) but each original message starts at its own observed c1; parser starts not pending",
+    "invalid": "After82 only1/2 legal; invalid0/escape target or trailing82 is explicit UNKNOWN/HALT; later raw events remain counted/unparsed, never repaired/restarted",
+    "crib_normalization": "NFC,uppercase,NFC,collapse Unicode whitespace to U+0020,strip outer whitespace; preserve diacritics/punctuation",
+    "crib_source": "8 exact GENERATED GUESS entries;0 historical supplied-word credit",
+    "groups": [
+      {
+        "id": "A",
+        "messages": [
+          "east1",
+          "west1",
+          "east2"
+        ],
+        "shared_encoded_event_capacity": 23
+      },
+      {
+        "id": "B",
+        "messages": [
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "shared_encoded_event_capacity": 19
+      }
+    ],
+    "success": "Substantive coherent uncribbed FI/EN under one reproducible fully identified key, with ordinary valid-text reencryption; CRIB HIT alone is compatibility",
+    "guarantees": [
+      "All83 plaintext values encodable",
+      "every emitted step nonzero so noadjacent label repeat"
+    ],
+    "isomorph_limit": "Equal abstract steps under same a give translations conditional on starting state; no universal actual Eye isomorph/flatness/mod101 explanation",
+    "grammar_necessary_check": "All82 nonzero a xall9 full c2-start streams; independent of b/P, pending state carried through raw c16; only raw grammar verdicts, not plaintext reads",
+    "no_menu": [
+      "No reversed reading",
+      "No offsets/body resets",
+      "No altered code",
+      "No fitted labels/scorer/null/pvalue/solver"
+    ]
+  },
+  "controls": {
+    "status": "PASS",
+    "independent_code_oracle_checks": 6889,
+    "single_character_inverse_checks": 6889,
+    "affine_wire_oracle_multipliers_checked": 82,
+    "identifiable_exact_key_and_full_text_controls": [
+      {
+        "plant": 1,
+        "actual_key": {
+          "a": 7,
+          "b": 0
+        },
+        "recovered_keys": [
+          {
+            "a": 7,
+            "b": 0
+          }
+        ],
+        "exact_key_recovered": true,
+        "exact_complete_text_recovered": true,
+        "plaintext_characters": 166,
+        "encoded_events": 170
+      },
+      {
+        "plant": 2,
+        "actual_key": {
+          "a": 19,
+          "b": 1
+        },
+        "recovered_keys": [
+          {
+            "a": 19,
+            "b": 1
+          }
+        ],
+        "exact_key_recovered": true,
+        "exact_complete_text_recovered": true,
+        "plaintext_characters": 166,
+        "encoded_events": 170
+      },
+      {
+        "plant": 3,
+        "actual_key": {
+          "a": 42,
+          "b": 81
+        },
+        "recovered_keys": [
+          {
+            "a": 42,
+            "b": 81
+          }
+        ],
+        "exact_key_recovered": true,
+        "exact_complete_text_recovered": true,
+        "plaintext_characters": 166,
+        "encoded_events": 170
+      },
+      {
+        "plant": 4,
+        "actual_key": {
+          "a": 82,
+          "b": 82
+        },
+        "recovered_keys": [
+          {
+            "a": 82,
+            "b": 82
+          }
+        ],
+        "exact_key_recovered": true,
+        "exact_complete_text_recovered": true,
+        "plaintext_characters": 166,
+        "encoded_events": 170
+      }
+    ],
+    "cross_boundary_escape": {
+      "start_c": 15,
+      "complete_c": 16,
+      "pending_carry": true,
+      "ordinary_context_body_reencryption": true
+    },
+    "invalid_trailing_zero_escape_halts": true,
+    "empty_reset_controls": true,
+    "FI_EN_roundtrips": [
+      {
+        "text": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4",
+        "full_and_carried_body_roundtrip": true
+      },
+      {
+        "text": "WELCOME TO THE WORLD",
+        "full_and_carried_body_roundtrip": true
+      },
+      {
+        "text": "A MESSAGE FOR YOU",
+        "full_and_carried_body_roundtrip": true
+      }
+    ],
+    "all83_reachability": true,
+    "no_adjacent_repeat": true,
+    "ABA_possible": true,
+    "c0_c1_not_plaintext": true,
+    "grammar_only_parser_equivalence_fixtures": 9
+  },
+  "message_input_after_controls": {
+    "path": "data/derived/messages.json",
+    "expected_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "previously_known": "All9 exposed; authorized crib-preflight receipt already contains shared-prefix labels and lengths. No blinding claim.",
+  "duplicate_preflight": "No exact prefix83-to82 escape-code screen in named ledger/map; old arbitrary-coordinate/limited-step and period83 wheel scopes differ",
+  "nominal_menu": {
+    "alphabets": 29,
+    "generated_guess_cribs": 8,
+    "groups": 2,
+    "b_values": 83,
+    "nominal_b_rows": 38512,
+    "scale_grammar_checks": 82,
+    "scale_message_grammar_parses": 738
+  },
+  "access_before_run": {
+    "messages_json": 0,
+    "ciphertext_candidate_decode": 0,
+    "private": 0,
+    "font_translation": 0
+  },
+  "dependencies": "Python3.12 standard library only; no network/imported project modules",
+  "regeneration": [
+    "python scripts/tier1_crib_escape_wheel.py --root . --out <FRESH_OUTPUT> --stage prepare",
+    "python scripts/tier1_crib_escape_wheel.py --root . --out <FRESH_OUTPUT> --stage run",
+    "If candidate keys exist: --stage read --candidate EKEYnnnn; after actual human reading --stage mark --candidate EKEYnnnn --verdict NOTHING or SIGNAL",
+    "python scripts/tier1_crib_escape_wheel.py --root . --out <FRESH_OUTPUT> --stage finalize"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-11",
+  "status": "Primary text/vector extraction for implementation controls; no Noita attribution or Eye computation",
+  "source": {
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "publication": "2010-07-02",
+    "displayed_update": "2010-07-30",
+    "printed_pages": "3-6",
+    "text_verified": true,
+    "screenshot_calls": "printed pages4 and6 requested; no usable pixels returned, so no visual-verification claim",
+    "remote_code_executed": false
+  },
+  "control26": {
+    "left": "HXUCZVAMDSLKPEFJRIGTWOBNYQ",
+    "right": "PTLNBQDEOYSFAVZKGJRIHWXUMC",
+    "plaintext": "WELLDONEISBETTERTHANWELLSAID",
+    "ciphertext": "OAHQHCNYNXTSZJRRHJBYHQKSOUJY",
+    "after_first_W_left": "ONYQHXUCZVAMDBSLKPEFJRIGTW",
+    "after_first_W_right": "XUCPTLNBQDEOYMSFAVZKGJRIHW",
+    "single_A_ciphertext": "P",
+    "after_single_A_left": "PFJRIGTWOBNYQEHXUCZVAMDSLK",
+    "after_single_A_right": "VZGJRIHWXUMCPKTLNBQDEOYSFA"
+  },
+  "source_rule": "Equal current index selects ciphertext/plaintext. Rotate left book to used index; move index1 to index13. Rotate right book to used index and one extra; move index2 to index13. Same updates in either direction.",
+  "adaptation_limit": "For83 use midpoint41 explicitly as our generalization, not an original26-letter claim. No Noita source selects the cipher or word-book rule."
+}
