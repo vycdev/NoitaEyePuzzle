@@ -100,6 +100,18 @@ The NOTE(Petri) override comment does not establish its author or a preferred
 Eye cipher. Earlier source limits above remain historical; no individual
 authorship or solved-secret encoding style follows from this continuation.
 
+### October11 key-music implementation precedent
+
+[One exact shipped October source member](../results/source_crystal_key_mechanism_20261011/FINDINGS.md)
+implements progress through four music-machine flags. Within radius96,
+a set flag whose `_done` flag is unset advances a stored integer; status below4
+and status4orhigher select different particle/log assets. This file does not
+specify a required visitation order or a note-to-letter decoder. The flag
+setters, audio and final interaction were not followed. It is a concrete local
+implementation precedent, without a developer quotation, individual authorship,
+verified complete quest solution or preferred Eye cipher. This is separate
+from the earlier five-note Kantele motif screen and adds0 cipher trials.
+
 ## Verified recorded statements
 
 Speaker: **Arvi Teikari / Hempuli**, whose alias is confirmed on the

@@ -1,0 +1,279 @@
+{
+  "schema": "tier1-chameleon-gap-protocol-v1",
+  "date": "2026-10-11",
+  "phase": "FINAL_ALL72_BODIES_MANUALLY_READ",
+  "Eye_input_accessed": true,
+  "owned_paths": [
+    "scripts/tier1_chameleon_gap.py",
+    "results/tier1_chameleon_gap_20261011/**"
+  ],
+  "method": {
+    "family": "Soft-Chameleon double mutable-S substitution at N82, adapted to keyword-conjugate nonzero gap83 channel",
+    "independent_keys": 1,
+    "one_rule_per_word": true,
+    "P82": "Fixed Unicode-sorted complete82; never keyword mixed",
+    "key": "Existing NFC-uppercase-NFC whitespace collapse, then UTF8 bytes; one supplied word derives A,J,D",
+    "shuffle": "j_local=0; for i=0..81: j_local=(j_local+i+key[i%L])%82; swap S[i],S[j_local]. Every pass has its own local j.",
+    "A_J": "Shuffle identity82 with keyword bytes to A; define J[A[i]]=A[(i+1)%82]",
+    "D_R": "Existing numeric_mixed83 keyword helper, with inverse R; no relabel fitting",
+    "IV": "Exactly observed first16 labels are metadata; IV[i]=R(c[i])%82. Copy S=A and shuffle once with those16 IV integers, resetting local shuffle accumulator0.",
+    "body_clock": "Independent j_body=0 after IV pass. Advance j_body=J[j_body] before each inner event.",
+    "inner_encode": "t=S[p]; q=S[t]; swap S[t],S[j_body] after substitution; p and q in0..81",
+    "inner_decode": "t=inverseS[q]; p=inverseS[t]; same swap after inversion",
+    "carrier": "prev=c15; c=D[(R(prev)+1+q)%83]. Decode d=(R(c)-R(prev))%83; q=d-1.",
+    "invalid": "Gap d0 is explicit INVALID; halt immediately with unprocessed later body slots STATE_UNKNOWN. No fabricated state update or skipped slot.",
+    "frame": "Canonical full forward labels only. Header c0..c15 copied literal metadata, not plaintext. Body c16 onward only; reset A,J,D and body clock per original message.",
+    "isomorphism": "Same inner entry S,J,j and same plaintext phase give corresponding R-conjugate outer translations. Different actual IV headers can change S; no universal actual-header/label-isomorphism claim.",
+    "inspection": "All8x9 metadata headers and complete bodies; no score selection or branch choice.",
+    "success": "Sustained coherent Finnish/English plus ordinary body re-encryption and exact literal header framing; printable validity or isolated words is not SIGNAL.",
+    "scope": "Our inventory82/carrier83/header-IV conversion are adaptations, not authenticated Noita laws. No flatness/mod101, solver exclusion or blindness claim; all nine already exposed."
+  },
+  "primary_source": {
+    "primary_url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/8ee7e09a-6d9a-412b-bcea-1a01fbdf54ca/content",
+    "author": "Matthew McKague",
+    "publication_year": 2005,
+    "section": "4.2; Figures4.1-4.2",
+    "acquisition": "Parent read primary text; no additional network fetch or downloaded source execution by this helper.",
+    "algorithm_receipt": "The parent supplied and confirmed the shuffle, J-cycle, advance/double-S/swap and separate-zero body clock conventions.",
+    "verification_limit": "No primary published test vector is claimed; figure screenshots were not available to parent. Independent own-code fixtures validate the stated recipe, not source authorship."
+  },
+  "inventory82": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+  "exact_root_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_rc4_hold_deck.py",
+    "results/tier1_rc4_hold_deck_20261011/INPUTS.json",
+    "results/tier1_rc4_hold_deck_20261011/RESULT.json",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "scripts/tier1_hutton_gap.py",
+    "data/derived/messages.json"
+  ],
+  "read_pins": {
+    "AGENTS.md": {
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 216609,
+      "sha256": "44cadd6185045ee5e660174ead76390709d49279b4e489012eb0984302962fb1",
+      "canonical_LF_sha256": "44cadd6185045ee5e660174ead76390709d49279b4e489012eb0984302962fb1"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_rc4_hold_deck.py": {
+      "bytes": 23548,
+      "sha256": "0959217fb77533a66d0529223595f5b739d8dfb0e212be7d8b19d7b982db7d8c",
+      "canonical_LF_sha256": "2719aaa548b3a96d8d69e369952d9a5059a5805136f00eae8209fd9e32f6eaa3"
+    },
+    "results/tier1_rc4_hold_deck_20261011/INPUTS.json": {
+      "bytes": 13323,
+      "sha256": "1a7e592c77368c53fbe1122f13e40d8ea8f84c9cd99ab7b33aec4dfe5b6b110b",
+      "canonical_LF_sha256": "63e1d3a86e6d0ec9caeac5897b5ca7f795798ef357f5e0c1a532b521897e03da"
+    },
+    "results/tier1_rc4_hold_deck_20261011/RESULT.json": {
+      "bytes": 18844,
+      "sha256": "c5557cdf3cac9e028890e9f089d3b4ec4512dec3832e10fa62c710794679f03d",
+      "canonical_LF_sha256": "8dbe36b3732a99451f8add2c04cf9a5176d006c580cbe02332601d5c67e2e01a"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "scripts/tier1_hutton_gap.py": {
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e",
+      "canonical_LF_sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    }
+  },
+  "guarded_helpers": {
+    "definitions": [
+      "alphabet",
+      "invert",
+      "normalize"
+    ],
+    "AST_sha256": {
+      "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+      "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+      "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+    },
+    "whole_module_executed": false,
+    "transitive_reads": false
+  },
+  "inventory_source_assignment_only": "P = ''.join(sorted(set(' ' + ascii_letters + digits + '\\u00c5\\u00c4\\u00d6\\u00e5\\u00e4\\u00f6' + '.,:;!?\\'-\"()/=')))",
+  "packet_scope": "First8 entries only; no later game/tablet/corpus key used. Packet raw hash pinned, later entries not used as keys.",
+  "keys": [
+    {
+      "id": "K0001",
+      "literal": "lumikki",
+      "normalized": "LUMIKKI",
+      "UTF8_hex": "4c554d494b4b49",
+      "tuple_sha256": "988905125c977104ed62ec7b1568c316fb7d191dfbefc62719e8a17a2ec7c785"
+    },
+    {
+      "id": "K0002",
+      "literal": "Kolmisilmä",
+      "normalized": "KOLMISILMÄ",
+      "UTF8_hex": "4b4f4c4d4953494c4dc384",
+      "tuple_sha256": "ffa85521b55e3efd915527e25fbb4f1b97942bddfe9a3dc5dfef7071f58c86d6"
+    },
+    {
+      "id": "K0003",
+      "literal": "Noita",
+      "normalized": "NOITA",
+      "UTF8_hex": "4e4f495441",
+      "tuple_sha256": "97b50d0e92aa27d9fc0681517c5b2e6e2298f4179426ab96ba9ca65dc768ae40"
+    },
+    {
+      "id": "K0004",
+      "literal": "Sampo",
+      "normalized": "SAMPO",
+      "UTF8_hex": "53414d504f",
+      "tuple_sha256": "ed892a3ad35f03b7dbb8e8e0a228d6023ebba09698877e4d13aefdb0e53cb32b"
+    },
+    {
+      "id": "K0005",
+      "literal": "Kalevala",
+      "normalized": "KALEVALA",
+      "UTF8_hex": "4b414c4556414c41",
+      "tuple_sha256": "c7136e9a98b990f0881d9a5ef4976fdcb98824a964b102e07fa979299e74de5b"
+    },
+    {
+      "id": "K0006",
+      "literal": "Väinämöinen",
+      "normalized": "VÄINÄMÖINEN",
+      "UTF8_hex": "56c384494ec3844dc396494e454e",
+      "tuple_sha256": "7c377549b79d83f18cf602995d5fa466234f2e3f0660a89f0698d62082acd54d"
+    },
+    {
+      "id": "K0007",
+      "literal": "Ilmarinen",
+      "normalized": "ILMARINEN",
+      "UTF8_hex": "494c4d4152494e454e",
+      "tuple_sha256": "b7ab74c7d2566dd918f0abc3307809a36024f4e5800c85cac06e9dbecdbea7a8"
+    },
+    {
+      "id": "K0008",
+      "literal": "Louhi",
+      "normalized": "LOUHI",
+      "UTF8_hex": "4c4f554849",
+      "tuple_sha256": "514381e627f44b4bcc97c85d1cfc0cc4e978dc6d840bcb47612a4d6914136b95"
+    }
+  ],
+  "duplicates": {
+    "exact_prior_test_found": false,
+    "RC4_distinction": "Prior83 held deck is single rank emission with index-only nonhold shuffle; this82 mutating S-box uses two substitutions and swaps indexed by intermediate t/body J clock, then independent gap carrier.",
+    "within8_tuple_aliases": 0
+  },
+  "controls": {
+    "pass": true,
+    "checks": {
+      "independent_tiny_paired_card_choices": 6892,
+      "all82_one_step_inverse_mutable_permutation_choices": 53792,
+      "known_FI_EN_empty_odd_reset_header16_ordinary_roundtrip": 72,
+      "ABA_all83_reach_noadj": 8,
+      "conditional_outer_translation_same_inner_entry": 664,
+      "invalid_gap_halt_tail_unknown_no_state_fabrication": 8,
+      "header_IV_changes_state_not_universal_isomorphism": 8
+    },
+    "detail": [
+      {
+        "checks": {
+          "independent_tiny_paired_card_choices": 6892,
+          "all82_one_step_inverse_mutable_permutation_choices": 53792,
+          "known_FI_EN_empty_odd_reset_header16_ordinary_roundtrip": 72,
+          "ABA_all83_reach_noadj": 8,
+          "conditional_outer_translation_same_inner_entry": 664,
+          "invalid_gap_halt_tail_unknown_no_state_fabrication": 8,
+          "header_IV_changes_state_not_universal_isomorphism": 8
+        },
+        "pass": true,
+        "no_published_test_vector_claim": true
+      }
+    ]
+  },
+  "executed_source": {
+    "bytes": 23757,
+    "sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915",
+    "canonical_LF_sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915"
+  },
+  "dependencies": [
+    "Python3 standard library"
+  ],
+  "seeds": null,
+  "expected_eye_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "blindness": "All nine already exposed; no blind validation claimed.",
+  "failed_candidate_decode_count": 0,
+  "phase_caveat": "Control marker retained for unchanged stage guard; Eye was opened at schema failure before adapter correction,0 candidate decodes. See schema_adapter_correction.",
+  "schema_adapter_correction": {
+    "scope": "ONLY run() message dict/schema adapter, after exposed input opened but before candidate decoding",
+    "Eye_opened_before_correction": true,
+    "decoded_frames_before_correction": 0,
+    "executed_trials_before_correction": 0,
+    "pre_source": {
+      "bytes": 23491,
+      "sha256": "42c8906422000038e31c34c4a9a6b1afb78ef89bb8e532a546e93c18ea9e9c44"
+    },
+    "post_source": {
+      "bytes": 23757,
+      "sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915",
+      "canonical_LF_sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915"
+    },
+    "unchanged_function_AST_sha256": {
+      "sha": "374325cba40e1d60f686a6d28e9787b7ffad1c76a17ebafde611fe45d1e23070",
+      "pin": "ea2fa574818182180ec0d134052c32fc9f339f6337273f8263d1534b7cea0829",
+      "load": "ac1d7568543fa86dd4c2e234aedf600dc844bf98fdd1ebe48a264532f8455df0",
+      "save": "a4acdecfa83206c2ce35ec5a06a6d4c1076ee338e5ac93e8359302688e591f05",
+      "guarded": "e57b6a145d2761d1b5a348de4861132ce0241d4daca4fb8cf72b689e156635da",
+      "shuffle": "eb4d7d355ba1f77972ac69e19a928c8872424cfa014d31ebc64843cf904902db",
+      "make": "9725963617286cd7751d11092a64997ed0108b1bce32229a2747d93357934bb5",
+      "init": "ca82697ed76896b1bb351da1f42be67e645f52230718613f208f5f1fb0f7462e",
+      "copy": "1d6ec603f238e32a6d9317dc2069275d871fa573cb4b232a5e84ed7c8fedf53b",
+      "step_encode": "05d7a51ab6624ec04d8062453c203f6d735a991118a0cbbd546f38b909add937",
+      "step_decode": "9c775aa0b594e523a6afedfe9d3a88596324fab5eff77c08f281d463741723da",
+      "encode_indices": "396bb73a89ed4ec8f5beb06ccad228ad873cbb4ab0dddebca96c2d4788b55c9f",
+      "encode_text": "4f44c3946933dabff6ca65936b5e9f9a716e41bc7f18d8476cd2973adcb2c2bf",
+      "decode": "6521dde7032c3bb5658f50e932a9cee72d844cd0237b256657d099ac12b78884",
+      "oracle": "d634b76ae0119535140b61d9d49fc6da3d13a282cc9c0718caa77ac369be838d",
+      "fixtures": "87865f821f8e729fe9f6bccb1288145081fd62d3d0fa8f55c5f5cfeba4b2b755",
+      "manifest": "3323bc070995b4bb17e7220c0c7b8d7b769311c00c53f60a006907800fdf952e",
+      "verify_snapshot": "d114121c74a0c184b655d30263b299e4f364d043de48b1152bf5e16f05f4c541",
+      "prepare": "a3c4688d0cad452d3e9fffd307a8cdebb79bfa982602974d7427b7f0ebe35005",
+      "render": "da86a6e66c9d11e167bce4348741c998f208541a413eb4565b6583be068d751e",
+      "read": "dc68b20dc21f1ac3931ace013ba59285f5371b4bca3836e7081fd8e862f67164",
+      "mark": "ec36b6a32d61d250304ae93de0b53deaf54baf34891f176d6e83bfb2b81125b6",
+      "finalize": "7c81783ce67f3017f0433e426d99a7bd153859d17d5ddd2df17869a13a2ba4ab",
+      "main": "a6e6f0c016af33c35fb9098ca8f954d580acbbaa6399c9b78088d9347dacf07b"
+    },
+    "all_non_run_module_nodes_identical": true,
+    "unchanged_controls_retained": true,
+    "approved_parent_instruction": "Schema-only repair; exact source order and unexpected-schema rejection; no key, cipher, IV, frame, core or control changes."
+  },
+  "initial_pre_Eye_executed_source": {
+    "bytes": 23491,
+    "sha256": "42c8906422000038e31c34c4a9a6b1afb78ef89bb8e532a546e93c18ea9e9c44",
+    "canonical_LF_sha256": "42c8906422000038e31c34c4a9a6b1afb78ef89bb8e532a546e93c18ea9e9c44"
+  },
+  "Eye_input_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  }
+}

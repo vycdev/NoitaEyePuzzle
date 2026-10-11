@@ -1,0 +1,267 @@
+{
+  "schema": "tier1-splay-held83-protocol-v1",
+  "date": "2026-10-11",
+  "phase": "FINAL_ALL9_FULL_HEADER_BODY_MANUALLY_READ",
+  "Eye_input_accessed": true,
+  "owned_paths": [
+    "scripts/tier1_splay_hold_tree.py",
+    "results/tier1_splay_hold_tree_20261011/**"
+  ],
+  "exact_root_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_hutton_gap.py",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+    "data/derived/messages.json"
+  ],
+  "read_pins": {
+    "AGENTS.md": {
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 224343,
+      "sha256": "b506d88ea4c58bb6bb21324d33dfc3a331f5a147dd71989f7accbb9bd8985e5e",
+      "canonical_LF_sha256": "b506d88ea4c58bb6bb21324d33dfc3a331f5a147dd71989f7accbb9bd8985e5e"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_hutton_gap.py": {
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e",
+      "canonical_LF_sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json": {
+      "bytes": 20439,
+      "sha256": "45e238709ee76743587ece98a5923ba1991006ab9cc2e1c5737ad74273b4f10d",
+      "canonical_LF_sha256": "d7dd6577ac0c7d3ab0251555bff8ea75b70fc6713816d51d60f3c96583b951ab"
+    }
+  },
+  "method": {
+    "family": "Our fixed83-node balanced-topology/current-preorder/splay-held-card adaptation",
+    "independent_keywords": 1,
+    "key_id": "K0002",
+    "literal_normalized_key": "KOLMISILMÄ",
+    "D": "Existing guarded numeric_mixed83 word labels only; no keyword plaintext ordering or topology parameter",
+    "P82": "Pinned Hutton literal inventory; fixed increasing Unicode order, character rank=P82.index(character)+1",
+    "initial_topology": "Recursively n nodes: left=floor((n-1)/2), right=n-1-left. Assign numeric_mixed83 D to nodes in PREORDER; initial root D0=75.",
+    "event": "Select CURRENT preorder node at ordinary rank1..82, emit its label then bottom-up splay that node to root.",
+    "decode": "Find literal observed label node, compute its current preorder rank; if positive output P82[r-1] then same splay.",
+    "splay": "Capture parent p and grandparent g each iteration. Lone parent: rotate toward x. LL: right-at-g then right-at-p. RR: left-at-g then left-at-p. LR: left-at-p then right-at-g. RL: right-at-p then left-at-g. Repeat until x root.",
+    "rotation": "Standard mirrored parent/root/child pointers, labels and node identities unchanged.",
+    "invalid": "Observed root rank0 is INVALID HALT: retain that slot UNKNOWN and every subsequent slot STATE_UNKNOWN; no guessed rotations or resynchronization.",
+    "frame": "Only canonical forward full messages, c0 decoded as first plaintext; reset identical tree per original message. All16 decoded header events carry into body c16.",
+    "nonrepeat": "Emission makes its node root; next ordinary action excludes current root.",
+    "isomorphism": "Relabeling equivariance requires identical topology and plaintext rank actions; no actual equal-plaintext inference.",
+    "inverse_scope": "Decoder synchronizes forward state by observed label lookup; local rotations have inverses. Final tree alone does not uniquely determine the past tree/history.",
+    "success": "Sustained coherent Finnish/English under this one word/rule plus ordinary from-text full/carried-body reencryption. Printability/roundtrip/isolated fragments are not SIGNAL.",
+    "scope": "Invented cipher adaptation, not Noita or published cipher, no flatness/mod101/blindness/family-exclusion claim. All nine previously exposed. No IV/gap/clock/shape/key menu."
+  },
+  "source_attribution": {
+    "data_structure_abstract": "https://www.cs.cmu.edu/~sleator/papers/Self-Adjusting.htm",
+    "attribution": "Sleator/Tarjan abstract concerns the data structure, not this cipher. Parent PDF fetch timed out. No fresh source/code fetch or published cipher vector claim.",
+    "recipe": "Root predeclared exact bottom-up rotations/topology/manual fixtures in IDEAS before candidate access."
+  },
+  "P82": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+  "inventory_assignment_only": "P = ''.join(sorted(set(' ' + ascii_letters + digits + '\\u00c5\\u00c4\\u00d6\\u00e5\\u00e4\\u00f6' + '.,:;!?\\'-\"()/=')))",
+  "guarded_helpers": {
+    "definitions": [
+      "alphabet",
+      "invert",
+      "normalize"
+    ],
+    "AST_sha256": {
+      "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+      "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+      "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+    },
+    "whole_module_executed": false,
+    "transitive_reads": false
+  },
+  "literal_key": {
+    "id": "K0002",
+    "literal": "Kolmisilmä",
+    "normalized": "KOLMISILMÄ",
+    "normalized_sha256": "5747755cb57199458d02ce54831e69dbc3cde8bd82df38d114a49474ac7c0b68",
+    "packet_scope": "Read pinned first8 metadata; K0002 alone is trial word. No later packet keys used."
+  },
+  "derived_D": [
+    75,
+    79,
+    76,
+    77,
+    73,
+    0,
+    30,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    74,
+    78,
+    80,
+    81,
+    82
+  ],
+  "initial_tree_sha256": "d6d949455ec276617c0eb0ec0f5c56d6ceb0258d2f4fafa508928aee4d1f8a4a",
+  "duplicate_preflight": {
+    "exact_prior_test_found": false,
+    "ledger": "Queued exact tree rule only, alongside prior array/deck recipes.",
+    "map": "No splay/self-organizing-tree cipher entry. Historical prefix-reversal-plus-right-rotation is different.",
+    "distinction": "Current topology and subtree sizes affect rank updates; no fixed XGAK row table or previous fixed linear shuffle trial repeated."
+  },
+  "prior_capacity_fact": {
+    "K0002_initial_hold_events": 0,
+    "source": "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+    "use": "Known same initial D0 fact only; no current Eye access or new key selection. LUMIKKI is not executed."
+  },
+  "controls": {
+    "pass": true,
+    "counts": {
+      "tiny_immutable_splay_node_choices": 4080,
+      "tiny_local_rotation_and_inverse_oracles": 3456,
+      "manual_three_node_restore": 1,
+      "manual83_space_colon_ABA": 1,
+      "all82_initial_preorder_choices": 82,
+      "all83_reach_at_most_two_events": 1,
+      "known_FI_EN_empty_odd_full_reset_no_repeat": 9,
+      "arbitrary_label_bijection_equivariance": 9,
+      "known_carried_header16_body_ordinary_roundtrips": 5,
+      "initial_rank0_halt_unknown_tail": 1,
+      "later_rank0_halt_preserved_state": 1
+    },
+    "manual_controls": [
+      {
+        "manual_three_node_ranks": [
+          1,
+          1
+        ],
+        "emissions": [
+          "B",
+          "A"
+        ],
+        "restored_shape": true
+      },
+      {
+        "manual83_text": " : ",
+        "ranks": [
+          1,
+          21,
+          1
+        ],
+        "emissions": [
+          79,
+          75,
+          79
+        ]
+      }
+    ],
+    "interpretation": "Independent tuple/pointer rotation fixtures validate own recipe; no published cipher vector/history inversion claim."
+  },
+  "expected_eye_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "executed_source": {
+    "bytes": 25924,
+    "sha256": "6f3467edaef21d47d7d5581a37469f1bb5f422324d3912b8fa5a4b2880e29656",
+    "canonical_LF_sha256": "6f3467edaef21d47d7d5581a37469f1bb5f422324d3912b8fa5a4b2880e29656"
+  },
+  "dependencies": [
+    "Python3 standard library"
+  ],
+  "seeds": null,
+  "blindness": "All nine already exposed; no blind claim.",
+  "Eye_input_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  }
+}

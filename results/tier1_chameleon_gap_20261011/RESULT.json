@@ -1,0 +1,307 @@
+{
+  "schema": "tier1-chameleon-gap-result-v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "counts": {
+    "candidate_words": 8,
+    "distinct_tuples": 8,
+    "aliases": 0,
+    "new_family_literal_pairs": 8,
+    "rules_per_key": 1,
+    "frames": 72,
+    "metadata_header_slots": 1152,
+    "body_slots": 7136,
+    "valid_body": 72,
+    "literal_header_checks": 72,
+    "numerical_body_reencryptions": 72,
+    "ordinary_from_text_body_reencryptions": 72,
+    "manually_read_bodies": 72,
+    "manually_read_metadata_headers": 72,
+    "coherent_passages": 0
+  },
+  "per_key": [
+    {
+      "key_id": "K0001",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0002",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0003",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0004",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0005",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0006",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0007",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    },
+    {
+      "key_id": "K0008",
+      "counts": {
+        "frames": 9,
+        "metadata_header_slots": 144,
+        "body_slots": 892,
+        "invalid_gap_events": 0,
+        "UNKNOWN_body": 0,
+        "valid_body": 9,
+        "literal_header_checks": 9,
+        "numerical_body_reencryptions": 9,
+        "ordinary_from_text_body_reencryptions": 9
+      }
+    }
+  ],
+  "method": {
+    "family": "Soft-Chameleon double mutable-S substitution at N82, adapted to keyword-conjugate nonzero gap83 channel",
+    "independent_keys": 1,
+    "one_rule_per_word": true,
+    "P82": "Fixed Unicode-sorted complete82; never keyword mixed",
+    "key": "Existing NFC-uppercase-NFC whitespace collapse, then UTF8 bytes; one supplied word derives A,J,D",
+    "shuffle": "j_local=0; for i=0..81: j_local=(j_local+i+key[i%L])%82; swap S[i],S[j_local]. Every pass has its own local j.",
+    "A_J": "Shuffle identity82 with keyword bytes to A; define J[A[i]]=A[(i+1)%82]",
+    "D_R": "Existing numeric_mixed83 keyword helper, with inverse R; no relabel fitting",
+    "IV": "Exactly observed first16 labels are metadata; IV[i]=R(c[i])%82. Copy S=A and shuffle once with those16 IV integers, resetting local shuffle accumulator0.",
+    "body_clock": "Independent j_body=0 after IV pass. Advance j_body=J[j_body] before each inner event.",
+    "inner_encode": "t=S[p]; q=S[t]; swap S[t],S[j_body] after substitution; p and q in0..81",
+    "inner_decode": "t=inverseS[q]; p=inverseS[t]; same swap after inversion",
+    "carrier": "prev=c15; c=D[(R(prev)+1+q)%83]. Decode d=(R(c)-R(prev))%83; q=d-1.",
+    "invalid": "Gap d0 is explicit INVALID; halt immediately with unprocessed later body slots STATE_UNKNOWN. No fabricated state update or skipped slot.",
+    "frame": "Canonical full forward labels only. Header c0..c15 copied literal metadata, not plaintext. Body c16 onward only; reset A,J,D and body clock per original message.",
+    "isomorphism": "Same inner entry S,J,j and same plaintext phase give corresponding R-conjugate outer translations. Different actual IV headers can change S; no universal actual-header/label-isomorphism claim.",
+    "inspection": "All8x9 metadata headers and complete bodies; no score selection or branch choice.",
+    "success": "Sustained coherent Finnish/English plus ordinary body re-encryption and exact literal header framing; printable validity or isolated words is not SIGNAL.",
+    "scope": "Our inventory82/carrier83/header-IV conversion are adaptations, not authenticated Noita laws. No flatness/mod101, solver exclusion or blindness claim; all nine already exposed."
+  },
+  "primary_source": {
+    "primary_url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/8ee7e09a-6d9a-412b-bcea-1a01fbdf54ca/content",
+    "author": "Matthew McKague",
+    "publication_year": 2005,
+    "section": "4.2; Figures4.1-4.2",
+    "acquisition": "Parent read primary text; no additional network fetch or downloaded source execution by this helper.",
+    "algorithm_receipt": "The parent supplied and confirmed the shuffle, J-cycle, advance/double-S/swap and separate-zero body clock conventions.",
+    "verification_limit": "No primary published test vector is claimed; figure screenshots were not available to parent. Independent own-code fixtures validate the stated recipe, not source authorship."
+  },
+  "executed_source": {
+    "bytes": 23757,
+    "sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915",
+    "canonical_LF_sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915"
+  },
+  "reading": {
+    "method": "Actual manual reading of each nine-message set before mark. No scoring/count/search replaces reading.",
+    "keys": {
+      "K0001": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "006c4efaafff0037aeafc1e45b6c0732853f8f543db391ac87246184f284796f"
+      },
+      "K0002": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "f6b8481b04746c8ee1093a80b87c0df579fb7988f875c4793879557f3e1578be"
+      },
+      "K0003": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "144da2b75d857ff330dd7075c6e8cc02a10090787b77bf7ea284395d22f4ee1d"
+      },
+      "K0004": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "85f167abf7b7d89d56447049fa8cb0f8bfef7bddfdf824a9dcdf14f8861c7b4d"
+      },
+      "K0005": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "9425c5036c3bf0249fe6c073f22fe00eeda8b7cac6a012eb855597f79db2efdf"
+      },
+      "K0006": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "2f3998c92579b6b05310c148cc4b71f662ce8acf37becb727fd7719c4f6d04db"
+      },
+      "K0007": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "c002ea852c6ab94c2a6dba2ef35595cd453804ea211979ca2a151ddc180ef64f"
+      },
+      "K0008": {
+        "read_metadata_headers": 9,
+        "read_complete_bodies": 9,
+        "coherent_passages": 0,
+        "finding": "All9 complete bodies with exact punctuation/case/UNKNOWN inspected; no sustained coherent Finnish/English. Isolated accidental fragments are not plaintext.",
+        "transcript_row_sha256": "e8c53cd5bea10629469b9f979bbf1ef9a5d0da5e5531c0b62491b818f4061477"
+      }
+    }
+  },
+  "limits": [
+    "Only eight supplied words under this exact adaptation; not a cipher-family exclusion.",
+    "All-valid printable output is automatic with nonzero gaps and is not evidence.",
+    "Header is metadata only; no full plaintext or header-language claim.",
+    "Changing actual nonce-IV can change inner state; conditional isomorphism does not explain all actual shared headers.",
+    "No authenticated October/Noita engine identity or mod101/flatness explanation.",
+    "No unknown-key fitting, recovery gate, p-value, null or blinded claim."
+  ],
+  "generated_manifest": {
+    "generated/COUNTS.json": {
+      "bytes": 2699,
+      "sha256": "1122799d63ab3d026dd42d802a11058a6e8276ffd464c9af72f144569da4aac9",
+      "canonical_LF_sha256": "1122799d63ab3d026dd42d802a11058a6e8276ffd464c9af72f144569da4aac9"
+    },
+    "generated/EXECUTED_SOURCE.py": {
+      "bytes": 23757,
+      "sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915",
+      "canonical_LF_sha256": "759a344f503d125306b4cc7a5607ff4303f7c3fb9acceef725f1c2f0c1081915"
+    },
+    "generated/EXECUTED_SOURCE_BEFORE_SCHEMA_ADAPTER.py": {
+      "bytes": 23491,
+      "sha256": "42c8906422000038e31c34c4a9a6b1afb78ef89bb8e532a546e93c18ea9e9c44",
+      "canonical_LF_sha256": "42c8906422000038e31c34c4a9a6b1afb78ef89bb8e532a546e93c18ea9e9c44"
+    },
+    "generated/FIXTURES.json": {
+      "bytes": 975,
+      "sha256": "7de350b1705b52ac18edfed4db3e2e1470dd6e8aafb3a89968138be66d75cb6c",
+      "canonical_LF_sha256": "7de350b1705b52ac18edfed4db3e2e1470dd6e8aafb3a89968138be66d75cb6c"
+    },
+    "generated/MODELS.json": {
+      "bytes": 28739,
+      "sha256": "6e31aade492c0485225f9cd212856e64fbb65a71153b9b97bc51cb20afdc3cba",
+      "canonical_LF_sha256": "6e31aade492c0485225f9cd212856e64fbb65a71153b9b97bc51cb20afdc3cba"
+    },
+    "generated/PREPARATION_NOTE.json": {
+      "bytes": 446,
+      "sha256": "35976021488e88af2d3873de5a73746e716c7082f16246a53744e07644af6273",
+      "canonical_LF_sha256": "35976021488e88af2d3873de5a73746e716c7082f16246a53744e07644af6273"
+    },
+    "generated/PREPARATION_SOURCE_FAILED.py": {
+      "bytes": 23396,
+      "sha256": "4b16128642b15db4059d08a2c41ec0d975619177862786d2500d9eedc79a6e32",
+      "canonical_LF_sha256": "4b16128642b15db4059d08a2c41ec0d975619177862786d2500d9eedc79a6e32"
+    },
+    "generated/READING.json": {
+      "bytes": 3280,
+      "sha256": "1210356e2806440e4be1589ac9b422faba326ae6771d53a82d359296047f949d",
+      "canonical_LF_sha256": "1210356e2806440e4be1589ac9b422faba326ae6771d53a82d359296047f949d"
+    },
+    "generated/RUN_SCHEMA_FAILURE.json": {
+      "bytes": 699,
+      "sha256": "de276cdd54af82b4cb41a941a0c08bc0c5c6c6e18e6b836e12c2598b234b5ea0",
+      "canonical_LF_sha256": "de276cdd54af82b4cb41a941a0c08bc0c5c6c6e18e6b836e12c2598b234b5ea0"
+    },
+    "generated/SCHEMA_ADAPTER_CORRECTION.json": {
+      "bytes": 2854,
+      "sha256": "4b394e32e6d29d6ab183492ed508969ba2ea2c9b23ba46f6690750b2fab6815d",
+      "canonical_LF_sha256": "4b394e32e6d29d6ab183492ed508969ba2ea2c9b23ba46f6690750b2fab6815d"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "bytes": 174531,
+      "sha256": "9955250997aadcf02acce159ddddd001d06836f41fb3608a1d7a987acb9604d9",
+      "canonical_LF_sha256": "9955250997aadcf02acce159ddddd001d06836f41fb3608a1d7a987acb9604d9"
+    }
+  },
+  "regenerate": {
+    "prepare": "python -X utf8 scripts/tier1_chameleon_gap.py --root . --out <fresh-output-directory> --stage prepare",
+    "run": "python -X utf8 scripts/tier1_chameleon_gap.py --root . --out <same-output-directory> --stage run",
+    "read_mark": "Read/mark K0001..K0008 individually, only after actual reading; see SOURCE_REGEN.md",
+    "finalize": "python -X utf8 scripts/tier1_chameleon_gap.py --root . --out <same-output-directory> --stage finalize"
+  },
+  "dependencies": [
+    "Python3 standard library"
+  ],
+  "seeds": null
+}

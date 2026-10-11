@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "owned_paths": [
+    "scripts/tier1_four_square_gap.py",
+    "results/tier1_four_square_gap_20261011/**"
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_hutton_gap.py",
+    "results/tier1_keyword_rectangle_pairs_20261010/INPUTS.json",
+    "results/tier1_keyword_rectangle_pairs_20261010/RESULT.json",
+    "results/tier1_keyword_rectangle_pairs_20261010/KEY_TRIAL_ROWS.md",
+    "scripts/tier1_keyword_rectangle_pairs.py",
+    "data/derived/messages.json only after fixtures"
+  ],
+  "input_manifest": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 216609,
+      "sha256": "44cadd6185045ee5e660174ead76390709d49279b4e489012eb0984302962fb1",
+      "canonical_LF_sha256": "44cadd6185045ee5e660174ead76390709d49279b4e489012eb0984302962fb1"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_hutton_gap.py": {
+      "path": "scripts/tier1_hutton_gap.py",
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e",
+      "canonical_LF_sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    },
+    "results/tier1_keyword_rectangle_pairs_20261010/INPUTS.json": {
+      "path": "results/tier1_keyword_rectangle_pairs_20261010/INPUTS.json",
+      "bytes": 12612,
+      "sha256": "4685cd8df2bb9b46050942c3fed1381619e7082f1f8f9fda54f1194636845288",
+      "canonical_LF_sha256": "4685cd8df2bb9b46050942c3fed1381619e7082f1f8f9fda54f1194636845288"
+    },
+    "results/tier1_keyword_rectangle_pairs_20261010/RESULT.json": {
+      "path": "results/tier1_keyword_rectangle_pairs_20261010/RESULT.json",
+      "bytes": 10081,
+      "sha256": "a0b024e451b778ff5a91669cf16760ef879fde9082bdd94a67908502e362338f",
+      "canonical_LF_sha256": "a0b024e451b778ff5a91669cf16760ef879fde9082bdd94a67908502e362338f"
+    },
+    "results/tier1_keyword_rectangle_pairs_20261010/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_keyword_rectangle_pairs_20261010/KEY_TRIAL_ROWS.md",
+      "bytes": 2368,
+      "sha256": "8a755fa9c3d4ae9f3cfa6b6e56e1f1b4cdc7a9adb25303d5b129a338b2b94e52",
+      "canonical_LF_sha256": "8a755fa9c3d4ae9f3cfa6b6e56e1f1b4cdc7a9adb25303d5b129a338b2b94e52"
+    },
+    "scripts/tier1_keyword_rectangle_pairs.py": {
+      "path": "scripts/tier1_keyword_rectangle_pairs.py",
+      "bytes": 25927,
+      "sha256": "c62b0740153b05e7619d09b1e4455b84407ed2f4643671e9b1f6d7eb04c06526",
+      "canonical_LF_sha256": "c62b0740153b05e7619d09b1e4455b84407ed2f4643671e9b1f6d7eb04c06526"
+    }
+  },
+  "inventory_guarded_execution": "Only P AST assignment compiled with standard ascii_letters/digits; no source imports/mains.",
+  "P_assignment_AST_sha256": "415123c4d22946a2b111abedddbd70a229eaa5031ce9ec0b4c481ae634a14258",
+  "method": {
+    "literal_key": "LUMIKKI",
+    "independent_supplied_keywords": 1,
+    "rules": 1,
+    "dimensions": [
+      2,
+      41
+    ],
+    "P": "Fixed Unicode-sorted complete82, from selected pinned Hutton P assignment only.",
+    "A": "Unique NFC-uppercase LUMIKKI characters then unused P characters; same A for both output rectangles.",
+    "pair": "P coordinates(r1,s1),(r2,s2) emit A[41*r1+s2],A[41*r2+s1] unconditionally; q=P.index(emitted).",
+    "inverse": "P[q] located in A supplies(r1,s2),(r2,s1); uncross to original P indices.",
+    "singleton": "Final odd p emits A[P.index(p)] and inverse uses A.index(emitted) into P; no filler/deletion.",
+    "carrier": "Canonical identity labels0..82; successor=(previous+1+q)%83. No keyword83 coordinate permutation.",
+    "framing": "c0 metadata; pair phase starts c1/event0.15 decoded header slots. Body starts plaintextslot15/c16, carries crossing pair.",
+    "unknown": "Zero gap invalidates its entire fixed pair. Final singleton invalid if gap0. Later pairs independently resume using observed previous cipher; retain every slot.",
+    "ordinary_body": "Reparse BODY and crossing last header character at plaintextslot14; transform that partial pair plus body, drop first already emitted q, carry observed c15.",
+    "wire_validation": "Explicit numeric gap replay distinct from ordinary rendered-character re-encryption.",
+    "success": "Sustained coherent FI/EN plus ordinary full/context-body re-encryption; printability/roundtrip alone insufficient.",
+    "limits": "One experimental rule/word; no Noita/historical attribution, empirical flatness/mod101 or universal actual-isomorph claim. Aligned plainblocks admit IV translations.",
+    "nulls": 0,
+    "p_value": null,
+    "all_nine_already_exposed": true
+  },
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye": true,
+    "exhaustive_pair_inverse_oracles": 6724,
+    "distinct_pair_outputs": 6724,
+    "singleton_bijections": 82,
+    "manual_QW_IV0": [
+      0,
+      1,
+      0
+    ],
+    "known_FI_EN_odd_even_space_inventory_empty_full_checks": 664,
+    "all83_IV_translation_checks": 664,
+    "crossing_header_ordinary_body_and_inverse_checks": 8,
+    "nonrepeat_transition_checks": 6806,
+    "all83_reach": true,
+    "invalid_wholepair_and_resynchronization": true,
+    "known_key_controls_not_recovery": true
+  },
+  "config": {
+    "key": "LUMIKKI",
+    "normalized": "LUMIKKI",
+    "P": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+    "A": "LUMIK !\"'(),-./0123456789:;=?ABCDEFGHJNOPQRSTVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+    "label_order": "identity0..82",
+    "pair_start_event": 0,
+    "body_event": 15,
+    "tuple_sha256": "3bba15a35328aad5585f4386c822147cec715d922bf7d665c5ef7da472d9c07c"
+  },
+  "duplicate_preflight": {
+    "exact_prior_execution": false,
+    "ledger": "Current exact row queued0 executions before preparation.",
+    "prior_scope": "Old conditional Playfair-style pair shifts same row/column, crossed other pairs; keyword83 outer labels; odd singleton identity.",
+    "difference": "Unconditional separate P/A rectangles, canonicalidentity83 gaps, keyed unary singleton. No historical novelty claim."
+  },
+  "execution_source": {
+    "path": "scripts/tier1_four_square_gap.py",
+    "bytes": 17988,
+    "sha256": "e51228037ef93be5951cf9a96a3a334598b675c5cbd03b3472751911b5307fb7",
+    "canonical_LF_sha256": "e51228037ef93be5951cf9a96a3a334598b675c5cbd03b3472751911b5307fb7"
+  },
+  "source_pinned_before_Eye": true,
+  "dependencies": "Python3 standard library only",
+  "seeds": [],
+  "not_blinded": true,
+  "regeneration": "See SCOPE_REGEN.md; prepare/run/read/mark/finalize.",
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  }
+}

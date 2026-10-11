@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING - all9 outputs read;0 coherent FI/EN",
+  "family": "Four-square-style2x41/gap83",
+  "key": "LUMIKKI",
+  "candidate_keys": 1,
+  "distinct_models": 1,
+  "new_literal_pairs": 1,
+  "rules": 1,
+  "aliases": 0,
+  "capacity_skips": 0,
+  "counts": {
+    "outputs": 9,
+    "full_slots": 1027,
+    "header_slots": 135,
+    "body_slots": 892,
+    "UNKNOWN_slots": 0,
+    "UNKNOWN_body_slots": 0,
+    "invalid_gaps": 0,
+    "odd_singletons": 5,
+    "ordinary_full_checks": 9,
+    "ordinary_context_body_checks": 9,
+    "context_body_inverse_checks": 9,
+    "numeric_wire_checks": 9
+  },
+  "method": {
+    "literal_key": "LUMIKKI",
+    "independent_supplied_keywords": 1,
+    "rules": 1,
+    "dimensions": [
+      2,
+      41
+    ],
+    "P": "Fixed Unicode-sorted complete82, from selected pinned Hutton P assignment only.",
+    "A": "Unique NFC-uppercase LUMIKKI characters then unused P characters; same A for both output rectangles.",
+    "pair": "P coordinates(r1,s1),(r2,s2) emit A[41*r1+s2],A[41*r2+s1] unconditionally; q=P.index(emitted).",
+    "inverse": "P[q] located in A supplies(r1,s2),(r2,s1); uncross to original P indices.",
+    "singleton": "Final odd p emits A[P.index(p)] and inverse uses A.index(emitted) into P; no filler/deletion.",
+    "carrier": "Canonical identity labels0..82; successor=(previous+1+q)%83. No keyword83 coordinate permutation.",
+    "framing": "c0 metadata; pair phase starts c1/event0.15 decoded header slots. Body starts plaintextslot15/c16, carries crossing pair.",
+    "unknown": "Zero gap invalidates its entire fixed pair. Final singleton invalid if gap0. Later pairs independently resume using observed previous cipher; retain every slot.",
+    "ordinary_body": "Reparse BODY and crossing last header character at plaintextslot14; transform that partial pair plus body, drop first already emitted q, carry observed c15.",
+    "wire_validation": "Explicit numeric gap replay distinct from ordinary rendered-character re-encryption.",
+    "success": "Sustained coherent FI/EN plus ordinary full/context-body re-encryption; printability/roundtrip alone insufficient.",
+    "limits": "One experimental rule/word; no Noita/historical attribution, empirical flatness/mod101 or universal actual-isomorph claim. Aligned plainblocks admit IV translations.",
+    "nulls": 0,
+    "p_value": null,
+    "all_nine_already_exposed": true
+  },
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye": true,
+    "exhaustive_pair_inverse_oracles": 6724,
+    "distinct_pair_outputs": 6724,
+    "singleton_bijections": 82,
+    "manual_QW_IV0": [
+      0,
+      1,
+      0
+    ],
+    "known_FI_EN_odd_even_space_inventory_empty_full_checks": 664,
+    "all83_IV_translation_checks": 664,
+    "crossing_header_ordinary_body_and_inverse_checks": 8,
+    "nonrepeat_transition_checks": 6806,
+    "all83_reach": true,
+    "invalid_wholepair_and_resynchronization": true,
+    "known_key_controls_not_recovery": true
+  },
+  "execution_source": {
+    "path": "scripts/tier1_four_square_gap.py",
+    "bytes": 17988,
+    "sha256": "e51228037ef93be5951cf9a96a3a334598b675c5cbd03b3472751911b5307fb7",
+    "canonical_LF_sha256": "e51228037ef93be5951cf9a96a3a334598b675c5cbd03b3472751911b5307fb7"
+  },
+  "source_edits_after_Eye": false,
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "nulls": 0,
+  "p_value": null,
+  "read_full_outputs": 9,
+  "read_header15_outputs": 9,
+  "read_body_outputs": 9,
+  "coherent_passages": 0,
+  "read_messages": [
+    "east1",
+    "west1",
+    "east2",
+    "west2",
+    "east3",
+    "west3",
+    "east4",
+    "west4",
+    "east5"
+  ],
+  "limit": "Negative only LUMIKKI/one exact rule; printability/roundtrip expected; not a family exclusion.",
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 17988,
+      "sha256": "e51228037ef93be5951cf9a96a3a334598b675c5cbd03b3472751911b5307fb7",
+      "canonical_LF_sha256": "e51228037ef93be5951cf9a96a3a334598b675c5cbd03b3472751911b5307fb7"
+    },
+    "generated/PINNED_P_SOURCE.py": {
+      "path": "generated/PINNED_P_SOURCE.py",
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e",
+      "canonical_LF_sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    },
+    "generated/CONFIG.json": {
+      "path": "generated/CONFIG.json",
+      "bytes": 415,
+      "sha256": "360d3cb44e5215b54af98a2c3a6f5ab02ac8df87753118eda6ef2880d39371e8",
+      "canonical_LF_sha256": "360d3cb44e5215b54af98a2c3a6f5ab02ac8df87753118eda6ef2880d39371e8"
+    },
+    "generated/FIXTURES.json": {
+      "path": "generated/FIXTURES.json",
+      "bytes": 513,
+      "sha256": "091f437c0aa512903bac02bc61f6583fc8a90528e21182073bc5f83a44b29e55",
+      "canonical_LF_sha256": "091f437c0aa512903bac02bc61f6583fc8a90528e21182073bc5f83a44b29e55"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 6622,
+      "sha256": "b075b513bf318f214f5bee6be7f9795d30a84bcf1f991cb6a51a96c101f55785",
+      "canonical_LF_sha256": "b075b513bf318f214f5bee6be7f9795d30a84bcf1f991cb6a51a96c101f55785"
+    },
+    "generated/INSPECTION.json": {
+      "path": "generated/INSPECTION.json",
+      "bytes": 323,
+      "sha256": "3b30e8d0a0adcad965a543ce0908668c497e29bc5b42944cacae0d4529a797e0",
+      "canonical_LF_sha256": "3b30e8d0a0adcad965a543ce0908668c497e29bc5b42944cacae0d4529a797e0"
+    }
+  }
+}

@@ -9,12 +9,14 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,936 executed variant/key pairs**.
-The latest attempts tested LUMIKKI with Hutton2-style first-tile feedback,
-then eight lore words with a periodic mask in the nonzero83 gap carrier.
-All81 full/header/body outputs were read; none contains coherent Finnish or
-English. Ordinary full/body re-encryption passes for all81. These results
-reject the literal pairs only; complete82 printability is expected.
+Supplied-key trials now total **18,947 executed variant/key pairs**.
+The latest batch tested Four-square-style LUMIKKI, eight lore words with a
+Chameleon substitution table, and KOLMISILMÄ with separate packet-deck and
+self-organizing tree rules. These four constructions add11 literal pairs.
+All27 full outputs and72 metadata-framed bodies were read; none contains coherent
+Finnish or English. Ordinary full/body re-encryption passes. These results
+reject the literal pairs only; printability and roundtrips are expected.
+The packet deck deliberately maps A-B-A returns to SPACE; that fit is built in.
 Dictionary reading is complete for **1,162/1,162 constructions under one fixed
 cyclic-autokey setting**:10,458 outputs read,0 coherent text. The latest634
 constructions add5,706 readings and zero new cipher/key pairs. Other47 menu
@@ -52,6 +54,8 @@ recorded separately. Source-fixed FI/EN inspection found no plaintext.
 resolves spell-deck and Sampo source gaps, without identifying an Eye encoder.
 The25 alchemy-name assets and69 linked text members are covered. Ordinary
 potion selection was identified; LC/AP ingredient generation remains unlocated.
+One separately inspected key-music member tracks four completed machines using
+flags and a stored count; it supplies no Eye encoder or individual attribution.
 The recovered Swapper page2 supplies no verified developer cipher rule.
 
 ## Historical October 9 decision

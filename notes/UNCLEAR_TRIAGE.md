@@ -29,6 +29,14 @@ than access. The bounded alchemy-name selection did not locate an LC/AP generato
 that LOCAL question stays open within its explicit coverage limits. The initial
 record-only assessment above and all earlier receipts remain historical.
 
+October11 source addendum: [one key-music member](../results/source_crystal_key_mechanism_20261011/FINDINGS.md)
+from the prior locator's unopened third frontier is now inspected separately.
+It tracks four music-machine flags and a stored count, without an LC/AP
+ingredient generator. The prior69-member/53-target figures below describe
+that locator's recorded coverage, not a claim that this later member is still
+unread. The nineteen-question disposition remains1 LOCAL/7 NEEDS_RULE/
+2 NO_PAYLOAD/9 NO_SUPPORT/0 USER_ACCESS.
+
 | # | Question | Current evidence | Category | Concrete next action / what would change the assessment |
 | --- | --- | --- | --- | --- |
 | 1 | S06: dynamic seeds | [S06](../results/tier1_game_codebooks_20261010/RESULT.json) found 0 named literal seed records. Its coordinate/static-reaction menu is NOTHING, p=.900. Ledger A73/A81 also reject their bounded direct RNG-output readings, without authenticating October RNG identity or testing every reseeding scheme. | NEEDS_RULE | Specify how Eye units select seed inputs, reset points and observable outputs before another seed test. Historical sampler identity can be checked locally against existing binaries if needed. More random seeds alone would repeat tuning; no Steam download is evidenced as necessary. |

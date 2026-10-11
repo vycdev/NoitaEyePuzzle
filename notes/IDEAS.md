@@ -1,10 +1,190 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,347 additional executed literal pairs; cumulative 18,936, including 2,352 historical precluded pairs. Latest: one LUMIKKI/Hutton2 pair and eight periodic-mask lore pairs; aliases/capacity/replays stay separate.
-SIGNAL today: none; 21,051 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
+Ideas recorded today: 2,358 additional executed literal pairs; cumulative 18,947, including 2,352 historical precluded pairs. Latest: one Four-square LUMIKKI, eight Chameleon lore, one equal-packet and one splay-tree KOLMISILMÄ pair; zero-execution preclusions stay separate.
+SIGNAL today: none; 21,078 full outputs, 144 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
-Next: identify a distinct, fully specified transition/key derivation before another trial; do not expand failed word lists alone. The linked potion check is complete within69 members; LC/AP generation remains unlocated. No user download is needed.
+Next: identify a distinct mechanism or justified key expansion rather than extend failed word lists alone. One key-music source member inspected separately from the69-member potion check; LC/AP generation remains unlocated. No user download is needed.
 
 # Idea ledger
+
+October11 next direct screens, scope recorded before computation:
+
+| Hypothesis / independent keys | Expected observation | Exact test / current state |
+| --- | --- | --- |
+| LUMIKKI supplies one Four-square-style rectangular digraph book;1 word. | Sustained coherent FI/EN plus ordinary full/context-body reencryption. | NOTHING:1 pair;9 FULL/header15/BODY readings,0 coherent;9 ordinary full and9 contextual body checks,0 unknown slots. Plain rectangles use Unicode-sorted82 P, both cipher rectangles use unique(K+P) A in2x41. Cross columns unconditionally, then encode each emitted P index as distance1+q mod83. c0 metadata; an odd final singleton uses unary P-to-A substitution. [Literal row](../results/tier1_four_square_gap_20261011/KEY_TRIAL_ROWS.md). |
+| One lore word keys a Soft-Chameleon82 substitution table and clock cycle;1 word. | Sustained coherent FI/EN body text plus exact ordinary reencryption with the public header retained. | NOTHING:8 original starters/8 distinct pairs;72 bodies read,7,136 body slots,0 coherent/invalid/unknown;72 ordinary body checks. UTF8 uppercase key bytes shuffle82; shuffled order defines J. Reshuffle S with16 public IV values R(c0..c15) mod82. Body advances j=J[j], substitutes twice through S, swaps S[t]/S[j]; q travels as nonzero83 gap in numeric_mixed83 word order. Headers are nonce metadata, not plaintext. [Eight literal rows](../results/tier1_chameleon_gap_20261011/KEY_TRIAL_ROWS.md). |
+
+Four-square ownership: geometry's existing isolated task worktree, only
+scripts/tier1_four_square_gap.py and results/tier1_four_square_gap_20261011/.
+Exact allowlist: instructions/this ledger/map, named prior rectangle-pairs
+INPUTS/RESULT/source for duplicate comparison, fixed P82 from pinned Hutton
+source, literal LUMIKKI, and canonical messages.json only after controls.
+Check all82^2 digraph inverses,82 singleton inverses, QW->0,1,0, known FI/EN,
+all83 IV translations, pair-crossing body context and invalid-gap preservation.
+The unconditional separate-table rule differs from earlier conditional
+Playfair-style shifts, word-length mixed-radix packing and modular shear pairs.
+
+Chameleon ownership: codebook's existing isolated task worktree, only
+scripts/tier1_chameleon_gap.py and results/tier1_chameleon_gap_20261011/.
+Exact allowlist: instructions/ledger/map, prior RC4-held-deck source/INPUTS/RESULT
+for duplicate comparison, pinned pure keyword normalize/alphabet/invert helpers,
+the original key packet's first8 entries, fixed P82 from pinned Hutton source,
+and canonical messages.json only after controls. McKague's2005 primary thesis
+section4.2/Figures4.1-4.2 was read as text; no downloaded code is executed.
+The prior RC4-held-deck update does not apply this two-stage mutating S-box.
+Check independent tiny transition oracles, all82 one-step inverse outputs,
+known FI/EN/header-IV/body/reset cases, ABA/reachability/no-repeat and invalid
+gap halt behavior before Eye access. The16-symbol header-IV choice, mod82 IV
+conversion,82 inventory and nonzero83 carrier are our adaptations. Common
+inner entry state/key phase gives an outer translation isomorph; changing an
+actual header can change the inner state, so no universal actual-isomorph claim.
+
+Both are Tier1, at most about1hour each; actually read all9/four-square and
+all72/Chameleon outputs. No scorer/null/fitting/seed/offset menu/reviewer/map
+entry. No Noita authorship, empirical flatness or mod101 explanation claimed.
+All-nine inputs were previously exposed. Root owns documentation/import/Git.
+
+Completed receipts: [Four-square](../results/tier1_four_square_gap_20261011/RESULT.json)
+and [Chameleon](../results/tier1_chameleon_gap_20261011/RESULT.json). Source-defined
+known-key controls passed before actual decoding; these are implementation
+checks, not key recovery or new statistical evidence. The primary Chameleon
+algorithm comes from [McKague's2005 thesis, section4.2](https://uwspace.uwaterloo.ca/items/db4f5c3c-449b-4162-85c3-2789bc63d2ee).
+The82/83 carrier and16-symbol IV are our invented adaptation. A failed word
+rejects that literal construction only. Printability and exact roundtrip are
+expected properties and do not establish a solution.
+
+Source-only scope recorded before payload access: inspect the literal October
+member data/entities/animals/boss_alchemist/key_music.lua (1,704 bytes), linked
+from key.xml:90 in the prior locator's recorded but unopened third frontier.
+Root owns scripts/source_crystal_key_mechanism.py and
+results/source_crystal_key_mechanism_20261011/. Exact inputs: instructions/
+ledger/map/dev/source notes, the prior locator RESULT and its manifest-pinned
+DEPENDENCY_STATE.json for that origin, the pinned October archive header/index,
+and this one named member. No further linked payload, Eye input, game/source
+execution, broad source search, new download or cipher experiment. Expected:
+a concrete music-secret operation, with any author/Eye relation kept separate.
+This source continuation is not another statistical screen or cipher trial.
+Completed: [one1,704-byte member read](../results/source_crystal_key_mechanism_20261011/FINDINGS.md),
+four flag checks and a stored completion count. No note-to-letter rule or
+required visitation order is present in this member; setters/audio/final
+interaction remain outside this check.0 Eye reads/0 cipher trials. Record in
+[DEV_STATEMENTS.md](DEV_STATEMENTS.md#october11-key-music-implementation-precedent)
+is a local implementation observation, not an author quotation or Eye style.
+
+Chameleon execution correction, recorded before any candidate decode:
+the prepared adapter expected messages as a list, but the public pinned input
+contains an ordered dict. The candidate stage stopped with0 decoded outputs.
+Preserve that source/error receipt; correct only the schema adapter to the
+existing message order/values field and verify unchanged cipher/key/control
+ASTs. This edit follows exposed input access, so do not claim no post-access
+source edit or blind validation. The eight-word recipe and framing stay fixed.
+Completed: initial failed adapter decoded0 outputs; preserved pre-correction
+source and failure receipt. All cipher/key/control functions and other
+non-run module ASTs match before/after. The corrected adapter produced the72
+bodies above with no further source edit. [Correction pins](../results/tier1_chameleon_gap_20261011/INPUTS.json)
+remain alongside the historical access record; no blinding claim.
+
+Next distinct direct83-card screen, recorded before implementation/Eye access:
+equal-width overhand packets controlled by the plaintext rank. Emit D[r],
+swap0/r, split only the82-card tail into consecutive width-r packets (keep a
+short final packet), reverse packet order but preserve each packet internally.
+The held card stays0 and the old held card lands82. Use the fixed rank book
+`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÅÄÖåäö.,:;!?'-"()/= `
+at ranks1..82; SPACE-at82 is deliberately motivated by the published ABA fact,
+not a new independent prediction. One KOLMISILMÄ word supplies only the usual
+numeric_mixed83 initial deck. c0 is decoded; header16 updates state before body.
+Expected: sustained coherent FI/EN and ordinary full/carried-body reencryption.
+
+LUMIKKI was proposed by the read-only planner, but the existing prefix-flip
+receipt already has one initial held-card event for that same reset deck; this
+no-IV ordinary-header protocol is therefore precluded for that literal key.
+It gets0 executions. KOLMISILMÄ's same-deck historical receipt has0 holds.
+Selecting that next original starter before outputs avoids a known impossible
+pair; it does not tune the new shuffle or claim a fresh validation set.
+The positional action commutes with label substitutions; no adjacent repeats
+and ABA are structural. The entire family is not excluded by a failed word.
+
+Geometry owns only scripts/tier1_equal_packet_hold_deck.py and
+results/tier1_equal_packet_hold_deck_20261011/ in its isolated task worktree.
+Exact inputs: instructions/ledger/map, the named prefix-flip RESULT above and
+its script/method for reset comparison, pinned keyword normalize/alphabet/invert
+helpers and first8 key-packet entries, plus canonical messages only after
+known-key controls. Test packet inverse with reversed original length list,
+all82 ranks, no-repeat/reachability/old-held-at82, literal space-return controls,
+arbitrary label substitutions, known FI/EN/header carry and invalid rank0 halts.
+Read all9 FULL/header16/BODY strings for1 distinct executed key; at most1hour.
+No scorer/null/fitting/reviewer/map/new source. Historical increasing-length
+recursive packet solver remains stopped; equal widths are a distinct literal
+position-dependent XGAK expansion, not a recovery campaign. No flatness,
+mod101 or Noita authorship claim. Root owns docs/import/Git.
+
+Completed: [one executed packet-deck row plus one zero-execution preclusion](../results/tier1_equal_packet_hold_deck_20261011/KEY_TRIAL_ROWS.md).
+KOLMISILMÄ is NOTHING:9 FULL/header16/BODY outputs read,0 coherent/unknown;
+1,036 full/144 header/892 body slots;9 ordinary full/body checks and9 inverse
+deck restorations. LUMIKKI contributes0 executions. [Result](../results/tier1_equal_packet_hold_deck_20261011/RESULT.json)
+pins164 update/inverse oracle checks,6,724 SPACE-return controls,82 label
+substitution controls and known text/carry/halt cases. The SPACE82 choice was
+motivated by the observed ABA pattern; that fit is built in, not new evidence.
+Printability/replay are expected, and no whole-family exclusion follows.
+
+One further distinct direct trial, recorded before implementation: an83-node
+self-organizing card tree. One KOLMISILMÄ word supplies numeric_mixed83 labels,
+assigned in preorder to a fixed balanced binary topology. Recursively split
+n nodes into floor((n-1)/2) left and the remaining right nodes; lower middle
+for even sizes. P82 is the pinned Unicode-sorted complete inventory; its
+characters select preorder ranks1..82. Emit the selected node's label, then
+bottom-up splay that node to root. Root rank0 is held/invalid. No outer gap
+carrier, extra key, alternate shape, padding or clock. Decode c0, reset once
+per message and carry all16 header events into body c16. Expected: coherent
+FI/EN plus ordinary full/carried-body reencryption. It had0 executions when
+recorded; completion is below.
+
+Completed: [one literal tree row](../results/tier1_splay_hold_tree_20261011/KEY_TRIAL_ROWS.md)
+is NOTHING:9 FULL/header16/BODY strings read,0 coherent;1,036 full/144 header/
+892 body slots,0 invalid/unknown;9 ordinary full and9 carried-body checks.
+[Result](../results/tier1_splay_hold_tree_20261011/RESULT.json) pins4,080 independent
+immutable-tree splay choices,3,456 local rotation/inverse checks and both manual
+controls. These validate the invented implementation, not a Noita identification
+or recovery result. One word/rule failed; the wider tree family is not excluded.
+
+Exact update: a lone parent takes one rotation toward x; LL/RR rotates at
+grandparent then parent; LR/RL rotates at parent then grandparent. Mirror
+left/right pointer changes, maintain parents, repeat to root. Individual
+rotations have local inverses; ordinary decryption synchronizes forward state,
+without claiming that the final tree alone recovers its whole history. Manual
+three-node control: A root with B left/C right, rank1 emits B then rank1 emits
+A and restores shape. In the fixed83-node initial tree, ranks1,21,1 / text
+` : ` should emit79,75,79 for this word. Topology, ranks and controls were
+chosen before any new Eye decoding, using already-known no-repeat/ABA facts.
+
+Current root is excluded, so emitted cards cannot repeat adjacently; every
+label is reachable in at most two events. Corresponding-label substitutions
+commute with rotations given identical topology and rank actions. This is a
+compatibility property, not actual plaintext evidence. Shape memory makes
+the same rank's positional permutation depend on the current subtree sizes,
+unlike the previously tested fixed linear shuffle rows. Planner searched only
+named instructions/ledger/map/source notes:0 payload reads/tests/edits.
+[Sleator/Tarjan's primary abstract](https://www.cs.cmu.edu/~sleator/papers/Self-Adjusting.htm)
+describes the data structure; its full PDF timed out. The83-card preorder
+cipher is our invention, not a published cipher or Noita construction claim.
+
+Codebook agent owns only scripts/tier1_splay_hold_tree.py and
+results/tier1_splay_hold_tree_20261011/ in its existing isolated worktree.
+Exact inputs: instructions/ledger/map, pinned Hutton P assignment, pinned pure
+keyword helpers and first8 key entries, named prior prefix-flip RESULT for
+initial-hold comparison, and canonical Eye packet only after controls.
+KOLMISILMÄ has0 known initial holds; no new key-selection search. Check parent/
+node invariants, independent small rotations, all82 first selections, both
+manual controls, all83 reach, label equivariance, no-repeat, known FI/EN/full/
+header carry and rank0 halt. Read all9 outputs for one rule/word; at most1hour.
+No scorer/null/fitting/reviewer/map. Failed unknown-key solvers stay stopped.
+No flatness/mod101/author claim. Root owns documentation/import/Git.
+
+Latest completed batch:4 distinct constructions/11 new literal pairs,27 full
+outputs plus72 nonce-framed bodies read,0 coherent passages. The earlier daily
+figures include historical-output completion and must not be mistaken for new
+pair counts. All pending work in this batch is complete. Regeneration must use
+a fresh owned output directory; historical prepare/run guards reject overwriting
+existing packets. No Tier2 promotion or research-map node was added.
 
 October 11 root screen, scope recorded before computation: apply the unchanged
 Hutton1-style complete82/canonical-gap83 rule to K0002..K0008 (Kolmisilmä,

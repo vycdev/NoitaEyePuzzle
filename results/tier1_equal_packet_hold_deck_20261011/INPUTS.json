@@ -1,0 +1,134 @@
+{
+  "schema": "tier1_equal_packet_hold_deck_inputs_v1",
+  "date": "2026-10-11",
+  "stage": "ONE_RUN_COMPLETED",
+  "root": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle",
+  "output": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_equal_packet_hold_deck_20261011",
+  "owned_paths": [
+    "scripts/tier1_equal_packet_hold_deck.py",
+    "results/tier1_equal_packet_hold_deck_20261011/**"
+  ],
+  "allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+    "scripts/tier1_prefix_flip_hold_deck.py",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/derived/messages.json"
+  ],
+  "source_pins_before_Eye": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_bytes": 8778,
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_bytes": 17936,
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 224343,
+      "sha256": "b506d88ea4c58bb6bb21324d33dfc3a331f5a147dd71989f7accbb9bd8985e5e",
+      "canonical_LF_bytes": 224343,
+      "canonical_LF_sha256": "b506d88ea4c58bb6bb21324d33dfc3a331f5a147dd71989f7accbb9bd8985e5e"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_bytes": 567890,
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+      "bytes": 20439,
+      "sha256": "45e238709ee76743587ece98a5923ba1991006ab9cc2e1c5737ad74273b4f10d",
+      "canonical_LF_bytes": 19961,
+      "canonical_LF_sha256": "d7dd6577ac0c7d3ab0251555bff8ea75b70fc6713816d51d60f3c96583b951ab"
+    },
+    {
+      "path": "scripts/tier1_prefix_flip_hold_deck.py",
+      "bytes": 22217,
+      "sha256": "07ef9e75c5e697bd341106202b435375518cae4ecc684c1a56dde2e1814eb89d",
+      "canonical_LF_bytes": 22214,
+      "canonical_LF_sha256": "06ca0fa91fd59153526397a7308f885af42e6ef8e5dd1595b7a147188e3b6cfb"
+    },
+    {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_bytes": 21034,
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_bytes": 765762,
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    }
+  ],
+  "Eye_access": "Only after PASS_BEFORE_EYE/source guard; K0002 only decoded; K0001 initial capacity check not a decoder execution",
+  "selected_helper_definitions": [
+    "normalize",
+    "alphabet",
+    "invert"
+  ],
+  "helper_AST_sha256": "28a4149013e47a2ac8c447036fc0bf24e2f3a12a191d06960e4a9891317744b0",
+  "prior_source_comparison_only_definitions": [
+    "state",
+    "step",
+    "decode"
+  ],
+  "prior_comparison_AST_sha256": "5316a79b17c6c19130f2597bcd0a6935ae64a0a6bda1e0ac0f824c94fd9e4843",
+  "execution_source_before_Eye": {
+    "path": "scripts/tier1_equal_packet_hold_deck.py",
+    "bytes": 32894,
+    "sha256": "ee4b556e0f644ce9187240952d314fed9fc5139b12bfd88a1ba02a1d5ff1e215",
+    "canonical_LF_bytes": 32894,
+    "canonical_LF_sha256": "ee4b556e0f644ce9187240952d314fed9fc5139b12bfd88a1ba02a1d5ff1e215"
+  },
+  "recipe": {
+    "rule_id": "hold_swap_equal_width_tail_packet_reverse_r_v1",
+    "key": "K0002 KOLMISILM\u00c4 only",
+    "D": "Pinned numeric_mixed83 keyword alphabet",
+    "rank_book": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\u00c5\u00c4\u00d6\u00e5\u00e4\u00f6.,:;!?'-\"()/= ",
+    "rank_book_count": 82,
+    "SPACE_rank": 82,
+    "update": "Emit r1..82, swap0/r; reverse order of equal-width-r tail packets, internal order/short final packet preserved, hold fixed",
+    "inverse": "Split transformed tail by reversed ORIGINAL packet lengths, reverse packets, undo swap0/r",
+    "invalid": "Rank0 INVALID_HALT, no update; all remaining slots STATE_UNKNOWN, no reset/drop",
+    "frame": "Full forward, c0 decoded, shared initial deck reset per message; header16 decoded/updated; suffix16 body carries state",
+    "adaptive_choice": "SPACE82 selected from known ABA; previous held card ends82, so A-B-A return is SPACE",
+    "capacity": "LUMIKKI historical initial hold precludes strict-halt full protocol,0 executions; K0002 all9 initial valid",
+    "success": "Sustained coherent FI/EN plus ordinary from-text reencryption; printable validity/chance fragments not SIGNAL",
+    "scope": "One invented supplied-key rule, no Noita/historical authorship, family exclusion, scoring/null/p-value/fit or holdout"
+  },
+  "duplicate_preflight": {
+    "exact_rule": "No completed exact equal-width-tail hold/swap trial in named ledger/map before this queued proposal",
+    "prior_prefix_flip": "Prior reverses prefix0..r; new swaps hold then equal-width tail packets. Same c0/header16 reset, different update and strict halt",
+    "map_recursive_packet_patterns": "Historical increasing p+1,p+2,... packets over full deck differ from equal widths r over tail after hold swap; no old solver rerun",
+    "map_prefix_right": "Historical prefix reversal plus right rotation differs"
+  },
+  "preaccess_choices": "Only K0002; LUMIKKI capacity-only0 execution; SPACE82 adaptive to known ABA, not independent prediction",
+  "privacy": "No private fixture/raw/scratch/truth/broad search/oldCLI/game/native/downloaded-source or transitive inputs",
+  "all9_prior_exposure": "All9 previously exposed; no blinding/fresh-message claim",
+  "dependencies": "Python3 standard library; selected own-project pure AST only, no project imports",
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_bytes": 834847,
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "execution_source_unchanged_during_Eye": true
+}

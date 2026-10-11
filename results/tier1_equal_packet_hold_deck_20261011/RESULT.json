@@ -1,0 +1,439 @@
+{
+  "schema": "tier1_equal_packet_hold_deck_result_v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "numerical_line": "1 new K0002 pair/1 rule;9 FULL/header16/BODY read;coherent=0;UNKNOWN=0;ordinary full/body=9/9;LUMIKKI precluded0 executions",
+  "method": {
+    "rule_id": "hold_swap_equal_width_tail_packet_reverse_r_v1",
+    "key": "K0002 KOLMISILM\u00c4 only",
+    "D": "Pinned numeric_mixed83 keyword alphabet",
+    "rank_book": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\u00c5\u00c4\u00d6\u00e5\u00e4\u00f6.,:;!?'-\"()/= ",
+    "rank_book_count": 82,
+    "SPACE_rank": 82,
+    "update": "Emit r1..82, swap0/r; reverse order of equal-width-r tail packets, internal order/short final packet preserved, hold fixed",
+    "inverse": "Split transformed tail by reversed ORIGINAL packet lengths, reverse packets, undo swap0/r",
+    "invalid": "Rank0 INVALID_HALT, no update; all remaining slots STATE_UNKNOWN, no reset/drop",
+    "frame": "Full forward, c0 decoded, shared initial deck reset per message; header16 decoded/updated; suffix16 body carries state",
+    "adaptive_choice": "SPACE82 selected from known ABA; previous held card ends82, so A-B-A return is SPACE",
+    "capacity": "LUMIKKI historical initial hold precludes strict-halt full protocol,0 executions; K0002 all9 initial valid",
+    "success": "Sustained coherent FI/EN plus ordinary from-text reencryption; printable validity/chance fragments not SIGNAL",
+    "scope": "One invented supplied-key rule, no Noita/historical authorship, family exclusion, scoring/null/p-value/fit or holdout"
+  },
+  "counts": {
+    "new_executed_family_literal_pairs": 1,
+    "rules": 1,
+    "messages": 9,
+    "full_slots": 1036,
+    "header_slots": 144,
+    "body_slots": 892,
+    "INVALID_HALT_slots": 0,
+    "STATE_UNKNOWN_slots": 0,
+    "UNKNOWN_full": 0,
+    "UNKNOWN_header": 0,
+    "UNKNOWN_body": 0,
+    "ordinary_full_reencryptions": 9,
+    "ordinary_carried_body_reencryptions": 9,
+    "numeric_rank_wire_full_replays": 9,
+    "numeric_rank_wire_carried_body_replays": 9,
+    "inverse_state_full_restorations": 9,
+    "manually_read_full": 9,
+    "manually_read_header16": 9,
+    "manually_read_carried_body": 9,
+    "coherent_passages": 0,
+    "unread_original_messages": 0,
+    "capacity_only_precluded_keys": 1,
+    "capacity_only_new_executions": 0,
+    "derived_aliases": 0
+  },
+  "controls": {
+    "status": "PASS_BEFORE_EYE",
+    "update_inverse_oracle_cases": 164,
+    "short_final_packet_ranks": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "rank82_single_packet": true,
+    "wrong_second_forward_reversal_negative_rank": 3,
+    "SPACE_ABA_return_cases": 6724,
+    "all83_labels_reachable_in_at_most2_actions": true,
+    "arbitrary_label_substitution_cases": 82,
+    "known_literal_full_roundtrips": 7,
+    "known_header16_carried_body_roundtrips": 7,
+    "empty_singleton_reset_shared_prefix_invalid_halt": true,
+    "limits": "Known supplied-key controls, not recovery or fresh prediction; no flatness/mod101 claim"
+  },
+  "inspection": {
+    "schema": "equal_packet_hold_deck_inspection_v1",
+    "key_id": "K0002",
+    "read_ids": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "coherent_ids": [],
+    "assessment": "All9 full/header16/carried-body outputs manually read verbatim; random-looking mixed case and punctuation, no sustained coherent Finnish or English passage.",
+    "transcript_pin": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 55391,
+      "sha256": "98a3dcbf7258b5acd5f916f49034580177f127f929719e89736d7dbbcdb3d7b2",
+      "canonical_LF_bytes": 55391,
+      "canonical_LF_sha256": "98a3dcbf7258b5acd5f916f49034580177f127f929719e89736d7dbbcdb3d7b2"
+    },
+    "manual_read_scope": "Marked FULL/header16/carried BODY strings reached context and were read verbatim; no score/word scan substitute"
+  },
+  "per_message_counts": [
+    {
+      "message": "east1",
+      "length": 99,
+      "header_length": 16,
+      "body_length": 83,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "west1",
+      "length": 103,
+      "header_length": 16,
+      "body_length": 87,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "east2",
+      "length": 118,
+      "header_length": 16,
+      "body_length": 102,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "west2",
+      "length": 102,
+      "header_length": 16,
+      "body_length": 86,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "east3",
+      "length": 137,
+      "header_length": 16,
+      "body_length": 121,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "west3",
+      "length": 124,
+      "header_length": 16,
+      "body_length": 108,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "east4",
+      "length": 119,
+      "header_length": 16,
+      "body_length": 103,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "west4",
+      "length": 120,
+      "header_length": 16,
+      "body_length": 104,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    },
+    {
+      "message": "east5",
+      "length": 114,
+      "header_length": 16,
+      "body_length": 98,
+      "first_invalid_zero_based": null,
+      "ordinary_valid_full": true,
+      "ordinary_from_text_full_reencrypt": true,
+      "ordinary_from_text_carried_body_reencrypt": true,
+      "numeric_rank_wire_full_replay": true,
+      "numeric_rank_wire_carried_body_replay": true,
+      "inverse_state_full_restores_initial_D": true
+    }
+  ],
+  "capacity_only": {
+    "K0001_LUMIKKI": {
+      "status": "PRECLUDED_INITIAL_HELD_CARD_STRICT_HALT_PROTOCOL",
+      "new_executions": 0,
+      "historical_reference": "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+      "actual_initial_source_witness_after_controls": [
+        {
+          "message": "west2",
+          "position_zero_based": 0,
+          "label": 76,
+          "initial_rank": 0
+        }
+      ],
+      "limit": "No LUMIKKI full decoder/text inference; only this strict-halt full reset protocol"
+    }
+  },
+  "duplicate_preflight": {
+    "exact_rule": "No completed exact equal-width-tail hold/swap trial in named ledger/map before this queued proposal",
+    "prior_prefix_flip": "Prior reverses prefix0..r; new swaps hold then equal-width tail packets. Same c0/header16 reset, different update and strict halt",
+    "map_recursive_packet_patterns": "Historical increasing p+1,p+2,... packets over full deck differ from equal widths r over tail after hold swap; no old solver rerun",
+    "map_prefix_right": "Historical prefix reversal plus right rotation differs"
+  },
+  "source_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_bytes": 8778,
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_bytes": 17936,
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 224343,
+      "sha256": "b506d88ea4c58bb6bb21324d33dfc3a331f5a147dd71989f7accbb9bd8985e5e",
+      "canonical_LF_bytes": 224343,
+      "canonical_LF_sha256": "b506d88ea4c58bb6bb21324d33dfc3a331f5a147dd71989f7accbb9bd8985e5e"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_bytes": 567890,
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+      "bytes": 20439,
+      "sha256": "45e238709ee76743587ece98a5923ba1991006ab9cc2e1c5737ad74273b4f10d",
+      "canonical_LF_bytes": 19961,
+      "canonical_LF_sha256": "d7dd6577ac0c7d3ab0251555bff8ea75b70fc6713816d51d60f3c96583b951ab"
+    },
+    {
+      "path": "scripts/tier1_prefix_flip_hold_deck.py",
+      "bytes": 22217,
+      "sha256": "07ef9e75c5e697bd341106202b435375518cae4ecc684c1a56dde2e1814eb89d",
+      "canonical_LF_bytes": 22214,
+      "canonical_LF_sha256": "06ca0fa91fd59153526397a7308f885af42e6ef8e5dd1595b7a147188e3b6cfb"
+    },
+    {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_bytes": 21034,
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_bytes": 765762,
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "canonical_LF_bytes": 834847,
+      "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "execution_source_before_Eye": {
+    "path": "scripts/tier1_equal_packet_hold_deck.py",
+    "bytes": 32894,
+    "sha256": "ee4b556e0f644ce9187240952d314fed9fc5139b12bfd88a1ba02a1d5ff1e215",
+    "canonical_LF_bytes": 32894,
+    "canonical_LF_sha256": "ee4b556e0f644ce9187240952d314fed9fc5139b12bfd88a1ba02a1d5ff1e215"
+  },
+  "post_Eye_source_edits": [],
+  "limits": [
+    "SPACE82/K0002 adaptive to known ABA/initial-hold facts, no independent prediction",
+    "All9 exposed; one invented rule/key, no family exclusion/historical or Noita claim/flatness/mod101/recovery benchmark",
+    "No scorer/null/p-value/optimization/review/freeze/map/source fetch",
+    "All-valid82 and chance fragments not SIGNAL; ordinary text proofs separate from numerical rank replay",
+    "Strict halt keeps unsupported slot/unavailable remainder without transition guesses"
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 32894,
+      "sha256": "ee4b556e0f644ce9187240952d314fed9fc5139b12bfd88a1ba02a1d5ff1e215",
+      "canonical_LF_bytes": 32894,
+      "canonical_LF_sha256": "ee4b556e0f644ce9187240952d314fed9fc5139b12bfd88a1ba02a1d5ff1e215"
+    },
+    {
+      "path": "generated/KEYWORD_HELPER_DEFINITIONS.py",
+      "bytes": 519,
+      "sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f",
+      "canonical_LF_bytes": 519,
+      "canonical_LF_sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f"
+    },
+    {
+      "path": "generated/CONFIG.json",
+      "bytes": 2586,
+      "sha256": "3b03644585528db889daf6c7bdf3b288fbdd45146d502b25ab769b28d9780cbf",
+      "canonical_LF_bytes": 2586,
+      "canonical_LF_sha256": "3b03644585528db889daf6c7bdf3b288fbdd45146d502b25ab769b28d9780cbf"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 1189,
+      "sha256": "20f21cc18036e1e4eb2c4e8fdbc938d39404e538187cc4aefed0743caa75da5e",
+      "canonical_LF_bytes": 1189,
+      "canonical_LF_sha256": "20f21cc18036e1e4eb2c4e8fdbc938d39404e538187cc4aefed0743caa75da5e"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 55391,
+      "sha256": "98a3dcbf7258b5acd5f916f49034580177f127f929719e89736d7dbbcdb3d7b2",
+      "canonical_LF_bytes": 55391,
+      "canonical_LF_sha256": "98a3dcbf7258b5acd5f916f49034580177f127f929719e89736d7dbbcdb3d7b2"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 847,
+      "sha256": "7030857f8e8ceea31267c09cca95daf5c15ec84fc30898eb30f1f7da8669bd66",
+      "canonical_LF_bytes": 847,
+      "canonical_LF_sha256": "7030857f8e8ceea31267c09cca95daf5c15ec84fc30898eb30f1f7da8669bd66"
+    }
+  ],
+  "regenerate": [
+    "python scripts/tier1_equal_packet_hold_deck.py --root . --out results/tier1_equal_packet_hold_deck_20261011 --stage prepare",
+    "python scripts/tier1_equal_packet_hold_deck.py --root . --out results/tier1_equal_packet_hold_deck_20261011 --stage run",
+    "python scripts/tier1_equal_packet_hold_deck.py --root . --out results/tier1_equal_packet_hold_deck_20261011 --stage read --ids east1 west1 east2 west2 east3 west3 east4 west4 east5",
+    "python scripts/tier1_equal_packet_hold_deck.py --root . --out results/tier1_equal_packet_hold_deck_20261011 --stage mark --ids east1 west1 east2 west2 east3 west3 east4 west4 east5 --assessment \"All9 full/header16/carried-body outputs read; no sustained coherent Finnish or English.\"",
+    "python scripts/tier1_equal_packet_hold_deck.py --root . --out results/tier1_equal_packet_hold_deck_20261011 --stage finalize"
+  ],
+  "dependencies": "Python3 standard library"
+}
