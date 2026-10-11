@@ -256,4 +256,3 @@ def main():
  elif x.stage=="mark":mark(x.out,x.start,x.stop)
  else:finalize(x.out)
 if __name__=="__main__":main()
-

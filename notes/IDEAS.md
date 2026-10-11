@@ -998,7 +998,12 @@ roundtrips,8 carried-body checks, separate PM removal/transition controls and
 decks but0 prior character-transition tables. The execution snapshot and
 all7 ignored artifacts are unchanged and pinned in the
 [import note](../results/tier1_letter_crc_xgak_20261011/IMPORT_NOTE.md).
-No post-Eye edits or trial rerun. The hashes agent owned only
+The agent made no post-Eye edit or trial rerun. Root subsequently removed
+exactly one final blank-line byte after a staged whitespace-check failure;
+the complete Python AST is unchanged, original executed bytes/receipts are
+preserved, and0 new runs/readings/pairs are credited. The
+[source correction](../results/tier1_letter_crc_xgak_20261011/SOURCE_WHITESPACE_NOTE.json)
+records both hashes. The hashes agent owned only
 scripts/tier1_letter_crc_xgak.py and its result folder in its separate task
 worktree. Root owns docs/import/Git. No new source search or Tier2 work.
 
