@@ -121,3 +121,34 @@ absence nor native implementation of the recipe generator.
 The remaining LOCAL question is source location, followed by a separate
 Eye-to-recipe rule if a generator is found. No gameplay recording or another
 download is currently evidenced as necessary.
+
+## Tablet key sources — October 11 continuation
+
+The [source-only receipt](../results/tier1_final_tablet_keys_20261011/RESULT.json)
+rechecked the complete October index before reading sixteen named book entity
+XMLs. They contain 64 title/description reference occurrences pointing to 28
+distinct localization keys. The October archive has no translation-named
+member or `data/translations/common.csv`; its final wording remains unlocated.
+No linked script, sprite, executable or runtime payload was inspected.
+
+The exact current CSV already pinned by A18 resolves all 28 keys in its English
+column. Its 28 normalized whole fields are distinct from the original 1,176
+literal keys; there is no Finnish column. These are **current local English
+strings with October XML reference provenance**, not authenticated October
+wording. Fifteen fit the unchanged complete82 inventory. Thirteen descriptions
+retain 78 literal backslash+n sequences, with no other backslash form.
+
+A separate [text-key packet](../results/tier1_tablet_localization_keys_20261011/RESULT.json)
+declares one hypothesis: replace those literal backslash+n sequences with line
+breaks before the existing NFC/uppercase/whitespace normalization. It makes no
+claim about the game's runtime escape handling. All resulting fields fit the
+inventory; three descriptions exactly duplicate prior draft keys K1169, K0989
+and K1088 and are skipped, leaving 25 new normalized keys. Whole fields stay
+whole: no word tokens, field concatenations or offset choices were added.
+The raw packet and its origin/escape receipts remain unchanged.
+
+Both preparation steps read zero Eye inputs and execute zero cipher trials;
+READY means usable source material, not SIGNAL. Scripts, named source pins and
+portable regeneration commands are linked by those receipts. No new download,
+Steam login, game execution or external post was required. These strings add
+key candidates without establishing a preferred developer cipher style.

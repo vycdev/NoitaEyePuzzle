@@ -1,0 +1,265 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING in selected inspected scope; unselected/unsupported keys remain UNCLEAR",
+  "method": {
+    "cipher": "EXACT previous LC4 rectangle core, inventory, normalization and numeric_mixed83 outer channel; no settings changes.",
+    "framing": "Full canonical forward; c0 metadata, c1 first event;15 decoded header slots carried into body p15/c16. Reset per original message only.",
+    "coverage": "Remaining1168 normalized original public packet entries, in original key ID order. Skip first8 already tried. Unsupported complete82 keyword characters are capacity UNKNOWN, never stripped/substituted.",
+    "dedup": "Before Eye values, exact normalized literal duplicates and exact derived(grid,R) aliases of prior8 or earlier supported entries are skipped. Aliases retain their representative and source provenance; no output similarity dedup.",
+    "score": "Unchanged source-fixed FI/EN add-one conditional bigram/trigram language score, weights1/2+1/2; NFC casefold, same30 alphabet, two starting spaces, terminal space, every invalid original slot penalized and context reset. Score BODY only, equal mean across9 messages per fixed language, no per-message language choice.",
+    "selection": "Top12 shared BODY scores for each fixed language; ties original key ID. Union plus ALL12 unchanged tablet phrase keys, or their already-executed exact derived representatives; no backfill/tuning.",
+    "inspection": "Read every selected FULL output, all15 decoded header slots and carried-state bodies; unselected computed keys remain UNCLEAR, not excluded.",
+    "UNKNOWN": "Original d0 UNKNOWN then permanent mutable-state UNKNOWN, retained in place; no repairs. Body score maps each original UNKNOWN slot to one floor penalty.",
+    "success": "Substantive coherent FI/EN with exact full and carried-state body numerical reencryption; score/printability/chance words are not SIGNAL.",
+    "limits": "Supplied-key application of one already exposed model, not unknown-key recovery, independent validation, all-key inspection or LC4 family exclusion. Original LC4 nonce/authentication protocol not claimed.",
+    "nulls": 0,
+    "p_value": null
+  },
+  "source_capacity": {
+    "PRIOR8_ALREADY_INSPECTED_SKIP": 8,
+    "COMPUTE_UNINSPECTED": 487,
+    "UNCLEAR_CAPACITY_NO_TRIAL": 679,
+    "DERIVED_ALIAS_SKIP": 2
+  },
+  "settings_per_executed_key": 1,
+  "new_literal_rows": 1168,
+  "new_distinct_executed_keys": 487,
+  "counts": {
+    "full_slots": 500149,
+    "body_slots": 434404,
+    "header_slots": 65745,
+    "unknown_full_slots": 0,
+    "unknown_body_slots": 0,
+    "unsupported_d0_events": 0,
+    "full_roundtrips": 4383,
+    "body_roundtrips": 4383,
+    "body_floor_slots": 120286,
+    "frames": 4383
+  },
+  "top12_shared_body_by_language": {
+    "FI": [
+      "K0940",
+      "K1085",
+      "K0911",
+      "K0987",
+      "K0904",
+      "K0909",
+      "K1132",
+      "K0953",
+      "K1025",
+      "K1012",
+      "K1104",
+      "K0319"
+    ],
+    "EN": [
+      "K1132",
+      "K1025",
+      "K0904",
+      "K0911",
+      "K0940",
+      "K1085",
+      "K1012",
+      "K0928",
+      "K0974",
+      "K0966",
+      "K0909",
+      "K0987"
+    ]
+  },
+  "selected_key_ids": [
+    "K0319",
+    "K0846",
+    "K0904",
+    "K0909",
+    "K0911",
+    "K0919",
+    "K0928",
+    "K0929",
+    "K0937",
+    "K0940",
+    "K0953",
+    "K0960",
+    "K0966",
+    "K0974",
+    "K0987",
+    "K0989",
+    "K1012",
+    "K1016",
+    "K1025",
+    "K1061",
+    "K1085",
+    "K1088",
+    "K1098",
+    "K1104",
+    "K1132",
+    "K1138",
+    "K1169"
+  ],
+  "inspection_coverage": {
+    "computed_distinct_keys": 487,
+    "selected_new_distinct_keys": 27,
+    "selected_new_full_strings": 243,
+    "computed_unselected_keys": 460,
+    "prior8_alias_representatives_already_inspected_not_rerun": [],
+    "tablet_source_key_count": 12,
+    "tablet_source_to_representative": {
+      "K0846": "K0846",
+      "K0919": "K0919",
+      "K0929": "K0929",
+      "K0937": "K0937",
+      "K0960": "K0960",
+      "K0989": "K0989",
+      "K1016": "K1016",
+      "K1061": "K1061",
+      "K1088": "K1088",
+      "K1098": "K1098",
+      "K1138": "K1138",
+      "K1169": "K1169"
+    },
+    "capacity_not_executed": 679,
+    "derived_aliases_not_executed": 2,
+    "first8_not_repeated": 8
+  },
+  "implementation_checks": {
+    "status": "PASS",
+    "official36_nonce_plus_complete_message_events": 37,
+    "official36_message_characters": 31,
+    "official36_nonce_after_step_states": 6,
+    "official36_core_decode_and_final_state_roundtrip": true,
+    "tiny_exhaustive2x3_oracle_inverse_cases": 25920,
+    "rectangle2x41_oracle_inverse_cases": 2050,
+    "supplied_key_FI_EN_full_and_header_carried_roundtrips": 48,
+    "all_nonhold83_transition_checks": 54448,
+    "reset_empty_and_UNKNOWN_state_propagation": true,
+    "late_d0_retains_prefix_and_poisons_full_tail": true,
+    "performed_before_this_actual_candidate_input_access": true,
+    "not_unknown_key_recovery_or_complete_official_protocol": true,
+    "unchanged_language_model_tables_match_prior_receipt": true,
+    "single_slot_UNKNOWN_and_nonletter_floor_accounting": true
+  },
+  "model_summaries": {
+    "FI": {
+      "training_prediction_slots": 521477,
+      "unique_bigrams": 394,
+      "unique_trigrams": 3683,
+      "floor": -13.164477976151671,
+      "normalized_training_sha256": "4df8db39cc88eef593c2cc008b91442f107be77352fd80ff2a7b64321c8aab8f",
+      "probability_table_sha256": "1ec053714c4b9abb1507a6b08969e8138abd237483d434b2a162873af74794f1"
+    },
+    "EN": {
+      "training_prediction_slots": 785948,
+      "unique_bigrams": 535,
+      "unique_trigrams": 4555,
+      "floor": -13.574684081197738,
+      "normalized_training_sha256": "8c645f22076902cca659b4474a41ef8b1a8b3c33a59666ee8aaf22e56ed06306",
+      "probability_table_sha256": "ad1b55105fcfe5093d997da4de92e968fffe5c511a8cd2af9380cab41cd98c86"
+    }
+  },
+  "original_execution_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_lc4_key_coverage.py",
+    "bytes": 25798,
+    "sha256": "207302315405ec4a09b900f21710e58cb54ad030bf4ffec6ce97961c9f46171a",
+    "canonical_LF_sha256": "207302315405ec4a09b900f21710e58cb54ad030bf4ffec6ce97961c9f46171a"
+  },
+  "artifacts": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_lc4_key_coverage_20261011\\generated\\KEY_COVERAGE.json",
+      "bytes": 1053469,
+      "sha256": "78a505484bc3acd3b732e7394d51e9af8601640f670a9315437dda77b5c59ff8",
+      "canonical_LF_sha256": "78a505484bc3acd3b732e7394d51e9af8601640f670a9315437dda77b5c59ff8",
+      "regenerate": [
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --preflight --root-inputs .",
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --run --root-inputs ."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_lc4_key_coverage_20261011\\generated\\COUNTS.json",
+      "bytes": 1798323,
+      "sha256": "2dc99221a5adf3602f694f19318e9e3d47d6609172f07e846098c6fc23d61091",
+      "canonical_LF_sha256": "2dc99221a5adf3602f694f19318e9e3d47d6609172f07e846098c6fc23d61091",
+      "regenerate": [
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --preflight --root-inputs .",
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --run --root-inputs ."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_lc4_key_coverage_20261011\\generated\\LANGUAGE_SCORES.json",
+      "bytes": 434533,
+      "sha256": "1372e3b91cb9a14a67a50261a30a3fc55759d204834097090765771795cd0bb8",
+      "canonical_LF_sha256": "1372e3b91cb9a14a67a50261a30a3fc55759d204834097090765771795cd0bb8",
+      "regenerate": [
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --preflight --root-inputs .",
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --run --root-inputs ."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_lc4_key_coverage_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 879024,
+      "sha256": "25e6672ed61b0a40f10a52953bd678ed50af3acf094efedd1a295f000d05e5a5",
+      "canonical_LF_sha256": "25e6672ed61b0a40f10a52953bd678ed50af3acf094efedd1a295f000d05e5a5",
+      "regenerate": [
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --preflight --root-inputs .",
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --run --root-inputs ."
+      ]
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_lc4_key_coverage_20261011\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 25798,
+      "sha256": "207302315405ec4a09b900f21710e58cb54ad030bf4ffec6ce97961c9f46171a",
+      "canonical_LF_sha256": "207302315405ec4a09b900f21710e58cb54ad030bf4ffec6ce97961c9f46171a",
+      "regenerate": [
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --preflight --root-inputs .",
+        "python -X utf8 scripts/tier1_lc4_key_coverage.py --run --root-inputs ."
+      ]
+    }
+  ],
+  "dependencies": "Python3 standard library only",
+  "regenerate_from_integrated_repository": [
+    "python -X utf8 scripts/tier1_lc4_key_coverage.py --preflight --root-inputs .",
+    "python -X utf8 scripts/tier1_lc4_key_coverage.py --run --root-inputs ."
+  ],
+  "elapsed_candidate_seconds": 5.39100000000326,
+  "nulls": 0,
+  "p_value": null,
+  "limits": "One unchanged supplied-key rule. Unselected/unsupported keys are not excluded; aliases have representative inspection scope. All9 public already exposed. No novel cipher or independent validation.",
+  "manual_inspection": {
+    "full_strings_read": 243,
+    "header15_strings_read": 243,
+    "body_suffixes_read": 243,
+    "distinct_representative_keys_read": 27,
+    "selected_key_ids": [
+      "K0319",
+      "K0846",
+      "K0904",
+      "K0909",
+      "K0911",
+      "K0919",
+      "K0928",
+      "K0929",
+      "K0937",
+      "K0940",
+      "K0953",
+      "K0960",
+      "K0966",
+      "K0974",
+      "K0987",
+      "K0989",
+      "K1012",
+      "K1016",
+      "K1025",
+      "K1061",
+      "K1085",
+      "K1088",
+      "K1098",
+      "K1104",
+      "K1132",
+      "K1138",
+      "K1169"
+    ],
+    "assessment": "All selected full outputs/header/body boundaries read with case/punctuation/UNKNOWN retained; no substantive coherent Finnish/English. Isolated words/printable validity and scores do not establish SIGNAL.",
+    "transcript_sha256": "25e6672ed61b0a40f10a52953bd678ed50af3acf094efedd1a295f000d05e5a5",
+    "execution_source_sha256": "207302315405ec4a09b900f21710e58cb54ad030bf4ffec6ce97961c9f46171a"
+  },
+  "numeric_line": "1168 source rows;487 new distinct fixed keys/4383 frames;500149 full/434404 body slots,0 UNKNOWN;4383 full/4383 carried-body reencryption;27 keys/243 full strings read,0 coherent;460 computed keys unread,679 capacity UNKNOWN."
+}

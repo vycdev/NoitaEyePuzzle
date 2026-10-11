@@ -1,0 +1,774 @@
+{
+  "schema": "tier1-final-tablet-keys-source-only-v1",
+  "date": "2026-10-11",
+  "owned_paths": [
+    "scripts/tier1_final_tablet_keys.py",
+    "results/tier1_final_tablet_keys_20261011/**"
+  ],
+  "allowlisted_root_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 148465,
+      "sha256": "832c1485a3963b76140e63b6fbb7eaf79ff4f35c526bd2c5788f98d2b3c1e55c"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/GAME_MECHANISMS_LOCAL.md",
+      "bytes": 7009,
+      "sha256": "8ba823c22654e1bc2a266763b699060167dc29b87335a577456bdefe665fd3ad"
+    },
+    {
+      "path": "results/tier1_game_codebooks_20261010/INPUTS.json",
+      "bytes": 43116,
+      "sha256": "61b4707d41d93099284fcdc6333a8b4d81ade51f64c8204de2f661dc6f8676a0"
+    },
+    {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    {
+      "path": "results/tier1_translation_codebook_20261010/INPUTS.json",
+      "bytes": 3251,
+      "sha256": "912fb55909d9bb35f0cce4ab09f0333e063c6754e7021bb0b51919844a9d2873"
+    },
+    {
+      "path": "results/tier1_translation_codebook_20261010/RESULT.json",
+      "bytes": 8702,
+      "sha256": "96403be8fe5980d602772eec55db033fd875386848a0706b84436d33ef92c4ec"
+    }
+  ],
+  "archive": {
+    "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+    "bytes": 34614072,
+    "entry_count": 12144,
+    "header_index_bytes": 654784,
+    "header_index_sha256": "a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83",
+    "full_sha256": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "full_hash_recomputed": false,
+    "full_hash_attribution": "results/tier1_game_codebooks_20261010/INPUTS.json; stat, header and complete index matched its attested archive, selected bytes are separately pinned"
+  },
+  "payload_allowlist_recorded_before_access": {
+    "selector": "all entity XML members in exact authored data/entities/items/books/ directory; excludes animal, particle and graphics XMLs",
+    "filename_candidate_XMLs": [
+      {
+        "member": "data/entities/animals/boss_book/book_physics.xml",
+        "offset": 16792698,
+        "bytes": 4128
+      },
+      {
+        "member": "data/entities/items/books/base_book.xml",
+        "offset": 17859106,
+        "bytes": 2670
+      },
+      {
+        "member": "data/entities/items/books/base_forged.xml",
+        "offset": 17861777,
+        "bytes": 2679
+      },
+      {
+        "member": "data/entities/items/books/book_00.xml",
+        "offset": 17864457,
+        "bytes": 362
+      },
+      {
+        "member": "data/entities/items/books/book_01.xml",
+        "offset": 17864820,
+        "bytes": 362
+      },
+      {
+        "member": "data/entities/items/books/book_02.xml",
+        "offset": 17865183,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_03.xml",
+        "offset": 17865556,
+        "bytes": 362
+      },
+      {
+        "member": "data/entities/items/books/book_04.xml",
+        "offset": 17865919,
+        "bytes": 412
+      },
+      {
+        "member": "data/entities/items/books/book_05.xml",
+        "offset": 17866332,
+        "bytes": 404
+      },
+      {
+        "member": "data/entities/items/books/book_06.xml",
+        "offset": 17866737,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_07.xml",
+        "offset": 17867110,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_08.xml",
+        "offset": 17867483,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_09.xml",
+        "offset": 17867856,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_10.xml",
+        "offset": 17868229,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_all_spells.xml",
+        "offset": 17868602,
+        "bytes": 2764
+      },
+      {
+        "member": "data/entities/items/books/book_corpse.xml",
+        "offset": 17871367,
+        "bytes": 411
+      },
+      {
+        "member": "data/entities/items/books/book_tree.xml",
+        "offset": 17871779,
+        "bytes": 506
+      },
+      {
+        "member": "data/entities/particles/image_emitters/altar_tablet_curse_symbol.xml",
+        "offset": 18630970,
+        "bytes": 753
+      },
+      {
+        "member": "data/items_gfx/book.xml",
+        "offset": 21166696,
+        "bytes": 295
+      },
+      {
+        "member": "data/items_gfx/book_small.xml",
+        "offset": 21167245,
+        "bytes": 301
+      }
+    ],
+    "selected_entity_members": [
+      {
+        "member": "data/entities/items/books/base_book.xml",
+        "offset": 17859106,
+        "bytes": 2670
+      },
+      {
+        "member": "data/entities/items/books/base_forged.xml",
+        "offset": 17861777,
+        "bytes": 2679
+      },
+      {
+        "member": "data/entities/items/books/book_00.xml",
+        "offset": 17864457,
+        "bytes": 362
+      },
+      {
+        "member": "data/entities/items/books/book_01.xml",
+        "offset": 17864820,
+        "bytes": 362
+      },
+      {
+        "member": "data/entities/items/books/book_02.xml",
+        "offset": 17865183,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_03.xml",
+        "offset": 17865556,
+        "bytes": 362
+      },
+      {
+        "member": "data/entities/items/books/book_04.xml",
+        "offset": 17865919,
+        "bytes": 412
+      },
+      {
+        "member": "data/entities/items/books/book_05.xml",
+        "offset": 17866332,
+        "bytes": 404
+      },
+      {
+        "member": "data/entities/items/books/book_06.xml",
+        "offset": 17866737,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_07.xml",
+        "offset": 17867110,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_08.xml",
+        "offset": 17867483,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_09.xml",
+        "offset": 17867856,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_10.xml",
+        "offset": 17868229,
+        "bytes": 372
+      },
+      {
+        "member": "data/entities/items/books/book_all_spells.xml",
+        "offset": 17868602,
+        "bytes": 2764
+      },
+      {
+        "member": "data/entities/items/books/book_corpse.xml",
+        "offset": 17871367,
+        "bytes": 411
+      },
+      {
+        "member": "data/entities/items/books/book_tree.xml",
+        "offset": 17871779,
+        "bytes": 506
+      }
+    ],
+    "selected_entity_count": 16,
+    "csv_member": "data/translations/common.csv",
+    "csv_present": false,
+    "translation_named_index_entries": 0,
+    "payload_permission_limit": 25,
+    "Lua_and_images_not_read": true,
+    "explicit_payload_whitelist": [
+      "data/entities/items/books/base_book.xml",
+      "data/entities/items/books/base_forged.xml",
+      "data/entities/items/books/book_00.xml",
+      "data/entities/items/books/book_01.xml",
+      "data/entities/items/books/book_02.xml",
+      "data/entities/items/books/book_03.xml",
+      "data/entities/items/books/book_04.xml",
+      "data/entities/items/books/book_05.xml",
+      "data/entities/items/books/book_06.xml",
+      "data/entities/items/books/book_07.xml",
+      "data/entities/items/books/book_08.xml",
+      "data/entities/items/books/book_09.xml",
+      "data/entities/items/books/book_10.xml",
+      "data/entities/items/books/book_all_spells.xml",
+      "data/entities/items/books/book_corpse.xml",
+      "data/entities/items/books/book_tree.xml",
+      "data/translations/common.csv"
+    ]
+  },
+  "duplicate_preflight": "IDEAS authored-draft whole quotations and source-only selector differ from final localized XML-referenced fields; no cipher family executed here",
+  "normalization": "unchanged guarded original normalize: NFC, uppercase, NFC, split/join whitespace; no punctuation or escape repairs",
+  "inventory82": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+  "literal_field_rule": "one referenced title or description CSV field is one key, no concatenations, word tokens or variants",
+  "source_safeguards": {
+    "Eye_inputs_opened": 0,
+    "cipher_trials": 0,
+    "Lua_game_native_execution": false,
+    "network": false,
+    "private_or_unlisted_inputs": false
+  },
+  "regenerate": [
+    "python scripts/tier1_final_tablet_keys.py --repo . --stage index",
+    "python scripts/tier1_final_tablet_keys.py --repo . --stage extract",
+    "python scripts/tier1_final_tablet_keys.py --repo . --stage current",
+    "python scripts/tier1_final_tablet_keys.py --repo . --stage finalize"
+  ],
+  "dependencies": "Python standard library only; authorized cached WAK, original public packet and guarded normalization source",
+  "seeds": null,
+  "script_pin": {
+    "bytes": 27425,
+    "sha256": "ec1c5b9ddef62f6eeec0deaba9866c7792a0d6cf7e8b640173d90d9adae87801"
+  },
+  "archive_identity_limit": "Inherited full WAK hash was not recomputed; byte length and complete header/index hash verified, all selected member bytes independently hashed",
+  "generated_manifest": [
+    {
+      "path": "generated/ALLOWLIST.json",
+      "bytes": 5658,
+      "sha256": "f7f6a4a2bdf216b9abea5cb5f9f0f0580110653622fa07d940302c12183f1c48"
+    },
+    {
+      "path": "generated/CANDIDATE_COUNTS.json",
+      "bytes": 26075,
+      "sha256": "4efd60365183766e47dc8c44a50e24a25b0da493d426e602452a1ccb9e83288e"
+    },
+    {
+      "path": "generated/CURRENT_EN_FIELDS.json",
+      "bytes": 40192,
+      "sha256": "7ad3a4c81d6cc7934702479dcf70cf3ee6ae11e6601befd4aaa881a70293fe80"
+    },
+    {
+      "path": "generated/ESCAPE_AUDIT.json",
+      "bytes": 3708,
+      "sha256": "f0d576a333eca4d43c3ceabf02353c600befc218ac50193941b442a41644e8dd"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 14322,
+      "sha256": "422864ffb9270ed5a9d73d59a96da8fc941ccbadfea46bf29da42934c526f573"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT_CURRENT.py",
+      "bytes": 23941,
+      "sha256": "43969da74ff213d3231a131d0fc82a41b4aa117a18a1b66fc5252ea749197c1c"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT_FINALIZER.py",
+      "bytes": 27425,
+      "sha256": "ec1c5b9ddef62f6eeec0deaba9866c7792a0d6cf7e8b640173d90d9adae87801"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 149,
+      "sha256": "2e292a126c426de47d8d14c9f3a438d8bf1138e01fd71957cd0ba5ce94117fc5"
+    },
+    {
+      "path": "generated/INDEX.json",
+      "bytes": 1519729,
+      "sha256": "3a082586475d41cf69471f35d296b449a1f95ac91254174141b7b0bb997e90ce"
+    },
+    {
+      "path": "generated/KEYS.json",
+      "bytes": 75746,
+      "sha256": "7a296394104ce65abaa55ddc6c91b858a3c8bb5e3ec2127f01ba0043d60bdda0"
+    },
+    {
+      "path": "generated/KEYS_OCTOBER.json",
+      "bytes": 502,
+      "sha256": "1ee6073e3c67e73a44de3b1062f9f265ada0df02402dc21a7fb4205c27d02740"
+    },
+    {
+      "path": "generated/xml/base_book.xml",
+      "bytes": 2670,
+      "sha256": "45471fd64188ab23717ae38df0b86939eea52f61163101467d0568cf6a4bdc8c"
+    },
+    {
+      "path": "generated/xml/base_forged.xml",
+      "bytes": 2679,
+      "sha256": "20124989781938b8277c3f06b8bb578147a51da5194f56ff1ee26418c2e38d6f"
+    },
+    {
+      "path": "generated/xml/book_00.xml",
+      "bytes": 362,
+      "sha256": "1aa980e401fde7225f8fb46bd8c725028c4b855691d60246e038d4ab7404976d"
+    },
+    {
+      "path": "generated/xml/book_01.xml",
+      "bytes": 362,
+      "sha256": "c03a85965314d23a84c18631eca7d24ba5aa65958540e90b9d8cfeb7ba837641"
+    },
+    {
+      "path": "generated/xml/book_02.xml",
+      "bytes": 372,
+      "sha256": "ec17dd0f012428c15121a0f5050004fcd6ad419275eae9d6ce51fb26ce871d27"
+    },
+    {
+      "path": "generated/xml/book_03.xml",
+      "bytes": 362,
+      "sha256": "c3187361fbf95a124077fea3b81ddc3179c58fea433a4dc535385e93540a3e09"
+    },
+    {
+      "path": "generated/xml/book_04.xml",
+      "bytes": 412,
+      "sha256": "ed6b02a699d6ea426b1a2cddd2f0c58b3a4881730791e7d93fd350029f18d007"
+    },
+    {
+      "path": "generated/xml/book_05.xml",
+      "bytes": 404,
+      "sha256": "4dcd00c36e65e4918e7043acfb02abca9920a24db41048324600f89d8f936d97"
+    },
+    {
+      "path": "generated/xml/book_06.xml",
+      "bytes": 372,
+      "sha256": "a1da0d6f898ac84845d4dc21b26017f045062d620917701cefdbdcf1738a4b04"
+    },
+    {
+      "path": "generated/xml/book_07.xml",
+      "bytes": 372,
+      "sha256": "a8f1dd4fd22faf82ebc01b7a779a13d70e88ca84d9544fb79c3a44bd4dec52cc"
+    },
+    {
+      "path": "generated/xml/book_08.xml",
+      "bytes": 372,
+      "sha256": "e3cb2feca81e494f42cf3b93b19bea1b9a769f7c96dd0245fa8fa14c4473c459"
+    },
+    {
+      "path": "generated/xml/book_09.xml",
+      "bytes": 372,
+      "sha256": "1776fe6ba76ddd3293481ba41fdb815421d3c8024557285f3b3568ba5cb07188"
+    },
+    {
+      "path": "generated/xml/book_10.xml",
+      "bytes": 372,
+      "sha256": "dbadec58a03f6266054d64ebe3cc402f7f1b7e1393a3f41de49f70958cda8efc"
+    },
+    {
+      "path": "generated/xml/book_all_spells.xml",
+      "bytes": 2764,
+      "sha256": "8f810248e84342cc63353c49ebe0ff3516cecb46e9648ff30f514adef843f127"
+    },
+    {
+      "path": "generated/xml/book_corpse.xml",
+      "bytes": 411,
+      "sha256": "fb3fb40e0a23fd2e3872956806ee4335c2d7cb1610189fcd56e8da015dfccc7e"
+    },
+    {
+      "path": "generated/xml/book_tree.xml",
+      "bytes": 506,
+      "sha256": "45e7bf0cb6ef4bd4b431b22c008f5be8d5af410fd2641be8988f4c4512929989"
+    },
+    {
+      "path": "generated/XML_REFERENCES.json",
+      "bytes": 22831,
+      "sha256": "496d78b105d83f3235847eb32213479efa470160c03c5931d518a2feb7f19755"
+    }
+  ],
+  "selected_member_pins": [
+    {
+      "member": "data/entities/items/books/base_book.xml",
+      "offset": 17859106,
+      "bytes": 2670,
+      "sha256": "45471fd64188ab23717ae38df0b86939eea52f61163101467d0568cf6a4bdc8c",
+      "payload_output": "generated/xml/base_book.xml"
+    },
+    {
+      "member": "data/entities/items/books/base_forged.xml",
+      "offset": 17861777,
+      "bytes": 2679,
+      "sha256": "20124989781938b8277c3f06b8bb578147a51da5194f56ff1ee26418c2e38d6f",
+      "payload_output": "generated/xml/base_forged.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_00.xml",
+      "offset": 17864457,
+      "bytes": 362,
+      "sha256": "1aa980e401fde7225f8fb46bd8c725028c4b855691d60246e038d4ab7404976d",
+      "payload_output": "generated/xml/book_00.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_01.xml",
+      "offset": 17864820,
+      "bytes": 362,
+      "sha256": "c03a85965314d23a84c18631eca7d24ba5aa65958540e90b9d8cfeb7ba837641",
+      "payload_output": "generated/xml/book_01.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_02.xml",
+      "offset": 17865183,
+      "bytes": 372,
+      "sha256": "ec17dd0f012428c15121a0f5050004fcd6ad419275eae9d6ce51fb26ce871d27",
+      "payload_output": "generated/xml/book_02.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_03.xml",
+      "offset": 17865556,
+      "bytes": 362,
+      "sha256": "c3187361fbf95a124077fea3b81ddc3179c58fea433a4dc535385e93540a3e09",
+      "payload_output": "generated/xml/book_03.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_04.xml",
+      "offset": 17865919,
+      "bytes": 412,
+      "sha256": "ed6b02a699d6ea426b1a2cddd2f0c58b3a4881730791e7d93fd350029f18d007",
+      "payload_output": "generated/xml/book_04.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_05.xml",
+      "offset": 17866332,
+      "bytes": 404,
+      "sha256": "4dcd00c36e65e4918e7043acfb02abca9920a24db41048324600f89d8f936d97",
+      "payload_output": "generated/xml/book_05.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_06.xml",
+      "offset": 17866737,
+      "bytes": 372,
+      "sha256": "a1da0d6f898ac84845d4dc21b26017f045062d620917701cefdbdcf1738a4b04",
+      "payload_output": "generated/xml/book_06.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_07.xml",
+      "offset": 17867110,
+      "bytes": 372,
+      "sha256": "a8f1dd4fd22faf82ebc01b7a779a13d70e88ca84d9544fb79c3a44bd4dec52cc",
+      "payload_output": "generated/xml/book_07.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_08.xml",
+      "offset": 17867483,
+      "bytes": 372,
+      "sha256": "e3cb2feca81e494f42cf3b93b19bea1b9a769f7c96dd0245fa8fa14c4473c459",
+      "payload_output": "generated/xml/book_08.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_09.xml",
+      "offset": 17867856,
+      "bytes": 372,
+      "sha256": "1776fe6ba76ddd3293481ba41fdb815421d3c8024557285f3b3568ba5cb07188",
+      "payload_output": "generated/xml/book_09.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_10.xml",
+      "offset": 17868229,
+      "bytes": 372,
+      "sha256": "dbadec58a03f6266054d64ebe3cc402f7f1b7e1393a3f41de49f70958cda8efc",
+      "payload_output": "generated/xml/book_10.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_all_spells.xml",
+      "offset": 17868602,
+      "bytes": 2764,
+      "sha256": "8f810248e84342cc63353c49ebe0ff3516cecb46e9648ff30f514adef843f127",
+      "payload_output": "generated/xml/book_all_spells.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_corpse.xml",
+      "offset": 17871367,
+      "bytes": 411,
+      "sha256": "fb3fb40e0a23fd2e3872956806ee4335c2d7cb1610189fcd56e8da015dfccc7e",
+      "payload_output": "generated/xml/book_corpse.xml"
+    },
+    {
+      "member": "data/entities/items/books/book_tree.xml",
+      "offset": 17871779,
+      "bytes": 506,
+      "sha256": "45e7bf0cb6ef4bd4b431b22c008f5be8d5af410fd2641be8988f4c4512929989",
+      "payload_output": "generated/xml/book_tree.xml"
+    }
+  ],
+  "guarded_helper_used": [
+    "normalize"
+  ],
+  "original_packet_count": 1176,
+  "fixtures": {
+    "XML_localization_fields": 3,
+    "XML_linked_paths_not_followed": 2,
+    "CSV_quoted_comma": true,
+    "Eye_inputs": 0,
+    "cipher_trials": 0
+  },
+  "archive_preextension_executed_source_pin": {
+    "bytes": 14322,
+    "sha256": "422864ffb9270ed5a9d73d59a96da8fc941ccbadfea46bf29da42934c526f573"
+  },
+  "current_CSV_source": {
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv",
+    "build": "current local install; not authenticated October wording",
+    "previous_attestation": {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv",
+      "size_bytes": 1538604,
+      "sha256": "65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06",
+      "mtime_utc": "2025-06-14T13:16:07.137144+00:00",
+      "provenance": "Current local-install CSV only; no authenticated build version or October localization provenance."
+    },
+    "bytes": 1538604,
+    "sha256": "65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06",
+    "current_bytes_reverified": true
+  },
+  "current_English_payload_selector_recorded_before_read": "Only 28 exact localization keys structurally extracted from the 16 previously whitelisted XMLs, English column only",
+  "executed_source_pins": {
+    "index_and_XML_extract": {
+      "bytes": 14322,
+      "sha256": "422864ffb9270ed5a9d73d59a96da8fc941ccbadfea46bf29da42934c526f573"
+    },
+    "current_CSV_resolution": {
+      "bytes": 23941,
+      "sha256": "43969da74ff213d3231a131d0fc82a41b4aa117a18a1b66fc5252ea749197c1c"
+    },
+    "receipt_finalizer": {
+      "bytes": 27425,
+      "sha256": "ec1c5b9ddef62f6eeec0deaba9866c7792a0d6cf7e8b640173d90d9adae87801"
+    }
+  },
+  "archive_reader_static_design_reference": {
+    "path": "scripts/tier1_game_codebooks.py",
+    "bytes": 23441,
+    "sha256": "79f965d1bbd7953fcdda2acac096962f2515b50588adda28ef70024e0527ec32",
+    "authority": "Exact S04 owned script named by INPUTS linked in IDEAS; imports and wak_index definition read statically only",
+    "execution": "No whole module or source CLI executed; own bounded header/index implementation"
+  },
+  "post_run_change": "Receipt-only finalizer adds source-read provenance, exact escape-form counts and final source pins; packet, XML extraction and localized fields unchanged",
+  "escape_audit": {
+    "packet_pin": {
+      "bytes": 75746,
+      "sha256": "7a296394104ce65abaa55ddc6c91b858a3c8bb5e3ec2127f01ba0043d60bdda0"
+    },
+    "field_count_with_backslash": 13,
+    "raw_forms": {
+      "\\n": 78
+    },
+    "normalized_forms": {
+      "\\N": 78
+    },
+    "rows": [
+      {
+        "packet_key_id": "FT002",
+        "localization_key": "bookdesc00",
+        "raw_backslash_forms": {
+          "\\n": 5
+        },
+        "normalized_backslash_forms": {
+          "\\N": 5
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT004",
+        "localization_key": "bookdesc01",
+        "raw_backslash_forms": {
+          "\\n": 6
+        },
+        "normalized_backslash_forms": {
+          "\\N": 6
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT006",
+        "localization_key": "bookdesc02",
+        "raw_backslash_forms": {
+          "\\n": 2
+        },
+        "normalized_backslash_forms": {
+          "\\N": 2
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT010",
+        "localization_key": "bookdesc04",
+        "raw_backslash_forms": {
+          "\\n": 8
+        },
+        "normalized_backslash_forms": {
+          "\\N": 8
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT012",
+        "localization_key": "bookdesc05",
+        "raw_backslash_forms": {
+          "\\n": 10
+        },
+        "normalized_backslash_forms": {
+          "\\N": 10
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT014",
+        "localization_key": "bookdesc06",
+        "raw_backslash_forms": {
+          "\\n": 13
+        },
+        "normalized_backslash_forms": {
+          "\\N": 13
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT016",
+        "localization_key": "bookdesc07",
+        "raw_backslash_forms": {
+          "\\n": 7
+        },
+        "normalized_backslash_forms": {
+          "\\N": 7
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT018",
+        "localization_key": "bookdesc08",
+        "raw_backslash_forms": {
+          "\\n": 6
+        },
+        "normalized_backslash_forms": {
+          "\\N": 6
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT020",
+        "localization_key": "bookdesc09",
+        "raw_backslash_forms": {
+          "\\n": 4
+        },
+        "normalized_backslash_forms": {
+          "\\N": 4
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT022",
+        "localization_key": "bookdesc10",
+        "raw_backslash_forms": {
+          "\\n": 6
+        },
+        "normalized_backslash_forms": {
+          "\\N": 6
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT024",
+        "localization_key": "bookdesc_corpse",
+        "raw_backslash_forms": {
+          "\\n": 3
+        },
+        "normalized_backslash_forms": {
+          "\\N": 3
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT026",
+        "localization_key": "bookdesc_tree",
+        "raw_backslash_forms": {
+          "\\n": 1
+        },
+        "normalized_backslash_forms": {
+          "\\N": 1
+        },
+        "dangling_backslash": false
+      },
+      {
+        "packet_key_id": "FT028",
+        "localization_key": "bookdesc_allspells",
+        "raw_backslash_forms": {
+          "\\n": 7
+        },
+        "normalized_backslash_forms": {
+          "\\N": 7
+        },
+        "dangling_backslash": false
+      }
+    ],
+    "escape_decoding_or_substitution_applied": false,
+    "scope": "Only already selected 28 English fields; no new CSV/native/runtime payload accessed"
+  }
+}

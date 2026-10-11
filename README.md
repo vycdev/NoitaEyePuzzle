@@ -9,15 +9,18 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **17,791 literal variant/key pairs**.
-The latest shared-shuffle deck and nonconsecutive-step GAK tested374/772 words:
-zero fully valid plaintexts or body suffixes;36 starter outputs read per model,
-0 coherent passages. Their802/404 preflight-only keys had zero executions.
-An LC4-style grid
-reproduced the author's37-step example, then read all72 Eye outputs from eight
-lore keys with no plaintext. Whole tablet draft quotations added48 pairs;
-all432 outputs read,0 coherent. Another108 old deck outputs were reconstructed
-and read without adding trials. Long feedback primers mostly never reach feedback.
+Supplied-key trials now total **18,330 executed variant/key pairs**.
+The latest LC4 and complete-alphabet shared-shuffle deck batches added539 pairs;
+711 full outputs read,0 coherent Finnish/English passages. Literal and derived
+aliases were skipped before execution;679 unsupported LC4 keys remain untested.
+460 newly computed LC4 keys remain unread. Full results and exact scope are in
+the ledger; these failures do not exclude either cipher family.
+
+October book entities reference28 localization keys, but their archive contains
+no localization table. Existing **current English** fields supply25 new keys
+under one declared newline-escape conversion, after3 exact duplicates are removed.
+They added32 new LC4/deck constructions; all288 outputs read,0 coherent passages.
+Their wording and runtime escape handling are unverified for October.
 
 The ledger keeps379 earlier capacity-only GAK candidates, missing book anchors
 and repeated trials separate. Of the executed pairs,2,352 historical positive-step

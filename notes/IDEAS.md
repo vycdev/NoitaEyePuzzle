@@ -1,8 +1,8 @@
 Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 1,202 additional literal pairs and 108 reconstructed old deck outputs; cumulative 17,791 executed pairs, including 2,352 historical precluded pairs. New shared-deck/GAK preflight skips802/404 stay separate from executions.
-SIGNAL today: none; 576 new full plaintexts plus 108 reconstructed deck plaintexts read, 0 coherent Finnish/English passages. No new statistical screen; unselected invalid outputs remain unassessed.
+Ideas recorded today: 1,741 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,330 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
+SIGNAL today: none; 1,287 new full outputs plus 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: check exact final in-game tablet localization as a key source distinct from the authored drafts, then apply only new literal keys to fixed direct-decryption rules.
+Next: apply the already sourced Kalevala opening keys to the fixed LC4/shared-shuffle deck rules, skipping prior literal and derived aliases; keep this finite source menu separate from a new cipher proposal.
 
 # Idea ledger
 
@@ -597,6 +597,68 @@ classes contradicts the existing [at-most24-used-class bound](HOMOPHONES.md#comp
 because all83 ciphertext labels occur. This uses the depth-one certificate,
 not the fixed-cycle or without-replacement bounds. It supplies zero new trials
 or evidence against smaller/unused alphabets or different selection rules.
+
+### Source-backed keyword coverage — October 11
+
+These are direct applications of supplied keys, not new statistical structure
+screens or fitted-key recovery. Each construction uses **one independent
+source word/whole field**. Literal/capacity/derived-alias rows have their own
+statuses; an alias executes zero new times. Success means sustained readable
+Finnish/English plus ordinary plaintext re-encryption. Printable completeness,
+roundtrips and a language score alone supply no SIGNAL. All nine messages were
+already exposed; no Tier2 freeze, reviewer or research-map entry was added.
+
+| Hypothesis / expected observation | Exact test | Tier1 result and one line of numbers |
+| --- | --- | --- |
+| The unchanged LC4 grid decodes text under a remaining sourced word. | Original1176 packet, skip8 prior keys; exact prior grid/channel/header rule. Reuse the unchanged FI/EN source models to select top12 shared body means per language, union plus all12 whole draft quotations; read selected FULL/header/body strings. | **NOTHING in bounded inspection**:487 new distinct keys,4,383 frames,500,149 full/434,404 body slots,0 UNKNOWN;27 keys/243 full outputs read,0 coherent.460 computed keys unread;679 unsupported keys and2 derived aliases execute0 times.4,383 ordinary full+4,383 carried-body re-encryptions pass. [1,168 candidate rows](../results/tier1_lc4_key_coverage_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_key_coverage_20261011/RESULT.json). |
+| The shared-B deck encodes printable text beyond its prior30-rank book. | Same held-card swap and keyword-derived fixedB; use the existing keyword-mixed complete82 inventory, first8 starters plus all12 whole draft quotations. Decode c0 and carry all16 header events into bodies; inspect ALL outputs. | **NOTHING**:20 distinct new keys/180 full outputs read,0 coherent;20,720 full/17,840 body slots,2 UNKNOWN initial headers/0 UNKNOWN body slots.178 ordinary full and180 carried-body checks pass;0 aliases/capacity skips. [20 rows](../results/tier1_shared_swap_complete82_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_complete82_20261011/RESULT.json). |
+| Current tablet fields supply an LC4 key absent from the authored draft pool. | Same LC4 rule, all25 newly prepared normalized fields; compare exact(grid,R) keys against all495 previously executed constructions and within this packet before Eye execution. Read ALL new outputs. | **NOTHING**:12 new constructions/108 full outputs read,0 coherent;12,324 full/10,704 body slots,0 UNKNOWN,108 full+108 body checks.7 previously inspected aliases and6 current aliases execute0 new times. [25 rows](../results/tier1_lc4_localized_tablets_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_localized_tablets_20261011/RESULT.json). |
+| Current tablet fields supply a complete82 shared-B deck key. | Same complete82 rule and25 fields; compare exact(D,P82,B) tuples to the prior20 models before Eye access, then read ALL new FULL/header/body outputs. | **NOTHING**:20 new constructions/180 full outputs read,0 coherent;20,720 full/17,840 body slots,1 UNKNOWN initial header/0 UNKNOWN body slots.179 ordinary full+180 carried-body checks;5 prior-model aliases execute0 new times. [25 rows](../results/tier1_shared_swap_localized_tablets_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_localized_tablets_20261011/RESULT.json). |
+
+The LC4 expansion changes only literal key coverage. Its primary37-event
+trace and rectangular controls pass; the FI/EN probability-table pins match
+the previous inspection exactly. Unsupported characters stay unsupported;
+underscores were not silently stripped. Selection is an aid to human reading,
+with no p-value, scoring adjustment or success claim from rankings. The two
+source-pool aliases are alchemists→K0878 and spirits→K1015. Unreadness is not
+a key/family exclusion. All12 whole draft quotations were inspected.
+
+The complete82 deck changes only its plaintext inventory from the prior30
+characters. D/B and the fixed swap/hold rule are unchanged. Nonhold ranks1..82
+map to unique keyword characters followed by remaining Unicode-sorted printable
+characters. A held rank0 stays UNKNOWN while the literal state update continues.
+Thus bodies can be fully decoded even when c0 is unsupported. Numerical rank
+replays remain distinct from ordinary plaintext checks. Common plaintext
+actions retain the model's fixed label-substitution relation; that does not
+identify the actual Eye mechanism or explain mod101.
+
+#### Current English fields are a distinct source, not October authentication
+
+The [source preparation](../results/tier1_final_tablet_keys_20261011/RESULT.json)
+uses the complete12,144-entry October index, then16 named book XMLs:64 reference
+occurrences/28 distinct localization keys. No translation member is present
+there, so final October wording remains unlocated. The exact existing current
+CSV resolves all28 English fields with no Finnish column. All28 raw normalized
+fields are new against the1176-word packet;15 fit complete82 and13 contain only
+literal backslash+n escapes (78 total). Raw fields and origin pins are preserved.
+
+The [text-key preparation](../results/tier1_tablet_localization_keys_20261011/RESULT.json)
+declares **one hypothesis before Eye application**: replace only literal
+backslash+n with LF, then use the existing NFC/uppercase/NFC/whitespace rule.
+It does not establish game runtime handling. Three resulting whole descriptions
+exactly duplicate K1169/K0989/K1088 and are skipped;25 new normalized fields
+remain, all supported. No word tokens, field concatenations or alternate escape
+menus were added. Both source preparations have0 Eye accesses/0 cipher trials;
+READY is source availability, not SIGNAL. October XML references and current
+wording remain separately attributed in every receipt. No Steam login,
+download, game/source execution or external posting was needed.
+
+This checkpoint adds **539 executed family/key pairs and711 inspected full
+outputs**, with0 coherent passages. The32 current-field constructions contribute
+288 of those outputs. Implementation agents used separate named worktrees;
+root integrated exact compact pins and ignored generated manifests, retaining
+execution snapshots. Prior receipts and all frozen historical verdicts remain
+unchanged. Fitted-key recovery failures remain stopped.
 
 ### Different plaintext units — completed cheap direct attempts
 

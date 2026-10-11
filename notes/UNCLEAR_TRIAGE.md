@@ -84,6 +84,15 @@ or new build download is justified by this triage.
 
 ## Source text is still useful as key material
 
+October11 update: the [tablet source continuation](GAME_MECHANISMS_LOCAL.md#tablet-key-sources--october-11-continuation)
+resolved28 current English fields from exact October book XML references.
+The October archive's own wording remains unlocated. A separately declared
+newline text-key interpretation yields25 new fields after3 prior duplicates;
+their bounded LC4/deck applications found no coherent output. This supplies
+reproducible key material for question7 without establishing a book-index rule
+or changing its NEEDS_RULE category. Current-versus-October provenance remains
+explicit; no download or user-only access gap was introduced.
+
 Failed direct83 codebooks, list initials and tablet acrostics do not test every
 keyed mechanism. The complete authored orb-plan quotation selections and their
 order, existing material/message names, and recorded names such as Sampo,

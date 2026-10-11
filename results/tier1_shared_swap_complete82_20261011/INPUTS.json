@@ -1,0 +1,332 @@
+{
+  "date": "2026-10-11",
+  "phase": "Completed one declared inventory adaptation and ALL-output manual inspection",
+  "Eye_input_accessed": true,
+  "method": {
+    "family": "unchanged shared-B fixed-hold swap deck; complete82 plaintext adaptation",
+    "keys": "Original first8 named starters plus ALL12 unchanged authored whole-tablet draft phrases; one keyword each",
+    "normalization": "Existing NFC uppercase NFC, whitespace collapse; unsupported normalized characters cause source-capacity skip, never stripping/substitution",
+    "D": "Unchanged alphabet(K,numeric_mixed): dedup ord(c)%83 then remaining0..82",
+    "B": "Unchanged [0]+sorted(1..82,key=(ord(K[(i-1)%len(K)]),i)); same gather after every card",
+    "P82": "Exact82-character BASE from pinned LC4 script. Unique normalized keyword characters followed by remaining Unicode-sorted BASE",
+    "plaintext_ranks": "ALL physical nonhold positions1..82; character=P82[rank-1]",
+    "update": "Observe/emit D[r], swap D[0]/D[r], then newdeck[i]=swapped[B[i]]. Emitted card stays held at0",
+    "UNKNOWN": "Held rank0 is explicit [UNKNOWN]; its actual rank0 still undergoes identical swap/B update",
+    "framing": "Full canonical forward, identical deck reset for each original message; c0 IS decoded card, no IV/observed seed convention",
+    "header_body": "Decode and update first16 cards. Body=full_plaintext[16:] using deck after c15, no body reset",
+    "capacity": "Complete82 support intersects every nonhold B cycle; old Finnish30 capacity-only skips add no evidence here",
+    "alias": "Exact(D,P82,B) tuple deduplication before Eyes; preserve each literal row",
+    "inspection": "Read ALL executed full strings including16-slot header and complete carried-state body; no score selection",
+    "success": "Substantive coherent Finnish/English and exact ordinary full/body plaintext reencryption. Validity or tiny words are insufficient"
+  },
+  "source_pins": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 148465,
+      "sha256": "832c1485a3963b76140e63b6fbb7eaf79ff4f35c526bd2c5788f98d2b3c1e55c",
+      "canonical_LF_sha256": "832c1485a3963b76140e63b6fbb7eaf79ff4f35c526bd2c5788f98d2b3c1e55c"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "scripts/tier1_keyword_shared_swap_deck.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_shared_swap_deck.py",
+      "bytes": 28590,
+      "sha256": "ea16ee5830caab5902b4ea04bfe468827c347003b14759a3f82506a414c42f55",
+      "canonical_LF_sha256": "6df3a684f7e9572775e4d213ab1fd71fdbb6e5016a56468967669a11c82a52b4"
+    },
+    "results/tier1_keyword_shared_swap_deck_20261011/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_shared_swap_deck_20261011\\INPUTS.json",
+      "bytes": 14607,
+      "sha256": "2090915a80f0b6a35926d7837b3c6ceda80e21166e4d0edc592d34d93cd582f4",
+      "canonical_LF_sha256": "61b3dce90fe28e35078a824728c591b740dbcf766ec9346526c2be51f633f09a"
+    },
+    "results/tier1_keyword_shared_swap_deck_20261011/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_shared_swap_deck_20261011\\RESULT.json",
+      "bytes": 10718,
+      "sha256": "7d9af60d79f5b05d26e45d4cf488896c67455818cb29d10b8af703dd53d042c4",
+      "canonical_LF_sha256": "2c9bf3f9e6b51e4780b0408810a3c87e85fb224261942b6b70bb2f4790526345"
+    },
+    "results/tier1_keyword_shared_swap_deck_20261011/IMPORT_NOTE.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_shared_swap_deck_20261011\\IMPORT_NOTE.md",
+      "bytes": 1599,
+      "sha256": "e52a6a1f9113eba979ff3fcb3cee4c65ce29eb5c94bc874e9342a9ffa2929d5e",
+      "canonical_LF_sha256": "e52a6a1f9113eba979ff3fcb3cee4c65ce29eb5c94bc874e9342a9ffa2929d5e"
+    },
+    "scripts/tier1_keyword_lc4_rectangle.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_lc4_rectangle.py",
+      "bytes": 30318,
+      "sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352",
+      "canonical_LF_sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "results/tier1_tablet_phrase_keys_20261010/INPUTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\INPUTS.json",
+      "bytes": 1377,
+      "sha256": "8928aff333466d6dbe39f0d02a64b3621a2796d5c955e735325315c91a42f21d",
+      "canonical_LF_sha256": "8928aff333466d6dbe39f0d02a64b3621a2796d5c955e735325315c91a42f21d"
+    },
+    "results/tier1_tablet_phrase_keys_20261010/RESULT.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\RESULT.json",
+      "bytes": 7623,
+      "sha256": "0c8bf21d4ebe172b61b36c6437a88fc44cd2b14e8c61f593f3f0fb6efff1b459",
+      "canonical_LF_sha256": "0c8bf21d4ebe172b61b36c6437a88fc44cd2b14e8c61f593f3f0fb6efff1b459"
+    },
+    "results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json",
+      "bytes": 115657,
+      "sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29",
+      "canonical_LF_sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29"
+    }
+  },
+  "exact_read_allowlist": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_shared_swap_deck.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_shared_swap_deck_20261011\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_shared_swap_deck_20261011\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_shared_swap_deck_20261011\\IMPORT_NOTE.md",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_lc4_rectangle.py",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\INPUTS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\RESULT.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json ONLY after persisted controls"
+  ],
+  "owned_paths": [
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_shared_swap_complete82.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011"
+  ],
+  "guarded_sources": {
+    "alphabet": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+        "bytes": 21034,
+        "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+        "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+      },
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "definitions": [
+        "normalize",
+        "alphabet",
+        "invert"
+      ],
+      "AST_sha256": {
+        "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+        "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+        "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+      },
+      "whole_module_executed": false,
+      "transitive_reads_or_imports": false
+    },
+    "shared_swap": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_shared_swap_deck.py",
+        "bytes": 28590,
+        "sha256": "ea16ee5830caab5902b4ea04bfe468827c347003b14759a3f82506a414c42f55",
+        "canonical_LF_sha256": "6df3a684f7e9572775e4d213ab1fd71fdbb6e5016a56468967669a11c82a52b4"
+      },
+      "canonical_LF_sha256": "6df3a684f7e9572775e4d213ab1fd71fdbb6e5016a56468967669a11c82a52b4",
+      "definitions": [
+        "derive",
+        "cycles",
+        "reachable",
+        "step",
+        "oracle_step",
+        "encode_ranks",
+        "encode_text",
+        "decode",
+        "render"
+      ],
+      "AST_sha256": {
+        "cycles": "82702f98c70676f3e17c226f4de0cc924d7266c58255bb913f3258de4db2a152",
+        "reachable": "0725012dde8dd38e9cefc4c1fd38d46e413e95cac524f7ae0bbfc95bbc097909",
+        "derive": "e09b907b8368b6e3e53a13ece9d5bb5cacb932badcf1c78cd0d7e51d5c2220ce",
+        "step": "28aba732b21d2a77f1ec4d0d379dc5351c6e09bfa19f6e6c21457b7b2e00b7f1",
+        "oracle_step": "ddd63d0cf536e996bf241e38a207f20f2957c46ba8311352c71e55a9dc4645bc",
+        "encode_ranks": "5dc61481d5db1e790deda7e978892e233d050404064b261aeaffaa3fc8f8e892",
+        "encode_text": "ec6e3f9dad08e80051d7c984ce5bfd071cfb69105bcc5fc8d6ac9db348db1558",
+        "decode": "304d3081da1fd2808d630e9b5e4c5e2da8d5d1e027ad412e95580f6db62f2aed",
+        "render": "cc8126a2a6a6aa70ad0b65c95cea33472345f24ada9564c031f7b26473505e54"
+      },
+      "whole_module_executed": false,
+      "transitive_reads_or_imports": false
+    },
+    "inventory": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_lc4_rectangle.py",
+        "bytes": 30318,
+        "sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352",
+        "canonical_LF_sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352"
+      },
+      "BASE_AST_sha256": "adfeb567ea26f5ea96089f80f451af8fd02c63790215cfda6e9ee3feae87d4d6",
+      "BASE_definition": "BASE = ''.join(sorted(' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\u00c5\u00c4\u00d6\u00e5\u00e4\u00f6.,:;!?\\'-\"()/='))",
+      "exact_inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c4\u00c5\u00d6\u00e4\u00e5\u00f6",
+      "inventory_sha256": "e234e0652f8f178bf32c1eec91a194013a7f1cb6dd3f593e617731e84026817d",
+      "module_or_LC4_code_executed": false
+    }
+  },
+  "preparation_correction": "Initial source guard rejected the historical UTF-8-BOM script before any Eye access or outputs. Repaired only LF guard convention to preserve BOM, exactly matching IMPORT_NOTE; no decoder/menu change.",
+  "original_execution_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_shared_swap_complete82.py",
+    "bytes": 29036,
+    "sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af",
+    "canonical_LF_sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af"
+  },
+  "counts_before_Eye": {
+    "literal_candidate_keys": 20,
+    "source_capacity_only_skips": 0,
+    "derived_aliases": 0,
+    "distinct_eligible_models": 20,
+    "eligible_literal_keys": 20,
+    "new_executed_pairs_if_run": 20
+  },
+  "controls": {
+    "status": "PASS",
+    "small_shared_B_pair_independent_relocation_checks": 892,
+    "common_action_fixed_label_substitution_checks": 120,
+    "known_supplied_key_literal_full_carried_body_reset_checks": 60,
+    "all83_direct_or_two_action_reach_checks": 20,
+    "emitted_at_hold_all_next82_nonrepeat_checks": 1640,
+    "empty_singleton_zero_UNKNOWN_actual_rank_update_checks": 60,
+    "before_Eye_access": true,
+    "scope": "Known-key implementation fixtures, not recovery benchmark or blind tests"
+  },
+  "key_ids": [
+    "K0001",
+    "K0002",
+    "K0003",
+    "K0004",
+    "K0005",
+    "K0006",
+    "K0007",
+    "K0008",
+    "K0846",
+    "K0919",
+    "K0929",
+    "K0937",
+    "K0960",
+    "K0989",
+    "K1016",
+    "K1061",
+    "K1088",
+    "K1098",
+    "K1138",
+    "K1169"
+  ],
+  "duplicate_check": "Exact ledger/map/source check: prior shared-B trial was onlyP30. P82 change is declared; no B, deck, header, seed or settings changes. Endpoint/Chaocipher/XGAK use different updates. No new unknown-key solver or general novelty claim.",
+  "source_provenance": "First8 explicit named starters and all12 unchanged October authored whole-tablet draft selections. Draft text is not authenticated final emitted tablet text. No new source access/extraction.",
+  "scope_limits": [
+    "Only fixed supplied words and one complete82 inventory change",
+    "Validity is expected with complete82 and is not SIGNAL",
+    "All9 messages already exposed; no holdout/blinding",
+    "Observed isomorphs do not establish equal plaintext; common-action label substitution is conditional",
+    "No source author claim, flatness/mod101 proof, optimizer, scorer, null, p-value, review or map entry",
+    "The old P30 capacity skips were zero execution, and do not exclude this complete82 support",
+    "UNKNOWN wire replay is distinct from ordinary plaintext validation; body proof is conditional on the actual header wire state"
+  ],
+  "regeneration": [
+    "python scripts/tier1_shared_swap_complete82.py prepare --root . --out <new-output-directory>",
+    "python scripts/tier1_shared_swap_complete82.py run --root . --out <new-output-directory>",
+    "python scripts/tier1_shared_swap_complete82.py finalize --out <new-output-directory> --manual <pinned-manual-inspection.json>"
+  ],
+  "dependencies": "Python3.12 standard library",
+  "RNG_seeds": null,
+  "generated_manifest": {
+    "generated/SOURCE_PREFLIGHT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\SOURCE_PREFLIGHT.json",
+      "bytes": 59249,
+      "sha256": "412c04afb2eea8c8d300f2a8ba3f0f50f9dcc1434a9029b7fc298c9e3106ad1b",
+      "canonical_LF_sha256": "412c04afb2eea8c8d300f2a8ba3f0f50f9dcc1434a9029b7fc298c9e3106ad1b"
+    },
+    "generated/FIXTURES.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\FIXTURES.json",
+      "bytes": 490,
+      "sha256": "ed1bdb52a02c6e827fc527fa669d7d44d30c26a685c86c20feb901a05c9c8cc8",
+      "canonical_LF_sha256": "ed1bdb52a02c6e827fc527fa669d7d44d30c26a685c86c20feb901a05c9c8cc8"
+    },
+    "generated/EXECUTED_SCRIPT.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\EXECUTED_SCRIPT.py",
+      "bytes": 29036,
+      "sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af",
+      "canonical_LF_sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af"
+    },
+    "generated/GUARDED_ALPHABET.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\GUARDED_ALPHABET.py",
+      "bytes": 519,
+      "sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f",
+      "canonical_LF_sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f"
+    },
+    "generated/GUARDED_SHARED_SWAP.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\GUARDED_SHARED_SWAP.py",
+      "bytes": 1938,
+      "sha256": "00ae20e844a8ada9a8a4f8fd52d7b15799e5afeb07c5f02ee7b2f06f039910ff",
+      "canonical_LF_sha256": "00ae20e844a8ada9a8a4f8fd52d7b15799e5afeb07c5f02ee7b2f06f039910ff"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 234529,
+      "sha256": "64cab37b3a0e0d98b2392f9d772a9c91c6c621e768a3d61655870713175a96b2",
+      "canonical_LF_sha256": "64cab37b3a0e0d98b2392f9d772a9c91c6c621e768a3d61655870713175a96b2"
+    },
+    "generated/TRANSCRIPTS.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\TRANSCRIPTS.txt",
+      "bytes": 57507,
+      "sha256": "ef2d33031552c11679415f956094529e1e96ea55bdb8217bcacb1d85b92e186b",
+      "canonical_LF_sha256": "ef2d33031552c11679415f956094529e1e96ea55bdb8217bcacb1d85b92e186b"
+    },
+    "generated/COUNTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\COUNTS.json",
+      "bytes": 24775,
+      "sha256": "42bec80e7da3e8431b79d7395ea1b0be5cb1491578361e4c0d290c69d24af995",
+      "canonical_LF_sha256": "42bec80e7da3e8431b79d7395ea1b0be5cb1491578361e4c0d290c69d24af995"
+    },
+    "generated/MANUAL_INSPECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_complete82_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 59743,
+      "sha256": "8c89d465f19d517e5e4b8c9bccaeff1e17617f14440acde1351808da57d3566e",
+      "canonical_LF_sha256": "8c89d465f19d517e5e4b8c9bccaeff1e17617f14440acde1351808da57d3566e"
+    }
+  },
+  "Eye": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "final_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_shared_swap_complete82.py",
+    "bytes": 29036,
+    "sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af",
+    "canonical_LF_sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-11",
+  "status": "Source-only key preparation",
+  "exact_read_allowlist": [
+    "results/tier1_final_tablet_keys_20261011/generated/KEYS.json",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json"
+  ],
+  "source_packet": {
+    "path": "results/tier1_final_tablet_keys_20261011/generated/KEYS.json",
+    "bytes": 75746,
+    "sha256": "7a296394104ce65abaa55ddc6c91b858a3c8bb5e3ec2127f01ba0043d60bdda0"
+  },
+  "prior_packet": {
+    "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "method": "One whole English field per key; replace ONLY literal backslash+n with LF, then NFC/uppercase/NFC/collapsed-whitespace. No token splitting, joining fields, offsets or alternate decoding.",
+  "script": {
+    "path": "scripts/tablet_localization_key_packet.py",
+    "bytes": 5923,
+    "sha256": "381d779657d069fbf7f8b8f04f28b737bd8e454c9a52b57999d15f09477224d6"
+  },
+  "scope": "Current local English source; no Finnish column or verified October wording. Escape conversion is an explicit key hypothesis; raw packet is unchanged.",
+  "generated_manifest": [
+    {
+      "path": "generated/KEYS.json",
+      "bytes": 57905,
+      "sha256": "ffd5e7b43bba238b6be5bafed8fdb6073f3add7921cdbcefde0dcea8dc61693a",
+      "regenerate": "python scripts/tablet_localization_key_packet.py --root ."
+    }
+  ],
+  "dependencies": "Python3 standard library",
+  "regenerate": "python scripts/tablet_localization_key_packet.py --root ."
+}
