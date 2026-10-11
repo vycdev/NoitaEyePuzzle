@@ -15,6 +15,10 @@ punctuation-type list, realized as14 ASCII characters. Other survivors are
 systematic category unions with explicit limitations. These are candidates,
 not evidence of the author's alphabet; all families use the same
 [fixed registry](results/plaintext_alphabets_20261011/ALPHABETS.json).
+The full published [BlurHash Base83 order](https://github.com/woltapp/blurhash/blob/master/TypeScript/src/base83.ts)
+adds one fixed candidate:P83-030,for14 sets/30 orders overall. It lacks spaces
+and Finnish accents; all existing cribs are unsupported without alteration.
+Its90 primer-independent autokey bodies were read,with0 coherent text.
 
 The [crib preflight](notes/CRIB_ATTACK_PLAN.md) confirms shared runs of24/20
 labels after c0 in E1/W1/E2 and E4/W4/E5; body-only overlaps are9/5. Generated
@@ -23,12 +27,12 @@ feed analytical key derivation under explicit framing. Each attempt records its 
 adaptation, alphabet, derivation, actual key and framing using the
 [assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
 is a compatibility hit; readable uncribbed text supplies decryption evidence.
-Twenty-six crib screens give318,056 newly executed eligible checks:317,314 contradictions,
+Twenty-nine crib screens give710,372 newly executed eligible checks:709,630 contradictions,
 630 unidentified periodic keys,four incomplete coordinate fits and108 complete
 crib-compatible keys. They cover fixed-coordinate autokey, affine,
 Hutton-style, Chaocipher and endpoint-deck combinations; every family passed
 four exact implementation controls. All972 complete-key outputs were read;
-none gave coherent uncribbed Finnish/English. The source-only portion has81,304
+none gave coherent uncribbed Finnish/English. The source-only portion has171,736
 newly executed contradictions,560 unidentified tuples and8 complete fits; eight
 generated Finnish/English openings remain guesses. Current sourced English
 tablet wording is unauthenticated for October and supplies no Finnish text.
@@ -36,8 +40,8 @@ The [ledger](notes/IDEAS.md) links every tuple,actual key,contradiction and
 regeneration receipt. Each coordinate fit assigns17 labels and leaves66!
 permutations; all36 partial suffix displays were read,with0 coherent passage.
 
-All2,610 primer-independent ciphertext-autokey bodies were read,with0 coherent
-FI/EN; this covers every primer for the exact29 alphabet/ten-lag/frame choices.
+All2,700 primer-independent ciphertext-autokey bodies were read,with0 coherent
+FI/EN; this covers every primer for the exact30 alphabet/ten-lag/frame choices.
 Move-to-front and move-to-back decks also supply partial characters independent
 of every initial deck. All522 partial strings were read,with0 recognized coherent
 passages or unread outputs;27,202 positions are determined and32,364 remain
@@ -51,9 +55,12 @@ no readable decryption evidence. Trigraph's four fits likewise only reproduce
 the supplied title; two-tap feedback rejects every eligible crib. The broader
 search remains active:288 sourced Finnish/English Kalevala opening hypotheses
 give143,200 additional contradictions in shift,autokey and Hutton attacks.
-Reciprocal Beaufort adds83,336 contradictions;12,944 previous superset checks
-receive0 new execution credit. The next queued attack derives a Gromark-style
-running primer from cribs while retaining the fixed plaintext alphabets.
+Reciprocal Beaufort adds83,336 contradictions;13,840 previous superset checks
+receive0 new execution credit. Gromark83 adds34,732 whole-crib contradictions
+from crib-derived primers and eight keyword-derived columnar books. Quagmire
+adds347,320 contradictions and the fixed keyword-coordinate wheel adds10,264.
+These close their exact crib/book/frame combinations,not the whole families.
+Next:crib-derived short linear-feedback masks using the fixed word books.
 
 Historical supplied-key trials total **18,963 executed variant/key pairs**,
 including2,352 previously precluded pairs. No coherent FI/EN was found.

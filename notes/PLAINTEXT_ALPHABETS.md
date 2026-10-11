@@ -414,3 +414,33 @@ For offline regeneration, restore only the exact five manifest-pinned mapping te
 The compact tracked registry is [ALPHABETS.json](../results/plaintext_alphabets_20261011/ALPHABETS.json), schema `plaintext_alphabet_registry_v1`, with29 stable ordered IDs P83-001..029 and13 distinct memberships. P83-015 is the codepoint order of the whole Finnish13-type candidate; P83-016 retains the predeclared component order. Codepoint is the primary fixed order. The source-type candidate has an independent whole-list provenance; category-union candidates remain weaker systematic alternatives. None has been adopted or tested as a developer plaintext alphabet here.
 
 The original executed enumeration source is pinned separately from a later portable-helper correction. That correction adds the independently pinned institute-definition receipt, removes a historical failed-preparation snapshot from fresh-clone dependencies, and emits the same compact registry. All6,076 declaration records and29 survivor records were checked byte-for-data equality under unchanged enumeration definitions; no numerical claim changed. See SOURCE_PORTABILITY_NOTE.json and the manifest-pinned PORTABILITY_CHECK.json.
+
+## Published encoding-alphabet addition — October 11
+
+The complete [Wolt BlurHash TypeScript digitCharacters array](https://github.com/woltapp/blurhash/blob/master/TypeScript/src/base83.ts)
+supplies one independently ordered83-character set. Its whole source-defined
+order is P83-030; no subset,padding or reordering was selected:
+
+```json
+"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz#$%*+,-.:;=?@[]^_{|}~"
+```
+
+It contains62 ASCII letters/digits and21 punctuation characters. Literal size
+is83 UTF8 bytes; SHA256
+`e3b34a37250506e223dbc823df8169301b6a4726e28e11b83a12c41a596e51c0`.
+There is0 complete-set/order match among P83-001..029. This is an encoding
+digit alphabet,with no verified Noita use or pre2020 author connection.
+SPACE and ÅÄÖ/åäö are absent; do not fold accents or remove spaces to force
+membership. All380 existing unchanged crib hypotheses are unsupported.
+
+Use the [original29-order registry](../results/plaintext_alphabets_20261011/ALPHABETS.json)
+and the [P83-030 supplement](../results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json)
+as the globally fixed catalog for future attempts:14 memberships/30 orders.
+Historical registry bytes,enumeration counts and cipher receipts stay unchanged.
+Later eligibility checks must state which fixed orders apply; an unsupported
+crib is not an executed decryption. The new order's identity ciphertext-autokey
+body reading,L1..10,found0 coherent outputs in90 actually read bodies,with90
+contextual reencryption checks. That result closes those exact interpretations,
+not P83-030 or the whole family. Source code was read as data and not executed.
+
+[Controls,receipt and portable regeneration](../results/tier1_base83_alphabet_bodies_20261011/FRESH_REGEN.md).

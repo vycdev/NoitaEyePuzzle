@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "four_fresh_exact_keys": 4,
+  "four_fresh_exact_fulltexts": 4,
+  "fresh": [
+    {
+      "id": "FRESH-01",
+      "P_id": "P83-015",
+      "word": "LUMIKKI",
+      "a": 7,
+      "b": 82,
+      "plaintext": "Welcome, traveller. This is a fresh complete-key wheel control.",
+      "basis_phases": [
+        0,
+        1
+      ],
+      "exact_a_b_recovery": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body": true,
+      "wrong_body_reset_differs": true,
+      "corrupt_phase18_rejected": true,
+      "no_repeat_iff_p_not_b": true,
+      "p_equals_b_explicit_repeat_control": [
+        66,
+        66,
+        66
+      ],
+      "conditional_Q_translation": true
+    },
+    {
+      "id": "FRESH-02",
+      "P_id": "P83-015",
+      "word": "NOITA",
+      "a": 82,
+      "b": 81,
+      "plaintext": "TERVETULOA MATKAAJA. TAMA KOETEKSTI KANTAA OTSIKON.",
+      "basis_phases": [
+        0,
+        1
+      ],
+      "exact_a_b_recovery": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body": true,
+      "wrong_body_reset_differs": true,
+      "corrupt_phase18_rejected": true,
+      "no_repeat_iff_p_not_b": true,
+      "p_equals_b_explicit_repeat_control": [
+        66,
+        66,
+        66
+      ],
+      "conditional_Q_translation": true
+    },
+    {
+      "id": "FRESH-03",
+      "P_id": "P83-015",
+      "word": "KOLMISILM\u00c4",
+      "a": 3,
+      "b": 2,
+      "plaintext": "Hyv\u00e4\u00e4 p\u00e4iv\u00e4\u00e4, etsij\u00e4! T\u00e4m\u00e4 kontrolli kantaa otsikon.",
+      "basis_phases": [
+        0,
+        1
+      ],
+      "exact_a_b_recovery": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body": true,
+      "wrong_body_reset_differs": true,
+      "corrupt_phase18_rejected": true,
+      "no_repeat_iff_p_not_b": true,
+      "p_equals_b_explicit_repeat_control": [
+        66,
+        66,
+        66
+      ],
+      "conditional_Q_translation": true
+    },
+    {
+      "id": "FRESH-04",
+      "P_id": "P83-015",
+      "word": "LOUHI",
+      "a": 23,
+      "b": 1,
+      "plaintext": "A MESSAGE FOR YOU: exact body carry and final symbols survive.",
+      "basis_phases": [
+        0,
+        1
+      ],
+      "exact_a_b_recovery": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body": true,
+      "wrong_body_reset_differs": true,
+      "corrupt_phase18_rejected": true,
+      "no_repeat_iff_p_not_b": true,
+      "p_equals_b_explicit_repeat_control": [
+        66,
+        66,
+        66
+      ],
+      "conditional_Q_translation": true
+    }
+  ],
+  "independent_oracles": "cumulative closed encoder; exhaustive one-event inverse and affine recovery",
+  "boundary_checks": 36,
+  "inverse_checks": 82,
+  "constant_delta_unidentified_and_contradiction": true,
+  "a0_rejection": {
+    "events_available": 2,
+    "events_evaluated": 2,
+    "delta": [
+      27,
+      12
+    ],
+    "basis_phases": [
+      0,
+      1
+    ],
+    "a": 0,
+    "b": 7,
+    "complete_key": false,
+    "first_failure": null,
+    "rank": 2,
+    "a_zero": true,
+    "basis_delta": [
+      27,
+      12
+    ],
+    "basis_p": [
+      7,
+      7
+    ],
+    "events_matching": 2,
+    "remaining_constraints_available": 0,
+    "remaining_constraints_evaluated": 0,
+    "status": "A_ZERO_NONINVERTIBLE"
+  },
+  "unsupported_word_no_repair": true,
+  "pre_Eye_controls": true,
+  "limits": "Known supplied-key controls, not a blinded solver gate or unknown-coordinate recovery."
+}

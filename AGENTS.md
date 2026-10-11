@@ -10,6 +10,10 @@ the loose game fonts (11/35/96/240/242/255) and English translations (93) are
 already ruled out; preserve those as supplied findings, without repeating them.
 Use surviving fixed alphabets in subsequent attempts, rather than selecting
 a different plaintext inventory for each cipher.
+The current fixed catalog is the original P83-001..029 registry plus the
+P83-030 published Base83 supplement linked in notes/PLAINTEXT_ALPHABETS.md.
+Keep historical registry bytes/receipts immutable; future attempts declare
+eligibility over the combined30 orders without repairing unsupported cribs.
 
 Prioritize known-plaintext attacks on plausible Finnish/English opening cribs,
 including titles, greetings and sourced lore phrases. Derive the key under a

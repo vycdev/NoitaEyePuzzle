@@ -1,0 +1,109 @@
+{
+  "schema": "gromark83_crib_result_v1",
+  "status": "NOTHING",
+  "actual_runs": 1,
+  "source": {
+    "path": "scripts/tier1_crib_gromark83.py",
+    "bytes": 37297,
+    "sha256": "b250b47330817083f4728df606ae382a5eb8f497b03a3e13576ffb18ea548bf7"
+  },
+  "source_unchanged_since_controls_and_before_eye": true,
+  "canonical_access": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "schema": "messages[name]['values']",
+    "schema_incidents": [],
+    "all_nine_historically_exposed": true
+  },
+  "controls_status": "PASS_BEFORE_EYE",
+  "counts": {
+    "nominal_rows": 88160,
+    "word_unsupported_flag": 6840,
+    "crib_unsupported_flag": 49472,
+    "CRIB_UNSUPPORTED": 46160,
+    "CAPACITY_SKIP": 464,
+    "WORD_UNSUPPORTED": 6804,
+    "new_complete_decoder_key_identities": 24020,
+    "available_post_primer_common_checks": 556212,
+    "evaluated_post_primer_common_checks": 556212,
+    "evaluated_post_primer_member_checks": 1668636,
+    "exact_rule_crib_executions": 34732,
+    "NOTHING": 34732,
+    "complete_decoder_key_alias_derivations_zero_new_key_execution": 10712
+  },
+  "family_totals": {
+    "SOC": {
+      "nominal_rows": 17632,
+      "CRIB_UNSUPPORTED": 8728,
+      "WORD_UNSUPPORTED": 1368,
+      "evaluated_common_checks": 102304,
+      "evaluated_member_checks": 306912,
+      "NOTHING": 7536
+    },
+    "GEN": {
+      "nominal_rows": 3712,
+      "CRIB_UNSUPPORTED": 1704,
+      "CAPACITY_SKIP": 464,
+      "WORD_UNSUPPORTED": 252,
+      "evaluated_common_checks": 18844,
+      "evaluated_member_checks": 56532,
+      "NOTHING": 1292
+    },
+    "KOC": {
+      "nominal_rows": 66816,
+      "CRIB_UNSUPPORTED": 35728,
+      "WORD_UNSUPPORTED": 5184,
+      "evaluated_common_checks": 435064,
+      "evaluated_member_checks": 1305192,
+      "NOTHING": 25904
+    }
+  },
+  "unique_complete_compatible_keys": 0,
+  "full_header_body_outputs": 0,
+  "ordinary_from_text_reencodings": 0,
+  "reading": {
+    "status": "NO_OUTPUTS_TO_READ",
+    "complete_keys": 0,
+    "read_outputs": 0,
+    "coherent_outputs": 0,
+    "computed_unread_flags_preserved": true,
+    "no_readable_negative_for_unread_outputs": true
+  },
+  "new_literal_words": 0,
+  "independent_supplied_word_count_per_book": 1,
+  "crib_identified_primer_residues_per_complete_key": 5,
+  "assumptions": {
+    "model": "Explicit direct83 Gromark-style adaptation; not an authored/published83 rule.",
+    "books": "W stableunique exact NFC uppercase word; T=W+unused P in P order. Row-major width len(W); columns sorted by P.index(W[j]); top-down skip absent cells. No supplied primer or fitted permutation.",
+    "encoder": "c[t]=index_P(C83[(index_P(p[t])+k[t]) mod83])",
+    "inverse": "p[t]=P[(index_C83(P[c[t]])-k[t]) mod83]",
+    "key_derivation": "k[t]=(index_C83(P[c[t]])-index_P(crib[t])) mod83. First5 identify the entire primer; no filling missing residues.",
+    "recurrence": "k[t]=(k[t-5]+k[t-4]) mod83 for t>=5. All post-primer positions are checked, including after an earlier contradiction.",
+    "framing": "c0_metadata_c1_event0_header15_body_clock15_common_reset",
+    "header_body": "Header comprises text events0..14/c1..c15. Body c16 begins text clock15; carry the same expanded mask. Empty/singleton/all endings are ordinary invertible substitution. Reset same complete key before each message.",
+    "cribs": "All38 SOC and8 GEN in both groups;288 KOC already group-specific. Exact text retained, no trimming or punctuation repair. G03/G04 G20 overcapacity unsupported. No additional crib, word, alphabet or phase menu.",
+    "classification_priority": "CAPACITY_SKIP, WORD_UNSUPPORTED, CRIB_UNSUPPORTED, UNIDENTIFIED (<5), NOTHING (any recurrence contradiction), CRIB_HIT. Orthogonal missing-word/crib flags remain recorded.",
+    "checks": "Evaluate seed-predicted masks and the local residual recurrence at every post-primer position for every group member; common shared prefixes duplicate constraints, not independent evidence. Either contradiction rejects.",
+    "alias_scope": "Complete decoder identity includes exact ordered P, canonical index mapping, complete ordered C83, exact first5 and frame. Same identity reuses deterministic mask computation (zero additional decoder-key execution); each different crib constraint is still checked. Exact P/C/group/text rule aliases reuse the whole check (zero execution credit). No finite-prefix or cross-P equivalence claim.",
+    "success": "CRIB_HIT is compatibility only. SIGNAL requires actual coherent uncribbed Finnish/English, preserved full text and exact ordinary re-encryption. No statistical/null/scorer/fitted-key recovery or universal no-repeat/isomorph/mod101 claim.",
+    "original26_baseline": "ACA ENIGMA/23452 vector from permitted historical compact source. Published26 running mask is decimal mod10 and substitutions mod26, deliberately distinct from this actual mod83 mask; no new fetch or screenshot claim.",
+    "overlap": "Historical tier1_gromark_gap used P82, ord-sorted columns, rank-derived decimal primer, mod10 mask and nonzero-gap83 carrier. This model instead uses fixed P83/P-order columns, crib-derived5 F83 residues and direct canonical labels. No exact prior recipe tuple credited again; same eight original words add0 new supplied words.",
+    "exposure": "All nine canonical messages are already exposed historically. This is deterministic exploratory Tier1 with controls before this new run, not blinded or held-out validation.",
+    "privacy": "Only explicitly named inputs; canonical access uses messages[name]['values'] only. No network, private fixture, broad search, old-code execution/import, Git or root writes."
+  },
+  "classification_not_independent_trials": true,
+  "constraints_shared_prefix_reused_not_independent": true,
+  "Tier1_only": true,
+  "old_code_execution_import": false,
+  "fitted_missing_entries": 0,
+  "source_fetch": false,
+  "artifact_layout": {
+    "trial_rows": "generated/TRIAL_ROWS.jsonl.gz",
+    "full_books": "generated/BOOKS.json",
+    "keys": "generated/COMPLETE_KEYS.json",
+    "plaintexts": "generated/PLAINTEXT_PACKET.json",
+    "source": "generated/EXECUTED_SOURCE.py",
+    "inputs": "generated/inputs/"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "gromark83_preparation_v1",
+  "status": "PREPARED_NO_EYE",
+  "source": {
+    "path": "scripts/tier1_crib_gromark83.py",
+    "bytes": 37297,
+    "sha256": "b250b47330817083f4728df606ae382a5eb8f497b03a3e13576ffb18ea548bf7"
+  },
+  "input_root_at_preparation": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle",
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "snapshot": "generated/inputs/AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "snapshot": "generated/inputs/notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "snapshot": "generated/inputs/notes/IDEAS.md",
+      "bytes": 313277,
+      "sha256": "69435ad70689d52f8de07a0b0cbc9f8cc39b88f7ce1ecfbcf229fc8a11899aae"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "snapshot": "generated/inputs/notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "data/research-map.json",
+      "snapshot": "generated/inputs/data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "snapshot": "generated/inputs/results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "snapshot": "generated/inputs/results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "snapshot": "generated/inputs/results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "scripts/tier1_gromark_gap.py",
+      "snapshot": "generated/inputs/scripts/tier1_gromark_gap.py",
+      "bytes": 36983,
+      "sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35"
+    },
+    {
+      "path": "results/tier1_gromark_gap_20261011/KEY_TRIAL_ROWS.md",
+      "snapshot": "generated/inputs/results/tier1_gromark_gap_20261011/KEY_TRIAL_ROWS.md",
+      "bytes": 1509,
+      "sha256": "1faacebfce72f28fe40a313d4f85ce737eb73f1f00c1df34ae6fae02725ad884"
+    },
+    {
+      "path": "results/tier1_gromark_gap_20261011/RESULT.json",
+      "snapshot": "generated/inputs/results/tier1_gromark_gap_20261011/RESULT.json",
+      "bytes": 20101,
+      "sha256": "ed4ca88e1e76d86ae1cba86e760172fc1d44369a5fe484a671060d233aba8a04"
+    }
+  ],
+  "optional_reference": {
+    "path": "results/tier1_gromark_gap_20261011/CONTROLS.json",
+    "present": false
+  },
+  "canonical_expected": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "schema": "dict.messages[name]['values']",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "aliases": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4",
+      "E5"
+    ],
+    "lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ],
+    "accessed": false
+  },
+  "controls": {
+    "bytes": 21427,
+    "sha256": "4aec5fa30cd83566b59a3e11c54cab8de3710cc4ab50ddf074791741ec4eb45d"
+  },
+  "words": [
+    "LUMIKKI",
+    "KOLMISILMÄ",
+    "NOITA",
+    "SAMPO",
+    "KALEVALA",
+    "VÄINÄMÖINEN",
+    "ILMARINEN",
+    "LOUHI"
+  ],
+  "counts": {
+    "alphabets": 29,
+    "literal_words": 8,
+    "SOC": 38,
+    "GEN": 8,
+    "KOC_group_specific": 288,
+    "group_specific_hypotheses": 380,
+    "nominal_rows": 88160
+  },
+  "assumptions": {
+    "model": "Explicit direct83 Gromark-style adaptation; not an authored/published83 rule.",
+    "books": "W stableunique exact NFC uppercase word; T=W+unused P in P order. Row-major width len(W); columns sorted by P.index(W[j]); top-down skip absent cells. No supplied primer or fitted permutation.",
+    "encoder": "c[t]=index_P(C83[(index_P(p[t])+k[t]) mod83])",
+    "inverse": "p[t]=P[(index_C83(P[c[t]])-k[t]) mod83]",
+    "key_derivation": "k[t]=(index_C83(P[c[t]])-index_P(crib[t])) mod83. First5 identify the entire primer; no filling missing residues.",
+    "recurrence": "k[t]=(k[t-5]+k[t-4]) mod83 for t>=5. All post-primer positions are checked, including after an earlier contradiction.",
+    "framing": "c0_metadata_c1_event0_header15_body_clock15_common_reset",
+    "header_body": "Header comprises text events0..14/c1..c15. Body c16 begins text clock15; carry the same expanded mask. Empty/singleton/all endings are ordinary invertible substitution. Reset same complete key before each message.",
+    "cribs": "All38 SOC and8 GEN in both groups;288 KOC already group-specific. Exact text retained, no trimming or punctuation repair. G03/G04 G20 overcapacity unsupported. No additional crib, word, alphabet or phase menu.",
+    "classification_priority": "CAPACITY_SKIP, WORD_UNSUPPORTED, CRIB_UNSUPPORTED, UNIDENTIFIED (<5), NOTHING (any recurrence contradiction), CRIB_HIT. Orthogonal missing-word/crib flags remain recorded.",
+    "checks": "Evaluate seed-predicted masks and the local residual recurrence at every post-primer position for every group member; common shared prefixes duplicate constraints, not independent evidence. Either contradiction rejects.",
+    "alias_scope": "Complete decoder identity includes exact ordered P, canonical index mapping, complete ordered C83, exact first5 and frame. Same identity reuses deterministic mask computation (zero additional decoder-key execution); each different crib constraint is still checked. Exact P/C/group/text rule aliases reuse the whole check (zero execution credit). No finite-prefix or cross-P equivalence claim.",
+    "success": "CRIB_HIT is compatibility only. SIGNAL requires actual coherent uncribbed Finnish/English, preserved full text and exact ordinary re-encryption. No statistical/null/scorer/fitted-key recovery or universal no-repeat/isomorph/mod101 claim.",
+    "original26_baseline": "ACA ENIGMA/23452 vector from permitted historical compact source. Published26 running mask is decimal mod10 and substitutions mod26, deliberately distinct from this actual mod83 mask; no new fetch or screenshot claim.",
+    "overlap": "Historical tier1_gromark_gap used P82, ord-sorted columns, rank-derived decimal primer, mod10 mask and nonzero-gap83 carrier. This model instead uses fixed P83/P-order columns, crib-derived5 F83 residues and direct canonical labels. No exact prior recipe tuple credited again; same eight original words add0 new supplied words.",
+    "exposure": "All nine canonical messages are already exposed historically. This is deterministic exploratory Tier1 with controls before this new run, not blinded or held-out validation.",
+    "privacy": "Only explicitly named inputs; canonical access uses messages[name]['values'] only. No network, private fixture, broad search, old-code execution/import, Git or root writes."
+  },
+  "preparation_schema_incidents": [
+    {
+      "stage": "preparation_registry_guard",
+      "error": "Expected integer codepoints; actual registry representation differs",
+      "canonical_access": false,
+      "actual_key_computations": 0,
+      "source_bytes": 37156,
+      "source_sha256": "107b050bbf7e2f3f0863ce10c541e9155a28526be20a8ec9544d5ea6e0c14a36"
+    }
+  ],
+  "source_fetch": false,
+  "old_code_import_or_execution": false
+}

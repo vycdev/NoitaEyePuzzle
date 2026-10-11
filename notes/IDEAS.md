@@ -1,8 +1,8 @@
 Date: 2026-10-11 - alphabet-first direct decryption; running day summary.
-Tried:13 exact83 memberships/29 fixed orders;26 completed crib screens/318,056 new eligible checks;12,944 earlier superset preclusions counted0 times. Also2,374 historical literal-pair additions,290 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs prepared/tested.
-SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,610 conditional bodies and522 endpoint-deck partial strings read;0 unread.
+Tried:14 exact83 memberships/30 fixed orders;29 completed crib screens/710,372 new eligible checks;13,840 earlier preclusions counted0 times. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs prepared/tested.
+SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,700 conditional bodies and522 endpoint-deck partial strings read;0 unread.
 Unclear:630 periodic-affine tuples lack phase coefficients;four coordinate fits each leave66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage remains1 local/7 missing rules/2 empty/9 unsupported;no login/download needed.
-Next:derive a Gromark-style running primer from cribs,with the8 existing lore words supplying cipher books over fixed P83. Keep explicit identification gaps;pending82-symbol/key-only expansions remain paused.
+Next:crib-derive a short linear-feedback running mask with the fixed word books/global30-alphabet catalog. Gromark83,Quagmire,fixed-Q wheel and Base83 body readings are NOTHING;pending82-symbol/key-only expansions remain paused.
 
 # Idea ledger
 
@@ -162,18 +162,20 @@ Both endpoint readouts together contain59,566 slots:27,202 determined and
 32,364 UNKNOWN. Reading them does not fill missing entries or exclude the
 entire insertion-deck family,other framing or another plaintext language.
 
-Current alphabet-first crib totals:768,384 declared nominal rows =318,056 newly
-executed eligible checks,12,944 exact prior preclusions and437,384 ineligible
-rows.317,314 contradictions,630 unidentified periodic
+Current alphabet-first crib totals:1,826,304 declared nominal rows =710,372 newly
+executed eligible checks,13,840 exact prior preclusions and1,102,092 ineligible
+rows.709,630 contradictions,630 unidentified periodic
 tuples,4 incomplete coordinate fits and108 complete compatible model keys. All972
 complete-key outputs/110,916 characters were read,with0 coherent uncribbed FI/EN.
-The38-source-only portion is193,952 nominal/81,872 newly executed/11,056 prior
-preclusions/101,024 unsupported:81,304 contradictions,560 unidentified and8
-complete fits. Generated-opening portion73,312 nominal/21,384 newly executed/
-1,888 preclusions/50,040 ineligible includes21,210 contradictions,70 unidentified,
-4 partial coordinate fits and100 complete fits. The Kalevala portion is501,120
-nominal/214,800 eligible contradictions/286,320 unsupported. The first26 screens are
-completed; subsequent queued tasks/preparation add0 trials until completed.
+The38-source-only portion is405,536 nominal/172,304 newly executed/11,056 prior
+preclusions/222,176 unsupported:171,736 contradictions,560 unidentified and8
+complete fits. Generated-opening portion117,856 nominal/35,628 newly executed/
+2,784 preclusions/79,444 ineligible includes35,454 contradictions,70 unidentified,
+4 partial coordinate fits and100 complete fits. The Kalevala portion is1,302,912
+nominal/502,440 eligible contradictions/800,472 unsupported. The first29 screens are
+completed on the original29 orders; subsequent queued tasks/preparation add0
+trials until completed. P83-030's separate source-only membership and body
+continuation do not add a crib/key screen to these totals.
 Body/partial reading addons add0 historical supplied-word pairs.
 
 Periodic-affine Tier1 complete-key idea,recorded before computation:
@@ -439,7 +441,7 @@ Next Tier1 complete-key idea,recorded before computation:
 
 | Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
 | --- | --- | --- |
-| Direct83 Gromark-style recurrence: one of the8 existing literal starter words supplies a columnar cipher alphabet C83 over fixed P83. Known plaintext derives the first5 mask residues; k[t]=(k[t-5]+k[t-4]) mod83 thereafter. Emit the P index of C83[(index_P(p)+k[t])mod83]. All29 fixed P83/current SOC,GEN,Kalevala cribs;c0metadata,c1event0,header15/bodycarry,reset common complete word/primer. | The derived5-residue primer predicts every remaining crib position and produces coherent uncribbed FI/EN. | UNCLEAR,untested:0 computations. A prospective crib-derived83 adaptation,not the completed82/gap83 literal-primer test. |
+| Direct83 Gromark-style recurrence: one of the8 existing literal starter words supplies a columnar cipher alphabet C83 over fixed P83. Known plaintext derives the first5 mask residues; k[t]=(k[t-5]+k[t-4]) mod83 thereafter. Emit the P index of C83[(index_P(p)+k[t])mod83]. All29 fixed P83/current SOC,GEN,Kalevala cribs;c0metadata,c1event0,header15/bodycarry,reset common complete word/primer. | The derived5-residue primer predicts every remaining crib position and produces coherent uncribbed FI/EN. | NOTHING:34,732 distinct eligible hypothesis checks all contradict;88,160 nominal/53,428 ineligible,0 unidentified/compatible keys/decryptions/reads. SOC7,536,GEN1,292,KOC25,904 contradictions. [Receipt](../results/tier1_crib_gromark83_20261011/RESULT.json),[literal word/crib/alphabet rows](../results/tier1_crib_gromark83_20261011/KEY_TRIAL_ROWS.md). |
 
 Exact words are LUMIKKI,KOLMISILMÄ,NOITA,SAMPO,KALEVALA,VÄINÄMÖINEN,ILMARINEN,
 LOUHI,unchanged NFC-uppercase spellings from the earlier eight literal rows.
@@ -458,7 +460,168 @@ only a finite opening is insufficient. No universal no-repeat/isomorph/mod101
 claim. A future implementation must check exact prior combinations,pass the
 named original26 baseline and four fresh83 complete-primer/fulltext controls,
 then preserve all assumptions/keys/witnesses and actual reading as above.
-No execution or new supplied-word credit has occurred for this queued idea.
+Implementation started in the reused isolated geometry worktree; small-key
+owns only scripts/tier1_crib_gromark83.py and
+results/tier1_crib_gromark83_20261011/,root owns this ledger/import/Git.
+Computational inputs are exactly the fixed ALPHABETS.json,canonical
+data/derived/messages.json via each record's values,and the SOC/Kalevala
+COMPACT_PREFIXES.json packets; GEN is the eight unchanged guesses above.
+Context is the named instructions/ledger/map/crib plan. The exact historical
+Gromark script and its KEY_TRIAL_ROWS/RESULT/CONTROLS are read-only baseline
+references,never imported or executed. No source fetch,private fixture,
+broad search,fitted solver,statistical screen or Tier1 review/map entry.
+Completed once with unchanged post-controls source; original26 decimal-mask
+baseline and four fresh83 exact-primer/fulltext controls PASS before Eye.
+All556,212 available post-primer checks were assessed;1,668,636 message-member
+checks repeat shared-prefix constraints. There are24,020 unique derived-key
+computations and10,712 cached-mask reuses; every different crib still received
+its own full assessment. These are0 exact rule/crib aliases,not34,732 independent
+key recoveries. No compatible-key plaintext packet exists,so0 reading credit.
+The initial preparation failed only its U+XXXX registry guard before controls
+or canonical access; the failed source/incident are preserved. Correcting that
+guard left the equations/menu unchanged; the canonical values schema passed.
+Root imported10 compact/source files and21 raw-pin-verified ignored artifacts;
+the own-source AST and executed-snapshot equality pass. Compact receipts total
+213,923 bytes;[manifest](../results/tier1_crib_gromark83_20261011/MANIFEST.json) and
+[portable commands](../results/tier1_crib_gromark83_20261011/FRESH_REGEN.md) preserve
+every key/witness and reproduction rule. No rerun,new supplied word or Tier2.
+
+October11 two next crib attacks, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Fixed-book Quagmire-II-style83: C=stableunique(word+P83),one of the same8 unchanged lore words. c[t]=index_P(C[(index_P(p[t])+K[t modL])mod83]),L1..10. All29 fixed P83/SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common reset. The residual index_C(P[c])-index_P(p) derives every key entry; check every remaining crib event. | A complete recurring mask matches the whole crib and yields coherent uncribbed FI/EN. | NOTHING:347,320 new eligible tuples all contradict;881,600 nominal/534,280 ineligible. SOC75,360/GEN12,920/KOC259,040 contradictions;0 unidentified/hits/decryptions/reads. [Receipt](../results/tier1_crib_quagmire83_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_quagmire83_20261011/KEY_TRIAL_ROWS.md). |
+| Fixed keyword-coordinate affine wheel: make a label permutation from stableunique(word)'s P indices plus unused indices in ascending P order; Q is its inverse. p[t]=a*(Q(c[t+2])-Q(c[t+1]))+b mod83,a!=0; earliest two distinct deltas identify a,b. Same29 P83/eight words/exact source and GEN windows;c0metadata,c1observed state,c2firsttext,header14/bodycarry,common key/reset. | Complete Q,a,b decrypt coherently; avoiding the single P[b] character prevents repeats,and common increments give a fixed conjugate-translation isomorph. | NOTHING:10,264 new eligible tuples all contradict;88,160 nominal/77,000 ineligible/896 applicable prior preclusions with0 new execution. SOC7,536/GEN32/KOC2,696 contradictions;0 unidentified/hits/decryptions/reads. The32 unchanged shorter KOC-A windows qualified without trimming. [Receipt](../results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_keyword_affine_wheel_20261011/KEY_TRIAL_ROWS.md). |
+
+The read-only preflights used named instructions/ledger/map/crib/alphabet notes
+and registry; the wheel also used its exact prior own coordinate source and
+RESULT/KEY_TRIAL_ROWS,never importing or executing it. They did0 Eye-key
+computations,fetches or writes. Quagmire's fixed output book is distinct from
+identity/affine substitutions unless its complete map is affine; preclude
+those aliases before real testing. Full substitution maps and framing,not
+just finite crib strings,define its exact aliases. For periodic keys,all L
+entries must be identified; fewer than two cycles does not by itself mean an
+unknown key. Record every post-identification check count.
+
+Codebooks owns only scripts/tier1_crib_quagmire83.py and
+results/tier1_crib_quagmire83_20261011/ in its isolated worktree. Hashes owns
+only scripts/tier1_crib_keyword_affine_wheel.py and
+results/tier1_crib_keyword_affine_wheel_20261011/ in its isolated worktree.
+Root owns docs/integration/Git. Computational inputs are the fixed registry,
+canonical messages via record values,the exact SOC/KOC compact packets and
+eight unchanged generated guesses. Source provenance is limited to those
+packets' SOURCE_INSTANCES/INPUTS/RESULT metadata; wheel preclusions use only
+the named prior coordinate RESULT/KEY_TRIAL_ROWS. Before Eye computation,the
+packet's actual lengths corrected the preflight's mistaken blanket assumption
+that every KOC groupA window has24 characters:32 are20..23 and qualify without
+alteration;114 groupA24 and142 groupB20 windows exceed the23/19 frame. This is
+source-capacity clarification,not a revised computed result or new crib.
+Same privacy/input rules:
+no fixture,broad search,old module execution,new source,scorer,null,fitting,
+Tier1 freeze/reviewer/map or supplied-word-pair expansion.
+
+Both need four fresh exact complete-key/fulltext controls before Eye access,
+independent encoders/inverses and exact ordinary full/contextual-body replay.
+The wheel gauge R=a*(Q-Q(66)),B=b proves its exact prior-family restriction;
+the c2 framing is unchanged from that family. Header has14 slots there,15 in
+Quagmire. Constant-delta wheel fits are UNIDENTIFIED,not filled by a guess.
+No global83-inventory no-repeat guarantee or author-preference claim follows.
+Only complete hits get all-nine decoding and actual UTF8 uncribbed reading;
+empty packets provide0 reading credit. Keep compact tuple/key/witness
+receipts and ignored bulk with raw size/hash/portable regeneration manifests.
+
+Both completed once with unchanged post-controls source; four fresh exact
+key/fulltext controls PASS per model before Eye. Quagmire assessed all16,165,380
+remaining member checks; all214 supported word/P books are nonaffine,with0
+same-P book rotations or Gromark column-book rotation matches. Its1,041,960
+member key derivations repeat common opening constraints,not independent text.
+The wheel assessed all598,440 crib equations,including536,856 post-basis
+constraints;7,145 proposed nonzero-a basis keys all fail the whole crib and
+are not compatible keys. It retained992 nominal parent-proof references:
+896 eligible preclusions and96 overlapping capacity skips,all0 execution.
+Root verified/imported12 compact/source files and15 ignored raw-pinned
+artifacts; own-source AST/snapshot checks pass. Neither generated a plaintext
+candidate,so neither earns reading credit. There is0 new supplied-word credit,
+fitting,source fetch,Tier2 result or cipher-family exclusion.
+
+Next Tier1 key-identification idea,preflight only:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Fixed-book additive LFSR-style mask over F83: C=stableunique(word+P),same8 exact lore words and the global fixed P83 catalog. c[t]=index_P(C[(index_P(p[t])+h[t])mod83]); h[t]=sum(a[j]*h[t-j],j1..d)mod83,d1..5,a[d]!=0. Exact SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common complete key/reset. | A crib uniquely determines the minimal reversible recurrence and its firstd seed residues; the forecast mask decrypts coherent uncribbed FI/EN. | UNCLEAR,not implemented;0 computations. This generalizes a running mask's taps,not the plaintext alphabet,book or framing. |
+
+Known residuals h=index_C(P[c])-index_P(crib) supply exact linear equations.
+For each degree in ascending order,an earliest independent d-row basis derives
+all coefficients; all remaining equations must agree. Rank deficiency is
+UNIDENTIFIED and is not filled. Report a minimal complete key only after every
+smaller degree contradicts; a lower-degree identification gap remains UNCLEAR.
+Require a nonbasis equation; at13 characters/degree5 there are3. Last-tap-zero
+states are explicitly outside this reversible-LFSR screen,not silently
+shortened. The all-zero mask is a static-book alias. Preserve the full seed,
+degree and tap vector; do not fit unknown permutations or use an optimizer.
+
+The raw autonomous-ciphertext recurrence result did not subtract a supplied
+plaintext crib,so it does not preclude this mask family. Quagmire aliases need
+the complete state to return after a covered period<=10,not merely a repeating
+observed prefix. Its exact matching word/P/crib/frame contradiction can then
+be reused with0 execution. Same-book affine degree1 can be a two-tap restriction;
+full-map affinity must be established first. Gromark's fixed taps/columnar book
+are an alias only under exact complete decoder equivalence. Current214
+Quagmire books have0 affine/rotation matches; inspect existing receipts rather
+than repeating their book audit. No general no-repeat or author-style claim.
+
+The read-only preflight used named instruction/ledger/map/alphabet/crib notes
+and the new Gromark receipt/own source only;0 key calculations,writes,fetches or
+Eye inputs. Four prospective exact degree/tap/seed/fulltext controls use
+d1[2]/seed[7],d2[3,82]/[0,5],d3[0,7,1]/[0,0,11],and
+d5[2,0,5,82,3]/[0,0,0,0,17]. Independent encoder/inverse and rank/zero,
+corruption,short-period/Gromark alias,metadata reset and carry checks must pass
+before any actual run. Complete hits alone receive all-nine text reading and
+ordinary replay; compatibility is not SIGNAL. No implementation agent assigned.
+
+October11 published Base83 alphabet continuation,recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| The full independently published BlurHash Base83 digit order is a plaintext inventory. Exact P83-030 as an escaped JSON string:`"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz#$%*+,-.:;=?@[]^_{\u007c}~"`;83 symbols,no padding/truncation/new order. For identity ciphertext-autokey c[t]=p[t]+c[t-L] mod83 after the primer,L1..10,c0metadata,c1event0,header15/bodycarry,body p[t]=c[t]-c[t-L]. | Primer-independent complete bodies read as coherent English without invented separators; any Finnish decoding must preserve the alphabet's accent limitation. | Registration COMPLETE/author use UNKNOWN:0 same-set/order aliases,all380 unchanged cribs unsupported. Body reading NOTHING:all90 full bodies/8,920 characters read,0 coherent/unread;90 ordinary contextual body checks pass,0 complete primers/full-message decryptions. [Fixed addition](../results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json),[receipt](../results/tier1_base83_alphabet_bodies_20261011/RESULT.json). |
+
+The [primary TypeScript source](https://github.com/woltapp/blurhash/blob/master/TypeScript/src/base83.ts)
+was read on2026-10-11; its full digitCharacters array supplies the independent
+membership/order. This is an encoding digit alphabet,not a Noita-authenticated
+plaintext alphabet or claim about the historical author. It lacks SPACE and
+ÅÄÖ/åäö; do not strip source-crib spaces,fold accents or invent a serialization.
+Root checked exact ledger/map/alphabet-note text for BlurHash/Base83:0 prior
+entries. This is an additional globally fixed alphabet candidate,not a new
+inventory fitted to a cipher's output. Earlier29-order receipts stay unchanged.
+
+Small-key owns only scripts/tier1_base83_alphabet_bodies.py and
+results/tier1_base83_alphabet_bodies_20261011/ in the reused isolated geometry
+worktree; root owns notes/PLAINTEXT_ALPHABETS.md,ledger/import/Git. Exact inputs:
+old fixed registry,SOC/KOC COMPACT_PREFIXES,eight unchanged GEN guesses,and
+canonical message values only after four fresh synthetic controls. The source
+alphabet above is a transcribed data constant; no downloaded code is executed
+or imported. No other source fetch or payload,private fixture,broad search,
+fitted solver,scorer,null,p-value,Tier1 reviewer/freeze/map or new supplied word.
+Own source must pin the new fixed candidate and exact old-registry overlap,
+ordinary carried-body inversion/replay,and all90 full body outputs with actual
+UTF8 reading separated from computed unread flags. Missing primers remain
+unknown; these are10 conditional interpretations,not90 recovered full messages.
+
+Completed once with immutable source after canonical access; four fresh
+synthetic controls and332 all-rank/48 boundary checks pass before that access.
+All90 bodies were actually read in three untruncated UTF8 batches; the original
+computed-unread flags remain in the immutable packet and the separate
+[reading receipt](../results/tier1_base83_alphabet_bodies_20261011/READING.json)
+records90read/0unread. No SPACE/accents/separators were inserted. All380 source
+hypotheses are membership-ineligible;two GEN cases also exceed their window.
+This does not reject the new alphabet in other cipher rules. Root imported10
+compact/source files and14 manifest-verified ignored artifacts; executed-source
+equality/AST checks pass. The alphabet literal is83 UTF8 bytes,SHA256
+e3b34a37250506e223dbc823df8169301b6a4726e28e11b83a12c41a596e51c0.
+Original catalog13memberships/29orders plus this fixed addition now gives
+14memberships/30orders; do not alter historical registry bytes/receipt counts.
+The additive-body continuation total is300 interpretations/2,700 outputs/
+267,600 characters,all read,0 coherent. Missing primers/headers stay unknown.
 
 October11 two direct-read extensions, recorded before computation:
 

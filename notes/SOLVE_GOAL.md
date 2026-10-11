@@ -11,6 +11,10 @@ The user already ruled out loose game fonts (11/35/96/240/242/255) and current
 English translation text (93 distinct characters); record supplied provenance
 and do not repeat those checks. Subsequent attempts use the surviving fixed
 alphabets, rather than a new inventory per cipher.
+The fixed catalog now includes P83-001..029 plus P83-030's independently
+published Base83 order; exact registry links are in PLAINTEXT_ALPHABETS.md.
+Preserve the old registry/receipts and declare future eligibility over all30
+orders. Unsupported source text is not silently normalized to make it fit.
 
 Use plausible FI/EN opening phrases as cribs in families admitting a concrete
 known-plaintext attack. Verify actual shared-prefix groups/lengths, derive a

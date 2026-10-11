@@ -1,0 +1,154 @@
+{
+  "schema": "base83_body_preparation_v1",
+  "source": {
+    "path": "scripts/tier1_base83_alphabet_bodies.py",
+    "bytes": 23504,
+    "sha256": "c50d63909c08a98e280214826b1ba458f1ad56f3dc16dbf7700e09b1255f23c1"
+  },
+  "named_inputs": [
+    {
+      "path": "AGENTS.md",
+      "snapshot": "generated/inputs/AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "snapshot": "generated/inputs/notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "snapshot": "generated/inputs/notes/IDEAS.md",
+      "bytes": 318802,
+      "sha256": "ad24cfbd3867cf83236c24b24de5aab3942afc3af5ce800440f7d412997eaeb1"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "snapshot": "generated/inputs/notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "snapshot": "generated/inputs/notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "data/research-map.json",
+      "snapshot": "generated/inputs/data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "snapshot": "generated/inputs/results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "snapshot": "generated/inputs/results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "snapshot": "generated/inputs/results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "scripts/tier1_ciphertext_autokey_bodies.py",
+      "snapshot": "generated/inputs/scripts/tier1_ciphertext_autokey_bodies.py",
+      "bytes": 15811,
+      "sha256": "caff86b886c717383b1d74aa0a96ab3cf949125ceef6b56e1cef6294d6d79d6f"
+    },
+    {
+      "path": "results/tier1_ciphertext_autokey_bodies_20261011/RESULT.json",
+      "snapshot": "generated/inputs/results/tier1_ciphertext_autokey_bodies_20261011/RESULT.json",
+      "bytes": 28007,
+      "sha256": "f8fd34b7d037c08f6245827e3a2476c639ba7b8637ad1914e9097d4b34bac546"
+    }
+  ],
+  "canonical_expected": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "schema": "dict.messages[name]['values']",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "aliases": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4",
+      "E5"
+    ],
+    "lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ],
+    "accessed_at_preparation": false
+  },
+  "controls": {
+    "bytes": 8133,
+    "sha256": "806dd824ac025b32fcbaf688ca7f71578162fa67249d586ba5c4b2f363cabb7d"
+  },
+  "alphabet": {
+    "bytes": 3352,
+    "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+  },
+  "membership": {
+    "bytes": 284462,
+    "sha256": "bd10b75d9398cd4b2cb9a88f0d9fdf59130706696ece5651614735aafd122342"
+  },
+  "frame": {
+    "direction": "canonical forward",
+    "coordinates": "identity labels0..82",
+    "c0": "ignored metadata",
+    "c1": "text event0",
+    "header": "c1..c15=text events0..14; unknown plaintext",
+    "body": "c16..end=text events15..end; carry observed preceding ciphertext without reset",
+    "lag": "L1..10 only",
+    "message_reset": "same hypothetical complete primer reset, never derived in actual bodies",
+    "ending": "ordinary one-for-one substitution; no padding, dropping, invalid positions or singleton patch"
+  },
+  "limits": [
+    "P83-030 is the complete source-specified BlurHash encoding digit alphabet; no claim Noita used it or of pre2020 publication.",
+    "Source URL/order/read-date transcribed from root's verified primary reading; no new network/source fetch or code execution.",
+    "SPACE and ÅÄÖåäö are absent; no separator insertion, accent folding, URL encoding or crib repairs.",
+    "Globally fixed additional catalog candidate; original29 registry and historical counts immutable.",
+    "Same identity ciphertext-autokey family as prior bodies: p[t]=(y[t]-y[t-L]) mod83 for t>=15, y=c[1:].",
+    "All body values are ordinary; unknown primer/header means no complete actual key, fulltext or ordinary full-message re-encryption.",
+    "Contextual body re-encryption starts from the actual observed precedingL header ciphertexts, then uses generated ciphertext and decoded literal body text.",
+    "No universal no-repeat,isomorph,flatness or mod101 explanation; coherent uncribbed text is required for SIGNAL.",
+    "10 fixed conditional interpretations,90 body displays; not90 recovered messages or independent hypotheses.",
+    "Allnine historically exposed; controls before this run establish implementation checks, not blinding.",
+    "No old-code import/execution, private fixture, broad search, run_all, fitted solver, null, scorer, pvalue, reviewer, freeze, map entry or new supplied words."
+  ],
+  "equation": "p[t]=P[(y[t]-y[t-L])%83],t>=15,L1..10,y=c[1:]",
+  "source_schema_incidents": [],
+  "input_root_at_preparation": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle"
+}
