@@ -1,0 +1,213 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "cohort": "D",
+  "status": "NOTHING - all48 assigned existing models read;0 coherent passages",
+  "task_kind": "Read completion only;0 new cipher pairs/settings or independently supplied keys.",
+  "baseline_ordinal_range": {
+    "start_inclusive": 144,
+    "stop_exclusive": 192,
+    "actual_ordinals_read": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191
+    ],
+    "first_key_id": "K0146",
+    "last_key_id": "K0193",
+    "exact_distinct_tuple_count": 48,
+    "disjoint_with_completed_baseline_0_to_143": true
+  },
+  "fixed_existing_rule": {
+    "D": "numeric_mixed",
+    "P82": "keyword_mixed",
+    "primer": 0,
+    "sign": 1,
+    "frame": "full forward",
+    "first_ciphertext_label": "decoded at shared reset",
+    "header": "16 decoded events; body suffix carries previous ciphertext rank"
+  },
+  "manual_reading": {
+    "models": 48,
+    "FULL_outputs": 432,
+    "header16_outputs": 432,
+    "carried_BODY_outputs": 432,
+    "batches": [
+      {
+        "start_inclusive": 144,
+        "stop_exclusive": 150,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 150,
+        "stop_exclusive": 156,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 156,
+        "stop_exclusive": 162,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 162,
+        "stop_exclusive": 168,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 168,
+        "stop_exclusive": 174,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 174,
+        "stop_exclusive": 180,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 180,
+        "stop_exclusive": 186,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      },
+      {
+        "start_inclusive": 186,
+        "stop_exclusive": 192,
+        "existing_models": 6,
+        "full_outputs_read": 54,
+        "reading": "All FULL strings, headers and carried bodies were actually read, preserving exact case, punctuation and UNKNOWN; mark followed reading."
+      }
+    ],
+    "coherent_passages": 0,
+    "all_UNKNOWN_retained": true,
+    "unread_cohort_models": 0
+  },
+  "checks": {
+    "old_fixed_count_vectors_reproduced": 48,
+    "full_wire_replays": 432,
+    "carried_body_wire_replays": 432,
+    "ordinary_full_reencryptions": 423,
+    "ordinary_carried_body_reencryptions": 432,
+    "UNKNOWN_slots": 9,
+    "UNKNOWN_scope": "initial observed label only;0 BODY UNKNOWNs",
+    "FULL_slots": 49728,
+    "HEADER16_slots": 6912,
+    "BODY_slots": 42816,
+    "generated_manifest_entries_verified": 8,
+    "generated_total_bytes": 2589336
+  },
+  "execution_source": {
+    "path": "scripts/tier1_cyclic_dictionary_read_completion.py",
+    "bytes": 24833,
+    "sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a",
+    "canonical_LF_sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a"
+  },
+  "source_history": {
+    "prior_cohorts_A_B_C_source_bytes": 24460,
+    "prior_cohorts_A_B_C_source_sha256": "0249477fd03ff4aa838055d1fb4e03baac648484f0900984fbd372708bc97568",
+    "current_source_bytes": 24833,
+    "current_source_sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a",
+    "change": "Root portability correction accepts the predeclared MODEL canonical-LF hash with BOM retained, in addition to the original raw pin; cipher/reader AST definitions unchanged. Prior receipts/snapshots remain untouched; no numerical claim revision.",
+    "portability_note": "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/SOURCE_PORTABILITY_NOTE.json"
+  },
+  "template_clarification": "INPUTS.first_cohort=0..48 and INPUTS/RESULT regeneration examples are generic stopped-helper defaults. Actual executed cohort is144..192 with the commands below; no helper edits were made.",
+  "global_coverage_caveat": {
+    "baseline_distinct_tuples": 1162,
+    "RESULT_remaining_global_unread_after_cohort": 1114,
+    "interpretation": "This1114 and exact_read_unread_ids are cohort-local complements of D against the unchanged1162-entry baseline. They do not subtract completed A/B/C or parallel E. Root must union disjoint cohort reading marks before stating global coverage.",
+    "no_read_credit_outside_D": true
+  },
+  "portable_regeneration": {
+    "cwd": "Repository checkout with exact pinned reader and input versions/caches; use a fresh output directory.",
+    "dependencies": "Python3 standard library only; no seeds/scorer/null.",
+    "commands": [
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage prepare",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage run --start 144 --stop 192",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 144 --stop 150",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 144 --stop 150",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 150 --stop 156",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 150 --stop 156",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 156 --stop 162",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 156 --stop 162",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 162 --stop 168",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 162 --stop 168",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 168 --stop 174",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 168 --stop 174",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 174 --stop 180",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 174 --stop 180",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 180 --stop 186",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 180 --stop 186",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage read --start 186 --stop 192",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage mark --start 186 --stop 192",
+      "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --out results/tier1_cyclic_dictionary_read_completion_d_20261011 --stage finalize"
+    ],
+    "manual_stage_warning": "Read/mark pairs represent actual human/model reading. Numerical regeneration alone does not reproduce reading credit; mark only after every displayed output is actually inspected.",
+    "source_artifact_restore": "Restore exact INPUTS/RESULT-pinned public key/count/transcript caches if absent; no additional source access."
+  },
+  "executed_cwd": "C:/Users/Vycto/.codex/worktrees/tier1-codebooks-oct10/NoitaEyePuzzle",
+  "executed_root": "C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle",
+  "preparation_note": "Initial read-only pin/AST inspection stopped at ast.literal_eval of a Name-keyed PINS dictionary. It was replaced by static source-segment inspection before reader preparation, owned-result writes or Eye-input access; no scientific result or source edit followed that preparation error.",
+  "preservation": "No root/old receipt/source/Git edits. Own reader copied byte-for-byte and never edited; all8 bulk outputs remain under ignored generated/ with RESULT.generated_manifest pins.",
+  "limitations": [
+    "All nine messages already exposed; no blind claim.",
+    "Complete82 validity is expected, not SIGNAL.",
+    "No substantive coherent Finnish/English in these432 read outputs; no family exclusion or credit for uninspected tuples."
+  ],
+  "final_verification": "PASS - source/root/snapshot bytes match, exact48/432 coverage, ordinal/tuple disjointness,8 manifest hashes/sizes and retained UNKNOWN positions verified."
+}

@@ -1,8 +1,8 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,314 additional executed literal pairs; cumulative 18,903, including 2,352 historical precluded pairs. Latest16 one-key pairs span two distinct rules; aliases/capacity/replays remain separate.
-SIGNAL today: none; 11,736 full outputs,72 metadata-framed bodies,72 newly halted-prefix diagnostics and108 reconstructed old deck outputs read,0 coherent FI/EN. Includes8,982 readings of previously executed pairs; no new statistical screen.
-Unclear/access gaps:1 local source locator,7 missing rules,2 empty channels,9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage144/1162, with1018 unread.
-Next: eight starter keys under a plaintext-driven multiplicative F83 autokey; one fixed signed30 rule, c0 metadata, halt on unsupported increments. Queued,0 executions;1,018 cyclic dictionary constructions remain unread.
+Ideas recorded today: 2,330 additional executed literal pairs; cumulative 18,919, including 2,352 historical precluded pairs. Latest 16 one-key pairs use two label recipes for one multiplicative rule; aliases/capacity/replays stay separate.
+SIGNAL today: none; 12,600 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 9,846 readings of previously executed pairs; no new statistical screen.
+Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage 240/1162, with 922 unread.
+Next: continue reading the remaining original cyclic-dictionary outputs under the same fixed rule; no new settings or scores. The two multiplicative label recipes are complete with no readable output.
 
 # Idea ledger
 
@@ -31,7 +31,7 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
-| 1b | Ciphertext-autokey using all 82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in inspected settings**: initial31 selected sets/23 keys, then144 additional fixed-setting sets/1,296 outputs read,0 coherent. This one setting covers144/1,162 distinct dictionary constructions;1,018 remain unread. Other menu variants retain bounded inspection. |
+| 1b | Ciphertext-autokey using all82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in inspected settings**:initial31 selected sets/23 keys, then240 additional fixed-setting sets/2,160 outputs read,0 coherent. This setting covers240/1,162 distinct dictionary constructions;922 remain unread. Other menu variants retain bounded inspection. |
 | 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial28 sets/19 keys plus21 sets/17 additional keys under a source-fixed language probe; a later message-specific pass reads30 additional outputs. Cumulative complete82 readout coverage318/338,688. CRC seed rule and October sampler identity are unverified. |
 | 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
 | 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
@@ -970,7 +970,7 @@ The ledger/map preflight finds stationary homophone pools and unique-right
 Chaocipher, but no exact repeated moving-right-book trial. This is a changing
 label-to-character map, so the stationary depth-one pool exclusions do not
 apply. It is an invented one-key hypothesis, with no Noita authorship claim.
-The1,018 unread cyclic constructions remain recorded rather than becoming a
+At that checkpoint the1,018 unread cyclic constructions remained recorded rather than becoming a
 new parameter or score menu. No Tier2 work is authorized by these null readings.
 
 ### Independent letter-seeded GAK shuffles - completed direct attempt
@@ -1007,11 +1007,57 @@ records both hashes. The hashes agent owned only
 scripts/tier1_letter_crc_xgak.py and its result folder in its separate task
 worktree. Root owns docs/import/Git. No new source search or Tier2 work.
 
-### Next direct idea - multiplicative plaintext autokey (queued)
+### Cyclic dictionary follow-up:96 more existing constructions read
+
+| Hypothesis / independent keys | Cheap test | Result / numbers |
+| --- | --- | --- |
+| One previously uninspected dictionary word gives readable text;1 word. | Same complete82 cyclic setting, source-order ordinals144..239; read all full/header16/carried-body outputs and compare original count vectors. | **NOTHING**:96 existing constructions/864 outputs read,0 coherent,0 new trials/settings. All96 count vectors match;99,456 full/85,632 body slots,17 initial-header UNKNOWNs/0 body UNKNOWNs.847 ordinary full/864 ordinary body checks;864 separate full/body wire checks. |
+
+[96 literal rows](../results/tier1_cyclic_dictionary_read_completion_followup_20261011/KEY_TRIAL_ROWS.md)
+and the [follow-up receipt](../results/tier1_cyclic_dictionary_read_completion_followup_20261011/RESULT.json)
+bind unchanged cohorts D/E to the historical0..143 receipt. Combined coverage
+is240/1,162 unique fixed tuples (2,160 outputs), leaving922 unread. Individual
+cohort1114 complements are local, not global remaining counters. Complete82
+printability is expected; other47 settings remain separately bounded. Root
+verified all16 ignored artifact pins and unchanged reader snapshots; no new
+cipher settings, fitted key, scorer, null or Tier2 review/map entry.
+
+### Canonical field labels - eight supplied keys screened
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current result |
 | --- | --- | --- |
-| Plaintext changes a hidden nonzero multiplier as well as the current label rank;1 starter word. | The same supplied keyword gives coherent FI/EN under one invertible rule, with ordinary full/carried-body re-encryption. Nonzero steps prevent adjacent repeats; common actions preserve a conditional affine label isomorph. | **UNCLEAR - queued only;0 executions**:first8 established lore starters, one numeric-mixed83 label order D and keyword-mixed Finnish29+space P. Letter steps +1..+15,-15..-1; multiplier updates a*=2^z mod83. Metadata c0 supplies initial rank; c1 onward consumes header15 and carries into body at c16. Unsupported increments halt without a repaired transition. |
+| The orthodox trigram labels already are F83 elements; one lore word supplies the plaintext alphabet and initial multiplier. | Coherent FI/EN under the same multiplicative plaintext-autokey, with ordinary full/body re-encryption. | **NOTHING**:8 new adaptation/key pairs, all72 diagnostics read,0 coherent,0 full/body candidates.39 accepted+72 INVALID+8,105 STATE_UNKNOWN text slots; all halts in header c1..c5. Same8 starters and one unchanged signed30 rule, replacing only D/R by identity0..82. c0 metadata/header15/carried body at c16; unsupported increments halt. |
+
+[8 literal rows](../results/tier1_multiplicative_canonical_labels_20261011/KEY_TRIAL_ROWS.md)
+and [receipt](../results/tier1_multiplicative_canonical_labels_20261011/RESULT.json)
+retain all7,136 unavailable body slots. Exact prefix controls do not amount
+to full/body re-encryption. The same pre-Eye synthetic inverse, A-B-A,
+conditional affine, known text/space, halt and carried-body controls passed.
+Only D/R changed; no fitted multiplier, repair or post-Eye menu change.
+
+Selected after the numeric-mixed label variant failed; this is an adaptive
+literal attempt, with no significance or source-authorship claim. Its
+plaintext alphabet, keyword normalization, multiplier recipe, transitions,
+framing and controls are unchanged. There is no unknown-multiplier search,
+new seed, primer, scorer or reset menu. One exact variant per supplied word;
+no Tier2 review/map entry unless sustained reproducible plaintext appears.
+
+### Multiplicative plaintext autokey - eight supplied keys screened
+
+| Hypothesis / independent keys | Expected observation | Cheap test / current result |
+| --- | --- | --- |
+| Plaintext changes a hidden nonzero multiplier as well as the current label rank;1 starter word. | The same supplied keyword gives coherent FI/EN under one invertible rule, with ordinary full/carried-body re-encryption. Nonzero steps prevent adjacent repeats; common actions preserve a conditional affine label isomorph. | **NOTHING**:8 new one-key pairs/all72 halted-prefix diagnostics read,0 coherent,0 full/body candidates.43 accepted+72 INVALID+8,101 STATE_UNKNOWN text slots; all halts in header. First8 established lore starters, one numeric-mixed83 label order D and keyword-mixed Finnish29+space P. Letter steps +1..+15,-15..-1; multiplier updates a*=2^z mod83. Metadata c0 supplies initial rank; c1 onward consumes header15 and carries into body at c16. Unsupported increments halt without a repaired transition. |
+
+[8 literal rows](../results/tier1_multiplicative_plaintext_autokey_20261011/KEY_TRIAL_ROWS.md)
+and [receipt](../results/tier1_multiplicative_plaintext_autokey_20261011/RESULT.json)
+record first failures at wire indices c1:41,c2:21,c3:8,c4:2. All7,136 body
+positions are STATE_UNKNOWN because no run reaches the body with known state.
+The72 numeric prefix checks include41 empty prefixes; they are not ordinary
+full/body re-encryption. Pre-Eye controls cover7,380 inverse transitions,
+6,806 A-B-A states,120 known full/empty fixtures,96 carried bodies and1,968
+conditional affine checks. This negative applies to these8 words and one
+literal construction, not the multiplicative family. Root imported unchanged
+source/receipts and6 pinned ignored artifacts; no post-Eye code edit or rerun.
 
 The read-only planning pass proposed one distinct rule, not three filler
 variants; no source fetch, Eye values, tests or files were produced by that
