@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-11",
+  "status": "PORTABILITY CORRECTION AFTER ALL COHORTS FINAL",
+  "original_executed_source": {
+    "bytes": 24460,
+    "sha256": "0249477fd03ff4aa838055d1fb4e03baac648484f0900984fbd372708bc97568"
+  },
+  "final_wrapper": {
+    "bytes": 24833,
+    "sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a"
+  },
+  "changed_function_AST": [
+    "verified"
+  ],
+  "unchanged_algorithm_function_AST_sha256": {
+    "sha": "374325cba40e1d60f686a6d28e9787b7ffad1c76a17ebafde611fe45d1e23070",
+    "pin": "bec2b30ff09769f664339cfb9ecd1888506def707df2b99bff82a534b72e98bb",
+    "save": "2ecf2db1a356c4d4e034b06d1576303d10d5621774bb99e42d7a424ebb2bcb31",
+    "load": "2a359d4da8731c7c5ea6c1863976d8f9d4c849e4589547904728e23fabd8bf89",
+    "guarded": "aa9665bfa2e4740365e7d73ca151d2c070457392345b97b84a7e646467677ac2",
+    "construction": "3425602e24fb8b41cfafb47d5ad9190cd519fd1a5c61a239e7631463e6c9f403",
+    "independent_encode": "0b04cc5c9cf490ba6d901771d8f6de1c02c0f148ae3918d30000435c4d533799",
+    "independent_decode": "6e72681203e2ff185b6cfa1199ae905f0602603599d996de93e5ed63461f81a3",
+    "text": "5a42e3654c20f280dc6e33d8a3ecd915cda650bcf692e7e3e192c9776479e85f",
+    "parse_wire": "d676711a6a544a74fab36f16fc6a3a67cc67bdd173a80db5313db31fe7a553b1",
+    "ordinary": "e4ac03f35721f144e8ef708fca456d73162d9816395bfdf86e9e5e5336796221",
+    "fixtures": "0a69934cdde97e1335ed6e7f2218363bd0b98dc31dd072a27709437f8d06a047",
+    "prepared": "30d0059a23d6e597f6b1118e1bee1c7657a45b5e978318311a4f63c2d7c994a9",
+    "prepare": "04a1a1eea6ee35b88a98e35bf8449f75c78e78ff9a22b8572fecb4de2a6941f9",
+    "run": "35ae1ce6376fe2a6822634282fccd639aa9ff6c47aba305b88ecfb91bb257f2e",
+    "read": "7e287c484a72af427ee3455d2ba486956d74a7a48f5454330c3dde63a3aa6285",
+    "mark": "b55ce21429971fd1ad1dd7d0948f6cbb0c59dc70938241cf5a2748f3c116969a",
+    "finalize": "1b93d2046328c5978c29b6a17b9cd1f2257b68c6996ecf35a306b31e1d0b5d19",
+    "main": "7af9d701a81288b385c56f3de15456a9d9038bddd45b6298f335088bedfce76c"
+  },
+  "canonical_model_sha256": "21b0d84c4bff112aa5bcd445fd2a2823894f9a4f753e41850cbc3aea17274797",
+  "BOM_preserved": true,
+  "fixtures": [
+    {
+      "case": "original_raw",
+      "accepted": true,
+      "expected": true,
+      "PASS": true
+    },
+    {
+      "case": "canonical_LF_with_BOM",
+      "accepted": true,
+      "expected": true,
+      "PASS": true
+    },
+    {
+      "case": "canonical_LF_without_BOM",
+      "accepted": false,
+      "expected": false,
+      "PASS": true
+    },
+    {
+      "case": "altered_source",
+      "accepted": false,
+      "expected": false,
+      "PASS": true
+    }
+  ],
+  "scope": "Only historical MODEL raw/known canonicalLF source acceptance. All3 cohort sources/results/output remain original, unchanged; no Eye decoding or re-reading during this correction. Regeneration must restore pinned ignored inputs first."
+}

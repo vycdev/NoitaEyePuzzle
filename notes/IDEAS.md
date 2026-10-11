@@ -1,8 +1,8 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,298 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,887 executed pairs, including 2,352 historical precluded pairs. Aliases, capacity-only rows and replays add no new pairs.
-SIGNAL today: none; 10,368 full outputs, 72 metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. Includes 7,686 readings of previously executed pairs; no new statistical screen.
-Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps, no evidenced login/download blocker.
-Next: read previously computed cyclic-autokey dictionary outputs under one fixed existing setting in source order, with exact prior-reading checks. The four current-tablet trials are complete: 74 new pairs/666 outputs, 0 coherent passages.
+Ideas recorded today: 2,298 additional executed literal pairs; cumulative 18,887, including 2,352 historical precluded pairs. The latest144 fixed-setting dictionary reconstructions add0 new pairs; aliases/capacity/replays remain separate.
+SIGNAL today: none; 11,664 full outputs,72 metadata-framed bodies and108 reconstructed old deck outputs read,0 coherent FI/EN. Includes8,982 readings of previously executed pairs; no new statistical screen.
+Unclear/access gaps:1 local source locator,7 missing rules,2 empty channels,9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage144/1162, with1018 unread.
+Next: eight lore starters with an unchanged unequal Chaocipher position update but a repeated Finnish-letter right book; one fixed rule, ordinary reencryption/canonical-copy checks. Queued only,0 executed pairs.
 
 # Idea ledger
 
@@ -31,7 +31,7 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
-| 1b | Ciphertext-autokey using all 82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in bounded inspection**: 31 nine-message sets/23 keys inspected; 1,153 computed keys remain UNCLEAR. |
+| 1b | Ciphertext-autokey using all 82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in inspected settings**: initial31 selected sets/23 keys, then144 additional fixed-setting sets/1,296 outputs read,0 coherent. This one setting covers144/1,162 distinct dictionary constructions;1,018 remain unread. Other menu variants retain bounded inspection. |
 | 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial28 sets/19 keys plus21 sets/17 additional keys under a source-fixed language probe; a later message-specific pass reads30 additional outputs. Cumulative complete82 readout coverage318/338,688. CRC seed rule and October sampler identity are unverified. |
 | 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
 | 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
@@ -911,6 +911,62 @@ cyclic-autokey outputs under this one existing numeric-mixed/keyword-mixed,
 primer0/sign+1/full setting, skipping exact already-read tuples. This is
 completion of direct plaintext inspection, not another structural score or
 fitted solver.
+
+### Original cyclic dictionary: one fixed setting, October 11 reading pass
+
+The [combined receipt](../results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/RESULT.json)
+and [144 literal rows](../results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/KEY_TRIAL_ROWS.md)
+finish three disjoint, source-order reading cohorts. This adds **0 new cipher/key
+pairs**: the original1,176-key48-setting run already computed these cases.
+Deduplicating this exact setting leaves1,162 tuples/14 aliases. None of the31
+old selected transcripts used this setting; twelve later current-tablet tuples
+were genuinely new and have no overlap. The thirteen current-tablet aliases
+claim0 extra reading and receive0 credit here.
+
+| Hypothesis | Expected observation / exact test | Result and numbers |
+| --- | --- | --- |
+| An original lore/game dictionary word supplies a readable cyclic-autokey key;1 independent word. | Same numeric_mixed83/keyword_mixed82/primer0/sign+1/full forward shared reset; c0 decoded and header16 carried. Read all9 outputs for source-order distinct unread ordinals0..143, with no scorer/menu or fitted key. Compare each fixed count vector to its original cache. | **NOTHING**:144 existing constructions/all1,296 FULL/header16/body outputs read,0 coherent. All144 old count vectors match;149,184 full/128,448 body slots,33 initial-header UNKNOWNs/0 body UNKNOWNs.1,263 ordinary full+1,296 carried-body checks, separately1,296 full/body wire replays. One setting now144/1,162 read;1,018 remain UNCLEAR. |
+
+CohortA [0,48) supplies48/432 readings; B[48,96) another48/432; C[96,144)
+another48/432. Their local remaining1,114 values each subtract only that cohort,
+so they are not combined totals. Root checked disjoint ordinals and exact tuple
+pins against byte-identical global plans. All24 ignored manifest artifacts
+matched raw sizes/hashes, and old results remain unchanged. There is no claim
+that all48 original variants for these words were inspected, nor a family
+exclusion, held-out test or new statistical result.
+
+Codebooks owns the shared helper and cohortA; geometry ownsB; hashes ownsC,
+in separate task worktrees. Root owns integration, aggregate rows and source
+portability correction. After every cohort stopped, root extended only the
+historical MODEL source guard to accept its exact separately pinned Git-LF
+bytes while retaining the BOM. Original bytes and all cipher/reader/marker ASTs
+are preserved; only the verified() guard changed. Four raw/LF/removed-BOM/
+changed-source fixtures pass with the intended acceptance/rejection. This
+[correction note](../results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/SOURCE_PORTABILITY_NOTE.json)
+is not a revised research result or another Eye run. New regeneration starts
+in fresh output directories and still requires the pinned ignored inputs.
+
+### Next direct idea: a repeated-letter moving right book (queued)
+
+| Hypothesis / independent keys | Expected observation | Cheap test / current result |
+| --- | --- | --- |
+| A changing Chaocipher-style right book contains repeated Finnish letters, rather than82 distinct printable characters;1 starter word. | A supplied word yields sustained Finnish/English uppercase/space text and exact ordinary reencryption, with no illegal later-copy selections. The existing position update retains no-repeat output and conditional left-label isomorphs. | **UNCLEAR - queued, not run**:first8 lore starters only,0 executed pairs. One numeric-mixed83 left order and keyword-mixed Finnish29+space book repeated/truncated to82; old midpoint41 update, full reset/c0 decoded/header16 carried. Encoder selects the first occurrence. Decoder must retain actual rank and flag noncanonical duplicate-copy events; a rank-trace wire replay is not ordinary text reencryption. |
+
+The right base is space plus A..Z,Å,Ä,Ö; the same
+normalized word supplies its unique in-base prefix, then the remaining base
+characters, before repetition/truncation. Reuse only pinned pure update/encrypt
+functions from scripts/tier1_chaocipher_83_82.py (SHA0ef2641313b5cd03b0816012c3471289b28a83224ff128c5555e9c2a7ea6f82f).
+The old unique-character decoder's index-based wire assertion cannot be reused
+for a duplicated book. Preserve noncanonical positions explicitly rather than
+silently selecting another copy or repairing the plaintext. Known FI/EN,
+reserved-copy and carried-body controls must precede Eye access.
+
+The ledger/map preflight finds stationary homophone pools and unique-right
+Chaocipher, but no exact repeated moving-right-book trial. This is a changing
+label-to-character map, so the stationary depth-one pool exclusions do not
+apply. It is an invented one-key hypothesis, with no Noita authorship claim.
+The1,018 unread cyclic constructions remain recorded rather than becoming a
+new parameter or score menu. No Tier2 work is authorized by these null readings.
 
 ### Different plaintext units — completed cheap direct attempts
 

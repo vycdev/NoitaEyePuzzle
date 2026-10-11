@@ -10,9 +10,11 @@ Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
 Supplied-key trials now total **18,887 executed variant/key pairs**.
-The latest continuation tested four fixed cipher rules with current-English
-tablet fields:74 new pairs,26 duplicate rows skipped, all666 complete outputs
-read,0 coherent Finnish/English passages. No statistical screen was added.
+The latest continuation read1,296 additional outputs for144 previously
+computed dictionary constructions under one fixed cyclic-autokey setting:
+0 coherent passages and0 new pairs. That setting now covers144/1,162 distinct
+constructions, leaving1,018 unread. The preceding four tablet trials tested74
+new pairs/all666 outputs,0 coherent; no new statistical screen was added.
 All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
 are also inspected. The ledger distinguishes new pairs, replay readings,
 capacity skips and aliases; these failures do not exclude wider cipher families.
