@@ -1,0 +1,278 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING_IN_BOUNDED_INSPECTION_UNSELECTED_UNCLEAR",
+  "method": {
+    "family": "EXACT completed complete82 shared-B held-card swap deck; supplied Kalevala opening keys only",
+    "independent_keys": 1,
+    "settings_per_key": 1,
+    "D": "numeric_mixed83: dedup normalized Unicode ord(c)%83 then remaining0..82",
+    "P82": "dedup ALL normalized keyword chars then remaining Unicode-sorted previous complete82 inventory; unsupported chars cause zero-execution skip",
+    "B": "[0]+sorted(1..82,key=(ord(K[(i-1)%len(K)]),i)); same gather each event",
+    "update": "Find observed card rank r; read P82[r-1] at1..82, rank0 UNKNOWN; swap0/r then gather swapped[B[i]]. Update every event.",
+    "framing": "c0 IS decoded card; canonical full forward; identical reset per original message; all16 decoded header moves carry into body. No body reset or IV convention.",
+    "alias": "Exact(D,P82,B) compared with40 actually executed prior models and within233; aliases add zero new executions. Original1176 membership alone is not a duplicate.",
+    "selection": "New distinct eligible models only: top12 shared nine-message carried-BODY means for each unchanged FI/EN model, sourceID ties; union plus KV0001/KV0103 first whole runo1 lines if new eligible. No backfill for old aliases.",
+    "score_use": "UNCHANGED add-one 1/2 bigram+1/2 trigram language model, invalid-slot floor and context reset, per-original-message terminal space; scores select human reading, no null/p-value or significance.",
+    "success": "Substantive coherent FI/EN under the one supplied-key rule plus exact ordinary plaintext reencryption; score, printable validity and chance fragments are not SIGNAL.",
+    "scope": "All9 already exposed; no heldout/blinding, fitted solver, optimizer, statistical test, review or family/key exclusion. Unselected outputs stay linguistically UNCLEAR."
+  },
+  "source_counts": {
+    "literal_candidate_keys": 233,
+    "original1176_overlap_not_blanket_skipped": 25,
+    "source_capacity_only_skips": 4,
+    "prior40_aliases": 3,
+    "within233_aliases": 0,
+    "new_executed_models_if_run": 226
+  },
+  "new_actual_literal_family_key_pairs": 226,
+  "settings_per_key": 1,
+  "totals": {
+    "messages": 2034,
+    "full_slots": 234136,
+    "header_slots": 32544,
+    "body_slots": 201592,
+    "UNKNOWN_full": 43,
+    "UNKNOWN_header": 43,
+    "UNKNOWN_body": 0,
+    "initial_hold_UNKNOWN": 43,
+    "later_hold_UNKNOWN": 0,
+    "valid_full": 1991,
+    "valid_body": 2034,
+    "numeric_full_rank_replays": 2034,
+    "numeric_carried_body_rank_replays": 2034,
+    "ordinary_full_plaintext_reencryptions": 1991,
+    "ordinary_carried_body_plaintext_reencryptions": 2034,
+    "language_out_of_model_body_slots": 56737
+  },
+  "selection": {
+    "declaration": "New distinct eligible models only: top12 shared nine-message carried-BODY means for each unchanged FI/EN model, sourceID ties; union plus KV0001/KV0103 first whole runo1 lines if new eligible. No backfill for old aliases.",
+    "top12": {
+      "FI": [
+        "KV0152",
+        "KV0207",
+        "KV0212",
+        "KV0154",
+        "KV0161",
+        "KV0214",
+        "KV0063",
+        "KV0043",
+        "KV0009",
+        "KV0019",
+        "KV0095",
+        "KV0085"
+      ],
+      "EN": [
+        "KV0152",
+        "KV0212",
+        "KV0154",
+        "KV0214",
+        "KV0161",
+        "KV0207",
+        "KV0063",
+        "KV0043",
+        "KV0085",
+        "KV0095",
+        "KV0075",
+        "KV0183"
+      ]
+    },
+    "first_line_log": [
+      {
+        "key_id": "KV0001",
+        "new_eligible": true,
+        "alias": false,
+        "representative": "KV0001",
+        "added": true,
+        "no_backfill": true
+      },
+      {
+        "key_id": "KV0103",
+        "new_eligible": true,
+        "alias": false,
+        "representative": "KV0103",
+        "added": true,
+        "no_backfill": true
+      }
+    ],
+    "selected_key_ids": [
+      "KV0001",
+      "KV0009",
+      "KV0019",
+      "KV0043",
+      "KV0063",
+      "KV0075",
+      "KV0085",
+      "KV0095",
+      "KV0103",
+      "KV0152",
+      "KV0154",
+      "KV0161",
+      "KV0183",
+      "KV0207",
+      "KV0212",
+      "KV0214"
+    ],
+    "selected_message_frames": 144,
+    "unselected_new_models": 210,
+    "score_models": {
+      "FI": {
+        "training_prediction_slots": 521477,
+        "unique_bigrams": 394,
+        "unique_trigrams": 3683,
+        "floor": -13.164477976151671,
+        "normalized_training_sha256": "4df8db39cc88eef593c2cc008b91442f107be77352fd80ff2a7b64321c8aab8f",
+        "probability_table_sha256": "1ec053714c4b9abb1507a6b08969e8138abd237483d434b2a162873af74794f1"
+      },
+      "EN": {
+        "training_prediction_slots": 785948,
+        "unique_bigrams": 535,
+        "unique_trigrams": 4555,
+        "floor": -13.574684081197738,
+        "normalized_training_sha256": "8c645f22076902cca659b4474a41ef8b1a8b3c33a59666ee8aaf22e56ed06306",
+        "probability_table_sha256": "ad1b55105fcfe5093d997da4de92e968fffe5c511a8cd2af9380cab41cd98c86"
+      }
+    },
+    "not_statistical_or_success_test": true
+  },
+  "controls": {
+    "cipher": {
+      "status": "PASS",
+      "small_shared_B_pair_independent_relocation_checks": 892,
+      "common_action_fixed_label_substitution_checks": 1356,
+      "known_supplied_key_literal_full_carried_body_reset_checks": 678,
+      "all83_direct_or_two_action_reach_checks": 226,
+      "emitted_at_hold_all_next82_nonrepeat_checks": 18532,
+      "empty_singleton_zero_UNKNOWN_actual_rank_update_checks": 678,
+      "before_Eye_access": true,
+      "scope": "Known-key implementation fixtures, not recovery benchmark or blind tests"
+    },
+    "scorer": {
+      "status": "PASS",
+      "literal_oracle_checks": 14,
+      "single_UNKNOWN_one_floor_slot_context_reset": true,
+      "models_exact_previous_summary": true
+    }
+  },
+  "executed_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_shared_swap_kalevala_keys.py",
+    "bytes": 27821,
+    "sha256": "4fee04a733cfc62e20b2ff0ad0cbe2b7fb3807088c47e4e1df4bcfbdc972407a",
+    "canonical_LF_sha256": "4fee04a733cfc62e20b2ff0ad0cbe2b7fb3807088c47e4e1df4bcfbdc972407a"
+  },
+  "Eye": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "elapsed_decoder_seconds": 5.61,
+  "limitations": [
+    "One independently supplied word/line, unchanged decoder and source-defined pool",
+    "Model is not source-authored Noita rule; sourcebooks not developer-selected",
+    "Model scores are diagnostics to select reading, no significance/solver/family exclusion",
+    "Unselected computed key readability and all unsupported/alias new-input status remain UNCLEAR",
+    "All9 exposed; no holdout/blinding",
+    "Heldrank0 UNKNOWN receives literal state update; wire rank replay distinct from ordinary plaintext validation",
+    "Carried-body validation does not explain unsupported header plaintext"
+  ],
+  "regeneration": [
+    "python scripts/tier1_shared_swap_kalevala_keys.py prepare --root . --out <new-output-directory>",
+    "python scripts/tier1_shared_swap_kalevala_keys.py run --root . --out <new-output-directory>",
+    "python scripts/tier1_shared_swap_kalevala_keys.py finalize --out <new-output-directory> --manual <pinned-manual-inspection.json>"
+  ],
+  "all233_key_rows": "KEY_TRIAL_ROWS.md; exact per-key counts in ignored generated/CASE_COUNTS.json",
+  "generated_manifest": {
+    "generated/SOURCE_PREFLIGHT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\SOURCE_PREFLIGHT.json",
+      "bytes": 705015,
+      "sha256": "9f6456f899f2c8312a825bd511ebf5c8a184d7c16fc172b5480d3565cac58efc",
+      "canonical_LF_sha256": "9f6456f899f2c8312a825bd511ebf5c8a184d7c16fc172b5480d3565cac58efc"
+    },
+    "generated/FIXTURES.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\FIXTURES.json",
+      "bytes": 778,
+      "sha256": "cf35fb83f7f8217b1bbe5c43ca347e591533ce9e8514f205ee9dc396d48e1326",
+      "canonical_LF_sha256": "cf35fb83f7f8217b1bbe5c43ca347e591533ce9e8514f205ee9dc396d48e1326"
+    },
+    "generated/EXECUTED_SCRIPT.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\EXECUTED_SCRIPT.py",
+      "bytes": 27821,
+      "sha256": "4fee04a733cfc62e20b2ff0ad0cbe2b7fb3807088c47e4e1df4bcfbdc972407a",
+      "canonical_LF_sha256": "4fee04a733cfc62e20b2ff0ad0cbe2b7fb3807088c47e4e1df4bcfbdc972407a"
+    },
+    "generated/GUARDED_ALPHABET.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\GUARDED_ALPHABET.py",
+      "bytes": 519,
+      "sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f",
+      "canonical_LF_sha256": "68dd1e1b1b1ba8c43d16252ad3f0ea7c5a52e11302602cd60cea394273135d1f"
+    },
+    "generated/GUARDED_SHARED_SWAP.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\GUARDED_SHARED_SWAP.py",
+      "bytes": 1938,
+      "sha256": "00ae20e844a8ada9a8a4f8fd52d7b15799e5afeb07c5f02ee7b2f06f039910ff",
+      "canonical_LF_sha256": "00ae20e844a8ada9a8a4f8fd52d7b15799e5afeb07c5f02ee7b2f06f039910ff"
+    },
+    "generated/GUARDED_FIXTURES.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\GUARDED_FIXTURES.py",
+      "bytes": 3590,
+      "sha256": "6469fe10559e09bdbbb93e471e8a1f975e86439d52de3dfa5db4f80a9499c5c8",
+      "canonical_LF_sha256": "6469fe10559e09bdbbb93e471e8a1f975e86439d52de3dfa5db4f80a9499c5c8"
+    },
+    "generated/GUARDED_LANGUAGE.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\GUARDED_LANGUAGE.py",
+      "bytes": 3434,
+      "sha256": "5cc75a2b1682196211ece99eec5bee4a260975d782b855d62bfbd76518f4c4d1",
+      "canonical_LF_sha256": "5cc75a2b1682196211ece99eec5bee4a260975d782b855d62bfbd76518f4c4d1"
+    },
+    "generated/CASE_COUNTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\CASE_COUNTS.json",
+      "bytes": 365650,
+      "sha256": "d0cfc0b6b30611f664026eba6ab47cfa70c6b101c37f7e3ab887270770d87a6f",
+      "canonical_LF_sha256": "d0cfc0b6b30611f664026eba6ab47cfa70c6b101c37f7e3ab887270770d87a6f"
+    },
+    "generated/SELECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\SELECTION.json",
+      "bytes": 2159,
+      "sha256": "fe3dcfcbaa50b3692517b8f9d3dcbdfd9bd96a8a023a3e5c8c96758ccadbd0ab",
+      "canonical_LF_sha256": "fe3dcfcbaa50b3692517b8f9d3dcbdfd9bd96a8a023a3e5c8c96758ccadbd0ab"
+    },
+    "generated/SELECTED_TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\SELECTED_TRANSCRIPTS.json",
+      "bytes": 191442,
+      "sha256": "aef4218c758e5eb8b9a368f01bdf54f95e59420d1d8c0332a447bc2970cf6569",
+      "canonical_LF_sha256": "aef4218c758e5eb8b9a368f01bdf54f95e59420d1d8c0332a447bc2970cf6569"
+    },
+    "generated/SELECTED_TRANSCRIPTS.txt": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\SELECTED_TRANSCRIPTS.txt",
+      "bytes": 42575,
+      "sha256": "00b8843f5faee8b5342cdce271ef2ef97484f64fef83380b3c4b16e7691e4980",
+      "canonical_LF_sha256": "00b8843f5faee8b5342cdce271ef2ef97484f64fef83380b3c4b16e7691e4980"
+    },
+    "generated/MANUAL_INSPECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 44625,
+      "sha256": "82b1301081504c4a22836a661352b33c471f2992170a2b89ec5ccc4616433594",
+      "canonical_LF_sha256": "82b1301081504c4a22836a661352b33c471f2992170a2b89ec5ccc4616433594"
+    }
+  },
+  "inspection": {
+    "full_read": 144,
+    "header_read": 144,
+    "body_read": 144,
+    "distinct_keys_read": 16,
+    "uninspected_executed_keys": 210,
+    "full_slots_read": 16576,
+    "header_slots_read": 2304,
+    "body_slots_read": 14272,
+    "coherent_passages": 0,
+    "ALL_selected_read": true,
+    "manual_record": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_shared_swap_kalevala_keys_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 44625,
+      "sha256": "82b1301081504c4a22836a661352b33c471f2992170a2b89ec5ccc4616433594",
+      "canonical_LF_sha256": "82b1301081504c4a22836a661352b33c471f2992170a2b89ec5ccc4616433594"
+    },
+    "summary": "All144 selected FULL outputs read in four fixed36-record batches as exact HEADER16+BODY, checked for every record. All9 original messages for16 selected keys read, including whole first FI/EN opening lines KV0001/KV0103. Zero coherent English or Finnish passages. Random-looking mixed case, punctuation and numbers; occasional tiny fragments insufficient. Selection exactly the predeclared top12-per-language union plus first lines, no backfill/tuning. Remaining210 executed key readabilities and7 preflight-only rows remain UNCLEAR; no key/family exclusion, p-value or source-authored claim."
+  }
+}

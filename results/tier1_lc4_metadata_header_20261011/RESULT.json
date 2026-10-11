@@ -1,0 +1,121 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING: all72 bodies inspected; no coherent English/Finnish",
+  "method": {
+    "hypothesis": "The first16 observed labels are framing/seed metadata, not encrypted LC4 plaintext.",
+    "key_cost": "One unchanged normalized lore word; first8 named starters only.",
+    "rule": "Original2x41 LC4 grid, marker(0,0), keyword83 outer order. Preserve c0..c15 verbatim. Start a fresh keyed grid before c16; c15 is the previous outer-channel label. Decode c16 onward, one event per body label, with no other reset.",
+    "change": "Header interpretation only. No inventory, keyword, seed, grid, orientation or core update change; no discard of a decoded body position.",
+    "selection": "ALL8x9=72 bodies; no language ranking/null/p-value.",
+    "success": "Sustained coherent English/Finnish body text under a fixed supplied key plus ordinary body re-encryption. Numeric/printable validity and isolated words are insufficient.",
+    "limit": "Literal unchanged headers are not decoded or validated plaintext. Same-action isomorphism requires the same inner grid entry state; this hypothesis does not explain every actual isomorph or mod101."
+  },
+  "new_executed_pairs": 8,
+  "settings_per_key": 1,
+  "body_frames": 72,
+  "body_slots": 7136,
+  "UNKNOWN": 0,
+  "ordinary_body_checks": 72,
+  "full_plaintext_checks": 0,
+  "verbatim_header_plus_reencoded_body_framing_checks": 72,
+  "key_counts": [
+    {
+      "key_id": "K0001",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0002",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0003",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0004",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0005",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0006",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0007",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    },
+    {
+      "key_id": "K0008",
+      "UNKNOWN": 0,
+      "body_slots": 892,
+      "ordinary_body_checks": 9
+    }
+  ],
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_lc4_metadata_header_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 38749,
+      "sha256": "31e539ec18e5e9a5369f3b46aa09584a678a2d1d7bfc93529824f8b36f40e845",
+      "canonical_LF_sha256": "31e539ec18e5e9a5369f3b46aa09584a678a2d1d7bfc93529824f8b36f40e845"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_lc4_metadata_header_20261011\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 12589,
+      "sha256": "cbacd9ff73a633378150d499a54c70ca3f18d368b6b9c419ba7b62a818a0fc18",
+      "canonical_LF_sha256": "cbacd9ff73a633378150d499a54c70ca3f18d368b6b9c419ba7b62a818a0fc18"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_lc4_metadata_header_20261011\\generated\\INSPECTION.json",
+      "bytes": 640,
+      "sha256": "f80f06ac09045e0d15af76dcf8551b5f5e53eae8093ac304908d8aa9d99797de",
+      "canonical_LF_sha256": "f80f06ac09045e0d15af76dcf8551b5f5e53eae8093ac304908d8aa9d99797de"
+    }
+  ],
+  "script": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_lc4_metadata_header.py",
+    "bytes": 12589,
+    "sha256": "cbacd9ff73a633378150d499a54c70ca3f18d368b6b9c419ba7b62a818a0fc18",
+    "canonical_LF_sha256": "cbacd9ff73a633378150d499a54c70ca3f18d368b6b9c419ba7b62a818a0fc18"
+  },
+  "nulls": 0,
+  "p_value": null,
+  "regenerate": "python scripts/tier1_lc4_metadata_header.py --root . --run",
+  "manual_inspection": {
+    "date": "2026-10-11",
+    "reader": "root",
+    "transcript_sha256": "31e539ec18e5e9a5369f3b46aa09584a678a2d1d7bfc93529824f8b36f40e845",
+    "bodies_read": 72,
+    "coherent_passages": 0,
+    "method": "All72 complete body strings displayed and manually read in one untruncated output; no score selection. Mixed case, numbers, punctuation and short fragments supplied no sustained Finnish or English. Literal header metadata was not decoded/read as plaintext.",
+    "key_ids": [
+      "K0001",
+      "K0002",
+      "K0003",
+      "K0004",
+      "K0005",
+      "K0006",
+      "K0007",
+      "K0008"
+    ],
+    "unknown_body_slots": 0,
+    "full_plaintext_claim": false
+  }
+}

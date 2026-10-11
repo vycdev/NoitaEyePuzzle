@@ -1,0 +1,255 @@
+{
+  "schema": "tier1-RC4-hold-source-protocol-v1",
+  "date": "2026-10-11",
+  "phase": "FINAL_MANUALLY_INSPECTED",
+  "Eye_input_accessed": true,
+  "owned_paths": [
+    "scripts/tier1_rc4_hold_deck.py",
+    "results/tier1_rc4_hold_deck_20261011/**"
+  ],
+  "method": {
+    "family": "Our83-card RC4-style KSA plus index-only progressive nonhold swaps and held plaintext-rank emission",
+    "independent_keys": 1,
+    "keys": "Exactly first8 normalized original lore words, one fixed rule each",
+    "K": "Unchanged NFC uppercase NFC whitespace normalization, then UTF8 bytes, byte clock including multibyte characters",
+    "initial_D": "Own ordinary RC4 KSA recurrence over83 identity cards: j=0; i=0..82; j=(j+D[i]+K[i%L])%83; swap D[i],D[j]",
+    "P82": "Dedup normalized keyword characters belonging to existing Unicode-sorted complete82 BASE, then remaining BASE; all82 characters retained",
+    "event": "t begins0. i=1+(t%82). j_residue=(j_residue+i+K[t%L])%82 from initial0. Swap nonhold D[i],D[1+j_residue]. Observe/emit D[r], then swap D[0],D[r]; t increments1",
+    "j_indexing": "j stored zero-based0..81, physical index1+j; no double +1 and no card values in any per-event j update",
+    "decode": "r=current shuffled position of observed literal label. r1..82 maps P82[r-1]. r0 is None/[UNKNOWN] and performs literal swap0/0; advance same clock",
+    "frame": "Full canonical forward only; c0 decoded as first card, not metadata seed; reset same D,j0,t0 at each original message",
+    "header": "All first16 events decoded. Body plaintext[16:] and all D/j/t state carry, no header reset",
+    "noadj": "Ordinary emission holds previous card at0; next index-only shuffle affects1..82 and ordinary ranks exclude0",
+    "isomorphism": "Same key bytes, P82, i/j/t clock and plaintext action sequence; different post-KSA starting left labelings induce corresponding label substitution. Different words/clock states or KSA relabeling not generally covered",
+    "success": "Substantive sustained coherent Finnish/English, with ordinary plaintext reencryption; printable output or isolated words not SIGNAL",
+    "inspection": "Read ALL8x9 full outputs including headers and UNKNOWN, with explicit carried bodies; no score selection",
+    "wire_vs_ordinary": "Exact decoded-rank wire replay includes reserved rank0. Ordinary text proof applies only to all-valid frames/suffixes",
+    "scope": "Experimental adaptation only, all nine already exposed; no inferred Noita design, mod101, output flatness, key family exclusion or blind validation"
+  },
+  "inventory82_Unicode_sorted": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+  "primary_source": {
+    "url": "https://www.rfc-editor.org/rfc/rfc6229.html",
+    "title": "RFC6229: Test Vectors for the Stream Cipher RC4",
+    "publication": "May2011",
+    "access_date": "2026-10-11",
+    "section": "2, 40-bit key0102030405, byte offsets0 and16",
+    "control_key_hex": "0102030405",
+    "expected_first32_hex": "b2396305f03dc027ccc3524a0a1118a86982944f18fc82d589c403a47a0d0919",
+    "scope": "Primary published vector validates our own ordinary256-card KSA+PRGA control. RFC text is not an authored83-card or Noita algorithm; no fetched code executed."
+  },
+  "source_pins": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 154859,
+      "sha256": "eb36adc8c84766c41dfceab75389234114b7882d77846b7642f8c34d3b722bb4",
+      "canonical_LF_sha256": "eb36adc8c84766c41dfceab75389234114b7882d77846b7642f8c34d3b722bb4"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "scripts/tier1_shared_swap_complete82.py": {
+      "path": "scripts/tier1_shared_swap_complete82.py",
+      "bytes": 29036,
+      "sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af",
+      "canonical_LF_sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af"
+    },
+    "results/tier1_shared_swap_complete82_20261011/INPUTS.json": {
+      "path": "results/tier1_shared_swap_complete82_20261011/INPUTS.json",
+      "bytes": 20146,
+      "sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd",
+      "canonical_LF_sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd"
+    },
+    "results/tier1_shared_swap_complete82_20261011/RESULT.json": {
+      "path": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+      "bytes": 39096,
+      "sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808",
+      "canonical_LF_sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808"
+    },
+    "results/tier1_shared_swap_complete82_20261011/IMPORT_NOTE.md": {
+      "path": "results/tier1_shared_swap_complete82_20261011/IMPORT_NOTE.md",
+      "bytes": 1598,
+      "sha256": "abd1524070901a332f19cf37f5c2caee92da5985ac1278ca8b706a4c3713057a",
+      "canonical_LF_sha256": "abd1524070901a332f19cf37f5c2caee92da5985ac1278ca8b706a4c3713057a"
+    }
+  },
+  "guarded_helper": {
+    "source": "scripts/tier1_keyword_autokey.py",
+    "pin": {
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "definitions": [
+      "alphabet",
+      "invert",
+      "normalize"
+    ],
+    "AST_sha256": {
+      "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+      "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+      "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+    },
+    "whole_module_executed": false,
+    "transitive_reads": false
+  },
+  "original_execution_source": {
+    "bytes": 23548,
+    "sha256": "0959217fb77533a66d0529223595f5b739d8dfb0e212be7d8b19d7b982db7d8c",
+    "canonical_LF_sha256": "2719aaa548b3a96d8d69e369952d9a5059a5805136f00eae8209fd9e32f6eaa3"
+  },
+  "key_scope": "exact first8 normalized starter entries only; no later literal source words tried",
+  "counts_before_Eye": {
+    "literal_keys": 8,
+    "distinct_derived_D_P_byte_tuples": 8,
+    "derived_aliases": 0,
+    "rule_per_key": 1,
+    "proposed_message_frames": 72
+  },
+  "controls": {
+    "passed": true,
+    "counts": {
+      "RFC6229_standard_RC4_256_first32_matches": 1,
+      "tiny_literal_permutation_oracle_and_inverse": 8972,
+      "full83_known_FI_EN_full_and_carried_body": 16,
+      "header_carry_differs_from_reset": 16,
+      "shared_reset_common_header": 16,
+      "same_clock_key_action_label_isomorphism": 8,
+      "nonrepeat_all_rank_pairs": 53792,
+      "all83_card_reachability": 8,
+      "empty_singleton_reserved_actual_update": 32
+    },
+    "RFC_control": {
+      "url": "https://www.rfc-editor.org/rfc/rfc6229.html",
+      "title": "RFC6229: Test Vectors for the Stream Cipher RC4",
+      "publication": "May2011",
+      "access_date": "2026-10-11",
+      "section": "2, 40-bit key0102030405, byte offsets0 and16",
+      "control_key_hex": "0102030405",
+      "expected_first32_hex": "b2396305f03dc027ccc3524a0a1118a86982944f18fc82d589c403a47a0d0919",
+      "scope": "Primary published vector validates our own ordinary256-card KSA+PRGA control. RFC text is not an authored83-card or Noita algorithm; no fetched code executed.",
+      "expected_vector_bytes_sha256": "72c78d4d8401990ca9844b3d03b4657cc99b9f6384b486b9c6e3def21b8bf36e",
+      "actual_hex": "b2396305f03dc027ccc3524a0a1118a86982944f18fc82d589c403a47a0d0919"
+    },
+    "scope": "Known supplied-key algorithm implementation controls only; no unknown key recovery, private fixture, game or Eye input used"
+  },
+  "duplicate_preflight": "Root IDEAS/map: prior shared-B fixed gather, XGAK position-specific tables and Chaocipher progressive disks differ; no prior RC4-style index-only nonhold clocked swap trial found",
+  "preparation_correction": "Initial read-only console printing failed on Unicode cp1252 before completing preflight; UTF8 stdout fixed. No Eye input accessed by failed process.",
+  "regenerate": [
+    "python scripts/tier1_rc4_hold_deck.py --repo . --stage prepare",
+    "python scripts/tier1_rc4_hold_deck.py --repo . --stage run",
+    "Inspect all generated/TRANSCRIPTS.txt and write generated/INSPECTION.json for every case (no scoring)",
+    "python scripts/tier1_rc4_hold_deck.py --repo . --stage finalize"
+  ],
+  "dependencies": "Python3.12 standard library only; exact public packet/helper and derived messages already cached",
+  "RNG_seeds": null,
+  "input_safeguards": {
+    "private_fixture_or_unlisted_inputs": false,
+    "broad_source_search": false,
+    "whole_helper_or_downloaded_source_executed": false,
+    "native_game_or_Lua_executed": false
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 32725,
+      "sha256": "0ca012604338baabc66c165d5feb31b1b5de0124c8778c9cdb983bc0cac219e8",
+      "canonical_LF_sha256": "224e269d6e6b5c5f6e203e3c7b85dc4f9f3ae48d18d845d7513f2ef727a40779"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 23548,
+      "sha256": "0959217fb77533a66d0529223595f5b739d8dfb0e212be7d8b19d7b982db7d8c",
+      "canonical_LF_sha256": "2719aaa548b3a96d8d69e369952d9a5059a5805136f00eae8209fd9e32f6eaa3"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 1387,
+      "sha256": "b088c12e4022c9d34349e9f8d81a090f8314fb4f92f71a166a3068cbcbfbd799",
+      "canonical_LF_sha256": "db03f31b03a7d3a38aa6175b3d97a89415256e487374beec97f02b243a37db3a"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 21690,
+      "sha256": "be1e4b5a5937530de00c1a45384b7604519d822cc3aaf5feabec2f478cc816a2",
+      "canonical_LF_sha256": "bb34be3e7f2f0144ea0c57e3c8b12dd21afab7c1bbdcfc06646a4ddf70379bee"
+    },
+    {
+      "path": "generated/KEY_COUNTS.json",
+      "bytes": 4773,
+      "sha256": "1bfd3e4480649e404b6783267b8994df520e1682cecd83fb6e6a3e1468dc8d81",
+      "canonical_LF_sha256": "808890a8239711d3ee54fa40b7cfadf63aea07d69099f7c2f75b6ca8123bd33c"
+    },
+    {
+      "path": "generated/MODELS.json",
+      "bytes": 11981,
+      "sha256": "48b6545ff1f89a78560972afd43ed6582058f73a2f3348befc3f7e98fb9d9008",
+      "canonical_LF_sha256": "ba6bf9746e0132b8e7bf6921d5f84cb9e555f5b65efb683244c812e81dfc3532"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 434273,
+      "sha256": "75cdf7ad89fcb5bd062c33297904bdba726cced83bf1ed2c7a81bdea33da664e",
+      "canonical_LF_sha256": "8d302b51307a098b3f122d21054449e6b86e3393814579271159e5328b44d528"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 22523,
+      "sha256": "f976219205dccceb1427b7efff90b8097628a842f458374cf4328beb8685bd64",
+      "canonical_LF_sha256": "4d73c599b2f0b53043c20bb24fc3ef4464d2d0fa2f67b8502b81d71e076f5945"
+    }
+  ],
+  "Eye": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "literal_support_min": 0,
+    "literal_support_max": 82,
+    "distinct_literal_values": 83,
+    "identity_labels_used": true,
+    "lengths": {
+      "east1": 99,
+      "west1": 103,
+      "east2": 118,
+      "west2": 102,
+      "east3": 137,
+      "west3": 124,
+      "east4": 119,
+      "west4": 120,
+      "east5": 114
+    },
+    "already_all_nine_exposed": true
+  },
+  "final_script": {
+    "bytes": 23548,
+    "sha256": "0959217fb77533a66d0529223595f5b739d8dfb0e212be7d8b19d7b982db7d8c",
+    "canonical_LF_sha256": "2719aaa548b3a96d8d69e369952d9a5059a5805136f00eae8209fd9e32f6eaa3"
+  }
+}

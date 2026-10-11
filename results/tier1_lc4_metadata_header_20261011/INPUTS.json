@@ -1,0 +1,157 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "method": {
+    "hypothesis": "The first16 observed labels are framing/seed metadata, not encrypted LC4 plaintext.",
+    "key_cost": "One unchanged normalized lore word; first8 named starters only.",
+    "rule": "Original2x41 LC4 grid, marker(0,0), keyword83 outer order. Preserve c0..c15 verbatim. Start a fresh keyed grid before c16; c15 is the previous outer-channel label. Decode c16 onward, one event per body label, with no other reset.",
+    "change": "Header interpretation only. No inventory, keyword, seed, grid, orientation or core update change; no discard of a decoded body position.",
+    "selection": "ALL8x9=72 bodies; no language ranking/null/p-value.",
+    "success": "Sustained coherent English/Finnish body text under a fixed supplied key plus ordinary body re-encryption. Numeric/printable validity and isolated words are insufficient.",
+    "limit": "Literal unchanged headers are not decoded or validated plaintext. Same-action isomorphism requires the same inner grid entry state; this hypothesis does not explain every actual isomorph or mod101."
+  },
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_keyword_lc4_rectangle.py",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "results/tier1_keyword_lc4_rectangle_20261011/INPUTS.json",
+    "data/derived/messages.json:after successful preflight"
+  ],
+  "guards": {
+    "model": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_lc4_rectangle.py",
+      "bytes": 30318,
+      "sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352",
+      "canonical_LF_sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352"
+    },
+    "helper": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "selected_definition_AST_sha256": {
+        "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+        "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+        "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+      },
+      "execution_scope": "Only selected normalize/alphabet/invert pure AST definitions; no imports/main/context readers/transitive input reads.",
+      "source_forms": "Exact pinned LF bytes or exact CRLF representation, verified canonicalLF before actual input."
+    },
+    "selected_AST_sha256": {
+      "digest": "7e2b61bdb800307ce234842ec7d11f79d199671c8e9c3ff5ef97957790c0a087",
+      "pin": "1636350dd9e2eaff664d53a2853538c6af4892c106e3a2558ab15bd13b356f42",
+      "guarded_helper": "3839c2c6b4d542ea44d1e96d95b9563eb7b402eef646c33e5d4613e56fe363c9",
+      "config": "bf76b28b7b4c4d7c64d6b5f8ce09e03f4c982b54cdbbd567eafda8c7c1970b2a",
+      "state": "cae2dc2659e0cd86060a78e9b20e4be8bf1ce33dee46af5ad887a7aa68dcacb4",
+      "clone": "389258e83ba01a060663b24550083f297b18abcf75abf99c31da97fe6fe600a2",
+      "core_step": "2e1219a58ab7088550b60a754c0cb99d99ef874d9d98df7ee05cd655a5d27609",
+      "oracle_step": "6e48f903f7cdbe6ac549ffacd00d1fd808431604c7f89cb7ddfd7b95651ae682",
+      "encode_events": "5f1a53b237410f00aace93afdc01088fc64d633e0f077d9ee5e4d56c72a18a7b",
+      "decode_events": "c36c7e7faaeebf4312f5426cd2c3d2ab5d85cbe5c2759c2575b819e3d50763b4",
+      "full_encode": "38f726922dea36510336414e99acc7589276fa4d58c25e3d21ec2b3cc612fdf0",
+      "full_decode": "fc6fa0349cdd54a6d3da8e31442efde528dfcb0a7641e97d95174c0e67638182",
+      "render": "bcd40a60fedb895ac55d7980249accf65ddfd691007368706be44bb1df420e2b",
+      "fixtures": "1bad215fb779793cefd15a3652eaeac487af9dba8dfeadb4be5a37941964d828"
+    }
+  },
+  "key_packet": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+    "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "key_ids": [
+    "K0001",
+    "K0002",
+    "K0003",
+    "K0004",
+    "K0005",
+    "K0006",
+    "K0007",
+    "K0008"
+  ],
+  "duplicate_check": {
+    "notes/IDEAS.md": {
+      "lc4_metadata_header": false,
+      "LC4 header-as-metadata": false,
+      "fresh LC4 body grid": false
+    },
+    "data/research-map.json": {
+      "lc4_metadata_header": false,
+      "LC4 header-as-metadata": false,
+      "fresh LC4 body grid": false
+    }
+  },
+  "prior_inputs_pin": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_lc4_rectangle_20261011\\INPUTS.json",
+    "bytes": 14918,
+    "sha256": "80e098f04c262a2011c70d7cb7948775290967860c23e107a10f017c22a5e563",
+    "canonical_LF_sha256": "80e098f04c262a2011c70d7cb7948775290967860c23e107a10f017c22a5e563"
+  },
+  "prior_rule_retained": null,
+  "context_pins": {
+    "AGENTS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 154859,
+      "sha256": "eb36adc8c84766c41dfceab75389234114b7882d77846b7642f8c34d3b722bb4",
+      "canonical_LF_sha256": "eb36adc8c84766c41dfceab75389234114b7882d77846b7642f8c34d3b722bb4"
+    },
+    "data/research-map.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    }
+  },
+  "controls": {
+    "status": "PASS",
+    "official36_nonce_plus_complete_message_events": 37,
+    "official36_message_characters": 31,
+    "official36_nonce_after_step_states": 6,
+    "official36_core_decode_and_final_state_roundtrip": true,
+    "tiny_exhaustive2x3_oracle_inverse_cases": 25920,
+    "rectangle2x41_oracle_inverse_cases": 2050,
+    "supplied_key_FI_EN_full_and_header_carried_roundtrips": 48,
+    "all_nonhold83_transition_checks": 54448,
+    "reset_empty_and_UNKNOWN_state_propagation": true,
+    "late_d0_retains_prefix_and_poisons_full_tail": true,
+    "performed_before_this_actual_candidate_input_access": true,
+    "not_unknown_key_recovery_or_complete_official_protocol": true
+  },
+  "metadata_boundary_roundtrips": 24,
+  "all_nine_previously_exposed": true,
+  "unknown_key_fitting": false,
+  "regenerate": "python scripts/tier1_lc4_metadata_header.py --root . --run",
+  "dependencies": "Python3 standard library and exact pinned selected project functions",
+  "script": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_lc4_metadata_header.py",
+    "bytes": 12589,
+    "sha256": "cbacd9ff73a633378150d499a54c70ca3f18d368b6b9c419ba7b62a818a0fc18",
+    "canonical_LF_sha256": "cbacd9ff73a633378150d499a54c70ca3f18d368b6b9c419ba7b62a818a0fc18"
+  },
+  "actual_Eye_access_before_preflight": false,
+  "pre_Eye_adapter_correction": "The first preflight passed a list to the existing fixtures helper, which expects an ID-keyed dictionary. It failed before Eye access. The adapter now supplies that dictionary and follows the known messages dictionary schema; the cipher rule is unchanged.",
+  "duplicate_disposition": "Initial trial differs from the prior encrypted-header carry rule. A regeneration after this row is logged requires this same method and executed source in its own historical receipt; it is a replay, not another new pair.",
+  "Eye_input_after_preflight": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  }
+}

@@ -1,8 +1,8 @@
 Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 1,741 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,330 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
-SIGNAL today: none; 1,287 new full outputs plus 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
+Ideas recorded today: 2,184 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,773 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
+SIGNAL today: none; 1,656 new full outputs, 72 new metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: apply the already sourced Kalevala opening keys to the fixed LC4/shared-shuffle deck rules, skipping prior literal and derived aliases; keep this finite source menu separate from a new cipher proposal.
+Next: finish the fixed alternating-interleave held-deck trial with the eight starter words; keep source-key coverage, new constructions and unread outputs distinct.
 
 # Idea ledger
 
@@ -659,6 +659,64 @@ outputs**, with0 coherent passages. The32 current-field constructions contribute
 root integrated exact compact pins and ignored generated manifests, retaining
 execution snapshots. Prior receipts and all frozen historical verdicts remain
 unchanged. Fitted-key recovery failures remain stopped.
+
+### Kalevala coverage and new held-state constructions — October 11
+
+All four attempts use **one independently supplied word/whole line per pair**,
+with one fixed rule for each word. No fitted-key solver, statistical structure
+screen, null/p-value, freeze, independent reviewer or research-map entry was
+added. Readability means sustained coherent Finnish/English, with ordinary
+plaintext re-encryption. Numeric wire replay, printable validity and a language
+ranking alone do not meet that criterion.
+
+| Hypothesis / expected observation | Exact cheap test | Tier1 result and one numerical line |
+| --- | --- | --- |
+| A sourced Kalevala opening word or line supplies the unchanged LC4 key. | The cached233-key packet, skip exact prior literal/derived/within aliases and unsupported characters. Same2×41 grid, channel and encrypted-header carry. Select top12 shared-body means for each unchanged FI/EN model, plus the first FI/EN runo1 whole lines if eligible; read all selected full/header/body strings. | **NOTHING in bounded inspection**:201 new keys/1,809 frames;17 keys/153 full outputs read,0 coherent.206,427 full/179,292 body slots,0 UNKNOWN;1,809 full+1,809 body ordinary checks.184 new computed keys unread;25 prior literals,3 within-pool aliases and4 unsupported curly-apostrophe rows execute0 times.21 old alias representatives remain unread. [233 rows](../results/tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_kalevala_keys_20261011/RESULT.json). |
+| A Kalevala opening key supplies the complete82 shared-B deck. | Same233-key packet and original deck rule; compare exact(D,P82,B) tuples against all40 prior complete82 models. Same fixed FI/EN top12 selection plus whole first lines, with no alias backfill. | **NOTHING in bounded inspection**:226 new keys/2,034 frames;16 keys/144 full outputs read,0 coherent.234,136 full/201,592 body slots,43 UNKNOWN initial headers/0 UNKNOWN bodies;1,991 full+2,034 body ordinary checks.210 computed keys unread;3 old-model aliases and4 capacity rows execute0 times. [233 rows](../results/tier1_shared_swap_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_kalevala_keys_20261011/RESULT.json). |
+| An RC4-derived83-card initialization and progressive nonhold swaps yield readable text. | First8 original starters, one declared byte-keyed rule, complete82 rank book. Decode c0, carry all16 header events, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,3 UNKNOWN initial headers/0 UNKNOWN bodies.69 full+72 body ordinary checks;72 full+72 body numerical wire replays.0 aliases/capacity skips. [8 rows](../results/tier1_rc4_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_rc4_hold_deck_20261011/RESULT.json). |
+| The LC4 header is metadata rather than encrypted text. | First8 starters, unchanged LC4 grid/channel. Preserve c0..c15 literally; start a fresh keyed inner grid at c16, with c15 as the previous outer label. Inspect ALL bodies; no decoded-header claim. | **NOTHING**:8 distinct pairs/72 bodies read,0 coherent;7,136 body slots,0 UNKNOWN,72 ordinary body and72 verbatim-header-plus-body framing checks.0 full-plaintext checks. [8 rows](../results/tier1_lc4_metadata_header_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_metadata_header_20261011/RESULT.json). |
+
+The Kalevala source pool and FI/EN probability tables are unchanged. Its25
+overlaps with the original1176-key packet are skipped for LC4, whose prior
+coverage already executed those supported keys. They are **not** blanket
+skipped for shared-B: only40 constructions in that family had actually run.
+The three shared-B aliases are KV0008→K0006, KV0044→K0007 and KV0091→K0008.
+Four literal keys contain `’`, outside the existing complete82 inventory;
+they were neither transliterated nor executed. Both whole first-runo lines
+were read. Language rankings select a bounded reading set, without proving
+that unread keys fail. Historical receipts remain unchanged.
+
+The RC4 adaptation is our proposal, not an authored Noita rule or ordinary
+RC4 encryption. A separate ordinary256-card implementation matches the
+first32 bytes for key0102030405 in [RFC6229](https://www.rfc-editor.org/rfc/rfc6229.html)
+(May2011). Its83-card KSA starts with identity labels, j=0 and
+j=(j+D[i]+key_byte[i mod L]) mod83. Per event, t begins0,
+i=1+(t mod82), and a separate zero-based j residue advances by
+(j+i+key_byte[t mod L]) mod82. Swap the two nonhold positions i and1+j,
+read plaintext rank r, then swap positions0 and r. The per-event shuffle
+never uses card labels, so matching key/clock/plaintext actions preserve
+the fixed label-substitution relation. KSA relabeling, different clocks and
+the actual Eye isomorphs are not automatically covered. The prior cyclic
+Solitaire83 test is a different generator/rank rule and was not rerun.
+
+The metadata-header test changes framing only. It does not validate the
+preserved header as text or explain all isomorphs/mod101. A helper adapter
+initially passed a list where an ID-keyed dictionary was required; preflight
+caught it **before Eye access**, and the correction is recorded. The existing
+LC4 controls and24 extra metadata-boundary known-key roundtrips passed before
+actual decoding. All72 complete bodies were read, with no score selection.
+
+These four screens add **443 executed pairs**, with369 full outputs and72
+metadata-framed bodies read,0 coherent passages. The394 newly computed but
+unselected Kalevala constructions remain UNCLEAR. Implementation ownership:
+hash agent — LC4 Kalevala script/result folder; geometry agent — shared-B
+Kalevala script/result folder; codebook agent — RC4 script/result folder;
+root — metadata-header script/result folder, ledger and integration. Each
+agent used its separate existing task worktree and exact receipt allowlist.
+Root verified imported compact/execution pins and all25 named generated
+artifacts; bulk data stays ignored. No source execution, new download,
+external post or historical solver restart occurred. This is a checkpoint
+under the continuing solve goal, not a completion decision.
 
 ### Different plaintext units — completed cheap direct attempts
 
