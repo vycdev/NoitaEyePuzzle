@@ -9,18 +9,19 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,813 executed variant/key pairs**.
-The latest continuation added8 Finnish-letter deck initializations and read
-all72 outputs,0 coherent passages. Three unchanged-rule replay passes also
-read7,686 previously uninspected outputs,0 coherent Finnish/English passages.
+Supplied-key trials now total **18,887 executed variant/key pairs**.
+The latest continuation tested four fixed cipher rules with current-English
+tablet fields:74 new pairs,26 duplicate rows skipped, all666 complete outputs
+read,0 coherent Finnish/English passages. No statistical screen was added.
 All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
-are now inspected. Full results, capacity skips and alias distinctions are in the
-ledger; these failures do not exclude the wider cipher families.
+are also inspected. The ledger distinguishes new pairs, replay readings,
+capacity skips and aliases; these failures do not exclude wider cipher families.
 
 October book entities reference28 localization keys, but their archive contains
 no localization table. Existing **current English** fields supply25 new keys
 under one declared newline-escape conversion, after3 exact duplicates are removed.
-They added32 new LC4/deck constructions; all288 outputs read,0 coherent passages.
+They supplied32 LC4/deck and74 further fixed-rule constructions; all954 outputs
+read,0 coherent passages.
 Their wording and runtime escape handling are unverified for October.
 
 The ledger keeps379 earlier capacity-only GAK candidates, missing book anchors

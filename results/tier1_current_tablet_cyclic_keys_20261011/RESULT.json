@@ -1,0 +1,299 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING: every new output manually read",
+  "method": {
+    "rule": "numeric_mixed__keyword_mixed82__primer0__sign+1__full-c0-decoded",
+    "independent_keys": 1,
+    "settings_per_key": 1,
+    "D": "dedup ord(normalized character)%83, then unused0..82",
+    "P82": "dedup normalized in-inventory characters, then unused Unicode-sorted82",
+    "recurrence": "p=(R(c)-previous_rank)mod83, previous_rank=R(c); primer0, sign+1.",
+    "rendering": "p1..82 are P82[p-1]; p0 is U+FFFD UNKNOWN, never deleted.",
+    "frame": "Full forward reset per message; c0 decoded; header16 carried into body."
+  },
+  "candidate_fields": 25,
+  "executed_new_pairs": 12,
+  "aliases": 13,
+  "capacity_skips": 0,
+  "rows": [
+    {
+      "key_id": "LT001",
+      "literal": "Emerald Tablet - volume I",
+      "normalized": "EMERALD TABLET - VOLUME I",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT002",
+      "literal": "Tis true without lying, certain and most true.\nThat which is below is like that which is above\nand that which is above is like that which is below\nto do the miracles of one only thing.\nAnd as all things have been and arose from one by the mediation of one: \nso all things have their birth from this one thing by adaptation.",
+      "normalized": "TIS TRUE WITHOUT LYING, CERTAIN AND MOST TRUE. THAT WHICH IS BELOW IS LIKE THAT WHICH IS ABOVE AND THAT WHICH IS ABOVE IS LIKE THAT WHICH IS BELOW TO DO THE MIRACLES OF ONE ONLY THING. AND AS ALL THINGS HAVE BEEN AND AROSE FROM ONE BY THE MEDIATION OF ONE: SO ALL THINGS HAVE THEIR BIRTH FROM THIS ONE THING BY ADAPTATION.",
+      "tuple_sha256": "9a17e0486ef2dad4f75760ba91f03874c839221237225676eefef7b1faff004e",
+      "alias_of": "K0937",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT003",
+      "literal": "Emerald Tablet of Thoth",
+      "normalized": "EMERALD TABLET OF THOTH",
+      "tuple_sha256": "6887d411e9f7a96d0047f620a724a90f0ea6607b47dd0a98ac7ad43b58059987",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT004",
+      "literal": "The necessity of concealing the Art is\none of the chief anxieties of alchemists. \nWe are sworn to secrecy by heaven and earth and hell,\nby the four elements, by the height and the depth,\nby Hermes, by Anubis,and by the howlings of Kerkoros.\nAn oath has been required of us to reveal\nnothing clearly to any uninitiated being.",
+      "normalized": "THE NECESSITY OF CONCEALING THE ART IS ONE OF THE CHIEF ANXIETIES OF ALCHEMISTS. WE ARE SWORN TO SECRECY BY HEAVEN AND EARTH AND HELL, BY THE FOUR ELEMENTS, BY THE HEIGHT AND THE DEPTH, BY HERMES, BY ANUBIS,AND BY THE HOWLINGS OF KERKOROS. AN OATH HAS BEEN REQUIRED OF US TO REVEAL NOTHING CLEARLY TO ANY UNINITIATED BEING.",
+      "tuple_sha256": "52bd3827407d25dd5d283aeadd893e5b25ad12ac7105214609a5303b86250b04",
+      "alias_of": "K0960",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT005",
+      "literal": "Emerald Tablet - volume II",
+      "normalized": "EMERALD TABLET - VOLUME II",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": "LT001",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT007",
+      "literal": "Emerald Tablet - volume III",
+      "normalized": "EMERALD TABLET - VOLUME III",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": "LT001",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT008",
+      "literal": "Heed my warning or death and decay will follow.",
+      "normalized": "HEED MY WARNING OR DEATH AND DECAY WILL FOLLOW.",
+      "tuple_sha256": "acb537bdf80d579a02ea728f913d08bf3dcb571523195d4a0857affe8ccd8887",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT009",
+      "literal": "Emerald Tablet - volume IV",
+      "normalized": "EMERALD TABLET - VOLUME IV",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": "LT001",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT011",
+      "literal": "Emerald Tablet - volume V",
+      "normalized": "EMERALD TABLET - VOLUME V",
+      "tuple_sha256": "b31f8a32d7ecd7817791e45ef644803df1522e913fca579778a1c4f99883d040",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT012",
+      "literal": "And the Lord spake, saying,\n'First shalt hou take out the Holy Pin.\nThen, shalt thou count to three. No more. No less.\nThree shalt be the number thou shalt count, \nand the number of the counting shall be three. \nFour shalt thou not count, neither count thou two,\nexcepting that thou then proceed to three.\nFive is right out. Once at the number three, \nbeing the third number be reached, then,\nlobbest thou thy Holy Hand Grenade of Antioch towards \nthy foe, who, being naughty in My sight, shall snuff it.'",
+      "normalized": "AND THE LORD SPAKE, SAYING, 'FIRST SHALT HOU TAKE OUT THE HOLY PIN. THEN, SHALT THOU COUNT TO THREE. NO MORE. NO LESS. THREE SHALT BE THE NUMBER THOU SHALT COUNT, AND THE NUMBER OF THE COUNTING SHALL BE THREE. FOUR SHALT THOU NOT COUNT, NEITHER COUNT THOU TWO, EXCEPTING THAT THOU THEN PROCEED TO THREE. FIVE IS RIGHT OUT. ONCE AT THE NUMBER THREE, BEING THE THIRD NUMBER BE REACHED, THEN, LOBBEST THOU THY HOLY HAND GRENADE OF ANTIOCH TOWARDS THY FOE, WHO, BEING NAUGHTY IN MY SIGHT, SHALL SNUFF IT.'",
+      "tuple_sha256": "90c5dc71f6e374ad72fa2e097cdc3d5732423f26d11a5c47ed599dcbb20acf35",
+      "alias_of": "K1138",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT013",
+      "literal": "Emerald Tablet - volume VI",
+      "normalized": "EMERALD TABLET - VOLUME VI",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": "LT001",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT014",
+      "literal": "Some Alchemists fancy that the work from beginning \nto end is a mere idle entertainment; but those who \nmake it so will reap what they have sown - nothing. \nWe know that next to the Divine Blessing,\nand the discovery of the proper foundation,\nnothing is so important as unwearied industry\nand perseverance in this First Operation.\nIt is no wonder, then, that so many students\nof this Art are reduced to beggary;\nthey are afraid of work, and look upon our Art as \nmere sport for their leisure moments. For no labour \nis more tedious than that which the preparatory part \nof our enterprise demands. \n",
+      "normalized": "SOME ALCHEMISTS FANCY THAT THE WORK FROM BEGINNING TO END IS A MERE IDLE ENTERTAINMENT; BUT THOSE WHO MAKE IT SO WILL REAP WHAT THEY HAVE SOWN - NOTHING. WE KNOW THAT NEXT TO THE DIVINE BLESSING, AND THE DISCOVERY OF THE PROPER FOUNDATION, NOTHING IS SO IMPORTANT AS UNWEARIED INDUSTRY AND PERSEVERANCE IN THIS FIRST OPERATION. IT IS NO WONDER, THEN, THAT SO MANY STUDENTS OF THIS ART ARE REDUCED TO BEGGARY; THEY ARE AFRAID OF WORK, AND LOOK UPON OUR ART AS MERE SPORT FOR THEIR LEISURE MOMENTS. FOR NO LABOUR IS MORE TEDIOUS THAN THAT WHICH THE PREPARATORY PART OF OUR ENTERPRISE DEMANDS.",
+      "tuple_sha256": "595dde0843c0002106db464607abb52bfb1dc0f011a2d70c1011f5a354a08315",
+      "alias_of": "K1098",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT015",
+      "literal": "Emerald Tablet - volume VII",
+      "normalized": "EMERALD TABLET - VOLUME VII",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": "LT001",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT016",
+      "literal": "Among those who devote themselves to the transmutation of metals,\nhowever, there can be no such thing as mediocrity of attainment.\nA person who studies this Art, must have either everything or nothing.\nAn Alchemist who knows only half their craft, reaps nothing but disappointment \nand waste of time and money; moreover, they lay themselves open to the mockery \nof those who despise our Art. Those, indeed, who succeed in reaching the goal \nof the Magistery, have not only infinite riches, but the means of continued \nlife and health. Hence it is the most popular of all pursuits. ",
+      "normalized": "AMONG THOSE WHO DEVOTE THEMSELVES TO THE TRANSMUTATION OF METALS, HOWEVER, THERE CAN BE NO SUCH THING AS MEDIOCRITY OF ATTAINMENT. A PERSON WHO STUDIES THIS ART, MUST HAVE EITHER EVERYTHING OR NOTHING. AN ALCHEMIST WHO KNOWS ONLY HALF THEIR CRAFT, REAPS NOTHING BUT DISAPPOINTMENT AND WASTE OF TIME AND MONEY; MOREOVER, THEY LAY THEMSELVES OPEN TO THE MOCKERY OF THOSE WHO DESPISE OUR ART. THOSE, INDEED, WHO SUCCEED IN REACHING THE GOAL OF THE MAGISTERY, HAVE NOT ONLY INFINITE RICHES, BUT THE MEANS OF CONTINUED LIFE AND HEALTH. HENCE IT IS THE MOST POPULAR OF ALL PURSUITS.",
+      "tuple_sha256": "aff2f22df108fbcff9b082d37ac17882127a634447f1c36f8c866f0289523558",
+      "alias_of": "K0846",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT017",
+      "literal": "Emerald Tablet - volume VIII",
+      "normalized": "EMERALD TABLET - VOLUME VIII",
+      "tuple_sha256": "ebee3d8aa1edbfcf0652127e540a20eeeb2709308459ca95f49da837d233cab3",
+      "alias_of": "LT001",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT018",
+      "literal": "Woe unto all ye fools! \nHow ignorant are ye of this Art, for which ye would die if ye knew it! \nI swear to you that if kings were familiar with it, \nnone of us would ever attain this thing. \nO how this nature changeth body into spirit! \nO how admirable is Nature, how she presides over all, and overcomes all.\n",
+      "normalized": "WOE UNTO ALL YE FOOLS! HOW IGNORANT ARE YE OF THIS ART, FOR WHICH YE WOULD DIE IF YE KNEW IT! I SWEAR TO YOU THAT IF KINGS WERE FAMILIAR WITH IT, NONE OF US WOULD EVER ATTAIN THIS THING. O HOW THIS NATURE CHANGETH BODY INTO SPIRIT! O HOW ADMIRABLE IS NATURE, HOW SHE PRESIDES OVER ALL, AND OVERCOMES ALL.",
+      "tuple_sha256": "e2e7599498e233568bf57e36f7acd3da46a13d3dfaf1190cf1da79d21b8e3a38",
+      "alias_of": "K1061",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT019",
+      "literal": "Emerald Tablet - volume IX",
+      "normalized": "EMERALD TABLET - VOLUME IX",
+      "tuple_sha256": "ed442ec152567827cff98e63c661e7e89737d68ee185f6db929700491b2e6600",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT021",
+      "literal": "Emerald Tablet - volume X ",
+      "normalized": "EMERALD TABLET - VOLUME X",
+      "tuple_sha256": "a5b934d2855062b86b0b320f73118ac205add2adb1f8d24c47554b1eefc767cf",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT022",
+      "literal": "Take, he tells us, the stone of gold, combine with humour which is\npermanent water, set in its vessel, over a gentle fire until liquefaction\ntakes place. Then leave it until the water dries, and the sand and\nwater are combined, one with another;  then let the fire be more intense\nthan before, until it again becomes dry, and is made earth. When this is done,\nunderstand that here is the beginning of the arcanum;  but do this many times, \nuntil two-thirds of the water perish, and colours manifest unto you. ",
+      "normalized": "TAKE, HE TELLS US, THE STONE OF GOLD, COMBINE WITH HUMOUR WHICH IS PERMANENT WATER, SET IN ITS VESSEL, OVER A GENTLE FIRE UNTIL LIQUEFACTION TAKES PLACE. THEN LEAVE IT UNTIL THE WATER DRIES, AND THE SAND AND WATER ARE COMBINED, ONE WITH ANOTHER; THEN LET THE FIRE BE MORE INTENSE THAN BEFORE, UNTIL IT AGAIN BECOMES DRY, AND IS MADE EARTH. WHEN THIS IS DONE, UNDERSTAND THAT HERE IS THE BEGINNING OF THE ARCANUM; BUT DO THIS MANY TIMES, UNTIL TWO-THIRDS OF THE WATER PERISH, AND COLOURS MANIFEST UNTO YOU.",
+      "tuple_sha256": "d0c8803df2d61850ab0d4b255bfe47f4b7ca35d36107c3c6c70484d8bc22c746",
+      "alias_of": "K1016",
+      "status": "ALIAS:0 new executions; prior tuple exists, no extra reading claimed",
+      "new_executions": 0
+    },
+    {
+      "key_id": "LT023",
+      "literal": "Tabula Smaragdina",
+      "normalized": "TABULA SMARAGDINA",
+      "tuple_sha256": "fb01a866639c534fc31fa3bdbd49ebde5ba978d9e03732ecb565b3dac45f08e1",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT024",
+      "literal": "If all the mountains were of silver and gold, what would \nthey profit a man who lives in constant fear of death? \nHence there cannot be in the whole world anything better than our Medicine,\nwhich has power to heal all the diseases of the flesh.",
+      "normalized": "IF ALL THE MOUNTAINS WERE OF SILVER AND GOLD, WHAT WOULD THEY PROFIT A MAN WHO LIVES IN CONSTANT FEAR OF DEATH? HENCE THERE CANNOT BE IN THE WHOLE WORLD ANYTHING BETTER THAN OUR MEDICINE, WHICH HAS POWER TO HEAL ALL THE DISEASES OF THE FLESH.",
+      "tuple_sha256": "0120cbcac1e25a0016bd6827dd6d18f24570d703ba4fe48be774168a1dabd2f8",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT025",
+      "literal": "Secretorum Hermetis",
+      "normalized": "SECRETORUM HERMETIS",
+      "tuple_sha256": "d5f4a9bc1860b6379008f0c1fec913cfa49376fbf0c45eea76c46b40bdd3c15a",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT026",
+      "literal": "The sacrifice of oneself to the pursuit of \nknowledge is the highest tribute to the gods.",
+      "normalized": "THE SACRIFICE OF ONESELF TO THE PURSUIT OF KNOWLEDGE IS THE HIGHEST TRIBUTE TO THE GODS.",
+      "tuple_sha256": "ea21192e32a193aa4c1885a2c2d4a612e1e80261617576dc17d459f9dfbb0544",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT027",
+      "literal": "Map of Gnosis",
+      "normalized": "MAP OF GNOSIS",
+      "tuple_sha256": "05ec3205bb5973de86f41c0860f22ea34d420c04d078e55b5a72166ea7ed0fd1",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    },
+    {
+      "key_id": "LT028",
+      "literal": "None other than you is teacher of the truth,\nwherever and from whatever source it is manifest.\n \nYou hear nothing true from me which you have not first told me.\n \nTruth, when did you ever fail to walk with me,\nteaching me what to avoid and what to seek....\nWithout you I could discern none of these things.",
+      "normalized": "NONE OTHER THAN YOU IS TEACHER OF THE TRUTH, WHEREVER AND FROM WHATEVER SOURCE IT IS MANIFEST. YOU HEAR NOTHING TRUE FROM ME WHICH YOU HAVE NOT FIRST TOLD ME. TRUTH, WHEN DID YOU EVER FAIL TO WALK WITH ME, TEACHING ME WHAT TO AVOID AND WHAT TO SEEK.... WITHOUT YOU I COULD DISCERN NONE OF THESE THINGS.",
+      "tuple_sha256": "d4ad27983b65ce3492e9f747a14cab94c2986de09b112bafbefd194b3c4b5a50",
+      "alias_of": null,
+      "status": "NOTHING: all9 FULL/header16/body outputs read;0 coherent passages",
+      "new_executions": 1
+    }
+  ],
+  "full_message_outputs": 108,
+  "full_slots": 12432,
+  "body_slots": 10704,
+  "unknown_full_slots": 1,
+  "unknown_body_slots": 0,
+  "wire_full_roundtrips": 108,
+  "wire_carried_body_roundtrips": 108,
+  "ordinary_full_roundtrips": 107,
+  "ordinary_carried_body_roundtrips": 108,
+  "Eye_input": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_current_tablet_cyclic_keys_20261011\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 11675,
+      "sha256": "3a1ed825dbdb73185648bd4deb2bb74448cd0f0f9cb63da3cafc31f77dbf20a6",
+      "canonical_LF_sha256": "3a1ed825dbdb73185648bd4deb2bb74448cd0f0f9cb63da3cafc31f77dbf20a6"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_current_tablet_cyclic_keys_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 69763,
+      "sha256": "bbdadcc0ed61deb59bc801af9ac65da74e99dad500957de26d180baa5d124430",
+      "canonical_LF_sha256": "bbdadcc0ed61deb59bc801af9ac65da74e99dad500957de26d180baa5d124430"
+    },
+    "generated/TRANSCRIPTS.txt": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_current_tablet_cyclic_keys_20261011\\generated\\TRANSCRIPTS.txt",
+      "bytes": 30748,
+      "sha256": "264e8b18bf29dde8a09e5c62500bfd9f96952c266df7eaae5a47c4bb57d14c7f",
+      "canonical_LF_sha256": "264e8b18bf29dde8a09e5c62500bfd9f96952c266df7eaae5a47c4bb57d14c7f"
+    }
+  },
+  "script_execution": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_current_tablet_cyclic_keys.py",
+    "bytes": 11675,
+    "sha256": "3a1ed825dbdb73185648bd4deb2bb74448cd0f0f9cb63da3cafc31f77dbf20a6",
+    "canonical_LF_sha256": "3a1ed825dbdb73185648bd4deb2bb74448cd0f0f9cb63da3cafc31f77dbf20a6"
+  },
+  "regeneration": "python scripts/tier1_current_tablet_cyclic_keys.py --repo . --out <new-directory>",
+  "limitations": [
+    "Current English wording is not authenticated October wording.",
+    "Literal-backslash-n conversion is a declared key hypothesis, not verified runtime handling.",
+    "Complete82 printable output is expected; isolated words are not SIGNAL.",
+    "No scoring, null, fitted key, new framing or independent review."
+  ],
+  "all_outputs_read": true,
+  "coherent_Finnish_English_passages": 0,
+  "manual_full_outputs_read": 108,
+  "manual_header16_outputs_read": 108,
+  "manual_carried_body_outputs_read": 108
+}

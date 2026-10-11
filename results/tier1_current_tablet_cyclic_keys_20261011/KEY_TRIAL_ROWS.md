@@ -1,0 +1,37 @@
+Status: NOTHING for all12 new constructions; all108 outputs read. Alias rows execute0 and claim no additional reading.
+
+# Current-English tablet cyclic-autokey pairs
+
+One field is one literal key: normalized UTF8 codepoint-residue label order, keyword-mixed complete82 text inventory, primer0/sign+1/full forward, c0 decoded; header16 carried into body. No setting menu or scorer.
+
+| Key | Hypothesis / expected observation | Test | Result and numbers |
+| --- | --- | --- | --- |
+| LT001 EMERALD TABLET - VOLUME I | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT002 TIS TRUE WITHOUT LYING, CERTAIN AND MOST TRUE. THAT WHICH IS BELOW IS LIKE THAT WHICH IS ABOVE AND THAT WHICH IS ABOVE IS LIKE THA | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K0937:0 new pair/reading |
+| LT003 EMERALD TABLET OF THOTH | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT004 THE NECESSITY OF CONCEALING THE ART IS ONE OF THE CHIEF ANXIETIES OF ALCHEMISTS. WE ARE SWORN TO SECRECY BY HEAVEN AND EARTH AND H | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K0960:0 new pair/reading |
+| LT005 EMERALD TABLET - VOLUME II | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to LT001:0 new pair/reading |
+| LT007 EMERALD TABLET - VOLUME III | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to LT001:0 new pair/reading |
+| LT008 HEED MY WARNING OR DEATH AND DECAY WILL FOLLOW. | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT009 EMERALD TABLET - VOLUME IV | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to LT001:0 new pair/reading |
+| LT011 EMERALD TABLET - VOLUME V | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT012 AND THE LORD SPAKE, SAYING, 'FIRST SHALT HOU TAKE OUT THE HOLY PIN. THEN, SHALT THOU COUNT TO THREE. NO MORE. NO LESS. THREE SHALT | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K1138:0 new pair/reading |
+| LT013 EMERALD TABLET - VOLUME VI | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to LT001:0 new pair/reading |
+| LT014 SOME ALCHEMISTS FANCY THAT THE WORK FROM BEGINNING TO END IS A MERE IDLE ENTERTAINMENT; BUT THOSE WHO MAKE IT SO WILL REAP WHAT TH | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K1098:0 new pair/reading |
+| LT015 EMERALD TABLET - VOLUME VII | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to LT001:0 new pair/reading |
+| LT016 AMONG THOSE WHO DEVOTE THEMSELVES TO THE TRANSMUTATION OF METALS, HOWEVER, THERE CAN BE NO SUCH THING AS MEDIOCRITY OF ATTAINMENT. | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K0846:0 new pair/reading |
+| LT017 EMERALD TABLET - VOLUME VIII | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to LT001:0 new pair/reading |
+| LT018 WOE UNTO ALL YE FOOLS! HOW IGNORANT ARE YE OF THIS ART, FOR WHICH YE WOULD DIE IF YE KNEW IT! I SWEAR TO YOU THAT IF KINGS WERE FA | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K1061:0 new pair/reading |
+| LT019 EMERALD TABLET - VOLUME IX | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT021 EMERALD TABLET - VOLUME X | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT022 TAKE, HE TELLS US, THE STONE OF GOLD, COMBINE WITH HUMOUR WHICH IS PERMANENT WATER, SET IN ITS VESSEL, OVER A GENTLE FIRE UNTIL LI | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | ALIAS to K1016:0 new pair/reading |
+| LT023 TABULA SMARAGDINA | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT024 IF ALL THE MOUNTAINS WERE OF SILVER AND GOLD, WHAT WOULD THEY PROFIT A MAN WHO LIVES IN CONSTANT FEAR OF DEATH? HENCE THERE CANNOT | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT025 SECRETORUM HERMETIS | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT026 THE SACRIFICE OF ONESELF TO THE PURSUIT OF KNOWLEDGE IS THE HIGHEST TRIBUTE TO THE GODS. | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT027 MAP OF GNOSIS | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+| LT028 NONE OTHER THAN YOU IS TEACHER OF THE TRUTH, WHEREVER AND FROM WHATEVER SOURCE IT IS MANIFEST. YOU HEAR NOTHING TRUE FROM ME WHICH | Complete tablet field supplies a key yielding sustained FI/EN text. | One unchanged rule; exact tuple comparison before Eye access. | NOTHING:1 new pair,9 FULL/header16/body readings,0 coherent |
+
+Only supplied-key trials; no unknown-key fitting, statistical test, blinded packet or family exclusion. All ciphertext remains exposed. The full literal fields and exact tuple pins are in INPUTS/RESULT, and text in the ignored manifest.
+
+Subsequent ordinary-character parse checks re-encoded each fully valid rendered string and every body;107 full and108 carried-body passes. One initial header U+FFFD is retained. Wire roundtrips are separate.

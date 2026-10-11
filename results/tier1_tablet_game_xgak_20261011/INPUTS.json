@@ -1,0 +1,302 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "rule": {
+    "recipe_index": 3,
+    "CRC": "BZIP2",
+    "seed_text": "unchanged normalized UTF8",
+    "seed": "1+(CRC%2147483646)",
+    "sampler": "state=16807*state%2147483647 before each draw; binary64 pinned draw; removal, size1 draws included",
+    "stream": "83 initial draws;83 Q rows in r0..82 order with82 tail draws each;6889 continuous advances, no reseed",
+    "transition": "Q_r=[r]+removal_shuffle(ascending source indices except r); newD[j]=oldD[Q_r[j]]",
+    "book": "existing complete82 inventory, normalized keyword mixed then Unicode-sorted remainder",
+    "register": "r1..82, letter r-1; r0 UNKNOWN, still apply Q0",
+    "framing": "full_forward_reset_c0decoded_header16carried",
+    "independent_keys_per_field": 1,
+    "derived_Q_rows": 83,
+    "settings_per_field": 1,
+    "success": "sustained coherent Finnish/English plus ordinary plaintext reencryption; validity/isolated fragments insufficient",
+    "selection": "ALL9 FULL/header16/carried-body outputs per newly executed distinct key; no scorer/null/p-value"
+  },
+  "source_pins": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "bytes": 175532,
+      "sha256": "ca87eb06e54e2e5767e9eddfc132aec08c461509f4619c477dec6928b51ae12d",
+      "canonical_LF_sha256": "ca87eb06e54e2e5767e9eddfc132aec08c461509f4619c477dec6928b51ae12d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\INPUTS.json",
+      "bytes": 42393,
+      "sha256": "dadc36c21844c30d3c171ac059fa128732b8cef8da4d4d8b0498a46fdfded226",
+      "canonical_LF_sha256": "db00808d02617824b4d9d498b84dcb69e019cfe808aded4d3bb22d393fcded1d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\RESULT.json",
+      "bytes": 14290,
+      "sha256": "ef732f15e97fdca913f561ac3dba8d876f411d41e0be7de4c9156dae2df24767",
+      "canonical_LF_sha256": "d540c71408413950dbe3cdcef5df5688d4ab0871f33b35e1bb06d088bb369fec"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\KEY_TRIAL_ROWS.md",
+      "bytes": 1152,
+      "sha256": "a4e3c861fbbae061bf78b1cd00455d690804d5f110d50cfcf11fc87b7af88519",
+      "canonical_LF_sha256": "6d38f323cc6177d0f801b0c12dce02e284cdc2862c23fd3b6ba33e7370b9de6f"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\IMPORT_NOTE.md",
+      "bytes": 1450,
+      "sha256": "d7d3a784e6253c2d93dca09032bbd43485f5296aaeb960d3f28d90116af5594f",
+      "canonical_LF_sha256": "d7d3a784e6253c2d93dca09032bbd43485f5296aaeb960d3f28d90116af5594f"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_game_seeded_xgak.py",
+      "bytes": 30740,
+      "sha256": "9e0b18b590c768a91fd4d5059ca145e8ba4f76d83d949e82792ace85d7244b33",
+      "canonical_LF_sha256": "9e0b18b590c768a91fd4d5059ca145e8ba4f76d83d949e82792ace85d7244b33"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_game_seeded_keyword_autokey.py",
+      "bytes": 35397,
+      "sha256": "f84d1ff366bce42dc64da037b9286beace2717159c4f25cfc0bd7b02349f24e4",
+      "canonical_LF_sha256": "f84d1ff366bce42dc64da037b9286beace2717159c4f25cfc0bd7b02349f24e4"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_xgak.py",
+      "bytes": 24886,
+      "sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c",
+      "canonical_LF_sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_localization_keys_20261011\\generated\\KEYS.json",
+      "bytes": 57905,
+      "sha256": "ffd5e7b43bba238b6be5bafed8fdb6073f3add7921cdbcefde0dcea8dc61693a",
+      "canonical_LF_sha256": "ffd5e7b43bba238b6be5bafed8fdb6073f3add7921cdbcefde0dcea8dc61693a"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_localization_keys_20261011\\RESULT.json",
+      "bytes": 9551,
+      "sha256": "6aea5d21c3cd0497b1d68b2b3f149b57dfa0c7ab8ea8bbf4cb43c7f360d44191",
+      "canonical_LF_sha256": "6aea5d21c3cd0497b1d68b2b3f149b57dfa0c7ab8ea8bbf4cb43c7f360d44191"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\generated\\CASE_COUNTS.json",
+      "bytes": 841951,
+      "sha256": "7dbed9d4e24b2bef0ab82da926e0bbb4ab5fa4f99ed6f82e5d61640d9f45c740",
+      "canonical_LF_sha256": "9a4f7664863268c838c0c4cf685e66eb0e2e74ccb2261b626117ceb8a11258ed"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\generated\\SELECTED_TRANSCRIPTS.json",
+      "bytes": 128294,
+      "sha256": "91d0055430c8816a42159d8787317d9b01883d5228962f3e73df1f1969a568c6",
+      "canonical_LF_sha256": "d53682aed1b3f1b238041fe0279eb575a0ce2581cf2cb972a45ff4321c85c324"
+    }
+  ],
+  "guarded_AST_definition_hashes": {
+    "game": {
+      "A,P,SCALE": "a671cb968e446314c1fb11970a24997c6d02ce1e0b5563addf4b55e9677b7628",
+      "ALPHABET30": "2dd0803dcf98051e7bfc4ca52b50521dc32690b2b826b8e06d702b88d65343b8",
+      "INVENTORY82": "49d9940f0671518a8521ea9b978616cbeb74ca76403bed4e8c02a39170f48dcd",
+      "CANON82": "75d6deeb8cdbf08ddec3643a5f34d4ab63eba0f80797dff2b872c653864241cb",
+      "RECIPES": "0515550e09a893ccb9697a5f6a91bfaec36fb15ce64046abd972578fd5f6814e",
+      "crc_bzip2": "44f6675a4062812ecb8a217736a4e5bcdde80518f028593d4e576105d350523d",
+      "seed_recipe": "81b24996b1a0190aaa4e5379c385d9c55b1391f8557081b7014f915504b13129",
+      "draw": "269181fb5f154d8ac4815b118f101a2ca0a02fd2074b5cac0026f3a2cda007ae",
+      "literal_order": "abce5f10ced4e7c94a654172456be9682db195c1d12c147b37c9c1e3642ee40d"
+    },
+    "XGAK": {
+      "removal_shuffle": "ea11f22cf332667dde310f42a9144a06b0b32f00af09c729dc680486039ce24c",
+      "expand": "f15572777dd350ae43ed7589c3dffb67a6e4f561262c863bd2f273d6aa5c5ab6",
+      "encrypt_positions": "b0d5fdd79d9edb7df39ec2746f0701f05b946aa13d9f5b0990ec3af220cb6f26",
+      "decode_positions": "9ce6fe13aa69c1296ddc7798cfae41628109078d4e268efae3061cfaa27d6707",
+      "render": "6721130da9296bc6168d48d6aa499d4f174c3c5d3ab54318a43cb016e4e6c5d7"
+    },
+    "packet_guard": {
+      "ALPHABET": "5e55385625d98c5378f669f5f4a18905543a6acf8c64d77c4a95154efee51255",
+      "RANKS": "89ed69b1c134710c67a2eb5a2676f2af3b5265186d8100473e9264557d14f16b",
+      "verify_messages": "71dca2310df37a9300393ad7c3ddd5310ec0b9e4a9b44544f99dcc41b4f4381f"
+    }
+  },
+  "fixtures_before_Eyes": {
+    "known_key_literal_roundtrips": 40,
+    "keys": 8,
+    "full_and_carried_body_reencryption": true,
+    "permutation_bijections_6889_draws": true,
+    "common_action_label_isomorphism": true,
+    "shared_reset_prefix": true,
+    "noadj_proof": "Nonhold emission becomes hold0; every next valid position is nonzero in a bijective deck.",
+    "all83_access": true,
+    "reserved_Q0_literal_update": true,
+    "before_actual_Eye_input": true,
+    "not_unknown_key_recovery": true
+  },
+  "tablet_candidates": 25,
+  "duplicate_scope": "Existing8-key exact rule is source/compatibility evidence;25 current-English whole fields not previously executed in this XGAK rule. No family novelty/exclusion claim.",
+  "source_provenance": {
+    "current_not_October_wording": true,
+    "runtime_escape_handling_unverified": true,
+    "normalization": "One whole English field per key; replace ONLY literal backslash+n with LF, then NFC/uppercase/NFC/collapsed-whitespace. No token splitting, joining fields, offsets or alternate decoding.",
+    "no_source_payload_fetch": true
+  },
+  "owned_paths": [
+    "scripts/tier1_tablet_game_xgak.py",
+    "results/tier1_tablet_game_xgak_20261011/**"
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/tier1_game_seeded_xgak_20261010/INPUTS.json",
+    "results/tier1_game_seeded_xgak_20261010/RESULT.json",
+    "results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md",
+    "results/tier1_game_seeded_xgak_20261010/IMPORT_NOTE.md",
+    "scripts/tier1_game_seeded_xgak.py",
+    "scripts/tier1_game_seeded_keyword_autokey.py",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_keyword_xgak.py",
+    "results/tier1_tablet_localization_keys_20261011/RESULT.json",
+    "results/tier1_tablet_localization_keys_20261011/generated/KEYS.json",
+    "data/derived/messages.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\generated\\CASE_COUNTS.json",
+    "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_game_seeded_xgak_20261010\\generated\\SELECTED_TRANSCRIPTS.json"
+  ],
+  "dependencies": "Python standard library",
+  "seeds": "One unchanged BZIP2/normalized UTF8 seed per field, no Monte Carlo",
+  "regeneration": [
+    "python scripts/tier1_tablet_game_xgak.py prepare --root <root-checkout> --out <fresh-owned-result-directory>",
+    "python scripts/tier1_tablet_game_xgak.py batch --out <result-directory> --index <0..4>",
+    "python scripts/tier1_tablet_game_xgak.py record --out <result-directory> --index <actually-manually-read-batch>",
+    "python scripts/tier1_tablet_game_xgak.py finalize --out <result-directory>"
+  ],
+  "all_nine_already_exposed": true,
+  "no_scorer_null_private_fixture_old_CLI_or_game_execution": true,
+  "executed_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_tablet_game_xgak.py",
+    "bytes": 22102,
+    "sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f",
+    "canonical_LF_sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f"
+  },
+  "Eye_packet": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "source_preflight": {
+    "eligible": 25,
+    "capacity": 0,
+    "old_aliases": 0,
+    "within_aliases": 0
+  },
+  "old_compatibility": {
+    "old_source_seed_banks_reproduced": 32,
+    "old_config_alias_fingerprints": 256,
+    "core_count_checks": [
+      {
+        "case_id": 30,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 62,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 94,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 126,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 158,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 190,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 222,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 254,
+        "message_core_counts_matched": 9
+      }
+    ],
+    "core_count_outputs_matched": 72,
+    "cached_recipe3_cases": [
+      {
+        "case_id": 155,
+        "frame": "body16",
+        "inventory": "spread30",
+        "exact_cached_outputs": 9
+      },
+      {
+        "case_id": 223,
+        "frame": "body16",
+        "inventory": "complete82",
+        "exact_cached_outputs": 9
+      }
+    ],
+    "cached_outputs_exactly_matched": 18,
+    "before_tablet_candidate_decoding": true
+  },
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 22102,
+      "sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f",
+      "canonical_LF_sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f"
+    },
+    "generated/SOURCE_PREFLIGHT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\SOURCE_PREFLIGHT.json",
+      "bytes": 53665,
+      "sha256": "b235988deae36521530d060592e6f7358ee7199588eb49a194fbd6be6095047c",
+      "canonical_LF_sha256": "1004ef339efd4e8e25215d3cb4b915e69acdeef62c4955bea5fe36ee4683d9c8"
+    },
+    "generated/OLD_COMPATIBILITY.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\OLD_COMPATIBILITY.json",
+      "bytes": 1158,
+      "sha256": "aaeb47c9c2cb6809561b6b2c5704d2673132230c573003dee382e4377f732f6c",
+      "canonical_LF_sha256": "0dfedf1eac89259253a00bf83a3ebea1548193a74b8dba6b076f49c100a83115"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 190001,
+      "sha256": "6e935c73856f23eafbdab7aa6dee85e898f6c1d3cdc4a3e44bd6f247e7b669a1",
+      "canonical_LF_sha256": "61d4d924ebf14eb1bc9f8c1f8510c417a5acc6b2954bbfe57e0cdea901bc4eb8"
+    },
+    "generated/COVERAGE.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\COVERAGE.json",
+      "bytes": 814,
+      "sha256": "41d4377173ad7b1d8536f0477125bfbe0d8d9d336c213bf0d5d43a8995f95140",
+      "canonical_LF_sha256": "914e4d6664ee0d39062eaf85f9aa8b8580c4df1d0ad54359fffe842a4927a11f"
+    },
+    "generated/MANUAL_INSPECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 61032,
+      "sha256": "30eaf9df6eeb8187750d198eaed43f53574f070c9feb9387f76e4659dcffdf65",
+      "canonical_LF_sha256": "4a20e77ef502e717e19f9ecb82bf226d205f68955577475a6ec80d1b10095ba5"
+    }
+  }
+}

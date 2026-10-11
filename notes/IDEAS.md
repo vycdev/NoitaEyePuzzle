@@ -1,8 +1,8 @@
-Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 2,224 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,813 executed pairs, including 2,352 historical precluded pairs. Capacity-only, alias and replay rows remain separate from new executions.
-SIGNAL today: none; 9,702 full outputs, 72 metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. This includes7,686 readings of previously executed pairs; no new statistical screen.
-Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: apply one unchanged complete82 game-style XGAK recipe to the25 prepared current-English tablet keys, after exact prior-tuple checks; no geometry or fitted solver is queued. The394 Kalevala and460 dictionary readouts are now inspected.
+Date: 2026-10-11 - continuing direct decryption; running day summary.
+Ideas recorded today: 2,298 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,887 executed pairs, including 2,352 historical precluded pairs. Aliases, capacity-only rows and replays add no new pairs.
+SIGNAL today: none; 10,368 full outputs, 72 metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. Includes 7,686 readings of previously executed pairs; no new statistical screen.
+Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps, no evidenced login/download blocker.
+Next: read previously computed cyclic-autokey dictionary outputs under one fixed existing setting in source order, with exact prior-reading checks. The four current-tablet trials are complete: 74 new pairs/666 outputs, 0 coherent passages.
 
 # Idea ledger
 
@@ -855,7 +855,7 @@ artifacts from separate hashes/codebooks/geometry task worktrees. Root owns
 this ledger, the new8-pair Finnish-initialization test and alias reconciliation.
 No independent review, freeze, map entry, new source fetch or external post.
 
-Next queued pair class, **not yet executed**: the25 prepared current-English
+Previous queued class (now completed below): the25 prepared current-English
 tablet fields with the existing game-style removal-sampled XGAK. One field is
 one supplied key. Use only BZIP2 on the unchanged normalized UTF-8 field,
 the prior seed1+(CRC mod2147483646), unchanged continuous Park–Miller removal
@@ -866,6 +866,51 @@ subset. Readable text and ordinary re-encryption are the prediction. This
 changes source keys only and adds0 executed pairs now. October RNG identity,
 CRC-to-seed linkage, transition expansion and current-versus-October wording
 remain unverified; the source-prepared newline conversion stays explicit.
+
+### Current-English tablets with four fixed rules - October 11 completion
+
+All25 prepared fields were screened as literal supplied keys under each named
+rule. Exact key tuples removed14 prior-construction aliases and12 within-packet
+aliases before Eye execution. The100 candidate rows therefore add **74 new
+cipher/key pairs**, each with one setting; **all666 resulting full outputs**
+were read with header/body boundaries intact. Zero coherent Finnish/English
+passages, zero unread new pairs. No statistical screen, scoring, key fitting,
+new source fetch, Tier2 promotion or wider-family exclusion follows.
+
+| Hypothesis; independent keys | Expected observation / test | Result and numbers |
+| --- | --- | --- |
+| Current tablet wording supplies an existing game-style XGAK seed/text book;1. | BZIP2(normalized UTF8), one prior CRC-to-seed rule, continuous PM removal sampler, complete82 keyword-mixed book, full reset/c0 decoded/header16 carried. Compare exact(D,Q,P,frame) tuples to all256 old constructions; read ALL new outputs. | **NOTHING**:25 new pairs/225 outputs read,0 coherent;25,900 full/22,300 body slots,3 initial-header UNKNOWNs/0 body UNKNOWNs.222 ordinary full+225 carried-body checks;225 separate full/body wire replays.72 old count records and18 cached outputs match. [25 rows](../results/tier1_tablet_game_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_game_xgak_20261011/RESULT.json). |
+| A current tablet field supplies the unchanged plaintext-feedback primer;1. | Numeric-mixed83 order, fixed Unicode-sorted82 book, primer then lagged plaintext modulo82; c0 metadata,15 decoded headers carried. Compare exact tuples to8 starter+12 draft models; read ALL outputs, including UNKNOWN propagation. | **NOTHING**:25 new pairs/225 outputs read,0 coherent/UNKNOWN;25,675 full/22,300 body slots;225 ordinary full+225 carried-body and separate wire checks.Feedback activates in144 frames/12,220 slots;81 frames remain primer-only. [25 rows](../results/tier1_current_tablet_feedback_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_feedback_keys_20261011/RESULT.json). |
+| Current wording supplies the unchanged rectangular pair key;1. | Numeric-mixed83 channel, keyword-mixed82 row-major2x41 rectangle, same-row/column shifts or exchanged columns, odd singleton identity; c0 metadata/header15/cross-boundary pair carried. Compare exact(P,R) tuples and read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent/UNKNOWN;12,324 full/10,704 body slots;108 ordinary full+108 carried-body checks and108 wire checks.7 prior+6 current aliases execute0. [25 rows](../results/tier1_current_tablet_rectangle_pairs_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_rectangle_pairs_20261011/RESULT.json). |
+| Current wording supplies the existing complete82 cyclic ciphertext-autokey;1. | Numeric-mixed83 labels, keyword-mixed82 text book, primer0/sign+1/full reset/c0 decoded/header16 carried. Compare exact tuples to all1,176 old keys and within this pool; read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent;12,432 full/10,704 body slots,1 initial-header UNKNOWN/0 body UNKNOWNs;107 ordinary full+108 carried-body checks, separately108 full/body wire replays.7 prior+6 current aliases execute0 and claim no additional reading. [25 rows](../results/tier1_current_tablet_cyclic_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json), [reading receipt](../results/tier1_current_tablet_cyclic_keys_20261011/READING.json). |
+
+Current English wording, the source-prepared literal-newline conversion and
+October identity remain unverified. The XGAK CRC-to-seed and transition expansion
+are invented key hypotheses using an existing arithmetic recipe; October RNG
+identity and authoring linkage are not established. Long feedback primers that
+never reach recurrence test their primer portion only. Complete82 printability
+is expected and supplies no SIGNAL; four initial UNKNOWNs remain visible.
+
+Across this completion,662 ordinary full and666 carried-body reencryptions
+pass; each666 full/body numerical wire replay passes separately. Aggregate
+76,331 full/66,008 body slots,4 UNKNOWN full/0 body slots. The root cyclic
+post-read character parser initially lost accented inventory characters in an
+ASCII shell pipe; it failed before writing, then explicit Unicode escapes
+reproduced107/108 ordinary checks. Cipher source and output were unchanged;
+the incident is preserved in its READING receipt.
+
+Ownership: geometry - XGAK script/result; codebooks - feedback script/result;
+hashes - rectangle script/result; root - cyclic script/result, documentation
+and integration. Each implementation used its separate task worktree and
+exact allowlist. All24 manifest-listed ignored artifacts and final source
+snapshots were verified on integration; compact IMPORT_NOTEs retain raw and
+canonical-LF pins. No bulk is committed; old receipts remain unchanged.
+
+The next reading class adds0 new pairs: source-ordered original dictionary
+cyclic-autokey outputs under this one existing numeric-mixed/keyword-mixed,
+primer0/sign+1/full setting, skipping exact already-read tuples. This is
+completion of direct plaintext inspection, not another structural score or
+fitted solver.
 
 ### Different plaintext units — completed cheap direct attempts
 

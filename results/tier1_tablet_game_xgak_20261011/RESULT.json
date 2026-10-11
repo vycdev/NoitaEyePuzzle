@@ -1,0 +1,496 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING_ALL_NEW_OUTPUTS_READ",
+  "rule": {
+    "recipe_index": 3,
+    "CRC": "BZIP2",
+    "seed_text": "unchanged normalized UTF8",
+    "seed": "1+(CRC%2147483646)",
+    "sampler": "state=16807*state%2147483647 before each draw; binary64 pinned draw; removal, size1 draws included",
+    "stream": "83 initial draws;83 Q rows in r0..82 order with82 tail draws each;6889 continuous advances, no reseed",
+    "transition": "Q_r=[r]+removal_shuffle(ascending source indices except r); newD[j]=oldD[Q_r[j]]",
+    "book": "existing complete82 inventory, normalized keyword mixed then Unicode-sorted remainder",
+    "register": "r1..82, letter r-1; r0 UNKNOWN, still apply Q0",
+    "framing": "full_forward_reset_c0decoded_header16carried",
+    "independent_keys_per_field": 1,
+    "derived_Q_rows": 83,
+    "settings_per_field": 1,
+    "success": "sustained coherent Finnish/English plus ordinary plaintext reencryption; validity/isolated fragments insufficient",
+    "selection": "ALL9 FULL/header16/carried-body outputs per newly executed distinct key; no scorer/null/p-value"
+  },
+  "candidate_literal_keys": 25,
+  "new_executed_family_key_pairs": 25,
+  "rules_per_key": 1,
+  "source_preflight": {
+    "eligible": 25,
+    "capacity": 0,
+    "old_aliases": 0,
+    "within_aliases": 0
+  },
+  "new_message_executions": 225,
+  "totals": {
+    "full_slots": 25900,
+    "header_slots": 3600,
+    "body_slots": 22300,
+    "UNKNOWN_full": 3,
+    "UNKNOWN_header": 3,
+    "UNKNOWN_body": 0,
+    "initial_hold_UNKNOWN": 3,
+    "later_hold_UNKNOWN": 0,
+    "ordinary_full_plaintext_reencryption": 222,
+    "ordinary_carried_body_plaintext_reencryption": 225,
+    "numeric_full_wire_replay": 225,
+    "numeric_carried_body_wire_replay": 225
+  },
+  "inspection": {
+    "inspected_key_ids": [
+      "LT001",
+      "LT002",
+      "LT003",
+      "LT004",
+      "LT005",
+      "LT007",
+      "LT008",
+      "LT009",
+      "LT011",
+      "LT012",
+      "LT013",
+      "LT014",
+      "LT015",
+      "LT016",
+      "LT017",
+      "LT018",
+      "LT019",
+      "LT021",
+      "LT022",
+      "LT023",
+      "LT024",
+      "LT025",
+      "LT026",
+      "LT027",
+      "LT028"
+    ],
+    "remaining_key_ids": [],
+    "keys_read": 25,
+    "FULL_header16_carried_body_outputs_read": 225,
+    "coherent_passages": 0
+  },
+  "ordinary_plaintext_validation": "Only supported plaintext slots/validframes; UNKNOWN wire replay is NOT ordinary plaintext validation",
+  "old_compatibility": {
+    "old_source_seed_banks_reproduced": 32,
+    "old_config_alias_fingerprints": 256,
+    "core_count_checks": [
+      {
+        "case_id": 30,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 62,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 94,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 126,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 158,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 190,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 222,
+        "message_core_counts_matched": 9
+      },
+      {
+        "case_id": 254,
+        "message_core_counts_matched": 9
+      }
+    ],
+    "core_count_outputs_matched": 72,
+    "cached_recipe3_cases": [
+      {
+        "case_id": 155,
+        "frame": "body16",
+        "inventory": "spread30",
+        "exact_cached_outputs": 9
+      },
+      {
+        "case_id": 223,
+        "frame": "body16",
+        "inventory": "complete82",
+        "exact_cached_outputs": 9
+      }
+    ],
+    "cached_outputs_exactly_matched": 18,
+    "before_tablet_candidate_decoding": true
+  },
+  "literal_rows": [
+    {
+      "key_id": "LT001",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT002",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT003",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT004",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT005",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT007",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT008",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT009",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT011",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT012",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT013",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT014",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        1,
+        1,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT015",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT016",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT017",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT018",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        1,
+        1,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT019",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        1,
+        1,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT021",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT022",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT023",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT024",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT025",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT026",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT027",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    },
+    {
+      "key_id": "LT028",
+      "independent_supplied_keys": 1,
+      "new_pairs": 1,
+      "outputs_read": 9,
+      "UNKNOWN_full_header_body": [
+        0,
+        0,
+        0
+      ],
+      "status": "NOTHING: all9 full/header/body outputs read"
+    }
+  ],
+  "limits": [
+    "CurrentEnglish wording/runtime escapes not verified forOctober.",
+    "CRC-to-key linkage andOctoberParkMiller identity unverified; removalstyle and positional Q expansion are hypotheses.",
+    "Known-key controls not recovery benchmark; allnine exposed; no family exclusion, scorer, null, p-value or fitted key.",
+    "Commonaction labelisomorphism needs same action word/phase; actual isomorphs not automatically plaintext matches."
+  ],
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 22102,
+      "sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f",
+      "canonical_LF_sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f"
+    },
+    "generated/SOURCE_PREFLIGHT.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\SOURCE_PREFLIGHT.json",
+      "bytes": 53665,
+      "sha256": "b235988deae36521530d060592e6f7358ee7199588eb49a194fbd6be6095047c",
+      "canonical_LF_sha256": "1004ef339efd4e8e25215d3cb4b915e69acdeef62c4955bea5fe36ee4683d9c8"
+    },
+    "generated/OLD_COMPATIBILITY.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\OLD_COMPATIBILITY.json",
+      "bytes": 1158,
+      "sha256": "aaeb47c9c2cb6809561b6b2c5704d2673132230c573003dee382e4377f732f6c",
+      "canonical_LF_sha256": "0dfedf1eac89259253a00bf83a3ebea1548193a74b8dba6b076f49c100a83115"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\TRANSCRIPTS.json",
+      "bytes": 190001,
+      "sha256": "6e935c73856f23eafbdab7aa6dee85e898f6c1d3cdc4a3e44bd6f247e7b669a1",
+      "canonical_LF_sha256": "61d4d924ebf14eb1bc9f8c1f8510c417a5acc6b2954bbfe57e0cdea901bc4eb8"
+    },
+    "generated/COVERAGE.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\COVERAGE.json",
+      "bytes": 814,
+      "sha256": "41d4377173ad7b1d8536f0477125bfbe0d8d9d336c213bf0d5d43a8995f95140",
+      "canonical_LF_sha256": "914e4d6664ee0d39062eaf85f9aa8b8580c4df1d0ad54359fffe842a4927a11f"
+    },
+    "generated/MANUAL_INSPECTION.json": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_game_xgak_20261011\\generated\\MANUAL_INSPECTION.json",
+      "bytes": 61032,
+      "sha256": "30eaf9df6eeb8187750d198eaed43f53574f070c9feb9387f76e4659dcffdf65",
+      "canonical_LF_sha256": "4a20e77ef502e717e19f9ecb82bf226d205f68955577475a6ec80d1b10095ba5"
+    }
+  },
+  "regeneration": [
+    "python scripts/tier1_tablet_game_xgak.py prepare --root <root-checkout> --out <fresh-owned-result-directory>",
+    "python scripts/tier1_tablet_game_xgak.py batch --out <result-directory> --index <0..4>",
+    "python scripts/tier1_tablet_game_xgak.py record --out <result-directory> --index <actually-manually-read-batch>",
+    "python scripts/tier1_tablet_game_xgak.py finalize --out <result-directory>"
+  ],
+  "dependencies": "Python standard library",
+  "executed_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_tablet_game_xgak.py",
+    "bytes": 22102,
+    "sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f",
+    "canonical_LF_sha256": "96a3264e0975f3d936404fe96622917a1e72372d3f16559b0ce9420edd54f49f"
+  },
+  "INPUTS_sha256": "b8782536783178b966eed4c0c6b1f24355fdd50bc59e4414268da3055ea07795",
+  "key_rows_sha256": "24171f62e56ad66d24d59dfc8d558f6be528a0117d765af37e0b4eee998be8f4"
+}

@@ -1,0 +1,312 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "hypothesis": "A complete current tablet field supplies the keyword for the existing cyclic ciphertext-autokey rule.",
+  "expected": "Sustained coherent Finnish/English under one unchanged key/rule; ordinary exact reencryption.",
+  "method": {
+    "rule": "numeric_mixed__keyword_mixed82__primer0__sign+1__full-c0-decoded",
+    "independent_keys": 1,
+    "settings_per_key": 1,
+    "D": "dedup ord(normalized character)%83, then unused0..82",
+    "P82": "dedup normalized in-inventory characters, then unused Unicode-sorted82",
+    "recurrence": "p=(R(c)-previous_rank)mod83, previous_rank=R(c); primer0, sign+1.",
+    "rendering": "p1..82 are P82[p-1]; p0 is U+FFFD UNKNOWN, never deleted.",
+    "frame": "Full forward reset per message; c0 decoded; header16 carried into body."
+  },
+  "prior_tuple_check": {
+    "old_keys": 1176,
+    "new_candidate_fields": 25,
+    "new_constructions": 12,
+    "aliases": 13
+  },
+  "limitations": [
+    "Current English wording is not authenticated October wording.",
+    "Literal-backslash-n conversion is a declared key hypothesis, not verified runtime handling.",
+    "Complete82 printable output is expected; isolated words are not SIGNAL.",
+    "No scoring, null, fitted key, new framing or independent review."
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/tier1_printable_keyword_autokey_20261010/INPUTS.json",
+    "results/tier1_printable_keyword_autokey_20261010/RESULT.json",
+    "results/tier1_tablet_localization_keys_20261011/RESULT.json",
+    "scripts/tier1_printable_keyword_autokey.py",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_tablet_localization_keys_20261011/generated/KEYS.json",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/derived/messages.json"
+  ],
+  "before_Eye": {
+    "source_guards": {
+      "model": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_autokey.py",
+        "bytes": 25684,
+        "sha256": "a301a99f96d0ede101dcce4503f358af5cd76aff0aef2e2627cb116508f0d0c9",
+        "canonical_LF_sha256": "21b0d84c4bff112aa5bcd445fd2a2823894f9a4f753e41850cbc3aea17274797"
+      },
+      "helper": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+        "bytes": 21034,
+        "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+        "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+      },
+      "pure_definitions": [
+        "alphabet",
+        "decrypt",
+        "encrypt",
+        "invert",
+        "order_for"
+      ],
+      "AST_SHA256": {
+        "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+        "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6",
+        "decrypt": "16518e76a8e74901c3d7ae6ff06f8f8f6dfb4abd8c18692730ff6780767c0c20",
+        "encrypt": "1a884cd0dff999e98ee63db392ab60d5eb507a875f5549cdd6ba87beab431b20",
+        "order_for": "404617fb2932a5b0073ee3567f8b32f9d413bed572c2af8efd4138fc3c5f9e18"
+      }
+    },
+    "key_packet": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_localization_keys_20261011\\generated\\KEYS.json",
+      "bytes": 57905,
+      "sha256": "ffd5e7b43bba238b6be5bafed8fdb6073f3add7921cdbcefde0dcea8dc61693a",
+      "canonical_LF_sha256": "ffd5e7b43bba238b6be5bafed8fdb6073f3add7921cdbcefde0dcea8dc61693a"
+    },
+    "old_key_packet": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_keyword_autokey_20261010\\generated\\KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "fixture_checks": [
+      {
+        "key_id": "LT001",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT001",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT001",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT003",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT003",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT003",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT008",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT008",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT008",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT011",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT011",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT011",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT019",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT019",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT019",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT021",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT021",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT021",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT023",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT023",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT023",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT024",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT024",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT024",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT025",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT025",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT025",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT026",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT026",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT026",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT027",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT027",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT027",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT028",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT028",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      },
+      {
+        "key_id": "LT028",
+        "known_full": "PASS",
+        "known_carried_body": "PASS"
+      }
+    ],
+    "documents_and_prior_receipts": {
+      "AGENTS.md": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+        "bytes": 8778,
+        "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+        "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+      },
+      "notes/SOLVE_GOAL.md": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+        "bytes": 17936,
+        "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+        "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+      },
+      "notes/IDEAS.md": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+        "bytes": 175532,
+        "sha256": "ca87eb06e54e2e5767e9eddfc132aec08c461509f4619c477dec6928b51ae12d",
+        "canonical_LF_sha256": "ca87eb06e54e2e5767e9eddfc132aec08c461509f4619c477dec6928b51ae12d"
+      },
+      "data/research-map.json": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+        "bytes": 567890,
+        "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+        "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+      },
+      "results/tier1_printable_keyword_autokey_20261010/INPUTS.json": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\INPUTS.json",
+        "bytes": 12269,
+        "sha256": "669be9a78c8dfb179ce0767d37717087c70e771f865d5fbb60ebf800599a9a89",
+        "canonical_LF_sha256": "669be9a78c8dfb179ce0767d37717087c70e771f865d5fbb60ebf800599a9a89"
+      },
+      "results/tier1_printable_keyword_autokey_20261010/RESULT.json": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_autokey_20261010\\RESULT.json",
+        "bytes": 16477,
+        "sha256": "4b1655f7fd1a74483629180ecd5af9fffa7e8dbb644d4e301b41ce43d4ae9e14",
+        "canonical_LF_sha256": "4b1655f7fd1a74483629180ecd5af9fffa7e8dbb644d4e301b41ce43d4ae9e14"
+      },
+      "results/tier1_tablet_localization_keys_20261011/RESULT.json": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_localization_keys_20261011\\RESULT.json",
+        "bytes": 9551,
+        "sha256": "6aea5d21c3cd0497b1d68b2b3f149b57dfa0c7ab8ea8bbf4cb43c7f360d44191",
+        "canonical_LF_sha256": "6aea5d21c3cd0497b1d68b2b3f149b57dfa0c7ab8ea8bbf4cb43c7f360d44191"
+      }
+    }
+  },
+  "regeneration": "python scripts/tier1_current_tablet_cyclic_keys.py --repo . --out <new-directory>",
+  "reading_required": "Read ALL TRANSCRIPTS.txt. Computation alone leaves language verdict UNCLEAR."
+}
