@@ -1,10 +1,37 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,331 additional executed literal pairs; cumulative 18,920, including 2,352 historical precluded pairs. Latest one-key Hutton-style LUMIKKI pair executed once; aliases/capacity/replays stay separate.
-SIGNAL today: none; 15,201 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 12,438 readings of previously executed pairs; no new statistical screen.
-Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage 528/1162, with 634 unread.
-Next: the other seven named lore starters under the same Hutton1-style rule, skipping exact LUMIKKI overlap; queued,0 executions. Continue the 634 remaining cyclic constructions under their unchanged setting.
+Ideas recorded today: 2,338 additional executed literal pairs; cumulative 18,927, including 2,352 historical precluded pairs. Latest seven Hutton1 lore keys executed once each; prior LUMIKKI overlap skipped; aliases/capacity/replays stay separate.
+SIGNAL today: none; 20,970 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
+Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage now1162/1162, with0 unread; other47 menu variants remain separately bounded.
+Next: one LUMIKKI Hutton2-style first-tile-feedback rule, derived from the published version2 mechanism; queued,0 executions. No keyword expansion under the failed Hutton1 rule is queued.
 
 # Idea ledger
+
+October 11 root screen, scope recorded before computation: apply the unchanged
+Hutton1-style complete82/canonical-gap83 rule to K0002..K0008 (Kolmisilmä,
+Noita, Sampo, Kalevala, Väinämöinen, Ilmarinen, Louhi). Expected: sustained
+coherent FI/EN with ordinary full/body re-encryption. One key derives both
+roles; one setting; K0001 LUMIKKI is an exact prior overlap and gets no new
+execution. Root owns scripts/tier1_hutton_lore_keys.py and
+results/tier1_hutton_lore_keys_20261011/. Exact inputs: pinned pure functions
+from scripts/tier1_hutton_gap.py, its INPUTS/RESULT, the original KEYS.json
+first eight entries, instructions/ledger/map, and canonical messages.json
+only after synthetic controls. No new source fetch, scoring, fitting or
+parameter menu; at most one hour. It had zero executions when recorded.
+Completed: seven new pairs,63 outputs actually read,0 coherent FI/EN; details
+in the named receipt below. The executed rule source remains unchanged.
+
+Next distinct proposal, not executed: LUMIKKI with the published Hutton2-style
+current-first-tile feedback. The pinned source's classic(version=2) control
+adds1+base-index(A[0]) to the periodic shift; actual Eye trials so far omit
+that term. Proposed complete82 shift is
+`(S[t mod7]+1+index_P(A[0])) mod82`, evaluated before the existing swap.
+Keep the canonical nonzero gap83 carrier, c0 metadata/header15/carried body
+and one supplied LUMIKKI word. Expected: coherent FI/EN plus ordinary exact
+re-encryption. Synthetic ABA/first-tile swaps/full-body/halt controls must
+precede any Eye access. This changes the transition rule; no additional key
+menu is proposed. No Noita source connection, flatness or mod101 explanation
+is claimed. Read-only planning used named instructions/ledger/map/dev notes
+and the two local Hutton scripts;0 payload reads/tests/edits/executions.
 
 Tier 1 is exploratory: about one hour per screen, matched nulls for statistics, no
 freezes, independent reviews or research-map entries. SIGNAL / NOTHING /
@@ -31,7 +58,7 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
-| 1b | Ciphertext-autokey using all82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in inspected settings**:initial31 selected sets/23 keys, then528 additional fixed-setting sets/4,752 outputs read,0 coherent. This setting covers528/1,162 distinct dictionary constructions;634 remain unread. Other menu variants retain bounded inspection. |
+| 1b | Ciphertext-autokey using all82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING for the fully read fixed setting**:initial31 selected sets/23 keys, then all1,162 source-order dictionary constructions/10,458 outputs read,0 coherent. All1,162 original count vectors match;14 aliases are separate. Other47 menu variants retain bounded inspection; no whole-family exclusion. |
 | 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial28 sets/19 keys plus21 sets/17 additional keys under a source-fixed language probe; a later message-specific pass reads30 additional outputs. Cumulative complete82 readout coverage318/338,688. CRC seed rule and October sampler identity are unverified. |
 | 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
 | 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
@@ -1009,6 +1036,20 @@ worktree. Root owns docs/import/Git. No new source search or Tier2 work.
 
 ### Hutton-style moving alphabet - one LUMIKKI pair
 
+The [seven remaining named starters](../results/tier1_hutton_lore_keys_20261011/KEY_TRIAL_ROWS.md)
+were subsequently tested under exactly the same rule: Kolmisilmä, Noita,
+Sampo, Kalevala, Väinämöinen, Ilmarinen, Louhi. **NOTHING**:7 new literal
+pairs/63 FULL/header15/carried-BODY outputs read,0 coherent FI/EN;
+7,189 full/6,244 body slots,0 INVALID/STATE_UNKNOWN,63 ordinary full+63 body
+checks. Eight distinct configuration tuples include the earlier LUMIKKI;
+that exact prior overlap was skipped and adds0 executions. One supplied word
+derives both roles; no new parameter setting, scorer, null, fitted key or review.
+These failures reject the named literal pairs only. Root owned paths/allowlist
+were recorded before computation. Pinned pure functions and known-key controls
+preserve the prior rule; no post-Eye source change. See
+[source/scope](../results/tier1_hutton_lore_keys_20261011/SOURCE_NOTE.md) and
+[compact result/regen](../results/tier1_hutton_lore_keys_20261011/RESULT.json).
+
 | Hypothesis / independent keys | Expected observation | Cheap test / current state |
 | --- | --- | --- |
 | LUMIKKI supplies both the periodic shift word and moving alphabet for a Hutton1-style inner substitution. | Sustained coherent FI/EN and exact ordinary re-encryption of all9 messages under one rule. | **NOTHING**:1 literal pair/all9 full/header15/carried-body outputs read,0 coherent;1,027 full/892 body slots,0 INVALID/STATE_UNKNOWN,9 ordinary full+9 ordinary body checks. One complete82 inner alphabet/canonical nonzero mod83 gap channel;c0 metadata/header15/carried body at c16. |
@@ -1021,8 +1062,9 @@ checks,332 known full/empty roundtrips,166 carried bodies,332 outer-translation
 checks, bH->0,1,0, two halt and four invalid-input checks. All9 actual outputs
 were read with punctuation/case/spacing intact; none has sustained FI/EN.
 Complete82 printability and inverse consistency are expected, not SIGNAL.
-No post-Eye source edit. The other seven named starters are queued as literal
-keys under this same rule,0 executions; do not count queued work or aliases.
+No post-Eye source edit. At that checkpoint the other seven named starters
+were queued with0 executions; their completed63-output result is now linked
+above. Queued work and aliases never count as executions.
 
 P is the existing complete82 inventory sorted by Unicode; A starts with
 unique LUMIKKI letters followed by unused P. S=1+index_P(K[t]) gives
@@ -1048,7 +1090,33 @@ Root owns scripts/tier1_hutton_gap.py and its named result directory. Inputs
 are this literal recipe and public messages only after controls; no private
 fixture, old corpus, scorer, source execution, reviewer or map entry.
 
-### Fixed cyclic reading F/G/H - ordinals240..527 completed
+### Completed fixed-setting dictionary inspection - I/J/K
+
+| Hypothesis / independent keys | Expected observation | Cheap test / result |
+| --- | --- | --- |
+| An unread original lore/game word supplies coherent text under the existing cyclic rule;1 word. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:634 existing constructions/all5,706 FULL/header16/carried-BODY outputs actually read;0 coherent,0 new pairs/settings. All634 count vectors match.656,824 full/565,528 body slots,101 initial-header UNKNOWN/0 body UNKNOWN.5,605 ordinary full+5,706 body checks;5,706 separate full/body wire checks. |
+
+The [completed aggregate](../results/tier1_cyclic_dictionary_read_completion_complete_20261011/RESULT.json)
+and [cohort rows/actual commands](../results/tier1_cyclic_dictionary_read_completion_complete_20261011/COMPLETION_NOTE.md)
+reconcile all eleven disjoint cohorts: **1,162/1,162 distinct constructions,
+10,458 outputs read,0 coherent passages,0 unread for this fixed setting**.
+Fourteen aliases are separate; no new pair execution is credited for replay.
+Combined1,203,832 full/1,036,504 body slots,195 initial-header UNKNOWNs;
+10,263 ordinary full+10,458 body checks, distinct from10,458 full/body wire
+replays. Other47 original menu variants retain bounded inspection; no
+whole-family exclusion or solution follows.
+
+Hashes/codebooks/geometry own I528..739/J740..951/K952..1161 in their existing
+isolated worktrees. Exact predecessor/key/count/public-input allowlists and
+unchanged reader apply; root owns docs/import/Git. Each agent actually read
+its output before marking. Root verified24 ignored pins and three identical
+reader snapshots after editing stopped; all1162 unique ordinal/tuple/key
+rows match their saved five count fields, without recomputing old scores.
+K records receipt-only actual-command/complement annotations; no source or
+output change. Cohort-local complements are not global remainders. No
+scorer/null/fitting/new model/source fetch/Tier2 review/map entry.
+
+### Prior F/G/H checkpoint - ordinals240..527 completed
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current state |
 | --- | --- | --- |
@@ -1056,8 +1124,9 @@ fixture, old corpus, scorer, source execution, reviewer or map entry.
 
 [288 literal completion rows](../results/tier1_cyclic_dictionary_read_completion_fgh_20261011/KEY_TRIAL_ROWS.md)
 and [aggregate receipt](../results/tier1_cyclic_dictionary_read_completion_fgh_20261011/RESULT.json)
-join prior0..239 reads without gaps/duplicate tuples. Coverage528/1,162,
-4,752 outputs read;634 remain unread. Each cohort's1,066 complement is local,
+join prior0..239 reads without gaps/duplicate tuples. At that checkpoint
+coverage was528/1,162,4,752 outputs read;634 remained unread (now completed
+below). Each cohort's1,066 complement is local,
 not a global remainder. Root verified all24 ignored artifact pins and all3
 unchanged reader snapshots; only actual-command/cohort metadata was clarified
 in handoff notes. Historical outputs/source/receipts remain intact. Other47

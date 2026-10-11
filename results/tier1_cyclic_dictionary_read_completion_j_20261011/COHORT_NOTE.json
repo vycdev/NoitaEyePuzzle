@@ -1,0 +1,293 @@
+{
+  "date": "2026-10-11",
+  "purpose": "Cohort J reading completion of existing fixed cyclic constructions, zero new cipher/settings trials.",
+  "status": "NOTHING for the 212 fully inspected existing models; no full-family exclusion.",
+  "cohort": {
+    "baseline_start_inclusive": 740,
+    "baseline_stop_exclusive": 952,
+    "existing_models": 212,
+    "full_header16_body_outputs_each": 1908,
+    "reading_batches": 36,
+    "new_pairs": 0,
+    "new_settings": 0,
+    "first_original_key_id": "K0750",
+    "last_original_key_id": "K0964",
+    "disjoint_from_baseline_0_to_739": true,
+    "ordinals_and_original_ids_artifact": "generated/INSPECTION.json and generated/COMPLETION_ROWS.json"
+  },
+  "fixed_rule": "numeric_mixed label order83; keyword_mixed complete82 plaintext order; primer zero; sign+1; full forward; decoded c0; shared original-message reset; carry all16 decoded header events to body.",
+  "actual_reading": "All 1,908 FULL strings, including header16 and carried BODY, manually read in source order. Case, punctuation and every UNKNOWN retained. No sustained coherent Finnish/English; isolated accidental fragments not SIGNAL. Marked only after each displayed batch was actually read.",
+  "verified_counts": {
+    "reproduced_original_fixed_count_vectors": 212,
+    "full_slots": 219632,
+    "header_slots": 30528,
+    "body_slots": 189104,
+    "full_UNKNOWN": 22,
+    "body_UNKNOWN": 0,
+    "full_wire_checks": 1908,
+    "carried_body_wire_checks": 1908,
+    "ordinary_full_checks": 1886,
+    "ordinary_carried_body_checks": 1908,
+    "coherent_passages": 0
+  },
+  "ordinary_vs_wire": "The 22 reserved events are initial header position0 only. Ordinary full reencryption fails on those22 frames; wire replay explicitly preserves reserved events. All1,908 body strings pass ordinary parse-from-text reencryption with the carried prior ciphertext rank. These numerical checks are not evidence of readable plaintext.",
+  "global_preparation": {
+    "literal_keys": 1176,
+    "distinct_fixed_tuples": 1162,
+    "derived_aliases": 14,
+    "old_bounded_exact_setting_sets": 0,
+    "current_new_read_sets": 12,
+    "exact_read_dictionary_tuples": 0,
+    "global_unread_distinct_tuples": 1162,
+    "current_alias_read_credit": 0,
+    "new_cipher_pairs": 0
+  },
+  "cohort_local_complement_caveat": {
+    "RESULT_field": "remaining_global_unread_after_cohort",
+    "value": 950,
+    "meaning": "1162 baseline global unread representatives minus this J cohort212 only. It does not reconcile reading credit from other cohorts. Root must union disjoint actual reading marks before making global remaining or coverage claims. No read credit outside740..951 from this package."
+  },
+  "source": {
+    "path": "scripts/tier1_cyclic_dictionary_read_completion.py",
+    "bytes": 24833,
+    "raw_sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a",
+    "canonical_LF_sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a",
+    "snapshot": "generated/EXECUTED_SOURCE.py",
+    "root_local_snapshot_identical": true,
+    "source_edits": 0,
+    "EOF_newlines": 1,
+    "old_snapshot_note": "Earlier24460-byte reader snapshots remain unchanged. Current24833-byte reader includes narrowly pinned MODEL canonical-LF acceptance; existing cipher/reader AST unchanged. This cohort used the current24833 bytes; no numerical claim revisions."
+  },
+  "portable_regeneration": {
+    "cwd": "Repository checkout containing the exact pinned original input artifacts. --root . is portable; output folder is overrideable. The executed script lived in the codebooks worktree and read the allowlisted root inputs.",
+    "prepare": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage prepare",
+    "run_once": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage run --start 740 --stop 952",
+    "manual_read_mark_batches": [
+      {
+        "start_inclusive": 740,
+        "stop_exclusive": 746,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 740 --stop 746",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 740 --stop 746"
+      },
+      {
+        "start_inclusive": 746,
+        "stop_exclusive": 752,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 746 --stop 752",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 746 --stop 752"
+      },
+      {
+        "start_inclusive": 752,
+        "stop_exclusive": 758,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 752 --stop 758",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 752 --stop 758"
+      },
+      {
+        "start_inclusive": 758,
+        "stop_exclusive": 764,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 758 --stop 764",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 758 --stop 764"
+      },
+      {
+        "start_inclusive": 764,
+        "stop_exclusive": 770,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 764 --stop 770",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 764 --stop 770"
+      },
+      {
+        "start_inclusive": 770,
+        "stop_exclusive": 776,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 770 --stop 776",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 770 --stop 776"
+      },
+      {
+        "start_inclusive": 776,
+        "stop_exclusive": 782,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 776 --stop 782",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 776 --stop 782"
+      },
+      {
+        "start_inclusive": 782,
+        "stop_exclusive": 788,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 782 --stop 788",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 782 --stop 788"
+      },
+      {
+        "start_inclusive": 788,
+        "stop_exclusive": 794,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 788 --stop 794",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 788 --stop 794"
+      },
+      {
+        "start_inclusive": 794,
+        "stop_exclusive": 800,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 794 --stop 800",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 794 --stop 800"
+      },
+      {
+        "start_inclusive": 800,
+        "stop_exclusive": 806,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 800 --stop 806",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 800 --stop 806"
+      },
+      {
+        "start_inclusive": 806,
+        "stop_exclusive": 812,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 806 --stop 812",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 806 --stop 812"
+      },
+      {
+        "start_inclusive": 812,
+        "stop_exclusive": 818,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 812 --stop 818",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 812 --stop 818"
+      },
+      {
+        "start_inclusive": 818,
+        "stop_exclusive": 824,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 818 --stop 824",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 818 --stop 824"
+      },
+      {
+        "start_inclusive": 824,
+        "stop_exclusive": 830,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 824 --stop 830",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 824 --stop 830"
+      },
+      {
+        "start_inclusive": 830,
+        "stop_exclusive": 836,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 830 --stop 836",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 830 --stop 836"
+      },
+      {
+        "start_inclusive": 836,
+        "stop_exclusive": 842,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 836 --stop 842",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 836 --stop 842"
+      },
+      {
+        "start_inclusive": 842,
+        "stop_exclusive": 848,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 842 --stop 848",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 842 --stop 848"
+      },
+      {
+        "start_inclusive": 848,
+        "stop_exclusive": 854,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 848 --stop 854",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 848 --stop 854"
+      },
+      {
+        "start_inclusive": 854,
+        "stop_exclusive": 860,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 854 --stop 860",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 854 --stop 860"
+      },
+      {
+        "start_inclusive": 860,
+        "stop_exclusive": 866,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 860 --stop 866",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 860 --stop 866"
+      },
+      {
+        "start_inclusive": 866,
+        "stop_exclusive": 872,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 866 --stop 872",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 866 --stop 872"
+      },
+      {
+        "start_inclusive": 872,
+        "stop_exclusive": 878,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 872 --stop 878",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 872 --stop 878"
+      },
+      {
+        "start_inclusive": 878,
+        "stop_exclusive": 884,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 878 --stop 884",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 878 --stop 884"
+      },
+      {
+        "start_inclusive": 884,
+        "stop_exclusive": 890,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 884 --stop 890",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 884 --stop 890"
+      },
+      {
+        "start_inclusive": 890,
+        "stop_exclusive": 896,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 890 --stop 896",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 890 --stop 896"
+      },
+      {
+        "start_inclusive": 896,
+        "stop_exclusive": 902,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 896 --stop 902",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 896 --stop 902"
+      },
+      {
+        "start_inclusive": 902,
+        "stop_exclusive": 908,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 902 --stop 908",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 902 --stop 908"
+      },
+      {
+        "start_inclusive": 908,
+        "stop_exclusive": 914,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 908 --stop 914",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 908 --stop 914"
+      },
+      {
+        "start_inclusive": 914,
+        "stop_exclusive": 920,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 914 --stop 920",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 914 --stop 920"
+      },
+      {
+        "start_inclusive": 920,
+        "stop_exclusive": 926,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 920 --stop 926",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 920 --stop 926"
+      },
+      {
+        "start_inclusive": 926,
+        "stop_exclusive": 932,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 926 --stop 932",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 926 --stop 932"
+      },
+      {
+        "start_inclusive": 932,
+        "stop_exclusive": 938,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 932 --stop 938",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 932 --stop 938"
+      },
+      {
+        "start_inclusive": 938,
+        "stop_exclusive": 944,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 938 --stop 944",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 938 --stop 944"
+      },
+      {
+        "start_inclusive": 944,
+        "stop_exclusive": 950,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 944 --stop 950",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 944 --stop 950"
+      },
+      {
+        "start_inclusive": 950,
+        "stop_exclusive": 952,
+        "read": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage read --start 950 --stop 952",
+        "mark_only_after_actual_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage mark --start 950 --stop 952"
+      }
+    ],
+    "finalize_after_reading": "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root . --out results/tier1_cyclic_dictionary_read_completion_j_20261011 --stage finalize",
+    "template_correction": "Generic regeneration example0..48 and INPUTS.first_cohort are unchanged template fields; actual J reconstruction/reading range is740..952. This note supplies exact cohort commands; no source changes."
+  },
+  "manifest": {
+    "field": "RESULT.json.generated_manifest",
+    "files": 8,
+    "total_generated_bytes": 3577455,
+    "policy": "Generated source snapshot, input-derived tuple lists, counts, transcripts and reading marks remain in ignored generated/; compact pins/rows only are integration candidates."
+  },
+  "preservation": "No root documents, Git state, original receipts, prior cohort outputs, or reader bytes changed. No new score, null, fit, corpus, source retrieval, solver, menu or settings."
+}

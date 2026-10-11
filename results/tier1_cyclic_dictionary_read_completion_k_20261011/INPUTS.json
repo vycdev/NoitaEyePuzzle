@@ -1,0 +1,322 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "purpose": "Read completion of previously computed finite dictionary/settings; zero new pairs.",
+  "method": {
+    "construction": "numeric_mixed",
+    "letter_order": "keyword_mixed",
+    "primer": "zero",
+    "sign": 1,
+    "frame": "full",
+    "primer_rank": 0
+  },
+  "recurrence": "p=(R(c)-previous_rank)%83; previous_rank=R(c), starts0. p1..82=P82[p-1], p0=UNKNOWN.",
+  "framing": "c0 decoded at full reset; all16 header actions carry; body starts decoded slot16, no reset.",
+  "ordinary_rule": "Parse exact rendered characters into nonzero residues. UNKNOWN cannot be ordinary text. Numerical wire replay includes reserved0 separately.",
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/tier1_printable_keyword_autokey_20261010/INPUTS.json",
+    "results/tier1_printable_keyword_autokey_20261010/RESULT.json",
+    "results/tier1_printable_keyword_autokey_20261010/KEY_TRIAL_ROWS.md",
+    "scripts/tier1_printable_keyword_autokey.py",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_printable_keyword_autokey_20261010/generated/KEY_CASE_COUNTS.json",
+    "results/tier1_printable_keyword_autokey_20261010/generated/BOUNDED_TRANSCRIPTS.json",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "results/tier1_current_tablet_cyclic_keys_20261011/INPUTS.json",
+    "results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json",
+    "results/tier1_current_tablet_cyclic_keys_20261011/READING.json",
+    "results/tier1_current_tablet_cyclic_keys_20261011/generated/TRANSCRIPTS.json",
+    "data/derived/messages.json",
+    "results/tier1_cyclic_dictionary_read_completion_fgh_20261011/RESULT.json",
+    "results/tier1_cyclic_dictionary_read_completion_fgh_20261011/KEY_TRIAL_ROWS.md",
+    "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/RESULT.json",
+    "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/KEY_TRIAL_ROWS.md",
+    "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/SOURCE_PORTABILITY_NOTE.json",
+    "results/tier1_cyclic_dictionary_read_completion_followup_20261011/RESULT.json",
+    "results/tier1_cyclic_dictionary_read_completion_followup_20261011/KEY_TRIAL_ROWS.md"
+  ],
+  "input_manifest": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 201173,
+      "sha256": "720e043b5886b3bfe299ec8cc5580cb58b1d0d9c9b2d4634315d2cbb75729db8",
+      "canonical_LF_sha256": "720e043b5886b3bfe299ec8cc5580cb58b1d0d9c9b2d4634315d2cbb75729db8"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "results/tier1_printable_keyword_autokey_20261010/INPUTS.json": {
+      "path": "results/tier1_printable_keyword_autokey_20261010/INPUTS.json",
+      "bytes": 12269,
+      "sha256": "669be9a78c8dfb179ce0767d37717087c70e771f865d5fbb60ebf800599a9a89",
+      "canonical_LF_sha256": "669be9a78c8dfb179ce0767d37717087c70e771f865d5fbb60ebf800599a9a89"
+    },
+    "results/tier1_printable_keyword_autokey_20261010/RESULT.json": {
+      "path": "results/tier1_printable_keyword_autokey_20261010/RESULT.json",
+      "bytes": 16477,
+      "sha256": "4b1655f7fd1a74483629180ecd5af9fffa7e8dbb644d4e301b41ce43d4ae9e14",
+      "canonical_LF_sha256": "4b1655f7fd1a74483629180ecd5af9fffa7e8dbb644d4e301b41ce43d4ae9e14"
+    },
+    "results/tier1_printable_keyword_autokey_20261010/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_printable_keyword_autokey_20261010/KEY_TRIAL_ROWS.md",
+      "bytes": 179957,
+      "sha256": "7b7f2fec94163a9b1d8bae2135c8485ee163303e5a29b47b33759eb1358e70c6",
+      "canonical_LF_sha256": "7b7f2fec94163a9b1d8bae2135c8485ee163303e5a29b47b33759eb1358e70c6"
+    },
+    "scripts/tier1_printable_keyword_autokey.py": {
+      "path": "scripts/tier1_printable_keyword_autokey.py",
+      "bytes": 25684,
+      "sha256": "a301a99f96d0ede101dcce4503f358af5cd76aff0aef2e2627cb116508f0d0c9",
+      "canonical_LF_sha256": "21b0d84c4bff112aa5bcd445fd2a2823894f9a4f753e41850cbc3aea17274797"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_printable_keyword_autokey_20261010/generated/KEY_CASE_COUNTS.json": {
+      "path": "results/tier1_printable_keyword_autokey_20261010/generated/KEY_CASE_COUNTS.json",
+      "bytes": 6392059,
+      "sha256": "95d865b7256dcc8762d6fec95f9fa3023c48088cfc9f224688f2be9e78f54892",
+      "canonical_LF_sha256": "95d865b7256dcc8762d6fec95f9fa3023c48088cfc9f224688f2be9e78f54892"
+    },
+    "results/tier1_printable_keyword_autokey_20261010/generated/BOUNDED_TRANSCRIPTS.json": {
+      "path": "results/tier1_printable_keyword_autokey_20261010/generated/BOUNDED_TRANSCRIPTS.json",
+      "bytes": 110667,
+      "sha256": "899a1b08b99eeb374ec68f1414fb4053190fed1f7d8abc6dbbf30d068e51bd85",
+      "canonical_LF_sha256": "899a1b08b99eeb374ec68f1414fb4053190fed1f7d8abc6dbbf30d068e51bd85"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "results/tier1_current_tablet_cyclic_keys_20261011/INPUTS.json": {
+      "path": "results/tier1_current_tablet_cyclic_keys_20261011/INPUTS.json",
+      "bytes": 10858,
+      "sha256": "4e2b05694353bea4e226b8147153c80cae0d26fd5f95c286aa49c47bbb150900",
+      "canonical_LF_sha256": "4e2b05694353bea4e226b8147153c80cae0d26fd5f95c286aa49c47bbb150900"
+    },
+    "results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json": {
+      "path": "results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json",
+      "bytes": 19687,
+      "sha256": "b8725d5e06226705e7150a3860a2442a458c6fb23a7883a9e75fcd18cd06e266",
+      "canonical_LF_sha256": "b8725d5e06226705e7150a3860a2442a458c6fb23a7883a9e75fcd18cd06e266"
+    },
+    "results/tier1_current_tablet_cyclic_keys_20261011/READING.json": {
+      "path": "results/tier1_current_tablet_cyclic_keys_20261011/READING.json",
+      "bytes": 1115,
+      "sha256": "2a7a7acf0ff557fccab216e184854b45daa351db6499ad0442964f06cb84c197",
+      "canonical_LF_sha256": "2a7a7acf0ff557fccab216e184854b45daa351db6499ad0442964f06cb84c197"
+    },
+    "results/tier1_current_tablet_cyclic_keys_20261011/generated/TRANSCRIPTS.json": {
+      "path": "results/tier1_current_tablet_cyclic_keys_20261011/generated/TRANSCRIPTS.json",
+      "bytes": 69763,
+      "sha256": "bbdadcc0ed61deb59bc801af9ac65da74e99dad500957de26d180baa5d124430",
+      "canonical_LF_sha256": "bbdadcc0ed61deb59bc801af9ac65da74e99dad500957de26d180baa5d124430"
+    }
+  },
+  "guarded_AST_sha256": {
+    "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+    "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6",
+    "decrypt": "16518e76a8e74901c3d7ae6ff06f8f8f6dfb4abd8c18692730ff6780767c0c20",
+    "encrypt": "1a884cd0dff999e98ee63db392ab60d5eb507a875f5549cdd6ba87beab431b20",
+    "order_for": "404617fb2932a5b0073ee3567f8b32f9d413bed572c2af8efd4138fc3c5f9e18"
+  },
+  "fixtures": {
+    "status": "PASS",
+    "known_FI_EN_full_and_carried_checks": 16,
+    "reserved_UNKNOWN_distinct_from_literal_questionmark": true,
+    "reserved_wire_replay_not_ordinary": true,
+    "no_adjacent_nonzero": true,
+    "shared_reset": true,
+    "conditional_rank_translation_isomorphism": true,
+    "all83_reach": true,
+    "independent_literal_oracle": true,
+    "scope": "Known supplied-key implementation controls, no recovery gate/blinding claim."
+  },
+  "duplicate_reconciliation": {
+    "literal_keys": 1176,
+    "distinct_fixed_tuples": 1162,
+    "derived_aliases": 14,
+    "old_bounded_exact_setting_sets": 0,
+    "current_new_read_sets": 12,
+    "exact_read_dictionary_tuples": 0,
+    "global_unread_distinct_tuples": 1162,
+    "current_alias_read_credit": 0,
+    "new_cipher_pairs": 0
+  },
+  "execution_source": {
+    "path": "scripts/tier1_cyclic_dictionary_read_completion.py",
+    "bytes": 24833,
+    "sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a",
+    "canonical_LF_sha256": "4023cdfcb03c651bd3376c97916b604067e18140345bb8a228988f5bb0bdc14a"
+  },
+  "global_unread_selection": "First occurrence of each exact(D,P82,0,+1,full) tuple in1176 packet source order, minus explicitly exact-setting read tuples only.",
+  "count_reproduction": "Original fixed-case fields valid_slots/slots/all_valid_frame_mask/unknown_slots/per_message_unknown checked before new reading; no diagnostic probe executed.",
+  "first_cohort": {
+    "start_inclusive": 952,
+    "stop_exclusive": 1162
+  },
+  "status": "Prepared before opening original messages; controls PASS.",
+  "regeneration": [
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage prepare",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage run --start 952 --stop 1162",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 952 --stop 958",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 952 --stop 958",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 958 --stop 964",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 958 --stop 964",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 964 --stop 970",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 964 --stop 970",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 970 --stop 976",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 970 --stop 976",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 976 --stop 982",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 976 --stop 982",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 982 --stop 988",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 982 --stop 988",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 988 --stop 994",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 988 --stop 994",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 994 --stop 1000",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 994 --stop 1000",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1000 --stop 1006",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1000 --stop 1006",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1006 --stop 1012",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1006 --stop 1012",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1012 --stop 1018",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1012 --stop 1018",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1018 --stop 1024",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1018 --stop 1024",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1024 --stop 1030",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1024 --stop 1030",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1030 --stop 1036",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1030 --stop 1036",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1036 --stop 1042",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1036 --stop 1042",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1042 --stop 1048",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1042 --stop 1048",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1048 --stop 1054",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1048 --stop 1054",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1054 --stop 1060",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1054 --stop 1060",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1060 --stop 1066",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1060 --stop 1066",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1066 --stop 1072",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1066 --stop 1072",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1072 --stop 1078",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1072 --stop 1078",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1078 --stop 1084",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1078 --stop 1084",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1084 --stop 1090",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1084 --stop 1090",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1090 --stop 1096",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1090 --stop 1096",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1096 --stop 1102",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1096 --stop 1102",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1102 --stop 1108",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1102 --stop 1108",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1108 --stop 1114",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1108 --stop 1114",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1114 --stop 1120",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1114 --stop 1120",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1120 --stop 1126",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1120 --stop 1126",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1126 --stop 1132",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1126 --stop 1132",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1132 --stop 1138",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1132 --stop 1138",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1138 --stop 1144",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1138 --stop 1144",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1144 --stop 1150",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1144 --stop 1150",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1150 --stop 1156",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1150 --stop 1156",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage read --start 1156 --stop 1162",
+    "After actually reading every displayed FULL/header/BODY: python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage mark --start 1156 --stop 1162",
+    "python -X utf8 scripts/tier1_cyclic_dictionary_read_completion.py --root <root-repository> --out <fresh-cohort-K-directory> --stage finalize"
+  ],
+  "limitations": [
+    "All nine messages previously exposed; not blind.",
+    "Exactly one existing setting, no family exclusion.",
+    "Complete82 validity expected, not SIGNAL.",
+    "Uninspected tuples stay UNCLEAR.",
+    "No old CLI/scorer/null/fit or source/game execution."
+  ],
+  "authorized_context_receipts": {
+    "results/tier1_cyclic_dictionary_read_completion_fgh_20261011/RESULT.json": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_fgh_20261011/RESULT.json",
+      "bytes": 8689,
+      "sha256": "dc9ba522e6e5e4c86a55298d706ddbbefae6239db27b574aa50e0a8c807f5e20",
+      "canonical_LF_sha256": "dc9ba522e6e5e4c86a55298d706ddbbefae6239db27b574aa50e0a8c807f5e20"
+    },
+    "results/tier1_cyclic_dictionary_read_completion_fgh_20261011/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_fgh_20261011/KEY_TRIAL_ROWS.md",
+      "bytes": 29382,
+      "sha256": "55c14dfed139532574d68e3c743dcae4fd325a72feda2961738bb4e623a6adb7",
+      "canonical_LF_sha256": "55c14dfed139532574d68e3c743dcae4fd325a72feda2961738bb4e623a6adb7"
+    },
+    "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/RESULT.json": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/RESULT.json",
+      "bytes": 8470,
+      "sha256": "6a905e6ed1baea655679f6d8a1885acee097319c631190760d07f3ad1eda04da",
+      "canonical_LF_sha256": "6a905e6ed1baea655679f6d8a1885acee097319c631190760d07f3ad1eda04da"
+    },
+    "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/KEY_TRIAL_ROWS.md",
+      "bytes": 12193,
+      "sha256": "b663e68c6d87e0546cf8b3edb77c4977a63b67148c0f4eace61b0dc9facba6d4",
+      "canonical_LF_sha256": "b663e68c6d87e0546cf8b3edb77c4977a63b67148c0f4eace61b0dc9facba6d4"
+    },
+    "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/SOURCE_PORTABILITY_NOTE.json": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_aggregate_20261011/SOURCE_PORTABILITY_NOTE.json",
+      "bytes": 2891,
+      "sha256": "4481b86a67320820bf6638d1450a268f6da98bdee034d599d540d2aaaa5a461f",
+      "canonical_LF_sha256": "4481b86a67320820bf6638d1450a268f6da98bdee034d599d540d2aaaa5a461f"
+    },
+    "results/tier1_cyclic_dictionary_read_completion_followup_20261011/RESULT.json": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_followup_20261011/RESULT.json",
+      "bytes": 6843,
+      "sha256": "21f076d545730f869596f601ea4a158985f4d7976aa27f633692f496aa94c2c8",
+      "canonical_LF_sha256": "21f076d545730f869596f601ea4a158985f4d7976aa27f633692f496aa94c2c8"
+    },
+    "results/tier1_cyclic_dictionary_read_completion_followup_20261011/KEY_TRIAL_ROWS.md": {
+      "path": "results/tier1_cyclic_dictionary_read_completion_followup_20261011/KEY_TRIAL_ROWS.md",
+      "bytes": 10006,
+      "sha256": "d5f9606a73eac2254430dea3e2936260932bbf21560aae241c5ba25266653acf",
+      "canonical_LF_sha256": "d5f9606a73eac2254430dea3e2936260932bbf21560aae241c5ba25266653acf"
+    }
+  },
+  "ownership": {
+    "unchanged_local_reader": "scripts/tier1_cyclic_dictionary_read_completion.py",
+    "owned_output": "results/tier1_cyclic_dictionary_read_completion_k_20261011/",
+    "root_docs_Git_and_old_receipts_untouched": true
+  },
+  "post_run_receipt_metadata_correction": {
+    "kind": "receipt metadata only after completed reading",
+    "reader_changed": false,
+    "cipher_or_output_changed": false,
+    "description": "Replaced fixed reader template range0..48 with actual K952..1162 commands and documented cohort-local complement fields. No cipher/model/output rerun.",
+    "reader_regeneration_limit": "The byte-identical reader emits historical template metadata; apply these documented receipt-only range/complement annotations after finalization, without changing source or replay."
+  },
+  "cohort_local_complement_caveat": "remaining_global_unread_after_cohort=952 and exact_read_unread_ids are the complement of K inside the original1162-tuple baseline only. They do not assert those952 tuples are globally unread: other cohorts read them, and root reconciles combined coverage separately."
+}

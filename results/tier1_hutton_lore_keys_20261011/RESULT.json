@@ -1,0 +1,153 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING",
+  "new_literal_pairs": 7,
+  "new_settings": 0,
+  "total_recipe_settings": 1,
+  "prior_exact_overlap_skipped": 1,
+  "outputs": 63,
+  "full_slots": 7189,
+  "body_slots": 6244,
+  "INVALID_slots": 0,
+  "STATE_UNKNOWN_slots": 0,
+  "ordinary_full_checks": 63,
+  "ordinary_body_checks": 63,
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "manually_read_full_header_body_outputs": 63,
+  "coherent_passages": 0,
+  "key_verdicts": [
+    {
+      "key_id": "K0002",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    },
+    {
+      "key_id": "K0003",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    },
+    {
+      "key_id": "K0004",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    },
+    {
+      "key_id": "K0005",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    },
+    {
+      "key_id": "K0006",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    },
+    {
+      "key_id": "K0007",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    },
+    {
+      "key_id": "K0008",
+      "outputs_actually_read": 9,
+      "fields_read": [
+        "full",
+        "header15",
+        "body"
+      ],
+      "inspector": "root",
+      "status": "NOTHING",
+      "coherent_passages": 0
+    }
+  ],
+  "configuration_dedup": "Initial mixed alphabet + minimal shift period + canonical gap inventory + fixed framing; eight distinct tuples, K0001 exact prior skipped.",
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 15030,
+      "sha256": "02f97f10c3029770b5815acf4de0b24b13996d78ed5f259e3b53e1cd893aedb8"
+    },
+    "generated/PINNED_FUNCTIONS.py": {
+      "path": "generated/PINNED_FUNCTIONS.py",
+      "bytes": 2649,
+      "sha256": "894ace5561979706c1c7b2f7192caa09df889a24ba8d1cb09cef8bfbbb53a2f6"
+    },
+    "generated/FIXTURES.json": {
+      "path": "generated/FIXTURES.json",
+      "bytes": 1837,
+      "sha256": "d69d2e5e950d4056ad7adebdcae64ff4e301c1739905a5191dd7161673b937dc"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 110657,
+      "sha256": "03474408b0a8af8f3b214e6d6772c87c1ad6a783d95a797d55765250126bb819"
+    },
+    "generated/RUN.json": {
+      "path": "generated/RUN.json",
+      "bytes": 453,
+      "sha256": "ef74b1f000857a5baf37aef8c05ac1b2085f19f14549ad730419460ab44de91f"
+    },
+    "generated/INSPECTION.json": {
+      "path": "generated/INSPECTION.json",
+      "bytes": 1501,
+      "sha256": "e7011a60f9abb7063b75f88d5045f1f9219d32ac7e866cd6ed0b4bf54a457c88"
+    }
+  },
+  "regeneration": [
+    "python -X utf8 scripts/tier1_hutton_lore_keys.py --root . --out <fresh> --stage prepare",
+    "Same arguments --stage run; then --stage read --key-id K0002 through K0008; actually read all9 outputs per key.",
+    "After each key: --stage mark --key-id <id> --verdict <honest verdict>; then --stage finalize."
+  ],
+  "limits": [
+    "Invented82/83 adaptation; no Noita authorship/source evidence.",
+    "Printability/exact reencryption are expected, not SIGNAL.",
+    "Conditional isomorph needs common inner state/phase/actions.",
+    "No mod101/flatness/holdout/fitting/null/family exclusion claim."
+  ]
+}
