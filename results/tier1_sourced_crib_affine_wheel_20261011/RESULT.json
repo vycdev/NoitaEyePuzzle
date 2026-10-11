@@ -1,0 +1,154 @@
+{
+  "schema": "sourced_affine_wheel_result_v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "counts": {
+    "nominal_attempts": 2204,
+    "capacity_skips": 1148,
+    "eligible_attempts": 1056,
+    "message_recovery_attempts": 3168,
+    "complete_message_specific_key_derivations": 3168,
+    "rank_deficient_attempts": 0,
+    "A0_rejections": 0,
+    "contradictory_attempts": 1056,
+    "group_crib_hits": 0,
+    "unique_complete_keys": 0,
+    "hit_aliases": 0,
+    "all9_decryption_sets": 0,
+    "message_decryptions": 0,
+    "decoded_text_slots": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_context_body_reencryptions": 0,
+    "numeric_wire_replays": 0,
+    "all9_sets_actually_read": 0,
+    "full_header14_body_outputs_read": 0,
+    "unread_complete_keys": 0,
+    "coherent_uncribbed_passages": 0,
+    "historical_supplied_word_pair_credit": 0
+  },
+  "equation": "p[t]=A*(c[t+2]-c[t+1])+B mod83; A1..82,B0..82",
+  "inverse": "next_c=(previous_c+inverse(A)*(p-B)) mod83",
+  "recovery": "Earliest lexicographic0<=t<u with distinct raw-coordinate F83 gap residues; A=(p[t]-p[u])*inverse(g[t]-g[u]) mod83, B=p[t]-A*g[t] mod83; no V. A0 rejected, rank deficiency unguessed.",
+  "frame": {
+    "cipher_coordinates": "literal identity0..82; no relabeling",
+    "direction": "canonical forward",
+    "c0": "ignored metadata; never decoded or used as virtual state",
+    "c1": "observed initial wheel state; no plaintext character",
+    "first_plaintext_cipher_index": 2,
+    "first_plaintext_slot": 0,
+    "header_cipher_indices": "2..15",
+    "header_plaintext_slots": "0..13",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 14,
+    "body_entry_state": "observed previous label c15; same A/B, no reset",
+    "original_message_reset": "observed c1 for each message; one unchanged A/B for all9",
+    "padding": "none",
+    "deleted_slots": 0,
+    "trailing_rule": "one text character per observed transition",
+    "case_space_punctuation": "exact unchanged source prefix and fixed alphabet characters"
+  },
+  "executed_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_sourced_crib_affine_wheel.py",
+    "bytes": 34413,
+    "raw_sha256": "157a320884fa52691905c50929d10f6542b00d2ce89ab361a5c67abdf3837017",
+    "BOM_preserving_LF_bytes": 34413,
+    "BOM_preserving_LF_sha256": "157a320884fa52691905c50929d10f6542b00d2ce89ab361a5c67abdf3837017"
+  },
+  "source_after_Eye": "Unchanged; matches prepared source and executed snapshot.",
+  "registry_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+  "source_packet_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+  "source_origins": 56,
+  "distinct_prefixes": 38,
+  "fixed_ordered_alphabets": 29,
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "BOM_preserving_LF_bytes": 834847,
+    "BOM_preserving_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "controls": {
+    "status": "PASS",
+    "four_fresh_exact_recoveries": 4,
+    "synthetic_seed": 2026101123
+  },
+  "first_contradiction_cipher_index_counts": {
+    "4": 1055,
+    "5": 1
+  },
+  "inspection": {
+    "read_candidate_ids": [],
+    "coherent_candidate_ids": [],
+    "assessment": "No complete consistent key, so no plaintext outputs exist to read."
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 34413,
+      "raw_sha256": "157a320884fa52691905c50929d10f6542b00d2ce89ab361a5c67abdf3837017",
+      "BOM_preserving_LF_bytes": 34413,
+      "BOM_preserving_LF_sha256": "157a320884fa52691905c50929d10f6542b00d2ce89ab361a5c67abdf3837017"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 12081,
+      "raw_sha256": "43c55d1a84b07a27cf178821255cf1bd761092ad8fc6f2b9adab65c7fe688963",
+      "BOM_preserving_LF_bytes": 12081,
+      "BOM_preserving_LF_sha256": "43c55d1a84b07a27cf178821255cf1bd761092ad8fc6f2b9adab65c7fe688963"
+    },
+    {
+      "path": "generated/CAPACITY_PREFLIGHT.json",
+      "bytes": 630571,
+      "raw_sha256": "f2c62f6f15b778f6401bae40c00e096c517276bc22d87beb9e19518cdb5029be",
+      "BOM_preserving_LF_bytes": 630571,
+      "BOM_preserving_LF_sha256": "f2c62f6f15b778f6401bae40c00e096c517276bc22d87beb9e19518cdb5029be"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 199857,
+      "raw_sha256": "027419a03b687e2d7e4ef5e8a98348ae96d75896311a6b59a6072606406b1c06",
+      "BOM_preserving_LF_bytes": 199856,
+      "BOM_preserving_LF_sha256": "e164add513daeec92c46e5fb003ff410fb8c414a3f0cdf554642c0209a09e25c"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 3,
+      "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "BOM_preserving_LF_bytes": 3,
+      "BOM_preserving_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 149,
+      "raw_sha256": "6a9ac9d0008db9e7287a7c394927d7eba09e19dbf45018e83fd1bcbdda8b8863",
+      "BOM_preserving_LF_bytes": 149,
+      "BOM_preserving_LF_sha256": "6a9ac9d0008db9e7287a7c394927d7eba09e19dbf45018e83fd1bcbdda8b8863"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 1139,
+      "raw_sha256": "bcf8718557a5542ce5c41928aeba782596f1ecb2534229e7594fc2ce477f7022",
+      "BOM_preserving_LF_bytes": 1139,
+      "BOM_preserving_LF_sha256": "bcf8718557a5542ce5c41928aeba782596f1ecb2534229e7594fc2ce477f7022"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_sourced_crib_affine_wheel.py --root . --out results/tier1_sourced_crib_affine_wheel_FRESH_REGEN --stage prepare",
+    "python scripts/tier1_sourced_crib_affine_wheel.py --root . --out results/tier1_sourced_crib_affine_wheel_FRESH_REGEN --stage run",
+    "python scripts/tier1_sourced_crib_affine_wheel.py --root . --out results/tier1_sourced_crib_affine_wheel_FRESH_REGEN --stage read",
+    "python scripts/tier1_sourced_crib_affine_wheel.py --root . --out results/tier1_sourced_crib_affine_wheel_FRESH_REGEN --stage finalize"
+  ],
+  "dependencies": "Python3 standard library only",
+  "control_seed": 2026101123,
+  "actual_nulls_or_optimization": 0,
+  "scope": "Only these fixed83 orders,all38 sourced windows,two groups and exact observedc1/c2 affine wheel; no broader family exclusion.",
+  "limits": [
+    "Current English source strings are not authenticated October2020 wording.",
+    "A crib match is imposed compatibility, not independent content evidence.",
+    "p=B gives repeated ciphertext; no universal no-repeat/flatness/mod101/isomorph claim.",
+    "Allnine already exposed; no blinded validation or historical supplied-word-pair credit.",
+    "Unsupported prefixes are unexecuted capacity rows, not negative cipher evidence.",
+    "Shared crib gaps duplicate evidence; deriving the same key in three messages is not independent validation.",
+    "Complete printable output and roundtrip alone would not establish coherent plaintext."
+  ]
+}

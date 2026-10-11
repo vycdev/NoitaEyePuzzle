@@ -1,0 +1,259 @@
+{
+  "schema": "affine_digraph_sourced_crib_result_v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "is_SIGNAL": false,
+  "counts": {
+    "candidate_tuples": 2204,
+    "capacity_skips": 1148,
+    "eligible_tuples": 1056,
+    "identified_nonsingular_keys": 1056,
+    "rank_deficient": 0,
+    "singular_rejects": 0,
+    "prefix_tail_overlap": 0,
+    "whole_crib_contradictions": 1056,
+    "crib_hits": 0,
+    "deduplicated_consistent_keys": 0,
+    "full_message_decodings": 0,
+    "full_decoded_characters": 0,
+    "full_readings": 0,
+    "body_readings": 0,
+    "historical_literal_word_pair_credit": 0,
+    "controls_exact_keys": 4,
+    "controls_exact_fulltexts": 4
+  },
+  "status_counts": {
+    "CAPACITY_SKIP": 1148,
+    "WHOLE_CRIB_CONTRADICTION": 1056
+  },
+  "canonical_messages_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "source_pin": {
+    "path": "scripts/tier1_sourced_crib_affine_digraph.py",
+    "bytes": 31133,
+    "sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8",
+    "canonical_LF_sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8"
+  },
+  "group_checks": [
+    {
+      "id": "G24",
+      "names": [
+        "E1",
+        "W1",
+        "E2"
+      ],
+      "shared_c1_labels": 24,
+      "verified": true,
+      "independent_evidence": false
+    },
+    {
+      "id": "G20",
+      "names": [
+        "E4",
+        "W4",
+        "E5"
+      ],
+      "shared_c1_labels": 20,
+      "verified": true,
+      "independent_evidence": false
+    }
+  ],
+  "whole_crib_known_odd_half": "checked if all prior pairs match; observed mate retained, no unknown plaintext half fitted",
+  "source_packet_unchanged": true,
+  "all29_alphabets_all38_cribs_retained": true,
+  "partial_keys_decrypted": 0,
+  "no_repeat_guarantee": false,
+  "reading": "zero displays when no complete consistent key; otherwise pending manual full/header/body inspection",
+  "limits": [
+    "Failure is scoped to this exact fixed-registry/38-source-crib/F83/digraph/frame/triple-tail tuple.",
+    "No exclusion of broader affine, Hill, alternative coordinate, framing or plaintext families.",
+    "Reencryption under a constructed key and repeated shared opening are checks, not independent readable-content evidence.",
+    "Not a published CTS implementation, independent review, null or fitted-solver reopening."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/ASSUMPTIONS.json",
+      "bytes": 3213,
+      "sha256": "0c21e48d8149f3b0a2d28f1ed1607d0a40a33b20661517b7d9ef435aa6f063af",
+      "canonical_LF_sha256": "0c21e48d8149f3b0a2d28f1ed1607d0a40a33b20661517b7d9ef435aa6f063af"
+    },
+    {
+      "path": "generated/CANONICAL_MESSAGES.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "generated/COMPLETE_CONSISTENT_KEYS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "canonical_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 31133,
+      "sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8",
+      "canonical_LF_sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8"
+    },
+    {
+      "path": "generated/EXECUTION_PROVENANCE.json",
+      "bytes": 1870,
+      "sha256": "9eed705431fcf85bbd79eed5d69b3eda53e770d800d5b15d6230bc8bb4bb94a2",
+      "canonical_LF_sha256": "9eed705431fcf85bbd79eed5d69b3eda53e770d800d5b15d6230bc8bb4bb94a2"
+    },
+    {
+      "path": "generated/FULL_DECODINGS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "canonical_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INPUT_00_AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "generated/INPUT_01_SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "generated/INPUT_02_IDEAS.md",
+      "bytes": 266727,
+      "sha256": "f4930cb5c94a3dfd8aef3ddc6a51542632ab6fb4ecc9ab5447d91bcba3735f6e",
+      "canonical_LF_sha256": "f4930cb5c94a3dfd8aef3ddc6a51542632ab6fb4ecc9ab5447d91bcba3735f6e"
+    },
+    {
+      "path": "generated/INPUT_03_research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "generated/INPUT_04_CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "generated/INPUT_05_DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "generated/INPUT_06_PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "canonical_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "generated/INPUT_07_SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "canonical_LF_sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "generated/INPUT_08_ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/INPUT_09_COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "generated/INPUT_10_SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d",
+      "canonical_LF_sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    },
+    {
+      "path": "generated/INPUT_11_INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1",
+      "canonical_LF_sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "generated/INPUT_12_RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7",
+      "canonical_LF_sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    },
+    {
+      "path": "generated/KEY_TRIAL_ROWS.json",
+      "bytes": 1497943,
+      "sha256": "a84c1cf2fb8f7c852a2788ef6b2d8e261a8244be9248baaa82c6a88244e63670",
+      "canonical_LF_sha256": "a84c1cf2fb8f7c852a2788ef6b2d8e261a8244be9248baaa82c6a88244e63670"
+    },
+    {
+      "path": "generated/PRE_EYE_SOURCE_CORRECTION.json",
+      "bytes": 653,
+      "sha256": "88f2487327767f8a5e5ada2cbb93dfd51fe406c77787a3a46fdb49071fa04ea5",
+      "canonical_LF_sha256": "88f2487327767f8a5e5ada2cbb93dfd51fe406c77787a3a46fdb49071fa04ea5"
+    },
+    {
+      "path": "generated/PRE_SCHEMA_SOURCE_v2.py",
+      "bytes": 30852,
+      "sha256": "c43bad835ed19adb5004ee68c7b038ebc8071bdbbb8cda9565dbfb99d403c53a",
+      "canonical_LF_sha256": "c43bad835ed19adb5004ee68c7b038ebc8071bdbbb8cda9565dbfb99d403c53a"
+    },
+    {
+      "path": "generated/PREPARATION_SOURCE_v1.py",
+      "bytes": 30854,
+      "sha256": "47c2ecba860f47ee889ffd6ef793025bdd9f5f66d9db1d2d48c2b1790c39e904",
+      "canonical_LF_sha256": "47c2ecba860f47ee889ffd6ef793025bdd9f5f66d9db1d2d48c2b1790c39e904"
+    },
+    {
+      "path": "generated/SCHEMA_ALIAS_CORRECTION.json",
+      "bytes": 756,
+      "sha256": "3bec6b0019d4941b930947ec153af20357e61a7fe38dd88c4b960591645af83e",
+      "canonical_LF_sha256": "3bec6b0019d4941b930947ec153af20357e61a7fe38dd88c4b960591645af83e"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_sourced_crib_affine_digraph.py --root . --input-root . --out results/affine_digraph_FRESH_REGEN --stage prepare",
+    "python scripts/tier1_sourced_crib_affine_digraph.py --root . --input-root . --out results/affine_digraph_FRESH_REGEN --stage run"
+  ],
+  "editing_and_source_provenance": {
+    "original_pre_Eye_milestone_source": {
+      "path": "generated/PRE_SCHEMA_SOURCE_v2.py",
+      "bytes": 30852,
+      "sha256": "c43bad835ed19adb5004ee68c7b038ebc8071bdbbb8cda9565dbfb99d403c53a",
+      "canonical_LF_sha256": "c43bad835ed19adb5004ee68c7b038ebc8071bdbbb8cda9565dbfb99d403c53a"
+    },
+    "initial_preparation_source": {
+      "path": "generated/PREPARATION_SOURCE_v1.py",
+      "bytes": 30854,
+      "sha256": "47c2ecba860f47ee889ffd6ef793025bdd9f5f66d9db1d2d48c2b1790c39e904",
+      "canonical_LF_sha256": "47c2ecba860f47ee889ffd6ef793025bdd9f5f66d9db1d2d48c2b1790c39e904"
+    },
+    "executed_source": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 31133,
+      "sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8",
+      "canonical_LF_sha256": "3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8"
+    },
+    "portable_script_exactly_equals_executed_snapshot": true,
+    "schema_access": "After four passing controls, before actual key computation; inspected canonical container/field names and counts. All9 already exposed; no blinding claim.",
+    "correction": "east1/west1 dictionary identifiers mapped to E1/W1. Only message-name aliases changed after schema access. No numerical labels, equations, alphabets, cribs, parameters or framing changed.",
+    "control_recheck_after_schema_change": "PASS4/4 exact keys and4/4 full plaintexts; no Eye in controls",
+    "actual_execution": "One exact crib screen under final source, 1056 complete nonsingular key derivations and contradictions; no generated full plaintext because zero whole-crib-compatible keys.",
+    "reading_credit": {
+      "full": 0,
+      "body": 0,
+      "historical_literal_word_pairs": 0
+    },
+    "duplicate_scope": "Earlier modulo82 keyword shear plus nonzero83-gap carrier is a different exact tuple; no new affine/Hill family novelty claim.",
+    "no_other_changes": true
+  }
+}

@@ -1,10 +1,114 @@
 Date: 2026-10-11 - continuing alphabet-first direct decryption; running day summary.
-Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and six crib screens with14,016 eligible checks; separate escape grammar738 parses. Crib checks add0 supplied-word pairs.
-SIGNAL today: none; complete crib keys/decryptions/reads0;4 partial coordinate compatibilities each leave66 missing entries;36 partial displays read with0 coherent uncribbed passages. Historical21,222 full outputs,144 metadata-framed bodies,216 halted-prefix diagnostics and108 reconstructed old decks read,0 coherent FI/EN; includes18,144 replay readings. No new statistical screen.
+Ideas recorded today: 2,374 additional executed literal pairs; cumulative18,963 including2,352 historical precluded pairs. Also13 exact83 memberships/29 fixed orders and eleven crib screens with47,808 eligible checks; separate escape grammar738 parses and primer-independent body addon290 fixed interpretations. Crib/body checks add0 supplied-word pairs.
+SIGNAL today: none; complete crib keys/full decryptions/reads0;4 partial coordinate compatibilities each leave66 missing entries;36 partial displays and2,610 complete conditional bodies/258,680 characters read,0 coherent uncribbed FI/EN. Historical21,222 full outputs,144 metadata-framed bodies,216 halted-prefix diagnostics and108 reconstructed old decks read,0 coherent FI/EN; includes18,144 replay readings. New body encoding correction reprinted45 displays,unique credit once. No new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
-Next: use38 prepared sourced tablet opening windows with fixed83 alphabets in complete-key crib attacks; preserve original/uppercase case and current-vs-October limits. Partial-map suffix diagnostics gave0 readable evidence. Pending82-symbol/key-only expansions paused; no user download is needed.
+Next: prioritize complete-state crib attacks for stateful/deck models using the fixed83 registry; check recorded combinations before any new run. The38 sourced windows gave33,792 contradictions across five complete-key screens, and the canonical-coordinate C-autokey body readings gave0 coherent text. Pending82-symbol/key-only expansions paused; no user download is needed.
 
 # Idea ledger
+
+October11 two direct-read extensions, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| The same ciphertext-autokey83 lag1..10 model has a primer-independent body: p[t]=(y[t]-y[t-L]) mod83 for t>=15. All29 fixed P83 orders, identity labels,c0 metadata,c1 text,header15/body carry. | The fully determined body reads as sustained Finnish/English even if none of the sourced opening guesses identifies its primer. | NOTHING:all290 fixed alphabet/lag interpretations,2,610 full conditional bodies/258,680 characters read,0 unread/coherent passages.2,610 ordinary contextual body reencryption checks pass;0 complete primers/full messages/new key or word pairs. Four fresh controls PASS. [Receipt/manifest](../results/tier1_ciphertext_autokey_bodies_20261011/RESULT.json). hashes owns the separate script/package; original sourced screen preserved. |
+| General invertible affine digraph over F83: F(x)=M*x+b, direct canonical ciphertext labels,29 fixed P83 orders/38 unchanged SOC cribs,c0 metadata,c1 pair phase0,header15/body c16 carries alignment. Earliest three affinely independent plaintext pairs derive the entire M,b. An odd final triple X0,X1,z is encoded C=F(X),D=F((z,C1)),then D0,D1,C0; no extra tail key. | A complete nonsingular crib-derived key matches every complete prefix pair and the known half of its final odd pair, then decrypts uncribbed text readably. | NOTHING:1,056 eligible complete nonsingular M,b keys all contradict;1,148 unsupported/2,204 nominal;0 rank deficiencies/singular rejects/tail overlaps/crib hits/full decryptions/reads. Four fresh exact key/plaintext controls PASS. [Receipt/source provenance](../results/tier1_sourced_crib_affine_digraph_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_digraph_20261011/KEY_TRIAL_ROWS.md). small-key owned the reassigned idle geometry checkout; length1 remains unsupported,without arbitrary patch. |
+
+Root checked the exact ledger/map before these extensions. Ciphertext-feedback
+body reads use only the current fixed registry and canonical messages after
+controls; their total is separate from crib-key checks and actual output readers
+receive exact named generated packets only. Affine digraph uses the same source
+packet/instruction/crib-note allowlist as the sourced batch below. Its triple-tail
+mode is our explicit invertible adaptation, not a claimed published algorithm or
+Noita clue; do not pad/drop an odd symbol or claim its one-symbol case exists.
+Require each opening pair to precede an odd message's stealing region. Contextual
+body reencryption prepends plaintext slot14, carries phase, then drops its first
+output. The historical modulo82 keyword-shear/nonzero-gap model is a different
+tuple. These models permit repeats and provide no universal isomorph, flatness
+or mod101 guarantee. No scorer, statistical screen, source fetch, fitted solver,
+Tier1 reviewer/freeze/map entry or historical supplied-word credit. An imposed
+crib is compatibility; sustained uncribbed text plus ordinary reencryption is
+SIGNAL. At most about one hour per family; preserve every assumption and key.
+
+Read-only body execution ownership: geometry reads P83-001..007, developer-sources
+008..014, body-reader-3 015..021 and body-reader-4 022..029, each all ten lags and
+all nine exact body strings in small untruncated batches. Their sole output
+input is hashes' named generated/BODIES.json (17,916,501 bytes,
+SHA256 2a22a68154afbf5bd16527e8edca3e12fd5fc4b450fe19ba8b53e533f3a987b9),
+plus exact instructions/ledger/alphabet registry. They do not edit files, fit
+keys, score/filter outputs, review methodology or fetch sources. Root owns
+coverage receipts; hashes owns finalizing reading metadata. These are readers
+executing the same Tier1 screen, not independent reviewers or new experiments.
+All four cohorts completed their full assigned range, preserving UTF8 and every
+body slot, with0 sustained FI/EN and0 unread. The developer-sources first batch
+had damaged console encoding and was fully reprinted/read correctly; its45
+bodies/4,460 characters receive unique credit once, with the replay recorded.
+Other cohorts needed0 reprints. This negative reading covers all possible
+primers under all290 exact canonical-coordinate/alphabet/lag/frame choices:
+no primer affects any body slot. It does not exclude arbitrary label coordinates,
+different feedback, lags/framing/alphabets, nontext plaintext or another language.
+
+October11 integration checkpoint, after computation:
+
+Affine-digraph provenance: a pre-Eye count-only source correction was retained.
+After initial controls, canonical schema inspection revealed east1/west1 names
+rather than E1/W1. The agent added identifier aliases before key computations,
+reran controls and preserved both previous sources. Final source31,133 bytes,
+SHA256 3584a09abf9bf1b727e11047cf6966e48203b3ebcc51e5deeba74e81827381c8
+matches its executed snapshot; it was not unchanged after initial Eye/schema
+access. No cipher equation, alphabet, crib, numerical label or menu changed.
+All-nine inputs were already exposed; no freeze/blind validation is claimed.
+
+Current alphabet-first crib totals:119,712 nominal rows =47,808 eligible checks
+and71,904 ineligible rows.47,804 contradictions and4 incomplete coordinate fits;
+0 consistent complete keys/full-message decryptions. The five sourced screens
+add70,528 nominal/33,792 eligible contradictions/36,736 unsupported rows; they
+retain all38 exact prefixes and56 origins,with18 source aliases adding0 trials.
+Primer-independent body reads are a separate290-interpretation execution of the
+same C-autokey settings, not2,610 independent cipher hypotheses or recovered keys.
+
+October11 sourced complete-key crib batch, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Vigenere83 with period1..10 and plaintext-autokey83 with lag1..10; identity ciphertext labels, all29 fixed P83 orders and all38 unchanged SOC source prefixes. c0 metadata,c1 text phase0,header15/body c16 carries clock,reset primer per message. | First L residuals identify the complete primer; the remaining whole source window satisfies periodicity or plaintext feedback, then the uncribbed suffix reads coherently. | NOTHING:10,560 eligible contradictions per family;21,120 combined/22,960 unsupported rows/44,080 nominal.63,360 message-specific primer derivations;0 consistent keys/decryptions/reads. Four fresh exact controls per family PASS;2,560 checks have less than two full periods, with exact remaining constraints recorded. [Receipt/manifest](../results/tier1_sourced_crib_periodic_20261011/RESULT.json), [every period/lag tuple](../results/tier1_sourced_crib_periodic_20261011/KEY_TRIAL_ROWS.md). geometry owns the isolated script/package; this changes sourced cribs/case, not the original eight-guess equations. |
+| Ciphertext-autokey83 with lag1..10, c[t]=p[t]+k[t] mod83; k[t]=primer[t] initially, then c[t-L]. Identity labels, all29 P83 orders/all38 SOC prefixes; c0 metadata,c1 text phase0,header15/body carry,reset per message. | The first L residuals identify a complete primer and all remaining source characters equal the fixed ciphertext-difference readout; uncribbed text under that key is coherent. | NOTHING:10,560 eligible contradictions/11,480 unsupported/22,040 nominal;31,680 message checks and414,240 post-primer constraints.10,560 derived key instances/8,302 distinct before filtering,0 consistent keys/decryptions/reads. Four fresh exact primer/plaintext controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_ciphertext_autokey_20261011/RESULT.json), [every lag tuple](../results/tier1_sourced_crib_ciphertext_autokey_20261011/KEY_TRIAL_ROWS.md). hashes owns the isolated script/package; no free coordinates or word-dictionary credit. |
+| Affine83 wheel p[t]=A*(c[t+2]-c[t+1])+B mod83, nonzero A; all29 P83/all38 SOC prefixes, c0 metadata,c1 observed initial wheel state,c2 first text,header14/body c16 carries previous label,reset at observed c1. | Earliest distinct raw crib gaps identify A,B; every other whole-window character agrees, then the complete all-nine decoder reads coherently. | NOTHING:1,056 eligible contradictions/1,148 unsupported/2,204 nominal;3,168 message-specific A/B derivations,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads.1,055 first contradictions at c4,one at c5. Four fresh exact controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_affine_wheel_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_wheel_20261011/KEY_TRIAL_ROWS.md). codebooks owns the isolated script/package; c2/no-V differs from earlier c1/V framing. |
+
+Root owns main docs/import/Git. Every implementation has the exact allowlist:
+current AGENTS/SOLVE_GOAL/IDEAS and research-map; named CRIB_ATTACK_PLAN,
+DECRYPTION_ASSUMPTIONS, PLAINTEXT_ALPHABETS and SOURCED_OPENING_CRIBS notes;
+results/plaintext_alphabets_20261011/ALPHABETS.json;
+results/sourced_opening_cribs_20261011/{COMPACT_PREFIXES.json,SOURCE_INSTANCES.json,
+INPUTS.json,RESULT.json}; canonical data/derived/messages.json only after
+meaningful arithmetic, framing and four fresh key/plaintext controls. Prior
+named pure-math implementation sources may be read only to confirm equations;
+no old module import/execution or old output/truth packet. Root checked the
+exact ledger/map for overlap first. No new alphabet/key dictionary/source fetch,
+offset/sign menu, null/p-value/scorer/fitted solver/free coordinates, Tier1
+freeze/reviewer/map node, historical supplied-word credit or private input.
+At most about1hour per family. Full assumptions/actual numerical keys and
+contradictions go in manifest-pinned generated records; compact tables group
+only presentation, preserving every period/lag row. Source-prefix aliases have
+already been deduplicated, retaining all56 source origins. A consistent imposed
+source window is compatibility, not independent plaintext confirmation.
+Deduplicate successful complete keys before all-nine decoding, ordinary full
+and carried-body reencryption, then actually read every surviving output.
+Unidentified/rank-deficient or unsupported rows stay UNCLEAR with0 full decode.
+These ordinary83 models permit repeats: no universal no-repeat, flatness,
+mod101 or actual-isomorph explanation is claimed. Short13-character source
+windows do not supply two cycles for every L; record the actual constrained
+slots instead of claiming two-cycle evidence. All-nine inputs remain exposed.
+
+Integration note: sourced-periodic preparation also read/hashed the exact named
+results/crib_preflight_20261011/RESULT.json (15,612 bytes; the exact metadata pin
+is preserved in sourced-periodic INPUTS.json),
+outside this batch's narrowed list. Access was size/raw/LF SHA metadata only,
+after fresh controls and before the new canonical Eye read; no JSON parsing or
+header content was consumed. The agent confirmed this deviation; its original
+INPUTS/source remain preserved. No truth/private packet was accessed or blind
+validation claimed. The other two sourced packages report no extra paths.
+For compressed ciphertext-autokey ATTEMPTS, the manifest's raw SHA/size is
+authoritative; text-LF fields there have no meaning for binary gzip data.
 
 October11 next known-plaintext batch, recorded before computation:
 

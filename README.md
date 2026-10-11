@@ -17,20 +17,18 @@ not evidence of the author's alphabet; all families use the same
 [fixed registry](results/plaintext_alphabets_20261011/ALPHABETS.json).
 
 The [crib preflight](notes/CRIB_ATTACK_PLAN.md) confirms shared runs of24/20
-labels after c0 in E1/W1/E2 and E4/W4/E5; body-only overlaps are9/5. Eight
-generated Finnish/English openings feed analytical Vigenere83 and
-plaintext-autokey83 attacks with periods/lags1..10. Framing explicitly treats
-c0 as metadata and c1 as plaintext phase0. Each attempt records its cipher,
+labels after c0 in E1/W1/E2 and E4/W4/E5; body-only overlaps are9/5. Generated
+Finnish/English openings and38 [sourced tablet prefixes](notes/SOURCED_OPENING_CRIBS.md)
+feed analytical key derivation under explicit framing. Each attempt records its cipher,
 adaptation, alphabet, derivation, actual key and framing using the
 [assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
 is a compatibility hit; readable uncribbed text supplies decryption evidence.
-Five screens are complete: Vigenere, plaintext-autokey, affine
-ciphertext-autokey, a prefix-coded wheel and a LUMIKKI-derived Chaocipher
-rotation. **13,888 eligible combinations,0 consistent crib keys**;34,832 other
-rows were ineligible. Four exact recovery controls passed per family. No
-candidate qualified for full-message decryption. The prefix-coded wheel also
-fails a necessary grammar check at every one of its82 multipliers across the
-nine complete messages; that closes only its exact code/coordinates/framing.
+The first five screens give13,888 eligible checks and0 consistent keys. Five
+sourced screens add33,792 eligible contradictions under Vigenere, plaintext
+autokey, ciphertext autokey, a c2-framed affine wheel and affine digraphs. Four exact recovery
+controls passed per family. No candidate qualified for full-message decryption.
+The prefix-coded wheel also fails its necessary grammar at every one of its82
+multipliers across all nine; this closes only its exact code/coordinates/framing.
 The [ledger](notes/IDEAS.md) links every assumption tuple, derived key,
 contradiction and regeneration receipt. Unknown ciphertext coordinates remain
 a separate identifiability problem; no missing key entries are guessed.
@@ -38,10 +36,12 @@ An [arbitrary-coordinate crib screen](results/tier1_crib_coordinate_cycles_20261
 adds128 eligible checks:124 contradictions and four partial compatibilities
 for the same imposed phrase. Each assigns17 labels and leaves66! coordinate
 permutations; none supplies a complete decoder. All36 partial suffix displays
-were read, with0 coherent uncribbed passages. The next input is a
-[38-prefix tablet packet](notes/SOURCED_OPENING_CRIBS.md), preserving original
-and uppercase case. Its current English wording is unauthenticated for October;
-it provides no Finnish text or decryption evidence. These negatives
+were read, with0 coherent uncribbed passages. The sourced packet preserves
+original and uppercase case; its current English wording is unauthenticated for
+October and supplies no Finnish text. All2,610 primer-independent ciphertext-autokey
+bodies were read, with0 coherent FI/EN and0 unread; this covers every primer for
+the exact29 alphabet/ten-lag/body-framing choices. Complete crib keys remain0.
+These negatives
 apply only to the recorded combinations; the puzzle and broader search remain
 active.
 

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "prepared_utc": "2026-10-11T16:26:16.555958+00:00",
+  "owned_paths": [
+    "scripts/tier1_ciphertext_autokey_bodies.py",
+    "results/tier1_ciphertext_autokey_bodies_20261011/"
+  ],
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "data/derived/messages.json",
+    "scripts/tier1_sourced_crib_ciphertext_autokey.py",
+    "results/tier1_sourced_crib_ciphertext_autokey_20261011/RESULT.json"
+  ],
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "raw_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "BOM_preserving_LF_bytes": 10655,
+      "BOM_preserving_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "raw_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "BOM_preserving_LF_bytes": 19642,
+      "BOM_preserving_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 265033,
+      "raw_sha256": "b0dbb909230b061850d7d9140a11d53610e2aa483747ae6deafca6847722c8a3",
+      "BOM_preserving_LF_bytes": 265033,
+      "BOM_preserving_LF_sha256": "b0dbb909230b061850d7d9140a11d53610e2aa483747ae6deafca6847722c8a3"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "raw_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "BOM_preserving_LF_bytes": 567890,
+      "BOM_preserving_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "BOM_preserving_LF_bytes": 78202,
+      "BOM_preserving_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    }
+  ],
+  "original_preserved_pins": [
+    {
+      "path": "scripts/tier1_sourced_crib_ciphertext_autokey.py",
+      "bytes": 24419,
+      "raw_sha256": "0510860cca6f54061eaf73880519a9cff8248834a5736c8a2a89ed7769eb32d3",
+      "BOM_preserving_LF_bytes": 24419,
+      "BOM_preserving_LF_sha256": "0510860cca6f54061eaf73880519a9cff8248834a5736c8a2a89ed7769eb32d3"
+    },
+    {
+      "path": "results/tier1_sourced_crib_ciphertext_autokey_20261011/RESULT.json",
+      "bytes": 7492,
+      "raw_sha256": "e738c61f7d3ed78f6cc77d1fa5a2b34d0ef6ea432eec904cf1375e73a812619d",
+      "BOM_preserving_LF_bytes": 7492,
+      "BOM_preserving_LF_sha256": "e738c61f7d3ed78f6cc77d1fa5a2b34d0ef6ea432eec904cf1375e73a812619d"
+    }
+  ],
+  "expected_Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_ciphertext_autokey_bodies.py",
+    "bytes": 15811,
+    "raw_sha256": "caff86b886c717383b1d74aa0a96ab3cf949125ceef6b56e1cef6294d6d79d6f",
+    "BOM_preserving_LF_bytes": 15811,
+    "BOM_preserving_LF_sha256": "caff86b886c717383b1d74aa0a96ab3cf949125ceef6b56e1cef6294d6d79d6f"
+  },
+  "executed_source": "generated/EXECUTED_SOURCE.py",
+  "equation": "p[t]=(y[t]-y[t-L])%83 for every t>=15, L=1..10; y[t]=c[t+1]",
+  "frame": {
+    "direction": "canonical forward",
+    "cipher_coordinates": "identity labels0..82",
+    "c0": "ignored metadata",
+    "first_text_cipher_index": 1,
+    "first_text_phase": 0,
+    "header_cipher_indices": "1..15",
+    "header_text_slots": 15,
+    "header_plaintext_claim": "none; not derived/rendered in this body-only add-on",
+    "body_first_cipher_index": 16,
+    "body_first_text_phase": 15,
+    "body_context": "actual observed full y=c[1:], including c1..c15 header ciphertext; no reset",
+    "message_reset": "hypothetical common primer at c1 per original message, but no primer supplied/derived here",
+    "body_end_rule": "every c16..last retained, one character per label, no padding/drop",
+    "ordinary_positions": "all83 residues are ordinary; case/punctuation/space unchanged"
+  },
+  "lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "alphabet_ids": [
+    "P83-001",
+    "P83-002",
+    "P83-003",
+    "P83-004",
+    "P83-005",
+    "P83-006",
+    "P83-007",
+    "P83-008",
+    "P83-009",
+    "P83-010",
+    "P83-011",
+    "P83-012",
+    "P83-013",
+    "P83-014",
+    "P83-015",
+    "P83-016",
+    "P83-017",
+    "P83-018",
+    "P83-019",
+    "P83-020",
+    "P83-021",
+    "P83-022",
+    "P83-023",
+    "P83-024",
+    "P83-025",
+    "P83-026",
+    "P83-027",
+    "P83-028",
+    "P83-029"
+  ],
+  "menu": "29 fixed P83 x10 fixed lags x9 labelled bodies",
+  "new_cipher_hypotheses": 0,
+  "new_key_derivations": 0,
+  "new_word_pairs": 0,
+  "controls": "PASS",
+  "fresh_differing_primer_controls": 4,
+  "Eye_access_before_body_controls": 0,
+  "known_prior_access": "Original sourced screen used allnine; this add-on is not fresh/blind input.",
+  "limits": [
+    "Separate primer-independent body add-on to the exact fixed83 ciphertext-autokey screen; original source/result stay unchanged.",
+    "The first15 ciphertext events are context, not a claimed plaintext header or recovered primer.",
+    "No complete primer/key/full-message decryption or ordinary full-message reencryption is claimed.",
+    "Context-body reencryption starts from actual observed prior header ciphertext, not invented plaintext/header/key.",
+    "All83 positions are ordinary, so imposed character validity is not SIGNAL. Sustained readable uncribbed FI/EN is required.",
+    "The family permits adjacent repeats and explains neither universal no-repeat,flatness,mod101 nor actual isomorphs.",
+    "The same10 numerical body vectors are rendered under29 fixed alphabets; this is290 fixed interpretations, not2610 independent cipher hypotheses.",
+    "Zero new cipher hypotheses,key derivations,supplied-word pairs or historical-word credit; no arbitrary coordinates,extra lag/alphabet/frame/key menu.",
+    "Allnine already exposed. Synthetic controls are implementation checks, not blind recovery or an independent review.",
+    "No scorer/null/p-value,sourcefetch,old-module execution,private fixture,run_all,native code,freeze,reviewer or map node.",
+    "Only actually emitted/read labelled bodies may receive reading credit; computed/unread displays remain UNCLEAR."
+  ]
+}

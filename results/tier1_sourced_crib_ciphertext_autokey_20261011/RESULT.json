@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "counts": {
+    "nominal_attempts": 22040,
+    "eligible_attempts": 10560,
+    "unsupported_attempts": 11480,
+    "whole_window_capacity_skips": 0,
+    "message_constraint_checks": 31680,
+    "feedback_constraints_checked": 414240,
+    "eligible_complete_key_instances": 10560,
+    "distinct_complete_keys_before_crib_filter": 8302,
+    "whole_group_crib_hits": 0,
+    "deduplicated_candidate_keys": 0,
+    "successful_key_alias_attempts": 0,
+    "all9_candidate_sets": 0,
+    "full_candidate_decryptions": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_carried_body_reencryptions": 0,
+    "first_failure_cipher_index_histogram": {
+      "2": 1046,
+      "3": 1057,
+      "4": 1063,
+      "5": 1038,
+      "6": 1070,
+      "7": 1049,
+      "8": 1061,
+      "9": 1049,
+      "10": 1058,
+      "11": 1057,
+      "12": 12
+    },
+    "historical_supplied_word_pair_credit": 0,
+    "source_changes_after_Eye": "none",
+    "actually_read_candidate_sets": 0,
+    "actually_read_full_outputs": 0
+  },
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_sourced_crib_ciphertext_autokey.py",
+    "bytes": 24419,
+    "raw_sha256": "0510860cca6f54061eaf73880519a9cff8248834a5736c8a2a89ed7769eb32d3",
+    "BOM_preserving_LF_bytes": 24419,
+    "BOM_preserving_LF_sha256": "0510860cca6f54061eaf73880519a9cff8248834a5736c8a2a89ed7769eb32d3"
+  },
+  "source_changes_after_Eye": "none; matches pre-Eye snapshot",
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "family": "identity-coordinate ciphertext-autokey83",
+  "equation": "y[t]=(p[t]+k[t])%83; k[t]=primer[t] if t<L else y[t-L]",
+  "frame": {
+    "direction": "canonical forward",
+    "ciphertext_coordinates": "identity literal labels0..82",
+    "c0": "ignored metadata, not text or feedback",
+    "first_text_cipher_index": 1,
+    "first_text_phase": 0,
+    "header_cipher_indices": "1..15",
+    "header_text_slots": 15,
+    "body_first_cipher_index": 16,
+    "body_first_text_phase": 15,
+    "body_feedback": "same full y=c[1:] at absolute t>=15; no reset",
+    "message_reset": "same complete primer at c1 per original message",
+    "padding": "none",
+    "terminal_rule": "one ordinary plaintext symbol per observed label c1 onward",
+    "spaces_case_punctuation": "unchanged exact ordered P83; preserve case,marks,spaces and source-window boundaries",
+    "reserved_positions": [],
+    "unsupported_rule": "skip whole prefix, no repair"
+  },
+  "controls": "PASS, four exact fresh supplied-primer/fulltext recoveries",
+  "nominal_menu": "29 alphabets x38 sourced prefix strings x2 groups x10 lags",
+  "all_attempt_assumptions_and_keys": "generated/ATTEMPTS.jsonl.gz",
+  "compact_rows": "KEY_TRIAL_ROWS.md",
+  "limits": [
+    "Current English tablet field prefixes have October XML-reference provenance, not authenticated October2020 wording; no Finnish source column.",
+    "Every SOC prefix/case/window is unchanged. A partial final word is a predeclared source slice, not evidence for a recovered word.",
+    "All83 plaintext positions are ordinary. This fixed83 adaptation is not a Noita-authored rule.",
+    "The initialL crib slots identify the complete primer but are imposed, not independent verification; all remaining n-L equations are recorded.",
+    "Short13-symbol windows do not provide two cycles for larger lags; no two-cycle claim or new lag selection.",
+    "Identical ciphertext openings reuse the same constraints, not three independent plaintext confirmations.",
+    "This family permits adjacent ciphertext repeats; no universal no-repeat,flatness,mod101 or actual-isomorph explanation.",
+    "No free label permutation,keyword dictionary,source fetch,old-module execution,fitted solver,scorer,null,p-value,freeze,reviewer or map node.",
+    "All nine messages were already exposed; synthetic controls are implementation checks, not blind validation or unknown-key recovery calibration.",
+    "NOTHING closes only the exact tested alphabet/source-prefix/group/lag tuple. Unsupported capacity rows remain UNCLEAR.",
+    "Zero historical supplied-word-pair credit. Crib compatibility is separate from substantive coherent uncribbed FI/EN and ordinary reencryption."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 24419,
+      "raw_sha256": "0510860cca6f54061eaf73880519a9cff8248834a5736c8a2a89ed7769eb32d3",
+      "BOM_preserving_LF_bytes": 24419,
+      "BOM_preserving_LF_sha256": "0510860cca6f54061eaf73880519a9cff8248834a5736c8a2a89ed7769eb32d3"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 9868,
+      "raw_sha256": "50da285f25487f001acc71eb93277f98ea3a61398cbc3cc61da799369033db5b",
+      "BOM_preserving_LF_bytes": 9868,
+      "BOM_preserving_LF_sha256": "50da285f25487f001acc71eb93277f98ea3a61398cbc3cc61da799369033db5b"
+    },
+    {
+      "path": "generated/DECLARED_MENU.json",
+      "bytes": 103437,
+      "raw_sha256": "7182adb80185235c8d1f7173ad08a7b2df02412766023ad808678ef50ee3a1e4",
+      "BOM_preserving_LF_bytes": 103437,
+      "BOM_preserving_LF_sha256": "7182adb80185235c8d1f7173ad08a7b2df02412766023ad808678ef50ee3a1e4"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 1779202,
+      "raw_sha256": "3fbb2f907bb188f8796e8aba15d3680442dd8c8664d33e21a9b26a8f396c50d8",
+      "BOM_preserving_LF_bytes": 1779182,
+      "BOM_preserving_LF_sha256": "0ba79f178405161baa28b33426ab6adba132409f1645903af9cb8ccf3c7a2ba4"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 3,
+      "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "BOM_preserving_LF_bytes": 3,
+      "BOM_preserving_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 168,
+      "raw_sha256": "d5b41875cc241c414aa6f94563d7daf380d71bf75f315948c59f51831d61623f",
+      "BOM_preserving_LF_bytes": 168,
+      "BOM_preserving_LF_sha256": "d5b41875cc241c414aa6f94563d7daf380d71bf75f315948c59f51831d61623f"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 852,
+      "raw_sha256": "bde196c6ecb90169224eef1fef098dad816bd518817929e4a10054e2176859fb",
+      "BOM_preserving_LF_bytes": 852,
+      "BOM_preserving_LF_sha256": "bde196c6ecb90169224eef1fef098dad816bd518817929e4a10054e2176859fb"
+    }
+  ],
+  "dependencies": "Python3 standard library only; no external sources or old project module execution",
+  "regeneration": [
+    "python -X utf8 scripts/tier1_sourced_crib_ciphertext_autokey.py --root . --out results/tier1_sourced_crib_ciphertext_autokey_20261011 --stage prepare",
+    "python -X utf8 scripts/tier1_sourced_crib_ciphertext_autokey.py --root . --out results/tier1_sourced_crib_ciphertext_autokey_20261011 --stage run",
+    "python -X utf8 scripts/tier1_sourced_crib_ciphertext_autokey.py --root . --out results/tier1_sourced_crib_ciphertext_autokey_20261011 --stage show",
+    "python -X utf8 scripts/tier1_sourced_crib_ciphertext_autokey.py --root . --out results/tier1_sourced_crib_ciphertext_autokey_20261011 --stage finalize"
+  ],
+  "reading_regeneration": "show does not mark. Surviving keys require actual full/header/body reading and explicit mark before finalize; empty candidate set claims0 reads."
+}

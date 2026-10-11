@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "counts": {
+    "nominal_attempts": 44080,
+    "capacity_skips": 22960,
+    "eligible_attempts": 21120,
+    "message_key_derivations": 63360,
+    "contradictory_attempts": 21120,
+    "group_crib_hits": 0,
+    "hit_aliases": 0,
+    "unique_complete_keys": 0,
+    "short_window_checks_without_two_full_periods": 2560,
+    "all9_decryption_sets": 0,
+    "message_decryptions": 0,
+    "decoded_text_slots": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_context_body_reencryptions": 0,
+    "all9_sets_actually_read": 0,
+    "full_header15_body_outputs_read": 0,
+    "unread_complete_keys": 0,
+    "coherent_passages": 0,
+    "historical_supplied_word_pair_credit": 0
+  },
+  "family_counts": {
+    "vigenere": {
+      "nominal_attempts": 22040,
+      "capacity_skips": 11480,
+      "eligible_attempts": 10560,
+      "message_key_derivations": 31680,
+      "contradictory_attempts": 10560,
+      "group_crib_hits": 0,
+      "hit_aliases": 0,
+      "unique_complete_keys": 0,
+      "short_window_checks_without_two_full_periods": 1280,
+      "all9_decryption_sets": 0,
+      "message_decryptions": 0,
+      "decoded_text_slots": 0,
+      "ordinary_full_reencryptions": 0,
+      "ordinary_context_body_reencryptions": 0
+    },
+    "plaintext_autokey": {
+      "nominal_attempts": 22040,
+      "capacity_skips": 11480,
+      "eligible_attempts": 10560,
+      "message_key_derivations": 31680,
+      "contradictory_attempts": 10560,
+      "group_crib_hits": 0,
+      "hit_aliases": 0,
+      "unique_complete_keys": 0,
+      "short_window_checks_without_two_full_periods": 1280,
+      "all9_decryption_sets": 0,
+      "message_decryptions": 0,
+      "decoded_text_slots": 0,
+      "ordinary_full_reencryptions": 0,
+      "ordinary_context_body_reencryptions": 0
+    }
+  },
+  "inspection": {
+    "read_candidate_ids": [],
+    "coherent_candidate_ids": [],
+    "assessment": "No consistent complete source-window key; zero outputs to inspect."
+  },
+  "frame": {
+    "cipher_coordinates": "identity literal0..82",
+    "direction": "canonical forward",
+    "metadata_cipher_indices": [
+      0
+    ],
+    "metadata_rule": "c0 ignored; no IV contribution",
+    "first_text_cipher_index": 1,
+    "first_text_phase": 0,
+    "header_cipher_indices": "1..15",
+    "header_text_slots": "0..14",
+    "body_first_cipher_index": 16,
+    "body_first_text_slot": 15,
+    "reset": "same complete key/primer per original message at c1",
+    "carry": "periodic clock15 or complete plaintext history; no body reset",
+    "padding": "none",
+    "dropped_text_slots": 0,
+    "tail": "one exact fixed-registry character per cipher event",
+    "case_space_punctuation": "exact prepared sourced string; no normalization or repairs by decoder"
+  },
+  "equations": {
+    "vigenere": "y[t]=p[t]+key[t mod L] mod83; y[t]=c[t+1]",
+    "plaintext_autokey": "y[t]=p[t]+(primer[t] if t<L else p[t-L]) mod83; y[t]=c[t+1]"
+  },
+  "registry_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+  "source_packet_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_sourced_crib_periodic.py",
+    "bytes": 33927,
+    "raw_sha256": "1ad2e7842eccb0cbbc95ffb57b0d4cb292f1b7dcc9c99067744a410330328a22",
+    "BOM_preserving_LF_bytes": 33927,
+    "BOM_preserving_LF_sha256": "1ad2e7842eccb0cbbc95ffb57b0d4cb292f1b7dcc9c99067744a410330328a22"
+  },
+  "source_changes_after_Eye": "none; source matches pre-Eye executed snapshot",
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "BOM_preserving_LF_bytes": 834847,
+    "BOM_preserving_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "controls": {
+    "status": "PASS",
+    "fresh_exact_key_plaintext_recoveries_per_family": 4,
+    "limits": "Known numerical implementation controls, no blind/fitted solver gate."
+  },
+  "source_pool": {
+    "distinct_prefixes": 38,
+    "source_origins": 56,
+    "duplicate_origins_not_executed": 18,
+    "case": "Exact prepared NFC original-case or NFC-uppercase prefix; decoder performs no case/whitespace/escape repair"
+  },
+  "complete_assumptions": "generated/ASSUMPTIONS.json; each individual attempt resolves family/alphabet/crib/group/frame by exact IDs",
+  "actual_key_rows": "generated/ATTEMPTS.jsonl.gz",
+  "compact_grouped_table": "KEY_TRIAL_ROWS.md",
+  "presentation_rows": 4408,
+  "scope": "Only two fixed identity-coordinate83 families, periods/lags1..10, all29 registry orders and unchanged38 sourced whole prefixes in A24/B20. No broader family exclusion.",
+  "limits": [
+    "No prepared-string repair: original/uppercase case, spaces,punctuation,backslash and exact19-bound source slice retained.",
+    "Current English wording with OctoberXML provenance is not authenticated October2020 wording; no Finnish source column.",
+    "Short13 windows identifyL10 primer but add only3 validation slots; no two-cycle evidence claim.",
+    "Identical openings repeat imposed constraints tautologically. CRIB HIT is compatibility, not readable uncribbed plaintext.",
+    "Neither ordinary83 model guarantees no repeats, flatness/mod101 or actual isomorphs; no Noita-authorship claim.",
+    "All9 exposed; no blind/freshmessage9 claim, optimizer, free coordinates, scorer/null/p-value, historical module execution, reviewer/freeze/map node.",
+    "Source aliases were deduplicated before decoding;18 duplicate origins receive0 additional trial credit. Original eight-guess receipts unchanged."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 33927,
+      "raw_sha256": "1ad2e7842eccb0cbbc95ffb57b0d4cb292f1b7dcc9c99067744a410330328a22",
+      "BOM_preserving_LF_bytes": 33927,
+      "BOM_preserving_LF_sha256": "1ad2e7842eccb0cbbc95ffb57b0d4cb292f1b7dcc9c99067744a410330328a22"
+    },
+    {
+      "path": "generated/ASSUMPTIONS.json",
+      "bytes": 226335,
+      "raw_sha256": "97c5fc1c3214fc852139452821ee39f54b73fec6190f8f13d87c1d6259c72dc1",
+      "BOM_preserving_LF_bytes": 226335,
+      "BOM_preserving_LF_sha256": "97c5fc1c3214fc852139452821ee39f54b73fec6190f8f13d87c1d6259c72dc1"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 5152,
+      "raw_sha256": "b3aaa2ac5dfd3f8fce12801b85ca5a60618d967f9b50bcf138fbaf9ec4a69700",
+      "BOM_preserving_LF_bytes": 5152,
+      "BOM_preserving_LF_sha256": "b3aaa2ac5dfd3f8fce12801b85ca5a60618d967f9b50bcf138fbaf9ec4a69700"
+    },
+    {
+      "path": "generated/CAPACITY_PREFLIGHT.json",
+      "bytes": 525315,
+      "raw_sha256": "dcdc70ac4650296b81cc6a94ab1c2d8496e847c3cb718eb85357d6690c152ccd",
+      "BOM_preserving_LF_bytes": 525315,
+      "BOM_preserving_LF_sha256": "dcdc70ac4650296b81cc6a94ab1c2d8496e847c3cb718eb85357d6690c152ccd"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 853646,
+      "raw_sha256": "7c58e36c49f2bd01d2f5c9a0aa09bc5bc8bec9776262df086872caa4231aad37"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 3,
+      "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "BOM_preserving_LF_bytes": 3,
+      "BOM_preserving_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 149,
+      "raw_sha256": "fda05bcc55723eb7207f09bd86137710c54d0a8e4ba7e5f0c3bdf25cea148ab9",
+      "BOM_preserving_LF_bytes": 149,
+      "BOM_preserving_LF_sha256": "fda05bcc55723eb7207f09bd86137710c54d0a8e4ba7e5f0c3bdf25cea148ab9"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 2065,
+      "raw_sha256": "d7196e51bcb691a0f1e58db6a42a0d2de7b60dea7fbe2162a586d6e139fd2352",
+      "BOM_preserving_LF_bytes": 2065,
+      "BOM_preserving_LF_sha256": "d7196e51bcb691a0f1e58db6a42a0d2de7b60dea7fbe2162a586d6e139fd2352"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_sourced_crib_periodic.py --root <ROOT> --out <FRESH_OUT> --stage prepare",
+    "python scripts/tier1_sourced_crib_periodic.py --root <ROOT> --out <FRESH_OUT> --stage run",
+    "python scripts/tier1_sourced_crib_periodic.py --root <ROOT> --out <FRESH_OUT> --stage read",
+    "python scripts/tier1_sourced_crib_periodic.py --root <ROOT> --out <FRESH_OUT> --stage finalize"
+  ],
+  "dependencies": "Python3 standard library only"
+}
