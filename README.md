@@ -9,14 +9,15 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,947 executed variant/key pairs**.
-The latest batch tested Four-square-style LUMIKKI, eight lore words with a
-Chameleon substitution table, and KOLMISILMÄ with separate packet-deck and
-self-organizing tree rules. These four constructions add11 literal pairs.
-All27 full outputs and72 metadata-framed bodies were read; none contains coherent
-Finnish or English. Ordinary full/body re-encryption passes. These results
-reject the literal pairs only; printability and roundtrips are expected.
-The packet deck deliberately maps A-B-A returns to SPACE; that fit is built in.
+Supplied-key trials now total **18,963 executed variant/key pairs**.
+The latest batch tested eight lore words each with Mirdek-style two-pile
+feedback and a Gromark-style running key:16 new literal pairs,144 full/header/
+body outputs read,0 coherent Finnish or English. Ordinary full/body
+re-encryption and both published26-letter control examples pass. Our82-symbol
+alphabets and83-symbol carriers remain invented adaptations, with no Noita
+selection claim. These results reject the literal recipes only; printability
+and roundtrips are expected. Earlier packet-deck A-B-A returns to SPACE were
+deliberately built in, rather than new evidence.
 Dictionary reading is complete for **1,162/1,162 constructions under one fixed
 cyclic-autokey setting**:10,458 outputs read,0 coherent text. The latest634
 constructions add5,706 readings and zero new cipher/key pairs. Other47 menu

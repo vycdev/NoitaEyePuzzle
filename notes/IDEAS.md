@@ -1,10 +1,123 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,358 additional executed literal pairs; cumulative 18,947, including 2,352 historical precluded pairs. Latest: one Four-square LUMIKKI, eight Chameleon lore, one equal-packet and one splay-tree KOLMISILMÄ pair; zero-execution preclusions stay separate.
-SIGNAL today: none; 21,078 full outputs, 144 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
+Ideas recorded today: 2,374 additional executed literal pairs; cumulative 18,963, including 2,352 historical precluded pairs. Mirdek and Gromark add16 pairs/144 fully read outputs; zero-execution preclusions stay separate.
+SIGNAL today: none; 21,222 full outputs, 144 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 18,144 readings of previously executed pairs; no new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. One cyclic fixed-setting coverage1162/1162,0 unread; other47 variants remain separately bounded.
-Next: identify a distinct mechanism or justified key expansion rather than extend failed word lists alone. One key-music source member inspected separately from the69-member potion check; LC/AP generation remains unlocated. No user download is needed.
+Next: preflight uninspected two-word progressive-cipher pairs from the original lore starters under one existing rule; no extra key runs. LC/AP generation remains unlocated; no user download is needed.
 
 # Idea ledger
+
+October11 second published-cipher attempt, recorded before computation:
+
+| Hypothesis / independent keys | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| One lore word supplies a Gromark-style columnar alphabet and decimal running primer;1 word. | Coherent FI/EN plus ordinary full/carried-body reencryption. | NOTHING:8 distinct pairs/1 rule each;72 FULL/header15/BODY read,0 coherent/UNKNOWN/aliases/capacity skips;72 ordinary full and72 carried-body checks. Column ranks supply the first5 primer digits; the published neighboring-digit recurrence masks a complete82 table, whose outputs become nonzero83 gaps. c0 metadata/header15/body c16 carries the clock. [Eight literal rows](../results/tier1_gromark_gap_20261011/KEY_TRIAL_ROWS.md). |
+
+Primary baseline: [ACA Gromark specification and worked vector](https://www.cryptogram.org/downloads/aca.info/ciphers/Gromark.pdf).
+Its parsed text gives ENIGMA, primer23452 and cipher alphabet
+AJRXEBKSYGFPVIDOUMHQWNCLTZ. Verify the original26-letter vector before Eye:
+THEREAREUPTOTENSUBSTITUTESPERLETTER -> NFYCKBTIJCNWZYCACJNAYNLQPWWSTWPJQFL.
+The PDF screenshot call supplied no usable pixels here; the text/vector are
+the checked source, without a visual-verification claim. No Noita source
+selects Gromark. It differs from earlier periodic masks and plaintext-feedback
+lags: the mask here grows from its own consecutive numeric digits, independent
+of plaintext, and the keyword alphabet is column-transposed rather than simply
+keyword-prefixed. The earlier Fibonacci bit-code parser is a different test.
+
+Exact adaptation: P is pinned sorted82. W=stable unique NFC-uppercase word;
+T=W+unused P. Write T row-major in width len(W), then read each column top-down
+in increasing codepoint order of its W character, skipping missing bottom
+cells, to obtain C82. Let a[j]=1-based alphabetical rank of W[j]; take first5
+a[j] mod10 as the primer. All8 starters have at least5 distinct characters;
+shorter words would be capacity-only, with no fallback. For t>=5 set
+k[t]=(k[t-5]+k[t-4]) mod10. Encode p=P.index(text), e=C[(p+k[t]) mod82],
+q=P.index(e), then c=(previous+1+q) mod83. Decode difference d, require1..82,
+e=P[d-1], p=(C.index(e)-k[t]) mod82. Reset each message; c0 metadata/header15
+consumes k[0..14]; body c16 keeps absolute clock15. No transmitted primer,
+trailing digit, padding, CRC selector, alternate alphabet/phase/sign/clock menu.
+The primer derivation,82 alphabet and83 carrier are our hypotheses, not the
+original protocol. Equal aligned inner states admit outer translations only;
+no universal actual-isomorph, flatness, mod101 or authorship claim.
+
+Geometry owns only scripts/tier1_gromark_gap.py and
+results/tier1_gromark_gap_20261011/ in its existing isolated worktree. Exact
+inputs: instructions/ledger/map, pinned Hutton P assignment, pinned pure
+keyword normalize helper and original first8 key entries, parent-supplied ACA
+control strings and canonical Eye packet only after controls. Check published
+alphabet/running-key/vector, independent ragged-column oracles/inverses,
+all82 substitutions, running stream/index/carry, known FI/EN/reset/empty/full/
+body and invalid gap halts. Deduplicate exact(C,primer,P,frame) before runs;
+aliases stay0 execution. All-nine exposed. Read all72 outputs for8 distinct
+tuples if eligible; at most1hour, no score/null/fitting/reviewer/map. Root owns
+docs/import/Git. Unknown-key solvers remain stopped.
+
+October11 new published-hand-cipher attempt, recorded before computation:
+
+| Hypothesis / independent keys | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| One lore word keys Mirdek-style two-pile plaintext feedback;1 word. | Sustained coherent FI/EN plus ordinary full/carried-body reencryption. | NOTHING:8 distinct pairs/1 rule each;72 FULL/header15/BODY read,0 coherent/invalid/UNKNOWN/aliases;72 ordinary full and72 carried-body checks. Two identical canonical82 piles, word keying and one complete mixing pass; emitted position1..82 becomes a nonzero identity83 gap. c0 metadata; header15 decoded, body c16 carries all three piles. No random IV/padding/alphabet/phase menu. [Eight literal rows](../results/tier1_mirdek_gap_20261011/KEY_TRIAL_ROWS.md). |
+
+Primary source: [Mirdek description](https://www.ciphergoth.org/crypto/mirdek/description.html)
+and [worked example](https://www.ciphergoth.org/crypto/mirdek/example.html).
+The published26-letter core will be checked with KEYPHRASE, its given25-letter
+IV and PLAINTEXTX -> OYNYGIMYOE. The author describes count cuts, alternating
+prefix deals and keying/mixing. It is a historical hand cipher; no Noita source
+selects it. Our82 inventory, sorted rather than random right pile, no padding
+and83 distance carrier are declared inventions, not the published protocol.
+
+Exact adaptation: P is pinned sorted82. Initially L=R=[0..81], discard empty;
+R is displayed in face-up order but its drawn top is R.pop(). Put each drawn
+v at discard front and rotate L left by v+1. If that draw exhausts R, make
+R=old L, L=discard, discard empty, and immediately draw/cut once more. Keying
+per normalized word character: count-cut, then search that character in L.
+Search at index r-1 replaces L with its tail plus reversed alternate prefix
+piles, target pile first. Equivalently for prefix t=L[:r], concatenate
+L[r:]+t[-1::-2]+t[-2::-2]. For mixing set new L=discard+R, new R=old L,
+discard empty; pop all82 new R cards into discard, applying searches by each
+card identity to L without count cuts. Finally R=L, L=discard, discard empty.
+
+Every text event count-cuts, finds the plaintext card in L, emits its position
+r (1..82), then performs that prefix deal. Wire c=(previous+r) mod83; inverse
+uses observed difference r, then reads L[r-1] and makes the same deal. Unknown
+gap0 halts without repair. Reset the keyed piles per original message, c0 is
+public initial previous label; body carries all decoded header moves. Check
+the published26 control, independent prefix-deal inverses/oracles,82-cycle
+exhaustion swaps, FI/EN/empty/full/body/reset controls, all83 reach/no repeats.
+Conditional outer translations need equal inner entry state and phase; no
+universal actual-isomorph, flatness, mod101 or author claim.
+
+Codebook agent owns only scripts/tier1_mirdek_gap.py and
+results/tier1_mirdek_gap_20261011/ in its existing isolated worktree. Exact
+input allowlist: AGENTS/SOLVE_GOAL/this ledger/map, pinned Hutton P assignment,
+pinned keyword normalize helper and first8 key entries, these parent-supplied
+primary control strings, and canonical messages only after controls. All-nine
+inputs already exposed. One rule,8 rows, all72 outputs actually read, at most
+about1hour. No downloaded-source execution, score/null/fitting/reviewer/map.
+Root owns documentation/import/Git. Previous goal turn was PROGRESS: four
+completed constructions/11 new pairs and one source inspection committed as
+5b60422; no solution was claimed.
+
+Completed October11 receipts: [Mirdek](../results/tier1_mirdek_gap_20261011/RESULT.json)
+and [Gromark](../results/tier1_gromark_gap_20261011/RESULT.json). Each independently
+tested the same8 original words under its one recorded recipe:16 new pairs,
+144 full/header15/carried-body outputs actually read,0 coherent passages.
+Each family has8,216 full plaintext slots,1,080 header slots and7,136 body
+slots; c0 metadata is excluded. All144 ordinary full and144 carried-body
+reencryptions pass, separately from numeric gap-wire replay. Both published26
+worked vectors and independent known-key controls pass; executed source
+snapshots are unchanged after Eye access. These validate implementations,
+not the invented82 inventory/83 carrier as an Eye explanation. No statistical
+test, fitted recovery, reviewer, research-map node or family exclusion.
+The Gromark aggregate inspection sentence was corrected from All18 to All72;
+four original18-output batch records, counts, source and transcripts remain
+unchanged. This clerical fix adds no experiment or reading credit.
+
+Next prospective preflight: root's read-only planner may inspect only the
+instructions/ledger/map and the named compact original unequal-Chaocipher
+and carried-header receipts/rows. Identify existing, uninspected two-word
+LUMIKKI/original-starter tuples and select one existing rule before output
+access. No generated transcript/source access, tests, edits or extra settings
+are authorized by this preflight; no new execution credit. This prioritizes
+reading already computed low-key attempts over adding words or recipes.
 
 October11 next direct screens, scope recorded before computation:
 

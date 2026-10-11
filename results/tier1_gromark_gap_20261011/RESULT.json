@@ -1,0 +1,479 @@
+{
+  "schema": "tier1_gromark_gap_result_v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "numerical_line": "8 distinct new pairs/1 rule each;72 FULL/header15/BODY read;coherent=0;UNKNOWN=0;ordinary full/body=72/72;aliases/capacity=0/0",
+  "method": {
+    "rule": "gromark82_columnrank_primer_identity_gap83_v1",
+    "keyword": "First8 unchanged public starter literals, NFC uppercase normalization",
+    "P": "Pinned Hutton Unicode-sorted82 inventory",
+    "C": "Stable unique word W plus unused P; row-major width len(W), columns top-down in codepoint order of W chars, no padding",
+    "primer": "First5 one-based column ranks modulo10; distinct-word width<5 capacity-skipped with no fallback",
+    "running_key": "First5 primer digits; k[t]=(k[t-5]+k[t-4]) mod10 for t>=5",
+    "encode": "p=P.index(text);e=C[(p+k[t])mod82];q=P.index(e);c=(previous+1+q)mod83",
+    "decode": "d=(c-previous)mod83; require1..82;e=P[d-1];p=(C.index(e)-k[t])mod82",
+    "invalid": "Zero gap INVALID_HALT, remainder STATE_UNKNOWN; no transition repair/drop/resynchronization",
+    "frame": "Full forward, c0 metadata; reset once/message; c1..c15 header uses clock0..14; body c16 uses clock15 carried previous c15",
+    "complexity": "One independently supplied word derives both alphabet/primer; one rule/key, exact tuple aliases0 new executions",
+    "source_limits": "Column construction/neighbor-digit recurrence source-backed. Derived primer/82 alphabet/83 carrier invented. No original82 protocol/Noita/authorship/flatness/mod101/universal actual-isomorph claim",
+    "isomorph_limit": "Outer translations only for equal inner alphabet/running-key state/phase",
+    "success": "Sustained coherent FI/EN with ordinary full/carried-body from-text reencryption; expected printability/roundtrip/chance words not SIGNAL"
+  },
+  "counts": {
+    "outputs": 72,
+    "full_plaintext_slots": 8216,
+    "header15_slots": 1080,
+    "body_slots": 7136,
+    "metadata_c0_slots_excluded_from_text": 72,
+    "INVALID_HALT": 0,
+    "STATE_UNKNOWN": 0,
+    "UNKNOWN_full": 0,
+    "UNKNOWN_header15": 0,
+    "UNKNOWN_body": 0,
+    "ordinary_full_reencryptions": 72,
+    "ordinary_carried_body_reencryptions": 72,
+    "numeric_full_gap_wire_replays": 72,
+    "numeric_carried_body_gap_wire_replays": 72,
+    "carried_decode_suffix_matches": 72,
+    "candidate_literal_words": 8,
+    "new_executed_family_literal_pairs": 8,
+    "rules_per_executed_key": 1,
+    "alias_candidates_zero_execution": 0,
+    "capacity_candidates_zero_execution": 0,
+    "manually_read_keys": 8,
+    "manually_read_FULL": 72,
+    "manually_read_header15": 72,
+    "manually_read_carried_BODY": 72,
+    "unread_executed_keys": 0,
+    "coherent_key_passages": 0
+  },
+  "per_key": {
+    "K0001": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "05d79e3405b043bee89f3b4943748b60993b5b9e583d8639d2a6cc65b0aa9f8e"
+    },
+    "K0002": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "a6e4b20b3bc9b5eb04a22185194a517546d582750e4d8571ce38278a48ee13dd"
+    },
+    "K0003": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "4541e2b8b40f70d0c1a1e34d3469a2904888c9d8db49932db34f43be8c5f6dca"
+    },
+    "K0004": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "6c5667f9e36426e22ad297415c4f12433d78f3f0d069bc6d86fc16ad40a0fa82"
+    },
+    "K0005": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "7adb72717e40243f1bc2ba0235dfefcee8eb3fb11a3682a3ec4ea3e68de41431"
+    },
+    "K0006": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "544edbfe042a5c5bfff273be563b0a7c3abe9e174a738ab17053cd5630bc87cc"
+    },
+    "K0007": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "63d28549e73ee8fe84422325fa3b2fbd6fd11abfaac73b553e50a9c45d2ad0e3"
+    },
+    "K0008": {
+      "status": "NOTHING",
+      "new_executions": 1,
+      "independently_supplied_keys": 1,
+      "read_FULL": 9,
+      "read_header15": 9,
+      "read_BODY": 9,
+      "counts": {
+        "outputs": 9,
+        "full_plaintext_slots": 1027,
+        "header15_slots": 135,
+        "body_slots": 892,
+        "metadata_c0_slots_excluded_from_text": 9,
+        "INVALID_HALT": 0,
+        "STATE_UNKNOWN": 0,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header15": 0,
+        "UNKNOWN_body": 0,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "numeric_full_gap_wire_replays": 9,
+        "numeric_carried_body_gap_wire_replays": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "fingerprint": "4b7ab0a1cef6ea7deb67ffd6fdc3fbff092838d28ca35ccf129cfe0c60ca77f6"
+    }
+  },
+  "inspection": {
+    "schema": "gromark_gap_inspection_v1",
+    "read_key_ids": [
+      "K0001",
+      "K0002",
+      "K0003",
+      "K0004",
+      "K0005",
+      "K0006",
+      "K0007",
+      "K0008"
+    ],
+    "coherent_key_ids": [],
+    "assessment": "All72 FULL/header15/carried BODY outputs read verbatim; random-looking mixed case, numbers and punctuation,0 sustained coherent Finnish or English passages.",
+    "transcript_pin": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 426702,
+      "sha256": "f29326a6fe93595f834293e4de38e3234e61018f27c48140cfe71c8fe24f3c0e",
+      "canonical_LF_bytes": 426702,
+      "canonical_LF_sha256": "f29326a6fe93595f834293e4de38e3234e61018f27c48140cfe71c8fe24f3c0e"
+    },
+    "manual_batches": [
+      {
+        "key_ids": [
+          "K0001",
+          "K0002"
+        ],
+        "assessment": "All18 FULL/header15/carried BODY outputs read verbatim; random-looking mixed characters,0 sustained coherent Finnish or English passages.",
+        "read_scope": "All9 FULL/header15/carried BODY strings per marked key reached context and were read verbatim"
+      },
+      {
+        "key_ids": [
+          "K0003",
+          "K0004"
+        ],
+        "assessment": "All18 FULL/header15/carried BODY outputs read verbatim; isolated chance fragments only,0 sustained coherent Finnish or English passages.",
+        "read_scope": "All9 FULL/header15/carried BODY strings per marked key reached context and were read verbatim"
+      },
+      {
+        "key_ids": [
+          "K0005",
+          "K0006"
+        ],
+        "assessment": "All18 FULL/header15/carried BODY outputs read verbatim; occasional chance fragments including Bob,0 sustained coherent Finnish or English passages.",
+        "read_scope": "All9 FULL/header15/carried BODY strings per marked key reached context and were read verbatim"
+      },
+      {
+        "key_ids": [
+          "K0007",
+          "K0008"
+        ],
+        "assessment": "All18 FULL/header15/carried BODY outputs read verbatim; random-looking mixed case, numbers and punctuation,0 sustained coherent Finnish or English passages.",
+        "read_scope": "All9 FULL/header15/carried BODY strings per marked key reached context and were read verbatim"
+      }
+    ]
+  },
+  "controls": {
+    "status": "PASS_BEFORE_EYE",
+    "ACA_original26_alphabet_colranks_runningkey_cipher_vector": true,
+    "ACA_control_length": 35,
+    "source23452_vs_adaptation26435_distinct": true,
+    "independent_column_and_inverse_cases": 8,
+    "all82_substitution_inverse_cases": 6560,
+    "known_full_roundtrips": 56,
+    "known_header15_carried_body_roundtrips": 56,
+    "all83_IV_translation_cases": 664,
+    "recurrence_257_digit_oracle_each_key": true,
+    "ABA_all_nonzero_gaps_empty_reset_invalid_halt": true,
+    "limits": "Known-key controls not recovery; translations conditional on same alphabet/running-key state/clock"
+  },
+  "ACA_control_source": {
+    "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/Gromark.pdf",
+    "access": "Parent-supplied primary PDF parsed-text control; no usable screenshot pixels; no new fetch or visual-check claim",
+    "P": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "keyword": "ENIGMA",
+    "column_ranks": "264351",
+    "C": "AJRXEBKSYGFPVIDOUMHQWNCLTZ",
+    "explicit_source_primer": "23452",
+    "running_key": "23452579772664982037023072537978066",
+    "plaintext": "THEREAREUPTOTENSUBSTITUTESPERLETTER",
+    "ciphertext": "NFYCKBTIJCNWZYCACJNAYNLQPWWSTWPJQFL",
+    "limit": "Published26 baseline has independently supplied23452 primer. Adaptation's first5 column ranks gives26435 and is NOT the source primer"
+  },
+  "duplicate_preflight": {
+    "ledger": "Only queued exact Gromark proposal before execution, no completed exact trial",
+    "map": "0 Gromark occurrences",
+    "nearest": "Periodic keyword mask repeats keyword; lag-L feedback uses plaintext; Fibonacci bit parser parses digit classes. This has autonomous neighboring decimal digits and column-transposed alphabet"
+  },
+  "source_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_bytes": 8778,
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_bytes": 17936,
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 232608,
+      "sha256": "d3b6b0bbad0b2ea08678e921bcab76511cf74afd88a84dc8bcf475372bb37c18",
+      "canonical_LF_bytes": 232608,
+      "canonical_LF_sha256": "d3b6b0bbad0b2ea08678e921bcab76511cf74afd88a84dc8bcf475372bb37c18"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_bytes": 567890,
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "scripts/tier1_hutton_gap.py",
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e",
+      "canonical_LF_bytes": 12428,
+      "canonical_LF_sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    },
+    {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_bytes": 21034,
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_bytes": 765762,
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "canonical_LF_bytes": 834847,
+      "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "execution_source_before_Eye": {
+    "path": "scripts/tier1_gromark_gap.py",
+    "bytes": 36983,
+    "sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35",
+    "canonical_LF_bytes": 36983,
+    "canonical_LF_sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35"
+  },
+  "post_Eye_source_edits": [],
+  "limits": [
+    "Only8 literal words/one rule, all9 previously exposed; negative is not family exclusion",
+    "No new source fetch/usable source screenshot; primary26 text vector provided by parent and reproduced",
+    "Column/decimal recurrence source-backed, keyword-derived primer/82 book/gap83 carrier invented",
+    "No transmitted primer/checkdigit/padding/alternate clock/frame/label alphabet/sign/seed menu",
+    "Outer translations conditional on equal inner state/phase, not universal actual isomorphs",
+    "Printability and known-key roundtrip expected; no score/null/p-value/fit/reviewer/freeze/map/authorship/flatness/mod101 claim",
+    "Zero gap explicit INVALID_HALT, unavailable remainder not repaired; wire replay distinct from ordinary character proof"
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 36983,
+      "sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35",
+      "canonical_LF_bytes": 36983,
+      "canonical_LF_sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35"
+    },
+    {
+      "path": "generated/PURE_INPUT_DEFINITIONS.py",
+      "bytes": 235,
+      "sha256": "8f583f87125208e6404d3920ed466e983faf3ed88bdec5581aaf147a98a8352f",
+      "canonical_LF_bytes": 235,
+      "canonical_LF_sha256": "8f583f87125208e6404d3920ed466e983faf3ed88bdec5581aaf147a98a8352f"
+    },
+    {
+      "path": "generated/CONFIGS.json",
+      "bytes": 8574,
+      "sha256": "509ef644f4efd39e223ec58df4e2d4ecd971a5445f061b09b33b730fa2c5643a",
+      "canonical_LF_bytes": 8574,
+      "canonical_LF_sha256": "509ef644f4efd39e223ec58df4e2d4ecd971a5445f061b09b33b730fa2c5643a"
+    },
+    {
+      "path": "generated/SOURCE_AND_CONTROLS.json",
+      "bytes": 1590,
+      "sha256": "d5aa1ca310f6e83d7440b4cf68e4f65dfdf1019f8521aba14ba7f5d7300d2709",
+      "canonical_LF_bytes": 1590,
+      "canonical_LF_sha256": "d5aa1ca310f6e83d7440b4cf68e4f65dfdf1019f8521aba14ba7f5d7300d2709"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 426702,
+      "sha256": "f29326a6fe93595f834293e4de38e3234e61018f27c48140cfe71c8fe24f3c0e",
+      "canonical_LF_bytes": 426702,
+      "canonical_LF_sha256": "f29326a6fe93595f834293e4de38e3234e61018f27c48140cfe71c8fe24f3c0e"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 2132,
+      "sha256": "67f54a39850ff59f57c7fc270edf10efc269f1a50cc0635e6dcdb925b9f7a13e",
+      "canonical_LF_bytes": 2132,
+      "canonical_LF_sha256": "67f54a39850ff59f57c7fc270edf10efc269f1a50cc0635e6dcdb925b9f7a13e"
+    }
+  ],
+  "regenerate": [
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage prepare",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage run",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage read --keys K0001 K0002",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage read --keys K0003 K0004",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage read --keys K0005 K0006",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage read --keys K0007 K0008",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage mark --keys K0001 K0002 K0003 K0004 K0005 K0006 K0007 K0008 --assessment \"All72 FULL/header15/carried BODY outputs actually read;0 sustained coherent FI/EN.\"",
+    "python scripts/tier1_gromark_gap.py --root . --out FRESH_AUTHORIZED_OUTPUT_DIRECTORY --stage finalize"
+  ],
+  "regenerate_placeholder": "Replace FRESH_AUTHORIZED_OUTPUT_DIRECTORY with a new empty authorized directory; never overwrite this receipt",
+  "dependencies": "Python3 standard library; pinned P assignment/normalize AST only"
+}

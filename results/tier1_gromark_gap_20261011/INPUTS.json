@@ -1,0 +1,145 @@
+{
+  "schema": "tier1_gromark_gap_inputs_v1",
+  "date": "2026-10-11",
+  "stage": "ONE_RUN_COMPLETED",
+  "root": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle",
+  "owned_paths": [
+    "scripts/tier1_gromark_gap.py",
+    "results/tier1_gromark_gap_20261011/**"
+  ],
+  "allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_hutton_gap.py",
+    "scripts/tier1_keyword_autokey.py",
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "data/derived/messages.json"
+  ],
+  "public_control": {
+    "url": "https://www.cryptogram.org/downloads/aca.info/ciphers/Gromark.pdf",
+    "access": "Parent-supplied primary PDF parsed-text control; no usable screenshot pixels; no new fetch or visual-check claim",
+    "P": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "keyword": "ENIGMA",
+    "column_ranks": "264351",
+    "C": "AJRXEBKSYGFPVIDOUMHQWNCLTZ",
+    "explicit_source_primer": "23452",
+    "running_key": "23452579772664982037023072537978066",
+    "plaintext": "THEREAREUPTOTENSUBSTITUTESPERLETTER",
+    "ciphertext": "NFYCKBTIJCNWZYCACJNAYNLQPWWSTWPJQFL",
+    "limit": "Published26 baseline has independently supplied23452 primer. Adaptation's first5 column ranks gives26435 and is NOT the source primer"
+  },
+  "input_pins_before_Eye": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_bytes": 8778,
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_bytes": 17936,
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 232608,
+      "sha256": "d3b6b0bbad0b2ea08678e921bcab76511cf74afd88a84dc8bcf475372bb37c18",
+      "canonical_LF_bytes": 232608,
+      "canonical_LF_sha256": "d3b6b0bbad0b2ea08678e921bcab76511cf74afd88a84dc8bcf475372bb37c18"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_bytes": 567890,
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "scripts/tier1_hutton_gap.py",
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e",
+      "canonical_LF_bytes": 12428,
+      "canonical_LF_sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    },
+    {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_bytes": 21034,
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_bytes": 765762,
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    }
+  ],
+  "pure_AST_only": {
+    "Hutton": [
+      "P assignment, standard-library ascii_letters/digits namespace"
+    ],
+    "keyword_helper": [
+      "normalize"
+    ],
+    "AST_pins": {
+      "P_assignment_AST_sha256": "415123c4d22946a2b111abedddbd70a229eaa5031ce9ec0b4c481ae634a14258",
+      "normalize_AST_sha256": "4244e2ed1eda2332f4e386e3cc5f9f391387f036fe9956003cf5d4f5a9e4813a"
+    }
+  },
+  "execution_source_before_Eye": {
+    "path": "scripts/tier1_gromark_gap.py",
+    "bytes": 36983,
+    "sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35",
+    "canonical_LF_bytes": 36983,
+    "canonical_LF_sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35"
+  },
+  "Eye_access": "Only after successful controls/pinned unchanged source; eligible exact configs only",
+  "duplicate_preflight": {
+    "ledger": "Only queued exact Gromark proposal before execution, no completed exact trial",
+    "map": "0 Gromark occurrences",
+    "nearest": "Periodic keyword mask repeats keyword; lag-L feedback uses plaintext; Fibonacci bit parser parses digit classes. This has autonomous neighboring decimal digits and column-transposed alphabet"
+  },
+  "method": {
+    "rule": "gromark82_columnrank_primer_identity_gap83_v1",
+    "keyword": "First8 unchanged public starter literals, NFC uppercase normalization",
+    "P": "Pinned Hutton Unicode-sorted82 inventory",
+    "C": "Stable unique word W plus unused P; row-major width len(W), columns top-down in codepoint order of W chars, no padding",
+    "primer": "First5 one-based column ranks modulo10; distinct-word width<5 capacity-skipped with no fallback",
+    "running_key": "First5 primer digits; k[t]=(k[t-5]+k[t-4]) mod10 for t>=5",
+    "encode": "p=P.index(text);e=C[(p+k[t])mod82];q=P.index(e);c=(previous+1+q)mod83",
+    "decode": "d=(c-previous)mod83; require1..82;e=P[d-1];p=(C.index(e)-k[t])mod82",
+    "invalid": "Zero gap INVALID_HALT, remainder STATE_UNKNOWN; no transition repair/drop/resynchronization",
+    "frame": "Full forward, c0 metadata; reset once/message; c1..c15 header uses clock0..14; body c16 uses clock15 carried previous c15",
+    "complexity": "One independently supplied word derives both alphabet/primer; one rule/key, exact tuple aliases0 new executions",
+    "source_limits": "Column construction/neighbor-digit recurrence source-backed. Derived primer/82 alphabet/83 carrier invented. No original82 protocol/Noita/authorship/flatness/mod101/universal actual-isomorph claim",
+    "isomorph_limit": "Outer translations only for equal inner alphabet/running-key state/phase",
+    "success": "Sustained coherent FI/EN with ordinary full/carried-body from-text reencryption; expected printability/roundtrip/chance words not SIGNAL"
+  },
+  "source_capacity_and_alias_counts": {
+    "candidate_keywords": 8,
+    "eligible_distinct_rules": 8,
+    "aliases": 0,
+    "capacity_skips": 0
+  },
+  "privacy": "Exact paths only; no private fixture/raw/truth/scratch scans, project module imports, old CLI, source/game/native/downloaded-code execution",
+  "all9_exposed": true,
+  "dependencies": "Python3 standard library only; supplied-key controls not recovery",
+  "execution_stages": [
+    "prepare (no Eye access)",
+    "run once, all eligible keys x9"
+  ],
+  "Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_bytes": 834847,
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  }
+}
