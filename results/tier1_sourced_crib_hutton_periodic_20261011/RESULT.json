@@ -1,0 +1,313 @@
+{
+  "schema": "periodic_hutton_sourced_result_v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "is_SIGNAL": false,
+  "counts": {
+    "nominal": 53360,
+    "unsupported_characters": 28240,
+    "shared_window_too_long": 440,
+    "complete_key_derivations": 24680,
+    "unidentified": 0,
+    "whole_crib_contradictions": 24680,
+    "crib_hits": 0,
+    "post_key_constraints": 326260,
+    "fewer_than_two_cycles": 2728,
+    "deduplicated_consistent_keys": 0,
+    "full_message_decodings": 0,
+    "decoded_characters": 0,
+    "full_readings": 0,
+    "header_readings": 0,
+    "body_readings": 0,
+    "new_supplied_word_pairs": 0
+  },
+  "by_provenance": {
+    "SOURCE": {
+      "nominal": 44080,
+      "unsupported_characters": 22960,
+      "shared_window_too_long": 0,
+      "complete_key_derivations": 21120,
+      "unidentified": 0,
+      "whole_crib_contradictions": 21120,
+      "crib_hits": 0,
+      "post_key_constraints": 276160,
+      "fewer_than_two_cycles": 2560
+    },
+    "GENERATED_GUESS": {
+      "nominal": 9280,
+      "unsupported_characters": 5280,
+      "shared_window_too_long": 440,
+      "complete_key_derivations": 3560,
+      "unidentified": 0,
+      "whole_crib_contradictions": 3560,
+      "crib_hits": 0,
+      "post_key_constraints": 50100,
+      "fewer_than_two_cycles": 168
+    }
+  },
+  "by_version": {
+    "1": {
+      "nominal": 26680,
+      "unsupported_characters": 14120,
+      "shared_window_too_long": 220,
+      "complete_key_derivations": 12340,
+      "unidentified": 0,
+      "whole_crib_contradictions": 12340,
+      "crib_hits": 0,
+      "post_key_constraints": 163130,
+      "fewer_than_two_cycles": 1364
+    },
+    "2": {
+      "nominal": 26680,
+      "unsupported_characters": 14120,
+      "shared_window_too_long": 220,
+      "complete_key_derivations": 12340,
+      "unidentified": 0,
+      "whole_crib_contradictions": 12340,
+      "crib_hits": 0,
+      "post_key_constraints": 163130,
+      "fewer_than_two_cycles": 1364
+    }
+  },
+  "canonical_messages_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "executed_source": {
+    "path": "scripts/tier1_sourced_crib_hutton_periodic.py",
+    "bytes": 34932,
+    "sha256": "c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34",
+    "canonical_LF_sha256": "c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34"
+  },
+  "source_exactly_matches_executed_snapshot": true,
+  "post_prepare_source_changes": false,
+  "aliases_predeclared": true,
+  "group_checks": [
+    {
+      "group": "G24",
+      "names": [
+        "E1",
+        "W1",
+        "E2"
+      ],
+      "shared_c1_labels": 24,
+      "verified": true,
+      "independent_key_confirmation": false
+    },
+    {
+      "group": "G20",
+      "names": [
+        "E4",
+        "W4",
+        "E5"
+      ],
+      "shared_c1_labels": 20,
+      "verified": true,
+      "independent_key_confirmation": false
+    }
+  ],
+  "assumptions": {
+    "cipher": "fixed-P direct83 periodic shift-and-swap, Hutton-style adaptation",
+    "versions": {
+      "1": "s=(1+k[t modL])mod83",
+      "2": "s=(2+k[t modL]+vP(currentbook[0]))mod83"
+    },
+    "initial_book": "exact fixed registry P83 order, unrotated, no keyword mixing",
+    "key": "unknown complete periodic keyword in P83, period1..10; no supplied keyword",
+    "supplied_keyword_count": 0,
+    "unknown_deck_entries": 0,
+    "derivation": "known p/C: x=index_book(p),y=index_book(P[C]); k=y-x-1(v1) or y-x-2-vP(book[0])(v2),mod83 before swapping x/y",
+    "trajectory": "known plaintext and ciphertext determine all swap states independently of keyword",
+    "identification": "firstL residuals identify all key positions when m>=L; m-L remaining equality constraints; m<L stays UNIDENTIFIED and not decoded",
+    "key_characters": "K[j]=P[derived residue], unchanged case/space/punctuation; no lore or lexical filtering",
+    "verification": "entire unchanged crib residual consistency plus ordinary crib encode/decode for any passing key",
+    "primitive_key_dedup": "only true cyclic divisor repetition of complete key; retain different infinite continuations that fit same short prefix; preserve aliases",
+    "version1_alias": "alternative2+k is constant key-renaming alias, not another model/test",
+    "alphabet": "all29 unchanged ordered P83 inventories; no capacity repairs",
+    "cribs": "all38 unchanged SOC current English tablet windows plus exactly eight previously declared G01..G08 normalized FI/EN guesses",
+    "source_separation": "SOURCE and GENERATED counts/provenance separate; all56 SOC origins retained through pinned source packet",
+    "source_limit": "SOC wording is current English linked to October XML, not authenticated October2020; G cribs are generated guesses, not quotes",
+    "capacity": "unsupported characters and G03/G04 groupG20 overlength remain explicit; no trimming/padding/substitution",
+    "coordinates": "unchanged literal ciphertext labels0..82 and plaintext P indices",
+    "encoder": "before swap, x=index_book(p),y=(x+s)mod83; emit index_P(book[y]); swap x/y",
+    "inverse": "before swap, y=index_book(P[c]),x=(y-s)mod83; emit book[x]; swap x/y",
+    "frame": "c0_metadata_c1_event0_header15_body_clock15_carry_reset_P",
+    "reset": "initial exactP and keyword phase0 per message, same key across messages",
+    "header_body": "c1..c15 text at clocks0..14; body c16 at clock15 carries book/key phase, no reset",
+    "endings": "one text character per label; empty/singleton/odd lengths defined without padding or tail patch",
+    "body_reencryption": "replay decoded first15 header characters to obtain complete book and clock15, then encode decoded body unchanged",
+    "groups": [
+      {
+        "id": "G24",
+        "names": [
+          "E1",
+          "W1",
+          "E2"
+        ],
+        "shared_c1_labels": 24
+      },
+      {
+        "id": "G20",
+        "names": [
+          "E4",
+          "W4",
+          "E5"
+        ],
+        "shared_c1_labels": 20
+      }
+    ],
+    "evidence_limit": "imposed crib and repeated identical group prefixes give compatibility, not independent plaintext confirmation",
+    "structure_limit": "no universal no-repeat, arbitrary label-isomorphism, flatness or mod101 guarantee; per-state83-symbol bijection permits ABA/repeats",
+    "overlap": "new fixed-P/unknown-periodic-K tuple; old supplied-LUMIKKI mixed-book/rho and82-symbol gap-carrier trials retain scope",
+    "success": "complete whole-crib key is CRIB HIT; sustained coherent uncribbed FI/EN plus ordinary full reencryption is SIGNAL",
+    "safeguards": "no fitted solver/free entries, scorer/null/p-value, source fetch/old code execution, independent review or historical supplied-key credit; all9 exposed"
+  },
+  "all_fixed_inputs_retained": true,
+  "reading": "zero full-output credit if no compatible complete key; otherwise manual full/header/body reading pending",
+  "limits": [
+    "Only this fixed-P/direct83/version1or2/period1..10/exact46crib/frame tuple is screened.",
+    "Imposed cribs and identical shared openings are reused constraints, not independent confirmation.",
+    "Short windows identify complete keys but need not provide two full cycles; actualm-L is recorded.",
+    "No unknown initial deck, coordinate fit, scorer/null, broader-family exclusion or supplied-word-pair credit."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/ASSUMPTIONS.json",
+      "bytes": 3676,
+      "sha256": "bc54a5d99d600df4cabe7b3ebf54b62c934ce880cfd49a3df1d7ba5b5ee39046",
+      "canonical_LF_sha256": "bc54a5d99d600df4cabe7b3ebf54b62c934ce880cfd49a3df1d7ba5b5ee39046"
+    },
+    {
+      "path": "generated/CANONICAL_MESSAGES.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+      "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "generated/COMPLETE_CONSISTENT_KEYS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "canonical_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/EXACT_CRIBS.json",
+      "bytes": 235698,
+      "sha256": "4d30fba206a1418575f784220fbe37423180402939f90511157f7abfda44f39a",
+      "canonical_LF_sha256": "4d30fba206a1418575f784220fbe37423180402939f90511157f7abfda44f39a"
+    },
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 34932,
+      "sha256": "c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34",
+      "canonical_LF_sha256": "c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34"
+    },
+    {
+      "path": "generated/FIXED_BOOKS.json",
+      "bytes": 32308,
+      "sha256": "e7e4605b56a5896b93a24e1cd5779f01796f01ae2a4bd8e7edb668a776c51c58",
+      "canonical_LF_sha256": "e7e4605b56a5896b93a24e1cd5779f01796f01ae2a4bd8e7edb668a776c51c58"
+    },
+    {
+      "path": "generated/FULL_DECODINGS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "canonical_LF_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/INPUT_00_AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174",
+      "canonical_LF_sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "generated/INPUT_01_SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b",
+      "canonical_LF_sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "generated/INPUT_02_IDEAS.md",
+      "bytes": 278671,
+      "sha256": "0bf8b9ae03fe0b4eaaae1a070054add9ff921f3d554d416934d9ef8cd3ccdfae",
+      "canonical_LF_sha256": "0bf8b9ae03fe0b4eaaae1a070054add9ff921f3d554d416934d9ef8cd3ccdfae"
+    },
+    {
+      "path": "generated/INPUT_03_research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "generated/INPUT_04_CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "generated/INPUT_05_DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "generated/INPUT_06_PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746",
+      "canonical_LF_sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "generated/INPUT_07_SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "canonical_LF_sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "generated/INPUT_08_ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "generated/INPUT_09_COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "generated/INPUT_10_SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d",
+      "canonical_LF_sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    },
+    {
+      "path": "generated/INPUT_11_INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1",
+      "canonical_LF_sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "generated/INPUT_12_RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7",
+      "canonical_LF_sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    },
+    {
+      "path": "generated/KEY_TRIAL_ROWS.json",
+      "bytes": 28637792,
+      "sha256": "8cd8789d4c4b833b251ec41377f427745201fa58c791df06d97731486656ebaa",
+      "canonical_LF_sha256": "8cd8789d4c4b833b251ec41377f427745201fa58c791df06d97731486656ebaa"
+    },
+    {
+      "path": "generated/KNOWN_CRIB_TRAJECTORIES.json",
+      "bytes": 4488365,
+      "sha256": "4b83cd0e3ad28fe4abeeed9c502c95523cae0ceafa5ebb55471fcc7353c61c2d",
+      "canonical_LF_sha256": "4b83cd0e3ad28fe4abeeed9c502c95523cae0ceafa5ebb55471fcc7353c61c2d"
+    }
+  ],
+  "regeneration": [
+    "python scripts/tier1_sourced_crib_hutton_periodic.py --root . --input-root . --out results/hutton_periodic_FRESH_REGEN --stage prepare",
+    "python scripts/tier1_sourced_crib_hutton_periodic.py --root . --input-root . --out results/hutton_periodic_FRESH_REGEN --stage run"
+  ]
+}

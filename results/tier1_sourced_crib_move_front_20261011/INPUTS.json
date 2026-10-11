@@ -1,0 +1,153 @@
+{
+  "schema": "sourced_crib_front83_inputs_v1",
+  "prepared_UTC": "2026-10-11T17:24:59.854301+00:00",
+  "owned_paths": [
+    "scripts/tier1_sourced_crib_move_front.py",
+    "results/tier1_sourced_crib_move_front_20261011/"
+  ],
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_sourced_crib_move_front.py",
+    "bytes": 44954,
+    "sha256": "6af8f262834fedde53e703d19429e2bc77d42174a0efa5d95ad411fae62be727",
+    "raw_is_canonical_LF": true,
+    "canonical_LF_sha256": "6af8f262834fedde53e703d19429e2bc77d42174a0efa5d95ad411fae62be727"
+  },
+  "executed_snapshot": "generated/EXECUTED_SOURCE.py",
+  "rule": {
+    "family": "Existing fixed-depth-insertion-deck at depth0; standard MTF,not a new cipher family.",
+    "keyword": "LUMIKKI",
+    "alphabet": "All29 unchanged fixed83 registry orders; no character/order repair.",
+    "initial_book": "A=stableunique(LUMIKKI+P);Dbase=[index_P(x) for x in A].",
+    "left_rotation": "D_rho[v]=Dbase[(v+rho)%83].",
+    "encryption": "v=index_P(p);C=D[v];remove selected card and prepend at0.",
+    "decryption": "v=index_D(C);p=P[v];remove observed card and prepend at0.",
+    "key_derivation": "rho=(index_Dbase(c1)-index_P(crib[0]))%83; no free deck entries.",
+    "key_rule_for_group": "Derive per message and require one rho and the entire unchanged crib in all3.",
+    "framing": "c0 ignored metadata;c1 event0;header15 plaintext events c1..15;body c16 at text slot15 carries deck;full forward;common reset per original message.",
+    "capacity": "Unsupported symbols/keyword or whole crib beyond shared24/20 => zero cipher calculation/decode credit.",
+    "tail": "Every final singleton is an ordinary event; no padding,tail omission or incomplete code.",
+    "repeat_limit": "After event0,adjacent C repeats iff next plaintext is P[0];rank0 is supported.",
+    "SPACE_first_annotation": "All unchanged SOC prefixes contain SPACE after event0. For SPACE-first P this contradicts known no-adjacent repeats; still execute the declared eligible checks,no extra preclusion credit.",
+    "isomorph": "Same plaintext rank actions under card-label-substitution-related initial decks give substituted outputs;matching phases/reset required,converse not claimed.",
+    "partial": "Repeated C rank=count(distinct intervening cards since its latest event occurrence). First occurrences UNKNOWN;all83! initial decks,no completion.",
+    "partial_header": "Recency starts at c1,c0 excluded,includes all header events;body carries history,never resets.",
+    "success": "CRIB HIT is compatibility only;sustained coherent uncribbed FI/EN plus ordinary from-text reencryption is SIGNAL.",
+    "reading": "Complete hits must be read;all29x9 partial displays stay COMPUTED_UNREAD/UNCLEAR for root readers.",
+    "limits": "All9 exposed;no Noita authoring,flatness/mod101,universal no-repeat or novel-family claim."
+  },
+  "named_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10655,
+      "sha256": "5e0ec9be34483e03c33b5fcddfba270c1972475f7f67bcc69f755b15b3968174"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19642,
+      "sha256": "07963521a6f53b36cf12745a26ad91d26f584ba88a99ae0e7ce7d002f8f7333b"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 282957,
+      "sha256": "567ac27a3d8fc071e3c1b99a9e5f42b7770078df090abc39d7259fa3e88420fd"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 23643,
+      "sha256": "970eb03ea00f2ce12e36f5bc7d315026340eb5071fdc6330dd3399b3c39b7746"
+    },
+    {
+      "path": "notes/SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/INPUTS.json",
+      "bytes": 9001,
+      "sha256": "93eda972430ae85463e37f6fbb9434ba292434680d26207d167ca0b6771c8cb1"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/RESULT.json",
+      "bytes": 21204,
+      "sha256": "f761a6492cdb069d8fd9caedf9f3358edea3c84378a834659f07f3d40a1bedc7"
+    },
+    {
+      "path": "scripts/tier1_sourced_crib_move_back.py",
+      "bytes": 35549,
+      "sha256": "1754cbdc0c08f2f8395eb38d790404b236c6b702da9662dcf1d84cb574186ae4"
+    },
+    {
+      "path": "results/tier1_sourced_crib_move_back_20261011/RESULT.json",
+      "bytes": 19837,
+      "sha256": "6d531312bf6fcbbde59dc32596f733fc4eedd1be0b3bff42143b17eeef737fb5"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/SOURCE_INSTANCES.json",
+      "bytes": 127820,
+      "sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d"
+    }
+  ],
+  "future_actual_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "access": "Only run stage after immutable controls/source snapshot."
+  },
+  "config": {
+    "path": "generated/CONFIG.json",
+    "bytes": 1068001,
+    "sha256": "c5c6274e4c1de016f2e1ab9bdcc934145636ee371aabd9c9ad48ae5e36cb21d9"
+  },
+  "controls": {
+    "status": "PASS",
+    "fresh_distinct_rho_fulltext_controls": 4,
+    "seed": 2026101137
+  },
+  "pre_Eye_capacity": {
+    "nominal": 2204,
+    "eligible": 1056,
+    "unsupported": 1148
+  },
+  "fixed_SPACE_first_orders": [
+    "P83-003",
+    "P83-005",
+    "P83-011",
+    "P83-013",
+    "P83-015",
+    "P83-025"
+  ],
+  "duplicate_check": "Depth0 of existing fixed-depth-insertion-deck. Old printable82 rank0 reserved/deck recipe/framing differ;A75 observed literal MTF ranks,not emitted card identities. Current29 fixed orders have no reversed-order pairs. No family novelty or old solver reopening.",
+  "input_schema": "Ordered dict messages with exact canonical east1/west1/east2/west2/east3/west3/east4/west4/east5 records.values.",
+  "input_identity_support": "Use literal0..82 values;no sorted-label recoding.",
+  "complete_key_equivalence": "Exact initial numeric deck,P ordered83,front update and c0-metadata/full-forward frame.",
+  "partial_scope": "All83! initial decks;first occurrences UNKNOWN;no completions or numerical reencryptions from partial text.",
+  "reading_plan": "Read every consistent complete-key full/header/body set. All261 partial displays handed to root COMPUTED_UNREAD/UNCLEAR.",
+  "no_extra_preclusion_credit": "SPACE-first incompatibility annotated before input;all1056 eligible derivations/checks still run.",
+  "privacy": "Only exact named inputs;no private/raw/truth/scratch search,old module import/execution,source fetch/game/native execution,fit/scorer/null/pvalue/reviewer/freeze/map/root/Git write.",
+  "outside_allowlist_inputs": []
+}

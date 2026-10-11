@@ -1,0 +1,146 @@
+{
+  "schema": "move_back83_partial_execution_read_coverage_v1",
+  "date": "2026-10-11",
+  "status": "ALL_PARTIAL_DISPLAYS_READ_NO_COHERENT_PASSAGE",
+  "interpretation": "No sustained literal Finnish or English passage was recognized in the determined characters. Unknown slots remain unresolved; this does not exclude the whole cipher family or supply a complete plaintext.",
+  "packet": {
+    "path": "generated/PARTIALS.json",
+    "bytes": 1790671,
+    "raw_sha256": "119a00f733323bc7f03b593f1406e6362cfdcd617adf3181f41a85efe87e817d"
+  },
+  "computed_receipt": {
+    "path": "RESULT.json",
+    "raw_sha256": "6d531312bf6fcbbde59dc32596f733fc4eedd1be0b3bff42143b17eeef737fb5",
+    "unchanged": true,
+    "reading_at_creation": "COMPUTED_UNREAD; this separate addendum records subsequent actual reading."
+  },
+  "rule": "For repeated card C at eventt, v=82-count(distinct cards between its previous occurrence and t); first occurrences UNKNOWN, independently of every83! initial deck.",
+  "fixed_settings": "All29 P83 orders; literal canonical labels; c0 ignored metadata,c1 event0; header15 carried into bodyc16; no unknown deck entries guessed.",
+  "counts": {
+    "groups": 29,
+    "partial_strings_read": 261,
+    "unread": 0,
+    "full_slots": 29783,
+    "known_slots": 13601,
+    "unknown_slots": 16182,
+    "header_slots": 3915,
+    "header_known": 319,
+    "header_unknown": 3596,
+    "body_slots": 25868,
+    "body_known": 13282,
+    "body_unknown": 12586,
+    "sustained_compatible_Finnish_English_passages": 0,
+    "complete_keys": 0,
+    "full_plaintexts": 0,
+    "ordinary_from_partial_text_reencryptions": 0,
+    "diagnostic_duplicate_displays": 2,
+    "diagnostic_duplicate_slots": 196,
+    "unique_credit_added_by_duplicates": 0,
+    "packet_or_display_encoding_damage": 0,
+    "missing_or_truncated_actual_displays": 0
+  },
+  "cohorts": [
+    {
+      "reader": "body_reader_3",
+      "seen_group_ids": [
+        "P83-001-MTB-PARTIAL",
+        "P83-002-MTB-PARTIAL",
+        "P83-003-MTB-PARTIAL",
+        "P83-004-MTB-PARTIAL",
+        "P83-005-MTB-PARTIAL",
+        "P83-006-MTB-PARTIAL",
+        "P83-007-MTB-PARTIAL",
+        "P83-008-MTB-PARTIAL",
+        "P83-009-MTB-PARTIAL",
+        "P83-010-MTB-PARTIAL",
+        "P83-011-MTB-PARTIAL",
+        "P83-012-MTB-PARTIAL",
+        "P83-013-MTB-PARTIAL",
+        "P83-014-MTB-PARTIAL"
+      ],
+      "partial_strings_read": 126,
+      "unread": 0,
+      "coverage": {
+        "full": {
+          "slots": 14378,
+          "known": 6566,
+          "unknown": 7812
+        },
+        "header": {
+          "slots": 1890,
+          "known": 154,
+          "unknown": 1736
+        },
+        "body": {
+          "slots": 12488,
+          "known": 6412,
+          "unknown": 6076
+        }
+      },
+      "complete_utf8_batches": 7,
+      "sustained_compatible_Finnish_English_passages": 0,
+      "packet_pin_verified_before_and_after": true,
+      "source_pipeline_note": "Initial assertion used a square literal that did not survive PowerShell-fed Python source. It failed before batch display. Replaced comparison with chr(0x25A1), then printed/read the entire batch correctly. Packet text/masks were intact. One diagnostic E1 duplicate is credited once.",
+      "diagnostic_duplicate_displays": 1,
+      "packet_or_display_encoding_damage": 0,
+      "missing_or_truncated_actual_displays": 0,
+      "edits_fitting_scoring_unknown_filling": 0
+    },
+    {
+      "reader": "body_reader_4",
+      "seen_group_ids": [
+        "P83-015-MTB-PARTIAL",
+        "P83-016-MTB-PARTIAL",
+        "P83-017-MTB-PARTIAL",
+        "P83-018-MTB-PARTIAL",
+        "P83-019-MTB-PARTIAL",
+        "P83-020-MTB-PARTIAL",
+        "P83-021-MTB-PARTIAL",
+        "P83-022-MTB-PARTIAL",
+        "P83-023-MTB-PARTIAL",
+        "P83-024-MTB-PARTIAL",
+        "P83-025-MTB-PARTIAL",
+        "P83-026-MTB-PARTIAL",
+        "P83-027-MTB-PARTIAL",
+        "P83-028-MTB-PARTIAL",
+        "P83-029-MTB-PARTIAL"
+      ],
+      "partial_strings_read": 135,
+      "unread": 0,
+      "coverage": {
+        "full": {
+          "slots": 15405,
+          "known": 7035,
+          "unknown": 8370
+        },
+        "header": {
+          "slots": 2025,
+          "known": 165,
+          "unknown": 1860
+        },
+        "body": {
+          "slots": 13380,
+          "known": 6870,
+          "unknown": 6510
+        }
+      },
+      "complete_utf8_batches": 5,
+      "sustained_compatible_Finnish_English_passages": 0,
+      "packet_pin_verified_before_and_after": true,
+      "source_pipeline_note": "Initial assertion used a square literal that did not survive PowerShell-fed Python source. It failed before batch display. Replaced comparison with chr(0x25A1), then printed/read the entire batch correctly. Packet text/masks were intact. One diagnostic E1 duplicate is credited once.",
+      "diagnostic_duplicate_displays": 1,
+      "packet_or_display_encoding_damage": 0,
+      "missing_or_truncated_actual_displays": 0,
+      "edits_fitting_scoring_unknown_filling": 0
+    }
+  ],
+  "tier": "Tier1 execution reading, not independent methodological review or a new experiment.",
+  "all_nine_inputs_previously_exposed": true,
+  "root_owned_addendum": true,
+  "limits": [
+    "Partial letters are not failed letters at unknown positions.",
+    "No guessed completion, language score, null or statistical claim.",
+    "No new actual-key/full-message credit; all crib-derived complete keys already contradicted.",
+    "Other fixed alphabets, insertion depths, directions, framing or plaintext languages are outside this reading."
+  ]
+}

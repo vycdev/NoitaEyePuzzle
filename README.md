@@ -23,27 +23,28 @@ feed analytical key derivation under explicit framing. Each attempt records its 
 adaptation, alphabet, derivation, actual key and framing using the
 [assumption format](notes/DECRYPTION_ASSUMPTIONS.md). A consistent imposed crib
 is a compatibility hit; readable uncribbed text supplies decryption evidence.
-The first five screens give13,888 eligible checks and0 consistent keys. Five
-sourced screens add33,792 eligible contradictions under Vigenere, plaintext
-autokey, ciphertext autokey, a c2-framed affine wheel and affine digraphs. Four exact recovery
-controls passed per family. No candidate qualified for full-message decryption.
-The prefix-coded wheel also fails its necessary grammar at every one of its82
-multipliers across all nine; this closes only its exact code/coordinates/framing.
-The [ledger](notes/IDEAS.md) links every assumption tuple, derived key,
-contradiction and regeneration receipt. Unknown ciphertext coordinates remain
-a separate identifiability problem; no missing key entries are guessed.
-An [arbitrary-coordinate crib screen](results/tier1_crib_coordinate_cycles_20261011/RESULT.json)
-adds128 eligible checks:124 contradictions and four partial compatibilities
-for the same imposed phrase. Each assigns17 labels and leaves66! coordinate
-permutations; none supplies a complete decoder. All36 partial suffix displays
-were read, with0 coherent uncribbed passages. The sourced packet preserves
-original and uppercase case; its current English wording is unauthenticated for
-October and supplies no Finnish text. All2,610 primer-independent ciphertext-autokey
-bodies were read, with0 coherent FI/EN and0 unread; this covers every primer for
-the exact29 alphabet/ten-lag/body-framing choices. Complete crib keys remain0.
-These negatives
-apply only to the recorded combinations; the puzzle and broader search remain
-active.
+Seventeen crib screens give76,712 eligible checks:76,708 contradictions and
+four incomplete coordinate fits. They cover fixed-coordinate autokey, affine,
+Hutton-style, Chaocipher and endpoint-deck combinations; every family passed
+four exact implementation controls. No complete key survived to full-message
+decryption. The source-only portion has59,136 eligible contradictions; eight
+generated Finnish/English openings remain guesses. Current sourced English
+tablet wording is unauthenticated for October and supplies no Finnish text.
+The [ledger](notes/IDEAS.md) links every tuple,actual key,contradiction and
+regeneration receipt. Each coordinate fit assigns17 labels and leaves66!
+permutations; all36 partial suffix displays were read,with0 coherent passage.
+
+All2,610 primer-independent ciphertext-autokey bodies were read,with0 coherent
+FI/EN; this covers every primer for the exact29 alphabet/ten-lag/frame choices.
+Move-to-front and move-to-back decks also supply partial characters independent
+of every initial deck. All522 partial strings were read,with0 recognized coherent
+passages or unread outputs;27,202 positions are determined and32,364 remain
+UNKNOWN. Separate [front](results/tier1_sourced_crib_move_front_20261011/READ_COVERAGE.json)
+and [back](results/tier1_sourced_crib_move_back_20261011/READ_COVERAGE.json)
+reading receipts preserve those gaps. These are partial readings,not full
+decryptions or whole-family exclusions. The prefix-coded wheel fails its
+necessary grammar at all82 multipliers under its exact code/coordinates/frame.
+The broader search remains active; periodic affine crib derivation is queued.
 
 Historical supplied-key trials total **18,963 executed variant/key pairs**,
 including2,352 previously precluded pairs. No coherent FI/EN was found.

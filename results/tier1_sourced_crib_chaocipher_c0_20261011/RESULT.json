@@ -1,0 +1,306 @@
+{
+  "schema": "sourced_crib_chaocipher_decoded_c0_tier1_v1",
+  "status": "NOTHING",
+  "scope": "Exactly29 fixed P83 inventories x38 unchanged sourced prefixes x2 groups; fixed LUMIKKI books,only rho unknown;decodedc0 cribc1.",
+  "rule": "A=stableunique(LUMIKKI+P83);L0[i]=P83.index(A[i]);R0rho[i]=A[(i+rho)%83]. Equal current index selects cipher/plaintext. Left rotate usedj then move index1 to final41; right rotate usedj+1 then move index2 to final41.",
+  "derivation": "j0=index_L0(c0);L1=leftupdate(L0,j0);Q=rightupdate(identity0..82,j0);j1=index_L1(c1);alpha=index_A(crib0);rho=(alpha-Q[j1])mod83. Derived p0=A[(rho+j0)mod83],never guessed. Require one rho across all3 and every whole crib character.",
+  "frame": {
+    "direction": "canonical forward",
+    "cipher_coordinates": "literal identity0..82",
+    "first_plaintext_cipher_index": 0,
+    "c0": "decoded ordinary event0; updates both books",
+    "crib_first_cipher_index": 1,
+    "crib_first_plaintext_slot": 1,
+    "metadata_indices": [],
+    "header_cipher_indices": "0..15",
+    "header_plaintext_slots": "0..15",
+    "body_first_cipher_index": 16,
+    "body_first_plaintext_slot": 16,
+    "body_entry": "both books after all16 header updates; no reset",
+    "original_message_reset": "same L0,R0rho with one common rho for all9",
+    "tail": "decode/update every final ordinary symbol; no padding or special ending",
+    "reserved_positions": [],
+    "deleted_slots": 0,
+    "case_space_punctuation": "exact unchanged source prefixes and fixed alphabet"
+  },
+  "counts": {
+    "nominal_attempts": 2204,
+    "capacity_skips": 1148,
+    "eligible_attempts": 1056,
+    "message_rotation_derivations": 3168,
+    "message_prefix_decodes": 3168,
+    "prefix_decoded_slots": 62016,
+    "individual_message_crib_matches": 0,
+    "common_rho_disagreements": 0,
+    "common_rho_crib_contradictions": 1056,
+    "group_crib_hits": 0,
+    "unique_complete_keys": 0,
+    "hit_aliases": 0,
+    "all9_decryption_sets": 0,
+    "message_full_decryptions": 0,
+    "full_plaintext_slots": 0,
+    "header_plaintext_slots": 0,
+    "body_plaintext_slots": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_carried_body_reencryptions": 0,
+    "numeric_wire_replays": 0,
+    "distinct_complete_initial_keys_before_filter": 126,
+    "actually_read_candidate_sets": 0,
+    "actually_read_full_header_body_outputs": 0,
+    "unread_candidate_sets": 0,
+    "coherent_candidate_sets": 0,
+    "new_historical_supplied_word_pair_credit": 0,
+    "nulls": 0,
+    "p_values": 0
+  },
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-codebooks-oct10\\NoitaEyePuzzle\\scripts\\tier1_sourced_crib_chaocipher_c0.py",
+    "bytes": 41175,
+    "raw_sha256": "4d5dd274245be5624b812b484a16ae9391bca479894839eaf18f643c1150ae5d",
+    "BOM_preserving_LF_bytes": 41175,
+    "BOM_preserving_LF_sha256": "4d5dd274245be5624b812b484a16ae9391bca479894839eaf18f643c1150ae5d"
+  },
+  "source_immutability": {
+    "unchanged_source_after_Eye_access": true,
+    "executed_snapshot": "generated/EXECUTED_SOURCE.py",
+    "snapshot_matches_current_source": true
+  },
+  "registry_pin": {
+    "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "raw_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+    "IDs": [
+      "P83-001",
+      "P83-002",
+      "P83-003",
+      "P83-004",
+      "P83-005",
+      "P83-006",
+      "P83-007",
+      "P83-008",
+      "P83-009",
+      "P83-010",
+      "P83-011",
+      "P83-012",
+      "P83-013",
+      "P83-014",
+      "P83-015",
+      "P83-016",
+      "P83-017",
+      "P83-018",
+      "P83-019",
+      "P83-020",
+      "P83-021",
+      "P83-022",
+      "P83-023",
+      "P83-024",
+      "P83-025",
+      "P83-026",
+      "P83-027",
+      "P83-028",
+      "P83-029"
+    ]
+  },
+  "source_packet_pin": {
+    "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "raw_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+    "IDs": [
+      "SOC001",
+      "SOC002",
+      "SOC003",
+      "SOC004",
+      "SOC005",
+      "SOC006",
+      "SOC007",
+      "SOC008",
+      "SOC009",
+      "SOC010",
+      "SOC011",
+      "SOC012",
+      "SOC013",
+      "SOC014",
+      "SOC015",
+      "SOC016",
+      "SOC017",
+      "SOC018",
+      "SOC019",
+      "SOC020",
+      "SOC021",
+      "SOC022",
+      "SOC023",
+      "SOC024",
+      "SOC025",
+      "SOC026",
+      "SOC027",
+      "SOC028",
+      "SOC029",
+      "SOC030",
+      "SOC031",
+      "SOC032",
+      "SOC033",
+      "SOC034",
+      "SOC035",
+      "SOC036",
+      "SOC037",
+      "SOC038"
+    ],
+    "assumptions": {
+      "source": "All 28 exact cached current English tablet title/description fields.",
+      "selection": "Complete cache row order; original NFC then NFC-uppercase for every row.",
+      "case_variants": [
+        "NFC_original_case",
+        "NFC_uppercase"
+      ],
+      "original_case": "unicodedata.normalize(NFC, literal)",
+      "uppercase": "unicodedata.normalize(NFC, NFC_literal.upper())",
+      "slice": "variant[:19], Unicode code points; first min(19, variant length)",
+      "window_index_zero_based": 0,
+      "N": 19,
+      "capacity_basis": "19 supplied from the shorter common transition capacity across declared c1/c2 frames; no Eye inputs read here.",
+      "forbidden_repairs": [
+        "strip",
+        "whitespace collapse",
+        "punctuation removal",
+        "padding",
+        "unsupported replacement",
+        "backslash escape interpretation",
+        "word-boundary selection",
+        "field compatibility selection"
+      ],
+      "deduplication": "Exact prefix string equality, first source occurrence is execution representative; all origins retained.",
+      "alphabet_assumption": "The exact pinned 29 ordered inventories each contain 83 unique characters; no changed inventory/order.",
+      "eligibility_only": "Every character must be in the fixed inventory. Ineligible prefixes remain recorded without modification.",
+      "cipher_family_key_framing": "UNASSIGNED: source packet preparation only; no key, cipher or actual framing execution.",
+      "provenance_limit": "Current English CSV literals with October XML-reference provenance, not authenticated October2020 wording.",
+      "Finnish_source": "No Finnish column in this selected current source.",
+      "readability_or_solution_claim": false
+    }
+  },
+  "source_instances_pin": {
+    "path": "results/sourced_opening_cribs_20261011/SOURCE_INSTANCES.json",
+    "raw_sha256": "a68904b326d045bdf49d52f01fd385f085484611e69639c0812fb3837f9d731d",
+    "origins": 56,
+    "distinct_execution_prefixes": 38
+  },
+  "primary26_control_pin": {
+    "path": "results/chaocipher_rotation_source_20261011/CONTROL.json",
+    "bytes": 1472,
+    "raw_sha256": "e506f2adf43877242f786feccbf23a594c4f49e924411b4617c5d61a112ee3b3",
+    "BOM_preserving_LF_bytes": 1472,
+    "BOM_preserving_LF_sha256": "e506f2adf43877242f786feccbf23a594c4f49e924411b4617c5d61a112ee3b3"
+  },
+  "pre_Eye_controls": {
+    "status": "PASS",
+    "fresh_exact_rho_fulltext_recoveries": 4,
+    "varied_c0_contexts": 12,
+    "synthetic_seed": 2026101127
+  },
+  "actual_Eye_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "raw_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "BOM_preserving_LF_bytes": 834847,
+    "BOM_preserving_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "group_geometry": {
+    "A": {
+      "messages": [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      "shared_c1_capacity": 24,
+      "distinct_c0": 3
+    },
+    "B": {
+      "messages": [
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "shared_c1_capacity": 20,
+      "distinct_c0": 3
+    }
+  },
+  "first_individual_whole_crib_contradiction_cipher_index_histogram": {
+    "2": 1040,
+    "3": 16
+  },
+  "inspection": {
+    "read_candidate_ids": [],
+    "coherent_candidate_ids": [],
+    "assessment": "No whole-group crib hit,therefore no full candidate text to inspect."
+  },
+  "interpretation": "Whole-prefix consistency is necessary,not proof of intended plaintext. No complete key survives if group_crib_hits=0; unsupported tuples are capacity skips,not negative cipher evidence.",
+  "limitations": [
+    "Only fixed LUMIKKI keyword books and one right rotation with decodedc0/cribc1 were tested.",
+    "Published26 Chaocipher is a control only;83 midpoint/books/Noita association remain assumptions.",
+    "All83 ordinary positions permit adjacent repeated ciphertext; no universal no-repeat,flatness or mod101 explanation is claimed.",
+    "Initial-left label substitution is conditional on matching right book/actions; distinct c0 contexts may change states.",
+    "Current English localized source fields are not authenticated October2020 wording;no Finnish source column.",
+    "All nine inputs were already exposed;no held-out or blind validation,no statistical null,no family-level exclusion.",
+    "Generated per-attempt prefix text is diagnostic under imposed crib;uncribbed full candidates require actual reading and ordinary reencryption."
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 41175,
+      "raw_sha256": "4d5dd274245be5624b812b484a16ae9391bca479894839eaf18f643c1150ae5d",
+      "BOM_preserving_LF_bytes": 41175,
+      "BOM_preserving_LF_sha256": "4d5dd274245be5624b812b484a16ae9391bca479894839eaf18f643c1150ae5d"
+    },
+    {
+      "path": "generated/CONTROLS.json",
+      "bytes": 56082,
+      "raw_sha256": "298602f7195b5074db789bfab66b30534f9915ad0ed3e162197c4f9d02fc8934",
+      "BOM_preserving_LF_bytes": 56082,
+      "BOM_preserving_LF_sha256": "298602f7195b5074db789bfab66b30534f9915ad0ed3e162197c4f9d02fc8934"
+    },
+    {
+      "path": "generated/CAPACITY_PREFLIGHT.json",
+      "bytes": 766943,
+      "raw_sha256": "3cb6fa2ecd6492bab1c2c1c3a0ce18bbfe903d5ae8781a0617927821f9542369",
+      "BOM_preserving_LF_bytes": 766943,
+      "BOM_preserving_LF_sha256": "3cb6fa2ecd6492bab1c2c1c3a0ce18bbfe903d5ae8781a0617927821f9542369"
+    },
+    {
+      "path": "generated/ATTEMPTS.jsonl.gz",
+      "bytes": 241858,
+      "raw_sha256": "a7ec291512bb65042e230c4a088a0823a1773ef41f223ebb1593ce4706bdd579",
+      "BOM_preserving_LF_bytes": 241857,
+      "BOM_preserving_LF_sha256": "75ad969e97e5c785cd7c16d897a2a3bfaecad8ea6710ab9f922e8c146a7abc7d"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 842,
+      "raw_sha256": "0ff8c0ee4d051ff5afc3b8b929b70ebc2af3f9cd438f1554fdf83d3a7d8de4e5",
+      "BOM_preserving_LF_bytes": 842,
+      "BOM_preserving_LF_sha256": "0ff8c0ee4d051ff5afc3b8b929b70ebc2af3f9cd438f1554fdf83d3a7d8de4e5"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 151,
+      "raw_sha256": "71ef341a975b3aba140baaa14c48a90d81b8cd25049a8f3aefe112195b4ea237",
+      "BOM_preserving_LF_bytes": 151,
+      "BOM_preserving_LF_sha256": "71ef341a975b3aba140baaa14c48a90d81b8cd25049a8f3aefe112195b4ea237"
+    },
+    {
+      "path": "generated/RUN_SUMMARY.json",
+      "bytes": 1648,
+      "raw_sha256": "2ac73f3cdee335d941f9276672e9478f8e9cccefbeebcdbe8cb39dc218c46b28",
+      "BOM_preserving_LF_bytes": 1648,
+      "BOM_preserving_LF_sha256": "2ac73f3cdee335d941f9276672e9478f8e9cccefbeebcdbe8cb39dc218c46b28"
+    }
+  ],
+  "regeneration_commands": {
+    "prepare": "python scripts/tier1_sourced_crib_chaocipher_c0.py --root . --out results/tier1_sourced_crib_chaocipher_c0_FRESH_REGEN --stage prepare",
+    "run": "python scripts/tier1_sourced_crib_chaocipher_c0.py --root . --out results/tier1_sourced_crib_chaocipher_c0_FRESH_REGEN --stage run",
+    "read": "python scripts/tier1_sourced_crib_chaocipher_c0.py --root . --out results/tier1_sourced_crib_chaocipher_c0_FRESH_REGEN --stage read",
+    "finalize": "python scripts/tier1_sourced_crib_chaocipher_c0.py --root . --out results/tier1_sourced_crib_chaocipher_c0_FRESH_REGEN --stage finalize",
+    "mark_actual_read_candidates_only": "python scripts/tier1_sourced_crib_chaocipher_c0.py --root . --out results/tier1_sourced_crib_chaocipher_c0_FRESH_REGEN --stage mark --ids C0001 --assessment \"Actual full/header/body reading assessment\""
+  },
+  "dependencies": "Python standard library only;exact pinned allowed local JSON/notes/primary control receipt",
+  "seeds": {
+    "synthetic_controls_only": 2026101127
+  },
+  "outside_allowlist_inputs": []
+}
