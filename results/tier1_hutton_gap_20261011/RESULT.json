@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "NOTHING",
+  "new_literal_pairs": 1,
+  "new_variants": 1,
+  "outputs": 9,
+  "full_slots": 1027,
+  "body_slots": 892,
+  "INVALID_slots": 0,
+  "STATE_UNKNOWN_slots": 0,
+  "ordinary_full_checks": 9,
+  "ordinary_body_checks": 9,
+  "Eye_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "manually_read_full_header_body_outputs": 9,
+  "key": "LUMIKKI",
+  "coherent_passages": 0,
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye_access": true,
+    "published_classic_encrypt_decrypt_checks": 4,
+    "supplied_key_full_roundtrips": 332,
+    "carried_body_roundtrips": 166,
+    "common_inner_state_outer_translations": 332,
+    "ABA_witness": {
+      "text": "bH",
+      "wire": [
+        0,
+        1,
+        0
+      ]
+    },
+    "halt_controls": 2,
+    "invalid_input_controls": 4,
+    "known_key_controls_not_unknown_key_recovery": true
+  },
+  "generated_manifest": {
+    "generated/EXECUTED_SOURCE.py": {
+      "path": "generated/EXECUTED_SOURCE.py",
+      "bytes": 12428,
+      "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+    },
+    "generated/FIXTURES.json": {
+      "path": "generated/FIXTURES.json",
+      "bytes": 418,
+      "sha256": "802d2a5b2771654a0df6c7a82b31a9b4e52c98404e3d8bcff7e2a2c51f7b952e"
+    },
+    "generated/TRANSCRIPTS.json": {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 15430,
+      "sha256": "cf3b954b9dba81dbcb8d1c9068bca56fb3dc4c6b0ec8689ccd858482ea6a00c9"
+    },
+    "generated/RUN.json": {
+      "path": "generated/RUN.json",
+      "bytes": 383,
+      "sha256": "d6ea914f4d1027edcb5e8d8f5605b338dddf482c8bd1c32bd67db4fed9223bcc"
+    },
+    "generated/INSPECTION.json": {
+      "path": "generated/INSPECTION.json",
+      "bytes": 156,
+      "sha256": "2b203a28acd6ebeb14bd0d6edaf9a352a56ec7bf3a7fb4b656114b8f656f96ff"
+    }
+  },
+  "regeneration": [
+    "python -X utf8 scripts/tier1_hutton_gap.py --root . --out <fresh-output> --stage prepare",
+    "Same arguments --stage run;then --stage read;actually inspect all9 outputs.",
+    "Same arguments --stage finalize --verdict <honest-inspected-verdict>"
+  ],
+  "limits": [
+    "Invented82/83 adaptation;no Noita source/authorship evidence.",
+    "Printability and exact reencryption expected under complete82;not SIGNAL.",
+    "Conditional isomorph requires common inner entry state/phase/actions;no actual plaintext equality claim.",
+    "No mod101,flatness,holdout,fitted-key or family exclusion claim."
+  ]
+}

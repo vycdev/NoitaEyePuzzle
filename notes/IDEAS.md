@@ -1,8 +1,8 @@
 Date: 2026-10-11 - continuing direct decryption; running day summary.
-Ideas recorded today: 2,330 additional executed literal pairs; cumulative 18,919, including 2,352 historical precluded pairs. Latest 16 one-key pairs use two label recipes for one multiplicative rule; aliases/capacity/replays stay separate.
-SIGNAL today: none; 12,600 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 9,846 readings of previously executed pairs; no new statistical screen.
-Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage 240/1162, with 922 unread.
-Next: continue reading the remaining original cyclic-dictionary outputs under the same fixed rule; no new settings or scores. The two multiplicative label recipes are complete with no readable output.
+Ideas recorded today: 2,331 additional executed literal pairs; cumulative 18,920, including 2,352 historical precluded pairs. Latest one-key Hutton-style LUMIKKI pair executed once; aliases/capacity/replays stay separate.
+SIGNAL today: none; 15,201 full outputs, 72 metadata-framed bodies, 216 halted-prefix diagnostics and 108 reconstructed old deck outputs read, 0 coherent FI/EN. Includes 12,438 readings of previously executed pairs; no new statistical screen.
+Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps. Cyclic fixed-setting coverage 528/1162, with 634 unread.
+Next: the other seven named lore starters under the same Hutton1-style rule, skipping exact LUMIKKI overlap; queued,0 executions. Continue the 634 remaining cyclic constructions under their unchanged setting.
 
 # Idea ledger
 
@@ -31,7 +31,7 @@ currently justified. Missing source-to-Eye rules are not user permission gaps.
 | Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
-| 1b | Ciphertext-autokey using all82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in inspected settings**:initial31 selected sets/23 keys, then240 additional fixed-setting sets/2,160 outputs read,0 coherent. This setting covers240/1,162 distinct dictionary constructions;922 remain unread. Other menu variants retain bounded inspection. |
+| 1b | Ciphertext-autokey using all82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING in inspected settings**:initial31 selected sets/23 keys, then528 additional fixed-setting sets/4,752 outputs read,0 coherent. This setting covers528/1,162 distinct dictionary constructions;634 remain unread. Other menu variants retain bounded inspection. |
 | 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial28 sets/19 keys plus21 sets/17 additional keys under a source-fixed language probe; a later message-specific pass reads30 additional outputs. Cumulative complete82 readout coverage318/338,688. CRC seed rule and October sampler identity are unverified. |
 | 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
 | 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
@@ -1006,6 +1006,74 @@ preserved, and0 new runs/readings/pairs are credited. The
 records both hashes. The hashes agent owned only
 scripts/tier1_letter_crc_xgak.py and its result folder in its separate task
 worktree. Root owns docs/import/Git. No new source search or Tier2 work.
+
+### Hutton-style moving alphabet - one LUMIKKI pair
+
+| Hypothesis / independent keys | Expected observation | Cheap test / current state |
+| --- | --- | --- |
+| LUMIKKI supplies both the periodic shift word and moving alphabet for a Hutton1-style inner substitution. | Sustained coherent FI/EN and exact ordinary re-encryption of all9 messages under one rule. | **NOTHING**:1 literal pair/all9 full/header15/carried-body outputs read,0 coherent;1,027 full/892 body slots,0 INVALID/STATE_UNKNOWN,9 ordinary full+9 ordinary body checks. One complete82 inner alphabet/canonical nonzero mod83 gap channel;c0 metadata/header15/carried body at c16. |
+
+[One literal row](../results/tier1_hutton_gap_20261011/KEY_TRIAL_ROWS.md),
+[receipt](../results/tier1_hutton_gap_20261011/RESULT.json) and
+[source/scope note](../results/tier1_hutton_gap_20261011/SOURCE_NOTE.md)
+retain the single-word result. Pre-Eye controls passed4 published classic
+checks,332 known full/empty roundtrips,166 carried bodies,332 outer-translation
+checks, bH->0,1,0, two halt and four invalid-input checks. All9 actual outputs
+were read with punctuation/case/spacing intact; none has sustained FI/EN.
+Complete82 printability and inverse consistency are expected, not SIGNAL.
+No post-Eye source edit. The other seven named starters are queued as literal
+keys under this same rule,0 executions; do not count queued work or aliases.
+
+P is the existing complete82 inventory sorted by Unicode; A starts with
+unique LUMIKKI letters followed by unused P. S=1+index_P(K[t]) gives
+[36,45,37,33,35,35,33]. Locate plaintext at x in A; y=(x+S) mod82,
+e=A[y], emit c=(previous+1+index_P(e)) mod83, then swap A[x]/A[y].
+Inverse gets e from the nonzero gap, subtracts S in A, emits that plaintext
+and swaps the same positions. Zero gaps remain invalid and halt. A/key phase
+reset once per original message; c0 supplies outer IV, header consumes15
+characters, body begins c16 without reset. No seed, unknown-key fit or menu.
+
+This differs from LC4 row/column shifts, Chaocipher's two moving disks,
+fixed-hold/shared-B decks and A78 predecessor swaps. The planner read only
+named notes/map/report, no test data. [Hutton's original account](https://www.reddit.com/r/codes/comments/8mp1h2/hutton_cipher/)
+and [the published implementation](https://github.com/GirkovArpa/hutton/blob/master/hutton.js)
+support the moving-alphabet shift-and-swap mechanism; the82/83 channel and
+single-word key choice are our adaptation, with no Noita connection claimed.
+Test known26-letter controls and supplied-key FI/EN, empty, space, halt and
+carried-body fixtures before Eye access. Nonzero increments prevent repeats;
+under this exact key, synthetic bH with IV0 should give0,1,0. Common inner
+entry state/key phase/plaintext implies an outer translation isomorph; no
+actual equal-plaintext, universal isomorph, flatness or mod101 claim.
+Root owns scripts/tier1_hutton_gap.py and its named result directory. Inputs
+are this literal recipe and public messages only after controls; no private
+fixture, old corpus, scorer, source execution, reviewer or map entry.
+
+### Fixed cyclic reading F/G/H - ordinals240..527 completed
+
+| Hypothesis / independent keys | Expected observation | Cheap test / current state |
+| --- | --- | --- |
+| An unread original dictionary word supplies readable cyclic-autokey plaintext;1 word. | Sustained coherent FI/EN and ordinary re-encryption under the existing exact setting. | **NOTHING**:288 existing constructions/all2,592 FULL/header16/body outputs read in disjoint F240..335,G336..431,H432..527 cohorts;0 coherent,0 new pairs/settings. All288 original count vectors match.298,368 full/256,896 body slots;44 initial-header UNKNOWNs/0 body UNKNOWNs.2,548 ordinary full/2,592 ordinary body checks;2,592 separate full/body wire checks. |
+
+[288 literal completion rows](../results/tier1_cyclic_dictionary_read_completion_fgh_20261011/KEY_TRIAL_ROWS.md)
+and [aggregate receipt](../results/tier1_cyclic_dictionary_read_completion_fgh_20261011/RESULT.json)
+join prior0..239 reads without gaps/duplicate tuples. Coverage528/1,162,
+4,752 outputs read;634 remain unread. Each cohort's1,066 complement is local,
+not a global remainder. Root verified all24 ignored artifact pins and all3
+unchanged reader snapshots; only actual-command/cohort metadata was clarified
+in handoff notes. Historical outputs/source/receipts remain intact. Other47
+original settings remain separately bounded, with no all-settings claim.
+
+Ownership: hashes owns cohort F in its isolated worktree; codebooks owns G;
+geometry owns H. Each owns only its unchanged24833-byte reader copy and its
+named result directory. Root owns docs/import/Git. Exact computational inputs
+are the pinned original1176-key packet, old printable-autokey source/counts/
+bounded transcripts, keyword helper, current-tablet cyclic exact-overlap
+receipt/transcripts and public messages after fixtures. Context is limited
+to the instruction/ledger/map files and prior144/latest96 reading receipts.
+No raw/private fixture, corpus, scorer, fitted key, new reading, source fetch,
+Tier2 reviewer or map node. A separate read-only planner has only named public
+notes/map/report, no ciphertext/test packet, and may propose at most one
+nonduplicate direct-key mechanism;0 executions.
 
 ### Cyclic dictionary follow-up:96 more existing constructions read
 

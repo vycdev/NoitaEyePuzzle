@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-11",
+  "tier": 1,
+  "status": "Prepared;0 Eye executions",
+  "family": "HUTTON1_COMPLETE82_CANONICAL_GAP83",
+  "key": "LUMIKKI",
+  "independent_keys": 1,
+  "variants": 1,
+  "inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c4\u00c5\u00d6\u00e4\u00e5\u00f6",
+  "shifts": [
+    36,
+    45,
+    37,
+    33,
+    35,
+    35,
+    33
+  ],
+  "framing": "c0 metadata;header c1..c15;body c16 with carried state",
+  "execution_source": {
+    "path": "scripts/tier1_hutton_gap.py",
+    "bytes": 12428,
+    "sha256": "e25a8f4120c8ef7ba3f6c9a260dd4f7e7b63fcb36e8bb5d8a1ff14d35fb7e63e"
+  },
+  "expected_Eye_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "allowlist": [
+    "scripts/tier1_hutton_gap.py",
+    "data/derived/messages.json",
+    "this output directory"
+  ],
+  "method": "Shift in keyword-mixed mutable82 alphabet, map emitted character to canonical nonzero mod83 gap, swap plaintext/ciphertext positions;one literalLUMIKKI word derives both key roles.",
+  "hypothesis": "The LUMIKKI Hutton-style adaptation yields sustained coherent Finnish/English.",
+  "falsifier": "No sustained coherent text across9 exact reencrypting outputs rejects this literal pair only.",
+  "sources": [
+    "https://www.reddit.com/r/codes/comments/8mp1h2/hutton_cipher/",
+    "https://github.com/GirkovArpa/hutton/blob/master/hutton.js",
+    "https://www.reddit.com/r/codes/comments/ffgpef/1000_hutton_cipher_challenge_solved/"
+  ],
+  "limits": [
+    "Invented82/83 adaptation;no Noita source/authorship evidence.",
+    "Printability and exact reencryption expected under complete82;not SIGNAL.",
+    "Conditional isomorph requires common inner entry state/phase/actions;no actual plaintext equality claim.",
+    "No mod101,flatness,holdout,fitted-key or family exclusion claim."
+  ],
+  "fixtures": {
+    "status": "PASS",
+    "before_Eye_access": true,
+    "published_classic_encrypt_decrypt_checks": 4,
+    "supplied_key_full_roundtrips": 332,
+    "carried_body_roundtrips": 166,
+    "common_inner_state_outer_translations": 332,
+    "ABA_witness": {
+      "text": "bH",
+      "wire": [
+        0,
+        1,
+        0
+      ]
+    },
+    "halt_controls": 2,
+    "invalid_input_controls": 4,
+    "known_key_controls_not_unknown_key_recovery": true
+  }
+}

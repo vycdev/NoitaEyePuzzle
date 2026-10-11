@@ -9,15 +9,16 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,919 executed variant/key pairs**.
-The latest multiplicative plaintext-autokey tried eight lore words with two
-label recipes: all 144 runs halted in the header, with no coherent passages
-or body candidates. The canonical-label variant supported only 39 characters
-before failing. These failures apply to those literal constructions.
-Dictionary reading now covers 240/1,162 constructions under one fixed
-cyclic-autokey setting, leaving 922 unread; all 864 additional outputs gave
-no coherent text. No new statistical screen. The next work is reading the
-remaining outputs under that same rule, with no new settings or scores.
+Supplied-key trials now total **18,920 executed variant/key pairs**.
+The latest Hutton-style moving-alphabet trial used LUMIKKI as its single key:
+all nine full/header/body outputs read, no coherent Finnish or English.
+All nine full/body re-encryptions pass; printability is expected under its
+complete82 alphabet. This rejects the literal pair, not the wider family.
+Dictionary reading now covers 528/1,162 constructions under one fixed
+cyclic-autokey setting, leaving 634 unread; all 2,592 additional outputs gave
+no coherent text. No new statistical screen. Next: the other seven named
+lore words under the unchanged Hutton rule, then further existing output
+inspection. Queued keys have zero executions and are not counted.
 All201 Kalevala LC4,226 Kalevala shared-deck and487 dictionary LC4 additions
 are also inspected. The ledger distinguishes new pairs, replay readings,
 capacity skips and aliases; these failures do not exclude wider cipher families.
