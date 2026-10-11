@@ -10,10 +10,12 @@ October 10 checkpoint: **89 ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
 Autokey, insertion-deck, XGAK, Chaocipher and Solitaire variants computed
-**16,589 literal variant/key pairs**; 379 additional GAK candidates were skipped
-for insufficient palette capacity. Latest coordinate-block, matrix-pair and
-rectangle-pair trials inspected all 216 full plaintexts without a coherent
-passage. Earlier plaintext-feedback, running-key and unequal-wheel trials read
+**16,637 literal variant/key pairs**; 379 additional GAK candidates were skipped
+for insufficient palette capacity. Latest coverage applies twelve whole tablet
+draft quotations to four unchanged models: all432 full plaintexts read,0 coherent
+passages. Another108 previously computed deck plaintexts were reconstructed and
+read with the same result; these add zero trials. Most long feedback primers
+never reach their feedback stage. Earlier plaintext-feedback, running-key and unequal-wheel trials read
 234 bodies without plaintext; 6 of 16 book/word candidates lacked their fixed
 source anchor. Earlier syllable, ASCII-rank,
 Solitaire and byte interpretations also found no plaintext. The syllable

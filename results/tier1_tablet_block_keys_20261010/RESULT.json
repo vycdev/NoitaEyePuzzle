@@ -1,0 +1,4529 @@
+{
+  "date": "2026-10-10",
+  "tier": 1,
+  "status": "NOTHING: all324 full strings inspected; no coherent Finnish/English",
+  "method": {
+    "scope": "The12 pinned full-quotation keys, all three unchanged source models, exactly36 family/phrase rows and324 original message frames. No new cipher model.",
+    "key_cost": "One independently supplied full string per row. Older1,176-key families already used this source pool; new coverage is only these three block models.",
+    "P": "Unchanged complete82 inventory; unique normalized keyword characters first, then remaining Unicode-sorted characters. All12 phrases must be supported without spelling edits.",
+    "R": "Unchanged alphabet(normalized_phrase,'numeric_mixed')83-label order.",
+    "mixed_radix": "b=len(whole normalized quotation), including spaces/marks. Each actual-width n block: p=41*r+s; A=base2(r), B=base41(s), T=A*41**n+B, emit n base82 digits. Final actual short block retained without padding.",
+    "shears": "a/b alternating normalized quotation ordinal sums mod82. M=[[1,a],[b,1+a*b]] mod82, unchanged determinant1 inverse. Final odd singleton identity.",
+    "rectangle": "Unchanged row-major2x41 pair rule: same row columns+1, otherwise same column rows+1, otherwise exchange columns. Identical pair follows same row; final odd singleton identity; no filler.",
+    "channel": "c0 observed seed metadata; t0=c1. d=(R(current)-R(previous)) mod83; q=d-1 for d!=0, otherwise UNKNOWN. Encode step1+q mod83.",
+    "header": "Full stream alignment continues through all15 decoded header slots. Body starts p15 at c16. Render full header and body; c0 excluded from plaintext.",
+    "pair_body_roundtrip": "Carry decoded p14 and observed c15; first body coordinate is the second member of its original pair, then unchanged pair phase.",
+    "mixed_body_roundtrip": "Retain complete crossing-block plaintext from start floor(15/b)*b and its observed preceding cipher. Repack that complete suffix of original blocks, then trim15-start outputs. Not independent streaming or a header-only decoder.",
+    "UNKNOWN": "Unsupported digit makes its whole original pair/block UNKNOWN. Retain every slot; no fabricated plaintext roundtrip claim for incomplete decodings.",
+    "selection": "Inspect ALL324 full decoded strings and body suffixes, with case/punctuation/space/UNKNOWN retained. No score, ranking or pruning.",
+    "success": "Substantive coherent Finnish/English under one supplied phrase and fixed model with exact numerical full/context-carried body reencryption. Mere validity or isolated words are insufficient.",
+    "limits": "Draft orb-plan quoted selections, not verified final localization or authored cipher instructions. No generic family exclusion, perfect actual isomorphism, flatness/mod101, blinding or unknown-key recovery claim.",
+    "nulls": 0,
+    "p_value": null
+  },
+  "source_literal_keys": 12,
+  "family_phrase_rows": 36,
+  "new_cipher_models": 0,
+  "counts": {
+    "frames": 324,
+    "full_slots": 36972,
+    "body_slots": 32112,
+    "unknown_full_slots": 0,
+    "unknown_body_slots": 0,
+    "unsupported_d0_events": 0,
+    "full_roundtrips": 324,
+    "body_roundtrips": 324
+  },
+  "family_counts": {
+    "mixed_radix": {
+      "frames": 108,
+      "full_slots": 12324,
+      "body_slots": 10704,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 108,
+      "body_roundtrips": 108
+    },
+    "shears": {
+      "frames": 108,
+      "full_slots": 12324,
+      "body_slots": 10704,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 108,
+      "body_roundtrips": 108
+    },
+    "rectangle": {
+      "frames": 108,
+      "full_slots": 12324,
+      "body_slots": 10704,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 108,
+      "body_roundtrips": 108
+    }
+  },
+  "rows": [
+    {
+      "family": "mixed_radix",
+      "key_id": "K0846",
+      "normalized_characters": 582,
+      "normalized_sha256": "9445e403eb98828df2393c8db27c95a80aa106ded2fa94b21c5cfdc541b54e44",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 582,
+      "derived_key_sha256": "99fb4703c235fb5cb4f202e7655bc4e1e8875805f09da547b43d5d4ec655a5d7",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K0919",
+      "normalized_characters": 86,
+      "normalized_sha256": "5758d7ed4138e130921be330b17fd6a1f66ffae8c8dc9cf0a788b7168fcc6a3b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "explicit_alternative",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 86,
+      "derived_key_sha256": "9acb3e0f57ec499544cd9c7f14b7ef1cd752917867d16224976140a52e6cf8a9",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K0929",
+      "normalized_characters": 47,
+      "normalized_sha256": "6d9b612e5e38b2f432e12ac302ba878270608446208e8662cbc4c52458ce46c3",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 3,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 47,
+      "derived_key_sha256": "12e056cfb9cb6b1ca1e81dc124598bc5b8486298b35f03c3c0acc1083fa37d7c",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K0937",
+      "normalized_characters": 315,
+      "normalized_sha256": "77af85b6cca4e3357a62c6f410e51d833731afe554ca8f77fbbc5e1b9a2b2191",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 0,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 315,
+      "derived_key_sha256": "a5ebf538070a132e842fa90a3f740bc2072f8642512a3da052b9e024850e2f4d",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K0960",
+      "normalized_characters": 324,
+      "normalized_sha256": "0e51d7549e99c2928f7e0fff6ae551a10631607f9dfd4cf463f1fefa561112e7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 1,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 324,
+      "derived_key_sha256": "99712b40d26c9efd95369214943ad6eb0d5ba5f71fc1a6448c2c82707442e356",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K0989",
+      "normalized_characters": 444,
+      "normalized_sha256": "69de33208a9162bdc84d8790fb9b554d58c40c5276a57e2ee60701fed0a94cb7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 4,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 444,
+      "derived_key_sha256": "376c86755ec4f87c456439cdc52897a770eda216c9313ebaa919ad6d28f4290f",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K1016",
+      "normalized_characters": 506,
+      "normalized_sha256": "5550895d40047deb236290f47dda8d99c1d6edf7fa07e826ce86270610408a8d",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 10,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 506,
+      "derived_key_sha256": "c2fa25fdf1a12adc55874b90602e457a7321dfb070d0d9068ca44c6eee8b8af4",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K1061",
+      "normalized_characters": 303,
+      "normalized_sha256": "67c5380e95826fbad85ba950dce6d563b19e03e23bcf3900389daa7104e2c41e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 8,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 303,
+      "derived_key_sha256": "f313cf96fe385c0b755e000fba3a7bfd137c1b4af3b3eb11b15893b6d04541d7",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K1088",
+      "normalized_characters": 172,
+      "normalized_sha256": "129499ae9dea65e520e1aa4b981aec13c13ca1bf60e0314078e777910b865e66",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 9,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 172,
+      "derived_key_sha256": "d4d32620db504ce50d298b2d629c0300d581c2c1889a02365f6277a0a8568650",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K1098",
+      "normalized_characters": 591,
+      "normalized_sha256": "8dbf654ea51f8cbd30be850a68ce096bfd446f6a38edbb80c35e4219a3fac9cc",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 6,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 591,
+      "derived_key_sha256": "e30d027bc9493204ae0b8433eb5e8c70503c273692be386d3f8f426dd02bbb37",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K1138",
+      "normalized_characters": 502,
+      "normalized_sha256": "e65e559f5a2eb90e13e0836ee4549b42779bf3a36a7b44a8bc501eadc8c25c7b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 5,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 502,
+      "derived_key_sha256": "85107613e4260f1e7024676ad35f7602211822e8437bf3d0339692306c7f1479",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "mixed_radix",
+      "key_id": "K1169",
+      "normalized_characters": 128,
+      "normalized_sha256": "a3c7b686ffc7b0b0f6235dd35f466641700246e2abe002694eba25915e07695e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 2,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": 128,
+      "derived_key_sha256": "a39c3b2de711da88e511676f50fd7535da030597367c6f51205593bf77c97628",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K0846",
+      "normalized_characters": 582,
+      "normalized_sha256": "9445e403eb98828df2393c8db27c95a80aa106ded2fa94b21c5cfdc541b54e44",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        73,
+        2
+      ],
+      "derived_key_sha256": "43c7020de54b9c15af2d311643af0b8b7fcf2413cbb7c3960139800512422346",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K0919",
+      "normalized_characters": 86,
+      "normalized_sha256": "5758d7ed4138e130921be330b17fd6a1f66ffae8c8dc9cf0a788b7168fcc6a3b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "explicit_alternative",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        44,
+        64
+      ],
+      "derived_key_sha256": "fd08ae5cd7b7e0443508cab31cbffa43e6d04d88ef7689a53039063393bb85d0",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K0929",
+      "normalized_characters": 47,
+      "normalized_sha256": "6d9b612e5e38b2f432e12ac302ba878270608446208e8662cbc4c52458ce46c3",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 3,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        5,
+        22
+      ],
+      "derived_key_sha256": "d5a932b9be436aa596a27afb26804d4f5497661ebdc7f4c50522f0a9d8c32e2a",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K0937",
+      "normalized_characters": 315,
+      "normalized_sha256": "77af85b6cca4e3357a62c6f410e51d833731afe554ca8f77fbbc5e1b9a2b2191",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 0,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        10,
+        57
+      ],
+      "derived_key_sha256": "0f5226a9b88fade96674728e7f15625be1c2d3d85aaf18e70bcb402c26f3c0b1",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K0960",
+      "normalized_characters": 324,
+      "normalized_sha256": "0e51d7549e99c2928f7e0fff6ae551a10631607f9dfd4cf463f1fefa561112e7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 1,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        50,
+        46
+      ],
+      "derived_key_sha256": "def720535b85ba31761e082f358d760876609b44b66d18be95b82bbe0efb71f1",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K0989",
+      "normalized_characters": 444,
+      "normalized_sha256": "69de33208a9162bdc84d8790fb9b554d58c40c5276a57e2ee60701fed0a94cb7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 4,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        48,
+        7
+      ],
+      "derived_key_sha256": "1f098bb8f7f7cf65b42b2f6f7603970af7bced9f23d66c43328a02c017be1929",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K1016",
+      "normalized_characters": 506,
+      "normalized_sha256": "5550895d40047deb236290f47dda8d99c1d6edf7fa07e826ce86270610408a8d",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 10,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        28,
+        53
+      ],
+      "derived_key_sha256": "e148e6ab4cfb87bb6aa4c107ebc6d736a6393fb8a197a96059f31de29da26fc2",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K1061",
+      "normalized_characters": 303,
+      "normalized_sha256": "67c5380e95826fbad85ba950dce6d563b19e03e23bcf3900389daa7104e2c41e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 8,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        10,
+        26
+      ],
+      "derived_key_sha256": "82479375d0c5eb88f9f496354274c8065f352b7a7dca0e108467af3bc5c9e1b4",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K1088",
+      "normalized_characters": 172,
+      "normalized_sha256": "129499ae9dea65e520e1aa4b981aec13c13ca1bf60e0314078e777910b865e66",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 9,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        67,
+        1
+      ],
+      "derived_key_sha256": "5c6801e9a6ed16ac686dfa47bd055f334c38853fec26e8d1142fb1ec090151a4",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K1098",
+      "normalized_characters": 591,
+      "normalized_sha256": "8dbf654ea51f8cbd30be850a68ce096bfd446f6a38edbb80c35e4219a3fac9cc",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 6,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        1,
+        80
+      ],
+      "derived_key_sha256": "a6644cc4225ec0d8252d181386734e98850f0cdf5b38229d92dc33cf5339b787",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K1138",
+      "normalized_characters": 502,
+      "normalized_sha256": "e65e559f5a2eb90e13e0836ee4549b42779bf3a36a7b44a8bc501eadc8c25c7b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 5,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        60,
+        80
+      ],
+      "derived_key_sha256": "fe593263bff3f395ff5cdafaeefae922842226d6407af340cb0ffc93e7700cfe",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "shears",
+      "key_id": "K1169",
+      "normalized_characters": 128,
+      "normalized_sha256": "a3c7b686ffc7b0b0f6235dd35f466641700246e2abe002694eba25915e07695e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 2,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": [
+        2,
+        47
+      ],
+      "derived_key_sha256": "030fb40f2a5bac13f6ef7c63e526d7c92610ee43ec75f71db2b53f161fad7ed9",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K0846",
+      "normalized_characters": 582,
+      "normalized_sha256": "9445e403eb98828df2393c8db27c95a80aa106ded2fa94b21c5cfdc541b54e44",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "e0d256c6f23d23611dc78b324b3cd07379f975973c34f3dd4de02bfddd5062c2",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K0919",
+      "normalized_characters": 86,
+      "normalized_sha256": "5758d7ed4138e130921be330b17fd6a1f66ffae8c8dc9cf0a788b7168fcc6a3b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "explicit_alternative",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "006315c6f888b8d87e0d3fc4c1d1bec8d087e2442b496f4af9dad4ee862c5658",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K0929",
+      "normalized_characters": 47,
+      "normalized_sha256": "6d9b612e5e38b2f432e12ac302ba878270608446208e8662cbc4c52458ce46c3",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 3,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "684d38f4a6c7c333b41f7c9c64548c0e7f9763fece458aa857898666c232f9ae",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K0937",
+      "normalized_characters": 315,
+      "normalized_sha256": "77af85b6cca4e3357a62c6f410e51d833731afe554ca8f77fbbc5e1b9a2b2191",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 0,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "86b8f51573bc6c9cb228546cca5af574ca79b1bda7bd39e32e1449b27d5791ba",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K0960",
+      "normalized_characters": 324,
+      "normalized_sha256": "0e51d7549e99c2928f7e0fff6ae551a10631607f9dfd4cf463f1fefa561112e7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 1,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "fb047a9d323a75e583dc6a0761a6eca0a3f96f4d861fa6c97d10bb2af45dee7f",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K0989",
+      "normalized_characters": 444,
+      "normalized_sha256": "69de33208a9162bdc84d8790fb9b554d58c40c5276a57e2ee60701fed0a94cb7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 4,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "0e4adeefae7a6619faeea055e585a1e3cd485e69175be4a7e4e7003605563930",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K1016",
+      "normalized_characters": 506,
+      "normalized_sha256": "5550895d40047deb236290f47dda8d99c1d6edf7fa07e826ce86270610408a8d",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 10,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "5d4a3ec36a965dc55d066c4caf4cd68ca2c27feec20d74b19f1a9ded2509ee2f",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K1061",
+      "normalized_characters": 303,
+      "normalized_sha256": "67c5380e95826fbad85ba950dce6d563b19e03e23bcf3900389daa7104e2c41e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 8,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "68a897f80d941d3923f6ba547cc29001886cf88575f97b64a19a9fd58dfbe190",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K1088",
+      "normalized_characters": 172,
+      "normalized_sha256": "129499ae9dea65e520e1aa4b981aec13c13ca1bf60e0314078e777910b865e66",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 9,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "6b9a0553fd6bb1707087fef2834aa979b97a1b8256dd9c3245a09b3326e59346",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K1098",
+      "normalized_characters": 591,
+      "normalized_sha256": "8dbf654ea51f8cbd30be850a68ce096bfd446f6a38edbb80c35e4219a3fac9cc",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 6,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "d35cc61c7b601b2b075abca2c0f10ec3a7a24cd2568589223f112c2e2d1c6d25",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K1138",
+      "normalized_characters": 502,
+      "normalized_sha256": "e65e559f5a2eb90e13e0836ee4549b42779bf3a36a7b44a8bc501eadc8c25c7b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 5,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "d037e47a5ff0147639d4b7b4203dd807d87a7dde75b48bbaa98947b4140cb841",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    },
+    {
+      "family": "rectangle",
+      "key_id": "K1169",
+      "normalized_characters": 128,
+      "normalized_sha256": "a3c7b686ffc7b0b0f6235dd35f466641700246e2abe002694eba25915e07695e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 2,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ],
+      "parameter": null,
+      "derived_key_sha256": "56144050012ff1de271b1f89e4d25e3db026c340e3c93c0aa37000a40c7683aa",
+      "same_new_derived_key_as": null,
+      "same_prior_starter_as": null,
+      "per_message_counts": [
+        {
+          "message": "east1",
+          "full_slots": 98,
+          "body_slots": 83,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west1",
+          "full_slots": 102,
+          "body_slots": 87,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east2",
+          "full_slots": 117,
+          "body_slots": 102,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west2",
+          "full_slots": 101,
+          "body_slots": 86,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east3",
+          "full_slots": 136,
+          "body_slots": 121,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west3",
+          "full_slots": 123,
+          "body_slots": 108,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east4",
+          "full_slots": 118,
+          "body_slots": 103,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "west4",
+          "full_slots": 119,
+          "body_slots": 104,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        },
+        {
+          "message": "east5",
+          "full_slots": 113,
+          "body_slots": 98,
+          "unknown_full_slots": 0,
+          "unknown_body_slots": 0,
+          "unsupported_d0_events": 0,
+          "full_roundtrips": 1,
+          "body_roundtrips": 1
+        }
+      ],
+      "frames": 9,
+      "full_slots": 1027,
+      "body_slots": 892,
+      "unknown_full_slots": 0,
+      "unknown_body_slots": 0,
+      "unsupported_d0_events": 0,
+      "full_roundtrips": 9,
+      "body_roundtrips": 9
+    }
+  ],
+  "synthetic_checks": {
+    "status": "PASS",
+    "known_supplied_key_full_and_context_body_roundtrips": 216,
+    "literal_independent_outer_and_block_oracle_matches": 216,
+    "full_quotation_long_controls": 72,
+    "mixed_maximum_control_block_width": 591,
+    "cross_header_pair_or_complete_block_context_checks": 216,
+    "odd_even_termination_parities": [
+      0,
+      1
+    ],
+    "empty_seed_only_and_q0_whole_block_UNKNOWN": true,
+    "performed_before_this_candidate_input_access": true,
+    "not_unknown_key_recovery_or_independent_streaming": true
+  },
+  "derived_key_coverage": {
+    "prior_per_family": 8,
+    "exact_full_phrase_trial_found_in_named_records": false,
+    "distinct_derived_keys": {
+      "mixed_radix": 12,
+      "shears": 12,
+      "rectangle": 12
+    },
+    "within_new_packet_aliases": {
+      "mixed_radix": [],
+      "shears": [],
+      "rectangle": []
+    },
+    "aliases_to_prior8": {
+      "mixed_radix": [],
+      "shears": [],
+      "rectangle": []
+    },
+    "ledger_registration_seen": false,
+    "map_scope": "Historical F5 small-codebook fractionation/affine and overlapping stationary codes differ. This is new supplied-key coverage in unchanged block models only.",
+    "map_node_count_read": 220
+  },
+  "original_execution_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_tablet_block_keys.py",
+    "bytes": 29108,
+    "sha256": "4ba492b1a829b25ac1131389cf8492b0d3719d8e349bb8c48f99c66a3ce260c6"
+  },
+  "artifacts": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_block_keys_20261010\\generated\\TRANSCRIPTS.json",
+      "bytes": 857138,
+      "sha256": "bc341485f9f50ab83aee7f8bd0e3e770b96426d48b2fe46c2bb9d87fc2a39dd2",
+      "regenerate": "python scripts/tier1_tablet_block_keys.py --run --root-inputs \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\" --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json\""
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_block_keys_20261010\\generated\\COUNTS.json",
+      "bytes": 128159,
+      "sha256": "d71de7e9bac3cc71d7e73ee2a2f32a0ec20b326387e3c417119a960a70a37048",
+      "regenerate": "python scripts/tier1_tablet_block_keys.py --run --root-inputs \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\" --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json\""
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_block_keys_20261010\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 29108,
+      "sha256": "4ba492b1a829b25ac1131389cf8492b0d3719d8e349bb8c48f99c66a3ce260c6",
+      "regenerate": "python scripts/tier1_tablet_block_keys.py --run --root-inputs \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\" --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json\""
+    }
+  ],
+  "regenerate": "python scripts/tier1_tablet_block_keys.py --run --root-inputs \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\" --keys \"C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json\"",
+  "elapsed_seconds": 0.3129999999946449,
+  "nulls": 0,
+  "p_value": null,
+  "manual_inspection": {
+    "full_strings_read": 324,
+    "body_suffixes_read": 324,
+    "family_phrase_rows_read": 36,
+    "assessment": "All324 full decoded strings including15 header slots and complete body suffixes were read with case, punctuation, spaces and any UNKNOWN positions retained. No substantive coherent Finnish/English; isolated accidental words are not passages.",
+    "transcript_sha256": "bc341485f9f50ab83aee7f8bd0e3e770b96426d48b2fe46c2bb9d87fc2a39dd2",
+    "execution_source_sha256": "4ba492b1a829b25ac1131389cf8492b0d3719d8e349bb8c48f99c66a3ce260c6",
+    "selection_scoring_tuning": false
+  },
+  "numeric_line": "3 unchanged models x12 full-quotation keys=36 pairs/324 full strings; 36972 full/32112 body slots, 0 UNKNOWN; 324 full/324 context-body exact numeric roundtrips;0 coherent passages.",
+  "post_execution_source_portability_correction": {
+    "kind": "Post-execution source pin portability only; no candidate or synthetic trial rerun.",
+    "original_execution_source_snapshot": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_block_keys_20261010\\generated\\EXECUTED_SOURCE.py",
+      "bytes": 29108,
+      "sha256": "4ba492b1a829b25ac1131389cf8492b0d3719d8e349bb8c48f99c66a3ce260c6"
+    },
+    "packaged_script": {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_tablet_block_keys.py",
+      "bytes": 29737,
+      "sha256": "3268e1c18fc5143f1435421bce103912b7e91b3abf0995e1b81589036bc2f6f5"
+    },
+    "change_locations": [
+      "SPECS.mixed_radix.canonical_LF_sha",
+      "guarded source-pin normalization/assertions/metadata",
+      "load_models source assertion against original receipt pin"
+    ],
+    "unchanged": "Selected model/helper function and inventory AST pins, key packet, fixtures, candidate settings, all324 outputs, manual inspection and numeric counts.",
+    "policy": "Accept exact original raw source or exact CRLF-to-LF normalized source. No other source edits accepted. Original executed wrapper is retained verbatim in ignored generated/EXECUTED_SOURCE.py."
+  },
+  "packaged_script": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-hashes-oct10\\NoitaEyePuzzle\\scripts\\tier1_tablet_block_keys.py",
+    "bytes": 29737,
+    "sha256": "3268e1c18fc5143f1435421bce103912b7e91b3abf0995e1b81589036bc2f6f5"
+  },
+  "portable_regenerate_from_integrated_repository": "python -X utf8 scripts/tier1_tablet_block_keys.py --run --root-inputs . --keys results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-10",
+  "status": "Source-only input preparation; no Eye access",
+  "input_allowlist": [
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json"
+  ],
+  "source_packet": {
+    "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+    "bytes": 765762,
+    "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+  },
+  "script": {
+    "path": "scripts/tablet_phrase_key_packet.py",
+    "bytes": 4858,
+    "sha256": "cb791445268890b54ab67015a2f2a8ca9c00324dafe620547b13ab049fa25ba9"
+  },
+  "selector": "origin.kind == October_tablet_whole_quotation; exclude eight starters",
+  "normalization": "NFC uppercase NFC; collapse whitespace to one SPACE. Preserve ???, punctuation, underscores and digits; no transliteration or keyword fitting.",
+  "eligibility": "Nonempty normalized phrase; every character in existing complete82 inventory",
+  "scope": "Existing archived authored draft selections, not verified final emitted tablet text",
+  "generated_manifest": [
+    {
+      "path": "generated/KEYS.json",
+      "bytes": 115657,
+      "sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29",
+      "regenerate": "python scripts/tablet_phrase_key_packet.py --root ."
+    }
+  ],
+  "dependencies": "Python3 standard library",
+  "regenerate": "python scripts/tablet_phrase_key_packet.py --root ."
+}

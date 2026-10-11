@@ -1,0 +1,617 @@
+{
+  "date": "2026-10-10",
+  "activity": "reconstruction and first language inspection of already-computed outputs",
+  "new_cipher_family_literal_key_trials": 0,
+  "new_framed_rules": 0,
+  "owned_paths": [
+    "scripts/tier1_tablet_deck_reinspection.py",
+    "results/tier1_tablet_deck_reinspection_20261010/**"
+  ],
+  "exact_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/tier1_printable_keyword_deck.py",
+    "scripts/tier1_keyword_autokey.py",
+    "data/derived/messages.json",
+    "results/tier1_printable_keyword_deck_20261010/INPUTS.json",
+    "results/tier1_printable_keyword_deck_20261010/RESULT.json",
+    "results/tier1_printable_keyword_deck_20261010/KEY_TRIAL_ROWS.md",
+    "results/tier1_printable_keyword_deck_20261010/generated/case_counts.jsonl.gz",
+    "results/tier1_printable_keyword_deck_20261010/generated/selected_transcripts.json",
+    "results/tier1_printable_keyword_deck_20261010/generated/selected_transcripts.txt",
+    "results/tier1_tablet_phrase_keys_20261010/INPUTS.json",
+    "results/tier1_tablet_phrase_keys_20261010/RESULT.json",
+    "results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json"
+  ],
+  "input_pins": [
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\AGENTS.md",
+      "relative": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "lf_normalized_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\SOLVE_GOAL.md",
+      "relative": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "lf_normalized_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\notes\\IDEAS.md",
+      "relative": "notes/IDEAS.md",
+      "bytes": 135794,
+      "sha256": "b923d79aa7699a23dd93caae1482fb24c9a68daa6c422115a2c9912e2486f3f0",
+      "lf_normalized_sha256": "b923d79aa7699a23dd93caae1482fb24c9a68daa6c422115a2c9912e2486f3f0"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\research-map.json",
+      "relative": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "lf_normalized_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+      "relative": "scripts/tier1_printable_keyword_deck.py",
+      "bytes": 30387,
+      "sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c",
+      "lf_normalized_sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "relative": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "lf_normalized_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\INPUTS.json",
+      "relative": "results/tier1_printable_keyword_deck_20261010/INPUTS.json",
+      "bytes": 12966,
+      "sha256": "03bf053a3bd3a0fc428ec9bd590e96c9d24ed6a02f9f46227172485e276920bb",
+      "lf_normalized_sha256": "03bf053a3bd3a0fc428ec9bd590e96c9d24ed6a02f9f46227172485e276920bb"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\RESULT.json",
+      "relative": "results/tier1_printable_keyword_deck_20261010/RESULT.json",
+      "bytes": 8251,
+      "sha256": "b6a6ae9d2728bce88c20d947f3e40786d5f35887e932084f92dd8cc030e9774c",
+      "lf_normalized_sha256": "b6a6ae9d2728bce88c20d947f3e40786d5f35887e932084f92dd8cc030e9774c"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\KEY_TRIAL_ROWS.md",
+      "relative": "results/tier1_printable_keyword_deck_20261010/KEY_TRIAL_ROWS.md",
+      "bytes": 187757,
+      "sha256": "c0b2fc59c367a49cc3a0d6ee3d56c9960c0db79457f86e5634f56758117a3bdf",
+      "lf_normalized_sha256": "c0b2fc59c367a49cc3a0d6ee3d56c9960c0db79457f86e5634f56758117a3bdf"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\case_counts.jsonl.gz",
+      "relative": "results/tier1_printable_keyword_deck_20261010/generated/case_counts.jsonl.gz",
+      "bytes": 1970377,
+      "sha256": "928c05801442f60d8d285bb8427432370cfa6c0f5a581e6746c2af7ed346163c",
+      "lf_normalized_sha256": "da18242eb0dfed5c8e073117fc197734a2f00eb753138b1bbb06797bac0a728e"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\selected_transcripts.json",
+      "relative": "results/tier1_printable_keyword_deck_20261010/generated/selected_transcripts.json",
+      "bytes": 231761,
+      "sha256": "d463bb5109eb6ff9c4d4379737703f85892dbac10cff0d45518589812ac54950",
+      "lf_normalized_sha256": "d463bb5109eb6ff9c4d4379737703f85892dbac10cff0d45518589812ac54950"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_printable_keyword_deck_20261010\\generated\\selected_transcripts.txt",
+      "relative": "results/tier1_printable_keyword_deck_20261010/generated/selected_transcripts.txt",
+      "bytes": 37326,
+      "sha256": "f31d148d86bbae77565b2911a3994587e02765a29e8be793e2f7071a7709d054",
+      "lf_normalized_sha256": "f31d148d86bbae77565b2911a3994587e02765a29e8be793e2f7071a7709d054"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\INPUTS.json",
+      "relative": "results/tier1_tablet_phrase_keys_20261010/INPUTS.json",
+      "bytes": 1377,
+      "sha256": "8928aff333466d6dbe39f0d02a64b3621a2796d5c955e735325315c91a42f21d",
+      "lf_normalized_sha256": "8928aff333466d6dbe39f0d02a64b3621a2796d5c955e735325315c91a42f21d"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\RESULT.json",
+      "relative": "results/tier1_tablet_phrase_keys_20261010/RESULT.json",
+      "bytes": 7623,
+      "sha256": "0c8bf21d4ebe172b61b36c6437a88fc44cd2b14e8c61f593f3f0fb6efff1b459",
+      "lf_normalized_sha256": "0c8bf21d4ebe172b61b36c6437a88fc44cd2b14e8c61f593f3f0fb6efff1b459"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_tablet_phrase_keys_20261010\\generated\\KEYS.json",
+      "relative": "results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json",
+      "bytes": 115657,
+      "sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29",
+      "lf_normalized_sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29"
+    }
+  ],
+  "guarded_sources": {
+    "tier1_printable_keyword_deck.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_printable_keyword_deck.py",
+      "relative": null,
+      "bytes": 30387,
+      "sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c",
+      "lf_normalized_sha256": "5923919a12215133857f96c7ca77b84a366528b9e7a289e2fccbad4fe19e3d0c"
+    },
+    "tier1_keyword_autokey.py": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+      "relative": null,
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "lf_normalized_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    }
+  },
+  "guarded_definitions_sha256": {
+    "plaintext_order": "de8dc1ea2418cc934cb4865804bdf2d9c5a1bf77693e024b627dae2e3d2d2c90",
+    "encrypt": "d0714c096c754d2dc21f1a2340fb8c05fac7f97734f945b450f3ce1494a23512",
+    "decrypt": "2d413bca64dcc97462f15263f947fffa18e9f68d85ac81a89cee02b014f8f524",
+    "normalize": "c096e972790232751e456ad1396f5cf7363a3879a43cf7ec68dbd749233ceb5d",
+    "alphabet": "56a236fde42eb4977cfc7c300af67c478ee2e044fda517a7359176fb7d73198e"
+  },
+  "guard_scope": "Only original plaintext_order/encrypt/decrypt and PUNCTUATION/INVENTORY/CANONICAL/UNKNOWN plus autokey normalize/alphabet. No original CLI, load_template, source/context reader, import or unlisted transitive read.",
+  "recipe_spelling": "Saved numericmix maps to pinned autokey alphabet(normalized_keyword,numeric_mixed). Both are deduplicated Unicode ordinal mod83 then untouched labels0..82; independent recipe/known-key checks passed.",
+  "original_setting": {
+    "deck": "numericmix",
+    "order": "canonical",
+    "depth": 0,
+    "frame": "full"
+  },
+  "selected_key_ids": [
+    "K0846",
+    "K0919",
+    "K0929",
+    "K0937",
+    "K0960",
+    "K0989",
+    "K1016",
+    "K1061",
+    "K1088",
+    "K1098",
+    "K1138",
+    "K1169"
+  ],
+  "source_keys": [
+    {
+      "id": "K0846",
+      "literal": "Among those who devote themselves to the transmutation of metals, however, there can be no such thing as mediocrity of attainment. A person who studies this Art, must have either everything or nothing. An Alchemist who knows only half their craft, reaps nothing but disappointment and waste of time and money; moreover, they lay themselves open to the mockery of those who despise our Art. Those, indeed, who succeed in reaching the goal of the Magistery, have not only infinite riches, but the means of continued life and health. Hence it is the most popular of all human pursuits.",
+      "normalized_sha256": "9445e403eb98828df2393c8db27c95a80aa106ded2fa94b21c5cfdc541b54e44",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K0919",
+      "literal": "This much we know the perfection of our sacred art lies within the roots of the world.",
+      "normalized_sha256": "5758d7ed4138e130921be330b17fd6a1f66ffae8c8dc9cf0a788b7168fcc6a3b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 7,
+          "variant": "explicit_alternative",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K0929",
+      "literal": "Head my warning or death and decay will follow.",
+      "normalized_sha256": "6d9b612e5e38b2f432e12ac302ba878270608446208e8662cbc4c52458ce46c3",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 3,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K0937",
+      "literal": "Tis true without lying, certain and most true. That which is below is like that which is above and that which is above is like that is below to do the miracles of one only thing And as all things have been and arose from one by the mediation of one: so all things have their birth from this one thing by adaptation.",
+      "normalized_sha256": "77af85b6cca4e3357a62c6f410e51d833731afe554ca8f77fbbc5e1b9a2b2191",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 0,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K0960",
+      "literal": "The necessity of concealing the Art is one of the chief anxieties of alchemists. We are sworn to secrecy by heaven and earth and hell, by the four elements, by the height and the depth, by Hermes, by Anubis, and by the howlings of Kerkoros. An oath has been required of us to reveal nothing clearly to any uninitiated being.",
+      "normalized_sha256": "0e51d7549e99c2928f7e0fff6ae551a10631607f9dfd4cf463f1fefa561112e7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 1,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K0989",
+      "literal": "The definition of death is the disjunction of the composite, but there is no disjunction of that which is simple, for it is one. Death consists in the separation of the soul from the body, because anything formed out of two, three, or four components must disintegrate, and this is death. Understand, further, that no complex substance which lacks fire eats, drinks, or sleeps, because in all things which have a spirit fire is that which eats.",
+      "normalized_sha256": "69de33208a9162bdc84d8790fb9b554d58c40c5276a57e2ee60701fed0a94cb7",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 4,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K1016",
+      "literal": "Take, he tells us, the stone of gold, combine with humour which is permanent water, set in its vessel, over a gentle fire until liquefaction takes place. Then leave it until the water dries, and the sand and water are combined, one with another; then let the fire be more intense than before, until it again becomes dry, and is made earth. When this is done, understand that here is the beginning of the arcanum ; but do this many times, until two-thirds of the water perish, and colours manifest unto you.",
+      "normalized_sha256": "5550895d40047deb236290f47dda8d99c1d6edf7fa07e826ce86270610408a8d",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 10,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K1061",
+      "literal": "Woe unto all ye fools! How ignorant are ye of this Art, for whichye would die if ye knew it! I swear to you that if kings were familiar with it, none of us would ever attain this thing. O how this nature changeth body into spirit! O how admirable is Nature, how she presides over all, and overcomes all.",
+      "normalized_sha256": "67c5380e95826fbad85ba950dce6d563b19e03e23bcf3900389daa7104e2c41e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 8,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K1088",
+      "literal": "In this way, then, Nature generates by means of this sulphur the different kinds of metals in the veins of the earth, according to the diversity of degrees and alterations.",
+      "normalized_sha256": "129499ae9dea65e520e1aa4b981aec13c13ca1bf60e0314078e777910b865e66",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 9,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K1098",
+      "literal": "Some Alchemists fancy that the work from beginning to end is a mere idle entertainment; but those who make it so will reap what they have sown -- nothing. We know that next to the Divine Blessing, and the discovery of the proper foundation, nothing is so important as unwearied industry and perseverance in this First Operation. It is no wonder, then, that so many students of this Art are reduced to beggary; they are afraid of work, and look upon our Art as mere sport for their leisure moments. For no labour is more tedious than that which the preparatory part of our enterprise demands.",
+      "normalized_sha256": "8dbf654ea51f8cbd30be850a68ce096bfd446f6a38edbb80c35e4219a3fac9cc",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 6,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K1138",
+      "literal": "And the Lord spake, saying, 'First shalt thou take out the Holy Pin. Then, shalt thou count to three. No more. No less. Three shalt be the number thou shalt count, and the number of the counting shall be three. Four shalt thou not count, neither count thou two, excepting that thou then proceed to three. Five is right out. Once at the number three, being the third number be reached, then, lobbest thou thy Holy Hand Grenade of Antioch towards thy foe, who, being naughty in My sight, shall snuff it.'",
+      "normalized_sha256": "e65e559f5a2eb90e13e0836ee4549b42779bf3a36a7b44a8bc501eadc8c25c7b",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 5,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    },
+    {
+      "id": "K1169",
+      "literal": "thence is born a spirit white as snow, and another spirit red as blood, which two spirits are contained in a third hidden thing.",
+      "normalized_sha256": "a3c7b686ffc7b0b0f6235dd35f466641700246e2abe002694eba25915e07695e",
+      "origins": [
+        {
+          "kind": "October_tablet_whole_quotation",
+          "member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+          "orb": 2,
+          "variant": "primary",
+          "member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+          "draft_not_final_localization": true
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "source_packet_sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29",
+    "draft_not_final_localization": true,
+    "selector": "origin.kind == October_tablet_whole_quotation; exclude eight starters",
+    "limit": "Source-authored orb/tablet draft quotations supply whole literal keys; they do not authenticate an Eye cipher/key derivation."
+  },
+  "prior_inspection_skip": {
+    "target_case_overlap": 0,
+    "prior_selected_cases": 27,
+    "basis": "Pinned original selected-case metadata, not payload reading."
+  },
+  "saved_case_selection": [
+    {
+      "key_id": "K0846",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "2c8c87009fdff995b37bbaf355a1d1d34d92eeda559f50c954a79fa63e09295d",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K0919",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "ebbbc0c63a5232e3e2eb93c67ffb60262f2fb41eea25384b0a5fa5b597a3ed14",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K0929",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "33e7946f66ff32b8efbc9c391474f8fb0ca1ca4ae57a1d4c8875a75ea6220231",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K0937",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "ee5178d0f3d316275ab44ef67e34946d73db8aaa91f955b6bed807a703a67e13",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K0960",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "2d92667f7b1a8f4f89af82dff7b599af76eb44dd5670aba3d2b43b95063137c7",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K0989",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "a7bd821399ad1f6d7090ed94fffe0d08da02f0f478f23430795680ee209004dc",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K1016",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "864a3a1aba77218fcd0ed30a665cc50ffd3a9571310f8c03c9dfc4755b55138f",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K1061",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "cd038eedb15c39deaca42e6cee52f3516b019e5e0c7a197abf5267a3998e8208",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K1088",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "c1afce54a510a05ef2b431a14de7c6a1fec70b230c112da17c8f5c15c930c8bb",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K1098",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "c7892e90eef5f507d33d9e8678f343177ce88d445fb343973139429eb8cf8867",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K1138",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "28460b3d1cbf365a23174ed7be9fe500b6d5809758809c2c85764daaf3af373a",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    },
+    {
+      "key_id": "K1169",
+      "setting": {
+        "deck": "numericmix",
+        "order": "canonical",
+        "depth": 0,
+        "frame": "full"
+      },
+      "unique_match_count": 1,
+      "saved_case_record_sha256": "df686adb6eb25ed2585cb1bf8ec8db5d0ed413de1575756386b9fca7a6f2555d",
+      "events": 1036,
+      "UNKNOWN": 0,
+      "all_valid_messages": 9
+    }
+  ],
+  "pre_messages_controls": {
+    "status": "PASS before messages.json access in this reinspection",
+    "known_key_full_roundtrips_reset_noadj_checks": 96,
+    "independent_recency_oracle_checks": 96,
+    "carried_state_body_roundtrips": 48,
+    "known_text_body_reset_differs_cases": 36,
+    "empty_checks": 12,
+    "initial_hold_repeat_UNKNOWN_checks": 12,
+    "all83_far_endpoint_cycles": 12,
+    "literal_source_keys": 12,
+    "distinct_derived_initial_decks": 12,
+    "scope": "Known supplied-key implementation controls; no unknown-key recovery/blinding/unseen-text power."
+  },
+  "messages": {
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\data\\derived\\messages.json",
+    "relative": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "lf_normalized_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "access": "Only after recorded known-key controls in this activity; no blinding claim."
+  },
+  "framing": "Original full deck model decodes every card INCLUDING c0. All16 decoded header slots retained; body display is full[16:] with carried deck. This is not an initial-IV channel or old body16 reset variant.",
+  "validation": "Compare saved events/UNKNOWN/validity/invalid positions/exact-reencryption metadata for all108 messages and12 cases. Literal full/body reencryption only valid corresponding plaintexts; UNKNOWN wire state replay never validates plaintext.",
+  "success": "Substantive coherent Finnish/English, preserving original case/punctuation/UNKNOWN and exact plaintext reencryption; chance fragments and validity insufficient.",
+  "limits": [
+    "No new trial/settings/key/corpus/source audit, solver, score, p-value/null, freeze/reviewer/map entry or general exclusion.",
+    "All-nine public ciphertext and saved derived metadata previously exposed; not a new/blind holdout.",
+    "Only12 previously computed config records reconstructed; other keys/rules/frames remain uninspected here."
+  ],
+  "executed_source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_tablet_deck_reinspection.py",
+    "relative": null,
+    "bytes": 21697,
+    "sha256": "090dadbf900bb4d9f9e0d25f241a326954c7a975a279c958576b45c4fc22d44e",
+    "lf_normalized_sha256": "090dadbf900bb4d9f9e0d25f241a326954c7a975a279c958576b45c4fc22d44e"
+  },
+  "regeneration": {
+    "mechanical": [
+      "python scripts/tier1_tablet_deck_reinspection.py --root-inputs <ROOT> --prepare",
+      "python scripts/tier1_tablet_deck_reinspection.py --root-inputs <ROOT> --run"
+    ],
+    "manual": "Read all108 FULL outputs including16 decoded headers; only if no coherent passage, use --record-no-coherent.",
+    "dependencies": "Python3 standard library only; no randomness, scorer, null or fitting."
+  },
+  "generated_manifest": [
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_deck_reinspection_20261010\\generated\\EXECUTED_SOURCE.py.txt",
+      "relative": "generated/EXECUTED_SOURCE.py.txt",
+      "bytes": 21697,
+      "sha256": "090dadbf900bb4d9f9e0d25f241a326954c7a975a279c958576b45c4fc22d44e",
+      "lf_normalized_sha256": "090dadbf900bb4d9f9e0d25f241a326954c7a975a279c958576b45c4fc22d44e"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_deck_reinspection_20261010\\generated\\SAVED_CASE_METADATA.json",
+      "relative": "generated/SAVED_CASE_METADATA.json",
+      "bytes": 78690,
+      "sha256": "63a9b7c2be87fb33634c42e763eaa4a51e5fd42919117b0f91fd4c04c2ca10e3",
+      "lf_normalized_sha256": "63a9b7c2be87fb33634c42e763eaa4a51e5fd42919117b0f91fd4c04c2ca10e3"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_deck_reinspection_20261010\\generated\\TRANSCRIPTS.json",
+      "relative": "generated/TRANSCRIPTS.json",
+      "bytes": 64665,
+      "sha256": "8aa92a6937bba71fc7efa154c7886cbb6aa2ceeea3c38f1e94b4978107696313",
+      "lf_normalized_sha256": "8aa92a6937bba71fc7efa154c7886cbb6aa2ceeea3c38f1e94b4978107696313"
+    },
+    {
+      "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\results\\tier1_tablet_deck_reinspection_20261010\\generated\\TRANSCRIPTS.txt",
+      "relative": "generated/TRANSCRIPTS.txt",
+      "bytes": 41334,
+      "sha256": "b5234812cdaa757055fc17bc8bae3ff598eb6f478e27293a15af666153cd50a4",
+      "lf_normalized_sha256": "b5234812cdaa757055fc17bc8bae3ff598eb6f478e27293a15af666153cd50a4"
+    }
+  ]
+}

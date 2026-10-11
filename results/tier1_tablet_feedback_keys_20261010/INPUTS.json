@@ -1,0 +1,544 @@
+{
+  "date": "2026-10-10",
+  "status": "EXECUTED after fixtures; manual readability inspection pending",
+  "owned_paths": [
+    "scripts/tier1_tablet_feedback_keys.py",
+    "results/tier1_tablet_feedback_keys_20261010/"
+  ],
+  "exact_read_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "results/tier1_tablet_phrase_keys_20261010/INPUTS.json",
+    "results/tier1_tablet_phrase_keys_20261010/RESULT.json",
+    "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json",
+    "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json",
+    "results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json",
+    "scripts/tier1_plaintext_feedback_autokey.py",
+    "scripts/tier1_keyword_autokey.py",
+    "data/derived/messages.json only after known-key fixtures"
+  ],
+  "context_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 135794,
+      "sha256": "b923d79aa7699a23dd93caae1482fb24c9a68daa6c422115a2c9912e2486f3f0"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    {
+      "path": "results/tier1_tablet_phrase_keys_20261010/INPUTS.json",
+      "bytes": 1377,
+      "sha256": "8928aff333466d6dbe39f0d02a64b3621a2796d5c955e735325315c91a42f21d"
+    },
+    {
+      "path": "results/tier1_tablet_phrase_keys_20261010/RESULT.json",
+      "bytes": 7623,
+      "sha256": "0c8bf21d4ebe172b61b36c6437a88fc44cd2b14e8c61f593f3f0fb6efff1b459"
+    },
+    {
+      "path": "results/tier1_plaintext_feedback_autokey_20261010/INPUTS.json",
+      "bytes": 13890,
+      "sha256": "d325e54672481210572a048db2da9583d33307ae2786f071d18cfc64660fa116"
+    },
+    {
+      "path": "results/tier1_plaintext_feedback_autokey_20261010/RESULT.json",
+      "bytes": 65940,
+      "sha256": "63dfa6ddb276bb2e1c0d57e766ffd758e0254266a2a970c22346548db87d9929"
+    }
+  ],
+  "keyword_packet": {
+    "path": "results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json",
+    "bytes": 115657,
+    "sha256": "3a9ff8acb2abc3c4df13e42c363235b440adc5bb7d97aec41a3932c7b7919a29"
+  },
+  "guarded_definitions": {
+    "keyword": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_keyword_autokey.py",
+        "bytes": 21034,
+        "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+      },
+      "loaded_functions_only": [
+        "normalize",
+        "alphabet",
+        "invert"
+      ],
+      "function_ast_sha256": {
+        "normalize": "b7a0944ffcf421698bb7f25815fc08330cd499e583b258a93b5b92b68bcfbe6d",
+        "alphabet": "1ebb9bd3adce3d4e81dffb7399b2b1d8edcf6e5d97eb09303d8920519d3f8d9c",
+        "invert": "28df100e53deb468d8fdf1bd25f806915ac1fa254aff9aac260b4425689ad9e6"
+      },
+      "module_imports_main_context_cli_and_input_readers_executed": false
+    },
+    "feedback": {
+      "source": {
+        "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tier1_plaintext_feedback_autokey.py",
+        "bytes": 22051,
+        "sha256": "db31bab4a539599c7b09e41881b977ff2425b76aa37bfd1592eac3d5780b6606"
+      },
+      "loaded_functions_only": [
+        "decode",
+        "encode",
+        "encode_carried_body",
+        "oracle_encode",
+        "oracle_decode",
+        "render"
+      ],
+      "function_ast_sha256": {
+        "decode": "60998ff33af9bf147e8462c28e488cc811869e22f9a09bb98750fed38c9c3b0c",
+        "encode": "1c76aad82b0b0e8d87118e9d23a9d4a924ba28ce2db6b61603b18802cf12b212",
+        "encode_carried_body": "8f353b812b3dcf17fe0f2dfc801c3e84d2409a9518b8ebe9c7ae354a8306914a",
+        "oracle_encode": "6184f7d591d1d839ff8e4411be715b677d35efff2eba4e3e57fef4847aa771ef",
+        "oracle_decode": "22afd0f13cd2cf32a4896fa1958da98ee30fec7a3a4e2f6c38c61fa76da72270",
+        "render": "c8c42329bdd5a9e3700b724722488678b24f2e12129ab909c1663ab7bac6d4f1"
+      },
+      "module_imports_main_context_cli_and_input_readers_executed": false
+    },
+    "original_inventory_expression_sha256": "b0fe9c6fac8652d00dc970b5b0e3cb95b814a89d29b50462303264b874b7507e",
+    "inventory_source_equality": true
+  },
+  "original_execution_source": {
+    "path": "scripts/tier1_tablet_feedback_keys.py",
+    "bytes": 30600,
+    "sha256": "94cbd0fcb6ec1e081be9ed94b598f2bb7d56803a4bc395af7d7e994c7a12e9ba"
+  },
+  "method": {
+    "family": "unchanged plaintext-feedback ciphertext-rank channel",
+    "inventory": " !\"'(),-./0123456789:;=?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\u00c4\u00c5\u00d6\u00e4\u00e5\u00f6",
+    "inventory_count": 82,
+    "P_order": "increasing Unicode code point, fixed",
+    "R_order": "keyword numeric_mixed83 only",
+    "primer": "P.index(each normalized complete phrase character)",
+    "normalization": "unchanged NFC-uppercase-NFC then whitespace collapse; no spelling correction",
+    "L": "full normalized phrase length including spaces and punctuation",
+    "decoder": "c0 is seed metadata; t=0 belongs c1; d=(R(c[t+1])-R(c[t]))%83; q=d-1; k=primer[t] if t<L else p[t-L]; p=(q-k)%82",
+    "unsupported": "d=0 or unknown feedback => None/UNKNOWN; never silently repaired; state still follows ciphertext",
+    "forward": "c[t+1]=sigma[(R(c[t])+1+(p[t]+k[t])%82)%83]",
+    "frame": "original full canonical forward only; same reset/primer across all nine",
+    "render": "FULL p includes 15 decoded header units; BODY p[15:] corresponds c16 onward; no reset",
+    "menu": "12 literal phrases x 1 rule x 1 full stream; no alternate settings",
+    "signal": "substantive coherent English/Finnish under one fixed literal key plus exact numeric reencryption; isolated words/validity are not SIGNAL",
+    "inspection": "read every one of 108 FULL plaintexts and its carried BODY suffix; no scoring or selection",
+    "isomorphism_limit": "requires matching primer/feedback context and lag phase; no claim all Eye isomorphs, flatness or mod101 explained"
+  },
+  "duplicate_preflight": {
+    "ledger_and_exact_map_read": true,
+    "exact_previous_trial": "8 starter keys only",
+    "ledger_relevant_lines": [
+      [
+        332,
+        "### Plaintext feedback, book masks and unequal wheels"
+      ],
+      [
+        336,
+        "| 1: A lore-word primer is followed by the decoded plaintext as the key. | 1 starter word | A fixed plaintext-autokey rule yields sustained English/Finnish with exact re-encryption. | **NOTHING**:8 original starters \u00d71 rule; all72 bodies read,0 coherent,7,136 retained slots/0 UNKNOWN;72 full and72 carried-body numeric roundtrips passed. Fixed Unicode-sorted complete82 inventory; no new menu. [8 rows](../results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_plaintext_feedback_autokey_20261010/RESULT.json). |"
+      ],
+      [
+        344,
+        "The plaintext-feedback trial uses p=(a\u2212k) mod82, with keyword ranks first,"
+      ]
+    ],
+    "starter_ids": [
+      "K0001",
+      "K0002",
+      "K0003",
+      "K0004",
+      "K0005",
+      "K0006",
+      "K0007",
+      "K0008"
+    ],
+    "derived_tuple_aliases_to_starters": [],
+    "distinct_phrase_constructions": 12
+  },
+  "source_key_rows": [
+    {
+      "id": "K0846",
+      "orb": 7,
+      "variant": "primary",
+      "raw_length": 582,
+      "normalized_length": 582,
+      "normalized_sha256": "9445e403eb98828df2393c8db27c95a80aa106ded2fa94b21c5cfdc541b54e44",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "0f134b6beebe10be75e7f3f9dfc50cfec9efbe1c5fe43310d455ca2d83174606"
+    },
+    {
+      "id": "K0919",
+      "orb": 7,
+      "variant": "explicit_alternative",
+      "raw_length": 86,
+      "normalized_length": 86,
+      "normalized_sha256": "5758d7ed4138e130921be330b17fd6a1f66ffae8c8dc9cf0a788b7168fcc6a3b",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "bb238bdecc23c475599bbc9384b103b5911b81b1f7a71bf4f91fb6fca255b98d"
+    },
+    {
+      "id": "K0929",
+      "orb": 3,
+      "variant": "primary",
+      "raw_length": 47,
+      "normalized_length": 47,
+      "normalized_sha256": "6d9b612e5e38b2f432e12ac302ba878270608446208e8662cbc4c52458ce46c3",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "2997d166b19de2f85014b49d3a3c6cccd81f533545c65bb82d924f9bb9ababd6"
+    },
+    {
+      "id": "K0937",
+      "orb": 0,
+      "variant": "primary",
+      "raw_length": 315,
+      "normalized_length": 315,
+      "normalized_sha256": "77af85b6cca4e3357a62c6f410e51d833731afe554ca8f77fbbc5e1b9a2b2191",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "b18b3bcaa199b2a8f4c25be83278b5396779255e30f89f463e484c4ff9fda782"
+    },
+    {
+      "id": "K0960",
+      "orb": 1,
+      "variant": "primary",
+      "raw_length": 324,
+      "normalized_length": 324,
+      "normalized_sha256": "0e51d7549e99c2928f7e0fff6ae551a10631607f9dfd4cf463f1fefa561112e7",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "c186dc88f626b9763bc40b5fc320d576a61e8eb32fd3ec10610245b59033bcd2"
+    },
+    {
+      "id": "K0989",
+      "orb": 4,
+      "variant": "primary",
+      "raw_length": 444,
+      "normalized_length": 444,
+      "normalized_sha256": "69de33208a9162bdc84d8790fb9b554d58c40c5276a57e2ee60701fed0a94cb7",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "9c6eb6401d5b623d5339c0639d5def8a7a7a9deac62aa34d36750c4e43775137"
+    },
+    {
+      "id": "K1016",
+      "orb": 10,
+      "variant": "primary",
+      "raw_length": 506,
+      "normalized_length": 506,
+      "normalized_sha256": "5550895d40047deb236290f47dda8d99c1d6edf7fa07e826ce86270610408a8d",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "180d2b8f12d116870e8a87afc5d12c7a10512142b704d5015510b031b5d9574b"
+    },
+    {
+      "id": "K1061",
+      "orb": 8,
+      "variant": "primary",
+      "raw_length": 303,
+      "normalized_length": 303,
+      "normalized_sha256": "67c5380e95826fbad85ba950dce6d563b19e03e23bcf3900389daa7104e2c41e",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "a6ba1b61e2672bec2425398df5c9384ccfc88fb61c803b30a9955db6b30b0c54"
+    },
+    {
+      "id": "K1088",
+      "orb": 9,
+      "variant": "primary",
+      "raw_length": 172,
+      "normalized_length": 172,
+      "normalized_sha256": "129499ae9dea65e520e1aa4b981aec13c13ca1bf60e0314078e777910b865e66",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "b32edcedea20a158746c1d0bd570d056c709ca3e231df3bc626f40b937e6c145"
+    },
+    {
+      "id": "K1098",
+      "orb": 6,
+      "variant": "primary",
+      "raw_length": 591,
+      "normalized_length": 591,
+      "normalized_sha256": "8dbf654ea51f8cbd30be850a68ce096bfd446f6a38edbb80c35e4219a3fac9cc",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "6cc5b9398b12247fd5fd66a8f2d27b518d00708b3dfde60a0562ecc28b42b62d"
+    },
+    {
+      "id": "K1138",
+      "orb": 5,
+      "variant": "primary",
+      "raw_length": 502,
+      "normalized_length": 502,
+      "normalized_sha256": "e65e559f5a2eb90e13e0836ee4549b42779bf3a36a7b44a8bc501eadc8c25c7b",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "31bfcfbd89a5ee4939bc6352c30cb9e909651eedaa59e872e280d14d07be26b3"
+    },
+    {
+      "id": "K1169",
+      "orb": 2,
+      "variant": "primary",
+      "raw_length": 128,
+      "normalized_length": 128,
+      "normalized_sha256": "a3c7b686ffc7b0b0f6235dd35f466641700246e2abe002694eba25915e07695e",
+      "unsupported_character_count": 0,
+      "source_member": "data/scripts/biomes/orbrooms/orb_plan.txt",
+      "source_member_sha256": "bfc5c909e541600b186baee1347c7c5b22dc9574ba17d71449e067d8a8def5a7",
+      "draft_not_final_localization": true,
+      "alias_to_previous_starter": null,
+      "same_construction_as_phrase": null,
+      "derived_tuple_sha256": "fc8e35448be5a2cbaf0b9bad8f54a8a3f412e47b11971402b846ac3e3640c660"
+    }
+  ],
+  "source_key_count": 12,
+  "total_normalized_source_characters": 4000,
+  "fixture_summary": {
+    "passed_before_first_Eye_read": true,
+    "tiny_exhaustive_roundtrips": 21052,
+    "tiny_plain_alphabet_sizes": [
+      2,
+      3,
+      5
+    ],
+    "tiny_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fresh_real83_known_supplied_key_cases": 192,
+    "full_and_carried_body_roundtrip": true,
+    "imported_source_queue_oracles_and_independent_local_oracles_equal": true,
+    "empty_singleton_long_primer_and_feedback_after_L_checked": true,
+    "all_no_adjacent_repeats": true,
+    "UNKNOWN_never_repaired": true,
+    "unsupported_distance_zero_is_d0_not_legal_q0": true,
+    "explicit_small_UNKNOWN_fixture": [
+      null,
+      0,
+      null,
+      0,
+      null,
+      0
+    ],
+    "long_primer_controls": [
+      {
+        "id": "K0846",
+        "L": 582,
+        "known_plaintext_length": 613,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          582,
+          1164
+        ]
+      },
+      {
+        "id": "K0919",
+        "L": 86,
+        "known_plaintext_length": 117,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          86,
+          172
+        ]
+      },
+      {
+        "id": "K0929",
+        "L": 47,
+        "known_plaintext_length": 78,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          47,
+          94
+        ]
+      },
+      {
+        "id": "K0937",
+        "L": 315,
+        "known_plaintext_length": 346,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          315,
+          630
+        ]
+      },
+      {
+        "id": "K0960",
+        "L": 324,
+        "known_plaintext_length": 355,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          324,
+          648
+        ]
+      },
+      {
+        "id": "K0989",
+        "L": 444,
+        "known_plaintext_length": 475,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          444,
+          888
+        ]
+      },
+      {
+        "id": "K1016",
+        "L": 506,
+        "known_plaintext_length": 537,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          506,
+          1012
+        ]
+      },
+      {
+        "id": "K1061",
+        "L": 303,
+        "known_plaintext_length": 334,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          303,
+          606
+        ]
+      },
+      {
+        "id": "K1088",
+        "L": 172,
+        "known_plaintext_length": 203,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          172,
+          344
+        ]
+      },
+      {
+        "id": "K1098",
+        "L": 591,
+        "known_plaintext_length": 622,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          591,
+          1182
+        ]
+      },
+      {
+        "id": "K1138",
+        "L": 502,
+        "known_plaintext_length": 533,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          502,
+          1004
+        ]
+      },
+      {
+        "id": "K1169",
+        "L": 128,
+        "known_plaintext_length": 159,
+        "feedback_slots_exercised": 31,
+        "unsupported_unknown_positions": [
+          0,
+          128,
+          256
+        ]
+      }
+    ]
+  },
+  "dependencies": "Python 3 standard library",
+  "seeds": null,
+  "all_nine_public_inputs_not_blind": true,
+  "regenerate": "python scripts/tier1_tablet_feedback_keys.py --root . --keys results/tier1_tablet_phrase_keys_20261010/generated/KEYS.json --out results/tier1_tablet_feedback_keys_20261010 --run",
+  "Eye_receipt": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "Eye_literal_values": {
+    "min": 0,
+    "max": 82,
+    "distinct": 83,
+    "recoding": false,
+    "lengths": [
+      99,
+      103,
+      118,
+      102,
+      137,
+      124,
+      119,
+      120,
+      114
+    ]
+  }
+}

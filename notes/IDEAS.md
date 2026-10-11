@@ -1,8 +1,8 @@
-Date: 2026-10-10 — creative search reopened; running day summary.
-Ideas tried today: 89 original screens plus subsequent compatibility/source checks and direct interpretations; 16,589 executed literal variant/key pairs, including 2,352 precluded pairs; 379 capacity-only candidates, 6 missing book anchors and 50 repeats separate.
-SIGNAL today: no readable plaintext; latest coordinate-block, matrix-pair and rectangle-pair trials inspected all 216 full outputs without a passage. A40/A87 selected p=.010 remains exploratory.
+Date: 2026-10-11 — continuing direct decryption; running day summary.
+Ideas recorded today: 48 additional literal family/tablet-quotation pairs and 108 reconstructed old deck outputs; cumulative 16,637 executed pairs, including 2,352 precluded pairs. Capacity-only candidates, missing anchors and repeats stay separate.
+SIGNAL today: none; all 432 new full plaintexts plus 108 reconstructed deck plaintexts read, 0 coherent Finnish/English passages. No new statistical screen.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: source-provenanced game/tablet phrases as literal keys for compatible direct-decryption models; check exact prior scope first and keep statistical structure screens secondary.
+Next: one new keyword-derived progressive/deck construction after an exact duplicate and structural preflight; retain the direct-readable-text criterion.
 
 # Idea ledger
 
@@ -454,6 +454,59 @@ source provenance. No score, p-value, solver fitting, freeze, independent
 review or research-map entry was added. Together these trials add 24 executed
 pairs, 216 full outputs / 24,648 decoded slots and 21,408 body slots. Their
 failure does not exclude the broader cipher families.
+
+### Whole tablet quotations — completed key coverage, recorded October 11
+
+The [source-only selector](../results/tier1_tablet_phrase_keys_20261010/RESULT.json)
+retains twelve unchanged whole quotations from the original 1,176-key packet:
+eleven primary orb selections and one explicitly recorded orb7 alternative.
+They total 4,000 normalized characters, lengths47..591, with zero unsupported
+characters, normalized duplicates or overlaps with the eight starter words.
+Each origin pins October `orb_plan.txt`. These are authored **draft** selections,
+not authenticated final tablet localization or an Eye-key hint. No new source
+download, game-code execution or dictionary expansion occurred. Packet
+preparation is zero cipher trials and supplies no SIGNAL.
+
+The four following models previously tried only the eight starter words.
+Their exact recipes, plaintext inventories and framing are unchanged. Each
+whole quotation supplies one independent key; twelve distinct constructions
+per model have zero aliases to those eight starters. This adds **48 literal
+family/key pairs**, rather than four new cipher families.
+
+| Hypothesis / independent keys | Expected observation | Test and numerical result |
+| --- | --- | --- |
+| Whole tablet text supplies the coordinate-block key and block length; 1. | Undoing the unchanged coordinate packing reveals a sustained passage. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 whole-block-context body reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
+| Whole tablet text supplies the invertible pair matrix; 1. | One supplied matrix and keyword alphabet yield readable Finnish/English. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 carried-pair reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
+| Whole tablet text supplies the rectangular pair alphabet; 1. | Inverting the fixed rectangle rule reveals a coherent passage. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 carried-pair reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
+| Whole tablet text is the plaintext-feedback primer; 1. | The unchanged primer-then-plaintext recurrence reveals sustained text. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 carried-body reencryption passes. Feedback actually activates in19 frames/865 slots;89 frames remain primer-only. [12 rows](../results/tier1_tablet_feedback_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_feedback_keys_20261010/RESULT.json). |
+
+All **432 full outputs** include the15 decoded header slots and complete body
+suffixes. The channel treats c0 as seed metadata, begins decoding at c1 and
+carries all header/block/feedback context into c16 onward. Nine primers exceed
+every message length, so their outputs do not test the feedback stage. Matrix
+and rectangle body reencryption retains the crossing pair; coordinate packing
+retains its crossing whole block. Large phrase-length blocks introduce no padding
+or new width menu. All printable output and roundtrips are automatic implementation
+checks, not evidence of the Eye mechanism. Synthetic known-key controls preceded
+actual decoding; no fitted-key recovery or blind-validation claim follows.
+
+Separately, the [deck reinspection](../results/tier1_tablet_deck_reinspection_20261010/RESULT.json)
+reconstructs one **previously computed** full-stream setting for each quotation:
+numeric-mixed initial deck, canonical printable rank order, fixed insertion
+depth0, common reset. No quotation was present in the original selected full
+transcripts. Its [12 inspection rows](../results/tier1_tablet_deck_reinspection_20261010/KEY_TRIAL_ROWS.md)
+record **NOTHING** in all108 reconstructed full plaintexts, including16 decoded
+headers. All108 saved message metadata records and all12 old case totals match;
+12,432 full/10,704 body slots,0 UNKNOWN,108 full and108 carried-body reencryption
+passes. Unlike the channel models, the deck decodes c0 as its first plaintext
+card. This supplies **zero new family/key pairs and zero new framed rules**;
+it closes only these previously unread outputs, not the remaining deck keys.
+
+These additions have no new language score, p-value, null, freeze, independent
+review or research-map node. Original execution pins and ignored bulk manifests
+remain in the receipts; compact import notes record byte/newline forms. The
+three-block wrapper's later source change accepts exact CRLF/LF forms only;
+its original executed snapshot and all outputs are retained without a rerun.
 
 ### Different plaintext units — completed cheap direct attempts
 
