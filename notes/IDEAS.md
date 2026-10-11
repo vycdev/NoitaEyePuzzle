@@ -1,8 +1,8 @@
 Date: 2026-10-11 — continuing direct decryption; running day summary.
-Ideas recorded today: 2,184 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,773 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
-SIGNAL today: none; 1,656 new full outputs, 72 new metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
+Ideas recorded today: 2,200 additional executed literal pairs and 108 reconstructed old deck outputs; cumulative 18,789 executed pairs, including 2,352 historical precluded pairs. Capacity-only and alias rows remain separate from executions.
+SIGNAL today: none; 1,800 new full outputs, 72 new metadata-framed bodies and 108 reconstructed deck outputs read, 0 coherent Finnish/English passages. No new statistical screen; unselected outputs remain unassessed.
 Unclear/access gaps: 1 local source locator, 7 missing rules, 2 empty channels, 9 unsupported claims; separate Q&A/Discord context gaps.
-Next: finish the fixed alternating-interleave held-deck trial with the eight starter words; keep source-key coverage, new constructions and unread outputs distinct.
+Next: check the exact old rules before a previous-plaintext-rank rotation of the nonhold deck; use one fixed rule/eight starter keys, and keep the394 unread Kalevala constructions UNCLEAR.
 
 # Idea ledger
 
@@ -662,7 +662,7 @@ unchanged. Fitted-key recovery failures remain stopped.
 
 ### Kalevala coverage and new held-state constructions — October 11
 
-All four attempts use **one independently supplied word/whole line per pair**,
+All six attempts use **one independently supplied word/whole line per pair**,
 with one fixed rule for each word. No fitted-key solver, statistical structure
 screen, null/p-value, freeze, independent reviewer or research-map entry was
 added. Readability means sustained coherent Finnish/English, with ordinary
@@ -675,6 +675,8 @@ ranking alone do not meet that criterion.
 | A Kalevala opening key supplies the complete82 shared-B deck. | Same233-key packet and original deck rule; compare exact(D,P82,B) tuples against all40 prior complete82 models. Same fixed FI/EN top12 selection plus whole first lines, with no alias backfill. | **NOTHING in bounded inspection**:226 new keys/2,034 frames;16 keys/144 full outputs read,0 coherent.234,136 full/201,592 body slots,43 UNKNOWN initial headers/0 UNKNOWN bodies;1,991 full+2,034 body ordinary checks.210 computed keys unread;3 old-model aliases and4 capacity rows execute0 times. [233 rows](../results/tier1_shared_swap_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_kalevala_keys_20261011/RESULT.json). |
 | An RC4-derived83-card initialization and progressive nonhold swaps yield readable text. | First8 original starters, one declared byte-keyed rule, complete82 rank book. Decode c0, carry all16 header events, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,3 UNKNOWN initial headers/0 UNKNOWN bodies.69 full+72 body ordinary checks;72 full+72 body numerical wire replays.0 aliases/capacity skips. [8 rows](../results/tier1_rc4_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_rc4_hold_deck_20261011/RESULT.json). |
 | The LC4 header is metadata rather than encrypted text. | First8 starters, unchanged LC4 grid/channel. Preserve c0..c15 literally; start a fresh keyed inner grid at c16, with c15 as the previous outer label. Inspect ALL bodies; no decoded-header claim. | **NOTHING**:8 distinct pairs/72 bodies read,0 coherent;7,136 body slots,0 UNKNOWN,72 ordinary body and72 verbatim-header-plus-body framing checks.0 full-plaintext checks. [8 rows](../results/tier1_lc4_metadata_header_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_metadata_header_20261011/RESULT.json). |
+| A fixed41+41 alternating interleave supplies the shared held-deck shuffle. | First8 starters derive only initial D and P82; after swap0/read-rank, gather B=[0,1,42,2,43,…,41,82]. B is fixed, not keyword-sorted. Decode c0, carry header16, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct new pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies;70 ordinary full+72 body checks and72 full+72 body wire replays.0 aliases versus all40 prior shared-B models. [8 rows](../results/tier1_faro_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_faro_hold_deck_20261011/RESULT.json). |
+| A plaintext-rank prefix flip alone supplies the moving deck. | First8 starters derive D/P82; emit/read rank r, then reverse positions0..r, with NO rotation, shuffle or cut. Decode c0, carry header16 and read ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies;70 ordinary full+72 body checks and72 full+72 body wire replays.0 aliases. [8 rows](../results/tier1_prefix_flip_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_prefix_flip_hold_deck_20261011/RESULT.json). |
 
 The Kalevala source pool and FI/EN probability tables are unchanged. Its25
 overlaps with the original1176-key packet are skipped for LC4, whose prior
@@ -706,17 +708,44 @@ caught it **before Eye access**, and the correction is recorded. The existing
 LC4 controls and24 extra metadata-boundary known-key roundtrips passed before
 actual decoding. All72 complete bodies were read, with no score selection.
 
-These four screens add **443 executed pairs**, with369 full outputs and72
+The alternating interleave fixes the new held card at0 and mixes the two
+nonhold41-card halves in one exact order. It is a simpler invented fixed-B
+choice, without a keyword-dependent shuffle, additional key or shuffle menu.
+The prior40 models' exact tuple fingerprints were reconstructed before
+candidate access; no alias ran twice. Tiny inverse/oracle, known-key text,
+conditional isomorph, no-repeat and all-label reach controls passed first.
+Its no-repeat and same-action substitution properties do not identify the
+Eye encoder or imply mod101 closure.
+
+The pure prefix-flip model is a genuinely different update from the
+historical **prefix reversal plus right rotation** node and its ASCII/all-rank
+children: that extra rotation was not executed, and their solver was not
+reopened. Reversing the selected prefix puts the emitted card at0; the next
+ordinary rank1..82 therefore cannot repeat it. Each prefix flip is its own
+inverse, and common plaintext-rank actions commute with left label
+substitution. Those properties and known-key roundtrips were checked before
+Eye access; they do not prove this rule accounts for every actual isomorph.
+
+These six screens add **459 executed pairs**, with513 full outputs and72
 metadata-framed bodies read,0 coherent passages. The394 newly computed but
 unselected Kalevala constructions remain UNCLEAR. Implementation ownership:
 hash agent — LC4 Kalevala script/result folder; geometry agent — shared-B
-Kalevala script/result folder; codebook agent — RC4 script/result folder;
+Kalevala script/result folder; codebook agent — RC4/Faro/prefix-flip script/result folders;
 root — metadata-header script/result folder, ledger and integration. Each
 agent used its separate existing task worktree and exact receipt allowlist.
-Root verified imported compact/execution pins and all25 named generated
-artifacts; bulk data stays ignored. No source execution, new download,
+Root verified imported compact/execution pins and all43 named generated
+artifacts; bulk data stays ignored. No game/downloaded-source execution, new download,
 external post or historical solver restart occurred. This is a checkpoint
 under the continuing solve goal, not a completion decision.
+
+Next proposed rule, **not yet tested**: emit D[r], swap0/r, then rotate only
+the nonhold tail left by the previous plaintext rank modulo82; initialize
+that rank to0 and update it to r. One supplied word derives D/P82; reset
+once per original message and carry header16. First compare exact old
+plaintext-feedback/deck rules, then test all8 starters if this is distinct.
+Expected success is readable text with ordinary re-encryption, not a
+structural score. Matching-action substitution here would also require
+matching prior-rank memory. This proposal adds0 executed pairs/results.
 
 ### Different plaintext units — completed cheap direct attempts
 

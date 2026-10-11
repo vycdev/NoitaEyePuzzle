@@ -9,9 +9,9 @@ No Eye plaintext, key or validated decoder has been recovered.
 Current checkpoint: **89 original ideas screened; 87 ranked follow-ups**.
 Seventy-seven screens have null comparisons; twelve are source/capacity preflights.
 The current priority is literal decryption with small lore-derived keys.
-Supplied-key trials now total **18,773 executed variant/key pairs**.
-The latest continuation added443 pairs: Kalevala keys, an RC4-derived held deck
-and an LC4 metadata-header hypothesis.369 full outputs and72 body-only outputs
+Supplied-key trials now total **18,789 executed variant/key pairs**.
+The latest continuation added459 pairs: Kalevala keys, three held-deck rules
+and an LC4 metadata-header hypothesis.513 full outputs and72 body-only outputs
 were read,0 coherent Finnish/English passages.394 new Kalevala constructions
 remain unread. Full results, capacity skips and alias distinctions are in the
 ledger; these failures do not exclude the wider cipher families.

@@ -1,0 +1,785 @@
+{
+  "schema": "tier1-faro-hold-result-v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "method": {
+    "family": "Our fixed perfect-interleave shared-B hold/swap deck adaptation",
+    "keys": "Exactly original first8 starter words, one independent literal word per key",
+    "D": "Unchanged numeric_mixed83: dedup normalized keyword ordinals mod83 then remaining0..82",
+    "P82": "Exact complete82 Unicode-sorted inventory from existing INPUTS receipt; unique normalized keyword characters first, then remaining inventory",
+    "B": "Fixed gather [0,1,42,2,43,...,41,82]: alternate the two physical nonhold41-card halves; not keyword sorted",
+    "encode_update": "Emit D[r] at ordinary physical rank1..82; swap D[0] with D[r], then gather newD[i]=swappedD[B[i]]",
+    "decode": "Read literal label position r in current deck. r1..82 maps P82[r-1]. r0 None/[UNKNOWN], but its exact zero-swap plus fixedB gather is performed",
+    "frame": "Full canonical forward, identical keyword deck reset per original message. c0 decoded as first card; no IV/seed metadata",
+    "header_body": "All first16 cards update the deck; body is plaintext[16:] from the carried deck, no header reset",
+    "noadj": "B fixes hold0, so previous emitted card remains there; ordinary read positions1..82 exclude it",
+    "isomorphism": "Identical B, P82/read-action sequence and phase; any relabeling of the starting cipher deck gives the same relabeling of all emissions. Different keyword plaintext mappings need not share actions",
+    "alias": "Same serialized exact[D,P82,B] SHA256 tuple fingerprint as pinned prior helper, validated against prior8 starter fingerprints; compare all40 distinct previous model pins (45 literal rows with5 prior aliases)",
+    "inspection": "All new8x9 full/header/carried-body outputs, with UNKNOWN punctuation and case intact; no score selection",
+    "success": "Sustained coherent Finnish/English plus exact ordinary text reencryption; printable output/isolated words not SIGNAL",
+    "wire_ordinary": "Numerical rank wire replay includes invalid rank0; ordinary plaintext proof applies only to all-valid full strings/suffixes",
+    "scope": "One invented fixed rule, not claimed published Faro cipher or Noita design; no mod101, flatness, general-family exclusion or blind-test inference"
+  },
+  "source_counts": {
+    "literal_keys": 8,
+    "new_eligible_models": 8,
+    "distinct_tuples": 8,
+    "prior_model_count": 40,
+    "prior_aliases": 0,
+    "within_packet_aliases": 0,
+    "settings_per_key": 1
+  },
+  "counts": {
+    "literal_candidate_keys": 8,
+    "new_actual_family_key_pairs": 8,
+    "fixed_settings_per_key": 1,
+    "distinct_tuples": 8,
+    "prior_tuple_aliases": 0,
+    "within_packet_aliases": 0,
+    "frames": 72,
+    "full_slots": 8288,
+    "header_slots": 1152,
+    "body_slots": 7136,
+    "UNKNOWN_full": 2,
+    "UNKNOWN_header": 2,
+    "UNKNOWN_body": 0,
+    "valid_full": 70,
+    "valid_body": 72,
+    "numerical_wire_full_replays": 72,
+    "numerical_wire_carried_body_replays": 72,
+    "ordinary_full_reencryptions": 70,
+    "ordinary_carried_body_reencryptions": 72,
+    "carried_decode_suffix_matches": 72
+  },
+  "per_key": {
+    "K0001": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 1,
+        "UNKNOWN_header": 1,
+        "UNKNOWN_body": 0,
+        "valid_full": 8,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 8,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0002": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0003": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0004": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0005": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0006": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0007": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0008": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 1,
+        "UNKNOWN_header": 1,
+        "UNKNOWN_body": 0,
+        "valid_full": 8,
+        "valid_body": 9,
+        "numerical_wire_full_replays": 9,
+        "numerical_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 8,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    }
+  },
+  "alias_comparison": {
+    "prior_literal_rows": 45,
+    "prior_distinct_model_tuple_pins": 40,
+    "first8_old_tuple_serialization_checks": 8,
+    "comparison": "Identical exact tuple serialization and SHA256 fingerprints from pinned receipts; full prior model payloads not opened",
+    "prior_rows": [
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0001",
+        "fingerprint": "086f029eebe9e981d51b89197d70b57763aba1c8bbb6c04bd701b107b26d32a1",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0002",
+        "fingerprint": "13ba23ef9dbd37d48e161f21ebb72045e550c3399d3a717f0cf2f2fd4bddee39",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0003",
+        "fingerprint": "d3cb78b107a203164a5742c79b296d668a0f80d35655263fd4b2de5df4e26e61",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0004",
+        "fingerprint": "90c8c3c548b2c421cf746528a9e1d53d23ccb252153c5363f572fe615df5a1b1",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0005",
+        "fingerprint": "10671548abf7ad3a7f9d0ffec8ec766c090f196c2eb1793c282b743ad190c72c",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0006",
+        "fingerprint": "46597f647cab37ac3e78c9c1876dfd2a5dff5dbbcacac14947ab5fd7d0e72674",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0007",
+        "fingerprint": "3b5f772525d01dc93f00d037a88f8c60d0f1641e4b0b333efb12e0e08fad4ea5",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0008",
+        "fingerprint": "b32637efd8d10d74d5520f3214234e1596fa4b1033289143fe9553e34bcbcba3",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0846",
+        "fingerprint": "8ae9c942b0a41a4ac17d3a15795008de2f8b8be6d94543bf6102201e4cfd8080",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0919",
+        "fingerprint": "cd8344af274f48e356f8e0f764537ed0d6b30862058109307581df90385843aa",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0929",
+        "fingerprint": "105b26ae07ba7e33f3fa0dfb375a2e7088dcf3ce8aa67ea1472936a0ff3eae1a",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0937",
+        "fingerprint": "b618ee4d3d0271a44ba426f1d27c8e0febae50fe43409bc82203bce6f55d6a8d",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0960",
+        "fingerprint": "e51e21bc2bab12eb20b08ed1c5fc1d0c9f86b98511da1e041a4b97f79c035762",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K0989",
+        "fingerprint": "70be23de8dd80ee6f4f4430ebdd07cb8f2454bb2c0bbfdb95877ac7c91c667be",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K1016",
+        "fingerprint": "79c10c33ac5a10364b01ec3c6d96bc8c074701a0af21630f82074a39fb4622e6",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K1061",
+        "fingerprint": "3cb7ca107442a123c9ed21309e0d200ff556466819510d3e5012d1135f6f7d72",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K1088",
+        "fingerprint": "14ce15018163b0e9f73ca638ca3a0a980abeffd7bbefa1fc3e38a3a40e70888b",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K1098",
+        "fingerprint": "554385042b6a26f92e9a2c8f49fb31b87b988cef392ef29c14e468896ea4bec0",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K1138",
+        "fingerprint": "9259ca2954ab9b20c51097d5232211b95a2f1c992d520cae8cb259f0752ff188",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+        "key_id": "K1169",
+        "fingerprint": "46f9427014e473f946a3896e0ee259cf7032feff74714c1e294a228d66df0f90",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT001",
+        "fingerprint": "458bd87eb1a0d48d22a582bc7b1e4da2c0a30b4c28874c6d8e25ba3c3ccf4d24",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT002",
+        "fingerprint": "b618ee4d3d0271a44ba426f1d27c8e0febae50fe43409bc82203bce6f55d6a8d",
+        "new_rules": 0,
+        "status": "NOTHING_PRIOR_MODEL_ALL9_ALREADY_READ_ZERO_NEW_EXECUTION"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT003",
+        "fingerprint": "5598aa770f0b33a41e785c575608eee23d58cadd703ada09eb5cd7cb28a9328e",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT004",
+        "fingerprint": "e51e21bc2bab12eb20b08ed1c5fc1d0c9f86b98511da1e041a4b97f79c035762",
+        "new_rules": 0,
+        "status": "NOTHING_PRIOR_MODEL_ALL9_ALREADY_READ_ZERO_NEW_EXECUTION"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT005",
+        "fingerprint": "3d3a583bb3d8fdcddcba3523e533c1e3200fea5708974a424b145bb7c8781a82",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT007",
+        "fingerprint": "cb19b6854181e2af0b81a084a67c098b6e8fd5d0957fb494d98eb7913a2a866a",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT008",
+        "fingerprint": "549d246b9812d50f0a5fc15a59d185822584a1a70aa029856324486decc3f5ea",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT009",
+        "fingerprint": "2e3fa50d269c92b104955beee7d952ce7477c70161ac84779ffdae4cf0e6e339",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT011",
+        "fingerprint": "2b55d8c756d32ded11e40ce92cc2f98b8fc5b99afc470e97bb178058700ea879",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT012",
+        "fingerprint": "0ad3492780dfd4b8ed3d152e5aa5242bc3d21632776624dd5f3dd27d71190b0c",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT013",
+        "fingerprint": "26c59cc43b0462df5c16a3efac6487c9ec2ace424efbd282ea31aa67155a309a",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT014",
+        "fingerprint": "554385042b6a26f92e9a2c8f49fb31b87b988cef392ef29c14e468896ea4bec0",
+        "new_rules": 0,
+        "status": "NOTHING_PRIOR_MODEL_ALL9_ALREADY_READ_ZERO_NEW_EXECUTION"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT015",
+        "fingerprint": "f4747b627e8d4cc723fbe68f5efcb228ba84b96f75da3ed075c4877e09b66e14",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT016",
+        "fingerprint": "8ae9c942b0a41a4ac17d3a15795008de2f8b8be6d94543bf6102201e4cfd8080",
+        "new_rules": 0,
+        "status": "NOTHING_PRIOR_MODEL_ALL9_ALREADY_READ_ZERO_NEW_EXECUTION"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT017",
+        "fingerprint": "cfe0a7c744c8e3f5bb5d885c45823a2a7d2a36563c6199ffcdf2833bb8921497",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT018",
+        "fingerprint": "0ff1265d5af1a8974f83e6081c68afb80c0d27bafd53f0d0dfe5c65562bed086",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT019",
+        "fingerprint": "12a036ec5a40841193570da3cd7cfdc17d559e0a8c8aae7cbdbd9ba4f2033219",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT021",
+        "fingerprint": "a16b27857f226889ae3a624fde90927bcbdc214a056afc91e274da5490b9e4ae",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT022",
+        "fingerprint": "79c10c33ac5a10364b01ec3c6d96bc8c074701a0af21630f82074a39fb4622e6",
+        "new_rules": 0,
+        "status": "NOTHING_PRIOR_MODEL_ALL9_ALREADY_READ_ZERO_NEW_EXECUTION"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT023",
+        "fingerprint": "661de609ddf024314346b65602451fbcc405c9cc2241be9a3cb4fc5fd2485f31",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT024",
+        "fingerprint": "03b26b419eaeaa86176100db2baf168171babc974b2edbd2e217f0f25de68acc",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT025",
+        "fingerprint": "2e2fbcfe1ce9a742772a3999b2ebe0c175876b88223650ab40f46916d4082ab0",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT026",
+        "fingerprint": "050dc9f3e53692780c13dac3dde90c5e7d015077a4bae8d9368f0a5be6d6807a",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT027",
+        "fingerprint": "2c8fac8ee1bd379f6f2a1f0ac9b7030b0d47036aef883cea90827e3edba48a3d",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      },
+      {
+        "source": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+        "key_id": "LT028",
+        "fingerprint": "585ec8556b0b37239a800eac7aae2b0499968c3b7080073b802a386a8f93be66",
+        "new_rules": 1,
+        "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ"
+      }
+    ],
+    "new_distinct_tuples": 8,
+    "prior_aliases": 0,
+    "within_packet_aliases": 0
+  },
+  "controls": {
+    "passed": true,
+    "counts": {
+      "tiny_independent_permutation_oracle_inverse": 18960,
+      "known_FI_EN_full_carried_header_roundtrips": 16,
+      "same_reset_common_header": 16,
+      "same_B_action_left_label_isomorph": 8,
+      "all82x82_nonhold_noadj_pairs": 53792,
+      "all82_first_reads_and_all83_two_event_reach": 8,
+      "empty_singleton_RESERVED_zero_actual_update": 32
+    },
+    "scope": "Known supplied-key controls only, not unknown-key recovery or blinded plaintext validation; no Eye inputs"
+  },
+  "Eye": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "literal_support": [
+      0,
+      82,
+      83
+    ],
+    "identity_values_used": true,
+    "lengths": {
+      "east1": 99,
+      "west1": 103,
+      "east2": 118,
+      "west2": 102,
+      "east3": 137,
+      "west3": 124,
+      "east4": 119,
+      "west4": 120,
+      "east5": 114
+    },
+    "all_nine_already_exposed": true
+  },
+  "source_pins": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 161046,
+      "sha256": "4eb26ac3a11dfaf71f9729a6eb4b81efadc513b30c0a9c611e521d50dccbae77",
+      "canonical_LF_sha256": "4eb26ac3a11dfaf71f9729a6eb4b81efadc513b30c0a9c611e521d50dccbae77"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "scripts/tier1_shared_swap_complete82.py": {
+      "path": "scripts/tier1_shared_swap_complete82.py",
+      "bytes": 29036,
+      "sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af",
+      "canonical_LF_sha256": "4183f88d76e33a82e55288551ca34f0a82de24a8b9cf4c4256c36362b59c08af"
+    },
+    "results/tier1_shared_swap_complete82_20261011/INPUTS.json": {
+      "path": "results/tier1_shared_swap_complete82_20261011/INPUTS.json",
+      "bytes": 20146,
+      "sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd",
+      "canonical_LF_sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd"
+    },
+    "results/tier1_shared_swap_complete82_20261011/RESULT.json": {
+      "path": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+      "bytes": 39096,
+      "sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808",
+      "canonical_LF_sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808"
+    },
+    "results/tier1_shared_swap_localized_tablets_20261011/INPUTS.json": {
+      "path": "results/tier1_shared_swap_localized_tablets_20261011/INPUTS.json",
+      "bytes": 23330,
+      "sha256": "aa7c2c9a43b25acec731ef96950a8c53ac2f33fde49c195201f68281f87e6fec",
+      "canonical_LF_sha256": "aa7c2c9a43b25acec731ef96950a8c53ac2f33fde49c195201f68281f87e6fec"
+    },
+    "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json": {
+      "path": "results/tier1_shared_swap_localized_tablets_20261011/RESULT.json",
+      "bytes": 50095,
+      "sha256": "0bcf1718aa855f3231606546434e9111551e39982061913a60b92ee6fc2eb6de",
+      "canonical_LF_sha256": "0bcf1718aa855f3231606546434e9111551e39982061913a60b92ee6fc2eb6de"
+    }
+  },
+  "inspection": {
+    "full_outputs_read": 72,
+    "headers_read": 72,
+    "carried_bodies_read": 72,
+    "coherent_passages": 0,
+    "full_slots_read": 8288,
+    "body_slots_read": 7136,
+    "unread_new_outputs": 0,
+    "method": "Manual every-output inspection, no scorer or selection; isolated short words insufficient",
+    "receipt": "generated/INSPECTION.json"
+  },
+  "limits": [
+    "One invented fixed rule, not claimed published Faro cipher or Noita design; no mod101, flatness, general-family exclusion or blind-test inference",
+    "Identical B, P82/read-action sequence and phase; any relabeling of the starting cipher deck gives the same relabeling of all emissions. Different keyword plaintext mappings need not share actions",
+    "Complete82 validity is expected, not evidence",
+    "Only these eight supplied literal words, not an exclusion of all deck/keyword models",
+    "Numerical reserved rank replay is not ordinary plaintext reencryption; all9 inputs already exposed"
+  ],
+  "regenerate": [
+    "python scripts/tier1_faro_hold_deck.py --repo . --stage prepare",
+    "python scripts/tier1_faro_hold_deck.py --repo . --stage run",
+    "Manually read every generated/TRANSCRIPTS.txt output and write generated/INSPECTION.json for each case",
+    "python scripts/tier1_faro_hold_deck.py --repo . --stage finalize"
+  ],
+  "original_execution_source": {
+    "bytes": 23246,
+    "sha256": "b14d5083d83c0a0b6b4d1b733a19f147278a918936c2773a626f8cf2cda7f425",
+    "canonical_LF_sha256": "4bd39a25d2d69060b4c6e9b79dd024d7570a21dd41d7104e43a19e4859e360ed"
+  },
+  "generated_manifest": [
+    {
+      "path": "generated/ALIAS_COMPARISON.json",
+      "bytes": 13524,
+      "sha256": "1f5b201142dc7d7ef2080ae702949881f3229d21f9a0b09f7ce00decdf2b3278",
+      "canonical_LF_sha256": "f77dd341088f0449f2711193d7c3e70317ecedc9c1bcefc6acd67e42e4db87e3"
+    },
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 33301,
+      "sha256": "becba990d463a384a932d0d80926afb12e6e976e4dddf64832343d133bb802ea",
+      "canonical_LF_sha256": "44320831bf904b00dbbcadd4a4c3063a21a7e174eb096f76161d17e62cbd5e29"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 23246,
+      "sha256": "b14d5083d83c0a0b6b4d1b733a19f147278a918936c2773a626f8cf2cda7f425",
+      "canonical_LF_sha256": "4bd39a25d2d69060b4c6e9b79dd024d7570a21dd41d7104e43a19e4859e360ed"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 516,
+      "sha256": "e0f8f1c2d84b73247b098bbeb405c4414ff9fa06d03d844f4d97a463ab5017fc",
+      "canonical_LF_sha256": "09b1e37c5341e2f37fa9576d69592d8f6de03461cb275d186f739d205320237f"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 21766,
+      "sha256": "abe0bc5a6e6dd1f8695447233e3b70b5168d3ff9f29dae26c3d93121cc1836f6",
+      "canonical_LF_sha256": "1231c080738720df850ac23f42effce7577e90fd481c05522d093c991f93140d"
+    },
+    {
+      "path": "generated/KEY_COUNTS.json",
+      "bytes": 4565,
+      "sha256": "ff357c2ad7bfc8b7d4dd11f91eadcf2ad811faa5541c2f8419bc3f7564f4cadd",
+      "canonical_LF_sha256": "215c046a50bcf4843747c5065c3cc06478d1ddfde5b830f34d447f81b426a798"
+    },
+    {
+      "path": "generated/MODELS.json",
+      "bytes": 19125,
+      "sha256": "ffab0441bb1ab4f184930e4efe171f1ee8d5da6c60846b2ede1b63a71df736ba",
+      "canonical_LF_sha256": "d1cbffbc49601cf66dc59379c7d16764ccb1bb5de245c80a42996b3bf416b338"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 433109,
+      "sha256": "4401901683787433ebd3cf038209c74f93b33f0c725381e8f3809474c5f646d1",
+      "canonical_LF_sha256": "a4ae2cf1fd546ea1215e44cb041f4d22e40144d6eddc8c63d9f4eae1b65d8847"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 22414,
+      "sha256": "52289ee61a337ce1e8140ca261caeb65ec998dece3979c80474b78011fa2f257",
+      "canonical_LF_sha256": "9d240837134628230243999854f59218250dba3694ff074c6049e18cf206a536"
+    }
+  ],
+  "numerical_line": {
+    "literal_candidate_keys": 8,
+    "new_actual_family_key_pairs": 8,
+    "fixed_settings_per_key": 1,
+    "distinct_tuples": 8,
+    "prior_tuple_aliases": 0,
+    "within_packet_aliases": 0,
+    "frames": 72,
+    "full_slots": 8288,
+    "header_slots": 1152,
+    "body_slots": 7136,
+    "UNKNOWN_full": 2,
+    "UNKNOWN_header": 2,
+    "UNKNOWN_body": 0,
+    "valid_full": 70,
+    "valid_body": 72,
+    "numerical_wire_full_replays": 72,
+    "numerical_wire_carried_body_replays": 72,
+    "ordinary_full_reencryptions": 70,
+    "ordinary_carried_body_reencryptions": 72,
+    "carried_decode_suffix_matches": 72,
+    "outputs_read": 72,
+    "coherent_passages": 0
+  },
+  "final_script": {
+    "bytes": 23246,
+    "sha256": "b14d5083d83c0a0b6b4d1b733a19f147278a918936c2773a626f8cf2cda7f425",
+    "canonical_LF_sha256": "4bd39a25d2d69060b4c6e9b79dd024d7570a21dd41d7104e43a19e4859e360ed"
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "schema": "tier1-prefix-flip-result-v1",
+  "date": "2026-10-11",
+  "status": "NOTHING",
+  "method": {
+    "family": "Pure prefix-flip held83-card direct-key adaptation",
+    "keys": "Only first8 original starter words, one fixed rule/one independently supplied literal word per row",
+    "D": "Existing guarded numeric_mixed83: dedup normalized keyword ordinals mod83, then remaining0..82",
+    "P82": "Exact prior complete82 Unicode-sorted inventory, unique normalized keyword characters first then remaining inventory",
+    "encode": "Emit D[r] at physical ordinary rank1..82, then reverse D[0:r+1] inclusive; leave all remaining positions unchanged",
+    "update": "Pure selected prefix reversal ONLY. NO right rotation, extra swap, fixed/per-key shuffle, cut, phase or offset",
+    "decode": "r=current position of literal observed label; ordinary character=P82[r-1]. r0 is None/[UNKNOWN] and its literal length1 prefix reversal is identity",
+    "frame": "Full canonical forward; c0 decoded, same initial deck reset per original message; no observed seed/IV",
+    "header_body": "First16 observed cards decoded and flipped; body plaintext[16:] carries the resulting deck, no header reset",
+    "noadj": "Emission moves the observed card to index0. Ordinary ranks1..82 exclude the previous held card",
+    "isomorphism": "Same plaintext rank actions/mapping and phase; prefix flips commute with arbitrary left-label substitution. Differing keyword P82 mappings need not induce identical actions",
+    "inverse": "Every specified rank prefix reversal is its own permutation inverse; decode finds observed card before the same flip",
+    "prior_distinction": "Historical map node and children use prefix reversal PLUS right rotation. The action rule differs; no old CSP solver/rule execution or new unknown-key recovery",
+    "alias": "Compare exact initial[D,P82,rule_id] tuples within8, preserve literal rows and zero new trials for any derived alias",
+    "success": "Substantive sustained coherent Finnish/English, exact ordinary text reencryption; printable validity or isolated words not SIGNAL",
+    "inspection": "Read all new full/header/carried-body outputs, preserving UNKNOWN, punctuation and case. No scoring, filtering, null or setting menu",
+    "wire_ordinary": "Rank0 numerical wire replay is explicit invalid-event accounting, distinct from an ordinary decoded-plaintext proof",
+    "scope": "One invented supplied-key construction, all9 previously exposed; no Noita/historical-author claim, mod101/flatness explanation or broad family exclusion"
+  },
+  "source_counts": {
+    "literal_keys": 8,
+    "distinct_initial_D_P_rule_tuples": 8,
+    "derived_aliases": 0,
+    "new_eligible_models": 8,
+    "settings_per_key": 1
+  },
+  "counts": {
+    "literal_candidate_keys": 8,
+    "new_actual_family_key_pairs": 8,
+    "settings_per_key": 1,
+    "distinct_initial_D_P_rule_tuples": 8,
+    "derived_aliases": 0,
+    "frames": 72,
+    "full_slots": 8288,
+    "header_slots": 1152,
+    "body_slots": 7136,
+    "UNKNOWN_full": 2,
+    "UNKNOWN_header": 2,
+    "UNKNOWN_body": 0,
+    "valid_full": 70,
+    "valid_body": 72,
+    "numeric_wire_full_replays": 72,
+    "numeric_wire_carried_body_replays": 72,
+    "ordinary_full_reencryptions": 70,
+    "ordinary_carried_body_reencryptions": 72,
+    "carried_decode_suffix_matches": 72
+  },
+  "per_key": {
+    "K0001": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 1,
+        "UNKNOWN_header": 1,
+        "UNKNOWN_body": 0,
+        "valid_full": 8,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 8,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0002": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0003": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0004": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0005": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0006": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0007": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 0,
+        "UNKNOWN_header": 0,
+        "UNKNOWN_body": 0,
+        "valid_full": 9,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 9,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    },
+    "K0008": {
+      "new_rules": 1,
+      "status": "NOTHING_ALL9_FULL_HEADER_BODY_READ",
+      "counts": {
+        "frames": 9,
+        "full_slots": 1036,
+        "header_slots": 144,
+        "body_slots": 892,
+        "UNKNOWN_full": 1,
+        "UNKNOWN_header": 1,
+        "UNKNOWN_body": 0,
+        "valid_full": 8,
+        "valid_body": 9,
+        "numeric_wire_full_replays": 9,
+        "numeric_wire_carried_body_replays": 9,
+        "ordinary_full_reencryptions": 8,
+        "ordinary_carried_body_reencryptions": 9,
+        "carried_decode_suffix_matches": 9
+      },
+      "read_full": 9,
+      "read_header": 9,
+      "read_body": 9
+    }
+  },
+  "duplicate_preflight": {
+    "old_nodes": [
+      {
+        "id": "prefix-right",
+        "title": "Prefix reversal plus right rotation, higher returns",
+        "status": "compatible",
+        "rule": "Emit D[p], reverse physical positions 0..p, then rotate right one; propagate exact consecutive-return paths and intersect per-occurrence supports into shared action domains.",
+        "entryCondition": "Each event emits by rank, reverses the prefix through that rank, then rotates right once."
+      },
+      {
+        "id": "prefix-synchronous-pair-design",
+        "title": "Validate tracking two labels under the same rank update",
+        "status": "calibration",
+        "rule": "At each event, both card positions must follow the same prefix-reversal/right-rotation permutation and the observed emission constraints. Distinct labels stay at distinct positions.",
+        "entryCondition": "A control must track two distinct labels through the same prefix-reversal/right-rotation updates."
+      },
+      {
+        "id": "prefix-pair-ascii-windows",
+        "title": "47 ASCII-rank windows: no additional pruning",
+        "status": "compatible",
+        "rule": "For the declared 83-card prefix-reversal/right-rotation model, test all 47 first-eight windows of enclosing span <=12 formed by consecutive returns of two distinct labels. First reach a two-one-card fixed point, then compute exact pair supports on those same rank domains. Allow ranks {0,33..58}; after the first event of each body, equal adjacent emissions require rank 1 and unequal emissions exclude it.",
+        "entryCondition": "The prefix-reversal/right-rotation model uses the declared ASCII rank set and the 47 short return windows."
+      },
+      {
+        "id": "prefix-pair-all83-windows",
+        "title": "All-rank windows: 13 feasible, 34 unresolved",
+        "status": "inconclusive",
+        "rule": "For the declared 83-card prefix-reversal/right-rotation model, test all 47 first-eight windows of enclosing span <=12 formed by consecutive returns of two distinct labels. First reach a two-one-card fixed point, then compute exact pair supports on those same rank domains. Allow all ranks 0..82 with the same adjacent-emission rule; cap each window at 2,000,000 transitions and the whole prior at 60 seconds.",
+        "entryCondition": "The prefix-reversal/right-rotation model uses all 83 ranks on the 47 short return windows."
+      }
+    ],
+    "new_rule": "pure_reverse_D_prefix_0_through_read_rank_inclusive_NO_rotation_shuffle_cut",
+    "distinction": "Old exact source metadata always retains right rotation; this rule has only an inclusive selected prefix reversal. No old solver/source payload executed.",
+    "exact_prior_pure_prefix_flip_literal_key_trial_found": false,
+    "ledger_map_only": true
+  },
+  "controls": {
+    "passed": true,
+    "counts": {
+      "tiny_prefix_is_own_inverse": 118,
+      "tiny_oracle_inverse_sequences": 8972,
+      "known_FI_EN_full_carried_roundtrips": 16,
+      "shared_reset_common_header": 16,
+      "full83_prefix_is_own_inverse": 664,
+      "same_action_label_substitution_isomorph": 8,
+      "all82x82_nonhold_noadj_pairs": 53792,
+      "all83_source_reachability": 8,
+      "empty_singleton_reserved_length1_identity_update": 32
+    },
+    "scope": "Independent literal permutation and known supplied-key implementation controls only; no Eye/old solver/private fixture or unknown-key recovery"
+  },
+  "Eye": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "canonical_LF_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "literal_support": [
+      0,
+      82,
+      83
+    ],
+    "identity_values_used": true,
+    "lengths": {
+      "east1": 99,
+      "west1": 103,
+      "east2": 118,
+      "west2": 102,
+      "east3": 137,
+      "west3": 124,
+      "east4": 119,
+      "west4": 120,
+      "east5": 114
+    },
+    "all9_already_exposed": true
+  },
+  "source_pins": {
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 8778,
+      "sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4",
+      "canonical_LF_sha256": "f2a8be4de91b0d2aceef308cdc2415f0e72fa477ba84edbb3249f8f8526ed9f4"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 17936,
+      "sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a",
+      "canonical_LF_sha256": "94a1f7d885dbb606854b2599bd218ff6e29a5a1882b47d2506fc9770ada3ec6a"
+    },
+    "notes/IDEAS.md": {
+      "path": "notes/IDEAS.md",
+      "bytes": 162319,
+      "sha256": "a2c3584d7bd4fb0075b42de89e88d61d90d0ecb7cd1c7b2e5548a2043e1a92d3",
+      "canonical_LF_sha256": "a2c3584d7bd4fb0075b42de89e88d61d90d0ecb7cd1c7b2e5548a2043e1a92d3"
+    },
+    "data/research-map.json": {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "scripts/tier1_keyword_autokey.py": {
+      "path": "scripts/tier1_keyword_autokey.py",
+      "bytes": 21034,
+      "sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817",
+      "canonical_LF_sha256": "67d838c37ec81dbc1e86c01e87e97c9c311d3eaa3131d3b908954d20768e5817"
+    },
+    "results/tier1_keyword_autokey_20261010/generated/KEYS.json": {
+      "path": "results/tier1_keyword_autokey_20261010/generated/KEYS.json",
+      "bytes": 765762,
+      "sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835",
+      "canonical_LF_sha256": "40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835"
+    },
+    "results/tier1_shared_swap_complete82_20261011/INPUTS.json": {
+      "path": "results/tier1_shared_swap_complete82_20261011/INPUTS.json",
+      "bytes": 20146,
+      "sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd",
+      "canonical_LF_sha256": "51288e2cbf6c233b17bfad0a191f1a779f1bfecfac24282d8d4d54c5f97a7edd"
+    },
+    "results/tier1_shared_swap_complete82_20261011/RESULT.json": {
+      "path": "results/tier1_shared_swap_complete82_20261011/RESULT.json",
+      "bytes": 39096,
+      "sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808",
+      "canonical_LF_sha256": "2b28576ce2f227381b73beb8f140706d2459017f437eedd4c5a43a2582940808"
+    }
+  },
+  "inspection": {
+    "full_outputs_read": 72,
+    "headers_read": 72,
+    "carried_bodies_read": 72,
+    "coherent_passages": 0,
+    "full_slots_read": 8288,
+    "body_slots_read": 7136,
+    "unread_outputs": 0,
+    "method": "Complete manual all-output inspection, no score or selection. Isolated tiny words insufficient.",
+    "receipt": "generated/INSPECTION.json"
+  },
+  "limits": [
+    "One invented supplied-key construction, all9 previously exposed; no Noita/historical-author claim, mod101/flatness explanation or broad family exclusion",
+    "Same plaintext rank actions/mapping and phase; prefix flips commute with arbitrary left-label substitution. Differing keyword P82 mappings need not induce identical actions",
+    "Historical prefix reversal plus right rotation differs, and its solver was not rerun",
+    "Only8 literal-key rules, not a general pure-flip/keyword family exclusion",
+    "All9 inputs exposed; complete82 validity automatic and not evidence",
+    "Reserved-rank numerical wire replay is not ordinary plaintext proof"
+  ],
+  "original_execution_source": {
+    "bytes": 22217,
+    "sha256": "07ef9e75c5e697bd341106202b435375518cae4ecc684c1a56dde2e1814eb89d",
+    "canonical_LF_sha256": "06ca0fa91fd59153526397a7308f885af42e6ef8e5dd1595b7a147188e3b6cfb"
+  },
+  "regenerate": [
+    "python scripts/tier1_prefix_flip_hold_deck.py --repo . --stage prepare",
+    "python scripts/tier1_prefix_flip_hold_deck.py --repo . --stage run",
+    "Read every generated/TRANSCRIPTS.txt output and record generated/INSPECTION.json per case",
+    "python scripts/tier1_prefix_flip_hold_deck.py --repo . --stage finalize"
+  ],
+  "generated_manifest": [
+    {
+      "path": "generated/CASE_COUNTS.json",
+      "bytes": 33013,
+      "sha256": "32d8cd3e12b8c5869bfb0033d05e452f5deddc45efc36884f864493e50062241",
+      "canonical_LF_sha256": "fc2906c36f49b6a90c63f3ccdb259b557380593c75abf061dfbf5010d55d7e7d"
+    },
+    {
+      "path": "generated/DUPLICATE_PREFLIGHT.json",
+      "bytes": 2750,
+      "sha256": "138184ebcd3ea9483b793c089e914f10db20983d2dbe17823340545c8ff88be1",
+      "canonical_LF_sha256": "9d88fdc465a1324d5bea31119e85640875f89e5fe27a1a58ebd1bc80cdc826b4"
+    },
+    {
+      "path": "generated/EXECUTED_SCRIPT.py",
+      "bytes": 22217,
+      "sha256": "07ef9e75c5e697bd341106202b435375518cae4ecc684c1a56dde2e1814eb89d",
+      "canonical_LF_sha256": "06ca0fa91fd59153526397a7308f885af42e6ef8e5dd1595b7a147188e3b6cfb"
+    },
+    {
+      "path": "generated/FIXTURES.json",
+      "bytes": 608,
+      "sha256": "de198aa4dc53f49eb1b6c2b76d09edea93d5068f5c58d6981f12d38d4e41396a",
+      "canonical_LF_sha256": "eac46fa9af47a8aeed1ec4add5c3f63e685bd2aa8945c6ec707c06e8919bfccf"
+    },
+    {
+      "path": "generated/INSPECTION.json",
+      "bytes": 21958,
+      "sha256": "441d4390d2a927c1cf3f400fe2be0d419db3151c7a9503322d633175eaa0cf5a",
+      "canonical_LF_sha256": "e07323612eaf0b8e15d97ee78a542d0bd4b3041f3aeb4a48c1d61060ccea9aef"
+    },
+    {
+      "path": "generated/KEY_COUNTS.json",
+      "bytes": 4549,
+      "sha256": "eb8e7ece672cafe140f4358773c4c5bf6397527f0b8196cd126c834852022bd2",
+      "canonical_LF_sha256": "ea98c24e632140c70993ce35ef00f14ed74fe27c11b52ebadf611bbfce912cef"
+    },
+    {
+      "path": "generated/MODELS.json",
+      "bytes": 12221,
+      "sha256": "0f6872e6d29f7785af83ddcd5d55756e6dd826a6cea48de12b66109d58497019",
+      "canonical_LF_sha256": "42e986e6de17eadb50d661f6793a49502afdd0a5a0adc210a9634fd0f53c605c"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.json",
+      "bytes": 432419,
+      "sha256": "d891a3a20d74a3d6d3cdbfdfe1555f5f197e03fd560246c1654ecd42306c5a92",
+      "canonical_LF_sha256": "80ea867268d58dd86a8cc11b2a462cdc583f70ad92904d3752d2cb1f9adae003"
+    },
+    {
+      "path": "generated/TRANSCRIPTS.txt",
+      "bytes": 22423,
+      "sha256": "8eed5a2a5e9f10486506b453978fc58098ee9bddd77cc7a04d45c9af583d75cf",
+      "canonical_LF_sha256": "0da178a8bfba90850e70c79f150b5ac5f3d1e03075c3c1f4c374ca9fbb9e1324"
+    }
+  ],
+  "numerical_line": {
+    "literal_candidate_keys": 8,
+    "new_actual_family_key_pairs": 8,
+    "settings_per_key": 1,
+    "distinct_initial_D_P_rule_tuples": 8,
+    "derived_aliases": 0,
+    "frames": 72,
+    "full_slots": 8288,
+    "header_slots": 1152,
+    "body_slots": 7136,
+    "UNKNOWN_full": 2,
+    "UNKNOWN_header": 2,
+    "UNKNOWN_body": 0,
+    "valid_full": 70,
+    "valid_body": 72,
+    "numeric_wire_full_replays": 72,
+    "numeric_wire_carried_body_replays": 72,
+    "ordinary_full_reencryptions": 70,
+    "ordinary_carried_body_reencryptions": 72,
+    "carried_decode_suffix_matches": 72,
+    "outputs_read": 72,
+    "coherent_passages": 0
+  },
+  "final_script": {
+    "bytes": 22217,
+    "sha256": "07ef9e75c5e697bd341106202b435375518cae4ecc684c1a56dde2e1814eb89d",
+    "canonical_LF_sha256": "06ca0fa91fd59153526397a7308f885af42e6ef8e5dd1595b7a147188e3b6cfb"
+  }
+}
