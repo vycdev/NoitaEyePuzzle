@@ -1,0 +1,155 @@
+{
+  "assumptions": {
+    "caps": "missing/capped work UNKNOWN; Tier1 about-hour limit; no solver/statistical calibration",
+    "cipher_labels": "unchanged canonical integers0..82; all83 P characters retained",
+    "cribs": "all matched Sampo0..13 descriptions; existing NFC original and uppercase whole-field variants; source-start prefixes min(length,9)/min(length,5)",
+    "equation": "s=(2+key[t%7]+D[0])%83;x=D.index(p);y=(x+s)%83;emit D[y];swap D[x],D[y]",
+    "family": "Hutton2-style83 numeric adaptation with source-derived LUMIKKI book",
+    "frame": "c0..c15 opaque metadata;c16 event0;fresh common deck and keywordclock0 per body",
+    "historical_overlap": "old Hutton2 c0metadata/c1event0/header15carry differs from c16 deck+clock0 reset; no old negatives transferred",
+    "initial_book": "stableunique(indices_P(LUMIKKI),range(83));rotate_left(B,rho)",
+    "key_derivation": "h=(B.index(c16)-B.index(p0)-index_P(L)-2)%83;rho=B.index(h)",
+    "normalization": "none by this script; consume separately supplied variants verbatim",
+    "scope": "no fitted deck; no source outcome choice; no no-repeat/flat/mod101 guarantee or author-use claim",
+    "shared_evidence": "identical group openings reuse imposed constraints, not independent key confirmation",
+    "source_provenance": "current/unverified-October wording; not authenticated puzzle-era text",
+    "success": "complete crib key separately from coherent uncribbed all-nine BODY text; header remains unresolved",
+    "unknowns": "one rotation rho; nonempty eligible first symbol identifies all of it"
+  },
+  "canonical_reads": 0,
+  "crib_rows": {
+    "bytes": 807,
+    "raw_bytes": 14774,
+    "raw_sha256": "ffa11ade946500ea30ef39613acbbefc4ef1cd168472b4da45f13071951edfb2",
+    "sha256": "18ee6fd850d91d5d4726acb99091eb13d073f683306e0a520b7162e9d17c1e2f"
+  },
+  "eligibility": {
+    "eligible": 112,
+    "ineligible": 128
+  },
+  "nominal": 240,
+  "selected_fields_reads": 1,
+  "source": {
+    "bytes": 32727,
+    "sha256": "c2ef75cacc546ad1642298a53c654d2a65f4a10bb7bc51e0b565749ec26f4dad"
+  },
+  "source_inputs": {
+    "results/sampo_description_cribs_20261012/IMPORT_RECEIPT.json": {
+      "bytes": 1855,
+      "sha256": "4d7428cbeacbb4062e62b7e91641cd696d9382767a22f90c2d97e48842e23c9d"
+    },
+    "results/sampo_description_cribs_20261012/INPUTS.json": {
+      "bytes": 11979,
+      "sha256": "1f2b9f81428c547e02211e07534e95fc07bbed0b47cadf1f946f69abf8296124"
+    },
+    "results/sampo_description_cribs_20261012/MANIFEST.json": {
+      "bytes": 7818,
+      "sha256": "f2a2e1f7b1835b7bbfa2fd9c9f67cc394646e4bc0a94947b5327c59085d7b6ea"
+    },
+    "results/sampo_description_cribs_20261012/RESULT.json": {
+      "bytes": 6698,
+      "sha256": "4c6caed76989d22699e6dd36ba8fae27be82db2d5c3696a0ef588d5042b52b6e"
+    },
+    "results/sampo_description_cribs_20261012/generated/SELECTED_FIELDS.json.gz": {
+      "bytes": 1866,
+      "sha256": "3be24f11c7e3314d421ff300a1d44113b1c091d763cfcb043502d26092e64165"
+    }
+  },
+  "source_packet_summary": {
+    "declarations": [
+      {
+        "id": "SDF001",
+        "key": "itemdesc_mcguffin_0",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1856
+      },
+      {
+        "id": "SDF002",
+        "key": "itemdesc_mcguffin_1",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1858
+      },
+      {
+        "id": "SDF003",
+        "key": "itemdesc_mcguffin_2",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1860
+      },
+      {
+        "id": "SDF004",
+        "key": "itemdesc_mcguffin_3",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1862
+      },
+      {
+        "id": "SDF005",
+        "key": "itemdesc_mcguffin_4",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1864
+      },
+      {
+        "id": "SDF006",
+        "key": "itemdesc_mcguffin_5",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1866
+      },
+      {
+        "id": "SDF007",
+        "key": "itemdesc_mcguffin_6",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1868
+      },
+      {
+        "id": "SDF008",
+        "key": "itemdesc_mcguffin_7",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1870
+      },
+      {
+        "id": "SDF009",
+        "key": "itemdesc_mcguffin_8",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1872
+      },
+      {
+        "id": "SDF010",
+        "key": "itemdesc_mcguffin_9",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1874
+      },
+      {
+        "id": "SDF011",
+        "key": "itemdesc_mcguffin_10",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1876
+      },
+      {
+        "id": "SDF012",
+        "key": "itemdesc_mcguffin_11",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1878
+      },
+      {
+        "id": "SDF013",
+        "key": "itemdesc_mcguffin_12",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1880
+      },
+      {
+        "id": "SDF014",
+        "key": "itemdesc_mcguffin_13",
+        "matching_declaration_number": 1,
+        "record_zero_based": 1882
+      }
+    ],
+    "dedup_rule": "exact(group,text); preserve every declaration/case origin",
+    "distinct_group_texts": 8,
+    "empty_variants": [],
+    "matched_declarations": 14,
+    "missing_keys": [],
+    "old_G24_G20_source_credit": 0,
+    "prefix_origins": 56,
+    "whole_variant_origins": 28
+  },
+  "status": "PREPARED_BEFORE_CANONICAL"
+}

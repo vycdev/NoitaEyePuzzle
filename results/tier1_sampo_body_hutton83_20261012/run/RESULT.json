@@ -1,0 +1,67 @@
+{
+  "accounting": {
+    "complete_crib_hits": 0,
+    "complete_keys": 0,
+    "current_key_alias_origins": 0,
+    "disjoint": {
+      "CONTRADICTION": 112,
+      "INELIGIBLE": 128
+    },
+    "historical_preclusions": 0,
+    "new_checked_tuples": 112,
+    "new_known_event_constraints": 784,
+    "new_post_identification_constraints": 672,
+    "nominal": 240,
+    "source_only_preclusions": 0,
+    "unknown": 0
+  },
+  "actually_read_bodies": 0,
+  "assumptions": {
+    "caps": "missing/capped work UNKNOWN; Tier1 about-hour limit; no solver/statistical calibration",
+    "cipher_labels": "unchanged canonical integers0..82; all83 P characters retained",
+    "cribs": "all matched Sampo0..13 descriptions; existing NFC original and uppercase whole-field variants; source-start prefixes min(length,9)/min(length,5)",
+    "equation": "s=(2+key[t%7]+D[0])%83;x=D.index(p);y=(x+s)%83;emit D[y];swap D[x],D[y]",
+    "family": "Hutton2-style83 numeric adaptation with source-derived LUMIKKI book",
+    "frame": "c0..c15 opaque metadata;c16 event0;fresh common deck and keywordclock0 per body",
+    "historical_overlap": "old Hutton2 c0metadata/c1event0/header15carry differs from c16 deck+clock0 reset; no old negatives transferred",
+    "initial_book": "stableunique(indices_P(LUMIKKI),range(83));rotate_left(B,rho)",
+    "key_derivation": "h=(B.index(c16)-B.index(p0)-index_P(L)-2)%83;rho=B.index(h)",
+    "normalization": "none by this script; consume separately supplied variants verbatim",
+    "scope": "no fitted deck; no source outcome choice; no no-repeat/flat/mod101 guarantee or author-use claim",
+    "shared_evidence": "identical group openings reuse imposed constraints, not independent key confirmation",
+    "source_provenance": "current/unverified-October wording; not authenticated puzzle-era text",
+    "success": "complete crib key separately from coherent uncribbed all-nine BODY text; header remains unresolved",
+    "unknowns": "one rotation rho; nonempty eligible first symbol identifies all of it"
+  },
+  "body_outputs": {
+    "bytes": 23,
+    "raw_bytes": 3,
+    "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "sha256": "858ce9c035384bc4f31d7895b470bc72809b733274d960eabeca130df6c3bb1a"
+  },
+  "body_reencrypted": 0,
+  "canonical": {
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "canonical_reads": 1,
+  "coherent_uncribbed": 0,
+  "controls": "PASS4/4 exact keys/fulltexts",
+  "displayed_bodies": 0,
+  "full_message_plaintext_credit": 0,
+  "generated_bodies": 0,
+  "generated_body_characters": 0,
+  "header_plaintext_credit": 0,
+  "seconds": 0.04699999999957072,
+  "source_unchanged": true,
+  "status": "NOTHING",
+  "trial_rows": {
+    "bytes": 9266,
+    "raw_bytes": 552535,
+    "raw_sha256": "e313456a8a078c15d2dae1fe4e540eb9cb6b089cca3356d0870b01b35179a24c",
+    "sha256": "2149b86d1bcd6814d69dca8efe67a2a27053e58b38e85b95d874abf7c86f5569"
+  },
+  "unread_bodies": 0
+}

@@ -1,0 +1,3593 @@
+{
+  "schema": "sampo_description_prefix_packet_v1",
+  "status": "READY_SOURCE_PACKET_NOT_SIGNAL",
+  "rules": {
+    "source": "current installed English CSV only; source key selector is pinned October2020 gameplay Lua",
+    "edition_limit": "current CSV mtime previously2025-06-14; build unverified, not authenticated October wording; no author-use claim",
+    "selection": "ALL declarations of exact itemdesc_mcguffin_0..13; complete source-defined orb-count range; no names or14/33",
+    "CSV": "strict utf-8-sig; CSV grammar consumes file BOM only and quoting delimiters; first unnamed column is key, unique en column must be second; no strip of cells or keys",
+    "duplicates": "every matching physical declaration retained; no assumed first/last/runtime duplicate winner",
+    "missing_empty": "missing key or English column remains MISSING; genuine empty English cell remains EMPTY; neither filled",
+    "cases": [
+      "NFC_ORIGINAL",
+      "NFC_UPPERCASE_NFC"
+    ],
+    "uppercase": "NFC(NFC(raw_English_cell).upper()), whole field including literal placeholders/escapes; hypothesis not source quotation",
+    "literal_policy": "retain whitespace,punctuation,literal placeholders and backslash forms; no escape/markup/template interpretation, substitution or repair",
+    "prefix": "source offset0, first min(length,24) forG24 or min(length,20) forG20 Unicode codepoints; no word-boundary filter",
+    "alias": "dedup exact(group,text), preserving all declaration/case origins; exact prior598 aliases get0 novelty; strict extensions/restrictions recorded separately",
+    "alphabet": "same original29 plus P030 exact inventories/orders; eligibility only, no alphabet enumeration or fullCSV character count",
+    "result": "READY source hypotheses, not verified Eye plaintext or SIGNAL; zero Eye/cipher/key/check/reading credit",
+    "safeguards": "no canonical/private/truth/scratch/broad search, source fetch, game/Lua execution, old-module import, scorer/null, reviewer/freeze/map/children"
+  },
+  "source_pin": {
+    "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\data\\translations\\common.csv",
+    "bytes": 1538604,
+    "sha256": "65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06"
+  },
+  "selector": {
+    "archive_path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+    "archive_bytes": 34614072,
+    "full_archive_SHA256_reused_not_recomputed": "4afafaa1598444488132e9fe80b76ba6ec999496728fef454404e11b6fed3a4f",
+    "header_index_bytes": 654784,
+    "header_index_sha256": "a68b903dfc76bc20401f0e10251b3eea4ac51a0ca737777f720a205e15f5aa83",
+    "member": "data/entities/animals/boss_centipede/sampo_init.lua",
+    "member_offset": 17131182,
+    "member_bytes": 824,
+    "member_sha256": "66dda18274d21990cd08d040c3c46b57efbe818303695e09790fd1830c598eb2",
+    "literal_reference_prefix": "$itemdesc_mcguffin_",
+    "CSV_key_prefix": "itemdesc_mcguffin_",
+    "range_inclusive": [
+      0,
+      13
+    ],
+    "keys": [
+      "itemdesc_mcguffin_0",
+      "itemdesc_mcguffin_1",
+      "itemdesc_mcguffin_2",
+      "itemdesc_mcguffin_3",
+      "itemdesc_mcguffin_4",
+      "itemdesc_mcguffin_5",
+      "itemdesc_mcguffin_6",
+      "itemdesc_mcguffin_7",
+      "itemdesc_mcguffin_8",
+      "itemdesc_mcguffin_9",
+      "itemdesc_mcguffin_10",
+      "itemdesc_mcguffin_11",
+      "itemdesc_mcguffin_12",
+      "itemdesc_mcguffin_13"
+    ],
+    "only_header_index_and_named_member_read": true,
+    "source_executed": false
+  },
+  "fixed_alphabets": [
+    {
+      "id": "P83-001",
+      "characters": "!\"#%&'()*,./0123456789:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]abcdefghijklmnopqrstuvwxyz{}",
+      "ordering": "codepoint",
+      "UTF8_sha256": "df2a37e8450ff37c236d1939289115e61a0e69796750b9aa943a5dcac3ca36e4"
+    },
+    {
+      "id": "P83-002",
+      "characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!\"#%&'()*,./:;?@[\\]{}",
+      "ordering": "source_original",
+      "UTF8_sha256": "cb2a2067afe3057301c05c6455fb0aaab85599e9b022afd0076f392699fcf165"
+    },
+    {
+      "id": "P83-003",
+      "characters": " !\"#%&')*,-./0123456789:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\]_abcdefghijklmnopqrstuvwxyz}",
+      "ordering": "codepoint",
+      "UTF8_sha256": "d59e0f350d63305dcf687420f14bcff196e904cf78c7f5933f6afaa78c480268"
+    },
+    {
+      "id": "P83-004",
+      "characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 !\"#%&')*,-./:;?@\\]_}",
+      "ordering": "source_original",
+      "UTF8_sha256": "daf88d86bf732a0689c204f78608944f8ae50ea9958c2f53c4f2ad03a282f4b7"
+    },
+    {
+      "id": "P83-005",
+      "characters": " !\"#%&'(*,-./0123456789:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\_abcdefghijklmnopqrstuvwxyz{",
+      "ordering": "codepoint",
+      "UTF8_sha256": "ce1181fd478fac639f61b3a0cad4817afe99302ef05c5955e2a40078ac842c5f"
+    },
+    {
+      "id": "P83-006",
+      "characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 !\"#%&'(*,-./:;?@[\\_{",
+      "ordering": "source_original",
+      "UTF8_sha256": "257e8eaa1a7a38a51ead974e67d099e936dde0c111674609a6592ec3a3450894"
+    },
+    {
+      "id": "P83-007",
+      "characters": "!\"#%&'*,./0123456789:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\abcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "039acdba1849d6d7e8d1f4c0048a247e68dee6414e851f7f19e6638ad1c7dedf"
+    },
+    {
+      "id": "P83-008",
+      "characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖåäö0123456789!\"#%&'*,./:;?@\\",
+      "ordering": "source_original",
+      "UTF8_sha256": "5b56027b55e35b6bbd5ea575cae91dfefb26e2161a07701a982ac82d85051426"
+    },
+    {
+      "id": "P83-009",
+      "characters": "!\"#%&'()*,./:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]abcdefghijklmnopqrstuvwxyz{}ÄÅÖäåöŠšŽž",
+      "ordering": "codepoint",
+      "UTF8_sha256": "63fc33062ccc240448fc2007c5252edf96102f010a8675a738927c2f3f9d736e"
+    },
+    {
+      "id": "P83-010",
+      "characters": "abcdefghijklmnopqrsštuvwxyzžåäöABCDEFGHIJKLMNOPQRSŠTUVWXYZŽÅÄÖ!\"#%&'()*,./:;?@[\\]{}",
+      "ordering": "source_original",
+      "UTF8_sha256": "4759ed7113622f84fc3139f3d3dad12c36f74ca450680ae69f02e5d93db14be5"
+    },
+    {
+      "id": "P83-011",
+      "characters": " !\"#%&')*,-./:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\]_abcdefghijklmnopqrstuvwxyz}ÄÅÖäåöŠšŽž",
+      "ordering": "codepoint",
+      "UTF8_sha256": "af209da0e76f801a8f1412d19a150f1bfd3d504f7bb55b664bece81160bbaa0d"
+    },
+    {
+      "id": "P83-012",
+      "characters": "abcdefghijklmnopqrsštuvwxyzžåäöABCDEFGHIJKLMNOPQRSŠTUVWXYZŽÅÄÖ !\"#%&')*,-./:;?@\\]_}",
+      "ordering": "source_original",
+      "UTF8_sha256": "d2934ef5858276344839a2d558eaaef4cefb1a1b23ef416c38e5dc5e1ff230d3"
+    },
+    {
+      "id": "P83-013",
+      "characters": " !\"#%&'(*,-./:;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\_abcdefghijklmnopqrstuvwxyz{ÄÅÖäåöŠšŽž",
+      "ordering": "codepoint",
+      "UTF8_sha256": "6e7a901401cf29f52d2612d9ec404fb73b5d573efc37ee6f4fbcd130358112f2"
+    },
+    {
+      "id": "P83-014",
+      "characters": "abcdefghijklmnopqrsštuvwxyzžåäöABCDEFGHIJKLMNOPQRSŠTUVWXYZŽÅÄÖ !\"#%&'(*,-./:;?@[\\_{",
+      "ordering": "source_original",
+      "UTF8_sha256": "66092170906a1ed0c6c311107fecf56eaa569be6a13c5790fd4e7b48a716369a"
+    },
+    {
+      "id": "P83-015",
+      "characters": " !\"'(),-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZ\\_abcdefghijklmnopqrstuvwxyzÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "9a992d0fb7c723443ccba58a617377e99abab268f348009d7c07ede6cd1568c8"
+    },
+    {
+      "id": "P83-016",
+      "characters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖåäö0123456789 ,.:;()\"'!?-/_\\",
+      "ordering": "source_original",
+      "UTF8_sha256": "cc9f6ba9c74393c1b9446d15734bbf6005ed368fac4b1963d1d710f6ab924e6d"
+    },
+    {
+      "id": "P83-017",
+      "characters": "!\"#%&'*,./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "ddff23d951482625a1f747f205b6006d93e9a223461c74ce6205bce4514dfd16"
+    },
+    {
+      "id": "P83-018",
+      "characters": "§1234567890qwertyuiopåasdfghjklöä'zxcvbnm,.!\"#%&/?QWERTYUIOPÅASDFGHJKLÖÄ*ZXCVBNM;:_",
+      "ordering": "source_original",
+      "UTF8_sha256": "e3d875100f6a0ce65db5411fea9e23d1eec8fc9a64da4ee00fc764b1dc17e161"
+    },
+    {
+      "id": "P83-019",
+      "characters": "!\"#%&'*,-./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "692afe15ef9d4d6a431877ed02b2cf15642adfbe30c511a508ef50bc1e7d53c5"
+    },
+    {
+      "id": "P83-020",
+      "characters": "§1234567890qwertyuiopåasdfghjklöä'zxcvbnm,.-!\"#%&/?QWERTYUIOPÅASDFGHJKLÖÄ*ZXCVBNM;:",
+      "ordering": "source_original",
+      "UTF8_sha256": "b13fc15fb458babf204c29ea35a41c65a92539b836b8a4d86760c2fa79a3d708"
+    },
+    {
+      "id": "P83-021",
+      "characters": "!\"#%&')*,./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "53046414bd385a1fa95bd44da04ba4a0061bfbdfc47664445d4dc96c838b4fd0"
+    },
+    {
+      "id": "P83-022",
+      "characters": "§1234567890qwertyuiopåasdfghjklöä'zxcvbnm,.!\"#%&/)?QWERTYUIOPÅASDFGHJKLÖÄ*ZXCVBNM;:",
+      "ordering": "source_original",
+      "UTF8_sha256": "6886b8566a092301c62eb66b294fe60f589b4dd6353016f69f48220916d6d01a"
+    },
+    {
+      "id": "P83-023",
+      "characters": "!\"#%&'(*,./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "c6f6ba3baf9cc6476062424fde4f90748290f15af96835faeaf6b72de35585a9"
+    },
+    {
+      "id": "P83-024",
+      "characters": "§1234567890qwertyuiopåasdfghjklöä'zxcvbnm,.!\"#%&/(?QWERTYUIOPÅASDFGHJKLÖÄ*ZXCVBNM;:",
+      "ordering": "source_original",
+      "UTF8_sha256": "0d9e518cb3756eff5402ec285f0faf22b46a3b74c96b7d160d5b39962334726a"
+    },
+    {
+      "id": "P83-025",
+      "characters": " !\"#%&'*,./0123456789:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz§ÄÅÖäåö",
+      "ordering": "codepoint",
+      "UTF8_sha256": "c28c7bab3dfa08aab5430cc462c798ef1c58945dc4a3b965e9a89dd6da6f2565"
+    },
+    {
+      "id": "P83-026",
+      "characters": "§1234567890qwertyuiopåasdfghjklöä'zxcvbnm,. !\"#%&/?QWERTYUIOPÅASDFGHJKLÖÄ*ZXCVBNM;:",
+      "ordering": "source_original",
+      "UTF8_sha256": "e487a3d51c365e774736651d921c126f538867719b0c1705a9473ba3222a797d"
+    },
+    {
+      "id": "P83-027",
+      "characters": "1234567890qwertyuiop[]\\asdfghjkl;'zxcvbnm,./!@#%&*()QWERTYUIOP{}ASDFGHJKL:\"ZXCVBNM?",
+      "ordering": "source_original",
+      "UTF8_sha256": "f7541f80db221ca9a5db57ff587f30c23f27bead20a98260d8918f4b8d3eba90"
+    },
+    {
+      "id": "P83-028",
+      "characters": "1234567890-qwertyuiop]\\asdfghjkl;'zxcvbnm,./ !@#%&*)_QWERTYUIOP}ASDFGHJKL:\"ZXCVBNM?",
+      "ordering": "source_original",
+      "UTF8_sha256": "1b72124d6d9d2909ef178a16b94531cf1a9dea664863cbe6590972ba0139e1e4"
+    },
+    {
+      "id": "P83-029",
+      "characters": "1234567890-qwertyuiop[\\asdfghjkl;'zxcvbnm,./ !@#%&*(_QWERTYUIOP{ASDFGHJKL:\"ZXCVBNM?",
+      "ordering": "source_original",
+      "UTF8_sha256": "19ad136f5f278dc3909bd73b8c44a9dda81d9a5e819a5c6c8925c14709afb0a2"
+    },
+    {
+      "id": "P83-030",
+      "characters": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz#$%*+,-.:;=?@[]^_{|}~",
+      "ordering": "published_digitCharacters_order",
+      "UTF8_sha256": "e3b34a37250506e223dbc823df8169301b6a4726e28e11b83a12c41a596e51c0"
+    }
+  ],
+  "counts": {
+    "matched_CSV_declarations": 14,
+    "SOURCE_FIELD": 14,
+    "requested_exact_keys": 14,
+    "matched_distinct_keys": 14,
+    "missing_exact_keys": 0,
+    "extra_duplicate_declarations": 0,
+    "source_group_case_instances": 56,
+    "distinct_group_text_hypotheses": 8,
+    "within_packet_origin_alias_instances": 48,
+    "prior_exact_alias_hypotheses": 0,
+    "new_nonempty_group_text_hypotheses": 8,
+    "strict_prior_extension_hypotheses": 0,
+    "strict_prior_restriction_hypotheses": 0,
+    "ordered_alphabets": 30,
+    "prior_group_text_records": 598,
+    "eligible_alphabet_hypothesis_pairs": 112,
+    "new_eligible_alphabet_hypothesis_pairs": 112,
+    "EMPTY_ENGLISH_CELL": 0,
+    "MISSING_ENGLISH_COLUMN": 0,
+    "Eye_inputs": 0,
+    "cipher_checks": 0,
+    "key_derivations": 0,
+    "plaintext_decodings": 0,
+    "reading_credit": 0
+  },
+  "cribs": [
+    {
+      "id": "SDC001",
+      "group": "G24",
+      "capacity": 24,
+      "text": "This has been said to co",
+      "length_codepoints": 24,
+      "UTF8_sha256": "988e97f0bc9b82bfa2de0941630ac25a67433c296b0beeddb508a4a456a5cf59",
+      "codepoints": [
+        "U+0054",
+        "U+0068",
+        "U+0069",
+        "U+0073",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0073",
+        "U+0020",
+        "U+0062",
+        "U+0065",
+        "U+0065",
+        "U+006E",
+        "U+0020",
+        "U+0073",
+        "U+0061",
+        "U+0069",
+        "U+0064",
+        "U+0020",
+        "U+0074",
+        "U+006F",
+        "U+0020",
+        "U+0063",
+        "U+006F"
+      ],
+      "source_instance_ids": [
+        "SDI001",
+        "SDI005",
+        "SDI009",
+        "SDI013",
+        "SDI017",
+        "SDI021",
+        "SDI025",
+        "SDI029",
+        "SDI033",
+        "SDI037",
+        "SDI041",
+        "SDI045",
+        "SDI049"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC002",
+      "group": "G20",
+      "capacity": 20,
+      "text": "This has been said t",
+      "length_codepoints": 20,
+      "UTF8_sha256": "4267c1b149db403a6f1bbbcf92aabc3039be2e7e8f7d0a3ee1ae94083e0cfab7",
+      "codepoints": [
+        "U+0054",
+        "U+0068",
+        "U+0069",
+        "U+0073",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0073",
+        "U+0020",
+        "U+0062",
+        "U+0065",
+        "U+0065",
+        "U+006E",
+        "U+0020",
+        "U+0073",
+        "U+0061",
+        "U+0069",
+        "U+0064",
+        "U+0020",
+        "U+0074"
+      ],
+      "source_instance_ids": [
+        "SDI002",
+        "SDI006",
+        "SDI010",
+        "SDI014",
+        "SDI018",
+        "SDI022",
+        "SDI026",
+        "SDI030",
+        "SDI034",
+        "SDI038",
+        "SDI042",
+        "SDI046",
+        "SDI050"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC003",
+      "group": "G24",
+      "capacity": 24,
+      "text": "THIS HAS BEEN SAID TO CO",
+      "length_codepoints": 24,
+      "UTF8_sha256": "ccef40d1eacece625e748ca4ec70c3c96621e7ebb12d7759c8c8895726050c6d",
+      "codepoints": [
+        "U+0054",
+        "U+0048",
+        "U+0049",
+        "U+0053",
+        "U+0020",
+        "U+0048",
+        "U+0041",
+        "U+0053",
+        "U+0020",
+        "U+0042",
+        "U+0045",
+        "U+0045",
+        "U+004E",
+        "U+0020",
+        "U+0053",
+        "U+0041",
+        "U+0049",
+        "U+0044",
+        "U+0020",
+        "U+0054",
+        "U+004F",
+        "U+0020",
+        "U+0043",
+        "U+004F"
+      ],
+      "source_instance_ids": [
+        "SDI003",
+        "SDI007",
+        "SDI011",
+        "SDI015",
+        "SDI019",
+        "SDI023",
+        "SDI027",
+        "SDI031",
+        "SDI035",
+        "SDI039",
+        "SDI043",
+        "SDI047",
+        "SDI051"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 21,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC004",
+      "group": "G20",
+      "capacity": 20,
+      "text": "THIS HAS BEEN SAID T",
+      "length_codepoints": 20,
+      "UTF8_sha256": "eadcec644da584f7a87794e6db40bdc8f0a87f1a0410ac8c4c0100e793ce651a",
+      "codepoints": [
+        "U+0054",
+        "U+0048",
+        "U+0049",
+        "U+0053",
+        "U+0020",
+        "U+0048",
+        "U+0041",
+        "U+0053",
+        "U+0020",
+        "U+0042",
+        "U+0045",
+        "U+0045",
+        "U+004E",
+        "U+0020",
+        "U+0053",
+        "U+0041",
+        "U+0049",
+        "U+0044",
+        "U+0020",
+        "U+0054"
+      ],
+      "source_instance_ids": [
+        "SDI004",
+        "SDI008",
+        "SDI012",
+        "SDI016",
+        "SDI020",
+        "SDI024",
+        "SDI028",
+        "SDI032",
+        "SDI036",
+        "SDI040",
+        "SDI044",
+        "SDI048",
+        "SDI052"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 4,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 13,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC005",
+      "group": "G24",
+      "capacity": 24,
+      "text": "You have completed the W",
+      "length_codepoints": 24,
+      "UTF8_sha256": "2de4468e7cacfe46ca0ae6b89bf3c685aa5d70a54c9bfea13261b54dc99b2ef3",
+      "codepoints": [
+        "U+0059",
+        "U+006F",
+        "U+0075",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0076",
+        "U+0065",
+        "U+0020",
+        "U+0063",
+        "U+006F",
+        "U+006D",
+        "U+0070",
+        "U+006C",
+        "U+0065",
+        "U+0074",
+        "U+0065",
+        "U+0064",
+        "U+0020",
+        "U+0074",
+        "U+0068",
+        "U+0065",
+        "U+0020",
+        "U+0057"
+      ],
+      "source_instance_ids": [
+        "SDI053"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC006",
+      "group": "G20",
+      "capacity": 20,
+      "text": "You have completed t",
+      "length_codepoints": 20,
+      "UTF8_sha256": "e5b0364adb040662349600f693ea90341c27a1f87fa677f9cfee3dba2f05a2da",
+      "codepoints": [
+        "U+0059",
+        "U+006F",
+        "U+0075",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0076",
+        "U+0065",
+        "U+0020",
+        "U+0063",
+        "U+006F",
+        "U+006D",
+        "U+0070",
+        "U+006C",
+        "U+0065",
+        "U+0074",
+        "U+0065",
+        "U+0064",
+        "U+0020",
+        "U+0074"
+      ],
+      "source_instance_ids": [
+        "SDI054"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC007",
+      "group": "G24",
+      "capacity": 24,
+      "text": "YOU HAVE COMPLETED THE W",
+      "length_codepoints": 24,
+      "UTF8_sha256": "e0d42d7d7a653abab98ad076b33cb64ae551fb4cc34f8e5245143dedaaac339b",
+      "codepoints": [
+        "U+0059",
+        "U+004F",
+        "U+0055",
+        "U+0020",
+        "U+0048",
+        "U+0041",
+        "U+0056",
+        "U+0045",
+        "U+0020",
+        "U+0043",
+        "U+004F",
+        "U+004D",
+        "U+0050",
+        "U+004C",
+        "U+0045",
+        "U+0054",
+        "U+0045",
+        "U+0044",
+        "U+0020",
+        "U+0054",
+        "U+0048",
+        "U+0045",
+        "U+0020",
+        "U+0057"
+      ],
+      "source_instance_ids": [
+        "SDI055"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 22,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SDC008",
+      "group": "G20",
+      "capacity": 20,
+      "text": "YOU HAVE COMPLETED T",
+      "length_codepoints": 20,
+      "UTF8_sha256": "26c123c0bb02986bc9bb8d6e6da288b3d3c4f61c5047c6a3a20ae30151be4df3",
+      "codepoints": [
+        "U+0059",
+        "U+004F",
+        "U+0055",
+        "U+0020",
+        "U+0048",
+        "U+0041",
+        "U+0056",
+        "U+0045",
+        "U+0020",
+        "U+0043",
+        "U+004F",
+        "U+004D",
+        "U+0050",
+        "U+004C",
+        "U+0045",
+        "U+0054",
+        "U+0045",
+        "U+0044",
+        "U+0020",
+        "U+0054"
+      ],
+      "source_instance_ids": [
+        "SDI056"
+      ],
+      "prior_exact_group_text_aliases": [],
+      "strict_extensions_of_prior": [],
+      "strict_restrictions_of_prior": [],
+      "status": "NEW_SOURCE_HYPOTHESIS",
+      "eligible_alphabet_ids": [
+        "P83-003",
+        "P83-004",
+        "P83-005",
+        "P83-006",
+        "P83-011",
+        "P83-012",
+        "P83-013",
+        "P83-014",
+        "P83-015",
+        "P83-016",
+        "P83-025",
+        "P83-026",
+        "P83-028",
+        "P83-029"
+      ],
+      "unsupported_by_order": {
+        "P83-001": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-002": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-007": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-008": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-009": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-010": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-017": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-018": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-019": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-020": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-021": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-022": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-023": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-024": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-027": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ],
+        "P83-030": [
+          {
+            "position_zero_based": 3,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 8,
+            "character": " ",
+            "codepoint": "U+0020"
+          },
+          {
+            "position_zero_based": 18,
+            "character": " ",
+            "codepoint": "U+0020"
+          }
+        ]
+      }
+    }
+  ]
+}

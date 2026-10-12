@@ -1,0 +1,13 @@
+{
+  "stage": "initial_control_preparation",
+  "status": "FAILED_BEFORE_CSV_ACCESS",
+  "CSV_payload_reads": 0,
+  "output_created_by_failed_run": false,
+  "error": "AssertionError at controls NFC expected-cell check; non-ASCII source literals were replaced by question marks through the PowerShell stdin write pipe.",
+  "failed_source": {
+    "path": "generated/FAILED_CONTROL_SOURCE.py",
+    "bytes": 24577,
+    "sha256": "4db1cfc0914f58e9adbb3f572519a53fc8c2e1f8a4902757b46c45442b3c72bd"
+  },
+  "repair": "Restore intended GEN and Unicode control literals via ASCII Unicode escapes before successful controls/extraction; no source CSV repin or changed extraction."
+}

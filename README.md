@@ -27,16 +27,17 @@ Source wording and authoring links have explicit limits. Each attempt records
 cipher, 83-symbol adaptation, alphabet/order, key rule, actual key and framing.
 An imposed crib is a compatibility check; readable uncribbed text supplies evidence.
 
-Latest batch: two fixed83 deck crib tests found no complete key. Prefix
-reversal rejected 2,981 eligible cribs; rotate/reverse rejected 7,058. Separately,
-4,149 source-only cases force forbidden ciphertext repeats and add no new
-check credit. All 270 primer-independent wheel bodies were read, with no
-coherent passages. The ledger now has 43 completed crib screens using the
-same catalog; negatives close their exact recorded combinations.
+Latest batch: a plaintext-controlled gain test rejected 7,094 eligible cribs.
+A fresh body-reset Hutton2 test rejected 112 sourced Sampo openings; neither
+produced a crib-compatible key or output. The ledger has 45 completed crib
+screens; negatives close their exact alphabet/key/source/framing combinations.
+The [new game-text packet](notes/SAMPO_DESCRIPTION_CRIBS_20261012.md) extracts
+all fourteen orb-count description keys: two English fields, original/uppercase
+variants and eight new opening hypotheses. Their wording is current and
+unverified for October. No source hypothesis is verified Eye plaintext.
 The [October localization locator](notes/OCTOBER_LOCALIZATION_ACCESS_20261012.md)
-identified the cache lineage but no authenticated wording. Current game text
-remains usable as cribs with its version caveat. The Yle caption follow-up
-found metadata but no transcript; spoken content remains unchecked.
+identified the cache lineage but no authenticated wording. Yle spoken content
+also remains unchecked. No new download/login or external post.
 Earlier 108 complete crib fits produced 972 full outputs, all read with
 0 coherent uncribbed Finnish/English. All 2,970 primer-independent autokey/wheel
 bodies were also read, with 0 coherent text. Endpoint-deck readings leave

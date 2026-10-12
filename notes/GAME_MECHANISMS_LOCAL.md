@@ -222,3 +222,17 @@ The user's93-character finding rules out the current English localization
 file as an exactly83 alphabet; its phrases remain eligible cribs when labeled
 current/unverified-October. Existing SOC wording retains that limit. No new
 crib packet was prepared, and no source/cipher preference was inferred.
+
+## October12 source-defined Sampo descriptions
+
+The [completed bounded source packet](SAMPO_DESCRIPTION_CRIBS_20261012.md)
+verifies the October selector's $itemdesc_mcguffin_ prefix and0..13 range, then
+reads only those exact current English declarations. All14 match once;0..12
+say "This has been said to complete the Work" and13 says "You have completed
+the Work". Current wording is unverified-October. Names and out-of-selector
+14/33 fields were not substituted. No individual author/cipher-style claim.
+
+Original/uppercase variants produce8 new group-prefix hypotheses (48 duplicate
+origins retained). The fixed30 inventories remain unchanged. The one new
+body-reset Hutton/Sampo test rejects all112 eligible prefixes; no plaintext
+or relationship between Sampo and Eyes is established.

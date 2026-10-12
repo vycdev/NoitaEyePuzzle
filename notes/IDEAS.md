@@ -1,10 +1,216 @@
 Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
-Tried: today 146,447 new crib/source-key checks; 43 completed crib screens / 3,214,346 new eligible checks cumulatively. 15,465 historical negatives, 56 current-run aliases and 4,149 source-only repeat preclusions add no new check credit. Fixed 14 memberships / 30 orders unchanged.
-SIGNAL: none. Latest prefix-reversal and alternating-wheel screens found 0 complete crib keys. All 270 new wheel bodies read / 0 coherent passages; cumulatively all 2,970 primer-independent bodies read. Earlier 108 complete fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 522 endpoint partial strings read.
-Unclear: 630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. Authenticated October localization wording remains unlocated; no new download/login attempted.
-Next: seek a source-defined new opening crib or a different complete key derivation with an uncribbed prediction; do not repeat the closed tuples. Older 82-symbol and key-only expansions stay paused.
+Tried: today 153,653 new crib/source-key checks; 45 completed crib screens / 3,221,552 new eligible checks cumulatively. 15,465 historical negatives, 56 trial aliases and 4,149 source-only repeat preclusions add no new check credit. New Sampo source packet adds8 distinct G24/G20 hypotheses,0 cipher credit; fixed14 memberships/30 orders unchanged.
+SIGNAL: none. Latest plaintext-gain7094 and body-reset Hutton/Sampo112 eligible checks all contradict;0 crib-compatible keys or outputs. Earlier108 complete fits gave972 full outputs, all read/0 coherent uncribbed FI/EN. All2,970 primer-independent bodies and522 endpoint partial strings read; no new reading credit this batch.
+Unclear:630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave66 entries unknown each;32,364 endpoint slots remain UNKNOWN. New English source wording is current/unverified-October. No download/login or external post.
+Next: use the source-defined new game openings in one declared complete-key attack; distinguish header carry/body reset and primer-independent aliases. Do not repeat the completed tuples or unsourced clock-trigger menu. Older82-symbol/key-only expansions stay paused.
 
 # Idea ledger
+
+October12 Sampo source / plaintext-gain / body-reset completion:
+All three packages completed. Source extraction was read-only and performed
+once; two cipher screens performed one actual run each, without retesting
+variants. No compatible crib key, output or SIGNAL; no Tier2 promotion or
+research-map node. Registry/source historical bytes remain unchanged.
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 result / numbers |
+| --- | --- | --- |
+| The source-defined Sampo orb-count0..13 description namespace supplies new instruction openings. Every exact current en declaration, NFC original/separate uppercase full field; source-start24/20 prefixes, exact dedup/old598 comparison, fixed30 eligibility only. | New reproducible literal source hypotheses rather than guessed phrases. | READY SOURCE / UNCLEAR as an Eye clue:14/14 keys matched once,0 missing/duplicate/empty;56 origins yield8 unique new group/text prefixes and48 internal aliases,0 prior aliases/extensions/restrictions. All8 fit14 orders (112 pairs),0 cipher/key/reading credit. [Source note](SAMPO_DESCRIPTION_CRIBS_20261012.md),[packet](../results/sampo_description_cribs_20261012/COMPACT_PREFIXES.json),[result](../results/sampo_description_cribs_20261012/RESULT.json),[raw compact import pins](../results/sampo_description_cribs_20261012/IMPORT_RECEIPT.json). |
+| Plaintext-controlled affine gain: full fixed30 P ranks x, preceding plaintext u(reset0), y=g(a*u+b)*x+d overF83, g(0)=1 otherwise identity,a!=0. Complete(a,b,d) derived from rank3 generic rows plus every distinct-u exceptional zero-gain branch; exact598 prior cribs,c0metadata/c1event0/header15carry/common reset. | A complete key satisfies the entire known opening and predicts coherent uncribbed FI/EN. | NOTHING:17,940 nominal=10,846 unsupported/overcapacity+7,094 eligible whole-crib contradictions.95,337 internal branches are not independent hypotheses;0 gaps/caps/aliases/reuses/compatible keys/outputs/reads. [Result](../results/tier1_crib_plaintext_gain83_20261012/RESULT.json),[accounting](../results/tier1_crib_plaintext_gain83_20261012/ACCOUNTING.json),[manifest/commands](../results/tier1_crib_plaintext_gain83_20261012/MANIFEST.json). |
+| Existing Hutton2-style numeric83 rule, B=stableunique(indices_P(LUMIKKI),0..82), rotatedrho. At bodyt, s=2+index_P(LUMIKKI[t mod7])+D[0], emitD[(D.index(p)+s)mod83], swap input/output positions. Same fixed30; c0..15 opaque, fresh deck/keyclock0 atc16; ALL Sampo original/uppercase fullfields yield source-start9/5 group cribs. | First body character identifies complete rho; remaining source prefix agrees and the suffix is coherent. | NOTHING:240 nominal=128 unsupported+112 complete-prefix contradictions;784 event constraints/672 after identification.0 gaps/caps/negative reuses/whole-trial aliases/compatible keys or body outputs,0 generated/reencrypted/displayed/read bodies and header credit. [Final result](../results/tier1_sampo_body_hutton83_20261012/run/RESULT.json),[tuples](../results/tier1_sampo_body_hutton83_20261012/run/KEY_TRIAL_ROWS.md),[schema repair](../results/tier1_sampo_body_hutton83_20261012/SCHEMA_CORRECTION.json),[both epochs/manifest](../results/tier1_sampo_body_hutton83_20261012/MANIFEST.json). |
+
+Current45-screen accounting:8,756,964 nominal =3,221,552 new eligible checks
++15,465 historical negative reuses +56 whole-trial aliases +5,515,742
+ineligible +4,149 source-only repeat preclusions. New eligible checks give
+3,220,765 contradictions/no book match,45 earlier a0 values outside the
+word-clock family,630 unidentified periodic-affine tuples,4 incomplete
+coordinate fits and108 earlier complete fits. This batch adds7,206 eligible
+contradictions; branchwork/source-origin aliases do not inflate these counts.
+All older972 full outputs/2,970 conditional bodies/522 endpoint partial strings
+were already read; this batch earns0 new reading credit. Counts are work,
+not independent evidence or a whole-cipher-family exclusion.
+
+The new source has two distinct English fields: "This has been said to
+complete the Work" for keys0..12 and "You have completed the Work" for13.
+The range/key prefix are verified in October sampo_init.lua, but current
+CSV wording remains unauthenticated for October. Four full original/uppercase
+variants yield8 G24/G20 hypotheses for future explicitly declared trials; the
+body test separately uses their9/5 prefixes. No silently expanded598 pool,
+Finnish translation, runtime placeholder substitution or source-author claim.
+
+Source controls passed before CSV access. One initial Unicode fixture failed
+because the PowerShell writer replaced literal non-ASCII characters; the
+failed source is preserved exactly in generated/FAILED_CONTROL_SOURCE.py
+(24,577 bytes/SHA2564db1cfc0914f58e9adbb3f572519a53fc8c2e1f8a4902757b46c45442b3c72bd).
+ASCII escapes repaired intended control/GEN literals before the sole extraction;
+CSV pin/text selection was not changed. Corrected source25,021 bytes/rawSHA256
+1432c4dae9c66f34fedcd72cdb6cbdc54915cd5fe6058fb1eac600a4df7c1fcf,
+LF only, unchanged after extraction. Original9 compact files169,168 bytes,
+plus root IMPORT_RECEIPT1,855 bytes,29 ignored generated files5,198,281 bytes.
+Producer manifest covers generated snapshots; root receipt additionally pins
+compact originals without changing their bytes. Full selected-fields gzip
+1,866 bytes/SHA3be24f11c7e3314d421ff300a1d44113b1c091d763cfcb043502d26092e64165.
+Zero Eye/key checks and no full-CSV alphabet count rerun in source preparation.
+
+Gain source31,344 bytes/rawSHA256
+3f8f6b82f87df6b54d3af19be540d36e4c549a655f7bbdbad15a7a6c1f40ab4a,
+LF only, held unchanged after four fresh exact key/fulltext controls and
+canonical access.27,556 independent rank inversions and500 tiny-field branch
+coverage cases pass.95,337 branches:7,094 generic augmented contradictions,
+37,383 exceptional-d contradictions,50,186 true-g contradictions and674
+outside-a0 proposals. No free residues filled;0 unknown branches. Imported
+9 compact files including manifest35,034 bytes (producer's8 receipts excludes
+manifest),20 ignored generated members. Pins-only compact input references
+avoid duplicate registry/hypothesis packets. No old module execution.
+
+Body-reset Hutton changes framing/state, not its cipher update. The source-
+checked equation h=B.index(c16)-B.index(p0)-index_P(L)-2 mod83, rho=B.index(h)
+identifies the whole deck rotation. A ciphertext-autokey primer reset washes
+out afterL characters; an affine wheel's virtual previous state washes out
+after event0, while its A/B remain persistent. Hutton swap state does not
+canonicalize from one emitted label, so this reset made a new suffix prediction.
+Only the specified Sampo9/5 prefixes were imposed; longer phrases were not
+called shared across the group. Identical openings reuse constraints.
+
+The first Hutton offline controls passed, then source packet preparation
+found codepoints is an integer length rather than a scalar list. All text
+pins/counts were correct; before any canonical/key computation the validator
+alone was repaired. Original CTRL/INPUTS/source remain verbatim at package
+root; final controls/prepare and ONE actual use run/.20 final checks revalidate
+the SAME four exact synthetic keys/fulltexts,206,670 first-symbol bijections,
+2,490 inverse/zero-shift sequences and360 length/wrap cases; no new blind suite
+is claimed. Corrected final source32,727 bytes/SHA256
+c2ef75cacc546ad1642298a53c654d2a65f4a10bb7bc51e0b565749ec26f4dad,
+LF/ASCII and unchanged after final controls/canonical. Imported15 compact
+files including manifest43,116 bytes,7 ignored generated files77,966 bytes.
+Raw gzip extents/hashes, both epochs, empty body output and one actual marker
+verified on import, without scientific rerun. The WT Git-ignore error was
+administrative; primary Git confirms every exact generated path ignored.
+The frozen9,190-byte preflight note is preserved with an exact Git attribute.
+Its first7,458 bytes match the initial epoch's note pin and are additionally
+saved ignored/generated; the precompletion IDEAS snapshot is reused from the
+source packet. Root IMPORT_RECEIPT links these contexts without altering either
+producer manifest or replaying any scientific stage.
+
+The vowel-count trigger variation was not selected without an independent
+source reason; this avoids merely tuning the previous clock's trigger. Both
+implementation agents used separately owned attached worktree folders; root
+integrates main docs/Git. No private fixture/broad search/run_all/download/login,
+old scientific code execution, external posting or extra reviewer was used.
+
+October12 selected plaintext-controlled affine-gain crib screen:
+Geometry selected one complete-key algebraic proposal; the vowel-trigger
+variant of the last word-clock was not selected without an independent source
+reason. Neither proposal is a published Noita rule. This selected adaptation
+uses three crib-derived residues and a plaintext-dependent product, rather
+than changing a shuffle or clock setting. No author-use or family-wide success
+claim follows merely from having an invertible decoder.
+
+For each unchanged fixed30 P, x_t=index_P(p_t), y_t=c_(t+1), u_0=0 and
+u_t=x_(t-1). Define g(z)=z when z!=0, else1 over F83, and
+y_t=g(a*u_t+b)*x_t+d, a!=0. Inverse x_t=(y_t-d)/g(a*u_t+b), then update u.
+The complete key is(a,b,d), all83 characters retained. c0 is opaque metadata,
+c1 event0,15 decoded header positions carry the previous recovered rank into
+c16; common key/reset. Exact598 SOC/GEN/KOC/CASE/GRM group cribs unchanged.
+
+Generic rows[u*x,x,1] identify(a,b,d) at rank3, followed by the actual g rule
+at every complete known event. For each distinct known preceding rank v,
+exceptional branches impose b=-a*v and derive d=y-x at an event u=v; an event
+with(u-v)*x!=0 identifies a. Check every true event and dedup identical complete
+keys across branches. No enumeration of unknown free residues, permutation
+fitting or score. Consistent rank gaps/missing informative events remain
+UNIDENTIFIED, never become whole-family negatives. a0 is outside this selected
+family. The constant-gain subfamily lies in older static affine models, but
+is not assumed to transfer their exact negatives to nonzero-a cases.
+
+Geometry owns only scripts/tier1_crib_plaintext_gain83.py and
+results/tier1_crib_plaintext_gain83_20261012/ in its attached geometry worktree.
+Exact context/input list: main AGENTS/SOLVE_GOAL/IDEAS/map, CRIB_ATTACK_PLAN,
+DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS, original29/P030 ALPHABETS,
+SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES. Canonical messages.json only
+after four fresh exact key/fulltext controls covering generic/reset/interior
+zero gain; independent all83 previous/current rank inversion; branch coverage,
+rank gaps, P[0]/repeats, empty/singleton, a0, post-derivation corruption and
+header15carry/reset. No old module import/execution or additional source reads.
+Source unchanged after controls and canonical. One about-hour actual run;
+complete hits get ordinary all-nine full/header/body reencryption and actual
+uncribbed reading, missing/capped work UNKNOWN. This model permits repeats,
+not universally no-repeat/flat/mod101 or arbitrary isomorphs. Shared ciphertext
+openings repeat constraints, not independent plaintext confirmation.
+No fitted solver/scorer/stats/null, review/freeze/map/children, source fetch,
+login/download, private/truth/scratch/broad search or run_all. Compact scripts/
+receipts/manifests; bulk ignored/generated with exact raw hashes and fresh
+--out commands. Root owns main docs/import/Git. Source extraction proceeds in
+its separate owned worktree; pins are taken after root completes this scope.
+
+October12 next-source/complete-key preflight:
+Previous goal turn is PROGRESS: checkpointbf1d2e5 is pushed, main is clean and
+two completed screens plus270 actual body readings changed the available next
+choices. The fixed14 memberships/30 orders and all privacy rules remain.
+Geometry and hashes now perform read-only selection of a genuinely different
+compact deterministic crib attack; no more deck-update/exponent menus or
+stopped unknown-key fitting. Codebooks selects a source-defined current-game
+lore/instruction crib namespace, with current/unverified-October provenance
+preserved. This source is useful for phrase hypotheses despite its supplied
+93-character alphabet exclusion.
+
+All three preflights own no files and may not compute Eye keys, open canonical
+inputs, execute/import old code, fetch sources, write outputs, spawn children
+or start actual trials. Their exact context allowance is main AGENTS.md,
+notes/SOLVE_GOAL.md, notes/IDEAS.md, data/research-map.json,
+notes/CRIB_ATTACK_PLAN.md, notes/DECRYPTION_ASSUMPTIONS.md and
+notes/PLAINTEXT_ALPHABETS.md. Codebooks may also read DEV_STATEMENTS.md,
+UNCLEAR_TRIAGE.md, GAME_MECHANISMS_LOCAL.md, SOURCED_OPENING_CRIBS.md and
+OCTOBER_LOCALIZATION_ACCESS_20261012.md. Any additional named historic receipt
+or payload path must be requested, recorded and approved before access.
+Root owns main ledger/docs/Git; separate attached worktrees are retained for
+any later selected implementation. No freeze/reviewer/map entry is initiated.
+Sampo description extraction is now selected, before reading any CSV values.
+Codebooks owns only scripts/sampo_description_cribs.py and
+results/sampo_description_cribs_20261012/ in its attached codebooks worktree.
+Exact additional inputs: the already named October WAK header/index and its
+824-byte sampo_init.lua member; current installed
+C:/Program Files (x86)/Steam/steamapps/common/Noita/data/translations/common.csv,
+expected1,538,604 bytes/rawSHA256
+65bf2afded9ffaccb402eeae58685378448cf605c00ec0217d6da19869e9bc06;
+original29/P030 ALPHABETS, SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES.
+No Eye input or known-key computation is allowed for this source-only task.
+The verified selector uses MAX_ORB_NAMES13 and $itemdesc_mcguffin_, so all
+fourteen exact keys itemdesc_mcguffin_0..13 are selected. Names and14/33 do not
+belong to this selector. CSV key column unnamed first, en second; no Finnish
+translation. Hash mismatch stops rather than silently updating the source.
+
+Retain every declaration, duplicate/missing/empty cell, literal placeholder,
+escape, whitespace and punctuation; NFC original and independently uppercase
+whole-field hypotheses. Only source-start prefixes min(length,24)/20 for the
+same G24/G20 frame; no phrases selected after inspection, concatenation, fill
+or unsupported-alphabet repairs. Dedup exact(group,text) preserving origins;
+compare to all598 existing hypotheses, record exact aliases/longer extensions
+and eligible fixed30 orders separately, with0 cipher-check credit. Meaningful
+CSV quoting/multiline/duplicate/empty/placeholder/NFC/control checks precede
+source extraction; no invented counts of plaintext character inventories.
+Compact source/packet/receipts/manifest plus ignored generated raw snapshots,
+full CSV and executed source. Exact fresh --out regeneration command; no
+existing artifact overwrite, Steam login/download, old code import/execution,
+private/truth/scratch/broad search, statistical test, reviewer/freeze/map or
+child agents. Current wording is explicitly unverified-October and does not
+identify developer use. Root integrates docs/Git after source completion.
+Codebooks requested two precise A30 metadata receipts, now allowed for source
+provenance, localization-key/namespace schema and prior phrase coverage only:
+results/tier1_mythology_sources_20261010/INPUTS.json and RESULT.json. Candidate
+namespace is the Sampo initializer's complete orb-count0..13 description set,
+selected by shipped gameplay semantics rather than Eye outcomes. CSV content,
+new cribs or known-key calculations remain unauthorized at this preflight.
+The A30 receipt confirms name keys only, so the bounded description namespace
+is new source coverage. Exact additional allowlist for locator completion:
+read scripts/tier1_game_codebooks.py's wak_index definition as file-format
+specification only, without import/execution; open the recorded October WAK
+header/index and only data/entities/animals/boss_centipede/sampo_init.lua
+(expected824 bytes/SHA25666dda18274d21990cd08d040c3c46b57efbe818303695e09790fd1830c598eb2).
+Reuse recorded full archive pin, verify the named header/index receipt, and
+read no other member or complete payload hash. This source access determines
+the exact14 description keys; it is not a cipher or alphabet test. No CSV
+content or new extraction implementation is authorized until those selectors
+are returned and exact ownership/CSV pins are recorded.
 
 October12 prefix-reversal / alternating-wheel completion:
 Two authorized single actual runs finished with unchanged fixed30 alphabets,
@@ -20,7 +226,7 @@ imposed constraints rather than independently confirm a crib.
 | Emit D[r], rotate selected card to0, reverse whole83 deck. Same fixed30/LUMIKKI/rho/crib/frame assumptions. Equivalently q_t=B.index(c_(t+1)), rho=q_0-p_0 and p_t=(-1)^t*(q_t-q_(t-1))-1 mod83 for t>=1. | Consistent complete crib key or coherent primer-independent body output. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +36 source-only repeat preclusions +7,058 new whole-crib contradictions.0 aliases/reuses/gaps/keys; all270 conditional bodies/26,760 characters generated, ordinarily reencrypted, displayed and read,0 coherent/0 unread. [Result](../results/tier1_crib_rotate_reverse83_20261012/RESULT.json),[reading IDs/hashes](../results/tier1_crib_rotate_reverse83_20261012/READING.json),[tuples](../results/tier1_crib_rotate_reverse83_20261012/KEY_TRIAL_ROWS.md),[fresh commands](../results/tier1_crib_rotate_reverse83_20261012/FRESH_REGEN.md). |
 | Exact October archive/cache lineage might identify authenticated new English game-text cribs. | A pinned loose localization source distinct from current tablet wording. | UNCLEAR:October15 lineage documented,3 downloaded files/60,108,600 bytes; exact loose CSV absent, no new phrase packet. Current93-symbol alphabet exclusion does not exclude its phrases as cribs. [Locator](OCTOBER_LOCALIZATION_ACCESS_20261012.md). |
 
-Current43-screen accounting:8,738,784 nominal =3,214,346 new eligible checks
+Checkpoint bf1d2e5 43-screen accounting:8,738,784 nominal =3,214,346 new eligible checks
 +15,465 historical negatives +56 current-run aliases +5,504,768 ineligible
 +4,149 new source-only repeat preclusions. New eligible checks give3,213,559
 contradictions/no book match,45 a0 values outside the word-clock family,630

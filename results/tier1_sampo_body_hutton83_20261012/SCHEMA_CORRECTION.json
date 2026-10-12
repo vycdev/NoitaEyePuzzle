@@ -1,0 +1,38 @@
+{
+  "actual_processes_before_repair": 0,
+  "actual_processes_final": 1,
+  "actual_reruns": 0,
+  "actual_selected_schema": "type(codepoints) is int (nonboolean) and codepoints == len(text)",
+  "authority": "notes/HUTTON_BODY_PREFLIGHT_20261012.md",
+  "canonical_reads_before_repair": 0,
+  "changes": "Only metadata validator and count/mismatch synthetic controls; source variants, model, rho equation, alphabets, frame, groups and prefix rule unchanged.",
+  "failed_prepare": "Initial source treated variant.codepoints as a scalar list; actual pinned schema supplies a character count. Preparation raised before any canonical read or key calculation.",
+  "final_offline_controls": "PASS20 rows and same4 exact synthetic keys/fulltexts revalidated; no new blind/planted-suite claim",
+  "final_run_layout": "run/; preserved epoch at package root; no moves/deletes/overwrites",
+  "final_source": {
+    "bytes": 32727,
+    "sha256": "c2ef75cacc546ad1642298a53c654d2a65f4a10bb7bc51e0b565749ec26f4dad"
+  },
+  "final_source_unchanged_after_controls_and_canonical": true,
+  "initial_offline_controls": "PASS19 rows and4 exact synthetic keys/fulltexts; not a successful input preparation",
+  "no_blinding_claim": "All nine canonical messages and source packet facts previously exposed; source hypotheses were fixed before source values were read.",
+  "prior_epoch_preserved": {
+    "CONTROLS.json": {
+      "bytes": 5092,
+      "sha256": "ae4e0a2a7dca02ba67c8d2739fb8c6e69ddb3b3e91fb5018f29bc08e48c1fa2c"
+    },
+    "INPUTS.json": {
+      "bytes": 4672,
+      "sha256": "36ad918e3060bbb2f669cd9c2a9335f3c62bea2ea3099fd1e4bc32b78aa6737e"
+    },
+    "generated/SOURCE_SNAPSHOT.py": {
+      "bytes": 32227,
+      "sha256": "b73e64b47312071335a7ec3ec769dd62f2ff656f8bfc3f638ad95b0804877b1a"
+    }
+  },
+  "reading": "complete keys0, generated/decrypted/reencrypted/displayed/read bodies0; reading credit0",
+  "selected_field_reads_before_repair": 3,
+  "selected_field_reads_final_prepare": 1,
+  "source_packet_reads_total": 4,
+  "status": "PRECANONICAL_SCHEMA_REPAIR_ONLY"
+}
