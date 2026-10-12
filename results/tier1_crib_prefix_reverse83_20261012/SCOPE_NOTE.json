@@ -1,0 +1,31 @@
+{
+  "status": "NEW_EXACT_TUPLE_NOT_CLOSED_BY_READ_PRIORS",
+  "legacy_result": "results/tier1_prefix_flip_hold_deck_20261011/RESULT.json",
+  "legacy_method": {
+    "family": "Pure prefix-flip held83-card direct-key adaptation",
+    "keys": "Only first8 original starter words, one fixed rule/one independently supplied literal word per row",
+    "D": "Existing guarded numeric_mixed83: dedup normalized keyword ordinals mod83, then remaining0..82",
+    "P82": "Exact prior complete82 Unicode-sorted inventory, unique normalized keyword characters first then remaining inventory",
+    "encode": "Emit D[r] at physical ordinary rank1..82, then reverse D[0:r+1] inclusive; leave all remaining positions unchanged",
+    "update": "Pure selected prefix reversal ONLY. NO right rotation, extra swap, fixed/per-key shuffle, cut, phase or offset",
+    "decode": "r=current position of literal observed label; ordinary character=P82[r-1]. r0 is None/[UNKNOWN] and its literal length1 prefix reversal is identity",
+    "frame": "Full canonical forward; c0 decoded, same initial deck reset per original message; no observed seed/IV",
+    "header_body": "First16 observed cards decoded and flipped; body plaintext[16:] carries the resulting deck, no header reset",
+    "noadj": "Emission moves the observed card to index0. Ordinary ranks1..82 exclude the previous held card",
+    "isomorphism": "Same plaintext rank actions/mapping and phase; prefix flips commute with arbitrary left-label substitution. Differing keyword P82 mappings need not induce identical actions",
+    "inverse": "Every specified rank prefix reversal is its own permutation inverse; decode finds observed card before the same flip",
+    "prior_distinction": "Historical map node and children use prefix reversal PLUS right rotation. The action rule differs; no old CSP solver/rule execution or new unknown-key recovery",
+    "alias": "Compare exact initial[D,P82,rule_id] tuples within8, preserve literal rows and zero new trials for any derived alias",
+    "success": "Substantive sustained coherent Finnish/English, exact ordinary text reencryption; printable validity or isolated words not SIGNAL",
+    "inspection": "Read all new full/header/carried-body outputs, preserving UNKNOWN, punctuation and case. No scoring, filtering, null or setting menu",
+    "wire_ordinary": "Rank0 numerical wire replay is explicit invalid-event accounting, distinct from an ordinary decoded-plaintext proof",
+    "scope": "One invented supplied-key construction, all9 previously exposed; no Noita/historical-author claim, mod101/flatness explanation or broad family exclusion"
+  },
+  "new_frame": "c0_metadata_c1_event0_header15_deckcarry_common_reset",
+  "new_book": "indices_P(stableunique(LUMIKKI+P)) with analytical rho",
+  "new_plaintext_ranks": "All83 P indices0..82 are ordinary; legacy used P82 ranks1..82",
+  "historical_map_distinction": "Map prefix-right/prefix-pair nodes apply additional right rotation; not this update",
+  "prior_result_reuses": 0,
+  "operation_novelty_claim": false,
+  "old_source_imported_or_executed": false
+}

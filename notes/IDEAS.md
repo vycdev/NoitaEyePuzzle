@@ -1,10 +1,166 @@
 Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
-Tried: today 136,408 new crib/source-key checks; 41 completed crib screens / 3,204,307 new eligible checks cumulatively. 15,465 historical negatives and 56 current-run aliases add no new check credit. Fixed 14 memberships / 30 orders unchanged; Yle caption route examined.
-SIGNAL: none. Latest word-clock and cubic-wheel screens found 0 keys or outputs. Earlier 108 complete crib fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 2,700 conditional bodies / 522 endpoint partial strings read. No new developer speech quotation.
-Unclear: 630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. No login or download needed.
-Next: select another distinct complete-key attack using the fixed catalog and literal cribs. Word-clock and cubic-wheel tuples are closed; Yle spoken content remains unchecked. Older 82-symbol and key-only expansions stay paused.
+Tried: today 146,447 new crib/source-key checks; 43 completed crib screens / 3,214,346 new eligible checks cumulatively. 15,465 historical negatives, 56 current-run aliases and 4,149 source-only repeat preclusions add no new check credit. Fixed 14 memberships / 30 orders unchanged.
+SIGNAL: none. Latest prefix-reversal and alternating-wheel screens found 0 complete crib keys. All 270 new wheel bodies read / 0 coherent passages; cumulatively all 2,970 primer-independent bodies read. Earlier 108 complete fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 522 endpoint partial strings read.
+Unclear: 630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. Authenticated October localization wording remains unlocated; no new download/login attempted.
+Next: seek a source-defined new opening crib or a different complete key derivation with an uncribbed prediction; do not repeat the closed tuples. Older 82-symbol and key-only expansions stay paused.
 
 # Idea ledger
+
+October12 prefix-reversal / alternating-wheel completion:
+Two authorized single actual runs finished with unchanged fixed30 alphabets,
+LUMIKKI books, c0metadata/c1event0/header15carry/common reset and exact598
+SOC/GEN/KOC/CASE/GRM group hypotheses. Neither recovered a complete crib key
+or coherent plaintext. These are Tier1 negatives only for their exact tuples;
+no Tier2 promotion or new research-map entry. Equal shared openings repeat
+imposed constraints rather than independently confirm a crib.
+
+| Hypothesis / assumptions | Expected observation | Tier1 result / numbers |
+| --- | --- | --- |
+| Direct83 inclusive rank-prefix reversal, C=stableunique(LUMIKKI+P), B=indices_P(C), D0[i]=B[(i+rho)mod83]. Emit D[r], flip positions0..r. Fixed30 P, rho from the first known event and later position-map constraints, c0metadata/c1text/header15carry/common reset, exact598 cribs. | One complete rho satisfies the whole crib and yields coherent uncribbed text. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +4,113 source-only repeat preclusions +2,981 new whole-crib contradictions.0 prior reuses/aliases/gaps/caps/complete keys/outputs/reading credit. [Result](../results/tier1_crib_prefix_reverse83_20261012/RESULT.json),[accounting](../results/tier1_crib_prefix_reverse83_20261012/ACCOUNTING.json),[source preclusions](../results/tier1_crib_prefix_reverse83_20261012/SOURCE_ONLY_PRECLUSIONS.json),[manifest/commands](../results/tier1_crib_prefix_reverse83_20261012/MANIFEST.json). |
+| Emit D[r], rotate selected card to0, reverse whole83 deck. Same fixed30/LUMIKKI/rho/crib/frame assumptions. Equivalently q_t=B.index(c_(t+1)), rho=q_0-p_0 and p_t=(-1)^t*(q_t-q_(t-1))-1 mod83 for t>=1. | Consistent complete crib key or coherent primer-independent body output. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +36 source-only repeat preclusions +7,058 new whole-crib contradictions.0 aliases/reuses/gaps/keys; all270 conditional bodies/26,760 characters generated, ordinarily reencrypted, displayed and read,0 coherent/0 unread. [Result](../results/tier1_crib_rotate_reverse83_20261012/RESULT.json),[reading IDs/hashes](../results/tier1_crib_rotate_reverse83_20261012/READING.json),[tuples](../results/tier1_crib_rotate_reverse83_20261012/KEY_TRIAL_ROWS.md),[fresh commands](../results/tier1_crib_rotate_reverse83_20261012/FRESH_REGEN.md). |
+| Exact October archive/cache lineage might identify authenticated new English game-text cribs. | A pinned loose localization source distinct from current tablet wording. | UNCLEAR:October15 lineage documented,3 downloaded files/60,108,600 bytes; exact loose CSV absent, no new phrase packet. Current93-symbol alphabet exclusion does not exclude its phrases as cribs. [Locator](OCTOBER_LOCALIZATION_ACCESS_20261012.md). |
+
+Current43-screen accounting:8,738,784 nominal =3,214,346 new eligible checks
++15,465 historical negatives +56 current-run aliases +5,504,768 ineligible
++4,149 new source-only repeat preclusions. New eligible checks give3,213,559
+contradictions/no book match,45 a0 values outside the word-clock family,630
+unidentified periodic-affine tuples,4 incomplete coordinate fits and108 older
+complete fits. The batch adds10,039 new contradictions,0 complete keys or
+full outputs. Counts record work rather than independent evidence.
+
+Prefix reversal's emitted card occupies rank0; a subsequent literal P[0]
+forces a ciphertext repeat. Its4,113 source-only dispositions use the existing
+no-adjacent observation and earn0 new Eye checks. The entire83 alphabet stays
+present; first-character P[0] is not precluded because c0 is metadata. Four
+fresh exact rho/deck/fulltext controls passed before canonical access, plus
+206,670 first-symbol cases,2,490 involutions,300 inverse/edge sequences,1,200
+repeat-eligibility sequences,6,889 adjacency pairs and30 relabeling cases.
+All63,091 event constraints were checked,60,110 after identification.
+Source28,471 bytes/SHA256
+5a0a4f7f4d8acbdc93e99388b55bd03828e5c6125a3d7738514f4d9d3baa0fc3,
+LF only. Imported13 compact files including manifest (451,848 bytes) and21
+ignored generated members. The agent's12-file count excluded the manifest;
+root derives the inclusive count from actual package names. No experiment
+was rerun during integration.
+
+Rotate/reverse is the historical affine physical action (82,82), but the
+named old proof fixes ranks{0,33..58}, body resets and a different clock. It
+does not exclude this full83/header15 tuple. The new formula removes rho
+after event0, so270 bodies can be read without a chosen opening. These are
+conditional bodies with unknown event0 retained, not complete-key outputs.
+Interior P[82] forces repeats;36 source-only preclusions earn0 Eye credit.
+Four fresh exact rho/fulltexts and48 checks passed before canonical access,
+including6,889 rank/rotation cases, independent slicing/equations and parity,
+header carry, reset and corruption. All270 reading IDs have raw body hashes
+and separate ordinary conditional reencryption records. An accented Windows
+stdout display was re-rendered in UTF8 before those IDs were credited as
+read; no cipher/source/actual-run change. Source28,230 bytes/SHA256
+1feee395d9f6ae224f3689f1d3dcac9f31c12dd10436c43574babae99db9ffbe,
+LF only. Imported8 compact files including manifest (135,944 bytes) and5
+ignored generated members. All raw manifests, source snapshots/ASTs, empty
+key outputs and270 reading bindings checked on integration; no scientific
+rerun or independent Tier1 reviewer was added.
+
+The source locator used only named receipts/metadata. The initial guessed
+RESULT and loose CSV paths were absent; the REPORT-linked execution review
+records the October15 manifest lineage, with manifest signature verification
+false. Absence from WAK and this three-file cache does not establish absence
+from the full depot. Current wording remains usable with its existing version
+caveat, while authenticated October wording remains unlocated. No cache search,
+payload content access, new download/login, private/truth access or external
+post occurred. Root owns main documents/import/Git; both implementation agents
+used their separate attached worktrees and only owned new paths.
+
+October12 next deck/source batch, selected before computation:
+Previous goal turn is PROGRESS: ee32215 is pushed and main was clean. The
+current fixed catalog/instructions/ledger/map and worktree attachments were
+rechecked. Source preparation and read-only model selection run independently
+of the one authorized crib implementation below.
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Direct83 rank-prefix reversal: fixed30 P, C=stableunique(LUMIKKI+P), B=indices_P(C), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then reverse positions0..r inclusive; rank0 is a no-op. c0metadata,c1event0,header15/deckcarry,common reset; unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | First known character derives the complete rho; every later position-map constraint agrees and uncribbed text is coherent. | COMPLETED NOTHING:2,981 new whole-crib contradictions/4,113 source-only repeat preclusions,0 complete keys. Preserve the full83 alphabet. |
+| Rotate selected card to0 then reverse the entire83 deck, using the same fixed catalog/LUMIKKI book and initial rotation. | A complete compact model supplies coherent uncribbed text. | COMPLETED NOTHING:7,058 new contradictions/36 source-only preclusions; all270 bodies read,0 coherent. |
+| Pinned historical English game text may supply new opening cribs. | Authentic source/edition plus new literal lore/instruction prefixes distinct from existing598 hypotheses. | COMPLETED UNCLEAR:lineage identified, exact loose CSV absent from the three-file cache; no new cribs or download. |
+
+Prefix-reversal is the existing operation under a new fixed83/book/analytical-
+rotation/card-channel/framing tuple, not operation novelty. Its inverse finds
+r=currentD.index(y), outputs P[r], then performs the same flip. The known-rank
+position map pi gives rho=B.index(y)-pi[r] mod83. Every emitted card sits at0
+after the update: a subsequent plaintext P[0] forces a duplicate output,
+independently of the initial deck. A first-character P[0] does not invoke that
+claim because c0 is metadata. Record unsupported/capacity/repeat dispositions
+separately, never drop or reserve rank0. Matching rank histories commute with
+card relabeling, giving conditional isomorphs; no plaintext equality, universal
+no-repeat, mod101 or authoring claim. The old P82/nonhold/decoded-c0 flip trial
+and map's additional right-rotation families do not close this exact tuple.
+
+Geometry owns only scripts/tier1_crib_prefix_reverse83.py and
+results/tier1_crib_prefix_reverse83_20261012/ in its attached worktree. Exact
+context/input allowlist: main AGENTS/SOLVE_GOAL/IDEAS/map, CRIB_ATTACK_PLAN/
+DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS notes, original ALPHABETS plus P030,
+SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES. Own legacy prefix-flip source
+and exact RESULT may be read for scope, not imported or executed. Canonical
+messages.json follows four fresh exact rho/fulltext controls, independent
+position/card inverse, all83 first-symbol identifications, rank0/82/involution,
+repeated-selector/ABA, repeat-preclusion, reset/header15carry and corruption.
+Source unchanged after controls/canonical; complete hits get all-nine ordinary
+full/header/body reencryption then actual uncribbed reading, otherwise0 reading
+credit. About hour cap; caps/missing work UNKNOWN. No additional child agents,
+Tier1 freezes/reviews/map nodes, stats/scoring/nulls/optimizer, new source
+fetch, broad/private/truth/scratch input, run_all or historical-code execution.
+Keep compact receipts/source, raw size/hash snapshots/manifests and fresh --out
+commands; bulk remains ignored/generated. Root owns main docs/import/Git.
+
+Hashes' initial alternate-model preflight was read-only, owned no files and computed no Eye
+keys. Its exact context allowlist is the same instruction/ledger/map/crib/
+alphabet notes; it may read only map-linked notes/AFFINE_SHUFFLE_FOUR.md and
+notes/MODULAR_SHUFFLE_EDGES.md for proof scope. Do not extend small-rank or
+conditional-menu exclusions by analogy or start another parameter sweep.
+
+Rotate/reverse design check completed before computation: the physical update
+is historical affine shuffle (m,b)=(82,82), but the named proof restricts its
+plaintext ranks/body reset/frame and does not close this exact fixed83 tuple.
+For q_t=B.index(c_(t+1)), rho=q_0-p_0 and, at t>=1,
+p_t=(-1)^t*(q_t-q_(t-1))-1 mod83. Thus the rotation disappears after event0;
+all uncribbed characters can be read without an opening guess. Interior P[82]
+forces an adjacent ciphertext repeat, a source-only preclusion with0 new Eye
+credit. Preserve the full alphabet and separate these from unsupported cribs.
+This is an alternating coordinate-wheel screen, not a new unrestricted deck.
+
+Hashes now owns scripts/tier1_crib_rotate_reverse83.py and
+results/tier1_crib_rotate_reverse83_20261012/ in its attached hashes worktree.
+Use the same fixed30, LUMIKKI book, unchanged598 cribs and c0metadata/c1text/
+header15carry/common reset as above. Controls precede canonical: four fresh
+exact rho/fulltext recoveries; independent physical slicing vs equations,
+all83 ranks/rotations, inverse/reset/parity/header15carry/corruption,
+rho disappearance, empty/singleton, rank82 repeats and first-symbol identity.
+The source stays unchanged after controls/access. Read all30x9=270
+primer-independent bodies even if no crib fits, retaining exact alphabet/key
+assumptions and0 crib/plaintext credit for isolated fragments. Complete hits
+also get all-nine full/header/body ordinary reencryption and actual reading.
+Exact input/context allowlist matches geometry plus the two named proof notes;
+no old code import/execution or private/truth/broad inputs. One about-hour
+screen; compact receipts and ignored generated raw manifests/fresh commands.
+No new source fetch, optimizer/scorer/null, reviewers/freezes/map/child agents.
+Root owns main docs/import/Git; no fitting of unknown deck entries is authorized.
+
+Codebooks' source task owns no new files yet and computes no cipher keys.
+Exact source context: DEV_STATEMENTS/UNCLEAR_TRIAGE/GAME_MECHANISMS_LOCAL/
+SOURCED_OPENING_CRIBS/PLAINTEXT_ALPHABETS and named ordered-codebook receipts.
+Added administrative read allowlist: results/historical_payload_access_v1/
+LOCAL_DOWNLOAD_RECEIPT.json and results/historical_first_release_v1/RESULT.json.
+Read only build/version/source-file locators; never print credentials or login
+material. The guessed first-release RESULT and loose-CSV sibling do not exist;
+no fallback listing/content access occurred. REPORT.md names the exact next
+administrative receipt results/historical_first_release_v1/EXECUTION_REVIEW.json;
+metadata/build/cache locator fields only are now allowed, with no payload reads. Exact candidate existence/metadata check allowed for
+results/historical_first_release_v1/generated/payload-2326595580679356504/data/translations/common.csv;
+content access awaits source provenance. Complete-index absence of
+translations/common.csv in October WAK does not establish absence of a loose
+depot sibling. A May/first-release source must not be called October. No new
+download/login, media, raw/cache search or source-code execution. Any next
+concrete source path must be named and recorded before content access.
 
 October12 word-clock/cubic-wheel completion and primary-text access:
 Two authorized actual runs finished once, with unchanged source and0 complete
@@ -14,7 +170,7 @@ empty candidate counts and accounting, and kept every generated file ignored.
 No experiment was rerun on import. These negatives retain their recorded
 alphabet/crib/key-rule/frame scope; no whole-family exclusion is claimed.
 
-Current41-screen accounting:8,702,904 nominal =3,204,307 newly executed eligible
+Checkpoint ee32215 41-screen accounting:8,702,904 nominal =3,204,307 newly executed eligible
 checks +15,465 historical negative reuses +56 current-run aliases +5,483,076
 ineligible. New checks give3,203,520 contradictions or no book match,45 keys
 outside the declared nonzero-step domain,630 unidentified periodic-affine

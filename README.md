@@ -27,15 +27,18 @@ Source wording and authoring links have explicit limits. Each attempt records
 cipher, 83-symbol adaptation, alphabet/order, key rule, actual key and framing.
 An imposed crib is a compatibility check; readable uncribbed text supplies evidence.
 
-Latest batch: the plaintext-dependent word clock rejects 7,049 whole cribs;
-45 more require a zero step outside its definition. The cubic-coordinate
-wheel rejects 1,680 new cribs and reuses 124 earlier exclusions with no new
-credit. Neither produces a key or output. The ledger has 41 completed crib
-screens using the same fixed catalog. These close the recorded combinations;
-no whole cipher family is excluded. The Yle caption-access follow-up yielded
-metadata but no transcript; spoken content remains unchecked.
+Latest batch: two fixed83 deck crib tests found no complete key. Prefix
+reversal rejected 2,981 eligible cribs; rotate/reverse rejected 7,058. Separately,
+4,149 source-only cases force forbidden ciphertext repeats and add no new
+check credit. All 270 primer-independent wheel bodies were read, with no
+coherent passages. The ledger now has 43 completed crib screens using the
+same catalog; negatives close their exact recorded combinations.
+The [October localization locator](notes/OCTOBER_LOCALIZATION_ACCESS_20261012.md)
+identified the cache lineage but no authenticated wording. Current game text
+remains usable as cribs with its version caveat. The Yle caption follow-up
+found metadata but no transcript; spoken content remains unchecked.
 Earlier 108 complete crib fits produced 972 full outputs, all read with
-0 coherent uncribbed Finnish/English. All 2,700 primer-independent autokey
+0 coherent uncribbed Finnish/English. All 2,970 primer-independent autokey/wheel
 bodies were also read, with 0 coherent text. Endpoint-deck readings leave
 32,364 UNKNOWN slots; all 522 partial strings were read and supply no complete decoder.
 The [ledger](notes/IDEAS.md) links every tuple, contradiction, reading receipt and

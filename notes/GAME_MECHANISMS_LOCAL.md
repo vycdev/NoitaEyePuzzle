@@ -209,3 +209,16 @@ READY means usable source material, not SIGNAL. Scripts, named source pins and
 portable regeneration commands are linked by those receipts. No new download,
 Steam login, game execution or external post was required. These strings add
 key candidates without establishing a preferred developer cipher style.
+
+## October12 loose-localization locator
+
+The [exact administrative locator](OCTOBER_LOCALIZATION_ACCESS_20261012.md)
+documents manifest2326595580679356504's October15,2020 lineage; the receipt
+explicitly leaves manifest-signature verification false. Its three-file cache
+does not contain the exact proposed loose common.csv sibling. No full-depot
+absence claim, new localization payload read or new download follows.
+
+The user's93-character finding rules out the current English localization
+file as an exactly83 alphabet; its phrases remain eligible cribs when labeled
+current/unverified-October. Existing SOC wording retains that limit. No new
+crib packet was prepared, and no source/cipher preference was inferred.

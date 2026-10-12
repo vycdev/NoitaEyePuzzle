@@ -1,0 +1,26 @@
+{
+  "cipher": "Direct83 fixed-plaintext-rank pure inclusive prefix reversal, existing operation/new declared tuple; no operation novelty claim",
+  "alphabet": "Unchanged combined P83-001..030; exactly83 distinct symbols; unsupported source text/case/punctuation retained, no trim/pad/repair",
+  "book": "Single C=stableunique(LUMIKKI+P), B[i]=index_P(C[i]); B is a full canonical-label permutation",
+  "key": "Complete rho mod83; D0[i]=B[(i+rho)mod83]; no free entries, rotation enumeration or alternative book",
+  "encoder": "r=index_P(p); emit current D[r], then reverse D[0..r] inclusive, leave later positions unchanged; rank0 no-op",
+  "inverse": "Find r=current D.index(y), output P[r], then apply the same inclusive prefix reversal",
+  "derivation": "Known-rank position map pi starts identity. Every event gives rho=(index_B(y)-pi[r])mod83 before reversing pi[0..r]. First symbol identifies complete rho/D0; whole crib must agree",
+  "framing": "c0_metadata_c1_event0_header15_deckcarry_common_reset",
+  "header": "Forward canonical labels; c0 opaque retained metadata; c1 first text event; c1..c15 header text; c16 body carries the deck after15 flips, common complete-key reset for each original message",
+  "cribs": "Exact unchanged598 group/text hypotheses: SOC76,GEN16,KOC288,CASE32,GRM186. Capacity24/20; G03 length22 and G04 length21 never shortened",
+  "repeat_preclusion": "Every emitted card is at position0 after its flip; next output equals it iff next plaintext rank0. Any literal crib P[0] at index>=1 contradicts the historical no-adjacent fact, independently of book/rho. First-character P[0] invokes no claim about metadata c0",
+  "repeat_accounting": "Source-only repeat preclusions are separate from unsupported/capacity dispositions; zero new Eye/key-derivation credit. Orthogonal flags/first offending literal index retained. All83 characters stay in P, rank0 is ordinary",
+  "historical_scope": "Legacy pure flip used keyword-mixed P82 at physical ranks1..82, numeric_mixed83 initial decks, literal first8 words, decoded c0/header16; map prefix families add right rotation. Neither closes this exact fixed83/book/rho/frame/crib tuple",
+  "structural_limits": "Common selector histories commute with arbitrary card relabeling, giving conditional substitution isomorphs; different P orders/plaintexts may differ. All83 labels reachable with full P; no universal no-repeat, mod101, flatness, author use or plaintext-equality claim",
+  "evidence": "Shared identical openings repeat imposed constraints, not independent key confirmation. CRIB_HIT compatibility is distinct from readable uncribbed Finnish/English",
+  "success": "Complete key, substantive coherent uncribbed text and all-nine ordinary from-text full/header/body reencryption; actual reading separate from computation",
+  "controls": "Four fresh exact rho/D0/fulltexts, independent immutable position encoder/card-position inverse, all83 first-symbol ranks and all83 rotations, rank0/82/involution, repeated selector/ABA, repeat eligibility, reset/header15 carry and corruption before canonical access",
+  "limits": "Tier1 deterministic exploratory work; all-nine previously exposed, no blindness or fitted recovery. No old module execution/import, fetch/login, private/truth/scratch/broad search, run_all, solver/scorer/stats/null, extra children/review/freeze/map edits",
+  "ownership": [
+    "scripts/tier1_crib_prefix_reverse83.py",
+    "results/tier1_crib_prefix_reverse83_20261012/"
+  ],
+  "budget_seconds": 3600,
+  "caps": "Unprocessed/capped work UNKNOWN; negative scope is only exact recorded tuples, not entire cipher family"
+}

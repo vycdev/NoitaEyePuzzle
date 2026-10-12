@@ -1,0 +1,73 @@
+{
+  "schema": "rotate_reverse83_result_v1",
+  "date": "2026-10-12",
+  "state": "NOTHING",
+  "counts": {
+    "nominal": 17940,
+    "ineligible": 10846,
+    "source_only_rank82_preclusions": 36,
+    "new_eligible_checks": 7058,
+    "CONTRADICTION": 7058,
+    "CRIB_HIT": 0,
+    "UNIDENTIFIED": 0,
+    "current_run_aliases": 0,
+    "prior_negatives_reused": 0,
+    "full_key_outputs": 0,
+    "ordinary_full": 0,
+    "ordinary_header15": 0,
+    "ordinary_complete_body": 0,
+    "primer_independent_bodies": 270,
+    "primer_body_characters": 26760,
+    "ordinary_conditional_body": 270
+  },
+  "fixed_orders": 30,
+  "memberships": 14,
+  "group_crib_hypotheses": 598,
+  "source_pin": {
+    "bytes": 28230,
+    "sha256": "1feee395d9f6ae224f3689f1d3dcac9f31c12dd10436c43574babae99db9ffbe"
+  },
+  "source_unchanged_after_controls": true,
+  "controls": {
+    "PASS": true,
+    "fresh_exact_rho": 4,
+    "fresh_exact_fulltexts": 4,
+    "checks": 48
+  },
+  "runtime_seconds": 0.6311178999994809,
+  "complete_crib_hits": [],
+  "distinct_complete_keys": 0,
+  "key_aliases": [],
+  "reading": {
+    "bodies_read": 270,
+    "body_chars_read": 26760,
+    "body_unread": 0,
+    "full_key_outputs_read": 0,
+    "uncribbed_readable": 0,
+    "complete_plaintext_credit": 0,
+    "body_judgments": {
+      "NOTHING": 270
+    },
+    "event0_UNKNOWN_retained_for_conditional_bodies": true,
+    "isolated_word_credit": 0
+  },
+  "rule": "Emit D[p]; rotate left by p so emitted card is0; reverse entire83 deck.",
+  "frame": {
+    "direction": "canonical forward",
+    "c0": "preserved metadata",
+    "first_text": "c1,event0",
+    "header": "c1..c15,15 text slots",
+    "body": "c16 onward,event15,deck/parity carry",
+    "reset": "same B/rho at each message event0",
+    "tail": "one character per emitted label,no padding/drop"
+  },
+  "SIGNAL": false,
+  "Tier2": false,
+  "all_nine_preexposed": true,
+  "dependencies": "Python stdlib only",
+  "python": "3.12.10",
+  "scope": "Exact fixedP/book/rho-rule/crib/group/framing tuples and fixed primer-independent body readings; no family/author-use claim.",
+  "raw_manifest": "MANIFEST.json",
+  "source_snapshot": "generated/SOURCE.py",
+  "fresh_output_commands": "FRESH_REGEN.md"
+}

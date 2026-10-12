@@ -1,0 +1,67 @@
+{
+  "tier": "1 deterministic crib plus primer-independent body reading",
+  "rule": "Emit D[p]; rotate left by p so emitted card is0; reverse entire83 deck.",
+  "frame": {
+    "direction": "canonical forward",
+    "c0": "preserved metadata",
+    "first_text": "c1,event0",
+    "header": "c1..c15,15 text slots",
+    "body": "c16 onward,event15,deck/parity carry",
+    "reset": "same B/rho at each message event0",
+    "tail": "one character per emitted label,no padding/drop"
+  },
+  "groups": {
+    "G24": {
+      "members": [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      "cap": 24
+    },
+    "G20": {
+      "members": [
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "cap": 20
+    }
+  },
+  "book": "ONE literal LUMIKKI; C=stableunique(LUMIKKI+P), B[j]=index_P(C[j]); no fitted entries or book menu.",
+  "initial_key": "D0[j]=B[(rho+j)mod83],rho0..82. First crib event gives rho=Q(c1)-p0; check all known later events. Empty crib unidentified; no arbitrary completion.",
+  "algebra": "q_t=Q(c_(t+1)); p0=q0-rho; for t>=1,p_t=(-1)^t*(q_t-q_(t-1))-1 mod83. Encoding q0=rho+p0, later q_t=q_prev+(-1)^t*(p_t+1). After event0 rho disappears from state conditional on emitted c1.",
+  "primer_independent": "All text events1 onward decodable for every fixed P/book without rho. Preserve event0 UNKNOWN and exact full83 inventory. All30x9=270 bodies p15 onward are actually read whether a crib fits or not. No full-message/plaintext-key credit from these conditional readings.",
+  "conditional_body_reencryption": "Parse decoded body characters through fixed P. Reconstruct event15 deck D15[j]=B[(Q(c15)-1-j)mod83] from observed carried state/parity, then literal rotate/reverse encode body. Full-key hits also reencode entire plaintext/header15/carried body from common rho.",
+  "source_preclusions": "Every interior plaintext P[82] forces adjacent repeated ciphertext independently of rho. Historical no-adjacent fact precludes that unchanged crib before Eye access with0 new credit; preserve unsupported/window flags and full alphabet. First event P[82] is allowed.",
+  "catalog_cribs": "Fixed30 P/14 memberships; exact orders/codepoints/provenance in MENU.598 unchanged SOC76/GEN16/KOC288/CASE32/GRM186 group hypotheses,caps24/20,no clipping or repair.",
+  "overlap": "Physical rule is historical affine reverse(m,b)=(82,82). Named proof covers ranks{0,33..58}/common body reset/body phase; it does not close full83/header15 carry. No operation novelty or reused proof claim.",
+  "limits": "Adjacent repeats at P[82] remain possible; no universal no-repeat,flatness,mod101,authoring/source/sqrt(-1) attribution or independent shared-opening confirmation. No fitted solver, optimizer,scorer,null,statistics,freeze,review,map node,child or new source fetch.",
+  "success": "CRIB_HIT means compatibility. SIGNAL requires substantial coherent actually read uncribbed FI/EN and ordinary from-text reencryption. Isolated words receive0 plaintext credit.",
+  "owned_paths": [
+    "scripts/tier1_crib_rotate_reverse83.py",
+    "results/tier1_crib_rotate_reverse83_20261012/"
+  ],
+  "source_policy": "Unchanged after successful controls/canonical; explicit LF raw-byte source/output pins.",
+  "input_allowlist": [
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+    "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "data/derived/messages.json"
+  ],
+  "context_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/CRIB_ATTACK_PLAN.md",
+    "notes/DECRYPTION_ASSUMPTIONS.md",
+    "notes/PLAINTEXT_ALPHABETS.md",
+    "notes/AFFINE_SHUFFLE_FOUR.md",
+    "notes/MODULAR_SHUFFLE_EDGES.md"
+  ],
+  "all_nine_already_exposed": true
+}
