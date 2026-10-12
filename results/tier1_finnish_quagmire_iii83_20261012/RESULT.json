@@ -1,0 +1,72 @@
+{
+  "schema": "finnish_quagmire_iii_result_v1",
+  "status": "UNCLEAR",
+  "counts": {
+    "nominal": 9900,
+    "INELIGIBLE_UNSUPPORTED": 5808,
+    "READY_COMPLETE_KEY": 3972,
+    "zero_post_identification_tuples": 120,
+    "UNIDENTIFIED_SOURCE_SHORT": 120,
+    "canonical_accesses": 1,
+    "first_seven_identifications": 3972,
+    "identifying_pairs_observed": 27804,
+    "new_executed_tuples": 3972,
+    "whole_crib_events_unique": 72804,
+    "whole_crib_events_reused_members": 145608,
+    "post_identification_constraints_unique": 45000,
+    "CONTRADICTION": 3852,
+    "CRIB_HIT": 120,
+    "CRIB_HIT_zero_post_identification": 120,
+    "all9_full_decodings": 1080,
+    "ordinary_full_checks": 1080,
+    "ordinary_header_checks": 1080,
+    "ordinary_body_checks": 1080,
+    "decoded_plaintext_events": 123240,
+    "unique_complete_semantic_keys": 120,
+    "PRECLUDED_PRIOR_COMPLETE_RULE": 0,
+    "complete_semantic_key_alias_origins": 0,
+    "rule_alias_new_window_no_prior_transfer": 0,
+    "capped": 0,
+    "overcapacity": 0,
+    "unsupported_book": 0,
+    "outstanding_unread": 0,
+    "coherent_full_outputs": 0,
+    "metadata_plaintext_credit": 0,
+    "unknown_key_fills": 0
+  },
+  "source": {
+    "path": "scripts/tier1_finnish_quagmire_iii83.py",
+    "bytes": 36911,
+    "raw_SHA256": "ace3dcca062b5d9d0c486a7f9b7439742bd1bfbeba6baad0311835b197b272f4",
+    "line_endings": "LF; no BOM"
+  },
+  "source_unchanged_after_controls_and_access": true,
+  "packet_reference": "results/finnish_literary_cribs_20261012/COMPACT_PREFIXES.json",
+  "complete_keys_reference": "generated/KEYS.json",
+  "outputs_reference": "generated/OUTPUTS.json",
+  "canonical_pin": {
+    "bytes": 834847,
+    "raw_SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "reading": {
+    "read_keys": 120,
+    "read_full_messages": 1080,
+    "read_header_messages": 1080,
+    "read_body_messages": 1080,
+    "unread_keys": 0,
+    "coherent_keys": 0,
+    "missing_key_tuples_UNKNOWN": 120
+  },
+  "limits": [
+    "Zero-post-identification hits are constructions, not independent confirmation.",
+    "Short source cribs have missing keys and no decoding credit.",
+    "Shared member checks reuse imposed constraints.",
+    "c0 earns zero plaintext credit.",
+    "Known source aliases are not cipher-negative reuses.",
+    "Unread/capped work remains UNKNOWN."
+  ],
+  "completed_full_key_scope_status": "NOTHING",
+  "overall_status_reason": "All complete-key outputs read with0coherent suffixes;120 source-short tuples remain UNKNOWN with an unidentified seventh residue.",
+  "pre_controls_implementation_note": "IMPLEMENTATION_NOTE.json",
+  "reading_receipt": "READING.json"
+}

@@ -1,0 +1,47 @@
+{
+  "assumptions": {
+    "alphabet": "unchanged P83-001..030;every83 symbol ordinary;unsupported chars never repaired",
+    "book": "B=indices_P(stableunique(exact LUMIKKI+P));S inverse;known full83 permutation",
+    "checks": "four fresh exact scalar keys/fulltexts;modest independent book/inverse/boundary/state/corruption checks beforecanonical",
+    "complete_key": "one residue k=(S(c1)-rank_P(firstcribchar))%83;empty crib leaves83 possibilities",
+    "encoder": "initial previous=k;emit B[(rank_P(char)+previous)%83];previous=rank_P(char)",
+    "family": "fixed keyword-output plus lag1 plaintext-autokey83 adaptation,not new family or Noita attribution",
+    "frame": "c0opaque metadata;c1event0;headerc1..15 decoded;state carries into bodyc16;common reset/key acrossnine",
+    "inverse": "p0=S(c1)-k;then p_t=S(c_(t+1))-p_(t-1),allmod83",
+    "limits": "identical openings reuse imposed constraints;no universal no-repeat/flat/mod101/authorship/blinding claim;isolatedwords0credit;capsUNKNOWN",
+    "metadata": "c0 passthrough gives0 marker/plaintext credit;one actual run or skipcanonical if all sourceprecluded",
+    "old_scope": "identity-coordinate plaintext-autokey and fixed-book periodic masks do not transfer negatives by analogy;finite-prefix mask agreement is not full-rule alias",
+    "preclusion": "known char[i]==char[i-2],i>=2 forces adjacent output repeat;ABA andAAA source-only dispositions earn0 Eye credit",
+    "primer_persistence": "wrong primer delta changes rank_t by(-1)^(t+1)*delta;body not primer-independent",
+    "reading": "only complete hits get all-nine ordinary c1..end/header15/contextualbody reencryption and actual uncribbed reading",
+    "source": "completed FI-only literary packet;all50 FI Kalevala origins and50 A14-normalized Finnish Grimm titles,original/separate uppercase,exact24/20 windows"
+  },
+  "canonical_reads": 0,
+  "disjoint": {
+    "ELIGIBLE": 2280,
+    "INELIGIBLE": 5808,
+    "SOURCE_ABA_PRECLUDED": 1812
+  },
+  "eligibility": {
+    "bytes": 440634,
+    "raw_bytes": 2899966,
+    "raw_sha256": "734216c83986d9d29916bf2670a5f262f9bd175dc0be8f0bbaf55e6b75e8f10b",
+    "sha256": "da4ea62f57f0bc093e58602a4789c7dd0a26de130b580657f3092fcd91d64b56"
+  },
+  "hypotheses": 330,
+  "intersection_flags": {
+    "unsupported_and_ABA": 2688
+  },
+  "new_title_hypotheses": 200,
+  "nominal": 9900,
+  "origin_instances": 400,
+  "prior_source_hypotheses": 130,
+  "source": {
+    "bytes": 31815,
+    "sha256": "4928e67c7708fbc84665434af079ed56e59d9553da50c261e7b519b044d98fe1"
+  },
+  "source_alias_is_not_cipher_negative": true,
+  "source_source_only_credit": 0,
+  "source_supported_pairs": 4092,
+  "status": "SOURCE_ONLY_PREPARED_BEFORE_CANONICAL"
+}

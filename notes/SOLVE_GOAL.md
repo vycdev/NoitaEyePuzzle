@@ -1,4 +1,39 @@
-# Active goal: solve the Eye Messages through creative, broad search
+# Active goal - two-day small-alphabet deck/GAK crib search
+
+Effective2026-10-12 18:45:18 UTC. Latest user direction supersedes the previous
+83-character plaintext-catalog strategy. Solve the Eye Messages through
+83-card deck/GAK/XGAK action models and small plaintext alphabets: English26
+letters+SPACE or Finnish29+SPACE, optionally a few fixed punctuation marks.
+Keep exact characters/order/case/action/framing assumptions. The83 catalog
+and completed screens stay historical; no new catalog-based attempts.
+
+For the verified shared c1..24 and c1..20 openings, hypothesize sourced FI/EN
+plaintext, derive forced per-letter deck actions and check all group members.
+Declare initial state, marker/nonce roles, read/update timing and header carry.
+The c0 labels differ; full shared runs include header15, while body-only shared
+runs are9/5. Reused starts are compatibility, not independent key confirmation.
+Use only identified actions to read continuations; preserve underidentified
+entries and ambiguity. Substantive reproducible plaintext is the solve criterion.
+
+Start:2026-10-12 18:45:18 UTC. Hard deadline:2026-10-14 18:45:18 UTC.
+This implements the user's two-day cap as48 hours of wall-clock time.
+At deadline, if no credible readable text appears, produce a short exact-scope
+closure/incompleteness summary, update README/daily IDEAS, commit/push and pause
+until the user provides new direction. Check time at each goal continuation
+and before long runs. Do not extend the window or claim a solved puzzle.
+
+The83-catalog Tonttu partial follow-up is cancelled. All already completed
+source/compiler/two-cipher results preceding this change remain historical
+and will be committed without running new83-plaintext experiments.
+
+Retain two tiers, daily five lines, meaningful Tier1 implementation controls,
+planted-key recovery gates for fitted campaigns, isolated worktrees, exact input
+allowlists, private-fixture prohibition, no run_all, artifact budget and map
+build/tests after ledger edits. No external posting or new threads. Ask before
+any new download requiring Steam login. Model/source evidence and non-overlap
+checks support direct action/decryption work within the finite window.
+
+# Historical goal and steering record
 
 ## October 11 steering — alphabet first, then cribs
 

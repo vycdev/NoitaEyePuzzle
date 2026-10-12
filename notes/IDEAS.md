@@ -1,10 +1,287 @@
-Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
-Tried: today 153,877 new checks; 47 completed crib screens and 3,221,776 new eligible checks cumulatively. The catalog remains 14 memberships / 30 orders. Prior negatives, aliases and source-only preclusions receive no new check credit.
-SIGNAL: none. Latest Sampo period4 Hutton and Work cyclic autokey each contradicted all 112 eligible cribs. All 270 new conditional bodies were read: 0 coherent uncribbed FI/EN. Earlier 108 complete crib fits produced 972 full outputs; all 972 full outputs, 3,240 conditional bodies and 522 endpoint partial strings were read without coherent text.
-Unclear: 630 periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. The latest conditional readings retain 270 unknown first characters. Sampo wording remains current/unverified-October. No login, download or external post.
-Next: choose a different sourced opening or directly identifiable family; do not repeat these exact Sampo/body-reset tuples or confuse a crib fit with independent confirmation. Older 82-symbol/key-only expansions stay paused.
+Date: 2026-10-12 - new two-day small-alphabet deck/GAK phase; prior alphabet-first record retained.
+Tried: historical today 160,129 checks/49 completed catalog crib screens; new small-alphabet action phase has 0 attempts so far. Source/title packets and all old tuples stay historical, with no repeated-check credit.
+SIGNAL: none. Prior 120 constructed title fits gave 1,080 unreadable continuations; all 2,052 full outputs, 3,240 conditional bodies and 522 partial strings were read without coherent text. New aim: forced actions on an 83-card deck using English27/Finnish30 plaintext symbols.
+Unclear: prior120 short Tonttu keys and older partial mappings remain historical; their catalog follow-up is cancelled. No readable decoder recovered. No login, download or external post.
+Next: derive per-letter deck actions from shared c1..24/c1..20 cribs, verify each group and read continuations. Deadline2026-10-14 18:45:18 UTC; if nothing readable, summarize exact scopes and pause until new direction.
 
 # Idea ledger
+
+October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
+inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared
+punctuation. The catalog is historical; do not start the previous Tonttu
+partial diagnostic or other83-plaintext attempts. Existing compiler and two
+completed cipher results remain preserved and are being committed as history.
+
+The active finite window ends2026-10-14 18:45:18UTC (48-hour interpretation).
+If no credible readable text appears, summarize exact closed/incomplete scopes,
+commit/push and pause until user direction. Scope is forced letter actions on
+83-card decks/GAK/XGAK, consistent shared-group checks and actual continuation
+reading. The24/20 runs begin c1 and includeheader15; c0 differs and its role
+must be declared. All privacy/tier/recovery/worktree/artifact rules persist.
+No new computation under this steering yet; next preflight must inspect actual
+known family scopes before choosing a direct action-identification mechanism.
+
+October12 Finnish literary crib screens completed, after one source compilation.
+The fixed alphabet catalog, source selection and declared cipher equations were
+unchanged during the actual runs. Four meaningful known-key/fulltext controls
+preceded each single canonical run. This remains Tier1: no freeze, independent
+review, fitted-key solver, statistical/null menu or research-map entry.
+
+| Hypothesis / complete assumptions | Expected observation / test | Result and numerical line |
+| --- | --- | --- |
+| Full83 fixed P; known B=indices_P(stableunique(LUMIKKI+P)), S inverse; plus lag1 plaintext-autokey, first p0=S(c1)-k, later p_t=S(c_(t+1))-p_(t-1); derive entire scalar k from first known char. c0 opaque, c1event0, header15 state carry, common reset; all330 unchanged FI literary24/20 hypotheses. | Remaining crib agrees; same complete primer yields coherent uncribbed allnine text. | **NOTHING**:9,900 nominal =5,808 unsupported +1,812 source-only ABA/AAA preclusions +2,280 new complete-prefix contradictions.37,704 known constraints/35,424 after identification;0 keys/gaps/caps/prior-negative reuses/outputs/reads. [Result](../results/tier1_finnish_quagmire_plain_autokey83_20261012/RESULT.json). |
+| QuagmireIII-style83; same fixed P/B/S, known key permutation applied to both character coordinates: c=B[(S(index_P(char))+K[tmod7])mod83]. Derive seven residues fromfirstseven, test allremaining; inverse rank=B[(S(c)-K[tmod7])mod83]. Same FI packet/forward c0metadata/c1phase0/header15carry/common reset. | Complete K7 predicts readable text beyond crib; shorter inputs retain missing slots. | **NOTHING for complete keys; UNCLEAR for short sources**:9,900 nominal =5,808 unsupported +120 zero-Eye source-short UNKNOWN +3,972 actual checks.3,852 contradictions +120 complete Lumikki/LUMIKKI title fits, all exactly7 chars/0 post-identification constraints.120 unique keys,1,080 full/header/body ordinary checks and genuinely read texts/123,240chars,0 coherent/0unread. [Result](../results/tier1_finnish_quagmire_iii83_20261012/RESULT.json),[reading](../results/tier1_finnish_quagmire_iii83_20261012/READING.json). |
+
+The120 compatible titles are constructions: seven known pairs set seven free
+residues. Identical group openings add no independent key confirmation. Every
+uncribbed prediction was then read and failed the substantive language criterion;
+no readable decryption or Tier2 SIGNAL resulted. The separate120 Tonttu/TONTTU
+six-character cases leave slot6 unknown. They were classified before Eye access,
+with no partial residual derivation, filling or decoding credit. No broader
+family or unknown-book exclusion follows.
+
+The source packet retained50 Finnish Grimm titles and50 Finnish runos;400
+origins become330 hypotheses. Its200 new title hypotheses and130 historical
+KOC aliases describe source novelty only; both new cipher models still require
+actual testing of their selected tuples. The1,812 ABA/AAA source preclusions
+follow analytically from adjacent plaintext equality at distance2 and consume
+zero new Eye data. Literal uppercase LUMIKKI/key period7 are declared hypotheses;
+CRC/source choice establishes no developer-use or plaintext claim. All83 symbols
+stay ordinary; these models do not explain universal no-repeats, flatness/mod101.
+c0 passthrough earns0 marker/plaintext credit.
+
+Autokey controls: four fresh exact scalar-primer/fulltexts,30 independent
+literal-book reconstructions and selected boundaries/ABA/AAA/alternating primer
+error/metadata/reset-carry/corruption checks (18 rows). Source31,815B/rawSHA
+4928e67c7708fbc84665434af079ed56e59d9553da50c261e7b519b044d98fe1
+is LF/ASCII and unchanged.10 compact files22,842B includingmanifest3,214B/
+rawSHA579d7dcc73625750aa1bdc9d9c614515b84c11f21b3dcb461ed360404a9fdc2d;
+seven generated1,089,756B ignored. Root verified raw manifests/source/empty
+outputs without another scientific run.
+
+III controls: four fresh exact K7/fulltexts,581 independent character/seven-
+phase inversions,11 boundary lengths and selected missing-slot/primitive1or7/
+identity/cross-P/carry/reset/corruption/parser guards. Its modest fullmap audit
+made549 old phase-family comparisons,29 single-phase relations and0 whole-family
+aliases; these are source-only bookkeeping, not Eye checks or family exclusions.
+45,000 distinct post-identification constraints were checked; shared-member
+repetitions count no new evidence. Source36,911B/rawSHA
+ace3dcca062b5d9d0c486a7f9b7439742bd1bfbeba6baad0311835b197b272f4
+is LF/noBOM and unchanged after controls/access.
+
+Implementation note: an initial registry-validator assertion expected integers
+instead of the immutable U+XXXX metadata strings. Only the validator was repaired
+before controls/canonical access; no failed prototype source hash/snapshot was
+captured or reconstructed. The final executed source/control evidence is preserved.
+A Unicode display pipeline was corrected before reading credit; root/geometry then
+read full texts directly in UTF8. Root's initial truncated QIII0001 schema peek
+earned0 reading credit. Geometry read0001..0060 and root0061..0120: each60keys/
+540texts/61,620chars, together all120keys/1,080texts/123,240chars. The raw OUTPUTS
+SHA06f77ec75aa8d1558ef8f693543a97a75978115790e27245ed5ee58f7146173b
+and nine perkey fullUTF8 hashes bind both coverages. Isolated eye in0069/west2
+is not coherent language and earns0 SIGNAL. This is shared primary reading,
+not an independent semantic review or blind validation.
+
+III producer11 compact files431,610B inclmanifest7,906B/rawSHA
+88d5c09d5da7305845548afa0c1a1648838f6acd8708eb5609d009cd51610d1e;
+29 generated3,781,021B ignored. Root verified/imported all39 manifest entries,
+source snapshot/AST and1,080 read/display/output UTF8 bindings without rerun.
+Producer receipts remain byte-exact; root IMPORT_RECEIPTs pin originals. All40
+new generated paths across source/engines are ignored. Frozen alphabet registry
+and historical inputs/results remain untouched.
+
+Current49-screen partition:8,777,244 nominal =3,228,028 new actual checks
++15,465 prior negative reuses +56 whole-trial aliases +5,527,614 ineligible
++5,961 source-only preclusions +120 source-short zero-Eye UNKNOWN. Actual new
+outcomes =3,227,121 contradictions/no-book matches +45 earlier a0 outsidefamily
++630 periodic-affine unidentified +4 coordinate incomplete +228 complete crib
+fits. The228 complete fits produced2,052 full outputs, allread/0coherent.
+The120 latest fits add no source evidence beyond their imposed seven symbols.
+Older3,240 conditional bodies/522 partial strings remain read, unchanged.
+These partitions separate source eligibility, actual checks, predictions and
+reading; no unexamined condition becomes an exclusion or fresh holdout.
+
+Reproduce with fresh --out commands in each owned MANIFEST/FRESH_REGEN note;
+manual reading remains separate. [Source compiler](../scripts/prepare_finnish_literary_cribs.py),
+[autokey](../scripts/tier1_finnish_quagmire_plain_autokey83.py),
+[keyword substitution](../scripts/tier1_finnish_quagmire_iii83.py).
+No download/login, external post, new thread or stopped recovery campaign.
+
+October12 Finnish literary source packet completed: READY_SOURCE_ONLY.
+All50 A14-normalized titles and50 explicitFinnish/PG7000 runos retained:
+400 origin instances become330 exact group/text hypotheses, comprising200
+new title hypotheses and130 already-known KOC hypotheses;70 internalalias
+instances. Allfour strict extension/restriction relations concern old KOC
+aliases,0 newtitles. Source-only fixed30 support counts are4,092 total pairs/
+2,584 new-title pairs; this earns0 cipher/key/decryption/reading/alphabet
+credit or SIGNAL. Developer source/edition choice remains unverified.
+
+Four modest source controls passed, then one compilation with unchanged
+32,209B source/rawSHA754e17abca90f414756fe809faf115693c6c7212924af9f0665e64bf5f0be5d0.
+The prelaunch Windows os206 source-write failure was resolved by bounded
+chunks before source/control/compiler execution; no scientific rerun or
+source-selection change. Packet427,705B/rawSHA
+883091598f006a8076da8c0d80a4df45f18e2481bc7cbd9f8ac01cc8e0df8719.
+Producer10 compact files496,626B inclusive2,433B MANIFEST/rawSHA
+e0ffde22be79a641dc224283684c9a9ee3e66559c0768a0272b448c6852ad9d0;
+four generated52,479B ignored. Root verified/imported all13 manifest entries,
+source snapshot/AST,330 distinctprefix hashes and400 explicitFI origins,
+without recompile or Eye access. IMPORT_RECEIPT pins originals and records
+coverage. SOURCE_TITLES retains completeoriginal/uppercase variants once;
+full KOC origin records remain once ignored, linked by exact oldrecord pins.
+
+Both selected cipher agents may now read the imported COMPACT_PREFIXES,
+RESULT,INPUTS,MANIFEST and IMPORT_RECEIPT at the exact newpackage path; no
+SOURCE_TITLES or rawliterary book is needed. Top hypotheses[] carries
+id/group/capacity/members/text/length/UTF8_sha256/origins, allFI. Group G24
+members east1/west1/east2; G20 east4/west4/east5. Origins retain language,
+source_kind,source_id,case and their record references; new_exact_group_text
+and prior_exact_group_text_aliases are sourcehistory, not cipher exclusions.
+Preparation/context edits are complete before final parser/controls/input
+pins and actual cipher runs. Source/schema pin consumption must not reapply
+normalization or infer language from text.
+
+October12 primary family reference (no decoder/source-pool change):
+The [American Cryptogram Association's QuagmireIII sheet](https://www.cryptogram.org/downloads/aca.info/ciphers/QuagmireIII.pdf)
+was read directly on2026-10-12. It specifies the same keyword-mixed alphabet
+for plaintext/ciphertext, with cyclic indicator settings; the sheet itself
+is undated. Our full83 canonical-label/key-permutation formulation, fixed
+LUMIKKI word and seven-residue period are explicit adaptations/hypotheses,
+not a statement about Noita's authors or a copied indicator key. No downloaded
+code execution, new puzzle corpus, source payload or external post.
+
+October12 selected two Finnish literary crib attacks, before computation:
+Both use fixed P83-001..030 unchanged and the selected FI-only literary packet
+(all50 existing Finnish Kalevala runo origins plus all50 A14-normalized Grimm
+titles, original/separate uppercase, exact source-start24/20 groups). C is
+stableunique(LUMIKKI+P), B[j]=index_P(C[j]), S=B inverse. C is a known cipher
+key permutation, not a repaired/new plaintext inventory. Literal LUMIKKI
+motivates the book; developer use and CRC/key linkage remain unproved.
+Forward c0 opaque metadata, c1 event0/keyphase0, common permessage reset;
+header15 plaintext events carry state/phase into bodyc16. No body reset,
+extra book/word, lag/sign, fitted-key solver or scoring menu.
+
+| Selected model / complete key | Expected observation / test | Pending state |
+| --- | --- | --- |
+| Keyword-output plus lag1 plaintext-autokey: p=index_P(char); y0=B[(p0+k)mod83]; later y_t=B[(p_t+p_(t-1))mod83]. Derive k=S(c1)-rank_P(crib0); inverse p0=S(c1)-k, laterp_t=S(c_(t+1))-p_(t-1). | Supported nonempty crib identifies entire scalar primer; every remaining crib event agrees; coherent uncribbed text under same primer across allnine. | COMPLETED NOTHING:2,280 actual contradictions;1,812 zero-Eye ABA/AAA preclusions;0 keys/outputs. Plus/lag1 unchanged. |
+| Quagmire-III-style periodic substitution: y=B[(S(p)+K[tmod7])mod83], inversep=B[(S(y)-K[tmod7])mod83]. Derive h_t=S(c_(t+1))-S(rank_P(crib_t)); firstseven identify complete K7, remaining h repeat. | Complete seven-residue key predicts uncribbed text. | COMPLETED NOTHING for complete keys/UNCLEAR for120 short sources:120 exactly7 title fits;all1,080 texts read,0coherent. Missing slots remain UNKNOWN. |
+
+Hashes owns only scripts/tier1_finnish_quagmire_plain_autokey83.py and
+results/tier1_finnish_quagmire_plain_autokey83_20261012/ in attached hashesWT.
+Geometry owns only scripts/tier1_finnish_quagmire_iii83.py and
+results/tier1_finnish_quagmire_iii83_20261012/ in attached geometryWT.
+Each about-hour deterministic Tier1 screen, one actual canonical read/run,
+meaningful four fresh exact-key/fulltext controls plus independent character
+book/inverse, boundaries/wrap/corruption/unsupported/metadata/reset/headercarry.
+Autokey controls verify primer error persists with alternating sign and ABA/AAA
+preclusion; III controls verify full seven-slot identification, missing slots,
+primitive1/7 and constant/identity/cross-P alias corners with full83 maps.
+No massive calibration suite, reviewer/freeze/map or new statistical screen.
+
+Old identity-coordinate plaintext-autokey and keyword-output periodic masks
+do not transfer negatives to lag1 keyword-output feedback. Same-P III versus
+II equality would require S(p)-p constant for every p, hence a rotationbook;
+nonaffinebook prevents it for any phase, without a nonconstant-K premise.
+For ordinary Vigenere across catalog orders, a two-distinct-phase composition
+argument covers nonconstant masks; constant/zero and cross-P II need explicit
+fullcharacter maps. No finite-prefix alias or parameter-family claim. Complete
+phase maps may be compared to actual old scopes; transfer a prior negative only
+for matching whole source window/frame/alphabet/book/key/status, not by analogy.
+Known alias/precluded/missing/ineligible cases are separate from new checks.
+
+Exact inputs: main AGENTS/SOLVE_GOAL/IDEAS/map, CRIB_ATTACK_PLAN,
+DECRYPTION_ASSUMPTIONS, PLAINTEXT_ALPHABETS; original29/P030 registry;
+completed new finnish_literary_cribs/{COMPACT_PREFIXES,RESULT,INPUTS,MANIFEST}.json
+and any explicitly named source provenance note/import receipt. Hashes additionally
+old quagmire83/kalevala_crib_periodic RESULT/INPUTS; geometry old quagmire83/
+keyword_affine_wheel RESULT/INPUTS and old kalevala_crib_periodic RESULT/INPUTS
+for ordinary-mask scopes. No old executable imports/runs or raw book needed.
+Canonical messages.json only after controls and final input schema/source pins;
+allnine already exposed, no holdout/blinding claim. Root completes source
+integration/context edits before final preparation pins and actual runs.
+
+Hits must ordinarily reencrypt allc1..end then actually read fullheader/body/
+uncribbed outputs for allnine; source-imposed repeated openings are compatibility,
+not independent confirmation. c0 passthrough earns0 marker/plaintext credit.
+No coherent text means no SIGNAL; isolated words do not count. Compact sources,
+assumptions/trial summaries/pinrefs/reading receipts; bulktrials/keys/text ignored
+with rawmanifest and exact freshcommands. No children, new sourcefetch/login/
+download, private/truth/scratch/broad search/run_all, fittedsolver/tuning/scorer/
+null, externalpost or premature research-map node. Root owns main docs/Git.
+
+October12 source-schema allowance: KOC compact uses source_instance_ids
+rather than embedding language/runo records. Its allowed RESULT pins exactly
+results/kalevala_opening_cribs_20261011/SOURCE_INSTANCES.json,340,370B/rawSHA256
+9cb3b6c9d8b4da6489376d8b69c755cdac01c72879ffc0fd12db6fb085036942.
+Codebooks may read that one receipt for explicit FI/PG7000/runo/case origins;
+no guessed language or broader corpus. The selected compilation is unchanged.
+
+October12 selected source preparation, before source compilation:
+Codebooks owns only scripts/prepare_finnish_literary_cribs.py and
+results/finnish_literary_cribs_20261012/ in its attached isolated codebooks
+worktree. Select all50 A14 normalized Finnish Grimm titles (complete_title_list
+ordinal/title) and all50 Finnish runo openings already in the KOC packet.
+Preserve inherited A14 enumeration/wrap/finalpresentationstop normalization;
+call them A14-normalized titles, not verbatim TOC. Original source and separately
+NFC-uppercase-NFC title variants use source-start min24/min20. Existing KOC
+FI-origin phrases, lengths and normalization remain byte-exact; no English
+origin, additional body paragraph/titleword or typo/placeholder repair.
+Require explicit origin language/book identity for FI and allrunos1..50; do
+not infer language from letter appearance. Retain case/group/all source origins,
+internal aliases and old group/text overlaps separately. This is a source
+packet, not a new plaintext alphabet, verified Eye crib or decryption.
+
+Exact additional source/preparation allowlist: main fairy_titles INPUTS/RESULT
+and generated/FETCH.json; grimm_opening_cribs INPUTS/RESULT; existing
+sourced_opening_cribs COMPACT_PREFIXES, kalevala_opening_cribs COMPACT_PREFIXES/
+RESULT, sentence_case_opening_cribs GUESSES, grimm_opening_cribs COMPACT_PREFIXES,
+CRIB_ATTACK_PLAN's unchanged GEN literals; original29 and P030 ALPHABETS.
+All named packages are dated20261010/11 as in its task. Source-only schema/
+content inspection before writing is authorized; no blinding claim. Modest
+synthetic normalization/prefix/origin/dedup tests precede the final compile.
+Pin immutable existing inputs and exact original titles/fullcase strings;
+use compact membership/provenance/alias/count receipts, large expansions ignored
+with raw size/hash manifests/fresh command. Do not copy all old raw corpora.
+No pg45046 payload read/old code execution/new sourcefetch/login/download,
+cipher key/canonical experiment/private/truth/scratch/broad/run_all/children/
+review/freeze/map. About-hour source screen; meaningful gap stays UNCLEAR.
+Root owns docs/import/Git, and will declare cipher eligibility after actual
+packet counts are known, not assume an expected number of new hypotheses.
+
+October12 metadata allowances after the read-only proposals:
+Hashes may additionally read only the main quagmire83 RESULT/INPUTS and
+kalevala_crib_periodic RESULT/INPUTS, to distinguish fixed keyword-book lag1
+plaintext feedback from old periodic masks/identity-book feedback. Proposed
+fixed LUMIKKI book, full83, one scalar primer/c0metadata/c1text/header15carry;
+no lag/sign/word menu, actual key or decoder access yet.
+
+Codebooks may additionally read fairy_titles INPUTS/RESULT, grimm_opening_cribs
+INPUTS/RESULT and fairy_titles generated/FETCH.json, all with the exact dated
+paths in its task message. This is a source locator/selection/provenance check,
+not a pg45046 content read. Proposed all50 complete Finnish Grimm contents
+titles as original/separate uppercase G24/G20 starting prefixes; titles were
+historically fingerprints/keys, while prose paragraphs were cribs. Existing
+cached corpus needs no new download/login. No assumption of developer source
+choice or title plaintext; root will record selection before source computation.
+
+October 12 next-turn preflight, before any new computation:
+The preceding turn is PROGRESS: d218efb is pushed; main was clean and the two
+completed Sampo attacks/270 actual readings are authoritative. Fixed14 sets/
+30 orders remain. Three existing agents receive read-only preflights, owning
+no paths yet: hashes seeks an analytically complete GAK/progressive attack;
+geometry seeks a distinct classic/deck attack; codebooks seeks an unused
+sourced Finnish opening packet. Do not reopen stopped fitted recovery or
+select another recent Sampo short-crib/period/frame-only tweak.
+
+All may read only main AGENTS, SOLVE_GOAL, IDEAS, CRIB_ATTACK_PLAN,
+DECRYPTION_ASSUMPTIONS, PLAINTEXT_ALPHABETS and data/research-map.json.
+Codebooks may additionally read DEV_STATEMENTS, UNCLEAR_TRIAGE, LORE_CLUES
+and SOURCED_OPENING_CRIBS. They name exact historical/source receipts needed
+for root's additional allowlist before reading them. Zero writes, children,
+new source retrieval, source payload/canonical access, experimental execution,
+key derivations, private/truth/scratch/broad search or run_all. Root owns main
+docs/integration/Git. A complete identifiable proposal or an honest gap is
+useful; an invented model distinction does not earn new-test credit.
 
 October 12 completed Sampo body-reset attacks: **NOTHING**, two screens.
 The fixed catalog and source text were unchanged. These are direct crib tests

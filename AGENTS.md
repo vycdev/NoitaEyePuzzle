@@ -1,35 +1,56 @@
-# Active goal — October 11, 2026 alphabet-first crib search
+# Active goal - October 12, 2026 small-alphabet deck crib search
 
-**Latest steering: fix the plaintext alphabet before more cipher/key trials.**
-Keep searching for a reproducible solution to all nine messages under the two
-tiers. Enumerate natural letter/digit/punctuation, Finnish/US keyboard, ASCII
-and code-page inventories. Record exact characters, size, provenance and
-ordering rule. Retain only exactly83 distinct symbols with a non-arbitrary
-membership/order rule; do not truncate or pad a set to fit. The user reports
-the loose game fonts (11/35/96/240/242/255) and English translations (93) are
-already ruled out; preserve those as supplied findings, without repeating them.
-Use surviving fixed alphabets in subsequent attempts, rather than selecting
-a different plaintext inventory for each cipher.
-The current fixed catalog is the original P83-001..029 registry plus the
-P83-030 published Base83 supplement linked in notes/PLAINTEXT_ALPHABETS.md.
-Keep historical registry bytes/receipts immutable; future attempts declare
-eligibility over the combined30 orders without repairing unsupported cribs.
+**Latest user steering supersedes the 83-character plaintext strategy.**
+Treat83 as deck size/card positions, separate from plaintext letter count.
+Use English26+SPACE or Finnish29+SPACE, optionally a few explicitly declared
+punctuation marks. Record exact membership/order and case/framing rules;
+do not tailor an alphabet to a candidate output or silently repair source text.
+The historical P83-001..030 catalog and completed attempts remain immutable
+historical evidence; do not use that catalog in new attempts. No developer's
+83-character plaintext inventory was identified. Historical systematic-set
+counts and frozen receipts are not rewritten as an impossibility proof.
 
-Prioritize known-plaintext attacks on plausible Finnish/English opening cribs,
-including titles, greetings and sourced lore phrases. Derive the key under a
-declared family, check the shared-opening groups, then actually read the rest.
-Record a consistent crib-derived key as a crib hit, separately from readable
-decryption beyond the supplied crib; identical ciphertext openings alone do
-not give independent key confirmation. Substantive reproducible plaintext is
-still the solve criterion. Deterministic crib derivations are authorized Tier1
-work with meaningful implementation controls; do not reopen stopped fitted-key
-solvers. Tier2 and fitted unknown-key recovery gates remain as below.
+Prioritize deck/GAK/XGAK-style models in which each plaintext letter selects
+an action on83 cards. Declare the initial deck, read rule, per-letter action,
+nonce/marker handling and update timing. Use known openings to derive exactly
+what action constraints they force; check every member of each shared-opening
+group, then actually read continuations. Do not fill unconstrained action
+entries or pretend a partial table is a complete decoder. A consistent crib
+is a hit; readable uncribbed FI/EN under one reproducible rule supplies SIGNAL.
 
-For every attempt record all assumptions: cipher,83-symbol adaptation,fixed
-alphabet identifier/order,key derivation,actual key and framing. Negative
-results close only that exact combination. Keep the daily five-line IDEAS
-summary. Pending older82-symbol/literal-key expansions are paused by this
-strategy change; their completed results remain historical.
+Verified geometry is unchanged: E1/W1/E2 share c1..c24, E4/W4/E5 share c1..c20,
+with distinctc0. These include the15 header positions; body-only overlaps are
+9/5. Declare whether c0 is a seed/nonce/metadata and where text/actions begin.
+Equal ciphertext and repeated imposed starts do not independently confirm
+plaintext or a common deck state. Do not claim all deck families automatically
+fit the observed isomorphs/no-repeats; check the selected model's predictions.
+
+**Two-day cap:** start2026-10-12 18:45:18 UTC; deadline2026-10-14 18:45:18 UTC.
+Interpret two days as a48-hour wall-clock research window. Check the clock on
+each continuation and before a long run. At deadline, if nothing credibly
+readable has appeared, write a short summary of the exact closed/incomplete
+scopes, update README/IDEAS, commit/push and stop until new user direction.
+The user's conditional stop authorizes pausing the active goal at that point;
+never mark the puzzle solved. Do not silently extend the deadline or budget.
+The previously planned83-catalog Tonttu partial diagnostic is cancelled.
+
+Keep the two tiers and daily five-line IDEAS summary. Deterministic crib/action
+propagation is Tier1 with meaningful controls; no freeze/reviewer/map entry.
+Fitted unknown-key campaigns still require the existing planted-key gate;
+do not reopen stopped solvers by renaming them. Tier2 promotion requires
+credible readable output, immediate user notice and the retained full protocol.
+All privacy/input/worktree/artifact/Git/no-external-posting rules below remain.
+Only the83-plaintext requirement and its pending expansions are superseded.
+
+## Historical October 11 direction
+
+The prior fixed catalog had14 membership candidates/30 orders. It supplied
+49 completed crib screens through October12, without readable decryption.
+Exact assumptions, incomplete keys and negative scopes remain in IDEAS and
+PLAINTEXT_ALPHABETS; original registry/receipt bytes are preserved. Those
+results close their stated models only and do not exclude small-alphabet
+83-card ciphers. Earlier font/translation counts are supplied historical
+findings; do not repeat those scans.
 
 ## October 10 direction — retained with the latest steering above
 

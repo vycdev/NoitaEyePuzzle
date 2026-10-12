@@ -1,0 +1,111 @@
+{
+  "assumptions": {
+    "alphabet": "unchanged P83-001..030;every83 symbol ordinary;unsupported chars never repaired",
+    "book": "B=indices_P(stableunique(exact LUMIKKI+P));S inverse;known full83 permutation",
+    "checks": "four fresh exact scalar keys/fulltexts;modest independent book/inverse/boundary/state/corruption checks beforecanonical",
+    "complete_key": "one residue k=(S(c1)-rank_P(firstcribchar))%83;empty crib leaves83 possibilities",
+    "encoder": "initial previous=k;emit B[(rank_P(char)+previous)%83];previous=rank_P(char)",
+    "family": "fixed keyword-output plus lag1 plaintext-autokey83 adaptation,not new family or Noita attribution",
+    "frame": "c0opaque metadata;c1event0;headerc1..15 decoded;state carries into bodyc16;common reset/key acrossnine",
+    "inverse": "p0=S(c1)-k;then p_t=S(c_(t+1))-p_(t-1),allmod83",
+    "limits": "identical openings reuse imposed constraints;no universal no-repeat/flat/mod101/authorship/blinding claim;isolatedwords0credit;capsUNKNOWN",
+    "metadata": "c0 passthrough gives0 marker/plaintext credit;one actual run or skipcanonical if all sourceprecluded",
+    "old_scope": "identity-coordinate plaintext-autokey and fixed-book periodic masks do not transfer negatives by analogy;finite-prefix mask agreement is not full-rule alias",
+    "preclusion": "known char[i]==char[i-2],i>=2 forces adjacent output repeat;ABA andAAA source-only dispositions earn0 Eye credit",
+    "primer_persistence": "wrong primer delta changes rank_t by(-1)^(t+1)*delta;body not primer-independent",
+    "reading": "only complete hits get all-nine ordinary c1..end/header15/contextualbody reencryption and actual uncribbed reading",
+    "source": "completed FI-only literary packet;all50 FI Kalevala origins and50 A14-normalized Finnish Grimm titles,original/separate uppercase,exact24/20 windows"
+  },
+  "canonical": {
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  },
+  "context": {
+    "AGENTS.md": {
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/CRIB_ATTACK_PLAN.md": {
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    "notes/DECRYPTION_ASSUMPTIONS.md": {
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 442033,
+      "sha256": "bef37e35be01030ab0b97b2ba066f8e123af7620c9041dea16e9152a07cac76f"
+    },
+    "notes/PLAINTEXT_ALPHABETS.md": {
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4"
+    }
+  },
+  "literary_source_pins": {
+    "results/finnish_literary_cribs_20261012/COMPACT_PREFIXES.json": {
+      "bytes": 427705,
+      "sha256": "883091598f006a8076da8c0d80a4df45f18e2481bc7cbd9f8ac01cc8e0df8719"
+    },
+    "results/finnish_literary_cribs_20261012/IMPORT_RECEIPT.json": {
+      "bytes": 2118,
+      "sha256": "dabf659088c9988a97d1ebeb8f21e19976ac211e5f72edcd70fe0d92bbb0b241"
+    },
+    "results/finnish_literary_cribs_20261012/INPUTS.json": {
+      "bytes": 4636,
+      "sha256": "e40053a798d776a0c2c1bcab89b0879455a2ab142098c2cda1899d1e60ca6d88"
+    },
+    "results/finnish_literary_cribs_20261012/MANIFEST.json": {
+      "bytes": 2433,
+      "sha256": "e0ffde22be79a641dc224283684c9a9ee3e66559c0768a0272b448c6852ad9d0"
+    },
+    "results/finnish_literary_cribs_20261012/RESULT.json": {
+      "bytes": 7647,
+      "sha256": "3e46e6890e6751a0a8318a74089066ca287e1e317a58117cddf4bb572b46c6df"
+    }
+  },
+  "old_scope_metadata": {
+    "results/tier1_crib_quagmire83_20261011/INPUTS.json": {
+      "bytes": 10377,
+      "sha256": "701704ca85bd2f6d4a58af3922e3b9bc3f7aed976659b6020298a45a0b57c51b"
+    },
+    "results/tier1_crib_quagmire83_20261011/RESULT.json": {
+      "bytes": 17002,
+      "sha256": "ae31ddf3f82935f430efdabd64f65dfe0a9d9504e0d4b219ba0293b6c7bd2542"
+    },
+    "results/tier1_kalevala_crib_periodic_20261011/INPUTS.json": {
+      "bytes": 14419,
+      "sha256": "4ae6f1200fd9558a2db054da3d6ad90b245ca3bad1759791b65dc83d1bf0186f"
+    },
+    "results/tier1_kalevala_crib_periodic_20261011/RESULT.json": {
+      "bytes": 16025,
+      "sha256": "e8e0f6995d110d4af72357059bb6ff216b2f27a5ce34689081ed6b9680fdbedb"
+    }
+  },
+  "registries": {
+    "results/plaintext_alphabets_20261011/ALPHABETS.json": {
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json": {
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+    }
+  },
+  "runtime": "3.12.10",
+  "schema_inspection_before_controls": "Root supplied/imported source schema; one allowed source record/count inspection occurred before final controls, no canonical/key access or blinding claim.",
+  "source": {
+    "bytes": 31815,
+    "sha256": "4928e67c7708fbc84665434af079ed56e59d9553da50c261e7b519b044d98fe1"
+  }
+}

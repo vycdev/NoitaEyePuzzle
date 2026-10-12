@@ -1,0 +1,243 @@
+{
+  "schema": "finnish_literary_result_v1",
+  "status": "READY_SOURCE_ONLY",
+  "is_SIGNAL": false,
+  "counts": {
+    "A14_titles": 50,
+    "Finnish_runos": 50,
+    "KOC_Finnish_case_records": 100,
+    "title_case_records": 100,
+    "source_group_origin_instances": 400,
+    "title_group_origin_instances": 200,
+    "KOC_FI_group_origin_instances": 200,
+    "distinct_group_text_hypotheses": 330,
+    "internal_alias_instances": 70,
+    "prior_nominal_hypotheses": 598,
+    "prior_distinct_group_text_hypotheses": 598,
+    "prior_exact_alias_hypotheses": 130,
+    "new_exact_group_text_hypotheses": 200,
+    "prior_exact_alias_origin_instances": 200,
+    "new_exact_origin_instances": 200,
+    "strict_prefix_relation_rows": 4,
+    "strict_extension_hypotheses": 2,
+    "strict_restriction_hypotheses": 2,
+    "ordered_alphabets": 30,
+    "membership_sets": 14,
+    "eligible_hypothesis_alphabet_pairs_source_only": 4092,
+    "new_eligible_hypothesis_alphabet_pairs_source_only": 2584,
+    "Eye_accesses": 0,
+    "cipher_trials": 0,
+    "key_derivations": 0,
+    "decoded_outputs": 0,
+    "new_alphabet_credit": 0,
+    "new_cipher_check_credit": 0,
+    "reading_credit": 0,
+    "groups": {
+      "G24": {
+        "distinct": 166,
+        "new_exact": 100,
+        "prior_exact_aliases": 66
+      },
+      "G20": {
+        "distinct": 164,
+        "new_exact": 100,
+        "prior_exact_aliases": 64
+      }
+    },
+    "source_kinds": {
+      "A14_NORMALIZED_GRIMM_CONTENTS_TITLE": {
+        "origin_instances": 200,
+        "hypotheses_with_origin": 200,
+        "new_hypotheses_with_origin": 200
+      },
+      "KALEVALA_RUNO_OPENING_PG7000": {
+        "origin_instances": 200,
+        "hypotheses_with_origin": 130,
+        "new_hypotheses_with_origin": 0
+      }
+    }
+  },
+  "limits": {
+    "selection": "all50 A14 normalized Finnish titles and all50 explicit Finnish PG7000 runo openings; two source cases,groups24/20",
+    "titles": "A14-normalized fields, not verbatim TOC; inherited enumeration/wrap/final-stop rule is explicit and not reapplied",
+    "title_original": "NFC(complete stored title); no strip or whitespace/punctuation/placeholder repair",
+    "title_uppercase": "NFC(NFC(stored title).upper()); whole-field transform before prefix; separate hypothesis",
+    "KOC": "existing exact FI group/text/cases and every actual origin field; no English or new source spelling",
+    "prefix": "title source-start min(full length,24/20) Unicode codepoints; KOC group/text copied unchanged",
+    "dedup": "exact(group,text); retain all origins/internal aliases, prior exact aliases and strict prefix relations separately",
+    "support": "fixed30 orders/14 memberships unchanged; source eligibility only,unsupported symbols retained",
+    "geometry": "shared raw-label capacities from c1: G24 east1/west1/east2;G20 east4/west4/east5; no body reset or cipher framing selected",
+    "provenance": "No developer source/edition choice or Eye plaintext established; earlier title hashes and KOC/GRM attempts remain prior evidence",
+    "access": "authorized public schema/content inspected before controls; no blind claim,book payload,source fetch,login,download,old-code execution or canonical/private/truth/scratch access",
+    "credit": "zero Eye,cipher,key,decryption,new-alphabet,SIGNAL credit; source aliases/compilation are not cipher checks"
+  },
+  "executed_source": {
+    "path": "scripts/prepare_finnish_literary_cribs.py",
+    "bytes": 32209,
+    "sha256": "754e17abca90f414756fe809faf115693c6c7212924af9f0665e64bf5f0be5d0"
+  },
+  "machine_packet": {
+    "path": "COMPACT_PREFIXES.json",
+    "bytes": 427705,
+    "sha256": "883091598f006a8076da8c0d80a4df45f18e2481bc7cbd9f8ac01cc8e0df8719"
+  },
+  "selected_origins": {
+    "path": "generated/SELECTED_KOC_ORIGINS.json.gz",
+    "bytes": 13506,
+    "sha256": "123611e4ad6253ebcedd6516ec14e69389953aaac8edbf03412c6389e83c1ebf"
+  },
+  "source_eligibility_by_order": [
+    {
+      "alphabet_id": "P83-001",
+      "eligible_hypotheses": 16,
+      "new_eligible_hypotheses": 16
+    },
+    {
+      "alphabet_id": "P83-002",
+      "eligible_hypotheses": 16,
+      "new_eligible_hypotheses": 16
+    },
+    {
+      "alphabet_id": "P83-003",
+      "eligible_hypotheses": 192,
+      "new_eligible_hypotheses": 114
+    },
+    {
+      "alphabet_id": "P83-004",
+      "eligible_hypotheses": 192,
+      "new_eligible_hypotheses": 114
+    },
+    {
+      "alphabet_id": "P83-005",
+      "eligible_hypotheses": 192,
+      "new_eligible_hypotheses": 114
+    },
+    {
+      "alphabet_id": "P83-006",
+      "eligible_hypotheses": 192,
+      "new_eligible_hypotheses": 114
+    },
+    {
+      "alphabet_id": "P83-007",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-008",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-009",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-010",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-011",
+      "eligible_hypotheses": 330,
+      "new_eligible_hypotheses": 200
+    },
+    {
+      "alphabet_id": "P83-012",
+      "eligible_hypotheses": 330,
+      "new_eligible_hypotheses": 200
+    },
+    {
+      "alphabet_id": "P83-013",
+      "eligible_hypotheses": 330,
+      "new_eligible_hypotheses": 200
+    },
+    {
+      "alphabet_id": "P83-014",
+      "eligible_hypotheses": 330,
+      "new_eligible_hypotheses": 200
+    },
+    {
+      "alphabet_id": "P83-015",
+      "eligible_hypotheses": 330,
+      "new_eligible_hypotheses": 200
+    },
+    {
+      "alphabet_id": "P83-016",
+      "eligible_hypotheses": 330,
+      "new_eligible_hypotheses": 200
+    },
+    {
+      "alphabet_id": "P83-017",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-018",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-019",
+      "eligible_hypotheses": 40,
+      "new_eligible_hypotheses": 40
+    },
+    {
+      "alphabet_id": "P83-020",
+      "eligible_hypotheses": 40,
+      "new_eligible_hypotheses": 40
+    },
+    {
+      "alphabet_id": "P83-021",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-022",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-023",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-024",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    },
+    {
+      "alphabet_id": "P83-025",
+      "eligible_hypotheses": 284,
+      "new_eligible_hypotheses": 154
+    },
+    {
+      "alphabet_id": "P83-026",
+      "eligible_hypotheses": 284,
+      "new_eligible_hypotheses": 154
+    },
+    {
+      "alphabet_id": "P83-027",
+      "eligible_hypotheses": 16,
+      "new_eligible_hypotheses": 16
+    },
+    {
+      "alphabet_id": "P83-028",
+      "eligible_hypotheses": 192,
+      "new_eligible_hypotheses": 114
+    },
+    {
+      "alphabet_id": "P83-029",
+      "eligible_hypotheses": 192,
+      "new_eligible_hypotheses": 114
+    },
+    {
+      "alphabet_id": "P83-030",
+      "eligible_hypotheses": 24,
+      "new_eligible_hypotheses": 24
+    }
+  ],
+  "regeneration": "python scripts/prepare_finnish_literary_cribs.py --input-root . --out results/finnish_literary_cribs_FRESH --mode all",
+  "verify": "python scripts/prepare_finnish_literary_cribs.py --out results/finnish_literary_cribs_20261012 --mode verify"
+}

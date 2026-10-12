@@ -1,0 +1,15 @@
+{
+  "schema": "implementation_and_display_notes_v1",
+  "pre_controls_registry_validator_repair": {
+    "first_prepare_status": "STOPPED_BEFORE_CONTROLS_AND_CANONICAL",
+    "issue": "Immutable codepoints fields contain U+XXXX strings; validator initially expected integer ord values.",
+    "repair": "Validate the existing U+XXXX representation without changing registry bytes, model or source packet.",
+    "failed_source_hash_or_snapshot_captured": false,
+    "limit": "No failed-source reconstruction was attempted; only the successful final source and executed snapshot are pinned.",
+    "fresh_controls_final_source": "4 exact complete K7/fulltexts PASS; canonical actual source unchanged thereafter"
+  },
+  "display_correction": "Initial Python-to-PowerShell pipeline corrupted some Unicode in0005..0012; direct Get-Content -Raw -Encoding UTF8 with explicit Console UTF8 corrected it before reading credit. No scientific rerun/source edit/duplicate credit.",
+  "root_primary_reading": "0061..0120,6 untruncated UTF8 batches,540full messages/61620characters,0coherent. Header/body concatenation and nine per-key full UTF8 hashes validated. Initial truncated QIII0001 schema peek received0root credit.",
+  "geometry_primary_reading": "0001..0060,540full messages/61620characters,0coherent; recorded against per-message full UTF8 hashes.",
+  "source_and_scope": "One successful final preparation, one actual canonical process, source held after controls/access. No old executable import/run, fitted solver, scorer, additional model/menu or canonical rerun."
+}

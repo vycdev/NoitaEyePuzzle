@@ -1,0 +1,67 @@
+{
+  "accounting": {
+    "canonical_reads": 1,
+    "compatible_crib_keys": 0,
+    "disjoint": {
+      "CONTRADICTION": 2280,
+      "INELIGIBLE": 5808,
+      "SOURCE_ABA_PRECLUDED": 1812
+    },
+    "historical_cipher_negative_reuses": 0,
+    "key_origin_aliases": 0,
+    "new_after_identification_constraints": 35424,
+    "new_checked_tuples": 2280,
+    "new_known_constraints": 37704,
+    "nominal": 9900,
+    "source_ABA_preclusions_zero_Eye_credit": 1812,
+    "unique_complete_keys": 0,
+    "unknown": 0,
+    "whole_trial_aliases": 0
+  },
+  "actually_read_outputs": 0,
+  "assumptions": {
+    "alphabet": "unchanged P83-001..030;every83 symbol ordinary;unsupported chars never repaired",
+    "book": "B=indices_P(stableunique(exact LUMIKKI+P));S inverse;known full83 permutation",
+    "checks": "four fresh exact scalar keys/fulltexts;modest independent book/inverse/boundary/state/corruption checks beforecanonical",
+    "complete_key": "one residue k=(S(c1)-rank_P(firstcribchar))%83;empty crib leaves83 possibilities",
+    "encoder": "initial previous=k;emit B[(rank_P(char)+previous)%83];previous=rank_P(char)",
+    "family": "fixed keyword-output plus lag1 plaintext-autokey83 adaptation,not new family or Noita attribution",
+    "frame": "c0opaque metadata;c1event0;headerc1..15 decoded;state carries into bodyc16;common reset/key acrossnine",
+    "inverse": "p0=S(c1)-k;then p_t=S(c_(t+1))-p_(t-1),allmod83",
+    "limits": "identical openings reuse imposed constraints;no universal no-repeat/flat/mod101/authorship/blinding claim;isolatedwords0credit;capsUNKNOWN",
+    "metadata": "c0 passthrough gives0 marker/plaintext credit;one actual run or skipcanonical if all sourceprecluded",
+    "old_scope": "identity-coordinate plaintext-autokey and fixed-book periodic masks do not transfer negatives by analogy;finite-prefix mask agreement is not full-rule alias",
+    "preclusion": "known char[i]==char[i-2],i>=2 forces adjacent output repeat;ABA andAAA source-only dispositions earn0 Eye credit",
+    "primer_persistence": "wrong primer delta changes rank_t by(-1)^(t+1)*delta;body not primer-independent",
+    "reading": "only complete hits get all-nine ordinary c1..end/header15/contextualbody reencryption and actual uncribbed reading",
+    "source": "completed FI-only literary packet;all50 FI Kalevala origins and50 A14-normalized Finnish Grimm titles,original/separate uppercase,exact24/20 windows"
+  },
+  "coherent_uncribbed": 0,
+  "displayed_outputs": 0,
+  "generated_full_outputs": 0,
+  "hypothesis_source_packet": "results/finnish_literary_cribs_20261012/COMPACT_PREFIXES.json",
+  "marker_plaintext_credit": 0,
+  "ordinary_body_checks": 0,
+  "ordinary_full_checks": 0,
+  "ordinary_header_checks": 0,
+  "outputs": {
+    "bytes": 23,
+    "raw_bytes": 3,
+    "raw_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "sha256": "858ce9c035384bc4f31d7895b470bc72809b733274d960eabeca130df6c3bb1a"
+  },
+  "seconds": 0.5630000000001019,
+  "source": {
+    "bytes": 31815,
+    "sha256": "4928e67c7708fbc84665434af079ed56e59d9553da50c261e7b519b044d98fe1"
+  },
+  "source_unchanged": true,
+  "status": "NOTHING",
+  "trials": {
+    "bytes": 613792,
+    "raw_bytes": 6810359,
+    "raw_sha256": "a3a5296d38843aaf3b3ca919837f88887a54f8b2e730d62c7cb3979b4a0d15dd",
+    "sha256": "842a2ae47d802259cbbb296c2486b66a48c0dad1d58b00d38b053bc0e5fd02e4"
+  },
+  "unread_outputs": 0
+}

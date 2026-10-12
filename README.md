@@ -7,17 +7,14 @@ contains the daily five-line summary, complete assumptions, results and backlog.
 
 ## Current search
 
-Fix the plaintext alphabet, then derive complete keys from Finnish/English
-cribs and actually read the uncribbed output. The [alphabet inventory](notes/PLAINTEXT_ALPHABETS.md)
-enumerated 3,038 membership rules: 13 exact 83-symbol sets / 29 fixed orders survived.
-Full ASCII, code-page and keyboard inventories gave 0 exact matches. A stronger
-candidate combines Finnish letters in both cases, digits, SPACE and 14 ASCII
-realizations of the Finnish institute's punctuation types. Other survivors are
-systematic category unions with recorded limitations; author use is unverified.
-The independently published BlurHash Base83 supplement adds P83-030 for
-14 sets / 30 orders. It lacks SPACE/Finnish accents, so existing cribs do not fit.
-Historical registry bytes remain unchanged; every new attack declares the same
-[fixed catalog](notes/PLAINTEXT_ALPHABETS.md).
+The [two-day phase](notes/SOLVE_GOAL.md) treats83 as deck size and uses small
+Finnish29+SPACE or English26+SPACE plaintext inventories, optionally fixed
+punctuation. Derive per-letter deck/GAK/XGAK actions from shared openings,
+check every group member and read continuations. The window ends
+**October14,2026 at18:45:18UTC**; without readable text, summarize and pause
+until new direction. Initial states/markers and underidentified actions remain
+explicit. The14-membership/30-order83-plaintext catalog and its49 screens
+are historical and supply no validated developer plaintext inventory.
 
 The [crib plan](notes/CRIB_ATTACK_PLAN.md) records 24/20 shared labels after c0,
 but only 9/5 shared body labels. Cribs include generated greetings, sourced
@@ -27,21 +24,17 @@ Source wording and authoring links have explicit limits. Each attempt records
 cipher, 83-symbol adaptation, alphabet/order, key rule, actual key and framing.
 An imposed crib is a compatibility check; readable uncribbed text supplies evidence.
 
-Latest batch: two body-reset tests of game-sourced Sampo openings, periodic
-Hutton2 and a literal `Work` cyclic autokey, each contradicted all 112 eligible
-cribs. The latter also determines the later body text without a primer: all 270
-conditional outputs were read, with 0 coherent Finnish/English and the first
-character still UNKNOWN. The ledger has 47 completed crib screens; negatives
-close only their exact alphabet/key/source/framing combinations.
-The [game-text packet](notes/SAMPO_DESCRIPTION_CRIBS_20261012.md) retains eight
-opening hypotheses from fourteen description keys. Wording is current and
-unverified for October; no source hypothesis is verified Eye plaintext.
-The developer author-history route produced no new quotes; Post History required
-login and access stopped. No new download/login or external post.
-Earlier 108 complete crib fits produced 972 full outputs, all read with
-0 coherent uncribbed Finnish/English. All 3,240 primer-independent autokey/wheel
-bodies were also read, with 0 coherent text. Endpoint-deck readings leave
-32,364 UNKNOWN slots; all 522 partial strings were read and supply no complete decoder.
+Latest batch uses [Finnish literary cribs](results/finnish_literary_cribs_20261012/RESULT.json):
+50 titles and 50 runos, with 200 new title-opening hypotheses. A keyword-output
+plaintext-autokey rejected 2,280 eligible cribs; another 1,812 force forbidden
+adjacent repeats. Keyword substitution rejected 3,852 and fitted 120 seven-letter
+`Lumikki` titles by construction. All 1,080 predicted texts were read: 0 coherent
+beyond the crib. Another 120 short `Tonttu` cribs leave a key residue UNKNOWN.
+These are scoped negative/incomplete results; the catalog remains fixed.
+The ledger has 49 completed crib screens. All 2,052 full predictions, 3,240
+conditional bodies and 522 endpoint partial strings have been read without
+coherent uncribbed Finnish/English. Unknown slots remain explicit.
+No verified developer source choice, new download/login or external post.
 The [ledger](notes/IDEAS.md) links every tuple, contradiction, reading receipt and
 regeneration command. Pending 82-symbol and key-only expansions remain paused.
 

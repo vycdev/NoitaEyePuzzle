@@ -1,0 +1,47 @@
+{
+  "schema": "finnish_literary_controls_v1",
+  "status": "PASS",
+  "count": 4,
+  "cases": [
+    {
+      "id": "0001",
+      "test": "NFC/separate uppercase preserve layout,tab,placeholder,two terminal stops",
+      "input": "ä  x\t%1..",
+      "expected_and_observed": {
+        "ORIGINAL_NFC_QUOTE": "ä  x\t%1..",
+        "NFC_UPPERCASE_NFC_HYPOTHESIS": "Ä  X\t%1.."
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "0002",
+      "test": "uppercase expansion before exact20/24 codepoint prefix; no short-source padding",
+      "input": "AAAAAAAAAAAAAAAAAAAßbbbbbb",
+      "expected_and_observed_G20": {
+        "ORIGINAL_NFC_QUOTE": "AAAAAAAAAAAAAAAAAAAß",
+        "NFC_UPPERCASE_NFC_HYPOTHESIS": "AAAAAAAAAAAAAAAAAAAS"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "0003",
+      "test": "explicit FI/PG7000 edition,language,URLs,raw pin,size; reject wrong/missing identity",
+      "accepted": 1,
+      "rejected": 3,
+      "status": "PASS"
+    },
+    {
+      "id": "0004",
+      "test": "exactgroup/text dedup,all origins,group distinction,old aliases,unsupported preservation,invalid group stops",
+      "instances": 4,
+      "unique": 3,
+      "internal_aliases": 1,
+      "old_exact": 1,
+      "new_exact": 2,
+      "status": "PASS"
+    }
+  ],
+  "source_compilations": 0,
+  "Eye_accesses": 0,
+  "blindness_claim": false
+}
