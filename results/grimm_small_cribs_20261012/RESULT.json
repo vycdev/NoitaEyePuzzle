@@ -1,0 +1,157 @@
+{
+  "schema": "grimm_small_result_v1",
+  "status": "READY_SOURCE_ONLY",
+  "is_SIGNAL": false,
+  "counts": {
+    "old_hypotheses_preserved": 219,
+    "validated_complete_paragraphs": 50,
+    "explicit_Finnish_ebook": 45046,
+    "new_case_group_origin_references": 200,
+    "new_distinct_group_text_hypotheses": 93,
+    "new_internal_case_source_alias_instances": 107,
+    "exact_prior219_aliases": 0,
+    "combined_hypotheses": 312,
+    "distinct_group_text_hypotheses": 312,
+    "old_origin_references_preserved": 560,
+    "combined_origin_references": 760,
+    "groups": {
+      "G24": 157,
+      "G20": 155
+    },
+    "combined_eligibility": {
+      "EN27": {
+        "eligible": 126,
+        "unsupported": 186,
+        "G24": 56,
+        "G20": 70
+      },
+      "FI30": {
+        "eligible": 215,
+        "unsupported": 97,
+        "G24": 100,
+        "G20": 115
+      },
+      "EN31": {
+        "eligible": 166,
+        "unsupported": 146,
+        "G24": 80,
+        "G20": 86
+      },
+      "FI34": {
+        "eligible": 272,
+        "unsupported": 40,
+        "G24": 135,
+        "G20": 137
+      }
+    },
+    "eligibility": {
+      "EN27": {
+        "eligible": 126,
+        "unsupported": 186,
+        "G24": 56,
+        "G20": 70
+      },
+      "FI30": {
+        "eligible": 215,
+        "unsupported": 97,
+        "G24": 100,
+        "G20": 115
+      },
+      "EN31": {
+        "eligible": 166,
+        "unsupported": 146,
+        "G24": 80,
+        "G20": 86
+      },
+      "FI34": {
+        "eligible": 272,
+        "unsupported": 40,
+        "G24": 135,
+        "G20": 137
+      }
+    },
+    "new_eligibility": {
+      "EN27": {
+        "eligible_new": 27,
+        "unsupported_new": 66,
+        "G24": 10,
+        "G20": 17
+      },
+      "FI30": {
+        "eligible_new": 70,
+        "unsupported_new": 23,
+        "G24": 33,
+        "G20": 37
+      },
+      "EN31": {
+        "eligible_new": 36,
+        "unsupported_new": 57,
+        "G24": 15,
+        "G20": 21
+      },
+      "FI34": {
+        "eligible_new": 84,
+        "unsupported_new": 9,
+        "G24": 41,
+        "G20": 43
+      }
+    },
+    "new_short_windows": 0,
+    "nominal_hypothesis_inventory_pairs": 1248,
+    "eligible_pairs_source_only": 779,
+    "source_compilations": 1,
+    "Eye_accesses": 0,
+    "cipher_trials": 0,
+    "key_derivations": 0,
+    "reading_credit": 0,
+    "developer_source_choice_credit": 0,
+    "historical_P83_negative_transfer_credit": 0
+  },
+  "rules": {
+    "selection": "all50 preselected Finnish PG45046 first-prose paragraphs in original numbered order; no outcome/titleword/paragraph selection",
+    "source": "Grimm Koti-satuja Lapsille ja Nuorisolle,Hahnsson,Helsinki1876; recorded Gutenberg release2014/update2024 cache; not authenticated developer source",
+    "inherited_wrapping": "physical paragraph line endings between content lines became exactly one ASCII SPACE; no stripping/collapse/punctuation/markup/accent repair",
+    "whole_field": "validate stored NFC(raw_unwrapped)==NFC_original and NFC(NFC_original.upper())==NFC_uppercase before prefix",
+    "prefix": "whole-paragraph NFC uppercase then first min(length,24/20) codepoints at source index0; never padding or invented continuation",
+    "case_origins": "both stored original and uppercase fields remain source-case aliases of the declared uppercase plaintext hypothesis; every story/case/group origin retained",
+    "identity": "explicit collection languageFinnish/ebook45046; all50 paragraph origin IDs/ordinals/headings/NFC hashes and lengths match exact SOURCE_ORIGINS receipt",
+    "boundaries": "reuse pinned physical line/byte/boundary witnesses without reopening raw book; heading32 Ja/case and heading40 I. selection retained",
+    "old219": "existing219 rows/IDs/order/eligibility/originrefs copied unchanged; original packet bytes immutable; old relative originrefs resolve under explicit old packet reference base",
+    "dedup": "exact(group,text);93new/0old aliases; newGRM namespace; unsupported characters remain present",
+    "inventories": "exact inherited EN27/FI30/EN31/FI34 orders; ALPHABETS bytes unchanged; no P83 inventory/action/key derivation",
+    "provenance": "all new text sourced Finnish prose; developer/author use unknown; old current/unverified-October and generated-guess labels unchanged",
+    "geometry": "G24/G20 known c1 capacities including15header slots; compiler declares no cipher/action/framing reset",
+    "credit": "zero Eye/key/cipher/decryption/reading/SIGNAL or developer source-choice credit; historical P83 negatives do not transfer",
+    "access": "public schema/content inspected before controls,no blindness claim; exact allowed receipts only,no raw book/private/truth/scratch/download/old-code import"
+  },
+  "source": {
+    "path": "scripts/prepare_grimm_small_cribs.py",
+    "bytes": 29870,
+    "sha256": "b3d8371d93eb4a91d361d47585615b6ad45a8f5d5407710b1dda41a0fceb7b89"
+  },
+  "source_unchanged_after_controls": true,
+  "controls_passed_before_compile": 5,
+  "complete_fields_validated_before_serialization": 50,
+  "old219_ids_and_rows_byte_for_data_unchanged": true,
+  "old219_hypotheses_data_sha256": "cf4d3726254ca51813c28a99158c61ff10131d3969e5c137c9f884351a957ae4",
+  "inventories_file_bytes_unchanged": true,
+  "machine_packet": {
+    "path": "COMPACT_PREFIXES.json",
+    "bytes": 400837,
+    "sha256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+  },
+  "source_fields": {
+    "path": "SOURCE_FIELDS.json",
+    "bytes": 53426,
+    "sha256": "41ab1ea24934d9de6d6198e80734ca95944cd6296bb91f38a81e6b4ed57d4c25"
+  },
+  "new_complete_origins": {
+    "path": "generated/GRIMM_COMPLETE_ORIGINS.json.gz",
+    "bytes": 14031,
+    "sha256": "0f18255e62d797659eee46b4ce717159976afe94b89945553e2411580c85568c",
+    "uncompressed_bytes": 560660,
+    "uncompressed_sha256": "2b01884fcfac14ef85f3dae0aa8d82abe8fd653aabbbf306ef9992d66895e5c3"
+  },
+  "regeneration": "python scripts/prepare_grimm_small_cribs.py --root . --out results/grimm_small_cribs_FRESH --mode all",
+  "verify": "python scripts/prepare_grimm_small_cribs.py --out results/grimm_small_cribs_20261012 --mode verify"
+}

@@ -16,16 +16,16 @@ until new direction. Initial states/markers and underidentified actions remain
 explicit. The14-membership/30-order83-plaintext catalog and its49 screens
 are historical and supply no validated developer plaintext inventory.
 
-The [new deck plan](notes/SMALL_ALPHABET_DECK_PLAN_20261012.md) declares initial
-decks, letter actions, key derivation and framing. Shared 24/20 runs start at c1
-and include 15 header events; body-only overlaps are 9/5. The [new source packet](results/small_plaintext_cribs_20261012/RESULT.json)
-has 219 unique opening hypotheses: Finnish titles/Kalevala, sourced lore windows
-and clearly labeled guessed greetings. Four fixed letter/space/punctuation
-orders give 562 eligible combinations. Four declared action rules produced
-**0 complete keys or outputs**; eight short cases remain underidentified.
-All used a restricted ordered initial deck and explicit c0/header framing;
-their failures do not exclude general keyed decks or GAK/XGAK. Next: a single
-`LUMIKKI` keyword for letter actions and validated Finnish prose cribs.
+The [deck plan](notes/SMALL_ALPHABET_DECK_PLAN_20261012.md) declares initial
+states, letter actions and framing. Shared24/20 runs start atc1 and include
+15header events; body-only overlaps are9/5. The [combined source packet](results/grimm_small_cribs_20261012/RESULT.json)
+contains312 unique opening hypotheses: Finnish titles/prose/Kalevala, sourced
+lore and labeled guesses. Four fixed small inventories give779eligible pairs.
+Six declared action rules produced **0 complete keys or outputs**; eight
+short cases remain underidentified. All assumed an ordered initial deck.
+Next: arbitrary per-letter cuts in [swap](notes/ARBITRARY_CUT_DECK_PLAN_20261012.md)
+and [rotate](notes/ROTATE_CUT_DECK_PLAN_20261012.md) models, retaining unknown
+letters as gaps. These tests cannot exclude general keyed initial decks.
 An imposed crib is compatibility; readable uncribbed text supplies evidence.
 
 The retired catalog phase completed 49 screens without coherent decryption.

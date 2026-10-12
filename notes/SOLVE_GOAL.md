@@ -33,15 +33,17 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October12 first finite-phase checkpoint: four declared small-alphabet deck
-action screens completed over219 crib hypotheses/four letter inventories.
-2248 supported method/crib/inventory combinations produced0 complete keys
-or outputs;8 consistent rank-four TONTTU cases remainUNKNOWN in the
-rank5-only letter-dependent affine attack. All usedD0(i)=i+rho,c0metadata,
-c1commonreset andheader15carry. Scope and reproducible evidence are in
-IDEAS andSMALL_ALPHABET_DECK_PLAN_20261012; no arbitrary deck/action-table
-exclusion. Next is a literal LUMIKKI-keyed action rule and a validated
-Finnish fairy-tale prose supplement. Deadline and conditional pause unchanged.
+October12 current finite-phase checkpoint: six declared small-alphabet deck
+screens produced0completekeys/outputs over3806supported method/crib/inventory
+combinations; eight rank-four TONTTU cases remainUNKNOWN. Source312 preserves
+219old rows and adds93validated Finnish prose prefixes, eligibility779.
+All completed rules assumeD0(i)=i+rho,c0metadata,c1commonreset/header15carry.
+Next remove the affine cut-table restriction with direct arbitrary injective
+per-letter cuts under swap/pull3 and rotate/pull3. Ciphertext-forced trajectories
+preserve state across unknown-letter gaps. A24/20crib cannot identify27..34
+entries; no filling or fullkey claims. Necessary support bounds and actual
+crib checks have separate counts. Exact scopes/receipts remaininIDEAS.
+Deadline/conditionalpause unchanged; no arbitrary initial-deck exclusion.
 
 # Historical goal and steering record
 

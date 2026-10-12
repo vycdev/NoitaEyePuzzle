@@ -1,0 +1,61 @@
+{
+  "schema": "lumikki_action_result_v1",
+  "status": "NOTHING",
+  "source": {
+    "path": "scripts/tier1_lumikki_letter_power_deck.py",
+    "bytes": 27601,
+    "raw_SHA256": "24d7f656858180627d5ad513dfc6663534715184cafc6e41e5777f57c07d6c5c",
+    "ASCII": true,
+    "LF": true,
+    "AST_SHA256": "33942644cac2956486706195db3ea052b52378ff072241587d55d078e6658b39"
+  },
+  "source_unchanged_after_controls_access": true,
+  "counts": {
+    "nominal_rho_branches": 103584,
+    "INELIGIBLE_UNSUPPORTED": 38927,
+    "new_executed_rho_branches": 64657,
+    "basis_known_entries_consumed": 129314,
+    "whole_crib_constraints_unique": 786608,
+    "whole_crib_constraints_reused_members": 1573216,
+    "post_basis_constraints_unique": 705786,
+    "CONTRADICTION": 40411,
+    "OUTSIDE_NONHOLD_RULE": 23467,
+    "OUTSIDE_S_ZERO": 779,
+    "canonical_accesses": 1,
+    "unique_complete_keys": 0,
+    "UNKNOWN_CAP": 0,
+    "UNIDENTIFIED_CONSTANT_SOURCE": 0,
+    "CRIB_HIT": 0,
+    "ordinary_full_checks": 0,
+    "ordinary_header_checks": 0,
+    "ordinary_body_checks": 0,
+    "numeric_extended_replays": 0,
+    "all9_outputs": 0,
+    "read_outputs": 0,
+    "prior_negative_reuses": 0
+  },
+  "canonical_pin": {
+    "bytes": 834847,
+    "raw_SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "reading": {
+    "read_keys": 0,
+    "unread_keys": 0,
+    "coherent_keys": 0
+  },
+  "key_reference": "generated/COMPLETE_KEYS.json",
+  "output_reference": "generated/OUTPUTS.json",
+  "scope_limits": [
+    "No old negative transfer or general-GAK/new-mechanism claim.",
+    "Unsupported characters retained; no keyword/source/membership repairs.",
+    "Shared group checks repeat imposed constraints, not independent confirmation.",
+    "Outside-small-alphabet ranks INVALID, never modulo plaintext size.",
+    "Same numerical rank power extension is diagnostic, not ordinary text."
+  ],
+  "regeneration": [
+    "python scripts/tier1_lumikki_letter_power_deck.py --root . --out results/tier1_lumikki_letter_power_deck_20261012_fresh --stage core",
+    "python scripts/tier1_lumikki_letter_power_deck.py --root . --input-root results/tier1_lumikki_letter_power_deck_20261012/generated/inputs --out results/tier1_lumikki_letter_power_deck_20261012_fresh --stage prepare",
+    "python scripts/tier1_lumikki_letter_power_deck.py --root . --input-root results/tier1_lumikki_letter_power_deck_20261012/generated/inputs --out results/tier1_lumikki_letter_power_deck_20261012_fresh --stage run --approval ROOT_APPROVED"
+  ],
+  "elapsed_seconds": 14.25
+}

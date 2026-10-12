@@ -1,10 +1,135 @@
-Date: 2026-10-12 - new two-day small-alphabet deck/GAK phase; prior alphabet-first record retained.
-Tried: 4 new deck-action screens, each using 562 supported crib/inventory pairs: 2,248 method/crib/inventory combinations. The 219-crib source packet is preparation only; the 49 retired catalog screens stay historical.
-SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Each screen passed four exact synthetic key/fulltext checks before its single actual run. Historical readings are unchanged and earn no new credit.
-Unclear: 8 consistent rank-four TONTTU cases remain UNKNOWN in the letter-dependent affine attack. Free initial decks and action tables were not searched; the four tests share a restricted ordered initial deck. No login, download or external post.
-Next: LUMIKKI-keyed letter actions, with a separately validated supplement of sourced Finnish fairy-tale prose openings. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize exact scopes and pause until new direction.
+Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
+Tried: 6 deck-action screens, 3,806 supported method/crib/inventory combinations. The combined source packet has 312 opening hypotheses and 779 eligible combinations; source compilation earns no cipher credit.
+SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Each screen passed four exact synthetic key/fulltext checks before its single actual run. Historical readings earn no new credit.
+Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Free initial decks/actions were not searched; completed rules use restricted ordered initial decks. No login, download or external post.
+Next: direct arbitrary per-letter cuts in swap/pull3 and rotate/pull3 decks, preserving unknown actions as gaps. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+October12 continuation after24dd918: previous turn is PROGRESS, verified clean
+and pushed at19:50UTC. Deadline stillOct14 18:45:18UTC. Selected next single
+pair: LUMIKKI-keyed small-letter order plus the existing letter-specific pull3
+power bank. [Upfront model/ownership/input scope](LUMIKKI_ACTION_DECK_PLAN_20261012.md).
+Hypothesis: the literal lore word supplies the missing per-letter action key.
+Expected: a full crib-derived(rho,s,u) key under that word, then coherent
+uncribbed text. Test: all83rho branches for each supported combined-source
+crib/inventory pair; derive s,u, check every known event/group and read allnine
+complete candidates. State: COMPLETED NOTHING,0completekeys/outputs; exact result below.
+Canonical04 failures are not transferred to the nonaffine keyed action order.
+
+Codebooks prepares the exact public Finnish prose supplement in its isolated
+WT; geometry implements the one literal-word bank in its separate WT. Exact
+owned paths and input allowlists are recorded in the linked plan before edits.
+The named PARAGRAPHS/SOURCE_ORIGINS full public witnesses are now allowed only
+for source-prefix/provenance validation. No raw book/privatefixture access.
+Hashes initially owned only the read-only inverse-position preflight. It now
+implements selected screen06 in its isolated WT under the next linked plan;
+canonical access still waits for final source/controls and root launch approval.
+
+Selected05 COMPLETED NOTHING (one actual14.25s, before20:16UTC):
+[RESULT](../results/tier1_lumikki_letter_power_deck_20261012/RESULT.json),
+[ACCOUNTING](../results/tier1_lumikki_letter_power_deck_20261012/ACCOUNTING.json),
+[raw manifest](../results/tier1_lumikki_letter_power_deck_20261012/MANIFEST.json),
+[root import](../results/tier1_lumikki_letter_power_deck_20261012/IMPORT_RECEIPT.json).
+Assumptions: exact small inventory membership, stableunique(LUMIKKI+P) order;
+D0(i)=i+rho, j=s*q+u with allvalidj nonzero; emit/swap0j/pull3^(q+1);
+c0metadata/c1commonreset/header15carry/no bodyreset. Crib derives(rho,s,u),
+full events and every shared member must agree. Source312 gives1248 nominal
+inventory/crib pairs,779supported and469unsupported. All83rho yields103584
+nominal branches:38927unsupported zero-Eye plus64657executed=40411contradicted
++23467outside nonhold rule+779zero-slope. Zero constant gaps/caps/cribhits/
+completekeys/outputs/readings, ordinary text checks or numericreplays.
+Four fresh unique24-event exact-key/fulltext controls passed;332all83 inverses,
+32boundaries,122allletter/no-repeat and122 keyed-vs-canonical04 full-table
+comparisons plus keyed-order/singular/corruption/framing/parser guards passed.
+Root verified26raw manifest entries, exactsource/snapshot/AST, all103584 saved
+trial status rows and emptykeys/outputs;20generated files ignored. Sourceheld
+27601B/SHA24d7f656858180627d5ad513dfc6663534715184cafc6e41e5777f57c07d6c5c.
+No root science rerun or actual-read credit. This exact word/order/action/reset/
+initial-deck tuple is closed; no general GAK or arbitrary-deck exclusion.
+
+Inverse-position preflight is now selected as screen06; exact upfront equations,
+ownership/input allowlist and singular/numeric-extension rules are in
+[INVERSE_DECK_CRIB_PLAN_20261012](INVERSE_DECK_CRIB_PLAN_20261012.md).
+Hypothesis: total field inversion supplies the missing nonlinear position
+action while each small plaintext letter selects a cut. Expected: a complete
+four-residue crib key and coherent uncribbed continuations. Test:6806(rho,a)
+forced trajectories per group, affine letter-cut derivation and full crib/
+group checks; allnine ordinary text re-encryption and actual reading for hits.
+State: COMPLETED NOTHING,0completekeys/outputs. It is exactly conjugate to
+rotate-and-fixed-scaled-inverse shuffles, not a novel XGAK mechanism. The old
+337 menu has no fieldJ/aJ entry; no old rank/book/frame negative was reused.
+One tiny synthetic preflight has0 fresh implementation-control credit.
+No unknown master-deck fitting or stopped solver is opened. Source is the same
+pending312 combined-crib packet, canonical small-letter orders (no keyword).
+
+Selected06 COMPLETED NOTHING (one actual13.749s, start20:19:02UTC):
+[RESULT](../results/tier1_inverse_deck_cribs_20261012/RESULT.json),
+[per-pair summaries](../results/tier1_inverse_deck_cribs_20261012/PAIR_SUMMARIES.json),
+[packed layout](../results/tier1_inverse_deck_cribs_20261012/STATUS_LAYOUT.json),
+[manifest](../results/tier1_inverse_deck_cribs_20261012/MANIFEST.json) and
+[root import](../results/tier1_inverse_deck_cribs_20261012/IMPORT_RECEIPT.json).
+Assumptions: J0=0,Jx=x^-1;D0=i+rho; canonical smallletter rankp;
+T_p(i)=J(a*i+s*p+u), rightcompose/read0; a,s nonzero/allvalidcuts nonzero;
+c0metadata/c1commonreset/header15carry. For6806(rho,a), ciphertext forcesb
+and whole trajectory independently of plaintext; crib derives s,u and every
+known event must agree. 1248nominal pairs/779supported/469unsupported yields
+8493888nominal branches:3192014unsupported+5301874actual=63878zero-slope+
+1924294zero-validcut+3313702wholecribcontradiction. Zero gaps/caps/hits/keys/
+outputs/reading/numericreplay/ordinarytextchecks. Forty-seven controls PASS,
+including four NEW exact unique4parameter-key/fulltext cases and independent
+literal reciprocal composition/undo/singular/J-conjugacy/parser/framing tests.
+This is exactly a rotate/fixed-scaled-inverse leaf under E=D composed withJ;
+no mechanism novelty or old337 negative transfer claimed. Sourceheld32871B/
+SHA4534ad6a1e3f73d51877f8a89ab166e629cdf43528c87d69140220477178f0fb.
+Root verified16manifest entries, exactsource/snapshot/AST, four decodedpins,
+5301874packed status records matchingthepartition,1248pairrecords and empty
+keys/outputs; five generatedfiles ignored. No actual/scientific rerun atimport.
+Scope is exactinitialrotations/scaled-inverse/cut-rank/frame/source menu,
+not arbitrary initial decks or all GAK/XGAK ciphers.
+
+Combined source preparation COMPLETED READY_SOURCE_ONLY at20:13:54UTC:
+[grimm_small_cribs RESULT](../results/grimm_small_cribs_20261012/RESULT.json),
+[raw manifest](../results/grimm_small_cribs_20261012/MANIFEST.json) and
+[root import](../results/grimm_small_cribs_20261012/IMPORT_RECEIPT.json).
+312 unique(group,text) hypotheses preserve219 SPC rows data-identically and
+add93 GRM prose prefixes from50 complete cached Finnish Grimm paragraphs.
+All760 origins remain explicit; no prior aliases or new short windows.
+EN27/FI30/EN31/FI34 eligibility126/215/166/272=779supported combinations,
+469unsupported of1248nominal. Five source controls preceded one compile;
+root verified all13 raw/decoded manifest entries, script/snapshot equality,
+whole packet text hashes/eligibility/groups and old219 unchanged. Five bulk
+witnesses remain ignored/generated. Zero Eye/key/cipher/reading/SIGNAL or
+verified developer source-choice credit. No source recompilation at import.
+
+Selected next07: direct per-letter-cut propagation, with no affine rank formula.
+Hypothesis: each small plaintext letter chooses a fixed injective nonzero cut
+in the common swap0j/pull3 deck. Expected: whole-corpus support<=inventorysize,
+a crib-compatible identified action table and coherent uncribbed partial text.
+Test: all83 ordered initial rotations, ciphertext-forced trajectories/support,
+then repeat/injective crib constraints and gap-preserving continuation reading.
+State IMPLEMENTATION,0actualtests. [Exact plan/owned paths/allowlist](ARBITRARY_CUT_DECK_PLAN_20261012.md).
+A24/20 crib cannot identify all27..34entries: retainPARTIAL/UNKNOWN, neverfill
+missing actions. Excess support closes a whole cut-table branch at fixedrho,
+not arbitrary initial decks. Read-only preflight found no exact prior test.
+
+Read-only next-model preflight (no actual/source work): hashes checks whether
+known-crib action trajectories permit an exact equality-pattern test over
+arbitrary initial83-card decks for swap/pull3 and affine lettercuts. Initial
+label assignments would stay partial; no fitted master-deck solver, action
+filling or complete-key claim is authorized. Exact metadata input paths were
+sent before access; completed06 package stays immutable. This is consideration
+of the current initial-state limitation, not another keyword or alphabet menu.
+
+Selected next08: rotate/pull3 GAK with arbitrary injective nonzero lettercuts.
+Hypothesis: literal common deck rotation/shuffle and small action table explain
+shared openings. Expected: forced cut support<=N and compatible crib actions
+with coherent partial continuations. Test: independent closed-form/literal
+forced cuts; whole-nine support, then exact repeat/injectivity propagation.
+State IMPLEMENTATION,0actualtests. [Exact upfront plan/ownership/allowlist](ROTATE_CUT_DECK_PLAN_20261012.md).
+Old multiply3 menu used fixedASCII cuts and does not close this arbitrarycut
+leaf; source-only preflight found no prior>34support calculation. Ordered
+initial deck remains restrictive; actual24/20cribs are always incomplete.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

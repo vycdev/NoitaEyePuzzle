@@ -1,0 +1,52 @@
+{
+  "available_parameter_values": "0..82; zero is retained when actually derived",
+  "branch_index": "rho*82+(a-1); rho0..82,a1..82",
+  "constant_witness": "status2 choose first forcedb differing fromevent0; status1 retains s*p0+u=b0 but no slope.",
+  "endianness": "individual unsigned bytes",
+  "forced_file": "generated/FORCED_CUTS.bin.gz",
+  "forced_group_layout": {
+    "G20": {
+      "branches": 6806,
+      "byte_offset": 163344,
+      "cipher_start": 1,
+      "events": 20,
+      "member": "east4"
+    },
+    "G24": {
+      "branches": 6806,
+      "byte_offset": 0,
+      "cipher_start": 1,
+      "events": 24,
+      "member": "east1"
+    }
+  },
+  "forced_offset": "group.byte_offset+branch_index*group.events+event",
+  "inadmissible_witness": "status3 s=0; status4 zero-valid-letter rank=(-u*J(s))%83.",
+  "key": "(rho,a,s,u), with rho/a implicit in branch index; s/u explicit",
+  "matrix_file": "generated/BRANCH_STATUS_SU.bin.gz",
+  "matrix_record_offset": "matrix_byte_offset+3*branch_index",
+  "pair_rows": "PAIR_SUMMARIES.json supported entries only; inventory order then source hypothesis array order",
+  "raw_forced_bytes": 299464,
+  "raw_matrix_bytes": 15905622,
+  "record_bytes": 3,
+  "record_fields": [
+    "status",
+    "s",
+    "u"
+  ],
+  "schema": "inverse_deck_three_byte_status_v1",
+  "scope": "all complete keys and first witnesses recover from these bytes/cache/source references",
+  "source_ref": "INPUTS.json packet rawpins and COMPACT_PREFIXES hypothesis ID; no text repair",
+  "status": {
+    "1": "UNIDENTIFIED",
+    "2": "CONSTANT_CONTRADICTION",
+    "3": "INADMISSIBLE_S_ZERO",
+    "4": "INADMISSIBLE_VALID_CUT_ZERO",
+    "5": "CRIB_CONTRADICTION",
+    "6": "CRIB_FIT",
+    "7": "CAPPED_UNKNOWN"
+  },
+  "supported_pair_rows": 779,
+  "unavailable_parameter": 255,
+  "witness": "For status5 choose first event where (s*p+u)%83 differs from cachedb; basis is in pair summary."
+}

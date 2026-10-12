@@ -1,0 +1,150 @@
+{
+  "actual_attempts": 1,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "assumptions": {
+    "action": "T_p(i)=J(a*i+s*p+u); right-compose then emit0",
+    "actual_cap_seconds": 3600,
+    "context": "source/settings/packet/AGENTS/SOLVE hold; progress context is provenance",
+    "credit": "group compatibility is not independent confirmation; numeric replay is not ordinary plaintext",
+    "crib": "for each(rho,a), observedcard forces j=D^-1(c), b=J(j); update independent of plaintext",
+    "derive": "first two distinct canonical p ranks determine s,u; whole crib and valid-letter guards",
+    "framing": "c0 opaque; c1 event0/common reset; header15 text carries; no body reset",
+    "gap": "constant letters are UNIDENTIFIED unless forced b is inconsistent; never fill slope",
+    "initial_deck": "D0(i)=i+rho; rho0..82; no fitted master permutation",
+    "inverse": "p=(J(D^-1(c))-u)/s mod83; action inverse=(J(x)-b_p)/a",
+    "key": "a,s nonzero; rho,a,s,u inF83; b_p=s*p+u nonzero for all valid letters",
+    "no_repeat": "T_p(0)=J(b_p) nonzero for valid letters; only between text emissions",
+    "numeric_extension": "outsideN is INVALID; SAME action on numerical0..82 for diagnostic state/replay",
+    "old_mechanism": "E=D composed withJ; rotate byb_p then fixed scaled-inverse sigma_a(i)=aJ(i)",
+    "overlap": "old337 menu has no fieldJ/scaled-aJ; no old negative reuse or mechanism novelty claim",
+    "total_inverse": "J(0)=0; J(x)=x^-1 otherwise; no infinity/padding/drop"
+  },
+  "by_alphabet": {
+    "EN27": {
+      "actual_complete_branches": 857556,
+      "capped_unknown": 0,
+      "constant_contradictions": 0,
+      "contradictions": 578592,
+      "fits": 0,
+      "s_zero": 10332,
+      "supported_pairs": 126,
+      "unidentified": 0,
+      "unsupported_pairs": 186,
+      "valid_cut_zero": 268632
+    },
+    "EN31": {
+      "actual_complete_branches": 1129796,
+      "capped_unknown": 0,
+      "constant_contradictions": 0,
+      "contradictions": 707824,
+      "fits": 0,
+      "s_zero": 13612,
+      "supported_pairs": 166,
+      "unidentified": 0,
+      "unsupported_pairs": 146,
+      "valid_cut_zero": 408360
+    },
+    "FI30": {
+      "actual_complete_branches": 1463290,
+      "capped_unknown": 0,
+      "constant_contradictions": 0,
+      "contradictions": 934390,
+      "fits": 0,
+      "s_zero": 17630,
+      "supported_pairs": 215,
+      "unidentified": 0,
+      "unsupported_pairs": 97,
+      "valid_cut_zero": 511270
+    },
+    "FI34": {
+      "actual_complete_branches": 1851232,
+      "capped_unknown": 0,
+      "constant_contradictions": 0,
+      "contradictions": 1092896,
+      "fits": 0,
+      "s_zero": 22304,
+      "supported_pairs": 272,
+      "unidentified": 0,
+      "unsupported_pairs": 40,
+      "valid_cut_zero": 736032
+    }
+  },
+  "cached_forced_events": 299464,
+  "canonical_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 1,
+  "caps": 0,
+  "context_snapshot_pin": {
+    "stored": {
+      "bytes": 469898,
+      "sha256": "81b1ada688af31f2bd81ed4360b86bc97e1ad4c2bda131d922f47f170c1f9f6e"
+    },
+    "uncompressed_bytes": 1466219,
+    "uncompressed_sha256": "061e31b81eb47d1c28a39f29f93d214183103977a9aeff2add651edfc4ab04ee"
+  },
+  "counts": {
+    "capped_unknown_branches": 0,
+    "constant_contradictions": 0,
+    "crib_contradictions": 3313702,
+    "crib_fit_branches": 0,
+    "group_known_events_verified": 0,
+    "new_actual_complete_branches": 5301874,
+    "nominal_rho_a_branches": 8493888,
+    "numeric_full_roundtrips": 0,
+    "ordinary_body_checks": 0,
+    "ordinary_full_checks": 0,
+    "ordinary_header_checks": 0,
+    "prior_negative_reuses": 0,
+    "s_zero_keys": 63878,
+    "unidentified_branches": 0,
+    "unsupported_branches": 3192014,
+    "valid_cut_zero_keys": 1924294
+  },
+  "displayed_outputs": 0,
+  "elapsed_seconds": 13.74913215637207,
+  "forced_trajectories": 13612,
+  "generated_outputs": 0,
+  "generated_pins": {
+    "BRANCH_STATUS_SU.bin.gz": {
+      "stored": {
+        "bytes": 5236117,
+        "sha256": "4c767341cab17c963f1cdca3f443156bc3942d4048c03f7df08deb8b1bed8cf7"
+      },
+      "uncompressed_bytes": 15905622,
+      "uncompressed_sha256": "c28106aef79417a1d5f96a0f3170a5af5b74f409b4c6c10dde8d3078eec32414"
+    },
+    "FORCED_CUTS.bin.gz": {
+      "stored": {
+        "bytes": 208414,
+        "sha256": "dbbc4b64a9875379785301827bf305ddd59bb23d17c446ccf6bc2bbf95fad209"
+      },
+      "uncompressed_bytes": 299464,
+      "uncompressed_sha256": "27c6042bcb4ee13ba641072e935212faa821e817a271dc7f83d55c95447e50be"
+    },
+    "OUTPUTS.json.gz": {
+      "stored": {
+        "bytes": 23,
+        "sha256": "858ce9c035384bc4f31d7895b470bc72809b733274d960eabeca130df6c3bb1a"
+      },
+      "uncompressed_bytes": 3,
+      "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  },
+  "limitations": "exact initial rotations/fixed-scaled-inverse leaf/small alphabets312-source/frame only; no general deck exclusion",
+  "mechanism_novelty": false,
+  "packed_records": 5301874,
+  "read_outputs": 0,
+  "source_pin": {
+    "bytes": 32871,
+    "sha256": "4534ad6a1e3f73d51877f8a89ab166e629cdf43528c87d69140220477178f0fb"
+  },
+  "status": "NOTHING",
+  "unique_complete_keys": 0
+}

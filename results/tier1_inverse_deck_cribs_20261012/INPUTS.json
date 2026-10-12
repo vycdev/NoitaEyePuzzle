@@ -1,0 +1,111 @@
+{
+  "all_nine_previously_exposed": true,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "canonical_expected_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 0,
+  "context_pins": {
+    "AGENTS.md": {
+      "bytes": 12224,
+      "sha256": "5c3fd3f1ff7da0ccb031bf755f44f249e2af242cc4c8758db327d27ec71f7135"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 472368,
+      "sha256": "c081e7de7a04b01b7cbcbd9ed8f54587fe79964bd751e9ad11d940204936efb1"
+    },
+    "notes/INVERSE_DECK_CRIB_PLAN_20261012.md": {
+      "bytes": 3752,
+      "sha256": "2bc18342090a9681074051020938500e88d0c86b6647fe089b2e70bd0de21eef"
+    },
+    "notes/LETTER_POWER_DECK_PLAN_20261012.md": {
+      "bytes": 3391,
+      "sha256": "fcc1cd81c0ec1e499ec5b77c79ac72566bbdbb4b7ccf3caa37a7742166a7d5b1"
+    },
+    "notes/LUMIKKI_ACTION_DECK_PLAN_20261012.md": {
+      "bytes": 4468,
+      "sha256": "be7b445e494aeec5b5553bc0fca44a6bb45f1eb4d17833a4ef70bcb4e693c1c6"
+    },
+    "notes/ROTATION_SHUFFLE_ABA.md": {
+      "bytes": 3585,
+      "sha256": "c817eaccdbbaeed65f642f24a402957dd55bd3ef927647853bf747f1bce1fae7"
+    },
+    "notes/SMALL_ALPHABET_DECK_PLAN_20261012.md": {
+      "bytes": 8206,
+      "sha256": "deac0d1baf48c8aba800f0c82a239d4809b2a407a69c3a452864ec71964f0a43"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 22775,
+      "sha256": "823b0a6b0a9456db3a224ac4ad80e95790daba222460cd6068092b3bf0c0680a"
+    }
+  },
+  "context_snapshot_pin": {
+    "stored": {
+      "bytes": 469898,
+      "sha256": "81b1ada688af31f2bd81ed4360b86bc97e1ad4c2bda131d922f47f170c1f9f6e"
+    },
+    "uncompressed_bytes": 1466219,
+    "uncompressed_sha256": "061e31b81eb47d1c28a39f29f93d214183103977a9aeff2add651edfc4ab04ee"
+  },
+  "dependencies": "Python standard library; no random seed",
+  "mutable_progress_policy": "provenance only; source/settings/packet/AGENTS/SOLVE remain guarded",
+  "packet_pins": {
+    "ALPHABETS.json": {
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    "COMPACT_PREFIXES.json": {
+      "bytes": 400837,
+      "sha256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    "INPUTS.json": {
+      "bytes": 4745,
+      "sha256": "731485d2e436efc8cb771fef48676af5d8b218d30c2862caa315278387c841d2"
+    },
+    "MANIFEST.json": {
+      "bytes": 2987,
+      "sha256": "7258a9c096718579ab1bc8e70fab3ac1a27b9a4f532f9532ce76c34b712212a2"
+    },
+    "RESULT.json": {
+      "bytes": 6146,
+      "sha256": "50a571e7a8e1b816398a7fef9f6deeb291e5b93df09c29a40dd30c023b16074e"
+    }
+  },
+  "packet_ref": "results/grimm_small_cribs_20261012/",
+  "settings": {
+    "action": "T_p(i)=J(a*i+s*p+u); right-compose then emit0",
+    "actual_cap_seconds": 3600,
+    "context": "source/settings/packet/AGENTS/SOLVE hold; progress context is provenance",
+    "credit": "group compatibility is not independent confirmation; numeric replay is not ordinary plaintext",
+    "crib": "for each(rho,a), observedcard forces j=D^-1(c), b=J(j); update independent of plaintext",
+    "derive": "first two distinct canonical p ranks determine s,u; whole crib and valid-letter guards",
+    "framing": "c0 opaque; c1 event0/common reset; header15 text carries; no body reset",
+    "gap": "constant letters are UNIDENTIFIED unless forced b is inconsistent; never fill slope",
+    "initial_deck": "D0(i)=i+rho; rho0..82; no fitted master permutation",
+    "inverse": "p=(J(D^-1(c))-u)/s mod83; action inverse=(J(x)-b_p)/a",
+    "key": "a,s nonzero; rho,a,s,u inF83; b_p=s*p+u nonzero for all valid letters",
+    "no_repeat": "T_p(0)=J(b_p) nonzero for valid letters; only between text emissions",
+    "numeric_extension": "outsideN is INVALID; SAME action on numerical0..82 for diagnostic state/replay",
+    "old_mechanism": "E=D composed withJ; rotate byb_p then fixed scaled-inverse sigma_a(i)=aJ(i)",
+    "overlap": "old337 menu has no fieldJ/scaled-aJ; no old negative reuse or mechanism novelty claim",
+    "total_inverse": "J(0)=0; J(x)=x^-1 otherwise; no infinity/padding/drop"
+  },
+  "source_pin": {
+    "bytes": 32871,
+    "sha256": "4534ad6a1e3f73d51877f8a89ab166e629cdf43528c87d69140220477178f0fb"
+  },
+  "strict_current_authority_files": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md"
+  ]
+}

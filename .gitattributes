@@ -35,3 +35,5 @@ results/tier1_finnish_quagmire_iii83_20261012/READING.json -text whitespace=blan
 # Keep the controlled small-deck sources' harmless terminal blank line byte-for-byte.
 scripts/tier1_small_affine_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 scripts/tier1_small_letter_power_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Preserve the executed inverse-deck source's harmless terminal blank line.
+scripts/tier1_inverse_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
