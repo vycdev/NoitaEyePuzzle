@@ -33,17 +33,19 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October12 current finite-phase checkpoint: six declared small-alphabet deck
-screens produced0completekeys/outputs over3806supported method/crib/inventory
-combinations; eight rank-four TONTTU cases remainUNKNOWN. Source312 preserves
-219old rows and adds93validated Finnish prose prefixes, eligibility779.
-All completed rules assumeD0(i)=i+rho,c0metadata,c1commonreset/header15carry.
-Next remove the affine cut-table restriction with direct arbitrary injective
-per-letter cuts under swap/pull3 and rotate/pull3. Ciphertext-forced trajectories
-preserve state across unknown-letter gaps. A24/20crib cannot identify27..34
-entries; no filling or fullkey claims. Necessary support bounds and actual
-crib checks have separate counts. Exact scopes/receipts remaininIDEAS.
-Deadline/conditionalpause unchanged; no arbitrary initial-deck exclusion.
+October12 current finite-phase checkpoint: eight small-alphabet action screens
+completed. Six crib screens over3806supported method/crib/inventory pairs
+produced0keys/outputs; eight rank-four TONTTU cases remainUNKNOWN. Two broader
+arbitrary-cut screens require82actions at every ordered initialrotation under
+swap/pull3 or rotate/pull3, precluding all27..34letter inventories before any
+cribcheck. Source312/779 remainsunchanged. No generalinitialdeck exclusion.
+Next, remove the ordered initialdeck: compile crib position trajectories,
+match exact equality patterns for ANY83-card D0, and join both opening maps
+under one common state/cutkey. This retains fixedpull3 and affine lettercuts;
+exact scaling gauge reduces40411normalizedclasses. Missing initial
+cards remain unknown; stop decoding before their state update. No fitted
+solver, unknownslot filling or shortcribcomplete-key claim. Exact scopes and
+receipts inIDEAS. Deadline/conditionalpause unchanged.
 
 # Historical goal and steering record
 

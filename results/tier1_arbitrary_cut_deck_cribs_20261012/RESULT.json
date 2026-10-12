@@ -1,0 +1,131 @@
+{
+  "schema": "arbitrary_cut_result_v1",
+  "status": "NOTHING",
+  "launch_utc": "2026-10-12T20:37:07.024035+00:00",
+  "finished_utc": "2026-10-12T20:37:08.904546+00:00",
+  "elapsed_seconds": 1.875,
+  "counts": {
+    "source_hypotheses": 312,
+    "nominal_source_pairs": 1248,
+    "supported_source_pairs": 779,
+    "unsupported_source_pairs": 469,
+    "supported_crib_branch_opportunities": 64657,
+    "unsupported_source_branch_opportunities": 38927,
+    "full_trajectory_branches_planned": 83,
+    "full_trajectory_branches_completed": 83,
+    "full_trajectory_forced_text_events": 85241,
+    "full_trajectory_zero_branches": 1,
+    "actual_crib_branches_checked": 0,
+    "whole_crib_derived_events": 0,
+    "group_member_constraint_events": 0,
+    "partial_compatible_crib_branches": 0,
+    "unique_partial_maps": 0,
+    "complete_keys": 0,
+    "allnine_partial_outputs": 0,
+    "ordinary_full_text_checks": 0,
+    "ordinary_header_body_carry_checks": 0,
+    "numeric_wire_replays": 0,
+    "read_outputs": 0,
+    "canonical_accesses": 1,
+    "UNKNOWN_CAP_SUPPORTED_OPPORTUNITIES": 0,
+    "full_support_precluded_crib_opportunities_not_executed": 64657,
+    "full_trajectory_unknown_rhos": 0,
+    "UNKNOWN_CAP_PARTIAL_OUTPUTS": 0
+  },
+  "source": {
+    "bytes": 51868,
+    "sha256": "d7e6740dcc1c4882a0c4597d262e3650f031fc8cd852edeab0791a6809d4c2b8",
+    "path": "scripts/tier1_arbitrary_cut_deck_cribs.py"
+  },
+  "canonical_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "path": "data/derived/messages.json"
+  },
+  "assumptions": {
+    "schema": "arbitrary_cut_model_v1",
+    "deck_size": 83,
+    "initial_decks": "D0[i]=(i+rho)%83 for every rho0..82",
+    "inventories": [
+      {
+        "id": "EN27",
+        "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+        "size": 27
+      },
+      {
+        "id": "FI30",
+        "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+        "size": 30
+      },
+      {
+        "id": "EN31",
+        "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+        "size": 31
+      },
+      {
+        "id": "FI34",
+        "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?",
+        "size": 34
+      }
+    ],
+    "letter_action": "fixed injective character->cut in1..82; no affine/rank formula",
+    "forward": "emitD[cut]; swapD[0]/D[cut]; newD[i]=work[3*i%83]",
+    "inverse": "observed card forces cut=D.index(card); update independent of plaintext",
+    "framing": {
+      "c0": "opaque metadata",
+      "first_text": "c1/event0",
+      "reset": "common before c1",
+      "header_events": 15,
+      "body_reset": false
+    },
+    "groups": {
+      "G24": {
+        "capacity": 24,
+        "members": [
+          "east1",
+          "west1",
+          "east2"
+        ],
+        "canonical_start": 1
+      },
+      "G20": {
+        "capacity": 20,
+        "members": [
+          "east4",
+          "west4",
+          "east5"
+        ],
+        "canonical_start": 1
+      }
+    },
+    "full_support": "allnine nonzero cuts union<=inventory size; checked before crib branches",
+    "crib": "stationary repeat constraints and injective distinct-letter constraints",
+    "unknown": "stable ?CUTnn gaps; exact forced state continues; entries never filled",
+    "classification": "actual compatible maps PARTIAL_UNKNOWN; complete keys impossible from24/20",
+    "ordinary_reencryption": "only completely identified text; unused letter entries may remain unknown",
+    "wire_replay": "numeric forced-cut replay, separate from ordinary plaintext reencryption",
+    "counts": "83 full trajectories separate from source eligibility and actual crib checks",
+    "partial_outputs": "allnine/header/body; handoff for human reading; no automatic language score",
+    "caps": {
+      "seconds": 3600,
+      "deadline_UTC": "2026-10-14T18:45:18+00:00",
+      "capped": "UNKNOWN"
+    },
+    "no_fitting": "no initial-deck fit, unconstrained cut completion, language score or nonlinear search",
+    "novelty": "unrestricted-cut leaf of old fixed-hold model; no new mechanism claim",
+    "prior": "screen02 affine cuts subset; <=24 and single82cycle bounds do not close this slice"
+  },
+  "source_unchanged_after_controls_and_access": true,
+  "support_minimum": 82,
+  "support_maximum": 82,
+  "partial_maps_reference": "generated/PARTIAL_MAPS.json.gz",
+  "outputs_reference": "generated/PARTIAL_OUTPUTS.jsonl.gz",
+  "limits": [
+    "Only all83 ordered initial rotations and literal common pull3;no arbitrary initial deck exclusion.",
+    "Allnine c1text/commonreset/header15carry/c0opaque;other framing remains outside scope.",
+    "Support excess closes all injective cut tables at that rho/inventory,not general GAK/XGAK.",
+    "Compatible cut maps remain partial;unused actions and unknown used cuts are never filled.",
+    "No automatic language/readability,blindness,new source-choice or independent evidence claim.",
+    "Wire replay is not ordinary full plaintext reencryption;all candidate outputs need actual reading."
+  ]
+}

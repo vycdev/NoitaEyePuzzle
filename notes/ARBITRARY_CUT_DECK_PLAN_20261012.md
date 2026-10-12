@@ -1,6 +1,6 @@
 # Direct per-letter cut propagation
 
-Status: selected Tier1 screen07; no actual input tested yet.
+Status: COMPLETED NOTHING; all83 initialrotations require82cuts,0cribchecks.
 Hard deadline2026-10-14 18:45:18UTC remains unchanged.
 
 Use83 cards, canonical small EN27/FI30/EN31/FI34 membership and a fixed

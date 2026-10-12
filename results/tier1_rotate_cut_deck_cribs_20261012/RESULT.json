@@ -1,0 +1,68 @@
+{
+  "schema": "rotate_cut_result_v1",
+  "status": "NOTHING",
+  "source": {
+    "path": "scripts/tier1_rotate_cut_deck_cribs.py",
+    "bytes": 31350,
+    "raw_SHA256": "f43e55d38ffe30cd226418e3edb67f61fb554f9222a599a72daf6d0ff299c0de",
+    "ASCII": true,
+    "LF": true,
+    "AST_SHA256": "ab050403bd8aa2f8d16306f1bddbf76a6cca5b2b19e3a3c1ff9bbc808814f0ce"
+  },
+  "source_unchanged_after_final_controls_access": true,
+  "canonical_pin": {
+    "bytes": 834847,
+    "raw_SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "counts": {
+    "literal_closedform_event_checks": 85241,
+    "forced_message_trajectories": 747,
+    "model_rho_inventory_support_checks": 332,
+    "model_support_EXCESS_SUPPORT": 328,
+    "model_support_ZERO_CUT": 4,
+    "nominal_crib_rho_branches": 103584,
+    "INELIGIBLE_UNSUPPORTED": 38927,
+    "SUPPORT_PRECLUDED": 64657,
+    "UNKNOWN_CAP": 0,
+    "CRIB_CONTRADICTION": 0,
+    "PARTIAL_COMPATIBLE": 0,
+    "actual_crib_checks": 0,
+    "model_support_PASS": 0,
+    "ordinary_full_checks": 0,
+    "ordinary_header_checks": 0,
+    "ordinary_body_checks": 0,
+    "ordinary_identified_run_checks": 0,
+    "partial_message_outputs": 0,
+    "identified_output_slots": 0,
+    "gap_output_slots": 0,
+    "unique_compatible_partial_maps": 0,
+    "complete_keys": 0,
+    "reading_credit": 0,
+    "canonical_accesses": 1,
+    "prior_negative_reuses": 0,
+    "candidate_numeric_replays": 0
+  },
+  "interior_union_size": 82,
+  "partial_map_reference": "generated/PARTIAL_MAPS.json",
+  "output_reference": "generated/OUTPUTS.json",
+  "support_reference": "generated/SUPPORT.json",
+  "scope_limits": [
+    "Old fixed ASCII cut-book exclusions are not transferred.",
+    "No free initial deck, fitted shuffle/table completion or language score.",
+    "A24/20 crib cannot identify27..34 cuts; compatible keys are PARTIAL/UNKNOWN.",
+    "Unmapped cuts remain stable gaps; ciphertext maintains exact state.",
+    "Numeric forced-cut replay is distinct from ordinary identified-text checks.",
+    "Necessary support preclusions are separate from actual crib checks.",
+    "All9 historically exposed; no fresh/blind or general-GAK claim."
+  ],
+  "reading": {
+    "read_partial_maps": 0,
+    "unread_partial_maps": 0,
+    "coherent_maps": 0
+  },
+  "elapsed_seconds": 2.5,
+  "regeneration": [
+    "python scripts/tier1_rotate_cut_deck_cribs.py --root . --input-root results/tier1_rotate_cut_deck_cribs_20261012/generated/inputs --out results/tier1_rotate_cut_deck_cribs_20261012_fresh --stage prepare",
+    "python scripts/tier1_rotate_cut_deck_cribs.py --root . --input-root results/tier1_rotate_cut_deck_cribs_20261012/generated/inputs --out results/tier1_rotate_cut_deck_cribs_20261012_fresh --stage run --approval ROOT_APPROVED"
+  ]
+}

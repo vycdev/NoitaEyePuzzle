@@ -7,26 +7,28 @@ contains the daily five-line summary, complete assumptions, results and backlog.
 
 ## Current search
 
-The [two-day phase](notes/SOLVE_GOAL.md) treats83 as deck size and uses small
-Finnish29+SPACE or English26+SPACE plaintext inventories, optionally fixed
-punctuation. Derive per-letter deck/GAK/XGAK actions from shared openings,
-check every group member and read continuations. The window ends
-**October14,2026 at18:45:18UTC**; without readable text, summarize and pause
-until new direction. Initial states/markers and underidentified actions remain
-explicit. The14-membership/30-order83-plaintext catalog and its49 screens
-are historical and supply no validated developer plaintext inventory.
+The [two-day phase](notes/SOLVE_GOAL.md) treats 83 as the deck size. Plaintext
+uses 29 Finnish letters or 26 English letters, plus a space and optional fixed
+punctuation. Derive letter actions from the shared openings, check every group
+member and read continuations. The window ends **October 14, 2026 at 18:45:18 UTC**;
+without readable text, summarize and pause until new direction. The previous
+83-character catalog and its 49 screens remain historical; no developer's
+83-character plaintext inventory was identified.
 
 The [deck plan](notes/SMALL_ALPHABET_DECK_PLAN_20261012.md) declares initial
-states, letter actions and framing. Shared24/20 runs start atc1 and include
-15header events; body-only overlaps are9/5. The [combined source packet](results/grimm_small_cribs_20261012/RESULT.json)
-contains312 unique opening hypotheses: Finnish titles/prose/Kalevala, sourced
-lore and labeled guesses. Four fixed small inventories give779eligible pairs.
-Six declared action rules produced **0 complete keys or outputs**; eight
-short cases remain underidentified. All assumed an ordered initial deck.
-Next: arbitrary per-letter cuts in [swap](notes/ARBITRARY_CUT_DECK_PLAN_20261012.md)
-and [rotate](notes/ROTATE_CUT_DECK_PLAN_20261012.md) models, retaining unknown
-letters as gaps. These tests cannot exclude general keyed initial decks.
-An imposed crib is compatibility; readable uncribbed text supplies evidence.
+states, actions and framing. Shared runs of 24/20 symbols start at c1 and
+include 15 header events; body overlaps are 9/5. The [combined source packet](results/grimm_small_cribs_20261012/RESULT.json)
+contains 312 opening hypotheses: Finnish titles, prose and Kalevala, sourced
+lore and labeled guesses. Four fixed small inventories give 779 eligible pairs.
+Eight action screens have produced **0 complete keys or outputs**; eight
+short cases remain underidentified. Two unrestricted cut-table checks require
+82 actions under the ordered-deck assumption, precluding the small inventories
+before crib testing. The [active test](notes/ARBITRARY_INITIAL_DECK_PLAN_20261012.md)
+allows any initial card permutation and checks exact crib patterns and joint
+opening constraints. Missing cards remain unknown. It retains a fixed shuffle
+and affine letter cuts; general GAK/XGAK remains open.
+
+An imposed crib is compatibility; readable text beyond it supplies evidence.
 
 The retired catalog phase completed 49 screens without coherent decryption.
 Its 2,052 full predictions, 3,240 conditional bodies and 522 partial strings

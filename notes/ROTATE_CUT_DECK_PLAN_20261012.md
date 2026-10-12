@@ -1,6 +1,6 @@
 # Direct cuts in a rotate/pull3 GAK
 
-Status: selected Tier1 screen08; no actual input tested yet.
+Status: COMPLETED NOTHING; interior support82, all332supportbranches fail,0cribchecks.
 Hard deadline2026-10-14 18:45:18UTC remains unchanged.
 
 Small plaintext inventory is exactEN27/FI30/EN31/FI34, with fixed injective

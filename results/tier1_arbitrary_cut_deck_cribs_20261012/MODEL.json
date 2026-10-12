@@ -1,0 +1,73 @@
+{
+  "schema": "arbitrary_cut_model_v1",
+  "deck_size": 83,
+  "initial_decks": "D0[i]=(i+rho)%83 for every rho0..82",
+  "inventories": [
+    {
+      "id": "EN27",
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "size": 27
+    },
+    {
+      "id": "FI30",
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+      "size": 30
+    },
+    {
+      "id": "EN31",
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+      "size": 31
+    },
+    {
+      "id": "FI34",
+      "characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?",
+      "size": 34
+    }
+  ],
+  "letter_action": "fixed injective character->cut in1..82; no affine/rank formula",
+  "forward": "emitD[cut]; swapD[0]/D[cut]; newD[i]=work[3*i%83]",
+  "inverse": "observed card forces cut=D.index(card); update independent of plaintext",
+  "framing": {
+    "c0": "opaque metadata",
+    "first_text": "c1/event0",
+    "reset": "common before c1",
+    "header_events": 15,
+    "body_reset": false
+  },
+  "groups": {
+    "G24": {
+      "capacity": 24,
+      "members": [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      "canonical_start": 1
+    },
+    "G20": {
+      "capacity": 20,
+      "members": [
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "canonical_start": 1
+    }
+  },
+  "full_support": "allnine nonzero cuts union<=inventory size; checked before crib branches",
+  "crib": "stationary repeat constraints and injective distinct-letter constraints",
+  "unknown": "stable ?CUTnn gaps; exact forced state continues; entries never filled",
+  "classification": "actual compatible maps PARTIAL_UNKNOWN; complete keys impossible from24/20",
+  "ordinary_reencryption": "only completely identified text; unused letter entries may remain unknown",
+  "wire_replay": "numeric forced-cut replay, separate from ordinary plaintext reencryption",
+  "counts": "83 full trajectories separate from source eligibility and actual crib checks",
+  "partial_outputs": "allnine/header/body; handoff for human reading; no automatic language score",
+  "caps": {
+    "seconds": 3600,
+    "deadline_UTC": "2026-10-14T18:45:18+00:00",
+    "capped": "UNKNOWN"
+  },
+  "no_fitting": "no initial-deck fit, unconstrained cut completion, language score or nonlinear search",
+  "novelty": "unrestricted-cut leaf of old fixed-hold model; no new mechanism claim",
+  "prior": "screen02 affine cuts subset; <=24 and single82cycle bounds do not close this slice"
+}

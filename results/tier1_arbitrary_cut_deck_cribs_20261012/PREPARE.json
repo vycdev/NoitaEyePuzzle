@@ -1,0 +1,46 @@
+{
+  "schema": "arbitrary_cut_prepare_v1",
+  "status": "READY_FOR_ROOT_LAUNCH",
+  "finished_utc": "2026-10-12T20:35:00.699292+00:00",
+  "source": {
+    "bytes": 51868,
+    "sha256": "d7e6740dcc1c4882a0c4597d262e3650f031fc8cd852edeab0791a6809d4c2b8",
+    "path": "scripts/tier1_arbitrary_cut_deck_cribs.py"
+  },
+  "controls_pin": {
+    "bytes": 5900,
+    "sha256": "bb5e8a182b1e36eee9de3391caff55fdddde20e83b2c7a39cc934d4dbcbd1cfd",
+    "path": "CONTROLS.json"
+  },
+  "model_pin": {
+    "bytes": 2454,
+    "sha256": "2d27d8e6316e0cc3fb6a34a031cf6ea79273cb092a889e18528504df88968bfa",
+    "path": "MODEL.json"
+  },
+  "inputs_pin": {
+    "bytes": 3304,
+    "sha256": "b6c239dab452095960ea587eb507b21e727a329246d1fbed4b86fff1f58d0908",
+    "path": "INPUTS.json"
+  },
+  "source_validation": {
+    "hypotheses": 312,
+    "origins": 760,
+    "eligible": {
+      "FI30": 215,
+      "FI34": 272,
+      "EN27": 126,
+      "EN31": 166
+    },
+    "nominal_pairs": 1248,
+    "supported_pairs": 779,
+    "unsupported_pairs": 469
+  },
+  "full_trajectory_branches_planned": 83,
+  "supported_crib_branch_opportunities_only": 64657,
+  "unsupported_source_opportunities_zero_crib_checks": 38927,
+  "counts_are_plans_not_actual_execution": true,
+  "canonical_accesses": 0,
+  "complete_actual_short_crib_key_recovery_credit": 0,
+  "source_unchanged": true,
+  "root_launch_required": true
+}

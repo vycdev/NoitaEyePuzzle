@@ -1,8 +1,8 @@
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
-Tried: 6 deck-action screens, 3,806 supported method/crib/inventory combinations. The combined source packet has 312 opening hypotheses and 779 eligible combinations; source compilation earns no cipher credit.
-SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Each screen passed four exact synthetic key/fulltext checks before its single actual run. Historical readings earn no new credit.
-Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Free initial decks/actions were not searched; completed rules use restricted ordered initial decks. No login, download or external post.
-Next: direct arbitrary per-letter cuts in swap/pull3 and rotate/pull3 decks, preserving unknown actions as gaps. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
+Tried: 8 action screens: 6 crib screens over 3,806 supported combinations, plus 2 arbitrary-cut support checks. Each support check completed 83 full nine-message trajectories; both precluded all cribs before any crib check.
+SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Four known synthetic controls preceded each single actual run; partial-action controls earn no complete-key recovery credit.
+Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the initial deck; arbitrary initial permutations are now being tested without filling unknown cards. No login, download or external post.
+Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
 
@@ -108,7 +108,7 @@ in the common swap0j/pull3 deck. Expected: whole-corpus support<=inventorysize,
 a crib-compatible identified action table and coherent uncribbed partial text.
 Test: all83 ordered initial rotations, ciphertext-forced trajectories/support,
 then repeat/injective crib constraints and gap-preserving continuation reading.
-State IMPLEMENTATION,0actualtests. [Exact plan/owned paths/allowlist](ARBITRARY_CUT_DECK_PLAN_20261012.md).
+State COMPLETED NOTHING,82requiredcuts at everyrho;0actualcribchecks. [Exact plan/owned paths/allowlist](ARBITRARY_CUT_DECK_PLAN_20261012.md).
 A24/20 crib cannot identify all27..34entries: retainPARTIAL/UNKNOWN, neverfill
 missing actions. Excess support closes a whole cut-table branch at fixedrho,
 not arbitrary initial decks. Read-only preflight found no exact prior test.
@@ -126,10 +126,62 @@ Hypothesis: literal common deck rotation/shuffle and small action table explain
 shared openings. Expected: forced cut support<=N and compatible crib actions
 with coherent partial continuations. Test: independent closed-form/literal
 forced cuts; whole-nine support, then exact repeat/injectivity propagation.
-State IMPLEMENTATION,0actualtests. [Exact upfront plan/ownership/allowlist](ROTATE_CUT_DECK_PLAN_20261012.md).
+State COMPLETED NOTHING,82requiredinteriorcuts;0actualcribchecks. [Exact upfront plan/ownership/allowlist](ROTATE_CUT_DECK_PLAN_20261012.md).
 Old multiply3 menu used fixedASCII cuts and does not close this arbitrarycut
 leaf; source-only preflight found no prior>34support calculation. Ordered
 initial deck remains restrictive; actual24/20cribs are always incomplete.
+
+Selected07 COMPLETED NOTHING: unrestricted injective letter cuts in swap/pull3.
+[RESULT](../results/tier1_arbitrary_cut_deck_cribs_20261012/RESULT.json),
+[SUPPORT](../results/tier1_arbitrary_cut_deck_cribs_20261012/SUPPORT.json),
+[manifest](../results/tier1_arbitrary_cut_deck_cribs_20261012/MANIFEST.json),
+[root import](../results/tier1_arbitrary_cut_deck_cribs_20261012/IMPORT_RECEIPT.json).
+One actual1.875s at20:37:07UTC,83fullnine-message trajectories/85241events.
+EveryD0(i)=i+rho uses ALL82nonzero cuts, exceedingN27/30/31/34;rho66 also
+forcescut0 atc1. All332inventory/rho possibilities are precluded;64657eligible
+crib opportunities NOT EXECUTED. Zero cribchecks/maps/keys/outputs/reading/
+ordinarychecks/numericreplays/caps. Four fresh nonaffine knowncuttable partial
+controls compared48identified actions,774gaps and183762literalstatecells;
+separatecomplete-table control earns0actualshortcribcomplete-key credit.
+Root verified26raw/eightdecodedmanifestpins, source/snapshot/AST,83support
+rows and emptycribtrial/map/outputstreams;16generatedfiles ignored. Heldsource
+51868B/SHAd7e6740dcc1c4882a0c4597d262e3650f031fc8cd852edeab0791a6809d4c2b8.
+No root science rerun. This closes EVERY injective smallcuttable at these
+orderedrotations/commonreset/swap/pull3 assumptions; arbitraryD0 remainsopen.
+
+Selected08 COMPLETED NOTHING: unrestricted injective cuts in rotate/pull3.
+[RESULT](../results/tier1_rotate_cut_deck_cribs_20261012/RESULT.json),
+[ACCOUNTING](../results/tier1_rotate_cut_deck_cribs_20261012/ACCOUNTING.json),
+[manifest](../results/tier1_rotate_cut_deck_cribs_20261012/MANIFEST.json),
+[root import](../results/tier1_rotate_cut_deck_cribs_20261012/IMPORT_RECEIPT.json).
+One actual2.5s at20:37:49UTC;747resetstreams/85241literal-closedformevent
+checks. Everyinterior cut is3^-t*(y_t-y_(t-1)); independentofrho, its union
+is exactly1..82. All332inventory/rho supportchecks fail:328excess+4forcedzero
+(rho66). 64657eligible cribopportunities are PRECLUDED,0actualcribchecks.
+Zero compatiblemaps/keys/outputs/reading/ordinarychecks/numericreplay/caps.
+Four fresh nonaffine knowncuttable partialcontrols passed202continuation/state
+checks,332all83selectors,36boundaries and4separatefulltable encoder/inverses;
+actualshortcribcomplete-key credit0. Pre-control construction logging/quoting
+errors were corrected before controls/canonicalaccess; IMPLEMENTATION records
+those epochs. Sourceheld31350B/SHAf43e55d38ffe30cd226418e3edb67f61fb554f9222a599a72daf6d0ff299c0de.
+Root verified31raw/twodecodedmanifest entries,source/snapshot/AST,103584saved
+trialrows andemptyoutputs;24generatedfilesignored. No root science rerun.
+OldASCII-cut negatives were not transferred; arbitraryinitialD0 is untested
+by this orderedinitialdeck/fullheadercarry rule.
+
+Selected next09: initial deck is any83-card permutation, with affine lettercuts
+and fixed swap0j/pull3. Hypothesis: previous failures came from ordered D0.
+Expected: exact crib equality patterns permit a consistent partialD0, joint
+opening maps agree and identified continuation text reads coherently. Test:
+40,411 normalized source/v classes (exactscale gauge represents3,313,702
+cutparameter tuples), then sameinventory/v G24/G20 partialmap joins and
+known-card continuation until firstunknown card. State IMPLEMENTATION,
+0actualtests. [Exact upfront plan/ownership/allowlist](ARBITRARY_INITIAL_DECK_PLAN_20261012.md).
+No arbitrary initial cards are filled: jointcribs leave>=39slots unknown.
+Unknown card means STOP beforeupdate, unlike the ciphertext-forced state gaps
+in07/08. Read-only preflight math controls have0 implementation/actual credit.
+Old ordered-deck and fixedASCII-cut negatives do not transfer. No fitted
+unknown-key solver or recovery-gate completion is claimed.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared
