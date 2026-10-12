@@ -1,0 +1,2144 @@
+{
+  "schema": "small_plaintext_source_fields_v1",
+  "rules": {
+    "selection": "preselected219 exact(group,text):100 A14 titles,65 Finnish KOC,38 short SOC,16 generated GEN",
+    "inventories": "EN27 A..Z SPACE; FI30 A..Z U+00C5,U+00C4,U+00D6,SPACE; EN31/FI34 append literal.,!?",
+    "case": "NFC, whole-source uppercase, NFC before title/GEN min24/20 prefix; separate plaintext hypothesis, not recovered case",
+    "title_presentation": "A14-normalized title records: enumeration removed, wrapped lines joined with SPACE,NFC,one presentation terminal full stop removed historically; not verbatim TOC; convention not reapplied",
+    "KOC": "reuse existing exact whole-line-uppercase group text; explicit Finnish/PG7000 origins and all prior source-case aliases retained; no full book/generated origin file read",
+    "SOC": "only existing13/17/19-character source windows, uppercase without expansion; no invented20/24-character continuation",
+    "GEN": "eight guessed greeting/lore full fields plus lower/sentence-case origin aliases; G03/G04 full lengths22/21 retained before declared prefix",
+    "shorts": "TONTTU6/LUMIKKI7 retained for bothgroups without padding; identified action/key sufficiency belongs to downstream model",
+    "repair": "no punctuation deletion,accent folding,space cleanup,placeholder interpretation,source substitution,padding or output-selected membership",
+    "dedup": "exact(group,text) after declared case/prefix; every source/case alias retained; equal texts across groups remain distinct hypotheses",
+    "geometry": "c1..24/c1..20 include15 header events; c0 differs; compiler chooses no marker/deck/action/update/reset rule",
+    "provenance": "no source/edition authenticated as developer choice or Eye plaintext; SOC wording current/unverified-October; GEN generated guesses",
+    "credit": "source-only eligibility; zero Eye,cipher,key,decoder,reading,new-P83-alphabet or SIGNAL credit",
+    "scope": "deadline2026-10-14 18:45:18UTC; old83-plaintext catalog historical; no canonical/private/truth/scratch/web/download/imported-old-code access"
+  },
+  "fields": {
+    "titles": [
+      {
+        "ordinal": 1,
+        "input_record": {
+          "ordinal": 1,
+          "title": "Sammakko-kuningas ja Rauta-Heikki"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Sammakko-kuningas ja Rauta-Heikki",
+            "length": 33,
+            "UTF8_sha256": "c3d42d7d6fcf8dfb0058e0aa814b68f16caf4f7207117ccf98842e60a60a5e36"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "SAMMAKKO-KUNINGAS JA RAUTA-HEIKKI",
+            "length": 33,
+            "UTF8_sha256": "dce4b55e15103d2d0bf3309a2154b4eb28df62f8d7370e6557bdc3fb837908c7"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "input_record": {
+          "ordinal": 2,
+          "title": "Maarian-lapsi"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Maarian-lapsi",
+            "length": 13,
+            "UTF8_sha256": "00627ad79a7e9b76d41805662075a91aa2bba401b884738236359642d0ffe8d4"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "MAARIAN-LAPSI",
+            "length": 13,
+            "UTF8_sha256": "05753dd5a9087b54aa2c1c83f011e39f51aa135f73bf86e05db404007acd9e77"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "input_record": {
+          "ordinal": 3,
+          "title": "Satu eräästä nuorukaisesta, joka pelkäämisen konstia oppiaksensa läksi mailman markkinoille"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Satu eräästä nuorukaisesta, joka pelkäämisen konstia oppiaksensa läksi mailman markkinoille",
+            "length": 91,
+            "UTF8_sha256": "5c8f7f612d8fe28a195ba832b9f65532dfb15fd63ad694a81e001b553f565609"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "SATU ERÄÄSTÄ NUORUKAISESTA, JOKA PELKÄÄMISEN KONSTIA OPPIAKSENSA LÄKSI MAILMAN MARKKINOILLE",
+            "length": 91,
+            "UTF8_sha256": "535b6c20de69ac625f924f79a57806d10370552e59cf990609923241b3834cff"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "input_record": {
+          "ordinal": 4,
+          "title": "Susi ja seitsemän pikku kiloa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Susi ja seitsemän pikku kiloa",
+            "length": 29,
+            "UTF8_sha256": "036bd13a528feb7513e65160af148381866311a42ab3699f889b9bf2dfe50c1a"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "SUSI JA SEITSEMÄN PIKKU KILOA",
+            "length": 29,
+            "UTF8_sha256": "efcc125490b050fc3541184615e54b140ab7db155d26639dd401589b1612f621"
+          }
+        }
+      },
+      {
+        "ordinal": 5,
+        "input_record": {
+          "ordinal": 5,
+          "title": "Uskollinen Johannes"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Uskollinen Johannes",
+            "length": 19,
+            "UTF8_sha256": "3bb3a0b80398e69f5de795cfa6181a2fd53a69cf06be9e503f198d62a83e4d79"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "USKOLLINEN JOHANNES",
+            "length": 19,
+            "UTF8_sha256": "b6880a9d81b090828a00e3653f29c4db8490dcd76bc7ca71ff681eafb46aca94"
+          }
+        }
+      },
+      {
+        "ordinal": 6,
+        "input_record": {
+          "ordinal": 6,
+          "title": "Hyvä kauppa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Hyvä kauppa",
+            "length": 11,
+            "UTF8_sha256": "8793a55cef1587ea62a998bc239c321be7f6dd6a29f22ce3328c7830029628f7"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "HYVÄ KAUPPA",
+            "length": 11,
+            "UTF8_sha256": "3a85314ece91599f293ca41967d85d39b675c621405e82fa737f83bf06c1e261"
+          }
+        }
+      },
+      {
+        "ordinal": 7,
+        "input_record": {
+          "ordinal": 7,
+          "title": "Kaksitoista veljestä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kaksitoista veljestä",
+            "length": 20,
+            "UTF8_sha256": "de9e6a3106f225a7b12d4b1e6ddcebcbe8b539186ec9dde50366a8aec9add9f3"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KAKSITOISTA VELJESTÄ",
+            "length": 20,
+            "UTF8_sha256": "cdf9abca43fee044f643e122fcfbbfd061845fa8a75ae93e83bb32a4dad6f9b5"
+          }
+        }
+      },
+      {
+        "ordinal": 8,
+        "input_record": {
+          "ordinal": 8,
+          "title": "Roisto-väki"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Roisto-väki",
+            "length": 11,
+            "UTF8_sha256": "611cbaaf4eb2570a61deea9fc2661b27ae10f797e6709f8bfe597f566b587b0b"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "ROISTO-VÄKI",
+            "length": 11,
+            "UTF8_sha256": "90b63f8d78ef543b60071fae78e83b217b8d00ecb8849e02791beeea48cc58be"
+          }
+        }
+      },
+      {
+        "ordinal": 9,
+        "input_record": {
+          "ordinal": 9,
+          "title": "Pikku veli ja pikku sisar"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Pikku veli ja pikku sisar",
+            "length": 25,
+            "UTF8_sha256": "61881b986b308a225315afabf3f60a03995615314c20b749a43155797b4f8be0"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "PIKKU VELI JA PIKKU SISAR",
+            "length": 25,
+            "UTF8_sha256": "f934ed2be55b881961f7335ea15b4010ee1af00a7db5861d8fea2f5e6305731e"
+          }
+        }
+      },
+      {
+        "ordinal": 10,
+        "input_record": {
+          "ordinal": 10,
+          "title": "Kolme pikku miestä metsässä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kolme pikku miestä metsässä",
+            "length": 27,
+            "UTF8_sha256": "1d26be4edacf0ea9e6220abdcf166a8698d50317a721d85abd28eb6cf8718841"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KOLME PIKKU MIESTÄ METSÄSSÄ",
+            "length": 27,
+            "UTF8_sha256": "8db0e816075189deda4dda9fbca5162262853322b092766acc87f8c2ee53d1e7"
+          }
+        }
+      },
+      {
+        "ordinal": 11,
+        "input_record": {
+          "ordinal": 11,
+          "title": "Kolme kehrääjä-akkaa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kolme kehrääjä-akkaa",
+            "length": 20,
+            "UTF8_sha256": "eca85eaee3e4c9480386090f0d69e8e4c94c2949ffa059f7b4649f958f2b375f"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KOLME KEHRÄÄJÄ-AKKAA",
+            "length": 20,
+            "UTF8_sha256": "afa86bae3bb84ebaffcbb0fc39471aafc8d354cfc3b476be7949bf2d0c4c281c"
+          }
+        }
+      },
+      {
+        "ordinal": 12,
+        "input_record": {
+          "ordinal": 12,
+          "title": "Hannu ja Maiju"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Hannu ja Maiju",
+            "length": 14,
+            "UTF8_sha256": "7d243b027ae34df3f6668434c23fb9bcd4daeff981908a58ae16e937e41c2cb4"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "HANNU JA MAIJU",
+            "length": 14,
+            "UTF8_sha256": "818e0bd6beccad23add2269f940596045de05aa98fcbf562b66b3e3d15ad0ec0"
+          }
+        }
+      },
+      {
+        "ordinal": 13,
+        "input_record": {
+          "ordinal": 13,
+          "title": "Kalastajasta ja hänen vaimostansa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kalastajasta ja hänen vaimostansa",
+            "length": 33,
+            "UTF8_sha256": "ac1b7a61896101050c1f32217509c0dba82b4d3cf8e900a897e695ffae0bbd18"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KALASTAJASTA JA HÄNEN VAIMOSTANSA",
+            "length": 33,
+            "UTF8_sha256": "cf382755f6c031a0f26ee4edb2b4e2b2cfa3ba1467f2f040e99b498fce3bf42b"
+          }
+        }
+      },
+      {
+        "ordinal": 14,
+        "input_record": {
+          "ordinal": 14,
+          "title": "Tuhkapöpö"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Tuhkapöpö",
+            "length": 9,
+            "UTF8_sha256": "28fd992dbaaee8dcb6c8eb6d4b3c59d17039856337ecbe4c81a5d7af88a270c7"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "TUHKAPÖPÖ",
+            "length": 9,
+            "UTF8_sha256": "f627839279588ebfca2646cd43aab24ce22967d2a30c8fc4d86b06913c17eef9"
+          }
+        }
+      },
+      {
+        "ordinal": 15,
+        "input_record": {
+          "ordinal": 15,
+          "title": "Holle Rouva"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Holle Rouva",
+            "length": 11,
+            "UTF8_sha256": "db89e51b920b6dbb7bacdf763d7d21d44627d968fc0bab4760d45a2874e28929"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "HOLLE ROUVA",
+            "length": 11,
+            "UTF8_sha256": "18ac319b75872730737447144d50c31297fb6b539cc9a7c0c18ac79d1f8c22d6"
+          }
+        }
+      },
+      {
+        "ordinal": 16,
+        "input_record": {
+          "ordinal": 16,
+          "title": "Seitsemästä kaarneesta"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Seitsemästä kaarneesta",
+            "length": 22,
+            "UTF8_sha256": "802a7b603281815640eec8502705b42a2206ca8a973b16da10e73b8bc7e16293"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "SEITSEMÄSTÄ KAARNEESTA",
+            "length": 22,
+            "UTF8_sha256": "7cfbab26530b8796beaa94c91a4c4969bcfb4dd2188a6e6a28a70a710b013216"
+          }
+        }
+      },
+      {
+        "ordinal": 17,
+        "input_record": {
+          "ordinal": 17,
+          "title": "Pikku Punakerttu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Pikku Punakerttu",
+            "length": 16,
+            "UTF8_sha256": "6d8051727b3f5bac9ecd028e32b04ea1c54f4fcdc54c966dce8283ff61eb581e"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "PIKKU PUNAKERTTU",
+            "length": 16,
+            "UTF8_sha256": "0bede931e7c3afc74bd291b0cb76d956bb36a841e90a69a866ece08d2002e935"
+          }
+        }
+      },
+      {
+        "ordinal": 18,
+        "input_record": {
+          "ordinal": 18,
+          "title": "Bremiläiset kaupungin-musikantit"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Bremiläiset kaupungin-musikantit",
+            "length": 32,
+            "UTF8_sha256": "c7ca01028f3aaef6374f60575b4c6ede5bc2368357c63f9ec0dd2f5585e3cc5f"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "BREMILÄISET KAUPUNGIN-MUSIKANTIT",
+            "length": 32,
+            "UTF8_sha256": "a1662a0b0e16ad3be780870ccf84e9d9cd0924fb6e8eeee25b025533fccec2aa"
+          }
+        }
+      },
+      {
+        "ordinal": 19,
+        "input_record": {
+          "ordinal": 19,
+          "title": "Viisas Elsa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Viisas Elsa",
+            "length": 11,
+            "UTF8_sha256": "a2b8c7ececc0e308bf9b1abd8d3061b9c885b986edb3e1c7609b30647112e93e"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "VIISAS ELSA",
+            "length": 11,
+            "UTF8_sha256": "25f9be15fedec78db159761b21d6198e3756c461dccfcb8340f9bb60ccc2996e"
+          }
+        }
+      },
+      {
+        "ordinal": 20,
+        "input_record": {
+          "ordinal": 20,
+          "title": "Poika peukalon pituinen"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Poika peukalon pituinen",
+            "length": 23,
+            "UTF8_sha256": "dd490c92056492442ce22d27ae71a20cf38549b5416f5b45df19feef504de6c3"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "POIKA PEUKALON PITUINEN",
+            "length": 23,
+            "UTF8_sha256": "b7509d7b515d6f44de1962626b924ff97220b8e75f2b38a4a90ee6bb2253e79e"
+          }
+        }
+      },
+      {
+        "ordinal": 21,
+        "input_record": {
+          "ordinal": 21,
+          "title": "Peukaloisen matkustukset"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Peukaloisen matkustukset",
+            "length": 24,
+            "UTF8_sha256": "475e65214556fef5c1bcec3627f2384b0045db04c454debc8d3fb580142c8403"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "PEUKALOISEN MATKUSTUKSET",
+            "length": 24,
+            "UTF8_sha256": "2fb8935952825e843e5b2366b79518889db8c45c3224bc0000f5989cc7690907"
+          }
+        }
+      },
+      {
+        "ordinal": 22,
+        "input_record": {
+          "ordinal": 22,
+          "title": "Kiikkerin lintu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kiikkerin lintu",
+            "length": 15,
+            "UTF8_sha256": "6af63036429a065f712d5d746c219e57102f9c80893ecc567ef53d0624b22b63"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KIIKKERIN LINTU",
+            "length": 15,
+            "UTF8_sha256": "37b4bc567e03582402c0877d272b12d2f3cc866ea71c401321b0cb703e7b799e"
+          }
+        }
+      },
+      {
+        "ordinal": 23,
+        "input_record": {
+          "ordinal": 23,
+          "title": "Satu omena-puusta"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Satu omena-puusta",
+            "length": 17,
+            "UTF8_sha256": "eaf125c8df302512378e11a9718d815afcff73d9bc3f6147973cb656acc4d685"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "SATU OMENA-PUUSTA",
+            "length": 17,
+            "UTF8_sha256": "e3cd6679ac3600bfbf6a5c1952020b16c4e78f33802d8f0bd73c3f538094442d"
+          }
+        }
+      },
+      {
+        "ordinal": 24,
+        "input_record": {
+          "ordinal": 24,
+          "title": "Ruusukukkanen"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Ruusukukkanen",
+            "length": 13,
+            "UTF8_sha256": "c8a7ffa2a4bae050e38138f4932b5de095dd0e681ab64e17216693441d50d2fe"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "RUUSUKUKKANEN",
+            "length": 13,
+            "UTF8_sha256": "2fb5e3e06d9aca5151a3e2f879f46283ff6ec39c3c6699dd2e351f7c6c1ecea1"
+          }
+        }
+      },
+      {
+        "ordinal": 25,
+        "input_record": {
+          "ordinal": 25,
+          "title": "Löytölintu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Löytölintu",
+            "length": 10,
+            "UTF8_sha256": "7efbb7facaeccdf49a6802582bc60a5ea87107629a5b2fd060eb2bdd3f024994"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "LÖYTÖLINTU",
+            "length": 10,
+            "UTF8_sha256": "924ab4d0f2b2e21b0384db00e3a15f54e21d1ad75dcc999cfe2b74c10b67e45c"
+          }
+        }
+      },
+      {
+        "ordinal": 26,
+        "input_record": {
+          "ordinal": 26,
+          "title": "Rastasnoukka kuningas"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Rastasnoukka kuningas",
+            "length": 21,
+            "UTF8_sha256": "64ba188cecc8ed1b96e0ca48671796e9c39005b10013e52b40d1c1e5d62032af"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "RASTASNOUKKA KUNINGAS",
+            "length": 21,
+            "UTF8_sha256": "158ebe5024c1201cf8560bd6774b4a24bf1afc022ae13f91b073d905cdbad637"
+          }
+        }
+      },
+      {
+        "ordinal": 27,
+        "input_record": {
+          "ordinal": 27,
+          "title": "Lumikki"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Lumikki",
+            "length": 7,
+            "UTF8_sha256": "7d12410bcbfc3b3ed5291a4f08b2331b308a4f1bbad79f51477d44cd5473871c"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "LUMIKKI",
+            "length": 7,
+            "UTF8_sha256": "da43c41afb809805b65513fcb2714b19b361a1bab1293ffbe16cd8a046c66141"
+          }
+        }
+      },
+      {
+        "ordinal": 28,
+        "input_record": {
+          "ordinal": 28,
+          "title": "Tonttu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Tonttu",
+            "length": 6,
+            "UTF8_sha256": "00013c0f3ac503ca67e74dd86f2121b1e51d71129c2fc7912a7775e0d774396a"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "TONTTU",
+            "length": 6,
+            "UTF8_sha256": "ecc4917b15dc183ca1622fe46e5e0d4a005bd7a0b9f742ae15605cb59132a3c7"
+          }
+        }
+      },
+      {
+        "ordinal": 29,
+        "input_record": {
+          "ordinal": 29,
+          "title": "Koira ja varpunen"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Koira ja varpunen",
+            "length": 17,
+            "UTF8_sha256": "fc3b22ca7bf51d4ccbbe89c4307bff1ce63081e0446da66473c30311f3be97b3"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KOIRA JA VARPUNEN",
+            "length": 17,
+            "UTF8_sha256": "46160246eac31017334e6eca20a620eba4eaa2bf2da153ddd356f8660dfe5a10"
+          }
+        }
+      },
+      {
+        "ordinal": 30,
+        "input_record": {
+          "ordinal": 30,
+          "title": "Jussi ja Kaisa-Liisa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Jussi ja Kaisa-Liisa",
+            "length": 20,
+            "UTF8_sha256": "35beb68b82a3cd2e4e7d4c7ca291c863c75ae18c71c582739f5d5e134ce5a3cd"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "JUSSI JA KAISA-LIISA",
+            "length": 20,
+            "UTF8_sha256": "105069e2853cbb23518aab6bda160f40cdd54df6a73b65dbbe78e03d2ae07cf6"
+          }
+        }
+      },
+      {
+        "ordinal": 31,
+        "input_record": {
+          "ordinal": 31,
+          "title": "Kirjokarva"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kirjokarva",
+            "length": 10,
+            "UTF8_sha256": "f1c73068e7c03513051788a83466580acfacf4fb24408d8b96a8830775b70794"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KIRJOKARVA",
+            "length": 10,
+            "UTF8_sha256": "6675266735a9526e78fe7a064ec19964b46ebf3b3a81c0f238437e2153a4fbd6"
+          }
+        }
+      },
+      {
+        "ordinal": 32,
+        "input_record": {
+          "ordinal": 32,
+          "title": "Leino ja Lemmikki"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Leino ja Lemmikki",
+            "length": 17,
+            "UTF8_sha256": "537473a4c11703e1dd762444a37e3f83d0fe9855ffaa3a2e15c9aee47d36c715"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "LEINO JA LEMMIKKI",
+            "length": 17,
+            "UTF8_sha256": "82627652be00892b8c2a1d0fce6fe2675720d28c7330daa88cbd0ec1a0d4463d"
+          }
+        }
+      },
+      {
+        "ordinal": 33,
+        "input_record": {
+          "ordinal": 33,
+          "title": "Onnellinen Hannu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Onnellinen Hannu",
+            "length": 16,
+            "UTF8_sha256": "7cd57ba67449e794a2a3589fcfaef26ca930f31642cfe3d921106a8f83c10d95"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "ONNELLINEN HANNU",
+            "length": 16,
+            "UTF8_sha256": "f6c43aab298d2ecdf188b6c9fbab63e3469064993fc5fe5d0e615096df0f2985"
+          }
+        }
+      },
+      {
+        "ordinal": 34,
+        "input_record": {
+          "ordinal": 34,
+          "title": "Köyhä ja Rikas"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Köyhä ja Rikas",
+            "length": 14,
+            "UTF8_sha256": "d9a2732fd4f25c1bd05bb28804bfa30e95385e96af977b1ef8dd908b2e2f5482"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KÖYHÄ JA RIKAS",
+            "length": 14,
+            "UTF8_sha256": "888c23eecfdd2d913c9248362a862ac039d5ac16de3a26a31c958289758dfbef"
+          }
+        }
+      },
+      {
+        "ordinal": 35,
+        "input_record": {
+          "ordinal": 35,
+          "title": "Hanhi-piika"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Hanhi-piika",
+            "length": 11,
+            "UTF8_sha256": "fbd5edf99da5c3bb1ac08462e5e2443cbcb24eb1eab01f7c948bf5e0ebbfe755"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "HANHI-PIIKA",
+            "length": 11,
+            "UTF8_sha256": "1b0e9719e0782e27f1f18b27dac9f3ea6e83d6005c2906a78885712c37f29d2e"
+          }
+        }
+      },
+      {
+        "ordinal": 36,
+        "input_record": {
+          "ordinal": 36,
+          "title": "Viisas talonpojan-tytär"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Viisas talonpojan-tytär",
+            "length": 23,
+            "UTF8_sha256": "dc4d006ade6412abe5daf14a4e22b6b8a07b1e150b023016bced4f00f1fdf724"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "VIISAS TALONPOJAN-TYTÄR",
+            "length": 23,
+            "UTF8_sha256": "3ccc76bac0de87e876a49eff6992f62f4ce1e853fe7357dd53e24d984bfb8624"
+          }
+        }
+      },
+      {
+        "ordinal": 37,
+        "input_record": {
+          "ordinal": 37,
+          "title": "Tohtori Kaikkitietävä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Tohtori Kaikkitietävä",
+            "length": 21,
+            "UTF8_sha256": "f4fdb242417c0c00c030b5631cdba4d241ba2582ff68e2a29a9f14dce232a6d8"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "TOHTORI KAIKKITIETÄVÄ",
+            "length": 21,
+            "UTF8_sha256": "491adb50e8e3b91c635987d3dd4c0229931249c89411bdbf3a339c10ccbe99fa"
+          }
+        }
+      },
+      {
+        "ordinal": 38,
+        "input_record": {
+          "ordinal": 38,
+          "title": "Peukalokitti ja karhu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Peukalokitti ja karhu",
+            "length": 21,
+            "UTF8_sha256": "e80342084fac24f2c743ebd97b3db51db17b91d002c629f1ee3e285ba6261372"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "PEUKALOKITTI JA KARHU",
+            "length": 21,
+            "UTF8_sha256": "ecc747a40bb0bd8df1a0f698aead034b23e89804bb8242d72464517c1de88b9f"
+          }
+        }
+      },
+      {
+        "ordinal": 39,
+        "input_record": {
+          "ordinal": 39,
+          "title": "Viisasta väkeä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Viisasta väkeä",
+            "length": 14,
+            "UTF8_sha256": "7e220d95e0cd9ad59418731aa794fa5f0f3b0ee7c2cb4c36b39ef25e6d0eab1f"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "VIISASTA VÄKEÄ",
+            "length": 14,
+            "UTF8_sha256": "7be28a92b9904e10fbdbaca9129cdddbb6c450fd31793ea1358643b8869d11c9"
+          }
+        }
+      },
+      {
+        "ordinal": 40,
+        "input_record": {
+          "ordinal": 40,
+          "title": "Tarinoita haltia-käärmeestä I. II. III"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Tarinoita haltia-käärmeestä I. II. III",
+            "length": 38,
+            "UTF8_sha256": "e5f3d21b6f27001f2a315392055948f93578489dfb70da08cb8e49b355bcd663"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "TARINOITA HALTIA-KÄÄRMEESTÄ I. II. III",
+            "length": 38,
+            "UTF8_sha256": "a6ed2bb0698f3ffa62a0accdc608bc6d710bab737581f5ab343f1d9ad23f7252"
+          }
+        }
+      },
+      {
+        "ordinal": 41,
+        "input_record": {
+          "ordinal": 41,
+          "title": "Köyhä myllärin-renki ja pikku kissa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Köyhä myllärin-renki ja pikku kissa",
+            "length": 35,
+            "UTF8_sha256": "309c4780b69a1d095507150788a38cc842fc1c0cf15e8fd3064b8b918182a038"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KÖYHÄ MYLLÄRIN-RENKI JA PIKKU KISSA",
+            "length": 35,
+            "UTF8_sha256": "4a65f41f7451f11d13fb4c3a93ae58c1d0acf4214f24ebfac301121dd3a9e0d1"
+          }
+        }
+      },
+      {
+        "ordinal": 42,
+        "input_record": {
+          "ordinal": 42,
+          "title": "Juutalainen orjantappura-pensaassa"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Juutalainen orjantappura-pensaassa",
+            "length": 34,
+            "UTF8_sha256": "071facb152d9b9bcb768c61db5c76bddd814b106885b65f3f991ed9f806d8768"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "JUUTALAINEN ORJANTAPPURA-PENSAASSA",
+            "length": 34,
+            "UTF8_sha256": "31c25e605261ec483f74a328360ca83de45922363198c77c8a599000cff4a2ef"
+          }
+        }
+      },
+      {
+        "ordinal": 43,
+        "input_record": {
+          "ordinal": 43,
+          "title": "Satu älykkäästä pikku räätälistä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Satu älykkäästä pikku räätälistä",
+            "length": 32,
+            "UTF8_sha256": "316d169b5da819bfd603d4c02f2cec939acfd6979bfcb0e0f571cf07c79442a5"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "SATU ÄLYKKÄÄSTÄ PIKKU RÄÄTÄLISTÄ",
+            "length": 32,
+            "UTF8_sha256": "428d674687ed7e3fb8964d92ad9b594f5aac21e8a348dcc40d13eb5b6b9af9ab"
+          }
+        }
+      },
+      {
+        "ordinal": 44,
+        "input_record": {
+          "ordinal": 44,
+          "title": "Lumikukka ja Punaruusu"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Lumikukka ja Punaruusu",
+            "length": 22,
+            "UTF8_sha256": "31dce585af82e1f6ef4f11a1eefef237a835bcba10896a1aa0ad63ae6b601046"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "LUMIKUKKA JA PUNARUUSU",
+            "length": 22,
+            "UTF8_sha256": "c25c75489cf99a13937abf9bba45c6f315e5190b043a9e7ee41aacafb49b6c94"
+          }
+        }
+      },
+      {
+        "ordinal": 45,
+        "input_record": {
+          "ordinal": 45,
+          "title": "Neljästä keinokkaasta veljeksestä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Neljästä keinokkaasta veljeksestä",
+            "length": 33,
+            "UTF8_sha256": "6e04657cf410b2eec62efdfe0c380bcdcb9c77ff3985f48b75ad8509acc50d52"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "NELJÄSTÄ KEINOKKAASTA VELJEKSESTÄ",
+            "length": 33,
+            "UTF8_sha256": "0719c221dcba8efd3ef695e71fcbf83b0559c475b3a21f5f3c33b9723e8e2f9f"
+          }
+        }
+      },
+      {
+        "ordinal": 46,
+        "input_record": {
+          "ordinal": 46,
+          "title": "Yksisilmä, Kaksisilmä ja Kolmisilmä"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Yksisilmä, Kaksisilmä ja Kolmisilmä",
+            "length": 35,
+            "UTF8_sha256": "ab059531f328136fb2f0a88c3bca0d1a58dedf5c1f6ea1b897390e4813fd6885"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "YKSISILMÄ, KAKSISILMÄ JA KOLMISILMÄ",
+            "length": 35,
+            "UTF8_sha256": "eb97de8697fd0c25bdf346ef91c5340ed0144236bb31f8fed6b3e2947df3ac46"
+          }
+        }
+      },
+      {
+        "ordinal": 47,
+        "input_record": {
+          "ordinal": 47,
+          "title": "Valkoinen morsian ja musta morsian"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Valkoinen morsian ja musta morsian",
+            "length": 34,
+            "UTF8_sha256": "14e42c90f79e2b077f4cdf02485c38eda74c61bd21915124019733ba03975a1a"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "VALKOINEN MORSIAN JA MUSTA MORSIAN",
+            "length": 34,
+            "UTF8_sha256": "0b88531160215a3085594dc5cdf275ed7d1913865afd5421df0e4e9996a77b31"
+          }
+        }
+      },
+      {
+        "ordinal": 48,
+        "input_record": {
+          "ordinal": 48,
+          "title": "Kolme laiskuria"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Kolme laiskuria",
+            "length": 15,
+            "UTF8_sha256": "0e3041b1f2e0f0227c1603d7e9b8f1fc1f751273ddf8e5272aa1e7b006c07bae"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "KOLME LAISKURIA",
+            "length": 15,
+            "UTF8_sha256": "b4ca338f849afedb3d8e28e8b4dea2af64919305e1d1cc1d12ebd5ced9d68c66"
+          }
+        }
+      },
+      {
+        "ordinal": 49,
+        "input_record": {
+          "ordinal": 49,
+          "title": "Pikku kanan kuolemasta"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Pikku kanan kuolemasta",
+            "length": 22,
+            "UTF8_sha256": "2f9ae04688e7d1285acc86afd075e00bec76d4161fec5ba878d56daa12b9291e"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "PIKKU KANAN KUOLEMASTA",
+            "length": 22,
+            "UTF8_sha256": "0c2945990bd28a83ec6c5c3fed443f366378082478601af44353e8c8160adda4"
+          }
+        }
+      },
+      {
+        "ordinal": 50,
+        "input_record": {
+          "ordinal": 50,
+          "title": "Tähti-markat"
+        },
+        "case_variants": {
+          "ORIGINAL_NFC_QUOTE": {
+            "text": "Tähti-markat",
+            "length": 12,
+            "UTF8_sha256": "d2023bafd34d007ba40be46114a9a1d7e0ed9b1f1f002824b67ad5bd8d84107e"
+          },
+          "NFC_UPPERCASE_NFC_HYPOTHESIS": {
+            "text": "TÄHTI-MARKAT",
+            "length": 12,
+            "UTF8_sha256": "016bb80c4966fdf0458e959c6297f9ff300f775e59a9296223d6bad213caa2b6"
+          }
+        }
+      }
+    ],
+    "GEN_full_literals": [
+      {
+        "id": "G01",
+        "type": "FI greeting",
+        "language": "FI",
+        "text": "TERVETULOA MATKAAJA",
+        "length": 19,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G02",
+        "type": "FI greeting",
+        "language": "FI",
+        "text": "HYVÄÄ PÄIVÄÄ, ETSIJÄ",
+        "length": 20,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G03",
+        "type": "FI title/lore",
+        "language": "FI",
+        "text": "NOIDAN SALAINEN VIESTI",
+        "length": 22,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G04",
+        "type": "FI title/lore",
+        "language": "FI",
+        "text": "KOLMISILMÄN SALAISUUS",
+        "length": 21,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G05",
+        "type": "EN greeting",
+        "language": "EN",
+        "text": "WELCOME TO THE WORLD",
+        "length": 20,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G06",
+        "type": "EN greeting",
+        "language": "EN",
+        "text": "GREETINGS, TRAVELLER",
+        "length": 20,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G07",
+        "type": "EN opening",
+        "language": "EN",
+        "text": "A MESSAGE FOR YOU",
+        "length": 17,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      },
+      {
+        "id": "G08",
+        "type": "EN title/lore",
+        "language": "EN",
+        "text": "THE SONG OF KALEVALA",
+        "length": 20,
+        "provenance": "GENERATED GUESS,not sourced Noita quote",
+        "source_field": "unchanged GEN table in notes/CRIB_ATTACK_PLAN.md"
+      }
+    ],
+    "CASE_full_guess_records": [
+      {
+        "id": "G01-SENTENCE",
+        "parent": "G01",
+        "case": "SENTENCE",
+        "text": "Tervetuloa matkaaja",
+        "length_codepoints": 19,
+        "UTF8_sha256": "1ae8a5e2df4011c230e11f228ed4f2b115855efa5955fb2c0d1a2b4f803eacde",
+        "codepoints": [
+          "U+0054",
+          "U+0065",
+          "U+0072",
+          "U+0076",
+          "U+0065",
+          "U+0074",
+          "U+0075",
+          "U+006C",
+          "U+006F",
+          "U+0061",
+          "U+0020",
+          "U+006D",
+          "U+0061",
+          "U+0074",
+          "U+006B",
+          "U+0061",
+          "U+0061",
+          "U+006A",
+          "U+0061"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G01-LOWER",
+        "parent": "G01",
+        "case": "LOWER",
+        "text": "tervetuloa matkaaja",
+        "length_codepoints": 19,
+        "UTF8_sha256": "a4951ed51c0a272571d29e10e8e42d9bc467a70ccc143bd7b40613796965a4c6",
+        "codepoints": [
+          "U+0074",
+          "U+0065",
+          "U+0072",
+          "U+0076",
+          "U+0065",
+          "U+0074",
+          "U+0075",
+          "U+006C",
+          "U+006F",
+          "U+0061",
+          "U+0020",
+          "U+006D",
+          "U+0061",
+          "U+0074",
+          "U+006B",
+          "U+0061",
+          "U+0061",
+          "U+006A",
+          "U+0061"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G02-SENTENCE",
+        "parent": "G02",
+        "case": "SENTENCE",
+        "text": "Hyvää päivää, etsijä",
+        "length_codepoints": 20,
+        "UTF8_sha256": "770dc7e9be99ea3eebac782e7aa899265c94ddbe660dd6753a1588d3d1991093",
+        "codepoints": [
+          "U+0048",
+          "U+0079",
+          "U+0076",
+          "U+00E4",
+          "U+00E4",
+          "U+0020",
+          "U+0070",
+          "U+00E4",
+          "U+0069",
+          "U+0076",
+          "U+00E4",
+          "U+00E4",
+          "U+002C",
+          "U+0020",
+          "U+0065",
+          "U+0074",
+          "U+0073",
+          "U+0069",
+          "U+006A",
+          "U+00E4"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G02-LOWER",
+        "parent": "G02",
+        "case": "LOWER",
+        "text": "hyvää päivää, etsijä",
+        "length_codepoints": 20,
+        "UTF8_sha256": "59dd2ec562adefd883d8348c1a663871e348cd4f5c669f026eebb1d4bddefe76",
+        "codepoints": [
+          "U+0068",
+          "U+0079",
+          "U+0076",
+          "U+00E4",
+          "U+00E4",
+          "U+0020",
+          "U+0070",
+          "U+00E4",
+          "U+0069",
+          "U+0076",
+          "U+00E4",
+          "U+00E4",
+          "U+002C",
+          "U+0020",
+          "U+0065",
+          "U+0074",
+          "U+0073",
+          "U+0069",
+          "U+006A",
+          "U+00E4"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G03-SENTENCE",
+        "parent": "G03",
+        "case": "SENTENCE",
+        "text": "Noidan salainen viesti",
+        "length_codepoints": 22,
+        "UTF8_sha256": "a783d42f73b7452ea5465971554ed3ade61ad026aaacda6c3f52ad3fbe6d3485",
+        "codepoints": [
+          "U+004E",
+          "U+006F",
+          "U+0069",
+          "U+0064",
+          "U+0061",
+          "U+006E",
+          "U+0020",
+          "U+0073",
+          "U+0061",
+          "U+006C",
+          "U+0061",
+          "U+0069",
+          "U+006E",
+          "U+0065",
+          "U+006E",
+          "U+0020",
+          "U+0076",
+          "U+0069",
+          "U+0065",
+          "U+0073",
+          "U+0074",
+          "U+0069"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G03-LOWER",
+        "parent": "G03",
+        "case": "LOWER",
+        "text": "noidan salainen viesti",
+        "length_codepoints": 22,
+        "UTF8_sha256": "788292d7ba7e404c2ff9eefed96dd9d08df422c4dd1f1f783d1d51d801b80eca",
+        "codepoints": [
+          "U+006E",
+          "U+006F",
+          "U+0069",
+          "U+0064",
+          "U+0061",
+          "U+006E",
+          "U+0020",
+          "U+0073",
+          "U+0061",
+          "U+006C",
+          "U+0061",
+          "U+0069",
+          "U+006E",
+          "U+0065",
+          "U+006E",
+          "U+0020",
+          "U+0076",
+          "U+0069",
+          "U+0065",
+          "U+0073",
+          "U+0074",
+          "U+0069"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G04-SENTENCE",
+        "parent": "G04",
+        "case": "SENTENCE",
+        "text": "Kolmisilmän salaisuus",
+        "length_codepoints": 21,
+        "UTF8_sha256": "7ef5c11898b27c777cbab5a76dfc9afa34b679ff7e971219bfd46476bf8743f4",
+        "codepoints": [
+          "U+004B",
+          "U+006F",
+          "U+006C",
+          "U+006D",
+          "U+0069",
+          "U+0073",
+          "U+0069",
+          "U+006C",
+          "U+006D",
+          "U+00E4",
+          "U+006E",
+          "U+0020",
+          "U+0073",
+          "U+0061",
+          "U+006C",
+          "U+0061",
+          "U+0069",
+          "U+0073",
+          "U+0075",
+          "U+0075",
+          "U+0073"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G04-LOWER",
+        "parent": "G04",
+        "case": "LOWER",
+        "text": "kolmisilmän salaisuus",
+        "length_codepoints": 21,
+        "UTF8_sha256": "422af0140ae80ba16bd20eaaff6f9196bca90470247b1b01593af8df34e2a1c7",
+        "codepoints": [
+          "U+006B",
+          "U+006F",
+          "U+006C",
+          "U+006D",
+          "U+0069",
+          "U+0073",
+          "U+0069",
+          "U+006C",
+          "U+006D",
+          "U+00E4",
+          "U+006E",
+          "U+0020",
+          "U+0073",
+          "U+0061",
+          "U+006C",
+          "U+0061",
+          "U+0069",
+          "U+0073",
+          "U+0075",
+          "U+0075",
+          "U+0073"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G05-SENTENCE",
+        "parent": "G05",
+        "case": "SENTENCE",
+        "text": "Welcome to the world",
+        "length_codepoints": 20,
+        "UTF8_sha256": "e1f37f04713224a5654a1a93d75053c29cdf3c1ceae8ea751f553197edf7ff72",
+        "codepoints": [
+          "U+0057",
+          "U+0065",
+          "U+006C",
+          "U+0063",
+          "U+006F",
+          "U+006D",
+          "U+0065",
+          "U+0020",
+          "U+0074",
+          "U+006F",
+          "U+0020",
+          "U+0074",
+          "U+0068",
+          "U+0065",
+          "U+0020",
+          "U+0077",
+          "U+006F",
+          "U+0072",
+          "U+006C",
+          "U+0064"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G05-LOWER",
+        "parent": "G05",
+        "case": "LOWER",
+        "text": "welcome to the world",
+        "length_codepoints": 20,
+        "UTF8_sha256": "9609942c52de4f4c7953ce4143f1c44b2434adbf1ddeb3e2ecbdedc9cc9bde40",
+        "codepoints": [
+          "U+0077",
+          "U+0065",
+          "U+006C",
+          "U+0063",
+          "U+006F",
+          "U+006D",
+          "U+0065",
+          "U+0020",
+          "U+0074",
+          "U+006F",
+          "U+0020",
+          "U+0074",
+          "U+0068",
+          "U+0065",
+          "U+0020",
+          "U+0077",
+          "U+006F",
+          "U+0072",
+          "U+006C",
+          "U+0064"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G06-SENTENCE",
+        "parent": "G06",
+        "case": "SENTENCE",
+        "text": "Greetings, traveller",
+        "length_codepoints": 20,
+        "UTF8_sha256": "ee44778dce243c3894878a6f5e536994a595940d5767e91abf8ce2ce2f4bd53f",
+        "codepoints": [
+          "U+0047",
+          "U+0072",
+          "U+0065",
+          "U+0065",
+          "U+0074",
+          "U+0069",
+          "U+006E",
+          "U+0067",
+          "U+0073",
+          "U+002C",
+          "U+0020",
+          "U+0074",
+          "U+0072",
+          "U+0061",
+          "U+0076",
+          "U+0065",
+          "U+006C",
+          "U+006C",
+          "U+0065",
+          "U+0072"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G06-LOWER",
+        "parent": "G06",
+        "case": "LOWER",
+        "text": "greetings, traveller",
+        "length_codepoints": 20,
+        "UTF8_sha256": "413037dadc39d23a82c453c544b2188949af59b5850c09954b5a11abd22cbc98",
+        "codepoints": [
+          "U+0067",
+          "U+0072",
+          "U+0065",
+          "U+0065",
+          "U+0074",
+          "U+0069",
+          "U+006E",
+          "U+0067",
+          "U+0073",
+          "U+002C",
+          "U+0020",
+          "U+0074",
+          "U+0072",
+          "U+0061",
+          "U+0076",
+          "U+0065",
+          "U+006C",
+          "U+006C",
+          "U+0065",
+          "U+0072"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G07-SENTENCE",
+        "parent": "G07",
+        "case": "SENTENCE",
+        "text": "A message for you",
+        "length_codepoints": 17,
+        "UTF8_sha256": "0134693c06eda945bdddc03b329c1eb05ac8272c56bdfabd305f1ccc6c75de00",
+        "codepoints": [
+          "U+0041",
+          "U+0020",
+          "U+006D",
+          "U+0065",
+          "U+0073",
+          "U+0073",
+          "U+0061",
+          "U+0067",
+          "U+0065",
+          "U+0020",
+          "U+0066",
+          "U+006F",
+          "U+0072",
+          "U+0020",
+          "U+0079",
+          "U+006F",
+          "U+0075"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G07-LOWER",
+        "parent": "G07",
+        "case": "LOWER",
+        "text": "a message for you",
+        "length_codepoints": 17,
+        "UTF8_sha256": "bb75386ab6f3f4ec5a6748edc671f01d7647a97d5da14de50d7411e4d4c88d6c",
+        "codepoints": [
+          "U+0061",
+          "U+0020",
+          "U+006D",
+          "U+0065",
+          "U+0073",
+          "U+0073",
+          "U+0061",
+          "U+0067",
+          "U+0065",
+          "U+0020",
+          "U+0066",
+          "U+006F",
+          "U+0072",
+          "U+0020",
+          "U+0079",
+          "U+006F",
+          "U+0075"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G08-SENTENCE",
+        "parent": "G08",
+        "case": "SENTENCE",
+        "text": "The song of Kalevala",
+        "length_codepoints": 20,
+        "UTF8_sha256": "5702b9ea6843c51a610d5e972e74198534415d5cef4b08932eba2e0da74ef47e",
+        "codepoints": [
+          "U+0054",
+          "U+0068",
+          "U+0065",
+          "U+0020",
+          "U+0073",
+          "U+006F",
+          "U+006E",
+          "U+0067",
+          "U+0020",
+          "U+006F",
+          "U+0066",
+          "U+0020",
+          "U+004B",
+          "U+0061",
+          "U+006C",
+          "U+0065",
+          "U+0076",
+          "U+0061",
+          "U+006C",
+          "U+0061"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      },
+      {
+        "id": "G08-LOWER",
+        "parent": "G08",
+        "case": "LOWER",
+        "text": "the song of kalevala",
+        "length_codepoints": 20,
+        "UTF8_sha256": "45b123c876fd1c1e70f3bf7036a91d868752a15fcd7207b2e543f24fd7c09487",
+        "codepoints": [
+          "U+0074",
+          "U+0068",
+          "U+0065",
+          "U+0020",
+          "U+0073",
+          "U+006F",
+          "U+006E",
+          "U+0067",
+          "U+0020",
+          "U+006F",
+          "U+0066",
+          "U+0020",
+          "U+006B",
+          "U+0061",
+          "U+006C",
+          "U+0065",
+          "U+0076",
+          "U+0061",
+          "U+006C",
+          "U+0061"
+        ],
+        "provenance": "GENERATED GUESS; not a sourced Noita quote",
+        "rule": "Exact declared NFC literal; no cipher-side case transform",
+        "eligible_alphabet_ids": [
+          "P83-003",
+          "P83-004",
+          "P83-005",
+          "P83-006",
+          "P83-011",
+          "P83-012",
+          "P83-013",
+          "P83-014",
+          "P83-015",
+          "P83-016",
+          "P83-025",
+          "P83-026",
+          "P83-028",
+          "P83-029"
+        ],
+        "prior_exact_text_aliases": []
+      }
+    ],
+    "SOC_stored_windows": [
+      {
+        "id": "SOC001",
+        "text": "Emerald Tablet - vo",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI001",
+          "SOI009",
+          "SOI013",
+          "SOI017",
+          "SOI021",
+          "SOI025",
+          "SOI029",
+          "SOI033",
+          "SOI037",
+          "SOI041"
+        ]
+      },
+      {
+        "id": "SOC002",
+        "text": "EMERALD TABLET - VO",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI002",
+          "SOI010",
+          "SOI014",
+          "SOI018",
+          "SOI022",
+          "SOI026",
+          "SOI030",
+          "SOI034",
+          "SOI038",
+          "SOI042"
+        ]
+      },
+      {
+        "id": "SOC003",
+        "text": "Tis true without ly",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI003"
+        ]
+      },
+      {
+        "id": "SOC004",
+        "text": "TIS TRUE WITHOUT LY",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI004"
+        ]
+      },
+      {
+        "id": "SOC005",
+        "text": "Emerald Tablet of T",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI005"
+        ]
+      },
+      {
+        "id": "SOC006",
+        "text": "EMERALD TABLET OF T",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI006"
+        ]
+      },
+      {
+        "id": "SOC007",
+        "text": "The necessity of co",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI007"
+        ]
+      },
+      {
+        "id": "SOC008",
+        "text": "THE NECESSITY OF CO",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI008"
+        ]
+      },
+      {
+        "id": "SOC009",
+        "text": "Thence is born a sp",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI011"
+        ]
+      },
+      {
+        "id": "SOC010",
+        "text": "THENCE IS BORN A SP",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI012"
+        ]
+      },
+      {
+        "id": "SOC011",
+        "text": "Heed my warning or ",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI015"
+        ]
+      },
+      {
+        "id": "SOC012",
+        "text": "HEED MY WARNING OR ",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI016"
+        ]
+      },
+      {
+        "id": "SOC013",
+        "text": "The definition of d",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI019"
+        ]
+      },
+      {
+        "id": "SOC014",
+        "text": "THE DEFINITION OF D",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI020"
+        ]
+      },
+      {
+        "id": "SOC015",
+        "text": "And the Lord spake,",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI023"
+        ]
+      },
+      {
+        "id": "SOC016",
+        "text": "AND THE LORD SPAKE,",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI024"
+        ]
+      },
+      {
+        "id": "SOC017",
+        "text": "Some Alchemists fan",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI027"
+        ]
+      },
+      {
+        "id": "SOC018",
+        "text": "SOME ALCHEMISTS FAN",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI028"
+        ]
+      },
+      {
+        "id": "SOC019",
+        "text": "Among those who dev",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI031"
+        ]
+      },
+      {
+        "id": "SOC020",
+        "text": "AMONG THOSE WHO DEV",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI032"
+        ]
+      },
+      {
+        "id": "SOC021",
+        "text": "Woe unto all ye foo",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI035"
+        ]
+      },
+      {
+        "id": "SOC022",
+        "text": "WOE UNTO ALL YE FOO",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI036"
+        ]
+      },
+      {
+        "id": "SOC023",
+        "text": "In this way, then, ",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI039"
+        ]
+      },
+      {
+        "id": "SOC024",
+        "text": "IN THIS WAY, THEN, ",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI040"
+        ]
+      },
+      {
+        "id": "SOC025",
+        "text": "Take, he tells us, ",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI043"
+        ]
+      },
+      {
+        "id": "SOC026",
+        "text": "TAKE, HE TELLS US, ",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI044"
+        ]
+      },
+      {
+        "id": "SOC027",
+        "text": "Tabula Smaragdina",
+        "length": 17,
+        "source_instance_ids": [
+          "SOI045"
+        ]
+      },
+      {
+        "id": "SOC028",
+        "text": "TABULA SMARAGDINA",
+        "length": 17,
+        "source_instance_ids": [
+          "SOI046"
+        ]
+      },
+      {
+        "id": "SOC029",
+        "text": "If all the mountain",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI047"
+        ]
+      },
+      {
+        "id": "SOC030",
+        "text": "IF ALL THE MOUNTAIN",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI048"
+        ]
+      },
+      {
+        "id": "SOC031",
+        "text": "Secretorum Hermetis",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI049"
+        ]
+      },
+      {
+        "id": "SOC032",
+        "text": "SECRETORUM HERMETIS",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI050"
+        ]
+      },
+      {
+        "id": "SOC033",
+        "text": "The sacrifice of on",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI051"
+        ]
+      },
+      {
+        "id": "SOC034",
+        "text": "THE SACRIFICE OF ON",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI052"
+        ]
+      },
+      {
+        "id": "SOC035",
+        "text": "Map of Gnosis",
+        "length": 13,
+        "source_instance_ids": [
+          "SOI053"
+        ]
+      },
+      {
+        "id": "SOC036",
+        "text": "MAP OF GNOSIS",
+        "length": 13,
+        "source_instance_ids": [
+          "SOI054"
+        ]
+      },
+      {
+        "id": "SOC037",
+        "text": "None other than you",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI055"
+        ]
+      },
+      {
+        "id": "SOC038",
+        "text": "NONE OTHER THAN YOU",
+        "length": 19,
+        "source_instance_ids": [
+          "SOI056"
+        ]
+      }
+    ],
+    "KOC_full_source_records": "not reopened/copied; exact origin refs and old source-input pins retained",
+    "short_titles": [
+      {
+        "ordinal": 27,
+        "uppercase": "LUMIKKI",
+        "length": 7
+      },
+      {
+        "ordinal": 28,
+        "uppercase": "TONTTU",
+        "length": 6
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 Date: 2026-10-12 - new two-day small-alphabet deck/GAK phase; prior alphabet-first record retained.
-Tried: historical today 160,129 checks/49 completed catalog crib screens; new small-alphabet action phase has 0 attempts so far. Source/title packets and all old tuples stay historical, with no repeated-check credit.
-SIGNAL: none. Prior 120 constructed title fits gave 1,080 unreadable continuations; all 2,052 full outputs, 3,240 conditional bodies and 522 partial strings were read without coherent text. New aim: forced actions on an 83-card deck using English27/Finnish30 plaintext symbols.
-Unclear: prior120 short Tonttu keys and older partial mappings remain historical; their catalog follow-up is cancelled. No readable decoder recovered. No login, download or external post.
-Next: derive per-letter deck actions from shared c1..24/c1..20 cribs, verify each group and read continuations. Deadline2026-10-14 18:45:18 UTC; if nothing readable, summarize exact scopes and pause until new direction.
+Tried: 4 new deck-action screens, each using 562 supported crib/inventory pairs: 2,248 method/crib/inventory combinations. The 219-crib source packet is preparation only; the 49 retired catalog screens stay historical.
+SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Each screen passed four exact synthetic key/fulltext checks before its single actual run. Historical readings are unchanged and earn no new credit.
+Unclear: 8 consistent rank-four TONTTU cases remain UNKNOWN in the letter-dependent affine attack. Free initial decks and action tables were not searched; the four tests share a restricted ordered initial deck. No login, download or external post.
+Next: LUMIKKI-keyed letter actions, with a separately validated supplement of sourced Finnish fairy-tale prose openings. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize exact scopes and pause until new direction.
 
 # Idea ledger
 
@@ -18,8 +18,245 @@ commit/push and pause until user direction. Scope is forced letter actions on
 83-card decks/GAK/XGAK, consistent shared-group checks and actual continuation
 reading. The24/20 runs begin c1 and includeheader15; c0 differs and its role
 must be declared. All privacy/tier/recovery/worktree/artifact rules persist.
-No new computation under this steering yet; next preflight must inspect actual
-known family scopes before choosing a direct action-identification mechanism.
+Source-only preflight selected219 unique(group,text) hypotheses:203 sourced
+(100 Finnish normalized Grimm titles,65 Finnish Kalevala prefixes,38 shorter
+sourced-lore windows) plus16 clearly generated greetings/lore guesses.
+Before counting, declare EN27=ABCDEFGHIJKLMNOPQRSTUVWXYZ+SPACE,
+FI30=ABCDEFGHIJKLMNOPQRSTUVWXYZ+U+00C5/U+00C4/U+00D6+SPACE, and those same
+orders followed by literal.,!? (EN31/FI34). Eligibility is99/145/130/188,
+respectively; unsupported punctuation stays unsupported, with no repair.
+These are small plaintext inventories, separate from83 deck positions.
+
+Codebooks owns scripts/prepare_small_plaintext_cribs.py and
+results/small_plaintext_cribs_20261012/ in its existing isolated codebook
+worktree. Exact input allowlist: primaryAGENTS.md,notes/SOLVE_GOAL.md,
+notes/IDEAS.md,notes/CRIB_ATTACK_PLAN.md,data/research-map.json;
+results/finnish_literary_cribs_20261012/{SOURCE_TITLES,COMPACT_PREFIXES,
+RESULT,INPUTS,MANIFEST}.json;results/sourced_opening_cribs_20261011/
+COMPACT_PREFIXES.json;results/sentence_case_opening_cribs_20261011/GUESSES.json.
+No canonical input, older code import/run, fresh text collection or download.
+Sourcecompiler controls exact order/Unicode/whole-field-case-before-prefix,
+duplicate provenance and unsupported/short preservation; no cipher/key credit.
+Hashes/geometry own no new implementation paths yet: their read-only scopes
+are the explicitly named deck/GAK metadata and ledger-linked proof notes.
+They check family overlap before root selects the complete-action mechanisms.
+
+Selected small-alphabet screen01: common affine83-card position actions,
+D0(i)=i+rho,T_p(i)=a*i+s*p+u, right-compose then read0. p is exact EN27/FI30/
+EN31/FI34 rank; a,s nonzero and allvalidlettercutsnonzero. c0 opaque metadata,
+c1 event0/commonreset,header15text/carry,no bodyreset. For a=2..82 (81 complete
+branches), known later differences a^-t*(c_(t+1)-c_t) and two distinct later
+crib ranks determine s,u; c1 determinesrho. Validate every crib event in each
+group, then inverse allnine. Unknown alphabet ranks stay invalid; only valid
+plaintext permits ordinary text re-encryption. a1 is already precluded by the
+prior static interval-width>=40 certificate and earns0 new credit. The old
+fixed-Q original86 menu does not close allothera/arbitraryoffsets here.
+Hypothesis: one complete action key makes the known opening and readable
+continuations. Expected: exact completecribfit plus coherent uncribbed FI/EN.
+State: COMPLETED NOTHING; exact results/import evidence below. No statistical score.
+
+Hashes owns scripts/tier1_small_affine_deck_cribs.py and its named resultdir
+in the existing isolated hash WT. Exact allowlist: primaryAGENTS.md,
+notes/{SOLVE_GOAL,IDEAS,CRIB_ATTACK_PLAN,SMALL_ALPHABET_DECK_PLAN_20261012,
+AFFINE_SHUFFLE_FOUR}.md,data/research-map.json;
+results/wheel_twohop_actual_v1/result.json;
+newsmall_plaintext_cribs/{COMPACT_PREFIXES,ALPHABETS,RESULT,INPUTS,MANIFEST}.json
+when ready. Canonicaldata/derived/messages.json only after modest four fresh
+exact-key/fulltext controls and independent literal deck/composition/gap
+inverse checks, rank-gap/invalid/corruption/nonzero-rule/metadata/reset/header
+controls. One actual run, source held unchanged afterward; no fitted-table
+campaign, old-code import/run, null/reviewer/new map node or novel proof claim.
+Allnine input already exposed; no freshholdout/blinding claim. Screen cap3600s
+and overallOct14deadline. Root authorizes canonical launch after sourcepacket
+validation; producer stops for actual reading handoff if completekeys survive.
+
+The proposed full83-cycle top-swap/leftrotate1 model was cancelled prelaunch:
+for returngapd<83, required readrank83-d. The known cropped first-eight orbit
+receipt already requires76 such ranks, more than34. Reuse only the internal
+gap<83 lower bound, not its separate forbidden-anchor0/gap83 statement.
+No new actual/crib/decryption count or wholedeck exclusion. The fixed-hold
+interior82-cycle follow-up is likewise precluded by notes/CYCLE82.md: arbitrary
+common reset decks/nonheld rank sets<=35 require>=36 over the same1027c1events.
+Allnew inventories have<=34. Cancelled before implementation,0 newactualcredit.
+Other cycle structures remain outside that theorem. Geometry checks the fixed-
+hold multiplicativepull3/two41-cycle slice, now selected after exact preflight.
+
+Selected small-alphabet screen02: fixedhold0,initialD0(i)=i+rho; letterrankp
+selectsj=s*p+u mod83,s!=0 and allvalidletterj!=0. EmitD[j],swapjwith0,then
+newD[i]=work[3*i mod83]. Literal3fixed (three-eye theme hypothesis only), not
+a fitted/free multiplier menu; onehold+two41-cycles. Previousoutputstays0,
+forbidden to allletters, so adjacent text outputs cannot repeat. Forrho0..82,
+observedct yields selectedj sequence uniquely. First two distinct crib ranks
+derive s,u; check every knownslot/groupmember, then decode allnine/inverse
+selectedrank. c0metadata/commonreset/c1t0/header15carry/no bodyreset as01.
+Unknown/outside alphabet ranks stayinvalid; ordinarytextreencryption separate
+from extended numericrank-roundtrip. Hypothesis: forced completeletteractions
+yieldcoherentuncribbedFI/EN. StateCOMPLETED NOTHING:0keys/outputs; details below.
+
+Geometry owns scripts/tier1_small_fixedhold3_cribs.py and its namedresultdir
+in its existing isolatedWT. Exactallowlist primaryAGENTS/SOLVE_GOAL/IDEAS/
+CRIB_ATTACK_PLAN/SMALL_ALPHABET_DECK_PLAN_20261012/research-map;
+notes/CYCLE82.md;results/tier1_keyword_shared_swap_deck_20261011/
+{INPUTS,RESULT}.json;results/joint_deck_construction_v1/{ORBIT_PROTOCOL,
+ORBIT_RESULT}.json;newsmallpacket{COMPACT_PREFIXES,ALPHABETS,RESULT,INPUTS,
+MANIFEST}.json. Canonicaldata/derived/messages.json onlyafter4fresh exact
+key/fulltext controls,literal independent swap/pull/inverse checks, all-letter
+admissibility/nonhold/no-repeat,rankgaps/corruption/invalid/framing/carry.
+Oneabout-houractual; finalsourceheldunchanged. Rootlaunchafterpacketvalidation.
+No otherkeyword/initialdeck/Fmenu/source/frame/unknownpermutation fit/null/
+reviewer/mapentry. Outputgeneration/reencryption/readingcounted separately.
+Historical arbitraryfixedholdbound<=24 andone82-cycle<=35donotclosethis
+new27..34/two41-cycle slice; oldkeywordcolumnar/literalmixedbooks/c0decoded
+trialsarenotexacttuples. No wholedecknovelty/flatness/mod101 claim.
+
+Small screen01 has finishedNOTHING (one0.890s actual, finalpackageverified and
+imported):562 supported crib/inventory combinations x81 a2..82 branches
+=45,522 complete branches:16,629 inadmissible keys,28,893 crib contradictions,
+0fits/gaps/caps/keys/outputs/reads.314 unsupported combinations never tested;
+a1 contributes only562 prior static-width preclusions/0newcredit. No branch
+fits its first group member, so no all-member candidate survives to further
+checks. Identical prefixes under commonreset/frame add no independent
+confirmation. The exact newletteralphabet/action/source tuples are closed;
+no claim about unknown initial permutations or general GAK follows.
+Evidence: [result](../results/tier1_small_affine_deck_cribs_20261012/run/final/RESULT.json),
+[tuples](../results/tier1_small_affine_deck_cribs_20261012/run/final/KEY_TRIAL_ROWS.md),
+[controls](../results/tier1_small_affine_deck_cribs_20261012/run/final/CONTROLS.json),
+[raw manifest](../results/tier1_small_affine_deck_cribs_20261012/run/final/MANIFEST.json),
+[regeneration](../results/tier1_small_affine_deck_cribs_20261012/run/final/COMMANDS.md).
+Heldsource31483B/SHA326c16c43dfd39e0be1259df63fba8154021fe3b41b26591c9b3b8ac3d764b19;
+51finalcontrols/4exactkeys+fulltexts,1canonicalread,0scienceverificationreruns.
+Rootverified14rawmanifestentries/sourceAST+snapshot/uncompressedgzip pins/count
+identities, not another experimental run. Producercompact11files/24137B,
+4ignoredgenerated571793B;rootIMPORTreceipt adds1. Earlierprecanonical parser/
+shell epochs remain locally preserved with one compact IMPLEMENTATION note.
+
+Selected small screen03: sameD0/c0metadata/c1reset/headercarry/source219/four
+inventories as01, butT_p(i)=(r*p+v)*i+(s*p+u), rightcompose/read0.
+Require r,s nonzero and allvalidletter a_p/b_p nonzero. r0 overlaps completed01
+and is not a new search branch. For t>=2 R_t=d_t/d_(t-1),q=u/s, solve lifted
+linear rows[pprev*pcur,pcur,-R_t,pprev,1]x=R_t*pprev forx=(r,v,q,w,z), enforce
+w=rq,z=vq, derive s,u,rho fromd1,c1, thencheckfullcrib/groups. Rank5 is only
+a sufficient identification method: consistentrank<5 remainsUNKNOWN, never
+filled/excluded. Inconsistentliftedconstraintscontradicttheclass. Fullkey
+inverse retains invalidalphabet ranks; invalidextendedgain0 leavesunreachable
+UNKNOWNtail. Hypothesis: letter-dependentmultipliers rescue coherent text
+through completeforcedactions. StateCOMPLETED:0keys/reads;8rank gaps UNKNOWN below.
+
+Codebooks owns scripts/tier1_small_letter_affine_deck_cribs.py and its named
+resultdir in its existing isolatedWT. ExactallowlistprimaryAGENTS/SOLVE_GOAL/
+IDEAS/SMALL_ALPHABET_DECK_PLAN_20261012/research-map;newsmallpacketCOMPACT_PREFIXES/
+ALPHABETS/RESULT/INPUTS/MANIFEST;historicalresults/tier1_multiplicative_plaintext_
+autokey_20261011/RESULT.json andtier1_crib_plaintext_gain83_20261012/RESULT.json;
+screen01RESULT/ASSUMPTIONS/INPUTS whenfinal. Canonicalmessages.json onlyafter
+fourfresh meaningfulrank5 exactkey/fulltext implementationcontrols/literal
+independent83deckcomposition/inverse, liftedrankdeficiency/inconsistency,
+nonlinearcompatibility/allletters/zero-denominator/invalid/framingguards.
+The four tiny preflightmath examples have0implementation/recoverycredit.
+Oneabout-hour actual, rootlaunch afterheldfinalsource/controls; no free
+permutation/actiontablefit,ranksolvertuning,statistics/null/reviewer/mapentry/
+newsource/book/frame/menu. SameOct14harddeadline. UnderidentifiedrowskeepUNKNOWN.
+
+## October 12 small-alphabet batch checkpoint
+
+Four Tier1 screens are complete and imported. The source packet contains
+219 unique group/phrase hypotheses, with 99/145/130/188 eligible for the fixed
+EN27/FI30/EN31/FI34 inventories. Each model therefore examined 562 supported
+combinations and skipped 314 unsupported ones. These are work counts, not
+independent evidence: the same ciphertext and overlapping cribs are reused.
+
+| Idea / hypothesis | Expected observation and test | Result |
+| --- | --- | --- |
+| 01: a common affine position multiplier and letter-affine cuts encode the opening. D0=i+rho; T_p(i)=a*i+s*p+u; right-compose then read0. | Two later distinct crib letters identify s,u for each a=2..82; c1 identifies rho. Check all remaining known positions and read any complete key. | NOTHING:562 supported pairs,45,522 actual parameter branches;16,629 inadmissible and28,893 contradictory.0 keys/gaps/outputs. a1 is prior-only. |
+| 02: fixed-hold top swap followed by literal pull3 encodes the opening. D0=i+rho; j=s*p+u; emitD[j],swap0/j,pull3*i. | For each rho, observed cards force read positions; two letters identify s,u and the whole crib agrees. | NOTHING:46,646 actual branches;29,201 contradictions,16,883 nonhold violations,562 zero-slope violations.0 keys/gaps/outputs. |
+| 03: each letter controls an affine multiplier and cut. T_p(i)=(r*p+v)*i+(s*p+u),r,s nonzero; same initial deck and read timing as01. | Full lifted linear constraints have rank5, satisfy w=rq/z=vq, identify all five key parameters and predict coherent text. | NOTHING for identified keys, UNCLEAR for gaps:546 inconsistent systems,8 nonlinear-lift contradictions,8 consistent rank4 UNKNOWN.0 keys/outputs;562 supported pairs. |
+| 04: each letter selects its own pull3 power after the held-card swap. j=s*p+u; swap0/j,then pull3^(p+1)*i. | Known crib letters force every bank update;83 rho branches derive complete s,u keys and the continuation reads coherently. | NOTHING:46,646 actual branches;17,445 inadmissible and29,201 contradictory.0 keys/gaps/outputs. |
+
+All four use literal uppercase small-inventory ranks, unchanged source text,
+c0 as opaque metadata, c1 as event0, a common ordered initial deck with rho,
+and15 text header events carried into the body. Each declares nonzero valid
+letter actions to prevent adjacent text repeats. No model explains the opaque
+marker boundary, flatness, mod101 or developer source choice. Negatives close
+only these model/inventory/crib/key-rule/framing combinations; arbitrary initial
+permutations and general GAK/XGAK actions remain outside them.
+
+No key fit a representative group's crib, so no candidate proceeded to
+independent continuation reading or ordinary text re-encryption. Shared starts
+repeat constraints rather than confirming an imposed plaintext. Total3504
+nominal combinations =2240 closed in the declared scopes+8 UNKNOWN+1256
+unsupported. Source03 gaps are exactly SPC055/TONTTU/G24 andSPC056/TONTTU/G20
+across four inventories, rank4. Its8 nonlinear contradictions are the two
+LUMIKKI7 hypotheses across four inventories. Rank5 was only sufficient;
+no nonlinear completion or arbitrary action filling was attempted.
+
+Each screen used one actual canonical access after four exact implemented
+synthetic key/fulltext controls. Source03's earlier four tiny math examples
+were not those controls. No fresh holdout/blinding claim, statistical score,
+independent review or research-map entry. Every saved source stayed unchanged
+after final controls and canonical access. Verification imported raw byte pins,
+source AST/snapshot and saved counts; it did not rerun any experiment.
+
+Evidence for02: [result](../results/tier1_small_fixedhold3_cribs_20261012/RESULT.json),
+[assumptions/controls and reproduction](../results/tier1_small_fixedhold3_cribs_20261012/PROTOCOL.md),
+[manifest](../results/tier1_small_fixedhold3_cribs_20261012/MANIFEST.json).
+Source24366B/SHA db0d07ff99fa2a1c6dfe07820f245eba2a5cacba5189ccd71c3562b4d47c109f;
+one1.843s actual.34 manifest entries verified;8 compactfiles25925B,
+27 ignored generated3350872B. Root IMPORT adds1. A zero-access administrative
+guard failure occurred because root updated two progress documents; original
+context receipts were preserved, only their pins refreshed before the sole
+actual run. Source, settings, packet and controls were unchanged.
+
+Evidence for03: [result](../results/tier1_small_letter_affine_deck_cribs_20261012/RESULT.json),
+[model](../results/tier1_small_letter_affine_deck_cribs_20261012/MODEL.json),
+[manifest](../results/tier1_small_letter_affine_deck_cribs_20261012/MANIFEST.json),
+[commands](../results/tier1_small_letter_affine_deck_cribs_20261012/COMMANDS.md).
+Source39199B/SHA206e4425370c2d8290542a3a93f8669f4b23c13dbc53a1c3aa63b67e9b5d759e;
+one0.094s actual,9318 lifted equations.21 manifest entries verified;
+11 compactfiles71360B,11 ignored generated1535838B. Root IMPORT adds1.
+
+Evidence for04: [upfront action plan](LETTER_POWER_DECK_PLAN_20261012.md),
+[result](../results/tier1_small_letter_power_deck_cribs_20261012/RESULT.json),
+[tuples](../results/tier1_small_letter_power_deck_cribs_20261012/KEY_TRIAL_ROWS.md),
+[manifest](../results/tier1_small_letter_power_deck_cribs_20261012/MANIFEST.json),
+[commands](../results/tier1_small_letter_power_deck_cribs_20261012/COMMANDS.md).
+Hashes owned only its named script/result directory in the isolated hash WT;
+exact input allowlist was recorded in the plan before implementation/testing.
+Source29971B/SHAf295446c754bd97b54a97620c1dbc86ce95689eb6753a6041b65c6dbb9620946;
+46 controls/4 new exact keys+fulltexts,one4.305s actual.14 manifest entries
+verified;10 compactfiles29344B,5 ignored generated2037530B. Root IMPORT adds1.
+The actual update calls the per-letter power bank, also checked against the
+literal synthetic oracle; equal aggregate02/04 counters are not cipher aliases.
+
+Source packet: [result](../results/small_plaintext_cribs_20261012/RESULT.json),
+[machine cribs](../results/small_plaintext_cribs_20261012/COMPACT_PREFIXES.json),
+[small inventories](../results/small_plaintext_cribs_20261012/ALPHABETS.json).
+Five source controls preceded one compile;560 source/case references retained,
+341 internal aliases.11 manifest entries verified;9 compactfiles372800B,
+3 ignored generated358117B;root IMPORT adds1. Zero cipher/reading credit.
+
+Next preflights, not actual attempts: geometry recommends the single literal
+LUMIKKI-keyed letter order P_K=stableunique(LUMIKKI+P) for the power-bank rule.
+Same inventory membership; q=index_P_K(letter) supplies both affine read
+position and3^(q+1) power. This is an explicit keyword action rule, not another
+83-character plaintext set. It is nonaffine in canonical letter ranks and
+outside old keyword Unicode-sort/SHA256 banks/reset/frame recipes. SAMPO and
+KOLMISILMA are reserves only; no expanded keyword campaign or ordering menu
+has been selected. Canonical04 is closed, not the new literal-word rule.
+
+Codebooks audited exact historical grimm_opening_cribs_20261011/
+{COMPACT_PREFIXES,RESULT}.json and the new small packet, with no raw book or
+Eye access. Existing whole-paragraph-uppercase witnesses give93 new group/
+phrase prefixes (G24=47,G20=46),all24/20 long,0 exact aliases against219.
+Small-inventory eligibility is27/70/36/84, allnew. A union would contain312
+cribs and126/215/166/272 eligible pairs. Compiler/provenance validation is
+pending: the compact stores only prefixes. The named full public witness
+generated/PARAGRAPHS.json is346211B/SHA
+bdaea70084842b46fe13b21ed5e8b432f024eeaaa31c453c1b7f9f53188a3c5d;
+optional SOURCE_ORIGINS.json75095B/SHA
+2b66ece1fac86b239fb2c7574bd81e109fe3701b281bb558cff57415508b2606.
+Neither was opened in this preflight. Exact full-field access must be recorded
+before a supplement compiler. Provenance says FinnishPG45046/Hahnsson1876;
+it is not evidence of developer plaintext choice. No new source/keyword test
+or reading credit is counted. Space-first/ordinal expansions are deferred.
 
 October12 Finnish literary crib screens completed, after one source compilation.
 The fixed alphabet catalog, source selection and declared cipher equations were

@@ -1,0 +1,119 @@
+{
+  "actual_attempts": 1,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "assumptions": {
+    "action": "T_p(i)=a*i+s*p+u; D_next=D_current composed with T_p; emit D_next(0)",
+    "cap_seconds": 3600,
+    "deck": "D0(i)=i+rho over F83; no unknown coordinate book",
+    "derivation": "lexicographically earliest i<j, i>=1, p_i!=p_j; derive s,u then rho",
+    "evidence": "shared-group checks are compatibility, not independent plaintext confirmation",
+    "frame": "c0 opaque metadata; c1 event0; common reset; header15 text carries",
+    "invalid": "outside the fixed small alphabet is INVALID; no reduction modulo alphabet size",
+    "inverse": "p0=(c1-rho-u)/s; p_t=(a^-t*(c_(t+1)-c_t)-u)/s for t>=1",
+    "key": "a in 2..82, s nonzero, u,rho in F83; s*p+u nonzero for every valid letter",
+    "limits": "narrow affine deck screen; no general GAK, flatness or mod101 guarantee",
+    "prior": "a=1 interval-width<=34 precluded by prior common static-coordinate certificate",
+    "reading": "producer makes no automatic language claim; outputs require actual reading"
+  },
+  "by_alphabet": {
+    "EN27": {
+      "actual_branches": 8019,
+      "contradictions": 5492,
+      "fits": 0,
+      "inadmissible": 2527,
+      "rank_gap_pairs": 0,
+      "supported_pairs": 99,
+      "unsupported_pairs": 120
+    },
+    "EN31": {
+      "actual_branches": 10530,
+      "contradictions": 6695,
+      "fits": 0,
+      "inadmissible": 3835,
+      "rank_gap_pairs": 0,
+      "supported_pairs": 130,
+      "unsupported_pairs": 89
+    },
+    "FI30": {
+      "actual_branches": 11745,
+      "contradictions": 7592,
+      "fits": 0,
+      "inadmissible": 4153,
+      "rank_gap_pairs": 0,
+      "supported_pairs": 145,
+      "unsupported_pairs": 74
+    },
+    "FI34": {
+      "actual_branches": 15228,
+      "contradictions": 9114,
+      "fits": 0,
+      "inadmissible": 6114,
+      "rank_gap_pairs": 0,
+      "supported_pairs": 188,
+      "unsupported_pairs": 31
+    }
+  },
+  "canonical_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 1,
+  "caps": 0,
+  "counts": {
+    "a1_prior_preclusions": 562,
+    "a1_unsupported": 314,
+    "contradictions": 28893,
+    "crib_fit_branches": 0,
+    "group_known_events_verified": 0,
+    "inadmissible_keys": 16629,
+    "new_actual_complete_branches": 45522,
+    "nominal_a2_82": 70956,
+    "numeric_full_roundtrips": 0,
+    "ordinary_body_checks": 0,
+    "ordinary_full_checks": 0,
+    "ordinary_header_checks": 0,
+    "unidentified_branches": 0,
+    "unsupported_branches": 25434
+  },
+  "elapsed_seconds": 0.8899538516998291,
+  "generated_outputs": 0,
+  "generated_pins": {
+    "OUTPUTS.json.gz": {
+      "stored": {
+        "bytes": 23,
+        "sha256": "858ce9c035384bc4f31d7895b470bc72809b733274d960eabeca130df6c3bb1a"
+      },
+      "uncompressed_bytes": 3,
+      "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "PAIR_DISPOSITIONS.json.gz": {
+      "stored": {
+        "bytes": 6358,
+        "sha256": "533ef8cf487c7627901945806a46c376c6e0fc119ffc4aaf41df8d29eef3129c"
+      },
+      "uncompressed_bytes": 149440,
+      "uncompressed_sha256": "2fd19cf0cb22b3ebb1e94d2561bac8c7a3fdef563966f14b6b6a71dddbcf15ac"
+    },
+    "TRIAL_ROWS.json.gz": {
+      "stored": {
+        "bytes": 533929,
+        "sha256": "b091bc14d084b7ce62fb4af7b710f76373b43dfe4ff528269d2ab456374e3370"
+      },
+      "uncompressed_bytes": 7817417,
+      "uncompressed_sha256": "2e3f9257dcfe28f0b09f0026c48eabfd8db1cc7cbbb004a86a744f217928ed70"
+    }
+  },
+  "limitations": "only these exact fixed small alphabets/actions/cribs/frame; no broad deck exclusion",
+  "read_outputs": 0,
+  "source_pin": {
+    "bytes": 31483,
+    "sha256": "326c16c43dfd39e0be1259df63fba8154021fe3b41b26591c9b3b8ac3d764b19"
+  },
+  "status": "NOTHING",
+  "unique_complete_keys": 0
+}

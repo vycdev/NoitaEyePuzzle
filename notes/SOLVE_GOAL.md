@@ -33,6 +33,16 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
+October12 first finite-phase checkpoint: four declared small-alphabet deck
+action screens completed over219 crib hypotheses/four letter inventories.
+2248 supported method/crib/inventory combinations produced0 complete keys
+or outputs;8 consistent rank-four TONTTU cases remainUNKNOWN in the
+rank5-only letter-dependent affine attack. All usedD0(i)=i+rho,c0metadata,
+c1commonreset andheader15carry. Scope and reproducible evidence are in
+IDEAS andSMALL_ALPHABET_DECK_PLAN_20261012; no arbitrary deck/action-table
+exclusion. Next is a literal LUMIKKI-keyed action rule and a validated
+Finnish fairy-tale prose supplement. Deadline and conditional pause unchanged.
+
 # Historical goal and steering record
 
 ## October 11 steering — alphabet first, then cribs

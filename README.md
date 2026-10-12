@@ -16,27 +16,23 @@ until new direction. Initial states/markers and underidentified actions remain
 explicit. The14-membership/30-order83-plaintext catalog and its49 screens
 are historical and supply no validated developer plaintext inventory.
 
-The [crib plan](notes/CRIB_ATTACK_PLAN.md) records 24/20 shared labels after c0,
-but only 9/5 shared body labels. Cribs include generated greetings, sourced
-[tablet openings](notes/SOURCED_OPENING_CRIBS.md), 288 Kalevala hypotheses,
-16 literal casing guesses and 186 cached Finnish Grimm prose openings.
-Source wording and authoring links have explicit limits. Each attempt records
-cipher, 83-symbol adaptation, alphabet/order, key rule, actual key and framing.
-An imposed crib is a compatibility check; readable uncribbed text supplies evidence.
+The [new deck plan](notes/SMALL_ALPHABET_DECK_PLAN_20261012.md) declares initial
+decks, letter actions, key derivation and framing. Shared 24/20 runs start at c1
+and include 15 header events; body-only overlaps are 9/5. The [new source packet](results/small_plaintext_cribs_20261012/RESULT.json)
+has 219 unique opening hypotheses: Finnish titles/Kalevala, sourced lore windows
+and clearly labeled guessed greetings. Four fixed letter/space/punctuation
+orders give 562 eligible combinations. Four declared action rules produced
+**0 complete keys or outputs**; eight short cases remain underidentified.
+All used a restricted ordered initial deck and explicit c0/header framing;
+their failures do not exclude general keyed decks or GAK/XGAK. Next: a single
+`LUMIKKI` keyword for letter actions and validated Finnish prose cribs.
+An imposed crib is compatibility; readable uncribbed text supplies evidence.
 
-Latest batch uses [Finnish literary cribs](results/finnish_literary_cribs_20261012/RESULT.json):
-50 titles and 50 runos, with 200 new title-opening hypotheses. A keyword-output
-plaintext-autokey rejected 2,280 eligible cribs; another 1,812 force forbidden
-adjacent repeats. Keyword substitution rejected 3,852 and fitted 120 seven-letter
-`Lumikki` titles by construction. All 1,080 predicted texts were read: 0 coherent
-beyond the crib. Another 120 short `Tonttu` cribs leave a key residue UNKNOWN.
-These are scoped negative/incomplete results; the catalog remains fixed.
-The ledger has 49 completed crib screens. All 2,052 full predictions, 3,240
-conditional bodies and 522 endpoint partial strings have been read without
-coherent uncribbed Finnish/English. Unknown slots remain explicit.
-No verified developer source choice, new download/login or external post.
-The [ledger](notes/IDEAS.md) links every tuple, contradiction, reading receipt and
-regeneration command. Pending 82-symbol and key-only expansions remain paused.
+The retired catalog phase completed 49 screens without coherent decryption.
+Its 2,052 full predictions, 3,240 conditional bodies and 522 partial strings
+were read; incomplete keys remain UNKNOWN. Exact scopes, assumptions, receipts
+and reproduction commands stay in the [ledger](notes/IDEAS.md). No developer
+source choice is verified. No new download/login or external post.
 
 ## Established facts and limits
 

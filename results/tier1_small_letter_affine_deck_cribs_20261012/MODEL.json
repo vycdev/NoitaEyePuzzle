@@ -1,0 +1,36 @@
+{
+  "name": "LETTER_DEPENDENT_AFFINE83_RANK5_ONLY",
+  "tier": 1,
+  "field": 83,
+  "deck": "D0(i)=i+rho mod83; common reset,known unit-scale literal numeric card book",
+  "action": "T_p(i)=(r*p+v)*i+(s*p+u); D_next=D_current composed with T_p; emit D_next(0)",
+  "key_order": [
+    "rho",
+    "r",
+    "v",
+    "s",
+    "u"
+  ],
+  "admissibility": "r,s!=0; a_p=r*p+v and b_p=s*p+u both nonzero for EVERY rank in the selected literal small inventory",
+  "frame": "c0 opaque metadata,preserved only;c1 event0;common reset;header15 plaintext carries into body,no body reset",
+  "derivation": "d_t=c_(t+1)-c_t,t>=1;R_t=d_t/d_(t-1),t>=2;q=u/s. Full linear row[pprev*pcur,pcur,-R_t,pprev,1] RHS R_t*pprev; unknown(r,v,q,w,z)",
+  "rank5": "require consistent rank5;w=r*q,z=v*q;derive s=d1/[(r*p0+v)*(p1+q)],u=s*q,rho=c1-(s*p0+u);check entire crib/all group members",
+  "rank_gap": "consistent rank<5 remains UNKNOWN; nonlinear completion/search forbidden. Rank5 sufficient,not necessary",
+  "linear_contradiction": "inconsistent full lifted system contradicts every key in this declared class;zero observed text gap contradicts nonzero-cut law",
+  "inverse": "A0=1,C0=rho; p=((c-C)/A-u)/s mod83;then C=c,A=A*(r*p+v). Outside-inventory ranks INVALID,never reduced modulo inventory size",
+  "numeric_extension": "invalid rank with nonzero gain may continue only as explicit numeric diagnostic; gain0 makes subsequent inverse unreachable/UNKNOWN,no division by0 or invented state",
+  "reencryption": "ordinary character full/header/carried-body checks only for valid text; extended numeric complete/prefix roundtrips counted separately",
+  "r0_scope": "r=0 outside this selected family. Completed01 covers constant a2..82 over same packet/frame; a1 historical static-width preclusion,zero new credit",
+  "old_scope": "signed30 exponential multiplier update and direct previous-plaintext gain do not exclude this accumulated affine-deck state; no prior negative transfers",
+  "no_repeat": "for valid letters,nonzero a preserves permutation and nonzero b means D(b)!=D(0),so consecutive TEXT outputs differ. No guarantee for opaque c0 boundary",
+  "limits": "narrow declared rank5 screen,not general GAK/family exclusion;no flatness/mod101/author/source-choice claim",
+  "evidence": "identical group openings repeat imposed constraints,not independent plaintext/key confirmation;all nine already exposed,no blind claim",
+  "controls": "four fresh implemented rank5 exactkey/fulltext fixtures plus independent literal83deck composition/inverse and selected mathematical/framing guards",
+  "budget": {
+    "seconds": 3600,
+    "deadline_UTC": "2026-10-14 18:45:18",
+    "caps": "remaining supported tuples UNKNOWN_CAP"
+  },
+  "launch": "canonical access only after parent root approval; --launch-approved required in run stage",
+  "reading": "producer does not auto-score/read or claim language; complete outputs handed off for actual reading"
+}

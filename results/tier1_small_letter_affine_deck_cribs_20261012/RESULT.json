@@ -1,0 +1,111 @@
+{
+  "schema": "small_letter_affine_result_v1",
+  "status": "NOTHING_RANK5_KEYS_UNCLEAR_RANK_GAPS",
+  "is_SIGNAL": false,
+  "model": {
+    "name": "LETTER_DEPENDENT_AFFINE83_RANK5_ONLY",
+    "tier": 1,
+    "field": 83,
+    "deck": "D0(i)=i+rho mod83; common reset,known unit-scale literal numeric card book",
+    "action": "T_p(i)=(r*p+v)*i+(s*p+u); D_next=D_current composed with T_p; emit D_next(0)",
+    "key_order": [
+      "rho",
+      "r",
+      "v",
+      "s",
+      "u"
+    ],
+    "admissibility": "r,s!=0; a_p=r*p+v and b_p=s*p+u both nonzero for EVERY rank in the selected literal small inventory",
+    "frame": "c0 opaque metadata,preserved only;c1 event0;common reset;header15 plaintext carries into body,no body reset",
+    "derivation": "d_t=c_(t+1)-c_t,t>=1;R_t=d_t/d_(t-1),t>=2;q=u/s. Full linear row[pprev*pcur,pcur,-R_t,pprev,1] RHS R_t*pprev; unknown(r,v,q,w,z)",
+    "rank5": "require consistent rank5;w=r*q,z=v*q;derive s=d1/[(r*p0+v)*(p1+q)],u=s*q,rho=c1-(s*p0+u);check entire crib/all group members",
+    "rank_gap": "consistent rank<5 remains UNKNOWN; nonlinear completion/search forbidden. Rank5 sufficient,not necessary",
+    "linear_contradiction": "inconsistent full lifted system contradicts every key in this declared class;zero observed text gap contradicts nonzero-cut law",
+    "inverse": "A0=1,C0=rho; p=((c-C)/A-u)/s mod83;then C=c,A=A*(r*p+v). Outside-inventory ranks INVALID,never reduced modulo inventory size",
+    "numeric_extension": "invalid rank with nonzero gain may continue only as explicit numeric diagnostic; gain0 makes subsequent inverse unreachable/UNKNOWN,no division by0 or invented state",
+    "reencryption": "ordinary character full/header/carried-body checks only for valid text; extended numeric complete/prefix roundtrips counted separately",
+    "r0_scope": "r=0 outside this selected family. Completed01 covers constant a2..82 over same packet/frame; a1 historical static-width preclusion,zero new credit",
+    "old_scope": "signed30 exponential multiplier update and direct previous-plaintext gain do not exclude this accumulated affine-deck state; no prior negative transfers",
+    "no_repeat": "for valid letters,nonzero a preserves permutation and nonzero b means D(b)!=D(0),so consecutive TEXT outputs differ. No guarantee for opaque c0 boundary",
+    "limits": "narrow declared rank5 screen,not general GAK/family exclusion;no flatness/mod101/author/source-choice claim",
+    "evidence": "identical group openings repeat imposed constraints,not independent plaintext/key confirmation;all nine already exposed,no blind claim",
+    "controls": "four fresh implemented rank5 exactkey/fulltext fixtures plus independent literal83deck composition/inverse and selected mathematical/framing guards",
+    "budget": {
+      "seconds": 3600,
+      "deadline_UTC": "2026-10-14 18:45:18",
+      "caps": "remaining supported tuples UNKNOWN_CAP"
+    },
+    "launch": "canonical access only after parent root approval; --launch-approved required in run stage",
+    "reading": "producer does not auto-score/read or claim language; complete outputs handed off for actual reading"
+  },
+  "counts": {
+    "nominal_source_inventory_tuples": 876,
+    "status_counts": {
+      "UNSUPPORTED_SOURCE": 314,
+      "CONTRADICT_LINEAR_SYSTEM": 546,
+      "CONTRADICT_NONLINEAR_LIFT": 8,
+      "UNKNOWN_RANK_DEFICIENT": 8
+    },
+    "new_actual_eligible_checks": 562,
+    "supported_source_inventory_tuples": 562,
+    "unsupported_source_inventory_tuples": 314,
+    "consistent_rank_deficient_UNKNOWN": 8,
+    "capped_UNKNOWN": 0,
+    "rank5_crib_fit_tuples": 0,
+    "unique_complete_keys": 0,
+    "complete_key_alias_tuples": 0,
+    "lifted_equations": 9318,
+    "group_crib_events_checked": 0,
+    "full_outputs_generated": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_header15_reencryptions": 0,
+    "ordinary_carried_body_reencryptions": 0,
+    "numeric_complete_roundtrips": 0,
+    "numeric_known_prefix_roundtrips": 0,
+    "output_valid_slots": 0,
+    "output_invalid_slots": 0,
+    "output_unknown_slots": 0,
+    "reading_credit": 0,
+    "unread_outputs": 0,
+    "prior_r0_new_branches": 0,
+    "prior_negative_reuses": 0,
+    "actual_runs": 1,
+    "canonical_reads": 1,
+    "blindness_claim": false
+  },
+  "executed_source": {
+    "path": "scripts/tier1_small_letter_affine_deck_cribs.py",
+    "bytes": 39199,
+    "sha256": "206e4425370c2d8290542a3a93f8669f4b23c13dbc53a1c3aa63b67e9b5d759e"
+  },
+  "source_unchanged_after_controls_canonical": true,
+  "canonical": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "launch_UTC": "2026-10-12T19:33:02.762356+00:00",
+  "elapsed_seconds": 0.09400000000096043,
+  "root_launch_approved": true,
+  "reading_handoff": false,
+  "keys": {
+    "path": "KEYS.json",
+    "bytes": 128,
+    "sha256": "37369bf3d1df9f9990eb70fa022fdbb423c335649604236b475c7ea5d1538f8f"
+  },
+  "output_pin": {
+    "path": "generated/OUTPUTS.json.gz",
+    "bytes": 23,
+    "sha256": "858ce9c035384bc4f31d7895b470bc72809b733274d960eabeca130df6c3bb1a",
+    "uncompressed_bytes": 3,
+    "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "trial_pin": {
+    "path": "generated/KEY_TRIAL_ROWS.json.gz",
+    "bytes": 35772,
+    "sha256": "37d95e2807c3f6dcf6f721f38b6112ed5bbed18a855a8777eb63ca0f895fa5a8",
+    "uncompressed_bytes": 429915,
+    "uncompressed_sha256": "c08dc3402a689975d162486d5e017092921e4cea57e39d36a874ddc721789d03"
+  },
+  "scope": "only exact inventory/crib/model/reset tuples; consistent rank gaps UNKNOWN,not arbitrary-family exclusion"
+}

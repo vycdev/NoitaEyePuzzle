@@ -1,0 +1,106 @@
+{
+  "all_nine_previously_exposed": true,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "canonical_expected_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 0,
+  "context_pins": {
+    "AGENTS.md": {
+      "bytes": 12224,
+      "sha256": "5c3fd3f1ff7da0ccb031bf755f44f249e2af242cc4c8758db327d27ec71f7135"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 459430,
+      "sha256": "9727bfe0ed9b8ce759e8474e603eece1f89cccc38e76b21be6687297264d96ef"
+    },
+    "notes/LETTER_POWER_DECK_PLAN_20261012.md": {
+      "bytes": 3219,
+      "sha256": "5edbf660170ea69c79f93e18e218ee01a20f00403e946b364b875cc776af4b37"
+    },
+    "notes/SMALL_ALPHABET_DECK_PLAN_20261012.md": {
+      "bytes": 7644,
+      "sha256": "30623772933da218c8a7c6fe3074e8216cafb82a20af39921d26e2f635c1ed88"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 22112,
+      "sha256": "1a991486d8852ca308b71083bc31b468abde1826589006152a782d0815caf252"
+    },
+    "results/tier1_keyword_shared_swap_deck_20261011/RESULT.json": {
+      "bytes": 10718,
+      "sha256": "7d9af60d79f5b05d26e45d4cf488896c67455818cb29d10b8af703dd53d042c4"
+    },
+    "results/tier1_keyword_xgak_20261010/RESULT.json": {
+      "bytes": 9982,
+      "sha256": "2a26a42af5a7da6decd01f3efb17bf73cbf8872f00229517e4b399049d5cd4a0"
+    }
+  },
+  "context_snapshot_pin": {
+    "stored": {
+      "bytes": 465162,
+      "sha256": "ff4a838d0e0a71029860e2ac316e57f5da7c3bb9668fcc7862bf405214e7b9f2"
+    },
+    "uncompressed_bytes": 1458841,
+    "uncompressed_sha256": "3e46a1116dffa0ded2dd2de0074b4997af02e63f51c55a75e0f57b9c578599b0"
+  },
+  "dependencies": "Python standard library only; no random seed",
+  "mutable_context_policy": "IDEAS/progress plans/map/old receipt bytes are saved provenance, not actual-launch equality guards",
+  "packet_pins": {
+    "ALPHABETS.json": {
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    "COMPACT_PREFIXES.json": {
+      "bytes": 289672,
+      "sha256": "4625a7eb31d2e3cfd492265eca6a5f81995c79846317ba60b57c703d9c86a61f"
+    },
+    "INPUTS.json": {
+      "bytes": 3227,
+      "sha256": "d9f19b03cace03c6cc51c842bf885e0009e12cf0b9715e110a44f22e5f22d3fb"
+    },
+    "MANIFEST.json": {
+      "bytes": 2103,
+      "sha256": "676592272a956dc95fd1ebc4b0dbbd770b2cf45355eef8915e97a40f5c9c328f"
+    },
+    "RESULT.json": {
+      "bytes": 9460,
+      "sha256": "e46f305da3af686d29b114ce4e8a3bf806f5d53265b94dda9d608ffe96cf24c3"
+    }
+  },
+  "settings": {
+    "actual_cap_seconds": 3600,
+    "context_guard": "source/settings/packet/AGENTS/SOLVE held; mutable progress notes only provenance",
+    "credit": "numeric replay is not ordinary text re-encryption; c0 earns0 plaintext credit",
+    "crib_derivation": "enumerate83rho; knownp gives each observed selectedj; first two distinctp identify s,u",
+    "evidence": "shared-group check is compatibility; no independent plaintext confirmation",
+    "fixed_bank": "base3 and exponentp+1 fixed; theme association is only a hypothesis",
+    "frame": "c0 opaque metadata; c1 event0; common reset; header15 text carries; no body reset",
+    "initial_deck": "D0(i)=i+rho mod83; rho in0..82",
+    "invalid_extension": "p outsideN is INVALID; retain numeric0..82 and SAME power formula for diagnostic continuation",
+    "inverse": "j=currentD inverse(card); p=(j-u)/s mod83; same update",
+    "key": "rho,s,u inF83; s nonzero; j nonzero for every valid inventory rank",
+    "letter": "p is exact small-inventory rank; j=s*p+u mod83",
+    "no_repeat": "all valid selectedj nonzero and all pulls fix0; applies between text emissions",
+    "rank_gap": "constant-letter crib is UNIDENTIFIED; no parameter completion",
+    "scope": "narrow finite XGAK-style power bank; no general deck exclusion, authorship, flatness or mod101 claim",
+    "step": "emit D[j]; swap positions0/j; newD[i]=work[3^(p+1)*i mod83]"
+  },
+  "source_pin": {
+    "bytes": 29971,
+    "sha256": "f295446c754bd97b54a97620c1dbc86ce95689eb6753a6041b65c6dbb9620946"
+  },
+  "strict_current_authority_files": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md"
+  ]
+}

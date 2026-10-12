@@ -1,0 +1,141 @@
+{
+  "schema": "small_letter_affine_inputs_v1",
+  "primary_root": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle",
+  "packet_pins": [
+    {
+      "path": "results/small_plaintext_cribs_20261012/ALPHABETS.json",
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    {
+      "path": "results/small_plaintext_cribs_20261012/COMPACT_PREFIXES.json",
+      "bytes": 289672,
+      "sha256": "4625a7eb31d2e3cfd492265eca6a5f81995c79846317ba60b57c703d9c86a61f"
+    },
+    {
+      "path": "results/small_plaintext_cribs_20261012/RESULT.json",
+      "bytes": 9460,
+      "sha256": "e46f305da3af686d29b114ce4e8a3bf806f5d53265b94dda9d608ffe96cf24c3"
+    },
+    {
+      "path": "results/small_plaintext_cribs_20261012/INPUTS.json",
+      "bytes": 3227,
+      "sha256": "d9f19b03cace03c6cc51c842bf885e0009e12cf0b9715e110a44f22e5f22d3fb"
+    },
+    {
+      "path": "results/small_plaintext_cribs_20261012/MANIFEST.json",
+      "bytes": 2103,
+      "sha256": "676592272a956dc95fd1ebc4b0dbbd770b2cf45355eef8915e97a40f5c9c328f"
+    }
+  ],
+  "packet_snapshots": [
+    {
+      "path": "generated/INPUT_00_ALPHABETS.json",
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08",
+      "original_path": "results/small_plaintext_cribs_20261012/ALPHABETS.json"
+    },
+    {
+      "path": "generated/INPUT_01_COMPACT_PREFIXES.json",
+      "bytes": 289672,
+      "sha256": "4625a7eb31d2e3cfd492265eca6a5f81995c79846317ba60b57c703d9c86a61f",
+      "original_path": "results/small_plaintext_cribs_20261012/COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "generated/INPUT_02_RESULT.json",
+      "bytes": 9460,
+      "sha256": "e46f305da3af686d29b114ce4e8a3bf806f5d53265b94dda9d608ffe96cf24c3",
+      "original_path": "results/small_plaintext_cribs_20261012/RESULT.json"
+    },
+    {
+      "path": "generated/INPUT_03_INPUTS.json",
+      "bytes": 3227,
+      "sha256": "d9f19b03cace03c6cc51c842bf885e0009e12cf0b9715e110a44f22e5f22d3fb",
+      "original_path": "results/small_plaintext_cribs_20261012/INPUTS.json"
+    },
+    {
+      "path": "generated/INPUT_04_MANIFEST.json",
+      "bytes": 2103,
+      "sha256": "676592272a956dc95fd1ebc4b0dbbd770b2cf45355eef8915e97a40f5c9c328f",
+      "original_path": "results/small_plaintext_cribs_20261012/MANIFEST.json"
+    }
+  ],
+  "prior01_metadata_pins": [
+    {
+      "path": "results/tier1_small_affine_deck_cribs_20261012/run/final/RESULT.json",
+      "bytes": 4091,
+      "sha256": "6872ac5fb1fbcb1d79d9e63d25e802f7932b20e24563ca22dae792e7c909b898"
+    },
+    {
+      "path": "results/tier1_small_affine_deck_cribs_20261012/run/final/INPUTS.json",
+      "bytes": 2370,
+      "sha256": "1a514d229d7dbb03b18f6d30ee8cab78305bfc801c379d0fa7fd9abc77518cab"
+    }
+  ],
+  "prior01_assumptions": {
+    "action": "T_p(i)=a*i+s*p+u; D_next=D_current composed with T_p; emit D_next(0)",
+    "cap_seconds": 3600,
+    "deck": "D0(i)=i+rho over F83; no unknown coordinate book",
+    "derivation": "lexicographically earliest i<j, i>=1, p_i!=p_j; derive s,u then rho",
+    "evidence": "shared-group checks are compatibility, not independent plaintext confirmation",
+    "frame": "c0 opaque metadata; c1 event0; common reset; header15 text carries",
+    "invalid": "outside the fixed small alphabet is INVALID; no reduction modulo alphabet size",
+    "inverse": "p0=(c1-rho-u)/s; p_t=(a^-t*(c_(t+1)-c_t)-u)/s for t>=1",
+    "key": "a in 2..82, s nonzero, u,rho in F83; s*p+u nonzero for every valid letter",
+    "limits": "narrow affine deck screen; no general GAK, flatness or mod101 guarantee",
+    "prior": "a=1 interval-width<=34 precluded by prior common static-coordinate certificate",
+    "reading": "producer makes no automatic language claim; outputs require actual reading"
+  },
+  "context_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 12224,
+      "sha256": "5c3fd3f1ff7da0ccb031bf755f44f249e2af242cc4c8758db327d27ec71f7135"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 22112,
+      "sha256": "1a991486d8852ca308b71083bc31b468abde1826589006152a782d0815caf252"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 459430,
+      "sha256": "9727bfe0ed9b8ce759e8474e603eece1f89cccc38e76b21be6687297264d96ef"
+    },
+    {
+      "path": "notes/SMALL_ALPHABET_DECK_PLAN_20261012.md",
+      "bytes": 7644,
+      "sha256": "30623772933da218c8a7c6fe3074e8216cafb82a20af39921d26e2f635c1ed88"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    }
+  ],
+  "raw_context": {
+    "path": "generated/CONTEXT_SNAPSHOTS.json.gz",
+    "bytes": 315188,
+    "sha256": "1ed8f01c6c0a7894b2a69e4003e1cd4385bc1effe14b13a295ee0616e1840d33",
+    "uncompressed_bytes": 1102947,
+    "uncompressed_sha256": "d749b6400ef07558ad9b1de77607ee81c18c85ffca9ddca3568e365e7ad099a6"
+  },
+  "executed_source": {
+    "path": "scripts/tier1_small_letter_affine_deck_cribs.py",
+    "bytes": 39199,
+    "sha256": "206e4425370c2d8290542a3a93f8669f4b23c13dbc53a1c3aa63b67e9b5d759e"
+  },
+  "canonical_expected_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_accesses": 0,
+  "all_nine_previously_exposed": true,
+  "dependencies": {
+    "Python": "3.9+ standard library",
+    "runtime": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "seeds": "none,deterministic algebra"
+  },
+  "forbidden_accesses": "no private/truth/scratch/broad search,old code import/exec,source fetch/login/download"
+}

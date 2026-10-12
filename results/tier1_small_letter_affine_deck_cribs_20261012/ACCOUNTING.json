@@ -1,0 +1,118 @@
+{
+  "schema": "small_letter_affine_accounting_v1",
+  "counts": {
+    "nominal_source_inventory_tuples": 876,
+    "status_counts": {
+      "UNSUPPORTED_SOURCE": 314,
+      "CONTRADICT_LINEAR_SYSTEM": 546,
+      "CONTRADICT_NONLINEAR_LIFT": 8,
+      "UNKNOWN_RANK_DEFICIENT": 8
+    },
+    "new_actual_eligible_checks": 562,
+    "supported_source_inventory_tuples": 562,
+    "unsupported_source_inventory_tuples": 314,
+    "consistent_rank_deficient_UNKNOWN": 8,
+    "capped_UNKNOWN": 0,
+    "rank5_crib_fit_tuples": 0,
+    "unique_complete_keys": 0,
+    "complete_key_alias_tuples": 0,
+    "lifted_equations": 9318,
+    "group_crib_events_checked": 0,
+    "full_outputs_generated": 0,
+    "ordinary_full_reencryptions": 0,
+    "ordinary_header15_reencryptions": 0,
+    "ordinary_carried_body_reencryptions": 0,
+    "numeric_complete_roundtrips": 0,
+    "numeric_known_prefix_roundtrips": 0,
+    "output_valid_slots": 0,
+    "output_invalid_slots": 0,
+    "output_unknown_slots": 0,
+    "reading_credit": 0,
+    "unread_outputs": 0,
+    "prior_r0_new_branches": 0,
+    "prior_negative_reuses": 0,
+    "actual_runs": 1,
+    "canonical_reads": 1,
+    "blindness_claim": false
+  },
+  "by_inventory": {
+    "EN27": {
+      "UNSUPPORTED_SOURCE": 120,
+      "CONTRADICT_LINEAR_SYSTEM": 95,
+      "CONTRADICT_NONLINEAR_LIFT": 2,
+      "UNKNOWN_RANK_DEFICIENT": 2
+    },
+    "FI30": {
+      "UNSUPPORTED_SOURCE": 74,
+      "CONTRADICT_LINEAR_SYSTEM": 141,
+      "CONTRADICT_NONLINEAR_LIFT": 2,
+      "UNKNOWN_RANK_DEFICIENT": 2
+    },
+    "EN31": {
+      "UNSUPPORTED_SOURCE": 89,
+      "CONTRADICT_LINEAR_SYSTEM": 126,
+      "CONTRADICT_NONLINEAR_LIFT": 2,
+      "UNKNOWN_RANK_DEFICIENT": 2
+    },
+    "FI34": {
+      "UNSUPPORTED_SOURCE": 31,
+      "CONTRADICT_LINEAR_SYSTEM": 184,
+      "CONTRADICT_NONLINEAR_LIFT": 2,
+      "UNKNOWN_RANK_DEFICIENT": 2
+    }
+  },
+  "rank_distribution": {
+    "5": 554,
+    "4": 8
+  },
+  "UNKNOWN_tuples": [
+    {
+      "id": "SPC055/EN27",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC055/FI30",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC055/EN31",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC055/FI34",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC056/EN27",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC056/FI30",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC056/EN31",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    },
+    {
+      "id": "SPC056/FI34",
+      "rank": 4,
+      "status": "UNKNOWN_RANK_DEFICIENT"
+    }
+  ],
+  "trial_rows": {
+    "path": "generated/KEY_TRIAL_ROWS.json.gz",
+    "bytes": 35772,
+    "sha256": "37d95e2807c3f6dcf6f721f38b6112ed5bbed18a855a8777eb63ca0f895fa5a8",
+    "uncompressed_bytes": 429915,
+    "uncompressed_sha256": "c08dc3402a689975d162486d5e017092921e4cea57e39d36a874ddc721789d03"
+  },
+  "independence": "repeated shared groups and source/key aliases are not fresh independent constraints"
+}

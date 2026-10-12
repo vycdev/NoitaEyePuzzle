@@ -1,0 +1,57 @@
+{
+  "schema": "small_fixedhold3_result_v1",
+  "status": "NOTHING",
+  "counts": {
+    "nominal_rho_branches": 72708,
+    "INELIGIBLE_UNSUPPORTED": 26062,
+    "new_executed_rho_branches": 46646,
+    "basis_pairs_consumed": 93292,
+    "whole_crib_constraints_unique": 542016,
+    "whole_crib_constraints_reused_members": 1084032,
+    "post_basis_constraints_unique": 483614,
+    "CONTRADICTION": 29201,
+    "OUTSIDE_NONHOLD_RULE": 16883,
+    "OUTSIDE_S_ZERO": 562,
+    "unique_complete_keys": 0,
+    "canonical_accesses": 1,
+    "UNKNOWN_CAP": 0,
+    "UNIDENTIFIED_CONSTANT_CRIB": 0,
+    "CRIB_HIT": 0,
+    "prior_negative_reuses": 0,
+    "ordinary_full_checks": 0,
+    "ordinary_body_checks": 0,
+    "numeric_extended_replays": 0,
+    "all9_outputs": 0,
+    "read_outputs": 0
+  },
+  "source": {
+    "path": "scripts/tier1_small_fixedhold3_cribs.py",
+    "bytes": 24366,
+    "raw_SHA256": "db0d07ff99fa2a1c6dfe07820f245eba2a5cacba5189ccd71c3562b4d47c109f",
+    "ASCII": true,
+    "LF": true
+  },
+  "source_unchanged_after_final_controls_and_access": true,
+  "canonical_pin": {
+    "bytes": 834847,
+    "raw_SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "reading": {
+    "read_keys": 0,
+    "unread_keys": 0,
+    "coherent_keys": 0
+  },
+  "key_reference": "generated/COMPLETE_KEYS.json",
+  "outputs_reference": "generated/OUTPUTS.json",
+  "limits": [
+    "Old endpoint/one82cycle/atmost24 bounds do not close this two41cycle27..34 slice.",
+    "No old negative transfer, new multiplier/alphabet/frame menu, source repair or unknown-table filling.",
+    "Shared openings reuse constraints; no fresh or blind claim.",
+    "Ranks outside alphabet INVALID, never modulo alphabet size.",
+    "Numeric extended replay is distinct from ordinary valid plaintext reencryption."
+  ],
+  "regeneration": [
+    "python scripts/tier1_small_fixedhold3_cribs.py --root . --input-root results/tier1_small_fixedhold3_cribs_20261012/generated/inputs --out results/tier1_small_fixedhold3_cribs_20261012_fresh --stage prepare",
+    "python scripts/tier1_small_fixedhold3_cribs.py --root . --input-root results/tier1_small_fixedhold3_cribs_20261012/generated/inputs --out results/tier1_small_fixedhold3_cribs_20261012_fresh --stage run --approval ROOT_APPROVED"
+  ]
+}
