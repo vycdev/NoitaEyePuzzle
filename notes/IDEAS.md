@@ -1,10 +1,135 @@
 Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
-Tried: today 127,634 new crib/source checks; 39 completed crib screens / 3,195,533 new eligible checks cumulatively. 15,341 prior-result reuses and 56 current-run aliases add no new check credit; fixed 14 memberships / 30 orders unchanged.
-SIGNAL: none. Latest three screens found 0 compatible keys or outputs; no required running-key substring matched any cached book. Earlier 108 complete crib fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 2,700 conditional bodies / 522 endpoint partial strings read.
+Tried: today 136,408 new crib/source-key checks; 41 completed crib screens / 3,204,307 new eligible checks cumulatively. 15,465 historical negatives and 56 current-run aliases add no new check credit. Fixed 14 memberships / 30 orders unchanged; Yle caption route examined.
+SIGNAL: none. Latest word-clock and cubic-wheel screens found 0 keys or outputs. Earlier 108 complete crib fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 2,700 conditional bodies / 522 endpoint partial strings read. No new developer speech quotation.
 Unclear: 630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. No login or download needed.
-Next: select a distinct complete-key attack; the plaintext-dependent word clock is a prepared option, with overlap restrictions to check before execution. The book-key, card-transpose and Gaussian-feedback screens are NOTHING; 82-symbol and key-only expansions stay paused.
+Next: select another distinct complete-key attack using the fixed catalog and literal cribs. Word-clock and cubic-wheel tuples are closed; Yle spoken content remains unchecked. Older 82-symbol and key-only expansions stay paused.
 
 # Idea ledger
+
+October12 word-clock/cubic-wheel completion and primary-text access:
+Two authorized actual runs finished once, with unchanged source and0 complete
+crib hits, outputs or reading credit. No Tier2 promotion. Root imported only
+exact owned paths, verified all raw manifests/source ASTs/executed snapshots,
+empty candidate counts and accounting, and kept every generated file ignored.
+No experiment was rerun on import. These negatives retain their recorded
+alphabet/crib/key-rule/frame scope; no whole-family exclusion is claimed.
+
+Current41-screen accounting:8,702,904 nominal =3,204,307 newly executed eligible
+checks +15,465 historical negative reuses +56 current-run aliases +5,483,076
+ineligible. New checks give3,203,520 contradictions or no book match,45 keys
+outside the declared nonzero-step domain,630 unidentified periodic-affine
+cases,4 incomplete coordinate fits and108 earlier complete fits. All earlier
+972 full outputs were read with0 coherent text. This batch adds8,774 new tuples
+(7,094 word-clock,1,680 cubic), including45 identification-only a0 failures;
+124 parent reuses add0 new credit. Counts record work, not independent evidence.
+
+Word-clock source31,762 bytes/raw SHA256
+6a82a8429e43cf5952d4a0789f2be34f880b06d52c5e14b7803850c108cc0807.
+11 compact files (469,004 bytes, including manifest) and24 ignored artifacts
+were imported. Four fresh exact a,b/fulltexts and2,490 character-inverse checks
+passed before canonical access. A source-only audit of all598 whole literal
+clocks found0 uniquely certified common degree1..5 recurrences for the clock
+and constant1; it yields0 parent preclusions and no general no-overlap claim
+for special keys or uncertified recurrence cases. Every first-two-symbol
+identification was checked (14,188 constraints). All7,049 nonzero-a whole
+cribs failed with135,307 post-identification checks;45 a0 derivations are
+outside the family and received no whole-crib or plaintext credit. The exact
+terminal CRLF in executed source is preserved through a narrow Git attribute.
+
+Cubic source30,687 bytes/raw SHA256
+a0f70e550e63c5092dd1aa7bb8b206b16d6501e9bf0e1eef6275b8facf05dd84.
+8 compact files and4 ignored artifacts imported; all files are LF. Four fresh
+exact a,b/fulltexts and46 checks pass before canonical access. Source-only
+full-map comparison found0 aliases to the214 supported older keyword books.
+Before controls/canonical, root identified the broader arbitrary-coordinate
+parent embedding R'=a*(c^3-66^3),B=b. Exact per-tuple parent receipts, added to
+the allowlist, supplied124 matching GEN negatives; the four G07/groupB partial
+fits stayed open and were among new cubic checks. The one run made10,264
+whole-gap overlap comparisons with no further preclusions and1,680 genuinely
+new cubic checks, all contradictory. No source changes after actual access.
+The initial overlong Windows source-write command failed before any file or
+canonical access; small chunks completed the same script before controls.
+No parameter/alphabet/frame expansion or parent rerun occurred.
+
+Primary-source continuation: the exact Yle Kupla episode has no accessible
+caption/transcript link through the examined logged-out page/public metadata
+and documented series RSS routes. The RSS target confirms35:29 and publication
+2021-11-02 07:00 +02:00. One declared metadata endpoint returned anonymous403
+and was stopped. No media was played/downloaded, no speech quote or cipher
+preference was verified, and recording content/date remain unknown. This was
+a new caption/metadata route, not the previous episode-locator query; it is
+incomplete source coverage, not proof that Eye remarks or transcripts do not
+exist. [Access note](Yle-caption-access-20261012.md) and
+[developer register](DEV_STATEMENTS.md) record primary URLs, receipts and limits.
+No login, contact, external posting or user-only blocker is evidenced.
+
+October12 next two complete-key attacks, recorded before computation:
+
+Previous goal turn is PROGRESS: fa389f1 is pushed and main was clean; three
+completed new screens found0 keys. Current instructions, ledger, map and
+worktree attachments were checked before this batch. No stopped recovery
+solver, new plaintext alphabet or legacy82 key-only expansion is reopened.
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Space-word-clock83: C=stableunique(LUMIKKI+P) for each fixed30 P. Unknown a!=0,b; before emission u=w+r, y=index_P(C[(p+b+a*u)mod83]); after SPACE increment w/reset r, otherwise increment r. c0metadata,c1event0,header15/clockcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first two residuals identify a,b; every later clock equation agrees and the unchanged key yields coherent uncribbed text. | NOTHING:7,049 whole-crib contradictions and45 uniquely derived a0 values outside the family;17,940 nominal/10,846 ineligible,0 priors/aliases/caps/keys/outputs/reads. Four fresh exact key/fulltext controls pass. [Result](../results/tier1_crib_word_clock83_20261012/RESULT.json),[accounting](../results/tier1_crib_word_clock83_20261012/ACCOUNTING.json),[overlap scope](../results/tier1_crib_word_clock83_20261012/OVERLAP.json). |
+| Fixed cubic-coordinate cyclic wheel: R(c)=c^3 mod83, inverse R^-1(q)=q^55 mod83. p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83,a!=0; fixed30 P, canonical labels, unchanged598 group cribs. c0metadata,c1 observed initial state,c2 first character,header14/bodycarry,common a,b/reset at observed c1. | Two distinct transformed gaps derive the complete a,b; remaining crib characters agree and the full decoder reads coherently with ordinary reencryption. | NOTHING:1,680 new eligible whole-crib checks contradict;124 exact parent negatives reused with0 new credit;17,940 nominal/16,136 ineligible.0 gaps/keys/outputs/reads. Four fresh exact keys/fulltexts and46 controls pass. [Result](../results/tier1_crib_cubic_wheel83_20261012/RESULT.json),[prior scope](../results/tier1_crib_cubic_wheel83_20261012/OVERLAP.json),[tuples](../results/tier1_crib_cubic_wheel83_20261012/KEY_TRIAL_ROWS.md). |
+
+Word-clock is an own adaptation; historical Ragbaby author use/specification
+is unverified. Inverse recovers the character from the known prestate before
+updating it. SPACE alone changes the word state; punctuation and all leading,
+repeated/trailing spaces remain literal. First clock values are0,1 for every
+length>=2 crib. a0 is outside the declared family. Source-only common reversible
+annihilators of the constant and crib clock can connect exact masks to the
+completed degree1..5 LFSR test, but only matching P/book/text/frame tuples get
+prior preclusions. CASE/GRM were absent from the original c1 LFSR packet.
+
+The cubic wheel uses a fixed permutation because gcd(3,82)=1 and3*55=1 mod82.
+Its state update is R(next)=R(previous)+(p-b)/a mod83. Common increments imply
+conditional fixed-substitution isomorphs between offset initial states through
+R^-1(R(label)+offset). Adjacent repeats occur only at plaintext P[b], which
+must be unused if this mechanism accounts for observed no repeats; all83
+characters remain in the inventory. There is no universal no-repeat guarantee.
+The exponent is an own compact coordinate hypothesis, no developer/thematic
+source claim or selection evidence. Earlier affine numerical wheels and fixed
+keyword-coordinate wheels do not automatically cover this nonlinear R; exact
+complete-map aliases or whole-crib preclusions must be checked before claiming
+new work. Crib caps here are23/19 because text begins atc2; preserve longer
+source texts as ineligible, never trim them. Constant transformed gaps leave
+a unidentified unless inconsistent known characters reject the tuple.
+
+Geometry implementation owns only scripts/tier1_crib_word_clock83.py and
+results/tier1_crib_word_clock83_20261012/ in the attached geometry worktree.
+Hashes implementation owns only scripts/tier1_crib_cubic_wheel83.py and
+results/tier1_crib_cubic_wheel83_20261012/ in the attached hashes worktree.
+Root owns main docs/import/Git. Exact input/context allowlist: current main
+AGENTS.md,notes/SOLVE_GOAL.md,notes/IDEAS.md,data/research-map.json and
+CRIB_ATTACK_PLAN/DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS notes; original
+ALPHABETS plus P030; SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES. Word-clock
+may read own old c1-LFSR source plus INPUTS/RESULT/ACCOUNTING/KEY_TRIAL_ROWS
+read-only; cubic may read own old keyword-affine-wheel source and its exact
+RESULT/KEY_TRIAL_ROWS read-only. Cubic also may read the exact arbitrary-coordinate
+parent results/tier1_crib_coordinate_cycles_20261011/RESULT.json and
+KEY_TRIAL_ROWS.md read-only for per-GEN statuses. Its embedding is
+R'=a*(c^3-66^3),B=b under the same c2 framing and fixed P; matching
+parent contradictions preclude that whole crib with0 new execution credit.
+The four old G07/groupB partial fits are not negatives. No parent rerun,
+unknown-coordinate completion or inferred aggregate status is authorized. Canonical messages.json follows four fresh
+complete-key/fulltext controls and independent inverses, reset/headercarry,
+empty/singleton/bounds/zero/gaps/corruption checks. Word-clock additionally
+checks unequal words and leading/repeated/trailing spaces; cubic checks all83
+power inverses and translation conjugacy, constant-gap identification and
+inactive-repeat character. No imported/executed historical or downloaded code.
+
+Keep source unchanged after controls/canonical; record all complete keys,
+ordered alphabets, exact framing, primitive aliases/preclusions, unsupported
+texts, rank gaps and witnesses. Only complete hits get all-nine full/header/
+body ordinary reencryption and actual uncribbed reading; no candidate gives0
+reading credit. No fresh blindness/all-nine independent validation. About one
+hour per screen, caps/missing work UNKNOWN. No new fetch, login, broad search,
+private/truth/scratch input, run_all, optimizer/scorer/null/p-value, Tier1
+freeze/review/research-map node or additional child reviewers. Compact receipts
+and source, ignored bulk with raw size/hash manifests and fresh --out commands.
 
 October12 three-screen completion and integration:
 All three authorized runs finished once with unchanged main source, no complete
@@ -16,7 +141,7 @@ every copied generated file remains ignored. The tests close their full
 recorded alphabet/crib/key-rule/framing tuples, not whole cipher families.
 None qualifies for Tier2. All-nine shared openings reuse the same constraints.
 
-Current39-screen accounting:8,667,024 nominal =3,195,533 newly executed eligible
+At checkpoint fa389f1, cumulative39-screen accounting was8,667,024 nominal =3,195,533 newly executed eligible
 checks +15,341 historical negative reuses +56 current-run aliases +5,456,094
 ineligible. New eligible checks comprise3,194,791 contradictions or no matching
 book key,630 unidentified periodic-affine tuples,4 incomplete coordinate fits

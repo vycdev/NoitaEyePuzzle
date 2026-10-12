@@ -1,0 +1,74 @@
+{
+  "tier": "1 deterministic crib derivation",
+  "rule": "p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83; R(c)=c^3, inverse q^55; a1..82,b0..82.",
+  "frame": {
+    "direction": "canonical forward",
+    "c0": "preserved metadata",
+    "c1": "observed initial state, not text",
+    "first_text": "c2 event0",
+    "header": "c2..c15,14 text slots",
+    "body": "c16 onward, carried observed c15, no reset",
+    "reset": "same complete a,b at each message observed c1",
+    "tail": "one character per edge, no padding/drop"
+  },
+  "groups": {
+    "G24": {
+      "members": [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      "cap": 23,
+      "old": "A"
+    },
+    "G20": {
+      "members": [
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "cap": 19,
+      "old": "B"
+    }
+  },
+  "derivation": "Earliest two distinct transformed gaps identify complete a,b. Check every known character. a0 rejects. Constant gaps plus constant p leave a unidentified and b=p0-a*d0; incompatible p contradicts. No free completion.",
+  "plaintext": "Globally fixed P83-001..030/14 memberships; full orders/codepoints/provenance in generated/MENU.json. No repair, clipping or selected inventory.",
+  "cribs": "598 unchanged SOC76/GEN16/KOC288/CASE32/GRM186 hypotheses; caps23/19 because c2 starts text. Longer strings stay ineligible.",
+  "inverse": "nextR=previousR+(p-b)/a mod83,nextlabel=pow(nextR,55,83); gcd(3,82)=1.",
+  "ordinary_reencryption": "Parse chars through fixed P. Reencode from observed c1, preserve c0. Header14 from ordinary full encoding; body from first14 reencoded chars/carried c15, no body reset.",
+  "repeats": "Exactly at plaintext P[b]; retained in83 inventory. No universal no-repeat guarantee.",
+  "conditional_isomorph": "T_offset(c)=R_inverse(R(c)+offset), conjugated translations.",
+  "parent_embedding": "For any a!=0, R_parent(c)=a*(c^3-66^3) mod83 is a bijection with R_parent(66)=0,B=b. Exact same P/GEN/group/c2/header14 parent contradictions preclude cubic restriction with0 new credit. Four partial parent maps do not preclude cubic keys.",
+  "fixed_book_overlap": "All83 old keyword Q maps compared for affine equivalence; zero map aliases. Entire crib gap vectors may justify reuse only for same P/text/group/start/frame and nonzero scale dR=s*dQ+k. No partial-prefix or unsupported CASE/GRM/P030 inference.",
+  "source": "Own fixed exponent hypothesis; no author/developer/historical/thematic-source claim. No exponent, coordinate, keyword, alphabet or framing menu.",
+  "limits": "No flatness/mod101/no-repeat guarantee, blind/all-nine holdout, independent shared-opening confirmation, optimizer/scorer/null/statistics/freeze/review/map or stopped solver.",
+  "success": "CRIB_HIT means imposed-crib compatibility. SIGNAL requires actually read coherent uncribbed FI/EN and ordinary reencryption. Zero hits yields zero reading credit.",
+  "owned_paths": [
+    "scripts/tier1_crib_cubic_wheel83.py",
+    "results/tier1_crib_cubic_wheel83_20261012/"
+  ],
+  "source_policy": "Unchanged raw LF bytes after successful controls/canonical.",
+  "source_allowlist": [
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+    "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "scripts/tier1_crib_keyword_affine_wheel.py",
+    "results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json",
+    "results/tier1_crib_keyword_affine_wheel_20261011/KEY_TRIAL_ROWS.md",
+    "results/tier1_crib_coordinate_cycles_20261011/RESULT.json",
+    "results/tier1_crib_coordinate_cycles_20261011/KEY_TRIAL_ROWS.md"
+  ],
+  "context_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/CRIB_ATTACK_PLAN.md",
+    "notes/DECRYPTION_ASSUMPTIONS.md",
+    "notes/PLAINTEXT_ALPHABETS.md"
+  ],
+  "canonical_after_controls": "data/derived/messages.json"
+}

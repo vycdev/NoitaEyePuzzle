@@ -27,12 +27,13 @@ Source wording and authoring links have explicit limits. Each attempt records
 cipher, 83-symbol adaptation, alphabet/order, key rule, actual key and framing.
 An imposed crib is a compatibility check; readable uncribbed text supplies evidence.
 
-Latest batch: no crib-derived running-key string matched any offset in the
-three cached books (original/uppercase versions; 42,564 searches). The card
-transpose and Gaussian-field feedback attacks each rejected all 7,094 eligible
-crib combinations. No compatible key or output was found. The ledger now has
-39 completed crib screens using the same fixed catalog. These close their
-recorded combinations; no whole cipher family is excluded.
+Latest batch: the plaintext-dependent word clock rejects 7,049 whole cribs;
+45 more require a zero step outside its definition. The cubic-coordinate
+wheel rejects 1,680 new cribs and reuses 124 earlier exclusions with no new
+credit. Neither produces a key or output. The ledger has 41 completed crib
+screens using the same fixed catalog. These close the recorded combinations;
+no whole cipher family is excluded. The Yle caption-access follow-up yielded
+metadata but no transcript; spoken content remains unchecked.
 Earlier 108 complete crib fits produced 972 full outputs, all read with
 0 coherent uncribbed Finnish/English. All 2,700 primer-independent autokey
 bodies were also read, with 0 coherent text. Endpoint-deck readings leave

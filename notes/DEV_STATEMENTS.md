@@ -1,6 +1,6 @@
 # Developer statements about the Eyes
 
-Updated 2026-10-11. This is a source register, not a list of cipher instructions.
+Updated 2026-10-12. This is a source register, not a list of cipher instructions.
 Spoken quotations below were checked against public automatic captions and
 their surrounding context; audio was not independently checked. Recording,
 publication and inferred event dates are distinguished. Coverage is incomplete.
@@ -72,6 +72,18 @@ was retrieved. A player's summary mentions a secret, but the recording was
 not listened to or downloaded, so that statement remains unverified. This is
 a public recording gap, not an evidenced Steam/login requirement or a blocker
 for the literal-key trials. No external contact, posting or media download.
+
+**October12 caption-access continuation:** the exact publisher page and its
+public metadata expose no transcript/caption link. The [documented Kupla RSS
+feed](https://feeds.yle.fi/areena/v1/series/1-50780980.rss) identifies the target
+as35:29, published2021-11-02 at07:00 +02:00; its target item has no text-track
+or transcript link. One declared play-control metadata request returned an
+anonymous403 and was stopped. No media was played/downloaded or spoken quote
+verified. The [bounded access note](Yle-caption-access-20261012.md) records
+routes, source pins and limits. This new caption/metadata method is distinct
+from the earlier publisher locator. It leaves spoken content unknown and adds
+no Eye authorship, intended language or preferred-cipher claim. Recording
+date remains unknown; no login or user-only access requirement is evidenced.
 
 Neither this pass nor the archive basename preflight establishes a solved
 Cauldron. We have no justified preferred-cipher inference or individual Eye

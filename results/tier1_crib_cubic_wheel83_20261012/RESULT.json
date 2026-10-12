@@ -1,0 +1,93 @@
+{
+  "schema": "cubic_wheel83_result_v1",
+  "date": "2026-10-12",
+  "state": "NOTHING",
+  "counts": {
+    "nominal": 17940,
+    "ineligible": 16136,
+    "new_eligible_checks": 1680,
+    "prior_parent_preclusions": 124,
+    "prior_whole_crib_preclusions": 0,
+    "complete_map_aliases": 0,
+    "current_run_aliases": 0,
+    "CONTRADICTION": 1680,
+    "CONTRADICTION_CONSTANT_GAP": 0,
+    "A_ZERO_NONINVERTIBLE": 0,
+    "UNIDENTIFIED": 0,
+    "CRIB_HIT": 0,
+    "overlap_comparisons": 10264,
+    "whole_gap_alias_references": 0,
+    "decoded_full_outputs": 0,
+    "decoded_full_characters": 0,
+    "ordinary_full": 0,
+    "ordinary_header14": 0,
+    "ordinary_body": 0
+  },
+  "fixed_orders": 30,
+  "memberships": 14,
+  "group_hypotheses": 598,
+  "source_pin": {
+    "bytes": 30687,
+    "sha256": "a0f70e550e63c5092dd1aa7bb8b206b16d6501e9bf0e1eef6275b8facf05dd84"
+  },
+  "source_unchanged_after_controls": true,
+  "controls": {
+    "PASS": true,
+    "fresh_keys_exact": 4,
+    "fresh_fulltexts_exact": 4,
+    "checks": 46
+  },
+  "runtime_seconds": 0.5187449000000015,
+  "complete_crib_hits": [],
+  "distinct_complete_keys": 0,
+  "candidate_aliases": [],
+  "unidentified_key_tuples": 0,
+  "reading": {
+    "credit": 0,
+    "full_outputs_read": 0,
+    "unread_full_outputs": 0,
+    "uncribbed_readable": 0
+  },
+  "all_nine_preexposed": true,
+  "SIGNAL": false,
+  "Tier2": false,
+  "rule": "p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83; R(c)=c^3, inverse q^55; a1..82,b0..82.",
+  "frame": {
+    "direction": "canonical forward",
+    "c0": "preserved metadata",
+    "c1": "observed initial state, not text",
+    "first_text": "c2 event0",
+    "header": "c2..c15,14 text slots",
+    "body": "c16 onward, carried observed c15, no reset",
+    "reset": "same complete a,b at each message observed c1",
+    "tail": "one character per edge, no padding/drop"
+  },
+  "scope": "Only fixed exponent/P-order/exact unchanged crib/group/key rule/frame tuples, not family exclusion.",
+  "python": "3.12.10",
+  "dependencies": "stdlib only",
+  "raw_pins": "MANIFEST.json / INPUTS.json",
+  "source_snapshot": "generated/SOURCE.py",
+  "by_source": {
+    "SOC": {
+      "INELIGIBLE": 1224,
+      "CONTRADICTION": 1056
+    },
+    "GEN": {
+      "INELIGIBLE": 352,
+      "PRECLUDED_PRIOR_PARENT": 124,
+      "CONTRADICTION": 4
+    },
+    "KOC": {
+      "INELIGIBLE": 8276,
+      "CONTRADICTION": 364
+    },
+    "CASE": {
+      "INELIGIBLE": 704,
+      "CONTRADICTION": 256
+    },
+    "GRM": {
+      "INELIGIBLE": 5580
+    }
+  },
+  "fresh_commands": "FRESH_REGEN.md"
+}

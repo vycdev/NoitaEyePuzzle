@@ -1,0 +1,26 @@
+{
+  "cipher": "Own space-word-clock83 adaptation; historical Ragbaby specification/author use unverified",
+  "alphabet": "Fixed original29 plus P83-030, complete exact orders; no membership/order change or unsupported-text repair",
+  "book": "C=stableunique(LUMIKKI+P); B[j]=index_P(C[j]), a permutation",
+  "key": "Complete a!=0,b mod83; no free residues/deck entries; one supplied book",
+  "clock": "Reset w=r=0. Before emission u=w+r. After literal SPACE increment w and reset r; after any other character increment r, including punctuation/digits",
+  "encoder": "y=index_P(C[(index_P(p)+b+a*u)mod83])",
+  "inverse": "p=P[(index_C(P[y])-b-a*u)mod83], using prestate; only then update w,r from recovered p",
+  "identification": "For every length>=2 crib u0=0,u1=1. h[t]=index_C(P[y[t]])-index_P(crib[t]) mod83; b=h0,a=h1-h0. a0 is outside family; singleton identifies b only and leaves a UNKNOWN",
+  "framing": "c0_metadata_c1_text_event0_header15_body_clock15_carried_common_reset",
+  "header": "c0 retained opaque metadata; c1 text event0; c1..c15 text header, body c16 carries recovered word/run state; common a,b/book/reset across messages",
+  "texts": "All unchanged598 SOC76/GEN16/KOC288/CASE32/GRM186 group/text hypotheses; capacities24/20, G03 length22 and G04 length21 never trimmed",
+  "overlap": "Source-only common homogeneous reversible annihilator degree<=5 for constant1 and entire literal crib u implies every b+a*u mask obeys it on that crib. Only exact prior SOC/GEN/KOC P/book/text/frame scope may preclude. No claim of an infinite decoder alias from a finite schedule",
+  "certificate_limits": "Modest degrees1..5, unique coefficient systems only. Source-clock consistent rank gaps and last-tap0 are not filled or claimed as preclusions. Certificates of degree1/2 multiply their recurrence polynomial by (x-1) to degree3 so the old degree3 exhaustive contradiction receipt applies without new old-source access",
+  "old_scope": "Named old c1-LFSR source and INPUTS/RESULT/ACCOUNTING/KEY_TRIAL_ROWS are read-only equations/negative scope; never import or execute. No extra Quagmire/progressive source reads",
+  "structural_limits": "Ordinary83 reversible substitution permits adjacent repeats; no universal no-repeat, mod101, scalar isomorph or Noita author claim. Arbitrary SPACE histories are not identified with a time-only mask",
+  "result": "Consistent complete crib key is CRIB_HIT only. Shared identical openings repeat constraints. SIGNAL requires coherent uncribbed Finnish/English and all-nine ordinary reencryption",
+  "controls": "Four fresh exact a,b/fulltext controls plus independent prefix-count inverse, leading/double/trailing SPACE, punctuation, unequal words, a0, empty/singleton/reset/header15carry/time-clock distinction/corruption before canonical",
+  "limits": "All-nine already exposed; Tier1 deterministic exploratory work, no fitted unknown-key recovery/blinding/null/scoring/statistics/freeze/review/map/source fetch/login/private/truth/scratch/broad searches/old code execution",
+  "ownership": [
+    "scripts/tier1_crib_word_clock83.py",
+    "results/tier1_crib_word_clock83_20261012/"
+  ],
+  "budget_seconds": 3600,
+  "caps": "Capped/unprocessed work UNKNOWN; no broad family exclusion"
+}

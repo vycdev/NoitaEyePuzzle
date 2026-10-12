@@ -1,0 +1,23 @@
+# Yle Kupla caption-access continuation - 2026-10-12
+
+Status: BOUNDED PUBLIC TEXT-ACCESS GAP. No caption/transcript retrieved and0 new verified Eye/secret-design quotations. No inference about a cipher, intended plaintext or individual Eye authorship.
+
+This new method was selected after reading only current main notes/DEV_STATEMENTS.md and notes/UNCLEAR_TRIAGE.md. Those notes record the episode locator and no transcript/audio retrieval. Their existing JSON3-caption method concerns two YouTube recordings, not this Yle episode; no prior Yle page-caption/player-metadata route is recorded.
+
+The exact publisher page is [Kupla season2 episode12](https://areena.yle.fi/1-50991482). Its Finnish title translates to: Games are a bigger business than films, but the media is not interested. The publisher description identifies Petri Purho as guest and Jaksomedia as producer; this is editorial metadata, not speech. Recording date and actual spoken contents remain unknown.
+
+| Public route examined | Result and exact scope |
+| --- | --- |
+| Publisher page, normal logged-out Chrome view, expanded episode information | No transcript/caption link. Program information lists Finnish stereo audio and availability abroad. No playback was started. |
+| DOM-backed public `__NEXT_DATA__` JSON and JSON-LD | Page payload contains no field matching caption/transcript/subtitle/texttrack. It identifies RadioProgram1-50991482, series1-50780980, durationPT2129S and release/upload2021-11-02T07:00:00+02:00. `userIsAuthenticated` is false. No hidden application state, external JavaScript source or media data was read. |
+| All current page `a[href]` links and `track` elements |0 candidate links matching transcript/caption/subtitle/litter/teksti or .vtt/.srt/.ttml;0 `track` elements and0 audio/video elements. This describes the page before playback, not every possible player state. |
+| Exact play-control JSON URI declared by the page | [Public URI](https://areena.api.yle.fi/v1/ui/controls/play/1-50991482?language=fi&v=10&client=yle-areena-web) inaccessible in the web reader; one anonymous Python GET returned403 Forbidden. The page declares `authentication:[yle-api]`. No key, cookie, login, token or alternate endpoint workaround was attempted. |
+| Yle's officially documented series RSS route | [Kupla feed](https://feeds.yle.fi/areena/v1/series/1-50780980.rss) retrieved200/application-XML and parsed in memory.40 items, exactly1 target item for guid1-50991482. It gives35:29 and Tue,2Nov2021 07:00:00+0200. Target item contains0 transcript/caption/subtitle elements; its description contains0 links or text-route terms. Its enclosure type is audio/mp3 and was not followed. |
+
+RSS receipt:85,587 raw bytes, SHA256 `011ac9b8b7b627232558a2f880126a1b2a06ca7f171072d582dc84a6f80131e3`. The web reader first rejected application/xml; Python's standard-library urllib/ElementTree subsequently read only this text feed. A second exact feed read inspected the target description and element attributes omitted from the first compact extraction. Neither response body was saved.
+
+Primary method documentation: [Yle podcast RSS instructions](https://yle.fi/a/20-10006373) explicitly describe replacing the series identifier in the published feed address; this justifies the exact feed URL, rather than endpoint guessing. [Yle accessibility instructions](https://yle.fi/a/20-10005832) describe television/video subtitles, but establish no transcript for this audio episode. The [old player tutorial](https://developer.yle.fi/tutorial-playing-a-program/index.html) returned403 in the web reader and was not used to obtain keys or replay a deprecated API.
+
+There is no original spoken quote, translation or speech timestamp to supply: only programme metadata was accessible. A player's earlier secret summary remains unverified. Missing text access is incomplete source coverage, not proof that the episode lacks Eye remarks or that a transcript cannot exist elsewhere. The403 is a bounded public-metadata failure, not an evidenced user-only blocker or a request for login/access.
+
+Safeguards: only primary Yle/Areena pages, public DOM metadata and the documented text/XML feed were retrieved. No audio/video requests, listening, downloads, ASR, geography/login bypass, page/downloaded-code execution in the shell, contact, posting, cipher work or canonical/private/truth/scratch input. Browser UI and own read-only DOM selectors were used; anonymous Python HTTP parsing used only standard-library code. Only this note is written in the owned isolated worktree. No main or Git mutation; no child agent or independent-review claim.

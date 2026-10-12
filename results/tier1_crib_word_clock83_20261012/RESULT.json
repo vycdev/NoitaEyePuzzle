@@ -1,0 +1,258 @@
+{
+  "schema": "tier1_space_word_clock83_result_v1",
+  "date": "2026-10-12",
+  "status": "NOTHING",
+  "actual_runs": 1,
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_word_clock83.py",
+    "bytes": 31762,
+    "sha256": "6a82a8429e43cf5952d4a0789f2be34f880b06d52c5e14b7803850c108cc0807"
+  },
+  "source_sha256": "6a82a8429e43cf5952d4a0789f2be34f880b06d52c5e14b7803850c108cc0807",
+  "source_unchanged_after_controls_and_actual": true,
+  "controls": "4/4 exact complete a,b/fulltexts and independent controls PASS before canonical",
+  "canonical": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "rule": {
+    "cipher": "Own space-word-clock83 adaptation; historical Ragbaby specification/author use unverified",
+    "alphabet": "Fixed original29 plus P83-030, complete exact orders; no membership/order change or unsupported-text repair",
+    "book": "C=stableunique(LUMIKKI+P); B[j]=index_P(C[j]), a permutation",
+    "key": "Complete a!=0,b mod83; no free residues/deck entries; one supplied book",
+    "clock": "Reset w=r=0. Before emission u=w+r. After literal SPACE increment w and reset r; after any other character increment r, including punctuation/digits",
+    "encoder": "y=index_P(C[(index_P(p)+b+a*u)mod83])",
+    "inverse": "p=P[(index_C(P[y])-b-a*u)mod83], using prestate; only then update w,r from recovered p",
+    "identification": "For every length>=2 crib u0=0,u1=1. h[t]=index_C(P[y[t]])-index_P(crib[t]) mod83; b=h0,a=h1-h0. a0 is outside family; singleton identifies b only and leaves a UNKNOWN",
+    "framing": "c0_metadata_c1_text_event0_header15_body_clock15_carried_common_reset",
+    "header": "c0 retained opaque metadata; c1 text event0; c1..c15 text header, body c16 carries recovered word/run state; common a,b/book/reset across messages",
+    "texts": "All unchanged598 SOC76/GEN16/KOC288/CASE32/GRM186 group/text hypotheses; capacities24/20, G03 length22 and G04 length21 never trimmed",
+    "overlap": "Source-only common homogeneous reversible annihilator degree<=5 for constant1 and entire literal crib u implies every b+a*u mask obeys it on that crib. Only exact prior SOC/GEN/KOC P/book/text/frame scope may preclude. No claim of an infinite decoder alias from a finite schedule",
+    "certificate_limits": "Modest degrees1..5, unique coefficient systems only. Source-clock consistent rank gaps and last-tap0 are not filled or claimed as preclusions. Certificates of degree1/2 multiply their recurrence polynomial by (x-1) to degree3 so the old degree3 exhaustive contradiction receipt applies without new old-source access",
+    "old_scope": "Named old c1-LFSR source and INPUTS/RESULT/ACCOUNTING/KEY_TRIAL_ROWS are read-only equations/negative scope; never import or execute. No extra Quagmire/progressive source reads",
+    "structural_limits": "Ordinary83 reversible substitution permits adjacent repeats; no universal no-repeat, mod101, scalar isomorph or Noita author claim. Arbitrary SPACE histories are not identified with a time-only mask",
+    "result": "Consistent complete crib key is CRIB_HIT only. Shared identical openings repeat constraints. SIGNAL requires coherent uncribbed Finnish/English and all-nine ordinary reencryption",
+    "controls": "Four fresh exact a,b/fulltext controls plus independent prefix-count inverse, leading/double/trailing SPACE, punctuation, unequal words, a0, empty/singleton/reset/header15carry/time-clock distinction/corruption before canonical",
+    "limits": "All-nine already exposed; Tier1 deterministic exploratory work, no fitted unknown-key recovery/blinding/null/scoring/statistics/freeze/review/map/source fetch/login/private/truth/scratch/broad searches/old code execution",
+    "ownership": [
+      "scripts/tier1_crib_word_clock83.py",
+      "results/tier1_crib_word_clock83_20261012/"
+    ],
+    "budget_seconds": 3600,
+    "caps": "Capped/unprocessed work UNKNOWN; no broad family exclusion"
+  },
+  "counts": {
+    "nominal": 17940,
+    "status_counts": {
+      "UNSUPPORTED": 10666,
+      "UNSUPPORTED_AND_OVERCAPACITY": 114,
+      "CONTRADICT": 7049,
+      "OVERCAPACITY": 66,
+      "OUTSIDE_A_ZERO": 45
+    },
+    "by_origin": {
+      "SOC": {
+        "UNSUPPORTED": 1224,
+        "CONTRADICT": 1054,
+        "OUTSIDE_A_ZERO": 2
+      },
+      "GEN": {
+        "UNSUPPORTED": 242,
+        "UNSUPPORTED_AND_OVERCAPACITY": 38,
+        "CONTRADICT": 178,
+        "OVERCAPACITY": 22
+      },
+      "KOC": {
+        "UNSUPPORTED": 5060,
+        "CONTRADICT": 3542,
+        "OUTSIDE_A_ZERO": 38
+      },
+      "GRM": {
+        "UNSUPPORTED": 3656,
+        "CONTRADICT": 1924
+      },
+      "CASE": {
+        "UNSUPPORTED": 484,
+        "UNSUPPORTED_AND_OVERCAPACITY": 76,
+        "CONTRADICT": 351,
+        "OVERCAPACITY": 44,
+        "OUTSIDE_A_ZERO": 5
+      }
+    },
+    "by_alphabet": {
+      "P83-001": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-002": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-003": {
+        "CONTRADICT": 411,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3,
+        "OUTSIDE_A_ZERO": 4
+      },
+      "P83-004": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-005": {
+        "CONTRADICT": 411,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3,
+        "OUTSIDE_A_ZERO": 4
+      },
+      "P83-006": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-007": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-008": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-009": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-010": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-011": {
+        "CONTRADICT": 582,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8,
+        "OUTSIDE_A_ZERO": 2
+      },
+      "P83-012": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-013": {
+        "CONTRADICT": 582,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8,
+        "OUTSIDE_A_ZERO": 2
+      },
+      "P83-014": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-015": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-016": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-017": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-018": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-019": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-020": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-021": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-022": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-023": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-024": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-025": {
+        "UNSUPPORTED": 42,
+        "CONTRADICT": 533,
+        "OUTSIDE_A_ZERO": 17,
+        "OVERCAPACITY": 6
+      },
+      "P83-026": {
+        "UNSUPPORTED": 42,
+        "CONTRADICT": 550,
+        "OVERCAPACITY": 6
+      },
+      "P83-027": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-028": {
+        "CONTRADICT": 407,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3,
+        "OUTSIDE_A_ZERO": 8
+      },
+      "P83-029": {
+        "CONTRADICT": 407,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3,
+        "OUTSIDE_A_ZERO": 8
+      },
+      "P83-030": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      }
+    },
+    "source_only_prior_preclusions": 0,
+    "prior_preclusion_new_Eye_check_credit": 0,
+    "new_eligible_tuple_checks": 7094,
+    "new_nonzero_a_whole_crib_checks": 7049,
+    "new_identification_constraints": 14188,
+    "new_post_identification_constraints": 135307,
+    "new_whole_event_constraints": 149405,
+    "current_aliases": 0,
+    "unknown_capped": 0,
+    "unknown_cipher_key_entries": 0,
+    "complete_crib_hits": 0,
+    "full_outputs": 0,
+    "ordinary_full_header_body_reencoding_checks": 0,
+    "actually_read_outputs": 0,
+    "reading_credit": 0
+  },
+  "source_only_overlap": {
+    "prior_preclusions": 0,
+    "CASE_GRM_prior_reuses": 0,
+    "certificate_locator": "generated/OVERLAP_CERTIFICATES.json",
+    "scope_locator": "OVERLAP.json"
+  },
+  "reading": "0 candidates/0 outputs/0 reading credit",
+  "interpretation": "Exact fixed P/LUMIKKI/crib/wordclock/a,b/frame tuple dispositions only; no broad family exclusion or independent shared-opening confirmation",
+  "runtime_seconds": 1.578,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}
