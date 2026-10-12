@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "counts": {
+    "fresh_message_fulltext_recoveries": 36,
+    "fresh_complete_source_offset_recoveries": 4,
+    "fresh_exact_fulltexts": 4,
+    "ordinary_full_from_text": 4,
+    "ordinary_carried_body_from_text": 4,
+    "independent_single_symbol_inverse_checks": 83,
+    "overlapping_duplicate_occurrence_fixture": 1,
+    "short_and_unsupported_window_fixtures": 2,
+    "normalization_no_strip_NFC_upper_whitespace_fixtures": 3,
+    "empty_and_short_key_search_fixtures": 4,
+    "explicit_body_carry_vs_reset_checks": 4,
+    "common_source_offset_reset_checks": 4,
+    "corruption_rejections": 4,
+    "finite_prefix_nonalias_fixture": 1
+  },
+  "offsets": [
+    7,
+    11,
+    19,
+    23
+  ],
+  "crib_lengths": [
+    13,
+    17,
+    19,
+    24
+  ],
+  "alphabet": "P83-015",
+  "controls_are_not_actual_source_cribs": true,
+  "key_alias_policy": "full normalized remainder only; synthetic prefix repetition does not identify continuation",
+  "independent_oracle": "83-entry substitution row plus enumerated inverse possibilities; no old source execution",
+  "before_canonical_access": true
+}

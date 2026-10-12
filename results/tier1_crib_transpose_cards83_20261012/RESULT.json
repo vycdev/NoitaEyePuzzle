@@ -1,0 +1,262 @@
+{
+  "schema": "tier1_transpose_cards83_result_v1",
+  "date": "2026-10-12",
+  "status": "NOTHING",
+  "source_pin": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_crib_transpose_cards83.py",
+    "bytes": 24414,
+    "sha256": "f009c2c618ee5584f9f309b4c209865cd127c5f35ee4b5bfafb3b8a143c7ffc7"
+  },
+  "source_sha256": "f009c2c618ee5584f9f309b4c209865cd127c5f35ee4b5bfafb3b8a143c7ffc7",
+  "assumptions": {
+    "cipher": "Own direct-card fixed-plaintext-rank transpose-list83 adaptation",
+    "alphabet": "Unchanged combined P83-001..030; exact83 distinct symbols; no repair",
+    "book": "C=stableunique(LUMIKKI+P); B[i]=index_P(C[i])",
+    "key": "rho mod83; D0[i]=B[(i+rho)mod83]; entire deck is identified",
+    "encrypt": "r=index_P(plaintext); emit D[r]; then exchange D[r],D[r-1] if r>0",
+    "decrypt": "r=index_current_D(ciphertext); output P[r]; apply identical exchange",
+    "derivation": "pi starts identity; rho=(index_B(y)-pi[r])mod83 must remain constant at every known event; update pi by selector swap",
+    "framing": "Forward canonical integer labels; c0 opaque unchanged metadata; c1 event0; c1..c15 text header; c16 body carries deck after15 events; common reset D0 each message",
+    "cribs": "Exact unchanged598 SOC/GEN/KOC/CASE/GRM group/text hypotheses; unsupported or over20/24 are not trimmed",
+    "free_entries": 0,
+    "independent_supplied_books": 1,
+    "rotation_enumeration": false,
+    "structural_limits": "Allows adjacent repeats iff next rank=max(previous rank-1,0); conditional card relabeling for common selector histories; no universal no-repeat/mod101/author claim",
+    "overlap": "A78 emits numeric moving-list ranks, this emits cards; [2,1,2] identity selectors give [2,2,1] here vs[2,2,2] A78. MTF/MTB/Hutton/prefix-flips use other updates; no operation novelty claim",
+    "evidence": "Shared identical ciphertext prefixes repeat the imposed constraints, not independent key confirmation; crib hit and readable uncribbed plaintext separate",
+    "gate": "Four fresh exact rho/fulltext controls plus independent synthetic implementation checks before canonical access; no fitted unknown-key recovery",
+    "success": "Complete crib key plus substantive coherent uncribbed FI/EN, all-nine ordinary from-text reencryption; stop reading handoff if candidates nonempty",
+    "scope": "Tier1 deterministic direct decryption; no p-value/null/freeze/review/map entry. Negative closes only exact book/P/crib/rho/frame tuple. All-nine inputs previously exposed, no blind validation",
+    "ownership": [
+      "scripts/tier1_crib_transpose_cards83.py",
+      "results/tier1_crib_transpose_cards83_20261012/"
+    ],
+    "forbidden": "No private Finnish fixture, broad scratch/results/raw/truth search, old-program execution/import, run_all.py, fetch/login, free deck fitting, scoring/statistics/null, main/Git writes",
+    "budget_seconds": 3600,
+    "cap": "Unprocessed/capped work UNKNOWN, never exclusion"
+  },
+  "fixed_alphabet_count": 30,
+  "hypothesis_count": 598,
+  "groups": {
+    "G24": {
+      "members": [
+        "east1",
+        "west1",
+        "east2"
+      ],
+      "capacity": 24
+    },
+    "G20": {
+      "members": [
+        "east4",
+        "west4",
+        "east5"
+      ],
+      "capacity": 20
+    }
+  },
+  "canonical_pin": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "snapshot": "generated/INPUT_CANONICAL_messages.json"
+  },
+  "four_fresh_exact_rho_fulltext_controls": "4/4 PASS before first canonical access",
+  "counts": {
+    "nominal": 17940,
+    "status_counts": {
+      "UNSUPPORTED": 10666,
+      "UNSUPPORTED_AND_OVERCAPACITY": 114,
+      "CONTRADICT": 7094,
+      "OVERCAPACITY": 66
+    },
+    "by_origin": {
+      "SOC": {
+        "UNSUPPORTED": 1224,
+        "CONTRADICT": 1056
+      },
+      "GEN": {
+        "UNSUPPORTED": 242,
+        "UNSUPPORTED_AND_OVERCAPACITY": 38,
+        "CONTRADICT": 178,
+        "OVERCAPACITY": 22
+      },
+      "KOC": {
+        "UNSUPPORTED": 5060,
+        "CONTRADICT": 3580
+      },
+      "GRM": {
+        "UNSUPPORTED": 3656,
+        "CONTRADICT": 1924
+      },
+      "CASE": {
+        "UNSUPPORTED": 484,
+        "UNSUPPORTED_AND_OVERCAPACITY": 76,
+        "CONTRADICT": 356,
+        "OVERCAPACITY": 44
+      }
+    },
+    "by_alphabet": {
+      "P83-001": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-002": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-003": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-004": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-005": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-006": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-007": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-008": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-009": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-010": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-011": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-012": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-013": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-014": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-015": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-016": {
+        "CONTRADICT": 584,
+        "OVERCAPACITY": 6,
+        "UNSUPPORTED": 8
+      },
+      "P83-017": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-018": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-019": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-020": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-021": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-022": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-023": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-024": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-025": {
+        "UNSUPPORTED": 42,
+        "CONTRADICT": 550,
+        "OVERCAPACITY": 6
+      },
+      "P83-026": {
+        "UNSUPPORTED": 42,
+        "CONTRADICT": 550,
+        "OVERCAPACITY": 6
+      },
+      "P83-027": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      },
+      "P83-028": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-029": {
+        "CONTRADICT": 415,
+        "UNSUPPORTED": 177,
+        "OVERCAPACITY": 3,
+        "UNSUPPORTED_AND_OVERCAPACITY": 3
+      },
+      "P83-030": {
+        "UNSUPPORTED": 592,
+        "UNSUPPORTED_AND_OVERCAPACITY": 6
+      }
+    },
+    "new_eligible_whole_crib_checks": 7094,
+    "new_event_constraints_including_identification": 150368,
+    "new_post_first_constraints": 143274,
+    "exact_current_aliases": 0,
+    "prior_result_reuses": 0,
+    "exact_group_text_aliases": [],
+    "compatible_complete_keys": 0,
+    "unknown_free_deck_entries": 0,
+    "full_outputs": 0,
+    "ordinary_reencryptions": 0,
+    "actually_read_outputs": 0,
+    "reading_credit": 0,
+    "reading_handoff_required": false,
+    "unprocessed": 0
+  },
+  "interpretation": "Only this exact book/P/crib/rho/frame tuple is contradicted; no broader family exclusion, no independent shared-prefix confirmation, no solve",
+  "readable_uncribbed_FI_EN": "0 candidates/0 outputs; no reading performed or credit",
+  "source_unchanged_after_controls_and_actual_access": true,
+  "runtime_seconds": 2.453,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "control_vs_recovery": "Synthetic implementation checks, not a reopened fitted-key recovery campaign"
+}

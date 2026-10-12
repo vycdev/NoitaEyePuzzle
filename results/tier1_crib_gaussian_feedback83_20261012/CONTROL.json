@@ -1,0 +1,891 @@
+{
+  "schema": "gaussian_feedback83_controls_v1",
+  "PASS": true,
+  "source_pin": {
+    "bytes": 32160,
+    "sha256": "0c44e666d384d4118e0f29bad1b800568a3a2f691913a861ec6fdcc7c2b6519c"
+  },
+  "python": "3.12.10",
+  "dependencies": "Python standard library only",
+  "fresh_keys_exact": 4,
+  "fresh_fulltexts_exact": 4,
+  "tests": [
+    {
+      "name": "83_prime_3mod4",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "minus_one_has_no_scalar_square_root",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "6888_nonzero_norm_inverse_checks",
+      "PASS": true,
+      "details": "Exhaustive field arithmetic only, not a key/seed sweep."
+    },
+    {
+      "name": "512_independent_component_products",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "hand_complex_product",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "hand_inverse",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "gain_zero_and_nonzero",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_exact_key_0",
+      "PASS": true,
+      "details": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          7,
+          11
+        ]
+      }
+    },
+    {
+      "name": "fresh_exact_fulltext_0",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_interior_zero_gain_0",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "header_split_body_carry_0",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_exact_key_1",
+      "PASS": true,
+      "details": {
+        "A": [
+          12,
+          34
+        ],
+        "B": [
+          56,
+          78
+        ]
+      }
+    },
+    {
+      "name": "fresh_exact_fulltext_1",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_interior_zero_gain_1",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "header_split_body_carry_1",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_exact_key_2",
+      "PASS": true,
+      "details": {
+        "A": [
+          17,
+          29
+        ],
+        "B": [
+          31,
+          47
+        ]
+      }
+    },
+    {
+      "name": "fresh_exact_fulltext_2",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_interior_zero_gain_2",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "header_split_body_carry_2",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_exact_key_3",
+      "PASS": true,
+      "details": {
+        "A": [
+          5,
+          9
+        ],
+        "B": [
+          13,
+          21
+        ]
+      }
+    },
+    {
+      "name": "fresh_exact_fulltext_3",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "fresh_interior_zero_gain_3",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "header_split_body_carry_3",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "length_0_exact_roundtrip",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "length_1_exact_roundtrip",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "length_2_exact_roundtrip",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "length_3_exact_roundtrip",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "rank1_retains_two_free_A_residues",
+      "PASS": true,
+      "details": {
+        "state": "RANK1_UNIDENTIFIED",
+        "rank": 1,
+        "free_A_residues": 2,
+        "B_rule": "B=W0-A*X0",
+        "X0": [
+          2,
+          3
+        ],
+        "W0": [
+          61,
+          16
+        ],
+        "A_excluded_exception_set": [
+          [
+            0,
+            0
+          ],
+          [
+            22,
+            67
+          ],
+          [
+            31,
+            18
+          ]
+        ],
+        "partial_constraints_not_completed": false
+      }
+    },
+    {
+      "name": "rank1_augmented_contradiction",
+      "PASS": true,
+      "details": {
+        "state": "AUGMENTED_CONTRADICTION",
+        "rank": 1,
+        "witness": {
+          "pair_indices": [
+            0,
+            2
+          ],
+          "same_X": [
+            2,
+            3
+          ],
+          "W0": [
+            61,
+            16
+          ],
+          "W1": [
+            62,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "generic_exception_dedup",
+      "PASS": true,
+      "details": {
+        "rank": 2,
+        "pivot_pair_indices": [
+          0,
+          1
+        ],
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          7,
+          11
+        ],
+        "state": "EXCEPTION_ALIAS_EXCLUDED",
+        "exception_index": 0,
+        "witness": null,
+        "explanation": "Generic equations require A outside S; true-g branch was checked once above."
+      }
+    },
+    {
+      "name": "partial_only_corruption_rejects_complete_key",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "partial_component_uses_actual_cipher_companion",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "rank0_empty_and_singleton_are_unidentified",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_15",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_16",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_17",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_18",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_19",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_20",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_21",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_48",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "boundary_and_odd_49",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "per_message_common_reset",
+      "PASS": true,
+      "details": null
+    },
+    {
+      "name": "independent_generic_rank2_positive_and_partial_rejection",
+      "PASS": true,
+      "details": {
+        "A": [
+          19,
+          27
+        ],
+        "B": [
+          41,
+          55
+        ],
+        "plaintext_residues": [
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "ciphertext_residues": [
+          46,
+          65,
+          65,
+          3,
+          42,
+          47,
+          79,
+          42,
+          80,
+          31,
+          81,
+          35,
+          16,
+          34,
+          40,
+          41,
+          80,
+          22,
+          7,
+          54,
+          24,
+          32,
+          25,
+          51,
+          28,
+          40,
+          82,
+          23,
+          10,
+          17,
+          54
+        ],
+        "independent_component_generation": true,
+        "no_zero_gain": true,
+        "exact_generic_key": true,
+        "exact_fulltext": true,
+        "contextual_body_check": true,
+        "partial_corruption_rejects": true
+      }
+    }
+  ],
+  "planted_controls": [
+    {
+      "seed": 202610120840,
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        7,
+        11
+      ],
+      "plaintext_residues": [
+        62,
+        5,
+        42,
+        25,
+        70,
+        61,
+        81,
+        34,
+        76,
+        1,
+        36,
+        35,
+        78,
+        22,
+        19,
+        59,
+        14,
+        75,
+        7,
+        47,
+        77,
+        34,
+        55,
+        64,
+        11,
+        58,
+        26,
+        46,
+        58,
+        59,
+        70,
+        31,
+        80,
+        11,
+        77,
+        43,
+        10,
+        17,
+        2,
+        80,
+        56,
+        7,
+        72,
+        13,
+        68,
+        11,
+        17,
+        9,
+        78
+      ],
+      "ciphertext_residues": [
+        69,
+        16,
+        15,
+        1,
+        0,
+        0,
+        5,
+        45,
+        10,
+        33,
+        42,
+        55,
+        81,
+        79,
+        39,
+        66,
+        2,
+        42,
+        39,
+        67,
+        68,
+        22,
+        15,
+        12,
+        57,
+        17,
+        43,
+        4,
+        24,
+        41,
+        1,
+        56,
+        52,
+        20,
+        80,
+        52,
+        6,
+        65,
+        48,
+        40,
+        8,
+        14,
+        69,
+        44,
+        65,
+        27,
+        39,
+        59,
+        63
+      ],
+      "crib_length": 21,
+      "exact_key": true,
+      "exact_fulltext": true,
+      "interior_zero_gain_pair": 3
+    },
+    {
+      "seed": 202610120841,
+      "A": [
+        12,
+        34
+      ],
+      "B": [
+        56,
+        78
+      ],
+      "plaintext_residues": [
+        47,
+        81,
+        23,
+        0,
+        6,
+        57,
+        71,
+        48,
+        41,
+        11,
+        65,
+        9,
+        64,
+        67,
+        67,
+        48,
+        82,
+        64,
+        70,
+        47,
+        46,
+        14,
+        2,
+        81,
+        55,
+        32,
+        78,
+        19,
+        55,
+        7,
+        18,
+        68,
+        6,
+        49,
+        22,
+        0,
+        16,
+        29,
+        6,
+        29,
+        5,
+        75,
+        43,
+        28,
+        71,
+        32,
+        8,
+        63,
+        63
+      ],
+      "ciphertext_residues": [
+        24,
+        75,
+        54,
+        12,
+        71,
+        49,
+        44,
+        43,
+        11,
+        33,
+        35,
+        75,
+        77,
+        77,
+        27,
+        1,
+        18,
+        49,
+        81,
+        77,
+        41,
+        12,
+        5,
+        64,
+        13,
+        36,
+        12,
+        37,
+        49,
+        1,
+        19,
+        42,
+        4,
+        61,
+        76,
+        10,
+        22,
+        14,
+        30,
+        24,
+        66,
+        32,
+        68,
+        37,
+        61,
+        43,
+        22,
+        64,
+        75
+      ],
+      "crib_length": 21,
+      "exact_key": true,
+      "exact_fulltext": true,
+      "interior_zero_gain_pair": 3
+    },
+    {
+      "seed": 202610120842,
+      "A": [
+        17,
+        29
+      ],
+      "B": [
+        31,
+        47
+      ],
+      "plaintext_residues": [
+        19,
+        13,
+        64,
+        32,
+        65,
+        63,
+        62,
+        65,
+        33,
+        19,
+        75,
+        19,
+        28,
+        37,
+        21,
+        11,
+        71,
+        66,
+        30,
+        20,
+        70,
+        53,
+        39,
+        78,
+        69,
+        48,
+        22,
+        68,
+        34,
+        78,
+        42,
+        17,
+        67,
+        75,
+        81,
+        45,
+        15,
+        15,
+        70,
+        49,
+        55,
+        9,
+        41,
+        68,
+        59,
+        74,
+        67,
+        22,
+        57
+      ],
+      "ciphertext_residues": [
+        60,
+        72,
+        67,
+        11,
+        66,
+        54,
+        10,
+        29,
+        69,
+        67,
+        9,
+        0,
+        18,
+        78,
+        4,
+        23,
+        82,
+        62,
+        19,
+        26,
+        51,
+        78,
+        64,
+        62,
+        7,
+        5,
+        73,
+        20,
+        16,
+        18,
+        37,
+        9,
+        52,
+        3,
+        30,
+        17,
+        46,
+        31,
+        7,
+        30,
+        73,
+        22,
+        4,
+        41,
+        74,
+        4,
+        7,
+        27,
+        48
+      ],
+      "crib_length": 21,
+      "exact_key": true,
+      "exact_fulltext": true,
+      "interior_zero_gain_pair": 3
+    },
+    {
+      "seed": 202610120843,
+      "A": [
+        5,
+        9
+      ],
+      "B": [
+        13,
+        21
+      ],
+      "plaintext_residues": [
+        72,
+        50,
+        78,
+        10,
+        51,
+        17,
+        80,
+        34,
+        63,
+        17,
+        10,
+        45,
+        39,
+        77,
+        50,
+        68,
+        39,
+        58,
+        70,
+        49,
+        75,
+        25,
+        25,
+        5,
+        34,
+        73,
+        3,
+        64,
+        51,
+        8,
+        45,
+        2,
+        21,
+        41,
+        68,
+        18,
+        46,
+        18,
+        15,
+        36,
+        16,
+        12,
+        18,
+        36,
+        52,
+        59,
+        45,
+        29,
+        59
+      ],
+      "ciphertext_residues": [
+        6,
+        6,
+        57,
+        56,
+        78,
+        74,
+        10,
+        55,
+        36,
+        75,
+        46,
+        50,
+        32,
+        24,
+        34,
+        37,
+        28,
+        10,
+        64,
+        63,
+        68,
+        8,
+        10,
+        64,
+        8,
+        29,
+        27,
+        54,
+        62,
+        4,
+        14,
+        76,
+        81,
+        12,
+        5,
+        9,
+        66,
+        33,
+        64,
+        53,
+        41,
+        15,
+        60,
+        34,
+        26,
+        33,
+        24,
+        71,
+        31
+      ],
+      "crib_length": 21,
+      "exact_key": true,
+      "exact_fulltext": true,
+      "interior_zero_gain_pair": 3
+    }
+  ],
+  "canonical_accesses": 0,
+  "blindness_claim": false,
+  "control_scope": "Deterministic implementation controls, not fitted recovery calibration/Tier2 validation."
+}

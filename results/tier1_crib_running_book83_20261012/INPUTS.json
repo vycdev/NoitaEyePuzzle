@@ -1,0 +1,221 @@
+{
+  "schema": "tier1_running_book83_inputs_v1",
+  "rules": {
+    "equation": "c[t]=(index_P(p[t])+index_P(B[offset+t]))mod83; inverse p=P[(c-k)mod83]",
+    "coordinates": "literal canonical ciphertext integers0..82, all30 fixed P83 inventories/orders",
+    "complete_key": "P, cached book, fixed source version, exact normalized-codepoint offset; one same offset reset per original message",
+    "known_crib": "required literal key K[t]=P[(c[t+1]-index_P(crib[t]))mod83], every unchanged whole crib coordinate, no free entries",
+    "source_normalization": "decode UTF8 strictly, retaining any BOM; NFC(original), or NFC(uppercase(NFC(original))); every Unicode whitespace run becomes one SPACE; NO STRIP, whole cached file incl headers/footers",
+    "unsupported_source": "invalid characters remain in source; split valid runs; never delete/substitute/repair",
+    "occurrences": "ALL exact literal substring occurrences, overlapping included; no first-only/word-anchor/offset guesses",
+    "capacity": "a matched prefix identifies no usable all-nine key unless136 supported source symbols remain; short/unsupported window UNKNOWN, no continuation or partial decoding",
+    "frame": "c0_opaque_metadata_c1_event0_header15_body_clock15_common_source_offset_reset",
+    "reading": "canonical forward",
+    "reset": "same source version/offset/key clock0 per original message",
+    "header": "15 decoded plaintext symbols c1..c15; c0 opaque metadata; body c16 uses source offset+15, no reset",
+    "alias": "sameP/frame and EXACT COMPLETE normalized source remainder, not equality of finite136-symbol prefix; retain all source/offset/origin aliases",
+    "menu": "598 unchanged group/text origins SOC/GEN/CASE two groups,KOC/GRM declared group;3 books x2 source cases; no phrase repair or trimming",
+    "success": "literal book occurrence is compatibility; coherent uncribbed FI/EN plus ordinary full/body text reencryption is SIGNAL",
+    "limits": "not Noita authored, no universal no-repeat/isomorph/flatness/mod101 claim; all9 exposed; shared starts duplicate constraints, not independent confirmation",
+    "prior": "different from old mod82 nonzero-gap conjugated channel/8 words/first whole-word anchors/unsupported-to-SPACE; no old code run",
+    "budget_seconds": 2700,
+    "no_random_seed_optimizer_scorer_null_pvalue": true
+  },
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/CRIB_ATTACK_PLAN.md",
+    "notes/DECRYPTION_ASSUMPTIONS.md",
+    "notes/PLAINTEXT_ALPHABETS.md",
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+    "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/kalevala_opening_cribs_20261011/RESULT.json",
+    "results/grimm_opening_cribs_20261011/INPUTS.json",
+    "scripts/tier1_kalevala_running_key.py",
+    "results/tier1_kalevala_running_key_20261010/RESULT.json",
+    "results/kalevala_opening_cribs_20261011/generated/INPUT_15_kalevala_finnish_pg7000.txt",
+    "results/kalevala_opening_cribs_20261011/generated/INPUT_16_kalevala_english_pg5186.txt",
+    "results/tier1_fairy_titles_20261010/generated/pg45046.txt",
+    "data/derived/messages.json"
+  ],
+  "precanonical_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "canonical_LF_sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "snapshot": "generated/INPUT_00_AGENTS.md"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "canonical_LF_sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "snapshot": "generated/INPUT_01_SOLVE_GOAL.md"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 368813,
+      "sha256": "10bf830ff1a35d12254eeb80677e0c4ac9b8f1c7947a6ef7a75435cdb2c2460f",
+      "canonical_LF_sha256": "10bf830ff1a35d12254eeb80677e0c4ac9b8f1c7947a6ef7a75435cdb2c2460f",
+      "snapshot": "generated/INPUT_02_IDEAS.md"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "snapshot": "generated/INPUT_03_research-map.json"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "snapshot": "generated/INPUT_04_CRIB_ATTACK_PLAN.md"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "snapshot": "generated/INPUT_05_DECRYPTION_ASSUMPTIONS.md"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "canonical_LF_sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "snapshot": "generated/INPUT_06_PLAINTEXT_ALPHABETS.md"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "snapshot": "generated/INPUT_07_ALPHABETS.json"
+    },
+    {
+      "path": "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "canonical_LF_sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "snapshot": "generated/INPUT_08_ALPHABETS.json"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "canonical_LF_sha256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "snapshot": "generated/INPUT_09_COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "canonical_LF_sha256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "snapshot": "generated/INPUT_10_COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+      "bytes": 171810,
+      "sha256": "1258e6a528797aba9629163e95d14141d1c76363d71c966170efd85151804d10",
+      "canonical_LF_sha256": "95448849ebd2eb00a77f173548dd6ff0b88fa1ee70abca39da08ab33ea439a6d",
+      "snapshot": "generated/INPUT_11_GUESSES.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 970681,
+      "sha256": "fea09228e4d78db81b652f5981ddb9aa3403247b786fcf17d2dfbc4d11b66820",
+      "canonical_LF_sha256": "fea09228e4d78db81b652f5981ddb9aa3403247b786fcf17d2dfbc4d11b66820",
+      "snapshot": "generated/INPUT_12_COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/RESULT.json",
+      "bytes": 9062,
+      "sha256": "5d2e0ff524e1121882ee5833f2f75b51ff9ce9af53f9ab43d726dad9649cece6",
+      "canonical_LF_sha256": "5d2e0ff524e1121882ee5833f2f75b51ff9ce9af53f9ab43d726dad9649cece6",
+      "snapshot": "generated/INPUT_13_RESULT.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/INPUTS.json",
+      "bytes": 5223,
+      "sha256": "bb00672beddc7c7572c16730365f37d0435e91ae178cc35c5481afb3e18ed34a",
+      "canonical_LF_sha256": "bb00672beddc7c7572c16730365f37d0435e91ae178cc35c5481afb3e18ed34a",
+      "snapshot": "generated/INPUT_14_INPUTS.json"
+    },
+    {
+      "path": "scripts/tier1_kalevala_running_key.py",
+      "bytes": 27996,
+      "sha256": "cebc240206dd2e3e2cdff70368f7c8b923a91ccef8fcef52e23f426001a4aad5",
+      "canonical_LF_sha256": "2118a5dcc390744fa8582e1acfac316652f272d61eb31b2dfec189c0707ba936",
+      "snapshot": "generated/INPUT_15_tier1_kalevala_running_key.py"
+    },
+    {
+      "path": "results/tier1_kalevala_running_key_20261010/RESULT.json",
+      "bytes": 15989,
+      "sha256": "804653cbfb9c9a6e69bb4efc14512a8118e53b321e8a3b3eb311f805d220bee7",
+      "canonical_LF_sha256": "34ef800f5aec88510233f8cdd70f7b81d72bec803cf9cba129a016149399f0a1",
+      "snapshot": "generated/INPUT_16_RESULT.json"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/generated/INPUT_15_kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "canonical_LF_sha256": "abdb584766f3bb64c1cc587d157ca84c31ef682a24b8adefe333ae0ec513dfbe",
+      "snapshot": "generated/FI7000_RAW.txt"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/generated/INPUT_16_kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "canonical_LF_sha256": "cfad76092c580adbd233d4ee31432f8fdef32c50ecf4ed30b6c4fdd74cbf6aa8",
+      "snapshot": "generated/EN5186_RAW.txt"
+    },
+    {
+      "path": "results/tier1_fairy_titles_20261010/generated/pg45046.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+      "canonical_LF_sha256": "eaf79258f1dc1d29b4b39e2142e303289561ff898da3053ad95571b09a80a4a7",
+      "snapshot": "generated/FI45046_RAW.txt"
+    }
+  ],
+  "canonical_accessed": false,
+  "script": {
+    "path": "scripts/tier1_crib_running_book83.py",
+    "bytes": 31919,
+    "sha256": "f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6",
+    "canonical_LF_sha256": "f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6"
+  },
+  "executed_source_snapshot": {
+    "path": "generated/EXECUTED_SOURCE.py",
+    "bytes": 31919,
+    "sha256": "f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6",
+    "canonical_LF_sha256": "f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6"
+  },
+  "interrupted_source_snapshot": {
+    "path": "generated/INTERRUPTED_SOURCE.py",
+    "bytes": 12188,
+    "sha256": "2893567c2f9074b6c13de5c1aee5a63e71d9ed40ef0edbac6e38abba252e60c8",
+    "canonical_LF_sha256": "2893567c2f9074b6c13de5c1aee5a63e71d9ed40ef0edbac6e38abba252e60c8"
+  },
+  "runtime": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "Unicode": "15.0.0",
+    "dependencies": "standard library only",
+    "random_seeds": null
+  },
+  "counts": {
+    "alphabets": 30,
+    "group_crib_records": 598,
+    "source_versions": 6,
+    "nominal_searches": 107640
+  },
+  "created_UTC": "2026-10-12T14:56:47.603401+00:00"
+}

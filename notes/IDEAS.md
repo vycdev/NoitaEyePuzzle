@@ -1,10 +1,222 @@
 Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
-Tried: today 70,882 new periodic-control Chaocipher checks; 36 completed crib screens / 3,138,781 new checks cumulatively. 15,341 prior-result reuses and 56 current-run primitive aliases add no new check credit; fixed 14 memberships / 30 orders unchanged.
-SIGNAL: none. Latest three screens produced 0 compatible keys or outputs to read. Earlier 108 complete crib fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 2,700 conditional bodies / 522 endpoint partial strings read.
+Tried: today 127,634 new crib/source checks; 39 completed crib screens / 3,195,533 new eligible checks cumulatively. 15,341 prior-result reuses and 56 current-run aliases add no new check credit; fixed 14 memberships / 30 orders unchanged.
+SIGNAL: none. Latest three screens found 0 compatible keys or outputs; no required running-key substring matched any cached book. Earlier 108 complete crib fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 2,700 conditional bodies / 522 endpoint partial strings read.
 Unclear: 630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. No login or download needed.
-Next: finish this three-screen checkpoint, then select another complete-key attack using the fixed catalog. Body-start LFSR, Grimm Hutton and periodic-control Chaocipher are NOTHING; 82-symbol and key-only expansions stay paused.
+Next: select a distinct complete-key attack; the plaintext-dependent word clock is a prepared option, with overlap restrictions to check before execution. The book-key, card-transpose and Gaussian-feedback screens are NOTHING; 82-symbol and key-only expansions stay paused.
 
 # Idea ledger
+
+October12 three-screen completion and integration:
+All three authorized runs finished once with unchanged main source, no complete
+crib-compatible key and no text to read. The source-book run took4.156 seconds
+and the Gaussian run0.931 seconds. No new source was fetched and no experiment
+was rerun on import. Root verified raw manifests, own-source ASTs, executed
+snapshots, exact source pins, accounting and empty candidate/output receipts;
+every copied generated file remains ignored. The tests close their full
+recorded alphabet/crib/key-rule/framing tuples, not whole cipher families.
+None qualifies for Tier2. All-nine shared openings reuse the same constraints.
+
+Current39-screen accounting:8,667,024 nominal =3,195,533 newly executed eligible
+checks +15,341 historical negative reuses +56 current-run aliases +5,456,094
+ineligible. New eligible checks comprise3,194,791 contradictions or no matching
+book key,630 unidentified periodic-affine tuples,4 incomplete coordinate fits
+and108 earlier complete crib fits. Earlier972 full outputs were read with0
+coherent text. This batch adds56,752 eligible checks:42,564 distinct book-version
+searches and7,094 each for the two other models. Gaussian's74,450 exception
+branches are internal work, not74,450 extra independent hypotheses. Counts
+record workload and exact assumptions, not independent evidence or likelihood.
+
+Direct-card source24,414 bytes/raw SHA256
+f009c2c618ee5584f9f309b4c209865cd127c5f35ee4b5bfafb3b8a143c7ffc7;
+25 manifest entries plus manifest imported, including16 ignored generated.
+Fixed30 orders and598 unchanged group hypotheses were covered; all7,094 keys
+were contradictory proposals, not recovered keys. The four required controls,
+7,470 first-symbol/rank checks,6,889 adjacent-repeat equivalence checks and
+independent position/card inverses, relabeling/reset/carry/corruption pass.
+No all-nine reencryption or reading credit is invented when no key survives.
+
+Running-book source31,919 bytes/raw SHA256
+f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6;
+10 compact receipts and37 ignored generated imported. Four fresh controls,
+36 synthetic nine-message-shape recoveries and83 inverse checks pass before
+canonical access. The complete normalized source offsets are zero-based
+Unicode character positions, including Gutenberg headers/footers. All42,564
+eligible searches found no literal key substring, so source-tail capacity,
+alias and candidate reading counts are0. The original12,188-byte interrupted
+source is preserved exactly. One source-only preparation guard failed before
+controls/canonical; correcting its capacity disposition preserved all598
+literals, including G03's22/G04's21 characters. PREPARATION_HISTORY labels the
+failed-draft reconstruction post-event; it does not claim a contemporaneous
+hash. The earlier milestone's G03=21 was a reporting typo, not a phrase change.
+
+Gaussian source32,160 bytes/raw SHA256
+0c44e666d384d4118e0f29bad1b800568a3a2f691913a861ec6fdcc7c2b6519c;
+8 compact receipts/helper and5 ignored generated imported. All7,094 generic
+systems have augmented contradictions; all74,450 distinct exceptional A/B
+branches also fail. Base43 controls include4/4 exact keys/fulltexts and6,888
+nonzero norm/inverse cases. A separately scalar-generated positive generic
+rank2 and partial-corruption control was executed before canonical access,
+bringing the count to44 without editing the held main source. The compact
+supplement reconstructs that calculation for fresh regeneration; it was not
+rerun here. No identification gaps, complete keys, outputs or reading credit.
+
+Staging verification caught Git newline normalization in seven Gaussian
+compact receipts and the transpose script's two terminal CRLF lines. Narrow
+.gitattributes rules preserve their exact raw bytes and all recorded hashes;
+the executed source and receipts were not edited. The transpose source's
+already executed extra terminal blank line is retained with a path-specific
+EOF-whitespace exception. No broader whitespace checks are relaxed. Staged
+raw bytes are checked against the worktree before committing.
+
+Portable fresh-output commands and dependencies are in each package's
+MANIFEST/FRESH_REGEN/REPRODUCE notes. The book screen requires the pinned
+local cached editions; BOOKS.json retains URLs, raw source pins and exact
+normalization. No installed/downloaded game or community source code runs.
+The prior word-clock design remains unexecuted, with0 new evidence credit.
+
+October12 interruption recovery (14:48 UTC): the three original agent
+handles were first observed interrupted, then missing after an environment
+refresh. New shell processes briefly failed with Windows DLL initialization
+errors; direct shell access subsequently recovered. Exact owned-path checks
+found only the unfinished running-book source (12,188 bytes, raw SHA256
+2893567c2f9074b6c13de5c1aee5a63e71d9ed40ef0edbac6e38abba252e60c8),
+with its result directory absent; the two other scripts and result directories
+were absent. Root verified the existing worktree attachments before restoring
+the same tasks as running_book_resume (codebooks worktree),
+transpose_cards_resume (geometry worktree) and gaussian_feedback_resume
+(hashes worktree). Owned paths and input allowlists are unchanged. Existing
+source is preserved and finalized; missing handles, rather than an observation
+timeout, justify restoring implementation. No completed actual-input receipt
+was found; counts stay at the last checkpoint until current runs finish.
+
+October12 prospective word-clock option (not an actual test):
+The read-only design task proposes one LUMIKKI-derived book and two residues
+(a!=0,b). Before emission u=w+r, where w counts earlier literal SPACE and r
+counts the current nonSPACE run; emit index_P(C[(p+b+a*u)mod83]). After SPACE,
+increment w and reset r; otherwise increment r. Every character, including
+punctuation, is retained. The first two crib residuals identify b and a because
+u0=0,u1=1. Arbitrary SPACE histories distinguish this from time-only schedules;
+constant/no-reset restrictions may overlap prior Quagmire/LFSR tests and need
+exact scope before any run. It is an own Ragbaby-inspired adaptation, no
+verified historical specification. This remains a design/backlog option with
+0 implementation, Eye access, key derivations or attempts, not a completed
+screen, SIGNAL or Tier1 independent result review. All read-only design tasks
+used the exact named instruction/ledger/map/crib/alphabet notes and performed
+no Eye/key computations, experimental executions, source fetches or writes.
+
+October12 Gaussian-field feedback crib proposal, before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Ciphertext feedback on character pairs in F83[i], i^2=-1: X=p0+i*p1, Y=c0+i*c1, Y=g(Yprev+A)*X+B, g(z)=z unless z=0, then1. Unknown field keys A,B (four residues); fixed30 P, unchanged598 group cribs, canonical ciphertext coordinates. c0 metadata/c1 pairphase0, reset Yprev0, header15 splits a pair and carries into c16. Odd final singleton y=Norm(g(Yprev+A))*p+Re(B) mod83. | Full crib pairs identify complete A,B, the remaining known positions agree and full uncribbed text is coherent with exact ordinary reencryption. | NOTHING: all7,094 eligible generic systems and74,450 exceptional complete-key branches contradict;17,940 nominal/10,846 ineligible,0 rank gaps/hits/outputs/reads. Four fresh exact keys/fulltexts and44 controls pass. [Result](../results/tier1_crib_gaussian_feedback83_20261012/RESULT.json),[assumptions](../results/tier1_crib_gaussian_feedback83_20261012/ASSUMPTIONS.json),[tuples](../results/tier1_crib_gaussian_feedback83_20261012/KEY_TRIAL_ROWS.md). |
+
+83 is prime and 3 mod4, so x^2+1 has no root in F83. Every nonzero Gaussian
+pair has nonzero norm a^2+b^2 mod83 and inverse (a,-b)/norm. This supplies a
+well-defined field and invertible nonzero gain for every state. It is an own
+adaptation, with no developer, historical algorithm or sqrt(-1)-quote claim.
+It does not establish scalar-label isomorphs, universal no-repeat or mod101.
+The term Yprev*X is bilinear, unlike the completed affine pair feedback
+M*X+N*Yprev+b; a field-linear special case is not a universal decoder alias.
+
+For each fully known pair let U=Yprev, W=Y-U*X. If A differs from every -U,
+then W=A*X+B. Solve these field-linear equations: a consistent rank2 solution
+identifies all four residues; rank1 stays UNIDENTIFIED without choosing free
+entries. For each distinct exceptional A=-U derive B from the first full
+pair using the true g, then check the complete crib. This covers every key
+with a zero-gain event, including A0 at reset. A generic solution that is
+exceptional is not a second key. A known first component of a subsequent
+pair is checked through the complete inverse, not treated as a whole known
+pair. Norm(g) is nonzero, so the last singleton has an exact scalar inverse.
+No padding, discarded last character, guessed companion or extra tail key.
+
+Hashes owns only scripts/tier1_crib_gaussian_feedback83.py and
+results/tier1_crib_gaussian_feedback83_20261012/ in its attached isolated
+worktree if the preflight passes. Exact context/input allowlist is current
+main AGENTS/SOLVE_GOAL/IDEAS/map, CRIB_ATTACK_PLAN/DECRYPTION_ASSUMPTIONS/
+PLAINTEXT_ALPHABETS; original ALPHABETS and P030; SOC/KOC/GRM COMPACT_PREFIXES
+and CASE GUESSES. Own older affine-feedback-pair source and its exact RESULT
+may be read for equations only, never executed/imported. No canonical Eye
+access until four fresh exact complete-key/fulltext controls and independent
+scalar-expanded field multiplication/inverses, zero-gain/exception coverage,
+rank deficiency, oddtail, partialcrib, empty/singleton/reset/headercarry and
+corruption controls. Same one-hour privacy/input/artifact/no-fetch/no-old-code/
+no-fitted-solver/no-freeze/no-review/no-map rules as the next sections. Source
+must stay unchanged after controls/canonical access; all derived complete keys,
+free entries, witnesses and framing remain in compact receipts or ignored
+bulk with raw pins and portable fresh-output commands. Only complete hits
+receive all-nine decoding/ordinary reencryption and actual uncribbed reading.
+No candidates gives zero reading credit. All-nine inputs already exposed.
+
+October12 distinct moving-deck crib screen, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Direct-card transpose-list83: P is one of the same fixed30 orders; C=stableunique(LUMIKKI+P), B[i]=index_P(C[i]), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then swaps positions r and r-1; rank0 does nothing. c0 metadata, c1 event0, header15/deckcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first crib symbol identifies the complete rho; every later swap/label agrees and uncribbed text is readable under the same complete deck. | NOTHING: all7,094 eligible whole-crib rotation checks contradict;17,940 nominal/10,846 ineligible,0 aliases/reuses/gaps/keys/outputs/reads. All150,368 known-event constraints checked,143,274 after identification. Four fresh exact rho/deck/fulltext controls pass. [Result](../results/tier1_crib_transpose_cards83_20261012/RESULT.json),[accounting](../results/tier1_crib_transpose_cards83_20261012/ACCOUNTING.json),[tuples](../results/tier1_crib_transpose_cards83_20261012/KEY_TRIAL_ROWS.md). |
+
+Small-key owns only scripts/tier1_crib_transpose_cards83.py and
+results/tier1_crib_transpose_cards83_20261012/ in the attached geometry
+worktree. Exact allowlist: current main AGENTS/SOLVE_GOAL/IDEAS/map and named
+CRIB_ATTACK_PLAN/DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS notes; original
+ALPHABETS plus P030; SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES. The own
+older scripts/tier1_transpose_list.py and its INPUTS/RESULT may be read only
+for A78 equations, never imported/executed. Canonical messages.json follows
+four fresh exact rho/fulltext controls and independent inversion/rotation,
+rank0/1/82, repeated selector, ABA, card relabeling, reset/carry and corruption
+checks. With the crib-derived position map pi, every event must give the same
+rho=index_B(y)-pi[r] mod83; the first identifies the full key. The A78 screen
+emitted numeric list ranks, whereas this emits cards. Identity-deck selector
+sequence [2,1,2] emits [2,2,1] here and [2,2,2] in that rank channel, so a fixed
+label renaming cannot identify them. MTF/MTB, Hutton and prefix-flips use other
+updates. This is not operation novelty. Common selector histories commute
+with card relabelings, supplying conditional isomorphs. Adjacent repeats are
+possible when the next rank is max(previous_rank-1,0); no universal no-repeat,
+mod101 or authoring claim. Entire exact book/P/rho/frame defines the key,
+not a shared finite prefix. All privacy, one-hour, no-fetch/no-old-code/no-
+fitted-solver/no-freeze/no-review/no-map, candidate reading, source-snapshot
+and raw-manifest/fresh-output rules from the next section apply unchanged.
+
+October12 next source-anchored complete-key screen, recorded before computation:
+
+The preceding goal turn is PROGRESS: commit ae2eb6a is pushed, main is clean,
+and three completed crib attacks produced 0 compatible keys. Current main
+instructions and fixed input pins were rechecked before selecting this test.
+No stopped fitted solver or older 82-symbol key-only expansion is reopened.
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Direct83 running-book key: c[t]=(index_P(p[t])+index_P(B[offset+t]))mod83, with one of the fixed30 P orders and a single cached book/version/offset key. Source B is NFC text with each whitespace run collapsed to SPACE, original case or NFC-uppercase only; unsupported source characters invalidate a key window, never disappear. Exact unchanged SOC/GEN/KOC/CASE/GRM group cribs; c0 opaque metadata, c1 event0, header15/body clock15 carries the key, common source-offset reset. | A crib derives the literal required key text; an exact source occurrence identifies a complete book/offset key that decrypts coherent uncribbed text across all nine and passes ordinary reencryption. | NOTHING:7,094 literal required keystrings searched over all6 book versions,42,564 eligible all-offset searches/0 occurrences.107,640 nominal/63,996 unsupported/1,080 overcapacity,0 tail gaps/caps/keys/outputs/reads. Four fresh complete source/offset/fulltext controls pass. [Result](../results/tier1_crib_running_book83_20261012/RESULT.json),[accounting](../results/tier1_crib_running_book83_20261012/ACCOUNTING.json),[book pins](../results/tier1_crib_running_book83_20261012/BOOKS.json). |
+
+Codebooks owns only scripts/tier1_crib_running_book83.py and
+results/tier1_crib_running_book83_20261012/ in its existing attached isolated
+worktree; root owns main docs, imports and Git. Exact context/input allowlist:
+current main AGENTS.md, notes/SOLVE_GOAL.md, notes/IDEAS.md,
+notes/CRIB_ATTACK_PLAN.md, notes/DECRYPTION_ASSUMPTIONS.md,
+notes/PLAINTEXT_ALPHABETS.md and data/research-map.json; the original ALPHABETS
+and P030 supplement; SOC/KOC/GRM COMPACT_PREFIXES, CASE GUESSES; exact
+Kalevala-opening RESULT and Grimm-opening INPUTS source pins; cached
+results/kalevala_opening_cribs_20261011/generated/INPUT_15_kalevala_finnish_pg7000.txt,
+results/kalevala_opening_cribs_20261011/generated/INPUT_16_kalevala_english_pg5186.txt,
+and results/tier1_fairy_titles_20261010/generated/pg45046.txt. The older
+scripts/tier1_kalevala_running_key.py and its RESULT are read-only equation/
+overlap references, never imported or executed. Canonical
+data/derived/messages.json is accessed only after four fresh complete-source/
+offset/fulltext controls and independent inverse/reset/carry/empty/singleton/
+duplicate-occurrence/unsupported-window/short-source/corruption checks.
+
+This differs from the older modulus82, supplied-word/first-occurrence anchors:
+the modulus and catalog are fixed83 and the source offset is identified by the
+whole crib, with all literal occurrences retained. No claim that a book was
+used by the author. These ordinary full83 substitutions permit repeats and do
+not guarantee mod101 or general isomorphs. Shared starts repeat constraints,
+not independent confirmation. Full-key source length must cover each actual
+message; an insufficient source tail is UNKNOWN, not invented continuation.
+Only candidates receive all-nine full/header/body decoding and actual reading;
+zero candidates yield zero reading credit. At most about one hour. No new
+fetch, login, broad search, private/truth/scratch input, old module execution,
+scorer/null/p-value, Tier1 freeze/reviewer or research-map node. Keep immutable
+raw source pins and executed source snapshot; compact receipts retain formulas,
+full alphabets, key derivations, source offsets, statuses and raw size/hash
+manifests with portable fresh-output commands. Bulk remains ignored/generated.
 
 October11 closing daily summary (retained after the date rolled over):
 
@@ -26,7 +238,7 @@ check credit. No source edit followed actual access and no outputs require a
 reader. This is an exact crib/book/order/control-period/frame negative,not a
 Chaocipher family exclusion or independent all-nine validation.
 
-Current cumulative36-screen accounting:8,523,504 nominal =3,138,781 newly
+At checkpoint ae2eb6a, cumulative36-screen accounting was8,523,504 nominal =3,138,781 newly
 executed eligible checks +15,341 prior-result reuses +56 current-run aliases
 +5,369,326 ineligible. Of the new checks,3,138,039 contradict,630 remain
 unidentified,4 are incomplete coordinate fits and108 are complete earlier

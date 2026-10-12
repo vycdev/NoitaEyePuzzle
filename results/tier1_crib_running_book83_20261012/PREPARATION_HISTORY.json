@@ -1,0 +1,115 @@
+{
+  "first_preparation_status": "FAILED_BEFORE_CANONICAL",
+  "canonical_reads_before_successful_controls": 0,
+  "error": "AssertionError in crib_packet/add at source line262: assert group in GROUPS and0<len(text)<=GROUPS[group][1]",
+  "trigger": "G03 G20 whole literal has22 characters; G04 has21. The earlier milestone calling G03 length21 was a reporting typo, not a source-text change.",
+  "fix": "Keep all598 exact text/group rows and classify each overcapacity row INELIGIBLE_CRIB_CAPACITY; never trim or substitute.",
+  "GEN8_plan_comparisons": [
+    {
+      "id": "G01",
+      "literal": "TERVETULOA MATKAAJA",
+      "computed_length": 19,
+      "plan_length": 19,
+      "matches": true
+    },
+    {
+      "id": "G02",
+      "literal": "HYVÄÄ PÄIVÄÄ, ETSIJÄ",
+      "computed_length": 20,
+      "plan_length": 20,
+      "matches": true
+    },
+    {
+      "id": "G03",
+      "literal": "NOIDAN SALAINEN VIESTI",
+      "computed_length": 22,
+      "plan_length": 22,
+      "matches": true
+    },
+    {
+      "id": "G04",
+      "literal": "KOLMISILMÄN SALAISUUS",
+      "computed_length": 21,
+      "plan_length": 21,
+      "matches": true
+    },
+    {
+      "id": "G05",
+      "literal": "WELCOME TO THE WORLD",
+      "computed_length": 20,
+      "plan_length": 20,
+      "matches": true
+    },
+    {
+      "id": "G06",
+      "literal": "GREETINGS, TRAVELLER",
+      "computed_length": 20,
+      "plan_length": 20,
+      "matches": true
+    },
+    {
+      "id": "G07",
+      "literal": "A MESSAGE FOR YOU",
+      "computed_length": 17,
+      "plan_length": 17,
+      "matches": true
+    },
+    {
+      "id": "G08",
+      "literal": "THE SONG OF KALEVALA",
+      "computed_length": 20,
+      "plan_length": 20,
+      "matches": true
+    }
+  ],
+  "overcapacity_rows": [
+    {
+      "id": "GEN:G03:G20",
+      "text": "NOIDAN SALAINEN VIESTI",
+      "length": 22,
+      "group_capacity": 20
+    },
+    {
+      "id": "GEN:G04:G20",
+      "text": "KOLMISILMÄN SALAISUUS",
+      "length": 21,
+      "group_capacity": 20
+    },
+    {
+      "id": "CASE:G03-SENTENCE:G20",
+      "text": "Noidan salainen viesti",
+      "length": 22,
+      "group_capacity": 20
+    },
+    {
+      "id": "CASE:G03-LOWER:G20",
+      "text": "noidan salainen viesti",
+      "length": 22,
+      "group_capacity": 20
+    },
+    {
+      "id": "CASE:G04-SENTENCE:G20",
+      "text": "Kolmisilmän salaisuus",
+      "length": 21,
+      "group_capacity": 20
+    },
+    {
+      "id": "CASE:G04-LOWER:G20",
+      "text": "kolmisilmän salaisuus",
+      "length": 21,
+      "group_capacity": 20
+    }
+  ],
+  "failed_source_reconstruction": {
+    "path": "generated/FAILED_PREPARATION_SOURCE_RECONSTRUCTED.py",
+    "bytes": 31502,
+    "sha256": "5307123921f22f2627f21bef3def885b292a3ab25ed84355c76be088ddff765f",
+    "provenance": "Post-event deterministic inverse of the recorded surgical source replacements. No contemporaneous prior hash was captured; this is a reconstruction, not a contemporaneous raw receipt."
+  },
+  "successful_controls_source": {
+    "path": "scripts/tier1_crib_running_book83.py",
+    "bytes": 31919,
+    "sha256": "f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6",
+    "canonical_LF_sha256": "f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6"
+  }
+}

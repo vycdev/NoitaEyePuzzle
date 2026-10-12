@@ -1,0 +1,56 @@
+{
+  "schema": "gaussian_feedback83_assumptions_v1",
+  "tier": "1 deterministic crib derivation",
+  "cipher": "Own adaptation: F83[i], i\u00b2=-1; Y=g(U+A)*X+B, g(z)=z unless zero then1.",
+  "field": "83 prime/3mod4. Nonzero z has norm!=0 and inverse conjugate(z)/norm(z).",
+  "key": "A=(A_re,A_im), B=(B_re,B_im), all residues0..82; four residues unknown.",
+  "derivation": "Full known pairs: S={-U}; derive B from first full pair for each distinct A in S, check true g. Outside S solve W=Y-U*X=A*X+B. Rank2 gives complete A/B; rank1 consistent retains two free A residues/B constraint; augmented contradiction rejects generic branch. Generic A in S is excluded alias, not second key. Partial next pair validates full inverse under a complete key with the actual companion ciphertext. No free parameter completion.",
+  "coordinates": "X=p0+i*p1 with p=index_P(character); Y=canonical label0+i*canonical label1. No coordinate permutation.",
+  "framing": "Forward full text; canonical c0 preserved as metadata, c1 pairphase0, Ureset=(0,0) each message; c1..c15 header plaintext. Header15 splits p14/p15 pair at c15/c16. Body carries field state and pending p14. No reset or realignment at c16.",
+  "odd_singleton": "y=Norm(g(U+A))*p+Re(B) mod83; exact scalar inverse; no padding/drop/extra key.",
+  "catalog": "Globally fixed P83-001..030 /14 memberships; exact full orders copied in generated/ALPHABETS.json. No repairs for unsupported cribs.",
+  "cribs": "598 unchanged SOC76/GEN16/KOC288/CASE32/GRM186 group hypotheses. Exact texts/origins in generated/CRIBS.json. GEN guesses as in CRIB_ATTACK_PLAN; no clipping/repair.",
+  "groups": {
+    "G24": [
+      "east1",
+      "west1",
+      "east2"
+    ],
+    "G20": [
+      "east4",
+      "west4",
+      "east5"
+    ]
+  },
+  "capacities": {
+    "G24": 24,
+    "G20": 20
+  },
+  "reencryption": "Only complete hits decoded on all9. Convert full plaintext characters through fixed P to ranks and ordinary encrypt; preserve metadata. Header15 compares full ordinary output; contextual body reencrypts the first14 text characters then pending p14+body and extracts c16 onward.",
+  "overlap": "Bilinear U*X differs from older M*X+N*U+b. No old negative reuse, universal decoder alias, source novelty or independent group confirmation.",
+  "limits": "No developer/historical algorithm/sqrt(-1) quote attribution; no scalar-label isomorph, universal no-repeat, flatness or mod101 guarantee. No scored/null/fitted solver/seed sweep/freeze/Tier2 result review/research-map node. All9 inputs already exposed, no blindness or reserved validation.",
+  "success": "Compatible complete keys are CRIB_HIT only. SIGNAL requires actually read coherent uncribbed FI/EN and exact ordinary reencryption. Zero hits grants zero decoding/reading credit.",
+  "input_allowlist": [
+    "results/plaintext_alphabets_20261011/ALPHABETS.json",
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+    "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+    "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+    "data/derived/messages.json"
+  ],
+  "context_allowlist": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/IDEAS.md",
+    "notes/CRIB_ATTACK_PLAN.md",
+    "notes/DECRYPTION_ASSUMPTIONS.md",
+    "notes/PLAINTEXT_ALPHABETS.md",
+    "data/research-map.json"
+  ],
+  "owned_paths": [
+    "scripts/tier1_crib_gaussian_feedback83.py",
+    "results/tier1_crib_gaussian_feedback83_20261012/"
+  ],
+  "source_policy": "Bytes unchanged after successful controls and canonical access."
+}
