@@ -1,0 +1,218 @@
+{
+  "schema": "grimm_hutton_periodic83_inputs_v1",
+  "prepared_utc": "2026-10-11T19:52:16.474834+00:00",
+  "status": "CONTROLS_PASS_BEFORE_EYE",
+  "rule": {
+    "family": "same earlier fixed-P Hutton-style83 shift-and-swap adaptation; new source cribs only",
+    "versions": {
+      "1": "s=(1+k[t modL])mod83",
+      "2": "s=(2+k[t modL]+P.index(current first tile))mod83"
+    },
+    "initial_book": "exact fixed P83 identity order, no keyword mixing",
+    "encoder": "x=current book position of plaintext; y=x+s mod83; emit book[y]; swap x,y",
+    "decoder": "y=current book position of observed canonical label; x=y-s mod83; emit book[x]; swap x,y",
+    "key_derivation": "known crib swaps determine book independently of key; derive residual y-x-1 or y-x-2-book[0] before swap; firstL gives complete key",
+    "periods": "L1..10; every phase observed identifies it even when fewer than two cycles; missing phases UNIDENTIFIED, no guesses",
+    "verification": "same complete first-member key across all3 group members; every remaining residual compared, no early censoring",
+    "dedup": "same version,P,framing and true primitive DIVISOR period of complete key; no shortest finite-prefix period or cross-P aliases",
+    "frame": "c0_metadata_c1_event0_header15_body_clock15_carry_reset_P",
+    "reset": "same P/key/phase0 per original message; c0 ignored metadata, c1 plaintext0",
+    "header_body": "15 decoded header characters; body begins c16 at clock15, book and key phase carry",
+    "ordinary_body": "reencrypt actual text header15 to obtain book/clock15; encode actual body from that state",
+    "source": "only186 unchanged group-specific GRM prefixes; preserve original case/spacing/punctuation; no SOC/GEN/KOC reruns",
+    "alphabets": "30 fixed exact83 inventories/orders; unsupported/overlength explicit, no repair/trim",
+    "evidence": "identical shared openings repeat constraints, not independent plaintext confirmation",
+    "success": "whole-crib complete key is only compatibility; sustained coherent uncribbed FI/EN plus ordinary reencryption is SIGNAL",
+    "limits": "no universal no-repeat/isomorph/flatness/mod101 or Noita authorship; all9 exposed; no scorer/null/p-value/free deck/fitted optimizer;0 supplied-word credit"
+  },
+  "source_pin": {
+    "path": "scripts/tier1_grimm_crib_hutton_periodic83.py",
+    "bytes": 34268,
+    "sha256": "eb7c17334011e46ae8994105dee4acba6227a0cf6c0380c432ffbafd01ff6925",
+    "canonical_LF_sha256": "eb7c17334011e46ae8994105dee4acba6227a0cf6c0380c432ffbafd01ff6925"
+  },
+  "input_metadata": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "canonical_LF_sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "snapshot": "generated/INPUT_00_AGENTS.md"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "canonical_LF_sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "snapshot": "generated/INPUT_01_SOLVE_GOAL.md"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 349030,
+      "sha256": "1b69d0f7c5734dab1aff9fbd1009f51b3277a753a0337e8d2ef0910ed6ddf3fd",
+      "canonical_LF_sha256": "1b69d0f7c5734dab1aff9fbd1009f51b3277a753a0337e8d2ef0910ed6ddf3fd",
+      "snapshot": "generated/INPUT_02_IDEAS.md"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "canonical_LF_sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "snapshot": "generated/INPUT_03_research-map.json"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "canonical_LF_sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "snapshot": "generated/INPUT_04_CRIB_ATTACK_PLAN.md"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "canonical_LF_sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "snapshot": "generated/INPUT_05_DECRYPTION_ASSUMPTIONS.md"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "canonical_LF_sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "snapshot": "generated/INPUT_06_PLAINTEXT_ALPHABETS.md"
+    },
+    {
+      "path": "notes/SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "canonical_LF_sha256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "snapshot": "generated/INPUT_07_SOURCED_OPENING_CRIBS.md"
+    },
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "canonical_LF_sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "snapshot": "generated/INPUT_08_ALPHABETS.json"
+    },
+    {
+      "path": "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "canonical_LF_sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "snapshot": "generated/INPUT_09_ALPHABETS.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 970681,
+      "sha256": "fea09228e4d78db81b652f5981ddb9aa3403247b786fcf17d2dfbc4d11b66820",
+      "canonical_LF_sha256": "fea09228e4d78db81b652f5981ddb9aa3403247b786fcf17d2dfbc4d11b66820",
+      "snapshot": "generated/INPUT_10_COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/SOURCE_ORIGINS.json",
+      "bytes": 75095,
+      "sha256": "2b66ece1fac86b239fb2c7574bd81e109fe3701b281bb558cff57415508b2606",
+      "canonical_LF_sha256": "2b66ece1fac86b239fb2c7574bd81e109fe3701b281bb558cff57415508b2606",
+      "snapshot": "generated/INPUT_11_SOURCE_ORIGINS.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/INPUTS.json",
+      "bytes": 5223,
+      "sha256": "bb00672beddc7c7572c16730365f37d0435e91ae178cc35c5481afb3e18ed34a",
+      "canonical_LF_sha256": "bb00672beddc7c7572c16730365f37d0435e91ae178cc35c5481afb3e18ed34a",
+      "snapshot": "generated/INPUT_12_INPUTS.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/RESULT.json",
+      "bytes": 9576,
+      "sha256": "47feabbdf0f2f3d0555901a69300423fa45bed4a92ea841efea7fa5263470ee1",
+      "canonical_LF_sha256": "47feabbdf0f2f3d0555901a69300423fa45bed4a92ea841efea7fa5263470ee1",
+      "snapshot": "generated/INPUT_13_RESULT.json"
+    },
+    {
+      "path": "scripts/tier1_sourced_crib_hutton_periodic.py",
+      "bytes": 34932,
+      "sha256": "c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34",
+      "canonical_LF_sha256": "c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34",
+      "snapshot": "generated/INPUT_14_tier1_sourced_crib_hutton_periodic.py"
+    },
+    {
+      "path": "results/tier1_sourced_crib_hutton_periodic_20261011/INPUTS.json",
+      "bytes": 9499,
+      "sha256": "7b23c5546c37f30857b24b4ad7f10fd4a69444bdb9515482a0a2d8b0982c44fa",
+      "canonical_LF_sha256": "7b23c5546c37f30857b24b4ad7f10fd4a69444bdb9515482a0a2d8b0982c44fa",
+      "snapshot": "generated/INPUT_15_INPUTS.json"
+    },
+    {
+      "path": "results/tier1_sourced_crib_hutton_periodic_20261011/RESULT.json",
+      "bytes": 13683,
+      "sha256": "164a017b00410763777c6a437f6371d487ea4cebf46c82b53a814b878e97dd98",
+      "canonical_LF_sha256": "164a017b00410763777c6a437f6371d487ea4cebf46c82b53a814b878e97dd98",
+      "snapshot": "generated/INPUT_16_RESULT.json"
+    }
+  ],
+  "planned_counts": {
+    "nominal_tuples": 111600,
+    "unsupported_tuples": 73120,
+    "planned_complete_key_derivations": 38480
+  },
+  "source_counts": {
+    "stories_selected_before_outcome": 50,
+    "resolved_first_paragraphs": 50,
+    "unresolved_stories": 0,
+    "paragraph_case_variants": 100,
+    "source_group_instances": 200,
+    "distinct_group_text_hypotheses": 186,
+    "within_packet_alias_instances": 14,
+    "prior_exact_distinct_group_text_aliases": 0,
+    "new_distinct_group_text_hypotheses": 186,
+    "ordered_alphabets": 30,
+    "membership_sets": 14,
+    "prefix_alphabet_support_checks": 5580,
+    "eligible_distinct_prefix_alphabet_pairs": 1924,
+    "new_eligible_distinct_prefix_alphabet_pairs": 1924,
+    "unsupported_not_repaired": 3656,
+    "Eye_accesses": 0,
+    "cipher_trials": 0,
+    "key_derivations": 0,
+    "decoded_outputs": 0,
+    "historical_supplied_word_credit": 0,
+    "scores": 0,
+    "nulls": 0
+  },
+  "GRM_crib_length_range": [
+    20,
+    24
+  ],
+  "source_scope": "Finnish Grimm source packet unchanged; no Noita authorship link; first paragraph openings/case hypotheses",
+  "prior_overlap": {
+    "source": "scripts/tier1_sourced_crib_hutton_periodic.py",
+    "result": "results/tier1_sourced_crib_hutton_periodic_20261011/RESULT.json",
+    "same_model": true,
+    "old_crib_scope": "SOC38+GEN8 only",
+    "old_crib_reruns": 0,
+    "new_GRM_prior_exact_aliases": 0
+  },
+  "conditional_eye_input": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_schema": "ordered dict.messages, each record.values integers0..82; exact names/lengths asserted",
+  "controls": {
+    "fresh_exact_complete_keys": 8,
+    "fresh_exact_fulltexts": 8,
+    "ordinary_full_from_text": 8,
+    "ordinary_carried_body_from_text": 8,
+    "known_residual_oracle_events": 1040,
+    "empty_singleton_odd_even_all83_boundaries": 48,
+    "independent_one_event_all83_inverse_choices": 664,
+    "primitive_divisor_and_nondivisor_examples": 2,
+    "empty_key_rejections": 3,
+    "intentional_adjacent_repeat_witnesses": 2
+  },
+  "old_code_execution": false,
+  "source_changes_after_eye_permitted": false,
+  "all9_previously_exposed": true,
+  "historical_supplied_word_credit": 0
+}

@@ -1,10 +1,147 @@
-Date: 2026-10-11 - alphabet-first direct decryption; running day summary.
-Tried:14 exact83 memberships/30 fixed orders;33 completed crib screens/972,379 new eligible checks;15,339 prior-result reuses with0 new evidence credit. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs and16 new casing guesses used.
-SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,700 conditional bodies and522 endpoint-deck partial strings read;0 unread.
-Unclear:630 periodic-affine tuples lack phase coefficients;four coordinate fits each leave66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage remains1 local/7 missing rules/2 empty/9 unsupported;no login/download needed.
-Next:use186 prepared Finnish Grimm prose cribs and test body-start cribs with the fixed catalog. Short LFSR,progressive Quagmire,feedback digraph and canonical83 prefix-carrier screens are NOTHING;pending82-symbol/key-only expansions remain paused.
+Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
+Tried: today 70,882 new periodic-control Chaocipher checks; 36 completed crib screens / 3,138,781 new checks cumulatively. 15,341 prior-result reuses and 56 current-run primitive aliases add no new check credit; fixed 14 memberships / 30 orders unchanged.
+SIGNAL: none. Latest three screens produced 0 compatible keys or outputs to read. Earlier 108 complete crib fits gave 972 full outputs, all read / 0 coherent uncribbed Finnish or English; all 2,700 conditional bodies / 522 endpoint partial strings read.
+Unclear: 630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. No login or download needed.
+Next: finish this three-screen checkpoint, then select another complete-key attack using the fixed catalog. Body-start LFSR, Grimm Hutton and periodic-control Chaocipher are NOTHING; 82-symbol and key-only expansions stay paused.
 
 # Idea ledger
+
+October11 closing daily summary (retained after the date rolled over):
+
+Date: 2026-10-11 - alphabet-first direct decryption; running day summary.
+Tried:14 exact83 memberships/30 fixed orders;35 completed crib screens/3,067,899 new eligible checks;15,339 prior-result reuses with0 new evidence credit. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs and16 new casing guesses used.
+SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,700 conditional bodies and522 endpoint-deck partial strings read;0 unread.
+Unclear:630 periodic-affine tuples lack phase coefficients;four coordinate fits each leave66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage remains1 local/7 missing rules/2 empty/9 unsupported;no login/download needed.
+Next:periodic-control Chaocipher is being prepared with the fixed catalog/cribs. Body-start LFSR and new Grimm Hutton finished NOTHING;pending82-symbol/key-only expansions stay paused.
+
+October12 completion of the pending periodic-control Chaocipher task:
+The original October11 package name is preserved. After the clock/environment
+rollover,root confirmed the existing agent handle remained live; its own
+status said source writing only,no prepare/run or live shell. No restart or
+second actual run occurred. Controls and the single actual run completed today.
+All3,337,305 post-identification coordinates for70,882 new tuples were checked;
+2 exact historical GEN/all-zero keys and56 full-period aliases skipped repeated
+whole-crib work. Initial-key/residual derivation work is separate from skipped
+check credit. No source edit followed actual access and no outputs require a
+reader. This is an exact crib/book/order/control-period/frame negative,not a
+Chaocipher family exclusion or independent all-nine validation.
+
+Current cumulative36-screen accounting:8,523,504 nominal =3,138,781 newly
+executed eligible checks +15,341 prior-result reuses +56 current-run aliases
++5,369,326 ineligible. Of the new checks,3,138,039 contradict,630 remain
+unidentified,4 are incomplete coordinate fits and108 are complete earlier
+crib-compatible keys;all972 earlier full outputs were read with0 coherent text.
+The new body screen uses deduplicated literal/anchor constraints,so do not add
+its overlapping source-origin totals as independent tests. Counts measure
+recorded work,not independent evidence or likelihood of eventual recovery.
+
+October11 body-framing and new-source crib batch, recorded before computation:
+
+| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| --- | --- | --- |
+| Fixed30 P83 orders/eight unchanged keyword-mixed books C=stableunique(word+P), additive reversible F83 mask h with degree1..5 and nonzero last tap. c0..c15 opaque metadata; body c16 event0, common body-key/reset. Exact SOC38, GEN8, KOC288, CASE16 and GRM186 literal texts deduplicated with every origin; each literal imposed on one of9 anchor bodies. | A complete minimal recurrence/tap/bodyseed key from one crib predicts readable uncribbed body text across messages; ordinary body reencryption passes. | NOTHING:all2,057,040 eligible body-degree checks contradict;5,724,000 nominal/3,666,960 unsupported,0 gaps/unprocessed/keys/body outputs or reads. Four exact controls pass;0 old c1-negative reuses. [Result](../results/tier1_body_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_body_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_body_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). |
+| Direct83 Hutton-style moving book initially exactly P; version1 s=1+k[t modL], version2 s=2+k[t modL]+index_P(current first tile), L1..10, followed by plaintext/output-position swap. Fixed30 orders/new GRM186 only; c0metadata,c1event0,header15/bodycarry, common key/reset per three-message group. | Crib positions derive every periodic key residue; every later residual agrees and complete-key uncribbed text reads coherently. | NOTHING:38,480 complete derived-key checks all contradict (19,240/version);111,600 nominal/73,120 unsupported,0 rank/phase gaps,hits,decryptions or reads. Eight fresh exact key/fulltext controls pass. [Result](../results/tier1_grimm_crib_hutton_periodic83_20261011/RESULT.json),[all tuples](../results/tier1_grimm_crib_hutton_periodic83_20261011/KEY_TRIAL_ROWS.md). |
+| Equal83 Chaocipher with A=stableunique(LUMIKKI+P),fixed initial numeric-left/character-right books,no initial rotations. Unknown periodic K1..10 shifts current right plaintext position x to read-position j=x+K; BOTH ordinary Chaocipher updates use j,midpoint41. Exact SOC/GEN/KOC/CASE/GRM group texts deduplicated with origins;fixed30 P,c0metadata,c1event0,header15/books/keyphase carry. | Ciphertext fixes the moving books; crib derives each K residue and full periodic consistency predicts readable uncribbed FI/EN under the same key. | NOTHING:70,882 new whole-crib checks all contradict;179,400 nominal/108,460 ineligible,2 exact old GEN/K0 reuses and56 whole-period repetition aliases,0 compatible keys/outputs or reads. Primary26 vector and four fresh full-key/fulltext controls pass. [Result](../results/tier1_crib_chaocipher_periodic83_20261011/RESULT.json),[tuples](../results/tier1_crib_chaocipher_periodic83_20261011/KEY_TRIAL_ROWS.md). |
+
+The previous goal turn is PROGRESS:commit ab6a3e3 contains four new completed
+screens and the Grimm source packet; all remain negative and the solve goal
+remains active. Root rechecked current main instructions/clean Git/ledger/map
+and fixed alphabet/Grimm raw pins before assigning these tasks. The body-only
+menu changes crib position and framing; the Grimm Hutton menu changes exact
+source text,not plaintext inventory. Neither asserts a universal no-repeat,
+mod101 or author-style explanation. Ordinary body reencryption and a record
+replay with verbatim opaque metadata are separate claims. Equal body starts
+(9/5) are reused ciphertext,not independent confirmation of a longer phrase.
+
+Geometry small-key owns only scripts/tier1_body_crib_lfsr_mask83.py and
+results/tier1_body_crib_lfsr_mask83_20261011/; codebooks owns only
+scripts/tier1_grimm_crib_hutton_periodic83.py and
+results/tier1_grimm_crib_hutton_periodic83_20261011/,both in their separately
+attached existing worktrees. Root owns main docs/import/Git. Both use exact
+current named AGENTS/SOLVE_GOAL/IDEAS/map/CRIB_ATTACK_PLAN,
+DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS/SOURCED_OPENING_CRIBS notes,
+original ALPHABETS plus P030,and canonical messages.json only after meaningful
+controls. Body task additionally reads exact SOC/KOC COMPACT_PREFIXES,CASE
+GUESSES,GRM COMPACT_PREFIXES/RESULT; Grimm Hutton reads GRM COMPACT_PREFIXES,
+SOURCE_ORIGINS/INPUTS/RESULT. Earlier own named c1 LFSR/Quagmire or Hutton
+sources and INPUTS/RESULT/ACCOUNTING are read only for equations/alias scope,
+never imported or executed. No other result/raw/truth/private/scratch input,
+broad search,run_all,fetch,optimizer,scorer/null,p-value,Tier1 reviewer/freeze
+or map node. Preserve complete tuples/keys/contradictions/rank gaps/source
+snapshots and large outputs in ignored generated with raw manifests and a
+fresh --out command. Each screen is capped at about one hour; unapplied work
+is UNKNOWN,not an exclusion. Allnine already exposed; no blind validation.
+Four fresh exact key/fulltext controls per model precede actual access;
+Hutton's two versions receive four each. Control/source/count milestone then
+one run. Surviving outputs require actual reading before a NOTHING/SIGNAL
+assessment; do not credit an imposed crib as readable uncribbed plaintext.
+
+The body-LFSR run finished in265.078seconds within its2700s cap,with source
+unchanged after canonical access:32,858bytes/raw SHA256
+c10ca94366c6392fae85e1f9f1956a1f4d4f57314ee084a1c00c797114545e59.
+Its536 packet records collapse to530 exact body literals,retaining6 source
+aliases. All9 anchors/30 orders/8 books/degrees1..5 were covered; capacity is
+the actual83..121-symbol body,not historical group20/24. No literal was trimmed.
+All38,089,800 recurrence positions and44,260,920 forecast positions were
+actually checked.2,057,040 full-rank tap/seed calculations comprise560,164
+proposed identities and1,496,876 repeated calculations; neither number counts
+compatible keys. All13,240 exact periodic-state model aliases received current
+body checks,with0 old negative reuses or saved-computation claims. Source-origin
+counts retain their possible overlap rather than defining independent trials.
+The10compact/26generated import matched raw manifests/source snapshot/AST;
+all generated paths remain ignored. Empty complete-key and body-output packets
+supply0 reading credit. No recurrence or other experiment was rerun on import.
+
+The new-GRM Hutton screen completed with source unchanged after Eye access:
+34,268 bytes/raw SHA256
+eb7c17334011e46ae8994105dee4acba6227a0cf6c0380c432ffbafd01ff6925.
+All2,324,680 residual comparisons were evaluated:1,901,400 post-key recurrence
+constraints and423,280 first-cycle common comparisons. These repeated member
+comparisons reuse the same shared ciphertext,not independent evidence.
+The6compact/26generated import matched raw pins and executed snapshot;
+source AST/empty-candidate/ignore checks pass,with0 old crib reruns or source
+fetches. The38,480 proposed complete keys are contradictory hypotheses,not
+compatible keys or recovered plaintext. No Tier2 promotion or family exclusion.
+
+The read-only Chaocipher periodic-control preflight completed with0 Eye/key
+calculations,executions,fetches or writes. The proposed shifted read is invertible:
+j=index_left(c),plaintext=right[(j-K)mod83],then both standard updates atj.
+After one update,the right book's remove2/insert41 index permutation is nonaffine.
+A nonzero translation on83 positions could commute with that splice only if
+it were affine,so the global old initial-rotation alias is only K=0/rho=0.
+Finite-prefix agreement alone does not identify that alias. This full83 model
+allows adjacent repeats and supplies no mod101/author-use explanation.
+
+Hashes now owns only scripts/tier1_crib_chaocipher_periodic83.py and
+results/tier1_crib_chaocipher_periodic83_20261011/ in its isolated attached
+worktree. Its input allowlist is the exact named current instruction/ledger/
+map/alphabet/crib notes,original+P030 registries,SOC/KOC COMPACT_PREFIXES,
+CASE GUESSES,GRM COMPACT_PREFIXES/RESULT,primary Chaocipher CONTROL.json,and
+the named own prior rotation/decoded-c0 sources/INPUTS/RESULT read-only.
+Canonical messages.json only follows the primary26 K0 vector and four fresh
+primitive-key/fulltext controls plus independent inverse/update,bounds,wrap,
+right-j-versus-x,reset/metadata/carry/corruption/primitive-period checks.
+All-zero K prior reuse needs the same book/P/crib/position/framing; decoded-c0
+SOC does not preclude c1-start SOC. Cyclic key shifts and observed-prefix
+coincidences are not primitive-period aliases. All common privacy/artifact/
+~one-hour/no-review/no-freeze/no-map rules above apply. This is a third distinct
+complete-key attack,not an independent Tier1 review or a source fetch.
+
+October12 periodic-control Chaocipher integration: source 35,495 bytes / raw
+SHA256 082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192.
+Root verified all four compact receipts and seven package-relative generated
+manifest entries, the unchanged executed-source snapshot, source AST and
+empty candidate packet before copying into main. All generated files remain
+ignored. No experiment was rerun during integration. Its 70,940 raw eligible
+tuples divide into 70,882 newly checked contradictions, two exact prior GEN
+K=0 negatives and 56 within-run primitive-period aliases. The two old skips
+are P83-026 / G06 / period1 / K=[0], one per shared-opening group; no decoded-c0
+SOC result was reused. Of 3,340,530 available post-key comparisons, 3,337,305
+were evaluated; 114 old-alias and 3,111 current-alias comparisons were skipped.
+The 39,309 distinct proposed complete semantic keys are hypotheses before
+filtering, not compatible keys or recovered plaintext. Every surviving-key,
+full-output and reading count is zero. All three new results stay Tier1;
+none qualifies for Tier2 or closes an entire cipher family.
 
 October11 stateful complete-key crib batch, recorded before computation:
 
@@ -162,7 +299,7 @@ Both endpoint readouts together contain59,566 slots:27,202 determined and
 32,364 UNKNOWN. Reading them does not fill missing entries or exclude the
 entire insertion-deck family,other framing or another plaintext language.
 
-Current alphabet-first crib totals:2,508,504 declared nominal rows =972,379 newly
+At checkpoint ab6a3e3 (the first33 crib screens):2,508,504 declared nominal rows =972,379 newly
 executed eligible checks,15,339 exact prior reuses and1,520,786 ineligible
 rows.971,637 contradictions,630 unidentified periodic
 tuples,4 incomplete coordinate fits and108 complete compatible model keys. All972

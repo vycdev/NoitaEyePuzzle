@@ -1,0 +1,275 @@
+{
+  "schema": "body_crib_lfsr83_inputs_v1",
+  "status": "PREPARED_NO_CANONICAL_ACCESS",
+  "assumptions": {
+    "family": "Our exact fixed-book additive reversible F83 LFSR-mask model, no author or published-cipher equivalence claim.",
+    "alphabet": "All30 unchanged global ordered P83; canonical numeric ciphertext labels are P indices.",
+    "book": "C=stableunique(exact NFC uppercase lore word+P), same unchanged eight words; unsupported word or crib is ineligible.",
+    "encoder": "y_t=index_P(C[(index_P(p_t)+h_t) mod83]); h_t=sum(a_j*h_(t-j),j=1..d) mod83, d=1..5, a_d!=0.",
+    "inverse": "p_t=P[(index_C(P[y_t])-h_t) mod83]; h is autonomous, seed first d residues; all body lengths including0/1 are invertible.",
+    "identification": "Exact crib gives h_t=index_C(P[bodycipher_t])-index_P(crib_t). Earliest independent rows [h_(t-1)..h_(t-d)] identify all d taps. No unknown entries are filled.",
+    "checks": "All m-d recurrence equations and full mask forecast checked; require full rank and at least one nonbasis equation. Last-tap-zero is separate outside reversible degree. Minimal complete key requires degree0 and every smaller degree to contradict.",
+    "framing": "c0..c15 opaque literal metadata. c16 is body event0. Same complete book/taps/bodyseed resets unchanged for every one of9 bodies. No header text or carry inference.",
+    "crib": "Exact supplied literal text deduplicated across SOC38,GEN8,KOC288,CASE16,GRM186; every original packet/group/case/source origin retained. Each literal imposed separately on each anchor body. Capacity actual body length, no trim/repair/new prefix.",
+    "key_equivalence": "Exact P,C,degree,taps,seed,body framing identity only. Periodic state return<=10 labels a model alias after current checks, not old-result reuse. Same numeric taps/seed across different P,C not decoder aliases.",
+    "minimality": "Consistent rank gap or zero-last-tap lower degree blocks minimal-key claim. Static zero-mask degree0 is outside d1..5 and separately recorded. No finite-prefix period reduction.",
+    "prior_scope": "Earlier c1-opening negative results do not preclude c16 constraints.0 prior negative reuses. Shared9/5 body runs are reused evidence, not independent phrase confirmation. Rewound unrestricted seed/carried clock is the same family,0 extra attempt.",
+    "interpretation": "A CRIB_HIT is compatibility. Complete bodies require actual reading by root; computed flags remain unread. Ordinary from-text body reencryption and literal opaque-metadata full-record replay are separate.",
+    "structural_limits": "No universal no-adjacent-repeat, mod101, flatness, equal-plaintext or Noita-author claim. All9 previously exposed; no blindness.",
+    "budget": "Fixed actual-run wallclock cap2700 seconds measured from run start, checked between anchor residuals; remaining eligible d rows UNKNOWN_UNPROCESSED. No tuning/retry on actual data."
+  },
+  "counts": {
+    "raw_source_packet_records": {
+      "SOC": 38,
+      "KOC": 288,
+      "CASE": 16,
+      "GRM": 186,
+      "GEN": 8
+    },
+    "raw_source_records_total": 536,
+    "exact_body_literal_texts": 530,
+    "exact_text_origin_alias_records": 6,
+    "body_lengths_predeclared": {
+      "E1": 83,
+      "W1": 87,
+      "E2": 102,
+      "W2": 86,
+      "E3": 121,
+      "W3": 108,
+      "E4": 103,
+      "W4": 104,
+      "E5": 98
+    },
+    "anchors": 9,
+    "alphabets": 30,
+    "words": 8,
+    "degrees": 5,
+    "nominal_unique_degree_rows": 5724000,
+    "eligible_degree_rows": 2057040,
+    "unsupported_degree_rows": 3666960,
+    "overcapacity_degree_rows": 0,
+    "eligible_anchor_residuals": 411408,
+    "by_alphabet": {
+      "P83-001": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-002": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-003": {
+        "eligible_degree_rows": 96120,
+        "unsupported_degree_rows": 94680
+      },
+      "P83-004": {
+        "eligible_degree_rows": 96120,
+        "unsupported_degree_rows": 94680
+      },
+      "P83-005": {
+        "eligible_degree_rows": 96120,
+        "unsupported_degree_rows": 94680
+      },
+      "P83-006": {
+        "eligible_degree_rows": 96120,
+        "unsupported_degree_rows": 94680
+      },
+      "P83-007": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-008": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-009": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-010": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-011": {
+        "eligible_degree_rows": 187920,
+        "unsupported_degree_rows": 2880
+      },
+      "P83-012": {
+        "eligible_degree_rows": 187920,
+        "unsupported_degree_rows": 2880
+      },
+      "P83-013": {
+        "eligible_degree_rows": 187920,
+        "unsupported_degree_rows": 2880
+      },
+      "P83-014": {
+        "eligible_degree_rows": 187920,
+        "unsupported_degree_rows": 2880
+      },
+      "P83-015": {
+        "eligible_degree_rows": 187920,
+        "unsupported_degree_rows": 2880
+      },
+      "P83-016": {
+        "eligible_degree_rows": 187920,
+        "unsupported_degree_rows": 2880
+      },
+      "P83-017": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-018": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-019": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-020": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-021": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-022": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-023": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-024": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-025": {
+        "unsupported_degree_rows": 14400,
+        "eligible_degree_rows": 176400
+      },
+      "P83-026": {
+        "unsupported_degree_rows": 14400,
+        "eligible_degree_rows": 176400
+      },
+      "P83-027": {
+        "unsupported_degree_rows": 190800
+      },
+      "P83-028": {
+        "eligible_degree_rows": 96120,
+        "unsupported_degree_rows": 94680
+      },
+      "P83-029": {
+        "eligible_degree_rows": 96120,
+        "unsupported_degree_rows": 94680
+      },
+      "P83-030": {
+        "unsupported_degree_rows": 190800
+      }
+    },
+    "expected_actual_budget_seconds": 2700,
+    "estimated_runtime": "Eligible rows use tiny d<=5 exact systems and gzip level1; anticipated several minutes to tens of minutes. Fixed2700s cap, no repeated actual run."
+  },
+  "input_pins": [
+    {
+      "path": "results/plaintext_alphabets_20261011/ALPHABETS.json",
+      "bytes": 78202,
+      "SHA256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0",
+      "snapshot": "generated/inputs/00_results__plaintext_alphabets_20261011__ALPHABETS.json"
+    },
+    {
+      "path": "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json",
+      "bytes": 3352,
+      "SHA256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027",
+      "snapshot": "generated/inputs/01_results__tier1_base83_alphabet_bodies_20261011__ALPHABETS.json"
+    },
+    {
+      "path": "results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 266225,
+      "SHA256": "ae204ee096a17b2f1dd6d189760c31eae837aacc689a95c27aa9c2d198692298",
+      "snapshot": "generated/inputs/02_results__sourced_opening_cribs_20261011__COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "SHA256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34",
+      "snapshot": "generated/inputs/03_results__kalevala_opening_cribs_20261011__COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/sentence_case_opening_cribs_20261011/GUESSES.json",
+      "bytes": 171810,
+      "SHA256": "1258e6a528797aba9629163e95d14141d1c76363d71c966170efd85151804d10",
+      "snapshot": "generated/inputs/04_results__sentence_case_opening_cribs_20261011__GUESSES.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 970681,
+      "SHA256": "fea09228e4d78db81b652f5981ddb9aa3403247b786fcf17d2dfbc4d11b66820",
+      "snapshot": "generated/inputs/05_results__grimm_opening_cribs_20261011__COMPACT_PREFIXES.json"
+    },
+    {
+      "path": "results/grimm_opening_cribs_20261011/RESULT.json",
+      "bytes": 9576,
+      "SHA256": "47feabbdf0f2f3d0555901a69300423fa45bed4a92ea841efea7fa5263470ee1",
+      "snapshot": "generated/inputs/06_results__grimm_opening_cribs_20261011__RESULT.json"
+    }
+  ],
+  "instruction_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 10955,
+      "SHA256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641",
+      "snapshot": "generated/instructions/00_AGENTS.md"
+    },
+    {
+      "path": "notes/SOLVE_GOAL.md",
+      "bytes": 19943,
+      "SHA256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4",
+      "snapshot": "generated/instructions/01_notes__SOLVE_GOAL.md"
+    },
+    {
+      "path": "notes/IDEAS.md",
+      "bytes": 349030,
+      "SHA256": "1b69d0f7c5734dab1aff9fbd1009f51b3277a753a0337e8d2ef0910ed6ddf3fd",
+      "snapshot": "generated/instructions/02_notes__IDEAS.md"
+    },
+    {
+      "path": "data/research-map.json",
+      "bytes": 567890,
+      "SHA256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da",
+      "snapshot": "generated/instructions/03_data__research-map.json"
+    },
+    {
+      "path": "notes/CRIB_ATTACK_PLAN.md",
+      "bytes": 10325,
+      "SHA256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f",
+      "snapshot": "generated/instructions/04_notes__CRIB_ATTACK_PLAN.md"
+    },
+    {
+      "path": "notes/DECRYPTION_ASSUMPTIONS.md",
+      "bytes": 3025,
+      "SHA256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219",
+      "snapshot": "generated/instructions/05_notes__DECRYPTION_ASSUMPTIONS.md"
+    },
+    {
+      "path": "notes/PLAINTEXT_ALPHABETS.md",
+      "bytes": 25397,
+      "SHA256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a",
+      "snapshot": "generated/instructions/06_notes__PLAINTEXT_ALPHABETS.md"
+    },
+    {
+      "path": "notes/SOURCED_OPENING_CRIBS.md",
+      "bytes": 5824,
+      "SHA256": "78affb5afebbe595b84dfab08ff216caa926f807b5924e83c7939e0b2087cef9",
+      "snapshot": "generated/instructions/07_notes__SOURCED_OPENING_CRIBS.md"
+    }
+  ],
+  "source_preEye": {
+    "path": "scripts/tier1_body_crib_lfsr_mask83.py",
+    "bytes": 32858,
+    "SHA256": "c10ca94366c6392fae85e1f9f1956a1f4d4f57314ee084a1c00c797114545e59"
+  },
+  "canonical_declared_path": "data/derived/messages.json",
+  "canonical_declared_SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "canonical_declared_schema": "dict.messages dict records[values], ordered nine names, integer0..82",
+  "canonical_declared_lengths": {
+    "east1": 99,
+    "west1": 103,
+    "east2": 118,
+    "west2": 102,
+    "east3": 137,
+    "west3": 124,
+    "east4": 119,
+    "west4": 120,
+    "east5": 114
+  },
+  "no_old_module_execution": true
+}

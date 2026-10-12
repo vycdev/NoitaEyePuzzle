@@ -1,0 +1,697 @@
+{
+  "schema": "chaocipher_periodic83_result_v1",
+  "status": "NOTHING",
+  "rule": "A=stableunique(LUMIKKI+P);L0=Pindices(A),R0=A;x=index_R(p);j=(x+K[t modL])mod83;emit left[j];left rotatej,pop1 insertfinal41;right rotatej+1,pop2 insertfinal41;BOTH usej,L1..10",
+  "frame": {
+    "id": "C1-META-H15",
+    "c0": "opaque metadata ignored",
+    "c1": "plaintext event0",
+    "header": "c1..c15,15 decoded slots",
+    "body": "c16,event15; both books and absolute key phase carry",
+    "reset": "same two fixed initial books and complete K independently per original message",
+    "direction": "canonical forward",
+    "ending": "one literal character per label,no pad/drop"
+  },
+  "limits": [
+    "Invented periodic-read83 adaptation of ordinary Chaocipher; midpoint41/word/P choice is not Noita authorship.",
+    "Ciphertext alone fixes both book trajectories; fixed crib identifies complete periodic K,not a fitted right book.",
+    "All30 fixed P,one literal LUMIKKI,all exact five-source texts; unsupported/overlength inputs never repaired.",
+    "Only K all-zero is a global old initial-right-rotation alias,rho0; matching old GEN/frame negative may be reused,decoded-c0 SOC may not.",
+    "Primitive aliases require exact whole-key repetition with divisor length; no cyclic key shifts or finite-prefix deduplication.",
+    "A whole imposed crib fit is compatibility,not evidence of intended text; sustained coherent uncribbed FI/EN plus ordinary replay can supply SIGNAL.",
+    "All83 positions ordinary; adjacent repeated ciphertext possible. No universal no-repeat/flatness/mod101/actual-isomorph explanation.",
+    "Allnine previously exposed; no blind validation,unknown-book optimization,scorer,null,p-value,review,freeze,map or historical supplied-word credit."
+  ],
+  "counts": {
+    "nominal_attempts": 179400,
+    "CAPACITY_SKIP": 108460,
+    "raw_eligible_tuples": 70940,
+    "identified_tuples": 70940,
+    "UNIDENTIFIED": 0,
+    "new_equation_checked_tuples": 70882,
+    "CONTRADICTION": 70882,
+    "CRIB_HIT": 0,
+    "PRIOR_PRECLUDED_K0": 2,
+    "WITHIN_PERIOD_ALIAS_PRECLUDED": 56,
+    "WITHIN_PERIOD_ALIAS_HIT": 0,
+    "member_key_derivations": 212820,
+    "identifying_slots_evaluated": 1170510,
+    "whole_crib_coordinates_available": 4511040,
+    "post_checks_available": 3340530,
+    "post_checks_evaluated": 3337305,
+    "post_checks_skipped_old_exact_alias": 114,
+    "post_checks_skipped_within_period_alias": 3111,
+    "distinct_proposed_complete_semantic_keys_before_filter": 39309,
+    "distinct_surviving_complete_keys": 0,
+    "all9_candidate_sets": 0,
+    "full_candidate_decodes": 0,
+    "ordinary_from_text_full_checks": 0,
+    "ordinary_from_text_carried_body_checks": 0,
+    "numeric_wire_replays": 0,
+    "decoded_full_slots": 0,
+    "decoded_header_slots": 0,
+    "decoded_body_slots": 0,
+    "historical_supplied_word_credit": 0,
+    "literal_keywords": 1,
+    "ciphertext_only_prefix_trajectory_steps": 3960
+  },
+  "by_source": {
+    "SOC": {
+      "nominal_attempts": 22800,
+      "CAPACITY_SKIP": 12240,
+      "raw_eligible_tuples": 10560,
+      "member_key_derivations": 31680,
+      "identifying_slots_evaluated": 174240,
+      "whole_crib_coordinates_available": 588480,
+      "post_checks_available": 414240,
+      "identified_tuples": 10560,
+      "new_equation_checked_tuples": 10548,
+      "post_checks_evaluated": 413700,
+      "CONTRADICTION": 10548,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 12,
+      "post_checks_skipped_within_period_alias": 540
+    },
+    "GEN": {
+      "nominal_attempts": 4800,
+      "CAPACITY_SKIP": 3020,
+      "raw_eligible_tuples": 1780,
+      "member_key_derivations": 5340,
+      "identifying_slots_evaluated": 29370,
+      "whole_crib_coordinates_available": 104520,
+      "post_checks_available": 75150,
+      "identified_tuples": 1780,
+      "new_equation_checked_tuples": 1778,
+      "post_checks_evaluated": 75036,
+      "CONTRADICTION": 1778,
+      "PRIOR_PRECLUDED_K0": 2,
+      "post_checks_skipped_old_exact_alias": 114
+    },
+    "KOC": {
+      "nominal_attempts": 86400,
+      "CAPACITY_SKIP": 50600,
+      "raw_eligible_tuples": 35800,
+      "member_key_derivations": 107400,
+      "identifying_slots_evaluated": 590700,
+      "whole_crib_coordinates_available": 2340840,
+      "post_checks_available": 1750140,
+      "identified_tuples": 35800,
+      "new_equation_checked_tuples": 35768,
+      "post_checks_evaluated": 1748277,
+      "CONTRADICTION": 35768,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 32,
+      "post_checks_skipped_within_period_alias": 1863
+    },
+    "CASE": {
+      "nominal_attempts": 9600,
+      "CAPACITY_SKIP": 6040,
+      "raw_eligible_tuples": 3560,
+      "member_key_derivations": 10680,
+      "identifying_slots_evaluated": 58740,
+      "whole_crib_coordinates_available": 209040,
+      "post_checks_available": 150300,
+      "identified_tuples": 3560,
+      "new_equation_checked_tuples": 3560,
+      "post_checks_evaluated": 150300,
+      "CONTRADICTION": 3560
+    },
+    "GRM": {
+      "nominal_attempts": 55800,
+      "CAPACITY_SKIP": 36560,
+      "raw_eligible_tuples": 19240,
+      "member_key_derivations": 57720,
+      "identifying_slots_evaluated": 317460,
+      "whole_crib_coordinates_available": 1268160,
+      "post_checks_available": 950700,
+      "identified_tuples": 19240,
+      "new_equation_checked_tuples": 19228,
+      "post_checks_evaluated": 949992,
+      "CONTRADICTION": 19228,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 12,
+      "post_checks_skipped_within_period_alias": 708
+    }
+  },
+  "by_period": {
+    "1": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 21282,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 429822,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7092,
+      "post_checks_evaluated": 429708,
+      "CONTRADICTION": 7092,
+      "PRIOR_PRECLUDED_K0": 2,
+      "post_checks_skipped_old_exact_alias": 114
+    },
+    "2": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 42564,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 408540,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7038,
+      "post_checks_evaluated": 405429,
+      "CONTRADICTION": 7038,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 56,
+      "post_checks_skipped_within_period_alias": 3111
+    },
+    "3": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 63846,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 387258,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 387258,
+      "CONTRADICTION": 7094
+    },
+    "4": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 85128,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 365976,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 365976,
+      "CONTRADICTION": 7094
+    },
+    "5": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 106410,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 344694,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 344694,
+      "CONTRADICTION": 7094
+    },
+    "6": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 127692,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 323412,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 323412,
+      "CONTRADICTION": 7094
+    },
+    "7": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 148974,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 302130,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 302130,
+      "CONTRADICTION": 7094
+    },
+    "8": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 170256,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 280848,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 280848,
+      "CONTRADICTION": 7094
+    },
+    "9": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 191538,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 259566,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 259566,
+      "CONTRADICTION": 7094
+    },
+    "10": {
+      "nominal_attempts": 17940,
+      "CAPACITY_SKIP": 10846,
+      "raw_eligible_tuples": 7094,
+      "member_key_derivations": 21282,
+      "identifying_slots_evaluated": 212820,
+      "whole_crib_coordinates_available": 451104,
+      "post_checks_available": 238284,
+      "identified_tuples": 7094,
+      "new_equation_checked_tuples": 7094,
+      "post_checks_evaluated": 238284,
+      "CONTRADICTION": 7094
+    }
+  },
+  "by_alphabet": {
+    "P83-001": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-002": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-003": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 4150,
+      "member_key_derivations": 12450,
+      "identifying_slots_evaluated": 68475,
+      "whole_crib_coordinates_available": 261840,
+      "post_checks_available": 193365,
+      "identified_tuples": 4150,
+      "new_equation_checked_tuples": 4150,
+      "post_checks_evaluated": 193365,
+      "CONTRADICTION": 4150,
+      "CAPACITY_SKIP": 1830
+    },
+    "P83-004": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 4150,
+      "member_key_derivations": 12450,
+      "identifying_slots_evaluated": 68475,
+      "whole_crib_coordinates_available": 261840,
+      "post_checks_available": 193365,
+      "identified_tuples": 4150,
+      "new_equation_checked_tuples": 4148,
+      "post_checks_evaluated": 193257,
+      "CONTRADICTION": 4148,
+      "CAPACITY_SKIP": 1830,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 2,
+      "post_checks_skipped_within_period_alias": 108
+    },
+    "P83-005": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 4150,
+      "member_key_derivations": 12450,
+      "identifying_slots_evaluated": 68475,
+      "whole_crib_coordinates_available": 261840,
+      "post_checks_available": 193365,
+      "identified_tuples": 4150,
+      "new_equation_checked_tuples": 4150,
+      "post_checks_evaluated": 193365,
+      "CONTRADICTION": 4150,
+      "CAPACITY_SKIP": 1830
+    },
+    "P83-006": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 4150,
+      "member_key_derivations": 12450,
+      "identifying_slots_evaluated": 68475,
+      "whole_crib_coordinates_available": 261840,
+      "post_checks_available": 193365,
+      "identified_tuples": 4150,
+      "new_equation_checked_tuples": 4148,
+      "post_checks_evaluated": 193257,
+      "CONTRADICTION": 4148,
+      "CAPACITY_SKIP": 1830,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 2,
+      "post_checks_skipped_within_period_alias": 108
+    },
+    "P83-007": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-008": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-009": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-010": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-011": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 5840,
+      "member_key_derivations": 17520,
+      "identifying_slots_evaluated": 96360,
+      "whole_crib_coordinates_available": 373110,
+      "post_checks_available": 276750,
+      "identified_tuples": 5840,
+      "new_equation_checked_tuples": 5840,
+      "post_checks_evaluated": 276750,
+      "CONTRADICTION": 5840,
+      "CAPACITY_SKIP": 140
+    },
+    "P83-012": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 5840,
+      "member_key_derivations": 17520,
+      "identifying_slots_evaluated": 96360,
+      "whole_crib_coordinates_available": 373110,
+      "post_checks_available": 276750,
+      "identified_tuples": 5840,
+      "new_equation_checked_tuples": 5840,
+      "post_checks_evaluated": 276750,
+      "CONTRADICTION": 5840,
+      "CAPACITY_SKIP": 140
+    },
+    "P83-013": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 5840,
+      "member_key_derivations": 17520,
+      "identifying_slots_evaluated": 96360,
+      "whole_crib_coordinates_available": 373110,
+      "post_checks_available": 276750,
+      "identified_tuples": 5840,
+      "new_equation_checked_tuples": 5840,
+      "post_checks_evaluated": 276750,
+      "CONTRADICTION": 5840,
+      "CAPACITY_SKIP": 140
+    },
+    "P83-014": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 5840,
+      "member_key_derivations": 17520,
+      "identifying_slots_evaluated": 96360,
+      "whole_crib_coordinates_available": 373110,
+      "post_checks_available": 276750,
+      "identified_tuples": 5840,
+      "new_equation_checked_tuples": 5840,
+      "post_checks_evaluated": 276750,
+      "CONTRADICTION": 5840,
+      "CAPACITY_SKIP": 140
+    },
+    "P83-015": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 5840,
+      "member_key_derivations": 17520,
+      "identifying_slots_evaluated": 96360,
+      "whole_crib_coordinates_available": 373110,
+      "post_checks_available": 276750,
+      "identified_tuples": 5840,
+      "new_equation_checked_tuples": 5832,
+      "post_checks_evaluated": 276270,
+      "CONTRADICTION": 5832,
+      "CAPACITY_SKIP": 140,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 8,
+      "post_checks_skipped_within_period_alias": 480
+    },
+    "P83-016": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 5840,
+      "member_key_derivations": 17520,
+      "identifying_slots_evaluated": 96360,
+      "whole_crib_coordinates_available": 373110,
+      "post_checks_available": 276750,
+      "identified_tuples": 5840,
+      "new_equation_checked_tuples": 5838,
+      "post_checks_evaluated": 276642,
+      "CONTRADICTION": 5838,
+      "CAPACITY_SKIP": 140,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 2,
+      "post_checks_skipped_within_period_alias": 108
+    },
+    "P83-017": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-018": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-019": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-020": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-021": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-022": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-023": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-024": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-025": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 480,
+      "raw_eligible_tuples": 5500,
+      "member_key_derivations": 16500,
+      "identifying_slots_evaluated": 90750,
+      "whole_crib_coordinates_available": 350670,
+      "post_checks_available": 259920,
+      "identified_tuples": 5500,
+      "new_equation_checked_tuples": 5482,
+      "post_checks_evaluated": 258912,
+      "CONTRADICTION": 5482,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 18,
+      "post_checks_skipped_within_period_alias": 1008
+    },
+    "P83-026": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 480,
+      "raw_eligible_tuples": 5500,
+      "member_key_derivations": 16500,
+      "identifying_slots_evaluated": 90750,
+      "whole_crib_coordinates_available": 350670,
+      "post_checks_available": 259920,
+      "identified_tuples": 5500,
+      "new_equation_checked_tuples": 5482,
+      "post_checks_evaluated": 258915,
+      "CONTRADICTION": 5482,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 16,
+      "post_checks_skipped_within_period_alias": 891,
+      "PRIOR_PRECLUDED_K0": 2,
+      "post_checks_skipped_old_exact_alias": 114
+    },
+    "P83-027": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    },
+    "P83-028": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 4150,
+      "member_key_derivations": 12450,
+      "identifying_slots_evaluated": 68475,
+      "whole_crib_coordinates_available": 261840,
+      "post_checks_available": 193365,
+      "identified_tuples": 4150,
+      "new_equation_checked_tuples": 4146,
+      "post_checks_evaluated": 193161,
+      "CONTRADICTION": 4146,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 4,
+      "post_checks_skipped_within_period_alias": 204,
+      "CAPACITY_SKIP": 1830
+    },
+    "P83-029": {
+      "nominal_attempts": 5980,
+      "raw_eligible_tuples": 4150,
+      "member_key_derivations": 12450,
+      "identifying_slots_evaluated": 68475,
+      "whole_crib_coordinates_available": 261840,
+      "post_checks_available": 193365,
+      "identified_tuples": 4150,
+      "new_equation_checked_tuples": 4146,
+      "post_checks_evaluated": 193161,
+      "CONTRADICTION": 4146,
+      "WITHIN_PERIOD_ALIAS_PRECLUDED": 4,
+      "post_checks_skipped_within_period_alias": 204,
+      "CAPACITY_SKIP": 1830
+    },
+    "P83-030": {
+      "nominal_attempts": 5980,
+      "CAPACITY_SKIP": 5980
+    }
+  },
+  "source_group_inputs": 598,
+  "exact_group_text_hypotheses": 598,
+  "source_origin_aliases": 0,
+  "capacity": "Unsupported word/crib and overlength flags overlap; their union is CAPACITY_SKIP,not a cipher contradiction.",
+  "prior_alias_scope": {
+    "old_c1_GEN": {
+      "result": "results/tier1_crib_chaocipher_rotation_20261011/RESULT.json",
+      "pin": {
+        "bytes": 5701,
+        "raw_SHA256": "19c166c0f7e5e3f8629d1cbf7dc65f408292bdc234fa0d9825a40db21bb6bdb8"
+      },
+      "book": "fixed LUMIKKI;initial rho0 matches only all-zero K",
+      "supported_orders": 29,
+      "group_capacities": [
+        24,
+        20
+      ],
+      "GEN": [
+        [
+          "G01",
+          "TERVETULOA MATKAAJA"
+        ],
+        [
+          "G02",
+          "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4"
+        ],
+        [
+          "G03",
+          "NOIDAN SALAINEN VIESTI"
+        ],
+        [
+          "G04",
+          "KOLMISILM\u00c4N SALAISUUS"
+        ],
+        [
+          "G05",
+          "WELCOME TO THE WORLD"
+        ],
+        [
+          "G06",
+          "GREETINGS, TRAVELLER"
+        ],
+        [
+          "G07",
+          "A MESSAGE FOR YOU"
+        ],
+        [
+          "G08",
+          "THE SONG OF KALEVALA"
+        ]
+      ],
+      "eligible_group_checks": 178,
+      "whole_group_hits": 0,
+      "frame": {
+        "id": "C1-META-H15",
+        "c0": "opaque metadata ignored",
+        "c1": "plaintext event0",
+        "header": "c1..c15,15 decoded slots",
+        "body": "c16,event15; both books and absolute key phase carry",
+        "reset": "same two fixed initial books and complete K independently per original message",
+        "direction": "canonical forward",
+        "ending": "one literal character per label,no pad/drop"
+      }
+    },
+    "decoded_c0_SOC": {
+      "result": "results/tier1_sourced_crib_chaocipher_c0_20261011/RESULT.json",
+      "pin": {
+        "bytes": 12422,
+        "raw_SHA256": "242b7cad1d48c0ea64df454d95fd5240b8b8dc3de0fac2f26a75839e3326a35f"
+      },
+      "same_read_rule_K0_but_different_frame": true,
+      "reuse": false,
+      "reason": "Processes c0 as text/state before imposing SOC at c1; current c0 metadata never advances books."
+    },
+    "matching_c1_SOC_negative": "No exact matching c1-start SOC negative found in current ledger or named prior sources; all these are new checks.",
+    "global_rotation_alias": "Only all-zero K/rho0; nonzero constant K is not a global initial-right-rotation alias because update splice is nonaffine.",
+    "within_menu": "Exact complete periodic key repetition with divisor length; smaller same-P/book/crib/frame result may be reused after identification,never cyclicshift or prefix coincidence."
+  },
+  "primary_source": {
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "publication": "2010-07-02",
+    "displayed_update": "2010-07-30",
+    "printed_pages": "3-6",
+    "text_verified": true,
+    "screenshot_calls": "printed pages4 and6 requested; no usable pixels returned, so no visual-verification claim",
+    "remote_code_executed": false
+  },
+  "controls_pin": {
+    "bytes": 2991,
+    "raw_SHA256": "200e57a54a4ce545f638f4d17b224dbcc5391fd8d396551ddc9f45e5e9132b96"
+  },
+  "inspection": {
+    "status": "NO_CANDIDATES",
+    "candidate_ids_read": [],
+    "full_outputs_read": 0,
+    "header_outputs_read": 0,
+    "body_outputs_read": 0,
+    "coherent_uncribbed_passages": 0,
+    "assessment": null
+  },
+  "assessment": "Zero complete hits;no plaintext output existed to inspect and0 reading credit.",
+  "source_prepared": {
+    "bytes": 35495,
+    "raw_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192",
+    "canonical_LF_bytes": 35495,
+    "canonical_LF_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192"
+  },
+  "source_executed": {
+    "bytes": 35495,
+    "raw_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192",
+    "canonical_LF_bytes": 35495,
+    "canonical_LF_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192"
+  },
+  "source_final": {
+    "bytes": 35495,
+    "raw_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192",
+    "canonical_LF_bytes": 35495,
+    "canonical_LF_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192"
+  },
+  "generated_manifest": {
+    "DECLARED_MENU.json": {
+      "bytes": 399036,
+      "raw_SHA256": "64d422b82dfd1ce31ad819f4606d06546980232116c3fd8228cb137a82fb3d9f"
+    },
+    "EXECUTED_SOURCE.py": {
+      "bytes": 35495,
+      "raw_SHA256": "082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192"
+    },
+    "ATTEMPTS.jsonl.gz": {
+      "bytes": 6947125,
+      "raw_SHA256": "bec6ead92494e2a1be0640ff8cac75efa0bf5733bafbbd9955fcbbabd9e1f5c8"
+    },
+    "RUN_SUMMARY.json": {
+      "bytes": 516306,
+      "raw_SHA256": "5380c963dc0d1e4672fbc08ddb6591ab312c98ef78d591b62bb34b3ca7ec8ebb"
+    },
+    "CANDIDATE_KEYS.json": {
+      "bytes": 17,
+      "raw_SHA256": "32666cf8af5c2667c999d9e815420c621c267460f8e357362faabe3e8a200a82"
+    },
+    "TRANSCRIPTS.json": {
+      "bytes": 436,
+      "raw_SHA256": "3b104bb4a1e8bf8f652f35eedf4ec24245dcbba5f700dd732e767406f8747495"
+    },
+    "INSPECTION.json": {
+      "bytes": 198,
+      "raw_SHA256": "baed41af9de5a11b68a4337aca2577e874c14221b490abbb89a7751f35247024"
+    }
+  },
+  "regeneration": {
+    "fresh_prepare": "python -X utf8 scripts/tier1_crib_chaocipher_periodic83.py --root . --out results/FRESH_CRIB_CHAOCIPHER_PERIODIC83_20261011 --stage prepare",
+    "run_once": "python -X utf8 scripts/tier1_crib_chaocipher_periodic83.py --root . --out results/FRESH_CRIB_CHAOCIPHER_PERIODIC83_20261011 --stage run",
+    "read_if_candidates_exist": "python -X utf8 scripts/tier1_crib_chaocipher_periodic83.py --root . --out results/FRESH_CRIB_CHAOCIPHER_PERIODIC83_20261011 --stage show",
+    "mark_only_after_actual_full_reading": "python -X utf8 scripts/tier1_crib_chaocipher_periodic83.py --root . --out results/FRESH_CRIB_CHAOCIPHER_PERIODIC83_20261011 --stage mark --assessment \"NO sustained uncribbed FI/EN\"",
+    "finalize": "python -X utf8 scripts/tier1_crib_chaocipher_periodic83.py --root . --out results/FRESH_CRIB_CHAOCIPHER_PERIODIC83_20261011 --stage finalize",
+    "dependencies": "Python3 standard library only; exact named input/source pins; no network,PRNG,old-module execution or external code",
+    "out_must_be_fresh": true,
+    "zero_candidates": "No show/mark needed and no read credit allowed."
+  },
+  "original_receipts_preserved": true
+}

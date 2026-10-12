@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "published26_K0_vector_and_W_A_updates": true,
+  "primary_source": {
+    "author": "Moshe Rubin",
+    "title": "Chaocipher Revealed: The Algorithm",
+    "url": "https://www.chaocipher.com/ActualChaocipher/Chaocipher-Revealed-Algorithm.pdf",
+    "publication": "2010-07-02",
+    "displayed_update": "2010-07-30",
+    "printed_pages": "3-6",
+    "text_verified": true,
+    "screenshot_calls": "printed pages4 and6 requested; no usable pixels returned, so no visual-verification claim",
+    "remote_code_executed": false
+  },
+  "independent_update_oracles": 109,
+  "four_fresh_exact_primitive_K_fulltexts": [
+    {
+      "alphabet": "P83-015",
+      "K": [
+        82
+      ],
+      "primitive_period": 1,
+      "plaintext": "WELCOME TO THE WORLD. BOTH BOOKS KEEP MOVING.",
+      "exact_complete_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body_reencryption": true,
+      "corruption_rejected": true
+    },
+    {
+      "alphabet": "P83-016",
+      "K": [
+        0,
+        6,
+        81
+      ],
+      "primitive_period": 3,
+      "plaintext": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4. KIRJAIMET VAIHTAVAT PAIKKAA.",
+      "exact_complete_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body_reencryption": true,
+      "corruption_rejected": true
+    },
+    {
+      "alphabet": "P83-025",
+      "K": [
+        4,
+        0,
+        82,
+        17,
+        3,
+        9,
+        27
+      ],
+      "primitive_period": 7,
+      "plaintext": "WELCOME TO THE WORLD. Count 0123456789, then read on.",
+      "exact_complete_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body_reencryption": true,
+      "corruption_rejected": true
+    },
+    {
+      "alphabet": "P83-011",
+      "K": [
+        0,
+        82,
+        12,
+        5,
+        29,
+        0,
+        41,
+        7,
+        3,
+        19
+      ],
+      "primitive_period": 10,
+      "plaintext": "HYV\u00c4\u00c4 P\u00c4IV\u00c4\u00c4, ETSIJ\u00c4. HELLO, TRAVELLER! FOLLOW THE WORDS.",
+      "exact_complete_key": true,
+      "exact_fulltext": true,
+      "ordinary_full_and_carried_body_reencryption": true,
+      "corruption_rejected": true
+    }
+  ],
+  "boundary_checks": 48,
+  "right_update_uses_j_not_x": true,
+  "all83_initial_read_indices": true,
+  "exact_divisor_repetition_not_cyclic_shift_or_prefix": true,
+  "short_keys_UNKNOWN_not_guessed": {
+    "K": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      null,
+      null
+    ],
+    "period": 7,
+    "identifying_residuals": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "UNKNOWN_key_positions": [
+      5,
+      6
+    ],
+    "status": "UNIDENTIFIED",
+    "primitive_K": null
+  },
+  "reset_metadata_headercarry_checks": true,
+  "repeated_labels_counterexample": {
+    "plaintext": "UM",
+    "cipher": [
+      34,
+      34
+    ]
+  },
+  "before_Eye": true,
+  "limits": "Implementation controls,not blind unknown-book fitting or Tier2 review."
+}
