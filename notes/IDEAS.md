@@ -1,10 +1,200 @@
 Date: 2026-10-12 - running summary; cumulative alphabet-first results since October 11.
-Tried: today 153,653 new crib/source-key checks; 45 completed crib screens / 3,221,552 new eligible checks cumulatively. 15,465 historical negatives, 56 trial aliases and 4,149 source-only repeat preclusions add no new check credit. New Sampo source packet adds8 distinct G24/G20 hypotheses,0 cipher credit; fixed14 memberships/30 orders unchanged.
-SIGNAL: none. Latest plaintext-gain7094 and body-reset Hutton/Sampo112 eligible checks all contradict;0 crib-compatible keys or outputs. Earlier108 complete fits gave972 full outputs, all read/0 coherent uncribbed FI/EN. All2,970 primer-independent bodies and522 endpoint partial strings read; no new reading credit this batch.
-Unclear:630 earlier periodic-affine tuples lack coefficients; four coordinate fits leave66 entries unknown each;32,364 endpoint slots remain UNKNOWN. New English source wording is current/unverified-October. No download/login or external post.
-Next: use the source-defined new game openings in one declared complete-key attack; distinguish header carry/body reset and primer-independent aliases. Do not repeat the completed tuples or unsourced clock-trigger menu. Older82-symbol/key-only expansions stay paused.
+Tried: today 153,877 new checks; 47 completed crib screens and 3,221,776 new eligible checks cumulatively. The catalog remains 14 memberships / 30 orders. Prior negatives, aliases and source-only preclusions receive no new check credit.
+SIGNAL: none. Latest Sampo period4 Hutton and Work cyclic autokey each contradicted all 112 eligible cribs. All 270 new conditional bodies were read: 0 coherent uncribbed FI/EN. Earlier 108 complete crib fits produced 972 full outputs; all 972 full outputs, 3,240 conditional bodies and 522 endpoint partial strings were read without coherent text.
+Unclear: 630 periodic-affine tuples lack coefficients; four coordinate fits leave 66 entries unknown each; 32,364 endpoint slots remain UNKNOWN. The latest conditional readings retain 270 unknown first characters. Sampo wording remains current/unverified-October. No login, download or external post.
+Next: choose a different sourced opening or directly identifiable family; do not repeat these exact Sampo/body-reset tuples or confuse a crib fit with independent confirmation. Older 82-symbol/key-only expansions stay paused.
 
 # Idea ledger
+
+October 12 completed Sampo body-reset attacks: **NOTHING**, two screens.
+The fixed catalog and source text were unchanged. These are direct crib tests
+and actual text reading, with no statistical screen, freeze, independent review
+or research-map entry. Each implementation passed meaningful controls before
+source/canonical access and ran the actual corpus exactly once.
+
+| Hypothesis and full tuple | Expected observation / test | Result and numbers |
+| --- | --- | --- |
+| Hutton2; full83 ordinary ranks; exact P book D=0..82; unknown complete K4, phase0 at c16; all16 header labels opaque; Sampo original/uppercase source-start9/5. Derive k=y-x-2-D[0] before swap, identify all four slots, require recurrence. | Remaining one/five crib constraints agree; complete key decrypts coherent uncribbed bodies. | **NOTHING**: 240 nominal =128 unsupported +112 contradictions. 784 event constraints,336 after key identification. 0 missing/capped/compatible keys, bodies, reencryption/read counts or header credit. [Result](../results/tier1_sampo_periodic_hutton83_20261012/RESULT.json). |
+| Cyclic ciphertext-autokey; full83, exactcase Work-derived B and inverse Q; q_next=q_prev+rank_P(p)+1 mod83; c16 fresh common theta, header0..15 opaque; same source-start9/5. theta=Q(c16)-rank_P(firstcribchar)-1; later suffix P[(Q(c_t)-Q(c_previous)-1)mod83]. Rank82 ordinary zero step. | First character identifies primer; check entire crib and read every primer-independent body, even if no crib fits. | **NOTHING**: 240 nominal =128 unsupported +112 contradictions;0 keys/gaps/caps/repeat preclusions/prior reuses. 270 generated, ordinarily suffix-reencrypted, displayed and genuinely read bodies;26,490 known suffix characters,270 UNKNOWN first characters;0 coherent/full-body outputs/header credit. [Result](../results/tier1_sampo_work_cyclic83_20261012/RESULT.json). |
+
+The eight source hypotheses retain56 origins;48 internal source aliases receive
+zero new trial credit. Literal Work and length4 are motivations from current
+English game wording, not established Eye key material. Each model permits
+adjacent repeats and supplies no universal no-repeat/mod101 explanation.
+Shared identical starts repeat imposed constraints, not independent key proof.
+The two negatives close only these exact catalog/source/key/framing tuples.
+
+Period4 controls: four fresh exact K4/fulltext recoveries, independent numeric/
+character inverses,6,889 shift/rank cases,36 boundary cases, four differing
+reset/carry suffix witnesses and selected zero-shift/top-swap/wrap/primitive-
+alias/corruption/metadata checks. Source28,578B/raw SHA256
+0829e7502a9cfb0e98b947726cfc6537eb2450b492850cfd802424a8956f9d6f
+remained unchanged after controls/access. Ten compact receipts31,780B plus
+manifest6,748B;26 generated files ignored. Root verified/imported raw bytes
+and empty key/output artifacts without rerunning the experiment.
+
+Work controls: four fresh exact theta/fulltexts;206,670 independent all30
+first-symbol/primer cases;2,490 zero-step/inverse/suffix sequences;660 boundary
+cases and selected corruption/preclusion/metadata/reset-carry checks. A source-
+only alias audit made7,320 comparisons against244 prior supported books/identity:
+6,770 different inventories,550 distinct full character maps,0 exact structural
+or completed-reading aliases. No family novelty or new Eye credit from that audit.
+All270 readings were inspected in ten untruncated UTF8 cohorts; read IDs/hashes
+are bound separately to display and generation. One display command used the
+wrong output path and stopped before displaying; corrected command read that
+cohort once. Administrative failure only: no source edit, new canonical access,
+scientific rerun or duplicate reading credit. Source39,384B/raw SHA256
+155671fc5a6d6bb0fbd59d24af2dd15ab54faedfc39f01705d808b054d3200bf
+remained unchanged. [Reading receipt](../results/tier1_sampo_work_cyclic83_20261012/READING.json)
+retains every unknown first slot and zero isolated-word credit.
+
+Current47-screen accounting:8,757,444 nominal =3,221,776 newly eligible
++15,465 prior negative reuses +56 trial aliases +5,515,998 ineligible
++4,149 source-only repeat preclusions. New eligible outcomes =3,220,989
+contradictions/no-book matches +45 a0 outside declared family +630 unidentified
+periodic-affine tuples +4 incomplete coordinate fits +108 prior complete fits.
+The last108 fits gave972 full outputs, all read/0 coherent. The extra270
+conditional readings raise actual conditional coverage to3,240; generation,
+reencryption and reading are distinct counts, not additional crib checks.
+No new full-message decryption or fresh holdout claim.
+
+Root imported both exact owned packages after verifying every raw manifest
+entry and source snapshot, without a scientific rerun. The Work package has
+11 compact files including manifest/143,176B plus9 ignored generated files/
+195,202B. Its manifest is3,939B/raw SHA256
+e12c372ca413e77ee60f069a26af108f82dc6efa556d090ca63cd32c8f8fddb7.
+Root additionally bound all270 reading IDs/UTF8 hashes to the generated bodies
+and untruncated display records; this validates receipt coverage, not an
+independent semantic review. Both root IMPORT_RECEIPTs pin producer manifests
+and original compacts. All35 newly imported generated paths are ignored in
+primary. Two sources are LF; frozen historical alphabet/source bytes unchanged.
+
+Scripts: [period4 Hutton](../scripts/tier1_sampo_periodic_hutton83.py),
+[Work cyclic](../scripts/tier1_sampo_work_cyclic83.py). Each owned package's
+manifest pins ignored input/source/trial/body snapshots; fresh output commands
+regenerate the exact scope and preserve manual reading as a separate step.
+Root alone integrates docs/Git; agent worktrees remain isolated. Public source
+continuation found0 new statements; its observed login boundary is recorded
+in DEV_STATEMENTS, not converted into a cipher claim.
+
+October12 selected two Work/Sampo body attacks, before computation:
+The read-only overlap preflights leave these exact full83/source/body-reset
+combinations untested. Work is a current literal game word, not an Eye key
+claim. Only the declarations below are selected, no period/case/word menu.
+The fixed14 memberships/30 orders remain immutable. Worktrees are attached
+and current primary Git lists all three at detached5c771f0; no WT repair needed.
+
+| Hypothesis / assumptions | Expected observation | Tier1 state |
+| --- | --- | --- |
+| Hutton2 with initial numeric bookD=0..82 (exactP characters), unknown complete four-residue periodic keyK. s=2+K[t mod4]+D[0], outputD[(D.index(p)+s)mod83], then swap input/output positions. c0..15 opaque, resetbook/phase0 atc16, all Sampo original/uppercase9/5 prefixes. | Firstfour known pairs deriveK and the remainingone/five constraints agree; same key yields coherent uncribbed bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported;0 keys or outputs. Work motivates period4, not a literal key spelling. |
+| Cyclic full83 autokey: B=indices_P(stableunique(Work+P)), Q=B inverse; q_t=q_prev+index_P(p_t)+1 mod83, emitB[q_t]. Exact literal caseWork, onebook, c0..15 metadata/bodyreset with commontheta; Sampo9/5 prefixes. | First body char derives theta; later suffixes, independenttheta, are coherent across nine bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported; all270 conditional bodies read,0 coherent. Existing affine keyword-wheel subcasea1/b82, not a new family. |
+
+Geometry owns scripts/tier1_sampo_periodic_hutton83.py and
+results/tier1_sampo_periodic_hutton83_20261012/ in its attached geometry WT.
+The known pair determinesx=D.index(p),y=D.index(c),k=y-x-2-D[0] before swap.
+Firstfour residuals identifyK; check all remaining events againstK[t mod4].
+Reduce complete repeated four-slot streams only at divisors1/2/4, preserving
+original key/phase/origins; finite coincidences or cyclic key rotations are not
+aliases. Initial book stays exactP, no free deck entries/unknown-key fitting.
+Old periodic Huttonc1/header15 carry and literal-LUMIKKI bodyrho differ.
+Before canonical: four fresh exact key/fulltext controls, independent
+numeric/character inverses, zero shift/x=y/top swap/wrap, lengths0..3/4/5/9,
+primitive aliases/distinct continuations/corruption, opaque-header invariance,
+resetvsstate/clock15 and differing suffix beyondtheprimer. Complete hits get
+all-nine ordinary BODY reencryption and actual suffix reading; metadata
+passthrough earns0 header plaintext credit. Gaps/caps remain UNKNOWN.
+
+Hashes owns scripts/tier1_sampo_work_cyclic83.py and
+results/tier1_sampo_work_cyclic83_20261012/ in its attached hashes WT.
+theta=Q(c16)-index_P(firstcribchar)-1 mod83. For bodyt>=1,
+p_t=P[(Q(c_(16+t))-Q(c_(15+t))-1)mod83]. Event0 stays UNKNOWN in conditional
+outputs. Ordinary suffix reencryption starts from observedQ(c16); actual
+complete hits also get all-nine full-body ordinary reencryption/reading.
+Rank82 is an ordinary zero step, never removed; later P[82] literal crib
+occurrences are source-only repeat preclusions with0 new Eye checks. Source-
+only full-character-map audit compares old supported books/identity to target
+before running; reject finite-prefix alias arguments. Reset alone changes
+only event0, adding0 new suffix credit if an identical readout was completed.
+Before canonical: four fresh exacttheta/fulltexts, independent character-book
+construction/all30 firstsymbol/primer inverses, endpoints/rank82/empty/
+singleton/corruption, repeatpreclusion, metadata invariance, resetvsc15carry
+washout onlyevent0 and ordinary conditional suffix checks. All270 genuinely
+read IDs/hashes separate from generation/reencryption; isolated words do not
+supply SIGNAL or automatically completed plaintext.
+
+Both exact context/input lists: main AGENTS/SOLVE_GOAL/IDEAS/map,
+CRIB_ATTACK_PLAN/DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS,
+SAMPO_DESCRIPTION_CRIBS_20261012, original29 andP030 ALPHABETS, completed
+results/sampo_description_cribs_20261012/{MANIFEST,INPUTS,RESULT,IMPORT_RECEIPT}.json
+and only generated/SELECTED_FIELDS.json.gz (1,866B/rawSHA
+3be24f11c7e3314d421ff300a1d44113b1c091d763cfcb043502d26092e64165).
+Consume variants verbatim: codepoints is an exact integercharacter count,
+not a list; NFC/uppercase alreadyapplied. All14 declarations, original/case
+origins retained; source-start9/5 fixed, no phrase/placeholder/case/whitespace
+repairs or other crib pool. Geometry old periodic source/RESULT/INPUTS and
+hashes old affine-wheel RESULT/KEY_TRIAL_ROWS/INPUTS remain read-onlyscope.
+No other current CSV/WAK/old code import/execution. Canonical messages.json
+only aftersuccessfulcontrols; one about-hour actual screen each, sourceheld
+unchanged afterfinalcontrols/access. Compact pin refs/receipts/source,
+expandedinputs/trials/bodies ignored/generated rawmanifests/freshcommands.
+No fitted solver/scorer/stats/null, review/freeze/map/children, sourcefetch,
+Steam/login/download, private/truth/scratch/broad search orrun_all. Rootowns
+main docs/import/Git; last context edits are complete before preparation.
+
+The primary browser route completed: exact observed author-thread filter has
+onlypages1..2 at40posts/page, nopage3link. Its visible PostHistory requires
+registration/login and was stopped. Threepublic navigations,0newquotes or
+media/contact/posts. This doesnot resolve the old page3 route's identity or
+prove absenceof further statements. Recorded accessibleURLs/limits are added
+to DEV_STATEMENTS before the cipherinputs are pinned; no useful sourceclaim
+is manufactured from authentication failure.
+
+October12 new source-key/periodic body preflight:
+Previous goal turn is PROGRESS:05bce1c is pushed and main is clean;45 complete
+crib screens and the exact Sampo instruction namespace are authoritative.
+Fixed14 memberships/30 orders remain. Two read-only preflights select concrete
+source-based attacks rather than another invented clock or shuffle trigger.
+Geometry checks Hutton2 with initial P, unknown periodic key length4 (Work),
+body/book/keyclock0 atc16 and only Sampo9/5 source prefixes. Hashes checks
+literal Work-case cyclic83 autokey with+1 fullrank steps, one keyword-derived
+book, firstbody primer from crib, and primer-independent later suffixes.
+No actual computation/implementation is selected yet; exact old aliases must
+be checked, and source-only repeat preclusions get0 new input credit.
+
+The two design agents own no files and may not read canonical inputs/raw
+source packets, compute Eye keys, write, fetch, import/execute old scripts,
+spawn children or tune a stopped solver. Context allowance: main AGENTS.md,
+notes/SOLVE_GOAL.md, notes/IDEAS.md, data/research-map.json, CRIB_ATTACK_PLAN,
+DECRYPTION_ASSUMPTIONS, PLAINTEXT_ALPHABETS, SAMPO_DESCRIPTION_CRIBS_20261012
+and HUTTON_BODY_PREFLIGHT_20261012. Geometry may additionally read exact
+scripts/tier1_sourced_crib_hutton_periodic.py and its historical
+results/tier1_sourced_crib_hutton_periodic_20261011/RESULT.json and INPUTS.json
+for equations/fixed scope only. Any other needed receipt is named/recorded
+before access. Root retains main docs/import/Git ownership; attached isolated
+worktree folders remain available for a later selected implementation.
+
+Codebooks separately reads the full developer register/UNCLEAR_TRIAGE and
+only its recorded primary URLs to select ONE genuinely new public access
+route for an unresolved statement. The sqrt(-1) source is already verified;
+Yle metadata/RSS routes are not repeated. Report selected method/old coverage
+before the actual route. No media, login/contact/posting/download or individual
+authorship inference; no local payload/cipher/source packet/private/broad
+search, writes, children or reviewer. Root records any selected concrete route
+and ownership before output work. No source finding is automatically a key.
+Hashes additionally requested exact old wheel receipts, now allowed for
+read-only equation/menu/coverage scope only:
+results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json,
+KEY_TRIAL_ROWS.md and INPUTS.json. No historical code execution or actual
+coordinate/book checks. The proposed Work/+1 decoder is a wheel subcase,
+not a claimed new cipher family; old firsttext/frame/book/crib scope matters.
+
+Selected primary route before browsing: Hempuli history page3 via the recorded
+https://forums.somethingawful.com/showthread.php?goto=post&postid=537966622#post537966622
+and only visible author-history/pagination links. The register has no exact
+page3 URL, so no guessed user IDs/routes. Read logged-out DOM only; known
+quotes get0 novelty credit. Codebooks uses the computer-use skill/browser
+APIs, no file outputs yet. Stop auth boundaries, no media/login/contact/post.
+The old failed method was the web-reader, not this author-link DOM route.
 
 October12 Sampo source / plaintext-gain / body-reset completion:
 All three packages completed. Source extraction was read-only and performed

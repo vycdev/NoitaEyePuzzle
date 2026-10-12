@@ -1,0 +1,26 @@
+{
+  "cipher": "Existing Hutton2-style direct83 shift-and-swap; new exact source/body-reset/key tuple, no historical/Noita-use claim",
+  "alphabet": "Unchanged original29/P030 fixed30 orders. All83 ranks retained, current numeric book D initially0..82 corresponding to exact P characters; no book mixing/rotation/unknown entries",
+  "key": "Unknown four-residue K, phase0 at c16. Work motivates length4 only; no literal spelling, dictionary filter or other period/menu",
+  "encoder": "At bodyt, x=D.index(index_P(p)), s=(2+K[t mod4]+D[0])mod83, y=(x+s)mod83; emit D[y], then swap D[x],D[y]",
+  "inverse": "Before swap, s from current D[0] and clock; y=D.index(observed), x=y-s mod83; output P[D[x]], then same swap",
+  "derivation": "Known p/c pair fixes x,y and residual k=y-x-2-D[0] mod83 before swapping. Full trajectory is independent of unknown K; firstfour identify complete key, all remaining events must repeat at period4",
+  "gaps": "Fewer than4 source characters leaves exact unknown key positions and stays UNIDENTIFIED; no free-slot fill, truncation, repair or decode",
+  "primitive": "Canonical identity only reduces complete repeated four-slot streams at divisors1/2/4, preserving original K4/phase/origins. No key rotations or finite-prefix equivalence; shorter primitive identity is not another trial",
+  "framing": "c0..15_opaque_metadata_fresh_exactP_book_keyphase0_c16_bodyevent0_common_K4_reset",
+  "metadata": "All16 leading labels opaque/unchanged; never decoded or used as book/seed/clock. Ordinary BODY reencryption only; verbatim metadata passthrough earns zero header/full-message plaintext credit",
+  "source": "Exactly14 selected itemdesc_mcguffin_0..13 declarations, existing NFC_ORIGINAL/NFC_UPPERCASE_NFC wholefields, source-start min9/min5; preserve all duplicate origins, characters/case/whitespace/placeholders, no other crib pool",
+  "source_metadata": "case_variants.codepoints is an exact nonboolean integer CHARACTER COUNT, not a scalar list; verify text/NFC/UTF8 hash without changing the source",
+  "provenance": "Current English game wording/unverified October; original initializer selects namespace, not a plaintext/key proof",
+  "historical_scope": "Old exactP periodic Hutton c1/header15 book/clockcarry, and prior Sampo body LUMIKKI book/key7/rho screen do not close this fresh exactP/K4/bodyreset tuple. No prior negative reuses by analogy",
+  "structure": "Per-state83 bijection, shift0/x=y allowed/no-op swap but clock advances. Permits repeats/ABA; no universal no-repeat, flatness/mod101/arbitrary isomorph claim",
+  "evidence": "Shared identical body starts repeat imposed constraints, not independent confirmation. Five-symbol crib has only one post-key check; nine-symbol crib has five",
+  "success": "Complete source crib compatibility is CRIB_HIT; coherent uncribbed all-nine bodies plus ordinary BODY reencryption/actual reading can signal, while metadata interpretation remains unresolved",
+  "controls": "Four fresh exact K4/fulltexts; independent character/numeric inverses, endpoints/top swap/zero shift/wrap, boundaries0..3/4/5/9, primitive aliases/distinct continuations/corruption, metadata invariance, reset versus book/state/clock15, suffix witness beyond primer",
+  "safeguards": "One Tier1 actual run/about hour; caps/missing work UNKNOWN. All-nine already exposed/no blind claim. No old code exec/import, fitted solver/scorer/stats/null, review/freeze/map/children, source fetch/download/login/private/truth/scratch/broad/run_all",
+  "ownership": [
+    "scripts/tier1_sampo_periodic_hutton83.py",
+    "results/tier1_sampo_periodic_hutton83_20261012/"
+  ],
+  "budget_seconds": 3600
+}

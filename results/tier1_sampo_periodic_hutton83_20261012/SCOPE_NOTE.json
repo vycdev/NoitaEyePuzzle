@@ -1,0 +1,63 @@
+{
+  "old_header_carry_periodic_scope": {
+    "cipher": "fixed-P direct83 periodic shift-and-swap, Hutton-style adaptation",
+    "versions": {
+      "1": "s=(1+k[t modL])mod83",
+      "2": "s=(2+k[t modL]+vP(currentbook[0]))mod83"
+    },
+    "initial_book": "exact fixed registry P83 order, unrotated, no keyword mixing",
+    "key": "unknown complete periodic keyword in P83, period1..10; no supplied keyword",
+    "supplied_keyword_count": 0,
+    "unknown_deck_entries": 0,
+    "derivation": "known p/C: x=index_book(p),y=index_book(P[C]); k=y-x-1(v1) or y-x-2-vP(book[0])(v2),mod83 before swapping x/y",
+    "trajectory": "known plaintext and ciphertext determine all swap states independently of keyword",
+    "identification": "firstL residuals identify all key positions when m>=L; m-L remaining equality constraints; m<L stays UNIDENTIFIED and not decoded",
+    "key_characters": "K[j]=P[derived residue], unchanged case/space/punctuation; no lore or lexical filtering",
+    "verification": "entire unchanged crib residual consistency plus ordinary crib encode/decode for any passing key",
+    "primitive_key_dedup": "only true cyclic divisor repetition of complete key; retain different infinite continuations that fit same short prefix; preserve aliases",
+    "version1_alias": "alternative2+k is constant key-renaming alias, not another model/test",
+    "alphabet": "all29 unchanged ordered P83 inventories; no capacity repairs",
+    "cribs": "all38 unchanged SOC current English tablet windows plus exactly eight previously declared G01..G08 normalized FI/EN guesses",
+    "source_separation": "SOURCE and GENERATED counts/provenance separate; all56 SOC origins retained through pinned source packet",
+    "source_limit": "SOC wording is current English linked to October XML, not authenticated October2020; G cribs are generated guesses, not quotes",
+    "capacity": "unsupported characters and G03/G04 groupG20 overlength remain explicit; no trimming/padding/substitution",
+    "coordinates": "unchanged literal ciphertext labels0..82 and plaintext P indices",
+    "encoder": "before swap, x=index_book(p),y=(x+s)mod83; emit index_P(book[y]); swap x/y",
+    "inverse": "before swap, y=index_book(P[c]),x=(y-s)mod83; emit book[x]; swap x/y",
+    "frame": "c0_metadata_c1_event0_header15_body_clock15_carry_reset_P",
+    "reset": "initial exactP and keyword phase0 per message, same key across messages",
+    "header_body": "c1..c15 text at clocks0..14; body c16 at clock15 carries book/key phase, no reset",
+    "endings": "one text character per label; empty/singleton/odd lengths defined without padding or tail patch",
+    "body_reencryption": "replay decoded first15 header characters to obtain complete book and clock15, then encode decoded body unchanged",
+    "groups": [
+      {
+        "id": "G24",
+        "names": [
+          "E1",
+          "W1",
+          "E2"
+        ],
+        "shared_c1_labels": 24
+      },
+      {
+        "id": "G20",
+        "names": [
+          "E4",
+          "W4",
+          "E5"
+        ],
+        "shared_c1_labels": 20
+      }
+    ],
+    "evidence_limit": "imposed crib and repeated identical group prefixes give compatibility, not independent plaintext confirmation",
+    "structure_limit": "no universal no-repeat, arbitrary label-isomorphism, flatness or mod101 guarantee; per-state83-symbol bijection permits ABA/repeats",
+    "overlap": "new fixed-P/unknown-periodic-K tuple; old supplied-LUMIKKI mixed-book/rho and82-symbol gap-carrier trials retain scope",
+    "success": "complete whole-crib key is CRIB HIT; sustained coherent uncribbed FI/EN plus ordinary full reencryption is SIGNAL",
+    "safeguards": "no fitted solver/free entries, scorer/null/p-value, source fetch/old code execution, independent review or historical supplied-key credit; all9 exposed"
+  },
+  "new_tuple": "c0..15_opaque_metadata_fresh_exactP_book_keyphase0_c16_bodyevent0_common_K4_reset",
+  "old_LUMIKKI_body_rho_scope_reference": "notes/HUTTON_BODY_PREFLIGHT_20261012.md",
+  "prior_negative_reuses": 0,
+  "aliases_require_same_complete_book_phase_infinite_key_stream_and_frame": true,
+  "old_source_imported_or_executed": false
+}

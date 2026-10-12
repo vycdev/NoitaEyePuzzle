@@ -1,0 +1,182 @@
+{
+  "schema": "sampo_period4_body_hutton83_v1",
+  "date": "2026-10-12",
+  "status": "NOTHING",
+  "actual_runs": 1,
+  "source": {
+    "path": "C:\\Users\\Vycto\\.codex\\worktrees\\tier1-geometry-oct10\\NoitaEyePuzzle\\scripts\\tier1_sampo_periodic_hutton83.py",
+    "bytes": 28578,
+    "sha256": "0829e7502a9cfb0e98b947726cfc6537eb2450b492850cfd802424a8956f9d6f"
+  },
+  "source_sha256": "0829e7502a9cfb0e98b947726cfc6537eb2450b492850cfd802424a8956f9d6f",
+  "source_format": {
+    "UTF8_BOM": false,
+    "CR_count": 0,
+    "LF_count": 388,
+    "terminal_LF": true,
+    "terminal_blank_line": false
+  },
+  "source_unchanged_after_controls_canonical": true,
+  "canonical": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "rule": {
+    "cipher": "Existing Hutton2-style direct83 shift-and-swap; new exact source/body-reset/key tuple, no historical/Noita-use claim",
+    "alphabet": "Unchanged original29/P030 fixed30 orders. All83 ranks retained, current numeric book D initially0..82 corresponding to exact P characters; no book mixing/rotation/unknown entries",
+    "key": "Unknown four-residue K, phase0 at c16. Work motivates length4 only; no literal spelling, dictionary filter or other period/menu",
+    "encoder": "At bodyt, x=D.index(index_P(p)), s=(2+K[t mod4]+D[0])mod83, y=(x+s)mod83; emit D[y], then swap D[x],D[y]",
+    "inverse": "Before swap, s from current D[0] and clock; y=D.index(observed), x=y-s mod83; output P[D[x]], then same swap",
+    "derivation": "Known p/c pair fixes x,y and residual k=y-x-2-D[0] mod83 before swapping. Full trajectory is independent of unknown K; firstfour identify complete key, all remaining events must repeat at period4",
+    "gaps": "Fewer than4 source characters leaves exact unknown key positions and stays UNIDENTIFIED; no free-slot fill, truncation, repair or decode",
+    "primitive": "Canonical identity only reduces complete repeated four-slot streams at divisors1/2/4, preserving original K4/phase/origins. No key rotations or finite-prefix equivalence; shorter primitive identity is not another trial",
+    "framing": "c0..15_opaque_metadata_fresh_exactP_book_keyphase0_c16_bodyevent0_common_K4_reset",
+    "metadata": "All16 leading labels opaque/unchanged; never decoded or used as book/seed/clock. Ordinary BODY reencryption only; verbatim metadata passthrough earns zero header/full-message plaintext credit",
+    "source": "Exactly14 selected itemdesc_mcguffin_0..13 declarations, existing NFC_ORIGINAL/NFC_UPPERCASE_NFC wholefields, source-start min9/min5; preserve all duplicate origins, characters/case/whitespace/placeholders, no other crib pool",
+    "source_metadata": "case_variants.codepoints is an exact nonboolean integer CHARACTER COUNT, not a scalar list; verify text/NFC/UTF8 hash without changing the source",
+    "provenance": "Current English game wording/unverified October; original initializer selects namespace, not a plaintext/key proof",
+    "historical_scope": "Old exactP periodic Hutton c1/header15 book/clockcarry, and prior Sampo body LUMIKKI book/key7/rho screen do not close this fresh exactP/K4/bodyreset tuple. No prior negative reuses by analogy",
+    "structure": "Per-state83 bijection, shift0/x=y allowed/no-op swap but clock advances. Permits repeats/ABA; no universal no-repeat, flatness/mod101/arbitrary isomorph claim",
+    "evidence": "Shared identical body starts repeat imposed constraints, not independent confirmation. Five-symbol crib has only one post-key check; nine-symbol crib has five",
+    "success": "Complete source crib compatibility is CRIB_HIT; coherent uncribbed all-nine bodies plus ordinary BODY reencryption/actual reading can signal, while metadata interpretation remains unresolved",
+    "controls": "Four fresh exact K4/fulltexts; independent character/numeric inverses, endpoints/top swap/zero shift/wrap, boundaries0..3/4/5/9, primitive aliases/distinct continuations/corruption, metadata invariance, reset versus book/state/clock15, suffix witness beyond primer",
+    "safeguards": "One Tier1 actual run/about hour; caps/missing work UNKNOWN. All-nine already exposed/no blind claim. No old code exec/import, fitted solver/scorer/stats/null, review/freeze/map/children, source fetch/download/login/private/truth/scratch/broad/run_all",
+    "ownership": [
+      "scripts/tier1_sampo_periodic_hutton83.py",
+      "results/tier1_sampo_periodic_hutton83_20261012/"
+    ],
+    "budget_seconds": 3600
+  },
+  "counts": {
+    "nominal": 240,
+    "status_counts": {
+      "UNSUPPORTED": 128,
+      "CONTRADICT": 112
+    },
+    "by_group": {
+      "G9": {
+        "UNSUPPORTED": 64,
+        "CONTRADICT": 56
+      },
+      "G5": {
+        "UNSUPPORTED": 64,
+        "CONTRADICT": 56
+      }
+    },
+    "by_alphabet": {
+      "P83-001": {
+        "UNSUPPORTED": 8
+      },
+      "P83-002": {
+        "UNSUPPORTED": 8
+      },
+      "P83-003": {
+        "CONTRADICT": 8
+      },
+      "P83-004": {
+        "CONTRADICT": 8
+      },
+      "P83-005": {
+        "CONTRADICT": 8
+      },
+      "P83-006": {
+        "CONTRADICT": 8
+      },
+      "P83-007": {
+        "UNSUPPORTED": 8
+      },
+      "P83-008": {
+        "UNSUPPORTED": 8
+      },
+      "P83-009": {
+        "UNSUPPORTED": 8
+      },
+      "P83-010": {
+        "UNSUPPORTED": 8
+      },
+      "P83-011": {
+        "CONTRADICT": 8
+      },
+      "P83-012": {
+        "CONTRADICT": 8
+      },
+      "P83-013": {
+        "CONTRADICT": 8
+      },
+      "P83-014": {
+        "CONTRADICT": 8
+      },
+      "P83-015": {
+        "CONTRADICT": 8
+      },
+      "P83-016": {
+        "CONTRADICT": 8
+      },
+      "P83-017": {
+        "UNSUPPORTED": 8
+      },
+      "P83-018": {
+        "UNSUPPORTED": 8
+      },
+      "P83-019": {
+        "UNSUPPORTED": 8
+      },
+      "P83-020": {
+        "UNSUPPORTED": 8
+      },
+      "P83-021": {
+        "UNSUPPORTED": 8
+      },
+      "P83-022": {
+        "UNSUPPORTED": 8
+      },
+      "P83-023": {
+        "UNSUPPORTED": 8
+      },
+      "P83-024": {
+        "UNSUPPORTED": 8
+      },
+      "P83-025": {
+        "CONTRADICT": 8
+      },
+      "P83-026": {
+        "CONTRADICT": 8
+      },
+      "P83-027": {
+        "UNSUPPORTED": 8
+      },
+      "P83-028": {
+        "CONTRADICT": 8
+      },
+      "P83-029": {
+        "CONTRADICT": 8
+      },
+      "P83-030": {
+        "UNSUPPORTED": 8
+      }
+    },
+    "eligible_tuple_checks": 112,
+    "whole_event_constraints": 784,
+    "post_four_slot_constraints": 336,
+    "fixed_period": 4,
+    "source_origins": 56,
+    "source_hypotheses": 8,
+    "source_internal_aliases_zero_new_credit": 48,
+    "unique_complete_key_identities": 0,
+    "complete_crib_hit_tuples": 0,
+    "prior_negative_reuses": 0,
+    "unidentified": 0,
+    "capped": 0,
+    "generated_bodies": 0,
+    "ordinary_BODY_reencryption_checks": 0,
+    "header_plaintext_credit": 0,
+    "actually_read_bodies": 0,
+    "reading_credit": 0
+  },
+  "source_reference": "SOURCE_PREPARATION/INPUTS pin references; full variants/prefixes/trial witnesses ignored/generated",
+  "reading": "No hits/outputs/actual reading credit",
+  "scope": "Exact fixed P/Sampo source/K4/fresh body-reset tuple only; metadata remains opaque, no whole-family exclusion or independent shared-opening confirmation",
+  "runtime_seconds": 0.156,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

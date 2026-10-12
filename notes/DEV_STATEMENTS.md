@@ -353,3 +353,22 @@ media download or full transcript redistribution. Public ASR may change.
 
 No full captions were written during this source check. Primary text establishes
 the attribution/context above, not a validated cipher clue or a Tier 2 SIGNAL.
+
+### October12 author-history DOM continuation
+
+The selected logged-out browser route started from the already verified
+[direct post537966622](https://forums.somethingawful.com/showthread.php?goto=post&postid=537966622#post537966622)
+and followed only its visible author/history links. The observed
+[author-filtered Noita thread](https://forums.somethingawful.com/showthread.php?threadid=3899511&userid=181987)
+exposes pages1..2 at40 posts/page, with no page3 link. The observed
+[Post History route](https://forums.somethingawful.com/query.php?action=posthistory&userid=181987)
+requires registration/login; access stopped. No guessed author IDs, pagination
+URLs, login, workaround or repeated failed requests.
+
+This documents a new DOM access method beyond the earlier web-reader failure,
+but does not resolve which earlier route was called page3 or exclude further
+statements. Three public navigations,0 new developer quotes; existing quotes
+receive0 novelty credit. The temporary tab closed; no media, contact, posting,
+file/cache search or cipher work occurred. The sqrt(-1) statement remains the
+verified joke/context above; this pass adds no key, authorship or solvability
+constraint and does not block direct-decryption work.

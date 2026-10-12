@@ -1,0 +1,112 @@
+{
+  "assumptions": {
+    "book": "B=indices_P(stableunique(exactcase Work+P));Q inverse;one deterministic book per fixed order",
+    "crib": "every Sampo0..13 matched declaration;existing original/uppercase whole-field variants;source-start min9/min5, all origins",
+    "decoder": "event0=P[(Q(c16)-theta-1)%83];t>=1=P[(Q(c16+t)-Q(c15+t)-1)%83]",
+    "encoder": "q_next=(q_prev+rank_P(p)+1)%83;emit B[q_next]",
+    "family": "cyclic full83 ciphertext-autokey; exact affine keyword-wheel subcase a1/b82, not new family",
+    "frame": "forward;c0..15 opaque metadata;c16 event0;common body reset theta;every final label retained",
+    "full83": "rank82 ordinary zero step, never reserved/dropped;later known rank82 forces repeat and gives zero-credit source preclusion",
+    "historical": "old eight books/P001..029/c2text/header14carry/old cribs produced0 readouts;identity-book lag1 differs;no old negative transfer by analogy",
+    "key": "theta=(Q(c16)-rank_P(firstcribchar)-1)%83;83 possible primers for empty crib only",
+    "limits": "no universal no-repeat/flatness/mod101/authorship/blinding claim;no solver/scorer/statistical menu;capsUNKNOWN",
+    "metadata_credit": "opaque-header passthrough earns0 header/full-message plaintext credit",
+    "normalization": "consume pinned variants verbatim;no placeholder/whitespace/case/source repairs",
+    "reading": "all270 conditional suffixes genuinely displayed/read absent exact completed alias;event0 UNKNOWN;complete hits all-nine fullBODY checks/read",
+    "shared_constraints": "equal group openings reuse evidence, not independent plaintext confirmation",
+    "source_provenance": "current/unverified-October game wording;Work supplied word, not evidence of actual Eye key"
+  },
+  "canonical_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "context": {
+    "AGENTS.md": {
+      "bytes": 10955,
+      "sha256": "f527aec161938c07d7a6e4a8d66bbc925bd0b5012b432b2667154a38e8985641"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/CRIB_ATTACK_PLAN.md": {
+      "bytes": 10325,
+      "sha256": "44640c0844836cf0d047e06628f1d9832f358aa996d19c18abcf90bb88390f3f"
+    },
+    "notes/DECRYPTION_ASSUMPTIONS.md": {
+      "bytes": 3025,
+      "sha256": "decb40fdab62acaddf2a10a40735daa894560038283789d97b15c4dc6fe29219"
+    },
+    "notes/HUTTON_BODY_PREFLIGHT_20261012.md": {
+      "bytes": 9190,
+      "sha256": "8ab784cebf5be60475b5003740123cd8831044f974b156a5fe39401ad39603e7"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 428002,
+      "sha256": "4cdf492d2b8c0dd75a5653afb13502744569a4f5685c363380cee640d839a59d"
+    },
+    "notes/PLAINTEXT_ALPHABETS.md": {
+      "bytes": 25397,
+      "sha256": "6a13fee83a9626d09df94b9feac95214f31528a0c1bb59991e55b6ef40ac272a"
+    },
+    "notes/SAMPO_DESCRIPTION_CRIBS_20261012.md": {
+      "bytes": 2642,
+      "sha256": "2209f449a073f7f6cc9a5caaf90eec8f4ce8dc66e439f85494cf90ebd4ba32dc"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 19943,
+      "sha256": "8c40946bb014a354b6116cb433126942485ba82b24b026f1309aef32ae1be0d4"
+    }
+  },
+  "old_scope_refs": {
+    "results/tier1_crib_keyword_affine_wheel_20261011/INPUTS.json": {
+      "bytes": 7548,
+      "sha256": "05cebe35a24932a250fe2ea4afa3529abdd02ea4dcdf2c6230aca61914597a28"
+    },
+    "results/tier1_crib_keyword_affine_wheel_20261011/KEY_TRIAL_ROWS.md": {
+      "bytes": 38118,
+      "sha256": "7b2ba2db0e249d7830862c7af5ddb05585252b7b31198a0e23d5f96e52d22004"
+    },
+    "results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json": {
+      "bytes": 10382,
+      "sha256": "8f907f8d9cc83ee857c37e1d1f4ddbb914e2c77cd3c24d4e75e6e25bd8f46bae"
+    }
+  },
+  "registries": {
+    "results/plaintext_alphabets_20261011/ALPHABETS.json": {
+      "bytes": 78202,
+      "sha256": "1d3e180b00852c056a314abb6431c407e4e3c6ff82cda9723c124fa0538e80f0"
+    },
+    "results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json": {
+      "bytes": 3352,
+      "sha256": "ba593168eba45ac01b1f237abdf127a46142bd63d3d393ffa1416f83c382f027"
+    }
+  },
+  "runtime": "3.12.10",
+  "source": {
+    "bytes": 39384,
+    "sha256": "155671fc5a6d6bb0fbd59d24af2dd15ab54faedfc39f01705d808b054d3200bf"
+  },
+  "source_packet_pins": {
+    "results/sampo_description_cribs_20261012/IMPORT_RECEIPT.json": {
+      "bytes": 1855,
+      "sha256": "4d7428cbeacbb4062e62b7e91641cd696d9382767a22f90c2d97e48842e23c9d"
+    },
+    "results/sampo_description_cribs_20261012/INPUTS.json": {
+      "bytes": 11979,
+      "sha256": "1f2b9f81428c547e02211e07534e95fc07bbed0b47cadf1f946f69abf8296124"
+    },
+    "results/sampo_description_cribs_20261012/MANIFEST.json": {
+      "bytes": 7818,
+      "sha256": "f2a2e1f7b1835b7bbfa2fd9c9f67cc394646e4bc0a94947b5327c59085d7b6ea"
+    },
+    "results/sampo_description_cribs_20261012/RESULT.json": {
+      "bytes": 6698,
+      "sha256": "4c6caed76989d22699e6dd36ba8fae27be82db2d5c3696a0ef588d5042b52b6e"
+    },
+    "results/sampo_description_cribs_20261012/generated/SELECTED_FIELDS.json.gz": {
+      "bytes": 1866,
+      "sha256": "3be24f11c7e3314d421ff300a1d44113b1c091d763cfcb043502d26092e64165"
+    }
+  }
+}
