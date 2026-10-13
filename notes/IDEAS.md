@@ -1,8 +1,8 @@
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
-Today: completed09..13; 13 actual batches/14 model-order pairs in this phase. Read795 conditional items (3715 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
-SIGNAL: none; zero complete keys or substantive continuations. The weighted/unshuffled cut models leave188/31 joint systems with unproved existence; longer readable strings echo supplied openings.
+Today: completed09..14; 14 actual batches in this phase, including eight literal-key pairs in14. Read795 conditional items (3715 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
+SIGNAL: none; zero surviving complete crib keys or substantive continuations. The weighted/unshuffled cut models leave188/31 joint systems with unproved existence; longer readable strings echo supplied openings.
 Unclear:09 has1064 underidentified maps;10 has2240;12 has965 higher-dimensional systems;13 has592. Eight historical TONTTU rank gaps remain open. No login/download/external post.
-Next: eight lore-keyword COMPLETE decks with inverse-pull actions; two crib symbols determine remaining parameters. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
+Next: opaque header initialization with the same complete keyword decks; first body crib symbol derives the offset. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
 
 Previous daily summary (October12):
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
@@ -411,22 +411,49 @@ initial decks. Hypothesis: a lore keyword supplies the missing card book.
 Expected: a two-symbol-derived complete key fits openings and reads coherent
 continuations. Test: unique(v,rho) from each eligible word/inventory/crib,
 whole-group checks and complete-key decryption/re-encryption across allnine.
-Status: implementation selected,0actual tests. Missing/unsupported text is
+Status: COMPLETED NOTHING; one actual0.578s,5648 derived complete candidate keys all contradict their full cribs. Missing/unsupported text is
 not repaired; zero-cut use is checked on actual plaintext, without excluding
 unused letters from the fixed inventory. [Exact rules/ownership/allowlist](KEYWORD_INVERSE_DECK_PLAN_20261013.md).
 Keyword construction and all parameters are explicit; no arbitrary card or
 action completion, new mechanism or fitted-solver recovery claim.
 
-| Screen14 cipher/literal-key pair | Expected and test | Status before actual |
+| Screen14 cipher/literal-key pair | Expected and test | Result |
 | --- | --- | --- |
-| Inverse-pull deck / LUMIKKI | Complete word-index deck; derive(v,rho) fromtwo symbols, check source openings and read continuations under the fixed plan. | SELECTED,779 eligible crib/inventory pairs,0 actual. |
-| Inverse-pull deck / KOLMISILMÄ | Same rule, intact accented keyword; EN inventories unsupported. | SELECTED,487 eligible pairs,0 actual. |
+| Inverse-pull deck / LUMIKKI | Complete word-index deck; derive(v,rho) fromtwo symbols, check source openings and read continuations under the fixed plan. | NOTHING;779 eligible pairs all contradict;469 unsupported crib pairs,0 surviving keys. |
+| Inverse-pull deck / KOLMISILMÄ | Same rule, intact accented keyword; EN inventories unsupported. | NOTHING;487 eligible pairs all contradict;137 unsupported crib +624 unsupported word pairs,0 surviving keys. |
 | Inverse-pull deck / NOITA | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
 | Inverse-pull deck / SAMPO | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
 | Inverse-pull deck / KALEVALA | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
-| Inverse-pull deck / VÄINÄMÖINEN | Same rule, intact accented keyword; EN inventories unsupported. | SELECTED,487 eligible pairs,0 actual. |
+| Inverse-pull deck / VÄINÄMÖINEN | Same rule, intact accented keyword; EN inventories unsupported. | NOTHING;487 eligible pairs all contradict;137 unsupported crib +624 unsupported word pairs,0 surviving keys. |
 | Inverse-pull deck / ILMARINEN | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
 | Inverse-pull deck / LOUHI | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
+
+Screen14 receipts: [RESULT](../results/tier1_keyword_inverse_deck_20261013/RESULT.json),
+[controls](../results/tier1_keyword_inverse_deck_20261013/CONTROLS.json),
+[manifest](../results/tier1_keyword_inverse_deck_20261013/MANIFEST.json),
+[root import](../results/tier1_keyword_inverse_deck_20261013/IMPORT_RECEIPT.json),
+[reading receipt](../results/tier1_keyword_inverse_deck_20261013/PARENT_READING.json).
+9984 nominal rows=1248 unsupported word+3088 unsupported crib+5648 full-crib
+contradictions;16944 shared-member checks. First two symbols fit analytically;
+no surviving keys, aliases, outputs, readings or continuation re-encryption.
+PASS28 controls used four NEW known complete fixtures;0blind fitted-gate credit.
+Root verified14raw/7decoded pins and8ignored generated paths; no scientific
+rerun or canonical access. Source35360B/SHA256
+7ab60fe52afdeb423e64e981b1b17b8593c75cb697b15f514aaf23e3efeddba5;
+manifestSHA256aa0f96f72e2569babe83279fda5088911e2d932712d2568376536506661f9490.
+Only the declared words/inventories/312openings/inverse rule/header-as-text
+framing are closed; no inverse/GAK family exclusion.
+
+Selected15: same complete keyword inverse decks, opaque15-header initialization.
+Hypothesis: headers select nontext actions; body plaintext starts atc16 and
+carries state. Expected: a9/5-symbol body crib derives globalv, fits all group
+members, then yields substantive uncribbed text. Test: derive each body deck
+from keyword+observed headers, derivev from first body crib character, check
+full clipped source catalog/allnine bodies and exact text re-encryption.
+Status: SELECTED;0actual. Header replay is predetermined, not text evidence;
+rho is unrecovered/irrelevant afterc1. New clipped catalog recomputes eligibility,
+retains source provenance; old bytes stay intact. [Upfront rules/ownership/inputs](HEADER_BOOTSTRAP_DECK_PLAN_20261013.md).
+No new operator/word search, arbitrary completion or stopped solver reopening.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

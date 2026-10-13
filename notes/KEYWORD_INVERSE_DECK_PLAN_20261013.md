@@ -1,6 +1,6 @@
 # Complete keyword decks and an inverse-pull action
 
-Status: selected Tier1 screen14; zero actual tests.
+Status: COMPLETED NOTHING; one actual0.578s, all5648 eligible complete candidate keys contradict their full cribs; zero surviving keys or outputs. Original selected rules below remain the executed scope.
 One screen of about one hour; actual cap3600 seconds and hard deadline
 October14,2026 at18:45:18 UTC. No retries or multiplier/keyword expansion.
 

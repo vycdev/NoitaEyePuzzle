@@ -1,0 +1,82 @@
+{
+  "actual_runs": 1,
+  "assumptions": {
+    "J": "J0=0; nonzero inverse in F83; all positions/cards ordinary",
+    "action": "j=p+v; emit D[j]; rotateleft j; pullJ; newD[i]=D[j+J(i)]",
+    "budget_seconds": 3600,
+    "deadline_UTC": "2026-10-14T18:45:18+00:00",
+    "deck": "D0(i)=B[(i+rho)mod83]; B=stableunique canonical small-inventory keyword indices then unused labels0..82",
+    "frame": "c0 metadata; commonreset beforec1/event0; header15 carries into body",
+    "invalid": "outside fixed inventory or later zero-cut repeat stops BEFORE update; no rank repair",
+    "key_derivation": "b1=B^-1(c1),b2=B^-1(c2);v=J(b2-b1)-p1;rho=b1-p0-v",
+    "overlap": "historical inverse mechanism; keyword initial deck differs ordered06, no old source import/execution",
+    "slope": "fixed1, no scale gauge or multiplier menu",
+    "zero": "firstcut0 allowed; unused zero-cut letter allowed; later use0 repeats previous card"
+  },
+  "blind_fitted_recovery_gate_credit": 0,
+  "controls_passed_before_actual": 28,
+  "counts": {
+    "canonical_physical_reads": 1,
+    "complete_candidate_key_derivations": 5648,
+    "complete_key_alias_rows": 0,
+    "complete_keys_not_read_out": 0,
+    "distinct_reading_characters": 0,
+    "eligible_pairs_executed": 5648,
+    "nominal_pairs_recorded": 9984,
+    "pairs_not_examined": 0,
+    "shared_member_crib_decodes": 16944,
+    "unique_complete_crib_keys": 0,
+    "unique_nonempty_reading_items": 0,
+    "v_sweep_executions": 0
+  },
+  "created_UTC": "2026-10-13T19:09:11.827863+00:00",
+  "decoded_pins": {
+    "generated/KEYS.json.gz": {
+      "uncompressed_bytes": 17,
+      "uncompressed_sha256": "32666cf8af5c2667c999d9e815420c621c267460f8e357362faabe3e8a200a82"
+    },
+    "generated/OUTPUTS.json.gz": {
+      "uncompressed_bytes": 20,
+      "uncompressed_sha256": "7a7730befbdc0417bb62c1f79536c08ebe49d8f3a2ee313d0111a0f81d01914b"
+    },
+    "generated/READINGS.json.gz": {
+      "uncompressed_bytes": 21,
+      "uncompressed_sha256": "fcf1dd6ca470419c973ca888586918c9e44e8b7e60f8c11d54ee6478822d1047"
+    },
+    "generated/TRIALS.jsonl.gz": {
+      "rows": 9984,
+      "uncompressed_bytes": 3789037,
+      "uncompressed_sha256": "ec74ff45e6910651ebc983bea593a412e047407d268b87120d3a9e235e6a66eb"
+    }
+  },
+  "elapsed_seconds": 0.578,
+  "fresh_complete_key_fixtures": 4,
+  "is_SIGNAL": false,
+  "limits": [
+    "fixed eight literal initial books and fixed slope1 only; no all-GAK exclusion",
+    "no universal no-repeat assertion when zero-cut letter exists",
+    "imposed/shared opening compatibility is not verified plaintext",
+    "all nine messages public/exposed, no fresh holdout or blind claim"
+  ],
+  "producer_displayed_readings": 0,
+  "producer_genuinely_read_readings": 0,
+  "regeneration": "See REPRODUCE.md: three exact fresh-directory controls/prepare/actual commands; no historical artifact dependency.",
+  "schema": "keyword_inverse_deck_result_v1",
+  "source": {
+    "bytes": 35360,
+    "sha256": "7ab60fe52afdeb423e64e981b1b17b8593c75cb697b15f514aaf23e3efeddba5"
+  },
+  "source_counts": {
+    "eligible_complete_key_pairs": 5648,
+    "nominal_word_inventory_crib_pairs": 9984,
+    "unsupported_crib_pairs": 3088,
+    "unsupported_word_pairs": 1248
+  },
+  "source_unchanged_after_controls": true,
+  "status": "COMPLETED",
+  "statuses": {
+    "CRIB_CONTRADICTION": 5648,
+    "UNSUPPORTED_CRIB": 3088,
+    "UNSUPPORTED_WORD": 1248
+  }
+}

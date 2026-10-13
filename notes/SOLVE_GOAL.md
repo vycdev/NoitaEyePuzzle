@@ -33,7 +33,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October13 checkpoint:13 actual batches/14 model-order pairs; no solution.
+October13 checkpoint:14 actual batches; no solution or substantive text.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -50,11 +50,15 @@ claim for these systems. Next-model scope check precedes any implementation;
 no duplicate recipe trial, new83-plaintext catalog or complete-key claim.
 The unshuffled baseline13 leaves31 joint systems with UNKNOWN existence.
 All306 outputs were read: source echoes or at most two-character fragments.
-Selected next: eight keyword-derived complete83-card books and inverse-pull
-letter actions. Two crib symbols identify remaining(v,rho); then check the
-whole opening and actually read allnine continuations under complete keys.
-No arbitrary completion or stopped optimizer; the upfront14 plan records
-exact cuts/zero convention, Unicode, framing, ownership and input allowlist.
+Complete keyword-deck screen14 derived5648 complete candidate(v,rho) keys;
+all contradict their full cribs, with0surviving keys/outputs. One actual0.578s
+followed PASS28/four new known fixtures. No complete-key recovery claim.
+Selected15 carries an opaque15-header initialization into body text atc16,
+using the same keyword books/inverse operator. Headers determine state after
+c1 independently of rho/v; first body crib symbol derives globalv. Header
+replay is not text evidence. The new9/5 clipped-source packet preserves old
+source bytes and recomputes eligibility. Exact plan/ownership/input allowlist:
+notes/HEADER_BOOTSTRAP_DECK_PLAN_20261013.md. No arbitrary completion or solver.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.
 
