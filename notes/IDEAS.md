@@ -1,3 +1,10 @@
+Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
+Today: integrated09/10 and read209distinct conditional strings (565characters). Phase:10actual batches/11model-order pairs; no actual run repeated. Two arbitrary-cut batches precluded cribs before testing.
+SIGNAL: none; 0complete or paired-opening keys/substantive passages. Single partial fits remain conditional; recognizable names echo supplied text, not a decryption.
+Unclear:09has1064underidentified/313known-invalid maps;10has2240underidentified/615known-invalid. The8TONTTU rank gaps and other untested actions/cribs remainopen. No login/download/external post.
+Next: arbitrary-D0 rotate/pull3, using explicit unknown coordinates and proven resynchronization after gaps. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
+
+Previous daily summary (October12):
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
 Tried: 8 action screens: 6 crib screens over 3,806 supported combinations, plus 2 arbitrary-cut support checks. Each support check completed 83 full nine-message trajectories; both precluded all cribs before any crib check.
 SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Four known synthetic controls preceded each single actual run; partial-action controls earn no complete-key recovery credit.
@@ -175,13 +182,131 @@ Expected: exact crib equality patterns permit a consistent partialD0, joint
 opening maps agree and identified continuation text reads coherently. Test:
 40,411 normalized source/v classes (exactscale gauge represents3,313,702
 cutparameter tuples), then sameinventory/v G24/G20 partialmap joins and
-known-card continuation until firstunknown card. State IMPLEMENTATION,
-0actualtests. [Exact upfront plan/ownership/allowlist](ARBITRARY_INITIAL_DECK_PLAN_20261012.md).
+known-card continuation until firstunknown card. State COMPLETED UNCLEAR forsinglemaps; nojointkey and0substantiveplaintext. [Exact upfront plan/ownership/allowlist](ARBITRARY_INITIAL_DECK_PLAN_20261012.md).
 No arbitrary initial cards are filled: jointcribs leave>=39slots unknown.
 Unknown card means STOP beforeupdate, unlike the ciphertext-forced state gaps
 in07/08. Read-only preflight math controls have0 implementation/actual credit.
 Old ordered-deck and fixedASCII-cut negatives do not transfer. No fitted
 unknown-key solver or recovery-gate completion is claimed.
+
+Read-only framing preflight while09 is implemented: geometry checks the
+specific c0-nonce model D0_message=baseD0 with positions0/r(c0) swapped,
+so its initial held card equalsc0. Common plaintext letters then select the
+same fixed position actions. Shared outputs should avoid every group's nonce
+card and originalslot0 in their compiled base-index trajectories. Determine
+exact algebra/old overlap first; no canonical access, implementation or
+actual symbol-occurrence check is authorized yet. Exact input allowlist is
+primaryAGENTS/SOLVE/IDEAS, arbitrary-initial/small-deck/rotate-cut plans and
+research-map.json. No source/owned implementation paths, privatefixture,
+old code execution, children/reviewer/Git or broad search. This considers the
+already known distinctc0 framing assumption, not a new alphabet/statistic.
+
+October13 continuation is PROGRESS: source09's completed actual packet was
+validated/imported and all71nonempty conditional strings genuinely read.
+Primarycheckpoint87a85bb was pushed/clean before this integration; activegoal
+is unsolved. Clock15:21UTC confirmed theOct14 18:45:18UTC cap is not reached.
+
+Selected09 COMPLETED: arbitrary initialD0, affine cuts, commonpull3.
+[RESULT](../results/tier1_arbitrary_initial_deck_cribs_20261012/RESULT.json),
+[manifest](../results/tier1_arbitrary_initial_deck_cribs_20261012/MANIFEST.json),
+[root import](../results/tier1_arbitrary_initial_deck_cribs_20261012/IMPORT_RECEIPT.json),
+[parent reading](../results/tier1_arbitrary_initial_deck_cribs_20261012/PARENT_READING.json).
+One actual1.421s startedOct12 20:53:21UTC. All65520valid-v/source classes
+include25109unsupported and40411supported;39034patterncontradictions and
+1377singlepartialmaps. Of2093035nominal supported two-group joins,2090889
+were precluded by individualpatterns; ALL2146executed merges conflicted.
+Zerojointcompatible key. This quantifies ANY initial83-card permutation for
+this exact affinecut/commonpull3/smallinventory/312crib/framing model; no
+common key fits a catalog crib for both groups. It does not exclude other
+cribs, banks or initializations. 12393conditional inverse-prefix checks stop
+11454times atunknownD0 and939times atinvalid knownstate.313maps haveknown
+contradictions;1064remainunderidentified. No fullkey/fullmessage/body checks.
+Twelve15event header-prefix checks passed; they are conditional, not plaintext.
+
+Four NEW nonaffine partial-deck fixtures and56controls passed on finalsource.
+A pre-canonical oracle-state alias failure was fixed by copying saved states;
+failedsource/receipt preserved. SAMEfourfixtures rechecked, not8/blindtests.
+Sourceheld31386B/SHA85703c90cbbcf78066e888e183f2e1b2af0e38e87687335b7475da963c215d8f.
+Root verified20raw/eightdecoded manifestpins, source/snapshot/AST and saved
+class/join/map/outputcounts;10generatedfiles ignored. Zero root actualreruns.
+AllP00002..P00072 (71strings/181characters, longest9) were fully displayed
+and read after replacing a truncated first display. No coherent additional
+passage. LUMIKKI/TONTTU and other readable prefixes reproduce input-title
+fragments on another sharedstart, not independent decipherment. Producer
+RESULT/READING_HANDOFF remain unchanged atdisplay/read0; parentreceipt records
+actualreading71. Classification: NOTHING forpair-catalog fit/readabletext,
+UNCLEAR forunderidentified single-map completions. NoSIGNAL/Tier2/mapentry.
+
+Nonce-head-swap framing preflight COMPLETED withoutactualinput: identical
+plaintext/fixedactions under swapbase0/r(c0) must avoid original0 andgroup
+nonce positions in sharedprefixes, so their prefixmaps are a SUBSET of09's
+common-base maps. Therefore09's exact two-group catalog contradictions also
+preclude this framing at the sameinventory/v/cuts/bank/crib scope; no new
+occurrence test or nonce position search is warranted. No new actual credit,
+no transfer of unreadability or ordered-deck support negatives, no novelty
+claim. Cardlabel0 and identityinitializer r0 remain ordinary. Other nonce-
+dependent actions or different plaintext openings remain outside the result.
+
+Selected10 historical upfront definition (nowcompleted above): arbitrary initialD0 and letter-specific pull
+3^(q+1), with CANONICAL or literalLUMIKKI actionorder. Hypothesis: a varying
+letter bank supplies the missing action rather than a different initialdeck.
+Expected: jointcrib-derived partialkey and coherent additionaltext. Test:
+40411normalizedsource/vclasses perorder, allsupportedjointmaps, then known-
+card continuation untilfirstunknown/invalid. [Upfront plan/owned paths/allowlist](ARBITRARY_INITIAL_XGAK_PLAN_20261013.md).
+0actualtests sofar; membershipsunchanged andold04/05/09negativesnottransferred.
+
+October13 17:20UTC revalidation: old collaboration handle10 is missing and
+no Python process is live; prepared source/118controls/INPUTS remain in the
+owned hashesWT with no ACTUAL_STARTED/RESULT. A new packet-finisher agent
+resumes only that exact prepared source, with one conditional ROOT-approved
+actual run and no control/preparation restart. This is recovery from a terminal
+worker, not a duplicate experiment. Original48h deadline remains unchanged.
+
+Read-only prospective rotate/pull3 arbitrary-D0 preflight: compile underlying
+emitted coordinate x_t=sum_(k=0..t)3^k*(p_k+v), then use exact equality-pattern
+and joint-map tests over ANY initial83-card permutation. This differs08's
+ordered D0 support count. Check old modulo/affine/unknown-wheel scope before
+any implementation; do not reopen stopped fitted solvers. Exact allowlist:
+AGENTS,SOLVE,IDEAS,research-map.json; notes/{ROTATE_CUT_DECK_PLAN_20261012,
+ARBITRARY_INITIAL_DECK_PLAN_20261012,MODULAR_SHUFFLE_EDGES,AFFINE_SHUFFLE_FOUR}.md;
+08/09RESULT.json and corresponding source TEXT only. No canonical access,
+source writes, old execution/import, privatefixture/broadsearch/Git or children.
+
+Selected10 COMPLETED: letter-specific power banks over ANY initialD0.
+[RESULT](../results/tier1_arbitrary_initial_xgak_cribs_20261013/RESULT.json),
+[manifest](../results/tier1_arbitrary_initial_xgak_cribs_20261013/MANIFEST.json),
+[root import](../results/tier1_arbitrary_initial_xgak_cribs_20261013/IMPORT_RECEIPT.json),
+[parent reading](../results/tier1_arbitrary_initial_xgak_cribs_20261013/PARENT_READING.json).
+One actual2.792s after an interrupted prepared worker was authoritatively
+missing; source/control/preparation were validated, not rerun. Both orders
+use q+v nonzero cuts/swap0j/pull3^(q+1), with arbitraryD0 and scale gauge.
+80822supportedclasses=77967patterncontradictions+2855singlepartialfits.
+All4745executed two-group merges conflicted;0joint/complete keys.25695
+conditional prefix reencrypt checks,0full/bodychecks.615maps force invalid
+knownstate;2240remainunderidentified. EightNEW partial-deck fixtures and118
+controls passed before oneactual. Sourceheld34973B/SHA8fcfeacf2623254b5c8785bb97e0d7983243d324462c4a2bcfbb612931ad12be.
+Root verified17raw/eightdecoded manifestentries, source/snapshot/AST and
+all class/join/map/outputcounts; ninegenerated files ignored. No root rerun.
+AllP00002..P00139 (138strings/384characters, longest9) were fully displayed
+and read. No coherent continuation; named/title fragments echo supplied
+openings on other shared starts. Producerread/display0 records preserved;
+parentreceipt recordsactualread138. NoSIGNAL/Tier2/mapentry.
+
+| Tier1 family/key pair | Expectation and test | Exact result/status |
+| --- | --- | --- |
+| Arbitrary-D0 XGAK power bank / CANONICAL action order | Crib derives partial initial cards underq+v, bank3^(q+1), c0metadata/c1reset/header15carry; join both source groups and read known-card continuations. | 1425singlefits, all2481joins conflict;304known-invalid/1121underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. Actualv/cardassignments are in hashed generatedPARTIAL_MAPS. |
+| Same family / literalLUMIKKI stableunique action order | Same membership/framing and attack; one supplied word reorders BOTH selection and bank ranks. | 1430singlefits, all2264joins conflict;311known-invalid/1119underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. No developer key/case choice verified. |
+
+Selected11 IMPLEMENTATION: arbitraryD0 rotatefullj/pull3 with canonical
+small-letter cuts p+v. Hypothesis: a rotation/counter state rather than swap
+lets partial key information yield additional genuine text after gaps.
+Expected: consistent jointcribmap and coherent conditional fragments. Test:
+40411source/vclasses andalljointmaps, then every mapped adjacent-card edge
+under phase3^t; preserve symbolicunknowns andresync onlyfromobserved mapped
+coordinates. [Upfront plan/owned paths/input allowlist](ARBITRARY_ROTATE_DECK_PLAN_20261013.md).
+0actualtests sofar. Read-only synthetic preflight has0control-gate credit.
+08ordered-D0, oldASCII/body-reset and stopped fitted-wheel negatives do not
+transfer; no oldsolver code execution or unknowncoordinate filling authorized.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

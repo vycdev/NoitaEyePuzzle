@@ -37,3 +37,6 @@ scripts/tier1_small_affine_deck_cribs.py -text whitespace=blank-at-eol,space-bef
 scripts/tier1_small_letter_power_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 # Preserve the executed inverse-deck source's harmless terminal blank line.
 scripts/tier1_inverse_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Keep the executed arbitrary-deck sources byte-identical, including terminal blank lines.
+scripts/tier1_arbitrary_initial_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+scripts/tier1_arbitrary_initial_xgak_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof

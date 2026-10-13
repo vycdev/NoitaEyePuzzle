@@ -33,19 +33,18 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October12 current finite-phase checkpoint: eight small-alphabet action screens
-completed. Six crib screens over3806supported method/crib/inventory pairs
-produced0keys/outputs; eight rank-four TONTTU cases remainUNKNOWN. Two broader
-arbitrary-cut screens require82actions at every ordered initialrotation under
-swap/pull3 or rotate/pull3, precluding all27..34letter inventories before any
-cribcheck. Source312/779 remainsunchanged. No generalinitialdeck exclusion.
-Next, remove the ordered initialdeck: compile crib position trajectories,
-match exact equality patterns for ANY83-card D0, and join both opening maps
-under one common state/cutkey. This retains fixedpull3 and affine lettercuts;
-exact scaling gauge reduces40411normalizedclasses. Missing initial
-cards remain unknown; stop decoding before their state update. No fitted
-solver, unknownslot filling or shortcribcomplete-key claim. Exact scopes and
-receipts inIDEAS. Deadline/conditionalpause unchanged.
+October13 checkpoint:10actual batches/11model-order pairs; no solution.
+The arbitrary-initial-deck common andletter-specific banks producedpartial
+singlecrib fits but no paired-opening key within the declaredcatalog/rules.
+All209distinct conditionalstrings/565characters were genuinelyread: supplied-
+title echoes orisolatedsymbols, no substantivepassage.09has1064underidentified
+maps;10has2240. Known-invalid cases andshortcribincompleteness stayexplicit.
+Next rotate/pull3 over arbitraryD0: known mapped ciphertext restores the
+next offset even after a gap, permitting later mapped edges to decode without
+filling missing initial cards. Crib/joint constraints andconditionalrun
+reencryption remainexact; invalidmapped edges contradict apartialmap. No
+fittedsolver, new83plaintextcatalog orcompletekeyclaim. Exactupfront11plan
+andledger provide assumptions/owners/allowlist. Deadline/pause unchanged.
 
 # Historical goal and steering record
 

@@ -1,0 +1,114 @@
+{
+  "all_nine_previously_exposed": true,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "canonical_expected_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 0,
+  "context_pins": {
+    "AGENTS.md": {
+      "bytes": 12224,
+      "sha256": "5c3fd3f1ff7da0ccb031bf755f44f249e2af242cc4c8758db327d27ec71f7135"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/ARBITRARY_CUT_DECK_PLAN_20261012.md": {
+      "bytes": 4182,
+      "sha256": "5fae36612d35b5e27d51dc1521cc8e67bc48f7d1c59636314f042a9397c4cde4"
+    },
+    "notes/ARBITRARY_INITIAL_DECK_PLAN_20261012.md": {
+      "bytes": 4711,
+      "sha256": "af2ee5ea65a8780fe8d377668ed5a401f0b90fb74b830462d82531eb3bfcbf37"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 480896,
+      "sha256": "d57572c2c3be3ccaaa19ea67a5a113c33ee153d6b50480bab9e71ebc8ab37cad"
+    },
+    "notes/MODULAR_SHUFFLE_EDGES.md": {
+      "bytes": 5559,
+      "sha256": "681de3b792292c958e791c9aa47112941b31851044401b1325560defc2ae4f46"
+    },
+    "notes/ROTATION_SHUFFLE_ABA.md": {
+      "bytes": 3585,
+      "sha256": "c817eaccdbbaeed65f642f24a402957dd55bd3ef927647853bf747f1bce1fae7"
+    },
+    "notes/SMALL_ALPHABET_DECK_PLAN_20261012.md": {
+      "bytes": 8206,
+      "sha256": "deac0d1baf48c8aba800f0c82a239d4809b2a407a69c3a452864ec71964f0a43"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 23077,
+      "sha256": "4666ccfc9df50c96393541ef33d1b146391a7c8f9925a5eefa2a31afdd23310b"
+    },
+    "results/tier1_small_fixedhold3_cribs_20261012/RESULT.json": {
+      "bytes": 2279,
+      "sha256": "2e7b45c091aa237b2eeb9faf2f4877deb6a992e6a2dde6a9d2667bdf3e76c96a"
+    }
+  },
+  "context_snapshot_pin": {
+    "stored": {
+      "bytes": 477429,
+      "sha256": "2c7600df708dc783bd441eae510c35cbb8ce0f69cf5935ce6fddf0c0e11c4b5d"
+    },
+    "uncompressed_bytes": 1484988,
+    "uncompressed_sha256": "6fa6d0985d49ed39185a256ab562ed8e4cebbfe8a90a44850c27624b4ba2a9d0"
+  },
+  "dependencies": "Python standard library; no seed",
+  "mutable_progress_policy": "provenance only",
+  "packet_pins": {
+    "ALPHABETS.json": {
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    "COMPACT_PREFIXES.json": {
+      "bytes": 400837,
+      "sha256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    "INPUTS.json": {
+      "bytes": 4745,
+      "sha256": "731485d2e436efc8cb771fef48676af5d8b218d30c2862caa315278387c841d2"
+    },
+    "MANIFEST.json": {
+      "bytes": 2987,
+      "sha256": "7258a9c096718579ab1bc8e70fab3ac1a27b9a4f532f9532ce76c34b712212a2"
+    },
+    "RESULT.json": {
+      "bytes": 6146,
+      "sha256": "50a571e7a8e1b816398a7fef9f6deeb291e5b93df09c29a40dd30c023b16074e"
+    }
+  },
+  "packet_ref": "results/grimm_small_cribs_20261012/",
+  "settings": {
+    "actual_cap_seconds": 3600,
+    "allowed_v": "v0..82 excluding -p for every valid p; s=1 is a gauge, not a recovered full key",
+    "context": "source/settings/packet/AGENTS/SOLVE hold; mutable progress is provenance",
+    "continuation": "mappedcard gives x then j=3^-t*C^-1(x),p=j-v;unmappedcard STOP_UNKNOWN_D0 BEFOREupdate",
+    "credit": "partial/joint maps are UNDERIDENTIFIED, not complete keys; imposed crib compatibility is not confirmation",
+    "deck": "arbitrary bijective D0 on83 cards; never complete its missing assignments",
+    "frame": "c0 opaque; c1 event0/commonreset;header15carry;no bodyreset",
+    "gauge": "v=u/s;D0_normalized(k)=D0_original(s*k); all82 nonzero scales exactly equivalent",
+    "invalid": "cut0 or outside inventory STOP_INVALID beforeupdate; no reduction moduloN, filling or branching",
+    "joint": "same inventory/v; merge every compatible G24/G20 pair with both-direction injectivity",
+    "mechanism_novelty": false,
+    "pattern": "x_i=x_j iff c_i=c_j; derive partialD0 x->c plus inverse",
+    "reading": "deduplicate exact uncribbed strings, preserve all map/source/message origins; no language score",
+    "replay": "identified-prefix re-encryption separate from full/header/body ordinary checks",
+    "step": "j=p+v; emitD[j];swap0/j;pull3; canonical small p"
+  },
+  "source_pin": {
+    "bytes": 31386,
+    "sha256": "85703c90cbbcf78066e888e183f2e1b2af0e38e87687335b7475da963c215d8f"
+  },
+  "strict_authority": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md"
+  ]
+}

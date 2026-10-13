@@ -1,6 +1,7 @@
 # Crib constraints with an arbitrary initial deck
 
-Status: selected Tier 1 screen 09; no actual input tested yet.
+Status: COMPLETED; 1377 single partial fits, no joint key, no substantive text.
+Exact result and parent reading receipt are in results/tier1_arbitrary_initial_deck_cribs_20261012/.
 Hard deadline: 2026-10-14 18:45:18 UTC.
 
 Use the exact EN27/FI30/EN31/FI34 small inventories and canonical letter
