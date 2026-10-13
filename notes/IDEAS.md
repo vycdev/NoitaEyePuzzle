@@ -1,8 +1,8 @@
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
-Today: integrated09/10 and read209distinct conditional strings (565characters). Phase:10actual batches/11model-order pairs; no actual run repeated. Two arbitrary-cut batches precluded cribs before testing.
-SIGNAL: none; 0complete or paired-opening keys/substantive passages. Single partial fits remain conditional; recognizable names echo supplied text, not a decryption.
-Unclear:09has1064underidentified/313known-invalid maps;10has2240underidentified/615known-invalid. The8TONTTU rank gaps and other untested actions/cribs remainopen. No login/download/external post.
-Next: arbitrary-D0 rotate/pull3, using explicit unknown coordinates and proven resynchronization after gaps. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
+Today: completed09/10/11; 11 actual batches/12 model-order pairs in this phase. Read209 distinct conditional strings (565 characters);11 has zero valid reading items. No actual run repeated.
+SIGNAL: none; zero complete keys or substantive passages. All1378 partial rotation maps force an invalid known edge; all2118 paired merges conflict. Earlier recognizable names echo supplied cribs.
+Unclear:09 has1064 underidentified maps;10 has2240. Eight historical TONTTU rank gaps and other actions/cribs remain open. No login/download/external post.
+Next: derive arbitrary per-letter cuts by exact linear crib constraints on arbitrary D0, preserving free actions. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
 
 Previous daily summary (October12):
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
@@ -297,16 +297,47 @@ parentreceipt recordsactualread138. NoSIGNAL/Tier2/mapentry.
 | Arbitrary-D0 XGAK power bank / CANONICAL action order | Crib derives partial initial cards underq+v, bank3^(q+1), c0metadata/c1reset/header15carry; join both source groups and read known-card continuations. | 1425singlefits, all2481joins conflict;304known-invalid/1121underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. Actualv/cardassignments are in hashed generatedPARTIAL_MAPS. |
 | Same family / literalLUMIKKI stableunique action order | Same membership/framing and attack; one supplied word reorders BOTH selection and bank ranks. | 1430singlefits, all2264joins conflict;311known-invalid/1119underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. No developer key/case choice verified. |
 
-Selected11 IMPLEMENTATION: arbitraryD0 rotatefullj/pull3 with canonical
+Selected11 COMPLETED NOTHING: arbitraryD0 rotatefullj/pull3 with canonical
 small-letter cuts p+v. Hypothesis: a rotation/counter state rather than swap
 lets partial key information yield additional genuine text after gaps.
 Expected: consistent jointcribmap and coherent conditional fragments. Test:
 40411source/vclasses andalljointmaps, then every mapped adjacent-card edge
 under phase3^t; preserve symbolicunknowns andresync onlyfromobserved mapped
 coordinates. [Upfront plan/owned paths/input allowlist](ARBITRARY_ROTATE_DECK_PLAN_20261013.md).
-0actualtests sofar. Read-only synthetic preflight has0control-gate credit.
+One actual run,16.947 seconds; four fresh partial-deck controls passed393
+checks before launch.40411 supported classes=39033 pattern contradictions+
+1378 single partial maps.2093035 nominal paired classes=2090917 individually
+precluded+2118 executed merges, all conflicting. Gap-aware continuation
+propagation makes all1378 maps KNOWN_INVALID,0 valid underidentified maps.
+12402 full gap traces and20339 conditional run checks preserve64698 identified
+slots,14528 invalid mapped edges,1197879 unknown-card gaps and138101 unknown-
+entry gaps.0 coordinates filled,0 full/body ordinary checks or candidate
+fragments/displays. Both reading files are exactly empty, verified by root;
+0 human reading credit is appropriate. The traces of invalid maps stay archived.
+[RESULT](../results/tier1_arbitrary_rotate_deck_cribs_20261013/RESULT.json),
+[raw/decoded manifest](../results/tier1_arbitrary_rotate_deck_cribs_20261013/MANIFEST.json),
+[root import](../results/tier1_arbitrary_rotate_deck_cribs_20261013/IMPORT_RECEIPT.json),
+[empty-reading receipt](../results/tier1_arbitrary_rotate_deck_cribs_20261013/PARENT_READING.json).
+Executed42451B source SHA256d5e5cb04a99dfcc3533ba343a5befa732a01affd11377d3f881fb81a0c5779a9;
+manifestSHA2562bc0d6743506f8ba413745344364231c5e8810415dc8a5088a27c03dcbc16006.
+Root verified20raw/9decoded pins,11ignored generated files,0scientific reruns
+orcanonical reads. Closure is the312 source hypotheses/fourcanonical inventories/
+affine nonzero cuts/rotate-pull3/commonreset/headercarry tuple, anyD0. Other
+cribs, cut tables, action banks and framing remain outside it.
+Read-only synthetic preflight has0control-gate credit.
 08ordered-D0, oldASCII/body-reset and stopped fitted-wheel negatives do not
 transfer; no oldsolver code execution or unknowncoordinate filling authorized.
+
+Selected12: arbitrary injective nonzero per-letter cuts AND arbitrary D0 in
+the rotate/pull3 model. Hypothesis: the affine cut restriction prevented a
+crib-derived partial action table from fitting. Expected: exact forced cuts,
+consistent shared openings and readable universal continuation identities.
+Test: homogeneous row reduction of repeated-card crib constraints, explicit
+inequalities and unused actions, then fully forced continuation letters only.
+Status: implementation selected; 0 actual tests. Expected779 supported singles
+and40795 supported joint crib/inventory pairs. No completion optimizer or key
+filling. [Upfront assumptions, ownership and allowlist](ARBITRARY_LETTER_CUTS_PLAN_20261013.md).
+Read-only algebra/preflight is not a control run, result or exclusion.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

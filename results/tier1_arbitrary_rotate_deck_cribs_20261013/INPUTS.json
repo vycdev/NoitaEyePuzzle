@@ -1,0 +1,130 @@
+{
+  "all_nine_previously_exposed": true,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "canonical_expected_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 0,
+  "context_pins": {
+    "AGENTS.md": {
+      "bytes": 12224,
+      "sha256": "5c3fd3f1ff7da0ccb031bf755f44f249e2af242cc4c8758db327d27ec71f7135"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/AFFINE_SHUFFLE_FOUR.md": {
+      "bytes": 7254,
+      "sha256": "0209149d998048493d247b44c5be374ffbca40cb71c7245db2a93bdcdad97886"
+    },
+    "notes/ARBITRARY_INITIAL_DECK_PLAN_20261012.md": {
+      "bytes": 4829,
+      "sha256": "7680b3bde1d83d721cfdb96cd7bb77e323ff1b9217313fb5ac19db944aa34800"
+    },
+    "notes/ARBITRARY_ROTATE_DECK_PLAN_20261013.md": {
+      "bytes": 4520,
+      "sha256": "f0cd6401554407d87d318ea2d087a30063423b7cb223b49dff899696d0c2a5b9"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 489962,
+      "sha256": "8357c677421ea070ceaa51acc2e1bd1536506c19c784aa5b31164499ef0dd105"
+    },
+    "notes/MODULAR_SHUFFLE_EDGES.md": {
+      "bytes": 5559,
+      "sha256": "681de3b792292c958e791c9aa47112941b31851044401b1325560defc2ae4f46"
+    },
+    "notes/ROTATE_CUT_DECK_PLAN_20261012.md": {
+      "bytes": 4081,
+      "sha256": "b2046fb4464b2e8c237dd71bd4224e90a542c4736c52ea1c8493d19d0c42da0b"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 23015,
+      "sha256": "bd0c1c1c566efad7cc1a7bdd1d16ffc6ec39989130e53f565bdb2cd93cf88df0"
+    },
+    "results/tier1_arbitrary_initial_deck_cribs_20261012/RESULT.json": {
+      "bytes": 6624,
+      "sha256": "0cbb16a974c1063b0762ee5b565ff21de5d77c805b5cc385125e2918ebcc737e"
+    },
+    "results/tier1_rotate_cut_deck_cribs_20261012/RESULT.json": {
+      "bytes": 2772,
+      "sha256": "fa40d931d65e2793525263f9f6192456b88008dae6ae9b94e9c2cfc4b1496881"
+    },
+    "scripts/tier1_arbitrary_initial_deck_cribs.py": {
+      "bytes": 31386,
+      "sha256": "85703c90cbbcf78066e888e183f2e1b2af0e38e87687335b7475da963c215d8f"
+    },
+    "scripts/tier1_rotate_cut_deck_cribs.py": {
+      "bytes": 31350,
+      "sha256": "f43e55d38ffe30cd226418e3edb67f61fb554f9222a599a72daf6d0ff299c0de"
+    }
+  },
+  "context_snapshot_pin": {
+    "stored": {
+      "bytes": 514519,
+      "sha256": "796bb0a3bc26391efeb599a5a03841750a47e1923e267c5a1ceb007ddc88da1d"
+    },
+    "uncompressed_bytes": 1590627,
+    "uncompressed_sha256": "b5a5a164ced385ecb5072383fe76340d770a511497bfbf6686427e937b60986e"
+  },
+  "dependencies": "Python standard library; no seed",
+  "mutable_progress_policy": "provenance only",
+  "packet_pins": {
+    "ALPHABETS.json": {
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    "COMPACT_PREFIXES.json": {
+      "bytes": 400837,
+      "sha256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    "INPUTS.json": {
+      "bytes": 4745,
+      "sha256": "731485d2e436efc8cb771fef48676af5d8b218d30c2862caa315278387c841d2"
+    },
+    "MANIFEST.json": {
+      "bytes": 2987,
+      "sha256": "7258a9c096718579ab1bc8e70fab3ac1a27b9a4f532f9532ce76c34b712212a2"
+    },
+    "RESULT.json": {
+      "bytes": 6146,
+      "sha256": "50a571e7a8e1b816398a7fef9f6deeb291e5b93df09c29a40dd30c023b16074e"
+    }
+  },
+  "packet_ref": "results/grimm_small_cribs_20261012/",
+  "settings": {
+    "actual_cap_seconds": 3600,
+    "allowed_v": "all valid inventory cuts nonzero; no adjustment of membership/order",
+    "context": "source/settings/packet/AGENTS/SOLVE/selectedplan hold; progress provenance only",
+    "continuation": "unknown coordinates symbolic; mapped currentcard sets nextoffset; later mappededges decode",
+    "coordinates": "a0=0;x_t=a_t+3^t*(p_t+v);a_next=x_t",
+    "credit": "partial maps/conditional text not completekeys; repeated imposed openings compatibility only",
+    "deck": "ANY bijective D0 on83 cards; missing assignments never filled",
+    "fitted_solver": false,
+    "frame": "c0 metadata;c1 event0/commonreset;header15carry;no bodyreset",
+    "gauge": "v=u/s;D0_norm(k)=D0_original(s*k); all82 nonzero scales equivalent",
+    "hard_deadline_UTC": "2026-10-14 18:45:18 UTC",
+    "invalid": "fully mapped edge outsideinventory/cut0 contradicts map, even after gap; no moduloN",
+    "mechanism_novelty": false,
+    "pattern": "x_i=x_j iff c_i=c_j; injective partialD0 and sameinventory/v joint",
+    "reading": "all valid conditional fragments and gap displays handed to root; no automatic language claim",
+    "replay": "only identified runs with explicit known entryoffset/globalphase; gaps no fulltext credit",
+    "scaffolding_provenance": "TEXT-copy parser/preparation from scripts/tier1_arbitrary_initial_deck_cribs.py; no import/run",
+    "step": "canonical p; j=p+v; emitD[j]; rotateleftj; pull3"
+  },
+  "source_pin": {
+    "bytes": 42451,
+    "sha256": "d5e5cb04a99dfcc3533ba343a5befa732a01affd11377d3f881fb81a0c5779a9"
+  },
+  "strict_authority": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/ARBITRARY_ROTATE_DECK_PLAN_20261013.md"
+  ]
+}

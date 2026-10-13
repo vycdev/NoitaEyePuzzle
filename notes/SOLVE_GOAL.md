@@ -33,18 +33,20 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October13 checkpoint:10actual batches/11model-order pairs; no solution.
-The arbitrary-initial-deck common andletter-specific banks producedpartial
-singlecrib fits but no paired-opening key within the declaredcatalog/rules.
-All209distinct conditionalstrings/565characters were genuinelyread: supplied-
-title echoes orisolatedsymbols, no substantivepassage.09has1064underidentified
-maps;10has2240. Known-invalid cases andshortcribincompleteness stayexplicit.
-Next rotate/pull3 over arbitraryD0: known mapped ciphertext restores the
-next offset even after a gap, permitting later mapped edges to decode without
-filling missing initial cards. Crib/joint constraints andconditionalrun
-reencryption remainexact; invalidmapped edges contradict apartialmap. No
-fittedsolver, new83plaintextcatalog orcompletekeyclaim. Exactupfront11plan
-andledger provide assumptions/owners/allowlist. Deadline/pause unchanged.
+October13 checkpoint:11 actual batches/12 model-order pairs; no solution.
+The arbitrary-initial-deck common and letter-specific banks produced partial
+single-crib fits but no paired-opening key within the declared catalog/rules.
+All209 distinct conditional strings/565 characters were genuinely read:
+supplied-title echoes or isolated symbols, no substantive passage.09 has1064
+underidentified maps;10 has2240. The rotation/pull3 model11 checked state
+recovery after gaps: all1378 partial maps force an invalid known edge across
+the messages, and all2118 executed paired merges conflict. Zero valid reading
+items; its invalid traces are preserved. Each closure keeps its exact scope.
+Next: arbitrary injective nonzero per-letter cuts on arbitrary D0, derived by
+linear known-plaintext constraints. Keep free actions and inequality forms;
+decode only universally forced continuation letters. No completion optimizer,
+new83-plaintext catalog or complete-key claim. Exact upfront12 plan and ledger
+provide assumptions, owners and allowlist. Deadline/pause unchanged.
 
 # Historical goal and steering record
 
