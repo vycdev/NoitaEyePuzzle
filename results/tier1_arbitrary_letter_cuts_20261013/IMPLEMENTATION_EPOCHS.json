@@ -1,0 +1,20 @@
+{
+  "status": "PRE_ACTUAL_CONTROL_AND_AUDIT_CORRECTION",
+  "canonical_reads_all_epochs": 0,
+  "actual_runs_all_epochs": 0,
+  "epoch01": {
+    "status": "PASS21_AND_PREPARED",
+    "source_bytes": 40023,
+    "source_sha256": "23a988b29beee63edb51302b40437b61a591a05d931d8e2fe4f3cd7ba0eca6ab",
+    "archive_paths": ["generated/EPOCH01_SOURCE_SNAPSHOT.py", "generated/EPOCH01_CONTROLS.json", "generated/EPOCH01_INPUTS.json", "generated/EPOCH01_CONTEXT_SNAPSHOT.json.gz"]
+  },
+  "changes_before_actual": [
+    "Explicit synthetic distinct-c0/common-reset framing helper control completed.",
+    "Positive joint-fixture and independent tiny-field RREF truth controls completed.",
+    "Canonical file now read once, len/SHA checked and parsed from the same held bytes.",
+    "Source snapshot moved into ignored generated; all prior PASS/source/preparation bytes retained."
+  ],
+  "fixture_count_rule": "SAME four newly planted partial fixtures rechecked; four total, not eight or blind/full-key gate credit.",
+  "science_settings_authority_packet_unchanged": true,
+  "root_authorized_pre_answer_completion": true
+}

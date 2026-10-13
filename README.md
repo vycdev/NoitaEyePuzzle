@@ -20,14 +20,17 @@ states, actions and framing. Shared runs of 24/20 symbols start at c1 and
 include 15 header events; body overlaps are 9/5. The [combined source packet](results/grimm_small_cribs_20261012/RESULT.json)
 contains 312 opening hypotheses: Finnish titles, prose and Kalevala, sourced
 lore and labeled guesses. Four fixed small inventories give 779 eligible pairs.
-Eleven run batches (twelve model/order pairs) have produced **no complete key
+Twelve run batches (thirteen model/order pairs) have produced **no complete key
 or substantive plaintext**. The common and letter-specific shuffle tests
 allow every initial card ordering, but no paired catalog opening fits their
-keys. All209 short conditional strings were read; recognizable names echo
+keys. All489 conditional reading items were read; recognizable names echo
 supplied text. The arbitrary-deck rotation test found invalid known transitions
-in all 1,378 partial maps, leaving no valid readings. [Next](notes/ARBITRARY_LETTER_CUTS_PLAN_20261013.md):
-give each letter its own deck cut and derive exact linear constraints from the
-cribs. Read only forced letters, preserving unidentified actions and cards.
+in all 1,378 partial maps, leaving no valid readings. [Arbitrary letter cuts](notes/ARBITRARY_LETTER_CUTS_PLAN_20261013.md)
+leave 188 joint systems with unproved existence; their short conditional text
+echoes the cribs. Unidentified actions/cards remain explicit. The
+[interim summary](notes/SMALL_DECK_PHASE_SUMMARY.md) gives the exact scopes.
+Next: [unshuffled additive-wheel cribs](notes/UNSHUFFLED_DECK_PLAN_20261013.md),
+using exact action constraints while keeping the old fitted solver stopped.
 Other actions, framing and opening guesses remain open.
 
 An imposed crib is compatibility; readable text beyond it supplies evidence.

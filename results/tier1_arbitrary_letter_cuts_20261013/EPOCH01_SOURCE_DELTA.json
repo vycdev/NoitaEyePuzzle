@@ -1,0 +1,71 @@
+{
+  "base_source": {
+    "bytes": 43500,
+    "sha256": "02662f32d0490bf99915fee84a8536e5f9de5a76857bbd9cbe97354379b9128d"
+  },
+  "base_source_path": "scripts/tier1_arbitrary_letter_cuts.py",
+  "edits": [
+    {
+      "end_line_exclusive": 32,
+      "replacement_lines": [
+        "ARTIFACTS = ['CONTROLS.json', 'SOURCE_SNAPSHOT.py', 'INPUTS.json', 'ACTUAL_STARTED.json',\n"
+      ],
+      "start_line_zero_based": 31
+    },
+    {
+      "end_line_exclusive": 38,
+      "replacement_lines": [
+        " 'generated/READINGS.json.gz']\n"
+      ],
+      "start_line_zero_based": 35
+    },
+    {
+      "end_line_exclusive": 73,
+      "replacement_lines": [],
+      "start_line_zero_based": 70
+    },
+    {
+      "end_line_exclusive": 464,
+      "replacement_lines": [],
+      "start_line_zero_based": 423
+    },
+    {
+      "end_line_exclusive": 503,
+      "replacement_lines": [
+        "    (out/'SOURCE_SNAPSHOT.py').write_bytes(Path(__file__).read_bytes())\n"
+      ],
+      "start_line_zero_based": 502
+    },
+    {
+      "end_line_exclusive": 524,
+      "replacement_lines": [
+        "    assert pin(out/'SOURCE_SNAPSHOT.py') == prepared['source']\n"
+      ],
+      "start_line_zero_based": 523
+    },
+    {
+      "end_line_exclusive": 536,
+      "replacement_lines": [
+        "    check_pin(path, CANONICAL_PIN)\n",
+        "    stored = load_json(path)['messages']\n"
+      ],
+      "start_line_zero_based": 533
+    },
+    {
+      "end_line_exclusive": 543,
+      "replacement_lines": [],
+      "start_line_zero_based": 538
+    },
+    {
+      "end_line_exclusive": 553,
+      "replacement_lines": [],
+      "start_line_zero_based": 551
+    }
+  ],
+  "line_endings": "splitlines(keepends=True), UTF8 exact; preserve CRLF",
+  "restored_source": {
+    "bytes": 40023,
+    "sha256": "23a988b29beee63edb51302b40437b61a591a05d931d8e2fe4f3cd7ba0eca6ab"
+  },
+  "schema": "line_delta_v1"
+}

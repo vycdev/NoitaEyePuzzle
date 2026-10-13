@@ -1,8 +1,8 @@
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
-Today: completed09/10/11; 11 actual batches/12 model-order pairs in this phase. Read209 distinct conditional strings (565 characters);11 has zero valid reading items. No actual run repeated.
-SIGNAL: none; zero complete keys or substantive passages. All1378 partial rotation maps force an invalid known edge; all2118 paired merges conflict. Earlier recognizable names echo supplied cribs.
-Unclear:09 has1064 underidentified maps;10 has2240. Eight historical TONTTU rank gaps and other actions/cribs remain open. No login/download/external post.
-Next: derive arbitrary per-letter cuts by exact linear crib constraints on arbitrary D0, preserving free actions. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
+Today: completed09..12; 12 actual batches/13 model-order pairs in this phase. Read489 conditional items (2233 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
+SIGNAL: none; zero complete keys or substantive continuations. The unrestricted-cut test leaves188 joint systems with unproved existence; its readable words echo supplied openings.
+Unclear:09 has1064 underidentified maps;10 has2240;12 has965 higher-dimensional systems. Eight historical TONTTU rank gaps remain open. No login/download/external post.
+Next: unshuffled additive-wheel crib baseline, after exact historical scope check; no arbitrary key completion. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
 
 Previous daily summary (October12):
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
@@ -334,10 +334,55 @@ crib-derived partial action table from fitting. Expected: exact forced cuts,
 consistent shared openings and readable universal continuation identities.
 Test: homogeneous row reduction of repeated-card crib constraints, explicit
 inequalities and unused actions, then fully forced continuation letters only.
-Status: implementation selected; 0 actual tests. Expected779 supported singles
+Status: COMPLETED UNCLEAR, no SIGNAL.779 supported singles
 and40795 supported joint crib/inventory pairs. No completion optimizer or key
 filling. [Upfront assumptions, ownership and allowlist](ARBITRARY_LETTER_CUTS_PLAN_20261013.md).
 Read-only algebra/preflight is not a control run, result or exclusion.
+
+12 result: one actual run69.156 seconds. Singles:777 higher-dimensional
+UNKNOWN systems and2 forced-card collisions. Joint pairs:223 precluded by
+single certificates;40572 actually row-reduced, comprising5529 forced-zero
+cuts,34293 forced-equal letter cuts,562 forced-card collisions and188 UNKNOWN
+systems. All965 unique surviving systems remain higher-dimensional; observed
+dimensions3..14 (joint3..11), no one-dimensional compatibility certificate.
+There is no completed cut table/deck or certified nine-message compatibility.
+8685 message trace receipts cover991055 events and86379 universal identities;
+none of these965 maps forces a known edge contradiction. These are conditional
+symbolic checks,0 ordinary full-message re-encryptions or guessed entries.
+All280 reading items/1668 characters were displayed completely in two batches
+and genuinely read; longest9.275 items have source-prefix echo origins at
+event0 (5226 occurrences); the remaining5 items are SPACE/E/J/K/N,12 occurrences.
+No substantive uncribbed passage. Passing individual inequality forms does
+not prove simultaneous feasibility. The exact known-plaintext constraint
+systems remain UNKNOWN, not crib hits or whole-family exclusions.
+PASS27 controls used four new partial fixtures; pre-answer PASS21/source/
+preparation bytes were preserved when explicit marker, joint and RREF controls
+and a single-read loader were added. Same four fixtures rechecked, not eight,
+and no blind/full-key recovery gate claimed. No source/science changes after
+the sole launch. Root verified19 raw entries plusmanifest and8 decoded pins;
+all12 generated paths ignored. Executed43500B sourceSHA256
+02662f32d0490bf99915fee84a8536e5f9de5a76857bbd9cbe97354379b9128d;
+manifestSHA256b1dba637cf5a396f4c9ea0101ede2583b3ff2a917968fe361047c03fe8d5c23a.
+[RESULT](../results/tier1_arbitrary_letter_cuts_20261013/RESULT.json),
+[manifest](../results/tier1_arbitrary_letter_cuts_20261013/MANIFEST.json),
+[root reading/provenance receipt](../results/tier1_arbitrary_letter_cuts_20261013/PARENT_READING.json).
+Reproduction includes [exact audit restoration](../results/tier1_arbitrary_letter_cuts_20261013/AUDIT_RESTORE.md) from compact text/Git845a543;
+root verified the helper regenerates the historical bytes without reading
+canonical input or executing an earlier scientific source. No binary additions.
+AuxiliarymanifestSHA2567eb292d48fbe296d2e0e7b12041bcc9da4e5de12f6851e32a5da464ce9a4257f.
+Historical pre-answer audit artifacts remain preserved;
+the source and original RESULT bytes stay immutable. No Tier2/map promotion.
+
+Selected13: unshuffled additive-wheel crib baseline, arbitrary D0 and arbitrary
+injective nonzero small-letter cuts. Hypothesis: cumulative letter counts,
+rather than position-weighted counts, determine deck coordinates. Expected:
+crib-derived constraints identify actions and substantive continuation text.
+Test: exact known-plaintext rowspace constraints and universal letters only;
+779 singles/40795 paired opportunities, missing entries explicit. Status:
+implementation selected,0 actual tests. [Upfront plan/ownership/allowlist](UNSHUFFLED_DECK_PLAN_20261013.md).
+This revisits the open hidden-additive-wheel family with different fixed
+alphabet/source/framing/action assumptions; its stopped optimizer and failed
+0/4 recovery gate stay stopped. No multiplier sweep, new-family or solver claim.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

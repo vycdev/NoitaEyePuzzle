@@ -41,3 +41,7 @@ scripts/tier1_inverse_deck_cribs.py -text whitespace=blank-at-eol,space-before-t
 scripts/tier1_arbitrary_initial_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 scripts/tier1_arbitrary_initial_xgak_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 scripts/tier1_arbitrary_rotate_deck_cribs.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+# Preserve the controlled linear-crib source and Windows-written reproduction note.
+scripts/tier1_arbitrary_letter_cuts.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/tier1_arbitrary_letter_cuts_20261013/REPRODUCE.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/tier1_arbitrary_letter_cuts_20261013/IMPLEMENTATION_EPOCHS.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

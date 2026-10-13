@@ -33,7 +33,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October13 checkpoint:11 actual batches/12 model-order pairs; no solution.
+October13 checkpoint:12 actual batches/13 model-order pairs; no solution.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -42,11 +42,18 @@ underidentified maps;10 has2240. The rotation/pull3 model11 checked state
 recovery after gaps: all1378 partial maps force an invalid known edge across
 the messages, and all2118 executed paired merges conflict. Zero valid reading
 items; its invalid traces are preserved. Each closure keeps its exact scope.
-Next: arbitrary injective nonzero per-letter cuts on arbitrary D0, derived by
-linear known-plaintext constraints. Keep free actions and inequality forms;
-decode only universally forced continuation letters. No completion optimizer,
-new83-plaintext catalog or complete-key claim. Exact upfront12 plan and ledger
-provide assumptions, owners and allowlist. Deadline/pause unchanged.
+The arbitrary-letter-cut screen12 leaves777 single and188 joint systems with
+higher-dimensional UNKNOWN existence. All280 conditional items were read:
+275 echo supplied prefixes; five are isolated characters. No substantive text.
+Keep free actions and inequality forms; no completion optimizer or crib-hit
+claim for these systems. Next-model scope check precedes any implementation;
+no duplicate recipe trial, new83-plaintext catalog or complete-key claim.
+Selected next: the unshuffled additive-wheel baseline. Its commuting letter
+actions give cumulative-count equations, rather than12's weighted counts.
+Use deterministic crib identities only; the old fitted wheel solver remains
+stopped. Upfront13 plan records scope, ownership and input allowlist.
+The interim phase summary and ledger keep exact closures/incompleteness.
+Deadline/pause unchanged.
 
 # Historical goal and steering record
 

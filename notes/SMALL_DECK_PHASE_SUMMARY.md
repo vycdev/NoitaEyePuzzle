@@ -1,0 +1,50 @@
+# Small-alphabet deck phase
+
+Status: interim checkpoint, October13,2026. Search active; puzzle unsolved.
+Window: October12 18:45:18 to October14 18:45:18 UTC. At the deadline,
+without credible readable text, finalize this summary, commit/push and pause
+until new user direction. This checkpoint does not extend or stop the window.
+
+No complete key or substantive Finnish/English continuation has been recovered.
+The phase has completed12 actual batches covering13 model/order pairs. All489
+conditional reading items were read (deduplicated within each packet); their
+2233 characters contain supplied-opening echoes or isolated symbols. The
+rotation screen has no valid candidate fragments to read.
+
+Every new attempt treats83 as deck size, with fixed EN27/FI30 inventories or
+the explicitly declared punctuation extensions EN31/FI34. This is a working
+model, not proof of how the developers encoded the messages. The retired
+83-character catalog and its49 screens remain historical and unchanged.
+
+| Completed scope | Outcome and limits |
+| --- | --- |
+| Ordered initial decks D0(i)=i+rho; affine index actions, swap/pull3, letter-affine actions, canonical/LUMIKKI power banks and the specified inverse rule | No complete crib key. Eight rank-four TONTTU cases in the letter-affine screen remain UNKNOWN. Results apply only to their exact inventories, source openings, actions and framing. |
+| Ordered initial decks, arbitrary injective nonzero letter cuts; swap/pull3 or rotate/pull3 | The nine trajectories require all82 nonzero cuts, exceeding every27..34-letter inventory. This closes the stated ordered-deck/common-reset model, not arbitrary initial permutations. |
+| Any initial deck; affine letter cuts, swap/pull3 | All2146 executable paired-opening merges conflict. Of1377 single partial maps,313 force a known invalid continuation and1064 remain underidentified. No missing cards were filled. |
+| Any initial deck; affine cuts and letter-specific pull3 power banks, canonical or LUMIKKI order | All4745 executable paired merges conflict. Of2855 single partial maps,615 are known-invalid and2240 underidentified. No full decoder. |
+| Any initial deck; affine cuts, rotate/pull3, gap-aware continuation | All2118 executable paired merges conflict. All1378 single partial maps force invalid fully known edges somewhere across the messages. Zero valid reading items;12,402 gap traces retained. |
+| Any initial deck and arbitrary injective nonzero letter cuts, rotate/pull3 | Exact linear propagation leaves777 single and188 joint systems UNKNOWN. Their observed dimension is at least3; feasibility of all inequalities is unproved. All280 conditional reading items were read:275 prefix echoes and5 isolated symbols. No full key or substantive text. |
+
+The source packet contains312 distinct group/opening hypotheses, including
+Finnish titles, prose, Kalevala, lore and labeled guesses. Four fixed inventories
+give779 supported crib/inventory pairs. The first four screens used the older219
+opening packet; exact per-screen coverage stays in the [ledger](IDEAS.md).
+Failure of these guesses is not evidence that no other opening can fit.
+
+Common framing throughout this phase: c0 is opaque metadata; one common initial
+deck before c1; the15 header events carry into the body. Shared runs c1..24 and
+c1..20 include those headers, leaving body overlaps9/5. Rechecking identical
+openings establishes compatibility only. Other nonce rules, group-specific
+states, header interpretations and actions remain outside these negative scopes.
+
+Screen12 removed the affine-cut restriction without searching completions.
+Unused actions and free coordinates stay unresolved; conditional symbolic
+identities are distinct from ordinary full-message re-encryption. The next
+direct-decryption model must pass a ledger/scope check before implementation.
+
+Each completed screen has its script, exact model/settings, synthetic controls,
+source/input pins, regeneration commands and compact receipts linked in IDEAS.
+Large outputs remain ignored/generated with raw/decoded manifests. No stopped
+optimizer was reopened, no private fixture was accessed, and no external posting
+or new download/login occurred. All nine messages are exposed public data;
+there is no fresh message9 holdout or claim of blind recovery.
