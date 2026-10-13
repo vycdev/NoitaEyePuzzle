@@ -6,9 +6,9 @@ without credible readable text, finalize this summary, commit/push and pause
 until new user direction. This checkpoint does not extend or stop the window.
 
 No complete key or substantive Finnish/English continuation has been recovered.
-The phase has completed12 actual batches covering13 model/order pairs. All489
+The phase has completed13 actual batches covering14 model/order pairs. All795
 conditional reading items were read (deduplicated within each packet); their
-2233 characters contain supplied-opening echoes or isolated symbols. The
+3715 characters contain supplied-opening echoes or short fragments. The
 rotation screen has no valid candidate fragments to read.
 
 Every new attempt treats83 as deck size, with fixed EN27/FI30 inventories or
@@ -24,6 +24,7 @@ model, not proof of how the developers encoded the messages. The retired
 | Any initial deck; affine cuts and letter-specific pull3 power banks, canonical or LUMIKKI order | All4745 executable paired merges conflict. Of2855 single partial maps,615 are known-invalid and2240 underidentified. No full decoder. |
 | Any initial deck; affine cuts, rotate/pull3, gap-aware continuation | All2118 executable paired merges conflict. All1378 single partial maps force invalid fully known edges somewhere across the messages. Zero valid reading items;12,402 gap traces retained. |
 | Any initial deck and arbitrary injective nonzero letter cuts, rotate/pull3 | Exact linear propagation leaves777 single and188 joint systems UNKNOWN. Their observed dimension is at least3; feasibility of all inequalities is unproved. All280 conditional reading items were read:275 prefix echoes and5 isolated symbols. No full key or substantive text. |
+| Any initial deck and arbitrary injective nonzero cuts, pure rotations | Leaves561 single and31 joint systems UNKNOWN. All306 conditional items were read:231 source echoes;75 other items have at most2 characters. No complete key or substantive text. |
 
 The source packet contains312 distinct group/opening hypotheses, including
 Finnish titles, prose, Kalevala, lore and labeled guesses. Four fixed inventories
@@ -40,7 +41,10 @@ states, header interpretations and actions remain outside these negative scopes.
 Screen12 removed the affine-cut restriction without searching completions.
 Unused actions and free coordinates stay unresolved; conditional symbolic
 identities are distinct from ordinary full-message re-encryption. The next
-direct-decryption model must pass a ledger/scope check before implementation.
+selected model uses eight literal keyword-derived complete decks and inverse-pull
+actions. A two-symbol crib determines both numeric parameters; then full keys
+can be checked on all continuations. Scope and prior-family overlap were checked
+before implementation; no stopped optimizer is being reopened.
 
 Each completed screen has its script, exact model/settings, synthetic controls,
 source/input pins, regeneration commands and compact receipts linked in IDEAS.

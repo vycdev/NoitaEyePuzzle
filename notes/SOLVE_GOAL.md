@@ -33,7 +33,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October13 checkpoint:12 actual batches/13 model-order pairs; no solution.
+October13 checkpoint:13 actual batches/14 model-order pairs; no solution.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -48,10 +48,13 @@ higher-dimensional UNKNOWN existence. All280 conditional items were read:
 Keep free actions and inequality forms; no completion optimizer or crib-hit
 claim for these systems. Next-model scope check precedes any implementation;
 no duplicate recipe trial, new83-plaintext catalog or complete-key claim.
-Selected next: the unshuffled additive-wheel baseline. Its commuting letter
-actions give cumulative-count equations, rather than12's weighted counts.
-Use deterministic crib identities only; the old fitted wheel solver remains
-stopped. Upfront13 plan records scope, ownership and input allowlist.
+The unshuffled baseline13 leaves31 joint systems with UNKNOWN existence.
+All306 outputs were read: source echoes or at most two-character fragments.
+Selected next: eight keyword-derived complete83-card books and inverse-pull
+letter actions. Two crib symbols identify remaining(v,rho); then check the
+whole opening and actually read allnine continuations under complete keys.
+No arbitrary completion or stopped optimizer; the upfront14 plan records
+exact cuts/zero convention, Unicode, framing, ownership and input allowlist.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.
 

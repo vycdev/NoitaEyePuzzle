@@ -1,8 +1,8 @@
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
-Today: completed09..12; 12 actual batches/13 model-order pairs in this phase. Read489 conditional items (2233 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
-SIGNAL: none; zero complete keys or substantive continuations. The unrestricted-cut test leaves188 joint systems with unproved existence; its readable words echo supplied openings.
-Unclear:09 has1064 underidentified maps;10 has2240;12 has965 higher-dimensional systems. Eight historical TONTTU rank gaps remain open. No login/download/external post.
-Next: unshuffled additive-wheel crib baseline, after exact historical scope check; no arbitrary key completion. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
+Today: completed09..13; 13 actual batches/14 model-order pairs in this phase. Read795 conditional items (3715 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
+SIGNAL: none; zero complete keys or substantive continuations. The weighted/unshuffled cut models leave188/31 joint systems with unproved existence; longer readable strings echo supplied openings.
+Unclear:09 has1064 underidentified maps;10 has2240;12 has965 higher-dimensional systems;13 has592. Eight historical TONTTU rank gaps remain open. No login/download/external post.
+Next: eight lore-keyword COMPLETE decks with inverse-pull actions; two crib symbols determine remaining parameters. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
 
 Previous daily summary (October12):
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
@@ -379,10 +379,54 @@ rather than position-weighted counts, determine deck coordinates. Expected:
 crib-derived constraints identify actions and substantive continuation text.
 Test: exact known-plaintext rowspace constraints and universal letters only;
 779 singles/40795 paired opportunities, missing entries explicit. Status:
-implementation selected,0 actual tests. [Upfront plan/ownership/allowlist](UNSHUFFLED_DECK_PLAN_20261013.md).
+COMPLETED UNCLEAR, no SIGNAL. [Upfront plan/ownership/allowlist](UNSHUFFLED_DECK_PLAN_20261013.md).
 This revisits the open hidden-additive-wheel family with different fixed
 alphabet/source/framing/action assumptions; its stopped optimizer and failed
 0/4 recovery gate stay stopped. No multiplier sweep, new-family or solver claim.
+
+13 actual: one run27.719 seconds; four new partial fixtures/PASS27 before
+launch.779 singles=216 card collisions+2 zero-cut certificates+561 UNKNOWN.
+40795 paired opportunities=19994 single preclusions+20801 executed systems:
+5098 zero cuts,15474 equal-letter cuts,198 card collisions and31 UNKNOWN.
+All592 surviving models have observed dimension>1; simultaneous feasibility
+is unproved.5328 trace receipts/607984 events include47923 universal letter
+identities,441831 unknown-card gaps,94565 unknown-entry gaps and23665 unknown
+actions, no forced-zero continuation edges. No missing entries were filled,
+complete action/deck keys or ordinary full-message credit.
+Root genuinely read all306 items/1482 characters in two complete batches.
+231 have supplied-source echo origins (3459 occurrences);75 other items
+are at most2 characters (1292 occurrences). No substantive continuation.
+[RESULT](../results/tier1_unshuffled_deck_cribs_20261013/RESULT.json),
+[manifest](../results/tier1_unshuffled_deck_cribs_20261013/MANIFEST.json),
+[reading receipt](../results/tier1_unshuffled_deck_cribs_20261013/PARENT_READING.json).
+Executed47756B sourceSHA2562aef22c4657f9e29c2a7dd59fb4d390c817d52751e9d0d92c39480b11f02ae54;
+manifestSHA256fecf00696b6bc6065472affabff3fe0fea43bab5a17c3777b5bd51e7479e9e10.
+Root verified16raw/7decoded pins and9ignored generated paths,0canonical
+reads/scientific reruns. The recipe has no old ignored audit prerequisites.
+Closure/UNKNOWN applies to current sources, inventories, actions and framing;
+this is not a wheel-family exclusion or reopening its fitted optimizer.
+
+Selected14: inverse-pull GAK with eight literal keyword-derived complete
+initial decks. Hypothesis: a lore keyword supplies the missing card book.
+Expected: a two-symbol-derived complete key fits openings and reads coherent
+continuations. Test: unique(v,rho) from each eligible word/inventory/crib,
+whole-group checks and complete-key decryption/re-encryption across allnine.
+Status: implementation selected,0actual tests. Missing/unsupported text is
+not repaired; zero-cut use is checked on actual plaintext, without excluding
+unused letters from the fixed inventory. [Exact rules/ownership/allowlist](KEYWORD_INVERSE_DECK_PLAN_20261013.md).
+Keyword construction and all parameters are explicit; no arbitrary card or
+action completion, new mechanism or fitted-solver recovery claim.
+
+| Screen14 cipher/literal-key pair | Expected and test | Status before actual |
+| --- | --- | --- |
+| Inverse-pull deck / LUMIKKI | Complete word-index deck; derive(v,rho) fromtwo symbols, check source openings and read continuations under the fixed plan. | SELECTED,779 eligible crib/inventory pairs,0 actual. |
+| Inverse-pull deck / KOLMISILMÄ | Same rule, intact accented keyword; EN inventories unsupported. | SELECTED,487 eligible pairs,0 actual. |
+| Inverse-pull deck / NOITA | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
+| Inverse-pull deck / SAMPO | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
+| Inverse-pull deck / KALEVALA | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
+| Inverse-pull deck / VÄINÄMÖINEN | Same rule, intact accented keyword; EN inventories unsupported. | SELECTED,487 eligible pairs,0 actual. |
+| Inverse-pull deck / ILMARINEN | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
+| Inverse-pull deck / LOUHI | Same complete-book/two-symbol rule, allfour inventories. | SELECTED,779 eligible pairs,0 actual. |
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

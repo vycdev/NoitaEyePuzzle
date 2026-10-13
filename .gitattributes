@@ -45,3 +45,6 @@ scripts/tier1_arbitrary_rotate_deck_cribs.py -text whitespace=blank-at-eol,space
 scripts/tier1_arbitrary_letter_cuts.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 results/tier1_arbitrary_letter_cuts_20261013/REPRODUCE.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 results/tier1_arbitrary_letter_cuts_20261013/IMPLEMENTATION_EPOCHS.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Keep the executed unshuffled-deck source byte-identical.
+scripts/tier1_unshuffled_deck_cribs.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/tier1_unshuffled_deck_cribs_20261013/REPRODUCE.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,0 +1,111 @@
+{
+  "actual_runs": 1,
+  "controls_passed_before_actual": 27,
+  "counts": {
+    "UNDERIDENTIFIED_CONTINUATION": 592,
+    "canonical_reads": 1,
+    "complete_action_keys": 0,
+    "complete_initial_decks": 0,
+    "completed_joint_pairs": 40795,
+    "continuation_models_checked": 592,
+    "distinct_reading_characters": 1482,
+    "executed_joint_constraint_systems": 20801,
+    "executed_supported_singles": 779,
+    "joint_precluded_by_single": 19994,
+    "models_not_continuation_checked": 0,
+    "ordinary_full_message_checks": 0,
+    "shared_member_compatibility_checks": 2337,
+    "symbolic_fragment_identity_checks": 47923,
+    "trace_events": 607984,
+    "trace_messages": 5328,
+    "unexamined_joint_pairs": 0,
+    "unique_models_compiled": 592,
+    "unique_nonempty_conditional_readings": 306
+  },
+  "created_UTC": "2026-10-13T18:43:55.169336+00:00",
+  "decoded_pins": {
+    "generated/MODELS.jsonl.gz": {
+      "rows": 592,
+      "uncompressed_bytes": 1093159,
+      "uncompressed_sha256": "8171c3c95d3f9df18ced61e38a8f0b1c43a743d4ca52ff7561fb3b3f46866660"
+    },
+    "generated/READINGS.json.gz": {
+      "uncompressed_bytes": 2218065,
+      "uncompressed_sha256": "9a9ca2ed18275b6918e8c65577e54520ebe4ab945e1e6c4ae76bb1c0431ee27d"
+    },
+    "generated/TRACES.jsonl.gz": {
+      "rows": 5328,
+      "uncompressed_bytes": 3344668,
+      "uncompressed_sha256": "d9420df3935111f9031e611eb6b0af5cfa12eeef48fe3755c31f8a8efdaa0f29"
+    },
+    "generated/TRIALS.jsonl.gz": {
+      "rows": 41574,
+      "uncompressed_bytes": 6251165,
+      "uncompressed_sha256": "c5926f781acf37bd8c9a770bd2798545906688d7bbc256f1f615b5d5aac81310"
+    }
+  },
+  "elapsed_seconds": 27.719,
+  "fresh_partial_fixtures": 4,
+  "is_SIGNAL": false,
+  "limits": [
+    "dimension>1 surviving inequalities do not prove existence",
+    "dimension1 compatibility is crib-only and partial",
+    "UNKNOWN_ACTION may be an unused letter; no guessed completion",
+    "symbolic replay is not ordinary complete-message reencryption",
+    "all nine public messages exposed; no blindness or message9 validation"
+  ],
+  "producer_displayed_readings": 0,
+  "producer_genuinely_read_readings": 0,
+  "regeneration": "python scripts/tier1_unshuffled_deck_cribs.py --primary PRIMARY --out results/FRESH --mode controls; then prepare; then actual --root-approved",
+  "schema": "unshuffled_deck_result_v1",
+  "source": {
+    "bytes": 47756,
+    "sha256": "2aef22c4657f9e29c2a7dd59fb4d390c817d52751e9d0d92c39480b11f02ae54"
+  },
+  "source_counts": {
+    "bygroup": {
+      "EN27": {
+        "G20": 70,
+        "G24": 56
+      },
+      "EN31": {
+        "G20": 86,
+        "G24": 80
+      },
+      "FI30": {
+        "G20": 115,
+        "G24": 100
+      },
+      "FI34": {
+        "G20": 137,
+        "G24": 135
+      }
+    },
+    "eligibility": {
+      "EN27": 126,
+      "EN31": 166,
+      "FI30": 215,
+      "FI34": 272
+    },
+    "origins": 760,
+    "supported_joint_pairs": 40795,
+    "supported_singles": 779,
+    "unsupported_singles": 469
+  },
+  "source_unchanged": true,
+  "status": "COMPLETED",
+  "statuses": {
+    "joint": {
+      "IMPOSSIBLE_FORCED_CARD_COLLISION": 198,
+      "IMPOSSIBLE_FORCED_EQUAL_CUTS": 15474,
+      "IMPOSSIBLE_FORCED_ZERO_CUT": 5098,
+      "PRECLUDED_BY_SINGLE_CERTIFICATE": 19994,
+      "UNCLEAR_HIGHER_DIMENSION": 31
+    },
+    "single": {
+      "IMPOSSIBLE_FORCED_CARD_COLLISION": 216,
+      "IMPOSSIBLE_FORCED_ZERO_CUT": 2,
+      "UNCLEAR_HIGHER_DIMENSION": 561
+    }
+  }
+}

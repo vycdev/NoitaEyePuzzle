@@ -1,6 +1,8 @@
 # Unshuffled additive-wheel crib baseline
 
-Status: selected Tier1 screen13; zero actual tests.
+Status: completed Tier1 screen13, UNCLEAR.31 paired systems have unproved
+existence; all306 conditional outputs were read, no substantive continuation.
+Original selected assumptions remain in the executed context snapshot.
 Hard deadline: October14,2026 at18:45:18 UTC. About one hour per screen;
 one actual run capped at3600 seconds and the deadline.
 
