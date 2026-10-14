@@ -2,7 +2,7 @@ Date: 2026-10-14 - capped small-alphabet deck search; deadline today18:45:18UTC.
 Today: completed17 and reconciled15/16 (actualsOct13); phase17 actual batches. Prior795 conditional items/3715 characters read; new complete-key tests give0reading items.
 SIGNAL: none; keyword inverse decks, opaque-header initialization and character-code actions yield0surviving crib keys or substantive text.
 Unclear:09/10 have1064/2240 underidentified maps;12/13 leave188/31 joint systems of unproved existence; eight historical TONTTU rank gaps remain. No private input/login/download/post.
-Next: source-only preflight of the historical public key dictionary under the unchanged17 rule; any extension remains capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
+Next: selected18 public dictionary extension under unchanged17 rule; capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
 
 Previous daily summary (October13):
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
@@ -576,6 +576,22 @@ access or science reruns. Empty key/output/readings arrays verified;0reading
 credit. The inherited prose seed range typo was corrected in a [separate note](../results/tier1_seeded_inverse_deck_20261014/REPRODUCE_CORRECTION.md);
 original REPRO/source/RESULT preserved; actual fixtures1700..1703 unchanged.
 Exact book/seed/action/source/frame leaf only; no native-RNG/Eye identity claim.
+
+Selected18: PUBLIC historical game/lore dictionary extension, SAME17 recipe,
+operator/alphabets/header frame; initializer key coverage only. Hypothesis:
+another literal supplies the book. Expected: a whole body crib fits and coherent
+uncribbed FI/EN follows. Test:1168 new source-ID ordered books,936736 eligible
+pairs/179872unsupported/1116608nominal; stream compact trials, checkeverymember
+and allnine surviving complete decoders. **SELECTED**,0actual. Eight tested
+books excluded with0new credit; source-only1176 seedbytes/CRC/PM/cyclic-book
+classes are distinct. All1201 alias metadata forms match the exact byte rule.
+[Exact owner/inputs/assumptions](SEEDED_DICTIONARY_DECK_PLAN_20261014.md).
+Source packet765762B/SHA40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835;
+Origin referencecounts are307spellIDs,389materials,144biomes,728
+tablet-word refs,12wholequote refs and8starters; overlapping, not candidatecounts.
+Each literal/sourceID gets a compact row plus shared keyed assumptions registry.
+No native-RNG/novel-family claim, hash/seed/spelling menu, hidden completion or
+unknown-key solver. Four NEW known fixtures required before sole actual.
 
 October13 prospective move-to-front preflight: NOT SELECTED, zero new trials.
 Hypothesis: same eight complete keyword books, arbitraryrho, j=p+v, emit selected

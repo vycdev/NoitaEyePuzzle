@@ -63,8 +63,9 @@ English. Actuals0.438/0.828s onOct13, each once. Source/receipts/zero-reading
 checks verified. Completed17: one BZIP2/lowerUTF8/Park-Miller removal book with unchanged
 inverse action/opaque header carry; all6416 complete candidates contradict
 in sole0.625s actual,0outputs. Four known fixtures PASS36, no blind gate credit.
-A source-only public-key dictionary extension preflight has no actual run;
-seed/RNG identity remains unverified. Exact scopes stay in the ledger.
+Selected18 extends the same rule to1168 additional public dictionary keys,
+with8alreadytested excluded/0newcredit. No actual18 run yet; seed/RNG identity
+remains unverified. Exact scope/owner is SEEDED_DICTIONARY_DECK_PLAN_20261014.md. Exact scopes stay in the ledger.
 No arbitrary completion, new83-plaintext inventory or stopped optimizer.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.
