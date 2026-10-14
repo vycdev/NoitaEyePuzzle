@@ -1,0 +1,87 @@
+{
+  "actual_runs": 1,
+  "assumptions": {
+    "J": "J0=0; nonzero inverse in F83; all positions/cards ordinary",
+    "TEXT_reuse_source14": {
+      "bytes": 35360,
+      "path": "scripts/tier1_keyword_inverse_deck.py",
+      "sha256": "7ab60fe52afdeb423e64e981b1b17b8593c75cb697b15f514aaf23e3efeddba5"
+    },
+    "action": "j=g(character)+v; emit D[j]; rotateleft j; pullJ; newD[i]=D[j+J(i)]",
+    "budget_seconds": 3600,
+    "deadline_UTC": "2026-10-14T18:45:18+00:00",
+    "deck": "D0(i)=B[(i+rho)mod83]; B=stableunique ord(keywordcharacter)%83 then unused labels0..82; key membership independent of plaintext",
+    "encoding": "g(ch)=ord(ch)%83; exact EN27/FI30/EN31/FI34 dictionaries; Latin1 values, not UTF8 bytes",
+    "frame": "c0 metadata; commonreset beforec1/event0; header15 carries into body",
+    "invalid": "missing exact residue->character dictionary entry or later zero-cut repeat stops BEFORE update; no chr/modN repair",
+    "key_derivation": "b1=B^-1(c1),b2=B^-1(c2);v=J(b2-b1)-g(crib1);rho=b1-g(crib0)-v",
+    "overlap": "historical inverse mechanism, codepoint mapping differs dense14; old14 read as TEXT only, no execution/import",
+    "slope": "fixed1, no scale gauge or multiplier menu",
+    "zero": "firstcut0 allowed; unused zero-cut letter allowed; later use0 repeats previous card"
+  },
+  "blind_fitted_recovery_gate_credit": 0,
+  "controls_passed_before_actual": 34,
+  "counts": {
+    "canonical_physical_reads": 1,
+    "complete_candidate_key_derivations": 6232,
+    "complete_key_alias_rows": 0,
+    "complete_keys_not_read_out": 0,
+    "distinct_reading_characters": 0,
+    "eligible_pairs_executed": 6232,
+    "nominal_pairs_recorded": 9984,
+    "pairs_not_examined": 0,
+    "shared_member_crib_decodes": 18696,
+    "unique_complete_crib_keys": 0,
+    "unique_nonempty_reading_items": 0,
+    "v_sweep_executions": 0
+  },
+  "created_UTC": "2026-10-13T19:59:01.814496+00:00",
+  "decoded_pins": {
+    "generated/KEYS.json.gz": {
+      "uncompressed_bytes": 17,
+      "uncompressed_sha256": "32666cf8af5c2667c999d9e815420c621c267460f8e357362faabe3e8a200a82"
+    },
+    "generated/OUTPUTS.json.gz": {
+      "uncompressed_bytes": 20,
+      "uncompressed_sha256": "7a7730befbdc0417bb62c1f79536c08ebe49d8f3a2ee313d0111a0f81d01914b"
+    },
+    "generated/READINGS.json.gz": {
+      "uncompressed_bytes": 21,
+      "uncompressed_sha256": "fcf1dd6ca470419c973ca888586918c9e44e8b7e60f8c11d54ee6478822d1047"
+    },
+    "generated/TRIALS.jsonl.gz": {
+      "rows": 9984,
+      "uncompressed_bytes": 4027415,
+      "uncompressed_sha256": "3321a7633c7f03be516f95a5f2f20a00df91afeb006a692fe128e10f6578fdfb"
+    }
+  },
+  "elapsed_seconds": 0.828,
+  "fresh_complete_key_fixtures": 4,
+  "is_SIGNAL": false,
+  "limits": [
+    "fixed eight literal initial books and fixed slope1 only; no all-GAK exclusion",
+    "no universal no-repeat assertion when zero-cut letter exists",
+    "imposed/shared opening compatibility is not verified plaintext",
+    "all nine messages public/exposed, no fresh holdout or blind claim"
+  ],
+  "producer_displayed_readings": 0,
+  "producer_genuinely_read_readings": 0,
+  "regeneration": "See REPRODUCE.md: three exact fresh-directory controls/prepare/actual commands; no historical artifact dependency.",
+  "schema": "codepoint_inverse_deck_result_v1",
+  "source": {
+    "bytes": 38147,
+    "sha256": "b798357d0b7ad957ffb0a957cc2140f1694b3549f5b84ceeacc89fcc497b2486"
+  },
+  "source_counts": {
+    "eligible_complete_key_pairs": 6232,
+    "nominal_word_inventory_crib_pairs": 9984,
+    "unsupported_crib_pairs": 3752,
+    "unsupported_word_pairs": 0
+  },
+  "source_unchanged_after_controls": true,
+  "status": "COMPLETED",
+  "statuses": {
+    "CRIB_CONTRADICTION": 6232,
+    "UNSUPPORTED_CRIB": 3752
+  }
+}

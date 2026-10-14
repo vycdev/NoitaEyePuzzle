@@ -1,8 +1,15 @@
+Date: 2026-10-14 - capped small-alphabet deck search; deadline today18:45:18UTC.
+Today: reconciled completed15/16 (actualsOct13); phase16 actual batches. Prior795 conditional items/3715 characters read; new complete-key tests give0reading items.
+SIGNAL: none; keyword inverse decks, opaque-header initialization and character-code actions yield0surviving crib keys or substantive text.
+Unclear:09/10 have1064/2240 underidentified maps;12/13 leave188/31 joint systems of unproved existence; eight historical TONTTU rank gaps remain. No private input/login/download/post.
+Next: one source-motivated seed/removal book preflight; any actual screen remains capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
+
+Previous daily summary (October13):
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
 Today: completed09..14; 14 actual batches in this phase, including eight literal-key pairs in14. Read795 conditional items (3715 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
 SIGNAL: none; zero surviving complete crib keys or substantive continuations. The weighted/unshuffled cut models leave188/31 joint systems with unproved existence; longer readable strings echo supplied openings.
 Unclear:09 has1064 underidentified maps;10 has2240;12 has965 higher-dimensional systems;13 has592. Eight historical TONTTU rank gaps remain open. No login/download/external post.
-Next: opaque header initialization with the same complete keyword decks; first body crib symbol derives the offset. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
+Next: opaque header initialization with complete keyword decks, then one fixed character-code action rule; crib symbols derive all remaining parameters. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
 
 Previous daily summary (October12):
 Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record retained.
@@ -450,10 +457,96 @@ carries state. Expected: a9/5-symbol body crib derives globalv, fits all group
 members, then yields substantive uncribbed text. Test: derive each body deck
 from keyword+observed headers, derivev from first body crib character, check
 full clipped source catalog/allnine bodies and exact text re-encryption.
-Status: SELECTED;0actual. Header replay is predetermined, not text evidence;
+Status: COMPLETED NOTHING;5716 eligible candidates all contradict in sole0.438s actual. Header replay is predetermined, not text evidence;
 rho is unrecovered/irrelevant afterc1. New clipped catalog recomputes eligibility,
 retains source provenance; old bytes stay intact. [Upfront rules/ownership/inputs](HEADER_BOOTSTRAP_DECK_PLAN_20261013.md).
 No new operator/word search, arbitrary completion or stopped solver reopening.
+
+Screen15 source-only preparation:239 unique body-start prefixes (134G24,
+105G20),73 aliases; all312 source rows/760 origins retained. Eligibility is
+171/222/179/230;7648 nominal=956 unsupportedword+976 unsupportedcrib+5716
+complete-effective-key pairs. Zero canonical access at this milestone.
+
+| Screen15 cipher/literal-key pair | Expected and test | Result |
+| --- | --- | --- |
+| Opaque-header inverse deck / LUMIKKI | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;802 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / KOLMISILMÄ | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;452 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / NOITA | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;802 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / SAMPO | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;802 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / KALEVALA | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;802 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / VÄINÄMÖINEN | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;452 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / ILMARINEN | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;802 eligible pairs all contradict,0 surviving keys. |
+| Opaque-header inverse deck / LOUHI | Complete body state from headers; first body crib character derivesv; check9/5 prefix and read allnine. | NOTHING;802 eligible pairs all contradict,0 surviving keys. |
+
+Selected16 preparation: exact codepoint residues rather than dense ranks on
+small alphabets, same inverse-pull operator and eight keyword books; header15
+as plaintext. Hypothesis: literal character codes supply card/action labels.
+Expected: two-symbol-derived complete key fits cribs and coherent uncribbed text.
+Test: derive(v,rho), full source/group checks and allnine ordinary continuation
+reads/re-encryption. **COMPLETED NOTHING**,sole0.828s actual;9984 nominal=6232 contradictions+
+3752 unsupportedcrib,0unsupportedword. Finnish key characters remain intact
+under English plaintext. [Exact rules/ownership/input allowlist](CODEPOINT_INVERSE_DECK_PLAN_20261013.md).
+All four inventories remain27/30/31/34 characters, no P83 resurrection or
+arbitrary mapping fit.15 yielded no SIGNAL before16 was launched.
+
+| Screen16 cipher/literal-key pair | Expected and test | Result |
+| --- | --- | --- |
+| Codepoint inverse deck / LUMIKKI | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / KOLMISILMÄ | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / NOITA | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / SAMPO | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / KALEVALA | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / VÄINÄMÖINEN | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / ILMARINEN | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+| Codepoint inverse deck / LOUHI | Exact codepoint book/actions; two crib characters derive complete parameters, then allnine reads. | NOTHING;779 eligible pairs all contradict,0 surviving keys. |
+
+Completed15 evidence: [RESULT](../results/tier1_header_bootstrap_deck_20261013/RESULT.json),
+[manifest](../results/tier1_header_bootstrap_deck_20261013/MANIFEST.json),
+[root import](../results/tier1_header_bootstrap_deck_20261013/IMPORT_RECEIPT.json),
+[reading](../results/tier1_header_bootstrap_deck_20261013/PARENT_READING.json).
+7648 saved rows=5716 body-crib contradictions+976 unsupportedcrib+956
+unsupportedword;17148 shared-member checks. Header replay252checks/3780events
+supplies0text/key evidence;0rho recovery/aliases. All key/output/readings arrays
+are empty. PASS32/four NEW effective-key fixtures; samefour rechecked after
+path-only packaging correction, not eight fresh fixtures. Catalog635525B/SHA
+e2b6dee2f9d8a5b75d16012047422c2d8284084a3272f873fcff74f01371dee5
+moved intact undergenerated; scientific function ASTs unchanged. [Epoch note](../results/tier1_header_bootstrap_deck_20261013/PACKAGING_NOTE.json).
+Finalsource43309B/SHAbf660f409e6f1de2a647dca1cbd901c4eb6f583d00025affd67ede38affed6b3;
+manifestSHA28a86f4619e8a2500f096ad1baf727872cdba9f3c84ca32b863abdd19e33be5e.
+Root verified29raw/11decodedpins and21ignored generatedpaths;0scientific reruns.
+
+Completed16 evidence: [RESULT](../results/tier1_codepoint_inverse_deck_20261013/RESULT.json),
+[manifest](../results/tier1_codepoint_inverse_deck_20261013/MANIFEST.json),
+[root import](../results/tier1_codepoint_inverse_deck_20261013/IMPORT_RECEIPT.json),
+[reading](../results/tier1_codepoint_inverse_deck_20261013/PARENT_READING.json).
+All6232 complete codepoint candidates contradict;3752 unsupportedcrib gives
+9984 saved rows,0unsupportedword.18696 member checks; first failures after
+analytically fitted firsttwo events. Every literal has779 contradictions+
+469 unsupportedcrib. PASS34/four NEW known complete fixtures, no blind gate
+credit. Source38147B/SHAb798357d0b7ad957ffb0a957cc2140f1694b3549f5b84ceeacc89fcc497b2486;
+manifestSHA79caa5896d23bb1a17857a570ca7cd708d8ea0f95fc452a07c78fe4f681f22c6.
+Root verified14raw/7decodedpins/8ignored paths and emptyoutputs;0readingcredit.
+Each screen read canonical input physicallyonce; no retries/caps/v sweeps.
+Only exact declared alphabets/books/action/source/framing tuples are closed.
+
+October14 continuation15:37UTC: previous turn PROGRESS (completed/imported15
+and16); all current primary source/result/raw/decoded pins and saved status
+counts reverified without rerunning science. Prior read-only17 handle is now
+missing and left no scientific result. New read-only seeded_deck_preflight
+owns no files, uses only exact named current notes/map and the three source
+TEXT files listed in its task. No scientific run is being restarted.
+
+October13 prospective move-to-front preflight: NOT SELECTED, zero new trials.
+Hypothesis: same eight complete keyword books, arbitraryrho, j=p+v, emit selected
+card/remove/prepend; opaque headers carry tobodyc16. Expected: a body crib fits
+and uncribbed text reads. Test disposition: reuse the existing endpoint support
+certificate, not rerun literal keys. A repeated card forces rank equal to the
+number of distinct intervening cards, independent of the body-start deck or
+header history. The recorded56 distinct body16 ranks exceed every fixed palette
+27/30/31/34. **NOTHING for this scope**,56>34;0new canonical access or code.
+Move-to-back reflection j->82-j preserves this count. Historical P83 literal
+failures alone do not transfer; the [key-independent capacity correction](../results/tier1_keyword_deck_20261010/INTERPRETATION.md)
+does. Other insertion/shuffle operators remain open. No new exclusion claim.
 
 October12 user refocus, effective18:45:18UTC:83 is deck size, not plaintext
 inventory. New models use English26+SPACE/Finnish29+SPACE, optional declared

@@ -1,0 +1,107 @@
+{
+  "UTC_finished": "2026-10-13T19:58:20.619643+00:00",
+  "actual_runs": 1,
+  "blind_fitted_recovery_gate_credit": 0,
+  "controls_passed_before_actual": 32,
+  "counts": {
+    "canonical_physical_reads": 1,
+    "contradicted_pairs": 5716,
+    "distinct_reading_characters": 0,
+    "eligible_complete_key_pairs": 5716,
+    "known_constraints_after_derivation": 34932,
+    "nominal_pairs": 7648,
+    "opaque_header_events": 3780,
+    "opaque_header_replay_checks": 252,
+    "ordinary_full_message_plaintext_checks": 0,
+    "ordinary_header_plaintext_checks": 0,
+    "output_bodies": 0,
+    "reading_items": 0,
+    "rho_alias_trials": 0,
+    "rho_recovered": 0,
+    "shared_body_member_checks": 17148,
+    "unique_complete_effective_keys": 0,
+    "unsupported_body_crib_pairs": 976,
+    "unsupported_word_pairs": 956
+  },
+  "decoded_pins": {
+    "generated/HEADER_STATES.json.gz": {
+      "uncompressed_bytes": 283349,
+      "uncompressed_sha256": "87193737db20b9bd77a73d57df677923a0eaf7e4f2f9f8584f17bd255e54c3fd"
+    },
+    "generated/KEYS.json.gz": {
+      "uncompressed_bytes": 3,
+      "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "generated/OUTPUTS.json.gz": {
+      "uncompressed_bytes": 3,
+      "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "generated/READINGS.json.gz": {
+      "uncompressed_bytes": 21,
+      "uncompressed_sha256": "fcf1dd6ca470419c973ca888586918c9e44e8b7e60f8c11d54ee6478822d1047"
+    },
+    "generated/TRIALS.jsonl.gz": {
+      "rows": 7648,
+      "uncompressed_bytes": 4915388,
+      "uncompressed_sha256": "c85e1d6a6705c2ff0bfaa95abdc37a7bea46551e91b47fb4afe6da122279054d"
+    }
+  },
+  "elapsed_seconds": 0.438,
+  "fresh_complete_effective_key_fixtures": 4,
+  "is_SIGNAL": false,
+  "limits": [
+    "Header replay fits by construction; zero plaintext/key evidence.",
+    "Effective key(B,v) is complete; rho is erased and unrecovered.",
+    "Crib compatibility and reused shared starts are not independent plaintext confirmation.",
+    "Negatives cover only the declared literal-books/clipped-body-crib/inverse-action/header bootstrap tuple."
+  ],
+  "producer_displayed_readings": 0,
+  "producer_genuinely_read_readings": 0,
+  "schema": "header_bootstrap_deck_result_v1",
+  "settings": {
+    "J": "J0=0; nonzero inverses in F83; all cards/positions ordinary",
+    "action": "headerj=D^-1(c); bodyj=p+v; newD[i]=oldD[j+J(i)]",
+    "body": "c16 bodyevent0; exact carried headerstate; firstcribchar derivesv; no bodyreset",
+    "budget_seconds": 3600,
+    "credit": "opaque header replay by construction gives zero plaintext/key evidence; body checks separate",
+    "crib": "new dedup(group,source-start9/5 clip) catalog; original IDs/hashes/origins preserved",
+    "deadline_UTC": "2026-10-14T18:45:18+00:00",
+    "deck": "keyword completeB; initialrho erased by first opaque header output",
+    "header": "c0 metadata; c1..15 opaque actions; firstj0 permitted; laterj0 repeats previouscard",
+    "invalid": "outside fixed inventory/repeatedoutput stop BEFOREupdate; no rankrepair",
+    "key": "effective complete key(B,v); no recoveredrho/83rhoaliases/scalegauge",
+    "zero": "unused zero-cut bodyletter retained; any actual bodycut0 repeats preceding header/body output"
+  },
+  "source": {
+    "bytes": 43309,
+    "sha256": "bf660f409e6f1de2a647dca1cbd901c4eb6f583d00025affd67ede38affed6b3"
+  },
+  "source_counts": {
+    "by_group": {
+      "G20": 105,
+      "G24": 134
+    },
+    "clip_aliases": 73,
+    "derived_body_hypotheses": 239,
+    "eligibility": {
+      "EN27": 171,
+      "EN31": 179,
+      "FI30": 222,
+      "FI34": 230
+    },
+    "eligible_complete_effective_key_pairs": 5716,
+    "nominal_word_inventory_body_crib_pairs": 7648,
+    "original_hypotheses": 312,
+    "retained_origin_references": 760,
+    "retained_source_rows": 312,
+    "unsupported_body_crib_pairs": 976,
+    "unsupported_word_pairs": 956
+  },
+  "source_unchanged": true,
+  "status": "COMPLETED",
+  "statuses": {
+    "BODY_CRIB_CONTRADICTION": 5716,
+    "UNSUPPORTED_BODY_CRIB": 976,
+    "UNSUPPORTED_WORD": 956
+  }
+}

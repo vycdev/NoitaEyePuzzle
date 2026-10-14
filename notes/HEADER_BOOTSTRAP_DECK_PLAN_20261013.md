@@ -1,6 +1,6 @@
 # Keyword inverse decks with opaque header initialization
 
-Status: selected Tier1 screen15; no implementation or actual input run yet.
+Status: COMPLETED NOTHING; sole actual0.438s onOctober13. All5716 eligible complete effective(B,v) candidates contradict; zero keys/outputs/readings. Original selected rules below are the executed scope.
 Selected October13,2026 at19:29 UTC after a read-only algebra/overlap check.
 One screen of about one hour; actual cap3600 seconds. The hard phase deadline
 remains October14,2026 at18:45:18 UTC. No keyword/operator expansion or retry.
@@ -38,6 +38,12 @@ IDs/text hashes/origins, deduplicate by(group,clipped text), preserve aliases,
 and recompute exact inventory eligibility. Do not overwrite historical source
 bytes, reuse whole-header eligibility, pad or repair text. Preparation reports
 all counts before canonical access. Equal shared starts remain compatibility.
+Source-only preparation:239 unique clipped hypotheses (G24=134,G20=105),
+73 aliases, all312 original source rows/760 origin references preserved.
+EN27/FI30/EN31/FI34 eligible counts171/222/179/230. Eight-word menu7648
+nominal=956 unsupportedword+976 unsupportedclippedcrib+5716 eligible pairs.
+Canonical reads remain0 at this milestone; counts are not decryption evidence.
+
 
 Controls: four NEW known complete keyword/v body fixtures with9/5 prefix cribs,
 literal rotate/scatter versus independent inverse/conjugate oracle; all83rho

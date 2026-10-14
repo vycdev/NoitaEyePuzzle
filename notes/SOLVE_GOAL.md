@@ -33,7 +33,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October13 checkpoint:14 actual batches; no solution or substantive text.
+October14 checkpoint:16 actual batches; no solution or substantive text.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -53,12 +53,16 @@ All306 outputs were read: source echoes or at most two-character fragments.
 Complete keyword-deck screen14 derived5648 complete candidate(v,rho) keys;
 all contradict their full cribs, with0surviving keys/outputs. One actual0.578s
 followed PASS28/four new known fixtures. No complete-key recovery claim.
-Selected15 carries an opaque15-header initialization into body text atc16,
-using the same keyword books/inverse operator. Headers determine state after
-c1 independently of rho/v; first body crib symbol derives globalv. Header
-replay is not text evidence. The new9/5 clipped-source packet preserves old
-source bytes and recomputes eligibility. Exact plan/ownership/input allowlist:
-notes/HEADER_BOOTSTRAP_DECK_PLAN_20261013.md. No arbitrary completion or solver.
+Completed15 carried an opaque15-header initialization into body text atc16:
+all5716 eligible complete effective(word,v) candidates contradict,0keys/output.
+Header replay252checks supplies0plaintext/key evidence; rho not recovered.
+The new239 body9/5 cribs preserve312 original rows/760 origins. Completed16
+used exact Latin-1/Unicode codepoint residues on the same small memberships;
+all6232 eligible complete candidates contradict, including Finnish keys under
+English. Actuals0.438/0.828s onOct13, each once. Source/receipts/zero-reading
+checks verified. One current read-only seed/removal initializer preflight has
+no actual run yet; exact new source/book scope must be selected before testing.
+No arbitrary completion, new83-plaintext inventory or stopped optimizer.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.
 
