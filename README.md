@@ -20,7 +20,7 @@ states, actions and framing. Shared runs of 24/20 symbols start at c1 and
 include 15 header events; body overlaps are 9/5. The [combined source packet](results/grimm_small_cribs_20261012/RESULT.json)
 contains 312 opening hypotheses: Finnish titles, prose and Kalevala, sourced
 lore and labeled guesses. Four fixed small inventories give 779 eligible pairs.
-Sixteen run batches have produced **no complete crib key
+Seventeen run batches have produced **no complete crib key
 or substantive plaintext**. The common and letter-specific shuffle tests
 allow every initial card ordering, but no paired catalog opening fits their
 keys. All795 conditional reading items were read; recognizable names echo
@@ -36,8 +36,9 @@ derived5,648 candidate keys; all contradict their full opening cribs.
 [Opaque header initialization](notes/HEADER_BOOTSTRAP_DECK_PLAN_20261013.md)
 failed all5,716 body-crib candidates; the [character-code variant](notes/CODEPOINT_INVERSE_DECK_PLAN_20261013.md)
 failed all6,232 complete candidates. Neither produced text to read.
-Next: [one seeded removal-shuffle book test](notes/SEEDED_INVERSE_DECK_PLAN_20261014.md).
-The seed/RNG connection to the eyes is a hypothesis. Old fitted solvers remain stopped.
+The [seeded removal-shuffle book test](notes/SEEDED_INVERSE_DECK_PLAN_20261014.md)
+failed all6,416 body-crib candidates. A public-key dictionary extension is under
+source-only preflight; seed/RNG linkage remains hypothetical. Old fitted solvers remain stopped.
 Other actions, framing and opening guesses remain open.
 
 An imposed crib is compatibility; readable text beyond it supplies evidence.

@@ -1,6 +1,6 @@
 # CRC/removal-sampled books with inverse deck actions
 
-Status: selected Tier1 screen17; zero actual input tests.
+Status: COMPLETED NOTHING; sole actual0.625s onOctober14. All6416 eligible complete body-crib candidates contradict; zero keys/outputs/readings. Original selected rules below are the executed scope.
 Selected October14,2026 at15:43UTC after named-source/overlap preflight.
 One screen of about one hour; preparation/actual must finish before the hard
 phase deadline today18:45:18UTC. Actual cap3600s, never retry or expand menu.

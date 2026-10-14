@@ -1,0 +1,114 @@
+{
+  "UTC_finished": "2026-10-14T15:54:52.282162+00:00",
+  "actual_runs": 1,
+  "blind_fitted_recovery_gate_credit": 0,
+  "controls_passed_before_actual": 36,
+  "counts": {
+    "canonical_physical_reads": 1,
+    "contradicted_pairs": 6416,
+    "distinct_reading_characters": 0,
+    "eligible_complete_key_pairs": 6416,
+    "eligible_executed_key_pairs": 6416,
+    "known_constraints_after_derivation": 39136,
+    "nominal_pairs": 7648,
+    "opaque_header_events": 4320,
+    "opaque_header_replay_checks": 288,
+    "ordinary_full_message_plaintext_checks": 0,
+    "ordinary_header_plaintext_checks": 0,
+    "output_bodies": 0,
+    "reading_items": 0,
+    "rho_alias_trials": 0,
+    "rho_recovered": 0,
+    "shared_body_member_checks": 19248,
+    "unique_complete_effective_keys": 0,
+    "unsupported_body_crib_pairs": 1232
+  },
+  "decoded_pins": {
+    "generated/HEADER_STATES.json.gz": {
+      "uncompressed_bytes": 323875,
+      "uncompressed_sha256": "252b633c99d3c766bb89a3af803a82c76e8b79c0fce4de3086f3f4596329e92f"
+    },
+    "generated/KEYS.json.gz": {
+      "uncompressed_bytes": 3,
+      "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "generated/OUTPUTS.json.gz": {
+      "uncompressed_bytes": 3,
+      "uncompressed_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "generated/READINGS.json.gz": {
+      "uncompressed_bytes": 21,
+      "uncompressed_sha256": "fcf1dd6ca470419c973ca888586918c9e44e8b7e60f8c11d54ee6478822d1047"
+    },
+    "generated/TRIALS.jsonl.gz": {
+      "rows": 7648,
+      "uncompressed_bytes": 5405217,
+      "uncompressed_sha256": "09ef79f0d03a563dd139cfe71509babbbb2d504582a89f0b48793fad010f04ab"
+    }
+  },
+  "elapsed_seconds": 0.625,
+  "fresh_complete_effective_key_fixtures": 4,
+  "is_SIGNAL": false,
+  "limits": [
+    "Header replay fits by construction; zero plaintext/key evidence.",
+    "Effective key(B,v) is complete; rho is erased and unrecovered.",
+    "Crib compatibility and reused shared starts are not independent plaintext confirmation.",
+    "Negatives cover only the declared eight one-recipe CRC/removal books/clipped-body-crib/inverse-action/header bootstrap tuple."
+  ],
+  "producer_displayed_readings": 0,
+  "producer_genuinely_read_readings": 0,
+  "schema": "seeded_inverse_deck_result_v1",
+  "settings": {
+    "J": "J0=0; nonzero inverses in F83; all cards/positions ordinary",
+    "action": "headerj=D^-1(c); bodyj=p+v; newD[i]=oldD[j+J(i)]",
+    "alias": "cyclic rotations exact; compare all8 books with each other and source15 literal-index books; no scale/reflection gauge",
+    "body": "c16 bodyevent0; exact carried headerstate; firstcribchar derivesv; no bodyreset",
+    "budget_seconds": 3600,
+    "credit": "opaque header replay by construction gives zero plaintext/key evidence; body checks separate",
+    "crib": "new dedup(group,source-start9/5 clip) catalog; original IDs/hashes/origins preserved",
+    "deadline_UTC": "2026-10-14T18:45:18+00:00",
+    "deck": "one BZIP2/lowerUTF8/PM removal completeB; initialrho erased by first opaque header output",
+    "header": "c0 metadata; c1..15 opaque actions; firstj0 permitted; laterj0 repeats previouscard",
+    "invalid": "outside fixed inventory/repeatedoutput stop BEFOREupdate; no rankrepair",
+    "key": "effective complete key(B,v); no recoveredrho/83rhoaliases/scalegauge",
+    "sampler": "advance16807*state%2147483647; j=-int(float(size)*(float(state)*-4.656612875e-10)); ascending0..82 remove/append,83draws inclsize1",
+    "seed": "NFC(word).lower().encode(utf8); CRC32/BZIP2 nonreflected poly04C11DB7 init/xorFFFFFFFF; 1+unsignedCRC%2147483646",
+    "word_membership": "seed words independent of plaintext inventory; no word unsupported cases",
+    "zero": "unused zero-cut bodyletter retained; any actual bodycut0 repeats preceding header/body output"
+  },
+  "source": {
+    "bytes": 51624,
+    "sha256": "9b16b9f37c5ddd7831624eb5fb6672558cf5d12c7a81e1cd1be48b3dcc309f6b"
+  },
+  "source_counts": {
+    "by_group": {
+      "G20": 105,
+      "G24": 134
+    },
+    "clip_aliases": 73,
+    "derived_body_hypotheses": 239,
+    "eligibility": {
+      "EN27": 171,
+      "EN31": 179,
+      "FI30": 222,
+      "FI34": 230
+    },
+    "eligible_complete_effective_key_pairs": 6416,
+    "eligible_new_unique_book_pairs": 6416,
+    "eligible_rotation_alias_skipped_pairs": 0,
+    "intra_menu_rotation_alias_inventory_words": 0,
+    "nominal_word_inventory_body_crib_pairs": 7648,
+    "original_hypotheses": 312,
+    "retained_origin_references": 760,
+    "retained_source_rows": 312,
+    "screen15_rotation_alias_inventory_words": 0,
+    "unsupported_body_crib_pairs": 1232,
+    "unsupported_word_pairs": 0
+  },
+  "source_unchanged": true,
+  "status": "COMPLETED",
+  "statuses": {
+    "BODY_CRIB_CONTRADICTION": 6416,
+    "UNSUPPORTED_BODY_CRIB": 1232
+  }
+}

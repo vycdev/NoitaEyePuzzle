@@ -33,7 +33,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October14 checkpoint:16 actual batches; no solution or substantive text.
+October14 checkpoint:17 actual batches; no solution or substantive text.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -60,9 +60,11 @@ The new239 body9/5 cribs preserve312 original rows/760 origins. Completed16
 used exact Latin-1/Unicode codepoint residues on the same small memberships;
 all6232 eligible complete candidates contradict, including Finnish keys under
 English. Actuals0.438/0.828s onOct13, each once. Source/receipts/zero-reading
-checks verified. Source-only preflight selected17: one BZIP2/lowerUTF8/Park-Miller removal
-book with unchanged inverse action/opaque header carry; exact scope/ownership
-is in notes/SEEDED_INVERSE_DECK_PLAN_20261014.md. Zero actual17 tests.
+checks verified. Completed17: one BZIP2/lowerUTF8/Park-Miller removal book with unchanged
+inverse action/opaque header carry; all6416 complete candidates contradict
+in sole0.625s actual,0outputs. Four known fixtures PASS36, no blind gate credit.
+A source-only public-key dictionary extension preflight has no actual run;
+seed/RNG identity remains unverified. Exact scopes stay in the ledger.
 No arbitrary completion, new83-plaintext inventory or stopped optimizer.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.

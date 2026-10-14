@@ -6,7 +6,7 @@ without credible readable text, finalize this summary, commit/push and pause
 until new user direction. This checkpoint does not extend or stop the window.
 
 No complete crib key or substantive Finnish/English continuation has been recovered.
-The phase has completed16 actual batches. All795
+The phase has completed17 actual batches. All795
 conditional reading items were read (deduplicated within each packet); their
 3715 characters contain supplied-opening echoes or short fragments. The
 rotation screen has no valid candidate fragments to read.
@@ -28,6 +28,7 @@ model, not proof of how the developers encoded the messages. The retired
 | Eight literal keyword-derived complete decks, inverse-pull, headers as text | All5648 eligible two-symbol-derived complete candidate keys contradict their full cribs. Zero surviving keys, aliases or outputs. Fixed keywords/action/inventories/source/framing only. |
 | Same keyword books, inverse-pull; opaque15-header initialization carried into body | All5716 complete effective-key/body-crib pairs contradict. Headers replay by construction, with zero text/key evidence.239 clipped9/5 cribs, no rho recovery. |
 | Codepoint rather than dense letter/card ranks, inverse-pull; headers as text | All6232 complete candidate keys contradict. Finnish keywords valid under English plaintext; exact27/30/31/34-character residue dictionaries, no invalid-rank repair. |
+| One lower-UTF8/BZIP2/Park-Miller/removal book per lore word, inverse-pull, opaque header carry | All6416 complete body-crib candidates contradict.0rotation aliases with prior books. Seed fold/RNG/Eye linkage is a guessed adaptation, not authenticated game cryptography. |
 
 The source packet contains312 distinct group/opening hypotheses, including
 Finnish titles, prose, Kalevala, lore and labeled guesses. Four fixed inventories
@@ -46,8 +47,9 @@ Unused actions and free coordinates stay unresolved; conditional symbolic
 identities are distinct from ordinary full-message re-encryption. The later
 complete keyword/action tests all contradicted their source openings; they
 supply no partial-decoder completion or blanket inverse/GAK exclusion.
-One source-motivated seed/removal initializer was selected after preflight,
-not yet an executed screen; its RNG/seed connection remains hypothetical. No stopped optimizer is being reopened.
+The source-motivated seed/removal initializer also contradicted all6416
+complete candidates. A source-only public key dictionary preflight is pending;
+the RNG/seed connection remains hypothetical. No stopped optimizer is being reopened.
 
 Each completed screen has its script, exact model/settings, synthetic controls,
 source/input pins, regeneration commands and compact receipts linked in IDEAS.
