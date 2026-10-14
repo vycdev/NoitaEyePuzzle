@@ -33,7 +33,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October14 checkpoint:17 actual batches; no solution or substantive text.
+October14 checkpoint:18 actual batches; no solution or substantive text.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -63,9 +63,13 @@ English. Actuals0.438/0.828s onOct13, each once. Source/receipts/zero-reading
 checks verified. Completed17: one BZIP2/lowerUTF8/Park-Miller removal book with unchanged
 inverse action/opaque header carry; all6416 complete candidates contradict
 in sole0.625s actual,0outputs. Four known fixtures PASS36, no blind gate credit.
-Selected18 extends the same rule to1168 additional public dictionary keys,
-with8alreadytested excluded/0newcredit. No actual18 run yet; seed/RNG identity
-remains unverified. Exact scope/owner is SEEDED_DICTIONARY_DECK_PLAN_20261014.md. Exact scopes stay in the ledger.
+Completed18 extends the same rule to1168 additional public dictionary keys;
+all936736 eligible candidates contradict in sole60.032s. Eight alreadytested
+books excluded/0newcredit; no text/keys. Seed/RNG identity remains unverified.
+Selected19 uses one Unicode-sorted dense small-order rule;310constant-offset
+and492changed source/inventory pairs. Proven prior negative numeric traces
+transfer with0newactual credit; only unresolved tuples may need canonical
+access after controls/root approval. Exact scope: SORTED_SEEDED_DECK_PLAN_20261014.md. Exact scopes stay in the ledger.
 No arbitrary completion, new83-plaintext inventory or stopped optimizer.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.

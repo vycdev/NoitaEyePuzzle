@@ -1,8 +1,8 @@
 Date: 2026-10-14 - capped small-alphabet deck search; deadline today18:45:18UTC.
-Today: completed17 and reconciled15/16 (actualsOct13); phase17 actual batches. Prior795 conditional items/3715 characters read; new complete-key tests give0reading items.
+Today: completed17/18 and reconciled15/16 (actualsOct13); phase18 actual batches. Prior795 conditional items/3715 characters read; new complete-key tests give0reading items.
 SIGNAL: none; keyword inverse decks, opaque-header initialization and character-code actions yield0surviving crib keys or substantive text.
 Unclear:09/10 have1064/2240 underidentified maps;12/13 leave188/31 joint systems of unproved existence; eight historical TONTTU rank gaps remain. No private input/login/download/post.
-Next: selected18 public dictionary extension under unchanged17 rule; capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
+Next: selected19 one natural small-order rule; reuse proved negatives and test only unresolved tuples, capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
 
 Previous daily summary (October13):
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
@@ -582,7 +582,7 @@ operator/alphabets/header frame; initializer key coverage only. Hypothesis:
 another literal supplies the book. Expected: a whole body crib fits and coherent
 uncribbed FI/EN follows. Test:1168 new source-ID ordered books,936736 eligible
 pairs/179872unsupported/1116608nominal; stream compact trials, checkeverymember
-and allnine surviving complete decoders. **SELECTED**,0actual. Eight tested
+and allnine surviving complete decoders. **COMPLETED NOTHING**,sole60.032s actual. Eight tested
 books excluded with0new credit; source-only1176 seedbytes/CRC/PM/cyclic-book
 classes are distinct. All1201 alias metadata forms match the exact byte rule.
 [Exact owner/inputs/assumptions](SEEDED_DICTIONARY_DECK_PLAN_20261014.md).
@@ -592,6 +592,41 @@ tablet-word refs,12wholequote refs and8starters; overlapping, not candidatecount
 Each literal/sourceID gets a compact row plus shared keyed assumptions registry.
 No native-RNG/novel-family claim, hash/seed/spelling menu, hidden completion or
 unknown-key solver. Four NEW known fixtures required before sole actual.
+
+Completed18: [RESULT](../results/tier1_seeded_dictionary_deck_20261014/RESULT.json),
+[1168 literal rows](../results/tier1_seeded_dictionary_deck_20261014/KEY_TRIAL_ROWS.json),
+[manifest](../results/tier1_seeded_dictionary_deck_20261014/MANIFEST.json),
+[root import](../results/tier1_seeded_dictionary_deck_20261014/IMPORT_RECEIPT.json),
+[reading](../results/tier1_seeded_dictionary_deck_20261014/PARENT_READING.json).
+All936736 eligible complete candidates contradict;179872unsupported gives
+1116608 streamed rows, all1168 new books completed.2810208member checks;
+10512opaqueheader replays/157680events give0text/key evidence. Prior8 books
+excluded/0newcredit. Every literal has802contradictions/154unsupported. Four
+NEW known expanded-source fixtures PASS37; no blind recoverygate credit.
+Source52163B/SHA24e52b13e83c0b9f5b5dc792459e1e702e0b640e12a2ea3473c4b7793b24b1f6;
+manifestSHA0dc2f8c29fba0309a8be4593f099daf9d0dfeb9edd225c6333433e1a5528a052.
+Root streamed allrows, verified exact key/inventory/crib Cartesian order and
+all1168 literal status counts,26raw/10decodedpins/14ignoredpaths. EmptyKEYS/
+OUTPUTS/READINGS streams verified;0reading credit. No source/RESULT/REPRO edits,
+science rerun or additional canonical read. Trialgz10403865B/decoded422927734B
+staysignored; compact table427084B. [Saved-receipt finalization](../results/tier1_seeded_dictionary_deck_20261014/FINALIZATION.json)
+records zero fields omitted by the mainCounter. Exact initializer-key coverage,
+not a new cipher family or exclusion of other plaintext/action/frame rules.
+
+Selected19: same1176 seeded books/inverse operator/opaque header, ONE natural
+small-order rule: Unicode codepoint sort then dense rank. Hypothesis: code
+iterated sorted character keys. Expected: complete key and substantive uncribbed
+FI/EN. Test: neworder IDs/old memberships, exact old-negative trace conversion,
+only unresolved tuples enter new actual/continuation reads. **SELECTED**,0new
+canonical reads. Source-only802eligible pairs=310constantdelta+492changed;
+1176books gives1124256nominal,181104unsupported,364560constant transfers,
+578592potential changed checks before further proven receipt transfers.
+[Exact rule/negative-proof/owner/inputs](SORTED_SEEDED_DECK_PLAN_20261014.md).
+Original ALPHABETS/P83/source bytes remain untouched. No source or output repair,
+locale/codepoint-mod mapping, developer-authentication or novel-family claim.
+Prior17/18 all eligible C rows verified; no survivor to wrongly transfer.
+Fresh sorted fixtures must test old-invalid/new-valid text and that incomplete
+agreeing traces are not pruned. Transfers get0new actual-test credit.
 
 October13 prospective move-to-front preflight: NOT SELECTED, zero new trials.
 Hypothesis: same eight complete keyword books, arbitraryrho, j=p+v, emit selected

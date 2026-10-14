@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "a": "inventory ID",
+    "f": "frame code",
+    "fail": "all failed members: [name,first mismatch index,halt dict,identified rank prefix]",
+    "h": "BODY_CRIBS ID; source_rows preserve original sourceIDs",
+    "k": "public key/sourceID; KEY_REGISTRY and KEY_PACKET",
+    "s": "status code",
+    "v": "derived complete offset, null for unsupported"
+  },
+  "frame_codes": {
+    "0": "c0metadata,c1..15opaque,carrybodyc16"
+  },
+  "schema": "seeded_dictionary_trial_v1",
+  "status_codes": {
+    "C": "BODY_CRIB_CONTRADICTION",
+    "H": "COMPLETE_EFFECTIVE_CRIB_HIT",
+    "U": "UNSUPPORTED_BODY_CRIB"
+  }
+}

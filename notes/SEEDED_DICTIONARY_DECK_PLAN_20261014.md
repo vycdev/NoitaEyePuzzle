@@ -1,6 +1,6 @@
 # Public key dictionary extension of screen17
 
-Status: selected Tier1 screen18; zero actual input tests.
+Status: COMPLETED NOTHING; sole actual60.032s. All936736 eligible candidates contradict;0keys/outputs/readings. Original selected rules below are the executed scope.
 Selected October14,2026 at16:07UTC. About one hour total; actual cap3600s and
 hard phase deadline18:45:18UTC unchanged. No retries, rule/spelling/seed menu
 expansion or stopped solver work. This extends literal key coverage only.

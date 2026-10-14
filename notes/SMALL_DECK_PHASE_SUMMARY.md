@@ -6,7 +6,7 @@ without credible readable text, finalize this summary, commit/push and pause
 until new user direction. This checkpoint does not extend or stop the window.
 
 No complete crib key or substantive Finnish/English continuation has been recovered.
-The phase has completed17 actual batches. All795
+The phase has completed18 actual batches. All795
 conditional reading items were read (deduplicated within each packet); their
 3715 characters contain supplied-opening echoes or short fragments. The
 rotation screen has no valid candidate fragments to read.
@@ -29,6 +29,7 @@ model, not proof of how the developers encoded the messages. The retired
 | Same keyword books, inverse-pull; opaque15-header initialization carried into body | All5716 complete effective-key/body-crib pairs contradict. Headers replay by construction, with zero text/key evidence.239 clipped9/5 cribs, no rho recovery. |
 | Codepoint rather than dense letter/card ranks, inverse-pull; headers as text | All6232 complete candidate keys contradict. Finnish keywords valid under English plaintext; exact27/30/31/34-character residue dictionaries, no invalid-rank repair. |
 | One lower-UTF8/BZIP2/Park-Miller/removal book per lore word, inverse-pull, opaque header carry | All6416 complete body-crib candidates contradict.0rotation aliases with prior books. Seed fold/RNG/Eye linkage is a guessed adaptation, not authenticated game cryptography. |
+| Same seed/operator/header rule,1168 additional public game/lore literals | All936736 eligible candidates contradict in60.032s;0keys/text. Eight prior books excluded with0newcredit. Extends literal coverage only. |
 
 The source packet contains312 distinct group/opening hypotheses, including
 Finnish titles, prose, Kalevala, lore and labeled guesses. Four fixed inventories
@@ -48,8 +49,9 @@ identities are distinct from ordinary full-message re-encryption. The later
 complete keyword/action tests all contradicted their source openings; they
 supply no partial-decoder completion or blanket inverse/GAK exclusion.
 The source-motivated seed/removal initializer also contradicted all6416
-complete candidates. A source-only public key dictionary preflight is pending;
-the RNG/seed connection remains hypothetical. No stopped optimizer is being reopened.
+complete candidates. The dictionary extension also contradicted all936736 candidates; the
+RNG/seed connection remains hypothetical. A source-only natural character
+ordering preflight remains separate from any actual test. No stopped optimizer is being reopened.
 
 Each completed screen has its script, exact model/settings, synthetic controls,
 source/input pins, regeneration commands and compact receipts linked in IDEAS.
