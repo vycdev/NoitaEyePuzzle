@@ -1,4 +1,13 @@
-# Active goal - October 12, 2026 small-alphabet deck crib search
+# Paused - October 14, 2026
+
+The capped small-alphabet deck crib phase is complete, within its 48-hour
+window. Nineteen actual batches recovered no complete crib key or substantive
+uncribbed Finnish/English. Stop research until the user gives new direction;
+do not start another screen or reopen a stopped solver automatically.
+Exact closed/incomplete scopes: [notes/SMALL_DECK_PHASE_SUMMARY.md](notes/SMALL_DECK_PHASE_SUMMARY.md).
+The puzzle remains unsolved. All safety and preservation rules below remain.
+
+# Completed phase - October 12, 2026 small-alphabet deck crib search
 
 **Latest user steering supersedes the 83-character plaintext strategy.**
 Treat83 as deck size/card positions, separate from plaintext letter count.

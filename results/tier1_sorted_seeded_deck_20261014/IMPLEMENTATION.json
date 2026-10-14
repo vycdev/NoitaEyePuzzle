@@ -1,0 +1,35 @@
+{
+  "schema": "sorted_seeded_precontrol_correction_v1",
+  "epoch01_source_sha256": "43754b922dbfe9aaf4fb3cd91440ed08e8d4ac5f526bc5dee394647f120a8a2c",
+  "failure": "Prior JSON catalog list versus in-memory tuple in source_packet_pin; before controls or output writes.",
+  "correction": "Compare JSON-normalized catalog data; all actual scientific content/rules unchanged.",
+  "canonical_reads": 0,
+  "actual_runs": 0,
+  "controls_passed_in_failed_epoch": 0,
+  "epoch02": {
+    "source_sha256": "4102259cf3bbf40c2666afdc9b4fd0ed8224c88cf350f5a275b149e239e98025",
+    "failure": "Historical17 uppercase display words differ from exact public literal case; seed bytes/books unchanged. Before controls.",
+    "correction": "Match old17 display literals through the predeclared NFC/lower UTF8 seed-byte equivalence; preserve public literal metadata.",
+    "canonical_reads": 0,
+    "actual_runs": 0
+  },
+  "epoch03": {
+    "source_sha256": "fa112ddb8f89178040d907f911cd078993b7a4315a889cb3d9b8ccdd325e1e32",
+    "failure": "Old17 Cartesian ordering is inventory/word/crib; old18 is word/inventory/crib. Stream stopped at old17 line240 after all controls passed.",
+    "correction": "Use declared separate Cartesian index rules; accumulate literal counts across the noncontiguous17 inventory blocks.",
+    "canonical_reads": 0,
+    "actual_runs": 0,
+    "passed_fixture_rechecks": 4
+  },
+  "preserved_owned_files": [
+    "generated/PREPARE_EPOCH03_CONTROLS.json",
+    "generated/PREPARE_EPOCH03_ALPHABETS.json",
+    "generated/PREPARE_EPOCH03_TRANSFER_SCHEMA.json",
+    "generated/PREPARE_EPOCH03_SOURCE_SNAPSHOT.py",
+    "generated/PREPARE_EPOCH03_CONTROLS_TRUTH.json.gz",
+    "generated/PREPARE_EPOCH03_BODY_CRIBS.json",
+    "generated/PREPARE_EPOCH03_KEY_REGISTRY.json.gz",
+    "generated/PREPARE_EPOCH03_TRANSFERS.jsonl.gz",
+    "generated/PREPARE_EPOCH03_NEEDS_ACTUAL.jsonl.gz"
+  ]
+}

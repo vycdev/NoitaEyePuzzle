@@ -1,6 +1,9 @@
 # Unicode-ordered small alphabets with the existing seeded deck
 
-Status: selected Tier1 screen19; no new raw-input test yet.
+Status: completed Tier1 screen19, NOTHING for the exact declared tuple.
+943,026 receipt negatives plus126 new contradictions; zero keys/readings.
+Original selection scope below is preserved; final result/receipts are in
+results/tier1_sorted_seeded_deck_20261014/.
 One screen of about one hour; hard phase deadline18:45:18UTC today unchanged.
 No new key/seed/operator/frame menu. This is one independently motivated
 ordering rule, not a developer-proven convention or an83-character alphabet.

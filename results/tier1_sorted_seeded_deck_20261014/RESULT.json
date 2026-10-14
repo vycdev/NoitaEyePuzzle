@@ -1,0 +1,54 @@
+{
+  "UTC_finished": "2026-10-14T17:25:55.847237+00:00",
+  "actual_runs": 1,
+  "blind_fitted_recovery_gate_credit": 0,
+  "canonical_physical_reads": 1,
+  "counts": {
+    "actual_eligible_tuples": 126,
+    "contradictions": 126,
+    "shared_member_checks": 378
+  },
+  "decoded_pins": {
+    "generated/ACTUAL_TRIALS.jsonl.gz": {
+      "rows": 126,
+      "uncompressed_bytes": 55593,
+      "uncompressed_sha256": "af7a9258fe67d01b8563c68171c471e40ad9d1e03269fd9295032aea5393b944"
+    },
+    "generated/KEYS.jsonl.gz": {
+      "rows": 0,
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "generated/OUTPUTS.jsonl.gz": {
+      "rows": 0,
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "generated/READINGS.jsonl.gz": {
+      "rows": 0,
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "is_SIGNAL": false,
+  "receipt_transferred_negatives": 943026,
+  "schema": "sorted_seeded_deck_result_v1",
+  "settings": {
+    "action": "J0=0,Jx=inverseF83; bodyj=p+v; emitD[j]; newD[i]=oldD[j+J(i)]",
+    "budget_seconds": 3600,
+    "credit": "receipt-derived negatives zero new actual/canonical/reading/blind gate credit; source echoes/header replay zero plaintext evidence",
+    "deadline_UTC": "2026-10-14T18:45:18+00:00",
+    "frame": "c0metadata,c1..15opaque header actions inferred from card; carry tobodyc16; rho erased/unrecovered",
+    "key": "1176 unchanged public literal representatives; complete(B,v); first bodycrib derivesv; globalv/everymember",
+    "ordering": "same27/30/31/34 membership; Unicode-codepoint sort; dense zero-based ranks; separate -UCS IDs; source NFC/uppercase/NFC unchanged",
+    "sampler": "advance16807*state%2147483647 before each binary64 -int(size*(state*-4.656612875e-10)); ascending0..82 removal,83draws including1",
+    "seed": "NFC(word).lower UTF8; CRC32/BZIP2 nonreflected04C11DB7 init/xorFFFFFFFF; seed1+crc%2147483646",
+    "transfer": "delta0=r_new(h0)-r_old(h0)mod83; v_new=v_old-delta0; saved q converts to(q+delta0)mod83; inspect full saved prefix/halt; ignore old mismatch stop; compatible ended trace unresolved",
+    "zero": "first overall headercut0 allowed; later zero repeats previous card; unused zero-cut letters retained; invalid/repeat stops before update"
+  },
+  "source": {
+    "bytes": 46806,
+    "sha256": "872a36c34135616d04c60bcdb3f23a8342fc2d62042b83d2c31eb2f641b7e156"
+  },
+  "status": "COMPLETED_ACTUAL_PENDING_READING"
+}

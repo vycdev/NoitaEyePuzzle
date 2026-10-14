@@ -1,4 +1,13 @@
-# Active goal - two-day small-alphabet deck/GAK crib search
+# Paused - October 14, 2026
+
+The planned small-alphabet deck phase finished within the two-day cap without
+credible readable text. Research is stopped until new user direction. Nineteen
+actual batches produced no recovered complete crib key. See the
+[final scope summary](SMALL_DECK_PHASE_SUMMARY.md) and the daily IDEAS record.
+This is a pause, not a solved puzzle or a general exclusion of deck ciphers.
+The original scope/deadline and historical receipts below remain preserved.
+
+# Completed goal - two-day small-alphabet deck/GAK crib search
 
 Effective2026-10-12 18:45:18 UTC. Latest user direction supersedes the previous
 83-character plaintext-catalog strategy. Solve the Eye Messages through
@@ -33,7 +42,7 @@ build/tests after ledger edits. No external posting or new threads. Ask before
 any new download requiring Steam login. Model/source evidence and non-overlap
 checks support direct action/decryption work within the finite window.
 
-October14 checkpoint:18 actual batches; no solution or substantive text.
+October14 final checkpoint:19 actual batches; no solution or substantive text.
 The arbitrary-initial-deck common and letter-specific banks produced partial
 single-crib fits but no paired-opening key within the declared catalog/rules.
 All209 distinct conditional strings/565 characters were genuinely read:
@@ -66,13 +75,14 @@ in sole0.625s actual,0outputs. Four known fixtures PASS36, no blind gate credit.
 Completed18 extends the same rule to1168 additional public dictionary keys;
 all936736 eligible candidates contradict in sole60.032s. Eight alreadytested
 books excluded/0newcredit; no text/keys. Seed/RNG identity remains unverified.
-Selected19 uses one Unicode-sorted dense small-order rule;310constant-offset
-and492changed source/inventory pairs. Proven prior negative numeric traces
-transfer with0newactual credit; only unresolved tuples may need canonical
-access after controls/root approval. Exact scope: SORTED_SEEDED_DECK_PLAN_20261014.md. Exact scopes stay in the ledger.
+Completed19 used one Unicode-sorted dense small-order rule. Of 943,152
+eligible combinations, 943,026 were disproved by exact saved-trace conversion;
+the sole canonical run contradicted the remaining126, checking378 members.
+Zero surviving keys, outputs or readings. Four distinct known controls PASS17;
+no blind recovery-gate credit. Source/RESULT unchanged; no scientific rerun.
+Exact scope: SORTED_SEEDED_DECK_PLAN_20261014.md. The phase is complete within
+the cap, with exact closures and incompleteness in SMALL_DECK_PHASE_SUMMARY.md.
 No arbitrary completion, new83-plaintext inventory or stopped optimizer.
-The interim phase summary and ledger keep exact closures/incompleteness.
-Deadline/pause unchanged.
 
 # Historical goal and steering record
 

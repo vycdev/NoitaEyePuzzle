@@ -1,8 +1,8 @@
-Date: 2026-10-14 - capped small-alphabet deck search; deadline today18:45:18UTC.
-Today: completed17/18 and reconciled15/16 (actualsOct13); phase18 actual batches. Prior795 conditional items/3715 characters read; new complete-key tests give0reading items.
-SIGNAL: none; keyword inverse decks, opaque-header initialization and character-code actions yield0surviving crib keys or substantive text.
-Unclear:09/10 have1064/2240 underidentified maps;12/13 leave188/31 joint systems of unproved existence; eight historical TONTTU rank gaps remain. No private input/login/download/post.
-Next: selected19 one natural small-order rule; reuse proved negatives and test only unresolved tuples, capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
+Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
+Today: completed 17-19 and reconciled 15/16; 19 actual batches in the phase. Read all 795 conditional items (3,715 characters); the final complete-key screens produced no text.
+SIGNAL: none; no recovered complete crib key or substantive uncribbed Finnish/English. Screen19 transferred 943,026 negatives and newly contradicted 126 unresolved combinations.
+Unclear: 09/10 leave 1,064/2,240 underidentified maps; 12/13 leave 188/31 joint systems of unproved feasibility; eight historical TONTTU rank gaps remain.
+Next: stopped within the two-day cap. Exact scopes and reproduction links are in SMALL_DECK_PHASE_SUMMARY.md; no further research without new direction.
 
 Previous daily summary (October13):
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
@@ -613,20 +613,38 @@ staysignored; compact table427084B. [Saved-receipt finalization](../results/tier
 records zero fields omitted by the mainCounter. Exact initializer-key coverage,
 not a new cipher family or exclusion of other plaintext/action/frame rules.
 
-Selected19: same1176 seeded books/inverse operator/opaque header, ONE natural
-small-order rule: Unicode codepoint sort then dense rank. Hypothesis: code
-iterated sorted character keys. Expected: complete key and substantive uncribbed
-FI/EN. Test: neworder IDs/old memberships, exact old-negative trace conversion,
-only unresolved tuples enter new actual/continuation reads. **SELECTED**,0new
-canonical reads. Source-only802eligible pairs=310constantdelta+492changed;
-1176books gives1124256nominal,181104unsupported,364560constant transfers,
-578592potential changed checks before further proven receipt transfers.
-[Exact rule/negative-proof/owner/inputs](SORTED_SEEDED_DECK_PLAN_20261014.md).
-Original ALPHABETS/P83/source bytes remain untouched. No source or output repair,
-locale/codepoint-mod mapping, developer-authentication or novel-family claim.
-Prior17/18 all eligible C rows verified; no survivor to wrongly transfer.
-Fresh sorted fixtures must test old-invalid/new-valid text and that incomplete
-agreeing traces are not pruned. Transfers get0new actual-test credit.
+Completed19: Unicode-sorted dense ranks on the unchanged small memberships,
+1176 seeded books, inverse-J action and opaque 15-header carry. Hypothesis:
+plaintext ranks came from sorted character keys. Expected: a complete key
+and substantive uncribbed FI/EN. Test: convert old numeric traces under the
+exact rank-shift rule, retaining compatible stopped traces; test only unresolved
+combinations, all three shared members and then every surviving continuation.
+**NOTHING for this tuple:** 943,026 transferred negatives + 126 new contradictions
+= 943,152 eligible negatives; 181,104 unsupported of 1,124,256 nominal rows.
+The 126 new checks made 378 member checks in one canonical run. Zero surviving
+keys, outputs, reading items or characters; empty streams verified. Transfers
+supply zero new actual-trial credit. No missing actions/cards were filled.
+
+[Exact rule/owner/input allowlist](SORTED_SEEDED_DECK_PLAN_20261014.md),
+[RESULT](../results/tier1_sorted_seeded_deck_20261014/RESULT.json),
+[finalization](../results/tier1_sorted_seeded_deck_20261014/FINALIZATION.json),
+[1176 literal summaries](../results/tier1_sorted_seeded_deck_20261014/KEY_TRIAL_ROWS.json),
+[final manifest](../results/tier1_sorted_seeded_deck_20261014/FINAL_MANIFEST.json),
+[root import](../results/tier1_sorted_seeded_deck_20261014/IMPORT_RECEIPT.json),
+[reproduction](../results/tier1_sorted_seeded_deck_20261014/REPRODUCE.md).
+Four distinct NEW known fixtures (RNG2200..2203, K0201/K0401/K0601/K0801)
+passed exact finite-dictionary key recovery and full-body checks; PASS17.
+Rechecks are not additional fresh fixtures; blind fitted-recovery credit is0.
+Preparation interruptions/epochs are preserved separately, before canonical
+access. Executed source and RESULT remain unchanged. Source46806B/SHA
+872a36c34135616d04c60bcdb3f23a8342fc2d62042b83d2c31eb2f641b7e156;
+RESULT2642B/SHA c4687224f0941e66778656b4051e99f55e9f533e7347c7c8881914653dc0d6e5.
+Root verified 38 raw/9 decoded pins, all transfer rows in Cartesian order,
+1176 literal summaries, all126 actual rows and empty streams;24 generated paths
+ignored. No root canonical reads or scientific reruns. Only this book/order/
+source-opening/operator/frame tuple is closed; no general deck-family exclusion,
+source repair, new83-character catalog, developer provenance or SIGNAL claim.
+The capped phase is complete; [final scope summary](SMALL_DECK_PHASE_SUMMARY.md).
 
 October13 prospective move-to-front preflight: NOT SELECTED, zero new trials.
 Hypothesis: same eight complete keyword books, arbitraryrho, j=p+v, emit selected

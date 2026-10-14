@@ -1,56 +1,37 @@
 # Noita Eye Messages
 
-**Unsolved. The search is active; no plaintext or validated decoder recovered.**
-The [active goal](notes/SOLVE_GOAL.md) uses cheap direct-decryption screens,
-with full rigor only for credible readable output. The [idea ledger](notes/IDEAS.md)
+**Unsolved. Search paused after the capped deck-crib phase; no validated decoder recovered.**
+The [goal record](notes/SOLVE_GOAL.md) preserves the completed phase and its
+limits. Further research waits for new user direction. The [idea ledger](notes/IDEAS.md)
 contains the daily five-line summary, complete assumptions, results and backlog.
 
-## Current search
+## Capped phase result
 
-The [two-day phase](notes/SOLVE_GOAL.md) treats 83 as the deck size. Plaintext
-uses 29 Finnish letters or 26 English letters, plus a space and optional fixed
-punctuation. Derive letter actions from the shared openings, check every group
-member and read continuations. The window ends **October 14, 2026 at 18:45:18 UTC**;
-without readable text, summarize and pause until new direction. The previous
-83-character catalog and its 49 screens remain historical; no developer's
-83-character plaintext inventory was identified.
+The [two-day phase](notes/SOLVE_GOAL.md) treats 83 as deck size, with English
+26 letters or Finnish 29 letters plus SPACE and optional fixed punctuation.
+The phase finished within its **October 14, 2026, 18:45:18 UTC** deadline
+without readable text; it is paused until new direction. The retired 83-character catalog
+remains historical; no developer's 83-character plaintext set was identified.
 
-The [deck plan](notes/SMALL_ALPHABET_DECK_PLAN_20261012.md) declares initial
-states, actions and framing. Shared runs of 24/20 symbols start at c1 and
-include 15 header events; body overlaps are 9/5. The [combined source packet](results/grimm_small_cribs_20261012/RESULT.json)
-contains 312 opening hypotheses: Finnish titles, prose and Kalevala, sourced
-lore and labeled guesses. Four fixed small inventories give 779 eligible pairs.
-Eighteen run batches have produced **no complete crib key
-or substantive plaintext**. The common and letter-specific shuffle tests
-allow every initial card ordering, but no paired catalog opening fits their
-keys. All795 conditional reading items were read; recognizable names echo
-supplied text. The arbitrary-deck rotation test found invalid known transitions
-in all 1,378 partial maps, leaving no valid readings. [Arbitrary letter cuts](notes/ARBITRARY_LETTER_CUTS_PLAN_20261013.md)
-leave 188 joint systems with unproved existence; their short conditional text
-echoes the cribs. Unidentified actions/cards remain explicit. The
-[interim summary](notes/SMALL_DECK_PHASE_SUMMARY.md) gives the exact scopes.
-The unshuffled baseline leaves31 joint systems undecided; longer outputs echo
-supplied openings, and other fragments have at most two characters.
-The [complete keyword-deck test](notes/KEYWORD_INVERSE_DECK_PLAN_20261013.md)
-derived5,648 candidate keys; all contradict their full opening cribs.
-[Opaque header initialization](notes/HEADER_BOOTSTRAP_DECK_PLAN_20261013.md)
-failed all5,716 body-crib candidates; the [character-code variant](notes/CODEPOINT_INVERSE_DECK_PLAN_20261013.md)
-failed all6,232 complete candidates. Neither produced text to read.
-The [seeded removal-shuffle book test](notes/SEEDED_INVERSE_DECK_PLAN_20261014.md)
-failed all6,416 body-crib candidates. The [public-key dictionary extension](notes/SEEDED_DICTIONARY_DECK_PLAN_20261014.md)
-failed all936,736 eligible cribs; no text. Seed/RNG linkage remains hypothetical.
-One fixed Unicode ordering of the small alphabets is being checked against the
-saved numeric traces; only unresolved tuples will need another ciphertext run.
-Old fitted solvers remain stopped.
-Other actions, framing and opening guesses remain open.
+Shared runs c1..24 and c1..20 contain 15 header events, leaving body overlaps
+of 9/5. The [source packet](results/grimm_small_cribs_20261012/RESULT.json)
+contains 312 opening hypotheses. Nineteen actual batches recovered **no
+complete crib key or substantive uncribbed Finnish/English text**. All 795
+conditional reading items (3,715 characters) were read: source echoes or short
+fragments. Missing actions and cards were kept unresolved.
 
-An imposed crib is compatibility; readable text beyond it supplies evidence.
+The latest [public-key dictionary trial](notes/SEEDED_DICTIONARY_DECK_PLAN_20261014.md)
+failed all 936,736 eligible combinations under one seed/action/header rule.
+The [Unicode-order variant](notes/SORTED_SEEDED_DECK_PLAN_20261014.md) also failed:
+943,026 negatives transferred from saved traces and126 remaining combinations
+contradicted in one new run. The
+[phase summary](notes/SMALL_DECK_PHASE_SUMMARY.md) records exact closed scopes,
+partial systems and reproduction links. Other openings, actions and framing
+remain open. Old fitted solvers remain stopped.
 
-The retired catalog phase completed 49 screens without coherent decryption.
-Its 2,052 full predictions, 3,240 conditional bodies and 522 partial strings
-were read; incomplete keys remain UNKNOWN. Exact scopes, assumptions, receipts
-and reproduction commands stay in the [ledger](notes/IDEAS.md). No developer
-source choice is verified. No new download/login or external post.
+An imposed crib establishes compatibility; readable text beyond it supplies
+evidence. The older catalog's 49 screens and their receipts remain unchanged
+in the [ledger](notes/IDEAS.md). No new download/login or external post.
 
 ## Established facts and limits
 

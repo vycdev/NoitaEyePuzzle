@@ -1,20 +1,29 @@
 # Small-alphabet deck phase
 
-Status: interim checkpoint, October14,2026. Search active; puzzle unsolved.
-Window: October12 18:45:18 to October14 18:45:18 UTC. At the deadline,
-without credible readable text, finalize this summary, commit/push and pause
-until new user direction. This checkpoint does not extend or stop the window.
+Status: final summary, October 14, 2026. Research paused; puzzle unsolved.
+Authorized window: October 12, 18:45:18 to October 14, 18:45:18 UTC.
+The planned screens finished within the cap, without credible readable text.
+Research stops here until the user supplies new direction.
 
-No complete crib key or substantive Finnish/English continuation has been recovered.
-The phase has completed18 actual batches. All795
-conditional reading items were read (deduplicated within each packet); their
-3715 characters contain supplied-opening echoes or short fragments. The
-rotation screen has no valid candidate fragments to read.
+No complete decoder or substantive Finnish/English continuation has been
+recovered. Nineteen actual batches are complete. All 795 conditional reading
+items were read (deduplicated within each packet): 3,715 characters containing
+supplied-opening echoes or short fragments, with no readable uncribbed passage.
+The final ordering screen produced no keys or text:126 new contradictions
+and943,026 exact transferred negatives; transfers have zero new-trial credit.
 
-Every new attempt treats83 as deck size, with fixed EN27/FI30 inventories or
-the explicitly declared punctuation extensions EN31/FI34. This is a working
-model, not proof of how the developers encoded the messages. The retired
-83-character catalog and its49 screens remain historical and unchanged.
+The plaintext inventories are fixed: English A-Z plus SPACE (27), or Finnish
+A-Z plus ÅÄÖ and SPACE (30), optionally plus the declared four marks .,!?
+(31/34). Their precise orders, casing and eligibility are recorded per screen.
+83 is the deck size, not the plaintext alphabet. This working assumption does
+not establish the developers' cipher; the retired 83-character catalog remains
+unchanged historical evidence.
+
+What closed: the listed action/initialization/framing/crib combinations, and
+some exact models allowing an arbitrary initial deck. What did not close:
+83-card deck ciphers as a whole, unknown source openings, other nonce/header
+rules, or the underidentified systems below. No partial action table was
+filled in to create a decoder.
 
 | Completed scope | Outcome and limits |
 | --- | --- |
@@ -30,14 +39,15 @@ model, not proof of how the developers encoded the messages. The retired
 | Codepoint rather than dense letter/card ranks, inverse-pull; headers as text | All6232 complete candidate keys contradict. Finnish keywords valid under English plaintext; exact27/30/31/34-character residue dictionaries, no invalid-rank repair. |
 | One lower-UTF8/BZIP2/Park-Miller/removal book per lore word, inverse-pull, opaque header carry | All6416 complete body-crib candidates contradict.0rotation aliases with prior books. Seed fold/RNG/Eye linkage is a guessed adaptation, not authenticated game cryptography. |
 | Same seed/operator/header rule,1168 additional public game/lore literals | All936736 eligible candidates contradict in60.032s;0keys/text. Eight prior books excluded with0newcredit. Extends literal coverage only. |
+| Same1176 books/action/header, four Unicode-sorted dense small orders | All943152 eligible tuples negative:943026 exact receipt transfers and126 newly tested contradictions (378 member checks). No keys/text; no general deck-family exclusion. |
 
 The source packet contains312 distinct group/opening hypotheses, including
 Finnish titles, prose, Kalevala, lore and labeled guesses. Four fixed inventories
 give779 supported crib/inventory pairs. The first four screens used the older219
 opening packet; exact per-screen coverage stays in the [ledger](IDEAS.md).
-Failure of these guesses is not evidence that no other opening can fit.
+Failure of these guesses does not exclude another opening.
 
-Common framing throughout this phase: c0 is opaque metadata; one common initial
+Declared framing throughout this phase: c0 is opaque metadata; one common initial
 deck before c1; the15 header events carry into the body. Shared runs c1..24 and
 c1..20 include those headers, leaving body overlaps9/5. Rechecking identical
 openings establishes compatibility only. Other nonce rules, group-specific
@@ -49,9 +59,16 @@ identities are distinct from ordinary full-message re-encryption. The later
 complete keyword/action tests all contradicted their source openings; they
 supply no partial-decoder completion or blanket inverse/GAK exclusion.
 The source-motivated seed/removal initializer also contradicted all6416
-complete candidates. The dictionary extension also contradicted all936736 candidates; the
-RNG/seed connection remains hypothetical. A source-only natural character
-ordering preflight remains separate from any actual test. No stopped optimizer is being reopened.
+complete candidates. The dictionary extension contradicted all 936,736 candidates. The sorted-order
+variant also failed every eligible tuple, retaining old-invalid/new-valid cases
+for its126 actual checks. The RNG/seed connection remains hypothetical.
+No stopped optimizer was reopened.
+
+Reproduction: follow the per-screen commands linked in [IDEAS.md](IDEAS.md);
+retain the pinned public source packets and regenerate ignored outputs where
+required. For the latest completed dictionary screen, see its
+[REPRODUCE.md](../results/tier1_seeded_dictionary_deck_20261014/REPRODUCE.md).
+No rerun is needed to inspect the compact result and exact input/size/hash receipts.
 
 Each completed screen has its script, exact model/settings, synthetic controls,
 source/input pins, regeneration commands and compact receipts linked in IDEAS.
@@ -59,3 +76,7 @@ Large outputs remain ignored/generated with raw/decoded manifests. No stopped
 optimizer was reopened, no private fixture was accessed, and no external posting
 or new download/login occurred. All nine messages are exposed public data;
 there is no fresh message9 holdout or claim of blind recovery.
+
+Reopening requires new user direction. An authenticated cipher/action rule,
+key/seed or header convention, or independent plaintext evidence would address
+unknowns that these finite negative screens cannot settle.
