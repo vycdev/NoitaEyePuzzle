@@ -60,8 +60,9 @@ The new239 body9/5 cribs preserve312 original rows/760 origins. Completed16
 used exact Latin-1/Unicode codepoint residues on the same small memberships;
 all6232 eligible complete candidates contradict, including Finnish keys under
 English. Actuals0.438/0.828s onOct13, each once. Source/receipts/zero-reading
-checks verified. One current read-only seed/removal initializer preflight has
-no actual run yet; exact new source/book scope must be selected before testing.
+checks verified. Source-only preflight selected17: one BZIP2/lowerUTF8/Park-Miller removal
+book with unchanged inverse action/opaque header carry; exact scope/ownership
+is in notes/SEEDED_INVERSE_DECK_PLAN_20261014.md. Zero actual17 tests.
 No arbitrary completion, new83-plaintext inventory or stopped optimizer.
 The interim phase summary and ledger keep exact closures/incompleteness.
 Deadline/pause unchanged.

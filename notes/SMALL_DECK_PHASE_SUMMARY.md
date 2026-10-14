@@ -46,8 +46,8 @@ Unused actions and free coordinates stay unresolved; conditional symbolic
 identities are distinct from ordinary full-message re-encryption. The later
 complete keyword/action tests all contradicted their source openings; they
 supply no partial-decoder completion or blanket inverse/GAK exclusion.
-A source-motivated seed/removal initializer is under read-only preflight,
-not yet an executed screen. No stopped optimizer is being reopened.
+One source-motivated seed/removal initializer was selected after preflight,
+not yet an executed screen; its RNG/seed connection remains hypothetical. No stopped optimizer is being reopened.
 
 Each completed screen has its script, exact model/settings, synthetic controls,
 source/input pins, regeneration commands and compact receipts linked in IDEAS.

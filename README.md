@@ -36,7 +36,8 @@ derived5,648 candidate keys; all contradict their full opening cribs.
 [Opaque header initialization](notes/HEADER_BOOTSTRAP_DECK_PLAN_20261013.md)
 failed all5,716 body-crib candidates; the [character-code variant](notes/CODEPOINT_INVERSE_DECK_PLAN_20261013.md)
 failed all6,232 complete candidates. Neither produced text to read.
-Next: a source-motivated seed/removal book preflight. Old fitted solvers remain stopped.
+Next: [one seeded removal-shuffle book test](notes/SEEDED_INVERSE_DECK_PLAN_20261014.md).
+The seed/RNG connection to the eyes is a hypothesis. Old fitted solvers remain stopped.
 Other actions, framing and opening guesses remain open.
 
 An imposed crib is compatibility; readable text beyond it supplies evidence.

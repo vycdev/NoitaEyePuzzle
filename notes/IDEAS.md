@@ -2,7 +2,7 @@ Date: 2026-10-14 - capped small-alphabet deck search; deadline today18:45:18UTC.
 Today: reconciled completed15/16 (actualsOct13); phase16 actual batches. Prior795 conditional items/3715 characters read; new complete-key tests give0reading items.
 SIGNAL: none; keyword inverse decks, opaque-header initialization and character-code actions yield0surviving crib keys or substantive text.
 Unclear:09/10 have1064/2240 underidentified maps;12/13 leave188/31 joint systems of unproved existence; eight historical TONTTU rank gaps remain. No private input/login/download/post.
-Next: one source-motivated seed/removal book preflight; any actual screen remains capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
+Next: selected17 source-motivated seed/removal book screen; capped toabout1hour and the unchanged deadline. Without readable text, summarize/commit/push/pause then.
 
 Previous daily summary (October13):
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
@@ -535,6 +535,28 @@ counts reverified without rerunning science. Prior read-only17 handle is now
 missing and left no scientific result. New read-only seeded_deck_preflight
 owns no files, uses only exact named current notes/map and the three source
 TEXT files listed in its task. No scientific run is being restarted.
+
+Selected17: one CRC-32/BZIP2 lower-UTF8 word seed, Park-Miller/removal-sampled
+complete83-card book, inverse-J opaque-header carry. Hypothesis: source-style
+sampling supplies the book. Expected: forcedv fits9/5 body opening/allshared
+members, then coherent uncribbed FI/EN. Test: same239 source clips, exact
+small canonical ranks, complete known header state; allnine continuation
+reading/body reencryption for survivors. **SELECTED**,0actual; expected7648=
+1232unsupportedcrib+6416eligible,0unsupportedword. Source-only rotation aliases
+against current/15 books must be accounted before actual. [Exact assumptions/owner/inputs](SEEDED_INVERSE_DECK_PLAN_20261014.md).
+Game RNG identity/CRCseed fold/Eye use are unverified adaptations; only the
+removal style is source-motivated. No newmod101/CRCdiscovery or fitted solver.
+
+| Screen17 cipher/literal-key pair | Expected and test | Status before actual |
+| --- | --- | --- |
+| Seeded inverse deck / LUMIKKI | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / KOLMISILMÄ | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / NOITA | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / SAMPO | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / KALEVALA | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / VÄINÄMÖINEN | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / ILMARINEN | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
+| Seeded inverse deck / LOUHI | One exact lower-UTF8/BZIP2/PM-removal book, derivev from body crib, checkgroup and readallnine. | SELECTED,802 eligible pairs before aliascheck,0actual. |
 
 October13 prospective move-to-front preflight: NOT SELECTED, zero new trials.
 Hypothesis: same eight complete keyword books, arbitraryrho, j=p+v, emit selected
