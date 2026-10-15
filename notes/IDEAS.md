@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25 direct screens, synthetic-only gate21 and23 public-source freshness check.25 rejects779 alphabet/crib pairs before any keyword shuffle.
-SIGNAL: none.20/22/24/25 produced no substantive text;21 recovered0/4 planted keys/plaintexts and remains stopped.23 found no material new source clue.
+Today: completed20/22/24/25/26 direct screens, synthetic-only gate21 and23 public-source freshness check.25/26 each reject779 alphabet/crib pairs;26's461 complete keys fail at event3.
+SIGNAL: none.20/22/24/25/26 produced no substantive text;21 recovered0/4 planted keys/plaintexts and remains stopped.23 found no material new source clue.
 Unclear:20 leaves1,690 underidentified single maps (at least67 unknown cards); prior partial systems and framing assumptions remain unresolved.
-Next: preflight one different complete-key small-alphabet action model; avoid merely expanding25's settings or stopped fitters. Deadline unchanged.
+Next: preflight letter-specific affine actions with exact log-linear crib constraints, rather than another consecutive-cut/physical-shuffle recipe. No new actual model selected; deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -37,6 +37,21 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |23: A new public source since the prior checkpoint supplies a key, decoder or developer action hint. | Check authors' primary research pages and official developer sites for a material update. | **NOTHING in checked sources**:0 usable new key/plaintext/action statements; one Oct12 article retracts an inference and disclaims novelty. Bounded freshness scouting, not an exhaustive community claim. |
 |24: Public c1..15 key a complete body deck by moving each named card to the front; body uses the keyword rotate action. | One body source symbol derives complete v; check9/5 prefixes and all shared members, then read continuations. | **NOTHING**: all6,416 eligible body cribs contradict; all8 Q require82 body cuts and have no valid small-inventory offset. No keys/text. [Model](HEADER_MTF_ROTATE_PLAN_20261015.md), [result](../results/tier1_header_mtf_rotate_20261015/RESULT.json). |
 |25: SPACE triggers a keyword shuffle while other letters only swap the emitted card with the top. | Ordered rotated initial deck; a crib derives complete v for each rho; cheap first-pair identities, then every group member and allnine continuations for survivors. | **NOTHING**: all779 eligible alphabet/crib pairs fail the first-pair identity, so all6,232 keyword tuples/517,256 rho branches are precluded. No shuffle reached or continuation decoded. [Model](SPACE_TRIGGERED_DECK_PLAN_20261015.md), [result](../results/tier1_space_triggered_cribs_20261015/RESULT.json). |
+|26: A plaintext letter selects an inclusive prefix reversal on83 cards. | First two crib events analytically identify complete rho/v candidates; doubleletters restore state; all shared members agree and uncribbed text reads. | **NOTHING**:318 eligible pairs have no first-pair key;461 supply one complete key each, all contradict at event3.1,383 shared-member checks,0 outputs. [Model](PREFIX_REVERSAL_SMALL_PLAN_20261015.md), [result](../results/tier1_prefix_reversal_small_20261015/RESULT.json). |
+
+Screen26 completed once at09:09:52UTC in0.063s.1,248 nominal pairs comprise
+469 unsupported and779 eligible. Analytic first-pair inversion derives no key
+for318 and exactly one complete rho/v for461; every key contradicts the third
+event in allthree group members.0 survivors/continuations/readings or ordinary
+prefix/full/body reencryptions.1,849 implementation assertions passed, including
+four public complete-key/text controls, independent card-position reversal,
+both analytic branches, wrap/zero and repeatedletter involution checks. These
+are not blind planted-key gate cases. Root verified all1,248 saved rows and9
+manifest artifact hashes without rerunning the actual batch. Exact scope:
+small fixed inventories, ordered rotated deck, rank-offset cuts, pure prefix
+reversal, c0metadata/header15text carry/common reset. Other initial books,
+letter codebooks/actions and framing remain open; no general GAK exclusion.
+[Reproduction](../results/tier1_prefix_reversal_small_20261015/INTERPRETATION.md).
 
 Screen25 completed once at09:02:13UTC in0.156s after1,523 implementation
 assertions, including four public known-key/text cases, literal card-position

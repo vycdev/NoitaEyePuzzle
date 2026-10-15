@@ -24,6 +24,8 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 - [Space-triggered shuffle](notes/SPACE_TRIGGERED_DECK_PLAN_20261015.md): all779
   alphabet/crib pairs contradict the first two events before any shuffle runs;
   no continuation was decoded. Other openings and initial books remain open.
+- [Prefix reversal](notes/PREFIX_REVERSAL_SMALL_PLAN_20261015.md): all461
+  crib-derived complete keys contradict event3;0 continuations. Exact scope only.
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed 19 batches
 without a recovered complete crib key or substantive text. All 795 conditional

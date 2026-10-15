@@ -1,0 +1,57 @@
+{
+  "source": {
+    "path": "scripts/tier1_prefix_reversal_small.py",
+    "size": 13237,
+    "SHA256": "e36f1fb9241de5a6b04131caeb9691b1bd280e8f48ffab94d797b593ed66fde5"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "size": 131,
+      "SHA256": "a5711447eaf1157c3791939f21f03d17e08d4df9073971d651a80da47589016b"
+    },
+    {
+      "path": "CANDIDATES.json",
+      "size": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "CONTROLS.json",
+      "size": 3303,
+      "SHA256": "8083308427c317764a152445475a114d0e98aab76cc006e3801de1afe3172ed1"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "size": 39,
+      "SHA256": "e24edf11cdd1e4a40a38624982e6a3fa947b20369bd9e6fe3aa6f62072ba173c"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "size": 13237,
+      "SHA256": "e36f1fb9241de5a6b04131caeb9691b1bd280e8f48ffab94d797b593ed66fde5"
+    },
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "size": 4954,
+      "SHA256": "279399a13e906a1611907ae6eaf07198f9b939ec3305c4b5ebb3cec41d686d95"
+    },
+    {
+      "path": "INPUTS.json",
+      "size": 1054,
+      "SHA256": "ae506a72133721ad7d9383b74169f1f78b8319f673fead7cdcb6f12e5ca0f1b8"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "size": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "RESULT.json",
+      "size": 863,
+      "SHA256": "f11a3d41e6078af06203647f75031174ab4f6a85eb7f490b24bd26d491abe045"
+    }
+  ],
+  "dependencies": "Python3.12 standard library, exact INPUTS.json pins",
+  "regeneration": "python scripts/tier1_prefix_reversal_small.py actual --out results/tier1_prefix_reversal_small_20261015/generated/reproduction",
+  "note": "Fresh output path required; generated streams/snapshot ignored. gzip timestamps vary; decoded JSONL deterministic."
+}
