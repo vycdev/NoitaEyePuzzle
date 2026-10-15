@@ -1,0 +1,72 @@
+{
+  "source": {
+    "path": "scripts/tier1_prefix_right_keys.py",
+    "bytes": 13561,
+    "SHA256": "4f87a44e2f06fbe9bed00e6ed29b611bbb5edeea3b2b5f91459dd8a3d6e93d45"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 227,
+      "SHA256": "ffe178d5789fcf90ec3c1d32e87644932378f63c6dcc071920921f4028229ccd"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1602,
+      "SHA256": "a949af73e67b164c2069824e6fb6393ef7e9bf394a4bea284c774aebf4ed3d72"
+    },
+    {
+      "path": "generated/NUMERIC_RANKS.jsonl.gz",
+      "bytes": 850,
+      "SHA256": "7b211a35f11bbfa935dd2e705d50d6a32a0db3c1a1504f644fb134357f2fc6e4"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 10163,
+      "SHA256": "34f6233f5bc7c9b7ec78592487f883ec37f49004dbf65aff9283df41ff484321"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 13561,
+      "SHA256": "4f87a44e2f06fbe9bed00e6ed29b611bbb5edeea3b2b5f91459dd8a3d6e93d45"
+    },
+    {
+      "path": "generated/TRIAL_ROWS.jsonl.gz",
+      "bytes": 80764,
+      "SHA256": "6122e6ac6060fc27c4115f7463ebb5a4ae34c208e3f636eb5df2311b859caeb4"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 315,
+      "SHA256": "8377ab172ee48eec040eb1a02766eb71e9dbb1b2c2782674eccc40dcc51d2ccf"
+    },
+    {
+      "path": "MODEL_SUMMARIES.json",
+      "bytes": 29823,
+      "SHA256": "9ccf31816a3fd2643833da128dbfcd3096be04e51cd32783aba14fad9842c286"
+    },
+    {
+      "path": "MODELS.json",
+      "bytes": 38541,
+      "SHA256": "58f7ef9fe216a4ff9584b44bb4667a47bbb55a530ae4893caa0ce4488c80b47f"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 41589,
+      "SHA256": "f85be17eb91cb865a016a79d1f04cb2547ea2a0c6f520aa87529c8bcc3dd4394"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1324,
+      "SHA256": "e1113e63faad5d094430aeead8ad1142b8aa403b510950846b0a6d246a1124fd"
+    },
+    {
+      "path": "VALID_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned metadata helper",
+  "regeneration": "python scripts/tier1_prefix_right_keys.py actual --out results/tier1_prefix_right_keys_20261015/generated/reproduction",
+  "note": "Fresh output path; all scientific inputs pinned, bulk ignored; gzip timestamps vary."
+}
