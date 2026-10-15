@@ -1,0 +1,178 @@
+{
+  "actual_attempts": 1,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "blind_fitted_key_gate_credit": 0,
+  "by_inventory": {
+    "EN27": {
+      "conflicts": 525,
+      "contradictions": 10025,
+      "eligible": 10458,
+      "joints": 0,
+      "merges": 525,
+      "nominal_joins": 325360,
+      "singles": 433
+    },
+    "EN31": {
+      "conflicts": 525,
+      "contradictions": 13345,
+      "eligible": 13778,
+      "joints": 0,
+      "merges": 525,
+      "nominal_joins": 571040,
+      "singles": 433
+    },
+    "FI30": {
+      "conflicts": 1152,
+      "contradictions": 17196,
+      "eligible": 17845,
+      "joints": 0,
+      "merges": 1152,
+      "nominal_joins": 954500,
+      "singles": 649
+    },
+    "FI34": {
+      "conflicts": 1152,
+      "contradictions": 21927,
+      "eligible": 22576,
+      "joints": 0,
+      "merges": 1152,
+      "nominal_joins": 1535085,
+      "singles": 649
+    }
+  },
+  "canonical_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 1,
+  "caps": 0,
+  "complete_key_recovery_claim": false,
+  "counts": {
+    "ABA_pruned_tuples": 0,
+    "END": 0,
+    "STOP_INVALID": 1422,
+    "STOP_UNKNOWN_B": 18054,
+    "complete_keys": 0,
+    "eligible_tuples": 64657,
+    "executed_join_merges": 3354,
+    "identified_prefix_reencrypt_checks": 19476,
+    "join_conflicts": 3354,
+    "joint_compatibilities": 0,
+    "maps_underidentified": 1690,
+    "maps_with_known_contradiction": 474,
+    "nominal_join_pairs": 3385985,
+    "nominal_tuples": 103584,
+    "ordinary_header_checks": 18,
+    "pattern_contradictions": 62493,
+    "precluded_join_pairs": 3382631,
+    "prefix_outputs": 19476,
+    "prior_negative_transfers": 0,
+    "shared_member_checks": 193971,
+    "single_compatibilities": 2164,
+    "unique_partial_maps": 2164,
+    "unsupported_tuples": 38927,
+    "whole_body_identified_replays": 0,
+    "whole_message_identified_replays": 0
+  },
+  "distinct_nonempty_reading_strings": 98,
+  "elapsed_seconds": 12.828000000001339,
+  "finished_UTC": "2026-10-15 06:00:42 UTC",
+  "generated_pins": {
+    "generated/JOINS.jsonl.gz": {
+      "rows": 3354,
+      "stored": {
+        "bytes": 27252,
+        "sha256": "2a59fe72df9983b0a0ee67d3c3a1d8c543680473d60a01bc59acadea92fd02a8"
+      },
+      "uncompressed_bytes": 516128,
+      "uncompressed_sha256": "59e01d12560c2146cfaba89c83771eb50029da95f7b312e5e8bf99c511e3cbd4"
+    },
+    "generated/PARTIAL_MAPS.jsonl.gz": {
+      "rows": 2164,
+      "stored": {
+        "bytes": 60553,
+        "sha256": "38fa7ac8507bc471a21e8f4ecb6f8b492c99e406f1b1cfa4f1bd262ddda1bc58"
+      },
+      "uncompressed_bytes": 604572,
+      "uncompressed_sha256": "1ea8a9ef24f80680b50143fedbe413adff489142d70178645fa53b68a965e61d"
+    },
+    "generated/PREFIX_OUTPUTS.jsonl.gz": {
+      "rows": 19476,
+      "stored": {
+        "bytes": 438489,
+        "sha256": "e646cbef545caa470e4e1407282d4aae32f2707ba9faf6a8cdac2a471ee6042e"
+      },
+      "uncompressed_bytes": 10611584,
+      "uncompressed_sha256": "3902edbf1201d7fa9f09e7e5283805b5941edf5df3cb8f6df6ad075a2c185b61"
+    },
+    "generated/READING_PREFIXES.jsonl.gz": {
+      "rows": 99,
+      "stored": {
+        "bytes": 156534,
+        "sha256": "7b2eec75b7acf24a36f04b171a88f196a256d766601e30e99542ff9e2db96352"
+      },
+      "uncompressed_bytes": 7092559,
+      "uncompressed_sha256": "716cea9ca34c9e6d3aed6c965f07f3c7207a4a202f3b359c5571c6a3d5472604"
+    },
+    "generated/SINGLES.jsonl.gz": {
+      "rows": 2164,
+      "stored": {
+        "bytes": 87537,
+        "sha256": "031da1589adda8ada9d903bbd9a7cfa87b1dad4f8441b8007a24e3f817f55a6f"
+      },
+      "uncompressed_bytes": 571878,
+      "uncompressed_sha256": "69681f2e177be28debfff30af6dc2787f10b35726699fa68961b95e4a0ac2372"
+    },
+    "generated/SOURCE_ORIGINS.jsonl.gz": {
+      "rows": 20,
+      "stored": {
+        "bytes": 2007,
+        "sha256": "8fe26beeb63f3131f47cf3d700f96380345f9c60fc8f83538a87797f5f423643"
+      },
+      "uncompressed_bytes": 16433,
+      "uncompressed_sha256": "32e0a5865237b528afc3110861339ee70b1c040d54a1b93b61471abf40a4bbcc"
+    },
+    "generated/TRIALS.jsonl.gz": {
+      "rows": 103584,
+      "stored": {
+        "bytes": 1167412,
+        "sha256": "3918276a159cb89ada5812742ed5fc40f0ee8ccc0ef4c8abb7af914a3407bc42"
+      },
+      "uncompressed_bytes": 33752524,
+      "uncompressed_sha256": "98f70ac705a20adf5526d60839ea8c5f54e5bca0047f3e2cdb945220d433adf7"
+    }
+  },
+  "max_identified_entries": 16,
+  "min_unknown_entries": 67,
+  "read_count": 0,
+  "reading_characters": 277,
+  "schema": "arbitrary_inverse_result_v1",
+  "scope": "fixed slope1 inverse action, four inventories,312 source openings,c0metadata,c1text/commonreset/headercarry; arbitraryB stays partial",
+  "settings": {
+    "ABA": "identity control only; actual uses full compiler with no ABA pruning",
+    "J": "J0=0; nonzero multiplicative inverse inF83",
+    "actual_cap_seconds": 3600,
+    "controls": "four fresh public known-key implementation fixtures; zero blind fitted-key gate credit",
+    "credit": "at most44 identified entries, at least39 unknown; partial compatibility is not a complete key",
+    "frame": "c0 metadata; c1 first text; 15 plaintext header events carry; common reset beforec1",
+    "hard_deadline_UTC": "2026-10-17 05:46:59 UTC",
+    "join": "same inventory/v only; every G24/G20 surviving pair",
+    "map": "both slot and label injectivity; partial B never completed",
+    "model": "D0=B arbitrary common permutation; j=p+v; emitD[j]; newD[i]=oldD[j+J(i)]",
+    "prior_negative_transfers": 0,
+    "read": "allnine fromc1; known inverseB then inverseF; unknown/invalid stop BEFOREupdate, no gap jumps",
+    "v": "all83 residues; fixed slope1, no scaling gauge",
+    "zero": "first cut0 legal; later zero repeats previous output; unused zero letter allowed"
+  },
+  "source_pin": {
+    "bytes": 33668,
+    "sha256": "6fccee03275dab863b25975224cf09a5b6fe087261eb62b15ca7d50844fc6a35"
+  },
+  "status": "UNDERIDENTIFIED_READING_PENDING",
+  "substantive_plaintext_claim": false
+}

@@ -1,6 +1,6 @@
 # Arbitrary initial deck with inverse actions - screen20
 
-Status: selected Tier1 direct crib/forced-continuation screen, October15,2026.
+Status: COMPLETED October15,2026. NOTHING for paired cribs/readable text;1,690 single maps remain UNCLEAR. All98 continuation strings read. Original executed model below.
 Hypothesis: the initial83-card book is keyed in a way the prescribed keyword
 books missed. Expected useful result: substantive forced uncribbed FI/EN
 under one common model. A crib fit alone is compatibility, not SIGNAL.

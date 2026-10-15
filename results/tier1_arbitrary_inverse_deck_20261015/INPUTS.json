@@ -1,0 +1,113 @@
+{
+  "all_nine_previously_exposed": true,
+  "alphabet_orders": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "EN31": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "FI34": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 .,!?"
+  },
+  "canonical_expected_pin": {
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "canonical_reads": 0,
+  "context_pins": {
+    "AGENTS.md": {
+      "bytes": 13784,
+      "sha256": "42050b8b168faa3cf33f7db916e7f89009a58cbb3832c70849b5d463b8500ace"
+    },
+    "data/research-map.json": {
+      "bytes": 567890,
+      "sha256": "c6245975f0cbded443158667461a764010a020e1819c48bab4b2e1239cb605da"
+    },
+    "notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md": {
+      "bytes": 5204,
+      "sha256": "7f83739d5e41b96e9aae0359fa36ad539124c00ca93691cc27f8e168f17df76b"
+    },
+    "notes/CYCLE82.md": {
+      "bytes": 6514,
+      "sha256": "64656fe14088b97b12855e32e1b3d0c3fb6e715ff626d51ce14623fd859950c6"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 521485,
+      "sha256": "249492b7ef4dc4b0cdc9dea47a80a9fb67022df0abe4dab4a60c87f6f0abeb9a"
+    },
+    "notes/KEYWORD_INVERSE_DECK_PLAN_20261013.md": {
+      "bytes": 5315,
+      "sha256": "44b5e4bf817b7a46c77daf741083438c9be54407c13251ce0e0081be5664835e"
+    },
+    "notes/SMALL_ALPHABET_DECK_PLAN_20261012.md": {
+      "bytes": 8206,
+      "sha256": "deac0d1baf48c8aba800f0c82a239d4809b2a407a69c3a452864ec71964f0a43"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 26798,
+      "sha256": "1af6bbc4989777afe16108e57cf06cefd6916967f2ad4fbc0b1c827dc2558e10"
+    }
+  },
+  "context_snapshot_pin": {
+    "rows": 1,
+    "stored": {
+      "bytes": 495368,
+      "sha256": "cb8714934527ea065167621d2eb044e1351f963c098ac8ab2ebb7f637d9e24fa"
+    },
+    "uncompressed_bytes": 1541438,
+    "uncompressed_sha256": "ba6c0aee9c9a5030ae73a36a7aea5cfdaf026664087d4f2c9a5d660e90861edc"
+  },
+  "dependencies": "Python standard library",
+  "fixture_seeds": [
+    202610152000,
+    202610152001,
+    202610152002,
+    202610152003
+  ],
+  "mutable_progress": "IDEAS provenance only",
+  "packet_pins": {
+    "ALPHABETS.json": {
+      "bytes": 3855,
+      "sha256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    "COMPACT_PREFIXES.json": {
+      "bytes": 400837,
+      "sha256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    "INPUTS.json": {
+      "bytes": 4745,
+      "sha256": "731485d2e436efc8cb771fef48676af5d8b218d30c2862caa315278387c841d2"
+    },
+    "MANIFEST.json": {
+      "bytes": 2987,
+      "sha256": "7258a9c096718579ab1bc8e70fab3ac1a27b9a4f532f9532ce76c34b712212a2"
+    },
+    "RESULT.json": {
+      "bytes": 6146,
+      "sha256": "50a571e7a8e1b816398a7fef9f6deeb291e5b93df09c29a40dd30c023b16074e"
+    }
+  },
+  "schema": "arbitrary_inverse_inputs_v1",
+  "settings": {
+    "ABA": "identity control only; actual uses full compiler with no ABA pruning",
+    "J": "J0=0; nonzero multiplicative inverse inF83",
+    "actual_cap_seconds": 3600,
+    "controls": "four fresh public known-key implementation fixtures; zero blind fitted-key gate credit",
+    "credit": "at most44 identified entries, at least39 unknown; partial compatibility is not a complete key",
+    "frame": "c0 metadata; c1 first text; 15 plaintext header events carry; common reset beforec1",
+    "hard_deadline_UTC": "2026-10-17 05:46:59 UTC",
+    "join": "same inventory/v only; every G24/G20 surviving pair",
+    "map": "both slot and label injectivity; partial B never completed",
+    "model": "D0=B arbitrary common permutation; j=p+v; emitD[j]; newD[i]=oldD[j+J(i)]",
+    "prior_negative_transfers": 0,
+    "read": "allnine fromc1; known inverseB then inverseF; unknown/invalid stop BEFOREupdate, no gap jumps",
+    "v": "all83 residues; fixed slope1, no scaling gauge",
+    "zero": "first cut0 legal; later zero repeats previous output; unused zero letter allowed"
+  },
+  "source_pin": {
+    "bytes": 33668,
+    "sha256": "6fccee03275dab863b25975224cf09a5b6fe087261eb62b15ca7d50844fc6a35"
+  },
+  "strict_authority": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md"
+  ]
+}

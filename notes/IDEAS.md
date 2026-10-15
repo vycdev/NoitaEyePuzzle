@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: selected20, arbitrary initial deck with inverse actions; two read-only scope checks completed. No new canonical experiment yet.
-SIGNAL: none; the previous19-batch phase remains negative/incomplete as recorded, not a general deck-cipher exclusion.
-Unclear: partial deck/action systems and framing assumptions remain unresolved; stopped fitted solvers retain their planted-key gate.
-Next: run20 known partial-map controls, then all83 offsets for eligible cribs; inspect forced continuations. No unknown-card completion or old solver restart.
+Today: completed20, arbitrary initial deck with inverse actions;64,657 eligible tuples and3,354 paired merges tested once. Read all98 continuation strings (277characters).
+SIGNAL: none. All paired merges conflict;37 strings are source echoes and61 contain only one/two new characters. No complete key or substantive text.
+Unclear:20 leaves1,690 underidentified single maps (at least67 unknown cards); prior partial systems and framing assumptions remain unresolved.
+Next: select a genuinely different, identifiable direct attack; assess whether exact frontier propagation merits one synthetic-only recovery gate. No actual fitter or stopped solver restart is authorized.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -31,7 +31,26 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
-|20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | SELECTED;0new actual trials.103584 nominal/64657 eligible tuples. At most44 book entries can be identified, so no complete-key recovery claim. [Plan/owner/allowlist](ARBITRARY_INVERSE_DECK_PLAN_20261015.md). |
+|20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for1,690 single partial maps.64,657 eligible=62,493 contradictions+2,164 partial fits; all3,354 merges conflict. [Plan](ARBITRARY_INVERSE_DECK_PLAN_20261015.md), [result](../results/tier1_arbitrary_inverse_deck_20261015/RESULT.json), [reading](../results/tier1_arbitrary_inverse_deck_20261015/READING_RESULT.json). |
+
+Screen20 completed once at06:00:42UTC in12.828s. Same312 opening guesses,
+EN27/FI30/EN31/FI34, slope1, all83 offsets, arbitrary common B; c0metadata,
+c1first text/header15carry. No ABA pruning or transferred negatives. All
+193,971 member checks executed. Of2,164 single maps,474 force invalid ranks
+and1,690 stay underidentified. At most16 entries were identified, leaving
+at least67 unknown. All19,476 identified-prefix reencryptions pass; zero
+complete keys or full-message/body replays. All98 nonempty strings/277chars
+were displayed untruncated and read:37 source echoes;61 isolated1/2-character
+fragments, no substantive uncribbed text. Longer readable strings are imposed
+opening echoes. The historical19-batch totals remain separate.
+Four known nonaffine-book implementation fixtures and56 checks passed before
+one canonical read; zero blind fitted-key gate credit. Root verified16 raw
+and8 decoded manifest streams, exact source/snapshot and syntax; no science
+rerun. [Reproduction](../results/tier1_arbitrary_inverse_deck_20261015/REPRODUCE.md),
+[manifest](../results/tier1_arbitrary_inverse_deck_20261015/MANIFEST.json),
+[import](../results/tier1_arbitrary_inverse_deck_20261015/IMPORT_RECEIPT.json).
+The negative closes this source/action/framing combination for paired cribs;
+it does not rule out an arbitrary initial deck under other plaintext/actions.
 
 Read-only scope checks: prior06/14-19 initial-book restrictions do not cover20;
 09-13 use different actions. The188/31 joint systems already exhausted linear

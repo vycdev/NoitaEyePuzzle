@@ -6,12 +6,17 @@ The [goal record](notes/SOLVE_GOAL.md) records the renewed window through
 phase and its exact negative/incomplete results remain historical. The [idea ledger](notes/IDEAS.md)
 contains the daily five-line summary, complete assumptions, results and backlog.
 
-## Capped phase result
+The first renewed [screen](notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md) allowed an
+arbitrary initial deck under inverse actions: all3,354 paired-opening merges
+conflicted. All98 continuation strings were source echoes or one/two-character
+fragments;1,690 single maps remain incomplete. No readable decoder.
+
+## Historical capped phase result
 
 The [two-day phase](notes/SOLVE_GOAL.md) treats 83 as deck size, with English
 26 letters or Finnish 29 letters plus SPACE and optional fixed punctuation.
 The phase finished within its **October 14, 2026, 18:45:18 UTC** deadline
-without readable text; it is paused until new direction. The retired 83-character catalog
+without readable text; the new window above supersedes its pause. The retired 83-character catalog
 remains historical; no developer's 83-character plaintext set was identified.
 
 Shared runs c1..24 and c1..20 contain 15 header events, leaving body overlaps
