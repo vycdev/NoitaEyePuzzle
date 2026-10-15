@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29/30/32/33/34/35/36/37/38/39, capped31, synthetic-only gate21 and23 source check. English/source guesses add34,925 contradicted cases across33--36,0 continuations.
-SIGNAL: none; no complete key or substantive uncribbed text. These source/action combinations fail, not English/Finnish generally.21 remains stopped after0/4 planted recoveries.
-Unclear:32 leaves74 cards unbound per map;31 has4,544,890 unvisited spaces triples;30's382 systems remain relaxed. Earlier scopes unchanged.
-Next: select a different tractable crib-derived action model after checking prior scope. Stop the seeded-Q recipe; do not expand phrase/seed pools, extend31 or restart stopped fitters. Deadline unchanged.
+Today:19 actual batches (18 complete,31 capped), synthetic-only failed gate21 and source check23. Latest37--40 tested keyed books/shuffles, full-source flip and position-output decks; no new text.
+SIGNAL: none; no complete key or substantive uncribbed text. The results close their stated source/action/frame combinations only.21 remains stopped after0/4 planted recoveries.
+Unclear:20/27/30/32 retain underidentified maps/spaces;31 has4,544,890 unvisited spaces triples. Other involutive actions retain12,175 full-Kalevala pattern possibilities from38.
+Next: preflight a different tractable model with a complete crib-derived key before another actual run. Stop the seeded-Q recipe; no phrase/seed expansion,31 cap extension or stopped fitter restart. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -51,6 +51,7 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |37: Recorded lore-keyed prefix-reversal books work with arbitrary injective small-letter cuts. | Rebuild the exact1,176 books; derive E1 cuts directly, require support<=membership size, then learn crib meanings/read only survivors. | **NOTHING**: all1,176 books need50--66 E1 cuts, above34.115,248 events,0 crib-source accesses/outputs/reading; no position prekeys or fitted B. [Plan](LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_lore_prefix_cuts_20261015/RESULT.json). |
 |38: A full Finnish Kalevala passage identifies arbitrary starting cards and letter cuts for rotate/full-flip. | Exact involution double-pattern filter over all full E1 windows, then alternating-count F83 action constraints; project only universally identified continuations. | **NOTHING** for flip:1,007,864 windows checked;12,175 pass the pattern, all force a forbidden zero active cut.0 keys/outputs/reading. Other involutive actions retain those12,175 source possibilities. [Plan](INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md), [result](../results/tier1_involutive_source_20261015/RESULT.json). |
 |39: A lore word keys the common fixed-hold GAK shuffle instead of the initial deck. | Exact1176 seeded permutations become0-fixed Q; identity starting deck and arbitrary injective small cuts. Ciphertext-forced support gates crib meaning recovery. | **NOTHING**: all1176 distinct Q need46--67 E1 cuts, above34;0 crib access/outputs/reading. No exact old337/columnar Q alias; recipe remains guessed. [Plan](SEEDED_SHUFFLE_PREFLIGHT_20261015.md), [result](../results/tier1_seeded_shuffle_20261015/RESULT.json). |
+|40: Eye labels are selected card positions, and small plaintext letters name fixed identities. | For arbitrary common initial card naming, exact forced-identity transport under all164 Q=a*i/a*J(i); analytic involution bound, then E1 support and crib learning only for survivors. | **NOTHING**:84 involutions need>=41 identities; other80 Q need52--67 E1 identities.0 crib access/keys/outputs/reading. Does not close ordinary GAK or other Q. [Plan](POSITION_OUTPUT_PREFLIGHT_20261015.md), [result](../results/tier1_position_output_20261015/RESULT.json). |
 
 35/36 completed once at11:12:16/11:12:25UTC in1.015/4.938s, no cap/unvisited
 source opportunity. The24 generated English/Finnish sentences deliberately

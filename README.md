@@ -11,23 +11,15 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-| Screen | Result within its linked assumptions |
+| Route | Current result within the linked assumptions |
 | --- | --- |
-| [20: arbitrary inverse-action initial deck](notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md) | All3,354 paired merges conflict;1,690 single maps remain incomplete. All98 strings were source echoes or tiny fragments. |
-| [21: frontier-search gate](results/tier1_inverse_frontier_gate_20261015/EVALUATION.json) | 0/4 planted keys; stopped before Eye-input use. Caps do not exclude ciphers. |
-| [22: keyword rotate](notes/KEYWORD_ROTATE_CRIB_PLAN_20261015.md), [24: header MTF](notes/HEADER_MTF_ROTATE_PLAN_20261015.md) | All12,648 eligible cribs fail; each selected shuffle needs82 cuts under the declared initializations. |
-| [25: space-triggered shuffle](notes/SPACE_TRIGGERED_DECK_PLAN_20261015.md), [26: prefix reversal](notes/PREFIX_REVERSAL_SMALL_PLAN_20261015.md) | All779 first-pair combinations fail25; all461 derived keys fail event3 in26. Zero continuations. |
-| [27: independent affine letter actions](notes/LETTER_AFFINE_LOG_PREFLIGHT_20261015.md) | All18,495 supported paired cribs fail;56 single systems incomplete. All13 conditional characters were isolated letters. |
-| [28: inverse actions, arbitrary cut table](notes/INVERSE_FREE_CUT_PREFLIGHT_20261015.md) | Every message needs47--61 cuts for any affine initial card book, above34. Zero crib/output credit. |
-| [29: recorded lore-keyed inverse decks](notes/RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md) | All1,176 saved CRC/PM books need44--58 E1 cuts, even allowing affine position reindexing. |
-| [30: crib-conditioned fixed insertion](notes/INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md) | 382 partial systems project0 uncribbed letters and retain86--96 free dimensions; no key existence proof. |
-| [31: full Finnish Kalevala / insertion](notes/KALEVALA_INSERTION_PREFLIGHT_20261015.md) | All308,406 letters-only passage triples fail; spaces branch is capped with4,544,890 unvisited. No key/text. |
-| [32: arbitrary-book prefix reversal](notes/ARBITRARY_REVERSAL_PREFLIGHT_20261015.md) | 23,431 crib cases fail;36 short-title maps remain incomplete and decode0 new letters. All paired opportunities are blocked. |
-| [33/34: English Kalevala openings](notes/ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md) | All5,714 reversal/15,604 inverse-action cases contradict before continuation. No new key or text. |
-| [35/36: generated FI/EN openings](notes/RIDDLE_OPENING_PREFLIGHT_20261015.md) | All3,647 reversal/9,960 inverse-action cases contradict. Full-length guesses yield no key/text. |
-| [37: lore-keyed reversal, arbitrary cuts](notes/LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md) | All1,176 recorded starting books need50--66 E1 cuts, above34. No crib or plaintext stage. |
-| [38: full-source rotate/flip](notes/INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md) |1,007,864 Kalevala windows screened; all12,175 pattern survivors contradict the flip action. No key/text. |
-| [39: lore-keyed fixed shuffle](notes/SEEDED_SHUFFLE_PREFLIGHT_20261015.md) | All1,176 seeded Q require46--67 E1 cuts, above34. No crib or plaintext stage. |
+| [Arbitrary initial books and opening cribs](notes/IDEAS.md#renewed-window---october15),20/32--36 | No common paired key for the tested menus.1,690 inverse maps and36 reversal maps remain incomplete; no substantive continuation. |
+| [Frontier recovery gate21](results/tier1_inverse_frontier_gate_20261015/EVALUATION.json) |0/4 planted keys; stopped before Eye-input use. Caps do not exclude ciphers. |
+| [Literal/ordered deck models](notes/IDEAS.md#renewed-window---october15),22/24--29/37/39 | Tested source/action/initialization combinations fail. The latest1,176 seeded books and1,176 seeded shuffles exceed34 required cuts. |
+| [Independent letter actions27](notes/LETTER_AFFINE_LOG_PREFLIGHT_20261015.md), [insertion projection30](notes/INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md) |56 and382 spaces remain underidentified, respectively; no readable text. |
+| [Full Kalevala insertion31](notes/KALEVALA_INSERTION_PREFLIGHT_20261015.md) | Letters-only triples fail; spaces branch capped with4,544,890 unvisited. No key/text. |
+| [Full Kalevala rotate/flip38](notes/INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md) |1,007,864 windows screened; all12,175 pattern survivors contradict the flip action. Other involutive actions remain open. |
+| [Position-output decks40](notes/POSITION_OUTPUT_PREFLIGHT_20261015.md) |84 involutions require>=41 identities; other80 algebraic shuffles require52--67, above the allowed34. No crib or plaintext stage. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.

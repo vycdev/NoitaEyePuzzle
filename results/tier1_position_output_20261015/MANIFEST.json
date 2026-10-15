@@ -1,0 +1,72 @@
+{
+  "source": {
+    "path": "scripts/tier1_position_output.py",
+    "bytes": 14619,
+    "SHA256": "20dac9eb23e18a01a15b14b896bb292c8a19178d93ec708f8a46d97b5fd192a6"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 149,
+      "SHA256": "daaea9db742ece6fa82582bf7b87a1ab1531ecb143c44767358d13cc160be9e7"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1736,
+      "SHA256": "0dfbed6d2fe841cfac6f39865fc186f40dc4f46706a81f7b8e627417ac04ecfe"
+    },
+    {
+      "path": "generated/CRIB_TRIALS.jsonl.gz",
+      "bytes": 43,
+      "SHA256": "9ad81b48064fe651a04b36dc99b16863f2ee6a289d0c384561d0b718271937d9"
+    },
+    {
+      "path": "generated/IDENTITY_MAPS.jsonl.gz",
+      "bytes": 45,
+      "SHA256": "5876089de32efa045dd661d8169fb2431606b1d04b1d6cf8680d37020972f2e9"
+    },
+    {
+      "path": "generated/IDENTITY_TRACES.jsonl.gz",
+      "bytes": 9359,
+      "SHA256": "5faa12ccab37bb0a72a43dc52a36078d7bb072628e0ea5c50cf7a45995b94b5a"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "bytes": 39,
+      "SHA256": "74c178b5598f7176f6ae40d6cec2957c1f6d5346f34c595594d823b74d5355a3"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47,
+      "SHA256": "c5273fb921382170d744c60d12e90fe9ddf01b947061b1b770bd13de80e73075"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 14619,
+      "SHA256": "20dac9eb23e18a01a15b14b896bb292c8a19178d93ec708f8a46d97b5fd192a6"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 472,
+      "SHA256": "45d50c82bf6d0d6c54581fb5f6b0ba522c086a41aa7bd57e06d5fbd790be7bb9"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1272,
+      "SHA256": "554bcd6833672671808143dbb6702beeede9e65b9675015bcdca04c69b4e8533"
+    },
+    {
+      "path": "SHUFFLE_ROWS.json",
+      "bytes": 47939,
+      "SHA256": "8120f19cbc83f3d938b02833e9cf1c69394adcbf425a1183aa1ba33ebadfdaac"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; immutable39 transport and37 crib helpers only",
+  "regeneration": "python scripts/tier1_position_output.py actual --out results/tier1_position_output_20261015/generated/reproduction",
+  "note": "Fresh output path; exact scientific pins enforced; bulk ignored, gzip timestamps vary."
+}
