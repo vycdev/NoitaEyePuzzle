@@ -29,6 +29,9 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 - [Independent affine letter actions](notes/LETTER_AFFINE_LOG_PREFLIGHT_20261015.md):
   all18,495 supported paired openings fail;56 single systems remain incomplete.
   All13 conditional continuation characters were isolated letters, not text.
+- [Inverse actions with arbitrary small cut tables](notes/INVERSE_FREE_CUT_PREFLIGHT_20261015.md):
+  each message needs at least47--61 cuts for any affine initial deck, above34.
+  Arbitrary shuffled initial decks remain open;0 crib/output credit for this gate.
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed 19 batches
 without a recovered complete crib key or substantive text. All 795 conditional

@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27 direct screens, synthetic-only gate21 and23 public-source freshness check.27 rejects every supported paired opening; all13 conditional continuation characters read.
-SIGNAL: none.27 produced only isolated K/N/S/T; no complete crib key or readable text.21 recovered0/4 planted keys/plaintexts and remains stopped.
+Today: completed20/22/24/25/26/27/28 direct screens, synthetic-only gate21 and23 source check.28 requires47--61cuts per message even with independently keyed affine initial books; all13 conditional27characters read.
+SIGNAL: none.27 produced only isolated K/N/S/T;28 fails its exact codebook-size gate before crib access.21 recovered0/4 planted keys/plaintexts and remains stopped.
 Unclear:27 leaves56 underidentified single-opening systems with unproved injective completion;20's1,690 single maps and historical partial systems remain unresolved.
-Next: select a substantively different crib/action or initialization hypothesis after checking exact prior coverage; no further affine settings expansion selected. Deadline unchanged.
+Next: preflight the already-recorded nonlinear lore-derived initial books under arbitrary small cut tables; no new seed/keyword/shuffle recipe selected. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -39,6 +39,23 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |25: SPACE triggers a keyword shuffle while other letters only swap the emitted card with the top. | Ordered rotated initial deck; a crib derives complete v for each rho; cheap first-pair identities, then every group member and allnine continuations for survivors. | **NOTHING**: all779 eligible alphabet/crib pairs fail the first-pair identity, so all6,232 keyword tuples/517,256 rho branches are precluded. No shuffle reached or continuation decoded. [Model](SPACE_TRIGGERED_DECK_PLAN_20261015.md), [result](../results/tier1_space_triggered_cribs_20261015/RESULT.json). |
 |26: A plaintext letter selects an inclusive prefix reversal on83 cards. | First two crib events analytically identify complete rho/v candidates; doubleletters restore state; all shared members agree and uncribbed text reads. | **NOTHING**:318 eligible pairs have no first-pair key;461 supply one complete key each, all contradict at event3.1,383 shared-member checks,0 outputs. [Model](PREFIX_REVERSAL_SMALL_PLAN_20261015.md), [result](../results/tier1_prefix_reversal_small_20261015/RESULT.json). |
 |27: Repeated crib letters identify independent affine deck actions a_p*x+b_p, rather than consecutive cut positions. | Exact equations in log gaps over F2/F41, common-key merged openings, universal forced continuation only; no free action completion. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for56 single systems. All18,495 supported source pairs fail;13 one-character conditional items (4 unique) read. [Model](LETTER_AFFINE_LOG_PREFLIGHT_20261015.md), [result](../results/tier1_letter_affine_logs_20261015/RESULT.json), [reading](../results/tier1_letter_affine_logs_20261015/READING_RESULT.json). |
+|28: Inverse-J deck actions use an arbitrary injective small letter/cut table, rather than consecutive rank cuts. | Derive cut trajectories for every affine initial book; if support<=inventorysize, crib-learn mappings and read continuations, otherwise exact preclusion. | **NOTHING**: all9 messages need47--61 cuts at minimum over all affine initializations, above34.0 actual crib access/trials/outputs. [Model](INVERSE_FREE_CUT_PREFLIGHT_20261015.md), [result](../results/tier1_inverse_free_cuts_20261015/RESULT.json). |
+
+Screen28 completed once at09:34:16UTC in0.031s after1,338 public implementation
+assertions/four known-cut/key/text cases. Inverse-J's first update removesrho;
+later cuts for initial slope s alternate multiplication bys ands^-1.9 baseline
+trajectories/1,018 later events therefore cover all82 slopes/83rho per message
+(6,806 affine initializers), without guessing any letter/cut table. Minimum
+supports in E1/W1/E2/W2/E3/W3/E4/W4/E5 are47/53/55/53/61/57/59/59/55.
+Every one of738 message/slope support rows exceeds34; first cuts can only add
+support. Each message is individually incompatible even with its own fixed
+small injective cutbook and affine initializer. This does not exclude arbitrary
+permutation initial books, other updates, homophonic actions or header resets.
+Stage2 was unnecessary:0 actual crib-source files read, crib trials, plaintext
+outputs, reading/ordinary reencryption credit. Root verified all7 manifest
+artifacts,738 saved support rows and9 generated trajectories, without a science
+rerun. The585,938-byte support table stays ignored with pins/regeneration.
+No statistical p-value, extra reviewer or map entry. [Proof/scope/reproduction](../results/tier1_inverse_free_cuts_20261015/INTERPRETATION.md).
 
 Screen27 completed once at09:24:19UTC in1.688s, below240s cap; no unvisited
 sources/pairs.312 source openings collapse779 eligible inventory rows into272

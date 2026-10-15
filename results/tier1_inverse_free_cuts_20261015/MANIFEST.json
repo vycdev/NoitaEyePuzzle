@@ -1,0 +1,47 @@
+{
+  "source": {
+    "path": "scripts/tier1_inverse_free_cuts.py",
+    "size": 9853,
+    "SHA256": "df918f6bd80994ecfd7ae6707d5b88a976d2e624eafa518200e2344a0ce73c2d"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "size": 131,
+      "SHA256": "4a01172af1cd412413703a27a366bed09a891d6f4f189c6432ab607aebe43433"
+    },
+    {
+      "path": "CONTROLS.json",
+      "size": 7363,
+      "SHA256": "686ecd3caf3f67039e60b805cd8f7607a7b955962ab134380d4fa6bc4bc49c05"
+    },
+    {
+      "path": "generated/BASELINE_LATER_CUTS.jsonl.gz",
+      "size": 1423,
+      "SHA256": "e2280278dae5bc1c00ed1ee9539e2bc4270a47de29b8086e4fea4300693b2522"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "size": 9853,
+      "SHA256": "df918f6bd80994ecfd7ae6707d5b88a976d2e624eafa518200e2344a0ce73c2d"
+    },
+    {
+      "path": "generated/SUPPORT_ROWS.json",
+      "size": 585938,
+      "SHA256": "33cfc8ee78e55bc3f14fdb56592544aad03b5f264fccd4caacaa00544b3ecbc9"
+    },
+    {
+      "path": "INPUTS.json",
+      "size": 162,
+      "SHA256": "39aff939e2435c2bfa956060453a510ba430339f0999858a40123efb7341a96a"
+    },
+    {
+      "path": "RESULT.json",
+      "size": 5255,
+      "SHA256": "7d75cb4f27385a5837da0983a642e550afaf9cb18ee5724939ffb4d3f7062f71"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; one exact canonical input pin",
+  "regeneration": "python scripts/tier1_inverse_free_cuts.py actual --out results/tier1_inverse_free_cuts_20261015/generated/reproduction",
+  "note": "Fresh output path; ignored generated trajectory/source snapshot. gzip timestamps vary, decoded JSONL deterministic."
+}
