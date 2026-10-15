@@ -25,8 +25,12 @@ This closes only these generated guesses/rank/action/frame combinations.
 Regenerate the source packet first, then Python3.12 with a fresh result path:
 
 ```
-python scripts/tier1_riddle_openings.py prefix --out results/tier1_riddle_prefix_20261015/generated/reproduction
+$taskReplay = Join-Path (Get-Location) 'results/tier1_riddle_prefix_20261015/generated/reproduction'
+python scripts/tier1_riddle_openings.py prefix --out "$taskReplay"
 ```
 
 Manifest pins source/inputs and11 artifacts. Bulk trials remain ignored;
 gzip timestamps vary. This interpretation was added after the executed manifest.
+
+October15 command correction: use an absolute output path; original executed
+source/manifests remain unchanged. See [path note](../../notes/REPRODUCTION_PATH_CORRECTION_20261015.md).

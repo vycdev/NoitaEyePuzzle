@@ -25,8 +25,12 @@ No p-value/reviewer/map entry; other guesses, rank keys and frames remain open.
 Regenerate the source packet first, then Python3.12 and a fresh result path:
 
 ```
-python scripts/tier1_riddle_openings.py inverse --out results/tier1_riddle_inverse_20261015/generated/reproduction
+$taskReplay = Join-Path (Get-Location) 'results/tier1_riddle_inverse_20261015/generated/reproduction'
+python scripts/tier1_riddle_openings.py inverse --out "$taskReplay"
 ```
 
 Manifest pins source/inputs and11 artifacts. Bulk remains ignored; gzip
 timestamps vary. This interpretation was added after the executed manifest.
+
+October15 command correction: use an absolute output path; original executed
+source/manifests remain unchanged. See [path note](../../notes/REPRODUCTION_PATH_CORRECTION_20261015.md).

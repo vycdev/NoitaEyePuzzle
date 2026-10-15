@@ -22,9 +22,13 @@ records in this directory remain source preparation, not cryptographic evidence.
 Regenerate with Python3.12 standard library and a fresh path:
 
 ```
-python scripts/tier1_english_small_cribs.py prepare --out results/english_kalevala_small_cribs_20261015/generated/reproduction
+$taskReplay = Join-Path (Get-Location) 'results/english_kalevala_small_cribs_20261015/generated/reproduction'
+python scripts/tier1_english_small_cribs.py prepare --out "$taskReplay"
 ```
 
 The manifest pins the executed source, four source inputs and four generated
 compact artifacts. Exact historical helper hashes are enforced by that source.
 This interpretation was added after the manifest.
+
+October15 command correction: use an absolute output path; original executed
+source/manifests remain unchanged. See [path note](../../notes/REPRODUCTION_PATH_CORRECTION_20261015.md).

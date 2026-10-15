@@ -1,0 +1,77 @@
+{
+  "source": {
+    "path": "scripts/tier1_lore_prefix_cuts.py",
+    "bytes": 19639,
+    "SHA256": "fe8d5b964fee3d9098bcbf8e89ab8a63ab2db57742a41f1e1502699aeae52f44"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 260,
+      "SHA256": "2919d24ad0f84af1d784d59640e04d533e5571df4ca95b034519623f8ad85a28"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1387,
+      "SHA256": "c6f8d34784edfba65da1ba0c5e923346e05f8668f3bd004106d3569a0f6c9c34"
+    },
+    {
+      "path": "generated/CRIB_TRIALS.jsonl.gz",
+      "bytes": 43,
+      "SHA256": "1b1fb2aa78cebda011d7ddcb5971eab8c0f61a9708aa1720a2267775d8ad9121"
+    },
+    {
+      "path": "generated/CUT_TRACES.jsonl.gz",
+      "bytes": 125405,
+      "SHA256": "92a6bc8cb7f159697049e1c1abbd17c9d5ad121fa8db7fbd1bdfe6e751caaacb"
+    },
+    {
+      "path": "generated/LETTER_MAPS.jsonl.gz",
+      "bytes": 43,
+      "SHA256": "d0e1a8e50e1393cb8431049897fb3a8fe43bdf94ba60a32dddcdb6e6576712c6"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "bytes": 39,
+      "SHA256": "2596752f4c778b46077332ad9c1b3c3b69cd822f43f450cc78cb474ee252498a"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47,
+      "SHA256": "898246a075ad38cdc29c3f33de4ed6d9c5b12e981106113fa07436a4f4594582"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 19639,
+      "SHA256": "fe8d5b964fee3d9098bcbf8e89ab8a63ab2db57742a41f1e1502699aeae52f44"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 548,
+      "SHA256": "fa7b738d7bf7e0c284f3aaf5f3f8a2302a9f025b8b7d611db19f6f0feef5f4f9"
+    },
+    {
+      "path": "KEY_TRIAL_ROWS.jsonl",
+      "bytes": 301313,
+      "SHA256": "8f8a8d549ab07cc210fa94cecf2592e44649fb4e0b61c974df41fbebb11de99f"
+    },
+    {
+      "path": "LITERAL_BOOKS.jsonl",
+      "bytes": 290860,
+      "SHA256": "cdd97e04cd30e3019fe0469ee60aa955f95ea05055e8521b6fdbe3d5d2057fbe"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1257,
+      "SHA256": "e6176fe39956a7af53b91240f2031f320b88860010e50b665ce85e402d80be14"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; literal books can regenerate from committed seed registry, no cache download",
+  "regeneration": "python scripts/tier1_lore_prefix_cuts.py actual --keys results/tier1_lore_prefix_cuts_20261015/LITERAL_BOOKS.jsonl --keys-sha cdd97e04cd30e3019fe0469ee60aa955f95ea05055e8521b6fdbe3d5d2057fbe --out results/tier1_lore_prefix_cuts_20261015/generated/reproduction",
+  "note": "Fresh output path. Exact cached numeric seed/removal recipe validated against all1176 B hashes; word/source choice remains unverified for Eye authors. Bulk ignored, gzip timestamps vary."
+}

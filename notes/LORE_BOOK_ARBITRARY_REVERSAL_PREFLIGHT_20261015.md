@@ -1,7 +1,8 @@
 # Literal lore books, arbitrary small-letter cuts, prefix reversal
 
-Status: coverage/model preflight only,0 executions. October15,2026. Proposed
-next Tier1 screen37; start an about-hour budget at implementation. Global
+Status: completed Tier1 NOTHING at11:31:11UTC,October15,2026; one0.469s
+actual execution within the11:20--12:20UTC screen budget. All1,176 books
+need50--66 distinct E1 cuts, above34; no crib input or plaintext. Global
 deadline remains October17 05:46:59UTC. Root owns future script/results; helper
 checked prior coverage read-only and did not open the full key cache.
 

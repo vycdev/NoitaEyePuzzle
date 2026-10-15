@@ -31,9 +31,13 @@ sibling english_kalevala_small_cribs packet and the linked preflight note.
 Regenerate the source packet first, then use Python3.12 and a fresh result path:
 
 ```
-python scripts/tier1_english_small_cribs.py prefix --out results/tier1_english_prefix_20261015/generated/reproduction
+$taskReplay = Join-Path (Get-Location) 'results/tier1_english_prefix_20261015/generated/reproduction'
+python scripts/tier1_english_small_cribs.py prefix --out "$taskReplay"
 ```
 
 Exact sources/helper/old-receipt pins are enforced. The manifest pins12 artifacts;
 bulk contradictions stay ignored. gzip timestamps may vary. This interpretation
 was added after the executed manifest.
+
+October15 command correction: use an absolute output path; original executed
+source/manifests remain unchanged. See [path note](../../notes/REPRODUCTION_PATH_CORRECTION_20261015.md).

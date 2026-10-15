@@ -17,8 +17,12 @@ This directory supplies hypotheses to35/36, not decryption evidence. No source
 variant was added after their outcomes. Regenerate with Python3.12/fresh path:
 
 ```
-python scripts/tier1_riddle_openings.py prepare --out results/riddle_opening_small_cribs_20261015/generated/reproduction
+$taskReplay = Join-Path (Get-Location) 'results/riddle_opening_small_cribs_20261015/generated/reproduction'
+python scripts/tier1_riddle_openings.py prepare --out "$taskReplay"
 ```
 
 MANIFEST pins source/inputs and3 compact artifacts. This interpretation was
 added after the source-only manifest. No external source or developer claim.
+
+October15 command correction: use an absolute output path; original executed
+source/manifests remain unchanged. See [path note](../../notes/REPRODUCTION_PATH_CORRECTION_20261015.md).
