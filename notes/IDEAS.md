@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29/30/32/33/34, capped31, synthetic-only gate21 and23 source check. New English cribs: all21,318 action/offset cases contradict before continuation.
-SIGNAL: none; no complete key or substantive uncribbed text.33/34 close their stored English opening combinations, not English plaintext generally.21 remains stopped after0/4 planted recoveries.
+Today: completed20/22/24/25/26/27/28/29/30/32/33/34/35/36, capped31, synthetic-only gate21 and23 source check. English/source guesses add34,925 contradicted cases across33--36,0 continuations.
+SIGNAL: none; no complete key or substantive uncribbed text. These source/action combinations fail, not English/Finnish generally.21 remains stopped after0/4 planted recoveries.
 Unclear:32 leaves74 cards unbound per map;31 has4,544,890 unvisited spaces triples;30's382 systems remain relaxed. Earlier scopes unchanged.
-Next: preflight a bounded set of full-length generated FI/EN riddle openings; tablet starts are already covered. Do not extend31's cap or restart stopped fitters. Deadline unchanged.
+Next: literal lore-keyed prefix-reversal books with arbitrary per-letter cut ranks; drop the consecutive-rank assumption instead of expanding guesses. Do not extend31 or restart stopped fitters. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -46,6 +46,37 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |32: Small-alphabet prefix reversal works with an arbitrary initial book missed by26's ordered books. | Crib-derived slot/card bijection, exact prefix-position orbit capacity, every shared member, paired common-book consistency and identified-frontier reading. | **NOTHING** for paired cribs/text; **UNCLEAR** for36 short-title partial maps.23,467 eligible offset cases=23,431 contradictions+36 fits,74 cards unbound per fit;0 uncribbed letters. All1,252,155 paired offset opportunities have prior single obstructions. [Model](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_arbitrary_prefix_reversal_20261015/RESULT.json). |
 |33: Archived English Kalevala openings, absent from the Finnish small-crib pool, identify an arbitrary initial prefix-reversal book. | Same32 action/rank order/frame; derive all new English single bindings, then new/new and new/old paired keys with exact receipt transfer. | **NOTHING**:5,714 explicit cases contradict;9,890 more offsets fail unchanged capacity. All680,270 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_prefix_20261015/RESULT.json). |
 |34: Those English openings instead identify the existing inverse-J arbitrary book. | Same20 action/all83 offsets/frame; source fields unchanged, no frontier fitter or old/old repetition. | **NOTHING**: all15,604 new cases contradict. All1,823,925 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_inverse_20261015/RESULT.json). |
+|35: Full-length generated FI/EN riddle openings identify an arbitrary prefix-reversal initial book. |24 fixed guesses yield48 complete24/20-character cribs; same32 action/rank orders, exact470-source receipt transfer and identified-frontier reading. | **NOTHING**: all3,647 eligible cases contradict;525,631 paired offsets inherit a failed new crib.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_prefix_20261015/RESULT.json). |
+|36: The same full-length guesses identify an arbitrary inverse-J book. | Same20 action/all83 offsets; no source variants after outcomes, fitted key search or free meanings. | **NOTHING**: all9,960 cases contradict;1,406,518 paired offsets inherit failed new cribs.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_inverse_20261015/RESULT.json). |
+
+35/36 completed once at11:12:16/11:12:25UTC in1.015/4.938s, no cap/unvisited
+source opportunity. The24 generated English/Finnish sentences deliberately
+use the observed first-two-character branching geometry; they are guesses,
+not developer quotations or independent evidence. Exact full literals, Finnish
+glosses and selection limits are committed in data/crib_hypotheses. All48
+24/20-character prefixes are full length and have0 exact/prefix aliases in
+470 prior sources. Membership counts18/25/29/48=120 eligible rows; unsupported
+punctuation is not deleted. Prefix capacity precludes6,313 further offsets;
+all3,647 remaining cases fail. Inverse tests all9,960 and also fails throughout.
+
+Each case contradicts its first shared-member binding, so0 continuation stage,
+key fit, partial map, actual re-encryption or reading item. All11,280 mixed and
+576 new/new source pairs were visited;16,946 eligible inventory opportunities
+give525,631/1,406,518 offsets, all precluded by failed new singles.0 actual
+paired merges and0 old/old cipher runs. Exact old receipts cover29,181 prefix/
+80,261 inverse eligible outcomes, with36/1,690 prior partial maps unchanged.
+Two new public given-key merged-crib controls preserve partial maps and unknown
+frontiers; immutable33 adapters retain their eight long-text controls. No blind
+key recovery credit. Root checked3+11+11 hashes, all13,607 first-conflict
+certificates with independent literal position witnesses, and empty outputs.
+
+Stop expanding this generated phrase menu. [Next37 preflight](LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md)
+uses known literal lore books and an arbitrary injective per-letter cut table,
+rather than consecutive ranks. Exact B makes every cut observable even through
+unknown plaintext, permitting support gating before cribs. It changes29's
+inverse-J action and32's unknown-B/dense-table assumptions; no extra rotations,
+affine prekeys or RNG recipes.0 executions at this checkpoint. No new map node
+or source-review/recovery campaign, and stopped solvers remain stopped.
 
 33/34 completed once at10:57:37/10:57:49UTC in1.219/5.625s; no cap or unvisited
 case. The [English source packet](../results/english_kalevala_small_cribs_20261015/PREPARE_RESULT.json)
@@ -78,7 +109,7 @@ No p-value, reviewer or new map node; exact input/action/rank/frame scope only.
 Current English tablet starts are already SOC_SHORT19 in312 (38 rows/112
 origins), so no new tablet-source batch is warranted. Eight existing generated
 opening guesses are also recorded there. A new full-length riddle-opening
-pool will be checked for exact/prefix duplication before any additional test;
+pool was subsequently checked for exact/prefix duplication before35/36;
 generated guesses will not be presented as developer text or independent clues.
 
 Screen32 completed once in1.609s at10:43:06UTC, without cap/unvisited source pair.

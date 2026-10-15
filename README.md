@@ -24,6 +24,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 | [31: full Finnish Kalevala / insertion](notes/KALEVALA_INSERTION_PREFLIGHT_20261015.md) | All308,406 letters-only passage triples fail; spaces branch is capped with4,544,890 unvisited. No key/text. |
 | [32: arbitrary-book prefix reversal](notes/ARBITRARY_REVERSAL_PREFLIGHT_20261015.md) | 23,431 crib cases fail;36 short-title maps remain incomplete and decode0 new letters. All paired opportunities are blocked. |
 | [33/34: English Kalevala openings](notes/ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md) | All5,714 reversal/15,604 inverse-action cases contradict before continuation. No new key or text. |
+| [35/36: generated FI/EN openings](notes/RIDDLE_OPENING_PREFLIGHT_20261015.md) | All3,647 reversal/9,960 inverse-action cases contradict. Full-length guesses yield no key/text. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.

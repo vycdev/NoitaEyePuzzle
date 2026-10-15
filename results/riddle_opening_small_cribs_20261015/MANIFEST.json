@@ -1,0 +1,49 @@
+{
+  "source": {
+    "path": "scripts/tier1_riddle_openings.py",
+    "bytes": 19372,
+    "SHA256": "2527de0441d61db5af5a147044ec333f615786a04f0fc6a2ad59e94804453275"
+  },
+  "inputs": [
+    {
+      "path": "scripts/tier1_english_small_cribs.py",
+      "bytes": 27498,
+      "SHA256": "bda2ed1e46c9c31a7406223f82bd4d7ce69900b4fbbcc8dfadcb03fbbe3ac22d"
+    },
+    {
+      "path": "data/crib_hypotheses/riddle_openings_20261015.json",
+      "bytes": 3588,
+      "SHA256": "88a3dd9c363ee8e2134f3057e687dbc0a335ac24d1c52756b61686283e428e9e"
+    },
+    {
+      "path": "results/grimm_small_cribs_20261012/COMPACT_PREFIXES.json",
+      "bytes": 400837,
+      "SHA256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    {
+      "path": "results/english_kalevala_small_cribs_20261015/COMPACT_PREFIXES.json",
+      "bytes": 225447,
+      "SHA256": "73faaf796af2fff2b2a33dba4fce799c09aa57b391f635872278e31486d7801c"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "COMPACT_PREFIXES.json",
+      "bytes": 46301,
+      "SHA256": "f940f75abb361455bc259f27242149b66227b9bed1c3fbc959505d573f802958"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 798,
+      "SHA256": "caacc104e28be3f6fcfc26303e008f0b9e30b0ce08a731d31973605cb92d8d39"
+    },
+    {
+      "path": "PREPARE_RESULT.json",
+      "bytes": 435,
+      "SHA256": "9df0beffb55db85c385a279ff02b35514d7ac2a5b8fe7433c238000a8b11a7ec"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; immutable33 adapters with their20/32 helper pins",
+  "regeneration": "python scripts/tier1_riddle_openings.py prepare --out results/riddle_opening_small_cribs_20261015/generated/reproduction",
+  "note": "Fresh paths; bulk ignored. gzip timestamps vary, uncapped decoded content deterministic."
+}
