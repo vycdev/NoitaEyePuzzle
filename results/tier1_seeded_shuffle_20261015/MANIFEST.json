@@ -1,0 +1,77 @@
+{
+  "source": {
+    "path": "scripts/tier1_seeded_shuffle.py",
+    "bytes": 16179,
+    "SHA256": "f0f7fdf2919e5d84c0f5320a39244a23465edc602b4d03b9eb3d9afb58b15c05"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 149,
+      "SHA256": "4b65ed94d17ebed9eaa1034a71502b0c758dafbf25a039c6dbf0451c61188d9d"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1242,
+      "SHA256": "e6af5e3d9f823ad03609c6515f5d95be9760c3279320f4fddaa2a7012d05e44e"
+    },
+    {
+      "path": "generated/CRIB_TRIALS.jsonl.gz",
+      "bytes": 43,
+      "SHA256": "acbfbad4f42c17f350c8b6c6d47e69f3f6382589421f5df45eaee43921bbd26d"
+    },
+    {
+      "path": "generated/CUT_TRACES.jsonl.gz",
+      "bytes": 124413,
+      "SHA256": "28dcf7e2b21db3efec45159a999ab0e56dd3886a9bb58a2830948b1b14d595cf"
+    },
+    {
+      "path": "generated/LETTER_MAPS.jsonl.gz",
+      "bytes": 43,
+      "SHA256": "16241743658b5d280171ec0d7b4abbdaac4c6014fab3fcd1696d59432b060f0e"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "bytes": 39,
+      "SHA256": "136c85ff9a4e1f705c7981e9075392bcc9d4fdde4e11b6191248aa933819b50b"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47,
+      "SHA256": "025f923bc844fd20c318918fe3536c02eb0eb84b04b5060ba665cc80e2f5d643"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 16179,
+      "SHA256": "f0f7fdf2919e5d84c0f5320a39244a23465edc602b4d03b9eb3d9afb58b15c05"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 912,
+      "SHA256": "83074d6676eca1ed53d786555d84c60785d9a83e67e0f8d7587c3832af3af8ff"
+    },
+    {
+      "path": "KEY_TRIAL_ROWS.jsonl",
+      "bytes": 316105,
+      "SHA256": "b12570b9145da81bda11bac7bdf2cf13c1dc50d9f1e27a1925aa5fd8094fc22e"
+    },
+    {
+      "path": "Q_COVERAGE.json",
+      "bytes": 223,
+      "SHA256": "627fdeb80b0e6df8b55af1f0882dd9d13032cc70ccd63fe4d44df6b7d2bb4238"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1394,
+      "SHA256": "0b5d5041b7f83dde33098d9ee82cb4797818f95ad7825f10817097a26a8b4526"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; immutable37 helper/committed seed registry and old pure337-menu source",
+  "regeneration": "python scripts/tier1_seeded_shuffle.py actual --out results/tier1_seeded_shuffle_20261015/generated/reproduction",
+  "note": "No ignored key cache/download required; all inputs pinned. Fresh output, gzip timestamps vary."
+}
