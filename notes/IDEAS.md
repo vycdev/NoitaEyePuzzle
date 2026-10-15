@@ -2,7 +2,7 @@ Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UT
 Today: completed20/22/24/25/26/27/28/29/30/32, capped31, synthetic-only gate21 and23 source check.32 tested23,467 crib/offset cases and decoded0 new letters.
 SIGNAL: none; no complete key or substantive uncribbed text.32's36 survivors only fit the supplied short title KIRJOKARVA.21 remains stopped after0/4 planted recoveries.
 Unclear:32 leaves74 cards unbound per map;31 has4,544,890 unvisited spaces triples;30's382 systems remain relaxed. Earlier scopes unchanged.
-Next: check English Kalevala opening coverage before any new direct crib batch; do not extend31's cap or restart side/palette optimizers. Deadline unchanged.
+Next: use previously untested English Kalevala openings in direct crib attempts; do not extend31's cap or restart side/palette optimizers. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -74,6 +74,10 @@ arbitrary letter/rank tables and other actions remain open.
 Next-source preflight only: check whether archived English Kalevala opening
 quotes, rather than the existing Finnish KOC_FI pool, were ever tested under
 the new small-alphabet arbitrary-book models. No additional execution yet.
+That check found158 English rows with0 exact aliases in312;188 eligible small
+inventory/row pairs. They were not20/32 inputs. The [next-source plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md)
+keeps their exact source case/punctuation, short prefixes and unsupported U+FFFD
+without repair, and adds no P83 alphabet.0 new cipher executions at this checkpoint.
 
 Screen31 completed its single900.015s capped run at10:35:13UTC. Whole archived
 PG7000 under NFC/uppercase letters-only has468,256 characters; letters/spaces
