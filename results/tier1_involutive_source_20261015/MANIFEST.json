@@ -1,0 +1,62 @@
+{
+  "source": {
+    "path": "scripts/tier1_involutive_source.py",
+    "bytes": 18957,
+    "SHA256": "65066fdaad98379332fb1f94ac0f2257eef63cafbd55e86cf798472b4ea0f720"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 149,
+      "SHA256": "ccd9684e6c60dce091fb2de6cf5621d244ea6d67a2f1e3fe2bcd0ffa6c4d9299"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1392,
+      "SHA256": "8ebe5e159b42a0e68875a62ed382eed4cc3c68d5b4e2112665a303d869e9ee39"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "bytes": 39,
+      "SHA256": "3da7614ba71aa85decca9f3bd2ede568d119a1332ff406921260e5df3c870ba6"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47,
+      "SHA256": "c0fef3a9e6521464dc1fb406a9c884e3fff902baae5da800e338dd0b8c1b0271"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 18957,
+      "SHA256": "65066fdaad98379332fb1f94ac0f2257eef63cafbd55e86cf798472b4ea0f720"
+    },
+    {
+      "path": "generated/SOURCE_TRIALS.jsonl.gz",
+      "bytes": 115068,
+      "SHA256": "4d7ff980a2b3f6faaf1ad34dfbe4c71d235648ca84d2d63ca30f74b86ad13f68"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 331,
+      "SHA256": "dd392be450450d475a0e312e4602e0d2bbe4ea33db23390374f2948d77f89535"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1693,
+      "SHA256": "2e574521df24cca28a4fe2ba02c77a0ba01179aac4c1dd1c2b72f62546b735d1"
+    },
+    {
+      "path": "SOURCE_ENCODINGS.json",
+      "bytes": 168514,
+      "SHA256": "34ff4973ea7fcff53b0e3131b188f9937c7bb558dd7f1a7c35f91bed510aaf0c"
+    }
+  ],
+  "dependencies": "Python3.12 standard library",
+  "regeneration": "python scripts/tier1_involutive_source.py actual --out results/tier1_involutive_source_20261015/generated/reproduction",
+  "note": "Exact source/canonical pins enforced. Fresh output path; bulk ignored; gzip timestamps vary."
+}

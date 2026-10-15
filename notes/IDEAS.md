@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29/30/32/33/34/35/36/37, capped31, synthetic-only gate21 and23 source check. English/source guesses add34,925 contradicted cases across33--36,0 continuations.
+Today: completed20/22/24/25/26/27/28/29/30/32/33/34/35/36/37/38, capped31, synthetic-only gate21 and23 source check. English/source guesses add34,925 contradicted cases across33--36,0 continuations.
 SIGNAL: none; no complete key or substantive uncribbed text. These source/action combinations fail, not English/Finnish generally.21 remains stopped after0/4 planted recoveries.
 Unclear:32 leaves74 cards unbound per map;31 has4,544,890 unvisited spaces triples;30's382 systems remain relaxed. Earlier scopes unchanged.
-Next: identify a different action with crib-derived parameters; stop expanding source guesses or literal starting books without a new constraint. Do not extend31 or restart stopped fitters. Deadline unchanged.
+Next: assess full-source recovery for a non-involutive action with arbitrary initial book/cuts; use identifiability and cost gates first. Do not expand phrase/seed pools, extend31 or restart stopped fitters. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -49,6 +49,7 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |35: Full-length generated FI/EN riddle openings identify an arbitrary prefix-reversal initial book. |24 fixed guesses yield48 complete24/20-character cribs; same32 action/rank orders, exact470-source receipt transfer and identified-frontier reading. | **NOTHING**: all3,647 eligible cases contradict;525,631 paired offsets inherit a failed new crib.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_prefix_20261015/RESULT.json). |
 |36: The same full-length guesses identify an arbitrary inverse-J book. | Same20 action/all83 offsets; no source variants after outcomes, fitted key search or free meanings. | **NOTHING**: all9,960 cases contradict;1,406,518 paired offsets inherit failed new cribs.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_inverse_20261015/RESULT.json). |
 |37: Recorded lore-keyed prefix-reversal books work with arbitrary injective small-letter cuts. | Rebuild the exact1,176 books; derive E1 cuts directly, require support<=membership size, then learn crib meanings/read only survivors. | **NOTHING**: all1,176 books need50--66 E1 cuts, above34.115,248 events,0 crib-source accesses/outputs/reading; no position prekeys or fitted B. [Plan](LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_lore_prefix_cuts_20261015/RESULT.json). |
+|38: A full Finnish Kalevala passage identifies arbitrary starting cards and letter cuts for rotate/full-flip. | Exact involution double-pattern filter over all full E1 windows, then alternating-count F83 action constraints; project only universally identified continuations. | **NOTHING** for flip:1,007,864 windows checked;12,175 pass the pattern, all force a forbidden zero active cut.0 keys/outputs/reading. Other involutive actions retain those12,175 source possibilities. [Plan](INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md), [result](../results/tier1_involutive_source_20261015/RESULT.json). |
 
 35/36 completed once at11:12:16/11:12:25UTC in1.015/4.938s, no cap/unvisited
 source opportunity. The24 generated English/Finnish sentences deliberately

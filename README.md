@@ -26,6 +26,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 | [33/34: English Kalevala openings](notes/ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md) | All5,714 reversal/15,604 inverse-action cases contradict before continuation. No new key or text. |
 | [35/36: generated FI/EN openings](notes/RIDDLE_OPENING_PREFLIGHT_20261015.md) | All3,647 reversal/9,960 inverse-action cases contradict. Full-length guesses yield no key/text. |
 | [37: lore-keyed reversal, arbitrary cuts](notes/LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md) | All1,176 recorded starting books need50--66 E1 cuts, above34. No crib or plaintext stage. |
+| [38: full-source rotate/flip](notes/INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md) |1,007,864 Kalevala windows screened; all12,175 pattern survivors contradict the flip action. No key/text. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.
