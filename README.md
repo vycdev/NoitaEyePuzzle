@@ -26,6 +26,9 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
   no continuation was decoded. Other openings and initial books remain open.
 - [Prefix reversal](notes/PREFIX_REVERSAL_SMALL_PLAN_20261015.md): all461
   crib-derived complete keys contradict event3;0 continuations. Exact scope only.
+- [Independent affine letter actions](notes/LETTER_AFFINE_LOG_PREFLIGHT_20261015.md):
+  all18,495 supported paired openings fail;56 single systems remain incomplete.
+  All13 conditional continuation characters were isolated letters, not text.
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed 19 batches
 without a recovered complete crib key or substantive text. All 795 conditional

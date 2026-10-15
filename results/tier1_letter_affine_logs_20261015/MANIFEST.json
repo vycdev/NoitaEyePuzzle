@@ -1,0 +1,57 @@
+{
+  "source": {
+    "path": "scripts/tier1_letter_affine_logs.py",
+    "size": 21484,
+    "SHA256": "134e74e76230e0e9f9de02fcbd85a59f5c94c3e5bf47bd757b8d263dbfa4e4cd"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "size": 161,
+      "SHA256": "eafd426c77fd433c51c64cce2e5e8407ae2f0dcd056dacbdabb25b15fb6f4540"
+    },
+    {
+      "path": "CONTROLS.json",
+      "size": 12719,
+      "SHA256": "cf554a4c8ed36c09f61b3ff3358b301daed2d3effb6a7438d7684dca353c3672"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "size": 3152,
+      "SHA256": "dcd568ba5946bf85c0647b79964b74fea82bae0450ad782517bc4908b78ae323"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "size": 21484,
+      "SHA256": "134e74e76230e0e9f9de02fcbd85a59f5c94c3e5bf47bd757b8d263dbfa4e4cd"
+    },
+    {
+      "path": "generated/SYSTEMS.jsonl.gz",
+      "size": 5136,
+      "SHA256": "7685365387b2f80e9ea09930fa75fc38fa3704be8d745d1467a5e2b1d8ebca8b"
+    },
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "size": 82812,
+      "SHA256": "81e83460d19bd93d8000de8bf1c4033f8b1fa39b6158e2597cc78f6dcf5e9440"
+    },
+    {
+      "path": "INPUTS.json",
+      "size": 1054,
+      "SHA256": "ae506a72133721ad7d9383b74169f1f78b8319f673fead7cdcb6f12e5ca0f1b8"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "size": 1608,
+      "SHA256": "8d3932a20baf5a9ebc2ef705218e850572e27c75dd92ebaa48b02d3e2094631d"
+    },
+    {
+      "path": "RESULT.json",
+      "size": 1575,
+      "SHA256": "a909a4e6a763717fd48b6b2eb1ecd7c80947539128c29c93e6add05daf33bbab"
+    }
+  ],
+  "dependencies": "Python3.12 standard library, exact INPUTS.json pins",
+  "regeneration": "python scripts/tier1_letter_affine_logs.py actual --out results/tier1_letter_affine_logs_20261015/generated/reproduction",
+  "note": "Fresh output path; ignored generated streams/source snapshot. gzip timestamps may vary; JSONL deterministic unless cap reached."
+}

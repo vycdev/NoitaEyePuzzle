@@ -1,8 +1,10 @@
 # Per-letter affine deck actions: next-screen preflight
 
-Status: viable for exact conditional propagation, October15,2026. No actual
-experiment or implementation yet. This is the proposed next Tier1 screen27;
-start its about-one-hour implementation/run budget explicitly on continuation.
+Status: COMPLETED NOTHING for paired cribs/readable text;56 single systems
+remain UNCLEAR. One1.688s actual at09:24:19UTC, October15,2026. All13
+conditional one-character items read; no readable text. Initial plan follows.
+Implementation/run budget starts09:18:03UTC, ends10:18:03UTC at latest;
+actual enumeration at most240s. No cap reached or unvisited pair.
 Global deadline remains October17 05:46:59UTC. Puzzle unsolved, no SIGNAL.
 
 This changes the key model, rather than selecting another physical shuffle:
@@ -69,3 +71,20 @@ notes/{SOLVE_GOAL,IDEAS,SMALL_DECK_PHASE_SUMMARY}.md, data/research-map.json.
 No other old results/raw/scratch/truth/private fixture, broad recursive search,
 old module imports, run_all, downloads, external posts or new agents required.
 Tier1 has no freeze/reviewer/map entry. Generated bulk stays ignored with pins.
+
+Implementation decisions before actual access: group identical equations by
+the active character set, using Unicode order only for variable bookkeeping.
+Inventory order no longer sets cut positions. Report allfour memberships but
+do not count their identical constraint systems as independent evidence.
+Reject a pair whose hypothesized plaintext LCP differs from the ciphertext LCP
+before either crib ends: a common-reset injective encoder is deterministic in
+both directions. Reject contradictory singles before pairing. Do not turn a
+cap or an unproved injective completion into an exclusion. Read every nonempty
+uncribbed conditional string; mask source text transferred by shared prefixes.
+
+Public full-rank control: fff followed by pp for each other inventory letter,
+length2N+1, has determinant+-1 after dropping the first event. The firsttwo f
+rows force A_f/B_f; each new pp pair then identifies both new exponents. This
+works over bothfields. Four public cases can therefore check full exponent/rho
+recovery and uncribbed continuation, alongside deliberately incomplete controls.
+No blind-gate credit is claimed for that longer, constructed known plaintext.

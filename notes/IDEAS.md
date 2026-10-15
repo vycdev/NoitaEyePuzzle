@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26 direct screens, synthetic-only gate21 and23 public-source freshness check.25/26 each reject779 alphabet/crib pairs;26's461 complete keys fail at event3.
-SIGNAL: none.20/22/24/25/26 produced no substantive text;21 recovered0/4 planted keys/plaintexts and remains stopped.23 found no material new source clue.
-Unclear:20 leaves1,690 underidentified single maps (at least67 unknown cards); prior partial systems and framing assumptions remain unresolved.
-Next: preflight letter-specific affine actions with exact log-linear crib constraints, rather than another consecutive-cut/physical-shuffle recipe. No new actual model selected; deadline unchanged.
+Today: completed20/22/24/25/26/27 direct screens, synthetic-only gate21 and23 public-source freshness check.27 rejects every supported paired opening; all13 conditional continuation characters read.
+SIGNAL: none.27 produced only isolated K/N/S/T; no complete crib key or readable text.21 recovered0/4 planted keys/plaintexts and remains stopped.
+Unclear:27 leaves56 underidentified single-opening systems with unproved injective completion;20's1,690 single maps and historical partial systems remain unresolved.
+Next: select a substantively different crib/action or initialization hypothesis after checking exact prior coverage; no further affine settings expansion selected. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -38,6 +38,33 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |24: Public c1..15 key a complete body deck by moving each named card to the front; body uses the keyword rotate action. | One body source symbol derives complete v; check9/5 prefixes and all shared members, then read continuations. | **NOTHING**: all6,416 eligible body cribs contradict; all8 Q require82 body cuts and have no valid small-inventory offset. No keys/text. [Model](HEADER_MTF_ROTATE_PLAN_20261015.md), [result](../results/tier1_header_mtf_rotate_20261015/RESULT.json). |
 |25: SPACE triggers a keyword shuffle while other letters only swap the emitted card with the top. | Ordered rotated initial deck; a crib derives complete v for each rho; cheap first-pair identities, then every group member and allnine continuations for survivors. | **NOTHING**: all779 eligible alphabet/crib pairs fail the first-pair identity, so all6,232 keyword tuples/517,256 rho branches are precluded. No shuffle reached or continuation decoded. [Model](SPACE_TRIGGERED_DECK_PLAN_20261015.md), [result](../results/tier1_space_triggered_cribs_20261015/RESULT.json). |
 |26: A plaintext letter selects an inclusive prefix reversal on83 cards. | First two crib events analytically identify complete rho/v candidates; doubleletters restore state; all shared members agree and uncribbed text reads. | **NOTHING**:318 eligible pairs have no first-pair key;461 supply one complete key each, all contradict at event3.1,383 shared-member checks,0 outputs. [Model](PREFIX_REVERSAL_SMALL_PLAN_20261015.md), [result](../results/tier1_prefix_reversal_small_20261015/RESULT.json). |
+|27: Repeated crib letters identify independent affine deck actions a_p*x+b_p, rather than consecutive cut positions. | Exact equations in log gaps over F2/F41, common-key merged openings, universal forced continuation only; no free action completion. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for56 single systems. All18,495 supported source pairs fail;13 one-character conditional items (4 unique) read. [Model](LETTER_AFFINE_LOG_PREFLIGHT_20261015.md), [result](../results/tier1_letter_affine_logs_20261015/RESULT.json), [reading](../results/tier1_letter_affine_logs_20261015/READING_RESULT.json). |
+
+Screen27 completed once at09:24:19UTC in1.688s, below240s cap; no unvisited
+sources/pairs.312 source openings collapse779 eligible inventory rows into272
+distinct supported character-constraint systems:206 linear contradictions,
+10 forced b collisions and56 underidentified systems. Order no longer sets
+consecutive cuts; the four memberships still restrict which characters exist.
+24,335 source pairs comprise5,840 unsupported intersections,17,712 precluded
+by single contradictions,781 common-reset plaintext/ciphertext-LCP conflicts
+and2 new inconsistent joint systems. All18,495 supported source pairs
+(40,795 inventory-pair rows) fail. Prior single contradictions are reused,
+not new independent tests.552 duplicate shared-member equation checks add no
+rank. All action multipliers/cuts are otherwise independent per letter.
+
+The56 surviving singles supply504 conditional message-prefix attempts. Read
+all13 nonempty items/13 characters; four unique strings are K,N,S,T. These
+are isolated characters, with source text/shared-prefix transfers masked.
+12 identified-action prefix reencryptions cover37 already-imposed characters,
+all before body; no uncribbed ordinary reencryption, complete message/body or
+full inventory-key recovery. All504 attempts stop at an unforced position.
+No free action entry was filled, injective-completion search performed or
+partial space claimed as an existing decoder. Four public full-rank long
+crib/key/text cases and522 implementation assertions passed; their designed
+55--69-character cribs exceed actual24/20 and earn no blind gate credit.
+The result's raw NEEDS_READING status is interpreted by the separate reading
+receipt. Root verified all24,647 saved trial rows,504 output rows and9 artifact
+hashes without rerunning the actual batch. [Scope/reproduction](../results/tier1_letter_affine_logs_20261015/INTERPRETATION.md).
 
 Screen26 completed once at09:09:52UTC in0.063s.1,248 nominal pairs comprise
 469 unsupported and779 eligible. Analytic first-pair inversion derives no key
