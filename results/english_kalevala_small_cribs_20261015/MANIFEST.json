@@ -1,0 +1,54 @@
+{
+  "source": {
+    "path": "scripts/tier1_english_small_cribs.py",
+    "bytes": 27498,
+    "SHA256": "bda2ed1e46c9c31a7406223f82bd4d7ce69900b4fbbcc8dfadcb03fbbe3ac22d"
+  },
+  "inputs": [
+    {
+      "path": "results/grimm_small_cribs_20261012/COMPACT_PREFIXES.json",
+      "bytes": 400837,
+      "SHA256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    {
+      "path": "results/grimm_small_cribs_20261012/ALPHABETS.json",
+      "bytes": 3855,
+      "SHA256": "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/COMPACT_PREFIXES.json",
+      "bytes": 255952,
+      "SHA256": "2f71b698ca92f38da6f5b78d8241a3a7b5331dce160fd9ee6fd23a994a70ab34"
+    },
+    {
+      "path": "results/kalevala_opening_cribs_20261011/SOURCE_INSTANCES.json",
+      "bytes": 340370,
+      "SHA256": "9cb3b6c9d8b4da6489376d8b69c755cdac01c72879ffc0fd12db6fb085036942"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "COMPACT_PREFIXES.json",
+      "bytes": 225447,
+      "SHA256": "73faaf796af2fff2b2a33dba4fce799c09aa57b391f635872278e31486d7801c"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 2167,
+      "SHA256": "276017a082017f2d499919d8dc4172d69a14246058b26c16e02e06d46057926e"
+    },
+    {
+      "path": "PREPARE_RESULT.json",
+      "bytes": 527,
+      "SHA256": "3719dd145f74c6774b7f0ea136603e8682dbfb8451e05b67664ab8463be64ad3"
+    },
+    {
+      "path": "SOURCE_ORIGINS.json",
+      "bytes": 85743,
+      "SHA256": "952fe9a38b08bb217560396ceeaa0550c98725e82b2746af6c7f3eb140035c2c"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; exact pinned historical helpers, no old actual mode",
+  "regeneration": "python scripts/tier1_english_small_cribs.py prepare --out results/english_kalevala_small_cribs_20261015/generated/reproduction",
+  "note": "Use fresh output paths. Bulk ignored. gzip timestamps vary; uncapped content deterministic."
+}

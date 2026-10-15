@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29/30/32, capped31, synthetic-only gate21 and23 source check.32 tested23,467 crib/offset cases and decoded0 new letters.
-SIGNAL: none; no complete key or substantive uncribbed text.32's36 survivors only fit the supplied short title KIRJOKARVA.21 remains stopped after0/4 planted recoveries.
+Today: completed20/22/24/25/26/27/28/29/30/32/33/34, capped31, synthetic-only gate21 and23 source check. New English cribs: all21,318 action/offset cases contradict before continuation.
+SIGNAL: none; no complete key or substantive uncribbed text.33/34 close their stored English opening combinations, not English plaintext generally.21 remains stopped after0/4 planted recoveries.
 Unclear:32 leaves74 cards unbound per map;31 has4,544,890 unvisited spaces triples;30's382 systems remain relaxed. Earlier scopes unchanged.
-Next: use previously untested English Kalevala openings in direct crib attempts; do not extend31's cap or restart side/palette optimizers. Deadline unchanged.
+Next: preflight a bounded set of full-length generated FI/EN riddle openings; tablet starts are already covered. Do not extend31's cap or restart stopped fitters. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -44,6 +44,42 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |30: Shared opening guesses constrain fixed-depth insertion with arbitrary initial deck and injective rank key. | Exact F83 side/rank equations project universal uncribbed letters while retaining UNKNOWNs; no side/order completion or optimizer. | **NOTHING** for text; **UNCLEAR** for all382 relaxations.272 singles/110 compatible pairs,86--96 free dimensions;0 uncribbed letters in3,438 arrays. [Model](INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md), [result](../results/tier1_insertion_crib_projection_20261015/RESULT.json). |
 |31: Complete Finnish Kalevala passages supply enough known text to constrain the arbitrary insertion deck. | Two declared source encodings; full E1/W1/E2 windows matching their24-character prefixes, then all-depth necessary integer/F3 equations, without sign/key fitting. | **NOTHING** for letters-only: all308,406 distinct triples fail. **UNCLEAR** for spaces:2,220,638 rejected and4,544,890 unvisited at900s.0 decoded characters/keys. [Model](KALEVALA_INSERTION_PREFLIGHT_20261015.md), [scope/counter correction](../results/tier1_kalevala_insertion_source_20261015/INTERPRETATION.md). |
 |32: Small-alphabet prefix reversal works with an arbitrary initial book missed by26's ordered books. | Crib-derived slot/card bijection, exact prefix-position orbit capacity, every shared member, paired common-book consistency and identified-frontier reading. | **NOTHING** for paired cribs/text; **UNCLEAR** for36 short-title partial maps.23,467 eligible offset cases=23,431 contradictions+36 fits,74 cards unbound per fit;0 uncribbed letters. All1,252,155 paired offset opportunities have prior single obstructions. [Model](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_arbitrary_prefix_reversal_20261015/RESULT.json). |
+|33: Archived English Kalevala openings, absent from the Finnish small-crib pool, identify an arbitrary initial prefix-reversal book. | Same32 action/rank order/frame; derive all new English single bindings, then new/new and new/old paired keys with exact receipt transfer. | **NOTHING**:5,714 explicit cases contradict;9,890 more offsets fail unchanged capacity. All680,270 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_prefix_20261015/RESULT.json). |
+|34: Those English openings instead identify the existing inverse-J arbitrary book. | Same20 action/all83 offsets/frame; source fields unchanged, no frontier fitter or old/old repetition. | **NOTHING**: all15,604 new cases contradict. All1,823,925 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_inverse_20261015/RESULT.json). |
+
+33/34 completed once at10:57:37/10:57:49UTC in1.219/5.625s; no cap or unvisited
+case. The [English source packet](../results/english_kalevala_small_cribs_20261015/PREPARE_RESULT.json)
+extracts158 exact(group,text) rows/100 origin aliases from pinned PG5186 metadata;
+0 aliases in312,80 G24/78 G20. Original source case and full-line-uppercase
+hypotheses stay as stored; all prefixes/byte/hash locators are checked. Only
+26/26/68/68 rows fit the four existing small inventories (188 total), without
+repairing punctuation, hyphens or U+FFFD. Historical P83 alphabet fields are
+not used. Preparation opened0 Eye inputs and ran0 actual cipher trials.
+
+Every one of5,714 prefix and15,604 inverse tuples fails its first shared
+member's crib binding. No new partial map, identified-frontier continuation,
+actual re-encryption or reading item exists. All24,646 mixed and6,240 new/new
+source pairs were visited; 19,325/2,650 eligible inventory rows supply680,270
+prefix or1,823,925 inverse offset opportunities, all blocked by prior new single
+contradictions. These are source combinations, not independent keys fitted.
+No paired book merge was reached. Old32/20 records were pinned and checked,
+transferring36/1,690 partial maps and23,467/64,657 eligible old outcomes without
+any old/old cipher execution. The failed21 optimizer was not used or reopened.
+
+Eight new public given-key wrapper fixtures use3,000 known characters and
+exactly read80-character tails each (640 combined;320 per family).50 counted
+wrapper assertions plus internal literal/compiler checks pass;0 blind gate
+credit. Root verified4+12+12 artifact hashes and all21,318 first-conflict
+certificates via literal position witnesses:33 fails by canonical event18,
+34 by event19, with earlier failures retained. Empty map/output/reading streams
+were checked. Those verification reads are not additional candidate trials.
+No p-value, reviewer or new map node; exact input/action/rank/frame scope only.
+
+Current English tablet starts are already SOC_SHORT19 in312 (38 rows/112
+origins), so no new tablet-source batch is warranted. Eight existing generated
+opening guesses are also recorded there. A new full-length riddle-opening
+pool will be checked for exact/prefix duplication before any additional test;
+generated guesses will not be presented as developer text or independent clues.
 
 Screen32 completed once in1.609s at10:43:06UTC, without cap/unvisited source pair.
 The four fixed small orders give779 eligible inventory/crib rows; reachability
@@ -77,7 +113,8 @@ the new small-alphabet arbitrary-book models. No additional execution yet.
 That check found158 English rows with0 exact aliases in312;188 eligible small
 inventory/row pairs. They were not20/32 inputs. The [next-source plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md)
 keeps their exact source case/punctuation, short prefixes and unsupported U+FFFD
-without repair, and adds no P83 alphabet.0 new cipher executions at this checkpoint.
+without repair, and adds no P83 alphabet.0 new cipher executions at that checkpoint;
+the subsequently completed33/34 runs are recorded above.
 
 Screen31 completed its single900.015s capped run at10:35:13UTC. Whole archived
 PG7000 under NFC/uppercase letters-only has468,256 characters; letters/spaces

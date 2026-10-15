@@ -1,7 +1,8 @@
 # English Kalevala openings: new small-alphabet crib input
 
-Status: coverage/source preflight only, October15,2026.0 new cipher executions.
-Start an about-hour screen budget on implementation; global deadline remains
+Status: COMPLETED NOTHING,October15,2026.33 prefix finished10:57:37UTC and34
+inverse finished10:57:49UTC. All5,714/15,604 new single cases contradict; no
+paired merge or output. Original budget10:50--11:50UTC. Global deadline remains
 October17 05:46:59UTC. Root owns prospective scripts/results; helper was read-only.
 
 The current312 small-plaintext hypotheses contain Finnish KOC_FI openings,
@@ -64,7 +65,26 @@ Exact initial computational allowlist:
 - results/tier1_arbitrary_prefix_reversal_20261015/MANIFEST.json and
   results/tier1_arbitrary_inverse_deck_20261015/MANIFEST.json for old result pins;
   name any additional old source/generated paths before opening them.
+- Exact old result payloads now named for receipt transfer (pins from those
+  manifests):32 generated/TRIALS.jsonl.gz and generated/PARTIAL_MAPS.jsonl.gz;
+  20 generated/TRIALS.jsonl.gz, generated/SINGLES.jsonl.gz and
+  generated/PARTIAL_MAPS.jsonl.gz, under their respective named result folders.
+  These are historical actual-input records, not evaluator/answer fixtures.
+- scripts/tier1_arbitrary_inverse_deck.py,33668B,
+  SHA2566fccee03275dab863b25975224cf09a5b6fe087261eb62b15ca7d50844fc6a35,
+  now named after locating it by script filename. Inspect helper contracts only;
+  do not launch its old actual mode or the stopped21 fitter.
 - notes/IDEAS.md, notes/SMALL_DECK_PHASE_SUMMARY.md and data/research-map.json
   for coverage. No private fixture, broad scratch/raw/truth search or run_all.
 
 No new download, login, external posting or historical alphabet/source rewrite.
+
+Completion: source-only packet preserves all158 English rows/100 origins;
+188 eligible inventory rows,0 aliases. Eight public given-key wrapper fixtures
+read640 tail characters exactly (four/320 per family),0 blind-gate credit.
+The runs1.219s/5.625s cap neither source nor pair stage. All30,886 new/new or
+new/old source opportunities are visited; all680,270 prefix/1,823,925 inverse
+offset opportunities have a failed new single source. No old/old cipher trial,
+free key fill, actual decryption or reading credit. Source/raw editions/framing
+remain assumptions. Root checked28 artifact hashes and all21,318 saved first
+contradictions using literal position witnesses and public canonical prefixes.
