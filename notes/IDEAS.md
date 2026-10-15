@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28 direct screens, synthetic-only gate21 and23 source check.28 requires47--61cuts per message even with independently keyed affine initial books; all13 conditional27characters read.
-SIGNAL: none.27 produced only isolated K/N/S/T;28 fails its exact codebook-size gate before crib access.21 recovered0/4 planted keys/plaintexts and remains stopped.
+Today: completed20/22/24/25/26/27/28/29 direct screens, synthetic-only gate21 and23 source check.29's1,176 recorded nonlinear decks all need44--58 E1 cuts after minimizing over affine reindexings.
+SIGNAL: none.27 produced only isolated K/N/S/T;28/29 fail exact codebook-size gates before crib access.21 recovered0/4 planted keys/plaintexts and remains stopped.
 Unclear:27 leaves56 underidentified single-opening systems with unproved injective completion;20's1,690 single maps and historical partial systems remain unresolved.
-Next: preflight the already-recorded nonlinear lore-derived initial books under arbitrary small cut tables; no new seed/keyword/shuffle recipe selected. Deadline unchanged.
+Next: preflight crib-conditioned fixed-depth insertion with arbitrary initial order; no further inverse-book/seed menu expansion selected. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -40,6 +40,34 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |26: A plaintext letter selects an inclusive prefix reversal on83 cards. | First two crib events analytically identify complete rho/v candidates; doubleletters restore state; all shared members agree and uncribbed text reads. | **NOTHING**:318 eligible pairs have no first-pair key;461 supply one complete key each, all contradict at event3.1,383 shared-member checks,0 outputs. [Model](PREFIX_REVERSAL_SMALL_PLAN_20261015.md), [result](../results/tier1_prefix_reversal_small_20261015/RESULT.json). |
 |27: Repeated crib letters identify independent affine deck actions a_p*x+b_p, rather than consecutive cut positions. | Exact equations in log gaps over F2/F41, common-key merged openings, universal forced continuation only; no free action completion. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for56 single systems. All18,495 supported source pairs fail;13 one-character conditional items (4 unique) read. [Model](LETTER_AFFINE_LOG_PREFLIGHT_20261015.md), [result](../results/tier1_letter_affine_logs_20261015/RESULT.json), [reading](../results/tier1_letter_affine_logs_20261015/READING_RESULT.json). |
 |28: Inverse-J deck actions use an arbitrary injective small letter/cut table, rather than consecutive rank cuts. | Derive cut trajectories for every affine initial book; if support<=inventorysize, crib-learn mappings and read continuations, otherwise exact preclusion. | **NOTHING**: all9 messages need47--61 cuts at minimum over all affine initializations, above34.0 actual crib access/trials/outputs. [Model](INVERSE_FREE_CUT_PREFLIGHT_20261015.md), [result](../results/tier1_inverse_free_cuts_20261015/RESULT.json). |
+|29: A previously recorded lore-derived nonlinear initial book rescues inverse-J with arbitrary small letter cuts. | Validate old book hashes/recipe, derive E1 cuts for all affine position prekeys, then crib-map/read only survivors. | **NOTHING**: all1,176 books require44--58 E1 cuts at minimum over82 slopes/all83 rotations; no crib source accessed or plaintext emitted. [Model](RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md), [result](../results/tier1_recorded_inverse_books_20261015/RESULT.json), [literal-key rows](../results/tier1_recorded_inverse_books_20261015/KEY_TRIAL_ROWS.jsonl). |
+
+Screen29 completed once at09:44:59UTC in1.594s; no cap/unvisited book.
+All1,176 books and1,201 literal aliases match the historical public packet,
+CRC/seed/terminal state/full83-card bytes and cached hashes. The old binary64
+PM-removal expression was copied exactly; no historical module/experiment ran.
+NFC/lower/UTF8 -> CRC32/BZIP2 -> PM/removal remains a guessed key recipe, not
+authenticated Noita Eye code. The first8 starter keys are included under the
+new arbitrary-cut model, with0 new keyword/recipe coverage. Each literal key
+has a compact linked row; shared model/source pointers retain full assumptions.
+
+E1's97 later text events suffice for every book:1,176 trajectories/114,072
+events,96,432 slope support counts. Each book's minimum over all82 position
+slopes is44--58, above34, and first-event cuts cannot reduce support. This
+covers8,003,856 initializer settings including possible cross-book aliases;
+it is not that many independent tests. All1,176 fail, so no other message
+trajectory or crib stage was necessary.0 actual crib-source files/trials,
+plaintext outputs, reading items or ordinary plaintext reencryption credit.
+Lumikki's minimum is49; the seven other starters have51/51/54/49/53/52/51.
+The header15-text/carry frame is a restriction; no transfer to old opaque-header
+body tests, other seed/RNG recipes, arbitrary initial books or general GAK.
+
+Four public known-cut/key/text fixtures and1,017 assertions passed before
+canonical access. All82-slope parity/independent card-position controls,
+rho invariance, seed/Unicode/firstzero/laterzero checks earn no blind gate
+credit. Root verified9 artifact hashes, all1,176 saved rows/114,072 cuts and
+96,432 counts without canonical replay. The179,116-byte compact literal-key
+receipt is committed; full trajectories stay ignored. [Scope/reproduction](../results/tier1_recorded_inverse_books_20261015/INTERPRETATION.md).
 
 Screen28 completed once at09:34:16UTC in0.031s after1,338 public implementation
 assertions/four known-cut/key/text cases. Inverse-J's first update removesrho;

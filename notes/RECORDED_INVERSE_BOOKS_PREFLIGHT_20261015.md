@@ -1,8 +1,10 @@
 # Reuse recorded nonlinear inverse-deck books: next-screen preflight
 
-Status: viable next Tier1 idea29, October15,2026. No implementation, actual
-registry/source inspection or experiment yet. Start its about-hour budget on
-continuation. Global deadline October17 05:46:59UTC stays unchanged.
+Status: COMPLETED NOTHING at09:44:59UTC, October15,2026. All1,176 books match
+the old registry and fail E1 support (minimum44--58 cuts over affine prekeys).
+No crib source or plaintext output. Initial plan/allowlist below.
+Budget starts09:39:31UTC, ends10:39:31UTC at latest; global deadline
+October17 05:46:59UTC unchanged.
 
 Screen28's negative depends on affine initial CARD books. Next retain the same
 inverse-J action and arbitrary injective small letter/cut tables, using only
@@ -55,3 +57,25 @@ COMPACT_PREFIXES/ALPHABETS/RESULT/INPUTS/MANIFEST JSON files, after its method i
 declared. No private fixture, other raw/scratch/truth/results, broad search,
 run_all, downloads, external posts or new fitted-key search. Bulk generated
 trajectories stay ignored with pins/regeneration. No freeze/reviewer/map entry.
+
+Resolved metadata allowlist extension before further access: the named19
+MANIFEST.json and ACTUAL_MANIFEST.json (from FINAL_MANIFEST),
+scripts/tier1_sorted_seeded_deck.py (REPRODUCE),
+scripts/tier1_seeded_dictionary_deck.py (dictionary plan), and exact public
+results/tier1_keyword_autokey_20261010/generated/KEYS.json (765762B,
+SHA25640e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835).
+Read source as text only; do not import it or open fixture/answer outputs.
+Any public generated book registry path/pin must first be resolved from these
+manifests and recorded here. No other manifest-linked paths are authorized.
+Selected stage1 includes all82 POSITION slopes and all83 rotations per saved
+book, before computing any actual support. E1 can supply a sufficient allnine
+contradiction; process its complete97 later events per book and save all82
+support counts. If any survive, record/implement the next stage within budget.
+
+The19 MANIFEST resolves the public book cache to
+results/tier1_sorted_seeded_deck_20261014/generated/KEY_REGISTRY.json.gz:
+300419B/SHA256af8a81555eff3a709e4be49043666af9041bb8d4ab570851c756c7b5b86d3fa9,
+decoded1742949B/SHA2569bd50f5074fe28f33eb429c0d919a85d0a13e968042bcb955646a204fcebe3f0.
+Allow this exact file for old-book hash validation only, plus the already named
+two source files' seed-generation functions as text. Do not open any fixture,
+truth, context snapshot or historical trace packet named by the manifest.

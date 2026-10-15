@@ -1,0 +1,57 @@
+{
+  "source": {
+    "path": "scripts/tier1_recorded_inverse_books.py",
+    "size": 14322,
+    "SHA256": "bdd5ca43f7e03211d6908c2232c85d8b159eb29697813112803da428d83176c0"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "size": 161,
+      "SHA256": "bb1b4f344e45bf0244a9d5098e31c7a9fc9a850066f52eab0710b9f48f1bb313"
+    },
+    {
+      "path": "BOOK_VALIDATION.json",
+      "size": 459,
+      "SHA256": "8495b286735441c2b44a0572b9cd6d93d5a9ba3f5aa2ab0c2a465f88dd0bffb5"
+    },
+    {
+      "path": "CANDIDATES.json",
+      "size": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "CONTROLS.json",
+      "size": 7905,
+      "SHA256": "23afe743c61cd7a5aeeff7efad162181b36d14284c6e92f5c3ea4370b6630b2b"
+    },
+    {
+      "path": "generated/CUT_TRAJECTORIES.jsonl.gz",
+      "size": 271382,
+      "SHA256": "50a92ebe6f65e68c8af30bd502ba16483cdcca227ca1c6ff50a8caaad878b7b6"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "size": 14322,
+      "SHA256": "bdd5ca43f7e03211d6908c2232c85d8b159eb29697813112803da428d83176c0"
+    },
+    {
+      "path": "INPUTS.json",
+      "size": 746,
+      "SHA256": "ab25d92127c4deb0652c51d0e66eacac1471a97b6e6698da2e3d61df8515f21e"
+    },
+    {
+      "path": "KEY_TRIAL_ROWS.jsonl",
+      "size": 179116,
+      "SHA256": "9d0c8b54e94afba63f1b226be490381cc19b2763b34bf00e53c075050e0e3a30"
+    },
+    {
+      "path": "RESULT.json",
+      "size": 1416,
+      "SHA256": "4b9957d1a2f54182e04f89cac2242b928428c188c02a4b0ace5ba54e840244d9"
+    }
+  ],
+  "dependencies": "Python3.12 standard library and exact four input files, including two ignored public packets",
+  "regeneration": "python scripts/tier1_recorded_inverse_books.py actual --out results/tier1_recorded_inverse_books_20261015/generated/reproduction",
+  "note": "Fresh output path; no old experiment executed. Fresh clone needs pinned public packets. gzip timestamps vary; decoded JSONL deterministic absent cap."
+}

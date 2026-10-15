@@ -11,27 +11,18 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-- [Arbitrary inverse-action deck](notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md):
-  all 3,354 paired-opening merges conflict; 1,690 single maps remain incomplete.
-  All 98 continuation strings were source echoes or one/two-character fragments.
-- [Exact frontier-search gate](results/tier1_inverse_frontier_gate_20261015/EVALUATION.json):
-  recovered 0/4 planted keys; stopped before Eye-input use. Caps do not exclude ciphers.
-- [Keyword rotate](notes/KEYWORD_ROTATE_CRIB_PLAN_20261015.md) and
-  [public-header MTF initialization](notes/HEADER_MTF_ROTATE_PLAN_20261015.md):
-  all 12,648 eligible crib combinations fail. Each of eight selected shuffles
-  needs 82 read positions under both declared initializations, exceeding 27--34.
-  Other initial decks, actions and header conventions remain open.
-- [Space-triggered shuffle](notes/SPACE_TRIGGERED_DECK_PLAN_20261015.md): all779
-  alphabet/crib pairs contradict the first two events before any shuffle runs;
-  no continuation was decoded. Other openings and initial books remain open.
-- [Prefix reversal](notes/PREFIX_REVERSAL_SMALL_PLAN_20261015.md): all461
-  crib-derived complete keys contradict event3;0 continuations. Exact scope only.
-- [Independent affine letter actions](notes/LETTER_AFFINE_LOG_PREFLIGHT_20261015.md):
-  all18,495 supported paired openings fail;56 single systems remain incomplete.
-  All13 conditional continuation characters were isolated letters, not text.
-- [Inverse actions with arbitrary small cut tables](notes/INVERSE_FREE_CUT_PREFLIGHT_20261015.md):
-  each message needs at least47--61 cuts for any affine initial deck, above34.
-  Arbitrary shuffled initial decks remain open;0 crib/output credit for this gate.
+| Screen | Result within its linked assumptions |
+| --- | --- |
+| [20: arbitrary inverse-action initial deck](notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md) | All3,354 paired merges conflict;1,690 single maps remain incomplete. All98 strings were source echoes or tiny fragments. |
+| [21: frontier-search gate](results/tier1_inverse_frontier_gate_20261015/EVALUATION.json) | 0/4 planted keys; stopped before Eye-input use. Caps do not exclude ciphers. |
+| [22: keyword rotate](notes/KEYWORD_ROTATE_CRIB_PLAN_20261015.md), [24: header MTF](notes/HEADER_MTF_ROTATE_PLAN_20261015.md) | All12,648 eligible cribs fail; each selected shuffle needs82 cuts under the declared initializations. |
+| [25: space-triggered shuffle](notes/SPACE_TRIGGERED_DECK_PLAN_20261015.md), [26: prefix reversal](notes/PREFIX_REVERSAL_SMALL_PLAN_20261015.md) | All779 first-pair combinations fail25; all461 derived keys fail event3 in26. Zero continuations. |
+| [27: independent affine letter actions](notes/LETTER_AFFINE_LOG_PREFLIGHT_20261015.md) | All18,495 supported paired cribs fail;56 single systems incomplete. All13 conditional characters were isolated letters. |
+| [28: inverse actions, arbitrary cut table](notes/INVERSE_FREE_CUT_PREFLIGHT_20261015.md) | Every message needs47--61 cuts for any affine initial card book, above34. Zero crib/output credit. |
+| [29: recorded lore-keyed inverse decks](notes/RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md) | All1,176 saved CRC/PM books need44--58 E1 cuts, even allowing affine position reindexing. |
+
+These results leave other initial books, actions, plaintext guesses and framing
+open. No full-inventory crib key or substantive uncribbed text has survived.
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed 19 batches
 without a recovered complete crib key or substantive text. All 795 conditional
