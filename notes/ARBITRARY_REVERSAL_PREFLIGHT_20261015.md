@@ -1,6 +1,11 @@
 # Arbitrary initial book, letter-controlled prefix reversal
 
-Status: source/coverage preflight only; no implementation or actual test yet.
+Status: completed NOTHING for paired cribs/uncribbed text at10:43:06UTC.
+One1.609s actual run, no cap.36 single partial maps of the supplied10-character
+G20 title KIRJOKARVA remain UNCLEAR, with74 cards unbound and0 uncribbed letters.
+Every paired opportunity has a prior single obstruction. Original preflight:
+Tier1 implementation starts10:38UTC; about-hour budget ends11:38UTC.
+Actual enumeration has a300-second cap, not renewed after an outcome.
 October15,2026. Candidate next Tier1 screen32 after31, within the renewed window
 ending October17 05:46:59UTC. Start an about-hour budget only when implemented.
 Root owns the prospective script/results; the helper is read-only, owns nothing.
@@ -27,6 +32,21 @@ Rank0 emits the previous output after the first event and then does nothing;
 reject its actual later use, not an unused zero-cut letter. Reversal is an
 involution: a run AAA must give ABA; literal position compilation also checks
 longer cancellation identities without extra assumptions.
+
+Implementation preflight correction before actual input use: mere availability
+of rank82 is insufficient. Compute the orbit of initial position0 under every
+available prefix reversal j: i maps to j-i if i<=j, otherwise i is fixed. Every
+emitted initial slot lies in that orbit since j=T_j(0). An orbit smaller than83
+cannot emit all83 labels for any initial book. With these four dense orders,
+the surviving offsets are83-N..81; v82 has only2*(N-1) reachable slots. Keep the
+full332 offset/orbit table. An unused zero-cut letter remains allowed.
+
+The first public fixture wrongly expected v82 random text to identify all cards;
+it failed before actual mode. v81 has a full orbit but2,000 random symbols still
+left some cards unvisited. The final public controls use an explicit known
+82/81-reversal coverage word, then random text/tail. This validates propagation,
+not unknown-key recovery or actual short-crib identifiability. No actual run,
+Eye fit or source-dependent setting change preceded these preparation repairs.
 
 Compile a permutation of initial slots S, initially identity. Each supplied
 letter fixes j, binds B[S[j]] to its observed ciphertext card, checks the reverse

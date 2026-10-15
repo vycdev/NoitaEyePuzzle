@@ -1,0 +1,72 @@
+{
+  "source": {
+    "path": "scripts/tier1_arbitrary_prefix_reversal.py",
+    "bytes": 21008,
+    "SHA256": "65775c3dda10e0dac1a3f83abaea12a86142b45db30f9ed3ed9acc37459de347"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 154,
+      "SHA256": "45f4295966ca02e0045598650dad8dca91d3f8aee2addf0db6140e38c330e70b"
+    },
+    {
+      "path": "CAPACITY.json",
+      "bytes": 5352,
+      "SHA256": "735d28c1fedb50fed90197dc30221e10adfef4529a02e59499408cf95e5514e9"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1661,
+      "SHA256": "143f813c3cf9baa2119f6e413ce5228d637538116518e8262fcaec330d1c44c8"
+    },
+    {
+      "path": "generated/INVALID_FRONTIERS.jsonl.gz",
+      "bytes": 49,
+      "SHA256": "018b687b3c2b78e6964565499b588580440ede45bc256ef277b7f427c662d9e7"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "bytes": 2486,
+      "SHA256": "a215241d485f258727122f16a7a4631fac7d86993d21e40d0fbf2e2ed20c6aa8"
+    },
+    {
+      "path": "generated/PARTIAL_MAPS.jsonl.gz",
+      "bytes": 615,
+      "SHA256": "31af82a90db33bf9968f7b3452097798ab88de484f0ce809bedeb243be2f5031"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47,
+      "SHA256": "3d49dc5a18622e7f233487b939049b76517577e1a93c650cca077aa78552a3b3"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 21008,
+      "SHA256": "65775c3dda10e0dac1a3f83abaea12a86142b45db30f9ed3ed9acc37459de347"
+    },
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "bytes": 190666,
+      "SHA256": "c087212362dd672d5c525133ee0e4f45982fb3bd506cdd05bf967b7ae18ef922"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 530,
+      "SHA256": "31edf1b337460ea97c6ac1a511e383552af8f9b3c247c1f02f6363dc24d3829e"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 3562,
+      "SHA256": "afb8be9c72f1073bdc25bcf4a795cd8d5fd61bc9d49cee4d08ca9563ce0f24cd"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; exactly three pinned computational inputs",
+  "regeneration": "python scripts/tier1_arbitrary_prefix_reversal.py actual --out results/tier1_arbitrary_prefix_reversal_20261015/generated/reproduction",
+  "note": "Fresh output path. Bulk traces/partial books/trials/origins ignored. gzip timestamps vary; no-cap decoded content deterministic."
+}

@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29/30, capped31, synthetic-only gate21 and23 source check.31 closes308,406 letters-only Kalevala triples for insertion; spaces remains incomplete.
-SIGNAL: none; no complete key or substantive uncribbed text.30 projects0 letters;27 only isolated K/N/S/T.21 remains stopped after0/4 planted recoveries.
-Unclear:31 has4,544,890 unvisited spaces triples;30's382 systems retain86--96 free dimensions. Earlier incomplete systems keep their exact scopes.
-Next: direct crib-derived arbitrary-book prefix reversal (32 preflight); do not extend31's cap or restart side/palette optimizers. Deadline unchanged.
+Today: completed20/22/24/25/26/27/28/29/30/32, capped31, synthetic-only gate21 and23 source check.32 tested23,467 crib/offset cases and decoded0 new letters.
+SIGNAL: none; no complete key or substantive uncribbed text.32's36 survivors only fit the supplied short title KIRJOKARVA.21 remains stopped after0/4 planted recoveries.
+Unclear:32 leaves74 cards unbound per map;31 has4,544,890 unvisited spaces triples;30's382 systems remain relaxed. Earlier scopes unchanged.
+Next: check English Kalevala opening coverage before any new direct crib batch; do not extend31's cap or restart side/palette optimizers. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -43,6 +43,37 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |29: A previously recorded lore-derived nonlinear initial book rescues inverse-J with arbitrary small letter cuts. | Validate old book hashes/recipe, derive E1 cuts for all affine position prekeys, then crib-map/read only survivors. | **NOTHING**: all1,176 books require44--58 E1 cuts at minimum over82 slopes/all83 rotations; no crib source accessed or plaintext emitted. [Model](RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md), [result](../results/tier1_recorded_inverse_books_20261015/RESULT.json), [literal-key rows](../results/tier1_recorded_inverse_books_20261015/KEY_TRIAL_ROWS.jsonl). |
 |30: Shared opening guesses constrain fixed-depth insertion with arbitrary initial deck and injective rank key. | Exact F83 side/rank equations project universal uncribbed letters while retaining UNKNOWNs; no side/order completion or optimizer. | **NOTHING** for text; **UNCLEAR** for all382 relaxations.272 singles/110 compatible pairs,86--96 free dimensions;0 uncribbed letters in3,438 arrays. [Model](INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md), [result](../results/tier1_insertion_crib_projection_20261015/RESULT.json). |
 |31: Complete Finnish Kalevala passages supply enough known text to constrain the arbitrary insertion deck. | Two declared source encodings; full E1/W1/E2 windows matching their24-character prefixes, then all-depth necessary integer/F3 equations, without sign/key fitting. | **NOTHING** for letters-only: all308,406 distinct triples fail. **UNCLEAR** for spaces:2,220,638 rejected and4,544,890 unvisited at900s.0 decoded characters/keys. [Model](KALEVALA_INSERTION_PREFLIGHT_20261015.md), [scope/counter correction](../results/tier1_kalevala_insertion_source_20261015/INTERPRETATION.md). |
+|32: Small-alphabet prefix reversal works with an arbitrary initial book missed by26's ordered books. | Crib-derived slot/card bijection, exact prefix-position orbit capacity, every shared member, paired common-book consistency and identified-frontier reading. | **NOTHING** for paired cribs/text; **UNCLEAR** for36 short-title partial maps.23,467 eligible offset cases=23,431 contradictions+36 fits,74 cards unbound per fit;0 uncribbed letters. All1,252,155 paired offset opportunities have prior single obstructions. [Model](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_arbitrary_prefix_reversal_20261015/RESULT.json). |
+
+Screen32 completed once in1.609s at10:43:06UTC, without cap/unvisited source pair.
+The four fixed small orders give779 eligible inventory/crib rows; reachability
+rejects41,190 offsets and leaves23,467. Position0's orbit under all available
+prefix reversals is a necessary capacity bound: only v=83-N..81 can emit all83
+labels for these orders. The original rank82-availability bound was insufficient
+at v82. This preparation issue was caught by public controls before actual mode;
+v81 random coverage was also insufficient, so final public fixtures include an
+explicit82/81 reversal coverage word. No actual settings were changed afterwards.
+
+All23,431 contradictions are crib slot/card conflicts.36 fits are only the
+10-character G20 supplied title KIRJOKARVA, not complete20-character openings.
+Each binds9 initial cards, leaving74 unassigned. All324 nine-message prefixes
+halt at an unknown card:1,980 imposed/shared-source characters,34,992 UNKNOWN,
+0 uncribbed letters/reading items.324 partial-prefix replays pass, without any
+free book filling or full-message/key existence claim. All40,795 eligible paired
+inventory opportunities/1,252,155 offsets have an already-failed single source;
+zero paired book merges were reached, not that many separately fitted keys.
+
+8,859 public assertions include four given-key long-known-text fixtures with
+all83 bindings and800 exact tail characters. This is propagation validation,
+not a fitted-key blind gate. Root verified12 hashes, all23,467 saved trials,
+36 maps and324 outputs; independent union-find reproduces all332 orbit sizes
+using explicit UTF8 parsing. No canonical experiment rerun, review/p-value/map
+node. The frame, rank palette and source guesses limit the negative scope;
+arbitrary letter/rank tables and other actions remain open.
+
+Next-source preflight only: check whether archived English Kalevala opening
+quotes, rather than the existing Finnish KOC_FI pool, were ever tested under
+the new small-alphabet arbitrary-book models. No additional execution yet.
 
 Screen31 completed its single900.015s capped run at10:35:13UTC. Whole archived
 PG7000 under NFC/uppercase letters-only has468,256 characters; letters/spaces
@@ -71,7 +102,8 @@ source/result bytes; the adjacent METADATA_CORRECTION.json records this label
 correction without changing any candidate outcome. Tier1 has no new map node,
 freeze, reviewer or p-value. The900s cap is not extended.
 
-Next32 is [preflight only](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md),0 trials.
+At the31 checkpoint32 was [preflight only](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md),0 trials;
+its later completed result is recorded above.
 Unlike26's affine initial book or20's inverse-J action, it binds an arbitrary
 common book under pure letter-selected prefix reversals and stops decoding
 at the first unknown card. The arbitrary-cycle rotation proposal was rejected

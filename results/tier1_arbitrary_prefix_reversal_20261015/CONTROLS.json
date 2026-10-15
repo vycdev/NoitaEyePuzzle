@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "assertions": 8859,
+  "public_given_key_fixtures": [
+    {
+      "public_seed": 32300,
+      "inventory": "EN27",
+      "offset": 56,
+      "bound_initial_cards": 83,
+      "known_characters": 2000,
+      "exact_uncribbed_tail": 200,
+      "full_replay": true,
+      "first_only_zero_letter": null
+    },
+    {
+      "public_seed": 32301,
+      "inventory": "FI30",
+      "offset": 81,
+      "bound_initial_cards": 83,
+      "known_characters": 2000,
+      "exact_uncribbed_tail": 200,
+      "full_replay": true,
+      "first_only_zero_letter": "C"
+    },
+    {
+      "public_seed": 32302,
+      "inventory": "EN31",
+      "offset": 52,
+      "bound_initial_cards": 83,
+      "known_characters": 2000,
+      "exact_uncribbed_tail": 200,
+      "full_replay": true,
+      "first_only_zero_letter": null
+    },
+    {
+      "public_seed": 32303,
+      "inventory": "FI34",
+      "offset": 81,
+      "bound_initial_cards": 83,
+      "known_characters": 2000,
+      "exact_uncribbed_tail": 200,
+      "full_replay": true,
+      "first_only_zero_letter": "C"
+    }
+  ],
+  "exact_tail_characters": 800,
+  "blind_gate_credit": 0,
+  "notes": "Long public cribs fully identify these fixtures. Actual short cribs leave free cards; no fitting/search control.",
+  "preparation_correction": "Initial public v82 fixture cannot identify all83 cards: its orbit has2*(N-1) slots. False coverage assertion failed before actual mode. v81 random2000text also left cards unseen. Exact orbit prefilter and explicit public82/81 reversal coverage word added before Eye use; no actual run preceded corrections."
+}
