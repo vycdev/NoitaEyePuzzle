@@ -1,0 +1,71 @@
+{
+  "source": {
+    "path": "scripts/tier1_kalevala_insertion_source.py",
+    "bytes": 19205,
+    "SHA256": "bfc2e35d0264795cc965fa70ecbb605e623b9ee6563255bd0a64630a93b94de0"
+  },
+  "dependency": {
+    "path": "scripts/tier1_insertion_crib_projection.py",
+    "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 180,
+      "SHA256": "00533df6fe75bd573763f39b73257a05ebbbf48f8ffb0b16226bf5a174b4dd8d"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1539,
+      "SHA256": "a8507be346a036c9f86341e31331016d19c6a56775028c9cfa7e8b7599d1fe8c"
+    },
+    {
+      "path": "generated/CERTIFICATES.jsonl.gz",
+      "bytes": 8023126,
+      "SHA256": "ced08c1a994f6895eddd62ebb120b6779ead87d74b632830c257202a01860f25"
+    },
+    {
+      "path": "generated/INTEGER_RANK_FORMS.json",
+      "bytes": 122167,
+      "SHA256": "acffa0fe90bfdfa7b635b563acb77ddfd157eb1eae31b610844fb04a85936dc0"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 19205,
+      "SHA256": "bfc2e35d0264795cc965fa70ecbb605e623b9ee6563255bd0a64630a93b94de0"
+    },
+    {
+      "path": "generated/SOURCE_WINDOWS.jsonl.gz",
+      "bytes": 375833,
+      "SHA256": "a8845a383745f78fa76acee75b0063780b2cead0c4acbf4a1d68963b2c5b1c28"
+    },
+    {
+      "path": "generated/SURVIVORS.jsonl.gz",
+      "bytes": 51354,
+      "SHA256": "2c72db8b6ac79807f9fbdaf71367894347fd38303d798e637ab9243d8edb2d85"
+    },
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "bytes": 2859313,
+      "SHA256": "a441dc8179ac834a64aadcdd0cad8a2b98c3c9894bf85a079397ada7061436b6"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 516,
+      "SHA256": "4da919de2b22a6b823cd309243c0819f2be03d78093421c75a38539f4f21b9e6"
+    },
+    {
+      "path": "NORMALIZATIONS.json",
+      "bytes": 257,
+      "SHA256": "f1b51121ceace6a9eb7d1f546cfb07e8e5819db255cf33691f646ae835f352ac"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 2444,
+      "SHA256": "a563facdf362df767234608982f119faa9e5a62cef2d614bf49f05253a443ff6"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned screen30 integer-row helper",
+  "regeneration": "python scripts/tier1_kalevala_insertion_source.py actual --out results/tier1_kalevala_insertion_source_20261015/generated/reproduction",
+  "note": "Fresh output path. SOURCE_WINDOWS records normalized offsets and supplied text, not recovered text. Generated files ignored; gzip timestamps may vary. Capped survivors/unvisited remain UNKNOWN."
+}

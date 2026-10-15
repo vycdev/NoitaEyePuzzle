@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29/30 direct screens, synthetic-only gate21 and23 source check.30 tested272 singles/110 paired insertion relaxations and projected0 uncribbed letters.
-SIGNAL: none.30 supplies no letters/key witness;27 only isolated K/N/S/T.28/29 fail codebook-size gates.21 remains stopped after0/4 planted recoveries.
-Unclear: all382 insertion relaxations retain86--96 free dimensions and unproved first-occurrence/sign/order constraints; prior incomplete systems remain in their exact records.
-Next: preflight a full-source Kalevala plaintext attempt; do not extend the short-crib projection or restart side/palette optimizers. Deadline unchanged.
+Today: completed20/22/24/25/26/27/28/29/30, capped31, synthetic-only gate21 and23 source check.31 closes308,406 letters-only Kalevala triples for insertion; spaces remains incomplete.
+SIGNAL: none; no complete key or substantive uncribbed text.30 projects0 letters;27 only isolated K/N/S/T.21 remains stopped after0/4 planted recoveries.
+Unclear:31 has4,544,890 unvisited spaces triples;30's382 systems retain86--96 free dimensions. Earlier incomplete systems keep their exact scopes.
+Next: direct crib-derived arbitrary-book prefix reversal (32 preflight); do not extend31's cap or restart side/palette optimizers. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -42,6 +42,40 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |28: Inverse-J deck actions use an arbitrary injective small letter/cut table, rather than consecutive rank cuts. | Derive cut trajectories for every affine initial book; if support<=inventorysize, crib-learn mappings and read continuations, otherwise exact preclusion. | **NOTHING**: all9 messages need47--61 cuts at minimum over all affine initializations, above34.0 actual crib access/trials/outputs. [Model](INVERSE_FREE_CUT_PREFLIGHT_20261015.md), [result](../results/tier1_inverse_free_cuts_20261015/RESULT.json). |
 |29: A previously recorded lore-derived nonlinear initial book rescues inverse-J with arbitrary small letter cuts. | Validate old book hashes/recipe, derive E1 cuts for all affine position prekeys, then crib-map/read only survivors. | **NOTHING**: all1,176 books require44--58 E1 cuts at minimum over82 slopes/all83 rotations; no crib source accessed or plaintext emitted. [Model](RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md), [result](../results/tier1_recorded_inverse_books_20261015/RESULT.json), [literal-key rows](../results/tier1_recorded_inverse_books_20261015/KEY_TRIAL_ROWS.jsonl). |
 |30: Shared opening guesses constrain fixed-depth insertion with arbitrary initial deck and injective rank key. | Exact F83 side/rank equations project universal uncribbed letters while retaining UNKNOWNs; no side/order completion or optimizer. | **NOTHING** for text; **UNCLEAR** for all382 relaxations.272 singles/110 compatible pairs,86--96 free dimensions;0 uncribbed letters in3,438 arrays. [Model](INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md), [result](../results/tier1_insertion_crib_projection_20261015/RESULT.json). |
+|31: Complete Finnish Kalevala passages supply enough known text to constrain the arbitrary insertion deck. | Two declared source encodings; full E1/W1/E2 windows matching their24-character prefixes, then all-depth necessary integer/F3 equations, without sign/key fitting. | **NOTHING** for letters-only: all308,406 distinct triples fail. **UNCLEAR** for spaces:2,220,638 rejected and4,544,890 unvisited at900s.0 decoded characters/keys. [Model](KALEVALA_INSERTION_PREFLIGHT_20261015.md), [scope/counter correction](../results/tier1_kalevala_insertion_source_20261015/INTERPRETATION.md). |
+
+Screen31 completed its single900.015s capped run at10:35:13UTC. Whole archived
+PG7000 under NFC/uppercase letters-only has468,256 characters; letters/spaces
+has539,802. All98/102/117-character source windows in three-way24-character
+prefix groups are considered, including front/back matter. Duplicate full
+windows are aliases, not independent tests. L has4,895 role windows/308,406
+distinct triples (308,424 occurrence triples):113,264 fail inherited single
+constraints;195,142 explicitly fail. S has9,115 role windows/6,765,528 distinct
+triples (6,815,994 occurrence triples):1,948,709 fail inherited constraints;
+271,929 explicitly fail;4,544,890 are unvisited UNKNOWN, not an exclusion.
+All14,010 single windows were checked;12,355 remain relaxed individually.
+
+No source passage survived an executed three-message test. Equal integer
+double-rank forms with different letters contradict injectivity; F3 row-space
+certificates forcing a side sign to0 contradict its required +/-1 value.
+These cover every insertion depth/initial order only within this exact source,
+normalization, common reset/c0-metadata/header-text model. No side assignment,
+first-order completion, recovered text or re-encryption. The broader family
+remains open. 1,569 public assertions include555 literal-rank checks and four
+given-key positive cases; no blind recovery gate credit.
+
+The frozen field `certificates_independently_multiplied=468726` is mislabeled:
+it counts ALL contradiction proofs. Only63,711 are linear-combination products;
+405,015 are direct identical-form/injective-letter contradictions. Preserve
+source/result bytes; the adjacent METADATA_CORRECTION.json records this label
+correction without changing any candidate outcome. Tier1 has no new map node,
+freeze, reviewer or p-value. The900s cap is not extended.
+
+Next32 is [preflight only](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md),0 trials.
+Unlike26's affine initial book or20's inverse-J action, it binds an arbitrary
+common book under pure letter-selected prefix reversals and stops decoding
+at the first unknown card. The arbitrary-cycle rotation proposal was rejected
+as an exact duplicate of13. No new solver/family exclusion is claimed.
 
 Screen30 completed once at10:04:28UTC, with3.109s timed projection enumeration
 after fixed setup; no cap/unvisited case.312 single sources comprise40

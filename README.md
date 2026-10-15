@@ -21,6 +21,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 | [28: inverse actions, arbitrary cut table](notes/INVERSE_FREE_CUT_PREFLIGHT_20261015.md) | Every message needs47--61 cuts for any affine initial card book, above34. Zero crib/output credit. |
 | [29: recorded lore-keyed inverse decks](notes/RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md) | All1,176 saved CRC/PM books need44--58 E1 cuts, even allowing affine position reindexing. |
 | [30: crib-conditioned fixed insertion](notes/INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md) | 382 partial systems project0 uncribbed letters and retain86--96 free dimensions; no key existence proof. |
+| [31: full Finnish Kalevala / insertion](notes/KALEVALA_INSERTION_PREFLIGHT_20261015.md) | All308,406 letters-only passage triples fail; spaces branch is capped with4,544,890 unvisited. No key/text. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.

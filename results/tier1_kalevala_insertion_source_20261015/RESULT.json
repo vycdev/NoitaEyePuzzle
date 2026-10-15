@@ -1,0 +1,64 @@
+{
+  "status": "CAPPED_UNKNOWN",
+  "is_SIGNAL": false,
+  "time": "2026-10-15 10:35:13 UTC",
+  "elapsed_seconds": 900.0149999999994,
+  "cap_seconds": 900,
+  "source": "data/reference_texts/kalevala_finnish_pg7000.txt",
+  "normalizations": {
+    "L": {
+      "length": 468256,
+      "utf8_SHA256": "46913a3cb64413cc66b86d99da0fcec86cda9f11881fda8ab5289f1374df208c"
+    },
+    "S": {
+      "length": 539802,
+      "utf8_SHA256": "67fab843f21a3c01450bd6a77a50efe91e2fcdd5d1a7e330841d4233ceadd612"
+    }
+  },
+  "counts": {
+    "single_L_UNKNOWN": 4243,
+    "single_L_F3_ZERO_SIDE": 652,
+    "triple_L_F3_ZERO_SIDE": 23703,
+    "triple_L_IDENTICAL_FORM_DIFFERENT_LETTER": 171439,
+    "single_S_UNKNOWN": 8112,
+    "single_S_F3_ZERO_SIDE": 1003,
+    "triple_S_IDENTICAL_FORM_DIFFERENT_LETTER": 233576,
+    "triple_S_F3_ZERO_SIDE": 38353
+  },
+  "variants": {
+    "L": {
+      "prefix_groups": 284,
+      "single_unique_role_windows": 4895,
+      "single_occurrences": 4904,
+      "total_unique_plaintext_triples": 308406,
+      "total_source_occurrence_triples": 308424,
+      "single_visited": 4895,
+      "triple_visited": 195142,
+      "triples_after_single_constraints": 195142,
+      "triples_rejected_by_single_constraints": 113264,
+      "single_unvisited": 0,
+      "triple_unvisited": 0
+    },
+    "S": {
+      "prefix_groups": 406,
+      "single_unique_role_windows": 9115,
+      "single_occurrences": 9156,
+      "total_unique_plaintext_triples": 6765528,
+      "total_source_occurrence_triples": 6815994,
+      "single_visited": 9115,
+      "triple_visited": 271929,
+      "triples_after_single_constraints": 4816819,
+      "triples_rejected_by_single_constraints": 1948709,
+      "single_unvisited": 0,
+      "triple_unvisited": 4544890
+    }
+  },
+  "certificates_independently_multiplied": 468726,
+  "complete_keys": 0,
+  "actual_reencryptions": 0,
+  "newly_decoded_characters": 0,
+  "side_assignments_searched": 0,
+  "first_order_entries_filled": 0,
+  "scope": "Necessary E1/W1/E2 test of full PG7000 contiguous windows under L/S normalization, common-reset injective fixed-insertion rank key; c0metadata/c1text/headercarry.",
+  "limits": "F3 or integer-form contradictions reject exact source/model combinations only. Survivors omit sign feasibility, integer ranks/injectivity and first-occurrence order. No decoder, no arbitrary-deck family exclusion or fresh holdout."
+}
