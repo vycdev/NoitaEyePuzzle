@@ -1,0 +1,77 @@
+{
+  "source": {
+    "path": "scripts/tier1_small_chaocipher.py",
+    "bytes": 19293,
+    "SHA256": "f8dde816c5b7026fdbe747d0dd6655c85fdd489bec768832f1828fa4276afb63"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 254,
+      "SHA256": "c93d2424a607dc0104637080186b2f98974304c4de8241cac4bab176b55825f4"
+    },
+    {
+      "path": "BOOKS.json",
+      "bytes": 15451,
+      "SHA256": "7ab6bdaae5801ef386575bf418f92892929416d16a65ff4705c7646b05918d5b"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 2024,
+      "SHA256": "febc7f7a5762b208828942f1c110529c41cd082e09b69b6b590b6eb053b4ca4c"
+    },
+    {
+      "path": "FIRST_CHAR_COVERAGE.json",
+      "bytes": 26351,
+      "SHA256": "4b6b99f5f0e3e7b4e32a74a817a12dfe9a5491d73ae3e6ce8e72d0c3fe027bb1"
+    },
+    {
+      "path": "generated/PREFIX_OUTPUTS.jsonl.gz",
+      "bytes": 4294,
+      "SHA256": "2f1a9f0755294be86e2d1f84bbe30a87d92b93ec3a4a3d43282c19ababf897d7"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 848,
+      "SHA256": "c1446afb917e4a2135e3c353ee7759482b93bc5fc1b60353e48033a59dffe694"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 19293,
+      "SHA256": "f8dde816c5b7026fdbe747d0dd6655c85fdd489bec768832f1828fa4276afb63"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 665,
+      "SHA256": "3ca82f2a727c82292ff272f039fe6495f5584364f23c35e60c0b6e213ed42199"
+    },
+    {
+      "path": "MODELS.json",
+      "bytes": 6539,
+      "SHA256": "41b441e94c1e2620971f5632cd824dc91ba82067ce89e50ab35854da8d34922a"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 10359,
+      "SHA256": "e558f87a7a24b1d22593f19205c1b4bfc65a1f0f72e2695af6b99c7644386e6b"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1294,
+      "SHA256": "b293ea506e21044711512887eacb9cbc0cb87e01fde8f42421fdc5345476ef75"
+    },
+    {
+      "path": "TRIAL_ROWS.jsonl",
+      "bytes": 428264,
+      "SHA256": "085ba0eae1dd83bf2fbcdd388e0c0e6c21a6b7befa2a0c20aa5ce54b63d2c249"
+    },
+    {
+      "path": "VALID_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; immutable37 helper and public26-vector/old pure mutation oracle",
+  "regeneration": "python scripts/tier1_small_chaocipher.py actual --out results/tier1_small_chaocipher_20261015/generated/reproduction",
+  "note": "Fresh output path; exact pins enforced, no key cache/download; bulk ignored; gzip timestamps vary."
+}
