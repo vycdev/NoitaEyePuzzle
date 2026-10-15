@@ -1,0 +1,77 @@
+{
+  "source": {
+    "path": "scripts/tier1_dictionary_chaocipher.py",
+    "bytes": 22769,
+    "SHA256": "5a78ba5886d2ef5a7700f66c3201c75c924aeb515ed9a024805ab647bc1d5c48"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 273,
+      "SHA256": "8c207ca1b45b02dfdc677d2d226fa7d4bcba878930137da7bcb9645b96f7b29e"
+    },
+    {
+      "path": "CLASS_SUMMARIES.jsonl",
+      "bytes": 394112,
+      "SHA256": "7027492f6b3c3dda0fedf0b266d1f5e1dfa47f5e5aa3242b26dbe5ff532931ca"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1634,
+      "SHA256": "c3079d6f3a0dbbf46eeeb6be65bdaf45043f74d1a2ab242aa83e3aefd553dc9d"
+    },
+    {
+      "path": "generated/BOOKS.json.gz",
+      "bytes": 52598,
+      "SHA256": "58758f02038405416c027890ae6b0c8fbaf32a21b297ef21fdeca21435daa6df"
+    },
+    {
+      "path": "generated/PREFIX_OUTPUTS.jsonl.gz",
+      "bytes": 219856,
+      "SHA256": "fdd2602825de147d4bfc66adcd46a3fa3a0b55f167abe805d5c9758cade3048a"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47533,
+      "SHA256": "770d6e52f61fb414a4051c7cad23608c9fd3ebb1a867cd24d628e3d987874692"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 22769,
+      "SHA256": "5a78ba5886d2ef5a7700f66c3201c75c924aeb515ed9a024805ab647bc1d5c48"
+    },
+    {
+      "path": "generated/TRIAL_ROWS.jsonl.gz",
+      "bytes": 707569,
+      "SHA256": "a1e29df5c7e85dd008b4788b26e50bea1204790c39acfa22fa85f12b75b98c1e"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 2083,
+      "SHA256": "503140df32e64950f3f192210af3560c58d70f4718d32ded4091e32a0d19265d"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 26428,
+      "SHA256": "33471930cac0c228ebdbc5922616e946be685e2948b8e09405de55c25e51c352"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1332,
+      "SHA256": "bd74b854bac534e1415ca67b56e0afd35f25c82fc703c1641ddd658f99de541a"
+    },
+    {
+      "path": "VALID_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "WORD_MODEL_ROWS.jsonl",
+      "bytes": 325105,
+      "SHA256": "cecaecf011f80ddc2744af3574bd65bd0fa9dbaf17b5a02a1adf5b3a39181b2b"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; committed37registry, held41helpers/receipts and source-only report",
+  "regeneration": "python scripts/tier1_dictionary_chaocipher.py actual --report notes/CHAOCIPHER_DICTIONARY_SOURCE_20261015.json --report-sha ef77ed2b51f242675fa1e44d5eea51ac30387db8a9b54713873c13b8c399bcb9 --out results/tier1_dictionary_chaocipher_20261015/generated/reproduction",
+  "note": "Fresh output; original ignoredPUBLICpacket only needed for optional source-only prepare; all actual inputs committed/pinned. Bulk ignored, gzip timestamps vary."
+}

@@ -20,7 +20,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 | [Full Kalevala insertion31](notes/KALEVALA_INSERTION_PREFLIGHT_20261015.md) | Letters-only triples fail; spaces branch capped with4,544,890 unvisited. No key/text. |
 | [Full Kalevala rotate/flip38](notes/INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md) |1,007,864 windows screened; all12,175 pattern survivors contradict the flip action. Other involutive actions remain open. |
 | [Position-output decks40](notes/POSITION_OUTPUT_PREFLIGHT_20261015.md) |84 involutions require>=41 identities; other80 algebraic shuffles require52--67, above the allowed34. No crib or plaintext stage. |
-| [Chaocipher with a reserved card41](notes/SMALL_CHAOCIPHER_PREFLIGHT_20261015.md) | All860 complete starter-word/rotation candidates fail E1 byc5;1464 more rotations fail the first character. No substantive text. |
+| [Chaocipher with a reserved card41/42](notes/DICTIONARY_CHAOCIPHER_PREFLIGHT_20261015.md) | All55,239 distinct complete dictionary-key candidates fail E1 byc5;94,991 more rotations fail the first card. All diagnostic fragments read; no substantive text. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.
