@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20, arbitrary initial deck with inverse actions;64,657 eligible tuples and3,354 paired merges tested once. Read all98 continuation strings (277characters).
-SIGNAL: none. All paired merges conflict;37 strings are source echoes and61 contain only one/two new characters. No complete key or substantive text.
+Today: completed20 (64,657 eligible tuples; all98 strings read) and one synthetic-only gate21 (four cases;1,000,000 nodes).
+SIGNAL: none.20 produced no substantive text;21 recovered0/4 planted keys and0/4 plaintexts and is stopped without Eye-input use.
 Unclear:20 leaves1,690 underidentified single maps (at least67 unknown cards); prior partial systems and framing assumptions remain unresolved.
-Next: select a genuinely different, identifiable direct attack; assess whether exact frontier propagation merits one synthetic-only recovery gate. No actual fitter or stopped solver restart is authorized.
+Next: select a distinct direct-decryption approach within the renewed window; do not increase21 budgets or reopen stopped fitters. No further actual model is selected yet.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -32,6 +32,7 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
 |20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for1,690 single partial maps.64,657 eligible=62,493 contradictions+2,164 partial fits; all3,354 merges conflict. [Plan](ARBITRARY_INVERSE_DECK_PLAN_20261015.md), [result](../results/tier1_arbitrary_inverse_deck_20261015/RESULT.json), [reading](../results/tier1_arbitrary_inverse_deck_20261015/READING_RESULT.json). |
+|21: Simultaneous message frontiers can recover an arbitrary inverse-action book from a short crib. | Fresh evaluator-separated cases; exact card-slot intersections/branching, all83 offsets; complete B/v/text compared only after four outputs are sealed. | **FAILED / STOPPED**:0/4 exact keys and0/4 plaintexts; all four capped at250000nodes, zero Eye-input runs. [Plan](INVERSE_FRONTIER_GATE_PLAN_20261015.md), [evaluation](../results/tier1_inverse_frontier_gate_20261015/EVALUATION.json). |
 
 Screen20 completed once at06:00:42UTC in12.828s. Same312 opening guesses,
 EN27/FI30/EN31/FI34, slope1, all83 offsets, arbitrary common B; c0metadata,
@@ -51,6 +52,23 @@ rerun. [Reproduction](../results/tier1_arbitrary_inverse_deck_20261015/REPRODUCE
 [import](../results/tier1_arbitrary_inverse_deck_20261015/IMPORT_RECEIPT.json).
 The negative closes this source/action/framing combination for paired cribs;
 it does not rule out an arbitrary initial deck under other plaintext/actions.
+
+Gate21 completed once: four fresh cases with7/9/12/16-character cribs,
+EN27/FI30/EN31/FI34 and all83 offsets. Exact card-slot frontier propagation,
+MRV branching, Hall matching and round-robin offset DFS each reached250000
+nodes;71.703seconds aggregate. All four outputs were sealed before root
+opened evaluator answers. Exact B/v recovery0/4; exact plaintext0/4. Required
+3/4 gate failed: STOP this fitter, no actual-input campaign or retuning.
+All four planted books were nonaffine and all83 cards occurred;36 independent
+literal source replays pass. Nineteen public toy checks are separate from the
+fresh gate. Inputs preserved lengths/two shared groups, not every Eye trie
+relationship; filler was uniform, and isolation was not OS enforced. Caps
+are recovery failures and UNKNOWN for model exclusion. One packet read,
+zero canonical reads, no resampling or science reruns. [Reproduction](../results/tier1_inverse_frontier_gate_20261015/REPRODUCE.md),
+[sealed outputs](../results/tier1_inverse_frontier_gate_20261015/SEALED_OUTPUTS.json),
+[manifest](../results/tier1_inverse_frontier_gate_20261015/MANIFEST.json).
+The earlier move-to-front56-rank capacity result was found in this ledger
+before testing; no duplicate move-to-front experiment was launched.
 
 Read-only scope checks: prior06/14-19 initial-book restrictions do not cover20;
 09-13 use different actions. The188/31 joint systems already exhausted linear

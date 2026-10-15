@@ -1,0 +1,117 @@
+{
+  "status": "FAILED_STOP_METHOD",
+  "exact_key_recoveries": 0,
+  "exact_plaintext_recoveries": 0,
+  "passing_cases": 0,
+  "required": 3,
+  "cases_total": 4,
+  "cases": [
+    {
+      "id": "GATE21-01",
+      "inventory": "EN27",
+      "status": "NODE_CAPPED",
+      "nodes": 250000,
+      "elapsed_seconds": 18.375,
+      "all_v_initialized": true,
+      "crib_characters": 7,
+      "planted_observed_labels": 83,
+      "planted_book_nonaffine": true,
+      "planted_wire_replays": 9,
+      "candidate_wire_replays_pass": false,
+      "exact_key_equal": false,
+      "exact_plaintext_equal": false,
+      "exact_key_recovery_within_budget": false,
+      "exact_plaintext_recovery_within_budget": false,
+      "gate_case_pass": false
+    },
+    {
+      "id": "GATE21-02",
+      "inventory": "FI30",
+      "status": "NODE_CAPPED",
+      "nodes": 250000,
+      "elapsed_seconds": 19.51600000000326,
+      "all_v_initialized": true,
+      "crib_characters": 9,
+      "planted_observed_labels": 83,
+      "planted_book_nonaffine": true,
+      "planted_wire_replays": 9,
+      "candidate_wire_replays_pass": false,
+      "exact_key_equal": false,
+      "exact_plaintext_equal": false,
+      "exact_key_recovery_within_budget": false,
+      "exact_plaintext_recovery_within_budget": false,
+      "gate_case_pass": false
+    },
+    {
+      "id": "GATE21-03",
+      "inventory": "EN31",
+      "status": "NODE_CAPPED",
+      "nodes": 250000,
+      "elapsed_seconds": 15.515999999995984,
+      "all_v_initialized": true,
+      "crib_characters": 12,
+      "planted_observed_labels": 83,
+      "planted_book_nonaffine": true,
+      "planted_wire_replays": 9,
+      "candidate_wire_replays_pass": false,
+      "exact_key_equal": false,
+      "exact_plaintext_equal": false,
+      "exact_key_recovery_within_budget": false,
+      "exact_plaintext_recovery_within_budget": false,
+      "gate_case_pass": false
+    },
+    {
+      "id": "GATE21-04",
+      "inventory": "FI34",
+      "status": "NODE_CAPPED",
+      "nodes": 250000,
+      "elapsed_seconds": 18.26600000000326,
+      "all_v_initialized": true,
+      "crib_characters": 16,
+      "planted_observed_labels": 83,
+      "planted_book_nonaffine": true,
+      "planted_wire_replays": 9,
+      "candidate_wire_replays_pass": false,
+      "exact_key_equal": false,
+      "exact_plaintext_equal": false,
+      "exact_key_recovery_within_budget": false,
+      "exact_plaintext_recovery_within_budget": false,
+      "gate_case_pass": false
+    }
+  ],
+  "actual_input_authorized": false,
+  "canonical_reads": 0,
+  "resamples": 0,
+  "solver_reruns": 0,
+  "sealed_outputs_pin": {
+    "bytes": 17255,
+    "sha256": "df8c3b92ec5fabd022e6500d8d95490ff5abaa5bd8094db2707400b0cd40719b"
+  },
+  "generator_manifest": {
+    "ANSWERS.json": {
+      "bytes": 10741,
+      "sha256": "54496f7b77cf47b08f7e6df9db62865dc8a079bd4cc11a8770add0feebe9c407"
+    },
+    "INPUT_PACKET.json": {
+      "bytes": 59470,
+      "sha256": "0e1c5377db7fd77af5ce76e7c18acba20717e9da7b58a04ae016cff65d07f683"
+    },
+    "canonical_reads": 0,
+    "cases": 4,
+    "generator_sha256": "cfba6a63ce5b84fa31ac773c30fb9480ce94f008b95d7bf2b833537bc16b85df",
+    "resamples": 0,
+    "seed_commitment_sha256": "7cf772beca79dc84686fccbc4539dc849210ea7b27a52fd51cbfd5923c32be4c",
+    "separation": "Answers outside solver worktree; no OS-enforced-blinding claim."
+  },
+  "reproduction_seed_hex_released_after_evaluation": "3483722d43da6f0e625a7b8e8ef9be10841c4fbc3276fcd4a1ee5ca5e53a09b4",
+  "evaluator_source_pin": {
+    "bytes": 5393,
+    "sha256": "582ee03ccf1a927138929ebda640183ff2265f553f076866688ccf34c02b8b7d"
+  },
+  "limits": [
+    "Caps fail recovery; no cipher-family exclusion.",
+    "Uniform filler with two declared shared-opening groups; not the complete Eye prefix trie or natural-language distribution.",
+    "Answers held outside solver worktree, without OS-enforced blinding.",
+    "No unique-key proof or equivalence credit; a complete alternate key would fail exact recovery."
+  ]
+}

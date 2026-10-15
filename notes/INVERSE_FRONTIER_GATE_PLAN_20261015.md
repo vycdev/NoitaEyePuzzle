@@ -1,7 +1,8 @@
 # Exact inverse-deck frontier search: synthetic gate21
 
-Status: selected synthetic-only calibration, October15,2026. No canonical-input
-campaign authorized. One phase06:05:32--07:05:32UTC; global research deadline
+Status: FAILED_STOP_METHOD, October15,2026.0/4 exact keys and0/4 plaintexts;
+all four NODE_CAPPED at250000 each. No canonical-input campaign authorized.
+Original budget/protocol below remains the executed scope. One phase06:05:32--07:05:32UTC; global research deadline
 October17 05:46:59UTC unchanged. A failed gate stops this method without tuning.
 
 Hypothesis: cross-message constraints can identify the unknown initial book

@@ -1,0 +1,64 @@
+{
+  "canonical_reads": 0,
+  "context_pins": {
+    "AGENTS.md": {
+      "bytes": 13784,
+      "sha256": "42050b8b168faa3cf33f7db916e7f89009a58cbb3832c70849b5d463b8500ace"
+    },
+    "notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md": {
+      "bytes": 5296,
+      "sha256": "b9ec5a28bdd349f3ad8797886fea2a2b2fabcb6a908809317cdd550b55fe6e01"
+    },
+    "notes/IDEAS.md": {
+      "bytes": 523139,
+      "sha256": "97407b54dd0d2601a7b1b50d634b0cc7e89b29208bf2c241321bc6d3abe12f43"
+    },
+    "notes/INVERSE_FRONTIER_GATE_PLAN_20261015.md": {
+      "bytes": 4450,
+      "sha256": "fe4a8c44b7fe422df71fb0d63c3a759915e85dfa79b9e84a0d4182be0e40706b"
+    },
+    "notes/SOLVE_GOAL.md": {
+      "bytes": 26798,
+      "sha256": "1af6bbc4989777afe16108e57cf06cefd6916967f2ad4fbc0b1c827dc2558e10"
+    }
+  },
+  "controls_pin": {
+    "bytes": 4109,
+    "sha256": "9cb69d1d321d7ae4819e2387c0e2f33cb26cdb478fa8042c468ecc169003af71"
+  },
+  "created_UTC": "2026-10-15 06:14:07 UTC",
+  "packet_reads": 0,
+  "public_controls_not_gate_credit": true,
+  "source_pin": {
+    "bytes": 18937,
+    "sha256": "6ef09d0049a71d4b437aa1114649d7e0c45c20a0b32d3777fe8d4e1a7cc65997"
+  },
+  "status": "SOURCE_CONTROL_STRATEGY_SEALED_WAIT_PACKET",
+  "strategy": {
+    "blindness": "answers outside solver worktree; not OS-enforced",
+    "budget_expanded_nodes_per_case": 250000,
+    "budget_total_cases": 4,
+    "budget_wall_seconds_per_case": 120,
+    "canonical_access": false,
+    "domains": "intersect legal original slots at every blocked occurrence of the same unmapped card, remove assigned slots",
+    "expanded_node": "each popped state, including a contradictory crib-root, counts once; forced singleton assignments do not add nodes",
+    "gate": "independent evaluator must find >=3/4 exact B,v and plaintext recoveries before any separately authorized actual campaign",
+    "initial": "one G24 short crib forces partial B for each v; do not fill absent labels",
+    "matching": "deterministic full Hall matching on frontier-card domains at each branching state; numeric slots, cards sorted by domain size then label",
+    "model": "B arbitrary83-permutation; j=p+v; emitD[j]; Dnext[i]=D[j+J(i)],J0=0,Jx=inverse",
+    "node_order": "singleton propagation; MRV frontier card; tie numeric card; ascending original-slot children via descending stack pushes",
+    "offset_order": "all83 v0..82, round-robin one popped DFS node per nonempty offset stack per round",
+    "phase_deadline_UTC": "2026-10-15 07:05:32 UTC",
+    "plaintext": "exact supplied canonical small inventory; c0metadata/c1text/15headercarry/commonreset",
+    "resampling_or_reruns": false,
+    "state": "pending siblings share immutable parent state/map; only the selected assignment is copied on pop",
+    "success": "first complete B/v with exact allnine re-encryption; no uniqueness or equivalence claim",
+    "terminal": "all messages consumed AND all83 book entries; unseen labels yield PARTIAL and never get filled",
+    "zero": "first cut0 legal, later0 illegal; unusedzero letter legal"
+  },
+  "strict_paths": [
+    "AGENTS.md",
+    "notes/SOLVE_GOAL.md",
+    "notes/INVERSE_FRONTIER_GATE_PLAN_20261015.md"
+  ]
+}

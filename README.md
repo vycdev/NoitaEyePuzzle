@@ -7,9 +7,11 @@ phase and its exact negative/incomplete results remain historical. The [idea led
 contains the daily five-line summary, complete assumptions, results and backlog.
 
 The first renewed [screen](notes/ARBITRARY_INVERSE_DECK_PLAN_20261015.md) allowed an
-arbitrary initial deck under inverse actions: all3,354 paired-opening merges
-conflicted. All98 continuation strings were source echoes or one/two-character
-fragments;1,690 single maps remain incomplete. No readable decoder.
+arbitrary initial deck under inverse actions: all 3,354 paired-opening merges
+conflicted. All 98 continuation strings were source echoes or one/two-character
+fragments; 1,690 single maps remain incomplete. No readable decoder.
+A separate [exact-search gate](results/tier1_inverse_frontier_gate_20261015/EVALUATION.json)
+recovered 0/4 planted keys within its fixed budget and was stopped before Eye-input use.
 
 ## Historical capped phase result
 
