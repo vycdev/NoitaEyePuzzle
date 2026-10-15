@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24 direct screens, synthetic-only gate21 and23 public-source freshness check.22/24 reject12,648 eligible crib tuples in total.
-SIGNAL: none.20/22/24 produced no substantive text;21 recovered0/4 planted keys/plaintexts and remains stopped.23 found no material new source clue.
+Today: completed20/22/24/25 direct screens, synthetic-only gate21 and23 public-source freshness check.25 rejects779 alphabet/crib pairs before any keyword shuffle.
+SIGNAL: none.20/22/24/25 produced no substantive text;21 recovered0/4 planted keys/plaintexts and remains stopped.23 found no material new source clue.
 Unclear:20 leaves1,690 underidentified single maps (at least67 unknown cards); prior partial systems and framing assumptions remain unresolved.
-Next: preflight a space-triggered XGAK shuffle schedule, checking exact prior coverage and first-pair/crib identifiability before any implementation. No new actual model selected; deadline unchanged.
+Next: preflight one different complete-key small-alphabet action model; avoid merely expanding25's settings or stopped fitters. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -36,6 +36,24 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |22: A literal lore keyword defines a fixed columnar shuffle after rotating the emitted card to the top. | Two crib events derive complete v/rho; check the full opening and all shared members, then read allnine continuations. | **NOTHING**: all6,232 eligible tuples contradict; all8 Q force82 interior cuts, above every27--34-letter inventory. No surviving keys or text. [Model](KEYWORD_ROTATE_CRIB_PLAN_20261015.md), [result](../results/tier1_keyword_rotate_cribs_20261015/RESULT.json). |
 |23: A new public source since the prior checkpoint supplies a key, decoder or developer action hint. | Check authors' primary research pages and official developer sites for a material update. | **NOTHING in checked sources**:0 usable new key/plaintext/action statements; one Oct12 article retracts an inference and disclaims novelty. Bounded freshness scouting, not an exhaustive community claim. |
 |24: Public c1..15 key a complete body deck by moving each named card to the front; body uses the keyword rotate action. | One body source symbol derives complete v; check9/5 prefixes and all shared members, then read continuations. | **NOTHING**: all6,416 eligible body cribs contradict; all8 Q require82 body cuts and have no valid small-inventory offset. No keys/text. [Model](HEADER_MTF_ROTATE_PLAN_20261015.md), [result](../results/tier1_header_mtf_rotate_20261015/RESULT.json). |
+|25: SPACE triggers a keyword shuffle while other letters only swap the emitted card with the top. | Ordered rotated initial deck; a crib derives complete v for each rho; cheap first-pair identities, then every group member and allnine continuations for survivors. | **NOTHING**: all779 eligible alphabet/crib pairs fail the first-pair identity, so all6,232 keyword tuples/517,256 rho branches are precluded. No shuffle reached or continuation decoded. [Model](SPACE_TRIGGERED_DECK_PLAN_20261015.md), [result](../results/tier1_space_triggered_cribs_20261015/RESULT.json). |
+
+Screen25 completed once at09:02:13UTC in0.156s after1,523 implementation
+assertions, including four public known-key/text cases, literal card-position
+scatter versus deck gather, first-pair brute checks, leadingSPACE/repeatedletter
+exceptions, Unicode, header carry and invalid-stop handling. These assertions
+are not independent planted-key gate cases. The fixed4 inventories and312
+unchanged source prefixes yield779 eligible pairs; all begin with two distinct
+symbols and a non-SPACE first letter. Both groups start66,5 (delta22 mod83),
+whereas none of the eligible crib pairs has plaintext-rank difference22.
+Thus no rho/v reaches a full crib check:0 shared-member/full-prefix checks,
+0 keys, outputs, reading items, ordinary prefix/full-message/body reencryptions.
+The8 keywords add no independent coverage here; the contradiction precedes Q.
+The result applies to those source openings, numeric rotated initialization,
+rank-offset read rule and ordinary-letter top swaps; other plaintext starts,
+initial books/actions/framing remain open. No general deck/GAK exclusion.
+Root verified all9,984 saved trial statuses and10 artifact hashes without
+rerunning the actual batch. [Scope/reproduction](../results/tier1_space_triggered_cribs_20261015/INTERPRETATION.md).
 
 Screen22 completed once in0.703s:9,984 nominal=6,232 whole-crib
 contradictions+3,752 unsupported tuples,18,696 shared-member checks. All8 Q

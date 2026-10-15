@@ -1,0 +1,63 @@
+{
+  "time": "2026-10-15 09:02:13 UTC",
+  "source": {
+    "path": "scripts/tier1_space_triggered_cribs.py",
+    "size": 16466,
+    "SHA256": "15f3f218bf1300577996023c426c14a275b40dea535031852db359567c0fd2c0"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "size": 131,
+      "SHA256": "8676f5213f64815067e05cec2ce0cda52a0169403fa44a02cf6815efac701b31"
+    },
+    {
+      "path": "CANDIDATES.json",
+      "size": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "CONTROLS.json",
+      "size": 3693,
+      "SHA256": "7a0fad9a4e9595f1eb2af9d77462356d3577a46db0e340b06c2d937a98537094"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "size": 39,
+      "SHA256": "45a8f492faf7ee42a132ee450a67dc701f14e512164e744b4a9e9227042c3c70"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "size": 16466,
+      "SHA256": "15f3f218bf1300577996023c426c14a275b40dea535031852db359567c0fd2c0"
+    },
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "size": 36449,
+      "SHA256": "13e091572a76671160bfe6abb866abde44d71018a1af65aaa202703e0b828d60"
+    },
+    {
+      "path": "INPUTS.json",
+      "size": 1054,
+      "SHA256": "ae506a72133721ad7d9383b74169f1f78b8319f673fead7cdcb6f12e5ca0f1b8"
+    },
+    {
+      "path": "KEYS.json",
+      "size": 6077,
+      "SHA256": "0b9595f12a084aa04a14e680f8d391bbfe916fde002550f561fa2d0e2369fa7c"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "size": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "RESULT.json",
+      "size": 926,
+      "SHA256": "806cd8864d673418e73e0342721ecd31604eaad46ccf6680d0c8351e042f71e0"
+    }
+  ],
+  "regeneration": "python scripts/tier1_space_triggered_cribs.py actual --out results/tier1_space_triggered_cribs_20261015/generated/reproduction",
+  "dependencies": "Python3.12 standard library; exact input pins in INPUTS.json",
+  "note": "Generated streams and identical source snapshot ignored; use fresh output path. gzip timestamp may vary; decoded JSONL content is deterministic."
+}

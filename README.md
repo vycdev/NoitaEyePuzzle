@@ -21,6 +21,9 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
   all 12,648 eligible crib combinations fail. Each of eight selected shuffles
   needs 82 read positions under both declared initializations, exceeding 27--34.
   Other initial decks, actions and header conventions remain open.
+- [Space-triggered shuffle](notes/SPACE_TRIGGERED_DECK_PLAN_20261015.md): all779
+  alphabet/crib pairs contradict the first two events before any shuffle runs;
+  no continuation was decoded. Other openings and initial books remain open.
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed 19 batches
 without a recovered complete crib key or substantive text. All 795 conditional
