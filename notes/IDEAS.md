@@ -1,3 +1,10 @@
+Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
+Today: selected20, arbitrary initial deck with inverse actions; two read-only scope checks completed. No new canonical experiment yet.
+SIGNAL: none; the previous19-batch phase remains negative/incomplete as recorded, not a general deck-cipher exclusion.
+Unclear: partial deck/action systems and framing assumptions remain unresolved; stopped fitted solvers retain their planted-key gate.
+Next: run20 known partial-map controls, then all83 offsets for eligible cribs; inspect forced continuations. No unknown-card completion or old solver restart.
+
+Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
 Today: completed 17-19 and reconciled 15/16; 19 actual batches in the phase. Read all 795 conditional items (3,715 characters); the final complete-key screens produced no text.
 SIGNAL: none; no recovered complete crib key or substantive uncribbed Finnish/English. Screen19 transferred 943,026 negatives and newly contradicted 126 unresolved combinations.
@@ -19,6 +26,18 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Renewed window - October15
+
+| Idea | Expected observation and test | Status / exact scope |
+| --- | --- | --- |
+|20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | SELECTED;0new actual trials.103584 nominal/64657 eligible tuples. At most44 book entries can be identified, so no complete-key recovery claim. [Plan/owner/allowlist](ARBITRARY_INVERSE_DECK_PLAN_20261015.md). |
+
+Read-only scope checks: prior06/14-19 initial-book restrictions do not cover20;
+09-13 use different actions. The188/31 joint systems already exhausted linear
+forced decoding. A proposed extra inequality/clique negative test is not
+selected; no old actual run or stalled fitting campaign is restarted.
+
 
 October12 continuation after24dd918: previous turn is PROGRESS, verified clean
 and pushed at19:50UTC. Deadline stillOct14 18:45:18UTC. Selected next single

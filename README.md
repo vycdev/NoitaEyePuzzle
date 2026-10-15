@@ -1,8 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved. Search paused after the capped deck-crib phase; no validated decoder recovered.**
-The [goal record](notes/SOLVE_GOAL.md) preserves the completed phase and its
-limits. Further research waits for new user direction. The [idea ledger](notes/IDEAS.md)
+**Unsolved. A new 48-hour research window is active; no validated decoder recovered.**
+The [goal record](notes/SOLVE_GOAL.md) records the renewed window through
+**October 17, 2026 at 08:46:59 Bucharest time (05:46:59 UTC)**. The earlier
+phase and its exact negative/incomplete results remain historical. The [idea ledger](notes/IDEAS.md)
 contains the daily five-line summary, complete assumptions, results and backlog.
 
 ## Capped phase result

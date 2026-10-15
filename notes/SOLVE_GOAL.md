@@ -1,3 +1,21 @@
+# Active research window - October 15, 2026
+
+The user explicitly authorized a new 48-hour research window.
+Start: 2026-10-15 05:46:59 UTC. Hard deadline: 2026-10-17 05:46:59 UTC
+(October 17 at 08:46:59 Europe/Bucharest). This supersedes the pause below;
+the October 12-14 results and their original deadline remain historical.
+Continue toward a reproducible solution to all nine messages, using small
+plaintext alphabets and83-card deck/action models. Keep the two tiers, exact
+assumption ledger, daily five-line summary and every safety rule below.
+Prioritize substantive readable continuations. Do not repeat completed tests
+or reopen fitted-key campaigns without their retained calibration gate.
+At the new deadline, if no credible readable text appears, summarize the exact
+closed/incomplete scopes, update README/IDEAS, commit/push and pause until new
+direction. Check the clock on each continuation and before long runs. Never
+mark the puzzle solved without a verified decoder and readable plaintext.
+
+# Historical status and instructions
+
 # Paused - October 14, 2026
 
 The planned small-alphabet deck phase finished within the two-day cap without
