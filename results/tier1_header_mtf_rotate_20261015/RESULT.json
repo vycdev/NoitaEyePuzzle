@@ -1,0 +1,165 @@
+{
+  "schema": "header_mtf_rotate_result_v1",
+  "status": "NOTHING",
+  "is_SIGNAL": false,
+  "start_utc": "2026-10-15T08:44:02.587137+00:00",
+  "completed_utc": "2026-10-15T08:44:03.037147+00:00",
+  "seconds": 0.44851240000571124,
+  "source": {
+    "path": "scripts/tier1_header_mtf_rotate.py",
+    "bytes": 31383,
+    "sha256": "f986cd37a0b515544fe213c93c435230e4d7193cb3c1ccc5ea8a2cdc81dc3f6d"
+  },
+  "canonical": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "reads": 1
+  },
+  "prepared_counts": {
+    "source_rows": 312,
+    "source_origin_references": 760,
+    "body_hypotheses": 239,
+    "source_row_clip_aliases": 73,
+    "body_groups": {
+      "G24": 134,
+      "G20": 105
+    },
+    "supported_by_inventory": {
+      "EN27": 171,
+      "FI30": 222,
+      "EN31": 179,
+      "FI34": 230
+    },
+    "newly_eligible_original_rows": 121,
+    "newly_eligible_original_inventory_pairs": 281,
+    "short_body_hypotheses": 2,
+    "keywords": 8,
+    "distinct_Qs": 8,
+    "supported_body_inventory_pairs": 802,
+    "nominal_literal_tuples": 7648,
+    "eligible_literal_tuples": 6416,
+    "unsupported_literal_tuples": 1232,
+    "unique_Q_eligible_tuples": 6416,
+    "exact_within_Q_alias_tuples_zero_new_credit": 0
+  },
+  "executed_distinct_Q_trial_counts": {
+    "UNSUPPORTED_CLIPPED_SOURCE": 1232,
+    "CRIB_CONTRADICTION": 6416
+  },
+  "key_output_counts": {
+    "distinct_complete_effective_keys_from_local_crib_fits": 0,
+    "globally_admissible_complete_keys": 0,
+    "paired_group_complete_keys": 0,
+    "paired_source_combinations": 0,
+    "ordinary_identified_prefix_reencryptions": 0,
+    "ordinary_complete_body_reencryptions": 0,
+    "header_plaintext_credit": 0,
+    "reading_items": 0,
+    "reading_characters": 0,
+    "outputs": 0
+  },
+  "member_checks": 19248,
+  "events_checked": 38778,
+  "forced_cut_union_by_Q": {
+    "Q01": 82,
+    "Q02": 82,
+    "Q03": 82,
+    "Q04": 82,
+    "Q05": 82,
+    "Q06": 82,
+    "Q07": 82,
+    "Q08": 82
+  },
+  "globally_admissible_offsets_by_Q_inventory": {
+    "Q01": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q02": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q03": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q04": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q05": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q06": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q07": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    },
+    "Q08": {
+      "EN27": [],
+      "FI30": [],
+      "EN31": [],
+      "FI34": []
+    }
+  },
+  "controls_passed_before_canonical": 507,
+  "fresh_known_control_fixtures": 4,
+  "blind_fitted_key_gate_credit": 0,
+  "framing": "c0 opaque;public c1..15 card-label MTF on fresh identity book;source-start body crib atc16;same Q/inventory/v acrossnine;no rho",
+  "limits": "Exact guessed header-IV schedule, eight literal Qs, canonical small inventories/source openings. No general deck/cipher/language exclusion. Header keying fits by construction and earns zero text credit.",
+  "no_private_or_truth_access": true,
+  "no_science_retries_or_old_imports": true,
+  "generated_streams": [
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "bytes": 174197,
+      "sha256": "4f5c4b6f13f394bb5ea6d04ade7451dc804b3a811977f0774681f991be671669",
+      "decoded_bytes": 5275577,
+      "decoded_sha256": "2dcea12967d13691e1268ebf70b52c140dbd1a6f88b94ea3578448817f0c7f73",
+      "records": 7648
+    },
+    {
+      "path": "generated/COMPLETE_KEYS.jsonl.gz",
+      "bytes": 20,
+      "sha256": "46b50c321b39e89a491b6727a01628c34245605a30beb3e7414c5e01cff90e6e",
+      "decoded_bytes": 0,
+      "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "records": 0
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "bytes": 20,
+      "sha256": "46b50c321b39e89a491b6727a01628c34245605a30beb3e7414c5e01cff90e6e",
+      "decoded_bytes": 0,
+      "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "records": 0
+    },
+    {
+      "path": "generated/JOIN_KEYS.jsonl.gz",
+      "bytes": 20,
+      "sha256": "46b50c321b39e89a491b6727a01628c34245605a30beb3e7414c5e01cff90e6e",
+      "decoded_bytes": 0,
+      "decoded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "records": 0
+    }
+  ]
+}

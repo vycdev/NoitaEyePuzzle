@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20 (64,657 eligible tuples; all98 strings read) and one synthetic-only gate21 (four cases;1,000,000 nodes).
-SIGNAL: none.20 produced no substantive text;21 recovered0/4 planted keys and0/4 plaintexts and is stopped without Eye-input use.
+Today: completed20/22/24 direct screens, synthetic-only gate21 and23 public-source freshness check.22/24 reject12,648 eligible crib tuples in total.
+SIGNAL: none.20/22/24 produced no substantive text;21 recovered0/4 planted keys/plaintexts and remains stopped.23 found no material new source clue.
 Unclear:20 leaves1,690 underidentified single maps (at least67 unknown cards); prior partial systems and framing assumptions remain unresolved.
-Next: select a distinct direct-decryption approach within the renewed window; do not increase21 budgets or reopen stopped fitters. No further actual model is selected yet.
+Next: preflight a space-triggered XGAK shuffle schedule, checking exact prior coverage and first-pair/crib identifiability before any implementation. No new actual model selected; deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -33,6 +33,65 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 | --- | --- | --- |
 |20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for1,690 single partial maps.64,657 eligible=62,493 contradictions+2,164 partial fits; all3,354 merges conflict. [Plan](ARBITRARY_INVERSE_DECK_PLAN_20261015.md), [result](../results/tier1_arbitrary_inverse_deck_20261015/RESULT.json), [reading](../results/tier1_arbitrary_inverse_deck_20261015/READING_RESULT.json). |
 |21: Simultaneous message frontiers can recover an arbitrary inverse-action book from a short crib. | Fresh evaluator-separated cases; exact card-slot intersections/branching, all83 offsets; complete B/v/text compared only after four outputs are sealed. | **FAILED / STOPPED**:0/4 exact keys and0/4 plaintexts; all four capped at250000nodes, zero Eye-input runs. [Plan](INVERSE_FRONTIER_GATE_PLAN_20261015.md), [evaluation](../results/tier1_inverse_frontier_gate_20261015/EVALUATION.json). |
+|22: A literal lore keyword defines a fixed columnar shuffle after rotating the emitted card to the top. | Two crib events derive complete v/rho; check the full opening and all shared members, then read allnine continuations. | **NOTHING**: all6,232 eligible tuples contradict; all8 Q force82 interior cuts, above every27--34-letter inventory. No surviving keys or text. [Model](KEYWORD_ROTATE_CRIB_PLAN_20261015.md), [result](../results/tier1_keyword_rotate_cribs_20261015/RESULT.json). |
+|23: A new public source since the prior checkpoint supplies a key, decoder or developer action hint. | Check authors' primary research pages and official developer sites for a material update. | **NOTHING in checked sources**:0 usable new key/plaintext/action statements; one Oct12 article retracts an inference and disclaims novelty. Bounded freshness scouting, not an exhaustive community claim. |
+|24: Public c1..15 key a complete body deck by moving each named card to the front; body uses the keyword rotate action. | One body source symbol derives complete v; check9/5 prefixes and all shared members, then read continuations. | **NOTHING**: all6,416 eligible body cribs contradict; all8 Q require82 body cuts and have no valid small-inventory offset. No keys/text. [Model](HEADER_MTF_ROTATE_PLAN_20261015.md), [result](../results/tier1_header_mtf_rotate_20261015/RESULT.json). |
+
+Screen22 completed once in0.703s:9,984 nominal=6,232 whole-crib
+contradictions+3,752 unsupported tuples,18,696 shared-member checks. All8 Q
+are distinct and absent from the historical337 menu.39 synthetic checks,
+including four public complete-key/text fixtures, passed before one canonical
+read. Across1,018 events after each first text event, every Q uses all82
+nonzero cuts; every small-inventory offset mask is empty. This is independent
+of the source opening and excludes the selected ordered-initial-deck/common
+reset/full-header-text model for these8 Q. It does not exclude arbitrary
+initial books, other Q, header rules or general GAK/XGAK. Zero surviving keys,
+outputs, ordinary prefix/full/body checks or reading credit. Root checked all
+9,984 saved statuses,72 cut rows and four raw/decoded manifests without a
+scientific rerun. [Support](../results/tier1_keyword_rotate_cribs_20261015/SUPPORT.json),
+[reproduction](../results/tier1_keyword_rotate_cribs_20261015/REPRODUCE.md),
+[import](../results/tier1_keyword_rotate_cribs_20261015/IMPORT_RECEIPT.json).
+Source/snapshot17164B SHA243c4db59b54fb96bc1fbafe9c2dbb6bd94672cae811b4e721a1018bae4f82de.
+Gzip storage timestamps vary on regeneration; decoded scientific hashes are
+stable, and imported raw byte hashes remain pinned. No Tier2 claim/reviewer
+or research-map node was added. One implementation handoff was initially
+queued to an idle agent; no experiment ran in that gap, and the original
+screen cap was retained after correcting the scheduling error.
+
+Screen24 completed once at08:44UTC in0.449s.312 source rows/760origins
+clip to239 body hypotheses (G24=134/G20=105), preserving73 aliases and two
+short clips. Clipping before eligibility yields802 supported inventory pairs;
+121 original rows/281 inventory pairs gain eligibility. Eight distinct Qs give
+7,648 nominal=6,416 eligible contradictions+1,232 unsupported. All19,248 shared
+members/38,778 event constraints checked; no support pruning. All8 Q require
+82 body cuts over their known header-derived books, with every small-inventory
+offset mask empty. No local/joint/global keys, outputs, ordinary prefix/body
+checks, reading items or header plaintext credit. Four public complete-body
+fixtures plus parser/logic checks passed; zero blind gate credit. Root verified
+17 manifest entries, saved statuses/support and empty streams without a
+canonical read or science rerun. [Support](../results/tier1_header_mtf_rotate_20261015/FORCED_CUT_SUPPORT.json),
+[reproduction](../results/tier1_header_mtf_rotate_20261015/REPRODUCE.md),
+[import](../results/tier1_header_mtf_rotate_20261015/IMPORT_RECEIPT.json).
+The700,655-byte expanded source/provenance packet stays ignored/generated,
+with its producer manifest pin and an explicit [layout mapping](../results/tier1_header_mtf_rotate_20261015/RECORD_LAYOUT.md).
+The producer original is preserved. This closes the exact guessed public-header
+MTF schedule/eight-Q/common-v model; it does not authenticate header semantics
+or exclude other decks/actions/framing. Fitter21 remains stopped.
+
+Screen23 source freshness check, October15 (read-only, no experiment):
+opened [mvelzel current state](https://raw.githubusercontent.com/mvelzel/eye-vibe/main/docs/working-set/current-state.md)
+(snapshot July31) and [history](https://github.com/mvelzel/eye-vibe/commits/main/);
+[hansborr README](https://raw.githubusercontent.com/hansborr/noita-eye-puzzle-scratchpad/main/README.md)
+and [history](https://github.com/hansborr/noita-eye-puzzle-scratchpad/commits/main/)
+(latest displayed July21 revision9751313); and [trapperl findings](https://raw.githubusercontent.com/trapperl/noita-eye-puzzle/main/FINDINGS.md)
+(described September session). All remain explicitly unsolved in the opened
+material. The author's [October12 article](https://vibeagentmaking.com/blog/noita-s-eye-messages-in-one-evening-seven-of-the-nine-known-rules-and-the-conclusion-i-had-to-take-back/)
+retracts a position-only-key inference and states its observations are not new;
+no decoder or developer rule was supplied. [Nolla](https://nollagames.com/)
+and the [official devlog](https://devlog.noitagame.com/) supplied no new Eye
+announcement in this check. API failures/cached histories limit freshness;
+Lymm's current updates could not be verified. No exclusion claims from these
+pages were adopted and no Discord/login/download/post occurred.
 
 Screen20 completed once at06:00:42UTC in12.828s. Same312 opening guesses,
 EN27/FI30/EN31/FI34, slope1, all83 offsets, arbitrary common B; c0metadata,
