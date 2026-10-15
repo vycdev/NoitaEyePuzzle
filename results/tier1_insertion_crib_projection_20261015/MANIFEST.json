@@ -1,0 +1,67 @@
+{
+  "source": {
+    "path": "scripts/tier1_insertion_crib_projection.py",
+    "size": 22575,
+    "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "size": 161,
+      "SHA256": "ee6b5e9e77fc8c35bcc654747d466b1dd735cebe9cc379053ac1dc346ef4c667"
+    },
+    {
+      "path": "CONTROLS.json",
+      "size": 4963,
+      "SHA256": "13725e323f0a3f98877ab90a8a7e526344add1ecce2f7cc7f41c5b840fe71025"
+    },
+    {
+      "path": "generated/OUTPUTS.jsonl.gz",
+      "size": 35098,
+      "SHA256": "2fb8d9df5812e75bf2fe98bc23cbb60b2700b47170a76af892464fc2b9b2f3ba"
+    },
+    {
+      "path": "generated/RANK_FORMS.json",
+      "size": 488798,
+      "SHA256": "3209a726a9c0b4cd55d0996eb7e3cd0ee75c6d3212823a0267ae0b7b23475537"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "size": 47,
+      "SHA256": "4b572eeb76a92100e3559175b8dcd4dd898c7312cf32a15a0069f1d3c2b65bd7"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "size": 22575,
+      "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+    },
+    {
+      "path": "generated/SYSTEMS.jsonl.gz",
+      "size": 13565,
+      "SHA256": "23bb1b11f178fe15f0b215ad65c6ad914cbc22f21ff84250ffdb4abba4f0f012"
+    },
+    {
+      "path": "generated/TRIALS.jsonl.gz",
+      "size": 86676,
+      "SHA256": "d2ede579e80e0fd05393713d177372510beab8fbee05284cbfd26d3ec5dd1959"
+    },
+    {
+      "path": "INPUTS.json",
+      "size": 1054,
+      "SHA256": "ae506a72133721ad7d9383b74169f1f78b8319f673fead7cdcb6f12e5ca0f1b8"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "size": 4,
+      "SHA256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "RESULT.json",
+      "size": 1626,
+      "SHA256": "dd7fb5f139cbcfea9fc7378be56226fa5222129459bc287c0d943d10c8d0a73b"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; exact six pinned inputs",
+  "regeneration": "python scripts/tier1_insertion_crib_projection.py actual --out results/tier1_insertion_crib_projection_20261015/generated/reproduction",
+  "note": "Fresh output path. Generated arrays/rank forms/row spaces/origins ignored. gzip timestamps vary; decoded content deterministic absent cap."
+}

@@ -1,6 +1,10 @@
 # Crib-conditioned fixed-depth insertion: next-screen preflight
 
-Status: viable next Tier1 screen30, October15,2026. Root read the five named
+Status: COMPLETED NOTHING for forced text; all382 relaxed systems remain
+UNCLEAR. One actual enumeration completed10:04:28UTC, October15,2026;
+0 uncribbed letters, no key/existence proof or cap. Original plan below.
+Budget09:55:26--10:55:26UTC; actual enumeration cap300s.
+Root read the five named
 local mathematical sources and verified the right-positive sign convention
 against the existing theorem. No implementation/actual input/new experiment.
 Global deadline October17 05:46:59UTC
@@ -87,3 +91,11 @@ Public controls should check both endpoint/interior depths, arbitrary initial
 permutations, literal rank/row equivalence, zero/unused ranks, exact row-space
 projection and forced UNKNOWNs. A longer known-plaintext control must not be
 presented as evidence that actual24/20-character cribs identify a key.
+
+Public gap control: ascending83-card deck, k0 and ranks X1/Q5/Y2 encode
+XXXQYX as1,0,1,5,0,5. CribXXX anchors one sign to U_X, giving projection
+XXX??X. Owner updates through both unread events are necessary for the finalX.
+Use nullable character arrays for actual outputs; UNKNOWN is not a literal '?'.
+Store every conditional span and origins without joining across UNKNOWNs.
+Use allfour fixed memberships as eligibility, with duplicate systems shared
+across equivalent inventory rows. No physical rank ordering is imposed.

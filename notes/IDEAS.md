@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today: completed20/22/24/25/26/27/28/29 direct screens, synthetic-only gate21 and23 source check.29's1,176 recorded nonlinear decks all need44--58 E1 cuts after minimizing over affine reindexings.
-SIGNAL: none.27 produced only isolated K/N/S/T;28/29 fail exact codebook-size gates before crib access.21 recovered0/4 planted keys/plaintexts and remains stopped.
-Unclear:27 leaves56 underidentified single-opening systems with unproved injective completion;20's1,690 single maps and historical partial systems remain unresolved.
-Next: preflight crib-conditioned fixed-depth insertion with arbitrary initial order; no further inverse-book/seed menu expansion selected. Deadline unchanged.
+Today: completed20/22/24/25/26/27/28/29/30 direct screens, synthetic-only gate21 and23 source check.30 tested272 singles/110 paired insertion relaxations and projected0 uncribbed letters.
+SIGNAL: none.30 supplies no letters/key witness;27 only isolated K/N/S/T.28/29 fail codebook-size gates.21 remains stopped after0/4 planted recoveries.
+Unclear: all382 insertion relaxations retain86--96 free dimensions and unproved first-occurrence/sign/order constraints; prior incomplete systems remain in their exact records.
+Next: preflight a full-source Kalevala plaintext attempt; do not extend the short-crib projection or restart side/palette optimizers. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -41,6 +41,35 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |27: Repeated crib letters identify independent affine deck actions a_p*x+b_p, rather than consecutive cut positions. | Exact equations in log gaps over F2/F41, common-key merged openings, universal forced continuation only; no free action completion. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for56 single systems. All18,495 supported source pairs fail;13 one-character conditional items (4 unique) read. [Model](LETTER_AFFINE_LOG_PREFLIGHT_20261015.md), [result](../results/tier1_letter_affine_logs_20261015/RESULT.json), [reading](../results/tier1_letter_affine_logs_20261015/READING_RESULT.json). |
 |28: Inverse-J deck actions use an arbitrary injective small letter/cut table, rather than consecutive rank cuts. | Derive cut trajectories for every affine initial book; if support<=inventorysize, crib-learn mappings and read continuations, otherwise exact preclusion. | **NOTHING**: all9 messages need47--61 cuts at minimum over all affine initializations, above34.0 actual crib access/trials/outputs. [Model](INVERSE_FREE_CUT_PREFLIGHT_20261015.md), [result](../results/tier1_inverse_free_cuts_20261015/RESULT.json). |
 |29: A previously recorded lore-derived nonlinear initial book rescues inverse-J with arbitrary small letter cuts. | Validate old book hashes/recipe, derive E1 cuts for all affine position prekeys, then crib-map/read only survivors. | **NOTHING**: all1,176 books require44--58 E1 cuts at minimum over82 slopes/all83 rotations; no crib source accessed or plaintext emitted. [Model](RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md), [result](../results/tier1_recorded_inverse_books_20261015/RESULT.json), [literal-key rows](../results/tier1_recorded_inverse_books_20261015/KEY_TRIAL_ROWS.jsonl). |
+|30: Shared opening guesses constrain fixed-depth insertion with arbitrary initial deck and injective rank key. | Exact F83 side/rank equations project universal uncribbed letters while retaining UNKNOWNs; no side/order completion or optimizer. | **NOTHING** for text; **UNCLEAR** for all382 relaxations.272 singles/110 compatible pairs,86--96 free dimensions;0 uncribbed letters in3,438 arrays. [Model](INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md), [result](../results/tier1_insertion_crib_projection_20261015/RESULT.json). |
+
+Screen30 completed once at10:04:28UTC, with3.109s timed projection enumeration
+after fixed setup; no cap/unvisited case.312 single sources comprise40
+unsupported/272 supported (779 inventory rows). All272 remain relaxed partial
+systems. Of24,335 source pairs,5,840 lack a common inventory,18,385 violate
+common-reset plaintext/ciphertext prefix lengths,110 remain partial. No
+side/sign/rank collision obstruction was found; no valid-key existence follows.
+The382 solved homogeneous systems have rank0--6 and86--96 free dimensions.
+The actual shared openings contain repeated-card ranks only at c12/13/21/22
+and c10/19 respectively; thus the short sources supply at most4/2 such anchors.
+
+All3,438 nine-message nullable arrays preserve392,314 positions:37,046 imposed
+or shared-prefix source characters and355,268 UNKNOWNs,0 uncribbed characters,
+spans or reading credit.469 repeated-event rows/454 unique forms were compiled.
+No side assignment, rank palette, first-occurrence binding or encoder witness
+was searched/filled;0 ordinary actual reencryptions. Symbolic owner updates
+continued through unknown events without deleting gaps or joining text. This
+leaves the fixed-insertion mechanism open; it only finds no useful universal
+letters from this source/frame/relaxation. The stopped side optimizer stays stopped.
+
+Four public83-card controls at depths0/20/62/82 use2,000 known characters,
+then decode their200-character tails exactly (800 total,0wrong);8,468 literal
+rank identities/8,507 assertions pass. Their homogeneous mirror/scale freedom
+is not a recovered complete key. A literal XXXQYX toy projects XXX,UNKNOWN,
+UNKNOWN,X, verifying continuation through gaps; first-only hold/unused actions
+are retained. These longer known-text controls earn no blind gate credit.
+Root verified all11 manifest hashes,24,647 trial rows and3,438 arrays without
+canonical replay. [Scope/reproduction](../results/tier1_insertion_crib_projection_20261015/INTERPRETATION.md).
 
 Screen29 completed once at09:44:59UTC in1.594s; no cap/unvisited book.
 All1,176 books and1,201 literal aliases match the historical public packet,
