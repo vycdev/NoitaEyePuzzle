@@ -1,8 +1,8 @@
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
-Today:22 actual batches (21 complete,31 capped), failed synthetic gate21 and source check23.43 tested complete two-offset prefix-right keys; all6380 fail E1 byc7.
-SIGNAL: none; no valid all-nine key or substantive uncribbed text. All85 diagnostic strings from43 (239chars,longest5) read; previous41/42 packets also complete. Exact assumptions remain in each row;21 stays stopped after0/4 planted recoveries.
+Today:23 actual batches (22 complete,31 capped), failed synthetic gate21 and source check23.43/44 test ordered/affine prefix-right keys;44 derives12901 keys, transfers54 and finds0 full source-opening fits among12847 new keys.
+SIGNAL: none; no valid all-nine key or substantive uncribbed text.43's85 strings/239chars read;44 has0 plaintext/reading items. Previous41/42 packets also complete.21 stays stopped after0/4 planted recoveries.
 Unclear:20/27/30/32 retain underidentified maps/spaces;31 has4,544,890 unvisited spaces triples. Other involutive actions retain12,175 full-Kalevala pattern possibilities from38.
-Next: source-only check of affine initial prefix-right books: two crib letters can derive the extra slope and complete rotation. Transfer43's exact keys; no free cards, more reserved-Chaocipher variants,31 cap extension or fitter restart. Deadline unchanged.
+Next: select a different actionable model after overlap/identifiability checks. Fixed cyclic homophones are already closed by the78-pool bound, so no new trial. No more prefix-right/reserved-Chaocipher parameter variants,31 cap extension or fitter restart. Deadline unchanged.
 
 Previous daily summary (October14):
 Date: 2026-10-14 - capped small-alphabet deck phase complete; paused until new user direction.
@@ -55,6 +55,15 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 |41: A lore word keys two83-card Chaocipher books with reserved right-card82, and a first-character crib fixes their relative rotation. | Eight literal words/four small inventories; exhaust every valid first letter, reject unused cards, then read allnine under each complete key. | **NOTHING**:860 complete candidates fail E1 atc2..c5;1464 more rotations fail the first character,332 unsupported. All21 diagnostic strings/38chars read,0 substantive text. [Plan](SMALL_CHAOCIPHER_PREFLIGHT_20261015.md), [result](../results/tier1_small_chaocipher_20261015/RESULT.json), [reading](../results/tier1_small_chaocipher_20261015/READING_RESULT.json). |
 |42: The exact41 cipher/book rule works for another word in the existing1176-key dictionary. | Same four inventories and framing; transfer860 starter failures and244 internal alias keys, derive every remaining valid-first-letter rotation, read every resulting prefix. | **NOTHING**:54,379 new complete keys/1782 classes all fail E1 atc2,c3 orc5;93,527 other rotations fail the first card.57 strings/103chars/15,161 origins read, longest3, all known-invalid.0 full-message keys/text. [Assumptions](DICTIONARY_CHAOCIPHER_PREFLIGHT_20261015.md), [result](../results/tier1_dictionary_chaocipher_20261015/RESULT.json), [reading](../results/tier1_dictionary_chaocipher_20261015/READING_RESULT.json). |
 |43: Prefix reversal followed by whole-deck right rotation uses an ordered initial book and an offset small-letter rank table. | Exclude rank1 from the palette; enumerate v and every first character to derive the complete rho, then decode/re-encrypt allnine. | **NOTHING**:6380 complete keys/210 offset models all fail E1 atc2..c7.85 strings/239chars/2646 origins read, longest5, all known-invalid.0 full-message keys/text. [Assumptions](PREFIX_RIGHT_KEY_PREFLIGHT_20261015.md), [result](../results/tier1_prefix_right_keys_20261015/RESULT.json), [reading](../results/tier1_prefix_right_keys_20261015/READING_RESULT.json). |
+|44: Two source letters identify the slope/rotation of an affine initial prefix-right book. | Same43 actions/palettes/frame, all518 unchanged source openings; derive complete a/rho for every v, transfer a=1 failures, check full openings across allthree members before reading. | **NOTHING for these full cribs**:12,901 distinct proposals=54 old transfers+12,847 new keys; all56,050 new full-source checks/168,150 member checks contradict atc3..c5.0 whole-source fits, continuation decryptions or reading items. [Assumptions](AFFINE_PREFIX_RIGHT_PREFLIGHT_20261015.md), [result](../results/tier1_affine_prefix_right_20261015/RESULT.json), [scope](../results/tier1_affine_prefix_right_20261015/INTERPRETATION.md). |
+
+Post44 source-only idea check: cycling disjoint per-letter blocks in an83-card
+book is the existing fixed cyclic-homophone family. The map's
+`cyclic-pools-at-most77` certificate requires at least78 pools, above every
+27--34-symbol inventory, even with arbitrary initial decks/per-message phases.
+No implementation, key trial or new result is counted; do not rerun a literal
+keyword version of this closed family. The proposed interleaved position layout
+does not change the pair-alternation obstruction.
 
 35/36 completed once at11:12:16/11:12:25UTC in1.015/4.938s, no cap/unvisited
 source opportunity. The24 generated English/Finnish sentences deliberately

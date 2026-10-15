@@ -1,0 +1,72 @@
+{
+  "source": {
+    "path": "scripts/tier1_affine_prefix_right.py",
+    "bytes": 17158,
+    "SHA256": "89c2287e7a3745ccdf946a7a5002eb8eb09f2ea1731fc8479e8190edef39382c"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 227,
+      "SHA256": "d7ad83edff46a70ca75ab574564f23d0c026371d431987b920e2df7dc815c790"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1635,
+      "SHA256": "f42269bd6dfa5a69378343d4e4bffc47834272f0ab51014878015e72944b884c"
+    },
+    {
+      "path": "generated/KEY_ROWS.jsonl.gz",
+      "bytes": 123273,
+      "SHA256": "0fb98b4d19e1b3eaf55429a8326669ee2777531033180b51538b8b1019e08a04"
+    },
+    {
+      "path": "generated/OUTPUT_ROWS.jsonl.gz",
+      "bytes": 43,
+      "SHA256": "de4ae3e5f6ae2cf96e59058cc403e685ad9573b581a5ce4be22f3ec2199b4df9"
+    },
+    {
+      "path": "generated/READING_ORIGINS.jsonl.gz",
+      "bytes": 47,
+      "SHA256": "46d9983496530497299d5972ccf502228b49e84a976813d6bc9d87521869b4f5"
+    },
+    {
+      "path": "generated/SOURCE_CHECKS.jsonl.gz",
+      "bytes": 711259,
+      "SHA256": "230848230a3573b375f9029f53ae13e617ad7e564e7db44de9a673c2a0259ef8"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 17158,
+      "SHA256": "89c2287e7a3745ccdf946a7a5002eb8eb09f2ea1731fc8479e8190edef39382c"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 1950,
+      "SHA256": "4c24658670cf77ed98e0abe1cefbef8b196d80123d0e3657a02f07687c9fa281"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1557,
+      "SHA256": "0bca3675e2dac37e9f3536111d3a81b324a55ff7fc619f1910f5f0c119e57798"
+    },
+    {
+      "path": "SOURCE_COVERAGE.json",
+      "bytes": 659,
+      "SHA256": "e036a5f0cfb951df4a6da7c83891c481fde80de9c329eba0677099532c17cb01"
+    },
+    {
+      "path": "VALID_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned43/37 helpers and committed source/coverage receipts",
+  "regeneration": "python scripts/tier1_affine_prefix_right.py actual --out results/tier1_affine_prefix_right_20261015/generated/reproduction",
+  "note": "Fresh output path; all actual inputs committed/pinned, bulk ignored; gzip timestamps vary."
+}
