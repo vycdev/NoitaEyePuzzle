@@ -1,5 +1,39 @@
 # Research sources and evidentiary status
 
+## October16: community method selection65
+
+Status: bounded read-only source/overlap selection,0 actual ciphertext trials.
+Root owns this section and results/community_method_selection_20261016/.
+No downloaded program was executed, imported or ported.
+
+[Azertinv's fuzzer](https://github.com/Azertinv/cipher_fuzzer) constructs and
+scores synthetic cipher compositions; its README does not provide a recovered
+Eye key. This is a mechanism search, not a ready decryption method.
+
+[trapperl's findings](https://github.com/trapperl/noita-eye-puzzle/blob/main/FINDINGS.md)
+describe fixed-depth insertion as a remaining candidate. Their correction
+distinguishes one observed sibling re-match rate from a mechanism mean. Their
+naive CP-SAT attempt reports an underdetermined short synthetic solution and
+failure to solve three longer messages within600s. These exploratory simulation
+claims are not universal exclusions of every deck cipher. The mechanism is
+already the source cited by our insertion theorem; no solver was rerun.
+
+The [repository README](https://github.com/trapperl/noita-eye-puzzle) uses
+broader exclusion wording than its detailed scope. We do not adopt a claim
+that only one cipher shape is possible. No new developer hint was found.
+
+Access: these are observed public URLs, not newly pinned GitHub HEADs. The
+hansborr page returned a shell without reviewed body content; a harness
+directory request failed. No current-revision/content claim follows for either.
+No login, private inputs, posting, bulk archive or research-map entry.
+
+The next actionable change is local: the existing insertion owner theorem
+also fixes the side of every first-occurrence read. Exact30/31 source inspection
+shows their linear systems omit known-plaintext owner equalities. A fresh
+Tier1 propagation screen66 can test that additional information without an
+unknown-key optimizer or resuming31's capped source sweep. This is not a claim
+that the invariant is new to the community.
+
 ## October16: bounded community implementation selection61
 
 Status: completed source suitability/duplicate check;0 new cipher experiments.

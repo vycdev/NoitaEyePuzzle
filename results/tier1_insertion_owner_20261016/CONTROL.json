@@ -1,0 +1,84 @@
+{
+  "status": "FAIL_USEFULNESS_DO_NOT_RUN_EYE",
+  "timestamp": "2026-10-16T11:45:20.698613+00:00",
+  "inputs": [
+    {
+      "path": "scripts/tier1_insertion_crib_projection.py",
+      "bytes": 22575,
+      "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "correctness_passes": 4,
+  "usefulness_passes": 0,
+  "controls": [
+    {
+      "seed": 66300,
+      "inventory": "EN27",
+      "source": "T001",
+      "depth": 0,
+      "correctness": "PASS",
+      "rank_before_owner_equalities": 31,
+      "rank_after_owner_equalities": 74,
+      "variables": 102,
+      "added_owner_equations": 77,
+      "uncribbed_projected_characters": 18,
+      "longest_uncribbed_span": 1,
+      "usefulness_pass": false,
+      "full_key_or_blind_fitted_gate_credit": 0
+    },
+    {
+      "seed": 66301,
+      "inventory": "FI30",
+      "source": "T002",
+      "depth": 20,
+      "correctness": "PASS",
+      "rank_before_owner_equalities": 40,
+      "rank_after_owner_equalities": 66,
+      "variables": 103,
+      "added_owner_equations": 76,
+      "uncribbed_projected_characters": 7,
+      "longest_uncribbed_span": 1,
+      "usefulness_pass": false,
+      "full_key_or_blind_fitted_gate_credit": 0
+    },
+    {
+      "seed": 66302,
+      "inventory": "EN31",
+      "source": "T003",
+      "depth": 62,
+      "correctness": "PASS",
+      "rank_before_owner_equalities": 44,
+      "rank_after_owner_equalities": 61,
+      "variables": 102,
+      "added_owner_equations": 77,
+      "uncribbed_projected_characters": 61,
+      "longest_uncribbed_span": 4,
+      "usefulness_pass": false,
+      "full_key_or_blind_fitted_gate_credit": 0
+    },
+    {
+      "seed": 66303,
+      "inventory": "FI34",
+      "source": "T004",
+      "depth": 82,
+      "correctness": "PASS",
+      "rank_before_owner_equalities": 41,
+      "rank_after_owner_equalities": 67,
+      "variables": 100,
+      "added_owner_equations": 79,
+      "uncribbed_projected_characters": 10,
+      "longest_uncribbed_span": 2,
+      "usefulness_pass": false,
+      "full_key_or_blind_fitted_gate_credit": 0
+    }
+  ],
+  "literal_side_checks": 4072,
+  "literal_repeated_rank_checks": 1838,
+  "pivot_toy_cases": 2,
+  "full_or_blind_fitted_gate_credit": 0
+}

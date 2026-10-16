@@ -1,0 +1,58 @@
+{
+  "status": "PREPARATION_STOPPED_NO_EYE_INPUT",
+  "dependency": "Python3.12 stdlibrary",
+  "inputs": [
+    {
+      "path": "scripts/tier1_insertion_crib_projection.py",
+      "bytes": 22575,
+      "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "preflight": "notes/INSERTION_OWNER_CRIB_PREFLIGHT_20261016.md",
+  "files": [
+    {
+      "path": "scripts/tier1_insertion_owner_cribs.py",
+      "bytes": 15018,
+      "SHA256": "126ad77123dc328d4810ee71462ba149f630f44c5c8e706690143e6d4c6dbe0a"
+    },
+    {
+      "path": "results/tier1_insertion_owner_20261016/CONTROL.json",
+      "bytes": 2433,
+      "SHA256": "b3af6ef5ce2496144b865915e4ffed0ffd564eee7bc753486626f2a0a987c80f"
+    },
+    {
+      "path": "results/tier1_insertion_owner_20261016/PREPARE.json",
+      "bytes": 589,
+      "SHA256": "a02ae0239905df035bdb20aed8ab6ed6de174ac385c99e4d06fba49286fffa23"
+    },
+    {
+      "path": "results/tier1_insertion_owner_20261016/DECISION.json",
+      "bytes": 663,
+      "SHA256": "c05525ff3a718070620371c1f0e404068d3051455a452148e9edc1389f765d29"
+    },
+    {
+      "path": "results/tier1_insertion_owner_20261016/INTERPRETATION.md",
+      "bytes": 3754,
+      "SHA256": "3b4cfc92c631b3c6c07d10225d22ab01a0aaef781d436aaac08ee60a8e5efe24"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_insertion_owner_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 15018,
+      "SHA256": "126ad77123dc328d4810ee71462ba149f630f44c5c8e706690143e6d4c6dbe0a"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "original_command": "python scripts/tier1_insertion_owner_cribs.py prepare",
+  "fresh_target_reproduction": "See INTERPRETATION.md; override OUT and operational DEADLINE, prepare only. No actual after failed gate.",
+  "root_checks": "Source/snapshot pins match; exact failed gate, numeric control receipts and onlytwo input paths; no actual-output files.",
+  "new_actual_trials": 0,
+  "new_Eye_payload_accesses": 0,
+  "full_or_blind_fitted_key_gate_credit": 0
+}
