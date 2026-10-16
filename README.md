@@ -53,6 +53,9 @@ The [English developer interview](notes/DEVELOPER_AUDIO_ACCESS_20261016.md) and
 locators; speech attribution and any Eye connection remain unverified.
 The supplied [FuryForged video](notes/FURY_VIDEO_ACCESS_20261016.md) now has a
 complete caption reading; it supplies no new authenticated Eye key/action rule.
+Its [giveaway footage](notes/GIVEAWAY_VISUAL_SOURCE_20261016.md) shows a rune
+collage; the separately checked [Solitaire paper](notes/SHIU_SOLITAIRE_SOURCE_20261016.md)
+supplies no specified83-symbol decoder. Neither adds an Eye experiment or key.
 
 ## Frozen October 9 decisions
 

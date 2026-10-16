@@ -336,3 +336,19 @@ A broader replay witness alone does not identify an Eye mechanism. The
 records all three source hashes, independent direction review and the example
 specified before replay. Source copies stay in ignored `generated/`; no new
 Eye input, language scan or recovery run followed.
+
+## October16 giveaway visual check90
+
+The supplied video's loaded28:42 frame shows a rune-translation collage,
+including an A--Z legend. It supplies no visible directional-Eye known-plaintext
+sample or original giveaway post/date. The [visual record](GIVEAWAY_VISUAL_SOURCE_20261016.md)
+distinguishes decoded footage from initial poster frames. Original provenance
+remains unverified; no key or Eye trial follows.
+
+## October16 Shiu paper check91
+
+[Shiu's primary analysis](https://arxiv.org/abs/1909.06300) was submitted
+September13,2019. Its modification discussion concerns reducing Solitaire
+keystream repetition bias, not eliminating every repeat. This is no authored
+Eye rule or specified83-symbol decoder. [Source, limits and local PDF hash](SHIU_SOLITAIRE_SOURCE_20261016.md)
+are retained; no modification/key menu was run.

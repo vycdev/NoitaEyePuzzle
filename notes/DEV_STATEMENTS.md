@@ -13,6 +13,13 @@ at28:41--48 remains uncorroborated: the original developer post/date was not
 located. It adds no verified Eye key or authorship. [Access/locators/limits](FURY_VIDEO_ACCESS_20261016.md).
 The user cannot access the original Discord comments; that gap stays unresolved.
 
+**October16 visual follow-up90:** the loaded28:42 frame of the supplied video
+shows a community rune-translation collage with an A--Z legend, not a visible
+five-direction Eye known-plaintext example. No original giveaway post/date
+or link appears there or in the description. The original GIF remains
+unlocated; this visual observation adds no authenticated developer key/rule.
+[Method and narrow scope](GIVEAWAY_VISUAL_SOURCE_20261016.md).
+
 ## October 10 steering: programmer construction examples
 
 Primary implementation examples give concrete vocabulary, but the checked
