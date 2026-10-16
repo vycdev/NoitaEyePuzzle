@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-10-16T13:53:26.665042+00:00",
+  "inputs": [
+    {
+      "path": "scripts/tier1_lore_fixedhold3.py",
+      "bytes": 12947,
+      "SHA256": "997f5a3554dd20d627867dc9556874e3c58688106b5f721d732111631e318ea3"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "controls": [
+    {
+      "seed": 79300,
+      "source": "T001",
+      "global_format": "L",
+      "membership": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "globally_permitted_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "effective_size": 26,
+      "status": "PASS",
+      "known_meanings": 20,
+      "correct_novel_characters": 770,
+      "longest_novel_span": 93,
+      "usefulness_pass": true,
+      "coverage_labels": 83
+    },
+    {
+      "seed": 79301,
+      "source": "T002",
+      "global_format": "S",
+      "membership": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+      "globally_permitted_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+      "effective_size": 30,
+      "status": "PASS",
+      "known_meanings": 21,
+      "correct_novel_characters": 710,
+      "longest_novel_span": 27,
+      "usefulness_pass": true,
+      "coverage_labels": 83
+    },
+    {
+      "seed": 79302,
+      "source": "T003",
+      "global_format": "L",
+      "membership": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+      "globally_permitted_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "effective_size": 26,
+      "status": "PASS",
+      "known_meanings": 20,
+      "correct_novel_characters": 760,
+      "longest_novel_span": 84,
+      "usefulness_pass": true,
+      "coverage_labels": 83
+    },
+    {
+      "seed": 79303,
+      "source": "T004",
+      "global_format": "S",
+      "membership": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ .,!?",
+      "globally_permitted_characters": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+      "effective_size": 30,
+      "status": "PASS",
+      "known_meanings": 18,
+      "correct_novel_characters": 632,
+      "longest_novel_span": 19,
+      "usefulness_pass": true,
+      "coverage_labels": 83
+    }
+  ],
+  "full_given_key_reencrypted_events": 4108,
+  "independent_coverage_state_events": 80000,
+  "usefulness_passes": 4,
+  "required_passes": 3,
+  "negative_toys": 3,
+  "adaptive_hypothesis_not_blind_validation": true,
+  "original78_verdict_unchanged": true,
+  "blind_full_key_recovery_credit": 0,
+  "Eye_payload_accesses": 0
+}

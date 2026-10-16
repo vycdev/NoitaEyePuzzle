@@ -1,0 +1,108 @@
+{
+  "status": "COMPLETED_LITERAL_BOOK_SUPPORT_NEGATIVE",
+  "dependency": "Python3.12 standard library",
+  "preparation_inputs": [
+    {
+      "path": "scripts/tier1_lore_fixedhold3.py",
+      "bytes": 12947,
+      "SHA256": "997f5a3554dd20d627867dc9556874e3c58688106b5f721d732111631e318ea3"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "scripts/tier1_lore_fixedhold3.py",
+      "bytes": 12947,
+      "SHA256": "997f5a3554dd20d627867dc9556874e3c58688106b5f721d732111631e318ea3"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_global_format_fixedhold3.py",
+      "bytes": 11922,
+      "SHA256": "9cddeec4b3006e0ddc0991cb47727470e6a6a71c2b30f9d2323079a5dd721c58"
+    },
+    {
+      "path": "notes/GLOBAL_FORMAT_FIXEDHOLD3_PREFLIGHT_20261016.md",
+      "bytes": 6357,
+      "SHA256": "b3a30dec15208b7521eb970e50e548ad609de5f953825ae0860ba3a0291d067f"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/CONTROL.json",
+      "bytes": 2495,
+      "SHA256": "c96a25d0abbcaea392eb61613dae780df68c79e50a448e6871a0c4037808b6fe"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/PREPARE.json",
+      "bytes": 225,
+      "SHA256": "62160878c84a0fbc2caa3bbba8755a3a9e22e640f42b1953a0e6a5cd97183d53"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/PUBLIC_BOOKS.json",
+      "bytes": 7827,
+      "SHA256": "ba18b0c5cd3c57c1595eb8a56a7a7df6e8f6e90f59efef9083307881f291799d"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/TRIALS.json",
+      "bytes": 10469,
+      "SHA256": "b7baf1ec37a3ee123aa425af226e796d15a58ad252d2b20bf435c80afc8f4184"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/READING_SPANS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/RESULT.json",
+      "bytes": 857,
+      "SHA256": "9c8f9d797ba7e405384d3a3dba68f09b68c8b8b309a17feccde532badd437497"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/ROOT_CHECK.json",
+      "bytes": 259,
+      "SHA256": "a4535595db1e76c3f9655566e941460e44a4b00fb59bf0fd0f004d85cc2f84fb"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/INTERPRETATION.md",
+      "bytes": 3742,
+      "SHA256": "d61c1ac73bacb9580e50f4bca1e4c14ff3f38c92ab85f5441e7eb66ef9289940"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 11922,
+      "SHA256": "9cddeec4b3006e0ddc0991cb47727470e6a6a71c2b30f9d2323079a5dd721c58"
+    },
+    {
+      "path": "results/tier1_global_format_fixedhold3_20261016/generated/MEANING_PROJECTIONS.json.gz",
+      "bytes": 22,
+      "SHA256": "61663fde99b3394d71653f41c19fe91269442622a4a6695f8352a70fbf5ca4c1"
+    }
+  ],
+  "original_commands": [
+    "python scripts/tier1_global_format_fixedhold3.py prepare",
+    "python scripts/tier1_global_format_fixedhold3.py actual",
+    "python scripts/tier1_global_format_fixedhold3.py check"
+  ],
+  "fresh_reproduction": "INTERPRETATION.md: NEW OUT and future operational DEADLINE; same pinned pure78 source, global L/S law, seeds and thresholds; actual only on controls PASS.",
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "literal_books": 8,
+  "E1_events": 784,
+  "other_message_trajectories": 0,
+  "actual_source_trials": 0,
+  "fitted_solver_runs": 0,
+  "original78_verdict_unchanged": true,
+  "full_or_blind_fitted_gate_credit": 0,
+  "external_posting": false,
+  "SIGNAL": false
+}

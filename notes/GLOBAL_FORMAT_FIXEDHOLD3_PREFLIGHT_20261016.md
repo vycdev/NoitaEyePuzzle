@@ -1,6 +1,7 @@
 #79 global L/S content law for known-deck fixed3 GAK
 
-Status: new adaptive Tier1 hypothesis, October16,2026; no controls/actual run yet.
+Status: completed adaptive Tier1 screen October16,2026; NOTHING in eight-book scope.
+Pre-computation plan retained below; completed outcome follows at the end.
 Root owns this note, scripts/tier1_global_format_fixedhold3.py and
 results/tier1_global_format_fixedhold3_20261016/. Read-only mathematical helper
 owns NONE and checked only78's note/source/CONTROL and AGENTS. No concurrent
@@ -83,3 +84,19 @@ run_all, login/download/post/new thread, freeze/reviewer/map entry. Preserve
 executed source/receipts, ignored generated bulk with manifests/regeneration.
 Update daily ledger/brief README as material, map build/test, staged artifact
 budget, commit/push. No more content-law or cipher menu variants after this run.
+
+## Completed outcome
+
+Fresh controls pass4/4 at13:53UTC:4108 known-key replay events,80,000
+independent position/scatter coverage events/all83 labels each. Correct novel
+chars770/710/760/632, longest spans93/27/84/19.3/4 threshold unchanged; old78
+stays2/4/STOP. No blind/full unknown-key recovery credit.
+
+One actual run13:53:39UTC: E1 requires56/63/57/52/55/60/60/58 distinct nonhead
+cuts for LUMIKKI/KOLMISILMÄ/NOITA/SAMPO/KALEVALA/VÄINÄMÖINEN/ILMARINEN/LOUHI.
+All exceed30 (and even34). Thus none supplies an injective small-letter decoder
+under this exact Q/reset/deck recipe, irrespective of source guesses.0 other
+message trajectories, actual source trials, meaning tables, reading arrays or
+text. Root's independent physical-position scatter agrees on all784 events/
+eight support certificates. No SIGNAL. No new words/rotations/prekeys/Q/frame
+or content-law variants follow. Exact scope/reproduction in result INTERPRETATION.

@@ -11,14 +11,14 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed42 actual batches:41 complete and one capped
+The renewed window has completed43 actual batches:42 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
 
 | Route | Current result within the linked assumptions |
 | --- | --- |
-| [Pocket action bank71/72](notes/ARBITRARY_POCKET_DECK_PREFLIGHT_20261016.md) | All24 fixed tablet openings fail for EVERY initial deck/all82 offsets:36 traces/72 supported aliases contradict E1 atc12. Other plaintexts/action banks/framing remain open. |
+| [Known lore decks/fixed3 GAK79](notes/GLOBAL_FORMAT_FIXEDHOLD3_PREFLIGHT_20261016.md) | Eight literal decks need52--63 E1 actions, above the<=30 global L/S inventory limit (even34). Any injective letter table fails for those exact deck/Q/reset choices;0 source trials/text. |
 | [Fixed affine shuffles59/60](notes/ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md) | All82 multiplier classes x24 exact tablet openings fail for any initial card order/arbitrary stationary nonzero letter cuts.1944 new proofs/24 inherited cases; other sources/nonaffine actions remain open. |
 | [Head-label feedback68/69](notes/HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md) | Every initial deck with any fixed cyclic palette of<=41 consecutive action residues fails a body-return identity. Arbitrary noncontiguous actions/other updates remain open. |
 | [Repeated-face Chaocipher64](notes/HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md) | Eight fixed output books require81--82 plaintext faces for ANY right-side map under first-match selection. Other output books/updates/framing remain open. |
