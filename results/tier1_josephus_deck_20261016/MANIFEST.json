@@ -1,0 +1,76 @@
+{
+  "status": "COMPLETED_NO_SIGNAL",
+  "dependency": "Python3.12 stdlibrary",
+  "preflight": "notes/JOSEPHUS_DECK_PREFLIGHT_20261016.md",
+  "inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "files": [
+    {
+      "path": "scripts/tier1_josephus_deck_cribs.py",
+      "bytes": 11521,
+      "SHA256": "62c130c46b0fc72c5b7aa720dd4d8778cfdb3c5eaedfb702d9219a2d7b66a825"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/CONTROL.json",
+      "bytes": 1715,
+      "SHA256": "0fd1b2533c790b3509c83370adcc54abbe88f9eb6cbeb167d2ee2c1ee4e83240"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/PREPARE.json",
+      "bytes": 425,
+      "SHA256": "bb75aaaab36c900a58f9517f848c94edc5ecd98d87597ee2672748246d6c7f7c"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/RESULT.json",
+      "bytes": 1723,
+      "SHA256": "5cc4fccaf7ecdf38f5169a49cf912b8da7cd89cd60794acd882f1f0d52226b7b"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/DIAGNOSTICS.json",
+      "bytes": 46473,
+      "SHA256": "8237621f2748e41e2a2789230115fcdf527b970c5265eecb493d67527c9cf2d5"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/VALID.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/READING_RESULT.json",
+      "bytes": 512,
+      "SHA256": "e5fdec81a50de5b3e39c523aea4f1f662e337374fdc0c99ce194096407b4198f"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/ROOT_RECEIPT_CHECK.json",
+      "bytes": 477,
+      "SHA256": "7e86ec59d629b0d791115a63405a5e7d1d35781cd7d9cd8bc82d98a364f9d531"
+    },
+    {
+      "path": "results/tier1_josephus_deck_20261016/INTERPRETATION.md",
+      "bytes": 4355,
+      "SHA256": "764f62c9ab1e6e001665d2b469fe62e6bc7655d9b6a976583708284652da5363"
+    }
+  ],
+  "generated": {
+    "path": "results/tier1_josephus_deck_20261016/generated/KEY_TRIALS.jsonl.gz",
+    "bytes": 64336,
+    "SHA256": "867835fb5fff1a87af374c3e95431ced4d310bff81d8738975f527466e052452"
+  },
+  "commands": [
+    "python scripts/tier1_josephus_deck_cribs.py prepare",
+    "python scripts/tier1_josephus_deck_cribs.py actual"
+  ],
+  "fresh_target_reproduction": "See INTERPRETATION.md: override OUT and operational DEADLINE only; do not overwrite historical outputs.",
+  "full_or_blind_fitted_key_gate_credit": 0
+}
