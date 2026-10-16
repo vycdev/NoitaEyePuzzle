@@ -1,0 +1,52 @@
+{
+  "dependencies": "Python3 standard library",
+  "files": {
+    "ACTUAL_STARTED.json": {
+      "bytes": 504,
+      "sha256": "96fc0e4e774b89b166140df0f1333becfbd21cadaaa816c1204040ab80b945b5"
+    },
+    "CONTROL.json": {
+      "bytes": 7481,
+      "sha256": "a49d66a07496dd3f37f7ceb84bf5cdec881148c82ed3510c792dbf9288891381"
+    },
+    "KEY_PAIRS.md": {
+      "bytes": 1157,
+      "sha256": "4d7b79c339352e601a208fdb57f65f4e789fedb9b51c48de9854c9c978c7944f"
+    },
+    "READING.json": {
+      "bytes": 785,
+      "sha256": "de10e902e7b73422c66818cc0b2b715fd78de27746757a2d62e3c20efd13f7ff"
+    },
+    "RESULT.json": {
+      "bytes": 987,
+      "sha256": "189771530b9a48431d5a23907ae980f0f0b248c32602b9bc57b068d70b2c991e"
+    },
+    "generated/EXECUTED_SOURCE.py": {
+      "bytes": 15696,
+      "sha256": "cf024b2c61605e7f11a9aac2ee9e2cc9513c7c342917dcf3eccb02af0453a9f0"
+    },
+    "generated/PUBLIC_CONTROLS.json.gz": {
+      "bytes": 6307,
+      "sha256": "fa3c64c6139a37f4abea7abb229f00ce3fcef75bb0def3a88faeefecc865b0e3"
+    },
+    "generated/SPECIFICATION_AT_START.md": {
+      "bytes": 6703,
+      "sha256": "d9baaa90d8e9e55f3269ff646a20ce2f7565aaf70681bd528eabb5d3c4fed441"
+    },
+    "generated/TRIALS.json.gz": {
+      "bytes": 46617,
+      "sha256": "cf4f3cfe4b4b173b95b45f8e3604a51b0ee4833adb4562e5c2b5b8bdfaa36ed3"
+    }
+  },
+  "random_seeds": [],
+  "regeneration": [
+    "python scripts/tier1_swap_or_not_literal.py controls --out results/tier1_swap_or_not_literal_20261016/generated/reproduction",
+    "python scripts/tier1_swap_or_not_literal.py actual --out results/tier1_swap_or_not_literal_20261016/generated/reproduction"
+  ],
+  "source": {
+    "bytes": 15696,
+    "path": "scripts\\tier1_swap_or_not_literal.py",
+    "sha256": "cf024b2c61605e7f11a9aac2ee9e2cc9513c7c342917dcf3eccb02af0453a9f0"
+  },
+  "then": "Inspect every rendered string and record READING/KEY_PAIRS before manifest mode; receipts have nondeterministic timestamps/durations."
+}

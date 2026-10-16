@@ -1,5 +1,12 @@
 # Research sources and evidentiary status
 
+## October16: swap-or-not source for literal screen108
+
+[Hoang, Morris and Rogaway](https://arxiv.org/abs/1208.1176v2), generalized
+domain Fig3, supplies the reflection-pair shuffle.108's mandatory head swap,
+word hash and letter-action use are our adaptation, with no Noita attribution
+or transfer of the paper's security claims. [Exact rule and negative result](SWAP_OR_NOT_LITERAL_20261016.md).
+
 ## October16: community method selection65
 
 Status: bounded read-only source/overlap selection,0 actual ciphertext trials.
