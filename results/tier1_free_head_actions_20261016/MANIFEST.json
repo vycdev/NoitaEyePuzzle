@@ -1,0 +1,55 @@
+{
+  "status": "STOP_USEFULNESS_GATE",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/FREE_HEAD_ACTION_PREFLIGHT_20261016.md",
+  "inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_free_head_actions.py",
+      "bytes": 15212,
+      "SHA256": "a2a660d8d045037f1214606cfd8fab40bf39916cad8f905d6c47e0fd8ab6885a"
+    },
+    {
+      "path": "notes/FREE_HEAD_ACTION_PREFLIGHT_20261016.md",
+      "bytes": 6918,
+      "SHA256": "9cf6a038f27addfabab3459ee4c4126b4c3d8a046e11f6c19fcd37a79ccd5203"
+    },
+    {
+      "path": "results/tier1_free_head_actions_20261016/CONTROL.json",
+      "bytes": 2779,
+      "SHA256": "453f0d8520a86742dc05106144f4812c036b551f8b088a943b778b310778511e"
+    },
+    {
+      "path": "results/tier1_free_head_actions_20261016/PREPARE.json",
+      "bytes": 237,
+      "SHA256": "331efe5dddc6ce3159d1805a3c64736d24107819e8cea7f7a225ab7e32a0d5c6"
+    },
+    {
+      "path": "results/tier1_free_head_actions_20261016/DECISION.md",
+      "bytes": 3215,
+      "SHA256": "b1e3e138cf6d4c16fafe913780e07c2e0076f4e55cb437a0895bf5f4264315f4"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_free_head_actions_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 15212,
+      "SHA256": "a2a660d8d045037f1214606cfd8fab40bf39916cad8f905d6c47e0fd8ab6885a"
+    }
+  ],
+  "original_command": "python scripts/tier1_free_head_actions.py prepare",
+  "fresh_target_reproduction": "DECISION.md; NEW OUT and operational DEADLINE, unchanged prepare(), preserve seeds/geometry/gates; DO NOT actual() on failed gate.",
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "Eye_payload_accesses": 0,
+  "actual_trials": 0,
+  "fitted_solver_runs": 0,
+  "full_or_blind_fitted_gate_credit": 0,
+  "external_posting": false,
+  "SIGNAL": false
+}

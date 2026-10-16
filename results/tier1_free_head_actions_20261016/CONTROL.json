@@ -1,0 +1,98 @@
+{
+  "status": "STOP_USEFULNESS_GATE",
+  "timestamp": "2026-10-16T13:16:53.748343+00:00",
+  "inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "controls": [
+    {
+      "seed": 75300,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "source": "T001",
+      "true_head": 1,
+      "status": "PASS",
+      "given_key_events": 1027,
+      "return_equations": 462,
+      "source_action_components": 3,
+      "head_status_counts": {
+        "SOURCE_CYCLE": 57,
+        "CONDITIONAL_PROJECTION_ONLY": 4,
+        "INITIAL_SLOT_COLLISION": 19,
+        "INITIAL_HEAD_REPEAT": 1,
+        "ACTION_SUPPORT_BOUND": 2
+      },
+      "correct_novel_characters": 421,
+      "longest_novel_span": 7,
+      "usefulness_pass": false
+    },
+    {
+      "seed": 75301,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+      "source": "T002",
+      "true_head": 39,
+      "status": "PASS",
+      "given_key_events": 1027,
+      "return_equations": 463,
+      "source_action_components": 3,
+      "head_status_counts": {
+        "INITIAL_SLOT_COLLISION": 19,
+        "SOURCE_CYCLE": 54,
+        "CONDITIONAL_PROJECTION_ONLY": 8,
+        "ACTION_SUPPORT_BOUND": 1,
+        "INITIAL_HEAD_REPEAT": 1
+      },
+      "correct_novel_characters": 473,
+      "longest_novel_span": 11,
+      "usefulness_pass": false
+    },
+    {
+      "seed": 75302,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+      "source": "T003",
+      "true_head": 36,
+      "status": "PASS",
+      "given_key_events": 1027,
+      "return_equations": 465,
+      "source_action_components": 4,
+      "head_status_counts": {
+        "SOURCE_CYCLE": 53,
+        "INITIAL_SLOT_COLLISION": 21,
+        "INITIAL_HEAD_REPEAT": 1,
+        "CONDITIONAL_PROJECTION_ONLY": 8
+      },
+      "correct_novel_characters": 355,
+      "longest_novel_span": 7,
+      "usefulness_pass": false
+    },
+    {
+      "seed": 75303,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ .,!?",
+      "source": "T004",
+      "true_head": 77,
+      "status": "PASS",
+      "given_key_events": 1027,
+      "return_equations": 465,
+      "source_action_components": 3,
+      "head_status_counts": {
+        "SOURCE_CYCLE": 51,
+        "INITIAL_SLOT_COLLISION": 18,
+        "LETTER_COLLISION": 1,
+        "CONDITIONAL_PROJECTION_ONLY": 12,
+        "INITIAL_HEAD_REPEAT": 1
+      },
+      "correct_novel_characters": 360,
+      "longest_novel_span": 6,
+      "usefulness_pass": false
+    }
+  ],
+  "given_key_state_events": 4108,
+  "public_head_hypotheses": 332,
+  "usefulness_passes": 0,
+  "required_passes": 3,
+  "fitted_or_blind_full_key_recovery_credit": 0,
+  "Eye_payload_accesses": 0
+}
