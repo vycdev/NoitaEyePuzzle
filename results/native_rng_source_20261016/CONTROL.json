@@ -1,0 +1,375 @@
+{
+  "status": "PASS_PUBLISHED_VECTORS",
+  "utc": "2026-10-16T16:05:26.987192+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source": {
+    "path": "scripts/noita_native_rng.py",
+    "bytes": 10138,
+    "sha256": "15c61e404ae1c5bef31654f56685355a69c01169177f04460545d2c7501f6cf1"
+  },
+  "published_vector_groups": 27,
+  "published_draw_values": 49,
+  "published_seed_states": 8,
+  "published_raw_steps": 6,
+  "checks": [
+    {
+      "kind": "published_draws",
+      "ws": 123456789,
+      "x": 0,
+      "y": 0,
+      "expected": [
+        53,
+        965,
+        14867,
+        765
+      ],
+      "got": [
+        53,
+        965,
+        14867,
+        765
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 123456789,
+      "x": 1,
+      "y": 1,
+      "expected": [
+        25,
+        288,
+        17432,
+        805
+      ],
+      "got": [
+        25,
+        288,
+        17432,
+        805
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 123456789,
+      "x": 1000,
+      "y": 500,
+      "expected": [
+        3,
+        120,
+        60284,
+        983
+      ],
+      "got": [
+        3,
+        120,
+        60284,
+        983
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 123456789,
+      "x": 1045,
+      "y": -1623,
+      "expected": [
+        85,
+        611,
+        1250,
+        140
+      ],
+      "got": [
+        85,
+        611,
+        1250,
+        140
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 123456789,
+      "x": -250,
+      "y": -3000,
+      "expected": [
+        60,
+        973,
+        96261,
+        464
+      ],
+      "got": [
+        60,
+        973,
+        96261,
+        464
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 123456789,
+      "x": 7680,
+      "y": 14336,
+      "expected": [
+        34,
+        312,
+        66120,
+        769
+      ],
+      "got": [
+        34,
+        312,
+        66120,
+        769
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 1,
+      "x": 5000,
+      "y": 1000,
+      "expected": [
+        82,
+        314,
+        40756,
+        884
+      ],
+      "got": [
+        82,
+        314,
+        40756,
+        884
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 1,
+      "x": -3694,
+      "y": 1000,
+      "expected": [
+        4,
+        761,
+        78373,
+        19
+      ],
+      "got": [
+        4,
+        761,
+        78373,
+        19
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 1,
+      "x": 5000,
+      "y": -610,
+      "expected": [
+        31,
+        523,
+        86315,
+        904
+      ],
+      "got": [
+        31,
+        523,
+        86315,
+        904
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_draws",
+      "ws": 1,
+      "x": -3694,
+      "y": -610,
+      "expected": [
+        24,
+        235,
+        82722,
+        952
+      ],
+      "got": [
+        24,
+        235,
+        82722,
+        952
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 1,
+      "x": 0,
+      "y": 0,
+      "expected": 275022572,
+      "got": 275022572,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 1,
+      "x": 100,
+      "y": 100,
+      "expected": 234958562,
+      "got": 234958562,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 12345,
+      "x": 42,
+      "y": -7,
+      "expected": 1174086813,
+      "got": 1174086813,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 987654321,
+      "x": 1000,
+      "y": -1000,
+      "expected": 1918711439,
+      "got": 1918711439,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 1,
+      "x": 159,
+      "y": 4,
+      "expected": 2028909396,
+      "got": 2028909396,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 1,
+      "x": 7680,
+      "y": 14336,
+      "expected": 225594700,
+      "got": 225594700,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 123456789,
+      "x": 0,
+      "y": 0,
+      "expected": 487650050,
+      "got": 487650050,
+      "pass": true
+    },
+    {
+      "kind": "published_state",
+      "ws": 123456789,
+      "x": 7680,
+      "y": 14336,
+      "expected": 526979861,
+      "got": 526979861,
+      "pass": true
+    },
+    {
+      "kind": "published_raw_step",
+      "state": 0,
+      "expected": 2147483647,
+      "got": 2147483647,
+      "pass": true
+    },
+    {
+      "kind": "published_raw_step",
+      "state": 2147483646,
+      "expected": 2147466840,
+      "got": 2147466840,
+      "pass": true
+    },
+    {
+      "kind": "published_raw_step",
+      "state": 2147483647,
+      "expected": 2147483647,
+      "got": 2147483647,
+      "pass": true
+    },
+    {
+      "kind": "published_raw_step",
+      "state": 2147483648,
+      "expected": 16807,
+      "got": 16807,
+      "pass": true
+    },
+    {
+      "kind": "published_raw_step",
+      "state": 4294967294,
+      "expected": 2147483647,
+      "got": 2147483647,
+      "pass": true
+    },
+    {
+      "kind": "published_raw_step",
+      "state": 4294967295,
+      "expected": 16807,
+      "got": 16807,
+      "pass": true
+    },
+    {
+      "kind": "published_fixed_point",
+      "state": 0,
+      "expected": [
+        100,
+        100000,
+        1000
+      ],
+      "got": [
+        100,
+        100000,
+        1000
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_fixed_point",
+      "state": 2147483647,
+      "expected": [
+        100,
+        100000,
+        1000
+      ],
+      "got": [
+        100,
+        100000,
+        1000
+      ],
+      "pass": true
+    },
+    {
+      "kind": "published_fixed_point",
+      "state": 4294967294,
+      "expected": [
+        100,
+        100000,
+        1000
+      ],
+      "got": [
+        100,
+        100000,
+        1000
+      ],
+      "pass": true
+    }
+  ],
+  "local_tail_algebra_checks": 420,
+  "local_singleton_check": true,
+  "unsupported_cases_rejected": 4,
+  "Eye_inputs_opened": 0,
+  "Eye_cipher_trials": 0,
+  "live_game_checked": false,
+  "October_2020_checked": false,
+  "exhaustive_seed_map_checked": false,
+  "interpretation": "Source-derived capability only; no Eye signal or cipher-key mapping."
+}

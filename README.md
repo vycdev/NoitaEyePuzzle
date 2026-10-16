@@ -56,6 +56,9 @@ complete caption reading; it supplies no new authenticated Eye key/action rule.
 Its [giveaway footage](notes/GIVEAWAY_VISUAL_SOURCE_20261016.md) shows a rune
 collage; the separately checked [Solitaire paper](notes/SHIU_SOLITAIRE_SOURCE_20261016.md)
 supplies no specified83-symbol decoder. Neither adds an Eye experiment or key.
+The [native RNG port92](notes/NATIVE_RNG_SOURCE_PREFLIGHT_20261016.md) matches
+49 published draws/8 seed states/6 steps. Its Eye key/action mapping remains
+unspecified; no new Eye trial or October2020 engine validation is claimed.
 
 ## Frozen October 9 decisions
 
