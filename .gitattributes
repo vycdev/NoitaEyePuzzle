@@ -221,3 +221,8 @@ results/tier1_affine_rank_insertion_20261016/*.json -text
 # Screen68 immutable executed source and compact receipts.
 scripts/tier1_head_feedback_swap.py -text
 results/tier1_head_feedback_swap_20261016/*.json -text
+
+# Screen69 immutable return-constraint source and compact receipts.
+scripts/tier1_head_feedback_returns.py -text
+scripts/check_head_feedback_returns.py -text
+results/tier1_head_feedback_returns_20261016/*.json -text

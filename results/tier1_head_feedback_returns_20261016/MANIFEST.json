@@ -1,0 +1,71 @@
+{
+  "status": "COMPLETED_EXACT_FAMILY_NEGATIVE",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md",
+  "control_inputs": [],
+  "actual_input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "files": [
+    {
+      "path": "scripts/tier1_head_feedback_returns.py",
+      "bytes": 6649,
+      "SHA256": "3697fb8d2038c45ba208e5f73d4d14a2dd374efdc36c7299a5bbfbbc7c8ca537"
+    },
+    {
+      "path": "scripts/check_head_feedback_returns.py",
+      "bytes": 2839,
+      "SHA256": "67336df79358d9455dcfb30818043d8dec523c3fe71315a10b50859ead215d39"
+    },
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/CONTROL.json",
+      "bytes": 1031,
+      "SHA256": "f6538a2cd39312178d4a6f7d2006851950729642fd4cfd8eddcd7d2842f37b64"
+    },
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/PREPARE.json",
+      "bytes": 189,
+      "SHA256": "51cb704b7e6f3708b9a7cc4b73f897a35e7448104591517d04a1d2c3c721bb89"
+    },
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/WITNESSES.json",
+      "bytes": 119474,
+      "SHA256": "8f9f3f4caac575d6d8b9e1236fc0f7e50be90c57761c98eab526aac00b3195ec"
+    },
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/RESULT.json",
+      "bytes": 3005,
+      "SHA256": "527bc70a3868d1d12b9db2a48301ec11f2dd1148e52b7714123f382642892b1b"
+    },
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/ROOT_CHECK.json",
+      "bytes": 419,
+      "SHA256": "8f9947a0662c08a525dc8bc753d0aadddbae1098cb3c33142eaee6579a9e489c"
+    },
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/INTERPRETATION.md",
+      "bytes": 4367,
+      "SHA256": "7abb1dfdfd9a0b96138470d23c63fe4063a91b12715149f46bbd06746749c806"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_head_feedback_returns_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 6649,
+      "SHA256": "3697fb8d2038c45ba208e5f73d4d14a2dd374efdc36c7299a5bbfbbc7c8ca537"
+    }
+  ],
+  "original_commands": [
+    "python scripts/tier1_head_feedback_returns.py prepare",
+    "python scripts/tier1_head_feedback_returns.py actual",
+    "python scripts/check_head_feedback_returns.py"
+  ],
+  "fresh_target_reproduction": "See INTERPRETATION.md for NEW OUT and operational DEADLINE; preserve all seeds/rules/palette sizes.",
+  "plaintext_outputs": 0,
+  "source_or_crib_trials": 0,
+  "full_or_blind_fitted_gate_credit": 0,
+  "SIGNAL": false,
+  "external_posting": false
+}
