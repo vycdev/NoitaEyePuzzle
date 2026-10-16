@@ -18,6 +18,9 @@ negative scope and partial result; Tier1 entries do not expand the research tree
 The latest [exact rank-four completion116](notes/RANK4_LETTER_AFFINE_COMPLETION_20261016.md)
 resolves eight old TONTTU gaps: the necessary nonlinear equations have no
 common root,0 keys/text. Other partial/general deck models remain open.
+The [letter-queue preflight119](notes/LETTER_QUEUE_PREFLIGHT_20261016.md)
+also fails before keys: its forced reuse delay forbids a body repeat already
+present in W2. This applies to that queue rule, not general deck ciphers.
 The [Spritz83 feedback screen115](notes/SPRITZ_FEEDBACK_PREFLIGHT_20261016.md)
 rejects976 complete keyword/first-letter-primer candidates by E1c10,0 body text.
 All176 distinct diagnostic prefixes were read; the six published vector prefixes
