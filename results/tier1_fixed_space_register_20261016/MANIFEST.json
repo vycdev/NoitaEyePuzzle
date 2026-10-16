@@ -1,0 +1,54 @@
+{
+  "dependencies": "Python3 standard library",
+  "files": {
+    "ACTUAL_STARTED.json": {
+      "bytes": 622,
+      "sha256": "63cbabeecab7fe7caa430cfb88ea3b722dde40e9c004fb0b38137dd683a80d13"
+    },
+    "CONTROL.json": {
+      "bytes": 1761,
+      "sha256": "86b146373026cf039d87ccb9e2b8939280eb74b45353e878ef72121b59f67e49"
+    },
+    "RESULT.json": {
+      "bytes": 1811,
+      "sha256": "f337b336a83f06c6a28bc2ecde865e1e341841c2a33e28bf256a24cb10c1fcff"
+    },
+    "generated/EXECUTED_SOURCE.py": {
+      "bytes": 12571,
+      "sha256": "7783cac02e017bdc125032415bb9ba9bf6db8c50e0faeae7045f37b58134b5dd"
+    },
+    "generated/MASKS.json": {
+      "bytes": 285367,
+      "sha256": "4d83ae737780cabac640238c696f4c6fa21301647c4801aafe5b758b35bb607a"
+    },
+    "generated/MATCHES.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "generated/PUBLIC_CONTROLS.json.gz": {
+      "bytes": 1869,
+      "sha256": "c5f4e5de89f3434f68c6e8728ecbd6d51846dbbc9f40d761adfa02ca33e32070"
+    },
+    "generated/SPECIFICATION_AT_START.md": {
+      "bytes": 5442,
+      "sha256": "8e4d694f7c35b571152a1e960be54f4e2c8f7e99605c088e35aa5bc5232d962b"
+    }
+  },
+  "public_random_seeds": [
+    10900,
+    10901,
+    10902,
+    10903
+  ],
+  "receipt_timestamps_and_elapsed_not_deterministic": true,
+  "regeneration": [
+    "python scripts/tier1_fixed_space_register.py controls --out results/tier1_fixed_space_register_20261016/generated/reproduction",
+    "python scripts/tier1_fixed_space_register.py actual --out results/tier1_fixed_space_register_20261016/generated/reproduction",
+    "python scripts/tier1_fixed_space_register.py manifest --out results/tier1_fixed_space_register_20261016/generated/reproduction"
+  ],
+  "source": {
+    "bytes": 12571,
+    "path": "scripts\\tier1_fixed_space_register.py",
+    "sha256": "7783cac02e017bdc125032415bb9ba9bf6db8c50e0faeae7045f37b58134b5dd"
+  }
+}
