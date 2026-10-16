@@ -1,0 +1,80 @@
+{
+  "source": {
+    "path": "scripts/tier1_greeting_literal_key.py",
+    "bytes": 18159,
+    "SHA256": "71017aefd736e2b07feb1bbadbc4e392d72951a34e4e747f24ea53ad1b50f306"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 181,
+      "SHA256": "8c4186bcf0dd8ac313b896b5feb68d977ab61d47c767cd37b55cd75d09297c9b"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 2293,
+      "SHA256": "e9dbc2d87bc563929517a2cf5afe6398954aaafe0c08aabeff42ce0e929ea834"
+    },
+    {
+      "path": "FIRST_CHAR_COVERAGE.json",
+      "bytes": 1897,
+      "SHA256": "8642277978e687be24e83bc11c99e96d1e9477db8996b799c8365338bbae3b6f"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 18159,
+      "SHA256": "71017aefd736e2b07feb1bbadbc4e392d72951a34e4e747f24ea53ad1b50f306"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 1513,
+      "SHA256": "ea0447a1682a04fd77eecc221d8e8dd4ccd512495c3f3053b9aa6085aacf82fe"
+    },
+    {
+      "path": "INPUTS_PREPARE.json",
+      "bytes": 1042,
+      "SHA256": "d8602743c678f90752371b0b46ea73491f188f5bc231837d88c689571b0e983e"
+    },
+    {
+      "path": "MODELS.json",
+      "bytes": 4157,
+      "SHA256": "0c762e7e23600554640259a3621b012fe6a1d91d6ed5c92f54eabf127e536b8a"
+    },
+    {
+      "path": "OVERLAP.json",
+      "bytes": 1095,
+      "SHA256": "e32f882eb6b783f0dab076796f01d60b9be4e9143814c0e5606ded89bf13c726"
+    },
+    {
+      "path": "PREPARE.json",
+      "bytes": 991,
+      "SHA256": "e2bccb564f163b99c411d0294cee036507405122ce093841100691ea67d90334"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 8215,
+      "SHA256": "4c924ead2888feeb06cbb9df0692a0f2a17151154af0f9b132acdc553945a1a3"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1210,
+      "SHA256": "5e94fcf0bbdc7ec1816154bf29ee941ef80f986548fec8a317a84c4b304fba26"
+    },
+    {
+      "path": "TRIALS.json",
+      "bytes": 47150,
+      "SHA256": "ce3b40c609f2fdd28836b2e81da3ed26120089ab2d9576926ac9e9511cc642e1"
+    },
+    {
+      "path": "VALID_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned41/37 pure functions and oracle",
+  "regeneration": [
+    "python scripts/tier1_greeting_literal_key.py prepare --out FRESH_OUTPUT",
+    "python scripts/tier1_greeting_literal_key.py actual --out FRESH_OUTPUT"
+  ],
+  "limits": "Use a new owned output path inside the repo. Original clock caps enforced. No historical folder deletion."
+}
