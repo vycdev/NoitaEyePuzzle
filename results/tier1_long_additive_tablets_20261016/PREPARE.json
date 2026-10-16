@@ -1,0 +1,97 @@
+{
+  "source_rows": 24,
+  "new_sources": 23,
+  "transferred_sources": [
+    {
+      "id": "T016",
+      "UTF8_SHA256": "cdd1c7fd02a0c43da89957cb257ee7f7717426fe7bbbdb31f206f1bfa17c476e",
+      "origins": [
+        {
+          "localization_key": "bookdesc08",
+          "format": "S",
+          "raw_field_UTF8_SHA256": "8a51f004cfc5b7982005c235c9520b2628c80087b6868477062797a789636d6e",
+          "normalized_characters": 295
+        }
+      ],
+      "membership_aliases": [
+        "EN27",
+        "FI30",
+        "EN31",
+        "FI34"
+      ],
+      "active_letters": " ACDEFGHIKLNORSTUWY",
+      "transferred_prior_contradictions": [
+        {
+          "old_crib": "SPC186",
+          "prefix_characters": 19,
+          "status": "LINEAR_CONTRADICTION"
+        }
+      ],
+      "status": "PRIOR_PREFIX_CLOSED",
+      "transferred13": [
+        {
+          "inventory": "EN27",
+          "crib": "SPC186",
+          "status": "IMPOSSIBLE_FORCED_CARD_COLLISION",
+          "certificate": {
+            "cards": [
+              48,
+              66
+            ]
+          }
+        },
+        {
+          "inventory": "FI30",
+          "crib": "SPC186",
+          "status": "IMPOSSIBLE_FORCED_CARD_COLLISION",
+          "certificate": {
+            "cards": [
+              48,
+              66
+            ]
+          }
+        },
+        {
+          "inventory": "EN31",
+          "crib": "SPC186",
+          "status": "IMPOSSIBLE_FORCED_CARD_COLLISION",
+          "certificate": {
+            "cards": [
+              48,
+              66
+            ]
+          }
+        },
+        {
+          "inventory": "FI34",
+          "crib": "SPC186",
+          "status": "IMPOSSIBLE_FORCED_CARD_COLLISION",
+          "certificate": {
+            "cards": [
+              48,
+              66
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "canonical_payload_accesses": 0,
+  "inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "results/grimm_small_cribs_20261012/COMPACT_PREFIXES.json",
+      "bytes": 400837,
+      "SHA256": "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    },
+    {
+      "path": "results/tier1_unshuffled_deck_cribs_20261013/generated/TRIALS.jsonl.gz",
+      "bytes": 226369,
+      "SHA256": "2d2c364f2d35c7be278bec0330b7975cc47613483f21d6820e29ad34d2a0bc6c"
+    }
+  ]
+}

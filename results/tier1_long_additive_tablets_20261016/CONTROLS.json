@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "usefulness_passes": 4,
+  "required": 3,
+  "fixtures": [
+    {
+      "seed": 59300,
+      "inventory": "EN27",
+      "source": "T001",
+      "status": "CRIB_ONLY_PARTIAL_COMPATIBLE",
+      "observed_dimension": 1,
+      "observed_cards": 59,
+      "novel_correct": 145,
+      "longest_correct_span": 9,
+      "recoveries_after_gap": 43,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 59301,
+      "inventory": "FI30",
+      "source": "T002",
+      "status": "CRIB_ONLY_PARTIAL_COMPATIBLE",
+      "observed_dimension": 1,
+      "observed_cards": 54,
+      "novel_correct": 152,
+      "longest_correct_span": 8,
+      "recoveries_after_gap": 43,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 59302,
+      "inventory": "EN31",
+      "source": "T003",
+      "status": "CRIB_ONLY_PARTIAL_COMPATIBLE",
+      "observed_dimension": 1,
+      "observed_cards": 56,
+      "novel_correct": 142,
+      "longest_correct_span": 13,
+      "recoveries_after_gap": 40,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 59303,
+      "inventory": "FI34",
+      "source": "T004",
+      "status": "CRIB_ONLY_PARTIAL_COMPATIBLE",
+      "observed_dimension": 1,
+      "observed_cards": 56,
+      "novel_correct": 150,
+      "longest_correct_span": 9,
+      "recoveries_after_gap": 53,
+      "usefulness_pass": true
+    }
+  ],
+  "literal_card_state_checks": 1766,
+  "other_assertions": 24,
+  "canonical_payload_accesses": 0,
+  "blind_recovery_gate_credit": 0,
+  "inputs": [
+    {
+      "path": "scripts/tier1_unshuffled_deck_cribs.py",
+      "bytes": 47756,
+      "SHA256": "2aef22c4657f9e29c2a7dd59fb4d390c817d52751e9d0d92c39480b11f02ae54"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "tail_rule": "Fixed phrase16 repetitions, same source L/S format"
+}

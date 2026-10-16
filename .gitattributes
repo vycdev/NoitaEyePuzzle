@@ -183,3 +183,8 @@ scripts/keyword_book_affine_prepare_adapter.py -text
 scripts/keyword_book_affine_payload_adapter.py -text
 scripts/check_keyword_book_affine_receipts.py -text
 results/tier1_keyword_book_affine_20261016/*.json -text
+
+# Screen59 executed sources and compact receipts retain raw bytes.
+scripts/tier1_long_additive_tablets.py -text
+scripts/check_long_additive_certificates.py -text
+results/tier1_long_additive_tablets_20261016/*.json -text
