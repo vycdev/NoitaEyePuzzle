@@ -47,6 +47,8 @@ No preferred developer cipher or individual Eye authorship is verified.
 [Primary statements](notes/DEV_STATEMENTS.md) and the [nineteen-question triage](notes/UNCLEAR_TRIAGE.md)
 record source limits. Exploratory CRC/turtle p=.010 hits remain weak;
 the [CRC review](results/tier2_crc_headers_20261010/DECISION.md) found no selection-adjusted evidence.
+The [public developer interview](notes/DEVELOPER_AUDIO_ACCESS_20261016.md) now has
+local ASR timestamp locators; speech attribution and any Eye connection remain unverified.
 
 ## Frozen October 9 decisions
 
@@ -70,4 +72,4 @@ corrections and reviews. Old failed fitters remain stopped; coordinate work is d
   Tier 1 stays in the ledger; only Tier 2 promotions add tree entries.
 
 Generated bulk stays ignored with manifests and regeneration commands. The Lymm
-issue draft remains superseded and unsent. No external posting or new login/download.
+issue draft remains superseded and unsent. No external posting or Steam login.

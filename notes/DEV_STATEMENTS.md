@@ -372,3 +372,26 @@ receive0 novelty credit. The temporary tab closed; no media, contact, posting,
 file/cache search or cipher work occurred. The sqrt(-1) statement remains the
 verified joke/context above; this pass adds no key, authorship or solvability
 constraint and does not block direct-decryption work.
+
+### October16 public podcast audio: provisional locators
+
+The publisher's [Into the Depths: Noita - Part5](https://eggplant.show/into-the-depths-noita-part-5)
+page and [RSS](https://thespelunkyshowlike.libsyn.com/rss) name Purho/Harjola and
+date publication May29,2020 at22:22:09UTC. Its declared public audio was retrieved
+and locally transcribed:1,848 tiny.en segments over a measured7280.36s file.
+This closes the earlier media-access gap, not the speech-verification gap.
+[Exact acquisition, model/dependency pins and limits](DEVELOPER_AUDIO_ACCESS_20261016.md).
+
+ASR-only verification targets, with no direct quotations or certain voices:
+
+- 19:55--27:05: a guest connects magic/false solutions to apparent level and world
+boundaries. This describes player expectations, not a preferred cipher.
+- 1:51:17--1:53:35: a guest describes an image inside encrypted early-access game
+files, a congratulatory/leaderboard arrangement for decryptors and a patch to
+make that image discoverable. The image's identity and exact content remain
+unverified; this is no evidence of an Eye encoding rule.
+
+The full audio/transcript stays ignored; compact receipts retain hashes and
+timestamp locators. No audio listening/diarization or independent review is
+claimed. Missed ASR keywords do not establish absence. No new verified developer
+Eye statement, individual Eye authorship, key or solvability claim is added.

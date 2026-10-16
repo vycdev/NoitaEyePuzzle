@@ -1,0 +1,61 @@
+{
+  "completed_utc": "2026-10-16T08:17:55.364528+00:00",
+  "status": "COMPLETE",
+  "python": "3.12.10",
+  "packages": [
+    "PyYAML==6.0.3",
+    "anyio==4.15.1",
+    "av==16.1.0",
+    "click==8.5.0",
+    "colorama==0.4.6",
+    "ctranslate2==4.8.3",
+    "faster-whisper==1.2.1",
+    "filelock==4.2.0",
+    "flatbuffers==25.12.19",
+    "fsspec==2026.9.0",
+    "h11==0.16.0",
+    "hf-xet==1.7.0",
+    "httpcore2==2.13.1",
+    "httpx2==2.13.1",
+    "huggingface_hub==2.2.0",
+    "idna==3.20",
+    "numpy==2.5.4",
+    "onnxruntime==1.31.0",
+    "packaging==26.3",
+    "pip==25.0.1",
+    "protobuf==7.36.2",
+    "tokenizers==0.23.3",
+    "tqdm==4.70.1",
+    "truststore==0.10.5",
+    "typing_extensions==4.16.0"
+  ],
+  "model": {
+    "repository": "Systran/faster-whisper-tiny.en",
+    "revision": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+    "files": [
+      "config.json",
+      "model.bin",
+      "tokenizer.json",
+      "vocabulary.txt"
+    ]
+  },
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads": 4,
+  "options": {
+    "language": "en",
+    "beam_size": 5,
+    "vad_filter": false,
+    "condition_on_previous_text": false
+  },
+  "audio_duration_seconds": 7280.363422,
+  "segments": 1848,
+  "last_segment_end_seconds": 7277.72,
+  "processing_seconds": 210.234,
+  "transcript": {
+    "path": "results/developer_audio_20261016/generated/TRANSCRIPT.jsonl",
+    "bytes": 349053,
+    "sha256": "8349af55440f3e6b33d2f58112dcd48440e7eb9eac90cbeb2b7c7cbdf0ff2d98"
+  },
+  "caution": "ASR locator; no verified wording/speaker attribution or absence inference"
+}
