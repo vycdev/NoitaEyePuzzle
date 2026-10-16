@@ -1,0 +1,113 @@
+{
+  "status": "NOTHING_FOR_SPACE82_PG7000_MODEL",
+  "utc": "2026-10-16T16:54:40.292919+00:00",
+  "source": {
+    "path": "scripts/tier1_packet_space_mask.py",
+    "bytes": 8051,
+    "sha256": "d011271bad6bcf63fc69c2bf66bcbb638871e159568b686c27f625d39c383f15"
+  },
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "ABA_text_indices_zero_based": {
+    "east1": [],
+    "west1": [],
+    "east2": [],
+    "west2": [
+      22
+    ],
+    "east3": [
+      28
+    ],
+    "west3": [
+      27,
+      77,
+      95
+    ],
+    "east4": [],
+    "west4": [],
+    "east5": []
+  },
+  "spaces_equivalence_starts_at": "zero-based c1-text t=2 (original c3); never through c0",
+  "cases": [
+    {
+      "format": "L",
+      "normalized_length": 468256,
+      "UTF8_sha256": "46913a3cb64413cc66b86d99da0fcec86cda9f11881fda8ab5289f1374df208c",
+      "status": "SOURCE_FORMAT_CONTRADICTED",
+      "examined_messages": [
+        {
+          "message": "east1",
+          "length": 98,
+          "required_space_count_after_first2": 0,
+          "full_source_windows": 468159,
+          "executed_mask_comparisons": 0,
+          "compatible_windows": 468159,
+          "first_offsets": [],
+          "method": "all literal source characters are nonspace"
+        },
+        {
+          "message": "west2",
+          "length": 101,
+          "required_space_count_after_first2": 1,
+          "full_source_windows": 468156,
+          "executed_mask_comparisons": 0,
+          "compatible_windows": 0,
+          "first_offsets": [],
+          "method": "all literal source characters are nonspace"
+        }
+      ],
+      "unreached_messages": [
+        "west1",
+        "east2",
+        "east3",
+        "west3",
+        "east4",
+        "west4",
+        "east5"
+      ]
+    },
+    {
+      "format": "S",
+      "normalized_length": 539802,
+      "UTF8_sha256": "67fab843f21a3c01450bd6a77a50efe91e2fcdd5d1a7e330841d4233ceadd612",
+      "status": "SOURCE_FORMAT_CONTRADICTED",
+      "examined_messages": [
+        {
+          "message": "east1",
+          "length": 98,
+          "required_space_count_after_first2": 0,
+          "full_source_windows": 539705,
+          "executed_mask_comparisons": 539705,
+          "compatible_windows": 0,
+          "first_offsets": [],
+          "method": "exact rolling space/nonspace mask, t>=2"
+        }
+      ],
+      "unreached_messages": [
+        "west2",
+        "west1",
+        "east2",
+        "east3",
+        "west3",
+        "east4",
+        "west4",
+        "east5"
+      ]
+    }
+  ],
+  "actual_batches": 1,
+  "deck_fitting_or_key_search": false,
+  "decrypted_plaintexts": 0,
+  "blind_key_gate_credit": 0,
+  "scope": "SPACE at readrank82; exact packet update; ANY initial deck per message; global whole-PG7000 L or S plaintext-source hypothesis"
+}

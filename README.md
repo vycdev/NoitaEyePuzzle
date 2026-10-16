@@ -11,14 +11,15 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed50 actual batches:49 complete and one capped
+The renewed window has completed51 actual batches:50 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
-The latest [three-crib compact-ring test96](notes/COMPACT_RING_THREE_CRIBS_20261016.md)
-allows ANY output starting book. Its four synthetic controls yield useful
-continuations, but all1,007,864 Kalevala E1 windows fail with the fixed
-LUMIKKI/FI30 plaintext ring. Other source/key/update hypotheses remain open.
+The latest [packet-space test97](notes/PACKET_SPACE_MASK_20261016.md) rejects
+both whole-Kalevala formats for ANY starting deck under its SPACE82 rule.
+The [three-crib compact-ring method96](notes/COMPACT_RING_THREE_CRIBS_20261016.md)
+works on controls, but its fixed source/RIGHT hypothesis also fails. Other
+source/key/update hypotheses remain open.
 
 | Route | Current result within the linked assumptions |
 | --- | --- |

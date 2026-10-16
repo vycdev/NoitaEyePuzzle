@@ -326,3 +326,8 @@ results/tier1_compact_three_cribs_20261016/*.json -text
 scripts/compact_three_source.cpp -text
 scripts/tier1_compact_source.py -text
 results/tier1_compact_source_20261016/*.json -text
+
+# Preserve97's exact packet/space-mask check and compact receipts.
+scripts/tier1_packet_space_mask.py -text
+scripts/check_packet_space_mask_toys.py -text
+results/tier1_packet_space_mask_20261016/*.json -text
