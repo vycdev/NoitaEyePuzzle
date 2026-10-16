@@ -1,0 +1,105 @@
+{
+  "status": "COMPLETED_NOTHING_SINGLE_LITERAL_RECIPE",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/CONTINUOUS_SEED_GAK_PREFLIGHT_20261016.md",
+  "control_inputs": [
+    {
+      "path": "scripts/tier1_seeded_dictionary_deck.py",
+      "bytes": 52163,
+      "SHA256": "24e52b13e83c0b9f5b5dc792459e1e702e0b640e12a2ea3473c4b7793b24b1f6"
+    },
+    {
+      "path": "scripts/tier1_lore_prefix_cuts.py",
+      "bytes": 19639,
+      "SHA256": "fe8d5b964fee3d9098bcbf8e89ab8a63ab2db57742a41f1e1502699aeae52f44"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_continuous_seed_gak.py",
+      "bytes": 12345,
+      "SHA256": "2cb22b0347fe0260f082c6d00349a0ff18fe04465f620b48c4276e591a0fb108"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/CONTROL.json",
+      "bytes": 1780,
+      "SHA256": "2e842a0b82ea8998821d6a5441e1f92b8c06afbff7e9aec1a35bbd725411a7b0"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/PREPARE.json",
+      "bytes": 270,
+      "SHA256": "29f4fdbdd4e23207caec684ad3dfd22a4588001cca72198345ba26e1a82cc97c"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/KEY.json",
+      "bytes": 17237,
+      "SHA256": "5acbce11ed3b3855d053a551c01facb2ad4ef22f34d9be382c427eaca23af250"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/CUT_TRACES.json",
+      "bytes": 793,
+      "SHA256": "0eb67621973b62add1f831b07bb4cfebb8d1d1b4f21e08ee53cb0e0b643a5389"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/TRIALS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/READING_SPANS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/RESULT.json",
+      "bytes": 688,
+      "SHA256": "cdf23899d4de61be9d0ec51fd82080c70ac2901e043c9f58f93144da30c19692"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/ROOT_CHECK.json",
+      "bytes": 442,
+      "SHA256": "511a1bdfc4ad1bc6b8fcc217fb7ecc0023bd1f1419d7ff0a7095ffea709da3b7"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/INTERPRETATION.md",
+      "bytes": 3816,
+      "SHA256": "6990e043532bed39714eb24087cab0ceae2c9561a0decddfae233f6c390276de"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 12345,
+      "SHA256": "2cb22b0347fe0260f082c6d00349a0ff18fe04465f620b48c4276e591a0fb108"
+    },
+    {
+      "path": "results/tier1_continuous_seed_gak_20261016/generated/READINGS.json.gz",
+      "bytes": 22,
+      "SHA256": "61663fde99b3394d71653f41c19fe91269442622a4a6695f8352a70fbf5ca4c1"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "original_commands": [
+    "python scripts/tier1_continuous_seed_gak.py prepare",
+    "python scripts/tier1_continuous_seed_gak.py actual"
+  ],
+  "fresh_target_reproduction": "See INTERPRETATION.md; NEW OUT and operational DEADLINE, same literal/seeds/source pins/actions/frame; prepare then actual only on PASS.",
+  "literal_keys": 1,
+  "source_or_crib_trials": 0,
+  "plaintext_outputs": 0,
+  "full_or_blind_fitted_gate_credit": 0,
+  "external_posting": false,
+  "SIGNAL": false
+}
