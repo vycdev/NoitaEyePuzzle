@@ -11,7 +11,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed45 actual batches:44 complete and one capped
+The renewed window has completed46 actual batches:45 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.

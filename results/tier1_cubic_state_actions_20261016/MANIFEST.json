@@ -1,0 +1,108 @@
+{
+  "status": "COMPLETED_EIGHT_LITERAL_CUBIC_STATE_ORDERS_NEGATIVE",
+  "dependency": "Python3.12 standard library",
+  "control_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "scripts/tier1_lore_fixedhold3.py",
+      "bytes": 12947,
+      "SHA256": "997f5a3554dd20d627867dc9556874e3c58688106b5f721d732111631e318ea3"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_cubic_state_actions.py",
+      "bytes": 13302,
+      "SHA256": "ad616c9ebf9365bffc153a45943bb4026ccabed49f7704e8186f22acfc9ebd38"
+    },
+    {
+      "path": "notes/CUBIC_STATE_ACTION_PREFLIGHT_20261016.md",
+      "bytes": 6732,
+      "SHA256": "a86b347a6556640e25a61a77a4c4c7116b12f4d2ec3d4e58a7b2e3b3f2740883"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/ARITHMETIC.json",
+      "bytes": 6013,
+      "SHA256": "f29f019d337dc6b66165816024940d859576677397dd6043d48dbd44e9299053"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/CONTROL.json",
+      "bytes": 1883,
+      "SHA256": "30496c943e3524f405ecbe8ac3c669b8a66cca8568114728ef0dad96d588f880"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/ACTION_TRACES.json",
+      "bytes": 9781,
+      "SHA256": "7566fe72b68eabc1dc9c4242fc4aef7a6d0f44394dc948f2de6b8d447eb79062"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/SOURCE_TRIALS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/READING_SPANS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/RESULT.json",
+      "bytes": 836,
+      "SHA256": "efa47938387b82ebc8655742589d09faa934d98001a1f4eedf0c417e208cc682"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/ROOT_CHECK.json",
+      "bytes": 162,
+      "SHA256": "e22abefc72c341740d371457d546172e21cedca6f4b02f82fd2b51b22be6d84e"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/OFFSET_SUPPORT.json",
+      "bytes": 6506,
+      "SHA256": "467d439477e08d597456521887536375d447aea30bcca2c4641c77fdf6770b62"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/INTERPRETATION.md",
+      "bytes": 4845,
+      "SHA256": "9253f9a22eaf23ccf0cf52d3313adf9a3614ebe17dcd3ffae438d532ae4acaf6"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 13302,
+      "SHA256": "ad616c9ebf9365bffc153a45943bb4026ccabed49f7704e8186f22acfc9ebd38"
+    },
+    {
+      "path": "results/tier1_cubic_state_actions_20261016/generated/PROJECTIONS.json.gz",
+      "bytes": 22,
+      "SHA256": "61663fde99b3394d71653f41c19fe91269442622a4a6695f8352a70fbf5ca4c1"
+    }
+  ],
+  "original_commands": [
+    "python scripts/tier1_cubic_state_actions.py controls",
+    "python scripts/tier1_cubic_state_actions.py actual",
+    "python scripts/tier1_cubic_state_actions.py check"
+  ],
+  "fresh_reproduction": "INTERPRETATION.md: new named source with only OUT and authorized future operational DEADLINE changed; same pins/seeds/rules. Actual only after controls PASS.",
+  "actual_runs": 1,
+  "literal_output_orders": 8,
+  "forced_E1_transitions": 776,
+  "other_message_trajectories": 0,
+  "source_trials": 0,
+  "reading_items": 0,
+  "fitted_solver_runs": 0,
+  "blind_full_recovery_credit": 0,
+  "SIGNAL": false,
+  "external_posting": false
+}
