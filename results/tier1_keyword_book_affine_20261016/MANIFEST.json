@@ -1,0 +1,77 @@
+{
+  "source": {
+    "path": "scripts/tier1_keyword_book_affine.py",
+    "bytes": 18708,
+    "SHA256": "bb7032bbd9932b9b853a5837adc1a3baae470a1a03fee089e12510c2f315cf15"
+  },
+  "artifacts": [
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/BOOKS.json",
+      "bytes": 14251,
+      "SHA256": "0acc1adb69050ffcaece49f3ab416a13490f7e7cacb195359fdbbf9d965a7f03"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/MODEL_METADATA.json",
+      "bytes": 19078,
+      "SHA256": "ce0b6660065828a2309434f2bfbd21fddc8aaa7382bd6ad5ce0f20b0af515da5"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/PREPARE.json",
+      "bytes": 542,
+      "SHA256": "64fbdaf43143c7e1085c54b75af3cc9b488c6509ee441c6267aa6b0dc3839e57"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/INPUTS_PREPARE.json",
+      "bytes": 348,
+      "SHA256": "1a2f0bd196c396cd8b4ee3ee1d1b82d0bf80f87dd3f822315dc790489357bdf6"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/CONTROLS.json",
+      "bytes": 6150,
+      "SHA256": "30483615b8dba287187cdcf87692ddf6dbe8ba37c4c8c1ac29a404d8782f5b1b"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/ACTUAL_STARTED.json",
+      "bytes": 112,
+      "SHA256": "0e8e9007262a5c343c99214cacef26cf2d102830faee2c4f8c8e29f280c4106f"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/INPUTS_ACTUAL.json",
+      "bytes": 651,
+      "SHA256": "5a79e5c3f1bc4c98fb5d7614d7a2c22c5702edb1fbc0bea8b3e2e264f01cf53f"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/TRIALS.json",
+      "bytes": 249921,
+      "SHA256": "6a6a991773ef8fb8eb776fed336c3089f50f9cd80793bbb07f093ba8ee4cae3d"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/RESULT.json",
+      "bytes": 540,
+      "SHA256": "bd23140064b6c1f2e738b53cde75a04d10017ac94174d06d7d729a76da9518b7"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/generated/MODELS.json",
+      "bytes": 18172,
+      "SHA256": "d5decad562cfbfe4c0113f4f7d58bedb21b53cd2d72519eba2b2ecc6dd12a4f9"
+    },
+    {
+      "path": "results/tier1_keyword_book_affine_20261016/generated/OUTPUTS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned27 pure arithmetic and54 source packet",
+  "regeneration": [
+    "python scripts/tier1_keyword_book_affine.py prepare --out FRESH_OWNED_PATH",
+    "python scripts/tier1_keyword_book_affine.py controls --out FRESH_OWNED_PATH",
+    "python scripts/tier1_keyword_book_affine.py actual --out FRESH_OWNED_PATH",
+    "python scripts/tier1_keyword_book_affine.py manifest --out FRESH_OWNED_PATH"
+  ],
+  "limits": "Original deadline guards remain; source/key/preprocessing/frame unchanged"
+}

@@ -176,3 +176,10 @@ results/yle_purho_audio_20261016_public/RESUME_PROCESS.json whitespace=blank-at-
 # Fixed audio-verification clips: executed source and receipts retain raw bytes.
 scripts/yle_purho_audio_clip.py -text
 results/yle_audio_verification_20261016/*.json -text
+
+# Screen58 executed sources, adapters and compact receipts retain raw bytes.
+scripts/tier1_keyword_book_affine.py -text
+scripts/keyword_book_affine_prepare_adapter.py -text
+scripts/keyword_book_affine_payload_adapter.py -text
+scripts/check_keyword_book_affine_receipts.py -text
+results/tier1_keyword_book_affine_20261016/*.json -text

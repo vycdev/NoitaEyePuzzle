@@ -1,0 +1,14 @@
+{
+  "status": "PREPARATION_SCHEMA_ERROR_NO_CIPHERTEXT_ACCESS",
+  "time": "2026-10-16T10:13:36Z",
+  "source": {
+    "path": "scripts/tier1_keyword_book_affine.py",
+    "bytes": 18708,
+    "SHA256": "bb7032bbd9932b9b853a5837adc1a3baae470a1a03fee089e12510c2f315cf15"
+  },
+  "error": "KeyError source_ranks in one of four previously skipped54 models; those cases did not have historical rank metadata.",
+  "controls_followup": "No generated model packet existed, so controls exited before work.",
+  "ciphertext_accesses": 0,
+  "scientific_setting_changes": 0,
+  "repair": "Separate preparation adapter computes fresh source-only ranks when historical ranks absent; original executed source preserved."
+}
