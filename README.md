@@ -11,11 +11,14 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed54 actual batches:53 complete and one capped
+The renewed window has completed55 actual batches:54 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
-The latest [sparse-codebook literal test104](notes/SPARSE_FARO_LITERAL_20261016.md)
+The latest [periodic-gap crib attack106](notes/PERIODIC_GAP_CRIBS_20261016.md)
+derives416 complete keys from62320 settings; none produces a full valid
+message or readable continuation. Every fitted opening merely supplies one
+equation per key phase. The [sparse-codebook literal test104](notes/SPARSE_FARO_LITERAL_20261016.md)
 rejects240 complete keyword/rotation keys by E1c6,0 body text. The
 [block-discard test103](notes/BLOCK_DISCARD_DECK_20261016.md) rejects
 its whole mechanism for ANY starting deck/letter order and alphabets1..41:

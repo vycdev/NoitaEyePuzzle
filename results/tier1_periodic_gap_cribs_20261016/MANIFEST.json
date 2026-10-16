@@ -1,0 +1,55 @@
+{
+  "dependencies": "Python3 standard library",
+  "files": {
+    "ACTUAL_STARTED.json": {
+      "bytes": 1007,
+      "sha256": "13b65a78d7c6ebc78f1dac0221bea2ffb862dc7030f1840a3455ed3b9b35eb49"
+    },
+    "CONTROL.json": {
+      "bytes": 2281,
+      "sha256": "46ab28e88a14b7335ba7a86b5c116e9ad7c2106d94304e14c552ef5b9c76e093"
+    },
+    "RESULT.json": {
+      "bytes": 3356,
+      "sha256": "c86801f767f544f54ebff2b908c82155cd79749ec1433d16779113da52cd55f9"
+    },
+    "generated/EXECUTED_SOURCE.py": {
+      "bytes": 18090,
+      "sha256": "a02920e98dac4cd3a2b2b6a4970c5e6a894b24da327b6f79e0f2dd5c151c5338"
+    },
+    "generated/PUBLIC_CONTROLS.json.gz": {
+      "bytes": 3223,
+      "sha256": "19230b781228ed999f4785221310665b478f9390d54dbf7b3592b80a2da88dd3"
+    },
+    "generated/TRIALS.json.gz": {
+      "bytes": 42003,
+      "sha256": "3ed3a3d537bb226fa9a3ff0bec329bf8850a7c4ad4038aa389908084050e073d"
+    }
+  },
+  "input_pins": {
+    "data/derived/messages.json": [
+      834847,
+      "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    ],
+    "results/grimm_small_cribs_20261012/ALPHABETS.json": [
+      3855,
+      "a4bca7ad34bee22f81b2f5905991ec0d6e59bcafb54708e40cb179128c009d08"
+    ],
+    "results/grimm_small_cribs_20261012/COMPACT_PREFIXES.json": [
+      400837,
+      "192a86dad5674fcc074bca9f7bce9efc54ba4d314c61b5027c3c80f07fd368c3"
+    ]
+  },
+  "random_seeds": [],
+  "receipt_time_elapsed_not_deterministic": true,
+  "regeneration": [
+    "python scripts/tier1_periodic_gap_cribs.py controls --out results/tier1_periodic_gap_cribs_20261016/generated/reproduction",
+    "python scripts/tier1_periodic_gap_cribs.py actual --out results/tier1_periodic_gap_cribs_20261016/generated/reproduction",
+    "python scripts/tier1_periodic_gap_cribs.py manifest --out results/tier1_periodic_gap_cribs_20261016/generated/reproduction"
+  ],
+  "source": {
+    "bytes": 18090,
+    "path": "scripts\\tier1_periodic_gap_cribs.py",
+    "sha256": "a02920e98dac4cd3a2b2b6a4970c5e6a894b24da327b6f79e0f2dd5c151c5338"
+  }
+}

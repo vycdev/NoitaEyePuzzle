@@ -350,3 +350,7 @@ results/tier1_block_discard_20261016/*.json -text
 # Preserve104's literal sparse-codebook decoder and compact receipts.
 scripts/tier1_sparse_faro_literal.py -text
 results/tier1_sparse_faro_literal_20261016/*.json -text
+
+# Preserve106's executed deterministic crib attack and compact receipts.
+scripts/tier1_periodic_gap_cribs.py -text
+results/tier1_periodic_gap_cribs_20261016/*.json -text
