@@ -1,0 +1,38 @@
+{
+  "time_utc": "2026-10-16T17:11:23.203347+00:00",
+  "source": {
+    "bytes": 14389,
+    "sha256": "8e22cf6d5bce4131a0e445100c541238c15c8bbb76befa488a315b6eaf5591fd"
+  },
+  "files": [
+    {
+      "path": "results/tier1_header_iv_ksa_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 14389,
+      "sha256": "8e22cf6d5bce4131a0e445100c541238c15c8bbb76befa488a315b6eaf5591fd"
+    },
+    {
+      "path": "results/tier1_header_iv_ksa_20261016/generated/PUBLIC_CONTROLS.json.gz",
+      "bytes": 5744,
+      "sha256": "469178d9dae4f939e8e7238e99f3c62f205f1331cff1fe7684a9647603cdedfa"
+    },
+    {
+      "path": "results/tier1_header_iv_ksa_20261016/generated/ACTUAL_READINGS.json.gz",
+      "bytes": 872,
+      "sha256": "b660e2ae9dce95eb3f0d3c38f7dff1ddbff314e1249a6a3e26bfb4f48b7ee2e5"
+    }
+  ],
+  "dependencies": "Python3 standard library",
+  "seeds": [
+    99300,
+    99301,
+    99302,
+    99303
+  ],
+  "reproduction": [
+    "Use a fresh output directory by changing OUT; preserve the historical receipts.",
+    "python scripts/tier1_header_iv_ksa.py geometry",
+    "python scripts/tier1_header_iv_ksa.py controls",
+    "python scripts/tier1_header_iv_ksa.py actual",
+    "python scripts/tier1_header_iv_ksa.py manifest"
+  ]
+}

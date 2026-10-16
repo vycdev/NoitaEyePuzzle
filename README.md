@@ -11,14 +11,17 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed51 actual batches:50 complete and one capped
+The renewed window has completed52 actual batches:51 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
-The latest [packet-space test97](notes/PACKET_SPACE_MASK_20261016.md) rejects
+The latest [header-as-IV test99](notes/HEADER_IV_KSA_20261016.md) rejects all210
+fixed KSA/faro body decoders by E1's second body symbol. The
+[packet-space test97](notes/PACKET_SPACE_MASK_20261016.md) rejects
 both whole-Kalevala formats for ANY starting deck under its SPACE82 rule.
 The [three-crib compact-ring method96](notes/COMPACT_RING_THREE_CRIBS_20261016.md)
-works on controls, but its fixed source/RIGHT hypothesis also fails. Other
+works on its synthetic controls, whose imposed common15 prefix differs from
+the actual allnine common2; its E1-only source rejection is unaffected. Other
 source/key/update hypotheses remain open.
 
 | Route | Current result within the linked assumptions |

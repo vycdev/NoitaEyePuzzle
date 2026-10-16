@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "time_utc": "2026-10-16T17:10:44.007656+00:00",
+  "source": {
+    "bytes": 14389,
+    "sha256": "8e22cf6d5bce4131a0e445100c541238c15c8bbb76befa488a315b6eaf5591fd"
+  },
+  "rfc6229": {
+    "url": "https://www.rfc-editor.org/rfc/rfc6229.txt",
+    "key_hex": "0102030405",
+    "matched_bytes": 32
+  },
+  "rank_update_oracles": 82,
+  "cases": [
+    {
+      "tag": "EN27",
+      "seed": 99300,
+      "true_offset": 1,
+      "body_characters": 892,
+      "oracle_events": 892,
+      "global_valid_pairs": [
+        [
+          "EN27",
+          1
+        ],
+        [
+          "FI30",
+          1
+        ],
+        [
+          "EN31",
+          1
+        ],
+        [
+          "FI34",
+          1
+        ]
+      ],
+      "same_inventory_recovery": "EXACT",
+      "header_body_boundary_repeats": []
+    },
+    {
+      "tag": "FI30",
+      "seed": 99301,
+      "true_offset": 12,
+      "body_characters": 892,
+      "oracle_events": 892,
+      "global_valid_pairs": [
+        [
+          "FI30",
+          12
+        ],
+        [
+          "EN31",
+          11
+        ],
+        [
+          "EN31",
+          12
+        ],
+        [
+          "FI34",
+          8
+        ],
+        [
+          "FI34",
+          9
+        ],
+        [
+          "FI34",
+          10
+        ],
+        [
+          "FI34",
+          11
+        ],
+        [
+          "FI34",
+          12
+        ]
+      ],
+      "same_inventory_recovery": "EXACT",
+      "header_body_boundary_repeats": []
+    },
+    {
+      "tag": "EN31",
+      "seed": 99302,
+      "true_offset": 32,
+      "body_characters": 892,
+      "oracle_events": 892,
+      "global_valid_pairs": [
+        [
+          "EN31",
+          32
+        ],
+        [
+          "FI34",
+          29
+        ],
+        [
+          "FI34",
+          30
+        ],
+        [
+          "FI34",
+          31
+        ],
+        [
+          "FI34",
+          32
+        ]
+      ],
+      "same_inventory_recovery": "EXACT",
+      "header_body_boundary_repeats": []
+    },
+    {
+      "tag": "FI34",
+      "seed": 99303,
+      "true_offset": 47,
+      "body_characters": 892,
+      "oracle_events": 892,
+      "global_valid_pairs": [
+        [
+          "FI34",
+          47
+        ]
+      ],
+      "same_inventory_recovery": "EXACT",
+      "header_body_boundary_repeats": []
+    }
+  ],
+  "blind_fitted_key_gate_credit": 0,
+  "interpretation": "Public known-rule controls; actual header equality geometry, alphabet-coverage suffixes"
+}

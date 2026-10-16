@@ -3,6 +3,15 @@
 Status: completed Tier1 NOTHING for the fixed source/RIGHT model at16:44UTC.
 Control gate PASS4/4; actual-source release below preceded both payload reads.
 No Eye SIGNAL; all known partial/frozen historical results remain unchanged.
+
+Interpretation correction17:11UTC, October16: the controls below imposed an
+allnine common15-symbol prefix.99's explicit geometry check establishes that
+the actual allnine prefix is only TWO symbols;15 positions are headers, not
+an allnine identical header. Thus the control utility is established on its
+stated synthetic paths, not on matched actual header geometry. The actual96
+negative is unchanged: every source window contradicts E1 alone before any
+cross-message join or continuation. Executed sources/receipts remain intact.
+
 Root alone owns this note, scripts/tier1_compact_three_cribs.py and
 results/tier1_compact_three_cribs_20261016/. Read-only helper owns NONE.
 Local stop17:35UTC, hard October17 05:46:59UTC unchanged. Controls first;
