@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-10-16T14:15:55.980749+00:00",
+  "source_SHA256": "482d54140230d30c83304f04eb9b3dc661696a34261c72de17c8fc4fd95d1906",
+  "filter_SHA256": "be60f75c2c96115ce96129c4473e22f1a6507753af8bad59767a252156181e7e",
+  "controls": [
+    {
+      "seed": 81300,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "source": "T001",
+      "observed_dimension": 1,
+      "novel_correct": 141,
+      "longest_correct_span": 7,
+      "usefulness_pass": false
+    },
+    {
+      "seed": 81301,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+      "source": "T002",
+      "observed_dimension": 1,
+      "novel_correct": 176,
+      "longest_correct_span": 15,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 81302,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+      "source": "T003",
+      "observed_dimension": 1,
+      "novel_correct": 168,
+      "longest_correct_span": 15,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 81303,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ .,!?",
+      "source": "T004",
+      "observed_dimension": 1,
+      "novel_correct": 196,
+      "longest_correct_span": 21,
+      "usefulness_pass": true
+    }
+  ],
+  "usefulness_passes": 3,
+  "required": 3,
+  "known_key_state_events": 1766,
+  "genuine_nonzero_controls_retained": 4,
+  "random_window_oracle_matches": 256,
+  "contradictory_constant_rejected": true,
+  "compiler": "clang version 21.1.8\nTarget: x86_64-pc-windows-msvc\nThread model: posix\nInstalledDir: C:\\Program Files\\LLVM\\bin\n",
+  "compile_command": [
+    "C:\\Program Files\\LLVM\\bin\\clang++.EXE",
+    "-O3",
+    "-std=c++17",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\kalevala_additive_filter.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\tier1_full_kalevala_additive_20261016\\generated\\filter.exe"
+  ],
+  "inputs": [
+    {
+      "path": "scripts/tier1_unshuffled_deck_cribs.py",
+      "bytes": 47756,
+      "SHA256": "2aef22c4657f9e29c2a7dd59fb4d390c817d52751e9d0d92c39480b11f02ae54"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "Eye_payload_accesses": 0,
+  "blind_full_recovery_credit": 0
+}

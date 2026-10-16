@@ -269,3 +269,8 @@ results/tier1_global_format_fixedhold3_20261016/*.json -text
 # Preserve80's executed source and compact receipts byte for byte.
 scripts/tier1_small_keyed_wheel.py -text
 results/tier1_small_keyed_wheel_20261016/*.json -text
+
+# Preserve81's executed filter/wrapper and receipts byte for byte.
+scripts/kalevala_additive_filter.cpp -text
+scripts/tier1_full_kalevala_additive.py -text
+results/tier1_full_kalevala_additive_20261016/*.json -text

@@ -11,13 +11,14 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed44 actual batches:43 complete and one capped
+The renewed window has completed45 actual batches:44 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
 
 | Route | Current result within the linked assumptions |
 | --- | --- |
+| [Full Kalevala additive wheel81](notes/FULL_KALEVALA_ADDITIVE_PREFLIGHT_20261016.md) | All1,007,864 fixed PG7000 L/S98 windows force a forbidden zero letter cut for ANY initial book;0 survivors/text. Other source/key uses/actions/framing remain open. |
 | [Shared-key small wheel80](notes/PERIODIC_SMALL_WHEEL_PREFLIGHT_20261016.md) | Eight fixed lore output orders need69--72 consecutive plaintext values in body columns, above34, for ANY shared additive clock key. Other output orders/sparse codes/per-message schedules remain open;0 literal-mask trials/text. |
 | [Known lore decks/fixed3 GAK79](notes/GLOBAL_FORMAT_FIXEDHOLD3_PREFLIGHT_20261016.md) | Eight literal decks need52--63 E1 actions, above the<=30 global L/S inventory limit (even34). Any injective letter table fails for those exact deck/Q/reset choices;0 source trials/text. |
 | [Fixed affine shuffles59/60](notes/ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md) | All82 multiplier classes x24 exact tablet openings fail for any initial card order/arbitrary stationary nonzero letter cuts.1944 new proofs/24 inherited cases; other sources/nonaffine actions remain open. |
