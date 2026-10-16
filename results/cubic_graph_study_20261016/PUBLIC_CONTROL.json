@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-10-16T14:55:30.055647+00:00",
+  "worker_controls": [
+    {
+      "status": "PASS",
+      "known_decoder_events": 4000,
+      "sign_checked": true,
+      "edge_and_singleton_conflicts": true,
+      "missing_edges_allowed": true,
+      "zero_node_cap": true,
+      "unseen_labels_not_filled": true,
+      "fresh_recovery_credit": 0
+    },
+    {
+      "status": "PASS",
+      "graph_only_leaf_no_crib": true,
+      "full_host_edges": 2324,
+      "sign_checked": true,
+      "nodecap_checked": true,
+      "unseen_training_checked": true,
+      "fresh_recovery_credit": 0
+    }
+  ],
+  "partial_controls": {
+    "status": "PASS",
+    "partial_unknown_events_retained": true,
+    "primer_unknown_retained": true,
+    "known_state_resynchronization": true
+  },
+  "compile_command": [
+    "C:\\Program Files\\LLVM\\bin\\clang++.EXE",
+    "-O3",
+    "-std=c++17",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\cubic_graph_predict.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\cubic_graph_study_20261016\\generated\\worker.exe"
+  ],
+  "compiler": "clang version 21.1.8\nTarget: x86_64-pc-windows-msvc\nThread model: posix\nInstalledDir: C:\\Program Files\\LLVM\\bin\n",
+  "base84_SHA256": "31b290f387baaadc4818bddd96259a5982db0d325863852241239963e0d714f3",
+  "fresh_recovery_credit": 0,
+  "Eye_payload_accesses": 0
+}
