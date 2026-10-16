@@ -1,0 +1,118 @@
+{
+  "status": "FAIL_USEFULNESS_DO_NOT_RUN_EYE",
+  "timestamp": "2026-10-16T12:01:15.676799+00:00",
+  "inputs": [
+    {
+      "path": "scripts/tier1_insertion_crib_projection.py",
+      "bytes": 22575,
+      "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+    },
+    {
+      "path": "scripts/tier1_insertion_owner_cribs.py",
+      "bytes": 15018,
+      "SHA256": "126ad77123dc328d4810ee71462ba149f630f44c5c8e706690143e6d4c6dbe0a"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "correctness_passes": 4,
+  "usefulness_passes": 0,
+  "controls": [
+    {
+      "seed": 67300,
+      "inventory": "EN27",
+      "source": "T001",
+      "a": 3,
+      "b": 82,
+      "k": 0,
+      "eligible_representatives": 21168,
+      "logical_keys": 42336,
+      "correctness": "PASS",
+      "matrix": {
+        "variables": 83,
+        "rank": 55,
+        "free_sign_dimension": 27,
+        "status": "RELAXATION_FEASIBILITY_UNPROVED"
+      },
+      "known_initial_slots": 55,
+      "uncribbed_projected_characters": 31,
+      "longest_uncribbed_span": 3,
+      "usefulness_pass": false,
+      "full_or_blind_fitted_gate_credit": 0
+    },
+    {
+      "seed": 67301,
+      "inventory": "FI30",
+      "source": "T002",
+      "a": 39,
+      "b": 49,
+      "k": 20,
+      "eligible_representatives": 24645,
+      "logical_keys": 49290,
+      "correctness": "PASS",
+      "matrix": {
+        "variables": 83,
+        "rank": 51,
+        "free_sign_dimension": 31,
+        "status": "RELAXATION_FEASIBILITY_UNPROVED"
+      },
+      "known_initial_slots": 51,
+      "uncribbed_projected_characters": 19,
+      "longest_uncribbed_span": 2,
+      "usefulness_pass": false,
+      "full_or_blind_fitted_gate_credit": 0
+    },
+    {
+      "seed": 67302,
+      "inventory": "EN31",
+      "source": "T003",
+      "a": 32,
+      "b": 69,
+      "k": 62,
+      "eligible_representatives": 25792,
+      "logical_keys": 51584,
+      "correctness": "PASS",
+      "matrix": {
+        "variables": 83,
+        "rank": 55,
+        "free_sign_dimension": 27,
+        "status": "RELAXATION_FEASIBILITY_UNPROVED"
+      },
+      "known_initial_slots": 55,
+      "uncribbed_projected_characters": 23,
+      "longest_uncribbed_span": 1,
+      "usefulness_pass": false,
+      "full_or_blind_fitted_gate_credit": 0
+    },
+    {
+      "seed": 67303,
+      "inventory": "FI34",
+      "source": "T004",
+      "a": 2,
+      "b": 57,
+      "k": 82,
+      "eligible_representatives": 29155,
+      "logical_keys": 58310,
+      "correctness": "PASS",
+      "matrix": {
+        "variables": 83,
+        "rank": 60,
+        "free_sign_dimension": 22,
+        "status": "RELAXATION_FEASIBILITY_UNPROVED"
+      },
+      "known_initial_slots": 60,
+      "uncribbed_projected_characters": 26,
+      "longest_uncribbed_span": 5,
+      "usefulness_pass": false,
+      "full_or_blind_fitted_gate_credit": 0
+    }
+  ],
+  "literal_owner_checks": 4072,
+  "literal_repeated_rank_checks": 1926,
+  "literal_token_binding_checks": 4108,
+  "depth_count_checks": 36,
+  "full_or_blind_fitted_gate_credit": 0
+}

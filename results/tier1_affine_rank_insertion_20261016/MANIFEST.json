@@ -1,0 +1,68 @@
+{
+  "status": "PREPARATION_STOPPED_NO_EYE_INPUT",
+  "dependency": "Python3.12 standard library",
+  "inputs": [
+    {
+      "path": "scripts/tier1_insertion_crib_projection.py",
+      "bytes": 22575,
+      "SHA256": "860942dc27594210cdc06cd8a96634b7d5aae0ce8871ebe63dc3f87ab88d4208"
+    },
+    {
+      "path": "scripts/tier1_insertion_owner_cribs.py",
+      "bytes": 15018,
+      "SHA256": "126ad77123dc328d4810ee71462ba149f630f44c5c8e706690143e6d4c6dbe0a"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "preflight": "notes/AFFINE_RANK_INSERTION_PREFLIGHT_20261016.md",
+  "files": [
+    {
+      "path": "scripts/tier1_affine_rank_insertion.py",
+      "bytes": 16467,
+      "SHA256": "b1407cd09cf52d408dc115b63cb9e6bd4a477172b2286e2b08d6bfb9849aa0fa"
+    },
+    {
+      "path": "results/tier1_affine_rank_insertion_20261016/CONTROL.json",
+      "bytes": 3219,
+      "SHA256": "d520a41fc31c572f7cd00275994710816905afdb5f688c50583735bba4299aff"
+    },
+    {
+      "path": "results/tier1_affine_rank_insertion_20261016/PREPARE.json",
+      "bytes": 589,
+      "SHA256": "dd18cfdb7f8488fb5ab3a4cbe0a59b03005e3db2591d8ea570a189f802ee6620"
+    },
+    {
+      "path": "results/tier1_affine_rank_insertion_20261016/DECISION.json",
+      "bytes": 477,
+      "SHA256": "04a54222b52917a6ac336e5704a85772665b95ccdd8e050ecdbb5ebadccf55af"
+    },
+    {
+      "path": "results/tier1_affine_rank_insertion_20261016/INTERPRETATION.md",
+      "bytes": 3348,
+      "SHA256": "6e9578c2dfa0b9d7434f5b57965f2991e2cc14884f8e28e3cd871005a01cc8fd"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_affine_rank_insertion_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 16467,
+      "SHA256": "b1407cd09cf52d408dc115b63cb9e6bd4a477172b2286e2b08d6bfb9849aa0fa"
+    },
+    {
+      "path": "results/tier1_affine_rank_insertion_20261016/generated/PUBLIC_CONTROLS.json.gz",
+      "bytes": 13920,
+      "SHA256": "8598fefb215b5aa32fded4361a6d805b130ccd79816a61f74aca0c3b28ba3151"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "original_command": "python scripts/tier1_affine_rank_insertion.py prepare",
+  "fresh_target_reproduction": "See INTERPRETATION.md: unchanged driver, new OUT and operational DEADLINE; prepare only, no actual after failed gate.",
+  "root_checks": "Source/snapshot pins match; only three allowed inputs, exact failed gate/counts, no actual files.",
+  "new_Eye_payload_accesses": 0,
+  "actual_tuple_or_source_trials": 0,
+  "full_or_blind_fitted_gate_credit": 0
+}
