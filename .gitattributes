@@ -317,3 +317,12 @@ results/tier1_variable_riffle_20261016/*.json -text
 # Preserve95's executed compact-ring literal decoder and receipts.
 scripts/tier1_compact_ring_chaocipher.py -text
 results/tier1_compact_ring_chaocipher_20261016/*.json -text
+
+# Preserve96's executed control-only crib propagation and receipts.
+scripts/tier1_compact_three_cribs.py -text
+results/tier1_compact_three_cribs_20261016/*.json -text
+
+# Preserve96's source-worker/driver bytes and compact receipts.
+scripts/compact_three_source.cpp -text
+scripts/tier1_compact_source.py -text
+results/tier1_compact_source_20261016/*.json -text

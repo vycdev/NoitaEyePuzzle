@@ -1,0 +1,118 @@
+{
+  "status": "PASS_USEFULNESS",
+  "utc": "2026-10-16T16:37:45.072821+00:00",
+  "source": {
+    "path": "scripts/tier1_compact_three_cribs.py",
+    "bytes": 11683,
+    "sha256": "a0ff65bc680189f822db5bc9f0aba87c36a83120c0c01c53fd7a05e4dea96b2e"
+  },
+  "guarded_prior_definitions": {
+    "source": {
+      "path": "scripts/tier1_compact_ring_chaocipher.py",
+      "bytes": 12506,
+      "sha256": "2a489be68a5492c7c3f88b851735ce45faebd10a73ad56b7ad52f9d728983dcc"
+    },
+    "definitions": [
+      "books",
+      "canonical",
+      "decode",
+      "encode",
+      "oracle_update",
+      "rotate",
+      "update"
+    ],
+    "whole_module_imported": false,
+    "workflow_executed": false
+  },
+  "rows": [
+    {
+      "seed": 96300,
+      "language": "EN",
+      "format": "S",
+      "raw_bound_slots": 80,
+      "forced_last": null,
+      "bound_slots": 80,
+      "forced_complete_key": false,
+      "correct_novel_characters": 76,
+      "longest_novel_span": 35,
+      "usefulness": true,
+      "given_key_state_events": 1027,
+      "crib_binding_events": 317
+    },
+    {
+      "seed": 96301,
+      "language": "FI",
+      "format": "S",
+      "raw_bound_slots": 80,
+      "forced_last": null,
+      "bound_slots": 80,
+      "forced_complete_key": false,
+      "correct_novel_characters": 185,
+      "longest_novel_span": 92,
+      "usefulness": true,
+      "given_key_state_events": 1027,
+      "crib_binding_events": 317
+    },
+    {
+      "seed": 96302,
+      "language": "EN",
+      "format": "L",
+      "raw_bound_slots": 80,
+      "forced_last": null,
+      "bound_slots": 80,
+      "forced_complete_key": false,
+      "correct_novel_characters": 121,
+      "longest_novel_span": 86,
+      "usefulness": true,
+      "given_key_state_events": 1027,
+      "crib_binding_events": 317
+    },
+    {
+      "seed": 96303,
+      "language": "FI",
+      "format": "L",
+      "raw_bound_slots": 79,
+      "forced_last": null,
+      "bound_slots": 79,
+      "forced_complete_key": false,
+      "correct_novel_characters": 92,
+      "longest_novel_span": 33,
+      "usefulness": true,
+      "given_key_state_events": 1027,
+      "crib_binding_events": 317
+    }
+  ],
+  "usefulness_passes": 4,
+  "required_passes": 3,
+  "given_key_state_events": 4108,
+  "crib_binding_events": 1268,
+  "conflict_toys": [
+    {
+      "kind": "TOKEN_TWO_CARDS",
+      "token": 21,
+      "card": 59,
+      "earlier": [
+        "east1",
+        0
+      ],
+      "here": [
+        "west1",
+        0
+      ]
+    },
+    {
+      "kind": "CARD_TWO_TOKENS",
+      "token": 36,
+      "card": 58,
+      "earlier_token": 21,
+      "here": [
+        "east1",
+        1
+      ]
+    }
+  ],
+  "forced_last_tests": 2,
+  "actual_inputs_opened": 0,
+  "blind_key_gate_credit": 0,
+  "interpretation": "Public deterministic propagation only; no Eye signal or actual-source release."
+}

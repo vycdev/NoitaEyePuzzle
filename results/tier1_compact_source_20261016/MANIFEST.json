@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "path": "scripts/tier1_compact_source.py",
+      "bytes": 11187,
+      "sha256": "4037ce30b2526d67b7b6a28fd00e0e1cbd094bf81833fac312ec9bfe3e752606"
+    },
+    {
+      "path": "scripts/compact_three_source.cpp",
+      "bytes": 10370,
+      "sha256": "4e49cb13b1dfe21bb43b04c50eb95401bcdcf5be707dcc3a3d09435c6155d9f3"
+    },
+    {
+      "path": "results/tier1_compact_three_cribs_20261016/generated/compact_three_source.exe",
+      "bytes": 338432,
+      "sha256": "4224b79a9a2c5d803d6e7a33b7a1ef7913b504d57eb7396b9079729c3f53edc9"
+    },
+    {
+      "path": "results/tier1_compact_three_cribs_20261016/CONTROL.json",
+      "bytes": 2837,
+      "sha256": "5f633723572d91eb9f72cff670c3ef95b608e6f594c81b3293c09546f6f29727"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/PORT_CONTROL_CHECK.json",
+      "bytes": 1169,
+      "sha256": "569df760c954be1addf20a591573d1abec66e73675ac7225f2ac520dc3162ee7"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/PREPARE.json",
+      "bytes": 1777,
+      "sha256": "4d25a4f3c79987b7b073e84163cf4ed6d8776579418a12752f71b15ce6792466"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/ACTUAL_PACKET.bin",
+      "bytes": 1009172,
+      "sha256": "86ed23c6b50e6e9d043cc5a6e9eb061868666052e2f471cae8695373deb58201"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/EXECUTED_DRIVER.py",
+      "bytes": 11187,
+      "sha256": "4037ce30b2526d67b7b6a28fd00e0e1cbd094bf81833fac312ec9bfe3e752606"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/EXECUTED_WORKER.cpp",
+      "bytes": 10370,
+      "sha256": "4e49cb13b1dfe21bb43b04c50eb95401bcdcf5be707dcc3a3d09435c6155d9f3"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/L_E1_CONFLICTS.bin",
+      "bytes": 4681590,
+      "sha256": "de06a183f3f7f4ee87470b3673b8d98290591828bacee9505075157f05647e88"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/PORT_CONTROL_RAW.json",
+      "bytes": 8298,
+      "sha256": "816404ad364896198c26698513494f3df3d0b226f713720c6875de7a688b589d"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/PORT_PACKET.bin",
+      "bytes": 5716,
+      "sha256": "34aceea906306f18cbe2f084a015d6d2da413ea662847f8832389a3ed2aac936"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/READINGS.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/READINGS_RENDERED.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/S_E1_CONFLICTS.bin",
+      "bytes": 5397050,
+      "sha256": "ff1e1d157e34fc412622dd6489890592d70b3a19c5d2138e9df11f5eb52bad3e"
+    },
+    {
+      "path": "results/tier1_compact_source_20261016/generated/SCAN.json",
+      "bytes": 939,
+      "sha256": "4a32ff3b6a0ee4693e699bc3de65ef58b5194b622c4a490fe8c7e5bd77595441"
+    }
+  ],
+  "commands": [
+    "clang++ -O3 -std=c++17 scripts/compact_three_source.cpp -o results/tier1_compact_three_cribs_20261016/generated/compact_three_source.exe",
+    "python scripts/tier1_compact_source.py port",
+    "python scripts/tier1_compact_source.py actual",
+    "python scripts/tier1_compact_source.py finish"
+  ],
+  "dependencies": "Python3.12 standard library, Clang21.1.8 x86_64-pc-windows-msvc; pinned public source and control packets",
+  "regeneration": "fresh checkout/result destination; preserve originals; source packet L/S code-byte hashes in PREPARE"
+}
