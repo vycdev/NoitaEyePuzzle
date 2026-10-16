@@ -366,3 +366,8 @@ results/tier1_fixed_space_register_20261016/*.json -text
 # Preserve111's bounded source lookup and compact metadata receipts.
 scripts/locate_historical_localization.py -text
 results/historical_localization_lookup_20261016/*.json -text
+
+# Preserve115's executed feedback cipher and compact receipts.
+scripts/tier1_spritz_feedback.py -text
+results/tier1_spritz_feedback_20261016/*.json -text
+results/retained_lc4_reading_20261016/*.json -text

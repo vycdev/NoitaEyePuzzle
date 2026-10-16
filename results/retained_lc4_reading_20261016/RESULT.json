@@ -1,0 +1,41 @@
+{
+  "status": "UNCLEAR: computed but unselected texts are not retained in the two pinned transcript artifacts",
+  "date": "2026-10-16",
+  "directories": [
+    {
+      "name": "tier1_lc4_key_coverage_20261011",
+      "transcript": "results/tier1_lc4_key_coverage_20261011/generated/TRANSCRIPTS.json",
+      "bytes": 879024,
+      "sha256": "25e6672ed61b0a40f10a52953bd678ed50af3acf094efedd1a295f000d05e5a5",
+      "retained_selected_keys": 27,
+      "retained_already_read_strings": 243,
+      "recorded_unselected_computed_keys": 460,
+      "retained_unselected_readouts": 0
+    },
+    {
+      "name": "tier1_lc4_kalevala_keys_20261011",
+      "transcript": "results/tier1_lc4_kalevala_keys_20261011/generated/TRANSCRIPTS.json",
+      "bytes": 553725,
+      "sha256": "a90fa0bdb3a41cca3274481446dd450f0619d177449851865a30704368ebcf04",
+      "retained_selected_keys": 17,
+      "retained_already_read_strings": 153,
+      "recorded_unselected_computed_keys": 184,
+      "retained_unselected_readouts": 0
+    }
+  ],
+  "checks": [
+    "Raw sizes/hashes match historical RESULT artifact pins",
+    "Transcript selected_key_ids equal historical RESULT selected_key_ids",
+    "Every retained readout key is one of those prior selected keys",
+    "Zero retained readouts outside old selection"
+  ],
+  "new_plaintext_strings_read": 0,
+  "new_cipher_runs": 0,
+  "regeneration": false,
+  "private_or_truth_access": false,
+  "external_post": false,
+  "missing_MANIFEST_paths": 4,
+  "actual_pins_source": "Each named historical RESULT.json embeds its artifact pins",
+  "limit": "Only exact named transcript artifacts checked; no nearby files searched. Historical644 computed-unread keys remain uninspected, not excluded.",
+  "reproduce": "For each of the two exact transcript JSONs, compare raw SHA256/size to RESULT.artifacts, then compute len(readouts) and {r['key_id'] for r in readouts} minus set(RESULT.selected_key_ids). No cipher import/execution."
+}

@@ -1,0 +1,42 @@
+{
+  "script": {
+    "path": "scripts/tier1_spritz_feedback.py",
+    "bytes": 15846,
+    "sha256": "705d56981809ad0bc4dee9c929e8c70d414c8ff942495c9732322f736ef211d0"
+  },
+  "generated": [
+    {
+      "path": "results/tier1_spritz_feedback_20261016/generated/PUBLIC_CONTROLS.json",
+      "bytes": 59295,
+      "sha256": "7ef6ba2cd5ce9ffd5c562fe9efc5be745a8413bdc969137bc65024aae2c1464e"
+    },
+    {
+      "path": "results/tier1_spritz_feedback_20261016/generated/TRIALS.json",
+      "bytes": 270943,
+      "sha256": "7198c6d04b1b727a2ae0fbfe24f91339458f3319fa7d959f791ba813c5709bdd"
+    },
+    {
+      "path": "results/tier1_spritz_feedback_20261016/generated/READINGS.txt",
+      "bytes": 9838,
+      "sha256": "849a2eefd30d704eff21746856d5920ac49b13dd6439c6a298204672651e48d5"
+    },
+    {
+      "path": "results/tier1_spritz_feedback_20261016/generated/EXECUTED_SOURCE_controls.py",
+      "bytes": 15846,
+      "sha256": "705d56981809ad0bc4dee9c929e8c70d414c8ff942495c9732322f736ef211d0"
+    },
+    {
+      "path": "results/tier1_spritz_feedback_20261016/generated/EXECUTED_SOURCE_actual.py",
+      "bytes": 15846,
+      "sha256": "705d56981809ad0bc4dee9c929e8c70d414c8ff942495c9732322f736ef211d0"
+    }
+  ],
+  "regenerate_in_fresh_output_location": [
+    "python scripts/tier1_spritz_feedback.py controls",
+    "python scripts/tier1_spritz_feedback.py actual"
+  ],
+  "dependencies": "Python standard library only",
+  "random_seeds": null,
+  "primary_source": "https://people.csail.mit.edu/rivest/pubs/RS14.pdf",
+  "source_sections": "Figure2, section3.2, AppendixE; PDF viewed through web, not locally byte-pinned"
+}

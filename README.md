@@ -11,11 +11,15 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed57 actual batches:56 complete and one capped
+The renewed window has completed58 actual batches:57 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
-The latest [fixed SPACE-register check109](notes/FIXED_SPACE_REGISTER_20261016.md)
+The latest [Spritz83 feedback screen115](notes/SPRITZ_FEEDBACK_PREFLIGHT_20261016.md)
+rejects976 complete keyword/first-letter-primer candidates by E1c10,0 body text.
+All176 distinct diagnostic prefixes were read; the six published vector prefixes
+and36 public known-key messages pass. This closes only the declared adaptation.
+The [fixed SPACE-register check109](notes/FIXED_SPACE_REGISTER_20261016.md)
 limits E1 to5 spaces for ANY deck/shuffle in that family; all539705 spaced
 Kalevala windows need at least7. This source hypothesis requires a moving
 SPACE slot. The [swap-or-not style deck test108](notes/SWAP_OR_NOT_LITERAL_20261016.md)
