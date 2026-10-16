@@ -1,5 +1,52 @@
 # Research sources and evidentiary status
 
+## October16: bounded community implementation selection61
+
+Status: completed source suitability/duplicate check;0 new cipher experiments.
+Root owns this section and results/aki_source_suitability_20261016/. Three
+read-only Luna selectors owned no files and read only instructions, IDEAS/map,
+the phase summary and named linked method/lore notes. No concurrent implementation.
+Creative declared constructions do not require a developer hint; missing
+provenance alone was not treated as a prohibition on experimentation.
+
+Aki's [cube cipher](https://git.ignore.pl/noita-eyes/tree/cube/cipher.lua)
+uses24 symbols, merging j/i and v/u. Its
+[rotation implementation](https://git.ignore.pl/noita-eyes/tree/cube/init.lua)
+enumerates the24 orientations, including identity. The published form cannot
+emit83 distinct symbols. Other cube constructions are not excluded; no
+unspecified larger alphabet or geometric adaptation was invented or executed.
+
+The generic [Wadsworth wheel code](https://git.ignore.pl/noita-eyes/tree/wadsworth/init.lua)
+advances a shared offset to the next input symbol, using a whole turn on a
+repeat. A proposed small input ring of N<=34 against an83-position output
+ring has advances1..N. An A-B-A output needs two positive advances summing
+to83, impossible when2N<83. Existing Eye A-B-A observations therefore preclude
+this small-wheel adaptation for every ring order/alignment. This reuses the
+known positive-increment obstruction; it is not another input run or a new
+discovery. The historical82/83 literal-wheel results retain their own scope.
+
+The [25-cell automaton](https://git.ignore.pl/noita-eyes/tree/automaton/init.lua),
+[wrapper](https://git.ignore.pl/noita-eyes/tree/machine.lua) and
+[trigram reader](https://git.ignore.pl/noita-eyes/tree/reading/trigrams.lua)
+give the same five moves and3/19/3 tap cycle already represented by map node
+aki-25cell-machine. Its named whole-Kalevala tests remain closed; arbitrary
+text/changed mechanisms are not thereby excluded. No old run was repeated.
+
+Other selectors: a proposed fixed-slot star-swap can reach at mostN+1<=35
+card identities, below the already recorded56 in E1, so no test. A proposed
+word-seeded permutation per plaintext letter is the existing October11
+"Independent letter-seeded GAK shuffles" trial, not a new candidate. The
+header-keyed Chaocipher remains deferred on research-direction grounds.
+No fresh small-key mechanism was selected by this bounded ideation pass.
+
+Access limits: pinned raw cube fetches/API heads were unavailable. Readable
+Cgit pages supply observed blob identifiers, not newly computed file hashes
+or a verified current GitHub HEAD. The October12 evening-analysis article is
+already in23 and claims no decipherment; it was not counted as new evidence.
+No code execution, package/media download, ciphertext access, developer quote,
+Steam/Discord login, external post or new research-map entry. Source receipt
+retains exact URLs/observed identifiers and scopes; no global freshness claim.
+
 ## October 9: Lymm's formal source already covers two local theory points
 
 The July 31 commit
