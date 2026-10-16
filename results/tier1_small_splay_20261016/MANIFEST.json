@@ -1,0 +1,77 @@
+{
+  "source_and_receipts": [
+    {
+      "path": "scripts/tier1_small_splay_crib.py",
+      "bytes": 14271,
+      "sha256": "066d0e98ff185cf706b9b63808b35e16f711d750c5afb5663c3dbc875e48887f"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/CONTROLS.json",
+      "bytes": 1184,
+      "sha256": "8f9357a2caa486d7b1e925ba4ae285fd52a793766b430bbf0628ba0c000cc8ce"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/PREPARE.json",
+      "bytes": 547,
+      "sha256": "854d84624fcc8db4bcb84dd84cbb3059475d0561ee22cba204c34ca0b913c7f1"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/INPUTS.json",
+      "bytes": 1068,
+      "sha256": "f489f8fbe689aa4d52ab181db2abec2c5750373c6c37625c79fde5888984d99f"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/KEY_TRIAL_ROWS.jsonl",
+      "bytes": 80479,
+      "sha256": "4735aff0269c7d42693b7614ece8cd4a59b091c3b167b9ccadc7e6f81c33b1f3"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/RESULT.json",
+      "bytes": 998,
+      "sha256": "54d4cd4d9a73ca247a6530e606779b7f1369249230e2a82db797c516a721c9d7"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/SOURCE_FITS.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/READING_RESULT.json",
+      "bytes": 1806,
+      "sha256": "c18f01ce024e89aaddf060a376c55c54513c7694dc7214a12db75394d2f031fd"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/READING_INDEX.jsonl",
+      "bytes": 5119,
+      "sha256": "0a1f4472f4cbd201f7f994d01493893e1cf744032e211ed7e721c5a6b05501a8"
+    }
+  ],
+  "ignored_generated": [
+    {
+      "path": "results/tier1_small_splay_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 14271,
+      "sha256": "066d0e98ff185cf706b9b63808b35e16f711d750c5afb5663c3dbc875e48887f"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/generated/OUTPUTS.jsonl",
+      "bytes": 1443208,
+      "sha256": "139f6efbc1629c7d44d8c1a33007c320afd4cce541bcdf2320234651d363d432"
+    },
+    {
+      "path": "results/tier1_small_splay_20261016/generated/READING_PACKET.jsonl",
+      "bytes": 604238,
+      "sha256": "e82584dc3c9d47964556a18e51d1c8d31a56225c001a6baf299ac5a49fb47d0d"
+    }
+  ],
+  "relocation": {
+    "produced_path": "results/tier1_small_splay_20261016/READING_PACKET.jsonl",
+    "retained_path": "results/tier1_small_splay_20261016/generated/READING_PACKET.jsonl",
+    "reason": "Store604238-byte origin graph in ignored generated; no byte change. Committed72-row index retains all118 diagnostic characters."
+  },
+  "regeneration": [
+    "python scripts/tier1_small_splay_crib.py prepare",
+    "python scripts/tier1_small_splay_crib.py actual",
+    "Move-Item -LiteralPath results/tier1_small_splay_20261016/READING_PACKET.jsonl -Destination results/tier1_small_splay_20261016/generated/READING_PACKET.jsonl"
+  ],
+  "regeneration_limits": "Fresh output required; original driver intentionally enforces source window. New research after window requires user authorization and a separately named driver/output, preserving executed source."
+}
