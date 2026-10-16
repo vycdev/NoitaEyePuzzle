@@ -1,7 +1,7 @@
 This summary covers October 16, 2026, and the research window ends on October 17 at 08:46:59 Bucharest time.
-Today we tried rearranging 83 cards after each letter, checked eight older candidates, and tested a method that gives each letter its own queue of cards.
+Today we tried rearranging 83 cards after each letter, checked eight older candidates, and tested two new ways for letters to select cards.
 No readable Finnish or English appeared, and all eight older candidates failed their remaining mathematical check.
-The queue method cannot make a short repeat that occurs in the messages, and the original game text from 2020 is still missing locally.
+One method cannot make a short repeat found in the messages, and the second becomes a wheel method we have already studied when it obeys the required rules for moving cards.
 Next, we will keep looking for a different way to derive a key from a guessed opening, while the one-file Steam request waits for your decision.
 
 Previous daily summary (October15):
@@ -41,6 +41,7 @@ with 58 complete and one capped (31). The latest completed batch is116;
 112/113/114 are selection or retention checks, and117/118 are access checks,
 not additional actual batches.119 is a synthetic structural preflight that
 reuses a previously established ciphertext witness, with no actual key trials.
+120 is a finite numeric action preflight, also without actual key trials.
 All source restrictions, stopped-model boundaries, partial systems and exact
 negative scopes remain in the rows below and their linked notes.
 
@@ -121,6 +122,7 @@ negative scopes remain in the rows below and their linked notes.
 |117: The executable's exact common_new.csv locator supplies independently dated source text. | Check one public Git HEAD, statically parse the one existing October15 manifest, check only the exact old local CSV path, and prepare one-file retrieval if missing. No authentication or tool execution in the default dry run. | **UNCLEAR / awaiting access decision**: public repository not found; cached673-entry index contains the target,1011269 bytes/SHA1 31a0596ec4eb42c85c00b3f7b505035cea665b50,1 chunk; exact local file absent. Manifest CRC matches but signature unverified. Dry run and static wrapper review pass;0 new downloads/logins/CSV content/cribs/Eye batches/text. [Access plan](HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md), [cached index lookup](../results/historical_runtime_translations_20261016/CACHED_MANIFEST_TARGET.json), [preparation](../results/historical_runtime_translations_20261016/PREPARATION_RECEIPT.json). |
 |118: GitHub's own public code index locates the historical common_new.csv missed by web search. | Exact filename with/without Noita content qualifier, no private-file/history/payload reads unless an exact candidate is found. | **NOTHING for this retrieval route; text remains UNCLEAR**:2 GET queries return0/2 results,0 exact basenames; both inexact matches are in one unrelated repository.0 file contents/downloads/Steam access/cribs/Eye trials/text. Index coverage is incomplete, not global absence;117 approval remains pending. [Method/outcome](HISTORICAL_CSV_CODE_INDEX_20261016.md), [receipt](../results/historical_csv_code_index_20261016/RESULT.json). |
 |119: Separate letter queues exchange cards through one shared held output, supplying a small-alphabet83-card cipher. | Deal82 tail cards round-robin into N letter queues; emit queue front, append previous held card at back. First crib character could determine a word-deck rotation, but check the exact reuse-delay law first. | **NOTHING for this whole balanced-queue mechanism, ANY initial deck and N<=41**: every queue has>=2 cards, so emitted A cannot recur at gap2; the retained W2c21..23=12,21,12 contradicts it.122 action/orbit checks,3746 next-action pairs,450 bound-attaining queue events and472 independent known-text state events pass;4 supplied-key texts recover,0 blind gate credit.0 canonical/source reads/actual keys/text. Stop queue-semantic/depth/shuffle repairs. [Rule/proof/scope](LETTER_QUEUE_PREFLIGHT_20261016.md), [result](../results/tier1_letter_queue_preflight_20261016/RESULT.json). |
+|120: An affine previous-card rank selects from a fixed book with that card deleted, letting cribs determine two small scalar keys. | q=(p+a*x+k)mod82, y=q+1[q>=x]. Before any key/source access, require each fixed-letter x->y to be a permutation, using all6724(a,b) pairs/83states and a literal removed-list oracle. | **NOTHING for a distinct permutation-action mechanism; state-merging variants UNTESTED**:558092 oracle checks pass; exactly82 bijections, all a=1/allb, with y=x+b+1mod83.6642 other pairs collide. Reversible case is the existing conjugate cyclic wheel, with only its prior exact scopes;0 new wheel campaigns/canonical or source reads/key trials/text. No feedback/modulus/book repair. [Preflight/identity/limits](PUNCTURED_AFFINE_RANK_PREFLIGHT_20261016.md), [result](../results/punctured_affine_rank_preflight_20261016/RESULT.json). |
 
 45's public diagnostic strings were all displayed/read as known synthetic
 controls, not Eye plaintext. Its exact-state implementation passes344 finite
