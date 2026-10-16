@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BODY_ALPHABET_FACT",
+  "utc": "2026-10-16T16:20:48.833305+00:00",
+  "input": {
+    "path": "data/derived/messages.json",
+    "bytes": 834847,
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+  },
+  "rule": "union of every messages[name].values[1:]; omit exactly c0",
+  "messages": 9,
+  "events": 1027,
+  "distinct_labels": 83,
+  "range": [
+    0,
+    82
+  ],
+  "minimum_frequency": 2,
+  "actual_cipher_batches": 0,
+  "note": "one canonical read after finite invariant checks; no card/cut/key trajectories",
+  "regenerate": "Read pinned JSON; Counter(x for row in data[\"messages\"].values() for x in row[\"values\"][1:]); check support exactly set(range(83))."
+}

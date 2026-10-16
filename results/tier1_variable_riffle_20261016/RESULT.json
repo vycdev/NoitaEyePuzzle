@@ -1,0 +1,54 @@
+{
+  "status": "PRECLUDED_BEFORE_EYE_ACCESS",
+  "utc": "2026-10-16T16:19:31.209224+00:00",
+  "source": {
+    "path": "scripts/variable_riffle_preflight.py",
+    "bytes": 4220,
+    "sha256": "037bf67208cdc47597bbd92470bd7bb0b1cf2003331280c078106ac9084782ea"
+  },
+  "actions_checked": 82,
+  "permutation_entries_checked": 6806,
+  "palettes_checked": 210,
+  "by_inventory": [
+    {
+      "inventory": "EN27",
+      "N": 27,
+      "offsets": 56,
+      "v1_label_bound": 55,
+      "v_gt1_label_bound": 82,
+      "v_gt1_offsets": 55
+    },
+    {
+      "inventory": "FI30",
+      "N": 30,
+      "offsets": 53,
+      "v1_label_bound": 61,
+      "v_gt1_label_bound": 82,
+      "v_gt1_offsets": 52
+    },
+    {
+      "inventory": "EN31",
+      "N": 31,
+      "offsets": 52,
+      "v1_label_bound": 63,
+      "v_gt1_label_bound": 82,
+      "v_gt1_offsets": 51
+    },
+    {
+      "inventory": "FI34",
+      "N": 34,
+      "offsets": 49,
+      "v1_label_bound": 69,
+      "v_gt1_label_bound": 82,
+      "v_gt1_offsets": 48
+    }
+  ],
+  "common_initial_deck": "ANY permutation; same reset for all messages",
+  "known_corpus_fact": "all83 labels occur in the exposed c1-text corpus; not recomputed here",
+  "assumptions": "r=p+v,1<=v<=83-N; first-pile-first tail riffle; head swap; c0metadata/commonreset",
+  "not_covered": "per-message distinct resets, wrapped1+((p+v)%82), arbitrary cuts, second-pile-first or other updates",
+  "actual_inputs_opened": 0,
+  "actual_cipher_batches": 0,
+  "plaintexts": 0,
+  "SIGNAL": false
+}
