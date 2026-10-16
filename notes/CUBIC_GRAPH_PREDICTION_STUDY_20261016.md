@@ -118,3 +118,31 @@ download/Steam/login/posting/new app task, concurrent implementation or failed
 fitter restart. Commit compact sources/freezes/results, generated bulk ignored
 with manifest/regen. No Tier2 reviewer/map entry unless credible actual SIGNAL.
 After ledger edits build/test map, run staged artifact budget, commit/push.
+
+## Outcome - October16 15:00UTC
+
+New wrapper/protocol/public controls frozen/committed as fe0963b BEFORE fresh
+secret generation. Training-only constructor records are separate edge pairs;
+no full message, crib, withheld topology or invented bridge was sent to worker.
+The fresh gate PASSES3/4 exact COMPLETE keys AND3/4 allnine plaintext sets,
+with412/412 reserved edges predicted in those three cases. H03 remains a
+250000-node capped FAILURE, not repaired. H01/H02/H04 nodes45541/203292/7113,
+seconds15.1604/52.5017/1.73306. Allfour outputs sealed before answer access;
+no source/seed/budget/threshold change.84's original4/4 result is unchanged.
+
+The conditional actual/null release occurred only after this new PASS.
+EYE has695 training and148 reserved distinct edges (843 total), all83 labels
+present in training. The exact training search EXHAUSTS in25333 nodes/5.24328s,
+without either cap and with NO embedding. Hence there is no fixed coordinate
+permutation fitting this declared host even before plaintext meanings, for
+any initial book/primer/action-table choices in the model. No reserved edge
+prediction could be evaluated: there was no map. This is not a cap exclusion
+or a wrong-crib failure; the source pack was never opened.
+
+Allfour nulls also exhaust:13294/11423/79731/86466nodes in3.66322/2.95551/
+22.6507/23.48s. No actual/null maps or source trials/arrays/reading/text/SIGNAL.
+Four nulls are a discrimination check, not statistical evidence for a clue.
+This closes the exact cubic fixed-point-free83-state pointer model with ANY
+output coordinate order under c1reset/headercarry. It does NOT close full
+83-card-order GAK/XGAK, other actions/extra states/shifts with fixed points or
+other framing. Stop this cubic route; no exponent/subset/word/frame extensions.
