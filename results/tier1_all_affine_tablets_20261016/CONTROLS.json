@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "fixtures": [
+    {
+      "seed": 60300,
+      "inventory": "EN27",
+      "a": 2,
+      "order": 82,
+      "observed_dimension": 1,
+      "observed_cards": 56,
+      "novel_correct": 117,
+      "longest_span": 11,
+      "recoveries_after_gap": 42,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 60301,
+      "inventory": "FI30",
+      "a": 3,
+      "order": 41,
+      "observed_dimension": 1,
+      "observed_cards": 53,
+      "novel_correct": 129,
+      "longest_span": 8,
+      "recoveries_after_gap": 56,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 60302,
+      "inventory": "EN31",
+      "a": 41,
+      "order": 41,
+      "observed_dimension": 1,
+      "observed_cards": 57,
+      "novel_correct": 127,
+      "longest_span": 15,
+      "recoveries_after_gap": 41,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 60303,
+      "inventory": "FI34",
+      "a": 82,
+      "order": 2,
+      "observed_dimension": 1,
+      "observed_cards": 56,
+      "novel_correct": 172,
+      "longest_span": 15,
+      "recoveries_after_gap": 54,
+      "usefulness_pass": true
+    }
+  ],
+  "usefulness_passes": 4,
+  "required": 3,
+  "literal_card_state_checks": 1378,
+  "all_offset_alias_checks": 332,
+  "a1_matches_immutable13_coordinates": true,
+  "blind_recovery_gate_credit": 0,
+  "canonical_payload_accesses": 0,
+  "inputs": [
+    {
+      "path": "scripts/tier1_unshuffled_deck_cribs.py",
+      "bytes": 47756,
+      "SHA256": "2aef22c4657f9e29c2a7dd59fb4d390c817d52751e9d0d92c39480b11f02ae54"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ]
+}
