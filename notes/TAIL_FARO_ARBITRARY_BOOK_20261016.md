@@ -19,6 +19,10 @@ cycle retry, new exclusion, control, canonical input, actual batch, key or text.
 An unequal-ring reserved-Chaocipher suggestion was also discarded as a stopped
 parameter variant, without implementation or an experiment.
 
+Later interpretation, October16: root revisited that compact-ring decision
+as a distinct complete literal decoder in95. This93 selected-Q proposal
+remains cancelled. See [95's declared changed assumption](COMPACT_RING_CHAOCIPHER_20261016.md).
+
 Root owned this note; read-only helper owned NONE. Exact context was IDEAS/map,
 SMALL_DECK_PHASE_SUMMARY, GENERAL_ORBITS, CYCLE82, ODD_FARO_PREFLIGHT and
 ALIGNED_HOLD_PLAINTEXT/UNKNOWN_SHUFFLE notes plus tier1_faro_hold_deck.py

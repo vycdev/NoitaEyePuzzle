@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "path": "scripts/tier1_compact_ring_chaocipher.py",
+      "bytes": 12506,
+      "sha256": "2a489be68a5492c7c3f88b851735ce45faebd10a73ad56b7ad52f9d728983dcc"
+    },
+    {
+      "path": "results/tier1_compact_ring_chaocipher_20261016/CONTROL.json",
+      "bytes": 1866,
+      "sha256": "c058b0237814a38f822e97a29ad7375a29279eab5a02a1fa0ac3f210b5f1f71f"
+    },
+    {
+      "path": "results/tier1_compact_ring_chaocipher_20261016/RESULT.json",
+      "bytes": 2153,
+      "sha256": "836efc8a81769dfaf91444bb61cb6eee64aad5a7de18af12a2aa177dc10d9700"
+    },
+    {
+      "path": "results/tier1_compact_ring_chaocipher_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 12506,
+      "sha256": "2a489be68a5492c7c3f88b851735ce45faebd10a73ad56b7ad52f9d728983dcc"
+    },
+    {
+      "path": "results/tier1_compact_ring_chaocipher_20261016/generated/KEYS.json.gz",
+      "bytes": 64114,
+      "sha256": "40866283e64b6e3d2fdb25bee9279b7736e02a3c2fe8f4240c8ba08d0fd7a7eb"
+    },
+    {
+      "path": "results/tier1_compact_ring_chaocipher_20261016/generated/TRIALS.json.gz",
+      "bytes": 7343,
+      "sha256": "58f97c4e5be6d417c996d831f0dd80597c53c4765de45268962e52c06503d430"
+    },
+    {
+      "path": "results/tier1_compact_ring_chaocipher_20261016/generated/READINGS.json.gz",
+      "bytes": 23,
+      "sha256": "858ce9c035384bc4f31d7895b470bc72809b733274d960eabeca130df6c3bb1a"
+    }
+  ],
+  "dependencies": "Python3.12 standard library",
+  "commands": [
+    "python scripts/tier1_compact_ring_chaocipher.py controls",
+    "python scripts/tier1_compact_ring_chaocipher.py actual",
+    "python scripts/tier1_compact_ring_chaocipher.py manifest"
+  ],
+  "rerun_rule": "fresh result directory/checkout only; existing receipts cannot be overwritten"
+}

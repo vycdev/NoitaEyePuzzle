@@ -11,13 +11,14 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed48 actual batches:47 complete and one capped
+The renewed window has completed49 actual batches:48 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
-The latest [two-pile riffle preflight94](notes/VARIABLE_RIFFLE_DECK_20261016.md)
-fails reachability before any keyword trial: its stated small-rank rule cannot
-emit all83 labels, for any common reset book. Other updates remain open.
+The latest [compact-ring trial95](notes/COMPACT_RING_CHAOCIPHER_20261016.md)
+tests an83-card output deck and N+1-card plaintext ring. All976 complete literal
+keys fail E1c3; unknown starting books remain open. [Riffle preflight94](notes/VARIABLE_RIFFLE_DECK_20261016.md)
+separately fails reachability before any keyword trial.
 
 | Route | Current result within the linked assumptions |
 | --- | --- |
