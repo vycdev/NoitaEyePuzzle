@@ -1,0 +1,111 @@
+{
+  "status": "COMPLETED_NOTHING_EXACT_WORD_SOURCE_MENU",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/THREE_CARD_POCKET_PREFLIGHT_20261016.md",
+  "control_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_three_card_pockets.py",
+      "bytes": 11787,
+      "SHA256": "8cc7b22432b29b0e874308e5e4ebd269a0ce086fbe0cc8cc44fcd0363bb88bde"
+    },
+    {
+      "path": "scripts/check_three_card_pocket_receipts.py",
+      "bytes": 3834,
+      "SHA256": "e3e10556b54653c85d997c305ecacf0ccc4422c4c9bc85283dc3bbe3cf5bf5ad"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/CONTROL.json",
+      "bytes": 1700,
+      "SHA256": "3ff5afc9335071d7ccb32d6dd2283f21ec8e103f13f9f0b20c11d223a36cdc78"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/PREPARE.json",
+      "bytes": 746,
+      "SHA256": "34ea6f490f15fc39fbf8c47774f651fa0270292ff6d24c896145b8a3f860ae81"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/TRIALS.json",
+      "bytes": 104319,
+      "SHA256": "2288c1d38578b6f864a690aa204746f1e0ca5524e5c4266f5ce4c133033e933e"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/KEY_DIAGNOSTICS.json",
+      "bytes": 25843,
+      "SHA256": "96aefdce9936fd68c61534198ca92c0a26018e0fd25908e9c995f5621f127d21"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/READING_SPANS.json",
+      "bytes": 134,
+      "SHA256": "d1c94b8be51f80d40daab54dce68424f7e73aeb828e7119705fa24f3e19511ac"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/KEY_PAIRS.json",
+      "bytes": 7303,
+      "SHA256": "4b6ea1c642ecaefd1b25f85d9547332f58c833d0fee4268822cd91da003de572"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/RESULT.json",
+      "bytes": 822,
+      "SHA256": "5e68ee31c4b8c2ad1efa63af0d6241bac14037b0defbc7987faea4de38529812"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/ROOT_CHECK.json",
+      "bytes": 327,
+      "SHA256": "19f6c9bb6409635e8d78d4971c90b9ca84ceda4f0e01790d666a24a69a49a20e"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/READING_RESULT.json",
+      "bytes": 322,
+      "SHA256": "f118cf34efe7035bced33364456f7f940374ef04020b912e19a92762834881b6"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/INTERPRETATION.md",
+      "bytes": 3937,
+      "SHA256": "1924e07f22d8896eae82c08121728f2c61e67143793be042bb765fa52555a2ca"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_three_card_pockets_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 11787,
+      "SHA256": "8cc7b22432b29b0e874308e5e4ebd269a0ce086fbe0cc8cc44fcd0363bb88bde"
+    },
+    {
+      "path": "results/tier1_three_card_pockets_20261016/generated/CONTINUATIONS.json.gz",
+      "bytes": 22,
+      "SHA256": "61663fde99b3394d71653f41c19fe91269442622a4a6695f8352a70fbf5ca4c1"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "original_commands": [
+    "python scripts/tier1_three_card_pockets.py prepare",
+    "python scripts/tier1_three_card_pockets.py actual",
+    "python scripts/check_three_card_pocket_receipts.py"
+  ],
+  "fresh_target_reproduction": "See INTERPRETATION.md: NEW OUT and operational DEADLINE; unchanged sources/seeds/actions/keys/frame.",
+  "actual_source_checks": 576,
+  "distinct_complete_keys": 144,
+  "continuation_arrays": 0,
+  "full_or_blind_fitted_gate_credit": 0,
+  "external_posting": false,
+  "SIGNAL": false
+}
