@@ -164,3 +164,11 @@ results/tier1_greeting_affine_20261016/*.json -text
 # Screen54 executed source and compact records retain raw bytes.
 scripts/tier1_tablet_affine_crib.py -text
 results/tier1_tablet_affine_20261016/*.json -text
+
+# Public Finnish-audio sources and compact receipts retain executed bytes.
+scripts/yle_purho_audio_locator.py -text
+scripts/yle_purho_audio_resume.py -text
+scripts/yle_purho_audio_index.py -text
+results/yle_purho_audio_20261016/*.json -text
+results/yle_purho_audio_20261016_public/*.json -text
+results/yle_purho_audio_20261016_public/RESUME_PROCESS.json whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,0 +1,76 @@
+{
+  "status": "COMPLETE_REMAINDER_LOCATOR",
+  "time": "2026-10-16T09:44:15.044888+00:00",
+  "source": {
+    "path": "scripts/yle_purho_audio_resume.py",
+    "bytes": 5569,
+    "SHA256": "b2d85d8aaafab9f15a2f749806bc788885b0f9f32175e30a797a28c27cae629e"
+  },
+  "model": {
+    "repository": "Systran/faster-whisper-tiny",
+    "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+    "files": [
+      "config.json",
+      "model.bin",
+      "tokenizer.json",
+      "vocabulary.txt"
+    ]
+  },
+  "retained_initial_partial": {
+    "path": "results/yle_purho_audio_20261016_public/generated/TRANSCRIPT.jsonl",
+    "bytes": 24152,
+    "SHA256": "2966f935ec54198c198b1059570269d663596f0891c74b20f85faeae68cb774c"
+  },
+  "resume_offset_seconds": 594.56,
+  "boundary_overlap_seconds": 8,
+  "options": {
+    "language": "fi",
+    "task": "transcribe",
+    "beam_size": 5,
+    "vad_filter": false,
+    "condition_on_previous_text": false
+  },
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads": 4,
+  "packages": [
+    "PyYAML==6.0.3",
+    "anyio==4.15.1",
+    "av==16.1.0",
+    "click==8.5.0",
+    "colorama==0.4.6",
+    "ctranslate2==4.8.3",
+    "faster-whisper==1.2.1",
+    "filelock==4.2.0",
+    "flatbuffers==25.12.19",
+    "fsspec==2026.9.0",
+    "h11==0.16.0",
+    "hf-xet==1.7.0",
+    "httpcore2==2.13.1",
+    "httpx2==2.13.1",
+    "huggingface_hub==2.2.0",
+    "idna==3.20",
+    "numpy==2.5.4",
+    "onnxruntime==1.31.0",
+    "packaging==26.3",
+    "pip==25.0.1",
+    "protobuf==7.36.2",
+    "tokenizers==0.23.3",
+    "tqdm==4.70.1",
+    "truststore==0.10.5",
+    "typing_extensions==4.16.0"
+  ],
+  "audio_duration_seconds": 2128.74449,
+  "initial_segments": 131,
+  "remainder_segments": 328,
+  "last_segment_end_seconds": 2124.7799999999997,
+  "processing_seconds": 85.156,
+  "transcript_remainder": {
+    "path": "results/yle_purho_audio_20261016_public/generated/TRANSCRIPT_REMAINDER.jsonl",
+    "bytes": 64105,
+    "SHA256": "cd40aa96c9196a5411cc5b5a6dac4aa5881d70e1afffac802fdd2a2ea85d8f89"
+  },
+  "canonical_payload_accesses": 0,
+  "audio_verified_quotes": 0,
+  "limits": "Two retained ASR parts with8s overlap, not one uninterrupted pass. No verified wording/voices or absence inference."
+}

@@ -1,6 +1,6 @@
 # Developer statements about the Eyes
 
-Updated 2026-10-12. This is a source register, not a list of cipher instructions.
+Updated 2026-10-16. This is a source register, not a list of cipher instructions.
 Spoken quotations below were checked against public automatic captions and
 their surrounding context; audio was not independently checked. Recording,
 publication and inferred event dates are distinguished. Coverage is incomplete.
@@ -413,3 +413,26 @@ The exact filename is absent from the pinned May/October union inventory;
 [Source/formatting limits and compact receipts](ARCHIVE_GREETING_SOURCE_20261016.md)
 retain a short visually read opening and a public contact-localpart candidate;
 neither is identified as Eye plaintext/key. No contact/email or external post.
+
+
+## October16 public audio locators, speech still unverified
+
+The [official Kupla/Purho episode](https://areena.yle.fi/1-50991482), published
+November2,2021, advertises Petri Purho as guest. Following its public RSS MP3
+resolves the earlier audio-access gap without the failed protected player API.
+The [retained source note](YLE_AUDIO_ACCESS_20261016.md) records local Finnish
+ASR in two preserved parts with8s overlap after an interruption. This provides
+locators, not audio-verified quotations or voice attribution.
+
+At26:42.94--27:48.06 the automatic text appears to discuss a story/ethics/moral
+question, a secret/spoiler and two years. Exact wording and undiscovered versus
+unrevealed meaning require audio verification; the passage does not identify
+the Eyes. It establishes no cipher, intended plaintext, individual Eye author,
+or verified developer surprise about the Eyes. Do not use an uncertain phrase
+as an instruction or key.
+
+The [separate English interview](DEVELOPER_AUDIO_ACCESS_20261016.md) also has
+local ASR locators. Its archive-greeting anecdote led to a visually inspected
+public image reproduction, with original-image/voice limits retained. Neither
+source-access result supplies a preferred developer cipher style. No new
+verified spoken quote or external post was added.

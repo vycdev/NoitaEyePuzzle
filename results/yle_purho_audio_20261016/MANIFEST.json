@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "path": "scripts/yle_purho_audio_locator.py",
+      "bytes": 10014,
+      "SHA256": "aa012c097d56e092852555adc6e9d75e2f549e6b122dcefc2a32c089fcb84d20"
+    },
+    {
+      "path": "scripts/yle_purho_audio_resume.py",
+      "bytes": 5569,
+      "SHA256": "b2d85d8aaafab9f15a2f749806bc788885b0f9f32175e30a797a28c27cae629e"
+    },
+    {
+      "path": "scripts/yle_purho_audio_index.py",
+      "bytes": 5553,
+      "SHA256": "9d8a6bf189009a82da62049dece56c461d0efd5b4d1d93148c28287e1638a991"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/yle_purho_audio_20261016/ACQUISITION_ERROR.json",
+      "bytes": 679,
+      "SHA256": "d31b727fcf28fed4636969b89b98d4a6b535b3ef660a1012463866e1b859e453"
+    },
+    {
+      "path": "results/yle_purho_audio_20261016/ACQUISITION_STARTED.json",
+      "bytes": 219,
+      "SHA256": "cb9b459f72fda60750e12f145f61f4a2356144b2b293873a0c557a4471d71caa"
+    },
+    {
+      "path": "results/yle_purho_audio_20261016/generated/SOURCE_SNAPSHOT.py",
+      "bytes": 10014,
+      "SHA256": "aa012c097d56e092852555adc6e9d75e2f549e6b122dcefc2a32c089fcb84d20"
+    }
+  ],
+  "dependencies_exact": "ASR_RESUME_RECEIPT.json in public output retains Python environment package versions; model/audio hashes in ACQUISITION.json.",
+  "regeneration": "Use a fresh owned output and original locator acquire/transcribe commands within its retained clock cap. Resume script preserves the original interruption pins, and must not be rerun against a complete fresh pass; initial-failure/process/inspection receipts are historical, not automatically reproduced.",
+  "limits": "Bulk stays ignored. Public sources may change. Original source bytes/clock guards retained. Manifest hashing/inspection does not verify speech."
+}

@@ -49,8 +49,9 @@ No preferred developer cipher or individual Eye authorship is verified.
 [Primary statements](notes/DEV_STATEMENTS.md) and the [nineteen-question triage](notes/UNCLEAR_TRIAGE.md)
 record source limits. Exploratory CRC/turtle p=.010 hits remain weak;
 the [CRC review](results/tier2_crc_headers_20261010/DECISION.md) found no selection-adjusted evidence.
-The [public developer interview](notes/DEVELOPER_AUDIO_ACCESS_20261016.md) now has
-local ASR timestamp locators; speech attribution and any Eye connection remain unverified.
+The [English developer interview](notes/DEVELOPER_AUDIO_ACCESS_20261016.md) and
+[Finnish Purho interview](notes/YLE_AUDIO_ACCESS_20261016.md) have local ASR
+locators; speech attribution and any Eye connection remain unverified.
 
 ## Frozen October 9 decisions
 

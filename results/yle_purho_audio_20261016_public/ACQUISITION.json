@@ -1,0 +1,130 @@
+{
+  "status": "ACQUIRED_PUBLIC_SOURCE_AND_MODEL",
+  "completed_utc": "2026-10-16T09:37:06.142268+00:00",
+  "python": "3.12.10",
+  "source": {
+    "path": "scripts/yle_purho_audio_locator.py",
+    "bytes": 10014,
+    "SHA256": "aa012c097d56e092852555adc6e9d75e2f549e6b122dcefc2a32c089fcb84d20"
+  },
+  "episode": {
+    "time": "2026-10-16T09:36:59.914452+00:00",
+    "page": "https://areena.yle.fi/1-50991482",
+    "feed_url": "https://feeds.yle.fi/areena/v1/series/1-50780980.rss",
+    "guid": "1-50991482",
+    "title": "Pelit ovat elokuvia suurempi bisnes, mutta mediaa ei kiinnosta",
+    "pub_date": "Tue, 2 Nov 2021 07:00:00 +0200",
+    "duration": "35:29",
+    "declared_enclosure": {
+      "url": "https://yleawsaudioipv4.akamaized.net/mediaredirect/78-344d0e10cbbf4e7491e1670aad4d3a55.mp3",
+      "type": "audio/mp3",
+      "length": "408768"
+    },
+    "feed_receipt": {
+      "requested_url": "https://feeds.yle.fi/areena/v1/series/1-50780980.rss",
+      "status": 200,
+      "content_type": "application/xml; charset=UTF-8",
+      "advertised_content_length": "85587",
+      "final_host": "feeds.yle.fi",
+      "path": "results/yle_purho_audio_20261016_public/generated/feed.xml",
+      "bytes": 85587,
+      "SHA256": "e3fdb5f572d02eaa2a05e8c7505e91b524f1ce47e80b2f2d3f72455866d6852a"
+    },
+    "api_or_login_accesses": 0
+  },
+  "model": {
+    "repository": "Systran/faster-whisper-tiny",
+    "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+    "files": [
+      "config.json",
+      "model.bin",
+      "tokenizer.json",
+      "vocabulary.txt"
+    ]
+  },
+  "requests": [
+    {
+      "requested_url": "https://areena.yle.fi/1-50991482",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "advertised_content_length": "63378",
+      "final_host": "areena.yle.fi",
+      "path": "results/yle_purho_audio_20261016_public/generated/publisher.html",
+      "bytes": 63378,
+      "SHA256": "32115cb3be8f829060af59dfa275b9123bb81b315a79e8e1fdca558a6bc5ea59"
+    },
+    {
+      "requested_url": "https://feeds.yle.fi/areena/v1/series/1-50780980.rss",
+      "status": 200,
+      "content_type": "application/xml; charset=UTF-8",
+      "advertised_content_length": "85587",
+      "final_host": "feeds.yle.fi",
+      "path": "results/yle_purho_audio_20261016_public/generated/feed.xml",
+      "bytes": 85587,
+      "SHA256": "e3fdb5f572d02eaa2a05e8c7505e91b524f1ce47e80b2f2d3f72455866d6852a"
+    },
+    {
+      "requested_url": "https://yleawsaudioipv4.akamaized.net/mediaredirect/78-344d0e10cbbf4e7491e1670aad4d3a55.mp3",
+      "status": 200,
+      "content_type": "audio/mpeg",
+      "advertised_content_length": "51090538",
+      "final_host": "yleawsaudioipv4.akamaized.net",
+      "path": "results/yle_purho_audio_20261016_public/generated/episode.mp3",
+      "bytes": 51090538,
+      "SHA256": "9c09f8897247508bda36d1f9053d0b841e85b36bcf9b9b641a6212e6c72bab8f"
+    },
+    {
+      "requested_url": "https://huggingface.co/api/models/Systran/faster-whisper-tiny",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "advertised_content_length": "2124",
+      "final_host": "huggingface.co",
+      "path": "results/yle_purho_audio_20261016_public/generated/model_metadata.json",
+      "bytes": 2124,
+      "SHA256": "d4201a1ce789c32354a2d3e5d01ffbd82b2e742783c70dbe11bb2759e925dc7e"
+    },
+    {
+      "requested_url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/config.json",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "advertised_content_length": "2249",
+      "final_host": "huggingface.co",
+      "path": "results/yle_purho_audio_20261016_public/generated/model/config.json",
+      "bytes": 2249,
+      "SHA256": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8"
+    },
+    {
+      "requested_url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/model.bin",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "advertised_content_length": "75538270",
+      "final_host": "us.aws.cdn.hf.co",
+      "path": "results/yle_purho_audio_20261016_public/generated/model/model.bin",
+      "bytes": 75538270,
+      "SHA256": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    {
+      "requested_url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "advertised_content_length": "2203239",
+      "final_host": "huggingface.co",
+      "path": "results/yle_purho_audio_20261016_public/generated/model/tokenizer.json",
+      "bytes": 2203239,
+      "SHA256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+    },
+    {
+      "requested_url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "advertised_content_length": "459861",
+      "final_host": "huggingface.co",
+      "path": "results/yle_purho_audio_20261016_public/generated/model/vocabulary.txt",
+      "bytes": 459861,
+      "SHA256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    }
+  ],
+  "Steam_login_API_key_cookie_accesses": 0,
+  "canonical_payload_accesses": 0,
+  "limits": "Ordinary public page/RSS enclosure and anonymous model files; no speech verified or cipher claim."
+}
