@@ -203,3 +203,8 @@ results/tier1_arbitrary_right_chaocipher_20261016/*.json -text
 # Screen63 raw executed source and compact receipts.
 scripts/tier1_josephus_deck_cribs.py -text
 results/tier1_josephus_deck_20261016/*.json -text
+
+# Screen64 executed source, scatter witness check and compact receipts.
+scripts/tier1_homophonic_right.py -text
+scripts/check_homophonic_right_receipts.py -text
+results/tier1_homophonic_right_20261016/*.json -text

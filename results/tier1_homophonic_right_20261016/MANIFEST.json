@@ -1,0 +1,100 @@
+{
+  "status": "COMPLETED_NO_SIGNAL",
+  "dependency": "Python3.12 stdlibrary",
+  "preflight": "notes/HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md",
+  "inputs": [
+    {
+      "path": "scripts/tier1_small_chaocipher.py",
+      "bytes": 19293,
+      "SHA256": "f8dde816c5b7026fdbe747d0dd6655c85fdd489bec768832f1828fa4276afb63"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "files": [
+    {
+      "path": "scripts/tier1_homophonic_right.py",
+      "bytes": 18114,
+      "SHA256": "d0ce61b5f640476657adbe1d16fd45b09faf4e7adf3031c500829148a229766d"
+    },
+    {
+      "path": "scripts/check_homophonic_right_receipts.py",
+      "bytes": 7106,
+      "SHA256": "7812479136abc2d236a95ef7815bcc128f3b95d7343c5c5e2421f5b4e64fe417"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/CONTROL.json",
+      "bytes": 2710,
+      "SHA256": "5918079d97e25a6c83908bed31621869d2d73615758e509a2327ed659fccea23"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/PREPARE.json",
+      "bytes": 8955,
+      "SHA256": "45e2fc083354ceb8c372d64ae87a120f95f24d16cfd861c0b6bedff79648ba96"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/RESULT.json",
+      "bytes": 1232,
+      "SHA256": "6caa912a47b9082d3736877442be435a283ca6d924753fc1e7ed369d3e43531b"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/GRAPH_STATS.json",
+      "bytes": 1099,
+      "SHA256": "346529d266319672a4f72eb54dfcc35f1dbe45eef6d88fd0e05894586af0f659"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/TRIALS.json",
+      "bytes": 80505,
+      "SHA256": "9d88a38636224a990137f8ad102664b24def2e491f1650db5afe2519a925e34a"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/READING_SPANS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/FACE_BOUNDS.json",
+      "bytes": 2638,
+      "SHA256": "839ade68eea30ef6294401741ef2def84927d7396069737a6465516be9dbb706"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/ROOT_CHECK.json",
+      "bytes": 331,
+      "SHA256": "ea10f9e644135eff3265fe47dad31e87512944ecef22d605dca51424ab269ab9"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/INTERPRETATION.md",
+      "bytes": 5159,
+      "SHA256": "52ccc3f6d01818e6e763ba9e16eecf245960064c24c99b7282bcc2a5a5ebfe00"
+    },
+    {
+      "path": "results/tier1_homophonic_right_20261016/KEY_TRIALS.md",
+      "bytes": 1053,
+      "SHA256": "a4682b4088feb856869f11c4c43f78f982d05be9cf9f6bec6762815ef29b494b"
+    }
+  ],
+  "generated": {
+    "path": "results/tier1_homophonic_right_20261016/generated/GRAPHS_READINGS.json.gz",
+    "bytes": 118693,
+    "SHA256": "2a9ee999a4f3e5eae2e253f6c18808a38faf2f900d13b9edefa33af05b2392a6"
+  },
+  "commands": [
+    "python scripts/tier1_homophonic_right.py prepare",
+    "python scripts/tier1_homophonic_right.py actual",
+    "python scripts/check_homophonic_right_receipts.py"
+  ],
+  "reproduction": "See INTERPRETATION.md for fresh ignored targets and operational deadline override; never overwrite historical records.",
+  "new_actual_batches": 1,
+  "postrun_graph_interpretation_new_trials": 0,
+  "full_or_blind_fitted_key_gate_credit": 0,
+  "reading_required_or_unread": 0
+}

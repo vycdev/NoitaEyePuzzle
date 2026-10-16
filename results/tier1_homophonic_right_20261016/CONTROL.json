@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-10-16T11:25:09.507928+00:00",
+  "inputs": [
+    {
+      "path": "scripts/tier1_small_chaocipher.py",
+      "bytes": 19293,
+      "SHA256": "f8dde816c5b7026fdbe747d0dd6655c85fdd489bec768832f1828fa4276afb63"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "correctness_passes": 4,
+  "usefulness_passes": 4,
+  "events_independently_checked": 4108,
+  "admissible_first_rank_aliases": 321,
+  "controls": [
+    {
+      "seed": 64300,
+      "inventory": "EN27",
+      "word": "KOLMISILMÄ",
+      "source": "T001",
+      "status": "PASS_CORRECTNESS",
+      "assigned_by_crib": 43,
+      "singleton_faces": 43,
+      "unknown_faces": 39,
+      "known_plaintext_characters": 752,
+      "uncribbed_known_characters": 542,
+      "longest_uncribbed_span": 21,
+      "usefulness_pass": true,
+      "admissible_first_rank_checks": 80,
+      "infeasible_first_ranks_skipped": 2,
+      "given_key_full_fitted_gate_credit": 0
+    },
+    {
+      "seed": 64301,
+      "inventory": "FI30",
+      "word": "VÄINÄMÖINEN",
+      "source": "T002",
+      "status": "PASS_CORRECTNESS",
+      "assigned_by_crib": 44,
+      "singleton_faces": 44,
+      "unknown_faces": 38,
+      "known_plaintext_characters": 781,
+      "uncribbed_known_characters": 577,
+      "longest_uncribbed_span": 25,
+      "usefulness_pass": true,
+      "admissible_first_rank_checks": 80,
+      "infeasible_first_ranks_skipped": 2,
+      "given_key_full_fitted_gate_credit": 0
+    },
+    {
+      "seed": 64302,
+      "inventory": "EN31",
+      "word": "LUMIKKI",
+      "source": "T003",
+      "status": "PASS_CORRECTNESS",
+      "assigned_by_crib": 39,
+      "singleton_faces": 39,
+      "unknown_faces": 43,
+      "known_plaintext_characters": 758,
+      "uncribbed_known_characters": 560,
+      "longest_uncribbed_span": 27,
+      "usefulness_pass": true,
+      "admissible_first_rank_checks": 80,
+      "infeasible_first_ranks_skipped": 2,
+      "given_key_full_fitted_gate_credit": 0
+    },
+    {
+      "seed": 64303,
+      "inventory": "FI34",
+      "word": "ILMARINEN",
+      "source": "T004",
+      "status": "PASS_CORRECTNESS",
+      "assigned_by_crib": 34,
+      "singleton_faces": 34,
+      "unknown_faces": 48,
+      "known_plaintext_characters": 758,
+      "uncribbed_known_characters": 561,
+      "longest_uncribbed_span": 24,
+      "usefulness_pass": true,
+      "admissible_first_rank_checks": 81,
+      "infeasible_first_ranks_skipped": 1,
+      "given_key_full_fitted_gate_credit": 0
+    }
+  ],
+  "full_or_blind_fitted_key_gate_credit": 0
+}
