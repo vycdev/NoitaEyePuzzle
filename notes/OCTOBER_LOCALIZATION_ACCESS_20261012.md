@@ -46,3 +46,13 @@ Administrative raw byte pins (receipt preservation, no credential fields shown):
 | --- | ---: | --- |
 | `results/historical_first_release_v1/EXECUTION_REVIEW.json` | 5453 | `2993c40d7cd4c6d80c20b5b7817b21e03dd3bb94ac1bc6186ebeede8e540b9ce` |
 | `results/historical_payload_access_v1/LOCAL_DOWNLOAD_RECEIPT.json` | 1107 | `c6edf27f3ce264e0980c648ae9359472ade4ba40aa953cf07a58a17052bd2d84` |
+
+## October16,2026 bounded continuation111
+
+The [new source lookup](HISTORICAL_LOCALIZATION_LOOKUP_20261016.md) preserves
+the historical locator above. Nolla's October16,2020 hotfix explicitly restored
+common.csv/common_dev.csv; the cached October15 executables name
+`data/translations/common_new.csv`. This gives a different exact locator but
+no CSV bytes. The two inspected public GitHub sources and inaccessible linked
+output repository do not resolve it. The historical English text remains
+UNCLEAR; no Steam download/login, new crib or cipher experiment followed.

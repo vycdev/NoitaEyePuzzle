@@ -13,6 +13,14 @@ at28:41--48 remains uncorroborated: the original developer post/date was not
 located. It adds no verified Eye key or authorship. [Access/locators/limits](FURY_VIDEO_ACCESS_20261016.md).
 The user cannot access the original Discord comments; that gap stays unresolved.
 
+**October16 historical localization lookup111:** Nolla's
+[October16,2020 hotfix](https://nollagames.itch.io/noita/devlog/187588/hotfixes-oct-16-2020)
+says "MODDING: Restored common.csv and common_dev.csv stuff". The displayed
+version41 file is dated20:58UTC. This is primary evidence about localization
+availability near launch, not an Eye cipher comment. The cached October15
+executables separately name data/translations/common_new.csv; historical text
+has not been obtained. [Exact sources, counts and limits](HISTORICAL_LOCALIZATION_LOOKUP_20261016.md).
+
 **October16 visual follow-up90:** the loaded28:42 frame of the supplied video
 shows a community rune-translation collage with an A--Z legend, not a visible
 five-direction Eye known-plaintext example. No original giveaway post/date

@@ -78,6 +78,9 @@ supplies no specified83-symbol decoder. Neither adds an Eye experiment or key.
 The [native RNG port92](notes/NATIVE_RNG_SOURCE_PREFLIGHT_20261016.md) matches
 49 published draws/8 seed states/6 steps. Its Eye key/action mapping remains
 unspecified; no new Eye trial or October2020 engine validation is claimed.
+The [historical localization lookup111](notes/HISTORICAL_LOCALIZATION_LOOKUP_20261016.md)
+finds an October executable reference to common_new.csv and an official CSV
+restoration notice; the historical text remains unlocated, with no new crib.
 
 ## Frozen October 9 decisions
 
