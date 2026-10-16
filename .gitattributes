@@ -335,3 +335,7 @@ results/tier1_packet_space_mask_20261016/*.json -text
 # Preserve99's exact header-IV decoder and compact receipts.
 scripts/tier1_header_iv_ksa.py -text
 results/tier1_header_iv_ksa_20261016/*.json -text
+
+# Preserve100's control-only fixed-prefix action propagation and receipts.
+scripts/tier1_prefix_flip_three_cribs.py -text
+results/tier1_prefix_flip_three_cribs_20261016/*.json -text

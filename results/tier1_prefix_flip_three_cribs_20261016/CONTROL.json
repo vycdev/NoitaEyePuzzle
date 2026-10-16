@@ -1,0 +1,206 @@
+{
+  "status": "FAILED_UTILITY_GATE_NO_ACTUAL_RELEASE",
+  "time_utc": "2026-10-16T17:23:33.524554+00:00",
+  "small_checks": {
+    "update_oracles": 82,
+    "involution_rank_pairs": 6724,
+    "large_rank_triples": 27000,
+    "reachable_slots": 83,
+    "conflict_toys": 2,
+    "stop_toys": 2,
+    "complement_toys": 2
+  },
+  "public_utility_cases_passed": 2,
+  "required_cases": 3,
+  "cases": [
+    {
+      "seed": 100300,
+      "language": "EN",
+      "format": "S",
+      "bound_before_complement": 76,
+      "bound_after_complement": 76,
+      "full_key": false,
+      "crib_events": 317,
+      "state_oracle_events": 1027,
+      "novel_characters": 16,
+      "longest_novel_span": 6,
+      "utility_pass": false,
+      "stops": {
+        "west2": {
+          "kind": "UNKNOWN",
+          "index": 21,
+          "card": 25
+        },
+        "east3": {
+          "kind": "UNKNOWN",
+          "index": 15,
+          "card": 79
+        },
+        "west3": {
+          "kind": "UNKNOWN",
+          "index": 5,
+          "card": 25
+        },
+        "east4": {
+          "kind": "UNKNOWN",
+          "index": 22,
+          "card": 26
+        },
+        "west4": {
+          "kind": "UNKNOWN",
+          "index": 24,
+          "card": 56
+        },
+        "east5": {
+          "kind": "UNKNOWN",
+          "index": 24,
+          "card": 63
+        }
+      }
+    },
+    {
+      "seed": 100301,
+      "language": "FI",
+      "format": "S",
+      "bound_before_complement": 77,
+      "bound_after_complement": 77,
+      "full_key": false,
+      "crib_events": 317,
+      "state_oracle_events": 1027,
+      "novel_characters": 31,
+      "longest_novel_span": 31,
+      "utility_pass": true,
+      "stops": {
+        "west2": {
+          "kind": "UNKNOWN",
+          "index": 10,
+          "card": 21
+        },
+        "east3": {
+          "kind": "UNKNOWN",
+          "index": 6,
+          "card": 21
+        },
+        "west3": {
+          "kind": "UNKNOWN",
+          "index": 46,
+          "card": 30
+        },
+        "east4": {
+          "kind": "UNKNOWN",
+          "index": 6,
+          "card": 21
+        },
+        "west4": {
+          "kind": "UNKNOWN",
+          "index": 6,
+          "card": 21
+        },
+        "east5": {
+          "kind": "UNKNOWN",
+          "index": 6,
+          "card": 21
+        }
+      }
+    },
+    {
+      "seed": 100302,
+      "language": "EN",
+      "format": "L",
+      "bound_before_complement": 74,
+      "bound_after_complement": 74,
+      "full_key": false,
+      "crib_events": 317,
+      "state_oracle_events": 1027,
+      "novel_characters": 35,
+      "longest_novel_span": 13,
+      "utility_pass": true,
+      "stops": {
+        "west2": {
+          "kind": "UNKNOWN",
+          "index": 26,
+          "card": 46
+        },
+        "east3": {
+          "kind": "UNKNOWN",
+          "index": 22,
+          "card": 33
+        },
+        "west3": {
+          "kind": "UNKNOWN",
+          "index": 14,
+          "card": 27
+        },
+        "east4": {
+          "kind": "UNKNOWN",
+          "index": 33,
+          "card": 46
+        },
+        "west4": {
+          "kind": "UNKNOWN",
+          "index": 21,
+          "card": 14
+        },
+        "east5": {
+          "kind": "UNKNOWN",
+          "index": 23,
+          "card": 79
+        }
+      }
+    },
+    {
+      "seed": 100303,
+      "language": "FI",
+      "format": "L",
+      "bound_before_complement": 70,
+      "bound_after_complement": 70,
+      "full_key": false,
+      "crib_events": 317,
+      "state_oracle_events": 1027,
+      "novel_characters": 0,
+      "longest_novel_span": 0,
+      "utility_pass": false,
+      "stops": {
+        "west2": {
+          "kind": "UNKNOWN",
+          "index": 2,
+          "card": 60
+        },
+        "east3": {
+          "kind": "UNKNOWN",
+          "index": 2,
+          "card": 60
+        },
+        "west3": {
+          "kind": "UNKNOWN",
+          "index": 2,
+          "card": 60
+        },
+        "east4": {
+          "kind": "UNKNOWN",
+          "index": 2,
+          "card": 60
+        },
+        "west4": {
+          "kind": "UNKNOWN",
+          "index": 2,
+          "card": 60
+        },
+        "east5": {
+          "kind": "UNKNOWN",
+          "index": 2,
+          "card": 60
+        }
+      }
+    }
+  ],
+  "actual_input_batches": 0,
+  "blind_fitted_key_gate_credit": 0,
+  "no_full_key_filling": true,
+  "source": {
+    "path": "scripts/tier1_prefix_flip_three_cribs.py",
+    "bytes": 12622,
+    "sha256": "cedf800d5438e2f412bfddac0ecd9900f28cc48b782b228cad6f316d4c700dee"
+  },
+  "geometry_scope": "Actual15header prefix-trie lengths only; not within-header equality patterns or natural-language header strings"
+}

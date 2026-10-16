@@ -35,7 +35,7 @@ source/key/update hypotheses remain open.
 | [Head-label feedback68/69](notes/HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md) | Every initial deck with any fixed cyclic palette of<=41 consecutive action residues fails a body-return identity. Arbitrary noncontiguous actions/other updates remain open. |
 | [Repeated-face Chaocipher64](notes/HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md) | Eight fixed output books require81--82 plaintext faces for ANY right-side map under first-match selection. Other output books/updates/framing remain open. |
 | [Letter-CRC73](notes/ARBITRARY_LETTER_BANK_PREFLIGHT_20261016.md) / [clock shuffle74](notes/CLOCK_SHUFFLE_GAK_PREFLIGHT_20261016.md) | Eight retained banks x24 tablet openings fail byc16; one clock-dependent bank x24 fail byc12. Both cover EVERY initial deck under c0 head-swap;0 maps/text. Other plaintexts/banks/frames remain open. |
-| [Stopped recovery/projection methods](notes/IDEAS.md) | Fitted frontier21 recovers0/4 planted keys.45/66/67/75/87 fail their continuation-usefulness gates before Eye access;87 passes only2/4 with spans15/13/10/9. No gate lowering, key filling or fitter restart. |
+| [Stopped recovery/projection methods](notes/IDEAS.md) | Fitted frontier21 recovers0/4 planted keys.45/66/67/75/87/100 fail continuation-usefulness gates before Eye access.100's three full prefix-flip cribs pass only2/4 controls,0 full keys; no source release. No gate lowering, key filling or fitter restart. |
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed19 batches
 without a complete crib key or substantive text; all795 conditional items were
