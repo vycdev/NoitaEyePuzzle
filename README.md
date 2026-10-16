@@ -11,38 +11,24 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
+The renewed window has completed40 actual batches:39 complete and one capped
+(screen31). None produced a verified decoder or substantive uncribbed text.
+The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
+negative scope and partial result; Tier1 entries do not expand the research tree.
+
 | Route | Current result within the linked assumptions |
 | --- | --- |
-| [Arbitrary initial books and opening cribs](notes/IDEAS.md#renewed-window---october15),20/32--36 | No common paired key for the tested menus.1,690 inverse maps and36 reversal maps remain incomplete; no substantive continuation. |
-| [Frontier recovery gate21](results/tier1_inverse_frontier_gate_20261015/EVALUATION.json) |0/4 planted keys; stopped before Eye-input use. Caps do not exclude ciphers. |
-| [Literal/ordered deck models](notes/IDEAS.md#renewed-window---october15),22/24--29/37/39 | Tested source/action/initialization combinations fail. The latest1,176 seeded books and1,176 seeded shuffles exceed34 required cuts. |
-| [Independent affine actions27/53/54](notes/TABLET_AFFINE_PREFLIGHT_20261016.md), [insertion projection30](notes/INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md) |17 newly identifiable long tablet cribs contradict; no text.56 older affine spaces, two greeting formats, three long tablet formats and382 insertion spaces remain underidentified. |
-| [Keyword card books with affine position actions58](notes/KEYWORD_BOOK_AFFINE_PREFLIGHT_20261016.md) | Eight nonlinear lore books x20 full-rank tablet openings all contradict;160 certificates checked,0 text. Four other source formats remain underidentified. Arbitrary initial books are not excluded. |
-| [All fixed affine shuffles59/60](notes/ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md) | All82 multiplier classes x24 exact long tablet openings fail for any initial card order/arbitrary distinct nonzero letter cuts.1944 new zero-cut proofs/24 inherited cases;0 text. Other sources and nonaffine actions remain open. |
-| [Full Kalevala insertion31](notes/KALEVALA_INSERTION_PREFLIGHT_20261015.md) | Letters-only triples fail; spaces branch capped with4,544,890 unvisited. No key/text. |
-| [Full Kalevala rotate/flip38](notes/INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md) |1,007,864 windows screened; all12,175 pattern survivors contradict the flip action. Other involutive actions remain open. |
-| [Position-output decks40](notes/POSITION_OUTPUT_PREFLIGHT_20261015.md) |84 involutions require>=41 identities; other80 algebraic shuffles require52--67, above the allowed34. No crib or plaintext stage. |
-| [Chaocipher with a reserved card41/42](notes/DICTIONARY_CHAOCIPHER_PREFLIGHT_20261015.md), [new source key52](notes/GREETING_LITERAL_KEY_PREFLIGHT_20261016.md) |55,239 dictionary keys fail E1 byc5. The public greeting's literal localpart adds65 complete keys, all failing byc3. All diagnostics read; no substantive text. |
-| [Arbitrary plaintext-side Chaocipher disk62](notes/ARBITRARY_RIGHT_CHAOCIPHER_PREFLIGHT_20261016.md), [repeated faces64](notes/HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md) | Eight literal output disks fail for every unique RIGHT key; allowing repeated faces/first-match still requires81--82 distinct letters. Other output disks/updates/framing remain open. |
-| [Josephus count-out deck63](notes/JOSEPHUS_DECK_PREFLIGHT_20261016.md) | All6380 complete crib-derived keys fail E1 byc10. All988 diagnostic fragments read; no substantive text. Arbitrary initial decks/letter-cut tables remain open. |
-| [Head-label feedback swaps68/69](notes/HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md) | A consecutive-return identity rules out every initial deck with any fixed cyclic palette of<=41 consecutive action residues, containing allfour small variants of68. Arbitrary noncontiguous actions/other updates remain open. |
-| [One continuous lumikki D0/Q expansion70](notes/CONTINUOUS_SEED_GAK_PREFLIGHT_20261016.md) | One guessed CRC/RNG stream supplies both initial deck and common GAK shuffle. E1 forces59 cuts, above34;0 cribs/text. Other key schedules/GAK remain open. |
-| [Three-card pocket/fourcycle bank71](notes/THREE_CARD_POCKET_PREFLIGHT_20261016.md) | Eight lore books/24 source openings derive144 complete keys; all576 supported source combinations fail byc2.16 fragments read; no body text. Arbitrary initial decks remain open. |
-| [Complete prefix-right keys43/44](notes/AFFINE_PREFIX_RIGHT_PREFLIGHT_20261015.md) |6380 ordered-book keys fail E1 byc7;12,847 new affine-book keys match none of their full proposed openings.85 diagnostic fragments read; no substantive text. |
-| [98-character crib usefulness45](notes/LONG_INVERSE_CRIB_PREFLIGHT_20261016.md) |4/4 offsets recovered on public controls, but only54--60 book entries;0/4 reach the declared continuation threshold. Full-Kalevala search unlaunched. |
-| [First-occurrence insertion-owner constraint66](notes/INSERTION_OWNER_CRIB_PREFLIGHT_20261016.md) | Correct extra equations strengthen the control systems, but novel spans remain1--4 chars;0/4 usefulness passes. Stopped before Eye access, with no key/sign/order filled. |
-| [Complete affine insertion-rank keys67](notes/AFFINE_RANK_INSERTION_PREFLIGHT_20261016.md) | Even given complete numerical action keys, arbitrary-deck controls yield longest novel spans1--5 chars;0/4 usefulness passes. No Eye input or source sweep; the cipher family remains unresolved. |
-| [c0 head-swap46/47](notes/NONCE_LORE_BOOK_PREFLIGHT_20261016.md) | Framing is necessarily compatible;447 of1176 lore books fail its head constraint,729 match none of2164 saved crib maps. No decryption. Common plaintext is assumed. |
-| [Small-alphabet self-adjusting tree49](notes/SMALL_SPLAY_CRIB_PREFLIGHT_20261016.md) |540 complete keys from8 lore books fail byc5;0 source-opening fits or body text. All72 diagnostic strings read; no substantive continuation. |
-| [Developer-greeting crib51](notes/GREETING_SPLAY_CRIB_PREFLIGHT_20261016.md) | Two explicit formats from a public archive-image reproduction fail all420 tree cases byc13, even with arbitrary initial cards.0 outputs; no general tree exclusion. |
+| [Pocket action bank71/72](notes/ARBITRARY_POCKET_DECK_PREFLIGHT_20261016.md) | All24 fixed tablet openings fail for EVERY initial deck/all82 offsets:36 traces/72 supported aliases contradict E1 atc12. Other plaintexts/action banks/framing remain open. |
+| [Fixed affine shuffles59/60](notes/ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md) | All82 multiplier classes x24 exact tablet openings fail for any initial card order/arbitrary stationary nonzero letter cuts.1944 new proofs/24 inherited cases; other sources/nonaffine actions remain open. |
+| [Head-label feedback68/69](notes/HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md) | Every initial deck with any fixed cyclic palette of<=41 consecutive action residues fails a body-return identity. Arbitrary noncontiguous actions/other updates remain open. |
+| [Repeated-face Chaocipher64](notes/HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md) | Eight fixed output books require81--82 plaintext faces for ANY right-side map under first-match selection. Other output books/updates/framing remain open. |
+| [Single continuous lumikki recipe70](notes/CONTINUOUS_SEED_GAK_PREFLIGHT_20261016.md) | One guessed CRC/RNG expansion of initial deck and common shuffle requires59 E1 cuts, above34;0 cribs/text. Other key schedules/GAK remain open. |
+| [Stopped recovery/projection methods](notes/IDEAS.md) | Fitted frontier21 recovers0/4 planted keys.45/66/67 fail their continuation-usefulness gates before Eye access. No gate lowering, key filling or fitter restart. |
 
-These results leave other initial books, actions, plaintext guesses and framing
-open. No full-inventory crib key or substantive uncribbed text has survived.
-
-The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed 19 batches
-without a recovered complete crib key or substantive text. All 795 conditional
-items were read. Exact closed/incomplete scopes and reproduction links remain
-historical; the retired 83-character catalog supplies no developer alphabet.
+The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed19 batches
+without a complete crib key or substantive text; all795 conditional items were
+read. Those exact scopes remain historical. The retired83-character catalog
+identified no developer plaintext alphabet.
 
 ## Established facts and limits
 

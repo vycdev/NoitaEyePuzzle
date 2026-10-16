@@ -1,0 +1,113 @@
+{
+  "status": "COMPLETED_ALL_INITIAL_DECKS_NEGATIVE_FOR_FIXED_SOURCES",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/ARBITRARY_POCKET_DECK_PREFLIGHT_20261016.md",
+  "control_inputs": [
+    {
+      "path": "scripts/tier1_three_card_pockets.py",
+      "bytes": 11787,
+      "SHA256": "8cc7b22432b29b0e874308e5e4ebd269a0ce086fbe0cc8cc44fcd0363bb88bde"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_arbitrary_pocket_deck.py",
+      "bytes": 10988,
+      "SHA256": "b7d9782088994680fa47f3235a039875aec76b9f5c417bb2f64e0975c3084e2f"
+    },
+    {
+      "path": "scripts/check_arbitrary_pocket_receipts.py",
+      "bytes": 3113,
+      "SHA256": "5a449b5d201813dae76f8f4084a28a0e1f6e22e5d424b4253132528776486ab0"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/CONTROL.json",
+      "bytes": 2074,
+      "SHA256": "7ca085a6f4dc6fa740a72baa9dfaaa9520d674a3df94c729d0304d09fc4906a3"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/PREPARE.json",
+      "bytes": 286,
+      "SHA256": "79ab2b79c832d3fb16d50ffbd698f41d9205afde0c8b96a1681f97d1e1fb9ff9"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/SYSTEMS.json",
+      "bytes": 45056,
+      "SHA256": "c91163afd9d945735d640bea951074311d1f2efc4b15969ba5b39b85244ad01f"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/TRIALS.json",
+      "bytes": 7851,
+      "SHA256": "c8f52b46fef9b4b6aa45422e9a759c9d771aeceb2b7dac428a0280dd2ccb4f5e"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/READING_SPANS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/RESULT.json",
+      "bytes": 979,
+      "SHA256": "bb8a902929e53d047161d65f50d41c41e7afe3fc19e375e7a3bc6719ef9382c3"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/ROOT_CHECK.json",
+      "bytes": 347,
+      "SHA256": "ff74eff64b45f0e085286a4ca3ef93337b38239e054aa27e634ec61f97a7ae65"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/READING_RESULT.json",
+      "bytes": 215,
+      "SHA256": "738a89939495d40bf18cafcfaf3247fb41e13eebdc755cb4312b4187d2b524d7"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/INTERPRETATION.md",
+      "bytes": 4522,
+      "SHA256": "b32124cb4f55ddf74f39e486e91fc255e41b0856c5d6757857ff16f382ca74f0"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 10988,
+      "SHA256": "b7d9782088994680fa47f3235a039875aec76b9f5c417bb2f64e0975c3084e2f"
+    },
+    {
+      "path": "results/tier1_arbitrary_pocket_deck_20261016/generated/PREFIX_READINGS.json.gz",
+      "bytes": 22,
+      "SHA256": "61663fde99b3394d71653f41c19fe91269442622a4a6695f8352a70fbf5ca4c1"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "original_commands": [
+    "python scripts/tier1_arbitrary_pocket_deck.py prepare",
+    "python scripts/tier1_arbitrary_pocket_deck.py actual",
+    "python scripts/check_arbitrary_pocket_receipts.py"
+  ],
+  "fresh_target_reproduction": "See INTERPRETATION.md: NEW OUT and operational DEADLINE; preserve sources/seeds/model/gauge/unknown stopping.",
+  "logical_source_inventory_rows": 72,
+  "physical_token_traces": 36,
+  "offsets_by_exact_gauge": 82,
+  "other_message_state_trajectories": 0,
+  "fitted_solver_runs": 0,
+  "full_or_blind_fitted_gate_credit": 0,
+  "external_posting": false,
+  "SIGNAL": false
+}
