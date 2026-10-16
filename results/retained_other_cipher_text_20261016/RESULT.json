@@ -1,0 +1,194 @@
+{
+  "status": "NO_UNREAD_RETAINED_TEXT_IN_FOUR_NAMED_PACKETS",
+  "selected_metadata_checks": [
+    {
+      "path": "results/tier1_chaocipher_83_82_20261010/generated/SELECTED_TRANSCRIPTS.json",
+      "exists": true,
+      "bytes": 143017,
+      "sha256": "3eac40b7880247ed95f82ff48e7d3e692c8aa23fdde30230cecd8a9dee0b6e8c",
+      "cases": 25,
+      "raw_pin_matches": true,
+      "all_case_ids_previously_read": true,
+      "new_case_texts_to_read": 0
+    },
+    {
+      "path": "results/tier1_chaocipher_header_state_body_20261010/generated/SELECTED_TRANSCRIPTS.json",
+      "exists": true,
+      "bytes": 166462,
+      "sha256": "aee4729f29f5bf7e850353420b98ca0f0d55aa1869aff6daff4c25cd583749ff",
+      "cases": 24,
+      "raw_pin_matches": true,
+      "all_case_ids_previously_read": true,
+      "new_case_texts_to_read": 0
+    },
+    {
+      "path": "results/tier1_keyword_rank_deck_20261010/generated/selected_transcripts.json",
+      "exists": true,
+      "bytes": 243077,
+      "sha256": "fbb4d6ab4615ff33d95b8ac375444c4b7372f3e30fed6420683d5968b1fc5ad4",
+      "cases": 28,
+      "raw_pin_matches": true,
+      "keys": 20,
+      "all_cases_previously_read_by_pinned_artifact_and_key_counts": true,
+      "new_case_texts_to_read": 0
+    },
+    {
+      "path": "results/tier1_keyword_isotope_autokey_20261010/generated/SELECTED_BODY_TRANSCRIPTS.json",
+      "exists": true,
+      "bytes": 39546,
+      "sha256": "b42269626d319c1cc83911a8b8e02743a82e3abe16ed06440062010e2d925848",
+      "cases": 14,
+      "raw_pin_matches": true,
+      "all_case_ids_previously_read": true,
+      "new_case_texts_to_read": 0
+    }
+  ],
+  "rank_case_counts_schema": {
+    "path": "results/tier1_keyword_rank_deck_20261010/generated/case_counts.jsonl.gz",
+    "bytes": 4117489,
+    "sha256": "a715654869d6ed15f3862a9e202f049d5a74cec905750284c608dc012d2960c0",
+    "records": 37632,
+    "schemas": {
+      "root": [
+        "UNKNOWN",
+        "all_nine_valid",
+        "all_valid_messages",
+        "events",
+        "joint_probe_diagnostic_only",
+        "key_id",
+        "messages",
+        "setting"
+      ],
+      "root.joint_probe_diagnostic_only": [
+        "English",
+        "Finnish"
+      ],
+      "root.messages[]": [
+        "all_valid",
+        "events",
+        "exact_reencryption",
+        "invalid_events",
+        "invalid_positions_and_ranks",
+        "message",
+        "probe"
+      ],
+      "root.messages[].invalid_positions_and_ranks[]": [
+        "card",
+        "index",
+        "observed_rank"
+      ],
+      "root.messages[].probe": [
+        "English",
+        "Finnish"
+      ],
+      "root.messages[].probe.English": [
+        "bigram_hits",
+        "diagnostic",
+        "matched_bigrams",
+        "matched_words",
+        "word_hits"
+      ],
+      "root.messages[].probe.English.matched_bigrams": [
+        "AN",
+        "AT",
+        "EN",
+        "ER",
+        "HE",
+        "IN",
+        "ND",
+        "ON",
+        "RE",
+        "TH"
+      ],
+      "root.messages[].probe.English.matched_words": [
+        "AND",
+        "FOR",
+        "IN",
+        "IS",
+        "IT",
+        "OF",
+        "THAT",
+        "THE",
+        "TO"
+      ],
+      "root.messages[].probe.Finnish": [
+        "bigram_hits",
+        "diagnostic",
+        "matched_bigrams",
+        "matched_words",
+        "word_hits"
+      ],
+      "root.messages[].probe.Finnish.matched_bigrams": [
+        "AI",
+        "AN",
+        "EI",
+        "EN",
+        "IN",
+        "ON",
+        "SI",
+        "ST",
+        "TA",
+        "TE"
+      ],
+      "root.messages[].probe.Finnish.matched_words": [
+        "EI",
+        "JA",
+        "JOS",
+        "KUN",
+        "NIIN",
+        "OLE",
+        "ON",
+        "SE"
+      ],
+      "root.setting": [
+        "deck",
+        "depth",
+        "frame",
+        "order",
+        "progressive"
+      ]
+    },
+    "possible_text_field_names": []
+  },
+  "new_plaintext_strings_read": 0,
+  "new_cipher_or_key_runs": 0,
+  "scope": "Named pinned files and statically inspected writers only; no nearby-file or global retention claim.",
+  "remaining_historical_unknowns": {
+    "rank_mask_unread_keys": 1156,
+    "isotope_executed_unread_keys": 785,
+    "isotope_capacity_skipped": 379,
+    "unequal_chaocipher_pairs_with_no_bounded_reading": 3488
+  },
+  "old_cipher_scripts_executed": [],
+  "audit_method": "Python standard-library stdin metadata/schema check only; no old cipher import or execution.",
+  "statically_read_sources": [
+    {
+      "path": "scripts/tier1_chaocipher_83_82.py",
+      "bytes": 26546,
+      "sha256": "0ef2641313b5cd03b0816012c3471289b28a83224ff128c5555e9c2a7ea6f82f",
+      "parent_pin_present": true,
+      "parent_pin_matches": true
+    },
+    {
+      "path": "scripts/tier1_chaocipher_header_state_body.py",
+      "bytes": 22792,
+      "sha256": "f78be1ef2cd983875c9cc2c1979e9a6f2bc571e59b5a4894deb6ec8181bc6381",
+      "parent_pin_present": true,
+      "parent_pin_matches": true
+    },
+    {
+      "path": "scripts/tier1_keyword_isotope_autokey.py",
+      "bytes": 28740,
+      "sha256": "352b2538b63141995570b65de8ac0dfa9c699d311d72a38d4fde63f70411fa2f",
+      "parent_pin_present": true,
+      "parent_pin_matches": true
+    },
+    {
+      "path": "scripts/tier1_keyword_rank_deck.py",
+      "bytes": 30231,
+      "sha256": "e841bd148799cd3983637f61a40eda6ac37fe16ee2deaebc5bb876e9e6d769d5",
+      "parent_pin_present": false,
+      "parent_pin_matches": null
+    }
+  ]
+}

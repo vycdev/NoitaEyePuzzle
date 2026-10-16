@@ -1,7 +1,7 @@
 This summary covers October 16, 2026, and the research window ends on October 17 at 08:46:59 Bucharest time.
-Today we tried rearranging 83 cards after each letter, checked eight older candidates, and tested two new ways for letters to select cards.
+Today we tested ways to move and select cards, checked eight older candidates, and looked for unread text in saved outputs.
 No readable Finnish or English appeared, and all eight older candidates failed their remaining mathematical check.
-One method cannot make a short repeat found in the messages, and the second becomes a wheel method we have already studied when it obeys the required rules for moving cards.
+Two proposed card rules failed their preliminary checks, and the saved transcripts we checked had all been read before.
 Next, we will keep looking for a different way to derive a key from a guessed opening, while the one-file Steam request waits for your decision.
 
 Previous daily summary (October15):
@@ -42,6 +42,7 @@ with 58 complete and one capped (31). The latest completed batch is116;
 not additional actual batches.119 is a synthetic structural preflight that
 reuses a previously established ciphertext witness, with no actual key trials.
 120 is a finite numeric action preflight, also without actual key trials.
+121 checks historical retention only, without new cipher runs or text reading.
 All source restrictions, stopped-model boundaries, partial systems and exact
 negative scopes remain in the rows below and their linked notes.
 
@@ -123,6 +124,7 @@ negative scopes remain in the rows below and their linked notes.
 |118: GitHub's own public code index locates the historical common_new.csv missed by web search. | Exact filename with/without Noita content qualifier, no private-file/history/payload reads unless an exact candidate is found. | **NOTHING for this retrieval route; text remains UNCLEAR**:2 GET queries return0/2 results,0 exact basenames; both inexact matches are in one unrelated repository.0 file contents/downloads/Steam access/cribs/Eye trials/text. Index coverage is incomplete, not global absence;117 approval remains pending. [Method/outcome](HISTORICAL_CSV_CODE_INDEX_20261016.md), [receipt](../results/historical_csv_code_index_20261016/RESULT.json). |
 |119: Separate letter queues exchange cards through one shared held output, supplying a small-alphabet83-card cipher. | Deal82 tail cards round-robin into N letter queues; emit queue front, append previous held card at back. First crib character could determine a word-deck rotation, but check the exact reuse-delay law first. | **NOTHING for this whole balanced-queue mechanism, ANY initial deck and N<=41**: every queue has>=2 cards, so emitted A cannot recur at gap2; the retained W2c21..23=12,21,12 contradicts it.122 action/orbit checks,3746 next-action pairs,450 bound-attaining queue events and472 independent known-text state events pass;4 supplied-key texts recover,0 blind gate credit.0 canonical/source reads/actual keys/text. Stop queue-semantic/depth/shuffle repairs. [Rule/proof/scope](LETTER_QUEUE_PREFLIGHT_20261016.md), [result](../results/tier1_letter_queue_preflight_20261016/RESULT.json). |
 |120: An affine previous-card rank selects from a fixed book with that card deleted, letting cribs determine two small scalar keys. | q=(p+a*x+k)mod82, y=q+1[q>=x]. Before any key/source access, require each fixed-letter x->y to be a permutation, using all6724(a,b) pairs/83states and a literal removed-list oracle. | **NOTHING for a distinct permutation-action mechanism; state-merging variants UNTESTED**:558092 oracle checks pass; exactly82 bijections, all a=1/allb, with y=x+b+1mod83.6642 other pairs collide. Reversible case is the existing conjugate cyclic wheel, with only its prior exact scopes;0 new wheel campaigns/canonical or source reads/key trials/text. No feedback/modulus/book repair. [Preflight/identity/limits](PUNCTURED_AFFINE_RANK_PREFLIGHT_20261016.md), [result](../results/punctured_affine_rank_preflight_20261016/RESULT.json). |
+|121: Earlier uninspected cipher candidates have retained text that can now be read without rerunning the retired catalog. | Check four exact parent metadata receipts/static writers, then raw pins and identity/schema fields of their four selected transcripts plus the rank-mask counts archive. | **UNCLEAR historical readability / no new retained text in this scope**: all5 raw pins match;25/24/28/14 transcript cases are ALL previously read,0 new strings. All37632 count records lack text/decoded-rank fields; short probe bags are not full messages.1156 rank-mask keys/785 executed isotope keys/3488 unequal-Chaocipher pairs remain uninspected;379 isotope skips have no output.0 decoder/import/regeneration/canonical access/new batches/text. Stop this named retention route; no global artifact-absence or decryption exclusion. [Exact scope/method](RETAINED_OTHER_CIPHER_TEXT_20261016.md), [receipt](../results/retained_other_cipher_text_20261016/RESULT.json). |
 
 45's public diagnostic strings were all displayed/read as known synthetic
 controls, not Eye plaintext. Its exact-state implementation passes344 finite
