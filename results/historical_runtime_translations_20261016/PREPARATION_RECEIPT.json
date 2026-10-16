@@ -1,0 +1,51 @@
+{
+  "status": "PREPARED_DRY_RUN_ONLY_AWAITING_OWNER_ACCESS_DECISION",
+  "date_utc": "2026-10-16",
+  "app": 881100,
+  "depot": 881101,
+  "manifest": "2326595580679356504",
+  "target": "data/translations/common_new.csv",
+  "expected_bytes": 1011269,
+  "expected_sha1": "31a0596ec4eb42c85c00b3f7b505035cea665b50",
+  "dry_run_exit_code": 0,
+  "dry_run_invoked_downloader": false,
+  "new_downloads": 0,
+  "authentication_started": false,
+  "cipher_trials": 0,
+  "wrapper_static_review": {
+    "agent": "hand_cipher_idea_screen",
+    "result": "no concrete bug; empty-directory caveat tightened to reject existing paths"
+  },
+  "public_git_probe": {
+    "url": "https://git.ignore.pl/noita-data/",
+    "exit_code": 1,
+    "outcome": "repository not found; no credential fallback"
+  },
+  "files": [
+    {
+      "path": "scripts/Get-NoitaHistoricalTranslations.ps1",
+      "bytes": 7173,
+      "sha256": "ee42d86e7760dfca8d5dddacd356a8f3e102fd8cf81c4644ae8f16a47f958841"
+    },
+    {
+      "path": "scripts/inspect_historical_translation_manifest.py",
+      "bytes": 3357,
+      "sha256": "28d1e28791a25ae610a8ddb3bdb18d9bc26b926934cb66da3d27cb89120af006"
+    },
+    {
+      "path": "results/historical_runtime_translations_20261016/files.txt",
+      "bytes": 33,
+      "sha256": "84df9a413e37b959928f84703ecaecf1cf5b8e2954fbfc6948cb94a0c213d105"
+    },
+    {
+      "path": "results/historical_runtime_translations_20261016/CACHED_MANIFEST_TARGET.json",
+      "bytes": 1757,
+      "sha256": "13fbaab3e9f6c2584270f6863971cf01cf4f51c5a343fe8c86947d6ccfefd9b4"
+    }
+  ],
+  "limits": [
+    "Cached manifest has no verified Valve signature.",
+    "No historical CSV content or new crib obtained.",
+    "Steam access requires explicit owner approval before invoking downloader."
+  ]
+}

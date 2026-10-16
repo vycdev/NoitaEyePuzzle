@@ -1,0 +1,55 @@
+{
+  "status": "STATIC_CACHED_MANIFEST_TARGET_LOOKUP_ONLY",
+  "controls": {
+    "wire_type_positive_control": true,
+    "malformed_inputs_rejected": 4,
+    "empty_manifest_parsed": true
+  },
+  "parser": {
+    "path": "scripts/mechanism_probe.py",
+    "sha256": "c28bc94fdea142d8cbe2bbb3c3479a9b57225ead638bfcc86f1d12f323af7efb",
+    "selected_functions": [
+      "controls",
+      "fields",
+      "parse_manifest",
+      "single",
+      "varint"
+    ]
+  },
+  "manifest_path": "results/historical_first_release_v1/generated/payload-2326595580679356504/.DepotDownloader/881101_2326595580679356504.manifest",
+  "manifest_bytes": 148560,
+  "summary": {
+    "depot_id": 881101,
+    "manifest_gid": "2326595580679356504",
+    "created_utc": "2020-10-15T15:10:36+00:00",
+    "filenames_encrypted": false,
+    "mapping_count": 673,
+    "payload_crc_clear": 977372721,
+    "computed_payload_crc": 977372721,
+    "clear_crc_matches": true,
+    "signature_section_bytes": 0,
+    "signature_verified": false,
+    "manifest_sha256": "de5c1f771ab5622a8d84a4b28b5ecfd95cf87784f4fb5e1c047b05d6683ff84f"
+  },
+  "target_entries": [
+    {
+      "filename": "data/translations/common_new.csv",
+      "bytes": 1011269,
+      "sha1": "31a0596ec4eb42c85c00b3f7b505035cea665b50",
+      "filename_sha1_matches": true,
+      "chunks": [
+        {
+          "sha1": "31a0596ec4eb42c85c00b3f7b505035cea665b50",
+          "offset": 0,
+          "bytes": 1011269
+        }
+      ]
+    }
+  ],
+  "local_target": {
+    "path": "results/historical_first_release_v1/generated/payload-2326595580679356504/data/translations/common_new.csv",
+    "exists": false
+  },
+  "authentication_or_network_used": false,
+  "signature_limit": "Cached manifest signature is not cryptographically verified."
+}

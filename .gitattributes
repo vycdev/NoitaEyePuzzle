@@ -376,3 +376,9 @@ results/retained_lc4_reading_20261016/*.json -text
 scripts/complete_small_affine_rank4.py -text
 scripts/apply_small_affine_rank4.py -text
 results/small_affine_rank4_completion_20261016/*.json -text
+
+# Preserve117's bounded access wrapper, exact selector and compact receipts.
+scripts/Get-NoitaHistoricalTranslations.ps1 -text
+scripts/inspect_historical_translation_manifest.py -text
+results/historical_runtime_translations_20261016/*.json -text
+results/historical_runtime_translations_20261016/files.txt -text

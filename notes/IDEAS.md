@@ -1,8 +1,8 @@
 This summary covers October 16, 2026, and the research window ends on October 17 at 08:46:59 Bucharest time.
-Today we tried a method that changes a deck of 83 cards after each letter, then checked whether eight earlier candidates could produce a valid key.
+Today we tried a method that changes a deck of 83 cards after each letter, checked eight earlier candidates, and looked for the original game text from 2020.
 No readable Finnish or English appeared, and all eight earlier candidates failed the extra mathematical check.
-Broader methods using cards remain possible, while some original developer comments and the exact game text from 2020 remain unverified.
-Next, we will look for a different method that lets us work out a key from a guessed message opening and check whether the rest becomes readable.
+We found the exact game text file listed in the October 2020 file index, but the file itself is missing locally and some developer comments remain unverified.
+Next, we will ask for permission to retrieve that one file through Steam and keep looking for a method that turns a guessed message opening into readable text.
 
 Previous daily summary (October15):
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
@@ -38,7 +38,8 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 
 Detailed counts: 36 actual test batches today and 59 in this research window,
 with 58 complete and one capped (31). The latest completed batch is116;
-112/113/114 are selection or retention checks, not additional actual batches.
+112/113/114 are selection or retention checks, and117 is access preparation,
+not an additional actual batch.
 All source restrictions, stopped-model boundaries, partial systems and exact
 negative scopes remain in the rows below and their linked notes.
 
@@ -116,6 +117,7 @@ negative scopes remain in the rows below and their linked notes.
 |114: Previously computed, unread LC4 candidates can be inspected without new catalog/cipher runs. | Read only two exact pinned historical transcript artifacts; subtract already inspected key sets, dispatch only genuinely unread retained texts. | **UNCLEAR / missing retained text**: raw pins match;243+153 readouts are ONLY27+17 previously selected keys,0 unselected readouts.0 new strings/cipher runs;644 historical computed-unread keys remain uninspected, not excluded. Stop without regeneration/searching nearby. [Scope](RETAINED_DECRYPTION_READING_20261016.md), [receipt](../results/retained_lc4_reading_20261016/RESULT.json). |
 |115: A literal Spritz83 permutation/register state with plaintext absorption and a nonzero82-gap channel yields readable small-alphabet text. | Eight NFC-codepoint-mod83 lore keys/four fixed small inventories; every first crib letter derives the complete common primer. Primary N256 vectors/independent N83 oracle/four given-key message controls before one actual batch; E1 first, others only for full survivors. | **NOTHING for976 complete candidates**: all E1 invalid c2..10,max9,0body/other-message/fullkeytext. All176 distinct strings/435chars read, representing976 known-invalid prefixes/1530chars.48 primary vector bytes/276 oracle states/4108 known-key events/36 carried bodies pass;0 fitted gate credit. Invented channel builds no-repeat, no generic isomorph/mod101/Noita-use claim. Stop word/channel/feedback/frame variants. [Rule/outcome](SPRITZ_FEEDBACK_PREFLIGHT_20261016.md), [eight literal rows](../results/tier1_spritz_feedback_20261016/KEY_PAIRS.md), [result](../results/tier1_spritz_feedback_20261016/RESULT.json), [reading](../results/tier1_spritz_feedback_20261016/READING.json). |
 |116: The eight old small-alphabet TONTTU rank4 systems admit complete keys through the nonlinear lift identities. | Parameterize each saved line x0+t*n inF83; intersect exact roots of w-rq and z-vq, retain all roots and derive complete admissible keys only if present. Controls/known-key literal deck replay before actual8-case completion; no old closed-case rerun. | **NOTHING for all8 old gaps**: two physical systems have disjoint root pairs(50,56)/(27,74) and(61,78)/(23,70),0keys/text.2006 polynomial+2004 line controls exhaust83 values each;4 unique known keys/36messages/4132 physical deck events pass.0 canonical/source-packet access/reading/fitted gate credit. Together with03's546+8 old contradictions closes its562 supported combinations only. Historical source/protocol unchanged; no P83 revival or new menu. [Exact scope/proof](RANK4_LETTER_AFFINE_COMPLETION_20261016.md), [result](../results/small_affine_rank4_completion_20261016/RESULT.json), [certificates](../results/small_affine_rank4_completion_20261016/CERTIFICATES.json). |
+|117: The executable's exact common_new.csv locator supplies independently dated source text. | Check one public Git HEAD, statically parse the one existing October15 manifest, check only the exact old local CSV path, and prepare one-file retrieval if missing. No authentication or tool execution in the default dry run. | **UNCLEAR / awaiting access decision**: public repository not found; cached673-entry index contains the target,1011269 bytes/SHA1 31a0596ec4eb42c85c00b3f7b505035cea665b50,1 chunk; exact local file absent. Manifest CRC matches but signature unverified. Dry run and static wrapper review pass;0 new downloads/logins/CSV content/cribs/Eye batches/text. [Access plan](HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md), [cached index lookup](../results/historical_runtime_translations_20261016/CACHED_MANIFEST_TARGET.json), [preparation](../results/historical_runtime_translations_20261016/PREPARATION_RECEIPT.json). |
 
 45's public diagnostic strings were all displayed/read as known synthetic
 controls, not Eye plaintext. Its exact-state implementation passes344 finite

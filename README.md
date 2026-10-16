@@ -88,6 +88,9 @@ unspecified; no new Eye trial or October2020 engine validation is claimed.
 The [historical localization lookup111](notes/HISTORICAL_LOCALIZATION_LOOKUP_20261016.md)
 finds an October executable reference to common_new.csv and an official CSV
 restoration notice; the historical text remains unlocated, with no new crib.
+The [exact-file access check117](notes/HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md)
+now finds that file in the cached October15 index (1,011,269 bytes), but it is
+absent locally. A one-file request is prepared; Steam access awaits approval.
 
 ## Frozen October 9 decisions
 

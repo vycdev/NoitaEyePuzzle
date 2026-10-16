@@ -1,0 +1,126 @@
+#117 exact historical runtime translation source
+
+Status: completed access preparation; actual one-file retrieval awaits the
+owner's explicit approval. No download, login or CSV content access occurred.
+
+Also permit existence/size/hash checks of the exact already-cached payload
+candidate results/historical_first_release_v1/generated/payload-2326595580679356504/data/translations/common_new.csv.
+If present, compare it with the selected manifest entry before any content
+analysis. No other translation path or cached payload is authorized here.
+
+Pinned upstream ContentDownloader.cs/Util.cs identify this exact additional
+metadata candidate under the existing October cache:
+results/historical_first_release_v1/generated/payload-2326595580679356504/.DepotDownloader/881101_2326595580679356504.manifest.
+Permit existence/size/hash and independent static index parsing to locate ONLY
+the requested data/translations/common_new.csv entry. Do not invoke even
+-manifest-only, because the downloader may load authentication stores first.
+Own repository manifest-parser source may be read/AST-selected, with no
+workflow import or unrelated payload/cache search. This may establish the
+expected file size/chunks before asking the user about Steam retrieval.
+
+Root additionally owns scripts/Get-NoitaHistoricalTranslations.ps1 and the
+new task's files.txt/access/preparation receipts. The existing pinned tool
+is under results/historical_payload_access_v1/generated/tool/; only the
+twelve named public release files in TOOL_PROVENANCE.json may be hashed.
+Its per-user account store and old download-session folders stay unread.
+
+The existing mechanism-source note identifies additional exact administrative
+locators: scripts/Get-NoitaHistoricalPayload.ps1 and
+results/historical_payload_access_v1/TOOL_PROVENANCE.json,
+ACCESS_PROTOCOL.json and PREPARATION_RECEIPT.json. Static wrapper/metadata
+reading is permitted. Do NOT run even the tool's version/help command: the
+earlier source audit found that it loads account settings before printing.
+
+Additional permitted metadata lookup: filename-only enumeration of the
+workspace tools directory for DepotDownloader executables. No account/config
+or credential-file contents are read; record the exact executable path before
+any utility execution. No game executable is eligible for execution.
+
+Status: access preflight, October16,2026; no new download/login authorized.
+Root owns this note and results/historical_runtime_translations_20261016/.
+Read-only locator helpers own NONE. Overall October17 05:46:59UTC unchanged.
+
+The previous bounded lookup111 found an exact runtime locator in BOTH cached
+October15 executables: data/translations/common_new.csv. This is a different
+filename from the old common.csv-only source request. The goal is actual
+historical game text/comments as independently sourced crib/key material,
+not an Eye decoder or permission to reopen stopped source/key menus.
+
+First check a bounded public access route to the already linked
+https://git.ignore.pl/noita-data/ output repository. At most its ordinary
+public Git HEAD/refs endpoint; no credentials, authentication fallback,
+complete clone or archive fetch. Stop on an access denial/missing repository.
+The earlier web-reader failures do not independently establish HTTP status.
+
+Also inspect existing local administrative SOURCE/COMMAND/plan locators only,
+to identify the previously used downloader and complete cached Steam manifest.
+Exact initial administrative inputs: historical_first_release_v1/EXECUTION_REVIEW.json
+and historical_payload_access_v1/LOCAL_DOWNLOAD_RECEIPT.json under results/.
+Use selected source/tool/path locator fields only, never authentication fields,
+usernames, tokens, account caches, login transcripts or stored credentials.
+Existing notes with historical/Steam/access names may supply exact metadata
+paths; name each before any such file access. No directory walk over scratch,
+results, raw or truth; no private fixture, game/source execution or run_all.
+
+If only Steam retrieval remains: prepare a command/file selector for ONLY
+data/translations/common_new.csv from app881100/depot881101/manifest
+2326595580679356504. New destination is an ignored generated/ directory
+under this task's result folder. No other depot file, exe or archive download.
+Do not execute the retrieval until the user approves if Steam login is needed.
+The exact selector/manifest/destination and why access matters must be clear
+before asking. No QR/login session is started while awaiting that decision.
+
+Candidate source contents will remain untrusted, with raw hashes/sizes/manifest
+lineage recorded. A public builder may normalize line endings or synthesize
+Git metadata; that is not signed developer provenance. No ciphertext/source
+matching or decryption trial is part of this access preflight. No external post.
+
+## October 16 outcome
+
+The ordinary public Git HEAD request disabled credential helpers, interaction
+and extra authentication headers. It returned exit1, repository not found.
+No clone/object payload or authentication fallback was attempted.
+
+The exact cached binary manifest exists:148560 bytes, SHA256
+de5c1f771ab5622a8d84a4b28b5ecfd95cf87784f4fb5e1c047b05d6683ff84f.
+Using only five pure definitions AST-selected from scripts/mechanism_probe.py
+(not its workflow/main), parsed all673 mappings. Depot881101, manifest
+2326595580679356504, creation2020-10-15 15:10:36UTC, clear CRC977372721
+matches. Signature section is empty and signature verification is false;
+this establishes cached-index consistency, not signed Valve authenticity.
+
+Exactly one target entry exists: data/translations/common_new.csv,
+1011269 bytes, SHA1 31a0596ec4eb42c85c00b3f7b505035cea665b50.
+It occupies one complete chunk at offset0 with that same SHA1. The exact
+old local target file does not exist. No alternative local CSV was opened.
+
+Reproduce the static lookup with:
+
+    python scripts/inspect_historical_translation_manifest.py
+
+Reproduce the preparation (no downloader/authentication invocation) with:
+
+    powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1
+
+The default plan validates twelve previously pinned public release files and
+the one-line selector. It does not invoke the tool, create download/session
+directories, or read authentication stores. A read-only helper reviewed the
+wrapper; its sole caveat (empty destination/session reuse) was tightened to
+reject every existing destination/session. The expected cached file size and
+SHA1 are included in the plan and any future receipt; a missing/mismatched
+result stops before content analysis or an automatic retry.
+
+Only after explicit user approval, the prepared command is:
+
+    powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1 -Download -Qr
+
+It requests app881100/depot881101/manifest2326595580679356504 and only the
+listed CSV, into results/historical_runtime_translations_20261016/generated/payload-2326595580679356504.
+The pinned downloader may load its per-user account store and require Steam
+mobile login; the wrapper does not inspect those stores. Do not run while
+approval is pending. This source request does not authorize new source/key
+sweeps, stopped fitted solvers, game execution or external posting.
+
+Public cache-format source locators used by the read-only helper:
+[ContentDownloader.cs](https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/ContentDownloader.cs)
+and [Util.cs](https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Util.cs).
