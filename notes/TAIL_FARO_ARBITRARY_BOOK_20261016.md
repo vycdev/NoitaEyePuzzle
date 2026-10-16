@@ -23,6 +23,15 @@ Later interpretation, October16: root revisited that compact-ring decision
 as a distinct complete literal decoder in95. This93 selected-Q proposal
 remains cancelled. See [95's declared changed assumption](COMPACT_RING_CHAOCIPHER_20261016.md).
 
+Later capacity correction104, before its literal trial: Q fixes nonhead
+positions1 and82. A nonwrapped consecutive selector interval of<=34 ranks
+cannot include both. An unselected fixed-position card is never moved or
+emitted, so this exact common-reset93 scope cannot emit all83 observed labels
+for ANY initial deck.93 still has0 executed trials; the original cancellation
+reason is preserved above.104 makes a bounded exception to the planning stop
+for a DIFFERENT fixed sparse codebook and complete literal decks, not87's
+unknown-Q/arbitrary-deck propagation. See [104's exact rule and limits](SPARSE_FARO_LITERAL_20261016.md).
+
 Root owned this note; read-only helper owned NONE. Exact context was IDEAS/map,
 SMALL_DECK_PHASE_SUMMARY, GENERAL_ORBITS, CYCLE82, ODD_FARO_PREFLIGHT and
 ALIGNED_HOLD_PLAINTEXT/UNKNOWN_SHUFFLE notes plus tier1_faro_hold_deck.py

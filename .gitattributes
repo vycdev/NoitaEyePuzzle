@@ -342,3 +342,11 @@ results/tier1_prefix_flip_three_cribs_20261016/*.json -text
 
 # Keep101's small primary-source access receipt exact.
 results/published_deck_rules_20261016/*.json -text
+
+# Preserve103's exact block-discard mechanism checks and receipts.
+scripts/block_discard_preflight.py -text
+results/tier1_block_discard_20261016/*.json -text
+
+# Preserve104's literal sparse-codebook decoder and compact receipts.
+scripts/tier1_sparse_faro_literal.py -text
+results/tier1_sparse_faro_literal_20261016/*.json -text

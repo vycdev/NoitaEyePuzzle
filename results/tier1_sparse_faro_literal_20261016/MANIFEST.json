@@ -1,0 +1,41 @@
+{
+  "source": {
+    "path": "scripts/tier1_sparse_faro_literal.py",
+    "bytes": 12568,
+    "sha256": "6fd80fa2882badedd1bfac650debd6583a53e154db393f942f9679934775c2a5"
+  },
+  "pure_helper_source": {
+    "path": "scripts/tier1_header_iv_ksa.py",
+    "bytes": 14389,
+    "sha256": "8e22cf6d5bce4131a0e445100c541238c15c8bbb76befa488a315b6eaf5591fd"
+  },
+  "files": [
+    {
+      "path": "results/tier1_sparse_faro_literal_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 12568,
+      "sha256": "6fd80fa2882badedd1bfac650debd6583a53e154db393f942f9679934775c2a5"
+    },
+    {
+      "path": "results/tier1_sparse_faro_literal_20261016/generated/PUBLIC_CONTROLS.json.gz",
+      "bytes": 6504,
+      "sha256": "9066dfc938713826f19a2b61e3cc442994a34ee71e46e62f854ab488d2ca11d6"
+    },
+    {
+      "path": "results/tier1_sparse_faro_literal_20261016/generated/ACTUAL_TRIALS.json.gz",
+      "bytes": 7078,
+      "sha256": "45935a2d4c323f0f277618a820dcc09a67192ea45e7225cdcf9aab92e2d19894"
+    }
+  ],
+  "seeds": [
+    104300,
+    104301,
+    104302,
+    104303
+  ],
+  "dependencies": "Python3 standard library; pinned99 pure functions only",
+  "regeneration": [
+    "python scripts/tier1_sparse_faro_literal.py controls --out results/tier1_sparse_faro_literal_20261016/generated/reproduction",
+    "python scripts/tier1_sparse_faro_literal.py actual --out results/tier1_sparse_faro_literal_20261016/generated/reproduction",
+    "python scripts/tier1_sparse_faro_literal.py manifest --out results/tier1_sparse_faro_literal_20261016/generated/reproduction"
+  ]
+}
