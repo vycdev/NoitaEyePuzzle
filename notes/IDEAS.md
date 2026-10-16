@@ -1,3 +1,10 @@
+Date: 2026-10-16 - renewed window remains active; deadline October17 05:46:59 UTC (08:46:59 Bucharest), unchanged.
+Today:2 actual screens46/47 plus public usefulness controls45.46 leaves52 nonce-head choices;447/1176 literal books are precluded and the other729 fit none of2164 old crib maps. Window total25 actual batches (24 complete,31 capped).
+SIGNAL: none;0 Eye plaintext recovered.45 recovers all4 offsets but only54--60 book entries; novel spans3/7/4/3 fail its0/4 usefulness threshold.46/47 produce0 reading items.
+Unclear: full-source inverse-J search is unlaunched, not excluded. General nonce handling/arbitrary books remain open;20/27/30/32 underidentified spaces and31's4,544,890 unvisited triples are unchanged.
+Next: leave the failed98-character projection and this nonce/literal-book menu; select a different complete-key/direct-crib model after overlap checks. No threshold changes, cap extensions or stopped fitter restart.
+
+Previous daily summary (October15):
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
 Today:23 actual batches (22 complete,31 capped), failed synthetic gate21 and source check23.43/44 test ordered/affine prefix-right keys;44 derives12901 keys, transfers54 and finds0 full source-opening fits among12847 new keys.
 SIGNAL: none; no valid all-nine key or substantive uncribbed text.43's85 strings/239chars read;44 has0 plaintext/reading items. Previous41/42 packets also complete.21 stays stopped after0/4 planted recoveries.
@@ -26,6 +33,25 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Renewed window - October16
+
+| Idea | Expected observation and test | Status / exact scope |
+| --- | --- | --- |
+|45: Exactly98 known E1 characters make arbitrary inverse-J book propagation useful for a whole-Kalevala crib search. | Four fixed public FI30/nonaffine-book cases with English/Finnish L/S texts; require >=24 total novel characters and a >=12-character span in3/4 cases, after source/shared-prefix masking. | **UNCLEAR for Eye; preparation stopped**:0/4 usefulness passes. All4 offsets recovered,54/60/59/56 book entries known, novel totals14/15/9/7 and longest3/7/4/3.0 full keys/blind gate credit/actual inputs. No source sweep launched. [Plan](LONG_INVERSE_CRIB_PREFLIGHT_20261016.md), [result](../results/tier1_inverse_long_crib_gate_20261016/RESULT.json). |
+|46: c0 chooses the held card by swapping it with the head of one common base deck. | Under common opening plaintext and identical fixed position actions, shared ciphertext cannot contain a group nonce or the original base head. Check both known24/20 spans. | **UNCLEAR**, necessary compatibility only:0 nonce hits in44 positions/132 nonce-position checks.31 distinct outputs forbid B[0],52 choices remain.0 key/plaintext. Prior algebra reused, occurrence check new. [Plan](NONCE_HEAD_SWAP_OCCURRENCE_20261016.md), [result](../results/tier1_nonce_head_swap_20261016/RESULT.json). |
+|47: A complete recorded lore book with c0 head-swap supplies the inverse-J key missed by the old common uninitialized reset. | Filter all1176 exact books by46's head constraint and all2164 crib-compatible20 maps; keep474 old continuation-invalid maps, since those failures do not transfer. A matching book/v would give a complete decoder. | **NOTHING for this literal/source menu**:447 head-precluded books,729 eligible;0 matches over1,577,556 logical book-map opportunities.0 complete candidates/decryptions/reading items,0 old cipher-prefix reruns or new canonical access. [Plan](NONCE_LORE_BOOK_PREFLIGHT_20261016.md), [result](../results/tier1_nonce_lore_books_20261016/RESULT.json), [scope](../results/tier1_nonce_lore_books_20261016/INTERPRETATION.md). |
+
+45's public diagnostic strings were all displayed/read as known synthetic
+controls, not Eye plaintext. Its exact-state implementation passes344 finite
+updates including90 internal projective poles and every83 cut. That is an
+implementation check, not a full-key recovery capability or a new Eye clue.
+The utility threshold was recorded before execution and is not lowered.
+46 supplies no probability/evidence for nonce handling; common plaintext under
+different initial decks is an explicit premise, not inferred from equal output.
+47 transfers only the old crib equations. Its474 KNOWN_INVALID maps are retained;
+their old continuation contradictions are never counted against the new frame.
+No new Tier2 protocol, reviewer campaign or research-map entry is warranted.
 
 ## Renewed window - October15
 

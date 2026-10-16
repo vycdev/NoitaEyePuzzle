@@ -1,0 +1,68 @@
+{
+  "source": {
+    "path": "scripts/tier1_nonce_lore_books.py",
+    "bytes": 14934,
+    "SHA256": "ebe02174e174eea38d8417f8a2ce464cdf5d64f19638a378d597d403be4779b8"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 250,
+      "SHA256": "7fc92d389e96104dd36f723b3fbced406ffb196ce27ad9809d3350d3911b68f6"
+    },
+    {
+      "path": "BOOK_ROWS.jsonl",
+      "bytes": 251690,
+      "SHA256": "2d4c8e6de3aa6fe785b4e70517ab64d92af3097d3b8e093f4aa620c0dcc65083"
+    },
+    {
+      "path": "COMPLETE_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1575,
+      "SHA256": "54bc3a3071254c8039b502f01786cb293eb4dde0ccd89f4372791a05308c53da"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 14934,
+      "SHA256": "ebe02174e174eea38d8417f8a2ce464cdf5d64f19638a378d597d403be4779b8"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 1221,
+      "SHA256": "b9cce8ac9f72583ef65a3963e63f465c7bcc0e9adcbd4bc1c61d3ec05112f78b"
+    },
+    {
+      "path": "MAP_ROWS.jsonl",
+      "bytes": 381634,
+      "SHA256": "93b8888abc62688288f5a1477f7c3226557dad30c961aab8ee21409dcbbd383d"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 834,
+      "SHA256": "1205e9b68dfd930488d56a7efa253faddd38d55596da619da7f91376383d7e4c"
+    },
+    {
+      "path": "VALID_KEYS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned37 registry/helper,46 result and ignored20 generated partial-map packet",
+  "regeneration": "python scripts/tier1_nonce_lore_books.py --out results/tier1_nonce_lore_books_20261016/generated/reproduction",
+  "map_regeneration": [
+    "python scripts/tier1_arbitrary_inverse_deck.py --mode controls --out results/tier1_nonce_lore_books_20261016/generated/old20",
+    "python scripts/tier1_arbitrary_inverse_deck.py --mode prepare --root . --out results/tier1_nonce_lore_books_20261016/generated/old20",
+    "python scripts/tier1_arbitrary_inverse_deck.py --mode actual --root . --out results/tier1_nonce_lore_books_20261016/generated/old20",
+    "Then pass --maps results/tier1_nonce_lore_books_20261016/generated/old20/generated/PARTIAL_MAPS.jsonl.gz; uncompressed bytes must match."
+  ],
+  "note": "No old actual modes automatically executed. Maps are historical generated input; compressed timestamp may vary on regeneration. Bulk stays ignored."
+}

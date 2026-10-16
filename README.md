@@ -22,6 +22,8 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 | [Position-output decks40](notes/POSITION_OUTPUT_PREFLIGHT_20261015.md) |84 involutions require>=41 identities; other80 algebraic shuffles require52--67, above the allowed34. No crib or plaintext stage. |
 | [Chaocipher with a reserved card41/42](notes/DICTIONARY_CHAOCIPHER_PREFLIGHT_20261015.md) | All55,239 distinct complete dictionary-key candidates fail E1 byc5;94,991 more rotations fail the first card. All diagnostic fragments read; no substantive text. |
 | [Complete prefix-right keys43/44](notes/AFFINE_PREFIX_RIGHT_PREFLIGHT_20261015.md) |6380 ordered-book keys fail E1 byc7;12,847 new affine-book keys match none of their full proposed openings.85 diagnostic fragments read; no substantive text. |
+| [98-character crib usefulness45](notes/LONG_INVERSE_CRIB_PREFLIGHT_20261016.md) |4/4 offsets recovered on public controls, but only54--60 book entries;0/4 reach the declared continuation threshold. Full-Kalevala search unlaunched. |
+| [c0 head-swap46/47](notes/NONCE_LORE_BOOK_PREFLIGHT_20261016.md) | Framing is necessarily compatible;447 of1176 lore books fail its head constraint,729 match none of2164 saved crib maps. No decryption. Common plaintext is assumed. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.

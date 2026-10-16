@@ -1,0 +1,32 @@
+{
+  "source": {
+    "path": "scripts/tier1_inverse_long_crib_gate.py",
+    "bytes": 13091,
+    "SHA256": "5b0c57df9a61ee82796db0ea8cd9ad041d2ac9628f6426afb0c3a734fc29c2cd"
+  },
+  "artifacts": [
+    {
+      "path": "CASES.json",
+      "bytes": 14833,
+      "SHA256": "98e1cff783885ad3cc7586685c51364daf4c7a65e6d880cb09ae80202c6e981a"
+    },
+    {
+      "path": "generated/PUBLIC_FIXTURES.json",
+      "bytes": 59038,
+      "SHA256": "0f17793dcdd45b74901bac7ea8b34bc459158004e14e6df764f164a06a3ff8bf"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 13091,
+      "SHA256": "5b0c57df9a61ee82796db0ea8cd9ad041d2ac9628f6426afb0c3a734fc29c2cd"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 945,
+      "SHA256": "ea67c2eb72afa14e12e0326cacb2665ac5cbf78189c922f98dc96bf8dbc54a93"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; authored public fixtures/seeds embedded in source",
+  "regeneration": "python scripts/tier1_inverse_long_crib_gate.py --out results/tier1_inverse_long_crib_gate_20261016/generated/reproduction",
+  "note": "Fresh output only; no private inputs or actual cipher/source access. All fixtures are public/given, not blind."
+}

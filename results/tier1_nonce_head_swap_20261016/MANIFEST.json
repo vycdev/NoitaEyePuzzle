@@ -1,0 +1,44 @@
+{
+  "source": {
+    "path": "scripts/tier1_nonce_head_swap.py",
+    "bytes": 7277,
+    "SHA256": "e993c920d3444bda87a5f93ecf601e389e52a0c03ffe63782545fc78541cf413"
+  },
+  "inputs": [
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 222,
+      "SHA256": "7dc31b02d7729af9c97e2882385b4606540f0c636ad487e00600bae2b8d7e80b"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1157,
+      "SHA256": "5ba0277548a9942348123e7c8ff944f245628b6e23acbb762e48fe8acbf37f56"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 7277,
+      "SHA256": "e993c920d3444bda87a5f93ecf601e389e52a0c03ffe63782545fc78541cf413"
+    },
+    {
+      "path": "GROUPS.json",
+      "bytes": 3013,
+      "SHA256": "606dbecac6becba0dafbeaa835fabdccde52c468e8cc3a70f88acedc19a4c051"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1368,
+      "SHA256": "dbcd55ca723ff2bd0ce62b32e496f30acfb4755f4b26075fe35fb5e9424586a1"
+    }
+  ],
+  "dependencies": "Python3.12 standard library",
+  "regeneration": "python scripts/tier1_nonce_head_swap.py --out results/tier1_nonce_head_swap_20261016/generated/reproduction",
+  "note": "Fresh output path; previous algebra reused, first raw nonce-occurrence check in this branch. No ninth holdout or novelty claim."
+}
