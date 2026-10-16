@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETED_NO_SIGNAL",
+  "dependencies": "Python3.12 standard library",
+  "preflight": "notes/ARBITRARY_RIGHT_CHAOCIPHER_PREFLIGHT_20261016.md",
+  "inputs": [
+    {
+      "path": "scripts/tier1_small_chaocipher.py",
+      "bytes": 19293,
+      "SHA256": "f8dde816c5b7026fdbe747d0dd6655c85fdd489bec768832f1828fa4276afb63"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "source_control_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "files": [
+    {
+      "path": "scripts/tier1_arbitrary_right_chaocipher.py",
+      "bytes": 16167,
+      "SHA256": "5567ed5bb941d45ea75f10c1ca3a550c272cb2c94024d3e393fc2a62b4534b30"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/CONTROL.json",
+      "bytes": 2082,
+      "SHA256": "00cdd23976b766c2a9257d768d58cf4a787218bb2b7890ad40215da4e741312f"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/PREPARE.json",
+      "bytes": 9121,
+      "SHA256": "a565566d7edb58f42a619e9256bb80a858be868961976fb5963f4db446f5642e"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/TRIALS.json",
+      "bytes": 22387,
+      "SHA256": "936ebd1585129ea7e51678a8887ef143fd2ab1d75d4eaf23638f853596bc71eb"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/CRIB_TRIALS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/READINGS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/RESULT.json",
+      "bytes": 729,
+      "SHA256": "a8226d18797a69d218b68a7536378864d85df11fac03f07046cc9b7f88238d16"
+    },
+    {
+      "path": "results/tier1_arbitrary_right_chaocipher_20261016/INTERPRETATION.md",
+      "bytes": 4346,
+      "SHA256": "1dfe4b46069c988ecd2084432e04e993780b2f65f3d5c0df1b77e8a3aaaee467"
+    }
+  ],
+  "actual_command": "python scripts/tier1_arbitrary_right_chaocipher.py actual",
+  "prepare_command": "python scripts/tier1_arbitrary_right_chaocipher.py prepare",
+  "fresh_target_reproduction": "See INTERPRETATION.md: import module, override OUT with fresh ignored path and operational DEADLINE only, then prepare/actual.",
+  "root_receipt_check": "PASS: all8 support counts,784 tokens/ranks, reserved exclusion, required sets, empty crib/reading receipts and executed-source hash",
+  "full_or_blind_key_recovery_credit": 0
+}
