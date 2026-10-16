@@ -1,0 +1,110 @@
+{
+  "status": "COMPLETED_NOTHING_IN_EXACT_LITERAL_MENU",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/HEAD_FEEDBACK_SWAP_PREFLIGHT_20261016.md",
+  "control_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_head_feedback_swap.py",
+      "bytes": 10340,
+      "SHA256": "830b1dbb11732a84d94e8b3c3108ec0a801dc1507f6f6d8cad8d29200e63d101"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/CONTROL.json",
+      "bytes": 2071,
+      "SHA256": "c2190fa610604514fa5ef64202136bed4f4303489434cd493a47e797616bc848"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/PREPARE.json",
+      "bytes": 596,
+      "SHA256": "fcfded2d6e7c837a0c60a85e002db9a89e2f45cafac3d7339c049d878993ccc8"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/TRIALS.json",
+      "bytes": 429795,
+      "SHA256": "152a17d347aeec95a170ad47a8818d41ede50dc414c02b3799241385b9c9834c"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/DIAGNOSTIC_PREFIXES.json",
+      "bytes": 722,
+      "SHA256": "8c43db670d0416663db6dae3ba67c31b5e2e48439bde1251012b21459a28613d"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/RESULT.json",
+      "bytes": 921,
+      "SHA256": "3c2100f3d538bcbe2cd5d6692b213b5b33d713236007cd1a153193ca4daf629d"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/ROOT_CHECK.json",
+      "bytes": 415,
+      "SHA256": "15b4cea646e25bb0c0d5da1aea0c22626457ba54f5943acc417b9d49514d0346"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/READING_RESULT.json",
+      "bytes": 408,
+      "SHA256": "da732e9068629868fbfdf690ade2270cb4d9cb24e80ebf47ace33d611b6de0f6"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/KEY_TRIALS.md",
+      "bytes": 1542,
+      "SHA256": "8a74e39b1192b2ffd3cf133b0e61a9d1c1e155ec9e3812f8839587d634a60159"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/INTERPRETATION.md",
+      "bytes": 3495,
+      "SHA256": "879d3e5ad48b3048738d4bb5c0e76ff5280643d7561eb06fdc25a0e59f1f1814"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 10340,
+      "SHA256": "830b1dbb11732a84d94e8b3c3108ec0a801dc1507f6f6d8cad8d29200e63d101"
+    },
+    {
+      "path": "results/tier1_head_feedback_swap_20261016/generated/ALL_DIAGNOSTICS.json.gz",
+      "bytes": 13594,
+      "SHA256": "8ecace8bca506203fdc64544de4b2b2bb5f98913544986017042a1dd771e3f16"
+    }
+  ],
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "original_commands": [
+    "python scripts/tier1_head_feedback_swap.py prepare",
+    "python scripts/tier1_head_feedback_swap.py actual"
+  ],
+  "fresh_target_reproduction": "See INTERPRETATION.md: unchanged driver, NEW OUT, future operational DEADLINE; prepare then actual only on PASS.",
+  "root_check_reproduction": "Independent D.index(c) physical-list loop and per-record comparisons described in INTERPRETATION.md.",
+  "read_every_diagnostic": {
+    "status": "NOTHING_IN_THIS_COMPLETE_KEY_MENU",
+    "distinct_strings_displayed_and_read": 89,
+    "characters_read": 174,
+    "longest": 4,
+    "interpretation": "Every fragment is an early known-invalid diagnostic prefix; no substantive uncribbed Finnish/English, full E1 or body text.",
+    "full_E1": 0,
+    "allnine": 0,
+    "source_comparisons": 0,
+    "ordinary_full_message_reencryptions": 0,
+    "SIGNAL": false
+  },
+  "full_or_blind_fitted_key_gate_credit": 0,
+  "other_message_state_trajectories": 0,
+  "external_posting": false
+}
