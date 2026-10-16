@@ -1,0 +1,77 @@
+{
+  "source_and_receipts": [
+    {
+      "path": "scripts/tier1_greeting_splay_crib.py",
+      "bytes": 13143,
+      "sha256": "dc750b71bcdf0e1cded18591f46a7c08f2a7c0baf1abf3dde45c880cde4742f1"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/CONTROLS.json",
+      "bytes": 1434,
+      "sha256": "4cab85a8d64b9ed71de7c17f45b22a4955bb11612e549600142b3f49199a528d"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/PREPARE_INPUTS.json",
+      "bytes": 701,
+      "sha256": "224b7d2cc76d07a7d04c791cb786a607ab9fbaedb8dc7e2d7ee27582525ca57c"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/CASE_ROWS.jsonl",
+      "bytes": 117576,
+      "sha256": "2a52b417891cfd6e3aa354960d3bf7e39540cf9d6f04c4df12bd3146f6d91580"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/INPUTS.json",
+      "bytes": 854,
+      "sha256": "80f42ad7288f7040c322a5c591c0da82866120bd0fe4cf3b820cd4a408ef449b"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/RESULT.json",
+      "bytes": 722,
+      "sha256": "f4a752a626d722bbaa3abdd8995d6c681748edeb0488d0b61a0bc32c052231cf"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/ROOT_CHECK.json",
+      "bytes": 623,
+      "sha256": "2fdc8020c7186a8f14721ed00dcb7ff78801d57d8fb331e29584e0d08b14f683"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/READING_RESULT.json",
+      "bytes": 298,
+      "sha256": "a8c52a48b47b65134c208ad094a195ac4ff65f47dec36132111fb21e93b08c89"
+    }
+  ],
+  "ignored_generated": [
+    {
+      "path": "results/tier1_greeting_splay_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 13143,
+      "sha256": "dc750b71bcdf0e1cded18591f46a7c08f2a7c0baf1abf3dde45c880cde4742f1"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/generated/POSITION_TRACES.jsonl",
+      "bytes": 122627,
+      "sha256": "e4c03c681574f386979e8592a66e1e1ed55c0ec841cb410622d44d042079b329"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/generated/PARTIAL_MAPS.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/generated/OUTPUTS.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/tier1_greeting_splay_20261016/generated/READING_PACKET.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "regeneration": [
+    "python scripts/archive_greeting_source.py (first regenerate pinned public-source image/normalized packet in fresh50 output)",
+    "python scripts/tier1_greeting_splay_crib.py prepare",
+    "python scripts/tier1_greeting_splay_crib.py actual"
+  ],
+  "limits": "Driver retains original clock cap/overwrite guards; after phase any new research needs authorization and a separately named driver/output retaining original bytes. ROOT_CHECK and READING_RESULT are separate root inspection receipts, not produced anew by ordinary regeneration."
+}

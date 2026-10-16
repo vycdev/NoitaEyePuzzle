@@ -395,3 +395,21 @@ The full audio/transcript stays ignored; compact receipts retain hashes and
 timestamp locators. No audio listening/diarization or independent review is
 claimed. Missed ASR keywords do not establish absence. No new verified developer
 Eye statement, individual Eye authorship, key or solvability claim is added.
+
+### October16 archive-greeting artifact locator
+
+[Dexter Castor Döpping's first-person extraction account](https://dexter.xn--dpping-wxa.eu/blog/decrypting-noitas-files.html)
+(September18,2020) reproduces the archive's congratulatory image and reports AES
+archive extraction. Root retrieved and visually read its declared image, rather
+than using the alt text or podcast ASR. It addresses archive decryptors and
+offers credit recognition for a spoiler delay through October11,2019. This
+supports the anecdote's general topic, not individual voice attribution, exact
+speech, original-image byte authenticity or an Eye method. No preferred Eye
+cipher is inferred from the archive's encryption.
+
+The exact filename is absent from the pinned May/October union inventory;
+0 archive payloads were opened. The public JPEG is455,955 bytes/SHA256
+`d939cb988c3851ddca31ba40486e1469042799aaf7c6a9ca167c56eb368fd61b`.
+[Source/formatting limits and compact receipts](ARCHIVE_GREETING_SOURCE_20261016.md)
+retain a short visually read opening and a public contact-localpart candidate;
+neither is identified as Eye plaintext/key. No contact/email or external post.

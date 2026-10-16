@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "path": "scripts/archive_greeting_source.py",
+      "bytes": 5512,
+      "sha256": "8ce12c4b0ecc863a8bfca83559f22a68322ed274f97d8ade8fcda460fa4bb5f8"
+    },
+    {
+      "path": "results/archive_greeting_source_20261016/IMAGE_ACQUISITION.json",
+      "bytes": 490,
+      "sha256": "48a22cdf388d708ca32d6566d455dd7af9d186c9466dcb3f9f6d3c765e6f1274"
+    },
+    {
+      "path": "results/archive_greeting_source_20261016/SOURCE_RECEIPT.json",
+      "bytes": 2414,
+      "sha256": "ce85d6eec043ce6b712fff88b34809a1b1bbfc7ff11f05e6f8e7c4a9db815b57"
+    }
+  ],
+  "ignored": [
+    {
+      "path": "results/archive_greeting_source_20261016/generated/secrets_secrets_secrets.jpg",
+      "bytes": 455955,
+      "sha256": "d939cb988c3851ddca31ba40486e1469042799aaf7c6a9ca167c56eb368fd61b"
+    },
+    {
+      "path": "results/archive_greeting_source_20261016/generated/VISUAL_PREFIX.json",
+      "bytes": 757,
+      "sha256": "cdf1127e252e7cbb6c97f90b971aac44e1af589e507b70d4c2c2dbf494a81a89"
+    },
+    {
+      "path": "results/archive_greeting_source_20261016/generated/CRIB_HYPOTHESES.json",
+      "bytes": 1451,
+      "sha256": "ee97c322e2f73bc7476a0fb61a82e19c798f9b63e16f7454a149f9fedfa49e92"
+    }
+  ],
+  "regenerate": "Retrieve only the declared public image URL into generated/, visually read its first21 words/contact localpart, reconstruct VISUAL_PREFIX.json as checked by RAW, then run python scripts/archive_greeting_source.py in a fresh result directory. Original filenames/clock-bound research scope are retained; new research after deadline needs authorization.",
+  "image_download": "Python urllib.request.urlopen(IMAGE_URL, timeout=25), limit3000000bytes, no cookies/auth; public image455955bytes/SHA256 recorded."
+}

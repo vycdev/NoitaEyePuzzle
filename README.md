@@ -25,6 +25,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 | [98-character crib usefulness45](notes/LONG_INVERSE_CRIB_PREFLIGHT_20261016.md) |4/4 offsets recovered on public controls, but only54--60 book entries;0/4 reach the declared continuation threshold. Full-Kalevala search unlaunched. |
 | [c0 head-swap46/47](notes/NONCE_LORE_BOOK_PREFLIGHT_20261016.md) | Framing is necessarily compatible;447 of1176 lore books fail its head constraint,729 match none of2164 saved crib maps. No decryption. Common plaintext is assumed. |
 | [Small-alphabet self-adjusting tree49](notes/SMALL_SPLAY_CRIB_PREFLIGHT_20261016.md) |540 complete keys from8 lore books fail byc5;0 source-opening fits or body text. All72 diagnostic strings read; no substantive continuation. |
+| [Developer-greeting crib51](notes/GREETING_SPLAY_CRIB_PREFLIGHT_20261016.md) | Two explicit formats from a public archive-image reproduction fail all420 tree cases byc13, even with arbitrary initial cards.0 outputs; no general tree exclusion. |
 
 These results leave other initial books, actions, plaintext guesses and framing
 open. No full-inventory crib key or substantive uncribbed text has survived.
