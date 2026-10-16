@@ -1,0 +1,80 @@
+{
+  "source": {
+    "path": "scripts/tier1_tablet_affine_crib.py",
+    "bytes": 19753,
+    "SHA256": "8dfc97669fb163201cef6a52ec60e2d7893b9172deeaaf2eac2f8a6f52f91cb1"
+  },
+  "artifacts": [
+    {
+      "path": "ACTUAL_STARTED.json",
+      "bytes": 184,
+      "SHA256": "db99f2900b43f77c7bc5cf66d095cd807480aad89d9187bfae56736b0e4b86cb"
+    },
+    {
+      "path": "CONTROLS.json",
+      "bytes": 1782,
+      "SHA256": "aca0d1d5dfd12808e0dbfdfa91ba5e10a8961979913620aa419a35db71904e19"
+    },
+    {
+      "path": "generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "generated/OUTPUTS.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "generated/SOURCE_SNAPSHOT.py",
+      "bytes": 19753,
+      "SHA256": "8dfc97669fb163201cef6a52ec60e2d7893b9172deeaaf2eac2f8a6f52f91cb1"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 1246,
+      "SHA256": "e28bcc9c876bd511f4db21f1c129bfb8f637a9c134cb7ee8c5d06e3891c60258"
+    },
+    {
+      "path": "INPUTS_PREPARE.json",
+      "bytes": 932,
+      "SHA256": "2fbc89715b809d2a8abf49f65a3e8626621125c6c02f701fd7e658774062b74b"
+    },
+    {
+      "path": "MODEL_METADATA.json",
+      "bytes": 16798,
+      "SHA256": "f789db9ce031af2e6c9a7c8194b9d05993013ba8ec11dfa858a8cc592e9ec895"
+    },
+    {
+      "path": "PREPARE.json",
+      "bytes": 1774,
+      "SHA256": "96d5d6f8b40ad80c28f80975079a8f232470b47fcd11c0cd44b1af8bdad6197f"
+    },
+    {
+      "path": "READING_PACKET.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 657,
+      "SHA256": "2b482eff4900d652d7314c97567931452c7b19c89103508b6bf8fd48d0a1ac2e"
+    },
+    {
+      "path": "SOURCE_ROWS.json",
+      "bytes": 13656,
+      "SHA256": "987aa8372d8195c69ad00bef3fee998a785ae806c1d539a3c826db8bad4bb0db"
+    },
+    {
+      "path": "TRIALS.json",
+      "bytes": 26530,
+      "SHA256": "275b0cd94a6c878ea40b4086463bfd7b0900d131cc2eec133f75a6ba740e3975"
+    }
+  ],
+  "dependencies": "Python3.12 standard library; pinned27 arithmetic/model, cached source fields/old single statuses",
+  "regeneration": [
+    "python scripts/tier1_tablet_affine_crib.py prepare --out FRESH_OWNED_RESULTS_PATH",
+    "python scripts/tier1_tablet_affine_crib.py actual --out FRESH_OWNED_RESULTS_PATH"
+  ],
+  "limits": "Fresh path under repository results; original window guards retained. No historical result deletion."
+}
