@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-10-16T15:29:09.036899+00:00",
+  "elapsed_seconds": 1.125,
+  "inputs": [
+    {
+      "path": "scripts/tier1_small_chaocipher.py",
+      "bytes": 19293,
+      "SHA256": "f8dde816c5b7026fdbe747d0dd6655c85fdd489bec768832f1828fa4276afb63"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "controls": [
+    {
+      "seed": 89300,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "source": "T001",
+      "global_format": "L",
+      "LEFT_word": "LUMIKKI",
+      "known_faces": 43,
+      "unknown_faces": 39,
+      "correct_novel_characters": 616,
+      "longest_novel_span": 19,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 89301,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ ",
+      "source": "T002",
+      "global_format": "S",
+      "LEFT_word": "KOLMISILMÄ",
+      "known_faces": 44,
+      "unknown_faces": 38,
+      "correct_novel_characters": 621,
+      "longest_novel_span": 18,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 89302,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ .,!?",
+      "source": "T003",
+      "global_format": "L",
+      "LEFT_word": "NOITA",
+      "known_faces": 40,
+      "unknown_faces": 42,
+      "correct_novel_characters": 613,
+      "longest_novel_span": 31,
+      "usefulness_pass": true
+    },
+    {
+      "seed": 89303,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ .,!?",
+      "source": "T004",
+      "global_format": "S",
+      "LEFT_word": "SAMPO",
+      "known_faces": 36,
+      "unknown_faces": 46,
+      "correct_novel_characters": 542,
+      "longest_novel_span": 10,
+      "usefulness_pass": false
+    }
+  ],
+  "full_given_key_plaintext_copy_reencrypted_events": 4108,
+  "explicit_valid_copy_choices": 4108,
+  "all_first_rank_canonicalization_checks": 328,
+  "negative_and_unknown_toys": 5,
+  "usefulness_passes": 3,
+  "required_passes": 3,
+  "Eye_payload_accesses": 0,
+  "blind_full_key_recovery_credit": 0,
+  "SIGNAL": false
+}

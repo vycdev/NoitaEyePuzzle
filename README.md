@@ -11,7 +11,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed47 actual batches:46 complete and one capped
+The renewed window has completed48 actual batches:47 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
@@ -19,6 +19,7 @@ negative scope and partial result; Tier1 entries do not expand the research tree
 | Route | Current result within the linked assumptions |
 | --- | --- |
 | [Cubic pointer-state graph85](notes/CUBIC_GRAPH_PREDICTION_STUDY_20261016.md) | New training-only gate recovers3/4 complete keys/plaintexts and predicts412/412 reserved edges; one cap stays failed. Eye graph then exhausts25333 nodes/5.24s with no embedding for ANY coordinate order. This closes that fixed cubic host, not full-order GAK/XGAK;0 plaintext. |
+| [Any-copy homophonic Chaocipher89](notes/ANY_COPY_CHAOCIPHER_PREFLIGHT_20261016.md) | Removing first-copy selection still leaves105 new+87 inherited token/face contradictions across8 known LEFT books/24 tablet openings. ANY repeated RIGHT assignment allowed;0 maps/text. Other LEFT orders/plaintexts remain open. |
 | [Full Kalevala additive wheel81](notes/FULL_KALEVALA_ADDITIVE_PREFLIGHT_20261016.md) | All1,007,864 fixed PG7000 L/S98 windows force a forbidden zero letter cut for ANY initial book;0 survivors/text. Other source/key uses/actions/framing remain open. |
 | [Shared-key small wheel80](notes/PERIODIC_SMALL_WHEEL_PREFLIGHT_20261016.md) | Eight fixed lore output orders need69--72 consecutive plaintext values in body columns, above34, for ANY shared additive clock key. Other output orders/sparse codes/per-message schedules remain open;0 literal-mask trials/text. |
 | [Fixed3 GAK overlap correction86](notes/FIXED3_OVERLAP_CORRECTION_20261016.md) | The older41+41 orbit bound already requires36 cuts for ANY common initial deck.78/79 missed this broader closure; their original receipts remain intact.86 cancelled before tests; no new batch/exclusion/text. |
