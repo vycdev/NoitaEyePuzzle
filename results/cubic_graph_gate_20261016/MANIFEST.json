@@ -1,0 +1,114 @@
+{
+  "status": "FRESH_RECOVERY_GATE_PASS_4_OF_4",
+  "dependencies": "Python3.12 stdlib;Clang21.1.8 C++17",
+  "freeze_commit_before_packet": "cae73bd",
+  "host_symmetry_commit": "b82a787",
+  "files": [
+    {
+      "path": "scripts/cubic_graph_gate.py",
+      "bytes": 9414,
+      "SHA256": "301b52685f933e6ff393fdfadfaa56e49a09ff89e36501be7126d1b271ba4f31"
+    },
+    {
+      "path": "scripts/cubic_graph_recovery.cpp",
+      "bytes": 9656,
+      "SHA256": "31b290f387baaadc4818bddd96259a5982db0d325863852241239963e0d714f3"
+    },
+    {
+      "path": "notes/CUBIC_GRAPH_RECOVERY_GATE_20261016.md",
+      "bytes": 7481,
+      "SHA256": "616b09643f5e925a7057d1979e4b63327ff04276259c4d36d1a9b870a6c0cc7e"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/FREEZE.json",
+      "bytes": 2685,
+      "SHA256": "81d2b2827c2b62569c0e494c331f5ec681e221e1bb2ec2ea26041116f77abf8e"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/PUBLIC_CONTROL.json",
+      "bytes": 821,
+      "SHA256": "9f0b109e0c0ce97725f0f87a00a7290229660168f860b651988b5dc8d89a2902"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/PACKET_RECEIPT.json",
+      "bytes": 934,
+      "SHA256": "086c7c27a1e366b259bbbc924c4fdaa7a4672e3826697d03f484ee958673fe82"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/OUTPUT_SEAL.json",
+      "bytes": 1252,
+      "SHA256": "91fe9e80526854ca356340635c1f931eaab092b9662c19b8c7f3096c7f0e7628"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/EVALUATION.json",
+      "bytes": 1381,
+      "SHA256": "9705ea95c7e874af57121a7e75843a9e1c908b83c512fa53b231e2fa339efd52"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/WORKTREE_INVENTORY.json",
+      "bytes": 505,
+      "SHA256": "b3a6062d50ce5f683e6642dadb844b56c9e661d4f52ee732feea27c691179e0e"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/INTERPRETATION.md",
+      "bytes": 5546,
+      "SHA256": "bef3abe40e6f2f200902bb3a027881c17f6b386582f08ab3c0709341757618bb"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/EXECUTED_GATE.py",
+      "bytes": 9414,
+      "SHA256": "301b52685f933e6ff393fdfadfaa56e49a09ff89e36501be7126d1b271ba4f31"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/EXECUTED_SOLVER.cpp",
+      "bytes": 9656,
+      "SHA256": "31b290f387baaadc4818bddd96259a5982db0d325863852241239963e0d714f3"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/FROZEN_PROTOCOL.md",
+      "bytes": 5838,
+      "SHA256": "324c2f84d5f5d4a10b3ece657f7026098efe5d6a120597042255ea913b5e10bc"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/solver.exe",
+      "bytes": 372224,
+      "SHA256": "ba7d17e9214e6827b01cf1c8f1246884a6fb6bf2f4de963fdce6984c96a36e49"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/INPUT_PACKET.txt",
+      "bytes": 13186,
+      "SHA256": "d41cd3aa1318b05cfd5f87ed9b2cb2c7e04fd43505fbf8a5130cb9cd177cbd91"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/EVALUATOR_PRIVATE.json",
+      "bytes": 62900,
+      "SHA256": "5820039df8584e76914cdc39fc384d96cfa0101966984e71ce77e41e9f3e8472"
+    },
+    {
+      "path": "results/cubic_graph_gate_20261016/generated/SEALED_OUTPUT.json",
+      "bytes": 12865,
+      "SHA256": "4b528d8d1e5c185b8212c74baa7e66da772aa58e5f6337cf2ab941d7cc637ba3"
+    }
+  ],
+  "original_commands": [
+    "python scripts/cubic_graph_gate.py prepare",
+    "python scripts/cubic_graph_gate.py generate",
+    "<WT>/generated/solver.exe <WT>/generated/INPUT_PACKET.txt <WT>/generated/OUTPUT.json",
+    "python scripts/cubic_graph_gate.py seal",
+    "python scripts/cubic_graph_gate.py evaluate"
+  ],
+  "reproduction": "INTERPRETATION.md: new OUT/WT/authorized future DEADLINE; published post-seal seed for replay only, no fresh gate credit.",
+  "managed_worktree_identity": "C:\\Users\\Vycto\\.codex\\worktrees\\cubic-graph-gate\\NoitaEyePuzzle",
+  "worktree_status": "active dedicated solver checkout;all needed ignored outputs additionally preserved in root generated",
+  "exact_keys_mod_sign": 4,
+  "exact_allnine_plaintexts": 4,
+  "required_each": 3,
+  "caps": 0,
+  "source_changes_after_freeze": false,
+  "Eye_payload_accesses": 0,
+  "actual_campaign_settings_pending": true,
+  "SIGNAL": false,
+  "external_posting": false
+}

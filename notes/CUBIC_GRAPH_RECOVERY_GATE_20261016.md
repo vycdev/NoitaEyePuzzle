@@ -87,3 +87,29 @@ only after evaluation if useful. Local phase ends15:35UTC, hard October17
 05:46:59UTC unchanged. No Tier2 reviewer/map node for calibration. After ledger
 edits build/test map, run staged artifact budget, commit/push. Archive only
 after needed ignored outputs are preserved outside the managed worktree.
+
+## Outcome - October16 14:42UTC
+
+Source/public controls/protocol/binary frozen and committed as cae73bd BEFORE
+fresh secret generation. Sparse worktree inventory was only .git and AGENTS
+before export; no historical payloads/answer files. The solver read only its
+input packet. Source/binary checks remained unchanged through sealing/evaluation.
+The answer file was first opened by the evaluator AFTER all four outputs were
+sealed. This is the declared separation, not OS-enforced blinding.
+
+PASS_RECOVERY_GATE:4/4 exact complete(R,b,x0) keys modulo the predeclared sign,
+AND4/4 exact allnine plaintexts (4108 total characters). Nodes12044/1463/24778/
+34765, seconds3.24591/0.606344/6.40497/12.3336. Allfour packets happen to include
+all83 labels, with722/731/738/734 distinct directed edges; no resampling.
+Sign is+,+,-,-. No caps, alternate seeds, source changes or solver tuning.
+Public positive/negative/unknown/cap/non-induced controls all PASS.
+
+This demonstrates synthetic capability for the frozen full-crib model only,
+not an Eye key or natural-language result.0 Eye access/SIGNAL/Tier2/map entries.
+An actual campaign still needs separate settings, source/meaning coverage,
+matched-null and prediction checks. In particular the calibration's full
+98-character pangram covers all27/28 meanings, whereas an actual lore crib
+may not: incomplete meanings must never be silently filled or called a full
+decoder. Keep the original gate/source/results unchanged. Reproduction seed
+is disclosed only in the post-seal EVALUATION.json; bulky answer/output/packet
+data remain ignored and preserved with hashes. Details: result INTERPRETATION.
