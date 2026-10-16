@@ -11,7 +11,7 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed41 actual batches:40 complete and one capped
+The renewed window has completed42 actual batches:41 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
@@ -22,7 +22,7 @@ negative scope and partial result; Tier1 entries do not expand the research tree
 | [Fixed affine shuffles59/60](notes/ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md) | All82 multiplier classes x24 exact tablet openings fail for any initial card order/arbitrary stationary nonzero letter cuts.1944 new proofs/24 inherited cases; other sources/nonaffine actions remain open. |
 | [Head-label feedback68/69](notes/HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md) | Every initial deck with any fixed cyclic palette of<=41 consecutive action residues fails a body-return identity. Arbitrary noncontiguous actions/other updates remain open. |
 | [Repeated-face Chaocipher64](notes/HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md) | Eight fixed output books require81--82 plaintext faces for ANY right-side map under first-match selection. Other output books/updates/framing remain open. |
-| [Retained letter-CRC banks73](notes/ARBITRARY_LETTER_BANK_PREFLIGHT_20261016.md) | Eight fixed action banks x24 tablet openings fail for EVERY initial deck under their original c0 head-swap frame, all byc16.0 compatible maps/text; other plaintexts/banks/frames remain open. |
+| [Letter-CRC73](notes/ARBITRARY_LETTER_BANK_PREFLIGHT_20261016.md) / [clock shuffle74](notes/CLOCK_SHUFFLE_GAK_PREFLIGHT_20261016.md) | Eight retained banks x24 tablet openings fail byc16; one clock-dependent bank x24 fail byc12. Both cover EVERY initial deck under c0 head-swap;0 maps/text. Other plaintexts/banks/frames remain open. |
 | [Stopped recovery/projection methods](notes/IDEAS.md) | Fitted frontier21 recovers0/4 planted keys.45/66/67 fail their continuation-usefulness gates before Eye access. No gate lowering, key filling or fitter restart. |
 
 The [October12--14 phase](notes/SMALL_DECK_PHASE_SUMMARY.md) completed19 batches

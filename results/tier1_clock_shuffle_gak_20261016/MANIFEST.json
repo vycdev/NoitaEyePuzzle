@@ -1,0 +1,103 @@
+{
+  "status": "COMPLETED_ALL_INITIAL_DECKS_NEGATIVE_FOR_FIXED_SOURCES_AND_CLOCK",
+  "dependency": "Python3.12 standard library",
+  "preflight": "notes/CLOCK_SHUFFLE_GAK_PREFLIGHT_20261016.md",
+  "preparation_inputs": [
+    {
+      "path": "results/tier1_arbitrary_letter_bank_20261016/PUBLIC_LITERAL_KEYS.json",
+      "bytes": 2787,
+      "SHA256": "9f7471f6a08c80f390bc5f2a1b598b37d906a03d65d620079f79214197def9f5"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    }
+  ],
+  "actual_inputs": [
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "data/derived/messages.json",
+      "bytes": 834847,
+      "SHA256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/tier1_clock_shuffle_gak.py",
+      "bytes": 13623,
+      "SHA256": "6a03e08afa6626b2d2339d508877e6bf45e2b22b0c86f31bd37820ea12ff80fc"
+    },
+    {
+      "path": "notes/CLOCK_SHUFFLE_GAK_PREFLIGHT_20261016.md",
+      "bytes": 5854,
+      "SHA256": "640b26b7e33001ce8ffe7a0e5b7b27f57c54c1a1f4514bffa48007e6215206ce"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/CONTROL.json",
+      "bytes": 1878,
+      "SHA256": "0b82eafa8cced664f3d3c0ea6f4879ec057bf23c167840a007a6a3b137188c41"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/PREPARE.json",
+      "bytes": 510,
+      "SHA256": "fed253a85999c6f3765160de20df414f9de7421ab61dfd4addc25b4ca09a6acf"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/SYSTEMS.json",
+      "bytes": 28286,
+      "SHA256": "251b9ebb728a2d74e7944818ebb1945b6b456c6439412f2003231ceb770f1169"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/COMPATIBLE_E1.json",
+      "bytes": 3,
+      "SHA256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/RESULT.json",
+      "bytes": 927,
+      "SHA256": "0ce1ad30abe03a6b48589a5e30b6003fcc0547ec1ed4759e7949a7ae82c5ef40"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/ROOT_CHECK.json",
+      "bytes": 247,
+      "SHA256": "66d08da63d3136c67e2be88727d318020dc26eeb533ca512b42ed2418ac9dad3"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/INTERPRETATION.md",
+      "bytes": 3616,
+      "SHA256": "15a2ba228399cdf2ada27b9a871600e69027bff49668195b57056513d1f724ef"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/generated/EXECUTED_SOURCE.py",
+      "bytes": 13623,
+      "SHA256": "6a03e08afa6626b2d2339d508877e6bf45e2b22b0c86f31bd37820ea12ff80fc"
+    },
+    {
+      "path": "results/tier1_clock_shuffle_gak_20261016/generated/CLOCKS.json.gz",
+      "bytes": 13739,
+      "SHA256": "286e9451115355f0c30504d5aae91b23b212f71d001ccc5a4a72fcd7f67de8ae"
+    }
+  ],
+  "original_commands": [
+    "python scripts/tier1_clock_shuffle_gak.py prepare",
+    "python scripts/tier1_clock_shuffle_gak.py actual",
+    "python scripts/tier1_clock_shuffle_gak.py check"
+  ],
+  "fresh_target_reproduction": "INTERPRETATION.md; NEW OUT and operational DEADLINE; preserve source bytes/seeds/framing/ranks/clock consumption; prepare(), actual() only on PASS, check().",
+  "source_pack_generation": "results/tier1_tablet_affine_20261016/MANIFEST.json",
+  "literal_banks": 1,
+  "source_pairs": 24,
+  "initial_deck_quantifier": "ALL original permutations; effective E1[0]=c0",
+  "other_message_trajectories": 0,
+  "fitted_solver_runs": 0,
+  "full_or_blind_fitted_gate_credit": 0,
+  "external_posting": false,
+  "SIGNAL": false
+}
