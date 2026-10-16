@@ -1,8 +1,8 @@
-Date: 2026-10-16 - renewed window remains active; deadline October17 05:46:59 UTC (08:46:59 Bucharest), unchanged.
-Today:36 actual screens, latest116; renewed window59 actual batches (58 complete; one capped,31).116 completes ONLY the eight old small-alphabet rank4 cases by exact nonlinear identities, two physical systems.112/113/114 are selection/retention checks, not Eye batches.
-SIGNAL: none.116 has0 common nonlinear roots/keys/text, completing03's562 supported combinations within its exact scope.2006 polynomial/2004 line controls and4 unique known rank4 keys pass.115's976 complete candidates still fail E1c2..10; all176 prefixes/435chars read. Earlier negatives retain their scopes.
-Unclear: general GAK/XGAK, unknown LEFT books, historical localization and giveaway provenance remain open; usercannotDiscord.116 resolves the old eight TONTTU gaps, preserving original bytes.114's644 old unread keys remain uninspected. Other old partials/31's4,544,890 unvisited triples unchanged.
-Next: select a different identifiable rule; no116 crib/action/source or115 word/channel/feedback/frame expansion. PG7000-spaced candidates require moving SPACE by109. No108 menu/106 expansion,104 word/rank/Q/unknown-D extension,103 repair,100 gate edits,99 IV expansion,97 SPACE swap,96 menu,94 repair, seed-only retry or stopped fitter restart. Deadline unchanged.
+This summary covers October 16, 2026, and the research window ends on October 17 at 08:46:59 Bucharest time.
+Today we tried a method that changes a deck of 83 cards after each letter, then checked whether eight earlier candidates could produce a valid key.
+No readable Finnish or English appeared, and all eight earlier candidates failed the extra mathematical check.
+Broader methods using cards remain possible, while some original developer comments and the exact game text from 2020 remain unverified.
+Next, we will look for a different method that lets us work out a key from a guessed message opening and check whether the rest becomes readable.
 
 Previous daily summary (October15):
 Date: 2026-10-15 - new 48-hour window authorized; deadline October17 05:46:59 UTC (08:46:59 Bucharest).
@@ -35,6 +35,12 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 # Idea ledger
 
 ## Renewed window - October16
+
+Detailed counts: 36 actual test batches today and 59 in this research window,
+with 58 complete and one capped (31). The latest completed batch is116;
+112/113/114 are selection or retention checks, not additional actual batches.
+All source restrictions, stopped-model boundaries, partial systems and exact
+negative scopes remain in the rows below and their linked notes.
 
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |

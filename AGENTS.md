@@ -14,6 +14,12 @@ closed/incomplete scopes, update README/IDEAS, commit/push and pause until new
 direction. Check the clock on each continuation and before long runs. Never
 mark the puzzle solved without a verified decoder and readable plaintext.
 
+Daily summaries at the top of notes/IDEAS.md must be five full sentences in
+plain English for a non-specialist, with normal spacing, no idea numbers and
+no unexplained abbreviations. Say what was tried, whether any readable text
+appeared, and what comes next. Keep detailed counts and technical assumptions
+in the ledger below the summary.
+
 # Historical status and instructions
 
 # Paused - October 14, 2026
