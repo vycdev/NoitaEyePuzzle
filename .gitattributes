@@ -282,3 +282,8 @@ results/tier1_cubic_state_actions_20261016/*.json -text
 # Preserve83's executed mathematical source and receipts byte for byte.
 scripts/cubic_host_symmetry.py -text
 results/cubic_host_symmetry_20261016/*.json -text
+
+# Preserve84's frozen solver/evaluator sources and receipts byte for byte.
+scripts/cubic_graph_recovery.cpp -text
+scripts/cubic_graph_gate.py -text
+results/cubic_graph_gate_20261016/*.json -text
