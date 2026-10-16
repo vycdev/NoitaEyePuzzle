@@ -47,6 +47,8 @@ the [CRC review](results/tier2_crc_headers_20261010/DECISION.md) found no select
 The [English developer interview](notes/DEVELOPER_AUDIO_ACCESS_20261016.md) and
 [Finnish Purho interview](notes/YLE_AUDIO_ACCESS_20261016.md) have local ASR
 locators; speech attribution and any Eye connection remain unverified.
+The supplied [FuryForged video](notes/FURY_VIDEO_ACCESS_20261016.md) now has a
+complete caption reading; it supplies no new authenticated Eye key/action rule.
 
 ## Frozen October 9 decisions
 

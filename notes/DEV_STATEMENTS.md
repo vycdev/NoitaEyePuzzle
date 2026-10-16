@@ -5,6 +5,14 @@ Spoken quotations below were checked against public automatic captions and
 their surrounding context; audio was not independently checked. Recording,
 publication and inferred event dates are distinguished. Coverage is incomplete.
 
+**October16 supplied-video access:** the complete automatic captions of
+[FuryForged's video](https://www.youtube.com/watch?v=RI9DDwTVcBI) are now read,
+including the previously documented developer clips. Public page metadata
+dates publication July14,2026 at17:23:43UTC. The alleged promotional glyph GIF
+at28:41--48 remains uncorroborated: the original developer post/date was not
+located. It adds no verified Eye key or authorship. [Access/locators/limits](FURY_VIDEO_ACCESS_20261016.md).
+The user cannot access the original Discord comments; that gap stays unresolved.
+
 ## October 10 steering: programmer construction examples
 
 Primary implementation examples give concrete vocabulary, but the checked
