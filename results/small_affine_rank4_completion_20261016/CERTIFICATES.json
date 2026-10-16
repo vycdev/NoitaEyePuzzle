@@ -1,0 +1,109 @@
+{
+  "status": "NO_NONLINEAR_LIFT",
+  "field": 83,
+  "variable_order": [
+    "r",
+    "v",
+    "q",
+    "w",
+    "z"
+  ],
+  "identities": [
+    "w=r*q",
+    "z=v*q"
+  ],
+  "line_rule": "x(t)=base+t*direction; all83 field residues",
+  "coefficient_order": "constant, t, t^2",
+  "systems": [
+    {
+      "id": "U01",
+      "hypothesis_id": "SPC055",
+      "group": "G24",
+      "inventories": [
+        "EN27",
+        "FI30",
+        "EN31",
+        "FI34"
+      ],
+      "base": [
+        80,
+        26,
+        38,
+        62,
+        0
+      ],
+      "direction": [
+        14,
+        53,
+        48,
+        74,
+        1
+      ],
+      "f_w_minus_rq": [
+        10,
+        18,
+        75
+      ],
+      "g_z_minus_vq": [
+        8,
+        59,
+        29
+      ],
+      "f_roots": [
+        50,
+        56
+      ],
+      "g_roots": [
+        27,
+        74
+      ],
+      "intersection": []
+    },
+    {
+      "id": "U02",
+      "hypothesis_id": "SPC056",
+      "group": "G20",
+      "inventories": [
+        "EN27",
+        "FI30",
+        "EN31",
+        "FI34"
+      ],
+      "base": [
+        77,
+        19,
+        6,
+        81,
+        0
+      ],
+      "direction": [
+        58,
+        6,
+        71,
+        39,
+        1
+      ],
+      "f_w_minus_rq": [
+        34,
+        34,
+        32
+      ],
+      "g_z_minus_vq": [
+        52,
+        27,
+        72
+      ],
+      "f_roots": [
+        61,
+        78
+      ],
+      "g_roots": [
+        23,
+        70
+      ],
+      "intersection": []
+    }
+  ],
+  "implication": "Both necessary nonlinear identities have no common root on either saved line; all8 old cases lack a key under the declared model",
+  "limit": "Only original ordered-deck affine-letter-action TONTTU/frame cases; historical rank5 result preserved; no general GAK exclusion"
+}

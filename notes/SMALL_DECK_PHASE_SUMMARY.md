@@ -5,6 +5,13 @@ Authorized window: October 12, 18:45:18 to October 14, 18:45:18 UTC.
 The planned screens finished within the cap, without credible readable text.
 Research stops here until the user supplies new direction.
 
+**October16,2026 follow-up116, during the separately authorized new window:**
+the eight rank-four TONTTU cases recorded below are now resolved by
+[exact nonlinear completion](RANK4_LETTER_AFFINE_COMPLETION_20261016.md).
+Their two lifted lines have disjoint quadratic root sets, so0 keys survive.
+This dated addendum closes only those8 saved cases; it does not rewrite the
+October14 counts, old protocol/result bytes or the other partial scopes below.
+
 No complete decoder or substantive Finnish/English continuation has been
 recovered. Nineteen actual batches are complete. All 795 conditional reading
 items were read (deduplicated within each packet): 3,715 characters containing

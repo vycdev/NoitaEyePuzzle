@@ -11,11 +11,14 @@ re-encryption are the decryption criterion. No validated decoder has appeared.
 
 ## Current results
 
-The renewed window has completed58 actual batches:57 complete and one capped
+The renewed window has completed59 actual batches:58 complete and one capped
 (screen31). None produced a verified decoder or substantive uncribbed text.
 The [ledger](notes/IDEAS.md) retains every literal key, source assumption,
 negative scope and partial result; Tier1 entries do not expand the research tree.
-The latest [Spritz83 feedback screen115](notes/SPRITZ_FEEDBACK_PREFLIGHT_20261016.md)
+The latest [exact rank-four completion116](notes/RANK4_LETTER_AFFINE_COMPLETION_20261016.md)
+resolves eight old TONTTU gaps: the necessary nonlinear equations have no
+common root,0 keys/text. Other partial/general deck models remain open.
+The [Spritz83 feedback screen115](notes/SPRITZ_FEEDBACK_PREFLIGHT_20261016.md)
 rejects976 complete keyword/first-letter-primer candidates by E1c10,0 body text.
 All176 distinct diagnostic prefixes were read; the six published vector prefixes
 and36 public known-key messages pass. This closes only the declared adaptation.

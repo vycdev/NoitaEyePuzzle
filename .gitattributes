@@ -371,3 +371,8 @@ results/historical_localization_lookup_20261016/*.json -text
 scripts/tier1_spritz_feedback.py -text
 results/tier1_spritz_feedback_20261016/*.json -text
 results/retained_lc4_reading_20261016/*.json -text
+
+# Preserve116's finite-field completion source and compact receipts.
+scripts/complete_small_affine_rank4.py -text
+scripts/apply_small_affine_rank4.py -text
+results/small_affine_rank4_completion_20261016/*.json -text

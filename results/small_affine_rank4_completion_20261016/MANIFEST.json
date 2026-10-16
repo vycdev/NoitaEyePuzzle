@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "path": "scripts/complete_small_affine_rank4.py",
+      "bytes": 9678,
+      "sha256": "17fbdac9942095467f5a817cbea93153dd0f35a758572d2a75734ab9bf15a525"
+    },
+    {
+      "path": "scripts/apply_small_affine_rank4.py",
+      "bytes": 7815,
+      "sha256": "8b060471ca3050b9813a0c2d75a458b3f9b04f36372931f8ad979464745a8fe1"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/small_affine_rank4_completion_20261016/generated/EXECUTED_SOURCE_controls.py",
+      "bytes": 9678,
+      "sha256": "17fbdac9942095467f5a817cbea93153dd0f35a758572d2a75734ab9bf15a525"
+    },
+    {
+      "path": "results/small_affine_rank4_completion_20261016/generated/PUBLIC_CONTROLS.json",
+      "bytes": 63535,
+      "sha256": "3c2bd4428dea61be80d854b57d95326c742744730576737dc87d15d6670b7c09"
+    },
+    {
+      "path": "results/small_affine_rank4_completion_20261016/generated/EXECUTED_SOURCE_actual.py",
+      "bytes": 7815,
+      "sha256": "8b060471ca3050b9813a0c2d75a458b3f9b04f36372931f8ad979464745a8fe1"
+    },
+    {
+      "path": "results/small_affine_rank4_completion_20261016/generated/SYSTEMS.json",
+      "bytes": 3028,
+      "sha256": "bec3210ea8abafd09a337e5c5add25f63faca6585c17216a09b13d9352b93cdf"
+    },
+    {
+      "path": "results/small_affine_rank4_completion_20261016/generated/READINGS.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    }
+  ],
+  "commands": [
+    "python -X utf8 scripts/complete_small_affine_rank4.py controls",
+    "python -X utf8 scripts/apply_small_affine_rank4.py"
+  ],
+  "dependencies": "Python standard library only; fresh output location to preserve original artifacts",
+  "seed": 116061,
+  "executed_only_old_unknowns": true
+}
