@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-10-16T12:54:14.255119+00:00",
+  "inputs": [
+    {
+      "path": "scripts/tier1_game_seeded_keyword_autokey.py",
+      "bytes": 35397,
+      "SHA256": "f84d1ff366bce42dc64da037b9286beace2717159c4f25cfc0bd7b02349f24e4"
+    },
+    {
+      "path": "scripts/tier1_game_seeded_xgak.py",
+      "bytes": 30740,
+      "SHA256": "9e0b18b590c768a91fd4d5059ca145e8ba4f76d83d949e82792ace85d7244b33"
+    },
+    {
+      "path": "results/tier1_tablet_affine_20261016/generated/MODELS.json",
+      "bytes": 19534,
+      "SHA256": "d6943f7b1578e6d877ed3febf1ca10db9878b0c264dd272069b77a02aec1ce86"
+    },
+    {
+      "path": "results/tier1_letter_crc_xgak_20261011/generated/KEY_TABLES.json",
+      "bytes": 279106,
+      "SHA256": "f3501498a07a488a6772e94c033fd0106340fec5793b37d58d4bfcbabcd1eadb"
+    }
+  ],
+  "controls": [
+    {
+      "seed": 73300,
+      "bank": "K0001",
+      "source": "T001",
+      "c0": 0,
+      "known_effective_slots": 59,
+      "source_events": 98,
+      "exact_available_novel_prefix": 0,
+      "partial_status": "UNKNOWN_CARD_STOP",
+      "status": "PASS"
+    },
+    {
+      "seed": 73301,
+      "bank": "K0002",
+      "source": "T002",
+      "c0": 82,
+      "known_effective_slots": 58,
+      "source_events": 98,
+      "exact_available_novel_prefix": 1,
+      "partial_status": "UNKNOWN_CARD_STOP",
+      "status": "PASS"
+    },
+    {
+      "seed": 73302,
+      "bank": "K0003",
+      "source": "T003",
+      "c0": 17,
+      "known_effective_slots": 57,
+      "source_events": 98,
+      "exact_available_novel_prefix": 3,
+      "partial_status": "UNKNOWN_CARD_STOP",
+      "status": "PASS"
+    },
+    {
+      "seed": 73303,
+      "bank": "K0004",
+      "source": "T004",
+      "c0": 66,
+      "known_effective_slots": 60,
+      "source_events": 98,
+      "exact_available_novel_prefix": 3,
+      "partial_status": "UNKNOWN_CARD_STOP",
+      "status": "PASS"
+    }
+  ],
+  "retained_bank_tuple_checks": 8,
+  "retained_letter_row_checks": 240,
+  "action_orbits": [
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83,
+    83
+  ],
+  "scatter_gather_token_events": 560,
+  "metadata_head_checks": 4,
+  "negative_bijection_cases": 2,
+  "full_or_blind_fitted_gate_credit": 0
+}
