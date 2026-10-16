@@ -1,0 +1,61 @@
+{
+  "status": "CLIPS_CREATED_NOT_AUDIO_VERIFIED",
+  "time": "2026-10-16T09:56:11.738359+00:00",
+  "source_audio": {
+    "path": "results/yle_purho_audio_20261016_public/generated/episode.mp3",
+    "bytes": 51090538,
+    "SHA256": "9c09f8897247508bda36d1f9053d0b841e85b36bcf9b9b641a6212e6c72bab8f"
+  },
+  "executed_source": {
+    "path": "scripts/yle_purho_audio_clip.py",
+    "bytes": 3223,
+    "SHA256": "f83eb971876b2bdcf89513ea94a6a79f80bd74c9bafa0dd408fb9a071e0b0412"
+  },
+  "clips": [
+    {
+      "name": "candidate",
+      "source_start_seconds": 1620.0,
+      "source_end_seconds": 1632.5,
+      "source_samples": [
+        25920000,
+        26120000
+      ],
+      "sample_rate": 16000,
+      "bit_rate": 24000,
+      "layout": "mono",
+      "source_PCM16_SHA256": "9ce68b33f2430cb7d3ecafd58092f114969de3650f18ca9e7f743c384632d268",
+      "file": {
+        "path": "results/yle_audio_verification_20261016/generated/candidate.mp3",
+        "bytes": 38024,
+        "SHA256": "167fed82c1de35810655b5d00a29a809c2cf9d35bcbe706f0b4d027ed57fef9a"
+      }
+    },
+    {
+      "name": "context",
+      "source_start_seconds": 1602.94,
+      "source_end_seconds": 1668.06,
+      "source_samples": [
+        25647040,
+        26688960
+      ],
+      "sample_rate": 16000,
+      "bit_rate": 24000,
+      "layout": "mono",
+      "source_PCM16_SHA256": "9081acf88120c5b57b7cc822d46f6e6e7fef50dbb1d2da07b67d364624aa2c4b",
+      "file": {
+        "path": "results/yle_audio_verification_20261016/generated/context.mp3",
+        "bytes": 195812,
+        "SHA256": "4b7f22622de1fda05b042a871311ff16fe0bb89226c82b3f2ba25ba5bfb8e668"
+      }
+    }
+  ],
+  "packages": {
+    "av": "16.1.0",
+    "numpy": "2.5.4",
+    "faster-whisper": "1.2.1"
+  },
+  "verified_spoken_quotes": 0,
+  "new_ASR_passes": 0,
+  "canonical_payload_accesses": 0,
+  "regeneration": "Original fixed source/windows, Python3.12 + retained48 environment; preserve existing output and executed source. No hearing claim follows from clipping."
+}

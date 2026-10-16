@@ -172,3 +172,7 @@ scripts/yle_purho_audio_index.py -text
 results/yle_purho_audio_20261016/*.json -text
 results/yle_purho_audio_20261016_public/*.json -text
 results/yle_purho_audio_20261016_public/RESUME_PROCESS.json whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Fixed audio-verification clips: executed source and receipts retain raw bytes.
+scripts/yle_purho_audio_clip.py -text
+results/yle_audio_verification_20261016/*.json -text
