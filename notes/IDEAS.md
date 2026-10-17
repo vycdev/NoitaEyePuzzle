@@ -1,8 +1,8 @@
 This summary covers the new research window beginning on October 17, 2026, and ending on October 19 at 11:53:13 Bucharest time.
-We tested arithmetic card ciphers on four hidden examples and checked a prefix-reversal model on small public examples.
-All four searches ran out of time without recovering a complete key, and no readable text appeared.
-The solver failed its required check, so the real messages have not been tested and this cipher family remains open.
-Next, we will finish one public full-size prefix-reversal test before considering another hidden-key test.
+We tested card ciphers that move cards by an arithmetic rule or reverse a chosen prefix.
+All four hidden arithmetic tests and the public full-size reversal test ran out of time, without a complete key or readable text.
+The small checks passed, but neither solver is ready to use on the real messages, so both cipher families remain open.
+Next, we will correct a test-design problem: several starting keys can produce exactly the same messages, so asking for one original key needs reconsideration.
 
 Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
@@ -57,7 +57,7 @@ summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
 | Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE FAILED, campaign stopped**: 0/4 complete fresh keys; all four UNKNOWN due to 850-second solver timeout (851.109-851.313 seconds total per worker). No withheld predictions reached; zero actual/null runs, zero readable text. Frozen broad-selector model and declared common-reset/forward/c0-metadata framing remain untested on the Eyes; no family or subgroup exclusion. No resampling, budget extension or post-answer tuning. [Outcome and exact scope](TRACK_A_AFFINE_OUTCOME_20261017.md), [evaluation](../results/affine_track_a_20261017/GATE_RESULT.json). |
-| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public benchmark running**: 36/36 selected small-packet feasibility verdicts match exhaustive initial-deck oracles; 136 literal given-key replay events pass. One public 83-card/27-action benchmark started October 17 at 10:50 UTC, capped at 850-second check/900-second wall. 0 fresh gate cases and 0 actual runs. Older 32 fixes rank order; 37 fixes literal books, so no negative transfer. Public budget ends 11:44 UTC. [Model/overlap](TRACK_B_PREFIX_SELECTION_20261017.md), [controls](../results/prefix_track_b_20261017/public_controls/CONTROL.json), [live monitor](../results/prefix_track_b_20261017/RUN_MONITOR.json). |
+| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public prototype stopped**: 36/36 tiny feasibility verdicts and 136 literal events pass; the single public 83-card/27-action case returns UNKNOWN(timeout) after 850.656-second check/855.734-second total. All83 labels/all27 actions are supported in training. No key; 210 endings reserved, zero predictions assessed. 0 fresh gate cases, 0 actual/null runs, 0 readable text. No family exclusion, budget extension, reseeding or tuning. Older32/37 negatives do not transfer. [Model/outcome](TRACK_B_PREFIX_SELECTION_20261017.md), [benchmark](../results/prefix_track_b_20261017/public_benchmark/BENCHMARK.json). |
 
 
 ## Window closed - October 17

@@ -1,9 +1,11 @@
 # Track B selection and public preflight - October 17, 2026
 
-Status: Tier 1 public implementation only; no fresh gate and no Eye input.
+Status: public preflight ended UNKNOWN, observed complete at 11:04:24 UTC.
+The single full-size benchmark timed out; this prototype is stopped, with
+no fresh gate and no Eye input. No prefix-family exclusion follows.
 The affine campaign ended with 0/4 timeout recoveries, leaving its requested
 decision unresolved. Track B does not settle that question. This bounded
-prefix preflight starts at 10:44 UTC; stop it by 11:44 UTC, or at the overall
+original prefix preflight bound was 10:44-11:44 UTC, or the overall
 October 19 08:53:13 UTC deadline if earlier. No unbounded solver tuning.
 
 At 10:49 UTC, all 36 selected small-packet feasibility verdicts matched their
@@ -12,6 +14,16 @@ The single public 83-card/27-action benchmark started at 10:50 UTC. It has
 850-second check and 900-second wall limits, zero fresh-gate credit, and no
 actual input. The imported helper source was integrated byte-for-byte, and
 its temporary worktree file was removed without changing affine artifacts.
+
+The public full-size case returned UNKNOWN (`timeout`): 850.656 seconds in the
+solver check, 855.734 seconds overall, within the 900-second external cap.
+Training includes all 83 labels and all 27 planted actions, over 817 events
+(721 distinct prefix events). No key was produced, so the 210 reserved ending
+events were not assessed. The raw benchmark receipt's correct=0/total=210 fields
+count reserved positions, not measured zero-percent prediction accuracy.
+Its original bytes remain unchanged. Zero fresh-gate credit, zero actual/null
+runs, zero readable text. No extension, new seed or tuning follows this cap.
+See [public benchmark receipt](../results/prefix_track_b_20261017/public_benchmark/BENCHMARK.json).
 
 ## Ranked candidates
 
@@ -67,6 +79,26 @@ therefore share state in this particular model; no generic GAK inference is
 borrowed. A Boolean rank palette has at most K entries. Literal partial-deck
 replay checks every SAT candidate. Unseen cards/actions stay unidentified.
 SAT support is not uniqueness, exact recovery, human letters or readable text.
+
+## Prospective complete-key equivalence
+
+Static model-design helper action_identifiability_candidate read only this note
+and the new worker source, with no experiments or result/answer access. For a
+future fresh freeze, a conservative structural equivalence can be checked
+directly. Let X map labels to physical positions, and let
+G = X_candidate composed with inverse(X_truth). Require G(0)=0 and, for every
+canonical action j and every position, G R_truth,j = R_candidate,j G. This
+finite full-key check preserves outputs for every possible plaintext word;
+agreement on the training trace alone does not establish it.
+
+The condition is also necessary for all-word behavioral equivalence when the
+selected action bank acts transitively. Otherwise unreachable positions may
+differ without observable effects. Rank82 alone does not ensure transitivity:
+an all-even rank bank preserves position parity. A trace emitting all83 labels
+already witnesses full reachability. Unseen parameters still fail complete-key
+recovery. No scale/rotation gauge is assumed. The executed PUBLIC
+benchmark retains its original raw-equality comparison; no criterion is revised
+after seeing a candidate. Any later fresh grading rule must be committed first.
 
 ## Ownership, inputs and next gate
 
