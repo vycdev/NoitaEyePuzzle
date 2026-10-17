@@ -1,8 +1,8 @@
 This summary covers the new research window beginning on October 17, 2026, and ending on October 19 at 11:53:13 Bucharest time.
-We tested a solver for arithmetic card ciphers using four hidden examples with known answers.
+We tested arithmetic card ciphers on four hidden examples and checked a prefix-reversal model on small public examples.
 All four searches ran out of time without recovering a complete key, and no readable text appeared.
 The solver failed its required check, so the real messages have not been tested and this cipher family remains open.
-Next, we will test a card cipher that reverses a letter-specific prefix, using public examples before any hidden-key test.
+Next, we will finish one public full-size prefix-reversal test before considering another hidden-key test.
 
 Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
@@ -57,7 +57,7 @@ summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
 | Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE FAILED, campaign stopped**: 0/4 complete fresh keys; all four UNKNOWN due to 850-second solver timeout (851.109-851.313 seconds total per worker). No withheld predictions reached; zero actual/null runs, zero readable text. Frozen broad-selector model and declared common-reset/forward/c0-metadata framing remain untested on the Eyes; no family or subgroup exclusion. No resampling, budget extension or post-answer tuning. [Outcome and exact scope](TRACK_A_AFFINE_OUTCOME_20261017.md), [evaluation](../results/affine_track_a_20261017/GATE_RESULT.json). |
-| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public preflight only**: selected after ledger/map overlap check. Older 32 fixes rank order; 37 fixes literal books. Their negatives do not transfer to the joint free-deck/free-bank model. 0 public recovery runs, 0 fresh gate cases, 0 actual runs at implementation start. About-hour public budget: October 17, 10:44-11:44 UTC. [Ranked alternatives, exact model and allowlist](TRACK_B_PREFIX_SELECTION_20261017.md). |
+| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public benchmark running**: 36/36 selected small-packet feasibility verdicts match exhaustive initial-deck oracles; 136 literal given-key replay events pass. One public 83-card/27-action benchmark started October 17 at 10:50 UTC, capped at 850-second check/900-second wall. 0 fresh gate cases and 0 actual runs. Older 32 fixes rank order; 37 fixes literal books, so no negative transfer. Public budget ends 11:44 UTC. [Model/overlap](TRACK_B_PREFIX_SELECTION_20261017.md), [controls](../results/prefix_track_b_20261017/public_controls/CONTROL.json), [live monitor](../results/prefix_track_b_20261017/RUN_MONITOR.json). |
 
 
 ## Window closed - October 17

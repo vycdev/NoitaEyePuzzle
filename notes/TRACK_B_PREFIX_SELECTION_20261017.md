@@ -6,6 +6,13 @@ decision unresolved. Track B does not settle that question. This bounded
 prefix preflight starts at 10:44 UTC; stop it by 11:44 UTC, or at the overall
 October 19 08:53:13 UTC deadline if earlier. No unbounded solver tuning.
 
+At 10:49 UTC, all 36 selected small-packet feasibility verdicts matched their
+exhaustive initial-deck oracles, and 136 literal given-key events passed.
+The single public 83-card/27-action benchmark started at 10:50 UTC. It has
+850-second check and 900-second wall limits, zero fresh-gate credit, and no
+actual input. The imported helper source was integrated byte-for-byte, and
+its temporary worktree file was removed without changing affine artifacts.
+
 ## Ranked candidates
 
 All three use one arbitrary common 83-card initial deck plus one scalar rank

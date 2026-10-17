@@ -10,6 +10,8 @@ searches timing out. No actual/null run was released; the affine family
 remains open. [Exact outcome and limits](notes/TRACK_A_AFFINE_OUTCOME_20261017.md).
 Track B follows only afterward; the final hours are reserved for an unposted
 community draft. The goal and every privacy/input/artifact safeguard remain.
+Track B's prefix-reversal prototype passed 36 small oracle checks; its single
+public full-size benchmark is running, with no fresh-gate or real-data credit.
 The previous window's result below is historical.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact
