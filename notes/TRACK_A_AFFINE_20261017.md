@@ -1,7 +1,7 @@
 # Track A: unknown-deck affine actions
 
-Status: solver/model preflight, October 17, 2026. No fresh gate or actual-input
-run has started. Overall start 2026-10-17 08:53:13 UTC; hard deadline
+Status: pre-generation protocol, finalized October 17, 2026. No fresh gate or
+actual-input run has started at this snapshot. Overall start 2026-10-17 08:53:13 UTC; hard deadline
 2026-10-19 08:53:13 UTC (11:53:13 Europe/Bucharest). Final four hours are
 reserved for the community draft and closure. Track B waits for Track A.
 
@@ -91,7 +91,9 @@ withheld-transition predictions. Caps count failures; no post-answer tuning.
 Withhold ordered suffixes or complete streams, not unordered label edges.
 For unlabelled actual text, a key predicts a set of possible next labels;
 membership is distinct from an exact prediction given a known plaintext action.
-Report both appropriately. The detailed split and budgets are not frozen yet.
+Report both appropriately. The exact split and budgets below become frozen
+when FREEZE.json and its pinned sources are committed. This protocol then
+stays unchanged; subsequent outcomes belong in new receipts and the ledger.
 
 Only after PASS: one actual run and matched structure-null runs under the
 same solver and caps. A label permutation alone is not a meaningful null for
@@ -192,3 +194,30 @@ Root integrates/reviews that source into scripts/affine_deck_gate.py, then
 removes the temporary development file before exporting only frozen worker
 code, pinned dependencies and training packets. No implementation agent remains
 active in the worker checkout when fresh keys are generated.
+
+## Frozen execution locations and commands
+
+Sparse solver checkout:
+C:/Users/Vycto/.codex/worktrees/affine-deck-track-a/NoitaEyePuzzle.
+Private evaluator directory (outside both main and solver checkouts):
+C:/Users/Vycto/Documents/GitHub/NoitaEyePuzzle-affine-evaluator-20261017.
+Only the worker, its base module, pinned dependency files and nine training
+prefixes per case enter the solver checkout. The seed and complete plants
+stay in the evaluator directory. This is an input-export boundary, not an
+operating-system permission sandbox, and is not described as stronger isolation.
+
+From the main checkout, in order:
+
+    python scripts/affine_deck_gate.py prepare
+    python scripts/affine_deck_gate.py freeze
+    # Commit preparation, freeze, and every pinned source before proceeding.
+    python scripts/affine_deck_gate.py generate
+    python scripts/affine_deck_gate.py run
+    python scripts/affine_deck_gate.py evaluate
+
+Generate and run exactly once. A process handle may be monitored across
+continuations; an interrupted attempt is not silently restarted. The controller
+seals all four outputs before grading private answers. Public controls do not
+count as any of these four recoveries. A failed gate ends this campaign without
+Eye input and without an affine-family exclusion. A passing gate only releases
+the declared actual/null batch; it does not itself establish plaintext.

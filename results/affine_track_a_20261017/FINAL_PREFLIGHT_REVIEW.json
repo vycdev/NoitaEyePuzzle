@@ -1,0 +1,39 @@
+{
+  "status": "FINAL_PREFLIGHT_ACCEPTED_WITH_LIMITS",
+  "date_utc": "2026-10-17",
+  "reviewer": "cubic_solver_reuse_readonly",
+  "inputs": [
+    {
+      "path": "scripts/affine_deck_gate.py",
+      "sha256": "adbe90e63ab15a268de936fac28dd5adb7086959dc8385ffbd1e830b12604059"
+    },
+    {
+      "path": "scripts/affine_deck_actual.py",
+      "sha256": "ef406f3c51bb74b2fe802de928244cb606294d1c11a0e5cc5b928a6fb917788c"
+    },
+    {
+      "path": "scripts/affine_deck_actual_public.py",
+      "sha256": "4bf4a7d05e2fa63f33bf3dfda36d6661db14f1e210429c4471965c5531bdb26b"
+    },
+    {
+      "path": "scripts/affine_deck_gate_public.py",
+      "sha256": "ef28f6407f755825991c334e6d175b8809b6f5a06777b7af8a60042df6f7d9cc"
+    },
+    {
+      "path": "notes/TRACK_A_AFFINE_20261017.md",
+      "sha256": "4b1b2d84ff10d04049faf0093f5243f905681f8519398581d76b971e103bff5b"
+    }
+  ],
+  "accepted": [
+    "Gate source pins, four-case construction, common information, seals and exact grading reviewed.",
+    "Actual release validates worktree before input read, pins full corpus, prevents restart and reports semantic assignment as unassessed.",
+    "Final actual child environment and working directory match the gate."
+  ],
+  "limits": [
+    "Zero fresh recoveries and zero actual-input runs at review.",
+    "Sparse export does not enforce operating-system answer isolation.",
+    "UNKNOWN or failed gate is not an affine-family exclusion."
+  ],
+  "private_answers_accessed": false,
+  "actual_inputs_accessed": false
+}

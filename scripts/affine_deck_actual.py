@@ -9,6 +9,7 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import random
 import subprocess
@@ -133,6 +134,10 @@ def run(q, worker, deps):
                        'timestamp_utc': datetime.now(timezone.utc).isoformat(),
                        'freeze_sha256': sha((BASE / 'FREEZE.json').read_bytes())})
     outputs = []
+    env = os.environ.copy()
+    env['PYTHONDONTWRITEBYTECODE'] = '1'
+    env['PYTHONNOUSERSITE'] = '1'
+    env.pop('PYTHONPATH', None)
     for row in [r for r in prep['packets'] if r['q'] == q]:
         path = Path(row['path'])
         if sha(path.read_bytes()) != row['sha256']:
@@ -150,7 +155,7 @@ def run(q, worker, deps):
                    '--deps', str(deps), '--timeout-ms', str(CHECK_MS), '--seed', '1701']
             started = time.monotonic()
             try:
-                proc = subprocess.run(cmd, capture_output=True, text=True, timeout=wall)
+                proc = subprocess.run(cmd, cwd=wt, env=env, capture_output=True, text=True, timeout=wall)
                 if proc.returncode:
                     if out.exists():
                         raise RuntimeError('failed worker wrote an output: inspect before any restart')

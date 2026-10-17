@@ -10,7 +10,7 @@ the puzzle solved without a verified decoder and readable plaintext.
 
 Track A comes first: test unknown-initial-deck, per-plaintext-letter affine
 position actions x -> a*x+b over F83, then F101 with 83 used labels and 18
-empty positions. Use English A-Z plus SPACE (27) or Finnish A-Z plus ??? and
+empty positions. Use English A-Z plus SPACE (27) or Finnish A-Z plus ÅÄÖ and
 SPACE (30), with exact order declared per run. Reuse affine_gak.py, AFFINE_GAK,
 the affine shared-prefix scope review, and the cubic constraint-solver work.
 Before actual-input recovery require at least three of four fresh planted
