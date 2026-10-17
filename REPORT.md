@@ -1,9 +1,21 @@
 # Noita Eye Messages: research report
 
-**October 17, 2026, new authorization:** a separate 48-hour window runs from
-08:53:13 UTC today to October 19 at 08:53:13 UTC. [Track A](notes/TRACK_A_AFFINE_20261017.md)
+**Final wrap-up - October 17, 2026, early at the user's request.** Research is
+paused, the puzzle is unsolved, and the requested affine decision remains
+UNKNOWN. The user advanced both planned documentation follow-ups; the original
+October 19 deadline has not elapsed. This window recovered 0/4 fresh affine
+keys (all timeouts), assessed no withheld predictions, and released no Eye or
+matched-null recovery run. Public prefix/tail checks and the limited total-
+encoder corollary supply no broader family exclusion or decoder. The original
+key gate remains unchanged. See the [final window record](notes/AFFINE_WINDOW_SUMMARY_20261017.md)
+for exact scope, receipts, reproduction limits and reopening conditions.
+Historical verdicts and original receipts below remain unchanged.
+
+**Historical October 17, 2026 authorization:** a separate 48-hour window was
+authorized from October 17 at 08:53:13 UTC to October 19 at 08:53:13 UTC.
+[Track A](notes/TRACK_A_AFFINE_20261017.md)
 first tests unknown-deck affine actions after a fresh recovery/prediction gate.
-No new actual-input run or plaintext is claimed. Earlier closures below retain
+No new actual-input run or plaintext was claimed. Earlier closures below retain
 their exact scope and historical stopping dates.
 
 **October 17, 10:35 UTC: Track A calibration failed.** The frozen unknown-deck

@@ -1,36 +1,27 @@
 # Noita Eye Messages
 
-**Unsolved; research is blocked within the authorized window.** Start October 17, 2026
-at 08:53:13 UTC; deadline October 19 at 08:53:13 UTC (11:53:13 Bucharest).
-[Track A](notes/TRACK_A_AFFINE_20261017.md) first tests affine deck actions with
-an unknown initial deck over 83 positions, then 101 positions with 18 empty
-slots. A fresh planted-key/prediction gate must pass before real-data recovery.
-The frozen recovery gate failed: **0 of 4 complete keys**, with all four
-searches timing out. No actual/null run was released; the affine family
-remains open. [Exact outcome and limits](notes/TRACK_A_AFFINE_OUTCOME_20261017.md).
-Track B follows only afterward; the final hours are reserved for an unposted
-community draft. The goal and every privacy/input/artifact safeguard remain.
-Track B's prefix-reversal prototype passed 36 small oracle checks, but its
-single public full-size case also timed out. Its preflight is stopped before
-hidden-key or real-data testing; the prefix family remains open.
-A [reviewed calibration correction](notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md)
-shows that several starting keys can produce identical messages; a replacement
-exhaustive-key-set target was declined; the original exact-key gate stays.
-Public tail-rotation model checks pass, with no unknown-key recovery or real-data
-run. A [static 101-position bound](notes/AFFINE_101_TOTALITY_BOUND_20261017.md)
-limits total no-hole encoders to 50 reachable labels; the frozen restricted-input
-variant remains unresolved.
-The [blocker audit](notes/WINDOW_BLOCKER_20261017.md) records the impasse.
-Approved one-time follow-ups finish the draft and deadline closure on October
-19 at 07:53 and 11:53 Bucharest time. The original-key gate remains unchanged.
-The previous window's result below is historical.
+**Unsolved; paused after an early wrap-up requested on October 17, 2026.**
+The user moved both documentation follow-ups forward. The window began at
+08:53:13 UTC; its planned October 19 deadline has not elapsed.
+
+Track A recovered **0/4 fresh original keys**, all timeouts. Withheld predictions
+were not assessed, and this window released **zero Eye or matched-null recovery
+runs**. No affine-family or subgroup exclusion follows. The prefix prototype's
+public full-size case also timed out; tail controls validated known-key examples
+only. Multiple starting keys can generate identical messages, but the user kept
+the original exact-key gate. The restricted-input 101-position model remains open.
+
+The [final window record](notes/AFFINE_WINDOW_SUMMARY_20261017.md) gives exact
+scopes, receipts and reopening conditions. The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md)
+is a draft for the user to share; it has not been posted. Research remains paused
+until new direction, with every privacy, input and artifact safeguard retained.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact
 completed and incomplete scopes. The [idea ledger](notes/IDEAS.md) retains
 assumptions, literal keys, controls, source pins and reproduction commands;
 the [goal record](notes/SOLVE_GOAL.md) preserves authorization and deadlines.
 
-## What the window established
+## Historical October 15-17 window
 
 There were **59 actual batches: 58 complete and one capped**. These tested
 small plaintext alphabets with 83-card actions and sourced opening guesses.

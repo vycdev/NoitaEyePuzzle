@@ -1,4 +1,18 @@
-# Research blocked within the authorized window - October 17, 2026
+# Paused after user-requested early wrap-up - October 17, 2026
+
+The user moved both follow-ups forward: "you can run the followups now".
+Complete the draft and final documentation now, commit/push, and pause research.
+The wrap-up began at 2026-10-17 12:01:20 UTC (15:01:20 Europe/Bucharest),
+ahead of the planned October 19 08:53:13 UTC deadline. Do not claim that the
+48-hour deadline elapsed or that the puzzle/affine decision was solved.
+The final [window record](notes/AFFINE_WINDOW_SUMMARY_20261017.md) preserves
+the exact completed, failed, incomplete and untested scopes. This window has
+zero Eye recovery runs and zero matched-null runs; the earlier 59 batches are
+historical. The original-key gate stays unchanged. No new research, fitted
+campaign, source search, Steam login or external posting until new direction.
+Preserve all privacy, input, artifact, worktree and historical-receipt rules.
+
+# Historical blocked status - October 17, 2026
 
 The original-key gate remains mandatory. Its reset-key ambiguity and failed
 capability checks block actual-input fitting; prepared public controls are

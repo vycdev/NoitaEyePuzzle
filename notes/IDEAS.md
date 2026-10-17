@@ -1,8 +1,8 @@
-This summary covers the new research window beginning on October 17, 2026, and ending on October 19 at 11:53:13 Bucharest time.
+This summary covers the research window begun on October 17, 2026, and closed early that day at your request, before its planned October 19 deadline.
 We tested arithmetic card ciphers, prefix reversals, and the mathematics of rotating part of the deck.
 All four hidden arithmetic tests and the public full-size reversal test ran out of time, without a complete key or readable text.
 The new small checks passed, but no unknown key was recovered and the real messages have not been tested in this window.
-Research is blocked by the unchanged original-key requirement; approved follow-ups will finish the community draft and deadline report.
+The community draft and final report close this phase, and research remains paused until you give new direction.
 
 Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
@@ -51,6 +51,8 @@ Next: exact crib-pattern constraints and joint opening maps over arbitrary initi
 ## Affine research window - October 17
 
 Start 2026-10-17 08:53:13 UTC; deadline 2026-10-19 08:53:13 UTC.
+Closed early at the user's October 17 request to run both follow-ups now;
+the planned deadline did not elapse. [Final window record](AFFINE_WINDOW_SUMMARY_20261017.md).
 Track A precedes Track B; final four hours reserved for the unposted community
 summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
 
