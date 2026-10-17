@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import argparse
 import itertools
 import json
 from pathlib import Path
@@ -57,16 +58,27 @@ def main():
         else:
             raise AssertionError('denied gate did not stop release')
         assert not calls
+        actual.gate = lambda: {'worktree': str(Path('frozen-public-path').resolve())}
+        try:
+            actual.prepare(Path('different-public-path'))
+        except RuntimeError as error:
+            assert str(error) == 'export worktree differs from frozen worker checkout'
+        else:
+            raise AssertionError('mismatched export worktree was accepted')
+        assert not calls
     finally:
         actual.gate, actual.WIRE = original_gate, original_wire
     root = Path(__file__).resolve().parents[1]
     receipt = {'status': 'PASS', 'exhaustive_plaintext_sets_checked': checked,
                'scope': 'All 32 length5 plaintexts for one public colliding-selector q7 bank; no generic key recovery.',
                'unique_selector_events': len(seq), 'gate_before_scientific_read': True,
+               'worktree_match_before_scientific_read': True,
                'actual_input_reads': 0, 'fresh_gate_credit': 0,
                'source_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                'actual_source_sha256': hashlib.sha256(Path(actual.__file__).read_bytes()).hexdigest()}
-    dest = root / 'results/affine_track_a_20261017/PUBLIC_PREDICTION_CONTROL.json'
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--output', type=Path, default=root / 'results/affine_track_a_20261017/PUBLIC_PREDICTION_CONTROL.json')
+    dest = parser.parse_args().output
     with dest.open('x', encoding='utf-8', newline='\n') as out:
         json.dump(receipt, out, indent=2); out.write('\n')
     print(json.dumps(receipt))

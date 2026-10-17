@@ -108,7 +108,7 @@ Root is the sole main-checkout writer: this note, scripts/affine_deck_csp.py,
 scripts/affine_deck_public.py, scripts/affine_deck_benchmark.py,
 scripts/affine_deck_csp_log.py,
 scripts/affine_deck_actual.py, scripts/affine_deck_actual_public.py,
-scripts/affine_deck_gate.py and
+scripts/affine_deck_gate.py, scripts/affine_deck_gate_public.py and
 results/affine_track_a_20261017/. Read-only helpers own NONE. Initial inputs:
 AGENTS.md, SOLVE_GOAL, IDEAS, research-map; scripts/affine_gak.py and the four
 cubic solver/study sources; AFFINE_GAK/AFFINE_COORDINATES/AFFINE_ALGEBRA/

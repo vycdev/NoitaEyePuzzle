@@ -74,7 +74,9 @@ def null_corpus(seed):
 
 
 def prepare(wt):
-    gate()  # This precedes even stat/hash/read of the canonical scientific input.
+    frozen = gate()  # This precedes even stat/hash/read of the canonical scientific input.
+    if wt.resolve() != Path(frozen['worktree']).resolve():
+        raise RuntimeError('export worktree differs from frozen worker checkout')
     if GEN.exists() or (wt / 'generated/actual_inputs').exists():
         raise RuntimeError('preserve existing actual batch; no rerun')
     raw = WIRE.read_bytes()
@@ -107,6 +109,7 @@ def prepare(wt):
                             'sha256': sha(path.read_bytes())})
     save(BASE / 'ACTUAL_PREPARATION.json', {'status': 'ONE_BATCH_RELEASED_AFTER_GATE',
          'wire_sha256': WIRE_SHA, 'framing': 'c0 metadata,c1 first action,headers processed,common reset0,forward',
+         'full_corpora_sha256': sha((GEN / 'FULL_CORPORA.json').read_bytes()),
          'class_limit': 30, 'check_ms': CHECK_MS, 'wall_seconds': WALL_SECONDS,
          'packets': packets, 'worktree': str(wt), 'holdout': 'last fifth of each ordered stream',
          'null_seeds': [170830 + i for i in range(4)], 'no_fresh_message9_claim': True})
@@ -123,8 +126,12 @@ def run(q, worker, deps):
     if sha(worker.read_bytes()) != sha((ROOT / 'scripts/affine_deck_csp_log.py').read_bytes()):
         raise RuntimeError('worker differs from the frozen gated solver')
     seal = BASE / f'ACTUAL_SEALED_{q}.json'
-    if seal.exists():
-        raise RuntimeError('field batch already sealed; do not rerun')
+    started_path = BASE / f'ACTUAL_RUN_STARTED_{q}.json'
+    if seal.exists() or started_path.exists():
+        raise RuntimeError('field batch already started; preserve interrupted runs without restarting')
+    save(started_path, {'status': 'ONE_FIELD_ATTEMPT_STARTED', 'q': q,
+                       'timestamp_utc': datetime.now(timezone.utc).isoformat(),
+                       'freeze_sha256': sha((BASE / 'FREEZE.json').read_bytes())})
     outputs = []
     for row in [r for r in prep['packets'] if r['q'] == q]:
         path = Path(row['path'])
@@ -155,7 +162,7 @@ def run(q, worker, deps):
             result = json.loads(out.read_bytes())
             result['parent_elapsed_seconds'] = time.monotonic() - started
         outputs.append({'id': row['id'], 'path': str(out), 'sha256': sha(out.read_bytes()),
-                        'status': result['status']})
+                        'status': result['status'], 'parent_elapsed_seconds': result.get('parent_elapsed_seconds')})
         print(json.dumps({'id': row['id'], 'status': result['status']}), flush=True)
     save(seal, {'status': 'FIVE_OUTPUTS_SEALED', 'q': q, 'outputs': outputs})
 
@@ -164,7 +171,8 @@ def analyze(full, result, q):
     coords = result.get('label_coordinates')
     acts = result.get('actions')
     if not coords or any(x is None for x in coords) or not acts:
-        return {'status': 'NO_COMPLETE_COORDINATE_MAP', 'readable_plaintext': False}
+        return {'status': 'NO_COMPLETE_COORDINATE_MAP', 'readable_plaintext': None,
+                'readability': 'NOT_ASSESSED'}
     active = {j: row for j, row in enumerate(acts) if row is not None}
     occupied = set(coords)
     decoded, predictions, witnesses = [], [], []
@@ -213,9 +221,10 @@ def analyze(full, result, q):
     return {'status': 'FULL_TRACE_FIT' if all_fit else 'FIRST_KEY_PREDICTION_FAILED',
             'active_actions': len(active), 'unused_action_parameters_filled': False,
             'predictions': predictions, 'unique_anonymous_action_trace': unique,
-            'anonymous_action_sets': decoded, 'readable_plaintext': False,
+            'anonymous_action_sets': decoded, 'readable_plaintext': None,
+            'readability': 'NOT_ASSESSED_PENDING_SEMANTIC_ASSIGNMENT',
             'materialized_witness_replay_events': replay_events,
-            'witness_is_unique_plaintext': unique,
+            'witness_is_unique_anonymous_action_trace': unique,
             'semantic_status': 'Unassigned substitution classes, not human letter identities.'}
 
 
@@ -227,7 +236,11 @@ def evaluate(q):
     for row in seal['outputs']:
         if sha(Path(row['path']).read_bytes()) != row['sha256']:
             raise RuntimeError('sealed output changed')
-    corpora = json.loads((GEN / 'FULL_CORPORA.json').read_bytes())
+    prep = json.loads((BASE / 'ACTUAL_PREPARATION.json').read_bytes())
+    full_raw = (GEN / 'FULL_CORPORA.json').read_bytes()
+    if sha(full_raw) != prep['full_corpora_sha256']:
+        raise RuntimeError('sealed holdout corpus changed; do not grade')
+    corpora = json.loads(full_raw)
     rows = []
     for row in seal['outputs']:
         result = json.loads(Path(row['path']).read_bytes())
