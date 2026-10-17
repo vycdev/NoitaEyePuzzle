@@ -15,7 +15,7 @@ single public full-size case also timed out. Its preflight is stopped before
 hidden-key or real-data testing; the prefix family remains open.
 A [reviewed calibration correction](notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md)
 shows that several starting keys can produce identical messages; a replacement
-recovery target needs a decision before further fitted-key work.
+exhaustive-key-set target needs a decision before further fitted-key work.
 The previous window's result below is historical.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact

@@ -1,0 +1,70 @@
+{
+  "action_counts": [
+    27,
+    30
+  ],
+  "actual_input_runs": 0,
+  "claim_limit": "Logical soundness only, no simpler solver, guaranteed identifiability, feasibility or likely-success claim.",
+  "created_utc": "2026-10-17T11:40:42.540162+00:00",
+  "events_per_case": 1027,
+  "extension": "Equal physical translations allow the same complete ciphertext but different post-first decks, even with distinct read selectors.",
+  "fields": [
+    83,
+    101
+  ],
+  "first_two_outputs": {
+    "101": [
+      3,
+      79
+    ],
+    "83": [
+      3,
+      24
+    ]
+  },
+  "fresh_gate_credit": 0,
+  "historical_first_step_source_commit": "e357b72",
+  "historical_first_step_source_sha256": "194dd84e1f8fee7377929a15a9803254b26d1050e46c08dd397810cb50774719",
+  "historical_receipts_unchanged": [
+    "RESULT.json",
+    "REVIEW.json"
+  ],
+  "independent_reviewers_for_correction": 1,
+  "messages_per_case": 9,
+  "observed_cases": 4,
+  "pins": [
+    {
+      "bytes": 9617,
+      "path": "scripts/shared_first_key_identifiability.py",
+      "sha256": "78729b056f122d44d34eea79ad9a9277150549bc18e48642f6de88245da674ee"
+    },
+    {
+      "bytes": 3449,
+      "path": "results/shared_first_key_identifiability_20261017/SECOND_STEP.json",
+      "sha256": "060a5117da8ae453b5a3eea3b13071b1bd6f8d6a6277fc0b8034891fe24465c5"
+    },
+    {
+      "bytes": 6729,
+      "path": "notes/EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md",
+      "sha256": "f682a2d39585f8a081fa6cd127f2e1adfb00b005102e32b0f18d01f26a87ee9b"
+    },
+    {
+      "bytes": 8298,
+      "path": "notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md",
+      "sha256": "54a0803ad6f831ec75f95748cee83dccd128952b6a075eb0b43ebd43bec3e49c"
+    }
+  ],
+  "private_or_actual_inputs_read": false,
+  "proposal_safeguards": [
+    "Project enumeration onto complete bank/reset/all-boundary-state tuple and prove exhaustion after blocking every tuple.",
+    "Include the full planted tuple and require every retained bank to match under declared equivalence.",
+    "Use one consistent joint state/action transformation per alignment and require every permitted alignment to pass withheld predictions.",
+    "Incomplete action/card support, ambiguous different banks, caps and prediction disagreements do not pass."
+  ],
+  "public_execution_source_commit": "6b7fa58",
+  "reviewer": "/root/affine_model_identifiability",
+  "reviewer_experiments": 0,
+  "schema": "shared-key-identifiability-extension-review-v1",
+  "status": "APPROVED_LOGICAL_PROPOSAL_NOT_FEASIBILITY",
+  "user_authorization": "PENDING; original gate remains authoritative; earlier first-step proposal withdrawn."
+}

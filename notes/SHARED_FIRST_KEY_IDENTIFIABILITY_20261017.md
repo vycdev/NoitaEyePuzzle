@@ -4,6 +4,10 @@ Status: calibration-methodology correction checked by one independent reviewer;
 six public counterexamples passed, not fresh recovery credit.
 The frozen affine protocol and its four UNKNOWN timeout receipts are unchanged.
 No actual Eye input or private planted answer is used in this correction.
+Subsequent correction: the post-first replacement below is withdrawn, because
+four further public controls show that target can also be ambiguous.
+The [current exhaustive-key-set proposal](EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md)
+is separate and requires a new user decision; neither proposal is in force.
 
 ## Exact ambiguity
 
@@ -75,7 +79,7 @@ normalized-key probability. No claim about a particular hidden case is made.
 The four frozen planted-key solver outcomes remain timeouts. This correction supplies
 neither a fast solver, a passed gate, a cipher exclusion nor readable text.
 
-## Concrete proposed correction, requiring the user's decision
+## Historical first proposal - withdrawn
 
 A future gate could ask for the exact common post-first deck and action bank,
 under a predeclared coordinate/action-name equivalence, with withheld-action
@@ -93,12 +97,15 @@ that whole broad family. A grading-only correction can leave the original broad
 feasibility constraints untouched. A new common-post-first solver restriction
 would instead require an explicit narrower framing/scope declaration.
 
-That is a changed recovery target, not successful recovery of the one original
+That was a changed recovery target, not successful recovery of the one original
 key. It must not replace the requested gate silently or trigger a rerun of the
 failed suite. Alternatively, retain the original requirement and obtain enough
 independent information to anchor the initial action/state; one human letter
 name alone may not identify its action in an anonymous bank. Neither target
-has yet been authorized as a replacement. No further fitted run depends on it.
+has been authorized as a replacement. The post-first proposal is now withdrawn;
+moving the target a fixed step later is not a general identifiability guarantee.
+The separate exhaustive-set proposal retains every compatible full key and
+requires unanimous predictions instead. No further fitted run depends on it.
 
 ## Reproduction and ownership
 

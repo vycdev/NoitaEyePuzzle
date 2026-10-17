@@ -42,9 +42,12 @@ For each calibration packet, explicitly enumerate the entire finite compatible
 set of complete active action banks, initial decks and per-message states at
 the training boundaries. Retain training-path witnesses sufficient for literal
 replay and action-name alignment. Quotient only by a precisely frozen scaling
-and anonymous-action renaming rule. Inactive bank slots are absent, rather
-than filled with arbitrary entries. Unseen card coordinates remain a failure
-for complete recovery. A symbolic copy of the original constraints is not an
+and anonymous-action renaming rule. Omit inactive padding from the representation
+rather than filling arbitrary entries. A compatible fit with fewer than K
+training-supported actions leaves possible unseen actions unresolved and fails
+the complete-recovery gate; do not remove such fits from the family to obtain
+a pass. This failure witness can stop a case without claiming exhaustive
+enumeration. Unseen card coordinates likewise fail. A symbolic copy of the original constraints is not an
 enumerated answer, and a list containing one successful fit is not exhaustive.
 
 After blocking all returned normalized bank/deck/boundary tuples, the solver
@@ -56,7 +59,8 @@ literal replays and compact manifests; large outputs stay ignored.
 A fresh case passes only if ALL conditions hold:
 
 1. Enumeration is complete within budget, not a cap, sample or partial list.
-2. The normalized original planted key occurs in the retained set.
+2. The normalized original planted full bank/reset-deck/all-boundary-state
+   tuple occurs in the retained set, not merely its reset-key projection.
 3. Every retained active action bank is exactly the planted bank under the
    declared gauge/action-name equivalence. A compatible different bank fails.
 4. Every retained boundary state predicts every withheld output correctly
@@ -86,9 +90,15 @@ readable plaintext and re-encryption; calibration is not a puzzle solution.
 
 ## Decision and execution status
 
+The public extension ran at 11:36 UTC from source commit 6b7fa58. All four
+cases passed: fields 83/101 with 27/30 actions, nine messages and 1,027 events
+per case, identical complete ciphertext and differing post-first decks.
+The same reviewer approved the exact-set proposal as logically sound and
+nontrivial, with no claim of computational feasibility or likely success.
+
 The user's earlier pending first-step choice must not be treated as approval
-for this different specification. Root will request a replacement choice after
-the public extension and the same review are complete. Until that answer,
+for this different specification. A replacement choice has been requested.
+Until that answer,
 the original gate remains authoritative and no dependent fitted campaign runs.
 The research deadline remains October 19, 2026 at 08:53:13 UTC.
 
