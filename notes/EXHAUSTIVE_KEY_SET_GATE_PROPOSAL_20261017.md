@@ -1,7 +1,8 @@
 # Proposed ambiguity-aware gate - October 17, 2026
 
-Status: a concrete replacement for the user's decision, not an approved or
-executed gate. The earlier post-first-state proposal is withdrawn as insufficient.
+Status: declined by the user at 11:43 UTC on October 17: **Keep original-key
+gate**. This proposal is historical and must not be executed. The earlier
+post-first-state proposal is withdrawn as insufficient.
 The original four timeouts remain failures; no actual input has been released.
 
 ## Why the first proposal needed correction
@@ -96,10 +97,9 @@ per case, identical complete ciphertext and differing post-first decks.
 The same reviewer approved the exact-set proposal as logically sound and
 nontrivial, with no claim of computational feasibility or likely success.
 
-The user's earlier pending first-step choice must not be treated as approval
-for this different specification. A replacement choice has been requested.
-Until that answer,
-the original gate remains authoritative and no dependent fitted campaign runs.
+The user declined this replacement. The original gate remains authoritative;
+no dependent campaign may use this specification. Preserve the proposal and
+review as historical methodology notes, not a passed or approved test.
 The research deadline remains October 19, 2026 at 08:53:13 UTC.
 
 Root owns this proposal, the public counterexample source and compact receipts.

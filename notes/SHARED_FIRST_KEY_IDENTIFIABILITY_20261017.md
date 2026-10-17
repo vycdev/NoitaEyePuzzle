@@ -7,7 +7,8 @@ No actual Eye input or private planted answer is used in this correction.
 Subsequent correction: the post-first replacement below is withdrawn, because
 four further public controls show that target can also be ambiguous.
 The [current exhaustive-key-set proposal](EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md)
-is separate and requires a new user decision; neither proposal is in force.
+was subsequently declined by the user: the original-key gate stays. Neither
+replacement is in force.
 
 ## Exact ambiguity
 

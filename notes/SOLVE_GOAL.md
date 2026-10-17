@@ -39,7 +39,7 @@ and what comes next. No external posting or new app threads. No Steam login
 or new download without its required approval. The retrieved localization CSV
 is available, but lore/source-menu work is outside this track order.
 
-## Calibration correction awaiting the user's decision - October 17
+## Calibration correction and retained original gate - October 17
 
 A reviewed proof and six public constructions show that a common unknown first
 action can be absorbed into the arbitrary initial deck, leaving every ciphertext
@@ -47,13 +47,15 @@ unchanged. The frozen exact-original-key gate did not account for this reset
 ambiguity. Its four timeout failures remain unchanged; no actual run is released.
 See [correction and proposed target](SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md).
 Four additional public controls show that post-first recovery can also be
-ambiguous. That first proposed replacement is withdrawn. The current proposal
-requires an exhaustive compatible full-key/boundary-state set, exact action
-banks, and unanimous withheld predictions; see the
-[precise proposal](EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md).
-The original gate remains authoritative until the user approves a replacement.
-Do not silently change it, rerun a failed suite, or narrow the actual encoder.
-Dependent fitted work waits for the user's answer. The deadline is unchanged.
+ambiguous. That first proposed replacement is withdrawn. At 11:43 UTC the user
+explicitly chose **Keep original-key gate**, declining the
+[exhaustive-set proposal](EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md).
+The original exact-key gate remains authoritative. Key sets, later deck states
+or prediction-only success cannot substitute for recovering the original key.
+Do not regrade or rerun the stopped affine/prefix campaigns, narrow the actual
+encoder, or tailor easy planted information to bypass this requirement.
+Finish already prepared public mathematical/model controls without fitting
+keys or earning gate credit. The active deadline is unchanged.
 
 # Historical pause - October 17, 2026
 
