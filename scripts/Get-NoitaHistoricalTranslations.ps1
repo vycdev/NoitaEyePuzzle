@@ -5,7 +5,7 @@ Default dry run does not invoke DepotDownloader or start authentication.
 Never paste account credentials into chat or retain raw authentication output.
 #>
 [CmdletBinding()]
-param([switch]$Download, [switch]$Qr)
+param([switch]$Download, [switch]$Qr, [ValidateRange(1, 2)][int]$Attempt = 1)
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $taskRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
@@ -16,9 +16,12 @@ $taskToolRoot = Join-Path $taskToolEvidence 'generated\tool'
 $taskTool = Join-Path $taskToolRoot 'DepotDownloader.dll'
 $taskProvenancePath = Join-Path $taskToolEvidence 'TOOL_PROVENANCE.json'
 $taskFileList = Join-Path $taskEvidence 'files.txt'
-$taskDestination = Join-Path $taskGenerated 'payload-2326595580679356504'
-$taskSession = Join-Path $taskGenerated 'download-session'
-$taskReceiptPath = Join-Path $taskEvidence 'LOCAL_DOWNLOAD_RECEIPT.json'
+$taskDestinationName = $(if ($Attempt -eq 1) { 'payload-2326595580679356504' } else { 'payload-2326595580679356504-retry2' })
+$taskSessionName = $(if ($Attempt -eq 1) { 'download-session' } else { 'download-session-retry2' })
+$taskReceiptName = $(if ($Attempt -eq 1) { 'LOCAL_DOWNLOAD_RECEIPT.json' } else { 'LOCAL_DOWNLOAD_RECEIPT_RETRY2.json' })
+$taskDestination = Join-Path $taskGenerated $taskDestinationName
+$taskSession = Join-Path $taskGenerated $taskSessionName
+$taskReceiptPath = Join-Path $taskEvidence $taskReceiptName
 $taskRequestedFile = 'data/translations/common_new.csv'
 $taskManifest = '2326595580679356504'
 $taskExpectedBytes = 1011269
@@ -58,6 +61,7 @@ foreach ($taskPath in @($taskDestination, $taskSession)) {
 $taskPlan = [ordered]@{
     mode = $(if (-not $Download) { 'DRY_RUN_NO_DOWNLOADER_OR_AUTHENTICATION' } else { 'OWNER_AUTHORIZED_DOWNLOAD' })
     app = '881100'; depot = '881101'; manifest = $taskManifest
+    attempt = $Attempt
     indexed_date_utc = '2020-10-15 16:59:04'
     requested_files = @($taskRequestedFile)
     expected_bytes = $taskExpectedBytes; expected_sha1 = $taskExpectedSha1
@@ -101,6 +105,7 @@ $taskMatches = $taskFiles.Count -eq 1 -and $taskFiles[0].bytes -eq $taskExpected
 $taskReceipt = [ordered]@{
     status = $(if ($taskMatches) { 'DOWNLOADED_FILE_MATCHES_CACHED_MANIFEST_PENDING_CONTENT_AUDIT' } else { 'STOP_MISSING_OR_MANIFEST_MISMATCH' })
     app = '881100'; depot = '881101'; requested_manifest = $taskManifest
+    attempt = $Attempt
     files = $taskFiles; missing_requested_files = @($(if ($taskFiles.Count -eq 0) { $taskRequestedFile }))
     cached_manifest_match = $taskMatches; expected_bytes = $taskExpectedBytes; expected_sha1 = $taskExpectedSha1
     signature_verified = $false

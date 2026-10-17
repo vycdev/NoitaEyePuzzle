@@ -1,0 +1,30 @@
+{
+  "status": "RETRY2_PREPARED_NOT_STARTED_AWAITING_PHONE_RESULT",
+  "authorization": "Existing owner authorization covers this same one-file request; no repeated permission request.",
+  "attempt": 2,
+  "app": 881100,
+  "depot": 881101,
+  "manifest": "2326595580679356504",
+  "target": "data/translations/common_new.csv",
+  "expected_bytes": 1011269,
+  "expected_sha1": "31a0596ec4eb42c85c00b3f7b505035cea665b50",
+  "destination": "results/historical_runtime_translations_20261016/generated/payload-2326595580679356504-retry2",
+  "session_directory": "results/historical_runtime_translations_20261016/generated/download-session-retry2",
+  "download_receipt": "results/historical_runtime_translations_20261016/LOCAL_DOWNLOAD_RECEIPT_RETRY2.json",
+  "wrapper": {
+    "path": "scripts/Get-NoitaHistoricalTranslations.ps1",
+    "bytes": 7583,
+    "sha256": "414066bddbc565bbef73f35a5acb619274fcdf139c8e4b618d8ea027974dfdcd"
+  },
+  "dry_run_command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1 -Attempt 2",
+  "dry_run_exit_code": 0,
+  "dry_run_started_authentication": false,
+  "download_command_after_phone_result": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1 -Download -Qr -Attempt 2",
+  "prior_attempt_directories_preserved": true,
+  "protocol_cli_flag_available": false,
+  "steamkit_default_protocol": "Not verified from exact pinned source; no claim.",
+  "primary_source_links": [
+    "https://raw.githubusercontent.com/SteamRE/DepotDownloader/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Program.cs",
+    "https://raw.githubusercontent.com/SteamRE/DepotDownloader/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Steam3Session.cs"
+  ]
+}

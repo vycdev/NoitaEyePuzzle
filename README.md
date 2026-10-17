@@ -93,7 +93,8 @@ finds an October executable reference to common_new.csv and an official CSV
 restoration notice; the historical text remains unlocated, with no new crib.
 The [exact-file access check117](notes/HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md)
 now finds that file in the cached October15 index (1,011,269 bytes), but it is
-absent locally. A one-file request is prepared; Steam access awaits approval.
+absent locally. The approved one-file Steam login failed before downloading;
+a preserved retry is prepared while the owner's phone-side result is clarified.
 
 ## Frozen October 9 decisions
 
