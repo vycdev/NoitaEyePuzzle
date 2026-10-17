@@ -1,3 +1,10 @@
+This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
+During the window, we tested card-based ciphers and guessed openings, checked older candidates, and examined possible sources of clues.
+No readable Finnish or English passage appeared, and we do not have a verified decoder.
+The results reject specific combinations of rules and source text, while several incomplete searches and more general card ciphers remain unresolved.
+Research and the prepared Steam retry are now paused until you give new direction.
+
+Previous daily summary (October 16):
 This summary covers October 16, 2026, and the research window ends on October 17 at 08:46:59 Bucharest time.
 Today we tested ways to move and select cards, checked eight older candidates, and looked for unread text in saved outputs.
 No readable Finnish or English appeared, and all eight older candidates failed their remaining mathematical check.
@@ -33,6 +40,20 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Window closed - October 17
+
+The authorized window ended at 2026-10-17 05:46:59 UTC without credible
+readable text, a verified decoder, or Tier 2 promotion. Research is paused.
+The [final window summary](RENEWED_DECK_PHASE_SUMMARY_20261017.md) records
+the exact closed and incomplete scopes and reproduction locators.
+Final count: 59 actual batches, 58 complete and one capped (31); 23 on
+October 15 and 36 on October 16. Batch 116 was the last actual experiment.
+112/113/114 and 117..121 remain selection, retention, access, or preliminary
+checks, as classified below. Proposed 122 was never implemented or run and
+has no trial credit. No new experiment was started after the expired-window
+clock check. The one authorized Steam login failed before downloading the
+CSV; retry 2 is prepared only and deferred until new direction.
 
 ## Renewed window - October16
 

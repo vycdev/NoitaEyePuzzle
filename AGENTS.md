@@ -1,4 +1,20 @@
-# Active research window - October 15, 2026
+# Paused - October 17, 2026
+
+The renewed 48-hour window ended on October 17 at 05:46:59 UTC
+(08:46:59 Europe/Bucharest), without credible readable plaintext or a verified
+decoder. Research is paused under the user's deadline instruction. Do not
+start another experiment, source search, solver, or Steam login/retry until
+the user gives new direction. The approved one-file retrieval failed before
+download; its prepared retry is deferred, not running.
+Exact completed and incomplete scopes: [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md).
+The puzzle remains unsolved. Preserve every safety rule and historical receipt.
+
+Daily summaries at the top of notes/IDEAS.md must remain five full sentences
+in plain English for a non-specialist, with normal spacing, no idea numbers
+and no unexplained abbreviations. Say what was tried, whether readable text
+appeared, and what comes next.
+
+# Historical authorization - October 15, 2026
 
 The user explicitly authorized a new 48-hour research window.
 Start: 2026-10-15 05:46:59 UTC. Hard deadline: 2026-10-17 05:46:59 UTC

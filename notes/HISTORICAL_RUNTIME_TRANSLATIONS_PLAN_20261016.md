@@ -1,8 +1,11 @@
 #117 exact historical runtime translation source
 
-Status: owner approved one-file retrieval on October16 at20:22UTC; that
-login attempt ended with a Steam connection/authentication failure before
-download. The target is absent. Phone-side outcome is awaiting clarification.
+Status: deferred at the October 17, 2026 research deadline. The owner-approved
+one-file login attempt ended with a Steam connection/authentication failure
+before download; the target is absent. Attempt 1 is terminal (exit 1), and
+retry 2 is prepared only, not running. Do not start it without new research
+direction. The original one-file approval remains recorded; no repeat approval
+is required merely because the attempt failed. Phone-side outcome is unresolved.
 
 Also permit existence/size/hash checks of the exact already-cached payload
 candidate results/historical_first_release_v1/generated/payload-2326595580679356504/data/translations/common_new.csv.
@@ -126,22 +129,23 @@ Public cache-format source locators used by the read-only helper:
 [ContentDownloader.cs](https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/ContentDownloader.cs)
 and [Util.cs](https://github.com/SteamRE/DepotDownloader/blob/c553ef4d60c00a4f5fd16c9fe017f569001589ff/DepotDownloader/Util.cs).
 
-## Owner authorization and live execution
+## Owner authorization and historical execution
 
 The user answered the exact one-file approval question, "Yes, I'm ready for
 Steam login." At20:22UTC root invoked the prepared -Download -Qr command
-without changing selector, manifest or destination. The same exec session23080
-is live at the latest direct process poll; a saved status line alone is not
-process authority. No fallback file or different build is requested.
+without changing selector, manifest or destination. Exec session 23080 was
+initially live and subsequently terminated with exit 1, as recorded below.
+No fallback file or different build was requested.
 
 Steam QR challenges are rendered for the owner in memory; no authentication
 transcript, token, account identifier or QR image is archived. The first local
 PNG attempt failed before writing because Pillow is absent; the corrected
 display uses direct in-memory lossless rendering of the terminal module grid.
-No package installation or game execution occurred. Steam has retried its
-connection; keep polling that same live handle rather than restarting merely
-because a QR expires or one observation times out. On terminal failure, record
-only the error category and preserve the generated/session directories.
+No package installation or game execution occurred. Steam retried its
+connection before the terminal failure below. The original instruction was
+to poll the same live handle rather than restart on an expired QR or timeout;
+that handle is now terminal and must not be polled or restarted. Only the
+error category was retained; generated/session directories remain preserved.
 
 The candidate122 affine-action selection was set aside before implementation,
 control or input access when the user became ready. Its overlap/framing
@@ -171,6 +175,7 @@ with bytes/SHA256 in EXECUTED_WRAPPERS.json. The current wrapper adds only an
 Attempt1/2 selector for distinct payload/session/receipt destinations; the
 same app/depot/manifest/file/hash/tool and all path safeguards remain.
 Attempt2 dry run passes without invoking the downloader. It is PREPARED ONLY,
-not started, while the owner's phone-side clarification is pending. Its new
+not started. At the October 17 deadline it was deferred until new research
+direction, irrespective of the pending phone-side clarification. Its new
 destinations do not exist; no prior directory was listed, altered or deleted.
 RETRY_PREPARATION.json pins the current wrapper and exact future command.
