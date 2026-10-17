@@ -1,52 +1,61 @@
-# Noita Eye Messages: two reproducible checks
+# Noita Eye Messages: reproducible checks and affine-test outcome
 
-**Draft — not posted. October 9, 2026.** The puzzle remains unsolved and this
-investigation has stopped. These are bounded checks, not a decoder or new theory.
+**Unposted draft, October 17, 2026.** The puzzle is unsolved. The user requested
+an early wrap-up before the planned October 19 deadline.
+
+## Affine deck test
+
+We tested recovery of unknown initial decks with per-letter affine position
+actions over 83 positions, or 101 positions containing 83 cards and 18 holes.
+The declared framing removes c0 as metadata, processes the 15 header positions,
+resets one common deck, reads forward, and applies each action before reading.
+
+**0/4 fresh original keys were recovered:** all four 850-second solver checks
+timed out. Withheld predictions were not assessed. The gate therefore released
+**zero Eye or matched-null recovery runs**. No affine-family or C83⋊C41
+exclusion follows. [Final record](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/notes/AFFINE_WINDOW_SUMMARY_20261017.md),
+[protocol and receipts](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/notes/TRACK_A_AFFINE_OUTCOME_20261017.md).
+
+A reviewed construction shows that a common unknown first action can be
+absorbed into the arbitrary initial deck, preserving every output. The user
+retained the original-key gate; historical timeouts remain failures.
+[Correction and limits](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md).
+Prefix-reversal recovery also timed out on its public full-size example;
+tail-rotation controls used known keys only. A 50-label bound applies only
+to total, unrestricted 101-position encoders, leaving the declared
+restricted-input model unresolved.
 
 ## Mod-101 and selection
 
-We reproduced mvelzel's reported closures and tested nested families of sums,
-differences, alternating sums and XOR, including marker/first-symbol choices,
-messages, rows, subsets, tries and both directions. Common label permutations
-preserve lengths, shared headers, equality patterns and no adjacent repeats.
+We reproduced mvelzel's closures and tested sums, differences, alternating sums
+and XOR across nested selection families. Label-permutation nulls preserve
+lengths, shared headers, equality patterns and no adjacent repeats.
 
-Each cell gives **unrestricted / marker-fixed null exceedances**, out of 20,000
-per policy, matching or exceeding the declared score for the observed closures:
+Cells show **unrestricted / marker-fixed exceedances**, each out of 20,000:
 
-| Family | All moduli 2..257 | Prime moduli 2..257 | Fixed 101 |
+| Family | All moduli 2..257 | Primes 2..257 | Fixed 101 |
 | --- | ---: | ---: | ---: |
 | SMALL | 2 / 2 | 1 / 0 | 0 / 0 |
 | MEDIUM | 15,284 / 16,226 | 5,273 / 5,356 | 26 / 28 |
 | LARGE | 20,000 / 20,000 | 7,820 / 7,698 | 35 / 39 |
 
-Broad prime-only rates are 38.49–39.10%; fixing 101 beforehand gives add-one
-p=0.0018–0.0020. The frozen overall verdict remains **UNDETERMINED**, reflecting
-this sensitivity. The score and finite selection family are explicit assumptions;
-they do not reconstruct every historical search. A duplicate-event error was
-corrected and independently reviewed; nonlinear equivalence detection is incomplete.
+Broad prime-search rates are 38.49-39.10%; fixing 101 beforehand gives add-one
+p=0.0018-0.0020. The frozen verdict stays **UNDETERMINED**, reflecting selection
+and prior sensitivity. [Methods, limitations and reproduction](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/REPORT.md).
 
-**Discovery order matters:** mvelzel's [archived README](../data/raw/mvelzel_readme.md#L434-L470)
-records the message/trie closures first, including the 918-edge trie. The wand
-rule was found afterwards by scanning 74 `Random(0,100)` comparisons; 83 occurs
-in two duplicated sources. Thus the fixed-101 row assumes a prior absent when
-the lead was found. The **no-prior rows are the relevant discovery comparison**.
-The wand coincidence is weak independent support, selected through its own search.
-This interpretation does not revise the frozen verdict.
+**Discovery order:** mvelzel found the message/trie closures before scanning 74
+wand comparisons. Fixed 101 assumes a prior absent at discovery; the no-prior
+comparisons are relevant. The wand coincidence is weak, separately searched
+support. [Archived account](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/data/raw/mvelzel_readme.md#L434-L470).
 
-## May 2020 build comparison
+## May 2020 comparison
 
-Every member of the May and October WAK archives was compared: 10,609 versus
-12,144 entries; 9,289 identical, 1,112 changed, 1,743 October-only and 208 May-only.
-The native placement background is identical. Six later-only eye decorations
-do not identify different message data; the established October message and
-glyph path is native code.
+Complete archive indexes contain 10,609 May and 12,144 October entries: 9,289
+identical, 1,112 changed, 1,743 October-only and 208 May-only. Six later eye
+decorations do not identify earlier ciphertext; the established message path
+is native code. Five structural code patterns match October but neither May
+executable. Changed implementation could evade them. **UNDETERMINED:** no May
+message data or absence proof was obtained. [Inventory, matcher and limits](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/results/may_phase_v1/INTERPRETATION.md).
 
-Five instruction patterns ignoring constants, addresses and register identities
-match October but neither May executable. Changed compilation or implementation
-can evade them. **UNDETERMINED:** no May message data identified, no absence proof.
-The complete inventory and matcher received independent review; no game was run.
-
-[Report, exact scopes and reproduction](../REPORT.md#final-report--october-9-2026).
-Credit mvelzel for the original numerical leads; Lymm's formal work supplies the
-existing deck-theory context and already assumes the stronger inverse law.
-No new theorem or flaw in that qualified theorem is claimed.
+Credit mvelzel for the numerical leads and Lymm for existing deck theory.
+The superseded Lymm issue draft remains unsent.
