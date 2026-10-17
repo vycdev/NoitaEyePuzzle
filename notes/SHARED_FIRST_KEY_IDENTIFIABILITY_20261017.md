@@ -1,7 +1,7 @@
 # Original reset-key ambiguity - October 17, 2026
 
-Status: calibration-methodology correction under independent mathematical
-review; public counterexamples prepared, not fresh recovery credit.
+Status: calibration-methodology correction checked by one independent reviewer;
+six public counterexamples passed, not fresh recovery credit.
 The frozen affine protocol and its four UNKNOWN timeout receipts are unchanged.
 No actual Eye input or private planted answer is used in this correction.
 
@@ -72,7 +72,7 @@ suffix-generation law. These bounds concern the original first action;
 quotient collisions still need checking before turning them into an exact
 normalized-key probability. No claim about a particular hidden case is made.
 
-The four actual solver outcomes remain timeouts. This correction supplies
+The four frozen planted-key solver outcomes remain timeouts. This correction supplies
 neither a fast solver, a passed gate, a cipher exclusion nor readable text.
 
 ## Concrete proposed correction, requiring the user's decision
@@ -83,8 +83,15 @@ predictions. From that recovered pair, enumerate every b and its complete
 initial deck inverse(T_b)(D1), retaining the ambiguous first symbol explicitly.
 This recovers the entire reset branch set for that bank/post-first state.
 It does not prove there are no other compatible banks or post-first states.
-Every such suffix-state fit extends to the original encoder model, so the
-family's feasibility scope would remain unchanged.
+This target describes the plants' common-first-action ambiguity. It must not
+be silently imposed on the broad actual encoder constraints. Distinct selectors
+make a shared first output select the same action; the plants have this property.
+The broad encoder also permits colliding selectors, where equal first outputs
+may come from different actions and different post-first decks. Merely extending
+every common-post-first fit backward proves sufficiency, not equivalence with
+that whole broad family. A grading-only correction can leave the original broad
+feasibility constraints untouched. A new common-post-first solver restriction
+would instead require an explicit narrower framing/scope declaration.
 
 That is a changed recovery target, not successful recovery of the one original
 key. It must not replace the requested gate silently or trigger a rerun of the
@@ -106,5 +113,17 @@ every permutation, and checks every alternative against every full stream.
 
 Source is committed before execution; the result pins its exact source hash.
 It refuses to overwrite a result. Public checks earn zero fresh-gate credit.
-The later independent review and observed counts are recorded alongside this
-note without changing the frozen historical affine protocol or receipts.
+The first execution used source commit e357b72 and completed at 11:24 UTC.
+All six cases passed: affine fields 83/101 with 27/30 actions, and 83-card
+prefix reversal with 27/30 actions. Across the cases, 171 distinct reset keys
+(including six originals) reproduce each case's nine complete messages,
+totaling 1,027 events.
+The 165 non-original alternatives also change plaintext equality patterns and
+escape the checked read-position gauge. These are constructed mathematical
+examples, not recovered hidden keys. The result pins its exact source hash.
+
+Reviewer affine_model_identifiability checked the proof, constructor law,
+source and compact result, without running a solver or opening private/actual
+inputs. The review added an explicit suffix-support assertion before execution
+and required the common-first-action scope qualification above. Its final
+receipt is retained alongside the result. No historical result was revised.

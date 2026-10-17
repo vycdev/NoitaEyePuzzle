@@ -11,6 +11,14 @@ solver checks, within the 900-second external caps. With no recovered key,
 withheld-transition predictions were not reached; this is not a measured
 zero-percent prediction accuracy.
 
+Subsequent calibration correction, October 17 at 11:24 UTC: a reviewed proof
+and six public examples show that the common unknown first action can be
+absorbed into the arbitrary starting deck, outside the gate's declared gauge.
+Thus its single-original-key target has an identifiability flaw as well as the
+observed computational failures. No result above is revised or credited as a
+pass. [Exact ambiguity, bounds and proposed grading correction](SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md).
+Further fitted work depending on that correction awaits the user's decision.
+
 | Case | Deck positions | Letter actions | Worker outcome | Wall seconds | Complete key |
 | --- | ---: | ---: | --- | ---: | --- |
 | H01 | 83 | 27 (English plus space) | UNKNOWN: timeout | 851.109 | No |

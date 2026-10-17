@@ -39,6 +39,19 @@ and what comes next. No external posting or new app threads. No Steam login
 or new download without its required approval. The retrieved localization CSV
 is available, but lore/source-menu work is outside this track order.
 
+## Calibration correction awaiting the user's decision - October 17
+
+A reviewed proof and six public constructions show that a common unknown first
+action can be absorbed into the arbitrary initial deck, leaving every ciphertext
+unchanged. The frozen exact-original-key gate did not account for this reset
+ambiguity. Its four timeout failures remain unchanged; no actual run is released.
+See [correction and proposed target](SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md).
+A question is pending on grading exact post-first deck/action-bank recovery
+while retaining every compatible first-action/reset alternative. Do not silently
+change the gate, rerun a failed suite, or impose common post-first states on the
+broad collision-permitting actual encoder. Further fitted work depending on
+the revised target waits for the user's answer. The active deadline is unchanged.
+
 # Historical pause - October 17, 2026
 
 The renewed 48-hour window ended on October 17 at 05:46:59 UTC

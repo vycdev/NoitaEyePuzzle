@@ -1,0 +1,40 @@
+{
+  "actual_input_runs": 0,
+  "checked": [
+    "Exact reset identity for every suffix and hole admissibility.",
+    "Public affine and prefix banks, gauge and equality-pattern distinctions.",
+    "83-position independence and 101-position admissibility-weighted probability qualifications.",
+    "Result source pin and six-case counts: 171 reset keys including six originals and 165 non-original alternatives."
+  ],
+  "created_utc": "2026-10-17T11:26:42.665138+00:00",
+  "decision": "Proposed target requires user decision; historical timeouts unchanged.",
+  "findings_fixed": [
+    "Explicitly assert that every bank action occurs in a suffix before claiming suffix support.",
+    "Qualify common post-first-state recovery by common first action or distinct selectors; a grading correction must not silently restrict the broad collision-permitting encoder.",
+    "Distinguish frozen planted-key runs from actual Eye-input runs; clarify corpus event count."
+  ],
+  "fresh_gate_credit": 0,
+  "pins": [
+    {
+      "bytes": 6439,
+      "path": "scripts/shared_first_key_identifiability.py",
+      "sha256": "194dd84e1f8fee7377929a15a9803254b26d1050e46c08dd397810cb50774719"
+    },
+    {
+      "bytes": 4929,
+      "path": "results/shared_first_key_identifiability_20261017/RESULT.json",
+      "sha256": "2d6eb5a077f53c042b4bc6a3a7e967288eca2a543d218435742d44ea693d4c26"
+    },
+    {
+      "bytes": 7774,
+      "path": "notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md",
+      "sha256": "4548aa520d5d33e844b4067655ee0c1d59bf0e08a0c77e0cca85b02c9a78cf64"
+    }
+  ],
+  "private_or_actual_inputs_read": false,
+  "review_count": 1,
+  "reviewer": "/root/affine_model_identifiability",
+  "reviewer_experiments": 0,
+  "schema": "shared-first-key-identifiability-review-v1",
+  "status": "APPROVED_AFTER_CORRECTIONS"
+}
