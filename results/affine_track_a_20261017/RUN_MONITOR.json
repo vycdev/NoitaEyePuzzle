@@ -1,9 +1,37 @@
 {
-  "status": "RUNNING",
+  "status": "TERMINAL_GATE_FAILED",
   "unified_exec_session_id": 42873,
   "started_utc": "2026-10-17T09:38:24Z",
   "freeze_commit": "6d7fdb9",
   "command": "python -u scripts/affine_deck_gate.py run",
-  "instruction": "Poll the existing process; do not restart the frozen gate. Do not open private answers or worker keys before all four outputs are sealed.",
-  "actual_input_runs": 0
+  "instruction": "Campaign complete. Do not restart or extend it; gate failure blocks actual/null release and is not an affine-family exclusion.",
+  "actual_input_runs": 0,
+  "last_observed_utc": "2026-10-17T10:35:27Z",
+  "active_case": null,
+  "completed_worker_count": 4,
+  "graded_case_count": 4,
+  "completed_workers": [
+    {
+      "case_id": "H01",
+      "status": "WORKER_COMPLETED",
+      "elapsed_seconds": 851.109
+    },
+    {
+      "case_id": "H02",
+      "status": "WORKER_COMPLETED",
+      "elapsed_seconds": 851.11
+    },
+    {
+      "case_id": "H03",
+      "status": "WORKER_COMPLETED",
+      "elapsed_seconds": 851.313
+    },
+    {
+      "case_id": "H04",
+      "status": "WORKER_COMPLETED",
+      "elapsed_seconds": 851.266
+    }
+  ],
+  "exact_complete_recoveries": 0,
+  "process_exit_code": 0
 }

@@ -1,0 +1,30 @@
+{
+  "status": "ACCEPTED_NO_ISSUES",
+  "reviewer": "cubic_solver_reuse_readonly",
+  "date_utc": "2026-10-17",
+  "inputs": [
+    {
+      "path": "results/affine_track_a_20261017/FREEZE.json",
+      "sha256": "681d976990bc7909b833cdcc462951bbd184d591337b75d2285f3e96a4970461"
+    },
+    {
+      "path": "results/affine_track_a_20261017/GATE_GENERATION.json",
+      "sha256": "fb6daca7ecf516ae64ef9b6a901e52a511c2da02b0157e61c87034c5632d49d7"
+    },
+    {
+      "path": "results/affine_track_a_20261017/GATE_SEALED_OUTPUTS.json",
+      "sha256": "1dc7f14a7a26517f7dcd7040dfb448eb59ce4e3711ded000e9dd15bb82146798"
+    },
+    {
+      "path": "results/affine_track_a_20261017/GATE_RESULT.json",
+      "sha256": "fa10b45b8d170b5e49c2131455f830c8e4adeeb94bafa3425cbaabd0c8e66c41"
+    }
+  ],
+  "findings": [
+    "Named output and receipt hashes, freeze bindings, provenance and sealing order match.",
+    "All four cases returned UNKNOWN from solver timeout within external wall caps.",
+    "Gate FAIL with zero of four exact recoveries; withheld predictions not assessed.",
+    "No actual-input release and no affine-family exclusion."
+  ],
+  "private_suite_seed_actual_ciphertext_or_fixture_accessed": false
+}

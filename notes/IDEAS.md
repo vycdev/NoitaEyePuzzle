@@ -1,8 +1,8 @@
 This summary covers the new research window beginning on October 17, 2026, and ending on October 19 at 11:53:13 Bucharest time.
-We checked two versions of the arithmetic card-cipher test and started a four-case test with hidden keys.
-No readable text has appeared in this window, and no new test has used the real messages yet.
-The first hidden-key recovery is running under a fixed time limit, and recovery at the needed scale is still unproved.
-We will check all four sealed answers before deciding whether the solver is ready for the Eye Messages.
+We tested a solver for arithmetic card ciphers using four hidden examples with known answers.
+All four searches ran out of time without recovering a complete key, and no readable text appeared.
+The solver failed its required check, so the real messages have not been tested and this cipher family remains open.
+Next, we will record this incomplete result and check genuinely different card-cipher families before choosing another bounded test.
 
 Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
@@ -56,7 +56,7 @@ summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
 
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
-| Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE RUNNING**: frozen at commit `6d7fdb9`; four fresh cases generated after commitment, first worker started October 17 at 09:38 UTC. Budget: 850-second solver check, 900-second external cap per case. All four outputs must be sealed before grading. Public controls remain zero fresh recovery credit. Four generated, zero graded; zero actual-input runs and zero readable text. [Freeze](../results/affine_track_a_20261017/FREEZE.json), [generation metadata](../results/affine_track_a_20261017/GATE_GENERATION.json), [safe process monitor](../results/affine_track_a_20261017/RUN_MONITOR.json). |
+| Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE FAILED, campaign stopped**: 0/4 complete fresh keys; all four UNKNOWN due to 850-second solver timeout (851.109-851.313 seconds total per worker). No withheld predictions reached; zero actual/null runs, zero readable text. Frozen broad-selector model and declared common-reset/forward/c0-metadata framing remain untested on the Eyes; no family or subgroup exclusion. No resampling, budget extension or post-answer tuning. [Outcome and exact scope](TRACK_A_AFFINE_OUTCOME_20261017.md), [evaluation](../results/affine_track_a_20261017/GATE_RESULT.json). |
 
 
 ## Window closed - October 17

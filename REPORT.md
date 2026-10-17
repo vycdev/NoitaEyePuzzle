@@ -6,6 +6,13 @@ first tests unknown-deck affine actions after a fresh recovery/prediction gate.
 No new actual-input run or plaintext is claimed. Earlier closures below retain
 their exact scope and historical stopping dates.
 
+**October 17, 10:35 UTC: Track A calibration failed.** The frozen unknown-deck
+affine worker recovered 0/4 fresh complete keys; all four returned UNKNOWN
+because their 850-second solver checks timed out. Withheld predictions were
+not reached. No Eye or matched-null run was released, and no affine-family
+exclusion follows. The requested decisive affine result remains unresolved;
+this bounded solver campaign is stopped. [Exact scope, table and receipts](notes/TRACK_A_AFFINE_OUTCOME_20261017.md).
+
 **October 17, 2026: research paused; puzzle unsolved.** The renewed 48-hour
 window ended at 05:46:59 UTC (08:46:59 Bucharest). Its 59 actual batches
 (58 complete, one capped) produced no credible readable continuation or

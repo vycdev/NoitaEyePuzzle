@@ -5,8 +5,9 @@ at 08:53:13 UTC; deadline October 19 at 08:53:13 UTC (11:53:13 Bucharest).
 [Track A](notes/TRACK_A_AFFINE_20261017.md) first tests affine deck actions with
 an unknown initial deck over 83 positions, then 101 positions with 18 empty
 slots. A fresh planted-key/prediction gate must pass before real-data recovery.
-The protocol is frozen at `6d7fdb9`; four hidden cases are generated and the
-single recovery campaign is running. No actual-input run has started.
+The frozen recovery gate failed: **0 of 4 complete keys**, with all four
+searches timing out. No actual/null run was released; the affine family
+remains open. [Exact outcome and limits](notes/TRACK_A_AFFINE_OUTCOME_20261017.md).
 Track B follows only afterward; the final hours are reserved for an unposted
 community draft. The goal and every privacy/input/artifact safeguard remain.
 The previous window's result below is historical.
