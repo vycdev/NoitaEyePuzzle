@@ -16,6 +16,10 @@ hidden-key or real-data testing; the prefix family remains open.
 A [reviewed calibration correction](notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md)
 shows that several starting keys can produce identical messages; a replacement
 exhaustive-key-set target was declined; the original exact-key gate stays.
+Public tail-rotation model checks pass, with no unknown-key recovery or real-data
+run. A [static 101-position bound](notes/AFFINE_101_TOTALITY_BOUND_20261017.md)
+limits total no-hole encoders to 50 reachable labels; the frozen restricted-input
+variant remains unresolved.
 The previous window's result below is historical.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact

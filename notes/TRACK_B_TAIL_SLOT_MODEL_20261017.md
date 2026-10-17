@@ -1,8 +1,9 @@
 # Tail rotation and top swap: public model preparation - October 17, 2026
 
-Status: mathematical/public-control preparation only. No fitted-key campaign,
+Status: public mathematical/model controls PASS, completed at 11:46 UTC.
+No fitted-key campaign,
 fresh suite, actual Eye input or null run is authorized by this note. The
-original gate remains in force while the replacement decision is pending.
+original gate remains in force; the user declined the replacement.
 Do not restart affine/prefix workers or extend their budgets.
 
 ## Model and overlap
@@ -94,3 +95,41 @@ This is Tier 1 preparation: no new research-map node, freeze, independent
 review or puzzle SIGNAL claim. One ordinary integration review suffices.
 Any actual or fresh fitted campaign still needs the authorized gate, exact
 framing, source/budget freeze, withheld predictions and matched nulls.
+
+## Observed public result and retained scope
+
+Source from the temporary helper was integrated byte-for-byte: 13,614 bytes,
+SHA-256 a8b8f9eca283aee19bed709f6e8c1eabfc371ae3296fabf01f6ee752b00f6a24.
+Root read the complete source, committed it at 6743dcd, and ran it once:
+
+    python scripts/tail_slot_model_public.py --output results/tail_slot_model_20261017/CONTROL.json
+
+All 426 tiny packet checks agree on their complete 7,740 initial-deck entries
+and 1,140 capacity-threshold verdicts. The checks include joint resets and
+forbidden adjacent repeats. There are 7,860 tiny internal-triple checks.
+The known 83-card/27-action and 83-card/30-action examples each have 1,027
+events, use all labels/actions, recover the given-key forced offsets exactly,
+and replay physically. Both pass all 40 unit conjugacies. Their two-step
+reset sets contain 729 and 900 distinct raw initial decks respectively.
+The independent physical position-orbit search matches the gcd support law
+for 245 small banks, with 4,109 action-triple checks.
+
+These counts validate the representation on public examples; no unknown key
+was recovered. The script has no fitted recovery worker. The original-key
+gate cannot be replaced by post-second-state recovery or the reset list.
+No fresh suite, actual/null run, readable text, family exclusion or gate credit
+follows. The compact [receipt](../results/tail_slot_model_20261017/CONTROL.json)
+pins the executed source. The owned temporary source was removed after exact
+integration; all existing affine worktree files remain untouched.
+
+Static further reduction, conditional on common first two outputs A,B: the
+post-second deck necessarily has B at position0 and A at position1. Its tail
+sites can therefore be named by the labels except B, with X[A]=0, held B
+and head0. Process suffix events from the third action onward. Every such
+state/bank fit extends back through all ordered bank action pairs as above.
+This is an exact encoder reparameterization under that stated condition,
+not permission to change the key-recovery target. Missing bank entries or
+actions used only in the first two positions remain unsupported. No fitted
+worker has used the reduction or opened actual input. The read-only
+action_identifiability_candidate helper derived it from the named notes,
+with no implementation, experiment or additional result review.

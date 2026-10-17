@@ -1,0 +1,214 @@
+{
+  "credit": {
+    "actual_input_runs": 0,
+    "fitted_recovery_runs": 0,
+    "fresh_gate_credit": 0
+  },
+  "framing": "One common reset deck; tail1..n-1 rotated left k, swap positions0/1, emit new top; forward; no empty slots.",
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "limits": "Public mathematical/model controls only; no unknown-key recovery, uniqueness, plaintext or Eye evidence.",
+  "public_known_key": [
+    {
+      "K": 27,
+      "actions_seen": 27,
+      "bank": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        81
+      ],
+      "common_prefix_actions": [
+        10,
+        21
+      ],
+      "distinct_initial_decks": 729,
+      "events": 1027,
+      "internal_ABA_checks": 1009,
+      "known_X_forced_offsets_exact": true,
+      "labels_seen": 83,
+      "n": 83,
+      "public_material_sha256": "82b6e1555dc126af4cb1cb02be378e0e133876679a866cae39cc893bbcd6473c",
+      "re_encryption_exact": true,
+      "seed": 17108230,
+      "two_step_reset_alternatives": 729,
+      "unit_conjugacies": 40,
+      "unit_conjugacy_events": 41080
+    },
+    {
+      "K": 30,
+      "actions_seen": 30,
+      "bank": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        81
+      ],
+      "common_prefix_actions": [
+        11,
+        15
+      ],
+      "distinct_initial_decks": 900,
+      "events": 1027,
+      "internal_ABA_checks": 1009,
+      "known_X_forced_offsets_exact": true,
+      "labels_seen": 83,
+      "n": 83,
+      "public_material_sha256": "5ff64b3a457141676f3154924e907261c4a67fda16d8ef30e274be2b22ac83d3",
+      "re_encryption_exact": true,
+      "seed": 17108233,
+      "two_step_reset_alternatives": 900,
+      "unit_conjugacies": 40,
+      "unit_conjugacy_events": 41080
+    }
+  ],
+  "public_seed": 17108203,
+  "reachability": {
+    "banks": 245,
+    "formula": "Reachable cards = 1+(n-1)/gcd(n-1,bank offsets).",
+    "physical_position_BFS_edges": 4329,
+    "scope": "All nonempty bank subsets of sizes1..3 over n3..9; all action triples over each bank.",
+    "three_action_ABA_cases": 4109
+  },
+  "regeneration": "python scripts/tail_slot_model_public.py --output <fresh-receipt.json>",
+  "schema": "tail-slot-model-public-v1",
+  "source_pin": {
+    "bytes": 13614,
+    "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\scripts\\tail_slot_model_public.py",
+    "sha256": "a8b8f9eca283aee19bed709f6e8c1eabfc371ae3296fabf01f6ee752b00f6a24"
+  },
+  "status": "PASS",
+  "tiny": {
+    "K_threshold_checks": 1140,
+    "cases": 426,
+    "complete_map_sha256": "9cf20c4f18d2e69cc033e27140551c0875dd82cb8aeceb4704bc172ce1a2b2b2",
+    "groups": {
+      "n3_forbidden_adjacent": {
+        "cases": 3,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 0,
+        "feasible_initial_decks": 0
+      },
+      "n3_forbidden_internal_adjacent": {
+        "cases": 6,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 0,
+        "feasible_initial_decks": 0
+      },
+      "n3_forbidden_joint_adjacent": {
+        "cases": 6,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 0,
+        "feasible_initial_decks": 0
+      },
+      "n3_single": {
+        "cases": 45,
+        "feasible_at_K1": 33,
+        "feasible_at_K2": 45,
+        "feasible_initial_decks": 180
+      },
+      "n3_unordered_pair_including_diagonal": {
+        "cases": 78,
+        "feasible_at_K1": 12,
+        "feasible_at_K2": 78,
+        "feasible_initial_decks": 216
+      },
+      "n4_forbidden_adjacent": {
+        "cases": 4,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 0,
+        "feasible_at_K3": 0,
+        "feasible_initial_decks": 0
+      },
+      "n4_forbidden_internal_adjacent": {
+        "cases": 12,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 0,
+        "feasible_at_K3": 0,
+        "feasible_initial_decks": 0
+      },
+      "n4_forbidden_joint_adjacent": {
+        "cases": 12,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 0,
+        "feasible_at_K3": 0,
+        "feasible_initial_decks": 0
+      },
+      "n4_ordered_distinct_word_pair": {
+        "cases": 100,
+        "feasible_at_K1": 0,
+        "feasible_at_K2": 85,
+        "feasible_at_K3": 100,
+        "feasible_initial_decks": 1326
+      },
+      "n4_single": {
+        "cases": 160,
+        "feasible_at_K1": 88,
+        "feasible_at_K2": 160,
+        "feasible_at_K3": 160,
+        "feasible_initial_decks": 2880
+      }
+    },
+    "initial_deck_map_entries": 7740,
+    "internal_ABA_checks": 7860,
+    "pair_policy": "All78 unordered n3 pairs including diagonal;100 seeded distinct ordered n4 pairs with unequal constituent words."
+  }
+}
