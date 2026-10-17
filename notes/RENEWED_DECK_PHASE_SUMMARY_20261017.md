@@ -6,6 +6,11 @@ Authorized window: October 15 at 05:46:59 to October 17 at 05:46:59 UTC
 (October 17 at 08:46:59 Europe/Bucharest). This is administrative closure,
 not a new result or an exclusion of deck ciphers. Wait for new user direction.
 
+Post-window access update, October 17: the user separately requested a Steam
+retry. Attempt 2 failed; attempt 3 retrieved the one approved localization CSV,
+matching cached-manifest size/SHA-1. Contents remain unanalyzed. This does not
+extend the research window or change any test counts or conclusions below.
+
 ## What ran
 
 There were **59 actual test batches: 58 complete and one capped (31)**,
@@ -72,10 +77,12 @@ complete per-batch record and the assumptions needed for each negative.
 The cached October 15, 2020 manifest indexes exactly
 `data/translations/common_new.csv`, 1,011,269 bytes, SHA1
 `31a0596ec4eb42c85c00b3f7b505035cea665b50`. Its cached index is consistent,
-but its distributor signature is not verified. The file is absent locally.
+but its distributor signature is not verified. The file was absent locally
+at window closure.
 The [authorized one-file Steam attempt](HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md)
 terminated with connection/authentication failure and exit 1 before download;
-there is no success receipt. Retry 2 passed preparation only and never started.
+there was no success receipt at closure. Retry 2 had passed preparation only
+and had not started then.
 It is deferred with the research pause, even though the original approval is
 retained. No new login or experiment starts without new research direction.
 

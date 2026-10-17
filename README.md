@@ -2,8 +2,8 @@
 
 **Unsolved; research paused.** The renewed 48-hour window ended on October 17,
 2026 at 05:46:59 UTC (08:46:59 Bucharest). No credible readable Finnish or
-English passage or verified decoder appeared. Research and the prepared Steam
-retry wait for new user direction.
+English passage or verified decoder appeared. Research waits for new user
+direction. A separately approved Steam retry completed the one-file retrieval.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact
 completed and incomplete scopes. The [idea ledger](notes/IDEAS.md) retains
@@ -54,9 +54,10 @@ The [report](REPORT.md) preserves the frozen results, corrections and reviews.
 
 ## Historical text access and reproduction
 
-October's cached index contains `data/translations/common_new.csv`, but the
-file is absent locally. The approved one-file Steam login failed before download;
-retry 2 is prepared only and deferred. [Access record](notes/HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md).
+The separately approved October 17 Steam retry retrieved
+`data/translations/common_new.csv` from the October 15, 2020 build. Its
+1,011,269 bytes and SHA-1 match the cached manifest; contents remain unanalyzed.
+The earlier failed attempts are preserved. [Access record](notes/HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md).
 
 - Selection: `powershell -File scripts/reproduce_selection_modular.ps1`;
   Python 3.12 / Clang 21.1.8, fixed seeds, 20,000 trials per label policy.

@@ -1,5 +1,5 @@
 {
-  "status": "ATTEMPT1_SOURCE_PRESERVED_BEFORE_RETRY_PREPARATION",
+  "status": "ATTEMPT3_COMPLETED_FILE_MATCHES_CACHED_MANIFEST",
   "wrappers": [
     {
       "attempt": 1,
@@ -8,6 +8,22 @@
       "sha256": "ee42d86e7760dfca8d5dddacd356a8f3e102fd8cf81c4644ae8f16a47f958841",
       "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1 -Download -Qr",
       "outcome": "Steam authentication initialization failed before download."
+    },
+    {
+      "attempt": 2,
+      "path": "results/historical_runtime_translations_20261016/generated/executed-wrapper-attempt2.ps1",
+      "bytes": 7583,
+      "sha256": "414066bddbc565bbef73f35a5acb619274fcdf139c8e4b618d8ea027974dfdcd",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1 -Download -Qr -Attempt 2",
+      "outcome": "Terminal Steam authentication initialization failure before download; user reported the displayed code expired."
+    },
+    {
+      "attempt": 3,
+      "path": "results/historical_runtime_translations_20261016/generated/executed-wrapper-attempt3.ps1",
+      "bytes": 7604,
+      "sha256": "513d7ad2d75e2e4f25dda3edaa591435f48e650af26b6b2bae4ed7da5a5c31d3",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Get-NoitaHistoricalTranslations.ps1 -Download -Qr -Attempt 3",
+      "outcome": "Exit 0 after owner scanned and approved login; exact requested file matches cached manifest size and SHA1. Content not analyzed."
     }
   ],
   "sensitive_authentication_output_retained": false

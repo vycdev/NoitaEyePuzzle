@@ -5,7 +5,9 @@ window ended at 05:46:59 UTC (08:46:59 Bucharest). Its 59 actual batches
 (58 complete, one capped) produced no credible readable continuation or
 verified decoder. The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md)
 records scoped negatives, unresolved systems, and reproduction links.
-Research and the prepared Steam retry stop until new user direction.
+Research stops until new user direction. A separately approved October 17
+Steam retry subsequently retrieved the exact localization CSV with matching
+cached-manifest size and SHA-1; its content has not been analyzed.
 The frozen October 9 verdicts below remain unchanged.
 
 **October 10, 2026:** the user reopened creative solving under the two-tier

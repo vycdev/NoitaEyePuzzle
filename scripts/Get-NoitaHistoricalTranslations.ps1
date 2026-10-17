@@ -5,7 +5,7 @@ Default dry run does not invoke DepotDownloader or start authentication.
 Never paste account credentials into chat or retain raw authentication output.
 #>
 [CmdletBinding()]
-param([switch]$Download, [switch]$Qr, [ValidateRange(1, 2)][int]$Attempt = 1)
+param([switch]$Download, [switch]$Qr, [ValidateRange(1, 3)][int]$Attempt = 1)
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $taskRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
@@ -16,9 +16,9 @@ $taskToolRoot = Join-Path $taskToolEvidence 'generated\tool'
 $taskTool = Join-Path $taskToolRoot 'DepotDownloader.dll'
 $taskProvenancePath = Join-Path $taskToolEvidence 'TOOL_PROVENANCE.json'
 $taskFileList = Join-Path $taskEvidence 'files.txt'
-$taskDestinationName = $(if ($Attempt -eq 1) { 'payload-2326595580679356504' } else { 'payload-2326595580679356504-retry2' })
-$taskSessionName = $(if ($Attempt -eq 1) { 'download-session' } else { 'download-session-retry2' })
-$taskReceiptName = $(if ($Attempt -eq 1) { 'LOCAL_DOWNLOAD_RECEIPT.json' } else { 'LOCAL_DOWNLOAD_RECEIPT_RETRY2.json' })
+$taskDestinationName = $(if ($Attempt -eq 1) { 'payload-2326595580679356504' } else { "payload-2326595580679356504-retry$Attempt" })
+$taskSessionName = $(if ($Attempt -eq 1) { 'download-session' } else { "download-session-retry$Attempt" })
+$taskReceiptName = $(if ($Attempt -eq 1) { 'LOCAL_DOWNLOAD_RECEIPT.json' } else { "LOCAL_DOWNLOAD_RECEIPT_RETRY$Attempt.json" })
 $taskDestination = Join-Path $taskGenerated $taskDestinationName
 $taskSession = Join-Path $taskGenerated $taskSessionName
 $taskReceiptPath = Join-Path $taskEvidence $taskReceiptName

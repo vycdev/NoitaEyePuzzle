@@ -4,8 +4,9 @@ The renewed 48-hour window ended on October 17 at 05:46:59 UTC
 (08:46:59 Europe/Bucharest), without credible readable plaintext or a verified
 decoder. Research is paused under the user's deadline instruction. Do not
 start another experiment, source search, solver, or Steam login/retry until
-the user gives new direction. The approved one-file retrieval failed before
-download; its prepared retry is deferred, not running.
+the user gives new direction. The separately approved October 17 Steam retry retrieved the requested
+localization CSV and matched its cached manifest. Content analysis and cipher
+research remain paused; no login session or further retry is running.
 Exact completed and incomplete scopes: [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md).
 The puzzle remains unsolved. Preserve every safety rule and historical receipt.
 

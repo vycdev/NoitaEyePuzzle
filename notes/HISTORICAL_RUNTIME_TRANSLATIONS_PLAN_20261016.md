@@ -1,11 +1,14 @@
 #117 exact historical runtime translation source
 
-Status: deferred at the October 17, 2026 research deadline. The owner-approved
-one-file login attempt ended with a Steam connection/authentication failure
-before download; the target is absent. Attempt 1 is terminal (exit 1), and
-retry 2 is prepared only, not running. Do not start it without new research
-direction. The original one-file approval remains recorded; no repeat approval
-is required merely because the attempt failed. Phone-side outcome is unresolved.
+Status: one-file retrieval completed on October 17, 2026, after the user's
+explicit request to retry login. Attempt 2 failed before download; the user
+reported its displayed QR expired. Attempt 3 exited 0 after the owner scanned
+and approved login. The requested CSV matches cached-manifest size/SHA-1.
+Content has not been analyzed, and the research goal remains paused.
+
+Post-window scope: only this previously approved file and login retry were
+reopened. No decryption, source-content search, new download, or research
+window was authorized. Earlier preparation/failure receipts stay historical.
 
 Also permit existence/size/hash checks of the exact already-cached payload
 candidate results/historical_first_release_v1/generated/payload-2326595580679356504/data/translations/common_new.csv.
@@ -179,3 +182,31 @@ not started. At the October 17 deadline it was deferred until new research
 direction, irrespective of the pending phone-side clarification. Its new
 destinations do not exist; no prior directory was listed, altered or deleted.
 RETRY_PREPARATION.json pins the current wrapper and exact future command.
+
+## October 17 authorized retry outcome
+
+The user clarified that no code had been scanned in attempt 1, then explicitly
+requested a fresh Steam login and QR. Attempt 2 (session 25701) ended with
+exit 1 before download; the user scanned its displayed code and reported it
+expired. ACCESS_FAILURE_2.json retains only the category and absence checks.
+The wrapper was extended to attempt 3 with distinct destination/session/receipt
+names, preserving both earlier attempts and the exact file selector/tool pins.
+Its default attempt-3 dry run passed without authentication.
+
+Attempt 3 (session 67614) ended with exit 0 after the user said the scan was
+done. LOCAL_DOWNLOAD_RECEIPT_RETRY3.json and an independent root size/hash check
+agree: data/translations/common_new.csv, 1,011,269 bytes, SHA-1
+31a0596ec4eb42c85c00b3f7b505035cea665b50; SHA-256
+8400cf5323efce4b12ad4e9d1e8203ed838326f93cb3fac92b157f13479b9524.
+Exact ignored destination:
+results/historical_runtime_translations_20261016/generated/payload-2326595580679356504-retry3/data/translations/common_new.csv.
+The cached index is consistent; Valve's distributor signature is still not
+verified. Hashing is not a content audit, and no CSV text was opened or used.
+
+A read-only helper checked the exact wrapper/receipt/cached-target metadata
+and found no scope or path-safety mismatch. This was an access check, not a
+new research result. Executed wrapper bytes for attempts 2/3 are pinned in
+EXECUTED_WRAPPERS.json. Temporary QR display images were outside the Git
+checkout and were removed after session completion; no authentication output,
+account identifier, credential store or login challenge is archived here.
+No further login is running. Research remains paused until new direction.
