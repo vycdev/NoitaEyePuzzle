@@ -1,8 +1,8 @@
 This summary covers the new research window beginning on October 17, 2026, and ending on October 19 at 11:53:13 Bucharest time.
-We built two versions of the arithmetic card-cipher test and checked them on examples where the answer is known.
+We checked two versions of the arithmetic card-cipher test and started a four-case test with hidden keys.
 No readable text has appeared in this window, and no new test has used the real messages yet.
-Both versions recover a small example, but larger examples have timed out, so recovery at the needed scale is still unproved.
-Next, we will freeze a bounded test using four hidden planted keys before considering the Eye Messages.
+The first hidden-key recovery is running under a fixed time limit, and recovery at the needed scale is still unproved.
+We will check all four sealed answers before deciding whether the solver is ready for the Eye Messages.
 
 Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
@@ -56,7 +56,7 @@ summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
 
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
-| Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / public development**: both encodings pass the same36 public checks plus83-of101/empty-output controls. The public7-position/two-action key is recovered exactly; q11/q17/q83/q101 cap at15s.0 fresh gate cases,0 actual-input runs,0 readable text. Exact broad-selector model, framing/gauges, source history, one model review and private gate isolation are recorded in the linked note. |
+| Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE RUNNING**: frozen at commit `6d7fdb9`; four fresh cases generated after commitment, first worker started October 17 at 09:38 UTC. Budget: 850-second solver check, 900-second external cap per case. All four outputs must be sealed before grading. Public controls remain zero fresh recovery credit. Four generated, zero graded; zero actual-input runs and zero readable text. [Freeze](../results/affine_track_a_20261017/FREEZE.json), [generation metadata](../results/affine_track_a_20261017/GATE_GENERATION.json), [safe process monitor](../results/affine_track_a_20261017/RUN_MONITOR.json). |
 
 
 ## Window closed - October 17
