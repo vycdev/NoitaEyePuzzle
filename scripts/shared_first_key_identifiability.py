@@ -113,10 +113,68 @@ def check_case(family, n, k):
     }
 
 
+def check_second_step(q, k):
+    """Distinct read selectors do not prevent equal physical translations."""
+    parameters = [(1, 1), (2, pow(2, -1, q))]
+    parameters += [(j + 2, j + 1) for j in range(2, k)]
+    assert len({a for a, r in parameters}) == k
+    assert len({r for a, r in parameters}) == k
+    bank = [[(a * x - a * r) % q for x in range(q)] for a, r in parameters]
+    assert bank[0][0] == bank[1][0] == q - 1
+    deck = list(range(83)) + [None] * (q - 83)
+    post_first = move(deck, bank[2])
+    post_second = move(post_first, bank[0])
+    alternate_first = move(post_second, inverse(bank[1]))
+    alternate_deck = move(alternate_first, inverse(bank[2]))
+    assert alternate_first != post_first
+    assert alternate_first[0] == post_first[0]
+    assert move(alternate_first, bank[1]) == post_second
+    rng = random.Random(17120000 + q * 100 + k)
+    for length in LENGTHS:
+        state, suffix = post_second[:], []
+        for _ in range(length - 2):
+            legal = [j for j in range(k) if move(state, bank[j])[0] is not None]
+            action = rng.choice(legal)
+            suffix.append(action)
+            state = move(state, bank[action])
+        assert emit(deck, bank, [2, 0] + suffix) == emit(alternate_deck, bank, [2, 1] + suffix)
+    # A joint scaling of the unchanged bank must fix every multiplier's unique
+    # entry, hence every nonzero r, so only scale 1 could identify these states.
+    assert parameters[0][1] != 0 and post_first != alternate_first
+    return {"q": q, "k": k, "events": sum(LENGTHS), "messages": len(LENGTHS),
+            "selectors_distinct": True, "multipliers_distinct": True,
+            "first_action_unchanged": 2, "second_action_original": 0,
+            "second_action_alternative": 1, "shared_translation_b": q - 1,
+            "post_first_decks_different": True, "post_second_decks_identical": True,
+            "identical_complete_ciphertext": True,
+            "first_two_outputs": emit(deck, bank, [2, 0]),
+            "original_deck_first_six": deck[:6],
+            "alternative_deck_first_six": alternate_deck[:6],
+            "actual_input_runs": 0, "fresh_gate_credit": 0}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True)
+    parser.add_argument("--mode", choices=("first-step", "second-step"), default="first-step")
     args = parser.parse_args()
+    if args.mode == "second-step":
+        cases = [check_second_step(q, k) for q in (83, 101) for k in (27, 30)]
+        result = {
+            "schema": "shared-second-key-identifiability-public-v1",
+            "created_utc": datetime.now(timezone.utc).isoformat(),
+            "source_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+            "status": "POST_FIRST_TARGET_NOT_IDENTIFIABLE_IN_GENERAL",
+            "scope": "Public constructions only; no private suite or Eye input read.",
+            "cases": cases,
+        }
+        output = Path(args.output)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with output.open("x", encoding="utf-8", newline="\n") as handle:
+            json.dump(result, handle, indent=2, sort_keys=True)
+            handle.write("\n")
+        print(json.dumps({"status": result["status"], "cases": len(cases), "actual_input_runs": 0}))
+        return
     # A tiny readable example: the first-symbol equality pattern is different.
     tiny_bank = [[1, 0, 2], [2, 1, 0]]
     tiny_deck = [0, 1, 2]
