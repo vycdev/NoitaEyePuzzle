@@ -2,7 +2,7 @@ This summary covers the new research window beginning on October 17, 2026, and e
 We tested arithmetic card ciphers, prefix reversals, and the mathematics of rotating part of the deck.
 All four hidden arithmetic tests and the public full-size reversal test ran out of time, without a complete key or readable text.
 The new small checks passed, but no unknown key was recovered and the real messages have not been tested in this window.
-Next, we will check which remaining models could meet your unchanged requirement to recover the original key.
+Research is blocked by the unchanged original-key requirement; approved follow-ups will finish the community draft and deadline report.
 
 Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.

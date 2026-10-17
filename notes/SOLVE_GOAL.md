@@ -1,4 +1,14 @@
-# Active research window - October 17, 2026
+# Research blocked within the authorized window - October 17, 2026
+
+The original-key gate remains mandatory. Its reset-key ambiguity and failed
+capability checks block actual-input fitting; prepared public controls are
+complete. The same blocker has persisted across three consecutive goal turns.
+See [blocker audit and approved follow-ups](WINDOW_BLOCKER_20261017.md).
+This is not a solved result or the deadline pause. Do not restart stopped
+workers, substitute a recovery target, invent identifying information or seek
+lucky gate passes. Track C's one-time follow-up is approved for October 19
+04:53:13 UTC; final closure/pause is approved for 08:53:13 UTC in this chat.
+Honor any newer user direction. The authorization and hard deadline below remain.
 
 The user authorized a new 48-hour research window, replacing the pause below.
 Start: 2026-10-17 08:53:13 UTC (October 17 at 11:53:13 Europe/Bucharest).

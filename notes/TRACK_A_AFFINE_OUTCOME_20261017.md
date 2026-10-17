@@ -17,7 +17,8 @@ absorbed into the arbitrary starting deck, outside the gate's declared gauge.
 Thus its single-original-key target has an identifiability flaw as well as the
 observed computational failures. No result above is revised or credited as a
 pass. [Exact ambiguity, bounds and proposed grading correction](SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md).
-Further fitted work depending on that correction awaits the user's decision.
+At 11:43 UTC the user retained the original-key gate and declined its proposed
+replacement. No adapted recovery target or further fitted campaign is authorized.
 
 | Case | Deck positions | Letter actions | Worker outcome | Wall seconds | Complete key |
 | --- | ---: | ---: | --- | ---: | --- |

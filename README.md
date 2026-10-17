@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; a new 48-hour research window is active.** Start October 17, 2026
+**Unsolved; research is blocked within the authorized window.** Start October 17, 2026
 at 08:53:13 UTC; deadline October 19 at 08:53:13 UTC (11:53:13 Bucharest).
 [Track A](notes/TRACK_A_AFFINE_20261017.md) first tests affine deck actions with
 an unknown initial deck over 83 positions, then 101 positions with 18 empty
@@ -20,6 +20,9 @@ Public tail-rotation model checks pass, with no unknown-key recovery or real-dat
 run. A [static 101-position bound](notes/AFFINE_101_TOTALITY_BOUND_20261017.md)
 limits total no-hole encoders to 50 reachable labels; the frozen restricted-input
 variant remains unresolved.
+The [blocker audit](notes/WINDOW_BLOCKER_20261017.md) records the impasse.
+Approved one-time follow-ups finish the draft and deadline closure on October
+19 at 07:53 and 11:53 Bucharest time. The original-key gate remains unchanged.
 The previous window's result below is historical.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact
