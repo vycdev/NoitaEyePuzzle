@@ -69,6 +69,7 @@ def check_case(family, n, k):
         plains.append(plain)
         ciphertext.append(emit(deck, bank, plain))
     assert {j for plain in plains for j in plain} == set(range(k))
+    assert {j for plain in plains for j in plain[1:]} == set(range(k))
     assert all(a != b for stream in ciphertext for a, b in zip(stream, stream[1:]))
     original_coordinates = coordinates(deck)
     alternative_decks, different_patterns, gauge_distinct = set(), 0, 0
