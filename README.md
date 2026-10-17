@@ -1,9 +1,13 @@
 # Noita Eye Messages
 
-**Unsolved; research paused.** The renewed 48-hour window ended on October 17,
-2026 at 05:46:59 UTC (08:46:59 Bucharest). No credible readable Finnish or
-English passage or verified decoder appeared. Research waits for new user
-direction. A separately approved Steam retry completed the one-file retrieval.
+**Unsolved; a new 48-hour research window is active.** Start October 17, 2026
+at 08:53:13 UTC; deadline October 19 at 08:53:13 UTC (11:53:13 Bucharest).
+[Track A](notes/TRACK_A_AFFINE_20261017.md) first tests affine deck actions with
+an unknown initial deck over 83 positions, then 101 positions with 18 empty
+slots. A fresh planted-key/prediction gate must pass before real-data recovery.
+Track B follows only afterward; the final hours are reserved for an unposted
+community draft. The goal and every privacy/input/artifact safeguard remain.
+The previous window's result below is historical.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact
 completed and incomplete scopes. The [idea ledger](notes/IDEAS.md) retains

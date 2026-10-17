@@ -1,0 +1,38 @@
+{
+  "status": "MODEL_REVIEW_ACCEPTED_WITH_LIMITS",
+  "reviewer": "cubic_solver_reuse_readonly",
+  "date_utc": "2026-10-17",
+  "inputs": [
+    {
+      "path": "scripts/affine_deck_csp.py",
+      "sha256": "ab9dd5546330e50dc99b1724656638992837d4376661a978d75e5666422c9cd8"
+    },
+    {
+      "path": "scripts/affine_deck_csp_log.py",
+      "sha256": "bbfbc34b38321819e1f7fe4f63df63595af1b331d9e82db389db08ea6d499e84"
+    },
+    {
+      "path": "scripts/affine_deck_public.py",
+      "sha256": "8e6d5cd1949c4b2453cf7739ebf9bc41bf7faef9e4779e75e37e063f7bc0db7a"
+    },
+    {
+      "path": "scripts/affine_deck_benchmark.py",
+      "sha256": "b8c162045254a801020a2a6f12354b2155ad0e863a8deaa19263542e6cc9516b"
+    }
+  ],
+  "findings": [
+    "Full-deck eliminated-state equations including first zero/colliding selectors are sound.",
+    "Scaling first observed difference preserves fixed reset/read0; action first-occurrence quotient is valid.",
+    "Finite arithmetic widths and q-1 modular additions are sound; 82/100 are not assumed fields.",
+    "UNSAT padding to K distinct maps preserves at-most-K broad-family feasibility.",
+    "Both flagged gaps corrected: exactly83/101 occupied control plus forbidden-empty negative, and external worker wall cap."
+  ],
+  "limits": [
+    "Public checks earn zero fresh gate credit; only selected small packets exhaust their entire banks.",
+    "Generic recovery capability remains unestablished.",
+    "Fresh answers/seed must be outside solver worktree, with opaque IDs; public benchmark layouts are ineligible.",
+    "Future wall allowance must also be bounded by remaining research time.",
+    "Parameter support is not uniqueness; partial values stay masked."
+  ],
+  "actual_inputs_accessed_by_reviewer": false
+}

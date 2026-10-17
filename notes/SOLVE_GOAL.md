@@ -1,4 +1,45 @@
-# Paused - October 17, 2026
+# Active research window - October 17, 2026
+
+The user authorized a new 48-hour research window, replacing the pause below.
+Start: 2026-10-17 08:53:13 UTC (October 17 at 11:53:13 Europe/Bucharest).
+Hard deadline: 2026-10-19 08:53:13 UTC (October 19 at 11:53:13 Europe/Bucharest),
+exactly 48 hours later. Check the clock on each continuation and before long
+runs. At the deadline, summarize exact completed/incomplete scopes, update the
+brief and ledger, commit, push, and pause until new user direction. Never mark
+the puzzle solved without a verified decoder and readable plaintext.
+
+Track A comes first: test unknown-initial-deck, per-plaintext-letter affine
+position actions x -> a*x+b over F83, then F101 with 83 used labels and 18
+empty positions. Use English A-Z plus SPACE (27) or Finnish A-Z plus ??? and
+SPACE (30), with exact order declared per run. Reuse affine_gak.py, AFFINE_GAK,
+the affine shared-prefix scope review, and the cubic constraint-solver work.
+Before actual-input recovery require at least three of four fresh planted
+keys recovered exactly within the frozen budget, under a predeclared gauge/
+equivalence rule, plus withheld-transition predictions. Calibration must test
+the same information and recovery task used on actual data. Do not substitute
+supervised recovery for an unsupervised feasibility/recovery gate. Freeze the
+model, framing, solver, inputs, nulls, budget and verdict rules before release.
+Then one actual run and matched null runs. A cap or non-identifiability is
+UNKNOWN, not an affine-family exclusion. Read a complete fit immediately and
+tell the user at once if a substantive continuation is readable. State marker,
+reset, empty-position, reading-direction and read/update conventions exactly.
+
+Track B starts only after Track A finishes: rank other low-parameter deck
+families by unknown parameter count, check IDEAS/research-map overlap, and use
+the same planted-key gate before any actual-input run. No lore-key menu reruns
+or cosmetic reopenings of closed families. Reserve the final four hours for
+Track C: update notes/COMMUNITY_SUMMARY_DRAFT.md with Track A's exact result,
+using full GitHub links pinned to the final result commit. Do not post it.
+
+Retain the two tiers and all safety/input/worktree/artifact/preservation rules.
+Daily summaries at the top of notes/IDEAS.md must be five full sentences in
+plain English for a non-specialist, with normal spacing, no idea numbers or
+unexplained abbreviations: what was tried, whether readable text appeared,
+and what comes next. No external posting or new app threads. No Steam login
+or new download without its required approval. The retrieved localization CSV
+is available, but lore/source-menu work is outside this track order.
+
+# Historical pause - October 17, 2026
 
 The renewed 48-hour window ended on October 17 at 05:46:59 UTC
 (08:46:59 Europe/Bucharest), without credible readable plaintext or a verified

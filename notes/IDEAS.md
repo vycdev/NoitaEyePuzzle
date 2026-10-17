@@ -1,3 +1,10 @@
+This summary covers the new research window beginning on October 17, 2026, and ending on October 19 at 11:53:13 Bucharest time.
+We built two versions of the arithmetic card-cipher test and checked them on examples where the answer is known.
+No readable text has appeared in this window, and no new test has used the real messages yet.
+Both versions recover a small example, but larger examples have timed out, so recovery at the needed scale is still unproved.
+Next, we will freeze a bounded test using four hidden planted keys before considering the Eye Messages.
+
+Previous daily summary, before the new authorization on October 17:
 This summary covers October 17, 2026, when the research window ended at 08:46:59 Bucharest time.
 During the window, we tested card-based ciphers and guessed openings, checked older candidates, and examined possible sources of clues.
 No readable Finnish or English passage appeared, and we do not have a verified decoder.
@@ -40,6 +47,17 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Affine research window - October 17
+
+Start 2026-10-17 08:53:13 UTC; deadline 2026-10-19 08:53:13 UTC.
+Track A precedes Track B; final four hours reserved for the unposted community
+summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
+
+| Idea | Expected observation and test | Status / exact scope |
+| --- | --- | --- |
+| Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / public development**: both encodings pass the same36 public checks plus83-of101/empty-output controls. The public7-position/two-action key is recovered exactly; q11/q17/q83/q101 cap at15s.0 fresh gate cases,0 actual-input runs,0 readable text. Exact broad-selector model, framing/gauges, source history, one model review and private gate isolation are recorded in the linked note. |
+
 
 ## Window closed - October 17
 

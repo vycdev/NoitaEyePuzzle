@@ -30,9 +30,9 @@ def solve(packet, z3, timeout_ms=10000, random_seed=1701, pin=None):
     g = primitive_root(q)
     powers = [pow(g, t, q) for t in range(m)]
     log = {x: i for i, x in enumerate(powers)}
-    exp = z3.K(es, fv(0))
+    logarithm = z3.K(fs, ev(0))
     for i, x in enumerate(powers):
-        exp = z3.Store(exp, ev(i), fv(x))
+        logarithm = z3.Store(logarithm, fv(x), ev(i))
 
     def add_mod(x, y, modulus, width):
         total = z3.ZeroExt(1, x) + z3.ZeroExt(1, y)
@@ -41,7 +41,10 @@ def solve(packet, z3, timeout_ms=10000, random_seed=1701, pin=None):
         return z3.Extract(width - 1, 0, reduced)
 
     add_exp = lambda x, y: add_mod(x, y, m, ew)
-    add_field = lambda x, y: add_mod(x, y, q, fw)
+    def subtract_field(x, y):
+        xx, yy = z3.ZeroExt(1, x), z3.ZeroExt(1, y)
+        value = z3.If(z3.UGE(x, y), xx - yy, xx + z3.BitVecVal(q, fw + 1) - yy)
+        return z3.Extract(fw - 1, 0, value)
     solver = z3.SolverFor('QF_AUFBV')
     solver.set(timeout=timeout_ms, random_seed=random_seed)
     xs = [z3.BitVec(f'x_{c}', fw) for c in range(n)]
@@ -66,7 +69,8 @@ def solve(packet, z3, timeout_ms=10000, random_seed=1701, pin=None):
     maximum = None
     for number, stream in enumerate(packet['streams']):
         ps = [z3.BitVec(f'p_{number}_{t}', iw) for t in range(len(stream))]
-        ls = [None] + [z3.BitVec(f'd_log_{number}_{t}', ew) for t in range(1, len(stream))]
+        ls = [None] + [z3.Select(logarithm, subtract_field(xs[stream[t]], xs[stream[t - 1]]))
+                       for t in range(1, len(stream))]
         latent.append(ps); differences.append(ls)
         for p in ps:
             solver.add(z3.ULT(p, z3.BitVecVal(k, iw)))
@@ -76,10 +80,11 @@ def solve(packet, z3, timeout_ms=10000, random_seed=1701, pin=None):
                 solver.add(z3.ULE(p, maximum + z3.BitVecVal(1, iw)))
                 maximum = z3.If(z3.UGT(p, maximum), p, maximum)
         first_r = z3.Select(rr, ps[0])
-        solver.add(xs[stream[0]] == z3.If(z3.Select(zz, ps[0]), fv(0), z3.Select(exp, first_r)))
+        first_coordinate = xs[stream[0]]
+        solver.add(z3.Select(zz, ps[0]) == (first_coordinate == fv(0)))
+        solver.add(z3.Implies(first_coordinate != fv(0), first_r == z3.Select(logarithm, first_coordinate)))
         for t in range(1, len(stream)):
-            solver.add(z3.ULT(ls[t], ev(m)), z3.Not(z3.Select(zz, ps[t])))
-            solver.add(xs[stream[t]] == add_field(xs[stream[t - 1]], z3.Select(exp, ls[t])))
+            solver.add(z3.Not(z3.Select(zz, ps[t])))
             if t == 1:
                 solver.add(add_exp(ls[t], z3.Select(aa, ps[0])) == z3.Select(rr, ps[1]))
             else:
@@ -107,7 +112,7 @@ def solve(packet, z3, timeout_ms=10000, random_seed=1701, pin=None):
               'build_ms': build_ms, 'solve_ms': solve_ms, 'timeout_ms': timeout_ms,
               'z3_version': z3.get_version_string(), 'random_seed': random_seed,
               'gauge': 'Scale first stream first observed difference to1; action IDs by first occurrence.',
-              'encoding': 'Exact logs plus fixed exponential lookup; no field assumption for q-1.',
+              'encoding': 'Exact fixed log lookup of field differences; no field assumption for q-1.',
               'primitive_root': g, 'assertions': len(solver.assertions()),
               'source_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
               'base_sha256': hashlib.sha256((Path(__file__).parent / 'affine_deck_csp.py').read_bytes()).hexdigest()}

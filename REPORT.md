@@ -1,5 +1,11 @@
 # Noita Eye Messages: research report
 
+**October 17, 2026, new authorization:** a separate 48-hour window runs from
+08:53:13 UTC today to October 19 at 08:53:13 UTC. [Track A](notes/TRACK_A_AFFINE_20261017.md)
+first tests unknown-deck affine actions after a fresh recovery/prediction gate.
+No new actual-input run or plaintext is claimed. Earlier closures below retain
+their exact scope and historical stopping dates.
+
 **October 17, 2026: research paused; puzzle unsolved.** The renewed 48-hour
 window ended at 05:46:59 UTC (08:46:59 Bucharest). Its 59 actual batches
 (58 complete, one capped) produced no credible readable continuation or
