@@ -1,4 +1,20 @@
-# Completed: original altar/ring artwork audit, October 23, 2026.
+# Completed: altar keyword-alphabet and glyph audit, October 23, 2026.
+
+The next owner/orchestrator task authorized only the trailer altar's keyword
+alphabet reading and independent glyph comparisons. The sorted ordinary tail
+is consistent with a short keyword and an unused-letter suffix, but the seven
+forms do not independently establish MGICRTK or the disclosed phrase. The five
+required letters and order counts are conditional on the declared prefix,
+inventory and suffix assumptions. All 238 nonempty installed rune-font glyphs
+and two named ring bands were compared; no complete transcription is reliable.
+See notes/ALTAR_KEYWORD_ALPHABET_20261023.md and its compact receipts.
+No cipher experiment, Eye input read, cipher key fit or gate credit occurred.
+Extracted assets remain ignored, the original-key gate is unchanged, and this
+bounded run stops after documentation checks, commit and push. No external
+posting, Steam login or login-dependent download. A subsequent task requires
+new owner/orchestrator direction; every preservation rule remains in force.
+
+## Earlier completed original altar/ring artwork audit, October 23, 2026.
 
 Each run is one bounded task given by the orchestrator. When the task is done: commit, push, and stop. Do not start work beyond the task.
 

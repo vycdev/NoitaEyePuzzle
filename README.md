@@ -1,14 +1,19 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 artwork audit is complete.**
+**Unsolved; the bounded October 23 altar-alphabet check is complete.**
+The [keyword-alphabet audit](notes/ALTAR_KEYWORD_ALPHABET_20261023.md) finds a
+plausible alphabetical remainder, but the seven unusual glyphs do not independently
+identify “a bad magic card trick” or any other complete order. C, G, I, K and M
+are forced into the seven only under the stated short-prefix/sorted-suffix model.
+All 238 nonempty font glyphs and two ring bands were compared; shape matching
+remains ambiguous. No cipher trial, key fitting or local Eye input read occurred.
+Stop after commit/push; further research requires a new owner/orchestrator task.
+
 The [original-artwork audit](notes/ALTAR_PARTITION_SOURCE_20261023.md) traces the
-three-colour letter partition to a community proposal, not a painted game clue.
-The trailer altar has seven unusual glyphs, but their proposed letter assignment
-is unverified. The ring counts agree with the published descriptions, with
-hand-drawn letter uncertainties retained. The relevant altar and ring PNGs are
-byte-identical in the October 2020 archive and installed build. No cipher trial
-or local Eye input file read occurred. Stop after commit/push; further research requires
-a new owner/orchestrator task.
+three-colour partition to a community annotation. The relevant altar and ring
+PNGs are byte-identical in the cached October 2020 archive and installed build.
+The ring counts agree with the public descriptions; exact letter uncertainties
+and the retained measurement correction remain in that report.
 
 The [shared-shuffle evaluation](notes/CLASS_XGAK_EVALUATION_20261023.md) verifies
 the literal class-XGAK mechanism on public synthetic data. The real rejoins are

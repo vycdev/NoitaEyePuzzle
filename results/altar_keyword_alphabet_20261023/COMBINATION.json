@@ -1,0 +1,1159 @@
+{
+  "created_utc": "2026-10-23T09:41:23.558386+00:00",
+  "shape_receipt_sha256": "03c45c16a9dc5e1772fc7e6c2fe431bf697cd850defd6bc7b4c66838568fca62",
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "definition": "Deduplicate A-Z keyword then append all unused A-Z letters in alphabetical order. Spaces/punctuation ignored; no transliteration.",
+  "conditional_suffix": "EFHJLNOP",
+  "morphology_assignments": {
+    "native_iou": {
+      "no_A_or_Q": {
+        "forced": "CGIKMA",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 1,
+        "orders": 50400,
+        "top10": [
+          {
+            "mean_iou": 0.421324,
+            "order": "KAMGIQC"
+          },
+          {
+            "mean_iou": 0.41901,
+            "order": "IKMGAQC"
+          },
+          {
+            "mean_iou": 0.417763,
+            "order": "IAKGCQM"
+          },
+          {
+            "mean_iou": 0.417319,
+            "order": "IAKCGQM"
+          },
+          {
+            "mean_iou": 0.416642,
+            "order": "IAMGTKC"
+          },
+          {
+            "mean_iou": 0.415255,
+            "order": "IAKGMQC"
+          },
+          {
+            "mean_iou": 0.41488,
+            "order": "IAKGTCM"
+          },
+          {
+            "mean_iou": 0.414063,
+            "order": "IGKCAQM"
+          },
+          {
+            "mean_iou": 0.413629,
+            "order": "IKMGTAC"
+          },
+          {
+            "mean_iou": 0.412549,
+            "order": "KAMGTIC"
+          }
+        ],
+        "MGICRTK_mean_iou": null,
+        "MGICRTK_rank_competition": null,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 0,
+          "top5": [],
+          "MGICRTK_rank_competition": null
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 13
+      },
+      "A_only": {
+        "forced": "CGIKM",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 2,
+        "orders": 226800,
+        "top10": [
+          {
+            "mean_iou": 0.448639,
+            "order": "IKMGTQC"
+          },
+          {
+            "mean_iou": 0.443693,
+            "order": "IGKCTQM"
+          },
+          {
+            "mean_iou": 0.443506,
+            "order": "ZKMGIQC"
+          },
+          {
+            "mean_iou": 0.440372,
+            "order": "KIMGTQC"
+          },
+          {
+            "mean_iou": 0.439667,
+            "order": "IQMGTKC"
+          },
+          {
+            "mean_iou": 0.438722,
+            "order": "IMKGTQC"
+          },
+          {
+            "mean_iou": 0.43856,
+            "order": "ZGKCIQM"
+          },
+          {
+            "mean_iou": 0.437905,
+            "order": "IQKGTCM"
+          },
+          {
+            "mean_iou": 0.435574,
+            "order": "KQMGTIC"
+          },
+          {
+            "mean_iou": 0.435163,
+            "order": "IQKCTGM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.31282,
+        "MGICRTK_rank_competition": 175596,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.407622,
+              "order": "IKMRTGC"
+            },
+            {
+              "mean_iou": 0.407179,
+              "order": "IGMRTKC"
+            },
+            {
+              "mean_iou": 0.405417,
+              "order": "IGKRTCM"
+            },
+            {
+              "mean_iou": 0.403697,
+              "order": "IRMGTKC"
+            },
+            {
+              "mean_iou": 0.403086,
+              "order": "KGMRTIC"
+            }
+          ],
+          "MGICRTK_rank_competition": 3438
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 6
+      },
+      "A_and_Q": {
+        "forced": "CGIKM",
+        "extra_pool": "RSTUVWXYZ",
+        "choose": 2,
+        "orders": 181440,
+        "top10": [
+          {
+            "mean_iou": 0.434732,
+            "order": "ZKMGTIC"
+          },
+          {
+            "mean_iou": 0.430635,
+            "order": "IKMGTXC"
+          },
+          {
+            "mean_iou": 0.430557,
+            "order": "ZIMGTKC"
+          },
+          {
+            "mean_iou": 0.429785,
+            "order": "ZGKCTIM"
+          },
+          {
+            "mean_iou": 0.428795,
+            "order": "ZIKGTCM"
+          },
+          {
+            "mean_iou": 0.426645,
+            "order": "ZKIGTCM"
+          },
+          {
+            "mean_iou": 0.426053,
+            "order": "ZIKCTGM"
+          },
+          {
+            "mean_iou": 0.425689,
+            "order": "IGKCTXM"
+          },
+          {
+            "mean_iou": 0.425502,
+            "order": "ZKMGIXC"
+          },
+          {
+            "mean_iou": 0.424814,
+            "order": "ZIKGTMC"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.31282,
+        "MGICRTK_rank_competition": 134540,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.407622,
+              "order": "IKMRTGC"
+            },
+            {
+              "mean_iou": 0.407179,
+              "order": "IGMRTKC"
+            },
+            {
+              "mean_iou": 0.405417,
+              "order": "IGKRTCM"
+            },
+            {
+              "mean_iou": 0.403697,
+              "order": "IRMGTKC"
+            },
+            {
+              "mean_iou": 0.403086,
+              "order": "KGMRTIC"
+            }
+          ],
+          "MGICRTK_rank_competition": 3438
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 11
+      }
+    },
+    "d4_iou": {
+      "no_A_or_Q": {
+        "forced": "CGIKMA",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 1,
+        "orders": 50400,
+        "top10": [
+          {
+            "mean_iou": 0.460579,
+            "order": "IMGUAKC"
+          },
+          {
+            "mean_iou": 0.456769,
+            "order": "IAGUCKM"
+          },
+          {
+            "mean_iou": 0.456769,
+            "order": "IAGUMKC"
+          },
+          {
+            "mean_iou": 0.456162,
+            "order": "ICGUAKM"
+          },
+          {
+            "mean_iou": 0.456014,
+            "order": "IGMUAKC"
+          },
+          {
+            "mean_iou": 0.454946,
+            "order": "AIGUCKM"
+          },
+          {
+            "mean_iou": 0.454946,
+            "order": "AIGUMKC"
+          },
+          {
+            "mean_iou": 0.454811,
+            "order": "IGAUCKM"
+          },
+          {
+            "mean_iou": 0.454811,
+            "order": "IGAUMKC"
+          },
+          {
+            "mean_iou": 0.45376,
+            "order": "KMGUAIC"
+          }
+        ],
+        "MGICRTK_mean_iou": null,
+        "MGICRTK_rank_competition": null,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 0,
+          "top5": [],
+          "MGICRTK_rank_competition": null
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 30
+      },
+      "A_only": {
+        "forced": "CGIKM",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 2,
+        "orders": 226800,
+        "top10": [
+          {
+            "mean_iou": 0.482634,
+            "order": "IGQUCKM"
+          },
+          {
+            "mean_iou": 0.482634,
+            "order": "IGQUMKC"
+          },
+          {
+            "mean_iou": 0.481185,
+            "order": "TIGUCKM"
+          },
+          {
+            "mean_iou": 0.481185,
+            "order": "TIGUMKC"
+          },
+          {
+            "mean_iou": 0.480713,
+            "order": "IMQUGKC"
+          },
+          {
+            "mean_iou": 0.480012,
+            "order": "XIGUCKM"
+          },
+          {
+            "mean_iou": 0.480012,
+            "order": "XIGUMKC"
+          },
+          {
+            "mean_iou": 0.479794,
+            "order": "IQGUCKM"
+          },
+          {
+            "mean_iou": 0.479794,
+            "order": "IQGUMKC"
+          },
+          {
+            "mean_iou": 0.479227,
+            "order": "TGIUCKM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.400696,
+        "MGICRTK_rank_competition": 140126,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.448337,
+              "order": "TRIGCKM"
+            },
+            {
+              "mean_iou": 0.448337,
+              "order": "TRIGMKC"
+            },
+            {
+              "mean_iou": 0.44671,
+              "order": "IRGTCKM"
+            },
+            {
+              "mean_iou": 0.44671,
+              "order": "IRGTMKC"
+            },
+            {
+              "mean_iou": 0.446684,
+              "order": "TRKGCIM"
+            }
+          ],
+          "MGICRTK_rank_competition": 3888
+        },
+        "orders_tied_for_best": 2,
+        "orders_within_0_01_of_best": 61
+      },
+      "A_and_Q": {
+        "forced": "CGIKM",
+        "extra_pool": "RSTUVWXYZ",
+        "choose": 2,
+        "orders": 181440,
+        "top10": [
+          {
+            "mean_iou": 0.481185,
+            "order": "TIGUCKM"
+          },
+          {
+            "mean_iou": 0.481185,
+            "order": "TIGUMKC"
+          },
+          {
+            "mean_iou": 0.480012,
+            "order": "XIGUCKM"
+          },
+          {
+            "mean_iou": 0.480012,
+            "order": "XIGUMKC"
+          },
+          {
+            "mean_iou": 0.479227,
+            "order": "TGIUCKM"
+          },
+          {
+            "mean_iou": 0.479227,
+            "order": "TGIUMKC"
+          },
+          {
+            "mean_iou": 0.478054,
+            "order": "XGIUCKM"
+          },
+          {
+            "mean_iou": 0.478054,
+            "order": "XGIUMKC"
+          },
+          {
+            "mean_iou": 0.477574,
+            "order": "TGKUCIM"
+          },
+          {
+            "mean_iou": 0.477574,
+            "order": "TGKUMIC"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.400696,
+        "MGICRTK_rank_competition": 103545,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.448337,
+              "order": "TRIGCKM"
+            },
+            {
+              "mean_iou": 0.448337,
+              "order": "TRIGMKC"
+            },
+            {
+              "mean_iou": 0.44671,
+              "order": "IRGTCKM"
+            },
+            {
+              "mean_iou": 0.44671,
+              "order": "IRGTMKC"
+            },
+            {
+              "mean_iou": 0.446684,
+              "order": "TRKGCIM"
+            }
+          ],
+          "MGICRTK_rank_competition": 3888
+        },
+        "orders_tied_for_best": 2,
+        "orders_within_0_01_of_best": 52
+      }
+    },
+    "square_iou": {
+      "no_A_or_Q": {
+        "forced": "CGIKMA",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 1,
+        "orders": 50400,
+        "top10": [
+          {
+            "mean_iou": 0.359212,
+            "order": "ICAUGKM"
+          },
+          {
+            "mean_iou": 0.358837,
+            "order": "GCKUAIM"
+          },
+          {
+            "mean_iou": 0.357587,
+            "order": "ICGUAKM"
+          },
+          {
+            "mean_iou": 0.354796,
+            "order": "GCKUMIA"
+          },
+          {
+            "mean_iou": 0.354696,
+            "order": "ICKUGAM"
+          },
+          {
+            "mean_iou": 0.354425,
+            "order": "KCAUGIM"
+          },
+          {
+            "mean_iou": 0.35394,
+            "order": "GCIUAKM"
+          },
+          {
+            "mean_iou": 0.353547,
+            "order": "ICGUMKA"
+          },
+          {
+            "mean_iou": 0.353072,
+            "order": "ICKUAGM"
+          },
+          {
+            "mean_iou": 0.352923,
+            "order": "ICKUGMA"
+          }
+        ],
+        "MGICRTK_mean_iou": null,
+        "MGICRTK_rank_competition": null,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 0,
+          "top5": [],
+          "MGICRTK_rank_competition": null
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 24
+      },
+      "A_only": {
+        "forced": "CGIKM",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 2,
+        "orders": 226800,
+        "top10": [
+          {
+            "mean_iou": 0.377393,
+            "order": "ICQUGKM"
+          },
+          {
+            "mean_iou": 0.377393,
+            "order": "ICVUGKM"
+          },
+          {
+            "mean_iou": 0.375502,
+            "order": "XCKUGIM"
+          },
+          {
+            "mean_iou": 0.373382,
+            "order": "ZCKUGIM"
+          },
+          {
+            "mean_iou": 0.372607,
+            "order": "KCQUGIM"
+          },
+          {
+            "mean_iou": 0.372607,
+            "order": "KCVUGIM"
+          },
+          {
+            "mean_iou": 0.372515,
+            "order": "ICXUGKM"
+          },
+          {
+            "mean_iou": 0.372141,
+            "order": "GCKUVIM"
+          },
+          {
+            "mean_iou": 0.371146,
+            "order": "QCKUGIM"
+          },
+          {
+            "mean_iou": 0.370891,
+            "order": "ICGUVKM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.274731,
+        "MGICRTK_rank_competition": 217889,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.330616,
+              "order": "ICRGTKM"
+            },
+            {
+              "mean_iou": 0.329294,
+              "order": "TCKGMIR"
+            },
+            {
+              "mean_iou": 0.329294,
+              "order": "TCKGRIM"
+            },
+            {
+              "mean_iou": 0.326659,
+              "order": "ICRTGKM"
+            },
+            {
+              "mean_iou": 0.325852,
+              "order": "TCKRGIM"
+            }
+          ],
+          "MGICRTK_rank_competition": 4469
+        },
+        "orders_tied_for_best": 2,
+        "orders_within_0_01_of_best": 28
+      },
+      "A_and_Q": {
+        "forced": "CGIKM",
+        "extra_pool": "RSTUVWXYZ",
+        "choose": 2,
+        "orders": 181440,
+        "top10": [
+          {
+            "mean_iou": 0.377393,
+            "order": "ICVUGKM"
+          },
+          {
+            "mean_iou": 0.375502,
+            "order": "XCKUGIM"
+          },
+          {
+            "mean_iou": 0.373382,
+            "order": "ZCKUGIM"
+          },
+          {
+            "mean_iou": 0.372607,
+            "order": "KCVUGIM"
+          },
+          {
+            "mean_iou": 0.372515,
+            "order": "ICXUGKM"
+          },
+          {
+            "mean_iou": 0.372141,
+            "order": "GCKUVIM"
+          },
+          {
+            "mean_iou": 0.370891,
+            "order": "ICGUVKM"
+          },
+          {
+            "mean_iou": 0.370606,
+            "order": "XCIUGKM"
+          },
+          {
+            "mean_iou": 0.370497,
+            "order": "IVKUGCM"
+          },
+          {
+            "mean_iou": 0.370374,
+            "order": "CVKUGIM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.274731,
+        "MGICRTK_rank_competition": 172609,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.330616,
+              "order": "ICRGTKM"
+            },
+            {
+              "mean_iou": 0.329294,
+              "order": "TCKGMIR"
+            },
+            {
+              "mean_iou": 0.329294,
+              "order": "TCKGRIM"
+            },
+            {
+              "mean_iou": 0.326659,
+              "order": "ICRTGKM"
+            },
+            {
+              "mean_iou": 0.325852,
+              "order": "TCKRGIM"
+            }
+          ],
+          "MGICRTK_rank_competition": 4469
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 20
+      }
+    },
+    "stroke_iou": {
+      "no_A_or_Q": {
+        "forced": "CGIKMA",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 1,
+        "orders": 50400,
+        "top10": [
+          {
+            "mean_iou": 0.681961,
+            "order": "ACIUKGM"
+          },
+          {
+            "mean_iou": 0.676949,
+            "order": "SCIGKAM"
+          },
+          {
+            "mean_iou": 0.675652,
+            "order": "SCIAKGM"
+          },
+          {
+            "mean_iou": 0.674807,
+            "order": "AUIGKCM"
+          },
+          {
+            "mean_iou": 0.673139,
+            "order": "QCIGKAM"
+          },
+          {
+            "mean_iou": 0.67278,
+            "order": "AIGUKCM"
+          },
+          {
+            "mean_iou": 0.672754,
+            "order": "ACIQKGM"
+          },
+          {
+            "mean_iou": 0.672333,
+            "order": "AQIGKCM"
+          },
+          {
+            "mean_iou": 0.671843,
+            "order": "QCIAKGM"
+          },
+          {
+            "mean_iou": 0.671417,
+            "order": "AUICKGM"
+          }
+        ],
+        "MGICRTK_mean_iou": null,
+        "MGICRTK_rank_competition": null,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 0,
+          "top5": [],
+          "MGICRTK_rank_competition": null
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 8
+      },
+      "A_only": {
+        "forced": "CGIKM",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 2,
+        "orders": 226800,
+        "top10": [
+          {
+            "mean_iou": 0.707081,
+            "order": "SCIUKGM"
+          },
+          {
+            "mean_iou": 0.703271,
+            "order": "QCIUKGM"
+          },
+          {
+            "mean_iou": 0.70055,
+            "order": "TCIUKGM"
+          },
+          {
+            "mean_iou": 0.70055,
+            "order": "ZCIUKGM"
+          },
+          {
+            "mean_iou": 0.699927,
+            "order": "SUIGKCM"
+          },
+          {
+            "mean_iou": 0.697901,
+            "order": "SIGUKCM"
+          },
+          {
+            "mean_iou": 0.697875,
+            "order": "SCIQKGM"
+          },
+          {
+            "mean_iou": 0.697453,
+            "order": "SQIGKCM"
+          },
+          {
+            "mean_iou": 0.696537,
+            "order": "SUICKGM"
+          },
+          {
+            "mean_iou": 0.696117,
+            "order": "QUIGKCM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.577775,
+        "MGICRTK_rank_competition": 84142,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.686498,
+              "order": "TCIGKRM"
+            },
+            {
+              "mean_iou": 0.681888,
+              "order": "TCIRKGM"
+            },
+            {
+              "mean_iou": 0.675462,
+              "order": "RTIGKCM"
+            },
+            {
+              "mean_iou": 0.673927,
+              "order": "TIGCKRM"
+            },
+            {
+              "mean_iou": 0.673078,
+              "order": "RCITKGM"
+            }
+          ],
+          "MGICRTK_rank_competition": 2009
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 8
+      },
+      "A_and_Q": {
+        "forced": "CGIKM",
+        "extra_pool": "RSTUVWXYZ",
+        "choose": 2,
+        "orders": 181440,
+        "top10": [
+          {
+            "mean_iou": 0.707081,
+            "order": "SCIUKGM"
+          },
+          {
+            "mean_iou": 0.70055,
+            "order": "TCIUKGM"
+          },
+          {
+            "mean_iou": 0.70055,
+            "order": "ZCIUKGM"
+          },
+          {
+            "mean_iou": 0.699927,
+            "order": "SUIGKCM"
+          },
+          {
+            "mean_iou": 0.697901,
+            "order": "SIGUKCM"
+          },
+          {
+            "mean_iou": 0.696537,
+            "order": "SUICKGM"
+          },
+          {
+            "mean_iou": 0.695652,
+            "order": "XCIUKGM"
+          },
+          {
+            "mean_iou": 0.694499,
+            "order": "SGIUKCM"
+          },
+          {
+            "mean_iou": 0.693396,
+            "order": "TUIGKCM"
+          },
+          {
+            "mean_iou": 0.693396,
+            "order": "ZUIGKCM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.577775,
+        "MGICRTK_rank_competition": 64044,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.686498,
+              "order": "TCIGKRM"
+            },
+            {
+              "mean_iou": 0.681888,
+              "order": "TCIRKGM"
+            },
+            {
+              "mean_iou": 0.675462,
+              "order": "RTIGKCM"
+            },
+            {
+              "mean_iou": 0.673927,
+              "order": "TIGCKRM"
+            },
+            {
+              "mean_iou": 0.673078,
+              "order": "RCITKGM"
+            }
+          ],
+          "MGICRTK_rank_competition": 2009
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 5
+      }
+    },
+    "extended_stroke_iou": {
+      "no_A_or_Q": {
+        "forced": "CGIKMA",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 1,
+        "orders": 50400,
+        "top10": [
+          {
+            "mean_iou": 0.730718,
+            "order": "ZIGAKCM"
+          },
+          {
+            "mean_iou": 0.725504,
+            "order": "ZAIGKCM"
+          },
+          {
+            "mean_iou": 0.723624,
+            "order": "ZAGIKCM"
+          },
+          {
+            "mean_iou": 0.723321,
+            "order": "AIGUKCM"
+          },
+          {
+            "mean_iou": 0.719264,
+            "order": "ZAIMKCG"
+          },
+          {
+            "mean_iou": 0.718411,
+            "order": "SIGAKCM"
+          },
+          {
+            "mean_iou": 0.71834,
+            "order": "AIGMKCQ"
+          },
+          {
+            "mean_iou": 0.718312,
+            "order": "ZGIAKCM"
+          },
+          {
+            "mean_iou": 0.718004,
+            "order": "ZIGCKAM"
+          },
+          {
+            "mean_iou": 0.717628,
+            "order": "ZAICKGM"
+          }
+        ],
+        "MGICRTK_mean_iou": null,
+        "MGICRTK_rank_competition": null,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 0,
+          "top5": [],
+          "MGICRTK_rank_competition": null
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 4
+      },
+      "A_only": {
+        "forced": "CGIKM",
+        "extra_pool": "QRSTUVWXYZ",
+        "choose": 2,
+        "orders": 226800,
+        "top10": [
+          {
+            "mean_iou": 0.753657,
+            "order": "ZIGUKCM"
+          },
+          {
+            "mean_iou": 0.748676,
+            "order": "ZIGMKCQ"
+          },
+          {
+            "mean_iou": 0.747759,
+            "order": "ZQIGKCM"
+          },
+          {
+            "mean_iou": 0.747308,
+            "order": "ZIGQKCM"
+          },
+          {
+            "mean_iou": 0.746403,
+            "order": "ZUIGKCM"
+          },
+          {
+            "mean_iou": 0.74588,
+            "order": "ZQGIKCM"
+          },
+          {
+            "mean_iou": 0.7457,
+            "order": "ZIGMKCT"
+          },
+          {
+            "mean_iou": 0.744524,
+            "order": "ZUGIKCM"
+          },
+          {
+            "mean_iou": 0.742299,
+            "order": "ZIGMKCU"
+          },
+          {
+            "mean_iou": 0.74152,
+            "order": "ZQIMKCG"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.631403,
+        "MGICRTK_rank_competition": 68231,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.728269,
+              "order": "RIGMKCT"
+            },
+            {
+              "mean_iou": 0.718449,
+              "order": "RIGTKCM"
+            },
+            {
+              "mean_iou": 0.715863,
+              "order": "RGIMKCT"
+            },
+            {
+              "mean_iou": 0.712664,
+              "order": "TIGRKCM"
+            },
+            {
+              "mean_iou": 0.712369,
+              "order": "RITGKCM"
+            }
+          ],
+          "MGICRTK_rank_competition": 1827
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 8
+      },
+      "A_and_Q": {
+        "forced": "CGIKM",
+        "extra_pool": "RSTUVWXYZ",
+        "choose": 2,
+        "orders": 181440,
+        "top10": [
+          {
+            "mean_iou": 0.753657,
+            "order": "ZIGUKCM"
+          },
+          {
+            "mean_iou": 0.746403,
+            "order": "ZUIGKCM"
+          },
+          {
+            "mean_iou": 0.7457,
+            "order": "ZIGMKCT"
+          },
+          {
+            "mean_iou": 0.744524,
+            "order": "ZUGIKCM"
+          },
+          {
+            "mean_iou": 0.742299,
+            "order": "ZIGMKCU"
+          },
+          {
+            "mean_iou": 0.74135,
+            "order": "SIGUKCM"
+          },
+          {
+            "mean_iou": 0.741251,
+            "order": "ZGIUKCM"
+          },
+          {
+            "mean_iou": 0.740164,
+            "order": "ZUIMKCG"
+          },
+          {
+            "mean_iou": 0.738528,
+            "order": "ZUICKGM"
+          },
+          {
+            "mean_iou": 0.738517,
+            "order": "ZIGYKCM"
+          }
+        ],
+        "MGICRTK_mean_iou": 0.631403,
+        "MGICRTK_rank_competition": 49667,
+        "confirmatory_fixed_CGIKMRT": {
+          "orders": 5040,
+          "top5": [
+            {
+              "mean_iou": 0.728269,
+              "order": "RIGMKCT"
+            },
+            {
+              "mean_iou": 0.718449,
+              "order": "RIGTKCM"
+            },
+            {
+              "mean_iou": 0.715863,
+              "order": "RGIMKCT"
+            },
+            {
+              "mean_iou": 0.712664,
+              "order": "TIGRKCM"
+            },
+            {
+              "mean_iou": 0.712369,
+              "order": "RITGKCM"
+            }
+          ],
+          "MGICRTK_rank_competition": 1827
+        },
+        "orders_tied_for_best": 1,
+        "orders_within_0_01_of_best": 4
+      }
+    }
+  },
+  "nulls": {
+    "fixed_eight_distinct_tail_letters_any_order": {
+      "favourable": 1,
+      "total": 40320,
+      "probability": 2.48015873015873e-05
+    },
+    "ten_ordinary_letters_relative_order_among_randomly_shuffled_17_glyphs": {
+      "favourable": 1,
+      "total": 3628800,
+      "probability": 2.755731922398589e-07
+    },
+    "any_consecutive_ascending_eight_in_17_distinct_visible_positions_union_bound": {
+      "windows": 10,
+      "probability_at_most": 0.000248015873015873
+    },
+    "model_imposed_not_observed_event_uniform_AZ_permutation_full_pattern_A_B_D_7unknown_EFHJLNOP_at_fixed_start": {
+      "favourable": 9144576000,
+      "total": 403291461126605635584000000,
+      "probability": 2.2674856478375165e-17,
+      "warning": "Includes forced-letter identities that have NOT been independently observed. Not a significance estimate for the measured artwork."
+    },
+    "arbitrary_keyword_nonidentifiability": "Every permutation is a keyword-mixed alphabet if its entire permutation may be the deduplicated keyword. A meaningful hypothesis needs a short prefix and a nontrivial sorted suffix. All random-row numbers condition on chosen readings/positions and are not adjusted discovery p-values."
+  },
+  "phrases": [
+    {
+      "language": "English",
+      "phrase": "a bad magic card trick",
+      "deduplicated": "ABDMGICRTK",
+      "seven_after_ABD": "MGICRTK",
+      "status": "Owner-disclosed community candidate"
+    },
+    {
+      "language": "English",
+      "phrase": "a bad magic trick",
+      "deduplicated": "ABDMGICTRK",
+      "seven_after_ABD": "MGICTRK",
+      "status": "Shorter phrase constructed after disclosure"
+    },
+    {
+      "language": "English",
+      "phrase": "a bad magic card trick: abracadabra",
+      "deduplicated": "ABDMGICRTK",
+      "seven_after_ABD": "MGICRTK",
+      "status": "Same alphabet after appending already-used letters"
+    },
+    {
+      "language": "English",
+      "phrase": "a bad, grim card trick",
+      "deduplicated": "ABDGRIMCTK",
+      "seven_after_ABD": "GRIMCTK",
+      "status": "Grammatical variant constructed after disclosure, different seven-letter order"
+    },
+    {
+      "language": "Finnish word list",
+      "phrase": "Abdi, magia, crack, tikka",
+      "deduplicated": "ABDIMGCRKT",
+      "seven_after_ABD": "IMGCRKT",
+      "status": "Artificial word list with a proper name and loanword; not an independently sourced clue or natural sentence"
+    },
+    {
+      "language": "Finnish word list",
+      "phrase": "Abrakadabra, magia, kortti",
+      "deduplicated": "ABRKDMGIOT",
+      "seven_after_ABD": null,
+      "status": "Rejected: dedup does not start ABD; deliberately constructed"
+    },
+    {
+      "language": "Finnish",
+      "phrase": "Abrakadabra",
+      "deduplicated": "ABRKD",
+      "seven_after_ABD": null,
+      "status": "Finnish/English magic word alone; too short"
+    }
+  ],
+  "limits": "Average morphology overlap is not a likelihood and these are not posterior order probabilities. Exhaustive orders assume seven distinct A-Z letters and an alphabetical remainder beginning at E; these assumptions are unproved. No cipher implication tested."
+}

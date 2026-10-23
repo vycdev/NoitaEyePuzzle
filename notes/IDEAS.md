@@ -1,3 +1,10 @@
+This summary covers the altar alphabet check completed on October 23, 2026.
+We found an alphabetically ordered tail that fits a keyword followed by unused letters under explicit assumptions.
+The seven unusual shapes did not reliably identify the proposed phrase when compared with the game font and ring art.
+No readable Eye text was produced, and no cipher inputs were read or keys fitted.
+The next proposed task is to find an independently labelled source for the seven shapes, after this bounded run is committed and stopped.
+
+Previous October 23 artwork summary:
 This summary covers the artwork verification completed on October 23, 2026.
 We compared the original altar and ring images from the October 2020 archive with the installed game.
 The three colour letter groups were proposed by a community researcher, while the relevant game images have not changed.
@@ -68,6 +75,19 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Altar keyword-alphabet and glyph comparison - October 23
+
+| Hypothesis | Test and expected observation | Result and numerical scope |
+| --- | --- | --- |
+| The trailer altar is a short keyword followed by unused alphabet letters. | Verify only the ordinary letters, derive skipped-letter constraints under a declared boundary and inventory, and compare the increasing tail with random order. | **UNCLEAR / plausible artwork interpretation**: tail EFHJLNOP is increasing. Conditional A-B-D start plus an unused-letter suffix forces C/G/I/K/M into seven cells, with two distinct letters from Q..Z, or R..Z if the right fragment is Q. There are 226,800 or 181,440 possible orders; fragment identities and the boundary remain unproved. Fixed eight-letter increasing order has probability 1/40,320 under the stated conditional null, not a discovery-adjusted significance claim. [Assumptions and nulls](ALTAR_KEYWORD_ALPHABET_20261023.md). |
+| Font shapes independently identify the community's seven letters and their order. | Score every nonempty XML glyph in native orientation, all rotations/reflections and single-stroke additions/removals; check ordinary-letter controls before combining constraints. | **UNCLEAR / no reliable complete order**: 238 nonempty entries, including both letter cases; 7 unusual plus 10 ordinary targets. Expected control letters rank first in 8/10 native, 5/10 symmetry, 6/10 aspect-preserving, 5/10 in-box-edit and 4/10 external-margin-edit comparisons. MGICRTK ranks 140,126/226,800 under symmetry overlap and is not preferred by any tested convention. Two unlabelled ring bands supply no independent labels. Exact rational-area oracle agrees in 364/364 comparisons; seven edit witnesses replay. [Morphology](../results/altar_keyword_alphabet_20261023/SHAPES.json), [validation](../results/altar_keyword_alphabet_20261023/VALIDATION.json). |
+| The mixed alphabet uniquely identifies “a bad magic card trick” or an Eye key. | Deduplicate the disclosed phrase and explicit English/Finnish examples, retaining lexical and glyph uncertainty. | **UNCLEAR / compatibility only**: the phrase gives ABDMGICRTK and the visible ordinary tail; other constructed phrases give the same alphabet or other allowed orders. No exact order is glyph-validated, and no independently sourced Finnish phrase was identified. The prompt already disclosed the positional order, so this is confirmatory, not blind. Zero cipher experiments, Eye input reads, cipher key fits, readable text or gate credit. [Report and stopping point](ALTAR_KEYWORD_ALPHABET_20261023.md). |
+
+This is the owner's one bounded artwork task. It creates no cipher-family
+exclusion, research-map node or recovery-gate release. Initial morphology data
+and its formatting correction are retained; extracted images and full all-glyph
+score dumps remain ignored. Stop after checks, commit and push.
 
 ## Original artwork provenance and transcription - October 23
 
