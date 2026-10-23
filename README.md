@@ -1,17 +1,21 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 divergence and text-hunt task is complete.**
-The [new report](notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md) verifies all
-36 pairwise equality masks and tests the resulting plaintext structure against
-both local game versions and existing reference corpora. Four-symbol memory
-explains the early E1/W1 blocks with two edits eight positions apart, but E4/E5
-requires cancellations or coincidental equal outputs. Shared-class shuffles and
-small deck discrepancies also remain possible; no broad mechanism is identified.
+**Unsolved; the bounded October 23 eyes-as-seed task is complete.**
+The [new report](notes/EYES_AS_SEED_20261023.md) records627 naturally derived
+world seeds and2000 random controls processed with pinned headless tools.
+No self-evident message or new designed picture was found in the readings
+or24 inspected worlds. Repeated alchemy recipes are explained by neighbouring
+seeds sharing rounded generator states; spacing-preserving controls reproduce them.
 
-No primary one-character source pair matches the detailed E1/W1 pattern. A coarse two-output Kalevala pair
-matched but failed all thirteen extensions to the third message. Formal prefix
-matches and short half-character toy hits also fail to establish plaintext. No unknown key was fitted, and the original-key gate is unchanged.
-Stop after commit/push; later research requires new owner/orchestrator direction.
+The tools have explicit limits: two coordinate-vector failures, conflicting fungal
+and high-seed Eye-placement predictions, and12 seed-zero pathfinding fallbacks.
+These results do not certify live-game or October2020 generation or exclude
+the general seed idea. No cipher key was fitted and the original-key gate is unchanged.
+Stop after commit/push; later work needs new owner/orchestrator direction.
+
+The preceding [divergence/text report](notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md)
+retains the exact equality masks, conditional mechanism comparisons and failed
+third-message extension of the coarse poetry match. No primary source pair matched.
 
 The earlier [altar-glyph report](notes/ALTAR_GLYPH_IDENTIFICATION_20261023.md)
 found no independently labelled exemplar for the seven altered shapes.

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-23T13:31:19.416Z",
+  "selection": "Post-analysis explanation of four alchemy collision flags; original36 tests and receipts remain unchanged.",
+  "hypothesis": "Dense small values in the declared seed menu share rounded alchemy initializer and half-seed shuffle states; repetitions do not require designed content.",
+  "analytic_signature": "[floor(u32(seed)*0.17127000+1323.59030000), floor(u32(seed)/2)]",
+  "control": "Use the first999 previously declared random control seeds as offsets. Translate all627 unique Eye seeds by each offset modulo2^32. Compute alchemy only via pinned Noitool WASM, already agreeing2627/2627 with Telescope. Preserve seed differences, wrap, and deduplicated equality pattern.",
+  "metrics": [
+    "ordered AP+LC collisions",
+    "unordered AP+LC collisions",
+    "unordered AP collisions",
+    "unordered LC collisions"
+  ],
+  "interpretation": "Post-hoc structure-matched explanation; not fresh validation, no new Eye seeds or cipher trial, and no Tier2 promotion."
+}

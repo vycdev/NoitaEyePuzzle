@@ -1,5 +1,11 @@
 # Research sources and evidentiary status
 
+## October 23: headless world-seed tools
+
+The owner's eyes-as-seed screen pins [TwoAbove/Noitool](https://github.com/TwoAbove/noita-tools/tree/c714ca373b93c6bf442d0aafe9de91d7388039aa), [Lymm37/Telescope](https://github.com/Lymm37/noita-telescope/tree/9e8b8a085649115630225b1b74563f91a53c02b4), [Binoculars web](https://github.com/chillie-ilya/lymms-binoculars-web/tree/e3517488b5780133bc5c9015c0565239cb5ffe5b) and [the original Binoculars Python script](https://gitlab.com/realgonzogames/lymms-binoculars/-/tree/96e233eccdb6738485cd17f0f7ad6a498501643d). Noitool and Telescope are MIT-licensed; the two Binoculars repositories do not state a license in their checked files, and their source is retained only locally. The latter viewers predict Eye placement over a fixed biome mask rather than producing seed-dependent terrain.
+
+Noitool supplies published seed-123 recipe, perk, shop and biome-modifier vectors and a seed-1674055821 pixel-scene selector vector. Telescope reproduces these selected outputs after matching shop traversal order, and the Eye viewers reproduce Binoculars' published five-message overlap at seed239847392. Its coordinate RNG disagrees with two inherited provider vectors that Noitool and the repository's [native port](../scripts/noita_native_rng.py) reproduce. These are community implementations and provider tests, not authenticated live-engine or October2020 validation. The [screen report](EYES_AS_SEED_20261023.md) and [toolchain receipt](../results/eyes_as_seed_20261023/TOOLCHAIN.json) retain exact coverage, discrepancies and headless adaptations.
+
 ## October16: swap-or-not source for literal screen108
 
 [Hoang, Morris and Rogaway](https://arxiv.org/abs/1208.1176v2), generalized

@@ -1,3 +1,22 @@
+On October 23, 2026, we tested 627 numbers derived from the eyes and compared their generated recipes, abilities and maps with 2,000 random numbers.
+Repeated recipes came from neighbouring numbers that the generator treats alike, and isolated word fragments also appeared in the random controls.
+No readable message or new designed picture was found in the inspected outputs.
+The tools disagree on some predictions, so this does not establish what every version of the game would generate.
+The next proposed task is to check those differences against the October 2020 code, after committing and stopping this run.
+
+## Eyes as world seeds - October 23
+
+Owner-authorized bounded Tier 1 task; [report](EYES_AS_SEED_20261023.md), [scope](../results/eyes_as_seed_20261023/SCOPE.json), [full menu](../results/eyes_as_seed_20261023/SEEDS.json), [analysis](../results/eyes_as_seed_20261023/ANALYSIS.json). No game execution, unknown-key fitting, cipher decryption, original-key recovery or gate credit. All bulk/tool/image outputs stay ignored. This completes the earlier static game-instruction screen's untested dynamic-seed branch for the exact menu below, not the general seed hypothesis.
+
+| Hypothesis | Expected observation and test | Result and numerical line |
+| --- | --- | --- |
+| Pinned public tools faithfully reproduce useful seed-dependent outputs headlessly. | Match published RNG, recipe, perk, shop, scene and Eye-placement vectors before interpreting worlds. | **UNCLEAR fidelity / capability established**: 28/30 harness checks; native port27/27 groups. Two Telescope coordinate vectors fail; recipes agree2627/2627, fungal cores only1370/2627, original/web Eye coordinates differ1224/2627 at high-bit seeds. No live/2020 validation. |
+| Natural Eye-derived numbers select a designed game output. | Declare constant halves, first blocks, numbers, sums/products/XOR, headers, hashes and base83/base5 folds; compare all supported outputs to uniform seeds. | **NOTHING in bounded screen**:860 origins/627 unique Eye seeds and2000 random worlds generated;0 exceptions,12 pathfinding fallbacks allseed0. No self-evident message; no exact perk/fungal/shop/scene/Wang output collisions across Eye seeds. |
+| Repeated Eye-seed recipes indicate designed selection. | Compare full-menu collision counts and inspect initializer equivalence; preserve seed spacing in explanatory controls. | **NOTHING after explanation**:21 ordered recipe pairs versus0 uniform-control pairs; nominal36-test corrected p=.036 retained. All21 share rounded initial/shuffle states.999 translated menus/626373 alchemy-only controls average21.441 pairs,p=.643; unordered counts also ordinary. No new Eye seeds or Tier2 promotion. |
+| Recipes/perks/shifts/shop initials or their natural across-seed order spell a clue. | Internal/English initials; fixed20-word menu and408 provenance-preserving aggregate streams; compare incidence/menu maximum. | **NOTHING**:7 isolated SEED stream-word hits in6 Eye seeds versus35 control hits;0 corrected word excess. All408 aggregates read,0 declared words or sustained passage;999 aggregate null assignments reach word length5. |
+| Eye-seed maps or scene placement form text/pictures or unusually repeated structure. | Whole-output hashes,8 distribution tests,243 scene frequencies and bounded visual inspection of fixed/ranked/control previews. | **NOTHING observed / engine completeness UNCLEAR**: all distribution p>=.196;0/243 scene tests survives279-test correction; allEye scene types appear in controls.72PNGs rendered;24worlds inspected via4contact sheets and8detail crops; no new design.24/24 replay hash matches. |
+
+Previous October 23 divergence summary:
 This summary covers the divergence and source-text task completed on October 23, 2026.
 We compared matching positions in every message pair and simulated letter changes in several cipher rules.
 The patterns allow short memory, shared card shuffles and small lasting deck differences, while the simplest spreading rule fails unless edits can cancel or outputs coincide.

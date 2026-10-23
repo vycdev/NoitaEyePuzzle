@@ -1,0 +1,93 @@
+{
+  "task": "Eyes as seed, bounded Tier 1",
+  "started_utc": "2026-10-23T13:02:29Z",
+  "stop_by_utc": "2026-10-23T16:02:29Z",
+  "owner": "root only; no concurrent workers",
+  "read_allowlist": [
+    "AGENTS.md",
+    ".gitignore",
+    "README.md",
+    "notes/IDEAS.md",
+    "notes/SOURCES.md",
+    "notes/COMMUNITY_SCAN_20261023.md",
+    "notes/NATIVE_RNG_SOURCE_PREFLIGHT_20261016.md",
+    "notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md",
+    "notes/research_map.json",
+    "data/derived/messages.json",
+    "data/raw/xkeeper_noita_eyes.php",
+    "data/raw/ngraham_constants.py",
+    "data/raw/ngraham_message.lua",
+    "scripts/noita_native_rng.py",
+    "scripts/check_artifact_budget.py",
+    "scripts/build_research_map.py",
+    "tests/test_research_map.cjs",
+    "results/native_rng_source_20261016/UPSTREAM_INDEX.json",
+    "results/native_rng_source_20261016/CONTROL.json",
+    "results/eyes_as_seed_20261023/**",
+    "data/research-map.json"
+  ],
+  "owned_paths": [
+    "scripts/eyes_as_seed.py",
+    "scripts/eyes_seed_generate.mjs",
+    "notes/EYES_AS_SEED_20261023.md",
+    "results/eyes_as_seed_20261023/",
+    "notes/IDEAS.md",
+    "notes/SOURCES.md",
+    "README.md",
+    "AGENTS.md",
+    "research-map generated documentation",
+    "scripts/eyes_seed_analyze.py"
+  ],
+  "seed_menu": [
+    "Both u32 halves of all150 PHP constants, source order, with all aliases retained",
+    "First and last stored constant halves per message; PHP reverses block order then the complete digit output, so first stored displays first; c0 marker",
+    "Message ordinals1..9, engine IDs0..8, ASCII digits, 9 repeated decimal digits, joined ordinal/engine ID strings",
+    "For values full/c1 onward/c16 onward: sum/product/xor modulo2^32; forward/reverse base83 modulo2^32",
+    "For row-major orientation digits without5 and rendered digit stream with5 delimiters: CRC32(IEEE),Adler32,FNV1a32,djb2; forward and reversed ASCII",
+    "For row-major orientation digits0..4: forward/reverse base5 modulo2^32",
+    "Each message c1..c15 header: individual values, sum/product/xor,forward/reverse base83"
+  ],
+  "control": "2000 unique seeds from Python Random(20261023).getrandbits(32), excluding eye-derived set",
+  "settings": {
+    "NG": 0,
+    "PW": [
+      0,
+      0
+    ],
+    "gameMode": "normal",
+    "unlocks": "all",
+    "perk_pickups": [],
+    "rerolls": 0,
+    "cosmetics": true,
+    "shrine_visited": false,
+    "held_flask": "none; record conditional fungal flags",
+    "date": {
+      "year": 2026,
+      "month": 10,
+      "day": 23,
+      "hour": 12,
+      "minute": 0
+    }
+  },
+  "planned_outputs": [
+    "alchemy6 materials",
+    "first21 perk offers (7 mountains, no pickups)",
+    "20 fungal shifts with condition flags",
+    "7 mountain shops including wand details and6 pacifist chests",
+    "biome modifiers if callable",
+    "normal world base biome and Wang tile layout, pixel scenes/objects in main PW where supported",
+    "Binoculars Eye coordinates"
+  ],
+  "statistics": [
+    "Exact output collision pairs by channel and combined; within-sequence repeated IDs",
+    "First ASCII letter of upstream internal IDs and upstream English display labels, forward only: alchemy AP thenLC (6);21 perk offers;20 fungal from-to pairs (40);shop objects/spell IDs in native order",
+    "Fixed substring list NOITA,EYES,SEED,HELLO,WORLD,MAGIC,MAGICK,SECRET,SOLVED,ANSWER,MESSAGE,PUZZLE,SILMA,SILMAT,AVAIN,MAAILMA,SIEMEN,TERVE,TOTUUS,SALAINEN (length>=4);report every hit and matched random incidence",
+    "Per-seed distinct scenes and count, rare-scene frequency; map occupied fraction, horizontal/vertical neighbour agreement and reflection agreement",
+    "Exploratory distribution tests using same outputs on all2000 controls; apply conservative Bonferroni across channels/statistics and seed-menu extreme tests; no isolated word/p<.05 claim",
+    "Render up to12 deterministic sampled eye seeds, plus8 ranked candidates by longest declared word/rare scenes/map extremes and4 random controls; human inspection exploratory, no calibrated image p-value",
+    "Across-seed reading: for each declared rule/parameter group in source order, and each message within constant-half groups, concatenate the first AP material, firstLC material, or firstperk initial under internal/English labels; keep identical-seed aliases. Score only the same fixed20 words. Compare menu-maximum word length and word-hit count to999 random assignments of627 distinct control seeds preserving all provenance/equality/order patterns."
+  ],
+  "success": "Readable passage or obvious designed structure reproducibly connected to natural seed provenance; isolated initials word or ordinary static artwork is not sufficient",
+  "preserved": "No unknown-key fitting, gate credit, blind holdout claim, private fixture access, game execution, login or external post",
+  "endpoint_correction": "Earlier last-block label first_displayed_block was incorrect. Both endpoint seeds were already included; no numeric seed, count or output changes."
+}

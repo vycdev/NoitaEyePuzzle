@@ -1,4 +1,24 @@
-# Completed: divergence profiles and local text hunt, October 23, 2026.
+# Completed: eyes as world seeds, October 23, 2026.
+
+The owner/orchestrator authorized the eyes-as-seed idea using pinned public
+headless tools only. The860 declared origins deduplicate to627 unsigned seeds;
+all627 and2000 random seeds were generated without process exceptions.
+No self-evident message or new designed structure was found in the readings
+or24 inspected worlds. All21 ordered alchemy-recipe collisions share rounded
+initializers;999 spacing-preserving control menus average21.441 such pairs.
+No corrected word, map-distribution or243-scene-frequency excess resulted.
+Telescope retains two coordinate-vector failures; fungal predictors disagree
+for1257 seeds, and original/web Eye locators differ for1224 high-bit seeds.
+Seed zero produces all12 capped pathfinding fallbacks. These are community
+predictors, not live-game or October2020 validation. Exact scope and limits
+are in notes/EYES_AS_SEED_20261023.md and compact receipts. All tool sources,
+images and bulk outputs stay ignored. Zero cipher decryptions, unknown-key
+fits, original-key recovery or gate changes occurred. Stop after documentation
+checks, artifact-budget check, commit and push. No external posting, game
+execution, Steam login or login-dependent download. A later task requires new
+owner/orchestrator direction; all safety and historical-preservation rules remain.
+
+## Earlier completed divergence profiles and local text hunt, October 23, 2026.
 
 The owner/orchestrator authorized equality-mask mechanism discrimination and
 source-text searches in both local game versions and the named reference corpora.

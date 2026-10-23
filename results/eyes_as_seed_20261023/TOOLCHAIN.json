@@ -1,0 +1,84 @@
+{
+  "tools": [
+    {
+      "name": "Noitool",
+      "url": "https://github.com/TwoAbove/noita-tools",
+      "revision": "c714ca373b93c6bf442d0aafe9de91d7388039aa",
+      "commit": "c714ca373b93c6bf442d0aafe9de91d7388039aa 2026-10-22T09:45:39-04:00 Node >=22.23.4 <23 (CVE-2026-111497 Brotli RCE)",
+      "tree_sha256": "ab257fbed37751f48adef481c34c2a0845e28949d506086110a85be244ef666e",
+      "patch": ""
+    },
+    {
+      "name": "Telescope",
+      "url": "https://github.com/Lymm37/noita-telescope",
+      "revision": "9e8b8a085649115630225b1b74563f91a53c02b4",
+      "commit": "9e8b8a085649115630225b1b74563f91a53c02b4 2026-10-21T23:15:07-07:00 Merge pull request #39 from GoneWacko/fix-search-multiple-underscores",
+      "tree_sha256": "f00f154e4a57f69f65ed018f6d024e6cf2d5318a2a38d43450bbbd845edf1711",
+      "patch": "js/biome_hacks.js   | 2 +-\n js/png_sanitizer.js | 3 ++-\n 2 files changed, 3 insertions(+), 2 deletions(-)"
+    },
+    {
+      "name": "Binoculars web",
+      "url": "https://github.com/chillie-ilya/lymms-binoculars-web",
+      "revision": "e3517488b5780133bc5c9015c0565239cb5ffe5b",
+      "commit": "e3517488b5780133bc5c9015c0565239cb5ffe5b 2024-11-19T00:12:36+03:00 Update for ng+",
+      "tree_sha256": "974cc943caf2b56f53f4feea914d6daf87e5919ca7420139decdc7d12ca8107f",
+      "patch": ""
+    },
+    {
+      "name": "Original Lymm Binoculars",
+      "url": "https://gitlab.com/realgonzogames/lymms-binoculars",
+      "revision": "96e233eccdb6738485cd17f0f7ad6a498501643d",
+      "published_vector": {
+        "seed": 239847392,
+        "east": [
+          [
+            53296,
+            16960
+          ],
+          [
+            53296,
+            16960
+          ],
+          [
+            53296,
+            16960
+          ],
+          [
+            53296,
+            16960
+          ],
+          [
+            53296,
+            16960
+          ]
+        ]
+      },
+      "scope": "Eye coordinates only; static NG/NG+ background masks, not seed-rendered terrain."
+    }
+  ],
+  "runtime": {
+    "node": "v24.19.0",
+    "python": "Python 3.12.10",
+    "packages": {
+      "esbuild": "0.25.4",
+      "lodash": "4.17.21",
+      "decimal.js": "10.5.0",
+      "upng-js": "2.1.0",
+      "numpy": "2.3.4",
+      "scipy": "1.16.2",
+      "Pillow": "12.0.0"
+    }
+  },
+  "headless_changes": [
+    {
+      "file": "Telescope/js/png_sanitizer.js",
+      "purpose": "Slice Node Buffer with byteOffset and byteLength before decoding PNG; no generator rule change."
+    },
+    {
+      "file": "Telescope/js/biome_hacks.js",
+      "purpose": "Export preload promise and await it before generation; removes IO race, no generator rule change."
+    }
+  ],
+  "noitool_runtime_limit": "Pinned package declares Node>=22.23.4 <23; experiment uses installed Node24.19.0 and published-vector checks. Not a full supported-runtime certification.",
+  "assets": "Public repository assets; no local Noita executable, installed game or login used."
+}
