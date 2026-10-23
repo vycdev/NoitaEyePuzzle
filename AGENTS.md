@@ -1,3 +1,27 @@
+# Completed: altar Latin letters and MAGICK, October 23, 2026.
+
+The owner/orchestrator authorized Latin/pixel-font and historical-rune comparison,
+keyword enumeration and a conditional same-family literal sweep. U7 has strong
+S-shaped Latin resemblance: four exact 50%-area projections from three font
+designs, including a duplicate; its intended letter is not authenticated. No
+other U identity is clear. All75 encoded historical rune letters were included;
+none matches any altered glyph exactly without edits. Ordinary rune controls
+show why a perfect cross-alphabet shape is not a recovered letter assignment.
+MAGICK contains the five forced letters plus A; conditional U7=S leaves6,480
+orders, or5,760 with Q in the suffix, and rejects the community card-trick phrase.
+The20 new literals yield12 keyed alphabets. All49,680 settings /447,120 trials
+finish with0 complete valid messages;780 selected items /621 distinct full
+strings were read without sustained Finnish or English.99,360 known-key round
+trips and332,712 internal-token replays supply no original-key gate credit.
+Exact scope, rendering/lexical limits and receipts are in
+notes/ALTAR_LATIN_AND_MAGICK_20261023.md. Assets, images and bulk text remain
+ignored. No unknown-key fit, gate change, game process, Steam login, login-dependent
+download or external post occurred. Stop after documentation/map checks,
+artifact-budget check, commit and push. A later task requires new owner/orchestrator
+direction; every preservation rule remains.
+
+## Earlier completed wand-deck task
+
 # Completed: the wand is the deck, October 23, 2026.
 
 The owner/orchestrator authorized the eye-spell inventory, pinned community

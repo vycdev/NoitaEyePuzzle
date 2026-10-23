@@ -1,15 +1,19 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 wand-deck task is complete.**
-The [wand report](notes/WAND_DECK_IDEA_20261023.md) inventories both game versions
-and the pinned community record. The headless port matches 5,008 Lua-source
-snapshots. Direct spell/draw identities fail their stated range or cycle rules;
-a draw-count sampler can reproduce the known divergence pattern through reloads,
-but does not guarantee no repeated neighbours. None of 864 declared literal-key
-settings / 7,776 message trials gives a complete valid or readable message.
-No unknown key was fitted and the original-key gate is unchanged.
-The next proposed task is the owner's short live wrap check; this run stops
-after documentation checks, commit and push.
+**Unsolved; the bounded October 23 altar Latin/MAGICK task is complete.**
+The [new report](notes/ALTAR_LATIN_AND_MAGICK_20261023.md) finds strong S-shaped
+Latin resemblance at U7, with its intended letter still unverified and no other
+clear identification. Conditional U7=S rejects the community card-trick phrase
+and leaves 6,480 keyword orders, or 5,760 with Q in the unused suffix.
+Twenty new literal keys across the same thirteen families produce no complete
+valid message in 49,680 settings / 447,120 message trials. All 780 selected items
+(621 distinct strings) were read without sustained Finnish or English.
+No unknown key was fitted; the original-key gate is unchanged.
+The next proposed task is an independently labelled early U7 exemplar.
+This run stops after documentation checks, commit and push.
+
+The previous [wand report](notes/WAND_DECK_IDEA_20261023.md) retains the spell
+inventory, source-port limits and 864 literal settings without valid plaintext.
 
 The previous [eyes-as-seed report](notes/EYES_AS_SEED_20261023.md) covers 627
 Eye-derived seeds and 2,000 controls. It found no self-evident message or new
