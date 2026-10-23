@@ -1,3 +1,10 @@
+This summary covers the divergence and source-text task completed on October 23, 2026.
+We compared matching positions in every message pair and simulated letter changes in several cipher rules.
+The patterns allow short memory, shared card shuffles and small lasting deck differences, while the simplest spreading rule fails unless edits can cancel or outputs coincide.
+An apparent poetry match failed the required third message, and no readable Eye text appeared.
+The best next proposed task is to distinguish short memory from shared shuffles using the known shifted matching passages, after committing and stopping this run.
+
+Previous October 23 altar-glyph summary:
 This summary covers the altar glyph identification task completed on October 23, 2026.
 We searched the two local game versions for exact copies and compared the seven shapes with documented alphabets and community discussion.
 No shape gained a reliable letter identity, and no new decryption was run or readable Eye text produced.
@@ -96,6 +103,20 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Divergence profiles and local source-text hunt - October 23
+
+Owner/orchestrator-authorized bounded Tier 1 task, start 11:35:32 UTC and cap 14:35:32 UTC. [Report](DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md), [scope](../results/divergence_text_hunt_20261023/SCOPE.json), [profiles](../results/divergence_text_hunt_20261023/PROFILES.json), [search summary](../results/divergence_text_hunt_20261023/SUMMARY.json), and [inspection](../results/divergence_text_hunt_20261023/INSPECTION.json). One worker; previously exposed all-nine structural input only. Existing class, discrepancy, lag and game-text work was checked first. No unknown-key fitting, actual cipher decryption, original-key gate change/credit, external posting, Steam login or download. Extracted source bodies and bulk candidate catalogs stay ignored.
+
+| Hypothesis | Expected observation and test | Tier 1 result and numerical line |
+| --- | --- | --- |
+| The proposed opening tree and two detailed profiles are exact. | Recompute all pairwise longest common prefixes and full equality masks after markers. | **Verified observation, mechanism UNCLEAR**: all 36 masks recorded; forks 2/5/9/20/24 reproduce; E1/W1 has 20/74 later matches, E4/E5 11/93. All include the fifteen header positions. |
+| Four-symbol memory explains both pairs as non-cancelling edit windows. | Invert Boolean disturbance support for widths 2..6; compare both complete masks. | **NOTHING for this strict common rule**: joint minimum coincidental equal outputs are 2/4/5/7/10. E1/W1 alone needs just two edits at 24 and 32 for width four. A fixed sum-window with overlapping cancelling edits reproduces both binary masks at every width, so general finite memory remains **UNCLEAR**. |
+| Shared-class substitutions or sparse deck changes explain rejoins better than full mixing. | Simulate eight public English/Finnish sentence pairs under twelve explicit rules, and derive fixed-discrepancy constraints. | **UNCLEAR between surviving mechanisms**: 57,600 public pair/model trials; one-letter mean matches in the following 25 positions are 25.00 shared-class, 24.04 sparse and 0.31 general random deck. E1/W1 [25,32) needs six moved labels under common actions, exceeding three for one sparse edit; E4/E5 [21,27) needs five. These reject only those named one-edit readings. |
+| Early coincidence and lag four uniquely select a mechanism. | Preserve the opening tree, pair dependence and no doubles in 20,000 random-label controls; separate within-message lag from edit propagation. | **NOTHING for unique selection**: 56/900 early matches; removing both whole famous pairs leaves 28/850, with 353/20,000 controls at least as high (add-one 0.017699). The pinned source does not define exclusions reproducing 35 versus about 12. Late 35/2,531 and raw lag-four 26 reproduce; width four alone predicts no lag-four excess. |
+| Local game/reference text supplies the full opening tree and detailed E1/W1 mask. | Extract both local WAK versions, the preserved October CSV/current tables, source literals and exact reference corpora; compare three normalizations and ratios 1/2,1,2. | **NOTHING for credible plaintext**: 234 effective structural configurations, 17,050,125 source starts and 11,118,084 pair/width comparisons; zero exact 49-site E1/W1 pair at ratio one. All game pools have zero exact nine-leaf sets at that ratio under their declared starts. Arbitrary corpus excerpts give many formal 36/36 prefix sets; counts are factored, not individually read. Five early half-ratio toy hits represent four source pairs and all fail at the next symbol. Fixed cancellation has 331,160 comparisons and zero exact pairs; the full two-output screen has 13,666,722 comparisons and one coarse Kalevala pair, with zero of thirteen E2 extensions. |
+
+No readable Eye continuation or decoder resulted. Source and mask negatives retain their exact alphabet, framing, normalization, collision/cancellation and length premises; they do not exclude broad mechanisms or all possible source encodings. Algorithm controls are not original-key recovery. Stop after documentation checks, commit and push; any next task requires new owner/orchestrator direction.
 
 ## Altar glyph identification - October 23
 

@@ -1,0 +1,107 @@
+{
+  "created_utc": "2026-10-23T12:52:35.415734+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "script_sha256": "882df595bfaba6747b08d5fc92cd16265c7977839ab91d82646abc96edd1ebc3",
+  "imported_script_hashes": {
+    "class_xgak.py": "07cdb783b707343a348f031b4c439938bbbff651239ff8bd98cdb9530aade6fd",
+    "historical_wak_source.py": "5c81542ed6b0ab4468cd952940889e3e905f141d48cf4e81c519a071c939473e"
+  },
+  "dependencies": "Python 3.12 standard library; existing historical_wak_source.read_index and class_xgak.make_key/encode",
+  "regeneration": [
+    "python scripts/divergence_text_hunt.py profiles",
+    "python scripts/divergence_text_hunt.py extract",
+    "python scripts/divergence_text_hunt.py validate",
+    "python scripts/divergence_text_hunt.py search",
+    "python scripts/divergence_text_hunt.py simulations",
+    "python scripts/divergence_text_hunt.py coincidence_null",
+    "python scripts/divergence_text_hunt.py discrepancy_checks",
+    "python scripts/divergence_text_hunt.py cancellation_search",
+    "python scripts/divergence_text_hunt.py supplement",
+    "python scripts/divergence_text_hunt.py search --pools game:unlabelled game:jp game:zh-cn game:ko",
+    "python scripts/divergence_text_hunt.py cancellation_search --pools game:unlabelled",
+    "python scripts/divergence_text_hunt.py fractionated_search",
+    "python scripts/divergence_text_hunt.py kalevala_followup",
+    "python scripts/divergence_text_hunt.py inspect_candidates",
+    "python scripts/divergence_text_hunt.py summary",
+    "python scripts/divergence_text_hunt.py manifest"
+  ],
+  "seeds": {
+    "simulation": 202610231135,
+    "coincidence_null": 202610231236
+  },
+  "generated_files": 9874,
+  "generated_total_bytes": 273465142,
+  "omissions": "Incidental stdout/stderr .log/.err files are not canonical artifacts or hash targets. The full file manifest omits itself to avoid a hash cycle.",
+  "bulk_and_administrative_files": [
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/CANCELLATION_SEARCH_DETAILS.jsonl",
+      "bytes": 959116,
+      "sha256": "3c693f5aeed05cc21128a0afaaaf7a02775941dd5afd8d81971f3067158bd42e"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/FRACTIONATED_before_bit_scoring.jsonl",
+      "bytes": 2482994,
+      "sha256": "69cd5b4ff9fb2305743db958e9eee5a4f074671e48782dcfc27e349565097435"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/FRACTIONATED_SEARCH_DETAILS.jsonl",
+      "bytes": 3849269,
+      "sha256": "b834d81f2d009dd84c0f57bd48b7c2c5b670779c9a5c33040b4b07c05c211ef5"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/PARSE_ERRORS.json",
+      "bytes": 129888,
+      "sha256": "f98954cbc3a2114b974258da3163f643d0c3f51688b06e6cfefff8c681933de1"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/READING_VIEWS.json",
+      "bytes": 98483,
+      "sha256": "9fb04f9f6ea043407aea36226dfb37dd96e01b3a59e38ba587d22045608bcab4"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SCORED_ROOT_REPRESENTATIVES.jsonl",
+      "bytes": 9032707,
+      "sha256": "28623341e32c465e4b4db347db3f531181823677f1e40fefd35abf79670e119c"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SEARCH_DETAILS.jsonl",
+      "bytes": 94498372,
+      "sha256": "a53e5864e520d8d6e71d58893b6e02025e561d556beaf237ef669a99eb4d4484"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SEARCH_DETAILS_before_prose_filter.jsonl",
+      "bytes": 22975272,
+      "sha256": "35eb3c602f407633a0068a32cec3dbe1150b7ae347151b319c9b09c6cef543e9"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SOURCE_FILES.jsonl",
+      "bytes": 4037857,
+      "sha256": "88e7d1c3853b8fd4184f5342684ae90094a33dd672628a30df08669b3af77b7d"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SUPPLEMENT_CANCELLATION_SEARCH_DETAILS.jsonl",
+      "bytes": 181447,
+      "sha256": "97efc935d49be3b36b8b7de04792b28877c3d32e61de53de3fa8e89abdcd50f1"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SUPPLEMENT_RECORDS.jsonl",
+      "bytes": 6407416,
+      "sha256": "3a80c481585807c7ef141c0146b8b3b47b34a2a448acf23d0324d2f44ed04e90"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/SUPPLEMENT_SEARCH_DETAILS.jsonl",
+      "bytes": 1100524,
+      "sha256": "7561634742bf65af2845a458ac68556c10e6dc8682611856ad1e4747403cd644"
+    },
+    {
+      "path": "results/divergence_text_hunt_20261023/generated/TEXT_RECORDS.jsonl",
+      "bytes": 81546381,
+      "sha256": "f1092c48dc086d4b7fdca6a0399962b6689b43267c9066b93c49fc4f70d8d67c"
+    }
+  ],
+  "full_file_manifest": {
+    "path": "results/divergence_text_hunt_20261023/generated/FILE_MANIFEST.jsonl",
+    "bytes": 2191476,
+    "sha256": "db67615a500f4e243e12e0ca57dbf8797841da3274a42177c7ed53b62b49249d"
+  }
+}

@@ -1,4 +1,26 @@
-# Completed: altar glyph exemplar search, October 23, 2026.
+# Completed: divergence profiles and local text hunt, October 23, 2026.
+
+The owner/orchestrator authorized equality-mask mechanism discrimination and
+source-text searches in both local game versions and the named reference corpora.
+All 36 post-marker masks and the 2/5/9/20/24 prefix forks reproduce. Strict
+non-cancelling width2..6 disturbance windows need 2/4/5/7/10 joint output
+exceptions; cancelling edits keep general finite memory open. Shared-class and
+sparse-discrepancy decks remain possible; the named one-edit sparse readings
+fail six/five moved-label requirements against a three-label bound.
+The 234 effective source configurations test 17,050,125 starts and 11,118,084
+pair/width comparisons. No primary ratio-one source pair matches the detailed
+E1/W1 mask; formal prefix-only excerpt combinations are not plaintext. One
+coarse two-output Kalevala pair matches49/49 tuples but has zero of13 E2
+extensions, in both orientations across four English reference documents.
+Exact counts, selection limits, partial matches and controls are in
+notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md and compact receipts.
+Zero actual cipher decryptions, unknown-key fits or original-key gate credit/change.
+All extracted text and bulk candidates stay ignored. Stop after documentation
+checks, artifact-budget check, commit and push. No external posting, Steam login
+or download. A later task requires new owner/orchestrator direction; every
+safety, input, artifact, worktree and historical preservation rule remains.
+
+## Earlier completed altar glyph exemplar search, October 23, 2026.
 
 The owner's next bounded task authorized all-image exemplar searches in the two
 local game versions, documented rune-table comparisons and the pinned public

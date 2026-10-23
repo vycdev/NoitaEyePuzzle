@@ -1,15 +1,20 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 altar-glyph identification task is complete.**
-The [new report](notes/ALTAR_GLYPH_IDENTIFICATION_20261023.md) searches both local
-game versions, including PSD layers and compressed pixel scenes, and compares
-all 157 nonempty documented glyph forms. None of the seven altered shapes gains
-a reliable letter identity. All seven recur in the same altar's material map;
-no independent labelled exemplar was found in reviewed contexts. Community
-mappings remain guesses, and the conditional keyword-order counts are unchanged.
-No new complete key qualified for the cipher rerun, so no Eye input was read or
-cipher trial run. The original-key gate is unchanged. Stop after commit/push;
-further research requires new owner/orchestrator direction.
+**Unsolved; the bounded October 23 divergence and text-hunt task is complete.**
+The [new report](notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md) verifies all
+36 pairwise equality masks and tests the resulting plaintext structure against
+both local game versions and existing reference corpora. Four-symbol memory
+explains the early E1/W1 blocks with two edits eight positions apart, but E4/E5
+requires cancellations or coincidental equal outputs. Shared-class shuffles and
+small deck discrepancies also remain possible; no broad mechanism is identified.
+
+No primary one-character source pair matches the detailed E1/W1 pattern. A coarse two-output Kalevala pair
+matched but failed all thirteen extensions to the third message. Formal prefix
+matches and short half-character toy hits also fail to establish plaintext. No unknown key was fitted, and the original-key gate is unchanged.
+Stop after commit/push; later research requires new owner/orchestrator direction.
+
+The earlier [altar-glyph report](notes/ALTAR_GLYPH_IDENTIFICATION_20261023.md)
+found no independently labelled exemplar for the seven altered shapes.
 
 The preceding [Solitaire/affine report](notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md)
 records 192 literal settings without complete valid text, and an F83 contradiction

@@ -1,0 +1,117 @@
+{
+  "created_utc": "2026-10-23T12:06:23.745685+00:00",
+  "runs": [
+    {
+      "pool": "game:unlabelled",
+      "mode": "upper_space",
+      "all_offsets": false,
+      "ratio": "1",
+      "candidate_starts": 1975,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "pairs": [
+        {
+          "w": 2,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 199,
+          "exact_early_mask_pairs": 0,
+          "best_score": 46
+        },
+        {
+          "w": 3,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 199,
+          "exact_early_mask_pairs": 0,
+          "best_score": 44
+        },
+        {
+          "w": 4,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 199,
+          "exact_early_mask_pairs": 0,
+          "best_score": 43
+        },
+        {
+          "w": 5,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 199,
+          "exact_early_mask_pairs": 0,
+          "best_score": 42
+        },
+        {
+          "w": 6,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 199,
+          "exact_early_mask_pairs": 0,
+          "best_score": 42
+        }
+      ]
+    },
+    {
+      "pool": "game:unlabelled",
+      "mode": "upper_letters",
+      "all_offsets": false,
+      "ratio": "1",
+      "candidate_starts": 1725,
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+      "pairs": [
+        {
+          "w": 2,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 25,
+          "exact_early_mask_pairs": 0,
+          "best_score": 35
+        },
+        {
+          "w": 3,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 25,
+          "exact_early_mask_pairs": 0,
+          "best_score": 35
+        },
+        {
+          "w": 4,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 25,
+          "exact_early_mask_pairs": 0,
+          "best_score": 34
+        },
+        {
+          "w": 5,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 25,
+          "exact_early_mask_pairs": 0,
+          "best_score": 34
+        },
+        {
+          "w": 6,
+          "ratio": "1",
+          "mechanism": "linear_sum_mod83",
+          "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+          "pairs_examined": 25,
+          "exact_early_mask_pairs": 0,
+          "best_score": 33
+        }
+      ]
+    }
+  ],
+  "model": "c[t]=k[t]+sum(p[t-j], j=0..w-1) mod83, fixed displayed EN27/FI30 alphabet and common position stream. Search equality masks only; no keystream, original key or Eye plaintext was fitted.",
+  "scope": "Primary ratio one, widths2..6, same 49-site E1/W1 early mask and prose filter. Literal punctuated strings omitted because the authorized small alphabets do not contain them. Unsupported normalized letters reject a pair without position deletion."
+}

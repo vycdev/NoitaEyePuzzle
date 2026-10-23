@@ -1,0 +1,1898 @@
+{
+  "created_utc": "2026-10-23T12:11:23.017190+00:00",
+  "seed": 202610231135,
+  "trials_per_pair_model": 600,
+  "alphabet": "abcdefghijklmnopqrstuvwxyz\u00e5\u00e4\u00f6 ",
+  "public_sentence_pairs": [
+    {
+      "label": "en_one_letter",
+      "left": "the cat sleeps near the old tower while the keeper waits beside the blue gate.",
+      "right": "the bat sleeps near the old tower while the keeper waits beside the blue gate.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 77,
+      "first_difference": 4,
+      "plaintext_difference_runs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 25.0,
+          "mean_longest_equal_run_in_suffix": 72.0,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 230,
+          "most_common_masks": [
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.97,
+          "mean_longest_equal_run_in_suffix": 71.97,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 582,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              582
+            ],
+            [
+              "0011111111111111111111111111111111111111111111111111111111111111111111111",
+              18
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 23.908333333333335,
+          "mean_longest_equal_run_in_suffix": 69.325,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 568,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              568
+            ],
+            [
+              "0000000000000000000000000000000000000000000000000000000000000000000000000",
+              8
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 25.0,
+          "mean_longest_equal_run_in_suffix": 72.0,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 8.436666666666667,
+          "mean_longest_equal_run_in_suffix": 24.051666666666666,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 198,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000000000000000000000000000000000000000000000000000000000000000000000000",
+              229
+            ],
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              198
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.30833333333333335,
+          "mean_longest_equal_run_in_suffix": 0.42,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000000000000000000000000000000000000000000000000000000000000000000000000",
+              356
+            ],
+            [
+              "0000000000000000000000000010000000000000000000000000000000000000000000000",
+              6
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.038333333333334,
+          "mean_longest_equal_run_in_suffix": 41.795,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 31,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              31
+            ],
+            [
+              "0111111111111111111111111111111111111111111111111111101111111111111111111",
+              4
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.008333333333333,
+          "mean_longest_equal_run_in_suffix": 71.00833333333334,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 595,
+          "both_streams_without_doubles": 225,
+          "most_common_masks": [
+            [
+              "0011111111111111111111111111111111111111111111111111111111111111111111111",
+              595
+            ],
+            [
+              "0111111111111111111111111111111111111111111111111111111111111111111111111",
+              5
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 23.016666666666666,
+          "mean_longest_equal_run_in_suffix": 70.01,
+          "max_equal_run": 72,
+          "exact_ideal_support_trials": 591,
+          "both_streams_without_doubles": 221,
+          "most_common_masks": [
+            [
+              "0001111111111111111111111111111111111111111111111111111111111111111111111",
+              591
+            ],
+            [
+              "0011111111111111111111111111111111111111111111111111111111111111111111111",
+              4
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.028333333333332,
+          "mean_longest_equal_run_in_suffix": 69.01166666666667,
+          "max_equal_run": 70,
+          "exact_ideal_support_trials": 584,
+          "both_streams_without_doubles": 220,
+          "most_common_masks": [
+            [
+              "0000111111111111111111111111111111111111111111111111111111111111111111111",
+              584
+            ],
+            [
+              "0001111111111111111111111111111111111111111111111111111111111111111111111",
+              7
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 21.038333333333334,
+          "mean_longest_equal_run_in_suffix": 68.01,
+          "max_equal_run": 69,
+          "exact_ideal_support_trials": 578,
+          "both_streams_without_doubles": 216,
+          "most_common_masks": [
+            [
+              "0000011111111111111111111111111111111111111111111111111111111111111111111",
+              578
+            ],
+            [
+              "0001011111111111111111111111111111111111111111111111111111111111111111111",
+              7
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 20.043333333333333,
+          "mean_longest_equal_run_in_suffix": 67.005,
+          "max_equal_run": 68,
+          "exact_ideal_support_trials": 575,
+          "both_streams_without_doubles": 212,
+          "most_common_masks": [
+            [
+              "0000001111111111111111111111111111111111111111111111111111111111111111111",
+              575
+            ],
+            [
+              "0001001111111111111111111111111111111111111111111111111111111111111111111",
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "en_one_word",
+      "left": "the wise keeper watches the blue gate while the northern wind rises over the mountain.",
+      "right": "the wise keeper watches the gold gate while the northern wind rises over the mountain.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 85,
+      "first_difference": 28,
+      "plaintext_difference_runs": [
+        [
+          28,
+          32
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.0,
+          "mean_longest_equal_run_in_suffix": 53.0,
+          "max_equal_run": 53,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 199,
+          "most_common_masks": [
+            [
+              "000011111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.048333333333332,
+          "mean_longest_equal_run_in_suffix": 53.04833333333333,
+          "max_equal_run": 54,
+          "exact_ideal_support_trials": 535,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011111111111111111111111111111111111111111111111111111",
+              535
+            ],
+            [
+              "000111111111111111111111111111111111111111111111111111111",
+              47
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 19.416666666666668,
+          "mean_longest_equal_run_in_suffix": 47.51166666666666,
+          "max_equal_run": 53,
+          "exact_ideal_support_trials": 523,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011111111111111111111111111111111111111111111111111111",
+              523
+            ],
+            [
+              "000000000000000000000000000000000000000000000000000000000",
+              25
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.0,
+          "mean_longest_equal_run_in_suffix": 53.0,
+          "max_equal_run": 53,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.5683333333333334,
+          "mean_longest_equal_run_in_suffix": 1.03,
+          "max_equal_run": 53,
+          "exact_ideal_support_trials": 7,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000000",
+              353
+            ],
+            [
+              "000011111111111111111111111111111111111111111111111111111",
+              7
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.27666666666666667,
+          "mean_longest_equal_run_in_suffix": 0.43333333333333335,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000000",
+              345
+            ],
+            [
+              "000000000000000000000000000000000000000000000001000000000",
+              9
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 19.516666666666666,
+          "mean_longest_equal_run_in_suffix": 19.111666666666668,
+          "max_equal_run": 43,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011111111111111111111111111111111011111100111111111111",
+              2
+            ],
+            [
+              "000011011111111111111110101111111111110011111111111011111",
+              1
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 21.053333333333335,
+          "mean_longest_equal_run_in_suffix": 52.016666666666666,
+          "max_equal_run": 53,
+          "exact_ideal_support_trials": 568,
+          "both_streams_without_doubles": 210,
+          "most_common_masks": [
+            [
+              "000001111111111111111111111111111111111111111111111111111",
+              568
+            ],
+            [
+              "010001111111111111111111111111111111111111111111111111111",
+              11
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 20.058333333333334,
+          "mean_longest_equal_run_in_suffix": 51.005,
+          "max_equal_run": 52,
+          "exact_ideal_support_trials": 565,
+          "both_streams_without_doubles": 205,
+          "most_common_masks": [
+            [
+              "000000111111111111111111111111111111111111111111111111111",
+              565
+            ],
+            [
+              "010000111111111111111111111111111111111111111111111111111",
+              11
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 19.06833333333333,
+          "mean_longest_equal_run_in_suffix": 50.01,
+          "max_equal_run": 51,
+          "exact_ideal_support_trials": 561,
+          "both_streams_without_doubles": 208,
+          "most_common_masks": [
+            [
+              "000000011111111111111111111111111111111111111111111111111",
+              561
+            ],
+            [
+              "010000011111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 18.078333333333333,
+          "mean_longest_equal_run_in_suffix": 49.01,
+          "max_equal_run": 50,
+          "exact_ideal_support_trials": 556,
+          "both_streams_without_doubles": 205,
+          "most_common_masks": [
+            [
+              "000000001111111111111111111111111111111111111111111111111",
+              556
+            ],
+            [
+              "010000001111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 17.088333333333335,
+          "mean_longest_equal_run_in_suffix": 48.01,
+          "max_equal_run": 49,
+          "exact_ideal_support_trials": 550,
+          "both_streams_without_doubles": 204,
+          "most_common_masks": [
+            [
+              "000000000111111111111111111111111111111111111111111111111",
+              550
+            ],
+            [
+              "010000000111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "en_more",
+      "left": "the wise keeper watches the blue gate while the northern wind rises over the mountain.",
+      "right": "the wise keeper watches the gold door while the southern rain falls upon the valley.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 83,
+      "first_difference": 28,
+      "plaintext_difference_runs": [
+        [
+          28,
+          32
+        ],
+        [
+          33,
+          37
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          57,
+          61
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          68,
+          72
+        ],
+        [
+          77,
+          83
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 16.0,
+          "mean_longest_equal_run_in_suffix": 11.0,
+          "max_equal_run": 11,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 161,
+          "most_common_masks": [
+            [
+              "0000100001111111111101011111100001000011000011111000000",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 15.596666666666666,
+          "mean_longest_equal_run_in_suffix": 10.706666666666667,
+          "max_equal_run": 11,
+          "exact_ideal_support_trials": 194,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000100001111111111101011111100001000011000011111000000",
+              194
+            ],
+            [
+              "0000100000111111111101011111100001000011000011111000000",
+              73
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 12.87,
+          "mean_longest_equal_run_in_suffix": 9.155,
+          "max_equal_run": 11,
+          "exact_ideal_support_trials": 313,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000100001111111111101011111100001000011000011111000000",
+              313
+            ],
+            [
+              "0000100000000000000000000000000000000000000000000000000",
+              29
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 16.0,
+          "mean_longest_equal_run_in_suffix": 11.0,
+          "max_equal_run": 11,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000100001111111111101011111100001000011000011111000000",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.3616666666666667,
+          "mean_longest_equal_run_in_suffix": 0.5333333333333333,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000000000000000000000000000000000000000000000000000000",
+              286
+            ],
+            [
+              "0000000000000000000000000000000000000000000000000000001",
+              9
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.2833333333333333,
+          "mean_longest_equal_run_in_suffix": 0.475,
+          "max_equal_run": 3,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000000000000000000000000000000000000000000000000000000",
+              323
+            ],
+            [
+              "0000000000000000000000000000000000000000010000000000000",
+              10
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 12.588333333333333,
+          "mean_longest_equal_run_in_suffix": 6.066666666666666,
+          "max_equal_run": 12,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "0000100001111111111101011101100000000011000011111000000",
+              2
+            ],
+            [
+              "0000100001011111011000011111100001000011000011010000000",
+              1
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 12.098333333333333,
+          "mean_longest_equal_run_in_suffix": 10.003333333333334,
+          "max_equal_run": 11,
+          "exact_ideal_support_trials": 445,
+          "both_streams_without_doubles": 149,
+          "most_common_masks": [
+            [
+              "0000000000111111111100001111100000000001000001111000000",
+              445
+            ],
+            [
+              "0010000000111111111100001111100000000001000001111000000",
+              9
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 10.181666666666667,
+          "mean_longest_equal_run_in_suffix": 9.01,
+          "max_equal_run": 10,
+          "exact_ideal_support_trials": 386,
+          "both_streams_without_doubles": 139,
+          "most_common_masks": [
+            [
+              "0000000000011111111100000111100000000000000000111000000",
+              386
+            ],
+            [
+              "0000000000011111111100000111100000000000000001111000000",
+              9
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 8.213333333333333,
+          "mean_longest_equal_run_in_suffix": 8.016666666666667,
+          "max_equal_run": 9,
+          "exact_ideal_support_trials": 384,
+          "both_streams_without_doubles": 142,
+          "most_common_masks": [
+            [
+              "0000000000001111111100000011100000000000000000011000000",
+              384
+            ],
+            [
+              "0000000000001111111100000011100000000100000000011000000",
+              9
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 7.2316666666666665,
+          "mean_longest_equal_run_in_suffix": 7.016666666666667,
+          "max_equal_run": 8,
+          "exact_ideal_support_trials": 344,
+          "both_streams_without_doubles": 132,
+          "most_common_masks": [
+            [
+              "0000000000000111111100000001100000000000000000001000000",
+              344
+            ],
+            [
+              "0000000000000111111100000001100000000000000001001000000",
+              11
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 6.245,
+          "mean_longest_equal_run_in_suffix": 6.006666666666667,
+          "max_equal_run": 7,
+          "exact_ideal_support_trials": 335,
+          "both_streams_without_doubles": 135,
+          "most_common_masks": [
+            [
+              "0000000000000011111100000000100000000000000000000000000",
+              335
+            ],
+            [
+              "0000000000000011111100000000100000010000000000000000000",
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "fi_one_letter",
+      "left": "tuo kala on veden alla ja vanha tiet\u00e4j\u00e4 katsoo veden pintaa hiljaa koko aamun ajan.",
+      "right": "tuo pala on veden alla ja vanha tiet\u00e4j\u00e4 katsoo veden pintaa hiljaa koko aamun ajan.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 82,
+      "first_difference": 4,
+      "plaintext_difference_runs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 25.0,
+          "mean_longest_equal_run_in_suffix": 77.0,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 210,
+          "most_common_masks": [
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.886666666666667,
+          "mean_longest_equal_run_in_suffix": 76.88666666666667,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 533,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              533
+            ],
+            [
+              "001111111111111111111111111111111111111111111111111111111111111111111111111111",
+              66
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.178333333333335,
+          "mean_longest_equal_run_in_suffix": 74.92666666666666,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 580,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              580
+            ],
+            [
+              "000000000000000000000000000000000000010000000000000000000000000000000000000000",
+              2
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 25.0,
+          "mean_longest_equal_run_in_suffix": 77.0,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 8.061666666666667,
+          "mean_longest_equal_run_in_suffix": 24.418333333333333,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 188,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              239
+            ],
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              188
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.30333333333333334,
+          "mean_longest_equal_run_in_suffix": 0.4666666666666667,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              328
+            ],
+            [
+              "000000000000000000000000000000000000000000000000000000000000000000000010000000",
+              5
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.066666666666666,
+          "mean_longest_equal_run_in_suffix": 40.115,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 16,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              16
+            ],
+            [
+              "011111111111111111111111111111111111111111111111111111111111111011111111111111",
+              6
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.013333333333332,
+          "mean_longest_equal_run_in_suffix": 76.01333333333334,
+          "max_equal_run": 77,
+          "exact_ideal_support_trials": 592,
+          "both_streams_without_doubles": 206,
+          "most_common_masks": [
+            [
+              "001111111111111111111111111111111111111111111111111111111111111111111111111111",
+              592
+            ],
+            [
+              "011111111111111111111111111111111111111111111111111111111111111111111111111111",
+              8
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 23.026666666666667,
+          "mean_longest_equal_run_in_suffix": 75.01333333333334,
+          "max_equal_run": 76,
+          "exact_ideal_support_trials": 584,
+          "both_streams_without_doubles": 203,
+          "most_common_masks": [
+            [
+              "000111111111111111111111111111111111111111111111111111111111111111111111111111",
+              584
+            ],
+            [
+              "001111111111111111111111111111111111111111111111111111111111111111111111111111",
+              8
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.033333333333335,
+          "mean_longest_equal_run_in_suffix": 74.00833333333334,
+          "max_equal_run": 76,
+          "exact_ideal_support_trials": 581,
+          "both_streams_without_doubles": 202,
+          "most_common_masks": [
+            [
+              "000011111111111111111111111111111111111111111111111111111111111111111111111111",
+              581
+            ],
+            [
+              "010011111111111111111111111111111111111111111111111111111111111111111111111111",
+              8
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 21.045,
+          "mean_longest_equal_run_in_suffix": 73.01166666666667,
+          "max_equal_run": 74,
+          "exact_ideal_support_trials": 574,
+          "both_streams_without_doubles": 203,
+          "most_common_masks": [
+            [
+              "000001111111111111111111111111111111111111111111111111111111111111111111111111",
+              574
+            ],
+            [
+              "010001111111111111111111111111111111111111111111111111111111111111111111111111",
+              8
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 20.05,
+          "mean_longest_equal_run_in_suffix": 72.005,
+          "max_equal_run": 73,
+          "exact_ideal_support_trials": 571,
+          "both_streams_without_doubles": 201,
+          "most_common_masks": [
+            [
+              "000000111111111111111111111111111111111111111111111111111111111111111111111111",
+              571
+            ],
+            [
+              "010000111111111111111111111111111111111111111111111111111111111111111111111111",
+              8
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "fi_one_word",
+      "left": "vanha tiet\u00e4j\u00e4 katsoo veden pintaa ja odottaa auringonnousua korkean vuoren takaa.",
+      "right": "vanha tiet\u00e4j\u00e4 katsoo lumen pintaa ja odottaa auringonnousua korkean vuoren takaa.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 80,
+      "first_difference": 21,
+      "plaintext_difference_runs": [
+        [
+          21,
+          24
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 23.0,
+          "mean_longest_equal_run_in_suffix": 56.0,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 229,
+          "most_common_masks": [
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.805,
+          "mean_longest_equal_run_in_suffix": 55.805,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 483,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              483
+            ],
+            [
+              "00001111111111111111111111111111111111111111111111111111111",
+              117
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 21.321666666666665,
+          "mean_longest_equal_run_in_suffix": 52.43833333333333,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 548,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              548
+            ],
+            [
+              "00000000000000000000000000000000000000000000000000000000000",
+              17
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 23.0,
+          "mean_longest_equal_run_in_suffix": 56.0,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 1.0416666666666667,
+          "mean_longest_equal_run_in_suffix": 2.265,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 20,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00000000000000000000000000000000000000000000000000000000000",
+              347
+            ],
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              20
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.3016666666666667,
+          "mean_longest_equal_run_in_suffix": 0.42833333333333334,
+          "max_equal_run": 3,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00000000000000000000000000000000000000000000000000000000000",
+              348
+            ],
+            [
+              "00000000000000000000000000000000000000000000000001000000000",
+              7
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 21.15,
+          "mean_longest_equal_run_in_suffix": 23.716666666666665,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 3,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              3
+            ],
+            [
+              "00011111111111111111111111111111111111111101111111111111111",
+              2
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.04,
+          "mean_longest_equal_run_in_suffix": 55.016666666666666,
+          "max_equal_run": 56,
+          "exact_ideal_support_trials": 576,
+          "both_streams_without_doubles": 236,
+          "most_common_masks": [
+            [
+              "00001111111111111111111111111111111111111111111111111111111",
+              576
+            ],
+            [
+              "00011111111111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 21.051666666666666,
+          "mean_longest_equal_run_in_suffix": 54.01166666666666,
+          "max_equal_run": 55,
+          "exact_ideal_support_trials": 569,
+          "both_streams_without_doubles": 236,
+          "most_common_masks": [
+            [
+              "00000111111111111111111111111111111111111111111111111111111",
+              569
+            ],
+            [
+              "00010111111111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 20.06833333333333,
+          "mean_longest_equal_run_in_suffix": 53.016666666666666,
+          "max_equal_run": 54,
+          "exact_ideal_support_trials": 559,
+          "both_streams_without_doubles": 236,
+          "most_common_masks": [
+            [
+              "00000011111111111111111111111111111111111111111111111111111",
+              559
+            ],
+            [
+              "00010011111111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 19.08,
+          "mean_longest_equal_run_in_suffix": 52.01166666666666,
+          "max_equal_run": 53,
+          "exact_ideal_support_trials": 552,
+          "both_streams_without_doubles": 234,
+          "most_common_masks": [
+            [
+              "00000001111111111111111111111111111111111111111111111111111",
+              552
+            ],
+            [
+              "00010001111111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 18.091666666666665,
+          "mean_longest_equal_run_in_suffix": 51.01166666666666,
+          "max_equal_run": 52,
+          "exact_ideal_support_trials": 547,
+          "both_streams_without_doubles": 228,
+          "most_common_masks": [
+            [
+              "00000000111111111111111111111111111111111111111111111111111",
+              547
+            ],
+            [
+              "00000100111111111111111111111111111111111111111111111111111",
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "fi_more",
+      "left": "vanha tiet\u00e4j\u00e4 katsoo veden pintaa ja odottaa auringonnousua korkean vuoren takaa.",
+      "right": "vanha tiet\u00e4j\u00e4 katsoo lumen pintaa ja kuulee kaukaisen laulun pime\u00e4n metsik\u00f6n takaa.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 80,
+      "first_difference": 21,
+      "plaintext_difference_runs": [
+        [
+          21,
+          24
+        ],
+        [
+          37,
+          45
+        ],
+        [
+          47,
+          52
+        ],
+        [
+          53,
+          64
+        ],
+        [
+          65,
+          66
+        ],
+        [
+          68,
+          78
+        ],
+        [
+          79,
+          80
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 15.0,
+          "mean_longest_equal_run_in_suffix": 13.0,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 139,
+          "most_common_masks": [
+            [
+              "00011111111111110000000011000001000000000001011000000000010",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 14.443333333333333,
+          "mean_longest_equal_run_in_suffix": 12.793333333333333,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 74,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111110000000011000001000000000001011000000000010",
+              74
+            ],
+            [
+              "00011111111111110000000011000001000000000001001000000000010",
+              62
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 13.465,
+          "mean_longest_equal_run_in_suffix": 11.96,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 225,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111110000000011000001000000000001011000000000010",
+              225
+            ],
+            [
+              "00011111111111110000000011000001000000000000000000000000000",
+              69
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 15.0,
+          "mean_longest_equal_run_in_suffix": 13.0,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111110000000011000001000000000001011000000000010",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.7716666666666666,
+          "mean_longest_equal_run_in_suffix": 1.0066666666666666,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00000000000000000000000000000000000000000000000000000000000",
+              276
+            ],
+            [
+              "00011111111111110000000000000000000000000000000000000000000",
+              17
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.2916666666666667,
+          "mean_longest_equal_run_in_suffix": 0.535,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00000000000000000000000000000000000000000000000000000000000",
+              284
+            ],
+            [
+              "00000000000000000010000000000000000000000000000000000000000",
+              10
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 13.49,
+          "mean_longest_equal_run_in_suffix": 9.783333333333333,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "00011111111111110000000011000001000000000000011000000000000",
+              9
+            ],
+            [
+              "00011111111111110000000011000000000000000001000000000000000",
+              8
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 13.123333333333333,
+          "mean_longest_equal_run_in_suffix": 12.001666666666667,
+          "max_equal_run": 13,
+          "exact_ideal_support_trials": 381,
+          "both_streams_without_doubles": 119,
+          "most_common_masks": [
+            [
+              "00001111111111110000000001000000000000000000001000000000000",
+              381
+            ],
+            [
+              "00001111111111110100000001000000000000000000001000000000000",
+              10
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 11.156666666666666,
+          "mean_longest_equal_run_in_suffix": 11.006666666666666,
+          "max_equal_run": 12,
+          "exact_ideal_support_trials": 358,
+          "both_streams_without_doubles": 120,
+          "most_common_masks": [
+            [
+              "00000111111111110000000000000000000000000000000000000000000",
+              358
+            ],
+            [
+              "00000111111111110000001000000000000000000000000000000000000",
+              9
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 10.15,
+          "mean_longest_equal_run_in_suffix": 10.008333333333333,
+          "max_equal_run": 11,
+          "exact_ideal_support_trials": 335,
+          "both_streams_without_doubles": 131,
+          "most_common_masks": [
+            [
+              "00000011111111110000000000000000000000000000000000000000000",
+              335
+            ],
+            [
+              "00000011111111110010000000000000000000000000000000000000000",
+              9
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 9.136666666666667,
+          "mean_longest_equal_run_in_suffix": 9.008333333333333,
+          "max_equal_run": 10,
+          "exact_ideal_support_trials": 347,
+          "both_streams_without_doubles": 125,
+          "most_common_masks": [
+            [
+              "00000001111111110000000000000000000000000000000000000000000",
+              347
+            ],
+            [
+              "00000001111111110000000000000000000000001000000000000000000",
+              9
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 8.16,
+          "mean_longest_equal_run_in_suffix": 8.006666666666666,
+          "max_equal_run": 9,
+          "exact_ideal_support_trials": 322,
+          "both_streams_without_doubles": 115,
+          "most_common_masks": [
+            [
+              "00000000111111110000000000000000000000000000000000000000000",
+              322
+            ],
+            [
+              "00000000111111110000000000000000000000010000000000000000000",
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "en_two_letters_eight_apart",
+      "left": "at dawn by the gate the cat sat on the old wooden box and watched the keeper wait.",
+      "right": "at dawn by the gate the bat sat in the old wooden box and watched the keeper wait.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 81,
+      "first_difference": 24,
+      "plaintext_difference_runs": [
+        [
+          24,
+          25
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.0,
+          "mean_longest_equal_run_in_suffix": 48.0,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 202,
+          "most_common_masks": [
+            [
+              "011111110111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 23.841666666666665,
+          "mean_longest_equal_run_in_suffix": 47.861666666666665,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 507,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111110111111111111111111111111111111111111111111111111",
+              507
+            ],
+            [
+              "011111110011111111111111111111111111111111111111111111111",
+              81
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.51,
+          "mean_longest_equal_run_in_suffix": 45.13,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 551,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111110111111111111111111111111111111111111111111111111",
+              551
+            ],
+            [
+              "011111110000000000000000000000000000000000000000000000000",
+              12
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 24.0,
+          "mean_longest_equal_run_in_suffix": 48.0,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111110111111111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 4.63,
+          "mean_longest_equal_run_in_suffix": 7.333333333333333,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 67,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000000",
+              215
+            ],
+            [
+              "011111110000000000000000000000000000000000000000000000000",
+              90
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.2866666666666667,
+          "mean_longest_equal_run_in_suffix": 0.425,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000000",
+              349
+            ],
+            [
+              "000100000000000000000000000000000000000000000000000000000",
+              9
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.361666666666668,
+          "mean_longest_equal_run_in_suffix": 23.515,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 11,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "011111110111111111111111111111111111111111111111111111111",
+              11
+            ],
+            [
+              "011111110111111111111111111111111011111111111111111111111",
+              3
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 22.025,
+          "mean_longest_equal_run_in_suffix": 47.01,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 585,
+          "both_streams_without_doubles": 200,
+          "most_common_masks": [
+            [
+              "001111110011111111111111111111111111111111111111111111111",
+              585
+            ],
+            [
+              "011111110011111111111111111111111111111111111111111111111",
+              9
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 20.038333333333334,
+          "mean_longest_equal_run_in_suffix": 46.00833333333333,
+          "max_equal_run": 48,
+          "exact_ideal_support_trials": 578,
+          "both_streams_without_doubles": 197,
+          "most_common_masks": [
+            [
+              "000111110001111111111111111111111111111111111111111111111",
+              578
+            ],
+            [
+              "010111110001111111111111111111111111111111111111111111111",
+              9
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 18.063333333333333,
+          "mean_longest_equal_run_in_suffix": 45.01,
+          "max_equal_run": 46,
+          "exact_ideal_support_trials": 562,
+          "both_streams_without_doubles": 194,
+          "most_common_masks": [
+            [
+              "000011110000111111111111111111111111111111111111111111111",
+              562
+            ],
+            [
+              "000011110010111111111111111111111111111111111111111111111",
+              13
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 16.083333333333332,
+          "mean_longest_equal_run_in_suffix": 44.016666666666666,
+          "max_equal_run": 45,
+          "exact_ideal_support_trials": 551,
+          "both_streams_without_doubles": 184,
+          "most_common_masks": [
+            [
+              "000001110000011111111111111111111111111111111111111111111",
+              551
+            ],
+            [
+              "000001110000111111111111111111111111111111111111111111111",
+              9
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 14.123333333333333,
+          "mean_longest_equal_run_in_suffix": 43.013333333333335,
+          "max_equal_run": 44,
+          "exact_ideal_support_trials": 529,
+          "both_streams_without_doubles": 183,
+          "most_common_masks": [
+            [
+              "000000110000001111111111111111111111111111111111111111111",
+              529
+            ],
+            [
+              "000000110100001111111111111111111111111111111111111111111",
+              11
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "label": "en_two_four_letter_words",
+      "left": "the old keeper sees the wolf in fire and hears the distant keeper call at dawn.",
+      "right": "the old keeper sees the deer in snow and hears the distant keeper call at dawn.",
+      "normalization": "lowercase letters from the literal declared alphabet and SPACE; punctuation omitted",
+      "length_compared": 78,
+      "first_difference": 24,
+      "plaintext_difference_runs": [
+        [
+          24,
+          28
+        ],
+        [
+          32,
+          36
+        ]
+      ],
+      "models": {
+        "stream": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 18.0,
+          "mean_longest_equal_run_in_suffix": 42.0,
+          "max_equal_run": 42,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 218,
+          "most_common_masks": [
+            [
+              "000011110000111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "rank_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 17.39,
+          "mean_longest_equal_run_in_suffix": 41.64,
+          "max_equal_run": 42,
+          "exact_ideal_support_trials": 301,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011110000111111111111111111111111111111111111111111",
+              301
+            ],
+            [
+              "000011110000011111111111111111111111111111111111111111",
+              145
+            ]
+          ]
+        },
+        "cursor_skip": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 14.888333333333334,
+          "mean_longest_equal_run_in_suffix": 34.766666666666666,
+          "max_equal_run": 42,
+          "exact_ideal_support_trials": 467,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011110000111111111111111111111111111111111111111111",
+              467
+            ],
+            [
+              "000011110000000000000000000000000000000000000000000000",
+              34
+            ]
+          ]
+        },
+        "class_same": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 18.0,
+          "mean_longest_equal_run_in_suffix": 42.0,
+          "max_equal_run": 42,
+          "exact_ideal_support_trials": 600,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011110000111111111111111111111111111111111111111111",
+              600
+            ]
+          ]
+        },
+        "class_random": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.32,
+          "mean_longest_equal_run_in_suffix": 0.4583333333333333,
+          "max_equal_run": 4,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000",
+              350
+            ],
+            [
+              "000100000000000000000000000000000000000000000000000000",
+              8
+            ]
+          ]
+        },
+        "deck_general": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 0.255,
+          "mean_longest_equal_run_in_suffix": 0.39166666666666666,
+          "max_equal_run": 2,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000000000000000000000000000000000000000000000000000000",
+              366
+            ],
+            [
+              "000000010000000000000000000000000000000000000000000000",
+              8
+            ]
+          ]
+        },
+        "deck_sparse": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 14.591666666666667,
+          "mean_longest_equal_run_in_suffix": 11.626666666666667,
+          "max_equal_run": 36,
+          "exact_ideal_support_trials": 0,
+          "both_streams_without_doubles": 600,
+          "most_common_masks": [
+            [
+              "000011110000101110111110111111111111111111111111111111",
+              1
+            ],
+            [
+              "000010110000111111101101111110111110111011110101111111",
+              1
+            ]
+          ]
+        },
+        "window_2": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 16.118333333333332,
+          "mean_longest_equal_run_in_suffix": 41.013333333333335,
+          "max_equal_run": 42,
+          "exact_ideal_support_trials": 530,
+          "both_streams_without_doubles": 190,
+          "most_common_masks": [
+            [
+              "000001110000011111111111111111111111111111111111111111",
+              530
+            ],
+            [
+              "000011110000011111111111111111111111111111111111111111",
+              13
+            ]
+          ]
+        },
+        "window_3": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 14.141666666666667,
+          "mean_longest_equal_run_in_suffix": 40.02166666666667,
+          "max_equal_run": 41,
+          "exact_ideal_support_trials": 520,
+          "both_streams_without_doubles": 176,
+          "most_common_masks": [
+            [
+              "000000110000001111111111111111111111111111111111111111",
+              520
+            ],
+            [
+              "000000110000011111111111111111111111111111111111111111",
+              13
+            ]
+          ]
+        },
+        "window_4": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 12.175,
+          "mean_longest_equal_run_in_suffix": 39.02333333333333,
+          "max_equal_run": 40,
+          "exact_ideal_support_trials": 502,
+          "both_streams_without_doubles": 176,
+          "most_common_masks": [
+            [
+              "000000010000000111111111111111111111111111111111111111",
+              502
+            ],
+            [
+              "000000010100000111111111111111111111111111111111111111",
+              14
+            ]
+          ]
+        },
+        "window_5": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 10.166666666666666,
+          "mean_longest_equal_run_in_suffix": 38.00833333333333,
+          "max_equal_run": 39,
+          "exact_ideal_support_trials": 508,
+          "both_streams_without_doubles": 174,
+          "most_common_masks": [
+            [
+              "000000000000000011111111111111111111111111111111111111",
+              508
+            ],
+            [
+              "000010000000000011111111111111111111111111111111111111",
+              13
+            ]
+          ]
+        },
+        "window_6": {
+          "trials": 600,
+          "mean_equal_in_25_after_first_plaintext_difference": 9.173333333333334,
+          "mean_longest_equal_run_in_suffix": 37.013333333333335,
+          "max_equal_run": 38,
+          "exact_ideal_support_trials": 503,
+          "both_streams_without_doubles": 174,
+          "most_common_masks": [
+            [
+              "000000000000000001111111111111111111111111111111111111",
+              503
+            ],
+            [
+              "000010000000000001111111111111111111111111111111111111",
+              13
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "finite_window_lag4_controls": [
+    {
+      "w": 2,
+      "lag": 4,
+      "matches": 2842,
+      "comparisons": 232000,
+      "expected": 2795.1807228915663
+    },
+    {
+      "w": 3,
+      "lag": 4,
+      "matches": 2856,
+      "comparisons": 232000,
+      "expected": 2795.1807228915663
+    },
+    {
+      "w": 4,
+      "lag": 4,
+      "matches": 2812,
+      "comparisons": 232000,
+      "expected": 2795.1807228915663
+    },
+    {
+      "w": 5,
+      "lag": 4,
+      "matches": 2783,
+      "comparisons": 232000,
+      "expected": 2795.1807228915663
+    },
+    {
+      "w": 6,
+      "lag": 4,
+      "matches": 2766,
+      "comparisons": 232000,
+      "expected": 2795.1807228915663
+    }
+  ],
+  "limits": "Fixed illustrative sentences, random public keys/tables. Window tables are injective in the current letter given its context. Cursor-skip is an illustrative rejection encoder only; a unique decoder has not been established for that variant. Not natural-language prior probabilities or fitted likelihoods for Eye data. Constructed class_same partition is a positive semantic control only. No actual Eye keys or plaintext guesses."
+}
