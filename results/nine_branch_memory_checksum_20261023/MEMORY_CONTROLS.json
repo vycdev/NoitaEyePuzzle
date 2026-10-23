@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "ortools_version": "9.14.6206",
+  "truth_known_nine_word_streams": {
+    "east1": "THE CAT SAT IN THE SUN",
+    "west1": "THE BAT SAT IN THE SUN",
+    "east2": "THE CAT SAT ON THE MAT",
+    "west2": "THIS IS A SMALL HOUSE",
+    "east3": "THIS IS THE OLD HOUSE",
+    "west3": "THIS WAS A SMALL HOUSE",
+    "east4": "THIS IS THE OLD ROAD",
+    "west4": "THIS IS THE OLD TREE",
+    "east5": "THIS IS THE OLD GATE"
+  },
+  "positive_status": "OPTIMAL",
+  "complete_binary_oracle": {
+    "plaintext_triples": 512,
+    "transitive_mask_sequences": 125,
+    "realizable": 88,
+    "rejected": 37,
+    "one_planted_contradiction": {
+      "columns": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "status": "INFEASIBLE"
+    }
+  },
+  "nontransitive_mask_status": "INFEASIBLE",
+  "opposite_edit_outputs": [
+    2,
+    6
+  ],
+  "scope": "Public synthetic capability and nonvacuity controls, no key recovery or gate credit."
+}

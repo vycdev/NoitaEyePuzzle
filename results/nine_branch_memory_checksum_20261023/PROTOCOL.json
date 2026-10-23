@@ -1,0 +1,42 @@
+{
+  "status": "DECLARED_BEFORE_CONSTRUCTION_AND_ENDING_ACCESS",
+  "start_utc": "2026-10-23 17:14:24 UTC",
+  "research_cap_utc": "2026-10-23 20:14:24 UTC",
+  "baseline_commit": "1b746f0ef26b0ca9e1e1ca83eb99c9759b3c2c5a",
+  "worker": "One worker in the original clean main checkout; no concurrent implementation or subagents.",
+  "owned_paths": ["scripts/nine_branch_memory_checksum.py", "results/nine_branch_memory_checksum_20261023/", "notes/NINE_BRANCH_MEMORY_AND_CHECKSUM_WRAPPER_20261023.md", "notes/IDEAS.md", "README.md", "AGENTS.md", "research-map.html"],
+  "input_allowlist": [
+    "results/divergence_text_hunt_20261023/PROFILES.json",
+    "results/construction.json:checksums",
+    "results/altar_latin_and_magick_20261023/generated/english.txt",
+    "data/derived/messages.json:messages.<nine canonical names>.values (checksum phase only, after synthetic validation)",
+    "Exact named tracked instructions, prior reports and scripts recorded in the report"
+  ],
+  "prior_information": "All nine are previously exposed. All 36 same-position equality masks, lengths, forks 2/5/9/20/24, three zero full-message sums and zero marker-stripped 918-edge trie sum are already known. No holdout or new significance claim.",
+  "memory_family": {
+    "width": 4,
+    "inventory_order": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "letter_values": "A=0 through Z=25, SPACE=26",
+    "reset": "p[t]=0 for t<0; markers omitted and not processed; all following positions including the conventional 15-symbol header are processed",
+    "output": "c[t]=(k[t]+p[t]+p[t-1]+p[t-2]+p[t-3]) mod83, with one fixed common stream k[t] independent of message/plaintext. Equality-only testing cancels k; no k is inferred. Synthetic witness uses k[t]=0.",
+    "decode": "Subtract known k and previous three plaintext values modulo83; reject unless result is 0..26. No unknown-key decoding attempted.",
+    "cancellation": "Overlapping opposite plaintext-rank edits can cancel their rolling sums; no Boolean disturbance-union assumption.",
+    "joint_constraints": "For every pair and every available t, rolling sums are equal modulo83 iff the retained mask is 1. Enforce shared prefixes and all inequalities, not just selected rejoins. Differences obey Delta_ij+Delta_jk=Delta_ik, Delta_ij[t]-Delta_ij[t-1]=d_ij[t]-d_ij[t-4], common zero reset, and -26<=d_ij<=26. A per-step clique cannot exceed83 output classes. These constraints are not sufficient without a common set of plaintext streams.",
+    "synthetic_controls_first": "Truth-known word-stream positives and explicit contradictory masks; compare tiny bounded solver decisions with exhaustive plaintext enumeration, then use real masks only.",
+    "construction": "CP-SAT finite-domain feasibility on synthetic plaintext ranks. First prefer normal common English words from the literal vocabulary in the source, then if needed the cached English word list with A/I as the only single letters and other words length2..8. Exact whole words separated by one SPACE; no truncation, transliteration, punctuation or terminal padding. This is a constructed mask witness, not guessed/recovered Eye text.",
+    "witness_preferences": "Attempt the E1/W1 early two-edit interpretation: d=0 before49 except indices24 and32. Other branches unrestricted within the fixed inventory and word grammar. Preference failure is not a family obstruction; do not misreport it.",
+    "budget": "At most 600 seconds for preferred-vocabulary two-edit witness, 600 seconds for cached-vocabulary two-edit witness, 600 seconds for cached-vocabulary unrestricted witness, and 120 seconds for rank-only feasibility if needed. Stop at first complete word witness. SAT must be replayed independently. Only a verified finite-domain UNSAT certificate for the rank-only family can be called an obstruction; caps remain UNKNOWN.",
+    "nonvacuity": "Check that constrained small-alphabet rolling sums can reject transitive simultaneous masks. If the condition proves vacuous, stop this part without fitting a key, clock or proposed Eye text.",
+    "limits": "Same-position binary masks only; no claim to numeric Eye labels, cross-time label identities, full83 support, no repeats, natural prose or author intent. No original-key gate credit."
+  },
+  "wrapper_family": {
+    "carrier": "Externally bounded nonempty repeat-free label streams 0..82, with fixed leading metadata marker used in full sums and omitted from the prefix trie; marker/body boundary assumed repeat-free.",
+    "length_cost": "Prove minimal fixed terminal completion count for arbitrary target mod101 and any previous label, with no adjacent doubles. Enumerate all previous-label/residue cases independently.",
+    "declared_encoder": "Append exactly two labels (x,y), choosing the lexicographically first pair with x!=last_core, y!=x, and full-record sum equal to target. Strip exactly two labels to decode. Individual primary target is0 for every record; do not choose a different target after inspecting endings. Canonical pair choice, beyond checksum alone, is the predeclared ending prediction.",
+    "joint_theorem": "When each core has a private terminal path and no core is a prefix of another, sum of terminal additions enters both its full-message sum and trie sum once. Therefore individual target residues determine the batch-trie residue; rearranging or lengthening private suffixes at fixed sums cannot tune it. Prove the exact dependency including omitted markers and shared-edge multiplicities. Test the same rule on synthetic nine-branch carriers preserving every opening fork.",
+    "observational_three_zero_case": "For transparency, evaluate compatibility of targets0 for the three published zero-sum records and otherwise untouched records; do not promote a rule referring to those identities or assigning arbitrary repairs. Such choices are not a common explanatory wrapper.",
+    "ending_check": "After synthetic controls, read all nine fixed real endpoints and compare their last two labels to the declared canonical zero-target completion of the unaltered prefix; record sums, failures and the shared-edge dependency. No endpoint search, target fitting or new trailer length is permitted.",
+    "discard": "Discard this wrapper as an Eye explanation if it needs arbitrary per-message targets or repairs, fails its fixed ending prediction, or cannot separately control both checks. Pure completion feasibility alone is not evidence."
+  },
+  "preservation": "Never open/search/hash private fixture or truth packets. No broad raw/results/scratch searches, run_all.py, unknown-key fitting, recovery-gate change/credit, game execution, Steam/login-dependent download, external post/contact, or historical receipt edits. Dependencies and bulk outputs stay ignored with exact manifests. Finish documentation/map checks, staged artifact check, commit, push and stop."
+}

@@ -1,3 +1,30 @@
+# Completed: nine-branch memory and checksum wrapper, October 23, 2026.
+
+The owner/orchestrator authorized directions 9 then 8 as one bounded Tier 1 task.
+One fixed width-four sum-mod83 rule with EN27 and a common zero reset constructs
+all 36 complete masks using nine whole-word strings. All 125 tiny oracle decisions
+agree; streaming replay passes 3,851 pair-position and 8,700 triple-position checks.
+E1/W1 has two early letter changes at 24/32, but the full strings are word salad,
+not recovered plaintext. The witness uses 70 output labels and contains 118 doubles.
+Two terminal labels universally complete individual mod 101 sums with no doubles:
+all 8,383 predecessor/residue cases have 63..82 choices. Private endings obey
+T=sum(S)-M-H, so fixed individual targets cannot independently tune the trie.
+The declared canonical/common-zero wrapper matches 0/9 endings; 8/9 violate its
+penultimate<=20 prediction. Real M=476,H=4,233 force all-zero-target trie residue 38.
+The earlier October 8 two-trailer construction was found and the overlap corrected
+in the new report without rerunning or altering its historical receipts.
+Exact rules, word witness, controls, limits and source-API correction are in
+notes/NINE_BRANCH_MEMORY_AND_CHECKSUM_WRAPPER_20261023.md and compact receipts.
+Public solver dependencies remain ignored with a manifest. No unknown-key fit,
+original-key recovery/gate credit/change, game process, Steam login,
+login-dependent download, external contact or post occurred. Stop after
+documentation/map checks, artifact-budget check, commit and push. The best next
+proposed task remains obtaining the artist's original altar text or an independently
+labelled editable source; no contact is authorized here. A later task requires
+new owner/orchestrator direction; every preservation rule remains.
+
+## Earlier completed community consolidation and next directions
+
 # Completed: community consolidation and next directions, October 23, 2026.
 
 The owner/orchestrator authorized a documentation-only consolidation and fresh

@@ -1,8 +1,10 @@
 # Noita Eye Messages
 
-**Unsolved; the October 23 consolidation is complete.** The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md) remains an unposted draft, with today's new findings separated from earlier public ideas and all negative results scoped. The [ten ranked next directions](notes/NEXT_DIRECTIONS_20261023.md) give concrete evidence requests and mathematical tests, with the owner obtaining the artist's original altar inscription first. This documentation-only run performed no new cipher experiment or key fit. Further work requires a new owner/orchestrator task; the original-key gate and preservation rules remain unchanged.
+**Unsolved; the October 23 nine-branch memory and checksum task is complete.** One width-four sum rule constructs all nine messages' equality masks with whole English words, but the strings are word salad and do not reproduce the numeric cipher or no-repeat rule. Two terminal labels can complete any individual checksum; private endings cannot independently tune the trie checksum, and the declared ending rule matches none of the nine messages. The [report and compact receipts](notes/NINE_BRANCH_MEMORY_AND_CHECKSUM_WRAPPER_20261023.md) preserve the exact rules, controls, witness and failed predictions. No unknown key was fitted; the original-key gate is unchanged. This bounded run stops after checks, commit and push. The best next proposed task remains obtaining the artist's original altar inscription or an independently labelled editable source; no contact is authorized here.
 
 ## Earlier October 23 research
+
+The preceding [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md) remains an unposted draft. The [ten ranked directions](notes/NEXT_DIRECTIONS_20261023.md) distinguish evidence requests from mathematical tests. The new report also records an overlap correction: an earlier synthetic cipher already used two checksum trailers; the new contribution is the completion proof, joint-sum dependency and fixed ending check.
 
 **Unsolved; the bounded October 23 Purho card-magic task is complete.**
 The [new report](notes/PURHO_CARD_MAGIC_20261023.md) verifies Purho's exact
