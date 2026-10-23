@@ -1,3 +1,10 @@
+This summary covers the artwork verification completed on October 23, 2026.
+We compared the original altar and ring images from the October 2020 archive with the installed game.
+The three colour letter groups were proposed by a community researcher, while the relevant game images have not changed.
+The ring counts agree with the published descriptions, with some hand-drawn letter forms still uncertain.
+No readable Eye text was produced, and the next proposed task is to identify the seven unusual altar glyphs from an independent source.
+
+Previous October 23 model and solver summary:
 This summary covers the bounded model and solver evaluation on October 23, 2026.
 We checked shared card shuffles on artificial messages and compared their predictions with the known matching regions.
 The real patterns are allowed by the model but do not confirm the proposed letter categories.
@@ -61,6 +68,17 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Original artwork provenance and transcription - October 23
+
+| Hypothesis | Test and expected observation | Result and numerical scope |
+| --- | --- | --- |
+| The three-colour letter categories are an independently authored game clue. | Trace the pinned public proposals to an exact game member; measure native colours and glyph positions in the cached October 2020 and installed WAKs before interpreting the categories. | **UNCLEAR for the cipher / community provenance established**: the trailer altar has 17 full glyphs plus two edge fragments, including seven nonstandard forms, in a five-colour blue-grey texture with transparent rune cutouts. The proposed seven-letter assignment, edge A/Q and unseen inventory depend on a community keyed-alphabet interpretation. No literal red/green/blue partition occurs in that asset. The cited annotation image is absent from the public tree; its text attribution and proposed categories were checked. [Source chain, coordinates and limits](ALTAR_PARTITION_SOURCE_20261023.md). |
+| The published ring readings describe original, historically stable artwork. | Fix native twelve-o'clock clockwise tracing, record uncertainty, then compare the published three-o'clock rotation and both local builds. | **Counts PASS; exact blind letter transcription incomplete**: 24 main letters; binary bands of 17, 20 and 24 marks; 32 outer glyph positions with a spacing ratio of 1.672; heart 18 and mana 24 marks. Four principal PNGs and the community's three ring copies match the original game bytes. Heart variants, the initial inner-band prose correction and the later confirmatory outer/trailer tracing remain explicit. Sixteen named PNGs per build inspected; only two additionally inspected Holy Mountain layers differ. Zero cipher trials, local Eye input file reads, key fits or gate credit. [Measurements](../results/altar_partition_source_20261023/PIXEL_RECEIPT.json), [asset hashes](../results/altar_partition_source_20261023/ASSET_MEASUREMENTS.json). |
+
+This is the owner's single bounded provenance task. The exact original-key gate
+is unchanged; no actual recovery or new model exclusion follows. Extracted assets
+and public source bodies remain ignored. Stop after checks, commit and push.
 
 ## Bounded shared-shuffle model and solver evaluation - October 23
 

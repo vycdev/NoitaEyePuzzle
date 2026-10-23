@@ -1,6 +1,22 @@
-# Completed: bounded class-XGAK evaluation, October 23, 2026.
+# Completed: original altar/ring artwork audit, October 23, 2026.
 
 Each run is one bounded task given by the orchestrator. When the task is done: commit, push, and stop. Do not start work beyond the task.
+
+The owner's next bounded task authorized provenance and pixel measurements of
+the trailer altar and MAGICK, heart and mana artwork, using existing local game
+files and the three named public repositories. The three-colour letter partition
+is a community annotation based partly on real glyph differences; the seven
+unusual glyphs do not independently establish the proposed letter assignment.
+The relevant altar and ring PNGs are byte-identical in the cached October 2020
+archive and installed build. Exact observations, transcription uncertainties,
+access limits and a retained measurement correction are in
+notes/ALTAR_PARTITION_SOURCE_20261023.md. No cipher experiments, local Eye input
+file reads or key fitting occurred. Extracted images and source downloads remain ignored.
+The original-key gate is unchanged. Stop after documentation checks, commit and
+push. No external posting, Steam login or login-dependent download. A subsequent
+task requires new owner/orchestrator direction; all preservation rules remain.
+
+## Earlier October 23 bounded class-XGAK evaluation
 
 The owner's next task authorized literal shared-shuffle controls, structural-only
 checks of the named Eye patterns, and an audit of the pinned public solver using

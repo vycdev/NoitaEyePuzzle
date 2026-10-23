@@ -1,0 +1,45 @@
+{
+  "task": "Original artwork provenance and independent transcription; no cipher experiments",
+  "scope_order": "Written before the initial four artwork payloads were read or extracted; exact local file creation time is captured in the extraction receipt.",
+  "input_scope": [
+    "results/historical_first_release_v1/generated/payload-2326595580679356504/data/data.wak",
+    "C:/Program Files (x86)/Steam/steamapps/common/Noita/data/data.wak",
+    "C:/Program Files (x86)/Steam/steamapps/common/Noita/data/fonts/ (name inventory first)",
+    "repository WAK readers, current brief, ledger, map and named historical receipts",
+    "FrobtheBuilder/eye-cipher-field-notes at 1b6da7c70d7e3d960c65451413366d4cc53e1a27 (tree metadata only until independent record)",
+    "lamia-zamia/Noita_eyes and TheBlackTemple/NoMoreEyes (tree metadata only until independent record)"
+  ],
+  "initial_payload_allowlist": [
+    "data/biome_impl/boss_victoryroom_visual.png",
+    "data/particles/image_emitters/magic_effect_1.png",
+    "data/particles/image_emitters/heart_effect.png",
+    "data/particles/image_emitters/mana.png"
+  ],
+  "loose_font_allowlist": [
+    "C:/Program Files (x86)/Steam/steamapps/common/Noita/data/fonts/font_pixel_runes.xml",
+    "C:/Program Files (x86)/Steam/steamapps/common/Noita/data/fonts/font_pixel_runes.png"
+  ],
+  "additional_named_payloads_before_visual_inspection": [
+    "data/biome_impl/altar_visual.png",
+    "data/biome_impl/altar.png",
+    "data/buildings_gfx/runes.png",
+    "data/buildings_gfx/runes.xml",
+    "data/entities/buildings/runes.xml",
+    "data/biome_impl/temple/altar_background.png",
+    "data/biome_impl/temple/altar_visual.png",
+    "data/particles/image_emitters/animated_emitter_large.png",
+    "data/particles/image_emitters/animated_emitter.png",
+    "data/weather_gfx/background_cave_02.png",
+    "data/particles/image_emitters/image_emitter_x.png",
+    "data/particles/image_emitters/image_emitter_x_colors.png",
+    "data/particles/image_emitters/circle_128.png",
+    "data/particles/image_emitters/circle_256.png"
+  ],
+  "reading_convention_before_tracing": {
+    "flat_artwork": "Image-native orientation; rows top to bottom and glyphs left to right. Record color layers separately.",
+    "rings": "Image-native orientation; anchor at twelve o'clock, then clockwise. The glyph whose angular centre first follows that ray is index zero. Keep gaps and uncertain glyphs; derive any alternative start only as an explicitly labelled cyclic rotation.",
+    "counts": "Count visible glyphs, distinct shapes and contiguous missing arcs separately; do not supply alphabet characters for blank pixels.",
+    "independence_limit": "Owner prompt already disclosed proposed partition and the MAGICK label. Ring sequences and source HTML have not been opened; tree filenames and prior font-source scripts have been inspected. This is not a blind test of the already disclosed partition."
+  },
+  "preservation": "Extract only named members under ignored results/altar_partition_source_20261023/generated/. Commit metadata, coordinates, hashes, transcription and reproduction code only. No private fixture, Eye raw data or truth artifacts."
+}

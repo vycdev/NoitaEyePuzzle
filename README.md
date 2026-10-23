@@ -1,14 +1,22 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 model/tool evaluation is complete.**
+**Unsolved; the bounded October 23 artwork audit is complete.**
+The [original-artwork audit](notes/ALTAR_PARTITION_SOURCE_20261023.md) traces the
+three-colour letter partition to a community proposal, not a painted game clue.
+The trailer altar has seven unusual glyphs, but their proposed letter assignment
+is unverified. The ring counts agree with the published descriptions, with
+hand-drawn letter uncertainties retained. The relevant altar and ring PNGs are
+byte-identical in the October 2020 archive and installed build. No cipher trial
+or local Eye input file read occurred. Stop after commit/push; further research requires
+a new owner/orchestrator task.
+
 The [shared-shuffle evaluation](notes/CLASS_XGAK_EVALUATION_20261023.md) verifies
 the literal class-XGAK mechanism on public synthetic data. The real rejoins are
 compatible with it but do not identify the proposed categories. The pinned solver
 recovers six small/medium keys with supplied text; its 41-card prefix case times
 out after ten minutes, its default consistency check
 can miss a shared-reset contradiction, and it has no ciphertext-only recovery mode.
-No Eye key fitting or readable Eye plaintext resulted. Stop after commit/push;
-further research requires a new owner/orchestrator task.
+No Eye key fitting or readable Eye plaintext resulted.
 
 The earlier [public scan](notes/COMMUNITY_SCAN_20261023.md) supplies source pins
 and other proposed checks. The October 17 [final window record](notes/AFFINE_WINDOW_SUMMARY_20261017.md)
