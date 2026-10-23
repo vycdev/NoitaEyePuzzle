@@ -1,7 +1,18 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 altar Latin/MAGICK task is complete.**
-The [new report](notes/ALTAR_LATIN_AND_MAGICK_20261023.md) finds strong S-shaped
+**Unsolved; the bounded October 23 Purho card-magic task is complete.**
+The [new report](notes/PURHO_CARD_MAGIC_20261023.md) verifies Purho's exact
+Mnemonica stack and binary helper search, with earlier community trials already
+documented. Eight literal card rules can construct the full matching-position
+pattern with all 83 labels, but this does not identify plaintext or author intent.
+All 11,760 settings / 105,840 message trials yield zero complete valid messages;
+111 selected strings were read without sustained Finnish or English.
+No unknown key was fitted; the original-key gate is unchanged.
+The next proposed task is audio verification of the 2020 developer interview's
+magic discussion for an explicit card or shuffle rule.
+This run stops after documentation checks, artifact-budget check, commit and push.
+
+The preceding [altar report](notes/ALTAR_LATIN_AND_MAGICK_20261023.md) finds strong S-shaped
 Latin resemblance at U7, with its intended letter still unverified and no other
 clear identification. Conditional U7=S rejects the community card-trick phrase
 and leaves 6,480 keyword orders, or 5,760 with Q in the unused suffix.
@@ -9,8 +20,7 @@ Twenty new literal keys across the same thirteen families produce no complete
 valid message in 49,680 settings / 447,120 message trials. All 780 selected items
 (621 distinct strings) were read without sustained Finnish or English.
 No unknown key was fitted; the original-key gate is unchanged.
-The next proposed task is an independently labelled early U7 exemplar.
-This run stops after documentation checks, commit and push.
+Its proposed follow-up was an independently labelled early U7 exemplar.
 
 The previous [wand report](notes/WAND_DECK_IDEA_20261023.md) retains the spell
 inventory, source-port limits and 864 literal settings without valid plaintext.

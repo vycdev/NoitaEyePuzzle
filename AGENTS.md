@@ -1,3 +1,30 @@
+# Completed: Purho card-magic practice, October 23, 2026.
+
+The owner/orchestrator authorized the pinned MemoBinTester source/data audit,
+public repository and magic-source survey, synthetic structural checks and a
+finite Mnemonica-derived literal screen. All nine MemoBinTester files were read;
+its original C++ output matches the Python port for all three data files. The
+original stack has 20 helper triples for eight candidate positions, not a global
+52-position code; the fixed demo repeats. The community already described this
+connection and reported unsuccessful direct-key trials in July 2026, without
+complete reproducible settings. All 29 public repository heads/trees were checked.
+Eight declared rules construct the full 98-position E1/W1 equality mask with
+83-label support and selected repeat-avoiding synthetic text; this is existence,
+not natural plaintext or author intent. Pure out-faro and direct Solitaire have
+only 82-label support. All 11,760 settings / 105,840 message trials yield zero
+complete valid messages; all 111 selected strings were read without sustained
+Finnish or English. Exact scope, source/attachment corrections and controls are
+in notes/PURHO_CARD_MAGIC_20261023.md and compact receipts. Known-key controls
+and numeric replays give no original-key gate credit; the gate is unchanged.
+Sources, executables and bulk text remain ignored. No unknown-key fit, game
+process, Steam login, login-dependent download or external post occurred.
+Stop after documentation/map checks, artifact-budget check, commit and push.
+A later task requires new owner/orchestrator direction; every preservation
+rule remains. The single proposed follow-up is audio verification of the
+existing 2020 developer interview's magic discussion for an explicit card rule.
+
+## Earlier completed altar Latin/MAGICK task
+
 # Completed: altar Latin letters and MAGICK, October 23, 2026.
 
 The owner/orchestrator authorized Latin/pixel-font and historical-rune comparison,

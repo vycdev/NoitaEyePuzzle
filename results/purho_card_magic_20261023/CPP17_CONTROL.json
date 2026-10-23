@@ -1,0 +1,71 @@
+{
+  "command": [
+    "C:\\Program Files\\LLVM\\bin\\clang++.EXE",
+    "-O2",
+    "-std=c++17",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\purho_card_magic_20261023\\generated\\public\\MemoBinTester\\source\\main.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\purho_card_magic_20261023\\generated\\MemoBinTester_cxx17.exe"
+  ],
+  "compiler_version": "clang version 21.1.8",
+  "returncode": 0,
+  "source_sha256": "fda5a28db650568da27baa5341d02bf4456c64bcc0ba20334109e705729001fa",
+  "previous": "C++11 compile failure retained in INDEPENDENT_CONTROLS.json; installed modern MSVC headers require a newer language mode. Original source is unchanged.",
+  "cases": [
+    {
+      "input": "mnemonica.txt",
+      "input_sha256": "ab0d32c22c4ba663c1c6e684f218c53555a4dee8c14f5bbeed1e2c3c246e4ffa",
+      "demo": [
+        2,
+        5,
+        1,
+        6,
+        7,
+        1,
+        2,
+        5
+      ],
+      "helpers": 20,
+      "exact_Python_match": true,
+      "stdout_sha256": "4c1a941138a057057615c02efe9dfe6626de5713ddf5900c2a359aef1d8216e3",
+      "stdout_bytes": 1235
+    },
+    {
+      "input": "mnemonica_orig.txt",
+      "input_sha256": "ab0d32c22c4ba663c1c6e684f218c53555a4dee8c14f5bbeed1e2c3c246e4ffa",
+      "demo": [
+        2,
+        5,
+        1,
+        6,
+        7,
+        1,
+        2,
+        5
+      ],
+      "helpers": 20,
+      "exact_Python_match": true,
+      "stdout_sha256": "4c1a941138a057057615c02efe9dfe6626de5713ddf5900c2a359aef1d8216e3",
+      "stdout_bytes": 1235
+    },
+    {
+      "input": "mnemonica_test.txt",
+      "input_sha256": "029513a7ed443da87f48704bdebf796494800cf884de329a243bdd37786fa59d",
+      "demo": [
+        6,
+        0,
+        4,
+        2,
+        7,
+        1,
+        5,
+        3
+      ],
+      "helpers": 668,
+      "exact_Python_match": true,
+      "stdout_sha256": "bbea617175f10ca676ce8983fc65d03eb55d7ea1a4f70f74be64e3ece9d78809",
+      "stdout_bytes": 40046
+    }
+  ],
+  "status": "PASS"
+}
