@@ -1,3 +1,9 @@
+# Active: orchestrated research loop, started 2026-10-23 07:22:46 UTC.
+
+Each run is one bounded task given by the orchestrator. When the task is done: commit, push, and stop. Do not start work beyond the task.
+
+The October 23 run is a read-only public new-information scan with documentation only, and no cipher experiments. No external posting of any kind, no Steam login, and no download that needs a login. All existing safety, input, artifact, worktree and preservation rules remain in force.
+
 # Paused after user-requested early wrap-up - October 17, 2026
 
 The user moved both follow-ups forward: "you can run the followups now".

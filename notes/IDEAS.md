@@ -1,3 +1,10 @@
+This summary covers the bounded community scan on October 23, 2026.
+We checked public wiki history, repository activity, and recent discussions published since October 1.
+New public reports describe shared card shuffles, ring artwork, and solver limits, but none supplies verified readable Eye text.
+We compared their claims with the existing records and ran no cipher experiments.
+We recommend checking the shared card rule on artificial messages next, and will stop this run after committing and pushing the documentation.
+
+Previous daily summary, October 17 early wrap-up:
 This summary covers the research window begun on October 17, 2026, and closed early that day at your request, before its planned October 19 deadline.
 We tested arithmetic card ciphers, prefix reversals, and the mathematics of rotating part of the deck.
 All four hidden arithmetic tests and the public full-size reversal test ran out of time, without a complete key or readable text.
@@ -47,6 +54,12 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Bounded community scan - October 23
+
+| Idea | Expected observation and test | Status / exact scope |
+| --- | --- | --- |
+| Public activity since October 1 supplies an overlooked observation or concrete mechanism. | Read public wiki revisions, the five named repositories, activity-sorted repository searches and recent public discussions; compare claims only against this ledger, the research map and REPORT. | **UNCLEAR / source scan complete**: five additional research repositories and one learning journal were found with October activity; the main wiki's sole October edit adds a Japanese interlanguage link. New proposed shared-shuffle classes, artwork measurements, a sparse-pattern packet and solver benchmarks merit bounded checks, but no verified solution or new primary developer statement was found. Zero cipher experiments, key fits, recovery-gate credit or new exclusion claims. [Dated sources, overlap table, limitations and five proposed tasks](COMMUNITY_SCAN_20261023.md). Stop after documentation checks, commit and push; a follow-up needs its own orchestrator task. |
 
 ## Affine research window - October 17
 
