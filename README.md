@@ -1,20 +1,22 @@
 # Noita Eye Messages
 
-**Unsolved; paused after an early wrap-up requested on October 17, 2026.**
-The user moved both documentation follow-ups forward. The window began at
-08:53:13 UTC; its planned October 19 deadline has not elapsed.
+**Unsolved; the bounded October 23 model/tool evaluation is complete.**
+The [shared-shuffle evaluation](notes/CLASS_XGAK_EVALUATION_20261023.md) verifies
+the literal class-XGAK mechanism on public synthetic data. The real rejoins are
+compatible with it but do not identify the proposed categories. The pinned solver
+recovers six small/medium keys with supplied text; its 41-card prefix case times
+out after ten minutes, its default consistency check
+can miss a shared-reset contradiction, and it has no ciphertext-only recovery mode.
+No Eye key fitting or readable Eye plaintext resulted. Stop after commit/push;
+further research requires a new owner/orchestrator task.
 
-Track A recovered **0/4 fresh original keys**, all timeouts. Withheld predictions
-were not assessed, and this window released **zero Eye or matched-null recovery
-runs**. No affine-family or subgroup exclusion follows. The prefix prototype's
-public full-size case also timed out; tail controls validated known-key examples
-only. Multiple starting keys can generate identical messages, but the user kept
-the original exact-key gate. The restricted-input 101-position model remains open.
-
-The [final window record](notes/AFFINE_WINDOW_SUMMARY_20261017.md) gives exact
-scopes, receipts and reopening conditions. The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md)
-is a draft for the user to share; it has not been posted. Research remains paused
-until new direction, with every privacy, input and artifact safeguard retained.
+The earlier [public scan](notes/COMMUNITY_SCAN_20261023.md) supplies source pins
+and other proposed checks. The October 17 [final window record](notes/AFFINE_WINDOW_SUMMARY_20261017.md)
+retains **0/4 fresh original keys**, all timeouts, and zero released Eye or matched-null
+recovery runs in that window. It closed early at the user's request, before its
+planned October 19 deadline. The original exact-key gate remains unchanged; no
+affine-family exclusion follows. The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md)
+remains an unposted draft, and all privacy, input and artifact safeguards remain.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact
 completed and incomplete scopes. The [idea ledger](notes/IDEAS.md) retains

@@ -1,3 +1,10 @@
+This summary covers the bounded model and solver evaluation on October 23, 2026.
+We checked shared card shuffles on artificial messages and compared their predictions with the known matching regions.
+The real patterns are allowed by the model but do not confirm the proposed letter categories.
+The solver recovered small artificial keys from supplied text, but its default check can miss contradictions and it cannot infer unknown text.
+No readable Eye text appeared, and the next suggested task is to check the ring artwork after this run is committed and stopped.
+
+Previous October 23 scan summary:
 This summary covers the bounded community scan on October 23, 2026.
 We checked public wiki history, repository activity, and recent discussions published since October 1.
 New public reports describe shared card shuffles, ring artwork, and solver limits, but none supplies verified readable Eye text.
@@ -54,6 +61,21 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Bounded shared-shuffle model and solver evaluation - October 23
+
+| Idea | Expected observation and test | Status / exact scope |
+| --- | --- | --- |
+| Letters in one class use different read positions but the same deck shuffle. | Independently encode/decode the two published partitions, check every allowed letter pair, compare equal-size random partitions, and inspect only the named real opening/rejoin and sparse-isomorph spans. | **UNCLEAR for the puzzle / synthetic controls PASS**: 126 round trips, 54,432 pair checks and 52,920 replacements pass across 42 public keys. E1/W1 differ at [25,29) and [33,37), then match [29,33) and [37,50); isolated differences occur at E4/E5 c28,c41 and W4/E5 c21. All four sparse maps are bijective. These patterns are compatible, but identify neither the classes nor plaintext; no full actual key existence claim. Different states can emit an identical suffix. [Exact assumptions, positions and scope](CLASS_XGAK_EVALUATION_20261023.md). |
+| The pinned community SAT program is a usable known-text tool, rather than an unknown-text decoder. | Test independent small/medium public synthetic packets with full, partial and no text; compare exact gauge keys, every output and withheld messages; include contradictions and a watchdog cap. | **UNCLEAR for unsupervised recovery / tool limits established**: six supplied-text controls recover the planted key up to the predeclared gauge and predict 720/720 withheld symbols. The 41-card full-text case takes 394.263 seconds; its prefix case times out at the 600-second solve cap. No-text calls ignore ciphertext; unknown three classes are unsupported. Default anchoring accepts an impossible common-reset packet with 0/306 pair errors; full anchoring rejects it. The global no-repeat rule is absent. One synthetic 83-card case hits the 0.25-second solve cap after 18.951-second encoding. Zero Eye key fits, blind cases, gate credit, readable text or new exclusions. [Audit and runtime limits](CLASS_XGAK_EVALUATION_20261023.md), [receipts](../results/class_xgak_20261023/SOLVER_SUMMARY.json). |
+
+Numerical scope: 42 literal public keys; 18 solver/API cases (12 SAT, 3 UNSAT,
+1 unsupported, 2 timeouts); 6 exact-gauge supplied-text recoveries; 0 actual-input
+recovery runs; 0 retained-gate passes. The author's 6.5-hour full-size known-text,
+two-class benchmark is attributed, not a real-data recovery estimate. The unread
+orbit counterexample gives two non-gauge keys with identical outputs; it does not
+regrade historical tests or establish Eye non-identifiability. Stop after required
+documentation checks, commit and push; the ring-artwork audit needs its own task.
 
 ## Bounded community scan - October 23
 

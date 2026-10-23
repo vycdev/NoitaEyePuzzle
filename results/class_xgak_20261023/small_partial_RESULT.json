@@ -1,0 +1,164 @@
+{
+  "spec": {
+    "name": "small_partial",
+    "packet": "small_PACKET.json",
+    "text": "partial",
+    "timeout": 120
+  },
+  "status": "SAT",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_sat": "1.9.dev17",
+  "variables": 6296,
+  "clauses": 131940,
+  "encode_seconds": 0.19258029997581616,
+  "supplied_plaintext_symbols": 140,
+  "solve_seconds": 0.03437660000054166,
+  "upstream_full_pair_check": {
+    "bad": 0,
+    "total": 14560
+  },
+  "evaluation": {
+    "reset_deck_known_entries": 13,
+    "reset_deck_unknown_positions": [],
+    "shared_reset_conflicts": [],
+    "complete_reset_deck": true,
+    "gauge_comparison": {
+      "equal": true,
+      "class_relabeling": [
+        0,
+        1,
+        2
+      ],
+      "position_map": [
+        8,
+        6,
+        4,
+        0,
+        12,
+        9,
+        10,
+        2,
+        1,
+        7,
+        3,
+        11,
+        5
+      ]
+    },
+    "completion_is_arbitrary": false,
+    "representative_deck": [
+      3,
+      8,
+      5,
+      1,
+      10,
+      11,
+      2,
+      9,
+      4,
+      12,
+      7,
+      0,
+      6
+    ],
+    "forbidden_letter_pairs": [],
+    "exact_training_replay": true,
+    "full_messages": {
+      "symbols": 455,
+      "correct": 455,
+      "exact": true
+    },
+    "withheld_messages": {
+      "symbols": 120,
+      "correct": 120,
+      "exact": true
+    }
+  },
+  "returned_witness": {
+    "deck": [
+      3,
+      8,
+      5,
+      1,
+      10,
+      11,
+      2,
+      9,
+      4,
+      12,
+      7,
+      0,
+      6
+    ],
+    "read": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "classes": [
+      0,
+      1,
+      0,
+      2,
+      2,
+      1
+    ],
+    "shuffles": [
+      [
+        6,
+        7,
+        8,
+        5,
+        9,
+        11,
+        0,
+        10,
+        12,
+        3,
+        4,
+        2,
+        1
+      ],
+      [
+        3,
+        4,
+        11,
+        12,
+        10,
+        7,
+        8,
+        1,
+        6,
+        5,
+        9,
+        0,
+        2
+      ],
+      [
+        11,
+        0,
+        5,
+        1,
+        2,
+        12,
+        8,
+        4,
+        9,
+        10,
+        3,
+        6,
+        7
+      ]
+    ],
+    "unknown_classes": false
+  },
+  "total_seconds": 0.2358834999613464,
+  "exit_code": 0,
+  "wall_seconds": 0.5251718999934383,
+  "log": "results/class_xgak_20261023/generated/small_partial.log",
+  "evaluation_note": "Post-fit literal evaluator refreshed; original measured SAT run, settings and timings preserved."
+}

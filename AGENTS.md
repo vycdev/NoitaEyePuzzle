@@ -1,7 +1,20 @@
-# Active: orchestrated research loop, started 2026-10-23 07:22:46 UTC.
+# Completed: bounded class-XGAK evaluation, October 23, 2026.
 
 Each run is one bounded task given by the orchestrator. When the task is done: commit, push, and stop. Do not start work beyond the task.
 
+The owner's next task authorized literal shared-shuffle controls, structural-only
+checks of the named Eye patterns, and an audit of the pinned public solver using
+independent public synthetic inputs. This supersedes the scan-only restriction
+below for this run only. No unknown-key Eye recovery or guessed Eye plaintext is
+authorized. The results are in notes/CLASS_XGAK_EVALUATION_20261023.md; the retained
+original-key gate is unchanged. Stop after documentation checks, commit and push.
+No external posting, Steam login or login-dependent download. All safety, input,
+artifact, worktree and preservation rules remain in force. A subsequent task
+requires new orchestrator/owner direction.
+
+## Earlier October 23 public scan
+
+The scan began at 2026-10-23 07:22:46 UTC and ended with its documentation commit.
 The October 23 run is a read-only public new-information scan with documentation only, and no cipher experiments. No external posting of any kind, no Steam login, and no download that needs a login. All existing safety, input, artifact, worktree and preservation rules remain in force.
 
 # Paused after user-requested early wrap-up - October 17, 2026

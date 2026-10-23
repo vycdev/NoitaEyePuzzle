@@ -1,0 +1,111 @@
+[
+  {
+    "name": "small_full",
+    "packet": "small_PACKET.json",
+    "text": "full",
+    "timeout": 120
+  },
+  {
+    "name": "small_partial",
+    "packet": "small_PACKET.json",
+    "text": "partial",
+    "timeout": 120
+  },
+  {
+    "name": "small_none",
+    "packet": "small_PACKET.json",
+    "text": "none",
+    "timeout": 120
+  },
+  {
+    "name": "medium_full",
+    "packet": "medium_PACKET.json",
+    "text": "full",
+    "timeout": 300
+  },
+  {
+    "name": "medium_partial",
+    "packet": "medium_PACKET.json",
+    "text": "partial",
+    "timeout": 300
+  },
+  {
+    "name": "medium_none",
+    "packet": "medium_PACKET.json",
+    "text": "none",
+    "timeout": 300
+  },
+  {
+    "name": "medium41_full",
+    "packet": "medium41_PACKET.json",
+    "text": "full",
+    "timeout": 600
+  },
+  {
+    "name": "medium41_partial",
+    "packet": "medium41_PACKET.json",
+    "text": "partial",
+    "timeout": 600
+  },
+  {
+    "name": "medium41_none",
+    "packet": "medium41_PACKET.json",
+    "text": "none",
+    "timeout": 600
+  },
+  {
+    "name": "two_class_unknown",
+    "packet": "two_class_PACKET.json",
+    "unknown_classes": true,
+    "timeout": 120
+  },
+  {
+    "name": "three_class_unknown",
+    "packet": "small_PACKET.json",
+    "unknown_classes": true,
+    "timeout": 120
+  },
+  {
+    "name": "contradictory",
+    "packet": "contradictory_PACKET.json",
+    "timeout": 120
+  },
+  {
+    "name": "default_anchor_counterexample",
+    "packet": "anchor_counterexample_PACKET.json",
+    "dmax": 2,
+    "anchor_all": false,
+    "timeout": 120
+  },
+  {
+    "name": "complete_anchor_counterexample",
+    "packet": "anchor_counterexample_PACKET.json",
+    "dmax": 2,
+    "anchor_all": true,
+    "timeout": 120
+  },
+  {
+    "name": "no_doubles_counterexample",
+    "packet": "no_doubles_counterexample_PACKET.json",
+    "timeout": 120
+  },
+  {
+    "name": "controlled_timeout",
+    "packet": "large_timeout_PACKET.json",
+    "timeout": 0.25
+  },
+  {
+    "name": "actual_default16_counterexample",
+    "packet": "actual_default_counterexample_PACKET.json",
+    "dmax": 16,
+    "anchor_all": false,
+    "timeout": 120
+  },
+  {
+    "name": "actual_default16_complete_anchor",
+    "packet": "actual_default_counterexample_PACKET.json",
+    "dmax": 16,
+    "anchor_all": true,
+    "timeout": 120
+  }
+]
