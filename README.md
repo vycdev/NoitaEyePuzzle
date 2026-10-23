@@ -1,13 +1,20 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 altar-alphabet check is complete.**
-The [keyword-alphabet audit](notes/ALTAR_KEYWORD_ALPHABET_20261023.md) finds a
-plausible alphabetical remainder, but the seven unusual glyphs do not independently
-identify “a bad magic card trick” or any other complete order. C, G, I, K and M
-are forced into the seven only under the stated short-prefix/sorted-suffix model.
-All 238 nonempty font glyphs and two ring bands were compared; shape matching
-remains ambiguous. No cipher trial, key fitting or local Eye input read occurred.
+**Unsolved; the bounded October 23 card-trick keyword sweep is complete.**
+The [literal-key report](notes/CARD_TRICK_KEY_SWEEP_20261023.md) records 117
+family/key-use combinations across 13 cipher/shuffle families, using the community
+phrase and two speculative glyph-score leaders. All 7,452 settings finished;
+none of 67,068 message trials supplied complete valid text. Reading 443 ranked
+strings found no sustained Finnish or English. Exact aliases account for 492
+settings; the finite menu excludes no general cipher family or unspecified key use.
+The altar image has sacrificial-altar callbacks in Mines/Snowy Depths source,
+but the checked tile atlases lack its spawn marker; active placement near the
+Eye Messages was not established. No unknown-key fit or recovery-gate credit.
 Stop after commit/push; further research requires a new owner/orchestrator task.
+
+The [preceding alphabet audit](notes/ALTAR_KEYWORD_ALPHABET_20261023.md) finds a
+plausible alphabetical remainder. The seven unusual glyphs do not independently
+identify the phrase; the new alternatives are score leaders, not transcriptions.
 
 The [original-artwork audit](notes/ALTAR_PARTITION_SOURCE_20261023.md) traces the
 three-colour partition to a community annotation. The relevant altar and ring

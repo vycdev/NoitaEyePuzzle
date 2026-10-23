@@ -1,4 +1,25 @@
-# Completed: altar keyword-alphabet and glyph audit, October 23, 2026.
+# Completed: literal card-trick keyword sweep, October 23, 2026.
+
+The owner's next bounded task authorized the altar phrase as a literal cipher
+key, a pinned community duplicate search, and local altar-placement context.
+All 117 family/key-use pairs (13 families, three uses, three candidates) finished:
+7,452 executed settings, including 492 exact aliases, and 67,068 message trials.
+Zero complete valid messages or sustained Finnish/English passages resulted;
+all 443 declared ranked strings were read. The 14,904 known-key round trips
+are implementation controls, not unknown-original-key recovery or gate credit.
+No unknown-key fitting or matched-null recovery run occurred. The canonical
+exposed all-nine input was read only after declaration and controls.
+The two alternative orders are unedited glyph-score leaders, not authenticated
+transcriptions. The altar image has coalmine/snowcave sacrificial-altar callbacks,
+but the checked tile atlases lack the spawn marker; active placement and Eye
+proximity remain unestablished. Exact assumptions, community scope, counters
+and limitations are in notes/CARD_TRICK_KEY_SWEEP_20261023.md and compact receipts.
+The original-key gate is unchanged. Stop after documentation checks, commit and
+push. No external posting, Steam login or login-dependent download. Extracted
+assets and full outputs remain ignored. A subsequent task requires new
+owner/orchestrator direction; every preservation rule remains in force.
+
+## Earlier completed altar keyword-alphabet and glyph audit, October 23, 2026.
 
 The next owner/orchestrator task authorized only the trailer altar's keyword
 alphabet reading and independent glyph comparisons. The sorted ordinary tail

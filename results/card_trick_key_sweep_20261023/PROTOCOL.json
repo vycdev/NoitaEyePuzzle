@@ -1,0 +1,164 @@
+{
+  "declared_utc": "2026-10-23T10:01:09.135865+00:00",
+  "deadline_utc": "2026-10-23T12:48:59+00:00",
+  "candidates": {
+    "community": "ABADMAGICCARDTRICK",
+    "symmetry1": "ABDIGQUCKM",
+    "symmetry2": "ABDIGQUMKC"
+  },
+  "keyed_alphabets": {
+    "community": "ABDMGICRTKEFHJLNOPQSUVWXYZ",
+    "symmetry1": "ABDIGQUCKMEFHJLNOPRSTVWXYZ",
+    "symmetry2": "ABDIGQUMKCEFHJLNOPRSTVWXYZ"
+  },
+  "alphabets": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 ",
+    "EN36": "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+  },
+  "usages": {
+    "passphrase": "Full uppercase key, no spaces, standard plaintext order.",
+    "alphabet_key": "Deduplicate key and append unused A..Z; use all 26 characters as key, standard plaintext order.",
+    "plaintext_order": "Full key as state/deck key AND its keyword-mixed plaintext ordering; not an order-only ablation."
+  },
+  "frames": {
+    "full": "c0..end text, reset each message; outer previous=0; body after16 events.",
+    "c0_metadata": "c0 observed seed, no text/action at c0; c1..end text; body after15 events, carry state.",
+    "body16": "Cold reset on c16..end; outer previous=c15; header not processed."
+  },
+  "direction": "Canonical forward only; identical literal rule/key resets per original message.",
+  "decks": {
+    "numericmix": "unique ord(key character)%83 then unused0..82 ascending (existing implementation)",
+    "columnar": "stable-sort positions0..82 by (repeated key character,index) (existing implementation)"
+  },
+  "read_palettes": {
+    "dense": "plaintext index j reads rank1+j",
+    "spread": "plaintext index j reads rank1+floor(81*j/(m-1)); m=27,30,36"
+  },
+  "families": {
+    "cyclic_gak": "Locate c in keyed sigma; p rank = +/- (currentRank-previousRank) mod83. Unassigned ranks UNKNOWN, previous still updated. Inverse adds signed rank. Palette/order literal.",
+    "fixed_insertion": "Read observed card's position in keyword deck; palette distance from top0 or bottom82. Remove observed card, insert at that endpoint, including UNKNOWN positions. Existing fixed-insertion core generalized to declared small alphabets.",
+    "keyword_xgak": "Existing q_bank Unicode-sort or SHA256-sort per observed rank; swap0/r then pull by Q_r. Unassigned rank still updates exactly. Same existing literal construction, new key only.",
+    "chaocipher83": "Existing two-disc algorithm, both discs keyed independently by numericmix/columnar using SAME key, nadir41/42. Plain IDs1..m map to plaintext order; all other IDs UNKNOWN but still update. No second independent key.",
+    "solitaire83": "Existing two-joker83 core; passphrase standard rounds/count cuts OR numericmix keyword initial physical deck with no further key schedule. Outer labels numericmix. Either gap82 p=(nonzero rank gap-1-k)%82, or direct82 p=(rank(c)-k)%82 with rank82 UNKNOWN. Tokens outside m UNKNOWN; raw internal stream preserved. Standard rather than custom three-joker variant.",
+    "lc4": "Existing core_step for3x9 EN27,5x6 FI30,6x6 EN36 or historical2x41 reservoir82. Keyword-mixed row-major grid; marker initially0, moved with tiles then cipher numeric offsets. Outer c=sigma[(rank(prev)+1+innerID)%83], identity/numericmix sigma. Unsupported innerID halts; reserved plaintext slot still has a known update.",
+    "mirdek": "Existing two-pile keying/mixing and prefix deal. Size m or historical reservoir82; cards use plaintext order, extra82 slots reserved. L=R=identity; key pass then full mixing, no extra IV or random permutation. Decode nonzero sigma-rank gap r, count cut, emit L[r-1], deal prefix. r>n or0 halts. Exact existing core; identity/numericmix outer labels.",
+    "gromark": "Existing column_alphabet and five-digit running_key, primer first5 column ranks modulo10. Width is deduplicated key length; column order alphabetic. Cipher symbol C[(p+k)%n], n=m or82 reservoir; nonzero sigma-rank gap1+symbolID. Unsupported gap stays UNKNOWN, later independent clock/observed previous retained. identity/numericmix labels.",
+    "class_xgak": "Existing encoder/decode rule: read deck[k_a], then apply class permutation. Red=seven key-prefix letters after ABD, green=A..Q minus red (Q optionally blue if not red), blue=remaining allowed symbols. Initial deck numericmix/columnar; dense/spread read palette. Named bank uses faro out/in/Gilbreath per class, power=1+(sum A1Z26 key+sum Unicode class chars)%82, then left-rotate permutation by class+1; class groups include all declared FI letters/digits/SPACE before power sum. Other bank stable-sorts positions by key[(position+class)%keylength], then left-rotates by class+1. No shuffle learned. Invalid read halts as next class is unknown; report all-pairs repeat legality separately.",
+    "faro_out_hold": "Read rank, swap0/r then hold0 and interleave tail packets1..41,42..82 starting first. Power driven by cyclic key A1Z26 letter or constant sum of key letters; clock reset per message. Unassigned ranks still update.",
+    "faro_in_hold": "Same, tail interleave starts second packet. Exact named realization, not all possible faro conventions.",
+    "gilbreath_hold": "Same, reverse first41-card tail packet then alternate riffle starting reversed first packet. One deterministic Gilbreath realization, not all random riffles or a family exclusion.",
+    "inverse_pull": "Existing inverse-pull mechanism, literal keyword initial deck, fixed v=rho=0 (no crib derivation/fit). Emit D[rank], newD[i]=D[(rank+J(i))%83], J0=0 and Ji=inverse(i) mod83. Unassigned rank still updates; fixed dense/spread plaintext palette."
+  },
+  "reservoir82": "82 is existing cipher carrier capacity, not a proposed83-character plaintext catalog. First m slots are the declared plaintext alphabet; other slots remain UNKNOWN. Gromark uses unprinted private-use tags solely to pass reserved slot IDs to unchanged string-based helpers.",
+  "invalid": "Never delete, concatenate, repair or guess. Ciphertext-determined updates proceed; class/unsupported LC4/Mirdek states halt. UNKNOWN retains original position. Raw integer replay is distinct from valid from-text re-encryption.",
+  "synthetic": "Known-key English/Finnish-like literal fixtures; every setting exact round-trip; published vectors and independent state oracles. No planted original-key recovery, gate credit, score tuning or null experiment.",
+  "reading": "All candidate/family/usage pairs: read best three distinct full outputs by fixed inspection score plus top longest-valid-run output. Read all distinct complete valid texts. Ranking prioritizes letters/SPACE, common fixed EN/FI bigrams/trigrams only for inspection; no key fitting, probability, validation or significance claim. Show UNKNOWN in place and never join fragments.",
+  "success": "Sustained readable English/Finnish beyond any crib (none used) with all intended text slots valid and exact ordinary from-text reencryption; isolated words/validity alone no success. Stop if readable output is recognized.",
+  "settings": 7452,
+  "family_key_usage_pairs": 117,
+  "configs_sha256": "14d7aa27c50ea87f89a1a632b419e17eb5a4e4399a0c50faf54661a42ce9b665",
+  "source": {
+    "tier1_keyword_deck.py": {
+      "bytes": 22377,
+      "sha256": "dafb4551d1746e7c2e867855a4408b57c4ed77a0cefa32b7135ae8a40937953b",
+      "definitions": [
+        "initial_deck"
+      ],
+      "AST_sha256": "d286362cb95e5ebcc33d1a42295a448ee3fe07ddb9cb3e440333afc70f9c8484"
+    },
+    "tier1_keyword_xgak.py": {
+      "bytes": 24886,
+      "sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c",
+      "definitions": [
+        "q_bank",
+        "action_bank"
+      ],
+      "AST_sha256": "3ed9ea77ad755ff7e5034a61d810b15a1f82b381113f7ad226eaa646b920d30f"
+    },
+    "tier1_keyword_chaocipher.py": {
+      "bytes": 27312,
+      "sha256": "a6ebf095d3ee63dd193cb779bdc4dd563feb618330380dac1ea7a782c4c627f1",
+      "definitions": [
+        "update_discs",
+        "encipher",
+        "decipher",
+        "direct_update_oracle"
+      ],
+      "AST_sha256": "e76341ba5c8a7ddf6f9451462e26fe079dc78b15e198d4f48af512c18507ff35"
+    },
+    "tier1_solitaire83_cyclic.py": {
+      "bytes": 27001,
+      "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679",
+      "definitions": [
+        "GeneratorCap",
+        "Solitaire"
+      ],
+      "AST_sha256": "f9adea3554f24eb3322fc0c188328cc630bcea22145a658f2fe13da043b1e334"
+    },
+    "tier1_keyword_lc4_rectangle.py": {
+      "bytes": 30318,
+      "sha256": "2b8b7790073a4b3045ddda8ac93e1b101f71adb0ea2b90965e56c5795ec8e352",
+      "definitions": [
+        "state",
+        "clone",
+        "core_step",
+        "oracle_step"
+      ],
+      "AST_sha256": "45144a4a4a8a6b7c82b6dc6518ca839eb1e3f682edffc772b23c234b58696609"
+    },
+    "tier1_mirdek_gap.py": {
+      "bytes": 29369,
+      "sha256": "98bc4302025021e9c28786699f3f193ec6af3649d1468b7259a0aea61d952a97",
+      "definitions": [
+        "state",
+        "copy",
+        "check",
+        "draw_cut",
+        "count_cut",
+        "prefix_deal",
+        "search",
+        "keying",
+        "mixing",
+        "oracle_prefix"
+      ],
+      "AST_sha256": "2cf0c8badd8db1cccdb2d454c53bbbfa19056128ba85ca5a5c9bbb4222cd4e5c"
+    },
+    "tier1_gromark_gap.py": {
+      "bytes": 36983,
+      "sha256": "c34db35627cb136e4f0254877ba50e0b27a705d7107f8fe519b073010110ec35",
+      "definitions": [
+        "column_alphabet",
+        "column_oracle",
+        "running_key",
+        "baseline_encrypt"
+      ],
+      "AST_sha256": "dde3b40e4c51a75359da61dec582fe82a4d2b2ea68dfd6feeb5c975baf928a28"
+    },
+    "class_xgak.py": {
+      "bytes": 12164,
+      "sha256": "07cdb783b707343a348f031b4c439938bbbff651239ff8bd98cdb9530aade6fd",
+      "definitions": [
+        "validate",
+        "encode",
+        "decode",
+        "forbidden_pairs"
+      ],
+      "AST_sha256": "69ef3d93f16d57bd9a56fd1b42da4b0b3c050ff2ba91020534497399f6a7fbc8"
+    },
+    "tier1_faro_hold_deck.py": {
+      "bytes": 23246,
+      "sha256": "b14d5083d83c0a0b6b4d1b733a19f147278a918936c2773a626f8cf2cda7f425",
+      "definitions": [
+        "faro",
+        "state",
+        "copy",
+        "step",
+        "oracle_step",
+        "encode_ranks"
+      ],
+      "AST_sha256": "04828d9a1c53b344dcea8534ef01fb8f8f7dfab3f013204a48b345138eb99766"
+    }
+  },
+  "script_sha256": "17f9a73e9bca57c3050a5753bff0fd36b253ecf9e054bf0273930ac704b38f67"
+}
