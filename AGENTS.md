@@ -1,3 +1,23 @@
+# Completed: community consolidation and next directions, October 23, 2026.
+
+The owner/orchestrator authorized a documentation-only consolidation and fresh
+brainstorm, with no new cipher experiments. The unposted community draft now
+leads with the conditional Latin-S result, source/keyword corrections and
+structural constraints, preserves the limited negative scopes and older
+selection/build results, and labels the podcast context as automatic-transcript
+paraphrase without audio verification. Ten ranked proposals and exact overlap
+boundaries are in notes/NEXT_DIRECTIONS_20261023.md. All 96 explicitly named
+cached public thread files match their retained hashes; no raw Eye input was
+opened. Zero new cipher trials, unknown-key fits, original-key gate credit or
+changes, game processes, downloads, logins, contacts or external posts occurred.
+Stop after documentation/map checks, artifact-budget check, commit and push.
+The single best proposed next task is for the owner to obtain the artist's
+original altar inscription text or an independently labelled editable source.
+No contact is authorized by this recommendation. A later task requires new
+owner/orchestrator direction; every preservation rule remains.
+
+## Earlier completed Purho card-magic task
+
 # Completed: Purho card-magic practice, October 23, 2026.
 
 The owner/orchestrator authorized the pinned MemoBinTester source/data audit,

@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 23 consolidation is complete.** The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md) remains an unposted draft, with today's new findings separated from earlier public ideas and all negative results scoped. The [ten ranked next directions](notes/NEXT_DIRECTIONS_20261023.md) give concrete evidence requests and mathematical tests, with the owner obtaining the artist's original altar inscription first. This documentation-only run performed no new cipher experiment or key fit. Further work requires a new owner/orchestrator task; the original-key gate and preservation rules remain unchanged.
+
+## Earlier October 23 research
+
 **Unsolved; the bounded October 23 Purho card-magic task is complete.**
 The [new report](notes/PURHO_CARD_MAGIC_20261023.md) verifies Purho's exact
 Mnemonica stack and binary helper search, with earlier community trials already

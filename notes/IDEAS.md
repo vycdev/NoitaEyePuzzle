@@ -1,3 +1,14 @@
+On October 23, 2026, we consolidated the day's artwork, card, wand, seed, and message-pattern checks into an unposted community draft.
+The strongest new artwork result is that the last altered altar shape resembles a Latin S, which challenges the proposed card-trick phrase if that letter is correct.
+The tested literal keys produced no complete valid messages, and the inspected outputs contained no sustained Finnish or English.
+Several explanations for the matching passages remain possible, and the mathematical rejection of one shuffle family still depends on unverified matching text.
+We ranked ten untried evidence requests and tests, with obtaining the artist's original altar text first, and stopped after the documentation checks, commit, and push.
+
+## Community consolidation and next directions - October 23
+
+Owner/orchestrator-authorized documentation-only run. The [unposted community draft](COMMUNITY_SUMMARY_DRAFT.md) now leads with the conditional Latin-S result, alphabet/source corrections, divergence constraints and limited affine contradiction, then records completed literal menus and the older numerical/build conclusions. Its developer-context paragraph is explicitly an automatic-transcript paraphrase, with no listening or verified quotation. The [ten ranked directions](NEXT_DIRECTIONS_20261023.md) record exact tests, owner/agent roles and overlap boundaries; the artist's original inscription is first. All 96 exact pinned public-thread files match their retained hashes; targeted overlap contexts were read. This adds no cipher result, Eye-input read, key fit, original-key gate credit/change, game process, download, login or external contact/post. The research map receives no new experiment node.
+
+Previous October 23 Purho summary:
 On October 23, 2026, we inspected Purho's public card-magic program and its exact memorized deck.
 His program finds three red or black observations that distinguish eight candidate positions, while the Eyes use eighty-three values.
 Several adapted card rules can reproduce matching passages, but simple faro rules permit repeated neighbouring symbols or miss a label.

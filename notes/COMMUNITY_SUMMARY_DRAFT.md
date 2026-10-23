@@ -1,61 +1,25 @@
-# Noita Eye Messages: reproducible checks and affine-test outcome
+# Noita Eye Messages: what the October 23 checks add
 
-**Unposted draft, October 17, 2026.** The puzzle is unsolved. The user requested
-an early wrap-up before the planned October 19 deadline.
+**Unposted draft, October 23, 2026. The puzzle remains unsolved.** These are new checks against the [public record we reviewed](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/COMMUNITY_SCAN_20261023.md); the underlying altar, deck and numerical ideas belong to earlier community work.
 
-## Affine deck test
+The clearest new artwork result concerns **U7, the last altered altar glyph**. Its four-by-four outline exactly matches Latin S in four resampled exemplars from three font designs, including one duplicate. If U7 means S, it contradicts “a bad magic card trick”, which requires K there. This is strong resemblance, not an authenticated letter: ordinary game runes can also exactly resemble unrelated Latin letters. No other altered letter was identified reliably. [Latin comparison](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/ALTAR_LATIN_AND_MAGICK_20261023.md).
 
-We tested recovery of unknown initial decks with per-letter affine position
-actions over 83 positions, or 101 positions containing 83 cards and 18 holes.
-The declared framing removes c0 as metadata, processes the 15 header positions,
-resets one common deck, reads forward, and applies each action before reading.
+The alphabetical tail **E F H J L N O P** is a useful ordering clue. Its fixed eight letters would occur in that order once in 40,320 random arrangements; this is a conditional benchmark, without correction for searching artwork. If the row begins ABD and that tail starts the unused part of an English keyword alphabet, the seven altered cells must contain **C, G, I, K, M**, plus two letters after P. MAGICK contains those five letters plus A, but does not identify the phrase. Conditional U7=S leaves 6,480 orders, or 5,760 if Q belongs to the unused tail. [Alphabet assumptions](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/ALTAR_KEYWORD_ALPHABET_20261023.md).
 
-**0/4 fresh original keys were recovered:** all four 850-second solver checks
-timed out. Withheld predictions were not assessed. The gate therefore released
-**zero Eye or matched-null recovery runs**. No affine-family or C83⋊C41
-exclusion follows. [Final record](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/notes/AFFINE_WINDOW_SUMMARY_20261017.md),
-[protocol and receipts](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/notes/TRACK_A_AFFINE_OUTCOME_20261017.md).
+The red/green/blue letter classes are a community annotation; the actual letters are transparent cuts in stone. The altar and principal ring images are byte-identical in the October 2020 archive and installed build. Ring counts and the enlarged outer gap reproduce, but their proposed instructions remain interpretations. Searching 17,352 image/scene files found no independently labelled exemplar of the seven altered forms. [Original artwork](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/ALTAR_PARTITION_SOURCE_20261023.md), [exemplar search](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/ALTAR_GLYPH_IDENTIFICATION_20261023.md).
 
-A reviewed construction shows that a common unknown first action can be
-absorbed into the arbitrary initial deck, preserving every output. The user
-retained the original-key gate; historical timeouts remain failures.
-[Correction and limits](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/notes/SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md).
-Prefix-reversal recovery also timed out on its public full-size example;
-tail-rotation controls used known keys only. A 50-label bound applies only
-to total, unrestricted 101-position encoders, leaving the declared
-restricted-input model unresolved.
+The message comparisons sharpen which explanations remain possible. East 1/West 1 (E1/W1) has two four-symbol mismatch blocks separated by four matches, followed by thirteen matches. Strict non-cancelling disturbance windows of widths two through six fail jointly with E4/E5; cancelling finite memory, shared-shuffle letter classes, position streams and sparse deck differences remain possible. Matching output does not prove equal internal states or plaintext. No primary source-text pair matched the detailed pattern. One coarse, two-output Kalevala pair matched E1/W1, but **none of thirteen third-passage candidates extended it to E2**. [Divergence and text search](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md).
 
-## Mod-101 and selection
+Zero neighbouring repeats is difficult for ordinary independent uniform keystream masks: 1,027 transitions would average 12.37 repeats, with zero occurring about once in 254,903 trials. Shared resets change that probability; plaintext independence alone does not justify this null. Separately, reconstructed tail correspondences contradict affine shuffles, whose position rules use multiplication and addition modulo 83, **if those spans encode identical plaintext actions**. That premise remains unverified; the 101-position model is not closed. The earlier original-key recovery attempt remains 0/4, all timeouts. [Repeat calculation and conditional proof](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md).
 
-We reproduced mvelzel's closures and tested sums, differences, alternating sums
-and XOR across nested selection families. Label-permutation nulls preserve
-lengths, shared headers, equality patterns and no adjacent repeats.
+The published shared-shuffle solver passed six smaller supplied-text controls, timed out on a 41-card prefix case, and can miss a common-reset contradiction under its default settings. It has no ciphertext-only recovery mode. [Tool audit](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/CLASS_XGAK_EVALUATION_20261023.md).
 
-Cells show **unrestricted / marker-fixed exceedances**, each out of 20,000:
+The completed literal menus produced **zero complete valid messages**: [card-trick keys](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/CARD_TRICK_KEY_SWEEP_20261023.md) (7,452 settings), Latin-S/MAGICK keys (49,680), three-joker Solitaire (192), [wand readings](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/WAND_DECK_IDEA_20261023.md) (864), and [Mnemonica-derived rules](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/PURHO_CARD_MAGIC_20261023.md) (11,760). Selected outputs contained no sustained Finnish or English. Purho's program distinguishes eight candidate positions, not all 52; its fixed demonstration repeats. The community had already connected it to the Eyes and reported unsuccessful trials. Eight adapted card rules can reproduce the full E1/W1 matching pattern with artificial text and all 83 labels; that demonstrates compatibility, not a decoder. These finite menus close only their declared settings.
 
-| Family | All moduli 2..257 | Primes 2..257 | Fixed 101 |
-| --- | ---: | ---: | ---: |
-| SMALL | 2 / 2 | 1 / 0 | 0 / 0 |
-| MEDIUM | 15,284 / 16,226 | 5,273 / 5,356 | 26 / 28 |
-| LARGE | 20,000 / 20,000 | 7,820 / 7,698 | 35 / 39 |
+The [627-seed screen](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/EYES_AS_SEED_20261023.md) found no self-evident message; disagreements between community simulators limit its negative scope.
 
-Broad prime-search rates are 38.49-39.10%; fixing 101 beforehand gives add-one
-p=0.0018-0.0020. The frozen verdict stays **UNDETERMINED**, reflecting selection
-and prior sensitivity. [Methods, limitations and reproduction](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/REPORT.md).
+Earlier numerical conclusions remain: broad prime-search controls matched the mod-101 target about 38.5–39.1% of the time; fixing 101 beforehand gives about 0.18–0.20%. Discovery preceded the wand comparison. May 2020 message presence remains undetermined: October code patterns were absent from both checked May executables, but changed code could evade them. [Earlier report](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/REPORT.md). Mvelzel's lumikki checksum match reproduces; an expanded search found twelve additional targets against 10.44 expected, with matched-control probability .343. [Chance-rate check](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/results/tier1_hash_dictionary_20261010/RESULT.json).
 
-**Discovery order:** mvelzel found the message/trie closures before scanning 74
-wand comparisons. Fixed 101 assumes a prior absent at discovery; the no-prior
-comparisons are relevant. The wand coincidence is weak, separately searched
-support. [Archived account](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/data/raw/mvelzel_readme.md#L434-L470).
+**Developer context — automatic-transcript paraphrase, not verified quotation:** in the May 2020 Eggplant discussion around 19:55–27:05, Purho appears to describe Tamariz's The Magic Way and the false-solution principle, applying it to players' assumptions about Noita's world boundaries. Around 1:51:10–1:53:50, the team describes hiding a congratulatory image for people who cracked the encrypted early-access files. Names are garbled and speakers have not been checked against audio. This supplies design context, not an Eye rule. [Transcript provenance and limits](https://github.com/vycdev/NoitaEyePuzzle/blob/8a7489cdd31db38e83eb6125dfebc73485f23f44/notes/DEV_STATEMENTS.md).
 
-## May 2020 comparison
-
-Complete archive indexes contain 10,609 May and 12,144 October entries: 9,289
-identical, 1,112 changed, 1,743 October-only and 208 May-only. Six later eye
-decorations do not identify earlier ciphertext; the established message path
-is native code. Five structural code patterns match October but neither May
-executable. Changed implementation could evade them. **UNDETERMINED:** no May
-message data or absence proof was obtained. [Inventory, matcher and limits](https://github.com/vycdev/NoitaEyePuzzle/blob/1c232ff407b312e4f951810b59cc8dfa032be304/results/may_phase_v1/INTERPRETATION.md).
-
-Credit mvelzel for the numerical leads and Lymm for existing deck theory.
-The superseded Lymm issue draft remains unsent.
+No unknown Eye key was recovered, the original-key recovery gate is unchanged, and nothing was posted. Credits include mvelzel, Lymm, and the community authors linked in the reports.
