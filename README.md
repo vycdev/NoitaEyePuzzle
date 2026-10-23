@@ -1,16 +1,20 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 Solitaire83 and affine audit is complete.**
-The [new report](notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md) defines four
-reversible three-joker rules. All 192 literal settings finished; none of 1,728
-message trials decoded complete valid text, and reading 115 ranked strings found
-no sustained Finnish or English. Independent uniform 83-way masks expect 12.3735
-adjacent repeats, with zero-repeat probability 0.000003923; plaintext independence
-alone does not justify that null or exclude every additive stream.
-The reconstructed affine equations fail over 83 positions if the selected tail spans are
-equal plaintext actions. That premise remains unverified, F101 remains untested,
-and the original-key gate is unchanged. Stop after commit/push; further research
-requires new owner/orchestrator direction.
+**Unsolved; the bounded October 23 altar-glyph identification task is complete.**
+The [new report](notes/ALTAR_GLYPH_IDENTIFICATION_20261023.md) searches both local
+game versions, including PSD layers and compressed pixel scenes, and compares
+all 157 nonempty documented glyph forms. None of the seven altered shapes gains
+a reliable letter identity. All seven recur in the same altar's material map;
+no independent labelled exemplar was found in reviewed contexts. Community
+mappings remain guesses, and the conditional keyword-order counts are unchanged.
+No new complete key qualified for the cipher rerun, so no Eye input was read or
+cipher trial run. The original-key gate is unchanged. Stop after commit/push;
+further research requires new owner/orchestrator direction.
+
+The preceding [Solitaire/affine report](notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md)
+records 192 literal settings without complete valid text, and an F83 contradiction
+conditional on equal plaintext actions. The plaintext premise remains unverified;
+F101 and the incomplete sensitivity systems remain open.
 
 The earlier [literal-key report](notes/CARD_TRICK_KEY_SWEEP_20261023.md) records 117
 family/key-use combinations across 13 cipher/shuffle families, using the community

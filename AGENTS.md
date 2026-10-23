@@ -1,4 +1,26 @@
-# Completed: three-joker Solitaire and affine audit, October 23, 2026.
+# Completed: altar glyph exemplar search, October 23, 2026.
+
+The owner's next bounded task authorized all-image exemplar searches in the two
+local game versions, documented rune-table comparisons and the pinned public
+community export. All 17,352 recognized source image/pixel-scene files were
+extracted ignored; four two-byte PNG placeholders were unsearchable. PSD layers
+and all 190 compressed pixel scenes were covered, with signed-extent/raw-storage
+limits retained. Exact masks under eight symmetries and scales 1..4 produced
+172,731 candidate windows; 592 selected text contexts and all 29 isolated
+candidates were checked visually or against font metadata. No U1..U7 identity
+was authenticated. All seven recur in the same altar's material map, not an
+independent labelled text. All 157 nonempty documented glyph forms were compared;
+zero exact unedited matches resulted, while ordinary native controls passed 10/10.
+The community's competing mappings are guesses, and the conditional 226,800 /
+181,440 alphabet-order counts remain unchanged. No new complete key justified
+the conditional cipher rerun: zero Eye input reads, cipher trials, unknown-key
+fits or gate credit/change. Exact scope and limits are in
+notes/ALTAR_GLYPH_IDENTIFICATION_20261023.md and compact receipts. All assets and
+bulk hit/source data remain ignored. Stop after documentation checks, commit
+and push. No external posting, Steam login or login-dependent download. A later
+task requires new owner/orchestrator direction; every preservation rule remains.
+
+## Earlier completed three-joker Solitaire and affine audit, October 23, 2026.
 
 The owner's next bounded task authorized the community's 80+3 Solitaire proposal,
 literal keys and public controls, and structural affine-isomorph equations only.

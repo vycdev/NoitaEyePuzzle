@@ -1,3 +1,10 @@
+This summary covers the altar glyph identification task completed on October 23, 2026.
+We searched the two local game versions for exact copies and compared the seven shapes with documented alphabets and community discussion.
+No shape gained a reliable letter identity, and no new decryption was run or readable Eye text produced.
+The proposed card-trick phrase remains one of many possible keywords under the alphabet assumptions.
+The next proposed task is to examine the earliest public artwork and its source history for an independently labelled example, after this run is committed and stopped.
+
+Previous October 23 three-joker and arithmetic-cipher summary:
 This summary covers the three-joker card-cipher and arithmetic-cipher audit completed on October 23, 2026.
 We defined four reversible card rules and tried the altar phrase, its alphabet, four older lore keys, and an unkeyed deck.
 None of the tested settings produced a complete valid message or readable Finnish or English.
@@ -89,6 +96,19 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Altar glyph identification - October 23
+
+Owner-authorized bounded Tier 1 task, begun at 10:57:29 UTC with a 13:57:29 UTC cap. [Detailed report](ALTAR_GLYPH_IDENTIFICATION_20261023.md), [scope](../results/altar_glyph_identification_20261023/SCOPE.json), [generated-data manifest](../results/altar_glyph_identification_20261023/MANIFEST.json), and [inspection receipt](../results/altar_glyph_identification_20261023/INSPECTION.json). Existing artwork and keyword audits were checked first. No Eye input file read, cipher trial, unknown-key fit, recovery-gate change/credit, external posting or login occurred. The conditional sweep was not released because no new complete keyword was authenticated. Extracted assets, public-source bodies and full hit catalogs remain ignored.
+
+| Hypothesis | Expected observation and test | Result and numerical receipt |
+| --- | --- | --- |
+| An altered altar shape has an independently labelled exemplar elsewhere in the two local game versions. | Extract every recognized image, PSD raster layer/mask and compressed pixel scene; search every window for the seven exact masks under eight symmetries and integer scales 1..4, then inspect context. | **NOTHING for an independent labelled exemplar; identities UNCLEAR**: 17,352 source files, four two-byte non-image placeholders; 172,731 candidate windows, 29 with clear borders; 592 selected text windows and five other isolated contexts directly viewed, ten isolated atlas pockets checked against font metadata. Fourteen self-rune matches repeat the same altar in its material/visual maps. No target in runes.png. [Main search](../results/altar_glyph_identification_20261023/EXACT_SEARCH.json), [supplement](../results/altar_glyph_identification_20261023/EXTRA_EXACT_SEARCH.json), [contexts](../results/altar_glyph_identification_20261023/CONTEXTS.json). |
+| A documented regular or orb-room alphabet labels the seven forms. | Fetch the archived wiki's two translation keys, segment every labelled cell and apply the earlier exact-area, symmetry, padding and one-stroke measures; check ordinary controls. | **UNCLEAR**: 194 cells / 157 nonempty forms / zero exact unedited unusual-glyph matches; all ten ordinary native controls rank uniquely first. Edited resemblances are not identities. Search mechanics pass 672 planted checks and 12 independent brute-force arrays. [Scores](../results/altar_glyph_identification_20261023/WIKI_COMPARISON.json), [controls](../results/altar_glyph_identification_20261023/VALIDATION.json). |
+| The pinned community export contains evidenced glyph-by-glyph identifications. | Reverify all 96 public thread blobs, search altar/altered-glyph/keyword terms and read focused source contexts. | **NOTHING for authenticated mapping**: 332 / 563 / 37 matching lines, with overlaps; old BDMAGICK0 and later MGICRTK position mappings are phrase-derived guesses. The imagined reverse-side artwork is a construction. [Search](../results/altar_glyph_identification_20261023/COMMUNITY_SEARCH.json), [classified findings](../results/altar_glyph_identification_20261023/COMMUNITY_FINDINGS.json). |
+| A reliable new glyph label narrows the forced-letter orders and releases the conditional literal cipher sweep. | Apply only independently supported labels to the declared A..Z short-keyword model, then sweep only a newly supported complete keyword. | **UNCLEAR; trigger not met**: zero identified positions; CGIKM plus two Q..Z letters still permits 226,800 orders, or 181,440 if the next suffix letter is confirmed Q. Fifteen illustrative phrases / fourteen distinct compatible alphabets; zero new cipher settings, Eye reads or gate credits. [Constraints](../results/altar_glyph_identification_20261023/KEYWORD_CONSTRAINTS.json). |
+
+No readable Eye text resulted. These exact-mask and documented-table results do not exclude differently rendered ancestors, near-matches, other alphabet models or general cipher families. Stop after documentation checks, commit and push; subsequent work needs new owner/orchestrator direction.
 
 ## Three-joker Solitaire and conditional affine audit - October 23
 
