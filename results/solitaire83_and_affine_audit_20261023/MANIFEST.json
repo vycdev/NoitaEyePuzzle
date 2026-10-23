@@ -1,0 +1,104 @@
+{
+  "generated_files": [
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/AFFINE_SLOPE_ROWS.json",
+      "bytes": 1124621,
+      "sha256": "d83c71b923c5ebcd4ca99d5df68bb2a3c37773f6f5ea84c6437aab5d7eeb321a"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/READING.json",
+      "bytes": 105076,
+      "sha256": "0519e668b5d7ad07b7880c2d33feaa573c1c2d94c5d67718fd71f9af7f2b69f9"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/READING.txt",
+      "bytes": 33958,
+      "sha256": "000d95576dbdcfd19b8af4bf2c18df9dedf4b4bc154fc17ed954d65d6ff99df3"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/community_isomorph_data.py",
+      "bytes": 5835,
+      "sha256": "7695a2528914c031f05dfcc4460a0eab24e7ac7909f4c8c4d5d5513d0a836786"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/EXECUTED_affine_isomorph_slopes.py",
+      "bytes": 5254,
+      "sha256": "9eefc0fe9b70b8c8d5f90550f7507e9b30e81954aec61960a7844af117fe833e"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/frob_tree.json",
+      "bytes": 2135,
+      "sha256": "0376b4b8535a766b3f688241ecfe8f0c4bd65280908e3c70af990efa0e5bc998"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/noiteyes_affinefit.py",
+      "bytes": 22339,
+      "sha256": "ef6bea235062e3546450a6628c10c9af909eb6a7ef8a8aaccbf94483066ff0a5"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/noiteyes_affinefit_report.json",
+      "bytes": 4341,
+      "sha256": "554c63d163137282e9258d591e5192ed32e1a5e135ac660e8cb0f0ece779b311"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/noiteyes_diag.json",
+      "bytes": 6605,
+      "sha256": "3ee46f26d4ff14653d870ea02a254f3d83d3d1518c1f8f5b88c3394cfe354003"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/sources/noiteyes_README.md",
+      "bytes": 75315,
+      "sha256": "b11c3f4b512ea5980bd0ddc18ee542d15b8d602a3afc93d943798d4ad83665e7"
+    },
+    {
+      "path": "results/solitaire83_and_affine_audit_20261023/generated/TRANSCRIPTS.json",
+      "bytes": 1483157,
+      "sha256": "071dff7acbcb57fba03de3996a0b16331929659402e60c4bde969474e61c2081"
+    }
+  ],
+  "total_generated_bytes": 2868636,
+  "final_scripts": [
+    {
+      "path": "scripts/solitaire83_and_affine_audit.py",
+      "bytes": 18732,
+      "sha256": "a7d3b80b997129ec9cfb3ff41359053353935b763b897a22e1da9e378cd2e673"
+    },
+    {
+      "path": "scripts/affine_isomorph_audit.py",
+      "bytes": 12255,
+      "sha256": "f34d67bfb9c0df88d4e37309cb210de3e63bdc3740d9c520a1066e0540fbf0d1"
+    },
+    {
+      "path": "scripts/affine_isomorph_slopes.py",
+      "bytes": 5708,
+      "sha256": "e7604b569928ceeadc3699addbe5dae5f42563d2ec8f3bdf52589a5c4d3e5071"
+    },
+    {
+      "path": "scripts/affine_isomorph_system.py",
+      "bytes": 4510,
+      "sha256": "1757d68ecf6daacbd15f61d5647bc6661598e1b934796e694d960cabfe505ab6"
+    },
+    {
+      "path": "scripts/solitaire83_audit_summary.py",
+      "bytes": 8417,
+      "sha256": "040b457dc9ca368f663f7d30c66c0e43dedcae58d430c21e64865e09492b252c"
+    }
+  ],
+  "dependencies": "Python3.12 standard library only; no installed/downloaded solver",
+  "seeds": [
+    2026102301,
+    2026102302,
+    2026102303
+  ],
+  "regeneration": [
+    "Restore exact inert public sources at paths/URLs in SOURCES.json, or reuse their matching cached bytes; do not execute downloaded code.",
+    "python -X utf8 scripts/solitaire83_and_affine_audit.py prepare",
+    "python -X utf8 scripts/solitaire83_and_affine_audit.py trials",
+    "python -X utf8 scripts/solitaire83_and_affine_audit.py affine",
+    "python -X utf8 scripts/affine_isomorph_slopes.py",
+    "python -X utf8 scripts/affine_isomorph_system.py",
+    "Read every full string in generated/READING.txt, then python -X utf8 scripts/solitaire83_audit_summary.py --inspected"
+  ],
+  "preservation": "Use a fresh task-owned output path and explicit new deadline in a regeneration copy; never overwrite historical receipts or automatically restart capped cases.",
+  "algorithmic_counts": "Deterministic; timings and the point reached by a wall-clock cap depend on hardware. Source-restoration/API serialization and historical execution snapshot are provenance artifacts, not simulated cipher output."
+}

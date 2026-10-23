@@ -1,4 +1,24 @@
-# Completed: literal card-trick keyword sweep, October 23, 2026.
+# Completed: three-joker Solitaire and affine audit, October 23, 2026.
+
+The owner's next bounded task authorized the community's 80+3 Solitaire proposal,
+literal keys and public controls, and structural affine-isomorph equations only.
+All 192 settings and 1,728 message trials finished; zero complete valid messages or
+sustained Finnish/English, with all 115 declared ranked strings read. Independent
+uniform 83-way masks give 12.3735 expected repeats and P0=0.000003923; plaintext
+independence alone does not imply that null or exclude every additive stream.
+The reconstructed nine-map affine system and trim5 variant contradict an
+injective F83 coordinate map, conditional on equal plaintext actions. Of 47
+planned sensitivity systems, 19 completed, one capped UNKNOWN and 27 were unvisited.
+The original unpublished F2 packet is not authenticated, the plaintext premise
+is unverified, and F101 is not closed. No per-letter key/deck/plaintext recovery
+or original-key gate change/credit occurred. Exact algorithms, public sources,
+counts and limits are in notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md and compact
+receipts. Full transcripts/source downloads remain ignored. Stop after required
+documentation checks, commit and push. No external posting, Steam login or
+login-dependent download. A subsequent task requires new owner/orchestrator
+direction; every preservation rule remains in force.
+
+## Earlier completed literal card-trick keyword sweep, October 23, 2026.
 
 The owner's next bounded task authorized the altar phrase as a literal cipher
 key, a pinned community duplicate search, and local altar-placement context.

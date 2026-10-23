@@ -1,7 +1,18 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 card-trick keyword sweep is complete.**
-The [literal-key report](notes/CARD_TRICK_KEY_SWEEP_20261023.md) records 117
+**Unsolved; the bounded October 23 Solitaire83 and affine audit is complete.**
+The [new report](notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md) defines four
+reversible three-joker rules. All 192 literal settings finished; none of 1,728
+message trials decoded complete valid text, and reading 115 ranked strings found
+no sustained Finnish or English. Independent uniform 83-way masks expect 12.3735
+adjacent repeats, with zero-repeat probability 0.000003923; plaintext independence
+alone does not justify that null or exclude every additive stream.
+The reconstructed affine equations fail over 83 positions if the selected tail spans are
+equal plaintext actions. That premise remains unverified, F101 remains untested,
+and the original-key gate is unchanged. Stop after commit/push; further research
+requires new owner/orchestrator direction.
+
+The earlier [literal-key report](notes/CARD_TRICK_KEY_SWEEP_20261023.md) records 117
 family/key-use combinations across 13 cipher/shuffle families, using the community
 phrase and two speculative glyph-score leaders. All 7,452 settings finished;
 none of 67,068 message trials supplied complete valid text. Reading 443 ranked
@@ -35,7 +46,8 @@ and other proposed checks. The October 17 [final window record](notes/AFFINE_WIN
 retains **0/4 fresh original keys**, all timeouts, and zero released Eye or matched-null
 recovery runs in that window. It closed early at the user's request, before its
 planned October 19 deadline. The original exact-key gate remains unchanged; no
-affine-family exclusion follows. The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md)
+affine-family exclusion follows from those timeouts. The new conditional audit
+above does not change that history. The [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md)
 remains an unposted draft, and all privacy, input and artifact safeguards remain.
 
 The [window summary](notes/RENEWED_DECK_PHASE_SUMMARY_20261017.md) records exact

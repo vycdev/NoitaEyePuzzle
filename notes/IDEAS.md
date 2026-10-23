@@ -1,3 +1,10 @@
+This summary covers the three-joker card-cipher and arithmetic-cipher audit completed on October 23, 2026.
+We defined four reversible card rules and tried the altar phrase, its alphabet, four older lore keys, and an unkeyed deck.
+None of the tested settings produced a complete valid message or readable Finnish or English.
+Zero repeated neighbours is unlikely under independent random masks, and one arithmetic cipher family fails if the selected matching regions encode the same actions.
+The next proposed task is to check those matching-region boundaries and their source evidence, after this run is committed and stopped.
+
+Previous October 23 literal-key summary:
 This summary covers the literal altar-key sweep completed on October 23, 2026.
 We tried the proposed card-trick phrase and two speculative letter orders in thirteen cipher and shuffle families.
 None of the tested combinations produced a complete valid message or readable Finnish or English.
@@ -82,6 +89,55 @@ Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the 
 Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
+
+## Three-joker Solitaire and conditional affine audit - October 23
+
+Owner-authorized Tier 1 run, 10:19:59 UTC start and 13:19:59 UTC cap. [Detailed report](SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md), [scope](../results/solitaire83_and_affine_audit_20261023/SCOPE.json), [32 pair receipts](../results/solitaire83_and_affine_audit_20261023/SUMMARY.json), and [inspection](../results/solitaire83_and_affine_audit_20261023/INSPECTION.json). No unknown per-letter key, reset deck or plaintext recovery, no gate credit/change, and no external posting or login. New core has 80 ordinary cards and 3 jokers, unlike the earlier 81+2 adapters; existing records were checked first. All 192 literal settings and 115 ranked strings are complete; no complete valid message or sustained Finnish/English. The pair rows share the hypothesis that the listed literal key and rule yield such text with exact ordinary re-encryption. Each has 6 settings (EN27/FI30, full/metadata/body16), and 54 original-message trials. Numeric reserved-slot replay is not valid plaintext.
+
+| Structural hypothesis | Expected observation and test | Tier 1 result and numerical line |
+| --- | --- | --- |
+| Every plaintext-independent additive stream is contradicted by zero doubles. | Derive the exact independent-uniform null; account for stream reuse and compare existing tail statistics; construct an independent-stream counterexample. | **NOTHING for a universal exclusion**: independent 83-way masks expect1027/83=12.373494 repeats, P0=0.000003923065; shared iid 83-way reset gives P0=0.000015618601. A correlated independent mask avoids repeats for all 1,629 EN/FI pairs. Existing 568-tail test retained, not rerun. |
+| A reversible three-joker rule can preserve common openings and allow later rejoins. | Independent core oracle, full82-slot bijections and public common-opening/edit fixtures. | **UNCLEAR for the Eye design**: 2,000 round-oracle checks, 747 joker checks, 13,280 channel bijections and 1152 known-key round trips pass. Gap/skip show sustained rejoins; the two deck-feedback examples do not in this fixture. Zero original-key recoveries. |
+| The published tail correspondences cannot share an unknown affine coordinate system over83. | Enumerate structural slopes with free intercepts, prune only forced merges; reconstruct nine maps from two overlapping public sets. | **NOTHING for this family under the equal-plaintext-action premise**: all 1,681 subgroup slope pairs reject; full affine leaves 4/6,724 pairs, all 328 East3 extensions reject. Full 7,380-branch and trim5 / 165,312-branch systems exhaust. Nineteen of 47 sensitivity systems complete, one capped UNKNOWN and 27 unvisited. The unpublished original F2 packet is not authenticated; no gate or F101 closure. |
+| Equality patterns alone establish the plaintext-action premise. | Compare source boundaries, the smaller published witness-core packet, and known unequal-action counterexamples. | **UNCLEAR**: the selected action identities remain assumptions. Sparse source omits East3 and tail constraints; its non-refutation is not a contradiction. Next task is provenance/boundary audit, not recovery. |
+
+| Literal key use | Rule | Expected test | Result and numerical line |
+| --- | --- | --- | --- |
+| KALEVALA | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| KALEVALA | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| KALEVALA | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+| KALEVALA | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| LOUHI | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| LOUHI | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+| LOUHI | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 4 ranked strings read. |
+| LOUHI | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 6 slots; 3 ranked strings read. |
+| NOITA | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+| NOITA | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 4 ranked strings read. |
+| NOITA | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+| NOITA | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 6 slots; 4 ranked strings read. |
+| SAMPO | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+| SAMPO | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| SAMPO | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| SAMPO | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 10 slots; 4 ranked strings read. |
+| ABDMGICRTKEFHJLNOPQSUVWXYZ as key | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 5 slots; 3 ranked strings read. |
+| ABDMGICRTKEFHJLNOPQSUVWXYZ as key | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| ABDMGICRTKEFHJLNOPQSUVWXYZ as key | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 10 slots; 3 ranked strings read. |
+| ABDMGICRTKEFHJLNOPQSUVWXYZ as key | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / mixed text order | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 10 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / mixed text order | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / mixed text order | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / mixed text order | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 9 slots; 3 ranked strings read. |
+| ABADMAGICCARDTRICK / ordinary text order | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 10 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / ordinary text order | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 8 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / ordinary text order | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 4 ranked strings read. |
+| ABADMAGICCARDTRICK / ordinary text order | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 9 slots; 3 ranked strings read. |
+| empty key / factory deck | gap | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+| empty key / factory deck | gap_cipher_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 11 slots; 3 ranked strings read. |
+| empty key / factory deck | gap_plain_feedback | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 4 ranked strings read. |
+| empty key / factory deck | skip | Readable Finnish/English and exact text replay;6 declared settings. | **NOTHING**: 0/54 complete valid messages; longest fragment 7 slots; 3 ranked strings read. |
+
+All 32 pair rows use the one declared 80+3 core. Full scalar receipts distinguish the three framings and two alphabets. Reading scores only order inspection, with invalid slots retained and no tuning. Stop after documentation checks, commit and push; later work requires new owner/orchestrator direction.
+
 
 ## Literal card-trick keyword sweep - October 23
 
