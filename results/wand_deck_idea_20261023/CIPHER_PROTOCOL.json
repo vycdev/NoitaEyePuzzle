@@ -1,0 +1,73 @@
+{
+  "declared_utc": "2026-10-23T14:19:28.930Z",
+  "prior_information": "All nine messages are already exposed. Known range0..82, no adjacent repeats, shared c1..24/c1..20, and E1/W1 first49 post-marker equality mask E24 D4 E4 D4 E13 guide synthetic controls. No held-out claim.",
+  "plaintext_alphabets": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ "
+  },
+  "encodings": "Uppercase alphabets in exactly the stated orders. SPACE last. No punctuation or repaired output. Eye numeric labels0..82 unchanged.",
+  "readings": [
+    {
+      "id": "W1",
+      "rule": "Map each plaintext letter to the corresponding first27/30 active gun_actions spell, place spell cards in message order and emit played spell IDs relabelled by zero-based source order modulo83. Test ordered and native-shuffled cast traces. Plentiful mana and unlimited uses. Cardinality cannot exceed plaintext alphabet size; no actual decryption if this exact range mismatch rejects."
+    },
+    {
+      "id": "W2",
+      "rule": "Fixed wand containing FREEZING_GAZE then X_RAY, or FREEZING_GAZE then BLOOD_MAGIC then X_RAY, in active source order. Emit every played spell ID modulo83 source rank. Ordered and native-shuffled, one root draw per cast, frames60*t, seed1. Natural uses then unlimited extension separately; no new IDs can be emitted."
+    },
+    {
+      "id": "W3",
+      "rule": "83 unique labelled terminal slot cards,0..82, one draw per cast, unlimited uses and mana. Native delete-and-append shuffle, frames60*t, seed1, or nonshuffle. Emit each drawn card identity directly. This hypothesizes an83-card runtime deck; source generation does not pick83 slots. No language decryption if the observed short return gaps contradict a full83-card cycle."
+    },
+    {
+      "id": "W4",
+      "rule": "Augment W3 with additive plaintext: ciphertext=(plaintextIndex + sign*drawnLabel) mod83, sign in[+1,-1]. This is an invented reversible cipher wrapper, not a cipher found in the game. Fixed per-message reset and common stream allow any same-position equality mask; no-adjacent-repeat guarantee absent. Retain only as finite literal-key trials."
+    },
+    {
+      "id": "W5",
+      "rule": "83 unique labelled terminal slot cards with key-fixed initial order. For each plaintext letter draw index+1 cards using the actual draw_shot(create_shot(n),true) helper; emit ONLY the final drawn label; hand is discarded at end and start_reload triggers the source reset. No mana/uses failures, no permanent card or advanced copies. This plaintext-controlled sampler is an invented wrapper. Inverse searches the next27/30 physical draws, unique within each hand. Literal decoder stops at first unsupported symbol and preserves the remaining suffix as undecoded."
+    }
+  ],
+  "key_rule": "String key -> raw exact UTF-8 bytes -> stableunique(byte mod83) followed by remaining0..82. World seed=unsigned CRC32(exact UTF-8 bytes). No hash/keyword search, fitting or selection after outputs. Two additional numeric decks use0-based order positions of FREEZING_GAZE,BLOOD_MAGIC,X_RAY modulo83 in each build; world seed1. Natural unkeyed deck world seed1 also included.",
+  "literal_keys": [
+    "FREEZING_GAZE",
+    "BLOOD_MAGIC",
+    "X_RAY",
+    "TELEPATHY_FIELD",
+    "BLINDNESS",
+    "TELEPATHY",
+    "X_RAY_MODIFIER",
+    "Freezing gaze",
+    "Blood magic",
+    "All-seeing eye",
+    "Circle of seeing",
+    "Paha Silmä",
+    "A BAD MAGIC CARD TRICK"
+  ],
+  "additional_keys": [
+    "natural0..82",
+    "october2020_eye_spell_order",
+    "installed_eye_spell_order"
+  ],
+  "engine_modes": [
+    "nonshuffle",
+    "shuffle with frame=t",
+    "shuffle with frame=60*t"
+  ],
+  "actual_frames": [
+    "full:c0 begins text; reset state at c0",
+    "postmarker:c0 opaque; reset at c1",
+    "body16:c0..15 opaque; reset at c16"
+  ],
+  "marker_rule": "No marker-derived RNG seeds and no separate per-message key. Each message gets the same declared key and clock schedule. Omitted headers receive no decoding credit.",
+  "synthetic_checks": [
+    "Port against unmodified source for W5 helper including within-cast wrap",
+    "Known literal-key EN/FI round trips for W4/W5; same task and alphabets as actual decode, but no unknown-key gate credit",
+    "Produce the exact49-position equality mask for W5 nonshuffle with explicitly constructed EN27 count strings; do not treat an imposed mask as discovered evidence",
+    "Show no-adjacent guarantee counterexamples, support cardinalities, and stream cycle properties",
+    "Simple shuffled-label/permutation or random-text controls for descriptive structure screens; no p-value promotion"
+  ],
+  "actual_release": "Only after synthetic round trips and source differential controls pass. W4/W5 survive only as structural compatibility tests. Read all complete valid messages immediately and the top24 invalid W4 outputs and top24 decoded W5 prefixes ranked by declared readability proxies. No guessed plaintext fitting.",
+  "success": "Sustained readable Finnish or English, a complete valid message under one rule and exact re-encryption; isolated words, imposed controls, invalid-symbol fragments or short prefixes do not qualify.",
+  "stop": "No tuning or key-menu expansion after actual outputs. Record exact failures/limits, documentation/map/artifact checks, commit,push,stop."
+}

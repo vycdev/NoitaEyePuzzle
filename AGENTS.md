@@ -1,3 +1,27 @@
+# Completed: the wand is the deck, October 23, 2026.
+
+The owner/orchestrator authorized the eye-spell inventory, pinned community
+search, headless source port and finite literal-key wand readings. Both local
+versions contain307/422 active spells and75/106 perks. Blood Magic has explicit
+eye art; Circle of Seeing, Telepathy, Blindness, X-ray Modifier, Better Vision
+and Telepathic Presence are commented out in both. Paha Silmä is absent from
+the October WAK. The96-file export already records Evil Eye/fungal attempts
+and wand-PRNG investigations; exact compound protocols remain undocumented.
+The source port matches5,008 snapshots across260 cases and27 RNG vector groups.
+The288 supplied-key round trips give no unknown-original-key gate credit.
+Direct spell/terminal-draw readings fail their stated support/cycle rules;
+a draw-count sampler constructs the24/4/4/4/13 mask but permits adjacent doubles.
+All864 declared settings/7,776 message trials yield zero complete valid messages;
+all48 selected strings were read without sustained Finnish or English.
+Exact scope, source/runtime limits and retained corrections are in
+notes/WAND_DECK_IDEA_20261023.md and compact receipts. All sources/assets,
+images and bulk text stay ignored. No unknown-key fit, gate change/credit,
+game process, Steam login, login-dependent download or external post occurred.
+Stop after documentation/map checks, artifact-budget check, commit and push.
+A later task requires new owner/orchestrator direction; every preservation rule remains.
+
+## Earlier completed eyes-as-world-seeds task
+
 # Completed: eyes as world seeds, October 23, 2026.
 
 The owner/orchestrator authorized the eyes-as-seed idea using pinned public

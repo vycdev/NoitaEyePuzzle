@@ -1,17 +1,20 @@
 # Noita Eye Messages
 
-**Unsolved; the bounded October 23 eyes-as-seed task is complete.**
-The [new report](notes/EYES_AS_SEED_20261023.md) records627 naturally derived
-world seeds and2000 random controls processed with pinned headless tools.
-No self-evident message or new designed picture was found in the readings
-or24 inspected worlds. Repeated alchemy recipes are explained by neighbouring
-seeds sharing rounded generator states; spacing-preserving controls reproduce them.
+**Unsolved; the bounded October 23 wand-deck task is complete.**
+The [wand report](notes/WAND_DECK_IDEA_20261023.md) inventories both game versions
+and the pinned community record. The headless port matches 5,008 Lua-source
+snapshots. Direct spell/draw identities fail their stated range or cycle rules;
+a draw-count sampler can reproduce the known divergence pattern through reloads,
+but does not guarantee no repeated neighbours. None of 864 declared literal-key
+settings / 7,776 message trials gives a complete valid or readable message.
+No unknown key was fitted and the original-key gate is unchanged.
+The next proposed task is the owner's short live wrap check; this run stops
+after documentation checks, commit and push.
 
-The tools have explicit limits: two coordinate-vector failures, conflicting fungal
-and high-seed Eye-placement predictions, and12 seed-zero pathfinding fallbacks.
-These results do not certify live-game or October2020 generation or exclude
-the general seed idea. No cipher key was fitted and the original-key gate is unchanged.
-Stop after commit/push; later work needs new owner/orchestrator direction.
+The previous [eyes-as-seed report](notes/EYES_AS_SEED_20261023.md) covers 627
+Eye-derived seeds and 2,000 controls. It found no self-evident message or new
+picture; recipe collisions follow rounded generator states. Its predictor
+mismatches and lack of live/October 2020 validation remain explicit.
 
 The preceding [divergence/text report](notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md)
 retains the exact equality masks, conditional mechanism comparisons and failed

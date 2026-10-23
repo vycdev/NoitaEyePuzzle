@@ -1,0 +1,10 @@
+{
+  "kind": "Raw-trace proof correction, no decoder or trial changes",
+  "initial_receipt_sha256": "53600e8006f5ace809a16e95d7c8cba3a8f8eeeb161717fbdf205e72a55c5e20",
+  "initial_executed_script_sha256": "1df96e9d8254530d85deb1e7e04b6e7b0a9fba9ce55a30be3b9b98abe3fe5332",
+  "corrected_script_sha256": "e7c91f5505d66221db4d75bc1cedba54da7ab110f9e6b21518c670cef9150626",
+  "reason": "A short return can cross a shuffle-cycle boundary. It is not by itself a contradiction. The correct rejection checks repeated labels strictly inside each declared first83-draw cycle after reset. Every one of27 message/framing checks fails uniqueness.",
+  "additional_cipher_trials": 0,
+  "additional_structural_packet_reads": 1,
+  "source_script_change": "Replace whole-message minimum-return predicate with first-cycle uniqueness; all encoding, decoding, keys, transcript selection, literal-trial counts and observed text are unchanged."
+}
