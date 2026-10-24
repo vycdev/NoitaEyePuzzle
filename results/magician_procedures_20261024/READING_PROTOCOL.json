@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-10-24T14:58:53.651Z",
+  "owner_order": "Rank configurations by decoded length, then language score.",
+  "final_priority": [
+    "sum of inferred letters across nine messages descending",
+    "mean frozen EN/FI gram score of canonical lexicographic prefix witnesses descending",
+    "configuration ID ascending"
+  ],
+  "correction": "The runner protocol inserts longest individual prefix as an additional tie-break before language score. Preserve that diagnostic selection; reconstruct the owner-ordered final top50 from every scalar trial at or above its 50th-place decoded-length threshold. This cannot discard a candidate with a higher primary length. Recompute only those retained candidates, with unchanged actions, framing, decoder and scorer.",
+  "additional_reading": "Read all nine prefixes for the final top50 configurations and the correctly length-then-language-ranked top50 individual outputs; deduplicate exact displays but retain provenance.",
+  "ambiguity": "Display exact path counts and common forced prefix. Canonical lexicographic witnesses are valid diagnostic possibilities, not uniquely recovered text. No language optimization over ambiguous paths.",
+  "no_new_menu_or_key_search": true
+}

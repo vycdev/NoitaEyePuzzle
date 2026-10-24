@@ -1,3 +1,26 @@
+# Completed: parameter-free magician procedures, October 24, 2026.
+
+Owner/orchestrator-authorized three-hour Tier 1. Start 14:35:55 UTC; hard
+deadline 17:35:55 UTC. The 70 declared numeric/name-driven recipes reduce to
+2,359 action banks. All 14,097,382 distinct configurations and 126,876,438
+message trials finish with zero complete messages and zero ambiguity caps.
+Both exact structural predicates pass for 7,432,054 configurations; the longest
+compatible prefix is 15 letters. All 500 selected displays are read without
+sustained Finnish or English; independent physical replay and complete scalar
+coverage checks pass. Two exact prior cyclic settings and internal aliases
+are skipped. No unknown-key fit or original-key gate credit/change occurred.
+Exact rules, overlaps, controls, pre-target defects and limits are in
+notes/MAGICIAN_PROCEDURES_20261024.md and compact receipts. Historical
+notes/sources/receipts remain unchanged; generated trials, displays and source
+versions stay ignored with hashes. No private fixture, historical answer,
+game process, Steam login, login-dependent download, contact or external post
+occurred. Stop after documentation/map checks, artifact budget, commit and push.
+The single proposed next agent-only task is Elmsley binary in/out-faro letter
+actions with an explicit odd-83 convention and synthetic preflight. It requires
+new owner/orchestrator direction; do not start it in this run. Contact remains
+ruled out. The standing owner correction recorded in IDEAS supersedes older
+next-task suggestions below.
+
 # Completed: staged industrial in-faro test, October 24, 2026.
 
 The owner/orchestrator authorized staged necessary-condition tests within four

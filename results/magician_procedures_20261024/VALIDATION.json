@@ -1,0 +1,27 @@
+{
+  "completed_utc": "2026-10-24T15:21:44.003Z",
+  "research_map_build": {
+    "status": "PASS",
+    "nodes": 223,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "research_map_tests": {
+    "command": "node tests/test_research_map.cjs",
+    "status": "PASS",
+    "tests": 11,
+    "failed": 0
+  },
+  "whitespace": {
+    "command": "git diff --check",
+    "status": "PASS"
+  },
+  "report_local_links": {
+    "checked": 17,
+    "missing": 0
+  },
+  "scientific_verifier": "VERIFICATION.json: PASS, 14,097,382 scalar rows and 500 physical output checks",
+  "action_verifier": "INDEPENDENT_ACTIONS.json: PASS, 11,620 action comparisons",
+  "inspection": "INSPECTION.json: all 500 selected displays read; no sustained Finnish or English",
+  "artifact_budget": "Run against the exact staged changes before commit; see final tool receipt."
+}

@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 parameter-free magician-procedure screen is complete.** The [report](notes/MAGICIAN_PROCEDURES_20261024.md) records 14,097,382 distinct configurations and 7,432,054 exact reachability/no-double passes. No complete message decoded; the longest compatible prefix is 15 letters, and all selected displays lack sustained Finnish or English. Exhaustive tiny controls, synthetic round trips, scalar coverage and 500 independent physical-deck checks pass. The original-key gate is unchanged. The next proposed agent-only task is Elmsley binary in/out-faro letter actions with an explicit odd-83 convention and synthetic controls, requiring new direction. Stop this run after checks, artifact budget, commit and push.
+
+## Earlier October 24 staged industrial in-faro test
+
 **Unsolved; the October 24 staged industrial in-faro task is complete.** The [report](notes/INFARO_SAT_STAGED_20261024.md) records TIMEOUT for all five individual passage pairs, the late triangle, all five passages jointly and the optional general-shuffle triangle. Compact integer actions and valid symmetries reduce encoding overhead, but neither existence nor normalized survivor counts are decided. Tiny exhaustive checks and hinted public plants pass; free full-size controls still time out. No target key, deck, plaintext, forced cut or new prediction was extracted; known no-repeats match 1,018 comparisons and the original-key gate is unchanged. The single next proposed agent-only task is the certified sparse letter-code bound with small-field certificate preflight, requiring new direction. Stop after checks, artifact budget, commit and push.
 
 ## Earlier October 24 joint in-faro test

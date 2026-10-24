@@ -1,0 +1,31 @@
+{
+  "python": "3.12.10",
+  "dependencies": "Standard library only; no installation or download",
+  "primary_source": {
+    "path": "scripts/magician_procedures_20261024.py",
+    "sha256": "a18d6b057efd7c08e06b2ecd67ca7b1bb5ff40a23695882ddc0596d7c8adfaf4"
+  },
+  "independent_source": {
+    "path": "scripts/verify_magician_procedures_20261024.py",
+    "sha256": "f113ee1d125d5ad5219436bc93cb20187b66dabea9c48911c380fdc85095e56f"
+  },
+  "seeds": {
+    "structural": 2026102401,
+    "physical_action_preflight": 241024,
+    "tiny_oracles": 240124,
+    "scatter_deck": 2402
+  },
+  "commands": [
+    "python -X utf8 scripts/magician_procedures_20261024.py prepare",
+    "python -X utf8 scripts/magician_procedures_20261024.py run",
+    "python -X utf8 scripts/verify_magician_procedures_20261024.py",
+    "Read generated/FINAL_READING.txt completely, deduplicating exact displays while retaining all item references; record INSPECTION.json.",
+    "python -X utf8 scripts/magician_procedures_20261024.py manifest",
+    "python scripts/build_research_map.py",
+    "node tests/test_research_map.cjs",
+    "python scripts/check_artifact_budget.py"
+  ],
+  "preservation": "For an authorized new run, copy the dated scripts and explicitly set a fresh OUT/GEN namespace, START and absolute DEADLINE, including the verifier paths. Never overwrite these receipts or silently bypass the expired original deadline. Commands above are the exact scientific stages of this run; documentation/inspection is manual.",
+  "results": "Reproduces deterministic procedure banks, structural predictions, halt lengths, path counts and language ordering; timestamps and measured process seconds naturally differ.",
+  "ranking": "Use READING_PROTOCOL.json for the owner-requested final order; preserve the runner diagnostic selection separately."
+}

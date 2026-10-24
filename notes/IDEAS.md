@@ -1,3 +1,92 @@
+On October 24, 2026, we tested natural card procedures driven directly by letter numbers and names across 14,097,382 distinct configurations.
+Many procedures reached all eighty-three symbols and guaranteed different neighbouring outputs, but none decoded a complete message.
+The longest compatible prefix had 15 letters, and the selected outputs contained no readable Finnish or English.
+Exact small examples, synthetic round trips and independent physical deck replays checked the implementation without recovering any unknown puzzle key.
+The next proposed task tests binary sequences of in and out shuffles chosen by letter values, with a declared odd-deck convention and synthetic controls.
+
+## Parameter-free magician procedures - October 24
+
+Owner/orchestrator-authorized Tier 1. Start **14:35:55 UTC**, hard deadline **17:35:55 UTC**. [Report](MAGICIAN_PROCEDURES_20261024.md), [scope](../results/magician_procedures_20261024/SCOPE.json), [summary](../results/magician_procedures_20261024/SUMMARY.json), [independent checks](../results/magician_procedures_20261024/VERIFICATION.json). One worker in the clean main checkout, no delegation. One literal all-nine batch; every output was already exposed historically. No unknown-key fit, original-key gate credit/change, private fixture, historical answer, game, login, contact or external post.
+
+**Standing owner correction:** the proposed width-one sparse letter-code bound is subsumed by the position-only no-double barrier in [TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md](TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md). Retire it as NEXT work; do not propose it again. This guarantee barrier does not exclude accidental particular-text fits. Older proposals remain below as historical records.
+
+Each row hypothesizes that the named literal procedure, driven by a declared numeric/name map, yields readable text. Test every declared reset deck, fixed slot, timing and marker frame after exact support/no-double checks; success requires sustained text and re-encryption. Exact action-bank aliases are assigned to the first declared recipe.
+
+| Procedure hypothesis | Expected observation / test | Result and numerical line |
+| --- | --- | --- |
+| cut_left driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,014 settings; 89,638 pass both predicates; longest 5 letters; 0 complete messages. |
+| cut_right driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,640 pass both predicates; longest 3 letters; 0 complete messages. |
+| reverse_top driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 5 letters; 0 complete messages. |
+| deal_bottom driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,640 pass both predicates; longest 10 letters; 0 complete messages. |
+| fixed:in42 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| cut_then:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 168,984 pass both predicates; longest 8 letters; 0 complete messages. |
+| then_cut:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 168,984 pass both predicates; longest 11 letters; 0 complete messages. |
+| conjugate:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 10 letters; 0 complete messages. |
+| opposite_conjugate:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 9 letters; 0 complete messages. |
+| fixed:out42 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 6 letters; 0 complete messages. |
+| cut_then:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 9 letters; 0 complete messages. |
+| then_cut:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
+| conjugate:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
+| fixed:in41 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 6 letters; 0 complete messages. |
+| cut_then:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 9 letters; 0 complete messages. |
+| then_cut:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
+| conjugate:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 8 letters; 0 complete messages. |
+| fixed:out41 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 5 letters; 0 complete messages. |
+| cut_then:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 163,224 pass both predicates; longest 9 letters; 0 complete messages. |
+| then_cut:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 163,224 pass both predicates; longest 9 letters; 0 complete messages. |
+| conjugate:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 158,544 pass both predicates; longest 13 letters; 0 complete messages. |
+| opposite_conjugate:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 158,544 pass both predicates; longest 14 letters; 0 complete messages. |
+| fixed:monge_over driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 1 letters; 0 complete messages. |
+| power:monge_over driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 3 letters; 0 complete messages. |
+| cut_then:monge_over driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 118,656 pass both predicates; longest 11 letters; 0 complete messages. |
+| then_cut:monge_over driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 118,656 pass both predicates; longest 10 letters; 0 complete messages. |
+| conjugate:monge_over driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 91,656 pass both predicates; longest 10 letters; 0 complete messages. |
+| opposite_conjugate:monge_over driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 91,656 pass both predicates; longest 12 letters; 0 complete messages. |
+| fixed:monge_under driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 11,952 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:monge_under driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,640 pass both predicates; longest 7 letters; 0 complete messages. |
+| cut_then:monge_under driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 121,104 pass both predicates; longest 10 letters; 0 complete messages. |
+| then_cut:monge_under driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 121,104 pass both predicates; longest 11 letters; 0 complete messages. |
+| conjugate:monge_under driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 11 letters; 0 complete messages. |
+| opposite_conjugate:monge_under driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 9 letters; 0 complete messages. |
+| fixed:milk driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:milk driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 3 letters; 0 complete messages. |
+| cut_then:milk driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 212,832 pass both predicates; longest 14 letters; 0 complete messages. |
+| then_cut:milk driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 212,832 pass both predicates; longest 11 letters; 0 complete messages. |
+| conjugate:milk driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 91,656 pass both predicates; longest 13 letters; 0 complete messages. |
+| opposite_conjugate:milk driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 91,656 pass both predicates; longest 15 letters; 0 complete messages. |
+| fixed:down_under_stack driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:down_under_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 3 letters; 0 complete messages. |
+| cut_then:down_under_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 177,048 pass both predicates; longest 9 letters; 0 complete messages. |
+| then_cut:down_under_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 177,048 pass both predicates; longest 11 letters; 0 complete messages. |
+| conjugate:down_under_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 12 letters; 0 complete messages. |
+| opposite_conjugate:down_under_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 13 letters; 0 complete messages. |
+| fixed:down_under_queue driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 3 letters; 0 complete messages. |
+| power:down_under_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 3 letters; 0 complete messages. |
+| cut_then:down_under_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 193,320 pass both predicates; longest 11 letters; 0 complete messages. |
+| then_cut:down_under_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 193,320 pass both predicates; longest 10 letters; 0 complete messages. |
+| conjugate:down_under_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 88,200 pass both predicates; longest 12 letters; 0 complete messages. |
+| opposite_conjugate:down_under_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 88,272 pass both predicates; longest 11 letters; 0 complete messages. |
+| fixed:under_down_stack driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 1 letters; 0 complete messages. |
+| power:under_down_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 3 letters; 0 complete messages. |
+| cut_then:under_down_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 177,480 pass both predicates; longest 14 letters; 0 complete messages. |
+| then_cut:under_down_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 177,480 pass both predicates; longest 10 letters; 0 complete messages. |
+| conjugate:under_down_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,568 pass both predicates; longest 12 letters; 0 complete messages. |
+| opposite_conjugate:under_down_stack driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,568 pass both predicates; longest 9 letters; 0 complete messages. |
+| fixed:under_down_queue driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 1 letters; 0 complete messages. |
+| power:under_down_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 7 letters; 0 complete messages. |
+| cut_then:under_down_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 197,496 pass both predicates; longest 11 letters; 0 complete messages. |
+| then_cut:under_down_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 197,496 pass both predicates; longest 13 letters; 0 complete messages. |
+| conjugate:under_down_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 11 letters; 0 complete messages. |
+| opposite_conjugate:under_down_queue driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 11 letters; 0 complete messages. |
+
+Numerical line: **14,097,382 configurations / 126,876,438 message trials; 7,432,054 structural passes; 0 complete messages, 0 capped decodes; 15 letters longest.** 4,727,016 internal aliases and two exact historical cyclic configurations are skipped. All 500 selected displays are read without sustained Finnish or English; independent physical replay and all scalar coverage checks pass. Generated bulk and failed pre-target source versions stay ignored with hashes. No signal, Tier 2 promotion or new map node. The single next proposed agent-only task is Elmsley binary in/out-faro letter actions with odd-83/synthetic preflight, requiring new direction; no next experiment starts here.
+
+## Previous daily summary: staged industrial in-faro task
+
 On October 24, 2026, we rebuilt the shared-cut shuffle test with an industrial solver and checked the strong repeated passages separately and together.
 Every individual pair, the late triangle, all five passages and the more general shuffle triangle reached their time limits, so these models remain undecided.
 Exhaustive small examples and public planted messages checked the equations, but free full-size planted searches also timed out.

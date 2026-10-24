@@ -1,0 +1,71 @@
+{
+  "start_utc": "2026-10-24T14:35:55Z",
+  "hard_deadline_utc": "2026-10-24T17:35:55Z",
+  "authorization": "Owner/orchestrator direction for a three-hour Tier1 finite parameter-free deck-procedure screen, documentation, commit and push.",
+  "baseline_commit": "a4463ac28dc92d5f3de045b0f26190867591a749",
+  "worker": "One worker in initially clean main; no concurrent implementation or sub-agents.",
+  "executable_eye_input": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "all_nine_previously_exposed": true,
+    "no_blind_or_holdout_claim": true
+  },
+  "additional_read_only_input": "results/dictionary_key_sweep_20261023/generated/keys.txt, checked only for literal S membership to establish exact historical aliases; no old transcript or answer read.",
+  "context_allowlist": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "README.md",
+    "data/research-map.json",
+    "notes/PURHO_CARD_MAGIC_20261023.md",
+    "notes/CARD_TRICK_KEY_SWEEP_20261023.md",
+    "notes/DICTIONARY_KEY_SWEEP_20261023.md",
+    "notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md",
+    "notes/INFARO_SAT_STAGED_20261024.md",
+    "notes/TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md",
+    "notes/LETTER_POWER_DECK_PLAN_20261012.md",
+    "notes/ROTATE_CUT_DECK_PLAN_20261012.md",
+    "notes/PREFIX_REVERSAL_SMALL_PLAN_20261015.md",
+    "notes/CODEPOINT_INVERSE_DECK_PLAN_20261013.md",
+    "notes/ROTATION_SHUFFLE_ABA.md",
+    "notes/AFFINE_SHUFFLE_FOUR.md",
+    "notes/MODULAR_SHUFFLE_EDGES.md",
+    "scripts/purho_card_magic.py",
+    "scripts/card_trick_key_sweep.py",
+    "notes/SOLVE_GOAL.md",
+    "notes/ODD_FARO_PREFLIGHT_20261016.md",
+    "notes/PUBLISHED_DECK_RULES_20261016.md",
+    "notes/SPARSE_FARO_LITERAL_20261016.md",
+    "scripts/tier1_keyword_deck.py",
+    "scripts/tier1_small_letter_power_deck_cribs.py",
+    "scripts/dictionary_key_sweep.py",
+    "scripts/dictionary_extra_families.py",
+    "scripts/tier1_prefix_flip_hold_deck.py",
+    "scripts/check_artifact_budget.py",
+    "scripts/build_research_map.py"
+  ],
+  "stages": [
+    {
+      "stage": "preparation",
+      "per_process_timeout_seconds": 300
+    },
+    {
+      "stage": "actual batch",
+      "per_process_timeout_seconds": 2700,
+      "outer_process_timeout_seconds": 2730,
+      "bank_timeout_seconds": 60,
+      "message_timeout_seconds": 0.25
+    },
+    {
+      "stage": "postprocessing and independent verification",
+      "per_process_timeout_seconds": 600
+    },
+    {
+      "stage": "documentation/map/artifact/git checks",
+      "per_command_timeout_seconds": 120
+    }
+  ],
+  "clock": "UTC read before stages; source guards compare absolute deadline and local computation limits. Time is not extended after sleep/resume. No stopped original-key solver is restarted.",
+  "success": "Readable Finnish or English across several messages, one reproducible decoder and exact ordinary re-encryption; alphabet-valid prefixes and numerical replay are not success.",
+  "safety": "No private fixture or historical answer, broad protected-folder content search, run_all.py, unknown-key fit, original-key gate change/credit, game process, login, login-dependent download, contact or external post. Git commit/push are explicitly requested delivery.",
+  "artifacts": "Compact scripts, receipts and notes only; generated tables, trial CSV gzip, logs, displays and preserved source attempts ignored with SHA256/size manifest."
+}
