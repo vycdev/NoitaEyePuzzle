@@ -1,3 +1,28 @@
+# Completed: Elmsley and classic card principles, October 24, 2026.
+
+Owner/orchestrator-authorized three-hour Tier 1. Start 15:25:16 UTC; hard
+deadline 18:25:16 UTC. The 128 recipe names / 5,376 numeric-map declarations
+reduce to 2,970 new banks after 378 historical bank skips, 1,936 internal aliases
+and 92 unsupported forward-return declarations. All 17,748,720 configurations /
+159,738,480 message trials finish with zero complete messages and zero caps.
+Both exact predicates pass for 5,092,272 configurations. The longest unique
+prefix is 15 letters, also structurally valid; all 950 selected displays are
+unreadable. All scalar coverage and 950 independent physical replays pass.
+CATO/Hummer signs are tracked per card in controls; identity-only decoding
+uses an exact quotient. Held-read faros are constant and prior Australian
+powers are skipped. Exact scope and a corrected selection-description error
+are in notes/ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md and compact receipts.
+No unknown-key fit or original-key gate credit/change occurred. Historical
+notes/sources/receipts remain unchanged; new trials, displays and source
+versions stay ignored with hashes. No private fixture, historical answer,
+game process, Steam login, login-dependent download, contact or external post
+occurred. Stop after documentation/map checks, artifact budget, commit and push.
+The single proposed next agent-only task is joint public prose-versus-command-
+stream controls under existing full-support stateful encoders, with independent
+edits and prediction/power preflight. It requires new owner/orchestrator direction;
+do not start it here. The owner-retired sparse width-one code proposal remains
+retired. Contact remains ruled out.
+
 # Completed: parameter-free magician procedures, October 24, 2026.
 
 Owner/orchestrator-authorized three-hour Tier 1. Start 14:35:55 UTC; hard

@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-10-24T16:01:25.890Z",
+  "dependencies": "Python3.12 standard library; git and Node only for documented closeout",
+  "observed_commands": [
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/elmsley_and_classic_20261024.py",
+      "prepare"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/elmsley_and_classic_20261024.py",
+      "run"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/verify_elmsley_and_classic_20261024.py"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/inspect_eligible_elmsley_20261024.py"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/elmsley_and_classic_20261024.py",
+      "manifest"
+    ]
+  ],
+  "executed_source_versions": "See PROCESS_RECEIPT; eligible v2 only corrects rationale wording, preserving v1 output and adding INSPECTION correction.",
+  "fresh_authorized_run": {
+    "instruction": "Use a fresh owned output path and new explicit owner/orchestrator start/deadline. Do not overwrite retained receipts. The bootstrap changes runtime paths/deadlines only, leaving historical sources unchanged.",
+    "bootstrap_python": "import sys,time\nfrom pathlib import Path\nfrom datetime import datetime\nsys.path.insert(0,'scripts')\nimport elmsley_and_classic_20261024 as m\nstage,out,deadline,start=sys.argv[1:]\nm.OUT=m.ROOT/out;m.GEN=m.OUT/'generated';m.old.OUT=m.OUT;m.old.GEN=m.GEN\nm.START=start;m.DEADLINE=datetime.fromisoformat(deadline).timestamp();m.old.DEADLINE=m.DEADLINE\nif sys.platform=='win32':\n import ctypes\n assert ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)\nm.guard()\nif stage=='verify':\n import verify_elmsley_and_classic_20261024 as v\n v.OUT=m.OUT;v.GEN=m.GEN;v.main()\nelif stage=='eligible':\n import inspect_eligible_elmsley_20261024 as e\n e.OUT=m.OUT;e.GEN=m.GEN;e.verifier.OUT=m.OUT;e.verifier.GEN=m.GEN;e.main()\nelse:\n {'prepare':m.prepare,'run':m.run_actual,'manifest':m.manifest}[stage]()\n",
+    "argv_template": [
+      "python",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys,time\nfrom pathlib import Path\nfrom datetime import datetime\nsys.path.insert(0,'scripts')\nimport elmsley_and_classic_20261024 as m\nstage,out,deadline,start=sys.argv[1:]\nm.OUT=m.ROOT/out;m.GEN=m.OUT/'generated';m.old.OUT=m.OUT;m.old.GEN=m.GEN\nm.START=start;m.DEADLINE=datetime.fromisoformat(deadline).timestamp();m.old.DEADLINE=m.DEADLINE\nif sys.platform=='win32':\n import ctypes\n assert ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)\nm.guard()\nif stage=='verify':\n import verify_elmsley_and_classic_20261024 as v\n v.OUT=m.OUT;v.GEN=m.GEN;v.main()\nelif stage=='eligible':\n import inspect_eligible_elmsley_20261024 as e\n e.OUT=m.OUT;e.GEN=m.GEN;e.verifier.OUT=m.OUT;e.verifier.GEN=m.GEN;e.main()\nelse:\n {'prepare':m.prepare,'run':m.run_actual,'manifest':m.manifest}[stage]()\n",
+      "STAGE",
+      "results/NEW_OWNED_OUTPUT",
+      "NEW_DEADLINE_ISO_WITH_OFFSET",
+      "NEW_START_ISO"
+    ],
+    "stage_order": [
+      "prepare",
+      "run",
+      "verify",
+      "eligible",
+      "manifest"
+    ],
+    "outer_timeouts_seconds": {
+      "prepare": 660,
+      "run": 3360,
+      "verify": 660,
+      "eligible": 330,
+      "manifest": 60
+    },
+    "absolute_deadline_required": true
+  },
+  "source_sha256": "6bc7ad6665f8ae625c0a0fce992a2ed6ce2642080c74f094eae2c60ec104c836",
+  "base_source_sha256": "a18d6b057efd7c08e06b2ecd67ca7b1bb5ff40a23695882ddc0596d7c8adfaf4",
+  "verification_source_sha256": "e45722890ab701ba5222cf810a835812acd95d17d4447e5b52aaa708d3ff2ced",
+  "eligible_source_sha256": "74851de24294518d623c7fda07d86915c41e8d1e78be1b4798bc956bae49c289",
+  "seeds": {
+    "structural": 2026102401,
+    "physical_oracle": 241025
+  },
+  "actual_input_allowlist": [
+    "data/derived/messages.json"
+  ],
+  "private_or_historical_truth_reads": 0,
+  "original_key_gate_credit": 0,
+  "original_key_gate_change": false
+}

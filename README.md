@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 Elmsley and classic-principles screen is complete.** The [report](notes/ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md) records 17,748,720 new configurations and 5,092,272 exact structural passes. No complete message decoded; the longest unique compatible prefix is 15 letters, and all 950 selected displays lack sustained Finnish or English. Exhaustive tiny controls, signed physical actions, all scalar rows and 950 selected physical replays pass. Exact prior bank repeats and repeated Australian deals are skipped. No unknown key was fitted and the original-key gate is unchanged. The next proposed agent-only task compares prose and command-stream controls under existing stateful encoders, after new direction. Stop this run after checks, artifact budget, commit and push.
+
+## Earlier October 24 parameter-free magician procedures
+
 **Unsolved; the October 24 parameter-free magician-procedure screen is complete.** The [report](notes/MAGICIAN_PROCEDURES_20261024.md) records 14,097,382 distinct configurations and 7,432,054 exact reachability/no-double passes. No complete message decoded; the longest compatible prefix is 15 letters, and all selected displays lack sustained Finnish or English. Exhaustive tiny controls, synthetic round trips, scalar coverage and 500 independent physical-deck checks pass. The original-key gate is unchanged. The next proposed agent-only task is Elmsley binary in/out-faro letter actions with an explicit odd-83 convention and synthetic controls, requiring new direction. Stop this run after checks, artifact budget, commit and push.
 
 ## Earlier October 24 staged industrial in-faro test

@@ -1,3 +1,32 @@
+On October 24, 2026, we tested binary sequences of card shuffles and several classic card principles driven by fixed letter numbers.
+After removing exact repeats, the screen tested 17,748,720 settings and found no complete message.
+Many settings could reach all eighty-three symbols without equal neighbours, but the longest compatible prefix had 15 letters and the selected text was unreadable.
+Small exhaustive examples, synthetic messages and independent physical deck checks passed without fitting an unknown puzzle key.
+The next proposed task compares ordinary prose with simple command streams under existing stateful encoders to test what the structural clues reveal about the source text.
+
+## Elmsley and classic card principles - October 24
+
+Owner/orchestrator-authorized Tier 1. Start **15:25:16 UTC**, hard deadline **18:25:16 UTC**. [Report](ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md), [protocol](../results/elmsley_and_classic_20261024/PROTOCOL.json), [summary](../results/elmsley_and_classic_20261024/SUMMARY.json), [exact coverage](../results/elmsley_and_classic_20261024/COVERAGE.json), [physical/scalar verification](../results/elmsley_and_classic_20261024/VERIFICATION.json), [inspection](../results/elmsley_and_classic_20261024/INSPECTION.json). One worker in the initially clean main checkout; no delegation. All nine messages were already exposed historically. No unknown-key fitting or original-key gate credit/change.
+
+Every row hypothesizes readable Finnish or English across several messages from the named principle and the inherited literal numeric maps, decks, slots and frames. Exact orbit/no-double checks and synthetic controls precede the sole actual batch. Numeric line columns assign aliases to the first canonical recipe; exact recipe/map counts are in [BANK_RESULTS](../results/elmsley_and_classic_20261024/BANK_RESULTS.csv) and [RECIPE_RESULTS](../results/elmsley_and_classic_20261024/RECIPE_RESULTS.csv).
+
+| Principle hypothesis | Expected observation / test | Result and numerical line |
+| --- | --- | --- |
+| Elmsley binary in/out words encode letters. | Minimal/empty-zero/seven-bit words, both bit orders, send and exact inverse; both odd halves and fixed-card conventions. | **NOTHING**: 1,632 new banks; 9,752,832 settings; 1,187,712 structural passes; longest 14; 0 complete messages. |
+| Forward faros bring numbered cards to top. | Public shortest-position paths, two fixed tie orders; reject undefined maps. | **NOTHING**: 112 banks; 669,312 settings; 43,200 structural passes; longest 14; 0 complete messages. |
+| Stay-stack complementary pairs supply a letter action. | k even82 in/out faros with fixed 0/41/82; pair invariant checked. | **NOTHING**: 114 new banks; 681,264 settings; 0 full-support/no-double passes; longest 6; 0 complete messages. |
+| Perfect Gilbreath realizations encode letters. | Reverse either half at 41/42, start from either packet, six numeric wrappers; exact old Monge aliases skipped. | **NOTHING**: 960 banks; 5,736,960 settings; 3,571,056 structural passes; longest 15; 0 complete messages. |
+| CATO cuts and top-pair turnovers encode letters. | Cut k / turn top 2 or reverse order; signed physical controls, identity-only read. | **NOTHING**: 76 banks; 454,176 settings; 145,152 structural passes; longest 5; 0 complete messages. |
+| Bottom-pair Hummer cuts encode letters. | Requested bottom 2 turnover with cut k, both operation orders and per-card orientation. | **NOTHING**: 76 banks; 454,176 settings; 145,152 structural passes; longest 5; 0 complete messages. |
+| Hold the read card out during binary faros. | Every output identity stays fixed at the read coordinate. | **NOTHING structurally**: support 1 and forced doubles at every slot; analytically rejected, 0 new Eye trials. |
+| Repeat Australian/down-under deals k times. | Compare exact prior collecting conventions and powers. | **SKIP**: all four complete collecting conventions were already screened; 0 new trials. |
+
+Numerical line: **17,748,720 configurations / 159,738,480 message trials; 5,092,272 structural passes; 0 complete messages; 0 caps; longest 15 letters**. The 15-letter prefix is unique, passes both predicates, and is unreadable. All 950 selected displays / 114 distinct canonical strings were read without sustained Finnish or English; all 950 independent physical replays and all scalar coverage checks pass. The global top fifty include 27 passing and 23 failing settings; the earlier all-failing commentary and imprecise eligible-receipt rationale are corrected in INSPECTION without changing trial bytes or results. There are 378 exact historical-bank declaration skips, 1,936 internal aliases and 92 unsupported forward-return maps. Holding the read card out is structurally constant; no arbitrary missing action is invented. Older keyword held-faro/Gilbreath rules use a different letter-dependent read/swap step. Generated trial/display/source bulk stays ignored with hashes. No signal or Tier 2 promotion.
+
+The single next proposed agent-only task is joint prose-versus-command-stream controls under the existing full-support stateful encoders, with independent edits and a prediction/power preflight. It was proposed but not run as direction 10; existing isomorph precision is not the same source-law comparison. New owner/orchestrator direction is required; no next experiment starts here. The standing owner correction retiring the sparse width-one code bound remains in force. No private fixture, historical answer, game process, login, login-dependent download, contact or external post occurred.
+
+## Previous daily summary: parameter-free magician procedures
+
 On October 24, 2026, we tested natural card procedures driven directly by letter numbers and names across 14,097,382 distinct configurations.
 Many procedures reached all eighty-three symbols and guaranteed different neighbouring outputs, but none decoded a complete message.
 The longest compatible prefix had 15 letters, and the selected outputs contained no readable Finnish or English.

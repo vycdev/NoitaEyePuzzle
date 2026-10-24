@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-10-24T16:01:25.889Z",
+  "start_utc": "2026-10-24T15:25:16Z",
+  "hard_deadline_utc": "2026-10-24T18:25:16Z",
+  "jobs": {
+    "prepare": {
+      "start_utc": "2026-10-24T15:31:40.708Z",
+      "end_utc": "2026-10-24T15:32:14.846Z",
+      "timeout_ms": 660000,
+      "status": "EXITED",
+      "exit_code": 0,
+      "signal": null,
+      "wall_seconds": 34.138
+    },
+    "actual": {
+      "start_utc": "2026-10-24T15:32:29.129Z",
+      "end_utc": "2026-10-24T15:54:45.521Z",
+      "timeout_ms": 3360000,
+      "status": "EXITED",
+      "exit_code": 0,
+      "signal": null,
+      "wall_seconds": 1336.392
+    },
+    "verify": {
+      "start_utc": "2026-10-24T15:55:04.336Z",
+      "end_utc": "2026-10-24T15:56:24.267Z",
+      "timeout_ms": 660000,
+      "status": "EXITED",
+      "exit_code": 0,
+      "signal": null,
+      "wall_seconds": 79.931
+    },
+    "eligible": {
+      "start_utc": "2026-10-24T15:57:02.189Z",
+      "end_utc": "2026-10-24T15:57:38.824Z",
+      "timeout_ms": 330000,
+      "status": "EXITED",
+      "exit_code": 0,
+      "signal": null,
+      "wall_seconds": 36.635
+    }
+  },
+  "clock_checks_utc": [
+    "15:25:16",
+    "15:26:56",
+    "15:31:38",
+    "15:32:27",
+    "15:35:23",
+    "15:37:34",
+    "15:45:27",
+    "15:55:01",
+    "15:57:00",
+    "15:58:59"
+  ],
+  "shell_helper": "Two setup failures before any shell child launched. Node execFile/spawn fallback used with explicit timeouts and hidden Windows windows.",
+  "sleep_policy": "Each Python computation calls SetThreadExecutionState(ES_CONTINUOUS|ES_SYSTEM_REQUIRED). Process exit releases the temporary request; no persistent power policy changed. UTC guards also protect resumed processes.",
+  "source_versions": "Primary SOURCE_v1 is the exact executed/frozen source. VERIFIER_v3 is executed; earlier versions are retained. ELIGIBLE_READER_v1 is executed; v2 changes only the inaccurate rationale string, with correction recorded in INSPECTION."
+}

@@ -1,0 +1,43 @@
+{
+  "completed_utc": "2026-10-24T16:03:10.375Z",
+  "status": "PASS",
+  "checks": {
+    "synthetic_preflight": "CONTROLS.json, all pass before actual input",
+    "full_scalar_coverage": "VERIFICATION.json,17748720 unique expected tuples",
+    "independent_physical_replay": 950,
+    "selected_displays_read": 950,
+    "readable_text": false,
+    "python_compile": [
+      "scripts/elmsley_and_classic_20261024.py",
+      "scripts/verify_elmsley_and_classic_20261024.py",
+      "scripts/inspect_eligible_elmsley_20261024.py"
+    ],
+    "research_map": {
+      "nodes": 223,
+      "routes": 7,
+      "scoped_exclusions": 67,
+      "node_tests_passed": 11
+    },
+    "historical_note_source_hashes_unchanged": 14,
+    "report_pending_placeholders": 0
+  },
+  "commands": [
+    [
+      "python",
+      "scripts/build_research_map.py"
+    ],
+    [
+      "node",
+      "tests/test_research_map.cjs"
+    ],
+    [
+      "python",
+      "-m",
+      "py_compile",
+      "scripts/elmsley_and_classic_20261024.py",
+      "scripts/verify_elmsley_and_classic_20261024.py",
+      "scripts/inspect_eligible_elmsley_20261024.py"
+    ]
+  ],
+  "artifact_budget": "Run on the exact staged changes after this receipt is staged; output reported to owner. No generated files staged."
+}
