@@ -1,0 +1,420 @@
+{
+  "cut_conjugated_sparse_shuffle": {
+    "max_distinct_fixed_slot_read_sites": [
+      {
+        "bound": 1,
+        "m": 0
+      },
+      {
+        "bound": 3,
+        "m": 1
+      },
+      {
+        "bound": 5,
+        "m": 2
+      },
+      {
+        "bound": 7,
+        "m": 3
+      }
+    ],
+    "proof": "Normalize H=T C^r with support(T)<=2m. F_q(0)=H(q)-q; outside at most 2m exceptional q this equals r. Interleaved cuts collapse into one cut and conjugate the transpositions.",
+    "rule": "F_q=C^-q H C^q, H is one cut interspersed with <=m transpositions, 0<=m<=3",
+    "verdict": "EXCLUDED for an injectively decodable 27/30-letter bank: at most 7 distinct read sites"
+  },
+  "no_enumerable_key_claim": "A generic initial 83-card deck alone has 83! possibilities before action parameters; no survivor is shown to have a tractably enumerable complete key.",
+  "original_key_gate": "unchanged; zero recovery attempts or credit",
+  "per_map_word_relaxations": [
+    {
+      "branch_actions_through_anchor": 99,
+      "conjugate_fixed_shuffle": {
+        "both_extend": true,
+        "even_H_required_sigma_sign": 0,
+        "odd_H_required_sigma_sign": 1
+      },
+      "cut_plus_m_swap_relaxation": [
+        {
+          "m": 1,
+          "primitive_swap_budget": 99,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        },
+        {
+          "m": 2,
+          "primitive_swap_budget": 198,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        }
+      ],
+      "map": "A",
+      "minimum_completion_swaps": 27,
+      "one_residual_cut_completion": {
+        "full_cycle_sha256": "1d0cbebcaab515892d1349e150a7eaee94d6242ce12c15933529a55a01b5362f",
+        "scope": "per-map primitive-word relaxation, arbitrary cyclic order; not a common physical key",
+        "swap_defect": 0
+      },
+      "parity_completions": {
+        "0": {
+          "sha256": "0b7ba783495907347f518bfb723cacfa78123a5ffc1be5593763688c6af6d0cc",
+          "transpositions": 28,
+          "within_one_swap_per_branch_action": true
+        },
+        "1": {
+          "sha256": "4bb24bada26153724b607839fd47492e26f3b103623a4efb6abf5fbd069e51d1",
+          "transpositions": 27,
+          "within_one_swap_per_branch_action": true
+        }
+      }
+    },
+    {
+      "branch_actions_through_anchor": 27,
+      "conjugate_fixed_shuffle": {
+        "both_extend": true,
+        "even_H_required_sigma_sign": 0,
+        "odd_H_required_sigma_sign": 1
+      },
+      "cut_plus_m_swap_relaxation": [
+        {
+          "m": 1,
+          "primitive_swap_budget": 27,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        },
+        {
+          "m": 2,
+          "primitive_swap_budget": 54,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        }
+      ],
+      "map": "B",
+      "minimum_completion_swaps": 27,
+      "one_residual_cut_completion": {
+        "full_cycle_sha256": "a3da5d8759e9b97e78cb740f5e964844b35c930715d237b3abbda0a51c4e48e5",
+        "scope": "per-map primitive-word relaxation, arbitrary cyclic order; not a common physical key",
+        "swap_defect": 0
+      },
+      "parity_completions": {
+        "0": {
+          "sha256": "d1c0232d44e4f6b0440e6e71ba66770a2c5d0b340e47eb050eb526b47818c0ab",
+          "transpositions": 28,
+          "within_one_swap_per_branch_action": false
+        },
+        "1": {
+          "sha256": "a95a474e21c6d60fffdc57e5634f83f04804a80aceb56edc20fe9b50c3a14575",
+          "transpositions": 27,
+          "within_one_swap_per_branch_action": true
+        }
+      }
+    },
+    {
+      "branch_actions_through_anchor": 94,
+      "conjugate_fixed_shuffle": {
+        "both_extend": true,
+        "even_H_required_sigma_sign": 0,
+        "odd_H_required_sigma_sign": 0
+      },
+      "cut_plus_m_swap_relaxation": [
+        {
+          "m": 1,
+          "primitive_swap_budget": 94,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        },
+        {
+          "m": 2,
+          "primitive_swap_budget": 188,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        }
+      ],
+      "map": "C",
+      "minimum_completion_swaps": 28,
+      "one_residual_cut_completion": {
+        "full_cycle_sha256": "1e5db3b2e11cc3120323517aaf2b0edd1fd551a45a427eb5cf9354a43f437fbd",
+        "scope": "per-map primitive-word relaxation, arbitrary cyclic order; not a common physical key",
+        "swap_defect": 0
+      },
+      "parity_completions": {
+        "0": {
+          "sha256": "f655ab0e7cd0436a98dbacd5334966753f0246ffaddf560a672668c9e207aa3f",
+          "transpositions": 28,
+          "within_one_swap_per_branch_action": true
+        },
+        "1": {
+          "sha256": "a71784e054ccbbd43f6224ae29bdfceb1251c4db0502496e446ae05f496613ed",
+          "transpositions": 29,
+          "within_one_swap_per_branch_action": true
+        }
+      }
+    },
+    {
+      "branch_actions_through_anchor": 15,
+      "conjugate_fixed_shuffle": {
+        "both_extend": true,
+        "even_H_required_sigma_sign": 0,
+        "odd_H_required_sigma_sign": 1
+      },
+      "cut_plus_m_swap_relaxation": [
+        {
+          "m": 1,
+          "primitive_swap_budget": 15,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        },
+        {
+          "m": 2,
+          "primitive_swap_budget": 30,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        }
+      ],
+      "map": "D",
+      "minimum_completion_swaps": 21,
+      "one_residual_cut_completion": {
+        "full_cycle_sha256": "4c1ccfdc32e487c46a393cdbe672c20397cefff89cb0661111230d24c46436f5",
+        "scope": "per-map primitive-word relaxation, arbitrary cyclic order; not a common physical key",
+        "swap_defect": 0
+      },
+      "parity_completions": {
+        "0": {
+          "sha256": "2343e7f5c66b43fac898e81f98b977880838058aae1e97b5f45c7ad4c35f3b9d",
+          "transpositions": 22,
+          "within_one_swap_per_branch_action": false
+        },
+        "1": {
+          "sha256": "b87957c059eb7da09149fcc45c0bafbebb2a3f19b7278907eb420963bef1a618",
+          "transpositions": 21,
+          "within_one_swap_per_branch_action": false
+        }
+      }
+    },
+    {
+      "branch_actions_through_anchor": 97,
+      "conjugate_fixed_shuffle": {
+        "both_extend": true,
+        "even_H_required_sigma_sign": 0,
+        "odd_H_required_sigma_sign": 1
+      },
+      "cut_plus_m_swap_relaxation": [
+        {
+          "m": 1,
+          "primitive_swap_budget": 97,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        },
+        {
+          "m": 2,
+          "primitive_swap_budget": 194,
+          "verdict": "PASS necessary relaxation; does not impose fixed per-letter bank or cut order"
+        }
+      ],
+      "map": "E",
+      "minimum_completion_swaps": 25,
+      "one_residual_cut_completion": {
+        "full_cycle_sha256": "8923a74156137163af4d1547ef520a4ddfb275aa819672899e332cbc5afd6bc7",
+        "scope": "per-map primitive-word relaxation, arbitrary cyclic order; not a common physical key",
+        "swap_defect": 0
+      },
+      "parity_completions": {
+        "0": {
+          "sha256": "6d8eba2817a7437997700939a6966778bc6001ea02d6d99362687998408e282b",
+          "transpositions": 26,
+          "within_one_swap_per_branch_action": true
+        },
+        "1": {
+          "sha256": "ee757c1f499f39e128fef756aace4129e349defaad0f2b93074da4ec469edf3b",
+          "transpositions": 25,
+          "within_one_swap_per_branch_action": true
+        }
+      }
+    }
+  ],
+  "prediction": "For cut-conjugate actions all actions have parity parity(H). With a common reset, sigma at anchors i,j has sign parity(H)*(j-i) mod2. For odd H: A/B/D/E odd, C even. Each current partial map permits either sign, so this supplies no presently testable label prediction. Generic right action additionally forces the reported boundary/entry action differences.",
+  "proof": "The graph of all transpositions appearing in A fixed action factorizations has <=mA edges. The fixed read slot's connected component has <=mA+1 vertices and contains every reachable emitted label, for every common reset deck.",
+  "pure_swap_bank_orbit_bounds": [
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 27,
+      "max_swaps_per_action": 1,
+      "orbit_ceiling": 28
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 27,
+      "max_swaps_per_action": 2,
+      "orbit_ceiling": 55
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 27,
+      "max_swaps_per_action": 3,
+      "orbit_ceiling": 82
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 28,
+      "max_swaps_per_action": 1,
+      "orbit_ceiling": 29
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 28,
+      "max_swaps_per_action": 2,
+      "orbit_ceiling": 57
+    },
+    {
+      "all_83_possible_by_orbit_bound": true,
+      "alphabet_size": 28,
+      "max_swaps_per_action": 3,
+      "orbit_ceiling": 83
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 30,
+      "max_swaps_per_action": 1,
+      "orbit_ceiling": 31
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 30,
+      "max_swaps_per_action": 2,
+      "orbit_ceiling": 61
+    },
+    {
+      "all_83_possible_by_orbit_bound": true,
+      "alphabet_size": 30,
+      "max_swaps_per_action": 3,
+      "orbit_ceiling": 83
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 31,
+      "max_swaps_per_action": 1,
+      "orbit_ceiling": 32
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 31,
+      "max_swaps_per_action": 2,
+      "orbit_ceiling": 63
+    },
+    {
+      "all_83_possible_by_orbit_bound": true,
+      "alphabet_size": 31,
+      "max_swaps_per_action": 3,
+      "orbit_ceiling": 83
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 34,
+      "max_swaps_per_action": 1,
+      "orbit_ceiling": 35
+    },
+    {
+      "all_83_possible_by_orbit_bound": false,
+      "alphabet_size": 34,
+      "max_swaps_per_action": 2,
+      "orbit_ceiling": 69
+    },
+    {
+      "all_83_possible_by_orbit_bound": true,
+      "alphabet_size": 34,
+      "max_swaps_per_action": 3,
+      "orbit_ceiling": 83
+    }
+  ],
+  "survivors": [
+    {
+      "family": "one cut plus one or two arbitrary swaps per letter",
+      "limits": "No common action bank, cyclic coordinate order, plaintext or full nine-stream encoder fitted. Fixed-anchor subclasses retain all prior closures.",
+      "status": "NOT EXCLUDED by these necessary conditions"
+    },
+    {
+      "family": "pure <=3-swap bank with FI30 (or >=28 symbols)",
+      "limits": "Known-key FI30 orbit witness visits all83; it is not an Eye fit. Other constraints can still reject.",
+      "status": "NOT EXCLUDED by orbit and independent word relaxations"
+    },
+    {
+      "family": "one arbitrary fixed shuffle conjugated by letter-dependent cuts",
+      "limits": "H arbitrary; all fixed-sparse-H, affine and other previously closed subclasses stay closed. No short-word representation certificate for one common H on Eye data.",
+      "status": "NOT EXCLUDED by parity or the sigma cocycle"
+    }
+  ],
+  "target_postmarker_support": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+  ]
+}

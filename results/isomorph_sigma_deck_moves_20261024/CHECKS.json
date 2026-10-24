@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "report_local_links": 19,
+  "unchanged_prior_sources": 15,
+  "daily_summary_sentences": 5,
+  "python": "3.12.10",
+  "dependencies": "Python standard library; Node only for required research-map tests",
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "scripts/build_research_map.py"
+      ],
+      "timeout_seconds": 60,
+      "start_utc": "2026-10-24T11:56:25.670996+00:00",
+      "wall_seconds": 0.516,
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 223, \"routes\": 7, \"scoped_exclusions\": 67}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "timeout_seconds": 60,
+      "start_utc": "2026-10-24T11:56:26.186461+00:00",
+      "wall_seconds": 0.343,
+      "exit_code": 0,
+      "stdout": "\u00e2\u0153\u201d ledger is one rooted tree with every node reachable and no orphan or cycle (3.2873ms)\n\u00e2\u0153\u201d search returns a matching leaf and its ancestors, without unrelated leaves (7.8561ms)\n\u00e2\u0153\u201d scoped-exclusion filtering keeps open ancestors visible (2.0746ms)\n\u00e2\u0153\u201d focus and pinned filters select only their own matches while retaining paths (2.1538ms)\n\u00e2\u0153\u201d calibration and capped Eye evidence stay separate and the root remains unsolved (0.464ms)\n\u00e2\u0153\u201d every branch has a concrete entry condition and stopped searches have a revisit gate (105.1695ms)\n\u00e2\u0153\u201d rule paths preserve scope and route coverage accounts for every descendant once (2.5788ms)\n\u00e2\u0153\u201d guided steps retain ancestors and immediate choices without pulling in other branches (0.3866ms)\n\u00e2\u0153\u201d child groups preserve direct parent choices and subtree counts keep statuses separate (3.2853ms)\n\u00e2\u0153\u201d page script references only IDs present in the HTML template (0.4224ms)\n\u00e2\u0153\u201d actual page script renders, selects details, filters, and pins through DOM events (106.8642ms)\n\u00e2\u201e\u00b9 tests 11\n\u00e2\u201e\u00b9 suites 0\n\u00e2\u201e\u00b9 pass 11\n\u00e2\u201e\u00b9 fail 0\n\u00e2\u201e\u00b9 cancelled 0\n\u00e2\u201e\u00b9 skipped 0\n\u00e2\u201e\u00b9 todo 0\n\u00e2\u201e\u00b9 duration_ms 247.5057\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "timeout_seconds": 30,
+      "start_utc": "2026-10-24T11:56:26.535334+00:00",
+      "wall_seconds": 0.141,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'notes/IDEAS.md', CRLF will be replaced by LF the next time Git touches it\n"
+    }
+  ],
+  "staged_artifact_budget": "Run separately after staging this receipt and all final documentation."
+}

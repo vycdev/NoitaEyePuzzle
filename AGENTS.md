@@ -1,3 +1,30 @@
+# Completed: isomorph sigma network and bounded deck moves, October 24, 2026.
+
+The owner/orchestrator authorized the independent fresh-eyes overlap audit,
+partial permutation network and bounded operation-family structural tests within
+three wall-clock hours. Start 11:21:57 UTC; hard deadline 14:21:57 UTC. The late
+A/C/E triangle agrees on all 25 distinct label compositions and has simultaneous
+full-permutation extensions; its 75 oriented checks are redundant. All five
+maximal passages reject identical first actions under post-update fixed-slot
+emission, while shared suffix actions remain possible. Pure swap banks obey
+orbit<=mA+1, excluding common-reset m<=2/A<=34 and m<=3/EN27. A sparse fixed
+shuffle conjugated by cuts has <=7 read sites for <=3 swaps and cannot encode 27/30
+letters injectively. Cut-plus-swap and fuller-shuffle models survive necessary
+relaxations. A fixed full 83 in-faro conjugated by cuts passes 640 individual
+public-word cycle-type tests; no common Eye key or intervening history is fitted.
+Its even-parity prediction cannot be tested by the current sparse maps.
+Exact conventions, overlap, controls, limits and preserved implementation failure
+are in notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md and compact receipts.
+No readable plaintext, unknown-key fit, original-key gate credit/change, private
+fixture access, game process, Steam login, download, contact or external post
+occurred. Historical scripts/receipts remain unchanged; the original fresh input
+and public word pool stay ignored with hashes. Stop after documentation/map
+checks, staged artifact budget, commit and push. The single proposed next
+agent-only task is a joint word-relation consistency test for the fixed in-faro
+cut-conjugate model, certified first on public synthetic packets without Eye key
+fitting. It requires new owner/orchestrator direction and supplies no original-key
+gate credit. Contact remains ruled out.
+
 # Completed: editable typography and native rendering slice, October 24, 2026.
 
 The owner/orchestrator authorized directions 7 and 11 within 3.5 wall-clock hours,

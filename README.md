@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 sigma/deck-move task is complete.** The [report](notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md) finds a consistent late passage triangle, while identical actions from the first symbol fail all five fixed-slot predecessor tests. Pure small swap banks and sparse cut-conjugated shuffles fail their stated alphabet/reset bounds. Cuts with swaps and a fuller in-faro survive necessary per-passage tests; no single fitting key, plaintext or complete encoder is established. The original-key gate is unchanged. The next proposed agent-only task tests joint passage relations for the surviving fixed in-faro model with public synthetic controls, after new direction. Stop after checks, artifact budget, commit and push.
+
+## Earlier October 24 typography and rendering
+
 **Unsolved; the October 24 typography and rendering task is complete.** The [report](notes/TYPOGRAPHY_AND_RENDER_TRACE_20261024.md) finds no stored labels for the altered altar runes; the only editable text is an unrelated trailer slogan. A bounded interpreter reproduces all 3,108 cells in all nine reconstructions under explicit standard library models. The resolved renderer draws rows without marker, header or triangle semantics; final graphics behavior remains UNKNOWN. No plaintext was recovered and the original-key gate is unchanged. The next proposed agent-only task is the certified sparse letter-code bound, requiring new direction. Stop after checks, artifact budget, commit and push.
 
 ## Earlier October 24 source words and public code histories
